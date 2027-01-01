@@ -48,6 +48,22 @@ Kodiak Corp. processes medical claims for health insurers. Its bank, which gave 
 
 A SOC 1® report addresses controls at a service organization that are relevant to user entities' internal control over financial reporting, and its use is restricted to the service organization's management, user entities, and user auditors. Kodiak's bank lends to Kodiak but is not one of its customers and audits none of their financial statements, so it is not an intended user, however well its credit officers understand claims processing. Knowledge of the system is the test for the other specified parties of a SOC 2® report, and SOC 3® and SOC for Cybersecurity reports are the general-use reports. The size of the credit line does not change the answer.
 
+```drawing
+id: FIG-ISC-00665
+# Knowing the business does not open a SOC 1 report
+text: SOC 1: By role: Management; User entities; Their auditors. SOC 2: By role and knowledge: Management and user entities; Others named who know the system. SOC 3: General use: Anyone, the bank too.
+buckets
+- SOC 1 ;; By role
+  - Management
+  - User entities
+  - Their auditors
+- SOC 2 ;; By role and knowledge
+  - Management and user entities
+  - Others named who know the system
+- SOC 3 ;; General use
+  - Anyone, __the bank too__
+```
+
 </MultipleChoice>
 
 ## SOC for Cybersecurity Examinations {/* #soc-for-cybersecurity-examinations */}
@@ -89,6 +105,19 @@ Kodiak Corp.'s new claims system received a SOC 1® Type 1 report as of November
   > A Type 1 report speaks only as of a date and says nothing about operating effectiveness. Once controls have run for a period, the service organization moves to Type 2 reports and stays with them.
 
 A Type 2 report needs controls that have operated for a period, which is why Kodiak started with a Type 1 report on its new system and moved to Type 2 once its controls had run for six months. From then on, each report usually picks up where the last one ended, so users have no gap in coverage. The last period ended June 30, Year 3, so the next annual period runs from July 1, Year 3, to June 30, Year 4. Starting from the issue date or switching to a calendar year would leave months that no report covers, and a Type 1 report would drop the opinion on operating effectiveness that user auditors need.
+
+```drawing
+id: FIG-ISC-00666
+# Only a period that starts on July 1 leaves no gap
+text: A timeline. July 1, Year 3. June 30, Year 4. December 31, Year 4. A period: July to June: no gap. A period: From October: 3 months missed. A period: From January: 6 months missed.
+timeline 0..18
+- 0 w=340 July 1, Year 3
+- 12 w=340 June 30, Year 4
+- 18 w=340 December 31, Year 4
+- span green 0..12 __July to June: no gap__
+- span row=2 gray 3..15 From October: 3 months missed
+- span row=3 gray 6..18 From January: 6 months missed
+```
 
 </MultipleChoice>
 
@@ -153,6 +182,19 @@ Kodiak Corp. commits to 99.9% monthly uptime and to paying each approved medical
 
 Security is always in a SOC 2® examination, and management adds the other categories that match its commitments to users. Two of them are easy to mix up: availability asks whether the system is up and can be used, and processing integrity asks whether what it processes comes out complete, valid, accurate, timely, and authorized. A system can be available all year and still pay a claim twice, as Kodiak's was. Kodiak's commitment to pay each approved claim once, in the approved amount, within five business days points to processing integrity, which Kodiak would add to its examination if users want assurance on it.
 
+```drawing
+id: FIG-ISC-00667
+# Up all year, and still paying claims twice
+text: A table. 99.9% monthly uptime, Last year: Kept: 99.97%; Category: Availability. Each claim paid once, Last year: Broken: some paid twice; Category: Processing integrity.
+table Commitment | Last year | Category
+- 99.9% monthly uptime | Kept: 99.97% | Availability
+- Each claim paid once | Broken: some paid twice | __Processing integrity__
+[phone]
+table Promise | Last year | Category
+- Monthly uptime | Kept | Availability
+- Each claim paid once | Broken | __Processing integrity__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-01124">
@@ -169,6 +211,21 @@ Sun Bear Co. commits to tell the employees whose benefits it administers how the
   > Processing integrity asks whether processing is complete, valid, accurate, timely, and authorized. Letting employees correct their data touches accuracy, but the commitments as a whole concern the handling of personal information.
 
 Each Trust Services category answers its own question, and management adds the categories that match its commitments. Confidentiality and privacy are the pair most often confused. Confidentiality covers any information designated as confidential, such as business plans or financial records. Privacy covers only personal information about individuals, and it adds matters such as notice, consent, and individuals' access to their data. Sun Bear holds personal information about employees and has committed to notice, consent, and access and correction, so its commitments call for the privacy category.
+
+```drawing
+id: FIG-ISC-00668
+# Privacy gives people a say over their own data
+text: A table. Covers, Confidentiality: Anything designated confidential; Privacy: Personal information. Such as, Confidentiality: Business plans; Privacy: Employees' benefits data. Asks for, Confidentiality: Protection and disposal; Privacy: Notice, consent, and access too.
+table | Confidentiality | Privacy
+- Covers | Anything designated confidential | Personal information
+- Such as | Business plans | Employees' benefits data
+- Asks for | Protection and disposal | __Notice, consent, and access__ too
+[phone]
+table | Confidentiality | Privacy
+- Covers | Confidential information | Personal data
+- Such as | Business plans | Employees' benefits
+- Asks for | Protection, disposal | Also notice, __consent__, access
+```
 
 </MultipleChoice>
 
@@ -190,6 +247,24 @@ The draft assertion for Kodiak Corp.'s SOC 1® Type 2 examination states that, t
   > The time frame and the three parts fit a Type 2 assertion, but part (a) uses the SOC 2® wording. A SOC 1® description must fairly present the system.
 
 Two features shape an assertion. The kind of report sets the wording: a SOC 1® description fairly presents the system and the controls achieve control objectives, while a SOC 2® description is presented in accordance with the description criteria and the controls are measured against the Trust Services Criteria. The type sets the time frame and the parts: Type 1 speaks as of a date and stops at design, and Type 2 covers a period and adds operating effectiveness. Kodiak's parts (b) and (c) fit a SOC 1® Type 2 assertion, but part (a) borrows the SOC 2® wording. It should state that the description fairly presents the system as designed and implemented throughout the period.
+
+```drawing
+id: FIG-ISC-00669
+# Part (a) borrows its words from SOC 2
+text: A table. The description, (a), Kodiak's draft: Meets the description criteria; SOC 1 wording: Fairly presents the system. The design, (b), Kodiak's draft: Achieves the control objectives; SOC 1 wording: The same. The operation, (c), Kodiak's draft: Achieves the control objectives; SOC 1 wording: The same.
+table Part | Kodiak's draft | SOC 1 wording
+- The description, (a) | __Meets the description criteria__ | Fairly presents the system
+- The design, (b) | Achieves the control objectives | The same
+- The operation, (c) | Achieves the control objectives | The same
+[phone]
+buckets
+- Kodiak's part (a) says
+  - __Meets the description criteria__
+- SOC 1 says
+  - Fairly presents the system
+- Parts (b) and (c)
+  - Already in SOC 1 wording
+```
 
 </MultipleChoice>
 
@@ -296,6 +371,17 @@ Honeycomb & Hollow LLP is planning Polar Inc.'s SOC 2® Type 2 examination for Y
 
 The service auditor's risk assessment drives the nature, timing, and extent of its tests, and among the matters it considers is the work of the service organization's internal audit function. Internal audit's June testing of 30 backup jobs is useful information: the service auditor may consider it in deciding how extensive its own tests of the backup controls need to be. It does not replace those tests, which the service auditor performs itself across the whole of Year 2, and a clean result is no reason to test more.
 
+```drawing
+id: FIG-ISC-00670
+# One month's testing cannot stand in for a year
+text: A timeline. January 1. June: Internal audit tests 30 backup jobs. December 31. A period: The service auditor still tests the whole year itself.
+timeline 0..12
+- 0 January 1
+- 5.5 w=420 June ;; Internal audit tests // 30 backup jobs
+- 12 December 31
+- span green 0..12 The service auditor still tests the whole year itself
+```
+
 </MultipleChoice>
 
 ## Subservice Organizations {/* #subservice-organizations */}
@@ -376,6 +462,16 @@ In Polar Inc.'s SOC 2® Type 2 examination, the service auditor finds deviations
 
 The service auditor agrees to a change in the terms of an engagement only if there is a reasonable justification for it, such as a change in circumstances that affects users' needs. Switching a subservice organization from the inclusive to the carve-out method to keep deviations found there out of the report is one of the AICPA's examples of a request that lacks one, so the service auditor rightly declined. Polar's management now refuses to let the original engagement continue, so the service auditor withdraws, since law and regulation permit it, and considers whether it must report the circumstances to anyone.
 
+```drawing
+id: FIG-ISC-00671
+# No good reason, and no return to the original terms
+text: Questions in order. Is there a reasonable justification for the change? If yes: Agree to it. Will Polar go on with the original terms? If yes: Finish the work. At the end: Withdraw, and consider whom to tell.
+fork
+- Is there a reasonable justification for the change? | Yes > Agree to it
+- Will Polar go on with the original terms? | Yes > Finish the work
+- (end) Withdraw, and consider whom to tell
+```
+
 </MultipleChoice>
 
 ## Service Commitments and System Requirements {/* #service-commitments-and-system-requirements */}
@@ -397,6 +493,27 @@ To comply with a regulation, Polar Inc.'s logging policy requires its Polar Ledg
 
 In a SOC 2® engagement, the service organization's objectives are its service commitments and system requirements. Service commitments are declarations made to user entities and others, in contracts, service level agreements, or published statements. System requirements are specifications of how the system should function to meet those commitments, to meet commitments to vendors and business partners, to comply with laws and regulations, and to achieve other objectives, set in policies, procedures, and system designs. Polar's six-year log retention comes from a regulation, not a promise to customers, and is set in its logging policy, so it is a system requirement, and the Trust Services Criteria are evaluated against it like any other objective.
 
+```drawing
+id: FIG-ISC-00672
+# A requirement can come from a law, not only a promise
+text: System requirements: How the system must work: Commitments to customers; Commitments to vendors and partners; Laws and regulations: Access records kept for six years; Other objectives.
+tree
+- System requirements ;; How the system must work
+  - Commitments to customers
+  - Commitments to vendors and partners
+  - __Laws and regulations__ ;; Access records kept for six years
+  - Other objectives
+[phone]
+buckets
+- System requirements come from
+  - Commitments to customers
+  - Commitments to vendors and partners
+  - __Laws and regulations__
+  - Other objectives
+- Here
+  - Access records kept for six years
+```
+
 </MultipleChoice>
 
 ## The System Description {/* #the-system-description */}
@@ -417,6 +534,19 @@ Polar Inc. engages Honeycomb & Hollow LLP for a SOC 2® Type 2 examination of Po
   > This makes both mistakes: the service auditor does not prepare the description, and the Trust Services Criteria measure the controls, not the description.
 
 The system description is management's account of the system: the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. Polar's management prepares it, and the service auditor evaluates it. In a SOC 2® engagement the measure is the description criteria, DC1-DC9 in DC section 200, while the controls are evaluated against the applicable Trust Services Criteria. In a SOC 1® engagement, by contrast, the service auditor evaluates whether the description is fairly presented, against criteria that must include the elements listed in AT-C section 320.
+
+```drawing
+id: FIG-ISC-00673
+# Two things to judge, each with its own measure
+text: A table. SOC 2, The description: DC section 200; The controls: Trust Services Criteria. SOC 1, The description: Elements in AT-C section 320; The controls: Management's control objectives.
+table | The description | The controls
+- SOC 2 | __DC section 200__ | Trust Services Criteria
+- SOC 1 | Elements in AT-C section 320 | Management's control objectives
+[phone]
+table | SOC 2 | SOC 1
+- Description | __DC section 200__ | AT-C section 320
+- Controls | Trust Services Criteria | Control objectives
+```
 
 </MultipleChoice>
 
@@ -481,6 +611,27 @@ Bear Co.'s payroll operations staff report concerns about controls to their shif
 
 Separate communication lines, such as whistleblower hotlines, are a fail-safe under the communication criteria: they let people report anonymously or confidentially when the normal channels are inoperative or ineffective. A separate line works only if it really is separate. Reports should reach someone outside the chain of command they may concern, such as the audit committee or the chief compliance officer, directly or through an outside provider; people must know the line exists; and they must trust that using it will not bring retaliation. Sending reports to the director over the supervisors keeps them inside the normal chain of command.
 
+```drawing
+id: FIG-ISC-00674
+# A hotline that ends inside the chain is not separate
+text: Three lines that start with the staff. The normal channel goes to the shift supervisors. Bear Co.'s hotline goes to the director over them, still inside the chain of command. A separate line would go past both, to the audit committee outside the chain.
+svg h=470
+<rect x="0" y="0" width="1190" height="470" fill="var(--track)" />
+<text class="ax" x="36" y="50">The chain of command</text>
+<text x="110" y="128" text-anchor="middle" font-weight="500">Staff</text><text x="570" y="128" text-anchor="middle" font-weight="500">Supervisors</text><text x="1040" y="128" text-anchor="middle" font-weight="500">Director</text><text x="1480" y="128" text-anchor="middle" font-weight="500">Audit committee</text>
+<arrow x="110" y="160" width="460" class="gray" text="Normal channel" />
+<arrow x="110" y="260" width="930" class="gray" text="Bear Co.'s hotline" />
+<arrow x="110" y="360" width="1370" class="green" text="A separate line" />
+[phone]
+svg h=640 w=760
+<rect x="0" y="0" width="550" height="640" fill="var(--track)" />
+<text class="ax" x="24" y="48">The chain of command</text>
+<text x="70" y="126" text-anchor="middle" font-weight="500">Staff</text><text x="270" y="126" text-anchor="middle" font-weight="500">Supervisors</text><text x="470" y="126" text-anchor="middle" font-weight="500">Director</text><text x="660" y="80" text-anchor="middle" font-weight="500">Audit</text><text x="660" y="126" text-anchor="middle" font-weight="500">committee</text>
+<text x="24" y="210">Normal channel</text><arrow x="70" y="230" width="200" class="gray" />
+<text x="24" y="370">Bear Co.'s hotline</text><arrow x="70" y="390" width="400" class="gray" />
+<text x="24" y="530">A separate line</text><arrow x="70" y="550" width="590" class="green" />
+```
+
 </MultipleChoice>
 
 ## Testing Operating Effectiveness {/* #testing-operating-effectiveness */}
@@ -501,6 +652,18 @@ In Polar Inc.'s SOC 2® Type 2 examination, the service auditor samples 40 of Ye
   > This divides the 2 deviations by the 20 days of the extension only. The deviations came from the first sample, so the base is all 60 days tested.
 
 When the service auditor finds deviations, it investigates their nature and cause and decides whether they are acceptable, whether more testing is needed, or whether the control did not operate effectively. Here it extended the test, so the rate is measured over all the days tested: 40 + 20 = 60 days, with 2 deviations, or 2 / 60 = 3.3%. The 250 business days in the year are the population, not the base for the rate. Whatever the conclusion, every deviation is reported in the description of tests and results, with the number of items tested and the number and nature of the deviations, such as: "For 2 of the 60 days sampled, there was no evidence of review."
+
+```drawing
+id: FIG-ISC-00675
+# More testing lowers the rate but not the count
+text: Bars to compare. First sample: 2 of 40 days, or 5%: 2 and 38 with a review. With 20 more: 2 of 60 days, or 3.3%: 2 and 58 with a review.
+stack max=60 First sample: 2 of 40 days, or 5%
+- green 2 2
+- gray 38 38 with a review
+stack max=60 With 20 more: 2 of 60 days, or __3.3%__
+- green 2 2
+- gray 58 58 with a review
+```
 
 </MultipleChoice>
 

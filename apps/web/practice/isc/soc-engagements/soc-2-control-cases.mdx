@@ -27,6 +27,19 @@ Grizzly Inc. commits to post card transactions by 6:00 a.m. the next day (PI1.2)
 
 Ask whether any control, performed perfectly, would have caught a file that never arrived. Before October 1, none existed: the trailer comparison runs only on files that do arrive. A missing control is a design deficiency, and clean tests of the import job cannot reveal it. A Type 2 opinion covers the whole period, so the alert Grizzly added on October 1 covers only its last three months. For the first nine months nothing addressed missing files, and two files actually went missing, so PI1.2 was not met for the period. The two missing files are system incidents the description must disclose, and the new alert is a change it must cover.
 
+```drawing
+id: FIG-ISC-00680
+# The alert covers only the last quarter of the year
+text: A timeline. January 1. April: Two files never arrive. October 1: The alert is added. December 31. A period: No control over missing files. A period: The alert.
+timeline 0..12
+- 0 January 1
+- 3.5 w=420 April ;; __Two files // never arrive__
+- 9 w=420 October 1 ;; The alert is added
+- 12 December 31
+- span green 0..9 No control over missing files
+- span gray 9..12 The alert
+```
+
 </MultipleChoice>
 
 ## Sequence Checks for Missing and Duplicate Files {/* #sequence-checks-for-missing-and-duplicate-files */}
@@ -47,6 +60,17 @@ Panda Industries commits to post customers' order files by 7:00 a.m. the next da
   > A sequence check notices a missing file only when a later one arrives, so with no schedule of expected files, nothing detects a sender that stops sending in time to meet the commitment.
 
 A sequence check compares each file's number with the last one received from that sender, so it reveals a gap only when the next file arrives. When a sender's files stop altogether, no later file arrives to reveal the gap, as happened here for 6 days. A next-morning commitment needs a schedule of expected files and an alert when a file has not arrived by its deadline. Without one, Panda's controls would miss this failure even if performed perfectly, so the matter is a design deficiency for PI1.2. The sequence check itself operated as designed, and its result reads "No exceptions noted."
+
+```drawing
+id: FIG-ISC-00681
+# A sequence check is blind until the next file comes
+text: A timeline. The last file: Then silence. 7:00 a.m.: The next file was due. Day 6: A file arrives and shows the gap. A period: Late, and no control can tell.
+timeline 0..6
+- 0 w=380 The last file ;; Then silence
+- 1 w=380 7:00 a.m. ;; The next file // was due
+- 6 w=380 __Day 6__ ;; A file arrives // and shows the gap
+- span green 1..6 Late, and no control can tell
+```
 
 </MultipleChoice>
 
@@ -69,6 +93,21 @@ Testing Panda Industries' quarterly restore of a database from backup (A1.3) for
 
 A results entry reports what the test found: the extent of testing (here all 4 quarters), the number and nature of the deviation, and its cause as learned through inquiry, in the service auditor's own factual voice. It does not call the exception minor, say that another control made up for it, or say that the process has been fixed. The conclusion that A1.3 was met, because the August exercise tested recovery in the same quarter, appears only in the opinion. Panda's new backup engineer can go in management's response, in the other information section.
 
+```drawing
+id: FIG-ISC-00682
+# Each fact has its own place in the report
+text: The results entry: What the test found: 1 of 4 quarters had no test; The engineer was on leave. The opinion: What it means: The August exercise; A1.3 was met. Management's response: A backup engineer is named.
+buckets
+- The results entry ;; What the test found
+  - __1 of 4 quarters had no test__
+  - The engineer was on leave
+- The opinion ;; What it means
+  - The August exercise
+  - A1.3 was met
+- Management's response
+  - A backup engineer is named
+```
+
 </MultipleChoice>
 
 ## Testing Capacity Monitoring {/* #testing-capacity-monitoring */}
@@ -90,6 +129,19 @@ Kodiak Corp.'s control sends an alert when database storage reaches 80% of capac
 
 The warning period is the headroom above the threshold divided by how fast usage grows at peak: (100% - 80%) / 4 points a day = 5 days. The time needed counts any time the control allows before work begins: 1 day + 6 days = 7 days. The warning period is 2 days shorter than the time needed, so even an alert answered at once leaves storage full before new storage is ready: a design deficiency for A1.1. The clean test of 25 alerts does not change that, because operation matters only once the design is suitable.
 
+```drawing
+id: FIG-ISC-00683
+# At peak growth, storage is full 2 days too soon
+text: Bars to compare. What Kodiak needs: 1 day (to begin) and 6 days (to add storage). The warning at peak growth, 4 points a day: 5 days. The warning at average growth, 2.5 points a day: 8 days, but growth is not always average.
+stack max=8 What Kodiak needs
+- dark 1 1 day ;; To begin
+- gray 6 6 days ;; To add storage
+stack max=8 The warning at peak growth, 4 points a day
+- green 5 __5 days__
+stack max=8 The warning at average growth, 2.5 points a day
+- (hatch) 8 8 days, but growth is not always average
+```
+
 </MultipleChoice>
 
 ## Case 3: Security {/* #case-3-security */}
@@ -110,6 +162,17 @@ Grizzly Inc.'s identity system disables departing employees' accounts within 24 
   > Whether harm occurred is not the test. Twenty-two departing users, 2 of them privileged, kept access for up to 3 weeks, and that no one used it is good fortune, not a control.
 
 Ask whether the control, performed perfectly, would meet the criterion. Automatic disabling within 24 hours, with a daily alert for failures, would. It stopped working for 3 weeks, and the alert meant to catch that did not operate either, so the late removals are operating deviations. Their cause is systematic, which is why the service auditor examined every termination in the window rather than extend the sample, but a systematic cause is still a failure to operate. Five deviations in 25 far exceed what the sample can tolerate, and nothing else removed access in time, so CC6.2 is not met. The opinion on operating effectiveness is qualified for CC6.2; the opinion on design is not.
+
+```drawing
+id: FIG-ISC-00684
+# A sound design that stopped for 3 weeks
+text: Questions in order. Would it work if performed perfectly? If no: Qualify design and operation. Did it work all through the period? If yes: Modify neither. Did another control act in time? If yes: Modify neither. At the end: Qualify operating effectiveness only.
+fork
+- Would it work if performed perfectly? | No > Qualify design and operation
+- Did it work all through the period? | Yes > Modify neither
+- Did another control act in time? | Yes > Modify neither
+- (end) Qualify operating effectiveness only
+```
 
 </MultipleChoice>
 
@@ -152,6 +215,18 @@ Bear Co.'s control deletes a client's data within 90 days after the contract end
   > This counts the legal holds as deviations and also leaves out the 15 added items: 4 in 25.
 
 The control provides for legal holds, and the service auditor corroborated each one: the notices were approved by the general counsel, dated before the deletion due dates, and recorded in the register. Those 3 items are the control working as designed, not deviations. The fourth item is an operating deviation with an isolated cause, so the service auditor extended the sample by 15 and evaluates all 40 together: 1 / 40 = 2.5%. The 220 contracts in the population do not enter the rate. The deviation is reported in the results with the 40 contracts tested, and because one control serves both criteria, it is evaluated against C1.2 and P4.3 as one deviation.
+
+```drawing
+id: FIG-ISC-00685
+# Three of the four are the control at work
+text: Bars to compare. All 40 contracts tested: 36 deleted and 4 kept. Why the 4 were kept: 3 valid holds (as the control provides) and 1 skipped (1 / 40 = 2.5%).
+stack max=40 All 40 contracts tested
+- gray 36 36 deleted
+- green 4 4 kept
+stack max=4 Why the 4 were kept
+- gray 3 3 valid holds ;; As the control provides
+- green 1 1 skipped ;; __1 / 40 = 2.5%__
+```
 
 </MultipleChoice>
 

@@ -89,6 +89,19 @@ Nothing in Bear Co.'s payroll import detects a duplicate file, and during its SO
 
 The missing duplicate check is a design deficiency: no control, however well performed, would have caught the second file. In a Type 2 report it modifies the opinions on design and on operating effectiveness for PI1.2. The duplicate payments are a system incident, a significant failure to achieve a commitment caused by a control that was not suitably designed, so description criterion DC4 requires the description to disclose its nature, timing, extent, and disposition. Because the description omits it, the opinion on the description is qualified too.
 
+```drawing
+id: FIG-ISC-00646
+# Two faults, each with its own opinion
+text: A table. No check for a duplicate file, Criterion: PI1.2; Opinion qualified: Design and operation. Double payments not described, Criterion: DC4; Opinion qualified: Description.
+table Fault | Criterion | Opinion qualified
+- No check for a duplicate file | PI1.2 | Design and operation
+- __Double payments not described__ | DC4 | Description
+[phone]
+table Fault | Under | Qualified
+- No check for a duplicate | PI1.2 | Design, operation
+- __Incident left out__ | DC4 | Description
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00772">
@@ -105,6 +118,16 @@ Panda Industries commits to post orders to customers' inventory records by 7:00 
   > Even performed perfectly, a reconciliation each quarter would find a missing file weeks or months after the 7:00 a.m. deadline had passed.
 
 A control is suitably designed if, operating as described and assuming the CUECs and CSOCs are performed, it would provide reasonable assurance that the commitment is achieved. A CUEC can therefore help, but only if it acts in time. A quarterly reconciliation by customers cannot get orders posted by the next morning, so the missing control over files that never arrive is a design deficiency at Panda. Panda needs its own control, such as an alert when an expected file has not been received.
+
+```drawing
+id: FIG-ISC-00647
+# The customers' check can come a whole quarter late
+text: Bars to compare. What Panda promises: By 7:00 the next morning. How long a lost file can go unnoticed: Until the next quarterly reconciliation.
+stack max=90 What Panda promises
+- green 1 By 7:00 the next morning
+stack max=90 How long a lost file can go unnoticed
+- gray 90 Until the next quarterly reconciliation
+```
 
 </MultipleChoice>
 
@@ -136,6 +159,23 @@ Each night, Kodiak Corp. imports payment files from 12 banks, each of which numb
   > When the next file arrives, its number shows the gap, and the job holds it until the missing file is found.
 
 A sequence check catches duplicates as they arrive and gaps when the next file arrives, and the trailer comparison catches files that disagree with their own totals. None of them can notice a file from a sender that has gone silent, because no later file exists to reveal the gap. A schedule of expected files, with an alert when one has not arrived by its deadline, closes that last gap.
+
+```drawing
+id: FIG-ISC-00648
+# Every check needs a file to look at
+text: A table. A second copy: Its number was used already. A gap in the middle: The next file's number. A wrong total: The trailer. The bank goes silent: Nothing: no file to check.
+table The failure | What catches it
+- A second copy | Its number was used already
+- A gap in the middle | The next file's number
+- A wrong total | The trailer
+- The bank goes silent | __Nothing: no file to check__
+[phone]
+table The failure | Caught by
+- A second copy | A repeated number
+- A gap in the middle | The next file's number
+- A wrong total | The trailer
+- A silent bank | __Nothing__
+```
 
 </MultipleChoice>
 
@@ -247,6 +287,20 @@ Polar Inc.'s alert at 80% of storage capacity gives 5 days of warning at peak gr
 
 Capacity monitoring addresses A1.1. The control allows up to 1 day before work begins, and adding storage takes 3 more, so storage is added within 4 days of the alert, inside the 5 days of warning. The design is suitable, so the 2 unanswered alerts are operating deviations, reported in the results with the 25 alerts tested. That storage never filled up is good fortune, not a control; the service auditor evaluates the deviations against the tolerable rate and the qualitative factors in reaching a conclusion on A1.1.
 
+```drawing
+id: FIG-ISC-00649
+# The design leaves a day to spare, but two alerts ran over
+text: Bars to compare. Warning at peak growth: 5 days. As the control is designed: 1 day (to begin) and 3 days (to add storage). The 2 late alerts: 4 days (unanswered) and 3 days (to add storage).
+stack max=7 Warning at peak growth
+- gray 5 5 days
+stack max=7 As the control is designed
+- dark 1 1 day ;; To begin
+- gray 3 3 days ;; To add storage
+stack max=7 The 2 late alerts
+- green 4 4 days ;; Unanswered
+- gray 3 3 days ;; To add storage
+```
+
 </MultipleChoice>
 
 ---
@@ -316,6 +370,16 @@ In Bear Co.'s SOC 2® examination, tests show that its security information and 
 
 Investigating a deviation's cause can reveal problems under other criteria. Here a monitoring failure was caused by a change that skipped testing and approval, so the service auditor considers whether the change management controls operated effectively, and whether other unapproved changes reached production.
 
+```drawing
+id: FIG-ISC-00650
+# The silence began with a change nobody approved
+text: A timeline. Rules edited: No test, no approval: CC8.1. Day 16: Still no alerts. A period: No alerts: CC7.2.
+timeline 0..16
+- 0 w=420 Rules edited ;; No test, no approval: // __CC8.1__
+- 16 w=420 Day 16 ;; Still no alerts
+- span gray 0..16 No alerts: CC7.2
+```
+
 </MultipleChoice>
 
 ### Following Up an Access Review {/* #following-up-an-access-review */}
@@ -342,6 +406,17 @@ Each quarter, Bear Co.'s department managers mark payroll system access that is 
   > The control requires marked access to be removed within 10 business days. Three accounts still active two months later are instances in which the control did not operate as designed.
 
 A periodic access review is detective, and it works only if what it finds is acted on. The service auditor therefore tests both the review (the right reviewer, a complete list, on time) and the follow-through, checking in the system itself that marked access was removed by the deadline. Here the review was done properly, but 3 of the 8 marked accounts were not removed, so the control did not operate as designed for them. Had the control included no removal step, the problem would have been one of design.
+
+```drawing
+id: FIG-ISC-00651
+# The review found all 8, and the removal stopped at 5
+text: Bars to compare. The manager marked: 8 accounts. Two months later: 5 removed and 3 still active (operating deviations).
+stack max=8 The manager marked
+- gray 8 8 accounts
+stack max=8 Two months later
+- gray 5 5 removed
+- green 3 3 still active ;; Operating deviations
+```
 
 </MultipleChoice>
 
@@ -540,5 +615,17 @@ Bear Co.'s control deletes a client's data within 90 days after the contract end
   > The approval and recording are valid, but they came after the deletion due date. A later hold does not cover the earlier failure to delete.
 
 An item kept under a valid legal hold is handled as the control provides, but only if the hold was in place when the deletion was due. That is why the service auditor checks that hold notices are dated before the deletion due dates. Here the data should have been deleted on March 1; the hold that arrived six weeks later explains why the data is kept now, not why it was kept then. The item is an operating deviation, reported in the results.
+
+```drawing
+id: FIG-ISC-00652
+# For six weeks, nothing excused keeping the data
+text: A timeline. March 1: Deletion is due. April 15: The hold is dated. June: Data still there. A period: No hold: a deviation. A period: Under a hold.
+timeline 0..3.5
+- 0 w=400 March 1 ;; Deletion is due
+- 1.5 w=400 __April 15__ ;; The hold is dated
+- 3.5 w=400 June ;; Data still there
+- span green 0..1.5 No hold: a deviation
+- span gray 1.5..3.5 Under a hold
+```
 
 </MultipleChoice>
