@@ -94,6 +94,17 @@ What amount should Kodiak report as the accounts payable to the supplier in its 
 
 The rates are indirect quotes, pesos per dollar, so Kodiak divides to convert. It recorded the payable at 600,000 ÷ 20.0 = \$30,000. At December 31, a dollar buys only 16 pesos, so the peso has strengthened, and the payable is remeasured to 600,000 ÷ 16.0 = \$37,500, a \$7,500 transaction loss in Year 1. How much of the supplies Kodiak has used does not affect the payable.
 
+```drawing
+id: FIG-FAR-01507
+# Fewer pesos to a dollar make the debt cost more dollars
+text: Bars to compare. 600,000 pesos at 20 to a dollar: $30,000. 600,000 pesos at 16 to a dollar: $30,000 and $7,500 (loss).
+stack max=37500 600,000 pesos at 20 to a dollar
+- gray 30000 $30,000
+stack max=37500 600,000 pesos at 16 to a dollar
+- gray 30000 $30,000
+- green 7500 $7,500 ;; Loss
+```
+
 </MultipleChoice>
 
 ### When the Transaction Is Recorded {/* #when-the-transaction-is-recorded */}
@@ -141,6 +152,17 @@ What amount should Panda report as inventory for these goods at December 31, Yea
 
 The transaction date is the date the purchase is recorded, which for goods shipped FOB shipping point is the shipment date, December 5. Panda records the inventory and the payable at ¥20,000,000 × \$0.0070 = \$140,000. The inventory is nonmonetary, so it stays at \$140,000. Only the payable is remeasured at December 31, to ¥20,000,000 × \$0.0073 = \$146,000, a \$6,000 transaction loss in Year 1.
 
+```drawing
+id: FIG-FAR-01508
+# Panda's goods from the day they are shipped
+text: A timeline. November 10: Orders: records nothing. December 5, at $0.0070: Shipped: records $140,000. December 15: Arrives: no change. December 31: Inventory: $140,000, payable: $146,000.
+timeline 0..51 pad=90
+- 0 w=340 November 10 ;; Orders: // records nothing
+- 25 w=380 December 5, at $0.0070 ;; Shipped: // records $140,000
+- 35 ^ w=360 December 15 ;; Arrives: no change
+- 51 w=380 December 31 ;; Inventory: $140,000, // payable: $146,000
+```
+
 </MultipleChoice>
 
 ---
@@ -187,6 +209,15 @@ What amount should Polar report as sales revenue from this sale in its Year 1 in
 
 Polar records the sale and the receivable at the spot rate on October 15: 2,000,000 × \$0.050 = \$100,000. At December 31, the receivable is remeasured to 2,000,000 × \$0.055 = \$110,000, and the \$10,000 increase is a foreign currency transaction gain in Year 1 net income, separate from revenue. Sales revenue stays at \$100,000.
 
+```drawing
+id: FIG-FAR-01509
+# The rate after the sale never reaches revenue
+text: A bar. The receivable on December 31: $110,000: $100,000 (sales revenue, at the October 15 rate) and $10,000 (gain).
+stack max=110000 The receivable on December 31: $110,000
+- green 100000 $100,000 ;; Sales revenue, at the October 15 rate
+- gray 10000 $10,000 ;; Gain
+```
+
 </MultipleChoice>
 
 ### Balance Sheet Date {/* #balance-sheet-date */}
@@ -226,6 +257,19 @@ What amount should Kodiak report as the accounts receivable from this sale in it
   > This uses the forward rate. Monetary items are remeasured at the current spot rate, not at a rate for future delivery.
 
 Kodiak recorded the sale and receivable at 400,000 × \$1.10 = \$440,000. At December 31, Year 1, it remeasures the receivable at the spot rate, 400,000 × \$1.15 = \$460,000, and reports a \$20,000 foreign currency transaction gain in Year 1. The franc's later fall to \$1.12 is a \$12,000 loss in Year 2, when it occurred, even though Kodiak knew of it before issuing its statements.
+
+```drawing
+id: FIG-FAR-01510
+# February's loss is known in time, but it is not Year 1's
+text: A timeline. November 20: $440,000. December 31: $460,000. February 15: Collects $448,000. March 10: Statements issued. A period: Year 1: $20,000 gain. A period: Year 2: $12,000 loss.
+timeline 0..110 pad=90
+- 0 w=300 November 20 ;; $440,000
+- 41 w=300 December 31 ;; __$460,000__
+- 87 w=300 February 15 ;; Collects $448,000
+- 110 ^ w=340 March 10 ;; Statements issued
+- span green 0..41 Year 1: $20,000 gain
+- span gray 41..87 Year 2: $12,000 loss
+```
 
 </MultipleChoice>
 
@@ -288,6 +332,21 @@ At December 31, Year 1, the forward rate for February 1, Year 2, was \$1.34. Wha
   > This remeasures the year-end balance at the forward rate: £120,000 × (\$1.34 - \$1.25) = \$10,800, plus the \$2,400 on the December 1 collection. A foreign currency receivable is adjusted to the spot rate at the balance sheet date.
 
 The sale is recorded once, at £200,000 × \$1.25 = \$250,000, and later rate changes affect only the receivable. The December 1 collection realized a gain of £80,000 × (\$1.28 - \$1.25) = \$2,400. At December 31, the £120,000 still owed is remeasured to the spot rate, a gain of £120,000 × (\$1.31 - \$1.25) = \$7,200. Bear reports \$9,600 of transaction gains in Year 1 net income; any change between December 31 and February 1 belongs to Year 2.
+
+```drawing
+id: FIG-FAR-01511
+# Each part of the sale gains until its own last day
+text: A table. Collected December 1, Pounds: £80,000; Gain on each: $0.03; Gain: $2,400. Still owed December 31, Pounds: 120,000; Gain on each: 0.06; Gain: 7,200. Total, Pounds: £200,000; Gain: $9,600.
+table Part of the sale | Pounds | Gain on each | Gain
+- Collected December 1 | £80,000 | $0.03 | $2,400
+- Still owed December 31 | 120,000 | 0.06 | 7,200
+- (total) Total | £200,000 | | $9,600
+[phone]
+table | Pounds | Each | Gain
+- Collected | £80,000 | $0.03 | $2,400
+- Still owed | 120,000 | 0.06 | 7,200
+- (total) Total | £200,000 | | $9,600
+```
 
 </MultipleChoice>
 
@@ -429,6 +488,17 @@ What total foreign currency transaction loss should Grizzly report on the loan a
   > This records interest expense at the October 1 rate. Interest expense is measured at the rates in effect as it accrues, approximated by the average rate, so only the change from \$1.12 to \$1.14 is a loss on the interest.
 
 The principal is remeasured from \$2,200,000 to \$2,280,000, an \$80,000 loss. Interest for three months is 2,000,000 × 4% × 3/12 = 20,000 francs, recorded as interest expense at the average rate, 20,000 × \$1.12 = \$22,400. At year-end the interest payable is remeasured to 20,000 × \$1.14 = \$22,800, a \$400 loss. The total transaction loss is \$80,400. Grizzly's borrowing rate on dollar loans plays no part.
+
+```drawing
+id: FIG-FAR-01512
+# Both the loan and its interest cost more by year-end
+text: A table. Recorded at, Loan: $2,200,000; Interest: $22,400. On December 31, at $1.14, Loan: 2,280,000; Interest: 22,800. Loss, Loan: $80,000; Interest: $400. The loan is recorded at the October 1 rate, and the interest at the average rate.
+table | Loan | Interest
+- Recorded at | $2,200,000 | $22,400
+- On December 31, at $1.14 | 2,280,000 | 22,800
+- (total) Loss | $80,000 | $400
+small The loan is recorded at the October 1 rate, and the interest at the average rate.
+```
 
 </MultipleChoice>
 
@@ -616,6 +686,15 @@ Throughout Year 2, Bear Co., whose functional currency is the U.S. dollar, had a
 
 Ask how many dollars Bear will receive or pay. When the euro weakens, each euro is worth fewer dollars: the receivable will bring in fewer dollars (a loss), and the payable will take fewer dollars to settle (a gain). Both are transaction gains and losses reported in net income.
 
+```drawing
+id: FIG-FAR-01513
+# The same move helps one balance and hurts the other
+text: A table. Receivable in euros, Weakens: Loss; Strengthens: Gain. Payable in euros, Weakens: Gain; Strengthens: Loss.
+table The euro | Weakens | Strengthens
+- Receivable in euros | __Loss__ | Gain
+- Payable in euros | __Gain__ | Loss
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00673">
@@ -632,5 +711,15 @@ During Year 2, Bear Co., whose functional currency is the U.S. dollar, recognize
   > The gain on the pound receivable is a foreign currency transaction gain, reported in net income; the translation adjustment stays out of net income.
 
 Foreign currency transaction gains and losses, such as the \$40,000 gain on the pound receivable, are reported in net income. Translating a subsidiary whose functional currency is its local currency produces a translation adjustment, which goes to other comprehensive income as part of the cumulative translation adjustment. Consolidated net income therefore includes only the \$40,000 gain; the \$25,000 translation adjustment is reported in other comprehensive income.
+
+```drawing
+id: FIG-FAR-01514
+# One balance in net income, one subsidiary outside it
+text: A table. What changes, Pound receivable: One balance; Canadian subsidiary: A whole set of statements. Year 2, Pound receivable: $40,000 gain; Canadian subsidiary: ($25,000). Reported in, Pound receivable: Net income; Canadian subsidiary: Other comprehensive income.
+table | Pound receivable | Canadian subsidiary
+- What changes | One balance | A whole set of statements
+- Year 2 | $40,000 gain | ($25,000)
+- (total) Reported in | __Net income__ | Other comprehensive income
+```
 
 </MultipleChoice>

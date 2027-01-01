@@ -228,6 +228,16 @@ Polar Co. holds lumber that it measures at fair value. It sells 80% of its lumbe
 
 The principal market is the market with the greatest volume and level of activity for the asset, counting everyone who trades there, among the markets that the entity can enter. Polar's 80% says where Polar sells, not where the most lumber is traded. That habit supports a presumption, which published data showing a market ten times larger overcome. So Polar measures the lumber's fair value with the national market's price, less the cost to transport the lumber there.
 
+```drawing
+id: FIG-FAR-01492
+# Where the most lumber trades, not where Polar sells
+text: Bars to compare. National market: Ten times the volume (the principal market). Regional market: A tenth of that (where Polar sells 80% of its lumber).
+stack max=10 National market
+- green 10 Ten times the volume ;; The principal market
+stack max=10 Regional market
+- gray 1 A tenth of that ;; Where Polar sells 80% of its lumber
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01495">
@@ -314,6 +324,27 @@ On October 1, Year 1, Panda Industries acquired a business and recorded its 2,00
 
 Inventory acquired in a business combination is recorded at fair value: the principal market's price less transport, \$70 - \$4 = \$66 a unit. The commission is a transaction cost, so it is not deducted. At year-end, inventory under FIFO is reported at the lower of cost and net realizable value. Net realizable value takes off every cost of selling, the commission included: \$70 - \$4 - \$6 = \$60. The write-down is (\$66 - \$60) × 2,000 = \$12,000.
 
+```drawing
+id: FIG-FAR-01493
+# Two measures of one unit, a commission apart
+text: A running total: Market price, $70; transport, minus $4; fair value, October 1, $66; sales commission, minus $6; NRV, December 31, $60. The $6 on each of 2,000 units is the $12,000 write-down.
+bridge h=360 min=50 $
+- (start) Market // price | 70
+- Transport | -4
+- (total) Fair value, // October 1 | 66
+- Sales // commission | -6
+- (total) NRV, // December 31 | 60
+small The columns start at $50. The $6 on each of 2,000 units is the $12,000 write-down.
+[phone]
+table | Amount
+- Market price | $70
+- Transport | (4)
+- (total) Fair value, October 1 | $66
+- Sales commission | (6)
+- (total) NRV, December 31 | $60
+small The $6 on each of 2,000 units is the $12,000 write-down.
+```
+
 </MultipleChoice>
 
 ---
@@ -354,6 +385,19 @@ Grizzly Inc. owns land with a warehouse, carried at \$900,000, that it plans to 
   > Office use is not legally permissible under the current zoning, and no change is expected, so market participants would not pay for it.
 
 Fair value of a nonfinancial asset assumes its highest and best use by market participants: the use that is physically possible, legally permissible, and financially feasible and that produces the highest value. The office site fails the legal test. Of the permitted uses, residential development is worth \$2,000,000 - \$200,000 = \$1,800,000, more than the \$1,500,000 in current use, so fair value is \$1,800,000. Grizzly's plan to keep the warehouse and the property's carrying amount do not affect the measurement.
+
+```drawing
+id: FIG-FAR-01494
+# The best use that the law allows, after demolition
+text: Bars to compare. Current use, with the warehouse: $1,500,000. Homes, which zoning permits: $1,800,000 (fair value) and $200,000 (demolition). Offices, which zoning does not permit: $2,100,000 (does not count).
+stack max=2100000 Current use, with the warehouse
+- gray 1500000 $1,500,000
+stack max=2100000 Homes, which zoning permits
+- green 1800000 $1,800,000 ;; Fair value
+- (hatch) 200000 $200,000 ;; Demolition
+stack max=2100000 Offices, which zoning does not permit
+- (hatch) 2100000 $2,100,000 ;; Does not count
+```
 
 </MultipleChoice>
 
@@ -411,6 +455,19 @@ Grizzly Inc. owns farmland that market participants would buy for \$600,000 to f
   > This is the price of land that already has the zoning. Buyers would pay less for Grizzly's land, because the change still costs money and may be refused.
 
 The highest and best use has to be legally permissible, but that takes in the legal limits as market participants see them. If they expect the zoning to change, a use that needs the change can set the price, at what they would pay today. The \$850,000 that they would pay is more than the \$600,000 for farming, so it is the land's fair value. It is below \$1,000,000 because of the cost and risk of getting the change.
+
+```drawing
+id: FIG-FAR-01495
+# Buyers already pay for part of the expected change
+text: Bars to compare. Similar land, where stores are allowed: $1,000,000. Grizzly's land, with the change expected: $850,000 (fair value) and $150,000 (cost and risk). Grizzly's land, to farm: $600,000.
+stack max=1000000 Similar land, where stores are allowed
+- gray 1000000 $1,000,000
+stack max=1000000 Grizzly's land, with the change expected
+- green 850000 $850,000 ;; Fair value
+- (hatch) 150000 $150,000 ;; Cost and risk
+stack max=1000000 Grizzly's land, to farm
+- gray 600000 $600,000
+```
 
 </MultipleChoice>
 
@@ -474,6 +531,20 @@ What fair values should Panda report for the billing software and the oven, resp
 
 When assets are worth the most as a group, first find the buyers who would pay the most for the whole group: bakeries, at \$640,000 + \$210,000 + \$30,000 = \$880,000, against \$560,000 + \$180,000 + \$110,000 = \$850,000 for investment funds. Then use those buyers' prices for every asset in the group. Each asset is still recorded by itself: the software at \$30,000, although a fund would pay \$110,000 for it, and the oven at \$640,000.
 
+```drawing
+id: FIG-FAR-01496
+# The best buyer of the group sets every price
+text: Bars to compare. Bakeries: $880,000 for all three: $640,000 (oven), $210,000 (slicer) and $30,000 (software). Investment funds: $850,000: $560,000 (oven), $180,000 (slicer) and $110,000 (software).
+stack max=880000 Bakeries: $880,000 for all three
+- green 640000 $640,000 ;; Oven
+- gray 210000 $210,000 ;; Slicer
+- green 30000 $30,000 ;; Software
+stack max=880000 Investment funds: $850,000
+- gray 560000 $560,000 ;; Oven
+- gray 180000 $180,000 ;; Slicer
+- gray 110000 $110,000 ;; Software
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01500">
@@ -490,6 +561,17 @@ Polar Co. measures the fair value of a used press, whose highest and best use is
   > A buyer would have to spend this much to have a similar press in place and ready to run: \$180,000 + \$8,000 + \$22,000.
 
 A nonfinancial asset may be worth the most in combination with other assets. Its fair value then assumes that the buyer has those assets, or can get them, and measures this one asset in place. The buyer's other choice is a similar press for \$180,000, plus \$8,000 to bring it in and \$22,000 to install it, so it would pay up to \$210,000 for Polar's press, installed and ready to run. The dealer's \$150,000 is for a press on its own.
+
+```drawing
+id: FIG-FAR-01497
+# What a buyer saves by getting Polar's press in place
+text: Bars to compare. Another press, ready to run: $210,000: $180,000 (similar press) and $30,000 (delivery and installation). Polar's press alone, from a dealer: $150,000.
+stack max=210000 Another press, ready to run: $210,000
+- gray 180000 $180,000 ;; Similar press
+- green 30000 $30,000 ;; Delivery and installation
+stack max=210000 Polar's press alone, from a dealer
+- gray 150000 $150,000
+```
 
 </MultipleChoice>
 
@@ -578,6 +660,25 @@ Grizzly Inc. measures a specialized machine at fair value using the cost approac
 
 The cost approach measures what a market participant would pay today for an asset of comparable utility, adjusted for obsolescence: \$300,000 - \$90,000 - \$20,000 - \$10,000 = \$180,000. Neither the original cost nor the carrying amount enters the measurement.
 
+```drawing
+id: FIG-FAR-01498
+# What is left of a new machine's usefulness
+text: A running total: New machine, today, $300,000; physical wear, minus $90,000; functional obsolescence, minus $20,000; economic obsolescence, minus $10,000; fair value, $180,000.
+bridge h=360 $
+- (start) New machine, // today | 300000
+- Physical // wear | -90000
+- Functional // obsolescence | -20000
+- Economic // obsolescence | -10000
+- (total) Fair // value | 180000
+[phone]
+table | Amount
+- New machine, today | $300,000
+- Physical wear | (90,000)
+- Functional obsolescence | (20,000)
+- Economic obsolescence | (10,000)
+- (total) Fair value | $180,000
+```
+
 </MultipleChoice>
 
 ### Income Approach {/* #income-approach */}
@@ -611,6 +712,18 @@ What is the fair value of the license?
   > This adds up the cash flows without discounting them: 4 × \$40,000. The income approach converts future amounts to a single present value.
 
 The income approach discounts the expected cash flows to a single present value at a rate that reflects market participants' assumptions about risk. The cash flows arrive at the end of each year, so the ordinary annuity factor applies: \$40,000 × 3.169865 = \$126,795. Panda's own borrowing rate is entity-specific and plays no part.
+
+```drawing
+id: FIG-FAR-01499
+# The first payment is already a year away
+text: A timeline. Today: Worth $126,795. After 1 year: $40,000. After 2 years: $40,000. After 3 years: $40,000. After 4 years: $40,000.
+timeline 0..4
+- 0 w=300 Today ;; Worth __$126,795__
+- 1 w=260 After 1 year ;; $40,000
+- 2 w=260 After 2 years ;; $40,000
+- 3 w=260 After 3 years ;; $40,000
+- 4 w=260 After 4 years ;; $40,000
+```
 
 </MultipleChoice>
 
@@ -779,6 +892,18 @@ Kodiak Corp., a public business entity, holds the following assets at fair value
 
 Disclosure grows with judgment. Every class measured at fair value is disclosed with its level, Level 2 and Level 3 measurements add a description of techniques and inputs, and Level 3 measurements add quantitative information about the significant unobservable inputs. For recurring Level 3 measurements, public entities also reconcile the beginning and ending balances. Only the private company shares are both recurring and Level 3.
 
+```drawing
+id: FIG-FAR-01500
+# The more judgment, the more Kodiak has to say
+text: A table. Fair value and level, Level 1: Yes; Level 2: Yes; Level 3: Yes. Technique and inputs, Level 2: Yes; Level 3: Yes. Figures for unobservable inputs, Level 3: Yes. From beginning to ending balance, Level 3: Yes. The last line is only for items remeasured every period.
+table What is disclosed | Level 1 | Level 2 | Level 3
+- Fair value and level | Yes | Yes | Yes
+- Technique and inputs | | Yes | Yes
+- Figures for unobservable inputs | | | Yes
+- From beginning to ending balance | | | __Yes__
+small The last line is only for items remeasured every period.
+```
+
 </MultipleChoice>
 
 ---
@@ -877,6 +1002,16 @@ Bear Co. holds each of the following investments and has no significant influenc
   > A net asset value that rests on historical cost is not based on fair values. The expedient is for investments in funds that carry their own investments at fair value.
 
 Net asset value per share may stand in for fair value when two conditions hold: the investment has no readily determinable fair value, and the fund carries its own investments at fair value, as investment companies do. Only the private equity fund meets both. The mutual fund and the closed-end fund have prices that anyone can see, and the partnership's net assets are not measured at fair value. The expedient is optional, and Bear chooses it investment by investment.
+
+```drawing
+id: FIG-FAR-01501
+# Two questions before net asset value may stand in
+text: Questions in order. Does it have a price that anyone can look up? If yes: Mutual fund and closed-end fund: use the price. Are its own investments carried at fair value? If no: Partnership: no. At the end: Private equity fund: Bear may.
+fork
+- Does it have a price that anyone can look up? | Yes > Mutual fund and closed-end fund: use the price
+- Are its own investments carried at fair value? | No > Partnership: no
+- (end) Private equity fund: __Bear may__
+```
 
 </MultipleChoice>
 
@@ -1147,6 +1282,25 @@ On January 1, Year 1, Kodiak Corp. issued \$3,000,000 of 5%, ten-year bonds at f
 
 Three items reach income before income taxes in Year 1: interest of 5% × \$3,000,000 = \$150,000, issue costs of \$40,000, which are expensed as incurred when the fair value option is elected, and a gain of \$90,000 from higher market interest rates. The net reduction is \$150,000 + \$40,000 - \$90,000 = \$100,000. The \$30,000 decrease that comes from Kodiak's own weaker credit is reported in other comprehensive income.
 
+```drawing
+id: FIG-FAR-01502
+# The gain from higher rates covers part of the costs
+text: A running total: Interest, $150,000; issue costs, plus $40,000; gain from higher rates, minus $90,000; reduction in income, $100,000. The $30,000 from weaker credit goes to other comprehensive income.
+bridge h=360 $
+- (start) Interest | 150000
+- Issue // costs | +40000
+- Gain from // higher rates | -90000
+- (total) Reduction // in income | 100000
+small The $30,000 from weaker credit goes to other comprehensive income.
+[phone]
+table | Amount
+- Interest | $150,000
+- Issue costs | 40,000
+- Gain from higher rates | (90,000)
+- (total) Reduction in income | $100,000
+small The $30,000 from weaker credit goes to other comprehensive income.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01505">
@@ -1170,6 +1324,16 @@ Dr. Bonds payable[l] 1,900,000
 Dr. Other comprehensive income, own credit risk[oci] 40,000
     Cr. Cash[a] 1,900,000
     Cr. Gain on bonds, own credit risk[g] 40,000
+```
+
+```drawing
+id: FIG-FAR-01503
+# The credit part waits until the bonds are gone
+text: A table. Net income, Year 1: $60,000; Year 2: $40,000. Other comprehensive income, Year 1: 40,000; Year 2: (40,000). Both, Year 1: $100,000; Year 2: $0.
+table | Year 1 | Year 2
+- Net income | $60,000 | __$40,000__
+- Other comprehensive income | 40,000 | (40,000)
+- (total) Both | $100,000 | $0
 ```
 
 </MultipleChoice>
@@ -1202,6 +1366,19 @@ What is the fair value of Grizzly's 2,000 units?
   > This picks West because its price less transport costs, \$81, is higher: \$81 × 2,000. The most advantageous market is chosen after both transaction and transport costs, and on that basis East is better.
 
 With no principal market, Grizzly uses the most advantageous market, the one that leaves it the most after transaction and transport costs: East \$80 - \$1 - \$4 = \$75, and West \$84 - \$7 - \$3 = \$74. Fair value is East's price less transport costs only: (\$80 - \$4) × 2,000 = \$152,000. The \$70 Grizzly paid is an entry price from the past and plays no part.
+
+```drawing
+id: FIG-FAR-01504
+# The higher price leaves Grizzly with less
+text: Bars to compare. East: $80 a unit: $75 (left for Grizzly) and $5 (costs). West: $84 a unit: $74 (left for Grizzly) and $10 (costs). Fair value is East's $80 less only the $4 of transport: $76.
+stack max=84 East: $80 a unit
+- green 75 $75 ;; Left for Grizzly
+- gray 5 $5 ;; Costs
+stack max=84 West: $84 a unit
+- gray 74 $74 ;; Left for Grizzly
+- gray 10 $10 ;; Costs
+small Fair value is East's $80 less only the $4 of transport: $76.
+```
 
 </MultipleChoice>
 
@@ -1254,6 +1431,17 @@ Bear Co. elected the fair value option for a loan receivable from Panda Industri
 
 Bear uses an income approach technique, and the level comes from its inputs. A measurement is classified in its entirety at the lowest level input that is significant to it. The yield curve and the observed credit spread are observable Level 2 inputs; Bear's liquidity adjustment is a Level 3 input, but it is not significant, so the measurement stays in Level 2.
 
+```drawing
+id: FIG-FAR-01505
+# Only the inputs that matter set the level
+text: A table. Treasury yield curve, Level: 2; Significant?: Yes. Credit spread, Level: 2; Significant?: Yes. Liquidity adjustment, Level: 3; Significant?: No. The loan receivable, Level: 2.
+table Input | Level | Significant?
+- Treasury yield curve | 2 | Yes
+- Credit spread | 2 | Yes
+- Liquidity adjustment | 3 | __No__
+- (total) The loan receivable | 2 |
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00710">
@@ -1287,5 +1475,16 @@ Grizzly Inc. holds a \$500,000 note receivable from Kodiak Corp. and elected the
   > The whole decline in the note's fair value is a loss in net income. The note is an asset, so the other comprehensive income rule for a liability's own credit risk does not apply.
 
 Under the fair value option, every change in fair value is reported in earnings, with one exception: for a liability, the part of the change caused by the entity's own instrument-specific credit risk is reported in other comprehensive income. Grizzly's note is an asset, and the credit risk is Kodiak's, not Grizzly's, so the entire \$30,000 decline (\$500,000 - \$470,000) is a loss in net income.
+
+```drawing
+id: FIG-FAR-01506
+# It is the borrower's credit, not Grizzly's own
+text: Bars to compare. Grizzly holds the note: the loss in Year 2: $30,000 (all in net income). If Grizzly owed it: the gain: $12,000 (in net income) and $18,000: own credit (in other comprehensive income).
+stack max=30000 Grizzly holds the note: the loss in Year 2
+- green 30000 $30,000 ;; All in net income
+stack max=30000 If Grizzly owed it: the gain
+- gray 12000 $12,000 ;; In net income
+- dark 18000 $18,000: own credit ;; In other comprehensive income
+```
 
 </MultipleChoice>

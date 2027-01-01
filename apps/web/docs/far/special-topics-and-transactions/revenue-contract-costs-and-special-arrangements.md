@@ -54,6 +54,18 @@ On January 1, Year 1, Panda Industries won a contract to provide a service evenl
 
 Only incremental costs of obtaining a contract, costs Panda would not have incurred without it, are capitalized, so the commission qualifies and the \$6,000 of legal and travel costs, which Panda would have spent anyway, is expensed. The commission is amortized over the period of service it relates to, which includes the expected renewal because renewals earn no commission of their own: \$24,000 ÷ 4 = \$6,000 a year. At December 31, Year 1, the asset is \$24,000 - \$6,000 = \$18,000.
 
+```drawing
+id: FIG-FAR-01474
+# One commission pays for four years of service
+text: A timeline. A period: $6,000 expensed. A period: $18,000 still an asset. December 31, Year 1: 3 of 4 years to go.
+timeline 0..4 pad=0
+- year gray 0..2 The contract
+- year green 2..4 The expected renewal
+- span green 0..1 $6,000 expensed
+- span gray 1..4 $18,000 still an asset
+- 1 w=420 December 31, Year 1 ;; 3 of 4 years to go
+```
+
 </MultipleChoice>
 
 ### Impairment of Capitalized Contract Costs {/* #impairment-of-capitalized-contract-costs */}
@@ -114,6 +126,17 @@ Cub Entertainment operates an online ticket marketplace. During Year 1, it sold 
 
 The question for each line of business is whether Cub controls the tickets before the customer gets them. It never controls the listed tickets, so it is an agent and reports its commission: 15% × \$500,000 = \$75,000. It bought the concert tickets, could not return them, and set the prices, so it is the principal and reports \$200,000 of revenue and \$150,000 of cost of sales. Total revenue is \$275,000.
 
+```drawing
+id: FIG-FAR-01475
+# Only the tickets that Cub controls count in full
+text: Bars to compare. Other sellers' tickets: $500,000: $75,000 (Cub's 15%) and $425,000 (the sellers' money). Concert tickets that Cub bought: $200,000: $200,000 (all of it is revenue).
+stack max=500000 Other sellers' tickets: $500,000
+- green 75000 $75,000 ;; Cub's 15%
+- (hatch) 425000 $425,000 ;; The sellers' money
+stack max=500000 Concert tickets that Cub bought: $200,000
+- green 200000 $200,000 ;; All of it is revenue
+```
+
 </MultipleChoice>
 
 ---
@@ -168,6 +191,16 @@ Dr. Cash[a] 500,000
     Cr. Financing liability[l] 500,000
 ```
 
+```drawing
+id: FIG-FAR-01476
+# A buyback above the selling price is a loan
+text: Questions in order. Must or may Polar buy the machine back? If no: A sale. Is the buyback price below the $500,000 selling price? If yes: A lease. At the end: A financing arrangement, with $40,000 of interest.
+fork
+- Must or may Polar buy the machine back? | No > A sale
+- Is the buyback price below the $500,000 selling price? | Yes > A lease
+- (end) A financing arrangement, with $40,000 of interest
+```
+
 </MultipleChoice>
 
 ### Bill-and-Hold Arrangements {/* #bill-and-hold-arrangements */}
@@ -198,6 +231,18 @@ In December, Year 1, Grizzly Inc. finished specialized equipment for Bear Co. an
 
 In a bill-and-hold arrangement, the customer obtains control of goods the seller still holds only if there is a substantive reason for the arrangement, the goods are identified as the customer's, they are ready for transfer, and the seller cannot use them or send them to another customer. Grizzly's freedom to ship the equipment elsewhere would mean Bear does not control it, so Grizzly would wait until delivery. Unpaid invoices and storage services do not affect the test, and Bear's request supports it.
 
+```drawing
+id: FIG-FAR-01477
+# When goods that Grizzly still holds count as sold
+text: Questions in order. Is there a real reason to hold them? If no: Wait for delivery. Are they set apart as Bear's? If no: Wait for delivery. Are they ready to ship? If no: Wait for delivery. Could they go to another customer? If yes: Wait for delivery. At the end: Revenue in Year 1.
+fork
+- Is there a real reason to hold them? | No > Wait for delivery
+- Are they set apart as Bear's? | No > Wait for delivery
+- Are they ready to ship? | No > Wait for delivery
+- Could they go to another customer? | Yes > __Wait for delivery__
+- (end) Revenue in Year 1
+```
+
 </MultipleChoice>
 
 ### Consignment Arrangements {/* #consignment-arrangements */}
@@ -218,6 +263,16 @@ On November 1, Year 1, Bear Co. shipped 100 units, which cost \$300 each, to Pol
   > This treats shipment to Polar as a sale. A consignee holds the goods for the consignor, so control has not passed until the end customer buys them.
 
 Delivery to a consignee is not a sale: Bear keeps control of the units, Polar may return them, and Polar has no unconditional obligation to pay for them. Bear recognizes revenue when Polar sells to its customers: 60 × \$500 = \$30,000. Polar's 10% commission, \$3,000, is a selling expense of Bear's, and Bear's cost of goods sold is 60 × \$300 = \$18,000. The 40 unsold units remain in Bear's inventory at \$12,000, and the \$9,000 Polar still owes for the units sold is a receivable.
+
+```drawing
+id: FIG-FAR-01478
+# Revenue follows Polar's sales, not its payments
+text: A bar. The 100 units that Bear shipped: 40 units: $20,000 (sold, and Polar paid), 20 units: $10,000 (sold, not yet paid) and 40 units (unsold: still Bear's).
+stack max=100 The 100 units that Bear shipped
+- green 40 40 units: $20,000 ;; Sold, and Polar paid
+- green 20 20 units: $10,000 ;; Sold, not yet paid
+- gray 40 40 units ;; Unsold: still Bear's
+```
 
 </MultipleChoice>
 
@@ -243,6 +298,23 @@ On October 1, Year 1, Polar Co. sold 400 laptops for \$1,200 each, with a standa
   > The \$15,000 received for the extended warranties is earned evenly over 24 months; after 3 months, 21 months' worth remains unearned.
 
 The standard warranty is an assurance-type warranty, so it is not a separate performance obligation: the \$480,000 for the laptops is revenue at the point of sale, and Polar accrues the \$8,000 expected cost as a warranty liability. The extended warranty is sold separately, so it is a service-type warranty and a separate performance obligation. Polar received 100 × \$150 = \$15,000 for it and recognizes that amount over the 24-month coverage period. By December 31, Year 1, it has earned \$15,000 × 3/24 = \$1,875, and the remaining \$13,125 is a contract liability.
+
+```drawing
+id: FIG-FAR-01479
+# One warranty is a cost, and the other is a sale
+text: A table. Covers, Standard: Working as specified; Extended: Accidental damage. Sold for, Standard: No price of its own; Extended: $15,000. Recorded as, Standard: An $8,000 expected cost; Extended: Revenue over 24 months. Contract liability, Standard: None; Extended: $13,125.
+table | Standard | Extended
+- Covers | Working as specified | Accidental damage
+- Sold for | No price of its own | $15,000
+- Recorded as | An $8,000 expected cost | Revenue over 24 months
+- (total) Contract liability | None | __$13,125__
+[phone]
+table | Standard | Extended
+- Covers | Defects | Accidents
+- Sold for | No price | $15,000
+- Recorded as | $8,000 cost | Revenue
+- (total) Contract liability | None | __$13,125__
+```
 
 </MultipleChoice>
 
@@ -434,6 +506,16 @@ On January 1, Year 1, Grizzly Inc. licensed its trademark, which it continues to
 
 A trademark is symbolic intellectual property, so the \$150,000 upfront fee is recognized evenly over the five-year license: \$30,000 in Year 1. The royalty falls under the exception for sales-based royalties on licenses: Grizzly does not estimate it, but recognizes it when the chain's sales occur, since the license obligation is being satisfied at the same time. Year 1 royalties are 4% × \$2,000,000 = \$80,000, including \$24,000 on fourth-quarter sales that Grizzly records as a receivable. Year 1 license revenue is \$30,000 + \$80,000 = \$110,000.
 
+```drawing
+id: FIG-FAR-01480
+# A royalty counts when the chain sells, not when it pays
+text: A bar. Revenue from the license in Year 1: $110,000: $30,000 (a fifth of the upfront fee), $56,000 (royalties on the first three quarters) and $24,000 (fourth quarter, not yet paid).
+stack max=110000 Revenue from the license in Year 1: $110,000
+- gray 30000 $30,000 ;; A fifth of the // upfront fee
+- dark 56000 $56,000 ;; Royalties on the // first three quarters
+- green 24000 $24,000 ;; Fourth quarter, // not yet paid
+```
+
 </MultipleChoice>
 
 ### Nonrefundable Upfront Fees {/* #nonrefundable-upfront-fees */}
@@ -462,6 +544,18 @@ On October 1, Year 1, Cub Entertainment opened a new fitness club and enrolled 4
   > This recognizes the enrollment fees when members join. Enrolling a member transfers no service to the member, so the fees are recognized over the membership.
 
 Dues for October through December are 400 × \$40 × 3 = \$48,000. The enrollment fees, 400 × \$120 = \$48,000, are an advance payment for the one-year membership; because members pay the fee again to renew, the period is the one-year term, not the expected three-year stay. Three months of it, \$48,000 × 3/12 = \$12,000, is earned in Year 1, and \$36,000 remains a contract liability. Revenue for Year 1 is \$48,000 + \$12,000 = \$60,000. The \$20,000 of enrollment costs does not affect revenue.
+
+```drawing
+id: FIG-FAR-01481
+# Paying the fee again ends its period
+text: A timeline. October 1: Members pay $48,000. December 31: Year 1 ends. September 30: To renew, they pay again. A period: $12,000 earned. A period: $36,000: contract liability.
+timeline 0..12 pad=60
+- 0 w=340 October 1 ;; Members pay $48,000
+- 3 w=340 December 31 ;; Year 1 ends
+- 12 w=420 September 30 ;; To renew, they pay again
+- span green 0..3 $12,000 earned
+- span gray 3..12 $36,000: contract liability
+```
 
 </MultipleChoice>
 
@@ -498,6 +592,19 @@ On January 1, Year 1, Sloth Security signed a five-year contract to monitor a cu
   > This leaves out the Year 1 amortization. Capitalized contract costs are amortized as the related service is provided, one-fifth in Year 1.
 
 The \$30,000 commission is an incremental cost of obtaining the contract, and Sloth expects to recover it. The \$60,000 of data migration and testing relates directly to the contract, creates resources Sloth will use to provide the monitoring, and is expected to be recovered, so it is a capitalized cost to fulfill the contract. The cameras are covered by the property, plant, and equipment guidance and are depreciated, and the legal fees are expensed. The \$90,000 of contract costs is amortized evenly over the five years of service: \$90,000 - \$18,000 = \$72,000 remains at December 31, Year 1.
+
+```drawing
+id: FIG-FAR-01482
+# Two of the four costs belong to the contract
+text: Bars to compare. All that Sloth paid: $113,000: $90,000: commission and setup (contract costs), $15,000 (cameras) and $8,000 (legal). Contract costs on December 31, Year 1: $72,000 and $18,000 (amortized).
+stack max=113000 All that Sloth paid: $113,000
+- green 90000 $90,000: commission and setup ;; Contract costs
+- gray 15000 $15,000 ;; Cameras
+- dark 8000 $8,000 ;; Legal
+stack max=113000 Contract costs on December 31, Year 1
+- green 72000 $72,000
+- (hatch) 18000 $18,000 ;; Amortized
+```
 
 </MultipleChoice>
 
@@ -550,6 +657,19 @@ During Year 1, Polar Co. sold goods for \$180,000, their standalone selling pric
 
 The \$180,000 price is allocated in proportion to standalone selling prices: the goods get \$180,000 × \$180,000 ÷ \$200,000 = \$162,000, recognized at the sale, and the points get \$18,000, a contract liability. Customers have redeemed 40% of the points Polar expects to be redeemed, so Polar recognizes \$18,000 × 40% = \$7,200 of revenue for the points, and \$10,800 remains a contract liability.
 
+```drawing
+id: FIG-FAR-01483
+# Points that no one will use do not slow the revenue
+text: Bars to compare. All of the points awarded: 30% (redeemed), 45% (expected later) and 25% (never redeemed). The $18,000 that the points got: $7,200 (revenue: 40%) and $10,800 (contract liability).
+stack max=100 All of the points awarded
+- green 30 30% ;; Redeemed
+- gray 45 45% ;; Expected later
+- (hatch) 25 25% ;; Never redeemed
+stack max=24000 The $18,000 that the points got
+- green 7200 $7,200 ;; Revenue: 40%
+- gray 10800 $10,800 ;; Contract liability
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00545">
@@ -566,5 +686,15 @@ During Year 1, Cub Entertainment sold \$100,000 of gift cards and expects \$10,0
   > This recognizes the cards as revenue when they are sold. A gift card is a prepayment for future goods or services, so the cash received is a contract liability until the card is redeemed.
 
 Cub recognizes revenue when it transfers goods or services in exchange for the cards: \$45,000 in Year 1. Because the unclaimed property law requires Cub to remit unredeemed balances to the state, Cub does not expect to be entitled to the breakage, and the \$10,000 it expects to go unredeemed is never Cub's revenue. At December 31, Year 1, Cub reports \$55,000 of liabilities for the unredeemed cards.
+
+```drawing
+id: FIG-FAR-01484
+# Unused cards are the state's money, not Cub's
+text: A bar. $100,000 of gift cards: $45,000 (redeemed: revenue), $45,000 (still owed to customers) and $10,000 (to the state).
+stack max=100000 $100,000 of gift cards
+- green 45000 $45,000 ;; Redeemed: revenue
+- gray 45000 $45,000 ;; Still owed to customers
+- dark 10000 $10,000 ;; To the state
+```
 
 </MultipleChoice>

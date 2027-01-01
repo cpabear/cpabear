@@ -27,6 +27,17 @@ On March 1, Year 2, Polar Co. paid \$460,000, plus \$5,000 in broker fees, for l
 
 A transaction under duress, where the seller is forced to accept the price, is one of the four situations in which the transaction price may not equal fair value at initial recognition. The loans are measured at the exit price in an orderly transaction, \$500,000. Because Polar elected the fair value option, the loans are measured at fair value from the start, and the \$40,000 difference between fair value and the price paid (\$500,000 - \$460,000) is recognized in earnings, since no other standard says otherwise. The \$5,000 broker fees are transaction costs, not part of fair value, and the bank's carrying amount plays no part.
 
+```drawing
+id: FIG-FAR-01544
+# A bargain from a forced seller is a gain on day one
+text: Bars to compare. What Polar records for the loans: $460,000 (price paid) and $40,000 (gain). What the bank had them at: $520,000.
+stack max=520000 What Polar records for the loans
+- gray 460000 $460,000 ;; Price paid
+- green 40000 $40,000 ;; Gain
+stack max=520000 What the bank had them at
+- gray 520000 $520,000
+```
+
 </MultipleChoice>
 
 ## The Fair Value of a Liability {/* #the-fair-value-of-a-liability */}
@@ -53,6 +64,16 @@ What amount should Bear report as the fair value of the note at December 31, Yea
   > This is the amount Bear would pay to settle the note at maturity. Fair value is the price to transfer the liability at the measurement date, a present value.
 
 The fair value of a liability is the price that would be paid to transfer it to a market participant. The transfer assumes the note stays outstanding, and fair value reflects nonperformance risk, including Bear's own credit risk, which is assumed to be the same before and after the transfer. The credit standing of the company that would take on the note therefore does not matter. With no quoted price, Bear uses a present value technique from the holder's perspective: \$1,000,000 × 0.841680 = \$841,680.
+
+```drawing
+id: FIG-FAR-01545
+# The note is worth what Bear's own credit makes it
+text: Columns. Risk-free, at 4%: $924,556. Polar's credit, at 6%: $889,996. Bear's credit, at 9%: $841,680.
+columns h=360 $ max=924556
+- gray Risk-free, // at 4% | 924556
+- gray Polar's credit, // at 6% | 889996
+- green Bear's credit, // at 9% | 841680
+```
 
 </MultipleChoice>
 
@@ -95,6 +116,20 @@ Bear Co. bought 100,000 shares of Kodiak Corp. for \$30 each. Securities law bar
   > This uses the unrestricted quoted price with no adjustment: \$40 × 100,000. The restriction is a characteristic of the shares themselves and would pass to any buyer, so it lowers the price a buyer would pay.
 
 Fair value is measured for the unit of account, the individual share, at the price market participants would pay. A restriction that is part of the security and passes to any buyer is reflected in that price, so each share is worth \$40 - \$4 = \$36. A blockage factor reflects the size of Bear's holding, not a characteristic of the shares, and is not allowed at any level of the hierarchy. Fair value is \$36 × 100,000 = \$3,600,000. The \$30 a share Bear paid plays no part.
+
+```drawing
+id: FIG-FAR-01546
+# A buyer gets the restriction, but not Bear's big block
+text: Bars to compare. A share with no restriction: $40. One of Bear's shares: $36 (fair value) and $4 (the restriction). If Bear sold them all at once: $31 and $5 (not allowed).
+stack max=40 A share with no restriction
+- gray 40 $40
+stack max=40 One of Bear's shares
+- green 36 $36 ;; Fair value
+- (hatch) 4 $4 ;; The restriction
+stack max=40 If Bear sold them all at once
+- gray 31 $31
+- (hatch) 5 $5 ;; __=yellow Not allowed__
+```
 
 </MultipleChoice>
 
@@ -143,6 +178,17 @@ What is the fair value of the contract?
   > This starts from the most likely amount, \$300,000, instead of the expected cash flow: (\$300,000 - \$7,500) × 0.952381. The expected present value technique uses the probability-weighted average of the outcomes.
 
 The expected cash flow is 25% × \$120,000 + 50% × \$300,000 + 25% × \$360,000 = \$30,000 + \$150,000 + \$90,000 = \$270,000. Risk is reflected once. Deducting the \$7,500 risk adjustment and discounting at the risk-free rate gives (\$270,000 - \$7,500) × 0.952381 = \$250,000. Discounting the unadjusted \$270,000 at the 8% rate, which includes the risk premium, reflects the same risk the other way and gives the same amount: \$270,000 × 0.925926 = \$250,000.
+
+```drawing
+id: FIG-FAR-01547
+# Two ways to count the same risk, each only once
+text: A table. Expected cash flow, Lower the cash flow: $270,000; Raise the rate: $270,000. Risk adjustment, Lower the cash flow: (7,500); Raise the rate: None. Discounted at, Lower the cash flow: 5%; Raise the rate: 8%. Fair value, Lower the cash flow: $250,000; Raise the rate: $250,000.
+table | Lower the cash flow | Raise the rate
+- Expected cash flow | $270,000 | $270,000
+- Risk adjustment | (7,500) | None
+- Discounted at | 5% | 8%
+- (total) Fair value | $250,000 | $250,000
+```
 
 </MultipleChoice>
 
@@ -196,6 +242,17 @@ What total amount should Grizzly classify within Level 2 of the fair value hiera
   > This adds the \$150,000 hedge fund interest. An investment measured at net asset value per share as a practical expedient is not classified within the hierarchy.
 
 Each measurement is classified in its entirety at the lowest level input that is significant to it. The listed stock is Level 1. The bonds, priced from similar bonds' yields, and the swap, valued with the observable yield curve, are Level 2: \$250,000 + \$60,000 = \$310,000. The private company shares and the option rest on significant unobservable inputs, so they are Level 3 (\$390,000), and the hedge fund interest at net asset value per share is outside the hierarchy.
+
+```drawing
+id: FIG-FAR-01548
+# Where each of the six assets belongs
+text: A bar. All six assets: $1,250,000: $400,000 (level 1: listed stock), $310,000 (level 2: bonds and swap), $390,000 (level 3: private shares and option) and $150,000 (no level: hedge fund).
+stack max=1250000 All six assets: $1,250,000
+- gray 400000 $400,000 ;; Level 1: // listed stock
+- green 310000 $310,000 ;; Level 2: // bonds and swap
+- gray 390000 $390,000 ;; Level 3: private // shares and option
+- dark 150000 $150,000 ;; No level: // hedge fund
+```
 
 </MultipleChoice>
 
