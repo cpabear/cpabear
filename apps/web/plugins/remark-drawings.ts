@@ -34,13 +34,15 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
-import { BLOCKS } from "@cpabear/core/drawing/blocks";
+import { BLOCKS as SHARED } from "@cpabear/core/drawing/blocks";
 import { itemOf } from "@cpabear/core/drawing/cues";
 import type { Page, Picture } from "@cpabear/core/drawing/page";
 import { insideOf, webpShape } from "@cpabear/core/drawing/sources";
 import { wideOf } from "@cpabear/core/drawing/sizes";
 import { still } from "@cpabear/core/drawing/still";
 import { ink } from "@cpabear/core/drawing/strokes";
+
+import { bookFork } from "./book-fork";
 
 type Node = {
   type: string;
@@ -54,6 +56,9 @@ type Node = {
 };
 
 type VFile = { path?: string };
+
+/** The videos' blocks, but for one that has more room in the book. */
+const BLOCKS: typeof SHARED = { ...SHARED, fork: bookFork };
 
 /** How wide a drawing is, in pixels of a slide, whose labels are 36 of them
  *  tall. The narrower it is, the larger its labels come out in the chapter's
