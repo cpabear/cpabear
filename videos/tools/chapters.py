@@ -81,8 +81,8 @@ def questions():
 
 
 def pictured(script):
-    """The names of the pictures on a script's slides, whether they are in its own folder or in videos/pictures."""
-    return {name.split()[0] for found in re.findall(r"!\[([^\]]+)\]|^(?:\s*- )?image (?:@\S+ )?([\w-]+)|\b(?:name|picture)=\"([\w-]+)\"|\bcut=([\w-]+)", script, re.M) for name in found if name}
+    """The names of the pictures on a script's slides, whether they are in its own folder or in videos/pictures. An icon's name is left out, since a picture may have the same one."""
+    return {name.split()[0] for found in re.findall(r"!\[([^\]]+)\]|^(?:\s*- )?image (?:@\S+ )?([\w-]+)|<picture\b[^<>]*?\bname=\"([\w-]+)\"|\bpicture=\"([\w-]+)\"|\bcut=([\w-]+)", script, re.M) for name in found if name}
 
 
 def tracked():
