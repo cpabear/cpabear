@@ -644,29 +644,20 @@ So the primary key names the row,
 the foreign key points to it,
 
 145
-00:06:55,637 --> 00:06:58,155
+00:06:55,637 --> 00:06:58,165
 and somebody has to
 check that it got there.
 
 146
-00:06:58,155 --> 00:07:00,510
-The full chapter is free on cpabear.com,
-
-147
-00:07:00,510 --> 00:07:03,555
-along with practice
-questions on all of this.
-
-148
-00:07:03,555 --> 00:07:07,023
+00:06:58,165 --> 00:07:01,632
 In the next video, we'll go back to
 the spreadsheet that Bear used before
 
-149
-00:07:07,023 --> 00:07:10,515
+147
+00:07:01,632 --> 00:07:05,125
 it had tables, where one customer
 has two different credit limits.
 
-150
-00:07:10,515 --> 00:07:11,315
+148
+00:07:05,125 --> 00:07:05,925
 See you there.

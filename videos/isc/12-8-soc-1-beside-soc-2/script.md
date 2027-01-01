@@ -160,4 +160,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time somebody sends you 80 pages, you know which ones to open first. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you go through a vendor's report. [next] The next video is the last one in the ISC series. Somebody has drafted a {SOC 2|sock two} report, and it's full of mistakes, and you get to fix it. [date] See you there.
+[links] So the next time somebody sends you 80 pages, you know which ones to open first. [next] The next video is the last one in the ISC series. Somebody has drafted a {SOC 2|sock two} report, and it's full of mistakes, and you get to fix it. [date] See you there.

@@ -404,4 +404,4 @@ So here's how you do it. [r1] Pick [z1] a number that matters, and find the proc
 
 ## Where to go next (outro)
 
-So the story sounded fine, and the drawing showed three holes in it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll follow one real order from start to end, and ask to see every paper on the way. [date] See you there.
+[links] So the story sounded fine, and the drawing showed three holes in it. [next] In the next video, we'll follow one real order from start to end, and ask to see every paper on the way. [date] See you there.

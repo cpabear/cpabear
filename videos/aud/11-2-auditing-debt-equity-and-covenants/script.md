@@ -326,4 +326,4 @@ So here's all of it. [x1] Read the contract, and test [z1] every line. [x2] Comp
 
 ## Where to go next (outro)
 
-So read the contract first, and then do the math yourself. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll audit a number that nobody can look up, because it hasn't happened yet. [date] See you there.
+[links] So read the contract first, and then do the math yourself. [next] In the next video, we'll audit a number that nobody can look up, because it hasn't happened yet. [date] See you there.

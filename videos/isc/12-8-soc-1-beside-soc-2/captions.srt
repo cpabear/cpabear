@@ -625,38 +625,28 @@ and system requirements,
 and only the SOC 2 has them.
 
 141
-00:06:35,152 --> 00:06:37,475
+00:06:35,150 --> 00:06:37,473
 So the next time somebody
 sends you 80 pages,
 
 142
-00:06:37,475 --> 00:06:39,612
+00:06:37,473 --> 00:06:39,590
 you know which ones to open first.
 
 143
-00:06:39,612 --> 00:06:43,493
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-144
-00:06:43,493 --> 00:06:46,912
-and a simulation where you go
-through a vendor's report.
-
-145
-00:06:47,252 --> 00:06:50,492
+00:06:39,787 --> 00:06:43,027
 The next video is the last
 one in the ISC series.
 
-146
-00:06:50,492 --> 00:06:53,588
+144
+00:06:43,027 --> 00:06:46,123
 Somebody has drafted a SOC 2
 report, and it's full of mistakes,
 
-147
-00:06:53,588 --> 00:06:55,012
+145
+00:06:46,123 --> 00:06:47,547
 and you get to fix it.
 
-148
-00:06:55,012 --> 00:06:55,872
+146
+00:06:47,547 --> 00:06:48,407
 See you there.

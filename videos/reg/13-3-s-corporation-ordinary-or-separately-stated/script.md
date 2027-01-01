@@ -328,4 +328,4 @@ So [ti1] where does it all go? [r1] The everyday business goes into [r1b] one to
 
 ## Where to go next (outro)
 
-So for every number, ask if it matters whose return it lands on. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you sort a whole year. [next] In the next video, we'll sort twenty items for an S corporation and for a partnership, and see which few don't match. [date] See you there.
+[links] So for every number, ask if it matters whose return it lands on. [next] In the next video, we'll sort twenty items for an S corporation and for a partnership, and see which few don't match. [date] See you there.

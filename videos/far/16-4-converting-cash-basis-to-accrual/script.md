@@ -367,4 +367,4 @@ Here's the whole thing. [l1] Revenue is [l1b] what went into receivables. [l2] A
 
 ## Where to go next (outro)
 
-So the cash isn't wrong. It just tells you when the money moved, and the balance sheets tell you the rest. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll meet a small theater that doesn't need accrual books at all, and we'll see what its statements may look like. [date] See you there.
+[links] So the cash isn't wrong. It just tells you when the money moved, and the balance sheets tell you the rest. [next] In the next video, we'll meet a small theater that doesn't need accrual books at all, and we'll see what its statements may look like. [date] See you there.

@@ -309,4 +309,4 @@ Here's the courtroom map of which court to pick, and whose [ti1] decision counts
 
 ## Where to go next (outro)
 
-Before you pick a courthouse on the exam, check three things: cash up front, a jury, and which appeals circuit holds the pen. [links] The full chapter is free on cpabear.com, with practice questions on every court and opinion type. [next] Next up, we step back to the return before any audit starts, in How sure do you have to be?: confidence levels, Form 8275, and when disclosure protects you. [date] See you there.
+[links] Before you pick a courthouse on the exam, check three things: cash up front, a jury, and which appeals circuit holds the pen. [next] Next up, we step back to the return before any audit starts, in How sure do you have to be?: confidence levels, Form 8275, and when disclosure protects you. [date] See you there.

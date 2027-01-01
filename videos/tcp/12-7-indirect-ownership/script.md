@@ -194,4 +194,4 @@ answers
 
 ## Where to go next (outro)
 
-So don't ask a client how much they own. Ask who else owns some. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about losses like Jack's. [next] In the next video, the family doesn't sell anything. Somebody lends money, and nobody pays any interest. It's the last one in the series. [date] See you there.
+[links] So don't ask a client how much they own. Ask who else owns some. [next] In the next video, the family doesn't sell anything. Somebody lends money, and nobody pays any interest. It's the last one in the series. [date] See you there.

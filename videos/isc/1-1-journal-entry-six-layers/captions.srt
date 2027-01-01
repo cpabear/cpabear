@@ -600,38 +600,29 @@ what the database holds.
 They aren't the software that holds them.
 
 135
-00:06:13,335 --> 00:06:16,975
+00:06:13,321 --> 00:06:16,961
 So the number changed on a layer that
 the accounting program can't see.
 
 136
-00:06:16,975 --> 00:06:19,131
+00:06:16,961 --> 00:06:19,117
 When somebody tells you
 that a system is locked,
 
 137
-00:06:19,131 --> 00:06:20,955
+00:06:19,117 --> 00:06:20,891
 ask them which layer they mean.
 
 138
-00:06:20,955 --> 00:06:23,234
-The full chapter is free on cpabear.com,
-
-139
-00:06:23,234 --> 00:06:26,115
-along with practice
-questions on all of this.
-
-140
-00:06:26,115 --> 00:06:29,284
+00:06:20,891 --> 00:06:24,059
 In the next video, Polar moves
 some of its systems to the cloud,
 
-141
-00:06:29,284 --> 00:06:32,735
+139
+00:06:24,059 --> 00:06:27,511
 and we'll see which of these
 layers it still has to look after.
 
-142
-00:06:32,735 --> 00:06:33,555
+140
+00:06:27,511 --> 00:06:28,331
 See you there.

@@ -403,4 +403,4 @@ So here's [ti1] the whole way. [k1] Take taxable income [k1b] times 21%. [k2] Ta
 
 ## Where to go next (outro)
 
-And whatever is left goes in with the return, or comes back. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that goes from taxable income to the balance due. [next] In the next video, we'll leave corporations for partnerships, and see what happens when a partner puts in property. [date] See you there.
+[links] And whatever is left goes in with the return, or comes back. [next] In the next video, we'll leave corporations for partnerships, and see what happens when a partner puts in property. [date] See you there.

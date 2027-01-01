@@ -192,4 +192,4 @@ answers
 
 ## Where to go next (outro)
 
-That's the end of groups and borders. A credit is there so that you don't pay twice, and it never pays you back more than the U.S. was going to take. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll start on S corporations and partnerships. An owner puts property into a company, and takes some out, and only one of those trips is taxed. [date] See you there.
+[links] That's the end of groups and borders. A credit is there so that you don't pay twice, and it never pays you back more than the U.S. was going to take. [next] In the next video, we'll start on S corporations and partnerships. An owner puts property into a company, and takes some out, and only one of those trips is taxed. [date] See you there.

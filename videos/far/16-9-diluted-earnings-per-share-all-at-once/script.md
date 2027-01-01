@@ -337,4 +337,4 @@ Here it is on one screen to solve every diluted EPS problem [ti1] in order. [r1]
 
 ## Where to go next (outro)
 
-Rank from most dilutive to least, test every security against the running total, and never let a discontinued gain override a continuing loss. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll switch to cash-basis records and turn a full year of cash receipts and payments into accrual financial statements. [date] See you there.
+[links] Rank from most dilutive to least, test every security against the running total, and never let a discontinued gain override a continuing loss. [next] In the next video, we'll switch to cash-basis records and turn a full year of cash receipts and payments into accrual financial statements. [date] See you there.

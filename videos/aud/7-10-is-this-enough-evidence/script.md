@@ -298,4 +298,4 @@ Put it together to judge whether [ti1] evidence is enough. [r1] Higher assessed 
 
 ## Where to go next (outro)
 
-Counting workpapers never answers whether you have enough; matching reliable evidence to every assertion does. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll compare the three ways to choose which items to test, and see when results can be projected to the rest of the account. [date] See you there.
+[links] Counting workpapers never answers whether you have enough; matching reliable evidence to every assertion does. [next] In the next video, we'll compare the three ways to choose which items to test, and see when results can be projected to the rest of the account. [date] See you there.

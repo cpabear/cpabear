@@ -336,4 +336,4 @@ Here are all four rules [ti1] on one screen. [r1] Record a donated asset at [z1]
 
 ## Where to go next (outro)
 
-When nobody writes one plain check for a plant asset, follow fair value, commercial substance, or present value, and every depreciation schedule and balance sheet line starts right. [links] The full Property, Plant, and Equipment chapter is free on cpabear.com, with practice questions and simulations. [next] In the next video, we stay with plant assets and natural resources to work component depreciation, composite rates, and depletion. [date] See you there.
+[links] When nobody writes one plain check for a plant asset, follow fair value, commercial substance, or present value, and every depreciation schedule and balance sheet line starts right. [next] In the next video, we stay with plant assets and natural resources to work component depreciation, composite rates, and depletion. [date] See you there.

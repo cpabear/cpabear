@@ -300,4 +300,4 @@ Here are all six rules [ti1] on one screen. [r1] Under Section 704(c), [r1b] bui
 
 ## Where to go next (outro)
 
-Agree on the allocation method going in, and plan for hot assets and Section 754 coming out. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on partnership planning. [next] Next, we turn to like-kind exchanges, where real estate owners defer gain by swapping buildings while watching boot and mortgages. [date] See you there.
+[links] Agree on the allocation method going in, and plan for hot assets and Section 754 coming out. [next] Next, we turn to like-kind exchanges, where real estate owners defer gain by swapping buildings while watching boot and mortgages. [date] See you there.

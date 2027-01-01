@@ -332,4 +332,4 @@ Here it is on one screen. [ti1] First, decide. [r1] Three questions about contro
 
 ## Where to go next (outro)
 
-So when a company says that it sold its receivables, ask who controls them now. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with the entries for factoring and for an assignment. [next] In the next video, we'll check the receivables that are left, and find out why two sets of records don't agree. [date] See you there.
+[links] So when a company says that it sold its receivables, ask who controls them now. [next] In the next video, we'll check the receivables that are left, and find out why two sets of records don't agree. [date] See you there.

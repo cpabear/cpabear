@@ -337,4 +337,4 @@ Let's put [ti1] it together. [w1] Every move has [w1b] a paper, and somebody's a
 
 ## Send-off (outro)
 
-So whenever something moves, look for the paper, and for the person who said that it could go. [links] The chapter and practice questions are free at cpabear.com. [next] Next, a simulation: we'll walk through a payroll process, and look at six controls. [date] See you there.
+[links] So whenever something moves, look for the paper, and for the person who said that it could go. [next] Next, a simulation: we'll walk through a payroll process, and look at six controls. [date] See you there.

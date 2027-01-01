@@ -329,4 +329,4 @@ Here's the whole thing. [k1] Buy more than you sell, and you add a layer, [k1b] 
 
 ## Where to go next (outro)
 
-So the next time you clean out a closet, look at what's on the floor in the back. It went in first, and it'll come out last. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, the goods are worth less than they cost, and we'll see how far down inventory has to come. [date] See you there.
+[links] So the next time you clean out a closet, look at what's on the floor in the back. It went in first, and it'll come out last. [next] In the next video, the goods are worth less than they cost, and we'll see how far down inventory has to come. [date] See you there.

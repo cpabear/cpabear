@@ -229,4 +229,4 @@ answers
 
 ## Where to go next (outro)
 
-So the math was two multiplications. The reading was the hard part, and that's what this topic is about. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where somebody else's memo gets a lease wrong, and you find out where. [next] In the next video, we'll follow a single number through a public company's annual report, and you'll see which rules it runs into on the way. [date] See you there.
+[links] So the math was two multiplications. The reading was the hard part, and that's what this topic is about. [next] In the next video, we'll follow a single number through a public company's annual report, and you'll see which rules it runs into on the way. [date] See you there.

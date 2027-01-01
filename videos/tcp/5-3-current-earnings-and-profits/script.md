@@ -177,4 +177,4 @@ answers
 
 ## Where to go next (outro)
 
-So taxable income is what a company is taxed on, and E&P is what it could pay out. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, Grizzly sends Morgan a check for $100,000. It has only $60,000 of E&P, counting the years before, so we'll find out what happens to the rest. [date] See you there.
+[links] So taxable income is what a company is taxed on, and E&P is what it could pay out. [next] In the next video, Grizzly sends Morgan a check for $100,000. It has only $60,000 of E&P, counting the years before, so we'll find out what happens to the rest. [date] See you there.

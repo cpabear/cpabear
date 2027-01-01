@@ -339,4 +339,4 @@ Here's the whole thing. [i1] The group is [i1b] the smallest set with [w1] large
 
 ## Where to go next (outro)
 
-So before you ask what an asset is worth, ask what it works with. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll do a simulation where the list of fixed assets doesn't match the ledger. [date] See you there.
+[links] So before you ask what an asset is worth, ask what it works with. [next] In the next video, we'll do a simulation where the list of fixed assets doesn't match the ledger. [date] See you there.

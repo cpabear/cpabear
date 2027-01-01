@@ -640,32 +640,23 @@ So before anything moves, ask whose
 building it is, who else is in it,
 
 146
-00:06:24,826 --> 00:06:26,300
+00:06:24,826 --> 00:06:26,385
 and how you'd get out.
 
 147
-00:06:26,400 --> 00:06:28,555
-The full chapter is free on cpabear.com,
-
-148
-00:06:28,555 --> 00:06:31,400
-along with practice
-questions on all of this.
-
-149
-00:06:31,400 --> 00:06:35,526
+00:06:26,385 --> 00:06:30,512
 In the next video, we'll go inside
 the one system that sales, inventory,
 
-150
-00:06:35,526 --> 00:06:37,340
+148
+00:06:30,512 --> 00:06:32,325
 and accounting all share.
 
-151
-00:06:37,500 --> 00:06:40,240
+149
+00:06:32,485 --> 00:06:35,225
 One wrong price goes in, and
 we'll see how far it gets.
 
-152
-00:06:40,240 --> 00:06:41,120
+150
+00:06:35,225 --> 00:06:36,105
 See you there.

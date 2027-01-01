@@ -334,4 +334,4 @@ Here's all of it. [r1] When ending inventory is wrong, income is wrong [r1b] the
 
 ## Where to go next (outro)
 
-So when you find an error, don't stop at the year where it was made. Follow it into the next one. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the year is over, the statements aren't out yet, and then something big happens. [date] See you there.
+[links] So when you find an error, don't stop at the year where it was made. Follow it into the next one. [next] In the next video, the year is over, the statements aren't out yet, and then something big happens. [date] See you there.

@@ -166,4 +166,4 @@ answers
 
 ## Where to go next (outro)
 
-So when a report says, blocked, 3, ask what it couldn't see. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, one customer signs up, and we'll follow her record until the day it's destroyed. We'll start with a real company that got rid of its old servers and hard drives. The SEC said that some of them turned up on an auction site. [date] See you there.
+[links] So when a report says, blocked, 3, ask what it couldn't see. [next] In the next video, one customer signs up, and we'll follow her record until the day it's destroyed. We'll start with a real company that got rid of its old servers and hard drives. The SEC said that some of them turned up on an auction site. [date] See you there.

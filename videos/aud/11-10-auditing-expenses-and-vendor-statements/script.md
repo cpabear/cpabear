@@ -326,4 +326,4 @@ Here is the whole lesson on one screen. [r1] Vendor statements test [z1] complet
 
 ## Where to go next (outro)
 
-Reconcile what suppliers claim, and look closely at where big charges landed on the income statement. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we audit stockholders' equity, from board minutes and the transfer agent to treasury stock and dividends. [date] See you there.
+[links] Reconcile what suppliers claim, and look closely at where big charges landed on the income statement. [next] In the next video, we audit stockholders' equity, from board minutes and the transfer agent to treasury stock and dividends. [date] See you there.

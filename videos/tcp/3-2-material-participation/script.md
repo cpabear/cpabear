@@ -188,4 +188,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you call somebody an investor, ask what counts as one business, and look at the years behind them. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you go through one couple's time records. [next] In the next video, we'll take somebody with three passive activities, net them against each other, and see why renting a building to your own business doesn't help. [date] See you there.
+[links] So before you call somebody an investor, ask what counts as one business, and look at the years behind them. [next] In the next video, we'll take somebody with three passive activities, net them against each other, and see why renting a building to your own business doesn't help. [date] See you there.

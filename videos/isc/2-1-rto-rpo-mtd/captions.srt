@@ -658,29 +658,20 @@ and how far ahead is the
 moment it works again?
 
 145
-00:06:54,499 --> 00:06:56,708
-The full chapter is free on cpabear.com,
-
-146
-00:06:56,708 --> 00:07:00,879
-along with practice questions and a
-simulation on these three numbers.
-
-147
-00:07:01,039 --> 00:07:03,639
+00:06:54,462 --> 00:06:57,062
 In the next video, we'll
 go back to those copies.
 
-148
-00:07:03,739 --> 00:07:05,838
+146
+00:06:57,162 --> 00:06:59,260
 A database is gone,
 there are four backups,
 
-149
-00:07:05,838 --> 00:07:08,479
+147
+00:06:59,260 --> 00:07:01,902
 and you have to work out
 which ones to restore.
 
-150
-00:07:08,579 --> 00:07:09,439
+148
+00:07:02,002 --> 00:07:02,862
 See you there.

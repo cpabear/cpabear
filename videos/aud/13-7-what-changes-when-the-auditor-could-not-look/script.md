@@ -335,4 +335,4 @@ Here is a scope-limitation qualified report [ti1] in six lines. [r1] Under AICPA
 
 ## Where to go next (outro)
 
-One word, "possible," tells every reader the difference between a known error and a locked door. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we put the two worst reports side by side: an adverse opinion and a disclaimer of opinion. [date] See you there.
+[links] One word, "possible," tells every reader the difference between a known error and a locked door. [next] In the next video, we put the two worst reports side by side: an adverse opinion and a disclaimer of opinion. [date] See you there.

@@ -354,4 +354,4 @@ Here's the full build on one screen. [z1] Adjust the trial balance first for acc
 
 ## Where to go next (outro)
 
-That's building a complete set of financial statements from one trial balance. [links] The full Sample Financial Statements chapter and its practice questions are free on cpabear.com. [next] In the next video, we'll zoom in on the classified balance sheet and see exactly where the dividing line falls between current and noncurrent. [date] See you there.
+[links] That's building a complete set of financial statements from one trial balance. [next] In the next video, we'll zoom in on the classified balance sheet and see exactly where the dividing line falls between current and noncurrent. [date] See you there.

@@ -336,4 +336,4 @@ So here's what to remember. [z1] The letter supports our evidence, and it [u1] n
 
 ## Where to go next (outro)
 
-So get it in writing, and then check it anyway. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll take the errors that Panda didn't correct, and add them up. [date] See you there.
+[links] So get it in writing, and then check it anyway. [next] In the next video, we'll take the errors that Panda didn't correct, and add them up. [date] See you there.

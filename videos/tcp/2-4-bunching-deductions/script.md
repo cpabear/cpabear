@@ -169,4 +169,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. [next] So now you know when to give. In the next video, we'll look at what to give. Arlo wrote a check, and if he owns any stock, that might have been a mistake. [date] See you there.
+[links] [next] So now you know when to give. In the next video, we'll look at what to give. Arlo wrote a check, and if he owns any stock, that might have been a mistake. [date] See you there.

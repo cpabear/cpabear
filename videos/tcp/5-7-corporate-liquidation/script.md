@@ -190,4 +190,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you close a company, find both gains, and find the cash to pay for them. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this. [next] In the next video, the company doesn't close. Somebody buys it, because it has big losses from the past. We'll see how much of those they can really use. [date] See you there.
+[links] So before you close a company, find both gains, and find the cash to pay for them. [next] In the next video, the company doesn't close. Somebody buys it, because it has big losses from the past. We'll see how much of those they can really use. [date] See you there.

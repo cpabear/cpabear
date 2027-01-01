@@ -198,4 +198,4 @@ answers
 
 ## Where to go next (outro)
 
-So when a translated trial balance doesn't balance, don't look for the mistake. Look at what's missing. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation where you translate a whole trial balance. [next] In the next video, we'll do the other method. The inventory and the equipment keep their old rates, and this time, the gain goes in net income. [date] See you there.
+[links] So when a translated trial balance doesn't balance, don't look for the mistake. Look at what's missing. [next] In the next video, we'll do the other method. The inventory and the equipment keep their old rates, and this time, the gain goes in net income. [date] See you there.

@@ -206,4 +206,4 @@ Here is what the logs show, on one screen. [r1] Tell the sensors apart: [r1b] an
 
 ## Where to go next (outro)
 
-Logs and sensors show what happens while systems run. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on security mitigation. [next] In the next video, we test defenses ahead of time with vulnerability scans, penetration tests, and remediation deadlines. [date] See you there.
+[links] Logs and sensors show what happens while systems run. [next] In the next video, we test defenses ahead of time with vulnerability scans, penetration tests, and remediation deadlines. [date] See you there.

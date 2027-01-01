@@ -349,4 +349,4 @@ So, [r1] elasticity is the change in quantity divided by the change in price, an
 
 ## Where to go next (outro)
 
-When you know how the numbers should have moved, you notice the one that didn't. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we go inside one business, and turn each fact about it into something that could be wrong in its statements. [date] See you there.
+[links] When you know how the numbers should have moved, you notice the one that didn't. [next] In the next video, we go inside one business, and turn each fact about it into something that could be wrong in its statements. [date] See you there.

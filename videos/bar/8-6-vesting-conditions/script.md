@@ -152,4 +152,4 @@ answers
 
 ## Where to go next (outro)
 
-So when somebody misses a target, don't reverse anything until you know what kind of target it was. [links] The full chapter is free on cpabear.com, along with practice questions, and flashcards for the words in this video. [next] So far, every award was measured once. In the next one, the cost changes every single year, and one year it's even negative. [date] See you there.
+[links] So when somebody misses a target, don't reverse anything until you know what kind of target it was. [next] So far, every award was measured once. In the next one, the cost changes every single year, and one year it's even negative. [date] See you there.

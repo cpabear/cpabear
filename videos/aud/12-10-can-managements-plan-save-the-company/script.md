@@ -353,4 +353,4 @@ Here is the whole checklist on one screen. [r1] Management's plans count only if
 
 ## Where to go next (outro)
 
-Good intentions never pay an October loan; only probable, backed-up plans alleviate substantial doubt. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we sort audit findings into factual, judgmental, and projected misstatements, bring last year's errors onto the same schedule, and test classification traps. [date] See you there.
+[links] Good intentions never pay an October loan; only probable, backed-up plans alleviate substantial doubt. [next] In the next video, we sort audit findings into factual, judgmental, and projected misstatements, bring last year's errors onto the same schedule, and test classification traps. [date] See you there.

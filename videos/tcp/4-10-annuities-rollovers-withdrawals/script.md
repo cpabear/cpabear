@@ -318,4 +318,4 @@ Here it is on one screen. [r1] Annuitized payments use [r1b] [z1] the exclusion 
 
 ## Where to go next (outro)
 
-Every retirement withdrawal comes down to two checks: what is taxed, and whether you moved it the right way. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on personal financial planning. [next] In the next video, we'll coordinate four kinds of insurance: life, disability, long-term care, and umbrella policies. [date] See you there.
+[links] Every retirement withdrawal comes down to two checks: what is taxed, and whether you moved it the right way. [next] In the next video, we'll coordinate four kinds of insurance: life, disability, long-term care, and umbrella policies. [date] See you there.

@@ -321,4 +321,4 @@ So keep these six rules locked in. [r1] A significant risk sits near the top of 
 
 ## Where to go next (outro)
 
-Knowing which risks demand special care and double-checking what you left out keeps the audit focused on what matters most. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we turn higher risk into lower detection risk, and see when to change the nature, timing, or extent of your tests. [date] See you there.
+[links] Knowing which risks demand special care and double-checking what you left out keeps the audit focused on what matters most. [next] In the next video, we turn higher risk into lower detection risk, and see when to change the nature, timing, or extent of your tests. [date] See you there.

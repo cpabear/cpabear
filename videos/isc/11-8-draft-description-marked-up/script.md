@@ -254,4 +254,4 @@ There are three things that spoil a description by themselves. [k1] Parts of the
 
 ## Where to go next (outro)
 
-So when a description sounds perfect, read it again, and ask what it isn't telling you. [links] The full chapter is free on cpabear.com, with Polar's whole draft, and a simulation where you mark one up yourself. [next] In the next video, we'll follow three complaints, and see where each one should go. [date] See you there.
+[links] So when a description sounds perfect, read it again, and ask what it isn't telling you. [next] In the next video, we'll follow three complaints, and see where each one should go. [date] See you there.

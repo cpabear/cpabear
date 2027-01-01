@@ -163,4 +163,4 @@ Start with the first question. [w1] Which of these is a real sale? [w1b] There a
 
 ## Where to go next (outro)
 
-So on that busy day in June, most of the money just changed pockets. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a city's payments between its funds. [next] In the next video, we'll open up the General Fund's fund balance, and find out how much of it the city is actually free to spend. [date] See you there.
+[links] So on that busy day in June, most of the money just changed pockets. [next] In the next video, we'll open up the General Fund's fund balance, and find out how much of it the city is actually free to spend. [date] See you there.

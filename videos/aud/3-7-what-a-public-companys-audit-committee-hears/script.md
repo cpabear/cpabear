@@ -338,4 +338,4 @@ So here's the list. [z1] We agree on the terms [y1] with the committee. [z2] We 
 
 ## Where to go next (outro)
 
-An audit committee can only act on what it's told, so don't leave things out. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll turn it around, and ask who checks the auditors. [date] See you there.
+[links] An audit committee can only act on what it's told, so don't leave things out. [next] In the next video, we'll turn it around, and ask who checks the auditors. [date] See you there.

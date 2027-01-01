@@ -145,4 +145,4 @@ Here's the entire Area Three capstone on one screen. [r1] Under GASB 87, leases 
 
 ## Where to go next (outro)
 
-Put the fund column beside the government-wide column on every lease, subscription, and refunding, and none of Area Three's favorite exam traps can fool you. [links] The full Capital Assets, Long-Term Liabilities, and Net Position chapters are free on cpabear.com, with worked problems and practice questions across every BAR unit. That wraps up the BAR expansion series. Head to cpabear.com to drill full practice sets and simulations before exam day. [date] Good luck on BAR.
+[links] Put the fund column beside the government-wide column on every lease, subscription, and refunding, and none of Area Three's favorite exam traps can fool you. That wraps up the BAR expansion series. [date] Good luck on BAR.

@@ -188,4 +188,4 @@ answers
 
 ## Where to go next (outro)
 
-So with small company stock, start with the day that they got it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about stock like this on a joint return. [next] In the next video, we'll check a whole year of sales, and find the one that nobody wrote down. [date] See you there.
+[links] So with small company stock, start with the day that they got it. [next] In the next video, we'll check a whole year of sales, and find the one that nobody wrote down. [date] See you there.

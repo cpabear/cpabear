@@ -326,4 +326,4 @@ So here's what to look for when you see [ti1] estimated tax. [t1] There are four
 
 ## Where to go next (outro)
 
-So when a problem asks about this penalty, don't look only at the total. Look at each date. [links] The full chapter is free on cpabear.com, along with practice questions. [next] By now, you've seen most of a Form 1040. In the next video, you'll check one. Somebody hands you a draft, and some of its numbers don't agree with the papers. [date] See you there.
+[links] So when a problem asks about this penalty, don't look only at the total. Look at each date. [next] By now, you've seen most of a Form 1040. In the next video, you'll check one. Somebody hands you a draft, and some of its numbers don't agree with the papers. [date] See you there.

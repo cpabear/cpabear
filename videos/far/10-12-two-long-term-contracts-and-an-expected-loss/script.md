@@ -350,4 +350,4 @@ Here are [ti9] six habits for a long contract. [y4] Read every part first, [y4b]
 
 ## Where to go next (outro)
 
-On a long contract, the total to date is what has to be right, and the new year gets whatever it takes to reach it. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on revenue. [next] In the next video, we'll begin with leases: is it a lease, and which kind? [date] See you there.
+[links] On a long contract, the total to date is what has to be right, and the new year gets whatever it takes to reach it. [next] In the next video, we'll begin with leases: is it a lease, and which kind? [date] See you there.

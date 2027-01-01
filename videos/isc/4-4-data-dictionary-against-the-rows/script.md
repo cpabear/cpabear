@@ -240,4 +240,4 @@ You need two things here. You need to fix the 14, and you need to stop the next 
 
 ## Where to go next (outro)
 
-So the dictionary says what should be there, and the rows tell you what is. Look at both. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, we'll go back to Bear Co., and ask its database a question in the language that databases use. And you'll see why the first line you read is nearly the last one to run. [date] See you there.
+[links] So the dictionary says what should be there, and the rows tell you what is. Look at both. [next] In the next video, we'll go back to Bear Co., and ask its database a question in the language that databases use. And you'll see why the first line you read is nearly the last one to run. [date] See you there.

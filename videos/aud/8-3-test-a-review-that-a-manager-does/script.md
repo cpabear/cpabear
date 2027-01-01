@@ -325,4 +325,4 @@ So when you test a review, test [ti1] what's behind the signature. [r1] By itsel
 
 ## Send-off (outro)
 
-The next time a client hands you a signed report, you'll know what to ask. [links] For practice questions and simulations on this, go to cpabear.com. [next] Next time, we'll check a year of rent from 400 apartments, and we'll know what the number should be before we look. [date] See you there.
+[links] The next time a client hands you a signed report, you'll know what to ask. [next] Next time, we'll check a year of rent from 400 apartments, and we'll know what the number should be before we look. [date] See you there.

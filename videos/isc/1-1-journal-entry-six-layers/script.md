@@ -172,4 +172,4 @@ Let's put them on their layers. [p1] People use the accounting application, so t
 
 ## Where to go next (outro)
 
-So the number changed on a layer that the accounting program can't see. When somebody tells you that a system is locked, ask them which layer they mean. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, Polar moves some of its systems to the cloud, and we'll see which of these layers it still has to look after. [date] See you there.
+[links] So the number changed on a layer that the accounting program can't see. When somebody tells you that a system is locked, ask them which layer they mean. [next] In the next video, Polar moves some of its systems to the cloud, and we'll see which of these layers it still has to look after. [date] See you there.

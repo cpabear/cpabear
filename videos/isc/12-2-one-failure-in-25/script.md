@@ -157,4 +157,4 @@ answers
 
 ## Where to go next (outro)
 
-So when you find one failure in 25, don't panic, and don't shrug. Ask why, and then keep counting. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you set the sample sizes yourself. [next] In the next video, a bank's file never shows up at Polar, and nothing at Polar notices. [date] See you there.
+[links] So when you find one failure in 25, don't panic, and don't shrug. Ask why, and then keep counting. [next] In the next video, a bank's file never shows up at Polar, and nothing at Polar notices. [date] See you there.

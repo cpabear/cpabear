@@ -165,4 +165,4 @@ Panda could say yes to all four. The question is which one it has to. [t1] The s
 
 ## Where to go next (outro)
 
-So before you ask what's in the record, ask who wants it, and what for. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, a U.S. company with no office in Europe finds out that a European law covers it. We'll read its sign-up form one line at a time, and see what has to change. [date] See you there.
+[links] So before you ask what's in the record, ask who wants it, and what for. [next] In the next video, a U.S. company with no office in Europe finds out that a European law covers it. We'll read its sign-up form one line at a time, and see what has to change. [date] See you there.

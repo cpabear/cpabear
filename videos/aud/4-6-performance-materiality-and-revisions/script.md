@@ -357,4 +357,4 @@ So here's the pair. [r1] You test with a smaller number, because [z1] small mist
 
 ## Where to go next (outro)
 
-Grizzly's $200,000 lasted until February, and that's normal. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation of a client whose year didn't end as planned. [next] In the next video, we'll look at the risk that we sign the wrong opinion, and we'll put numbers on that, too. [date] See you there.
+[links] Grizzly's $200,000 lasted until February, and that's normal. [next] In the next video, we'll look at the risk that we sign the wrong opinion, and we'll put numbers on that, too. [date] See you there.

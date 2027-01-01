@@ -322,4 +322,4 @@ So [ti1] when does it end? [r1] If the company breaks a rule, [r1b] that same da
 
 ## Where to go next (outro)
 
-So when an election ends, ask how it ended first, because that gives you the date. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on S corporations. [next] In the next video, the election is safe, and we'll take one year of an S corporation, and sort it into what's ordinary and what's listed separately. [date] See you there.
+[links] So when an election ends, ask how it ended first, because that gives you the date. [next] In the next video, the election is safe, and we'll take one year of an S corporation, and sort it into what's ordinary and what's listed separately. [date] See you there.

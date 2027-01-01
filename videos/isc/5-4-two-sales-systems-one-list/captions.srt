@@ -646,34 +646,25 @@ compare what's in the system with what
 the manager approved.
 
 144
-00:07:16,972 --> 00:07:21,252
+00:07:16,968 --> 00:07:21,248
 So when somebody puts two systems
 together for you, ask one thing first.
 
 145
-00:07:21,252 --> 00:07:23,572
+00:07:21,248 --> 00:07:23,583
 Does it still add up to
 what the ledger says?
 
 146
-00:07:23,572 --> 00:07:25,736
-The full chapter is free on cpabear.com,
-
-147
-00:07:25,736 --> 00:07:28,512
-along with practice
-questions on all of this.
-
-148
-00:07:28,612 --> 00:07:31,832
+00:07:23,583 --> 00:07:26,803
 In the next video, we'll work
 through a whole simulation together.
 
-149
-00:07:31,832 --> 00:07:35,092
+147
+00:07:26,803 --> 00:07:30,063
 You'll get eight questions and
 eleven queries, and match them up.
 
-150
-00:07:35,092 --> 00:07:35,952
+148
+00:07:30,063 --> 00:07:30,923
 See you there.

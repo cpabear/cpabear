@@ -641,24 +641,15 @@ So start at FROM, and follow the rows
 until you see where they drop out.
 
 146
-00:07:05,244 --> 00:07:07,418
-The full chapter is free on cpabear.com,
-
-147
-00:07:07,418 --> 00:07:10,284
-along with practice
-questions on all of this.
-
-148
-00:07:10,284 --> 00:07:12,888
+00:07:05,279 --> 00:07:07,883
 In the next video, we'll
 put two tables together,
 
-149
-00:07:12,888 --> 00:07:16,204
+147
+00:07:07,883 --> 00:07:11,199
 and a list that looks perfect
 will come up $4,000 short.
 
-150
-00:07:16,204 --> 00:07:17,064
+148
+00:07:11,199 --> 00:07:12,059
 See you there.

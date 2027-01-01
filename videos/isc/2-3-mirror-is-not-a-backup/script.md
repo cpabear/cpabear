@@ -190,4 +190,4 @@ Take them one at a time, and ask if the bad thing got to the mirror. [n1] A cler
 
 ## Where to go next (outro)
 
-One day, somebody will tell you that they don't need backups, because everything's mirrored. Now you know what to ask. What happens when someone deletes the wrong thing? [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, a provider promises that a system will be up 99.9% of the time, and we'll work out how long it can be down before it breaks that promise. [date] See you there.
+[links] One day, somebody will tell you that they don't need backups, because everything's mirrored. Now you know what to ask. What happens when someone deletes the wrong thing? [next] In the next video, a provider promises that a system will be up 99.9% of the time, and we'll work out how long it can be down before it breaks that promise. [date] See you there.

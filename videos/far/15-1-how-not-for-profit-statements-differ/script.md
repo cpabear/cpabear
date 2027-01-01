@@ -323,4 +323,4 @@ Let's put it side by side. [z1] Four statements [z1b] become [z1c] three. [z2] E
 
 ## Where to go next (outro)
 
-So when you meet one of these statements, look for the tags first. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, three gifts of $100,000 reach a children's museum, and only some of it is revenue this year. [date] See you there.
+[links] So when you meet one of these statements, look for the tags first. [next] In the next video, three gifts of $100,000 reach a children's museum, and only some of it is revenue this year. [date] See you there.

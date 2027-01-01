@@ -318,4 +318,4 @@ Here it is on one screen, [ti1] the same four steps, every period. [r1] Interest
 
 ## Where to go next (outro)
 
-Now you can fill in a bond schedule, one line at a time. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you fix a schedule that was done with straight-line. [next] In the next video, we'll look at bonds that are sold between interest dates, sold with warrants, and converted into stock. [date] See you there.
+[links] Now you can fill in a bond schedule, one line at a time. [next] In the next video, we'll look at bonds that are sold between interest dates, sold with warrants, and converted into stock. [date] See you there.

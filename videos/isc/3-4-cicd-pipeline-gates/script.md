@@ -201,4 +201,4 @@ Authorization needs two things. [a1] It has to be a person, and not the one who 
 
 ## Where to go next (outro)
 
-So don't look for the button. Look for the last person who could've said no. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, nobody touches the code at all. Somebody changes one number on a settings screen, and for six months, a control is on, and it stops almost nothing. [date] See you there.
+[links] So don't look for the button. Look for the last person who could've said no. [next] In the next video, nobody touches the code at all. Somebody changes one number on a settings screen, and for six months, a control is on, and it stops almost nothing. [date] See you there.

@@ -332,4 +332,4 @@ Here are all the rules [ti1] on one screen. [r1] If payment and delivery sit wit
 
 ## Where to go next (outro)
 
-Check when the cash moves, what form it takes, and whether any of it flows back before booking sales. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, Three ways to change a contract, we'll trace what happens when a customer modifies a deal midstream. [date] See you there.
+[links] Check when the cash moves, what form it takes, and whether any of it flows back before booking sales. [next] In the next video, Three ways to change a contract, we'll trace what happens when a customer modifies a deal midstream. [date] See you there.

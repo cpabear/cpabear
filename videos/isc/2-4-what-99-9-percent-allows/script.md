@@ -183,4 +183,4 @@ answers
 
 ## Where to go next (outro)
 
-A string of nines sounds good, so ask two things about it. Nines of which hours? And how many minutes does that leave? [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on uptime. [next] In the next video, we'll put this whole unit to work on a simulation. There's an online grocer, with three backup schedules, and you have to say which recovery objectives each one meets. [date] See you there.
+[links] A string of nines sounds good, so ask two things about it. Nines of which hours? And how many minutes does that leave? [next] In the next video, we'll put this whole unit to work on a simulation. There's an online grocer, with three backup schedules, and you have to say which recovery objectives each one meets. [date] See you there.

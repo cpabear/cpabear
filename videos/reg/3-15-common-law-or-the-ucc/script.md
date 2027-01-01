@@ -312,4 +312,4 @@ Keep these six flips ready whenever a question shifts from [ti1] services to goo
 
 ## Where to go next (outro)
 
-Before you pick an answer on any contract question, label the deal first: goods or services. Half the traps disappear in that one step. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we turn to secured transactions under UCC Article 9, where a lender locks in rights to a borrower's collateral. [date] See you there.
+[links] Before you pick an answer on any contract question, label the deal first: goods or services. Half the traps disappear in that one step. [next] In the next video, we turn to secured transactions under UCC Article 9, where a lender locks in rights to a borrower's collateral. [date] See you there.

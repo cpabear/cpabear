@@ -327,4 +327,4 @@ Let's review [ti1] the entire top-down funnel. [r1] Follow five levels: statemen
 
 ## Where to go next (outro)
 
-Start at the top, keep your eyes on precision and risk, and 380 controls quickly narrow to the ones protecting the statements. [links] The COSO Framework and Reporting on Internal Control chapters, practice questions, and simulations are free on cpabear.com. [next] Next, we apply these ideas inside a specific business cycle, looking at controls over property and equipment: approvals, asset tags, physical counts, and disposals. [date] See you there.
+[links] Start at the top, keep your eyes on precision and risk, and 380 controls quickly narrow to the ones protecting the statements. [next] Next, we apply these ideas inside a specific business cycle, looking at controls over property and equipment: approvals, asset tags, physical counts, and disposals. [date] See you there.

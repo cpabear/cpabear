@@ -176,4 +176,4 @@ Ask what each one is for. [c1] Encryption keeps people from reading the order or
 
 ## Where to go next (outro)
 
-So when there's no paper, look for the count, the log, and the keys. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, we'll stay inside one company. A bad record's about to go in, and we'll see which check stops it, and then how to notice when one goes missing between two steps. [date] See you there.
+[links] So when there's no paper, look for the count, the log, and the keys. [next] In the next video, we'll stay inside one company. A bad record's about to go in, and we'll see which check stops it, and then how to notice when one goes missing between two steps. [date] See you there.

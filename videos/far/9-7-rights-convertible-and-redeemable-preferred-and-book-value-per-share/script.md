@@ -324,4 +324,4 @@ Here are all six rules on one screen. [r1] Pro-rata stock rights take only a [z1
 
 ## Where to go next (outro)
 
-That wraps up Stockholders' Equity. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we start revenue recognition with The five steps of revenue. [date] See you there.
+[links] That wraps up Stockholders' Equity. [next] In the next video, we start revenue recognition with The five steps of revenue. [date] See you there.

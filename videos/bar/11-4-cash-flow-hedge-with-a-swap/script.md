@@ -228,4 +228,4 @@ Let's put it together. [k1] In a cash flow hedge, what moves is the payments, [k
 
 ## Where to go next (outro)
 
-So when you see a gain in AOCI, don't think of it as extra income. Think of it as early. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll work through a full simulation on this, with a three-year loan, a swap that goes up and then comes back down, and the entries for both years. [date] See you there.
+[links] So when you see a gain in AOCI, don't think of it as extra income. Think of it as early. [next] In the next video, we'll work through a full simulation on this, with a three-year loan, a swap that goes up and then comes back down, and the entries for both years. [date] See you there.

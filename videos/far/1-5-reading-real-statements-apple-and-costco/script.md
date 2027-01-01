@@ -333,4 +333,4 @@ You can do this with any company's statements. [r1] Read the heading. [r2] Divid
 
 ## Where to go next (outro)
 
-So pick a company that you like, and open its Form {10-K|ten K} tonight. You'll be surprised how much you can read. [links] The full chapter is free on cpabear.com. It has all of these statements, and practice questions. [next] In the next video, we'll take the balance sheet on its own, and see what makes something current. [date] See you there.
+[links] So pick a company that you like, and open its Form {10-K|ten K} tonight. You'll be surprised how much you can read. [next] In the next video, we'll take the balance sheet on its own, and see what makes something current. [date] See you there.

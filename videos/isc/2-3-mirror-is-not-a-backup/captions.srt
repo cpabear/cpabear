@@ -627,33 +627,24 @@ because everything's mirrored.
 Now you know what to ask.
 
 140
-00:06:51,346 --> 00:06:53,906
+00:06:51,346 --> 00:06:53,984
 What happens when someone
 deletes the wrong thing?
 
 141
-00:06:54,006 --> 00:06:56,342
-The full chapter is free on cpabear.com,
-
-142
-00:06:56,342 --> 00:06:59,306
-along with practice
-questions on all of this.
-
-143
-00:06:59,406 --> 00:07:03,637
+00:06:53,984 --> 00:06:58,214
 In the next video, a provider promises
 that a system will be up 99.9% of
 
-144
-00:07:03,637 --> 00:07:06,418
+142
+00:06:58,214 --> 00:07:00,995
 the time, and we'll work
 out how long it can be
 
-145
-00:07:06,418 --> 00:07:08,906
+143
+00:07:00,995 --> 00:07:03,484
 down before it breaks that promise.
 
-146
-00:07:08,906 --> 00:07:09,786
+144
+00:07:03,484 --> 00:07:04,364
 See you there.

@@ -249,4 +249,4 @@ So here's what to take to your next one. [r1] Put the rates on a line, [r1b] eac
 
 ## Where to go next (outro)
 
-So both quotes were right. You just had to ask, before the cash, or after? [links] The simulation is free on cpabear.com, along with the full chapter. [next] In the next video, we'll go back to leases, but this time, you're the one who owns the building. [date] See you there.
+[links] So both quotes were right. You just had to ask, before the cash, or after? [next] In the next video, we'll go back to leases, but this time, you're the one who owns the building. [date] See you there.

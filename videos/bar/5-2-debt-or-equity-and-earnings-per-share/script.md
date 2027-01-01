@@ -191,4 +191,4 @@ answers
 
 ## Where to go next (outro)
 
-So when somebody asks which plan is better, ask them how much the company is going to earn. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation that puts the two plans up against a covenant. [next] In the next video, we'll find out why a small drop in sales can turn into a big drop in earnings, and break a promise to the bank. [date] See you there.
+[links] So when somebody asks which plan is better, ask them how much the company is going to earn. [next] In the next video, we'll find out why a small drop in sales can turn into a big drop in earnings, and break a promise to the bank. [date] See you there.

@@ -578,29 +578,20 @@ And the logs will tell you how it got
 in, but they won't stop anything.
 
 129
-00:06:08,277 --> 00:06:12,197
+00:06:08,278 --> 00:06:12,138
 So nothing stopped the attack, and
 Bear was still open on Wednesday.
 
 130
-00:06:12,197 --> 00:06:14,409
-The full chapter is free on cpabear.com,
-
-131
-00:06:14,409 --> 00:06:17,237
-along with practice
-questions on all of this.
-
-132
-00:06:17,437 --> 00:06:21,477
+00:06:12,243 --> 00:06:16,283
 In the next video, somebody takes over
 an account that belongs to the SEC.
 
-133
-00:06:21,637 --> 00:06:24,457
+131
+00:06:16,443 --> 00:06:19,263
 We'll see how passwords fail,
 and what you can add to one.
 
-134
-00:06:24,457 --> 00:06:25,277
+132
+00:06:19,263 --> 00:06:20,083
 See you there.

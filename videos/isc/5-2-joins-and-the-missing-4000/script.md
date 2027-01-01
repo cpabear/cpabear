@@ -283,4 +283,4 @@ answers
 
 ## Where to go next (outro)
 
-A query can run perfectly and still leave something out. So before you use the answer, count what went in, and count what came out. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at three more queries that ran without an error, and find out what each one lost. [date] See you there.
+[links] A query can run perfectly and still leave something out. So before you use the answer, count what went in, and count what came out. [next] In the next video, we'll look at three more queries that ran without an error, and find out what each one lost. [date] See you there.

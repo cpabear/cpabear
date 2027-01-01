@@ -179,4 +179,4 @@ answers
 
 ## Where to go next (outro)
 
-So nothing stopped the attack, and Bear was still open on Wednesday. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, somebody takes over an account that belongs to the SEC. We'll see how passwords fail, and what you can add to one. [date] See you there.
+[links] So nothing stopped the attack, and Bear was still open on Wednesday. [next] In the next video, somebody takes over an account that belongs to the SEC. We'll see how passwords fail, and what you can add to one. [date] See you there.

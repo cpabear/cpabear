@@ -365,4 +365,4 @@ Here it is on one screen to sort every activity [ti1] in seconds. [r1] The five 
 
 ## Where to go next (outro)
 
-Match each activity to whose money it is, pick the right fund, and the measurement focus and basis follow automatically. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we leave governments behind and step into public company reporting with Forms 10-K, 10-Q, and 8-K. [date] See you there.
+[links] Match each activity to whose money it is, pick the right fund, and the measurement focus and basis follow automatically. [next] In the next video, we leave governments behind and step into public company reporting with Forms 10-K, 10-Q, and 8-K. [date] See you there.

@@ -366,4 +366,4 @@ Here's the order, and you [ti1] work from the bottom up. [k5] Start with taxable
 
 ## Where to go next (outro)
 
-So when somebody tells you what bracket they're in, remember that it's only their top layer. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll take credits off this tax, for children, for care, and for college, and see which ones can pay a family back. [date] See you there.
+[links] So when somebody tells you what bracket they're in, remember that it's only their top layer. [next] In the next video, we'll take credits off this tax, for children, for care, and for college, and see which ones can pay a family back. [date] See you there.

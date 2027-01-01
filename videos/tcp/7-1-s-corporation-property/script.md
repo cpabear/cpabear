@@ -198,4 +198,4 @@ answers
 
 ## Where to go next (outro)
 
-So the land went in for free, and the forklift is what cost Cole. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that works through a shareholder's basis for a whole year. [next] In the next video, somebody sells their stock in the middle of the year, and the income hasn't stopped coming in. So who pays tax on it? [date] See you there.
+[links] So the land went in for free, and the forklift is what cost Cole. [next] In the next video, somebody sells their stock in the middle of the year, and the income hasn't stopped coming in. So who pays tax on it? [date] See you there.

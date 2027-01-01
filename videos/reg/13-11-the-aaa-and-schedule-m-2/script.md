@@ -337,4 +337,4 @@ Here's Schedule {M-2|M two} on one screen. [r1] Keep the three buckets apart: [r
 
 ## Where to go next (outro)
 
-Check whether non-distribution items net positive or negative first, and Schedule {M-2|M two} falls right into place. [links] The full S Corporation and Form 1120-S review chapters are free on cpabear.com, along with practice questions and simulations. [next] In the next video, we turn to tax-exempt organizations: the different types under Section 501(c), who each one serves, and which gifts are deductible. [date] See you there.
+[links] Check whether non-distribution items net positive or negative first, and Schedule {M-2|M two} falls right into place. [next] In the next video, we turn to tax-exempt organizations: the different types under Section 501(c), who each one serves, and which gifts are deductible. [date] See you there.

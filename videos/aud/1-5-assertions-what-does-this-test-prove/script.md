@@ -331,4 +331,4 @@ So when you hear [ti1] what the auditor did, here's how to name the claim. [r1] 
 
 ## Where to go next (outro)
 
-So the next time that somebody says, "We tested it," ask them which claim they tested. [links] The full chapter is free on cpabear.com, along with practice questions on all of these tests. [next] In the next video, there's a sale in the last days of the year, and the papers behind it don't agree. Somebody has an easy explanation, and we'll see why it's so tempting to believe it. [date] See you there.
+[links] So the next time that somebody says, "We tested it," ask them which claim they tested. [next] In the next video, there's a sale in the last days of the year, and the papers behind it don't agree. Somebody has an easy explanation, and we'll see why it's so tempting to believe it. [date] See you there.

@@ -171,4 +171,4 @@ There isn't any operating income given, so begin with the return. [q1] Margin ti
 
 ## Where to go next (outro)
 
-So when a smart person makes a strange decision, look at how they're graded. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that grades a company's divisions. [next] In the next video, we'll work a whole simulation. A company is about to break a promise to its bank, it has two ideas to fix that before the year ends, and only one of them works. [date] See you there.
+[links] So when a smart person makes a strange decision, look at how they're graded. [next] In the next video, we'll work a whole simulation. A company is about to break a promise to its bank, it has two ideas to fix that before the year ends, and only one of them works. [date] See you there.

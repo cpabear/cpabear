@@ -526,31 +526,22 @@ So when somebody gives you a
 percentage, ask what's on the bottom,
 
 118
-00:05:30,000 --> 00:05:31,399
+00:05:30,000 --> 00:05:31,366
 and who counted it.
 
 119
-00:05:31,399 --> 00:05:33,726
-The full chapter is free on cpabear.com,
-
-120
-00:05:33,726 --> 00:05:36,739
-along with practice
-questions on all of this.
-
-121
-00:05:36,739 --> 00:05:38,499
+00:05:31,366 --> 00:05:33,126
 Now somebody has to tell Polar.
 
-122
-00:05:38,499 --> 00:05:42,261
+120
+00:05:33,126 --> 00:05:36,888
 In the next video, we'll write this
 up as one finding, in five parts,
 
-123
-00:05:42,261 --> 00:05:44,159
+121
+00:05:36,888 --> 00:05:38,786
 and decide how serious it is.
 
-124
-00:05:44,159 --> 00:05:44,979
+122
+00:05:38,786 --> 00:05:39,606
 See you there.

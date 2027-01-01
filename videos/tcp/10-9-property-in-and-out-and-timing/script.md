@@ -320,4 +320,4 @@ Here are all six moves on one screen. [r1] Don't contribute depreciated property
 
 ## Where to go next (outro)
 
-That's C corporation property planning and year-end timing. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on C corporation planning. [next] In the next video, we look at leaving S corporation status, splitting the year, and pulling cash out tax-free during the transition window. [date] See you there.
+[links] That's C corporation property planning and year-end timing. [next] In the next video, we look at leaving S corporation status, splitting the year, and pulling cash out tax-free during the transition window. [date] See you there.

@@ -353,4 +353,4 @@ Here it is on one screen. [r1] A promise to buy gets [r1b] a note, for what's le
 
 ## Where to go next (outro)
 
-So when a company makes a promise, ask what has already happened, and record that much. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll read a stack of contracts and board minutes, and decide what goes on the balance sheet and what goes in the notes. [date] See you there.
+[links] So when a company makes a promise, ask what has already happened, and record that much. [next] In the next video, we'll read a stack of contracts and board minutes, and decide what goes on the balance sheet and what goes in the notes. [date] See you there.

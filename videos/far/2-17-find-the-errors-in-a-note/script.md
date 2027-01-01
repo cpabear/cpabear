@@ -386,4 +386,4 @@ Here are [ti1] six habits to take with you. [r1] Read the exhibits first, [r1b] 
 
 ## Where to go next (outro)
 
-A note can sound right and still be wrong, so go back to the exhibits for every word. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on the notes. [next] In the next video, we'll look at what counts as cash. [date] See you there.
+[links] A note can sound right and still be wrong, so go back to the exhibits for every word. [next] In the next video, we'll look at what counts as cash. [date] See you there.

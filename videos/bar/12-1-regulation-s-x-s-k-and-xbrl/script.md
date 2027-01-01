@@ -211,4 +211,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time you open a 10-K, find the revenue. Then find it again in MD&A, and see if they tell you why it changed. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll break a company's revenue into pieces, and we'll decide which pieces the public gets to see. [date] See you there.
+[links] So the next time you open a 10-K, find the revenue. Then find it again in MD&A, and see if they tell you why it changed. [next] In the next video, we'll break a company's revenue into pieces, and we'll decide which pieces the public gets to see. [date] See you there.

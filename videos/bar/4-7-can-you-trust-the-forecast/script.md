@@ -186,4 +186,4 @@ Here's the whole checklist for trusting a forecast. [r1] Read R Square for varia
 
 ## Where to go next (outro)
 
-A good forecast isn't just a neat line on a chart: its drivers pass the statistical test, its prediction stays inside the data's range, and its track record stays close and unbiased. [links] The full chapters on regression and forecasting are free on cpabear.com, with practice questions to test every table. [next] Next, we start Unit 5 on raising money and spending it, beginning with the weighted average cost of capital. [date] See you there.
+[links] A good forecast isn't just a neat line on a chart: its drivers pass the statistical test, its prediction stays inside the data's range, and its track record stays close and unbiased. [next] Next, we start Unit 5 on raising money and spending it, beginning with the weighted average cost of capital. [date] See you there.

@@ -351,4 +351,4 @@ Lock in these six rules. [r1] [r1b] Required by the framework is RSI, [r1c] enga
 
 ## Where to go next (outro)
 
-Two quick questions sort every extra page in an annual report, keeping your work and your report sections sharp. [links] The full chapter on Supplementary Information is free on cpabear.com, with practice questions on RSI, in-relation-to opinions, and other information. [next] In the next video, we step into a quarterly review that runs into trouble, from GAAP departures to a review that cannot be finished and a Form 10-Q. [date] See you there.
+[links] Two quick questions sort every extra page in an annual report, keeping your work and your report sections sharp. [next] In the next video, we step into a quarterly review that runs into trouble, from GAAP departures to a review that cannot be finished and a Form 10-Q. [date] See you there.

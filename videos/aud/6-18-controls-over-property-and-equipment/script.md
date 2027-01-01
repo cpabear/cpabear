@@ -336,4 +336,4 @@ Let's bring [ti1] the whole cycle together. [z1] Start with a capital budget and
 
 ## Where to go next (outro)
 
-Equipment deals are few, but each missing notice or unrecorded machine moves the numbers fast. [links] The full Controls in Business Processes chapter and practice questions are free on cpabear.com. [next] In the next video, we leave the plant floor for four modern IT risks: spreadsheets, the cloud, AI, and cyberattacks. [date] See you there.
+[links] Equipment deals are few, but each missing notice or unrecorded machine moves the numbers fast. [next] In the next video, we leave the plant floor for four modern IT risks: spreadsheets, the cloud, AI, and cyberattacks. [date] See you there.

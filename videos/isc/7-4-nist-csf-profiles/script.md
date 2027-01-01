@@ -167,4 +167,4 @@ Checking a vendor before you sign, and all the way through, is supply chain risk
 
 ## Where to go next (outro)
 
-So the next time somebody asks whether you're secure, tell them where you are, and where you want to be. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] The framework told Bear what should be true, and it left out how. In the next video, we'll go and get the how. We'll open a catalog of controls, and find out why the most important number in one of them has been left blank. [date] See you there.
+[links] So the next time somebody asks whether you're secure, tell them where you are, and where you want to be. [next] The framework told Bear what should be true, and it left out how. In the next video, we'll go and get the how. We'll open a catalog of controls, and find out why the most important number in one of them has been left blank. [date] See you there.

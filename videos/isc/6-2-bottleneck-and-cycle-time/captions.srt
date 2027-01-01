@@ -666,37 +666,27 @@ So the approval is business
 value-adding, and you keep it.
 
 152
-00:06:57,031 --> 00:06:58,717
+00:06:57,031 --> 00:06:58,718
 So the new people go to approval,
 
 153
-00:06:58,717 --> 00:07:01,151
+00:06:58,718 --> 00:07:01,126
 and the next thing to fix is the waiting.
 
 154
-00:07:01,151 --> 00:07:05,200
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-155
-00:07:05,200 --> 00:07:09,091
-and a simulation where you read
-a drawing of a whole process.
-
-156
-00:07:09,091 --> 00:07:13,371
+00:07:01,126 --> 00:07:05,406
 Now, back at Polar, the manual says
 that every invoice gets matched.
 
-157
-00:07:13,371 --> 00:07:15,794
+155
+00:07:05,406 --> 00:07:07,829
 In the next video, we'll
 sit down beside a clerk,
 
-158
-00:07:15,794 --> 00:07:17,491
+156
+00:07:07,829 --> 00:07:09,526
 and see what really happens.
 
-159
-00:07:17,491 --> 00:07:18,331
+157
+00:07:09,526 --> 00:07:10,366
 See you there.

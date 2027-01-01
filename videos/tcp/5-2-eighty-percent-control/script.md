@@ -164,4 +164,4 @@ answers
 
 ## Where to go next (outro)
 
-So before Otis gets that extra share, somebody should count. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this. [next] In the next video, a company has made some money, and we'll find out how much of it the tax law thinks it could pay out. It isn't its taxable income. [date] See you there.
+[links] So before Otis gets that extra share, somebody should count. [next] In the next video, a company has made some money, and we'll find out how much of it the tax law thinks it could pay out. It isn't its taxable income. [date] See you there.

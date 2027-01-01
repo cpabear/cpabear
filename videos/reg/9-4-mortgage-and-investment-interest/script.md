@@ -342,4 +342,4 @@ So here's how to look at any loan. [r1] Don't go by its name. What counts is [k1
 
 ## Where to go next (outro)
 
-The bank gives a loan its name, but what you do with the money decides the tax. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you correct somebody's Schedule A. [next] In the next video, we'll stay on that form, with gifts to charity, and the damage from a disaster. [date] See you there.
+[links] The bank gives a loan its name, but what you do with the money decides the tax. [next] In the next video, we'll stay on that form, with gifts to charity, and the damage from a disaster. [date] See you there.

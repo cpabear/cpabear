@@ -316,4 +316,4 @@ Here's the whole thing. [r1] A covenant is [r1b] a promise, and breaking it is a
 
 ## Where to go next (outro)
 
-So when you see a loan that isn't due for years, check its promises before you call it noncurrent. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we leave the lenders behind, and turn to the owners. A company issues its own stock. [date] See you there.
+[links] So when you see a loan that isn't due for years, check its promises before you call it noncurrent. [next] In the next video, we leave the lenders behind, and turn to the owners. A company issues its own stock. [date] See you there.

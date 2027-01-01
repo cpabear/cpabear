@@ -386,4 +386,4 @@ Here's the whole thing. [r1] Each year gets [r1b] the change in the difference. 
 
 ## Where to go next (outro)
 
-So the old statements weren't wrong. They're shown again so that every year is counted the same way. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the old statements were wrong, and we'll correct a mistake across two years of income and equity. [date] See you there.
+[links] So the old statements weren't wrong. They're shown again so that every year is counted the same way. [next] In the next video, the old statements were wrong, and we'll correct a mistake across two years of income and equity. [date] See you there.

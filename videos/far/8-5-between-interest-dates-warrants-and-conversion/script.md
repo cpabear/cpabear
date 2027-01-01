@@ -346,4 +346,4 @@ Here's the whole thing. [r1] Interest that built up before the sale [r1b] is a p
 
 ## Where to go next (outro)
 
-So when a check doesn't match the price of the bonds, ask what else came with them. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the debt is already on the books, and the borrower and the lender change the deal. [date] See you there.
+[links] So when a check doesn't match the price of the bonds, ask what else came with them. [next] In the next video, the debt is already on the books, and the borrower and the lender change the deal. [date] See you there.

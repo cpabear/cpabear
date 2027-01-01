@@ -638,37 +638,28 @@ And input validation was for
 when the data first came in.
 
 144
-00:06:42,922 --> 00:06:45,020
+00:06:42,921 --> 00:06:45,020
 So the next time somebody
 says that the old
 
 145
-00:06:45,020 --> 00:06:47,042
+00:06:45,020 --> 00:06:47,094
 disks were shredded, ask how many.
 
 146
-00:06:47,142 --> 00:06:49,387
-The full chapter is free on cpabear.com,
-
-147
-00:06:49,387 --> 00:06:53,262
-along with practice questions
-and a simulation on all of this.
-
-148
-00:06:53,262 --> 00:06:56,222
+00:06:47,094 --> 00:06:50,054
 In the next video, the customer
 doesn't wait for the schedule.
 
-149
-00:06:56,222 --> 00:06:58,882
+147
+00:06:50,054 --> 00:06:52,714
 She writes in, and says, delete my data.
 
-150
-00:06:58,882 --> 00:07:02,442
+148
+00:06:52,714 --> 00:06:56,274
 We'll follow that one request,
 day by day, for three weeks.
 
-151
-00:07:02,442 --> 00:07:03,302
+149
+00:06:56,274 --> 00:06:57,134
 See you there.

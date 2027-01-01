@@ -355,4 +355,4 @@ Let's go from the tax [ti1] to the money back. [r1] A credit comes off the tax, 
 
 ## Where to go next (outro)
 
-So before you count on a credit, ask whether it stops at zero. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on one family's credits. [next] In the next video, somebody works for herself, and pays two taxes on the same profit. We'll work out her profit, and then the second tax. [date] See you there.
+[links] So before you count on a credit, ask whether it stops at zero. [next] In the next video, somebody works for herself, and pays two taxes on the same profit. We'll work out her profit, and then the second tax. [date] See you there.

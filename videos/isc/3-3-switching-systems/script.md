@@ -208,4 +208,4 @@ answers
 
 ## Where to go next (outro)
 
-So before anybody turns the old system off, ask them what they'll do if the new one doesn't work. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, we go the other way. The changes are tiny, there are more than a dozen a day, and nobody presses a button to send them out. So where did the approval go? [date] See you there.
+[links] So before anybody turns the old system off, ask them what they'll do if the new one doesn't work. [next] In the next video, we go the other way. The changes are tiny, there are more than a dozen a day, and nobody presses a button to send them out. So where did the approval go? [date] See you there.

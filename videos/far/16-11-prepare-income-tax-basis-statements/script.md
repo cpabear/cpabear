@@ -355,4 +355,4 @@ Here is the income tax basis, [ti1] on one screen. [rc1] Use tax-basis titles, s
 
 ## Where to go next (outro)
 
-Match the tax return's timing, keep permanent items on the statements, and skip deferred taxes, and every tax-basis statement will balance. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on special purpose frameworks. [next] Next, we'll switch to financial ratios and test what paying a bill, buying back stock, switching inventory methods, or signing a lease does to a ratio. [date] See you there.
+[links] Match the tax return's timing, keep permanent items on the statements, and skip deferred taxes, and every tax-basis statement will balance. [next] Next, we'll switch to financial ratios and test what paying a bill, buying back stock, switching inventory methods, or signing a lease does to a ratio. [date] See you there.

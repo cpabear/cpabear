@@ -387,4 +387,4 @@ Here's the whole path from a trial balance to an [ti1] income statement. [r1] Le
 
 ## Where to go next (outro)
 
-Sorting a trial balance in order turns one long list of accounts into clean subtotals you can trust on exam day. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on the income statement. [next] In the next video, we'll take a full year of stock events from the source papers and build the statement of changes in equity, column by column. [date] See you there.
+[links] Sorting a trial balance in order turns one long list of accounts into clean subtotals you can trust on exam day. [next] In the next video, we'll take a full year of stock events from the source papers and build the statement of changes in equity, column by column. [date] See you there.

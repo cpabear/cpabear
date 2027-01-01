@@ -366,4 +366,4 @@ So, [r1] management override is a risk [z1] in every audit. [r2] Intervention is
 
 ## Where to go next (outro)
 
-So when every control says that a number is fine, ask one more question: who could have told somebody to skip them? [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on management override. [next] In the next video, the company broke a law, and it's up to you to work out who has to hear about it. [date] See you there.
+[links] So when every control says that a number is fine, ask one more question: who could have told somebody to skip them? [next] In the next video, the company broke a law, and it's up to you to work out who has to hear about it. [date] See you there.

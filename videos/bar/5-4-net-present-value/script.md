@@ -198,4 +198,4 @@ answers
 
 ## Where to go next (outro)
 
-Before you put a number in, ask if it would be there anyway. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on net present value. [next] In the next video, Panda Industries has two projects and money for only one of them. One of them earns a higher rate, and the other one is worth more. We'll see which one to believe. [date] See you there.
+[links] Before you put a number in, ask if it would be there anyway. [next] In the next video, Panda Industries has two projects and money for only one of them. One of them earns a higher rate, and the other one is worth more. We'll see which one to believe. [date] See you there.

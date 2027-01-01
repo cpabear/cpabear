@@ -298,4 +298,4 @@ Here's the whole thing. Don't ask where the goods are. Ask who controls them. [v
 
 ## Where to go next (outro)
 
-So the next time you see a row of new bikes in a shop window, ask yourself whose they really are. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll look at what you still owe after a sale: returns, warranties, gift cards, and licenses. [date] See you there.
+[links] So the next time you see a row of new bikes in a shop window, ask yourself whose they really are. [next] In the next video, we'll look at what you still owe after a sale: returns, warranties, gift cards, and licenses. [date] See you there.

@@ -334,4 +334,4 @@ Here's the whole thing. [ra] A K-1 is your share of a business's year, [rab] pai
 
 ## Where to go next (outro)
 
-So when a K-1 comes, take it one line at a time, and ask what you'd do with that number if it were your own. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you place every line of somebody's K-1. [next] In the next video, a K-1 brings a loss, and it has to pass four tests before it counts. [date] See you there.
+[links] So when a K-1 comes, take it one line at a time, and ask what you'd do with that number if it were your own. [next] In the next video, a K-1 brings a loss, and it has to pass four tests before it counts. [date] See you there.

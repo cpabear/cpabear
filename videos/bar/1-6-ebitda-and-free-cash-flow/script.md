@@ -143,4 +143,4 @@ Take them one at a time. [c1] If receivables go up, the sale is already in reven
 
 ## Where to go next (outro)
 
-So when somebody tells you a big number, ask what's been taken out of it, and then go and find the cash. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that builds all three of these numbers. [next] In the next video, we'll look at the rules for showing them to the public. The SEC once went after a company over a headline, and the problem wasn't the number. It was what they left out of it. [date] See you there.
+[links] So when somebody tells you a big number, ask what's been taken out of it, and then go and find the cash. [next] In the next video, we'll look at the rules for showing them to the public. The SEC once went after a company over a headline, and the problem wasn't the number. It was what they left out of it. [date] See you there.

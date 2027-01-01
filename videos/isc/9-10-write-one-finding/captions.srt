@@ -648,41 +648,32 @@ It would catch somebody quickly,
 so it brings the likelihood down.
 
 149
-00:06:11,743 --> 00:06:15,016
+00:06:11,741 --> 00:06:15,014
 And before you send your next finding,
 read only the recommendation,
 
 150
-00:06:15,016 --> 00:06:17,583
+00:06:15,014 --> 00:06:17,501
 and ask yourself if
 you'd be back in a year.
 
 151
-00:06:17,583 --> 00:06:20,052
-The full chapter is free on cpabear.com,
-
-152
-00:06:20,052 --> 00:06:23,163
-along with practice
-questions on all of this.
-
-153
-00:06:23,463 --> 00:06:26,174
+00:06:17,701 --> 00:06:20,413
 In the next video, somebody's
 buying an old ferry,
 
-154
-00:06:26,174 --> 00:06:28,223
+152
+00:06:20,413 --> 00:06:22,461
 and the bid has to go by email.
 
-155
-00:06:28,343 --> 00:06:30,110
+153
+00:06:22,581 --> 00:06:24,348
 It takes one key to keep it secret,
 
-156
-00:06:30,110 --> 00:06:32,523
+154
+00:06:24,348 --> 00:06:26,761
 and a different one to prove who sent it.
 
-157
-00:06:32,523 --> 00:06:33,443
+155
+00:06:26,761 --> 00:06:27,681
 See you there.

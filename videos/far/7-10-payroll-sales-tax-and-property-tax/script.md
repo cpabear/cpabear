@@ -341,4 +341,4 @@ Here it is on one screen. [r1] Employee withholdings are [r1b] held in trust: a 
 
 ## Where to go next (outro)
 
-Before you book any tax line, ask one question: is this the company's own cost, or money it only holds for someone else? [links] The full chapter is free on cpabear.com, along with practice questions and current liability simulations. [next] Next, we look at the line between current and long-term debt, including short-term refinancing, covenant violations, and demand notes. [date] See you there.
+[links] Before you book any tax line, ask one question: is this the company's own cost, or money it only holds for someone else? [next] Next, we look at the line between current and long-term debt, including short-term refinancing, covenant violations, and demand notes. [date] See you there.

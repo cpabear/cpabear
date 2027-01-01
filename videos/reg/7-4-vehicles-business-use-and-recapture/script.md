@@ -311,4 +311,4 @@ Here's the whole thing. [r1] Start with the log, and leave out [z1] the drive to
 
 ## Where to go next (outro)
 
-So when a question has a car in it, look at the miles before you look at the rates. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three vehicles and their mileage logs. [next] In the next video, we'll look at things you can't touch, like goodwill, a license, and software, and see how many years each one takes. [date] See you there.
+[links] So when a question has a car in it, look at the miles before you look at the rates. [next] In the next video, we'll look at things you can't touch, like goodwill, a license, and software, and see how many years each one takes. [date] See you there.

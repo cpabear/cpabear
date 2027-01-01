@@ -364,4 +364,4 @@ Here's the whole thing. [r1] A proof of cash [r1b] reconciles a whole month, in 
 
 ## Where to go next (outro)
 
-When somebody shows you a balance that agrees, ask about the money that came in and went out on the way there. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll look at the customers who haven't paid yet, and how much of that money a company really expects to get. [date] See you there.
+[links] When somebody shows you a balance that agrees, ask about the money that came in and went out on the way there. [next] In the next video, we'll look at the customers who haven't paid yet, and how much of that money a company really expects to get. [date] See you there.

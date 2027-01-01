@@ -324,4 +324,4 @@ So here's the whole thing. [v1] When you paid first, an expense goes up and [vv1
 
 ## Where to go next (outro)
 
-That's adjusting entries. [links] The full chapter is free on cpabear.com, with practice questions, and a simulation where you make the entries yourself. [next] In the next video, we'll take the finished statements of a small security company, and see how each number connects to another one. [date] See you there.
+[links] That's adjusting entries. [next] In the next video, we'll take the finished statements of a small security company, and see how each number connects to another one. [date] See you there.

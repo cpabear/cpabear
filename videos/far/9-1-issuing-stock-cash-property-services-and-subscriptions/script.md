@@ -337,4 +337,4 @@ Here's all of it on one screen. [z1] Any issue of stock splits into par and [y1]
 
 ## Where to go next (outro)
 
-Find the total first, then split it. [links] The full chapter on stockholders' equity is free on cpabear.com, with practice questions and simulations. [next] In the next video, there are two kinds of owners and one dividend, and we'll see who gets paid first. [date] See you there.
+[links] Find the total first, then split it. [next] In the next video, there are two kinds of owners and one dividend, and we'll see who gets paid first. [date] See you there.

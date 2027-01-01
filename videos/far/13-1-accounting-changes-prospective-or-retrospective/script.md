@@ -350,4 +350,4 @@ Here it is on one screen. [r1] A new estimate goes [r1b] forward: what's left, o
 
 ## Where to go next (outro)
 
-So when a company changes something, ask one question first. Did it learn something new, or did it choose a new method? [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you classify a whole list of changes. [next] In the next video, a company leaves LIFO for FIFO, and we'll retrospectively adjust its old statements, entry and all. [date] See you there.
+[links] So when a company changes something, ask one question first. Did it learn something new, or did it choose a new method? [next] In the next video, a company leaves LIFO for FIFO, and we'll retrospectively adjust its old statements, entry and all. [date] See you there.

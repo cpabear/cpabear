@@ -374,4 +374,4 @@ So that's how you get from [ti1] a memo to a report. [r1] Read the whole memo: w
 
 ## Where to go next (outro)
 
-Now the heading, the opinion, and the basis all tell the reader the same thing. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, we'll see where an emphasis paragraph does belong, and how it's different from an other-matter paragraph. [date] See you there.
+[links] Now the heading, the opinion, and the basis all tell the reader the same thing. [next] In the next video, we'll see where an emphasis paragraph does belong, and how it's different from an other-matter paragraph. [date] See you there.

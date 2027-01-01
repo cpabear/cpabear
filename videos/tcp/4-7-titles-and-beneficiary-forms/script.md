@@ -202,4 +202,4 @@ Kai and the brother aren't married, so it goes by who paid. [a] The land is wort
 
 ## Where to go next (outro)
 
-So before you read the will, read the forms. [links] The full chapter is free on cpabear.com, along with more practice questions, and a simulation on emergency savings, insurance, and retirement. That's the end of this unit. [next] In the next video, somebody puts land into a new corporation, and gets back stock, some cash, and a company that takes over the mortgage. One of those isn't taxed, and one of them is. [date] See you there.
+[links] So before you read the will, read the forms. That's the end of this unit. [next] In the next video, somebody puts land into a new corporation, and gets back stock, some cash, and a company that takes over the mortgage. One of those isn't taxed, and one of them is. [date] See you there.

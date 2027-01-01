@@ -342,4 +342,4 @@ So, when two years are on the page. [r1] A new principle, or a corrected error, 
 
 ## Where to go next (outro)
 
-So when somebody compares two years, the report tells them what changed in between. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll turn to everything else in the annual report, all the pages that aren't financial statements. [date] See you there.
+[links] So when somebody compares two years, the report tells them what changed in between. [next] In the next video, we'll turn to everything else in the annual report, all the pages that aren't financial statements. [date] See you there.

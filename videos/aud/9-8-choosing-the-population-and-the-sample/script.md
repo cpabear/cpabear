@@ -354,4 +354,4 @@ Follow these six checks so you build the right list and [ti1] pick without bias.
 
 ## Where to go next (outro)
 
-Great audit sampling starts long before the first confirmation goes out. [links] Read the Audit Sampling Concepts chapter, try the practice questions, and work the simulation free on cpabear.com. [next] Next, we look at discovery sampling and what happens when one failure is too many. [date] See you there.
+[links] Great audit sampling starts long before the first confirmation goes out. [next] Next, we look at discovery sampling and what happens when one failure is too many. [date] See you there.

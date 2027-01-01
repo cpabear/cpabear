@@ -192,4 +192,4 @@ answers
 
 ## Where to go next (outro)
 
-So being important to a company isn't enough. Ask if it's part of the service, and if you need its controls. [links] The full chapter is free on cpabear.com, with practice questions and a simulation. [next] In the next video, we'll look at the controls that nobody at Polar or Kingfisher can do, because they belong to the customer. [date] See you there.
+[links] So being important to a company isn't enough. Ask if it's part of the service, and if you need its controls. [next] In the next video, we'll look at the controls that nobody at Polar or Kingfisher can do, because they belong to the customer. [date] See you there.

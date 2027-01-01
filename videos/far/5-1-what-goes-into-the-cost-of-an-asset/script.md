@@ -336,4 +336,4 @@ Here it is on one screen, [ti1] in and out. [r1] For every cost, ask if it was n
 
 ## Where to go next (outro)
 
-So when you see a long list of costs, don't look at how big they are. Ask what each one was for. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a company builds a warehouse for itself, and we'll see how much of its interest goes into the cost. [date] See you there.
+[links] So when you see a long list of costs, don't look at how big they are. Ask what each one was for. [next] In the next video, a company builds a warehouse for itself, and we'll see how much of its interest goes into the cost. [date] See you there.

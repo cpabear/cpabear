@@ -343,4 +343,4 @@ Here is the whole life cycle, from day one to [ti1] the last day. [r1] Sole prop
 
 ## Where to go next (outro)
 
-When a question compares business forms, check three lines fast: what was filed, who holds control, and who stands first in the payout line. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we start property transactions: cost basis, adjustments to basis, and what you realize when you sell. [date] See you there.
+[links] When a question compares business forms, check three lines fast: what was filed, who holds control, and who stands first in the payout line. [next] In the next video, we start property transactions: cost basis, adjustments to basis, and what you realize when you sell. [date] See you there.

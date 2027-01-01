@@ -326,4 +326,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time a system asks you for two things, check whether they're two different kinds. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] Once you're in, there's another question. What can you open? In the next video, we'll take five people and five files, and decide who gets what, in three different ways. [date] See you there.
+[links] So the next time a system asks you for two things, check whether they're two different kinds. [next] Once you're in, there's another question. What can you open? In the next video, we'll take five people and five files, and decide who gets what, in three different ways. [date] See you there.

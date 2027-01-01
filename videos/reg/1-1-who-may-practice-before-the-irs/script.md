@@ -307,4 +307,4 @@ Here's the whole thing. [r1] CPAs, attorneys, and enrolled agents can represent 
 
 ## Where to go next (outro)
 
-So when a question describes somebody in a tax office, first check which of the two it's asking. Who may speak, or who prepared it? [links] The full chapter is free on cpabear.com, along with practice questions on both. [next] In the next video, a CPA finds a mistake on a return that's already been filed, and we'll see who she has to tell. [date] See you there.
+[links] So when a question describes somebody in a tax office, first check which of the two it's asking. Who may speak, or who prepared it? [next] In the next video, a CPA finds a mistake on a return that's already been filed, and we'll see who she has to tell. [date] See you there.

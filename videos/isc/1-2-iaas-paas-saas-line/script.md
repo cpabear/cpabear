@@ -162,4 +162,4 @@ It's software as a service, so the line is nearly at the top. What's left on Bea
 
 ## Where to go next (outro)
 
-So the next time somebody says that it's in the cloud, ask which layers. The line's in a different place each time. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, we'll see whose cloud it is, who else is in it, and what a board should ask before anything moves. [date] See you there.
+[links] So the next time somebody says that it's in the cloud, ask which layers. The line's in a different place each time. [next] In the next video, we'll see whose cloud it is, who else is in it, and what a board should ask before anything moves. [date] See you there.

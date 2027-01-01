@@ -206,4 +206,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you trust a forecast, ask to see the dots. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] Now that we have a sales forecast, let's put the whole company on it. In the next video, we'll build next year's balance sheet, and it won't balance. The difference is money that somebody has to find. [date] See you there.
+[links] So before you trust a forecast, ask to see the dots. [next] Now that we have a sales forecast, let's put the whole company on it. In the next video, we'll build next year's balance sheet, and it won't balance. The difference is money that somebody has to find. [date] See you there.

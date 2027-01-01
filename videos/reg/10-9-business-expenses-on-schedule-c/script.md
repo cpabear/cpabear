@@ -324,4 +324,4 @@ Before any bill hits Schedule C, run [ti1] six checks. [r1] Client and travel me
 
 ## Where to go next (outro)
 
-Sorting what belongs on Schedule C, what moves to another schedule, and what gets zero protects both income tax and self-employment tax. [links] The full chapter is free on cpabear.com, with practice questions and a simulation sorting a sole proprietor's expenses. [next] In the next video, we put source documents beside a draft Form 1040 and clear the messages on a return's deductions. [date] See you there.
+[links] Sorting what belongs on Schedule C, what moves to another schedule, and what gets zero protects both income tax and self-employment tax. [next] In the next video, we put source documents beside a draft Form 1040 and clear the messages on a return's deductions. [date] See you there.

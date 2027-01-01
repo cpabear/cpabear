@@ -623,42 +623,28 @@ but it doesn't put anything new
 between the attacker and the data.
 
 136
-00:06:41,245 --> 00:06:42,905
+00:06:41,240 --> 00:06:42,900
 So the missed patch let them in.
 
 137
-00:06:42,905 --> 00:06:46,285
+00:06:42,900 --> 00:06:46,313
 What made it so large was everything
 behind it that wasn't working.
 
 138
-00:06:46,285 --> 00:06:48,243
-The full chapter is free on cpabear.com,
-
-139
-00:06:48,243 --> 00:06:50,441
-along with practice
-questions on all of this,
-
-140
-00:06:50,441 --> 00:06:53,325
-and there's a link to the
-government's report below.
-
-141
-00:06:53,665 --> 00:06:56,480
+00:06:46,313 --> 00:06:49,128
 In the next video, we'll go
 through one night at Bear,
 
-142
-00:06:56,480 --> 00:06:59,756
+139
+00:06:49,128 --> 00:06:52,403
 and see which controls prevent
 an attack, which ones detect it,
 
-143
-00:06:59,756 --> 00:07:01,445
+140
+00:06:52,403 --> 00:06:54,093
 and which ones clean up after it.
 
-144
-00:07:01,445 --> 00:07:02,265
+141
+00:06:54,093 --> 00:06:54,913
 See you there.

@@ -329,4 +329,4 @@ Here's the whole thing. [r1] The cost is [r1b] all of the rent, [z1r] spread eve
 
 ## Where to go next (outro)
 
-So the next time a landlord offers you a low first year, remember that an operating lease would record the same cost in every one of them. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll take truck 7, which has the same rent but is a finance lease, and put the two side by side. [date] See you there.
+[links] So the next time a landlord offers you a low first year, remember that an operating lease would record the same cost in every one of them. [next] In the next video, we'll take truck 7, which has the same rent but is a finance lease, and put the two side by side. [date] See you there.

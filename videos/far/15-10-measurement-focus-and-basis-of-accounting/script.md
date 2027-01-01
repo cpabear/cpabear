@@ -367,4 +367,4 @@ Here are the two views, [ti1] side by side. [r1] Governmental funds use [r1b] mo
 
 ## Where to go next (outro)
 
-If you get stuck, ask which question the statement answers: what can we spend soon, or what do we own and owe? [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] Next, we'll walk around Bear City, and find the right kind of fund for everything in it. [date] See you there.
+[links] If you get stuck, ask which question the statement answers: what can we spend soon, or what do we own and owe? [next] Next, we'll walk around Bear City, and find the right kind of fund for everything in it. [date] See you there.

@@ -329,4 +329,4 @@ Let's tie [ti1] all four risks together. [z1] End-user spreadsheets, or {EUC|E U
 
 ## Where to go next (outro)
 
-Spreadsheets, the cloud, AI, and cyber incidents change how transactions move, never the questions an auditor asks. [links] The full Information Technology Controls chapter, practice questions, and simulations are free on cpabear.com. [next] In the next video, we open a cloud provider's SOC 1 report and work through four real holes: a gap period, an exception, customer controls, and a provider's provider. [date] See you there.
+[links] Spreadsheets, the cloud, AI, and cyber incidents change how transactions move, never the questions an auditor asks. [next] In the next video, we open a cloud provider's SOC 1 report and work through four real holes: a gap period, an exception, customer controls, and a provider's provider. [date] See you there.

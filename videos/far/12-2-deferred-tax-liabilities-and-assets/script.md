@@ -301,4 +301,4 @@ Here it is, from the gap to [ti1] the entry. [r1] At the end of the year, [r1b] 
 
 ## Where to go next (outro)
 
-So always work out the ending balance first, and then ask what's already on the books. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll put the liability, the asset, and this year's tax together, in one worksheet and one entry. [date] See you there.
+[links] So always work out the ending balance first, and then ask what's already on the books. [next] In the next video, we'll put the liability, the asset, and this year's tax together, in one worksheet and one entry. [date] See you there.

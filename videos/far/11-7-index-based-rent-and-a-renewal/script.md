@@ -338,4 +338,4 @@ Here are [ti9] six habits for a lease that changes. [y5] Put each fact on its da
 
 ## Where to go next (outro)
 
-You measure a lease with what you know on that day, so when the plan changes, you measure it again. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on leases. [next] In the next video, we'll begin with income taxes, and why the profit on the books isn't the profit on the tax return. [date] See you there.
+[links] You measure a lease with what you know on that day, so when the plan changes, you measure it again. [next] In the next video, we'll begin with income taxes, and why the profit on the books isn't the profit on the tax return. [date] See you there.

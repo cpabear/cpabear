@@ -282,4 +282,4 @@ answers
 
 ## Where to go next (outro)
 
-So start at {FROM|from}, and follow the rows until you see where they drop out. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll put two tables together, and a list that looks perfect will come up $4,000 short. [date] See you there.
+[links] So start at {FROM|from}, and follow the rows until you see where they drop out. [next] In the next video, we'll put two tables together, and a list that looks perfect will come up $4,000 short. [date] See you there.

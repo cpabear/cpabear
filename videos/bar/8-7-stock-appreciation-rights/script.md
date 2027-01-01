@@ -168,4 +168,4 @@ Start with the end of Year 2. [w1] It's 9,000 rights, at $7, with two years out 
 
 ## Where to go next (outro)
 
-So if you ever see a pay plan with a negative expense, look up the share price before you call it a mistake. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on this kind of plan. [next] Next, we'll start a new unit, on buying a business. And the first question is if you've bought a business at all, or just a group of assets. [date] See you there.
+[links] So if you ever see a pay plan with a negative expense, look up the share price before you call it a mistake. [next] Next, we'll start a new unit, on buying a business. And the first question is if you've bought a business at all, or just a group of assets. [date] See you there.

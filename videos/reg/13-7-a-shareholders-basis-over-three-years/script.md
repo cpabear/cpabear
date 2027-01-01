@@ -322,4 +322,4 @@ So keep both accounts [ti1] side by side. [r1] When a loss is bigger than both, 
 
 ## Where to go next (outro)
 
-So don't look at a loan by itself. Bring it up to date first, one year at a time. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. [next] In the next video, an S corporation used to be a C corporation, and it pays cash to its owner. We'll see why some of that cash is tax free, and some of it is a dividend. [date] See you there.
+[links] So don't look at a loan by itself. Bring it up to date first, one year at a time. [next] In the next video, an S corporation used to be a C corporation, and it pays cash to its owner. We'll see why some of that cash is tax free, and some of it is a dividend. [date] See you there.

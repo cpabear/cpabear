@@ -312,4 +312,4 @@ Here's the whole thing. [k01] For options, count only [k01b] the shares that the
 
 ## Where to go next (outro)
 
-So treat every security like a guest at the door. Ask what they bring, and how much they'll eat. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll go from big companies to small ones. We'll take a small business that keeps its books in cash, and turn its numbers into accrual numbers. [date] See you there.
+[links] So treat every security like a guest at the door. Ask what they bring, and how much they'll eat. [next] In the next video, we'll go from big companies to small ones. We'll take a small business that keeps its books in cash, and turn its numbers into accrual numbers. [date] See you there.

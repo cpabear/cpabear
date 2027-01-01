@@ -387,4 +387,4 @@ Here's [ti1] what each paper told us. [ra] The agreement: pay that's owed withou
 
 ## Where to go next (outro)
 
-So when the software asks you a question, don't answer it from the screen. Go and find the paper. [links] The chapter is free on cpabear.com. It has this whole return, and two more for you to clear on your own. [next] In the next video, we'll look at the LLC. It's a business that the states create, and tax law sorts it into something else. [date] See you there.
+[links] So when the software asks you a question, don't answer it from the screen. Go and find the paper. [next] In the next video, we'll look at the LLC. It's a business that the states create, and tax law sorts it into something else. [date] See you there.

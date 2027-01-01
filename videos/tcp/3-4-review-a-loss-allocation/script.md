@@ -213,4 +213,4 @@ answers
 
 ## Where to go next (outro)
 
-So a schedule can add up perfectly, and still be wrong at every line. [links] The full chapter is free on cpabear.com, along with practice questions, simulations, and three exercises where you review the schedules yourself. [next] Lyle has a lot of losses waiting now. In the next video, we'll see what sets a loss like that free, and why a sale, a gift, and a death all give you different answers. [date] See you there.
+[links] So a schedule can add up perfectly, and still be wrong at every line. [next] Lyle has a lot of losses waiting now. In the next video, we'll see what sets a loss like that free, and why a sale, a gift, and a death all give you different answers. [date] See you there.

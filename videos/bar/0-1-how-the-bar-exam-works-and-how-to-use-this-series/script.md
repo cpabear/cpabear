@@ -188,4 +188,4 @@ Here it is on one screen. [r1] You get four hours, and there are four windows a 
 
 ## Where to go next (outro)
 
-That's the BAR exam. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, we'll put two years side by side, find the lines that need a reason, and write one that somebody could use. [date] See you there.
+[links] That's the BAR exam. [next] In the next video, we'll put two years side by side, find the lines that need a reason, and write one that somebody could use. [date] See you there.

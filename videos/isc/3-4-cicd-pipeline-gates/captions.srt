@@ -570,38 +570,29 @@ They can't tell you if
 anybody should've made it.
 
 130
-00:05:54,083 --> 00:05:55,723
+00:05:54,081 --> 00:05:55,721
 So don't look for the button.
 
 131
-00:05:55,723 --> 00:05:58,083
+00:05:55,721 --> 00:05:58,141
 Look for the last person
 who could've said no.
 
 132
-00:05:58,183 --> 00:06:00,627
-The full chapter is free on cpabear.com,
-
-133
-00:06:00,627 --> 00:06:04,743
-along with practice questions
-and a simulation on all of this.
-
-134
-00:06:04,743 --> 00:06:07,443
+00:05:58,141 --> 00:06:00,841
 In the next video, nobody
 touches the code at all.
 
-135
-00:06:07,443 --> 00:06:11,314
+133
+00:06:00,841 --> 00:06:04,713
 Somebody changes one number on a
 settings screen, and for six months,
 
-136
-00:06:11,314 --> 00:06:14,203
+134
+00:06:04,713 --> 00:06:07,601
 a control is on, and it
 stops almost nothing.
 
-137
-00:06:14,303 --> 00:06:15,203
+135
+00:06:07,701 --> 00:06:08,601
 See you there.

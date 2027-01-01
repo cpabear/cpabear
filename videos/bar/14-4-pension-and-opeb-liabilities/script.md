@@ -179,4 +179,4 @@ Go through the three tests. [k1] The contributions are irrevocable, so the city 
 
 ## Where to go next (outro)
 
-Kodiak Cove's health care promise was the smaller one, but nobody had put anything away for it. [links] The full chapter is free on cpabear.com, along with practice questions about pensions and retiree health care. [next] In the next video, we'll drive down a road that's never been depreciated, and find out what a city has to do to keep it that way. [date] See you there.
+[links] Kodiak Cove's health care promise was the smaller one, but nobody had put anything away for it. [next] In the next video, we'll drive down a road that's never been depreciated, and find out what a city has to do to keep it that way. [date] See you there.

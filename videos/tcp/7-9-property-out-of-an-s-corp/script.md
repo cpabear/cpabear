@@ -297,4 +297,4 @@ Here it is on one screen. [r1] Ongoing appreciated property triggers deemed gain
 
 ## Where to go next (outro)
 
-Whenever property leaves an S corporation, run the deemed sale first, adjust stock basis next, and give the owner a fresh fair market value basis. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on S corporations. [next] Next, we move to trusts and tax-exempt organizations, starting with who is who in a trust and who pays the tax on its income. [date] See you there.
+[links] Whenever property leaves an S corporation, run the deemed sale first, adjust stock basis next, and give the owner a fresh fair market value basis. [next] Next, we move to trusts and tax-exempt organizations, starting with who is who in a trust and who pays the tax on its income. [date] See you there.

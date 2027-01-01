@@ -342,4 +342,4 @@ So before you rely on [ti1] an AI-generated schedule, run all six checks. [r1] C
 
 ## Where to go next (outro)
 
-Polished output from a machine is a starting point, never proof on its own. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll look at one account, weigh everything the audit team found, and decide whether it's enough evidence. [date] See you there.
+[links] Polished output from a machine is a starting point, never proof on its own. [next] In the next video, we'll look at one account, weigh everything the audit team found, and decide whether it's enough evidence. [date] See you there.

@@ -382,4 +382,4 @@ Here are [ti1] six habits to take with you. [z1] Let the document decide, [z1b] 
 
 ## Where to go next (outro)
 
-When two records disagree, go to the document, and fix the record that's wrong. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on reconciling. [next] In the next video, we'll begin with investments, and see which method each kind uses. [date] See you there.
+[links] When two records disagree, go to the document, and fix the record that's wrong. [next] In the next video, we'll begin with investments, and see which method each kind uses. [date] See you there.

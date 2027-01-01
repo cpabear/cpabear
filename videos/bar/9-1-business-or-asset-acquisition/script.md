@@ -185,4 +185,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you look for goodwill, ask if there's a business. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, it's a business for sure. We'll line up the price against what the buyer really got, and once in a while, the buyer comes out ahead. [date] See you there.
+[links] So before you look for goodwill, ask if there's a business. [next] In the next video, it's a business for sure. We'll line up the price against what the buyer really got, and once in a while, the buyer comes out ahead. [date] See you there.

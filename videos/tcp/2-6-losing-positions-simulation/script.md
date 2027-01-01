@@ -271,4 +271,4 @@ So here's what to do before anybody sells a loser. [r1] Look for purchases, [r1b
 
 ## Where to go next (outro)
 
-[links] This simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, we'll open up an IRA in December. There are three things you might do with it, and if you do them in the wrong order, one of them doesn't count. [date] See you there.
+[links] [next] In the next video, we'll open up an IRA in December. There are three things you might do with it, and if you do them in the wrong order, one of them doesn't count. [date] See you there.

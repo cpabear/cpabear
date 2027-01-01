@@ -364,4 +364,4 @@ Here are the six rules for [ti1] an adverse ICFR report on one screen. [r1] Only
 
 ## Where to go next (outro)
 
-Separating whether controls could fail from whether the numbers actually failed unlocks every integrated-audit reporting question. [links] Read the full chapter free on cpabear.com, along with practice questions and a simulation. [next] Next, we'll compare two years of financial statements side by side and see what changes when accounting methods shift. [date] See you there.
+[links] Separating whether controls could fail from whether the numbers actually failed unlocks every integrated-audit reporting question. [next] Next, we'll compare two years of financial statements side by side and see what changes when accounting methods shift. [date] See you there.

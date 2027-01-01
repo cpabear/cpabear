@@ -351,4 +351,4 @@ Here it is, from the first day to the last. [r1] When a partner puts something i
 
 ## Where to go next (outro)
 
-So when you see a partnership, don't look for shares of stock. Read the agreement, and follow each partner's account. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, a new partner joins the bakery, a partner leaves, and in the end, the whole business closes. [date] See you there.
+[links] So when you see a partnership, don't look for shares of stock. Read the agreement, and follow each partner's account. [next] In the next video, a new partner joins the bakery, a partner leaves, and in the end, the whole business closes. [date] See you there.

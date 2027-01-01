@@ -309,4 +309,4 @@ Let's go over it. [r1] The audit firm can stay as long as it likes. [r2] The lea
 
 ## See you there (outro)
 
-On the exam, draw the years on a line and count them one by one, and you won't be off by one. [links] The chapter has practice questions on rotation, and on the cooling-off year. [next] Next, we'll take one auditor with four clients, and see which of four rulebooks apply: the AICPA's, the SEC's, the GAO's, and the Labor Department's. [date] See you there.
+[links] On the exam, draw the years on a line and count them one by one, and you won't be off by one. [next] Next, we'll take one auditor with four clients, and see which of four rulebooks apply: the AICPA's, the SEC's, the GAO's, and the Labor Department's. [date] See you there.

@@ -954,28 +954,19 @@ company's profit jump,
 look for this section first.
 
 212
-00:11:43,530 --> 00:11:45,470
+00:11:43,530 --> 00:11:45,585
 That's discontinued operations.
 
 213
-00:11:45,470 --> 00:11:47,809
-The full chapter is free on cpabear.com,
-
-214
-00:11:47,809 --> 00:11:51,690
-along with practice questions
-and a simulation on this topic.
-
-215
-00:11:51,790 --> 00:11:54,904
+00:11:45,585 --> 00:11:48,699
 In the next video, we'll look at
 gains and losses that skip the income
 
-216
-00:11:54,904 --> 00:11:57,150
+214
+00:11:48,699 --> 00:11:50,945
 statement altogether,
 at least for a while.
 
-217
-00:11:57,150 --> 00:11:57,950
+215
+00:11:50,945 --> 00:11:51,745
 See you there.

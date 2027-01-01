@@ -290,4 +290,4 @@ Every one of them has the GAAP number, a reconciliation, and a reason. So we hav
 
 ## Where to go next (outro)
 
-So the SEC doesn't ban adjusted numbers. It wants you to see the real one first, and to be able to check the other one. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at measures with no dollar signs in them, such as hours of training, and see how a balanced scorecard ties them to profit. [date] See you there.
+[links] So the SEC doesn't ban adjusted numbers. It wants you to see the real one first, and to be able to check the other one. [next] In the next video, we'll look at measures with no dollar signs in them, such as hours of training, and see how a balanced scorecard ties them to profit. [date] See you there.

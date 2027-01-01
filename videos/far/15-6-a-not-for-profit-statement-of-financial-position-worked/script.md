@@ -361,4 +361,4 @@ So here's [ti1] what each document tells you. [r1] For a pledge over a few years
 
 ## Where to go next (outro)
 
-When you see a trial balance on the exam, don't trust it just because it balances. Check it against the documents. [links] The chapter on cpabear.com works a bigger one, with every entry, and it's free. [next] In the next video, a donor gives money that can never be spent, and we'll see what the charity may do with what it earns. [date] See you there.
+[links] When you see a trial balance on the exam, don't trust it just because it balances. Check it against the documents. [next] In the next video, a donor gives money that can never be spent, and we'll see what the charity may do with what it earns. [date] See you there.

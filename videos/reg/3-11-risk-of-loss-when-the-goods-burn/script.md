@@ -317,4 +317,4 @@ So when goods are lost, find [ti1] the moment when the risk passes. [r1] In [r1w
 
 ## Where to go next (outro)
 
-So don't ask who paid for the truck. Ask where the goods were when they were lost, and who had the risk right then. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you decide who bears the loss of four shipments. [next] In the next video, the goods arrive, and they don't work. We'll look at what the seller promised, and what the buyer can get. [date] See you there.
+[links] So don't ask who paid for the truck. Ask where the goods were when they were lost, and who had the risk right then. [next] In the next video, the goods arrive, and they don't work. We'll look at what the seller promised, and what the buyer can get. [date] See you there.

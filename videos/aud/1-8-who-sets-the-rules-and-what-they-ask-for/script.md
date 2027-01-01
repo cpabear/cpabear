@@ -328,4 +328,4 @@ Here is the map of [ti1] who sets the rules and what GAAS asks. [r1] Match the b
 
 ## Where to go next (outro)
 
-Picking the right rulebook keeps every procedure and every line of your report on solid ground. [links] The full chapter and practice questions are free on cpabear.com. [next] Next time, we step into ethics and independence to name the seven threats that pull on an auditor and see what to do about each one. [date] See you there.
+[links] Picking the right rulebook keeps every procedure and every line of your report on solid ground. [next] Next time, we step into ethics and independence to name the seven threats that pull on an auditor and see what to do about each one. [date] See you there.

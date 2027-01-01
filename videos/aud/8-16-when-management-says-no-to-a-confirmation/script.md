@@ -352,4 +352,4 @@ Remember these six rules so you control every channel, verify the terms, and [ti
 
 ## Where to go next (outro)
 
-A confirmation is only as strong as the control behind it and the questions you dare to ask. [links] Read the External Confirmations chapter, try the practice questions, and work the simulations free on cpabear.com. [next] Next, we move into audit sampling and see the four ways a sample can mislead you. [date] See you there.
+[links] A confirmation is only as strong as the control behind it and the questions you dare to ask. [next] Next, we move into audit sampling and see the four ways a sample can mislead you. [date] See you there.

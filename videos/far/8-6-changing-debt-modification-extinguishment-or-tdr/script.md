@@ -335,4 +335,4 @@ Here's the whole thing. [r1] If the company is in trouble, and the lender gives 
 
 ## Where to go next (outro)
 
-So before you calculate anything, ask if the company is in trouble. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a company makes every payment on time, and it still breaks the terms of its loan. [date] See you there.
+[links] So before you calculate anything, ask if the company is in trouble. [next] In the next video, a company makes every payment on time, and it still breaks the terms of its loan. [date] See you there.

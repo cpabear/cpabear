@@ -354,4 +354,4 @@ So, for a company like Koala. [r1] Weigh the signs [z1] together. [r2] Look [z2]
 
 ## Where to go next (outro)
 
-So the numbers can all be right, and there can still be something that you have to say. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, it's management's turn to put something in writing, and our letter comes back with changes. [date] See you there.
+[links] So the numbers can all be right, and there can still be something that you have to say. [next] In the next video, it's management's turn to put something in writing, and our letter comes back with changes. [date] See you there.

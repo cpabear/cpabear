@@ -325,4 +325,4 @@ Here it is on one screen. [r1] On day one, a note goes in [r1b] at [z1] its pres
 
 ## Where to go next (outro)
 
-So the next time you see 0% interest, ask what the price would be in cash. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three notes to work through. [next] In the next video, we'll move from notes to bonds, and find out why investors might pay less than the amount printed on them. [date] See you there.
+[links] So the next time you see 0% interest, ask what the price would be in cash. [next] In the next video, we'll move from notes to bonds, and find out why investors might pay less than the amount printed on them. [date] See you there.

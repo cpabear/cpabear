@@ -177,4 +177,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time you tap a card, look for the tablet that's playing the music. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, there's no law and no contract. A board of directors asks its chief information security officer one short question, are we secure? Yes would be the wrong answer, and so would no. [date] See you there.
+[links] So the next time you tap a card, look for the tablet that's playing the music. [next] In the next video, there's no law and no contract. A board of directors asks its chief information security officer one short question, are we secure? Yes would be the wrong answer, and so would no. [date] See you there.

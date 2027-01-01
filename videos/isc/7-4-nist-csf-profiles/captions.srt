@@ -686,47 +686,38 @@ And Detect is about finding an attack.
 An unsafe vendor isn't an attack.
 
 153
-00:07:07,422 --> 00:07:09,727
+00:07:07,413 --> 00:07:09,718
 So the next time somebody
 asks whether you're secure,
 
 154
-00:07:09,727 --> 00:07:12,342
+00:07:09,718 --> 00:07:12,226
 tell them where you are,
 and where you want to be.
 
 155
-00:07:12,342 --> 00:07:14,850
-The full chapter is free on cpabear.com,
-
-156
-00:07:14,850 --> 00:07:18,042
-along with practice
-questions on all of this.
-
-157
-00:07:18,042 --> 00:07:21,742
+00:07:12,226 --> 00:07:15,926
 The framework told Bear what should
 be true, and it left out how.
 
-158
-00:07:21,882 --> 00:07:24,242
+156
+00:07:16,066 --> 00:07:18,426
 In the next video, we'll
 go and get the how.
 
-159
-00:07:24,242 --> 00:07:25,924
+157
+00:07:18,426 --> 00:07:20,107
 We'll open a catalog of controls,
 
-160
-00:07:25,924 --> 00:07:28,199
+158
+00:07:20,107 --> 00:07:22,383
 and find out why the
 most important number in
 
-161
-00:07:28,199 --> 00:07:30,182
+159
+00:07:22,383 --> 00:07:24,366
 one of them has been left blank.
 
-162
-00:07:30,362 --> 00:07:31,282
+160
+00:07:24,546 --> 00:07:25,466
 See you there.

@@ -329,4 +329,4 @@ So what should you keep? [r1] Money for a physical injury is [k1] out, along wit
 
 ## Where to go next (outro)
 
-When money shows up, don't ask how lucky somebody was. Ask what it was for, and whether a rule lets it out. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a couple's whole year. [next] In the next video, it's digital assets. We'll follow one set of coins, and see when it's taxed, and when it isn't. [date] See you there.
+[links] When money shows up, don't ask how lucky somebody was. Ask what it was for, and whether a rule lets it out. [next] In the next video, it's digital assets. We'll follow one set of coins, and see when it's taxed, and when it isn't. [date] See you there.

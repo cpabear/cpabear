@@ -354,4 +354,4 @@ Here is [ti1] the whole map on one screen. [r1] When a low-rate note has a regul
 
 ## Where to go next (outro)
 
-Separate the sale from the loan, and keep customer debits apart from overpayments and nontrade claims, and every balance sheet line falls into place. [links] The full Cash and Receivables chapter is free on cpabear.com, with practice questions and simulations. [next] In the next video, we open inventory with shipping terms and consignment to decide whose goods belong on the balance sheet. [date] See you there.
+[links] Separate the sale from the loan, and keep customer debits apart from overpayments and nontrade claims, and every balance sheet line falls into place. [next] In the next video, we open inventory with shipping terms and consignment to decide whose goods belong on the balance sheet. [date] See you there.

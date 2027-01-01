@@ -324,4 +324,4 @@ So who checks the auditors? [x1] It starts with a system that's built on [y1] th
 
 ## Where to go next (outro)
 
-A good firm doesn't wait for an inspector to find its mistakes. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] We started with a firm that copied last year's file. In the next video, we'll start from last year's file the right way, and fix everything that's changed. [date] See you there.
+[links] A good firm doesn't wait for an inspector to find its mistakes. [next] We started with a firm that copied last year's file. In the next video, we'll start from last year's file the right way, and fix everything that's changed. [date] See you there.

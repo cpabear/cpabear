@@ -328,4 +328,4 @@ Let's put it all together. [r1] First, the design. Would it work, [z1] if everyb
 
 ## Where to go next (outro)
 
-So when a client shows you a control, ask to see the last time that somebody used it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll buy something, and three papers will have to agree before anybody gets paid. [date] See you there.
+[links] So when a client shows you a control, ask to see the last time that somebody used it. [next] In the next video, we'll buy something, and three papers will have to agree before anybody gets paid. [date] See you there.

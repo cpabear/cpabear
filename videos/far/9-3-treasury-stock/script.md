@@ -322,4 +322,4 @@ Here's all of it on one screen. [za] Treasury stock isn't an asset. It's [ya] su
 
 ## Where to go next (outro)
 
-If a question asks how treasury stock changed net income, you know the answer: it didn't. [links] The full chapter on stockholders' equity is free on cpabear.com, with practice questions and simulations. [next] In the next video, we'll look at dividends and splits, and what each one really takes out of a company. [date] See you there.
+[links] If a question asks how treasury stock changed net income, you know the answer: it didn't. [next] In the next video, we'll look at dividends and splits, and what each one really takes out of a company. [date] See you there.

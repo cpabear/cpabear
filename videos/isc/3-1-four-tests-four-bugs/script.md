@@ -241,4 +241,4 @@ answers
 
 ## Where to go next (outro)
 
-So when somebody tells you that a change was tested, ask which test, and ask who ran it. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, an auditor gets a pile of change tickets, and every one of them looks perfect. We'll find the two changes that aren't in the pile. [date] See you there.
+[links] So when somebody tells you that a change was tested, ask which test, and ask who ran it. [next] In the next video, an auditor gets a pile of change tickets, and every one of them looks perfect. We'll find the two changes that aren't in the pile. [date] See you there.

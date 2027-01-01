@@ -314,4 +314,4 @@ So here's how to rank a control problem. [r1] Ask how large the error could be, 
 
 ## Where to go next (outro)
 
-So don't rank a control problem by what it cost. Rank it by what it could let through. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll tell the client about it, in a letter that has rules of its own. [date] See you there.
+[links] So don't rank a control problem by what it cost. Rank it by what it could let through. [next] In the next video, we'll tell the client about it, in a letter that has rules of its own. [date] See you there.

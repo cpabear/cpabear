@@ -325,4 +325,4 @@ Keep these six rules close whenever you plan an audit. [r1] Read {KPIs|K P I's},
 
 ## Where to go next (outro)
 
-Once you know the scoreboard a company plays for, you know which accounting lines to open first. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we set materiality for one sensitive item and for an odd year, and see how small mistakes can still change a reader's mind. [date] See you there.
+[links] Once you know the scoreboard a company plays for, you know which accounting lines to open first. [next] In the next video, we set materiality for one sensitive item and for an odd year, and see how small mistakes can still change a reader's mind. [date] See you there.

@@ -210,4 +210,4 @@ answers
 
 ## Where to go next (outro)
 
-When you get to work tomorrow, look up. If there's a camera, ask whether anybody ever changed its password. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a company with doors like these. [next] In the next video, we'll stand at one door, and watch. Three requests get to a firewall, it checks each one against a list of rules, and one of them gets through that shouldn't. [date] See you there.
+[links] When you get to work tomorrow, look up. If there's a camera, ask whether anybody ever changed its password. [next] In the next video, we'll stand at one door, and watch. Three requests get to a firewall, it checks each one against a list of rules, and one of them gets through that shouldn't. [date] See you there.

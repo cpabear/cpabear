@@ -318,4 +318,4 @@ Here's the whole thing. [r1] The bank can ask [r1b] any of them for the whole de
 
 ## Where to go next (outro)
 
-So the bank can call anybody who signed. Who really pays gets settled afterward, by the shares. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three co-sureties, and one of them released. [next] In the next video, the lender wants more than a promise. It wants a claim on the borrower's property, and we'll see what it takes to get one. [date] See you there.
+[links] So the bank can call anybody who signed. Who really pays gets settled afterward, by the shares. [next] In the next video, the lender wants more than a promise. It wants a claim on the borrower's property, and we'll see what it takes to get one. [date] See you there.

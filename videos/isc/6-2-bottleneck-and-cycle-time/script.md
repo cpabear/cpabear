@@ -199,4 +199,4 @@ answers
 
 ## Where to go next (outro)
 
-So the new people go to approval, and the next thing to fix is the waiting. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you read a drawing of a whole process. [next] Now, back at Polar, the manual says that every invoice gets matched. In the next video, we'll sit down beside a clerk, and see what really happens. [date] See you there.
+[links] So the new people go to approval, and the next thing to fix is the waiting. [next] Now, back at Polar, the manual says that every invoice gets matched. In the next video, we'll sit down beside a clerk, and see what really happens. [date] See you there.

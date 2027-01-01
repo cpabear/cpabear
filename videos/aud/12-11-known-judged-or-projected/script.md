@@ -367,4 +367,4 @@ Put the whole misstatement playbook on one screen. [r1] Accumulate every error a
 
 ## Where to go next (outro)
 
-Knowing which bucket an error fits into, and whether it moves a key ratio or carries over from last year, turns a messy list of adjustments into a clear audit opinion. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we turn to internal controls and test whether a compensating control can really make up for a broken one. [date] See you there.
+[links] Knowing which bucket an error fits into, and whether it moves a key ratio or carries over from last year, turns a messy list of adjustments into a clear audit opinion. [next] In the next video, we turn to internal controls and test whether a compensating control can really make up for a broken one. [date] See you there.

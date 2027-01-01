@@ -288,4 +288,4 @@ Here's what to take to the next one. [r1] Look for the twins, and find the one t
 
 ## Where to go next (outro)
 
-That's one whole simulation, and it's the same thing you'd do before running any query at work. [links] It's free on cpabear.com, along with others like it, and the full chapter. [next] In the next video, we'll leave the database, and draw how one invoice moves through a company, three different ways. [date] See you there.
+[links] That's one whole simulation, and it's the same thing you'd do before running any query at work. [next] In the next video, we'll leave the database, and draw how one invoice moves through a company, three different ways. [date] See you there.

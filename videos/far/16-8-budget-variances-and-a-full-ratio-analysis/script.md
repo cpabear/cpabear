@@ -316,4 +316,4 @@ Here's the whole thing. [z1] A variance is favorable [z1b] if it made [z1c] inco
 
 ## The end of the series (outro)
 
-And that's the last video in the FAR series. We started with debits and credits, and we've ended with a whole company on one page. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you do this for another company. If there's a topic that you're still not sure about, go back to its video, and then do its questions. When you're ready for your next section, it has its own videos, too. [date] Thank you for studying with us, and good luck on the exam.
+[links] And that's the last video in the FAR series. We started with debits and credits, and we've ended with a whole company on one page. If there's a topic that you're still not sure about, go back to its video, and then do its questions. When you're ready for your next section, it has its own videos, too. [date] Thank you for studying with us, and good luck on the exam.

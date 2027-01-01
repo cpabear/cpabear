@@ -173,4 +173,4 @@ answers
 
 ## Where to go next (outro)
 
-So when one variance looks great, look at the ones next to it. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] In the next video, we'll go over to the sales side. A company sells 20% more than it planned, and makes less money. We'll split that miss into price, mix, and what the market did. [date] See you there.
+[links] So when one variance looks great, look at the ones next to it. [next] In the next video, we'll go over to the sales side. A company sells 20% more than it planned, and makes less money. We'll split that miss into price, mix, and what the market did. [date] See you there.

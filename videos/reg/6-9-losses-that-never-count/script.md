@@ -328,4 +328,4 @@ Here's the whole thing. [ra] When you sell to a relative, there's no deduction, 
 
 ## Where to go next (outro)
 
-So when you see a loss, don't start with the amount. Ask who bought it, and why the seller owned it. [links] There are two chapters behind this one, on gains and losses, and on loss limitations. They're free on cpabear.com, along with practice questions, and a simulation where you check a memo about a hobby. [next] In the next video, a business buys equipment, and we'll see how fast it can deduct the cost. [date] See you there.
+[links] So when you see a loss, don't start with the amount. Ask who bought it, and why the seller owned it. [next] In the next video, a business buys equipment, and we'll see how fast it can deduct the cost. [date] See you there.

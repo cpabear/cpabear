@@ -585,33 +585,23 @@ And $90,000 ignores the loss, and
 calls the whole check a dividend.
 
 132
-00:08:07,580 --> 00:08:12,620
+00:08:07,584 --> 00:08:12,621
 So when a check says "dividend" on
 the memo line, ask what's behind it.
 
 133
-00:08:12,620 --> 00:08:17,348
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-134
-00:08:17,348 --> 00:08:21,900
-and a simulation that sorts out
-a whole year of distributions.
-
-135
-00:08:21,900 --> 00:08:24,610
+00:08:12,621 --> 00:08:15,331
 In the next video, Grizzly hands Morgan a
 
-136
-00:08:24,610 --> 00:08:26,940
+134
+00:08:15,331 --> 00:08:17,661
 piece of land instead of a check.
 
-137
-00:08:26,940 --> 00:08:30,860
+135
+00:08:17,661 --> 00:08:21,581
 And we'll find some dividends
 that nobody ever declared.
 
-138
-00:08:30,860 --> 00:08:31,910
+136
+00:08:21,581 --> 00:08:22,631
 See you there.

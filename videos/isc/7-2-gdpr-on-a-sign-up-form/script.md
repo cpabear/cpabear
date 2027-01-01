@@ -177,4 +177,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you argue about whose law it is, look at where the company is, and where the people are. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, the rules aren't a law at all. A contract enforces them. We'll follow one card number through a coffee shop, and find out why somebody's checking the tablet that plays the music. [date] See you there.
+[links] So before you argue about whose law it is, look at where the company is, and where the people are. [next] In the next video, the rules aren't a law at all. A contract enforces them. We'll follow one card number through a coffee shop, and find out why somebody's checking the tablet that plays the music. [date] See you there.

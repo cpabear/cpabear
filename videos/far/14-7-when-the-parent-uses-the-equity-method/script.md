@@ -342,4 +342,4 @@ Here is the whole chapter finale on one screen. [r1] The parent's internal metho
 
 ## Where to go next (outro)
 
-Master equity-method eliminations, consolidated cash flows, and EPS, and you are ready for any consolidation task on exam day. [links] The full Consolidated Financial Statements chapter is free on cpabear.com, with practice questions and simulations. [next] Next, we move into specialized reporting and see how not-for-profit financial statements differ from business statements. [date] See you there.
+[links] Master equity-method eliminations, consolidated cash flows, and EPS, and you are ready for any consolidation task on exam day. [next] Next, we move into specialized reporting and see how not-for-profit financial statements differ from business statements. [date] See you there.

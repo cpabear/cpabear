@@ -320,4 +320,4 @@ Here it is on one screen. [y5] The choice covers one item, all of it, with [y5b]
 
 ## Where to go next (outro)
 
-So the fair value option is a choice that you make once, and it shows in income every year after that. [links] The full chapter is free on cpabear.com, along with practice questions, and simulations. [next] In the next video, one company buys another, and two sets of books have to become one. [date] See you there.
+[links] So the fair value option is a choice that you make once, and it shows in income every year after that. [next] In the next video, one company buys another, and two sets of books have to become one. [date] See you there.

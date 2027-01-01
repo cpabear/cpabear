@@ -357,4 +357,4 @@ Here is how to fix any draft representation letter [ti1] in six lines. [r1] Put 
 
 ## Where to go next (outro)
 
-A clean representation letter puts management on record for every period and right up to the report date, without replacing a single test of your own. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we step past the release date to handle a test nobody did and a report reused in a stock offering. [date] See you there.
+[links] A clean representation letter puts management on record for every period and right up to the report date, without replacing a single test of your own. [next] In the next video, we step past the release date to handle a test nobody did and a report reused in a stock offering. [date] See you there.

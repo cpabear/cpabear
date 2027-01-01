@@ -337,4 +337,4 @@ Here's the whole thing: read for [ti1] the words that decide. [e1] "Whether or n
 
 ## Where to go next (outro)
 
-So with every paper, ask if the company is bound, and then ask what has already happened. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, a vendor says that you owe more than your books do, and we'll find out why. [date] See you there.
+[links] So with every paper, ask if the company is bound, and then ask what has already happened. [next] In the next video, a vendor says that you owe more than your books do, and we'll find out why. [date] See you there.

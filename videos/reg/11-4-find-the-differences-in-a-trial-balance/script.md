@@ -340,4 +340,4 @@ So [ti1] open the papers, and not only the ledger. [r1] For estimates, add back 
 
 ## Where to go next (outro)
 
-You started with a page of balances, and you ended with a list that you can trust. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] In the next video, somebody else has filled in a Schedule M-1, almost every line of it is wrong, and we have to find out why. [date] See you there.
+[links] You started with a page of balances, and you ended with a list that you can trust. [next] In the next video, somebody else has filled in a Schedule M-1, almost every line of it is wrong, and we have to find out why. [date] See you there.

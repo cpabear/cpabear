@@ -317,4 +317,4 @@ Here are all six rules on one screen. [r1] A {TDR|T D R} requires [z1] both fina
 
 ## Where to go next (outro)
 
-That's troubled debt restructuring and the 10% test. [links] The full Long-Term Liabilities and Bonds Payable chapter is free on cpabear.com, along with practice questions and simulations. [next] Next, we move into Stockholders' Equity with Issuing stock: cash, property, services, and subscriptions. [date] See you there.
+[links] That's troubled debt restructuring and the 10% test. [next] Next, we move into Stockholders' Equity with Issuing stock: cash, property, services, and subscriptions. [date] See you there.

@@ -291,4 +291,4 @@ Try each one on a few lines like these. The auditor wants only the credits to re
 
 ## Where to go next (outro)
 
-A query that runs has only told you that it was typed correctly. Whether it's right is still your question. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll put two sales systems together. They should come to $10,000,000, and they come out $200,000 short. [date] See you there.
+[links] A query that runs has only told you that it was typed correctly. Whether it's right is still your question. [next] In the next video, we'll put two sales systems together. They should come to $10,000,000, and they come out $200,000 short. [date] See you there.

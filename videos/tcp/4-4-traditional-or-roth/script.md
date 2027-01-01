@@ -165,4 +165,4 @@ It's the traditional one, so there's no tax now, and the whole $10,000 goes in. 
 
 ## Where to go next (outro)
 
-So a Roth isn't magic. It's a guess about your tax rate. [links] The full chapter is free on cpabear.com, with more practice questions, and a simulation on the limits for both kinds of IRA. [next] In the next video, Milo has some cash to put in bonds. One pays more interest than the other, and it leaves him with less. [date] See you there.
+[links] So a Roth isn't magic. It's a guess about your tax rate. [next] In the next video, Milo has some cash to put in bonds. One pays more interest than the other, and it leaves him with less. [date] See you there.

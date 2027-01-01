@@ -360,4 +360,4 @@ Here's the whole thing. [r1] The state board [y1] gives the license, so it's the
 
 ## Where to go next (outro)
 
-So when somebody punishes a CPA, ask what they gave that CPA in the first place. That's all that they can take back. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on who can discipline a CPA. [next] In the next video, the IRS says that a company owes more tax, and we'll follow it from the audit to court. [date] See you there.
+[links] So when somebody punishes a CPA, ask what they gave that CPA in the first place. That's all that they can take back. [next] In the next video, the IRS says that a company owes more tax, and we'll follow it from the audit to court. [date] See you there.

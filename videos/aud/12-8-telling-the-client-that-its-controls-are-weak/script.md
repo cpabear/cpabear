@@ -323,4 +323,4 @@ So here's the letter. [h1] It goes to the board and to management, [j1] in writi
 
 ## Where to go next (outro)
 
-A good letter tells the board what could go wrong, and it doesn't promise that the rest is fine. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, something happens after year-end, and our report gets a second date. [date] See you there.
+[links] A good letter tells the board what could go wrong, and it doesn't promise that the rest is fine. [next] In the next video, something happens after year-end, and our report gets a second date. [date] See you there.

@@ -314,4 +314,4 @@ So, how much can you lean on other people? [r1] Internal auditors have to be [z1
 
 ## Where to go next (outro)
 
-So take the help, as long as you check it, because the opinion is still yours. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll stay with the experts. Some work for the company and some for the auditor, and the rules for them are not the same. [date] See you there.
+[links] So take the help, as long as you check it, because the opinion is still yours. [next] In the next video, we'll stay with the experts. Some work for the company and some for the auditor, and the rules for them are not the same. [date] See you there.

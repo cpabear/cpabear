@@ -315,4 +315,4 @@ So a guess [ti1] can be tested. [x1] Ask how risky it is: the uncertainty, the c
 
 ## Where to go next (outro)
 
-So when you see a guess, ask how you'd test it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll see what to do when an estimate falls outside our range, and when every guess leans the same way. [date] See you there.
+[links] So when you see a guess, ask how you'd test it. [next] In the next video, we'll see what to do when an estimate falls outside our range, and when every guess leans the same way. [date] See you there.

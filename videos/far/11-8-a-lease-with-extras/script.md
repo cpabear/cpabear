@@ -348,4 +348,4 @@ Here it is on one screen: every extra [ti1] has one right home. [r1] Split bundl
 
 ## Where to go next (outro)
 
-Check who owns the walls and which bills happen only at signing, and every extra falls right into place. [links] The full chapter is free on cpabear.com, with practice questions and simulations on this topic. [next] In the next video, we'll look at uneven rent, why the right-of-use asset and the lease liability drift apart, and what happens when that asset loses value. [date] See you there.
+[links] Check who owns the walls and which bills happen only at signing, and every extra falls right into place. [next] In the next video, we'll look at uneven rent, why the right-of-use asset and the lease liability drift apart, and what happens when that asset loses value. [date] See you there.

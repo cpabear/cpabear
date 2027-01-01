@@ -220,4 +220,4 @@ Here's the whole picture. [r1] Analytic tools give you reports, visualizations, 
 
 ## Where to go next (outro)
 
-So before you trust a polished chart, look past the pretty bars: ask what the pattern really proves, and prove the data underneath matches the ledger. [links] The full chapter is free on cpabear.com, with practice questions on analytical outputs and data checks. [next] In the next video, we'll move to productivity, peer benchmarking, and how to normalize EBITDA and operating measures in MD&A. [date] See you there.
+[links] So before you trust a polished chart, look past the pretty bars: ask what the pattern really proves, and prove the data underneath matches the ledger. [next] In the next video, we'll move to productivity, peer benchmarking, and how to normalize EBITDA and operating measures in MD&A. [date] See you there.

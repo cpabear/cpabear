@@ -331,4 +331,4 @@ Here is auditing payroll on one screen. [r1] Keep the three payroll jobs separat
 
 ## Where to go next (outro)
 
-Strong HR controls keep ghosts off the payroll, and a quick cutoff check keeps year-end liabilities complete. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we reconcile what vendors say we owe, and test what management charged to expense. [date] See you there.
+[links] Strong HR controls keep ghosts off the payroll, and a quick cutoff check keeps year-end liabilities complete. [next] In the next video, we reconcile what vendors say we owe, and test what management charged to expense. [date] See you there.

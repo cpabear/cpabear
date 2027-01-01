@@ -301,4 +301,4 @@ Here's all of it. [z1] It's a gift when [z1b] the giver gets [z1c] nothing of eq
 
 ## Where to go next (outro)
 
-The words in the letter decide everything here, so read the letter first. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a donor promises to give money every year for five years, and we'll put that promise on the books. [date] See you there.
+[links] The words in the letter decide everything here, so read the letter first. [next] In the next video, a donor promises to give money every year for five years, and we'll put that promise on the books. [date] See you there.

@@ -183,4 +183,4 @@ Look only at the other owners. [w1] They have 25,000 shares, and those trade at 
 
 ## Where to go next (outro)
 
-So when you see 80%, ask who has the other 20%, and what it's worth. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] We've been acting as if everything is known on the day of the deal. It almost never is. In the next video, we'll see what happens when the numbers change after the closing. [date] See you there.
+[links] So when you see 80%, ask who has the other 20%, and what it's worth. [next] We've been acting as if everything is known on the day of the deal. It almost never is. In the next video, we'll see what happens when the numbers change after the closing. [date] See you there.

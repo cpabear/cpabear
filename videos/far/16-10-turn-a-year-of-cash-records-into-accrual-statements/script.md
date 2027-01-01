@@ -357,4 +357,4 @@ Here is the whole conversion, [ti1] every account at once. [rc1] For revenue, [r
 
 ## Where to go next (outro)
 
-Check whether the question asks for a year's income or year-end equity, and you'll pick changes or ending balances right every time. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on cash-to-accrual conversions. [next] Next, we'll keep one set of books on two different frameworks and prepare complete income tax basis statements, with the right titles. [date] See you there.
+[links] Check whether the question asks for a year's income or year-end equity, and you'll pick changes or ending balances right every time. [next] Next, we'll keep one set of books on two different frameworks and prepare complete income tax basis statements, with the right titles. [date] See you there.

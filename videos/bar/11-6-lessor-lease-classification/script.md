@@ -200,4 +200,4 @@ You're at gate 2, and it has two tests. [g1] One is the 90%, with a promise from
 
 ## Where to go next (outro)
 
-So before you compute anything for a lessor, look for the promise, and look for who made it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with all three kinds of lease. [next] In the next video, we'll put real numbers on the first two. The same machine gets leased twice. One time, the profit's there on the first day. The other time, you have to wait for it. [date] See you there.
+[links] So before you compute anything for a lessor, look for the promise, and look for who made it. [next] In the next video, we'll put real numbers on the first two. The same machine gets leased twice. One time, the profit's there on the first day. The other time, you have to wait for it. [date] See you there.

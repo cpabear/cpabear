@@ -320,4 +320,4 @@ So here's the life of one ARO. [r1] It starts with [r1b] [r1c] a legal duty that
 
 ## Where to go next (outro)
 
-So the cost of taking something down belongs to the years that use it, and not to the day it's gone. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that takes one ARO from day one to settlement. [next] In the next video, a guest at an amusement park gets hurt and sues, and nobody knows how it will end. [date] See you there.
+[links] So the cost of taking something down belongs to the years that use it, and not to the day it's gone. [next] In the next video, a guest at an amusement park gets hurt and sues, and nobody knows how it will end. [date] See you there.

@@ -166,4 +166,4 @@ answers
 
 ## Where to go next (outro)
 
-When somebody shows you a rate, ask how many dollars come with it. [links] The full chapter is free on cpabear.com, along with practice questions on every one of these. [next] In the next video, a supplier offers to make something for less than it costs us. It sounds like easy money, until we look at which costs would really go away. [date] See you there.
+[links] When somebody shows you a rate, ask how many dollars come with it. [next] In the next video, a supplier offers to make something for less than it costs us. It sounds like easy money, until we look at which costs would really go away. [date] See you there.

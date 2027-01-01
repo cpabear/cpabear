@@ -332,4 +332,4 @@ recap
 
 ## Where to go next (outro)
 
-You can do everything right, and a sample can still mislead you. So you decide how much of that risk you'll take, before you begin. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll use that to work out how many items you have to test. [date] See you there.
+[links] You can do everything right, and a sample can still mislead you. So you decide how much of that risk you'll take, before you begin. [next] In the next video, we'll use that to work out how many items you have to test. [date] See you there.

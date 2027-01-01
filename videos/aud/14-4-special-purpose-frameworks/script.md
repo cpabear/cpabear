@@ -310,4 +310,4 @@ So here's what changes when the rules aren't GAAP. [r1] The opinion can be clean
 
 ## Where to go next (outro)
 
-So before you trust a profit, find out which rules it was measured by. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll prepare and compile statements. That's work that gives no assurance at all, and sometimes, there isn't even a report. [date] See you there.
+[links] So before you trust a profit, find out which rules it was measured by. [next] In the next video, we'll prepare and compile statements. That's work that gives no assurance at all, and sometimes, there isn't even a report. [date] See you there.

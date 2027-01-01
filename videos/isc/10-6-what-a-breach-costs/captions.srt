@@ -604,41 +604,32 @@ That's a claim from outside,
 so it's third-party.
 
 138
-00:06:15,331 --> 00:06:18,576
+00:06:15,328 --> 00:06:18,573
 So the next time somebody asks for
 money so that nothing happens,
 
 139
-00:06:18,576 --> 00:06:20,451
+00:06:18,573 --> 00:06:20,448
 ask what the nothing is worth.
 
 140
-00:06:20,571 --> 00:06:22,856
-The full chapter is free on cpabear.com,
-
-141
-00:06:22,856 --> 00:06:26,711
-along with practice questions
-and a simulation on all of this.
-
-142
-00:06:27,051 --> 00:06:29,617
+00:06:20,731 --> 00:06:23,297
 In the next video, it's 10
 o'clock on a Monday morning,
 
-143
-00:06:29,617 --> 00:06:32,231
+141
+00:06:23,297 --> 00:06:25,911
 and a hospital finds out
 that it's been robbed.
 
-144
-00:06:32,231 --> 00:06:33,988
+142
+00:06:25,911 --> 00:06:27,668
 From that minute, three clocks start,
 
-145
-00:06:33,988 --> 00:06:36,131
+143
+00:06:27,668 --> 00:06:29,811
 and they don't run out on the same day.
 
-146
-00:06:36,131 --> 00:06:37,031
+144
+00:06:29,811 --> 00:06:30,711
 See you there.

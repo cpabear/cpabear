@@ -224,4 +224,4 @@ answers
 
 ## Next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this statement and the major fund test. [next] In the next video, we'll look at a fund that works more like a business: a water utility, with four kinds of cash flow. [date] See you there.
+[links] [next] In the next video, we'll look at a fund that works more like a business: a water utility, with four kinds of cash flow. [date] See you there.

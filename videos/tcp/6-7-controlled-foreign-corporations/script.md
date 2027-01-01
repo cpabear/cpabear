@@ -290,4 +290,4 @@ Here is the border map on one screen. [r1] For a CFC, [r1b] count [z1] 10%+ U.S.
 
 ## Where to go next (outro)
 
-Check which way the income crosses the border first: outbound control taxes profits early, while inbound rules split business from passive withholding. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on C corporations. [next] Next, we turn to S corporations, starting with how stock basis moves when property enters and leaves the company. [date] See you there.
+[links] Check which way the income crosses the border first: outbound control taxes profits early, while inbound rules split business from passive withholding. [next] Next, we turn to S corporations, starting with how stock basis moves when property enters and leaves the company. [date] See you there.

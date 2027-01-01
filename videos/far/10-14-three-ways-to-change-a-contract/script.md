@@ -353,4 +353,4 @@ Here is the whole playbook [ti1] on one screen. [r1] Combine near-same-time cont
 
 ## Where to go next (outro)
 
-Whenever a contract changes midstream, ask what is distinct before touching a single number. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, Sales that come back, we'll tackle repurchase agreements, loyalty points, customer options, and gift card breakage. [date] See you there.
+[links] Whenever a contract changes midstream, ask what is distinct before touching a single number. [next] In the next video, Sales that come back, we'll tackle repurchase agreements, loyalty points, customer options, and gift card breakage. [date] See you there.

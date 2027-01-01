@@ -348,4 +348,4 @@ To recap: [r1] up to the report date, [y1] we search. [r2] Before release, old f
 
 ## Where to go next (outro)
 
-So when a new fact turns up, ask when it was true, and who already has the report. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the numbers are right, and there's money in the bank. But will the company still be here in a year? [date] See you there.
+[links] So when a new fact turns up, ask when it was true, and who already has the report. [next] In the next video, the numbers are right, and there's money in the bank. But will the company still be here in a year? [date] See you there.

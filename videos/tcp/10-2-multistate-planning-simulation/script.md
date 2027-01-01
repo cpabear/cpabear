@@ -237,4 +237,4 @@ Did you notice what we never used? The $600,000 of payroll. [k] [k3] State M and
 
 ## Where to go next (outro)
 
-That's one move, three states, and a bill that went up by $30,000. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, a company makes most of its money at the end of the year, but the IRS wants a payment in April. We'll work out how small that payment can be. [date] See you there.
+[links] That's one move, three states, and a bill that went up by $30,000. [next] In the next video, a company makes most of its money at the end of the year, but the IRS wants a payment in April. We'll work out how small that payment can be. [date] See you there.

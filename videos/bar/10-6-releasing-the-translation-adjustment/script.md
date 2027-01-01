@@ -185,4 +185,4 @@ image cash 1:1 w=400
 
 ## Where to go next (outro)
 
-So a loss can wait in equity for years, and then turn up on the day that you sell. When you see a gain that looks too small, check what was waiting. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation with a British subsidiary. [next] In the next video, we start on derivatives. We'll take four contracts, hold each one up to the same three tests, and see which ones are derivatives. [date] See you there.
+[links] So a loss can wait in equity for years, and then turn up on the day that you sell. When you see a gain that looks too small, check what was waiting. [next] In the next video, we start on derivatives. We'll take four contracts, hold each one up to the same three tests, and see which ones are derivatives. [date] See you there.

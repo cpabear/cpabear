@@ -193,4 +193,4 @@ answers
 
 ## Where to go next (outro)
 
-Nadia went home with $150,000, and she's still a partner. [links] There's a simulation on cpabear.com with three partners who take out different things on the same day, and a loan that gets paid off. It's free, and so is the chapter. [next] In the next video, somebody leaves for good. Then all of the basis has to go somewhere, and it can even turn into a loss. [date] See you there.
+[links] Nadia went home with $150,000, and she's still a partner. [next] In the next video, somebody leaves for good. Then all of the basis has to go somewhere, and it can even turn into a loss. [date] See you there.

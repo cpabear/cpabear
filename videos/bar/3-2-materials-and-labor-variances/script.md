@@ -216,4 +216,4 @@ Kodiak made 4,000 units, and each one is allowed an hour and a half. [a] So that
 
 ## Where to go next (outro)
 
-So the next time somebody shows you a variance of zero, draw the rectangle before you go home. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation about a change of supplier. [next] In the next video, we'll do the same for overhead, and we'll meet a variance that has nothing to do with what anybody spent. [date] See you there.
+[links] So the next time somebody shows you a variance of zero, draw the rectangle before you go home. [next] In the next video, we'll do the same for overhead, and we'll meet a variance that has nothing to do with what anybody spent. [date] See you there.

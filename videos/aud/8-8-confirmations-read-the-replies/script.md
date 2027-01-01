@@ -331,4 +331,4 @@ So, for any reply that doesn't match, find out why. [r1] If it's timing, you che
 
 ## Where to go next (outro)
 
-So when a reply surprises you, don't just fix the number. Find out why it's different. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the client's own auditors offer to help us, and so does an appraiser. [date] See you there.
+[links] So when a reply surprises you, don't just fix the number. Find out why it's different. [next] In the next video, the client's own auditors offer to help us, and so does an appraiser. [date] See you there.

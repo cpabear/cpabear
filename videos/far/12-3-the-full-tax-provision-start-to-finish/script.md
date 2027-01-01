@@ -314,4 +314,4 @@ Here it is on one screen, from book income to [ti1] the entry. [r1] Current tax 
 
 ## Where to go next (outro)
 
-So on the exam, draw the two columns first, and the rest will fall into place. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll see what happens to a deferred tax asset when a company may never get to use it. [date] See you there.
+[links] So on the exam, draw the two columns first, and the rest will fall into place. [next] In the next video, we'll see what happens to a deferred tax asset when a company may never get to use it. [date] See you there.

@@ -306,4 +306,4 @@ Here's the whole form. It goes from [ti1] net income on the books, to [ti2] taxa
 
 ## Where to go next (outro)
 
-You can now take a company from its books to its tax return. [links] The full chapter is free on cpabear.com, with practice questions that work just like this one. [next] In the next video, nobody has made the list yet. We'll read a trial balance, and find the differences ourselves. [date] See you there.
+[links] You can now take a company from its books to its tax return. [next] In the next video, nobody has made the list yet. We'll read a trial balance, and find the differences ourselves. [date] See you there.

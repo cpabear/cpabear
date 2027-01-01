@@ -657,24 +657,19 @@ And work every message,
 but don't stop there.
 
 148
-00:09:10,097 --> 00:09:12,638
+00:09:10,103 --> 00:09:12,604
 That's one whole simulation.
 
 149
-00:09:12,638 --> 00:09:18,478
-It's free on cpabear.com, along with
-more like it, and the full chapter.
-
-150
-00:09:18,478 --> 00:09:22,097
+00:09:12,604 --> 00:09:16,223
 In the next video, the buyer
 pays over several years,
 
-151
-00:09:22,097 --> 00:09:26,158
+150
+00:09:16,223 --> 00:09:20,284
 so we'll work out how much of
 the gain goes in each year.
 
-152
-00:09:26,158 --> 00:09:27,216
+151
+00:09:20,284 --> 00:09:21,342
 See you there.

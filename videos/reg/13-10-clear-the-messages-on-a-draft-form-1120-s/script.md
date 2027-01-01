@@ -368,4 +368,4 @@ Here's [ti1] what each message taught us. [ra] A capital gain goes on its own li
 
 ## Where to go next (outro)
 
-So when the software sends you a message, don't ask how to make it go away. Ask what it found. [links] The chapter is free on cpabear.com. It has a whole return with seven messages for you to clear, and there's a simulation, too. [next] That's the last of our videos on S corporations. The next one is about organizations that usually don't pay income tax at all, and which gifts to them you can deduct. [date] See you there.
+[links] So when the software sends you a message, don't ask how to make it go away. Ask what it found. [next] That's the last of our videos on S corporations. The next one is about organizations that usually don't pay income tax at all, and which gifts to them you can deduct. [date] See you there.

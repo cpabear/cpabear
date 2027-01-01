@@ -635,34 +635,25 @@ because a backup next to the
 server can go down with it.
 
 141
-00:06:55,360 --> 00:06:58,340
+00:06:55,359 --> 00:06:58,339
 So 12 backups a day weren't
 better by themselves.
 
 142
-00:06:58,340 --> 00:07:01,480
+00:06:58,339 --> 00:07:01,506
 What mattered was how many you
 need at once, and where they are.
 
 143
-00:07:01,580 --> 00:07:05,943
-This simulation's free on cpabear.com,
-along with others on availability,
-
-144
-00:07:05,943 --> 00:07:07,640
-and the full chapter.
-
-145
-00:07:07,640 --> 00:07:10,333
+00:07:01,506 --> 00:07:04,199
 In the next video, we'll
 start on change management,
 
-146
-00:07:10,333 --> 00:07:13,740
+144
+00:07:04,199 --> 00:07:07,606
 with four kinds of tests, and
 the bug that each one catches.
 
-147
-00:07:13,740 --> 00:07:14,560
+145
+00:07:07,606 --> 00:07:08,426
 See you there.

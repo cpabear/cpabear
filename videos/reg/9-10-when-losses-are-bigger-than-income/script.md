@@ -353,4 +353,4 @@ Here's the whole thing. [ra] This year's limit puts all of the businesses togeth
 
 ## Where to go next (outro)
 
-So when a return ends below zero, don't copy that number. Ask which part of it came from a business, because that's the part that goes on. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll look at a beach house that's rented for part of the year, and a hobby that never makes money. [date] See you there.
+[links] So when a return ends below zero, don't copy that number. Ask which part of it came from a business, because that's the part that goes on. [next] In the next video, we'll look at a beach house that's rented for part of the year, and a hobby that never makes money. [date] See you there.

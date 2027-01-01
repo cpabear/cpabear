@@ -560,33 +560,25 @@ It's a tool that makes a
 control work, so it's inside.
 
 125
-00:05:41,552 --> 00:05:44,652
+00:05:41,560 --> 00:05:44,660
 So ask if the service needs it,
 then ask if the promise needs it,
 
 126
-00:05:44,652 --> 00:05:47,032
+00:05:44,660 --> 00:05:47,085
 and if a reader could
 get it wrong, say so.
 
 127
-00:05:47,032 --> 00:05:49,482
-The full chapter is free on cpabear.com,
-
-128
-00:05:49,482 --> 00:05:52,352
-with practice questions and a simulation.
-
-129
-00:05:52,352 --> 00:05:55,457
+00:05:47,085 --> 00:05:50,190
 In the next video, we'll read all
 of Polar's draft description,
 
-130
-00:05:55,457 --> 00:05:58,312
+128
+00:05:50,190 --> 00:05:53,045
 one line at a time, and
 mark up what has to change.
 
-131
-00:05:58,312 --> 00:05:59,152
+129
+00:05:53,045 --> 00:05:53,885
 See you there.

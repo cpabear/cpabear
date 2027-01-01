@@ -272,4 +272,4 @@ answers
 
 ## Where to go next (outro)
 
-So sit down beside somebody, and watch. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on a process like Polar's. [next] And how should Polar fix the typing and the matching? In the next video, it could buy a robot, change a setting, or pay somebody else to do it. We'll work out what each one costs. [date] See you there.
+[links] So sit down beside somebody, and watch. [next] And how should Polar fix the typing and the matching? In the next video, it could buy a robot, change a setting, or pay somebody else to do it. We'll work out what each one costs. [date] See you there.

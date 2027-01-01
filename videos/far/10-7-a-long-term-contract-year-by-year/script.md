@@ -374,4 +374,4 @@ Here's the whole contract. [r1] Progress is [r1b] costs to date, divided by [z1]
 
 ## Where to go next (outro)
 
-So the next time you walk past a half-built library, remember that somebody is estimating what it'll cost, and this year's profit depends on the answer. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll sort the three lines that a contract can leave on the balance sheet: a contract asset, a receivable, or a contract liability. [date] See you there.
+[links] So the next time you walk past a half-built library, remember that somebody is estimating what it'll cost, and this year's profit depends on the answer. [next] In the next video, we'll sort the three lines that a contract can leave on the balance sheet: a contract asset, a receivable, or a contract liability. [date] See you there.

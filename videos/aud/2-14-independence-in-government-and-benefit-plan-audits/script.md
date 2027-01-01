@@ -315,4 +315,4 @@ Let's review all six rules. [r1] Rulebooks stack on the AICPA Code, and [z1] the
 
 ## Where to go next (outro)
 
-Identify the client first, and you will know whether to test for Yellow Book threats and {SKE|S K E} or DOL partner reach and look-back dates. [links] The full chapter is free on cpabear.com, with practice questions and a simulation. [next] Next, we move from independence to client acceptance and ask: should we take this client? [date] See you there.
+[links] Identify the client first, and you will know whether to test for Yellow Book threats and {SKE|S K E} or DOL partner reach and look-back dates. [next] Next, we move from independence to client acceptance and ask: should we take this client? [date] See you there.

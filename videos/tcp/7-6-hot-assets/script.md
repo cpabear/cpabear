@@ -181,4 +181,4 @@ answers
 
 ## Where to go next (outro)
 
-Faye got one check, and two kinds of income. [links] There's a simulation on cpabear.com where you work out both sides of a sale like this, and the seller ends up with a loss. It's free, and so is the chapter. [next] In the next video, we'll sit down with the buyer. Cole paid for a share of those unpaid bills. So when the clients finally pay, does he get taxed on money that he already paid for? [date] See you there.
+[links] Faye got one check, and two kinds of income. [next] In the next video, we'll sit down with the buyer. Cole paid for a share of those unpaid bills. So when the clients finally pay, does he get taxed on money that he already paid for? [date] See you there.

@@ -162,4 +162,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time somebody shows you one exact number, ask them which guess it depends on. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] That's the end of planning. We brought the money back to today at 8%, and I never told you where the 8% came from. That's the next video. [date] See you there.
+[links] So the next time somebody shows you one exact number, ask them which guess it depends on. [next] That's the end of planning. We brought the money back to today at 8%, and I never told you where the 8% came from. That's the next video. [date] See you there.

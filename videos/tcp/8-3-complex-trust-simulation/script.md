@@ -207,4 +207,4 @@ So take these with you. [h1] Read which side pays each fee, [h1b] because they'r
 
 ## Where to go next (outro)
 
-That's a whole trust return, from the bank's records to both of their tax returns. [links] The simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, we'll leave trusts, and look at organizations that usually don't pay income tax. We'll see how they win that, and we'll start with a famous one that lost it. [date] See you there.
+[links] That's a whole trust return, from the bank's records to both of their tax returns. [next] In the next video, we'll leave trusts, and look at organizations that usually don't pay income tax. We'll see how they win that, and we'll start with a famous one that lost it. [date] See you there.

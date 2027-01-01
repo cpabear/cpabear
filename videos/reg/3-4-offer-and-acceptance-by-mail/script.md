@@ -303,4 +303,4 @@ So ask [ti1] what it is, and then when it counts. [r1] An ad or [r1w] a price li
 
 ## Where to go next (outro)
 
-So write the dates down, and find the day of the yes. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you go through letters and emails about a warehouse, one by one. [next] In the next video, there's an offer and a yes, and the promise still doesn't count, because one side gave nothing for it. [date] See you there.
+[links] So write the dates down, and find the day of the yes. [next] In the next video, there's an offer and a yes, and the promise still doesn't count, because one side gave nothing for it. [date] See you there.

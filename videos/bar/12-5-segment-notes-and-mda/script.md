@@ -136,4 +136,4 @@ Here's the public-company reporting checklist. [r1] Disclose significant segment
 
 ## Where to go next (outro)
 
-Knowing how the SEC and ASC 280 turn internal management numbers into public filings makes Unit 12 questions fast and predictable. [links] The full Public Company Reporting Topics chapter is free on cpabear.com, with practice questions on segment expenses, major customers, MD&A, and XBRL. [next] Next, we finish Area Two with a complete worked walk through a defined benefit pension plan's own financial statements under ASC 960. [date] See you there.
+[links] Knowing how the SEC and ASC 280 turn internal management numbers into public filings makes Unit 12 questions fast and predictable. [next] Next, we finish Area Two with a complete worked walk through a defined benefit pension plan's own financial statements under ASC 960. [date] See you there.

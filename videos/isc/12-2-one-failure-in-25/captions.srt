@@ -668,33 +668,23 @@ failure, so fewer items will do.
 That's the answer.
 
 152
-00:06:44,349 --> 00:06:48,589
+00:06:44,348 --> 00:06:48,588
 So when you find one failure in
 25, don't panic, and don't shrug.
 
 153
-00:06:48,589 --> 00:06:50,489
+00:06:48,588 --> 00:06:50,518
 Ask why, and then keep counting.
 
 154
-00:06:50,489 --> 00:06:54,229
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-155
-00:06:54,229 --> 00:06:57,649
-and a simulation where you set
-the sample sizes yourself.
-
-156
-00:06:57,649 --> 00:07:00,449
+00:06:50,518 --> 00:06:53,318
 In the next video, a bank's
 file never shows up at Polar,
 
-157
-00:07:00,449 --> 00:07:02,149
+155
+00:06:53,318 --> 00:06:55,018
 and nothing at Polar notices.
 
-158
-00:07:02,149 --> 00:07:02,949
+156
+00:06:55,018 --> 00:06:55,818
 See you there.

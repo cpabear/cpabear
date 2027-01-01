@@ -178,4 +178,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time a hotel charges you for peanuts, that's probably a ticket, and not your number. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, somebody's leaving for a new job, and they'd like to take the customer list with them. There are five ways out of the office. We'll see which ones a data loss tool can watch. [date] See you there.
+[links] So the next time a hotel charges you for peanuts, that's probably a ticket, and not your number. [next] In the next video, somebody's leaving for a new job, and they'd like to take the customer list with them. There are five ways out of the office. We'll see which ones a data loss tool can watch. [date] See you there.

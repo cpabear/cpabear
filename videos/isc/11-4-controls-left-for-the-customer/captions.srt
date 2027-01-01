@@ -628,32 +628,24 @@ accounts in the portal,
 and Bear counts on them to do it.
 
 144
-00:06:11,546 --> 00:06:13,941
+00:06:11,560 --> 00:06:13,956
 So the next time that somebody
 hands you a SOC report,
 
 145
-00:06:13,941 --> 00:06:15,906
+00:06:13,956 --> 00:06:15,898
 find the list that's meant for you.
 
 146
-00:06:15,906 --> 00:06:18,336
-The full chapter is free on cpabear.com,
-
-147
-00:06:18,336 --> 00:06:21,106
-with practice questions and a simulation.
-
-148
-00:06:21,106 --> 00:06:24,155
+00:06:15,898 --> 00:06:18,947
 In the next video, a company wants
 to hire us for one of these reports,
 
-149
-00:06:24,155 --> 00:06:26,566
+147
+00:06:18,947 --> 00:06:21,358
 and we'll find out if
 we're allowed to say yes.
 
-150
-00:06:26,566 --> 00:06:27,446
+148
+00:06:21,358 --> 00:06:22,238
 See you there.

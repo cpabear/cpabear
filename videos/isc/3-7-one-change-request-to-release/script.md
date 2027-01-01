@@ -241,4 +241,4 @@ Here it is on one screen. [r1] Start with a ticket capturing risk, rollback step
 
 ## Where to go next (outro)
 
-Every solid change leaves an unbroken trail from ticket to live monitoring and beyond. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on change management. [next] In the next unit, we move from systems to data, starting with data warehouses and why analytical tables form a star. [date] See you there.
+[links] Every solid change leaves an unbroken trail from ticket to live monitoring and beyond. [next] In the next unit, we move from systems to data, starting with data warehouses and why analytical tables form a star. [date] See you there.

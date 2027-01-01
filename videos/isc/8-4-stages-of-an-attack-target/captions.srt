@@ -644,28 +644,19 @@ So if you ever test an alarm,
 don't only ask whether it rings.
 
 142
-00:06:55,771 --> 00:06:57,571
+00:06:55,771 --> 00:06:57,656
 Ask who's supposed to come.
 
 143
-00:06:57,751 --> 00:07:01,714
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-144
-00:07:01,714 --> 00:07:03,991
-and a simulation on these stages.
-
-145
-00:07:03,991 --> 00:07:07,931
+00:06:57,656 --> 00:07:01,596
 In the next video, we'll draw a map of
 one company, and every way into it.
 
-146
-00:07:08,051 --> 00:07:10,791
+144
+00:07:01,716 --> 00:07:04,456
 Then we'll put a different
 kind of attacker at each door.
 
-147
-00:07:10,791 --> 00:07:11,631
+145
+00:07:04,456 --> 00:07:05,296
 See you there.

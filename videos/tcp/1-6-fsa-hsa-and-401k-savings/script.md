@@ -172,4 +172,4 @@ answers
 
 ## Where to go next (outro)
 
-So the form said pretax three times, and it meant two different things. [links] The full chapter is free on cpabear.com, along with practice questions, and more on what each account allows. [next] In the next video, we'll start on year-end planning, with four deductions that only last through 2028. They're for tips, overtime, seniors, and car loans. [date] See you there.
+[links] So the form said pretax three times, and it meant two different things. [next] In the next video, we'll start on year-end planning, with four deductions that only last through 2028. They're for tips, overtime, seniors, and car loans. [date] See you there.

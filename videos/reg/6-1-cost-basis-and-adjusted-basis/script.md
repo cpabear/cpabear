@@ -347,4 +347,4 @@ Here's the whole thing. [r1] Cost is [r1b] the cash, the debt that you take over
 
 ## Where to go next (outro)
 
-So when somebody tells you what they sold a thing for, ask what they put into it, and how much of that they've already deducted. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with stock splits and stock dividends. [next] In the next video, somebody gets property without paying for it at all, and sometimes it comes with two numbers for basis. [date] See you there.
+[links] So when somebody tells you what they sold a thing for, ask what they put into it, and how much of that they've already deducted. [next] In the next video, somebody gets property without paying for it at all, and sometimes it comes with two numbers for basis. [date] See you there.

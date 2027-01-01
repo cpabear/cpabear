@@ -693,42 +693,33 @@ But it's about writing safe
 code and keeping it up to date.
 
 157
-00:07:02,278 --> 00:07:03,793
+00:07:02,283 --> 00:07:03,798
 So the next time you tap a card,
 
 158
-00:07:03,793 --> 00:07:06,258
+00:07:03,798 --> 00:07:06,263
 look for the tablet
 that's playing the music.
 
 159
-00:07:06,378 --> 00:07:08,705
-The full chapter is free on cpabear.com,
-
-160
-00:07:08,705 --> 00:07:11,658
-along with practice
-questions on all of this.
-
-161
-00:07:11,758 --> 00:07:14,778
+00:07:06,423 --> 00:07:09,443
 In the next video, there's
 no law and no contract.
 
-162
-00:07:14,778 --> 00:07:18,486
+160
+00:07:09,443 --> 00:07:13,151
 A board of directors asks its chief
 information security officer one
 
-163
-00:07:18,486 --> 00:07:20,498
+161
+00:07:13,151 --> 00:07:15,163
 short question, are we secure?
 
-164
-00:07:20,778 --> 00:07:23,338
+162
+00:07:15,443 --> 00:07:18,003
 Yes would be the wrong
 answer, and so would no.
 
-165
-00:07:23,338 --> 00:07:24,218
+163
+00:07:18,003 --> 00:07:18,883
 See you there.

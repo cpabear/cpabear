@@ -211,4 +211,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you say yes, find out who's inside the report, and look in your own files. [links] The full chapter is free on cpabear.com, with practice questions and a simulation. [next] In the next video, the year is over, and the testing's done, and then somebody tells you something new. We'll see what you have to do about it. [date] See you there.
+[links] So before you say yes, find out who's inside the report, and look in your own files. [next] In the next video, the year is over, and the testing's done, and then somebody tells you something new. We'll see what you have to do about it. [date] See you there.

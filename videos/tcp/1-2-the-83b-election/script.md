@@ -162,4 +162,4 @@ answers
 
 ## Where to go next (outro)
 
-So for Dana, the election saves $3,600, as long as she stays and the stock goes up. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on restricted stock and purchase plans. [next] In the next video, we'll go back to her options, and find out what the alternative minimum tax does with her $40,000 bargain element. [date] See you there.
+[links] So for Dana, the election saves $3,600, as long as she stays and the stock goes up. [next] In the next video, we'll go back to her options, and find out what the alternative minimum tax does with her $40,000 bargain element. [date] See you there.

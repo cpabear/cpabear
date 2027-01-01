@@ -237,4 +237,4 @@ The auditor wants to know who can read and change the data. So the drawing has t
 
 ## Where to go next (outro)
 
-So it was the same invoice every time. What changed was the question. [links] The full chapter is free on cpabear.com, along with practice questions on all three. [next] In the next video, we'll put numbers on a process like this one, and find the one step that's holding up all the rest. [date] See you there.
+[links] So it was the same invoice every time. What changed was the question. [next] In the next video, we'll put numbers on a process like this one, and find the one step that's holding up all the rest. [date] See you there.

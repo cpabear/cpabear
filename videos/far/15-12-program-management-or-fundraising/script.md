@@ -336,4 +336,4 @@ Here it is on one screen to classify every cost [ti1] with precision. [r1] Repor
 
 ## Where to go next (outro)
 
-When a not-for-profit dollar does two jobs at once, separate the exchange from the gift and trace every cost to its true purpose. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll look at what a not-for-profit can actually spend this year: the liquidity note, board designations, and special rules for colleges and hospitals. [date] See you there.
+[links] When a not-for-profit dollar does two jobs at once, separate the exchange from the gift and trace every cost to its true purpose. [next] In the next video, we'll look at what a not-for-profit can actually spend this year: the liquidity note, board designations, and special rules for colleges and hospitals. [date] See you there.

@@ -337,4 +337,4 @@ Here it is on one screen. [r1] It's an error if the facts [r1b] were there, and 
 
 ## Where to go next (outro)
 
-So a mistake goes back to the year where it was made, and this year's income stays out of it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you write the correcting entries, and restate retained earnings. [next] In the next video, we'll take four small errors, and see which ones fix themselves a year later and which ones don't. [date] See you there.
+[links] So a mistake goes back to the year where it was made, and this year's income stays out of it. [next] In the next video, we'll take four small errors, and see which ones fix themselves a year later and which ones don't. [date] See you there.

@@ -329,4 +329,4 @@ Here it is on one screen. There are two steps, [ti1] and then you watch for chan
 
 ## Where to go next (outro)
 
-So on the exam, do step 1 before you look at any table of chances. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll answer four tax questions about one company and one year. [date] See you there.
+[links] So on the exam, do step 1 before you look at any table of chances. [next] In the next video, we'll answer four tax questions about one company and one year. [date] See you there.

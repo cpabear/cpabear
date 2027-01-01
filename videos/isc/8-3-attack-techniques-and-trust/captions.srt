@@ -692,38 +692,29 @@ That part has a name, too.
 It's session hijacking.
 
 156
-00:07:08,854 --> 00:07:12,434
+00:07:08,840 --> 00:07:12,420
 So the next time that a system
 says yes, ask it how it knows.
 
 157
-00:07:12,554 --> 00:07:14,690
-The full chapter is free on cpabear.com,
-
-158
-00:07:14,690 --> 00:07:17,434
-along with practice
-questions on all of this.
-
-159
-00:07:17,694 --> 00:07:20,894
+00:07:12,607 --> 00:07:15,807
 In the next video, we'll leave the
 shop, and look at a real store.
 
-160
-00:07:20,894 --> 00:07:22,814
+158
+00:07:15,807 --> 00:07:17,727
 It's Target, in 2013.
 
-161
-00:07:22,814 --> 00:07:25,190
+159
+00:07:17,727 --> 00:07:20,103
 We'll follow one attack
 through six stages,
 
-162
-00:07:25,190 --> 00:07:28,214
+160
+00:07:20,103 --> 00:07:23,127
 and mark every place where
 somebody could've stopped it.
 
-163
-00:07:28,214 --> 00:07:29,014
+161
+00:07:23,127 --> 00:07:23,927
 See you there.

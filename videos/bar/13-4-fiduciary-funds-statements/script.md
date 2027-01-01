@@ -197,4 +197,4 @@ answers
 
 ## Next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions and a simulation on fiduciary funds. [next] In the next video, we'll go through the rest of the annual report, and see which parts the auditor gives an opinion on. [date] See you there.
+[links] [next] In the next video, we'll go through the rest of the annual report, and see which parts the auditor gives an opinion on. [date] See you there.

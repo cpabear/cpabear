@@ -333,4 +333,4 @@ So let's put it together. [r1] If the expert works for the company, you [z1] tes
 
 ## Where to go next (outro)
 
-So before you trust an expert's number, find out who that expert works for. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll look at audits that take more than one firm, and see who does the work, and who signs. [date] See you there.
+[links] So before you trust an expert's number, find out who that expert works for. [next] In the next video, we'll look at audits that take more than one firm, and see who does the work, and who signs. [date] See you there.

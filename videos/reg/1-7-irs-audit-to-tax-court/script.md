@@ -310,4 +310,4 @@ Here's the whole path. [r1] For a math error notice, ask the IRS to take the tax
 
 ## Where to go next (outro)
 
-So when you read a question about the IRS and a letter, find out which letter it is, and count the days. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a client who gets a 30-day letter. [next] In the next video, the deadline is on the other side: how long the IRS has to come back for more tax. [date] See you there.
+[links] So when you read a question about the IRS and a letter, find out which letter it is, and count the days. [next] In the next video, the deadline is on the other side: how long the IRS has to come back for more tax. [date] See you there.

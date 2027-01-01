@@ -309,4 +309,4 @@ Let's go over it. [r1] The four rulebooks stack up, and the stricter one wins. [
 
 ## See you there (outro)
 
-When a question asks about independence, look for the client first, because the client tells you which rules to use. [links] The chapter goes through all four rulebooks, and there are questions and a simulation on them. [next] Next, a client asks its auditor for more help: with its taxes, its books, maybe a new system. We'll see which of those jobs the auditor can take. [date] See you there.
+[links] When a question asks about independence, look for the client first, because the client tells you which rules to use. [next] Next, a client asks its auditor for more help: with its taxes, its books, maybe a new system. We'll see which of those jobs the auditor can take. [date] See you there.

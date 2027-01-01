@@ -325,4 +325,4 @@ So ask [ti1] who can walk away. [r1] If one side is [r1w] under age, [z1] only t
 
 ## Where to go next (outro)
 
-So before you rely on a contract, look at who signed it, why they signed, and what the paper says. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, somebody who never signed a contract has rights in it anyway, and we'll see how that happens. [date] See you there.
+[links] So before you rely on a contract, look at who signed it, why they signed, and what the paper says. [next] In the next video, somebody who never signed a contract has rights in it anyway, and we'll see how that happens. [date] See you there.

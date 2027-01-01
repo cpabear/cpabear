@@ -402,4 +402,4 @@ So the chart shows you where to look, and [ti1] you find out why. [r1] Know what
 
 ## Where to go next (outro)
 
-So a dot that stands out is only a question, and the papers have the answer. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll put this to work in a simulation, and test a year of journal entries. [date] See you there.
+[links] So a dot that stands out is only a question, and the papers have the answer. [next] In the next video, we'll put this to work in a simulation, and test a year of journal entries. [date] See you there.

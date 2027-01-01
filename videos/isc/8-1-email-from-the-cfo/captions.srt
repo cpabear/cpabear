@@ -611,46 +611,37 @@ even though you typed the right address.
 Nobody went to a website here.
 
 140
-00:06:06,785 --> 00:06:10,505
+00:06:06,786 --> 00:06:10,506
 So when somebody wants money
 moved, don't study the message.
 
 141
-00:06:10,505 --> 00:06:11,505
+00:06:10,506 --> 00:06:11,571
 Pick up the phone.
 
 142
-00:06:11,505 --> 00:06:13,861
-The full chapter is free on cpabear.com,
-
-143
-00:06:13,861 --> 00:06:16,845
-along with practice
-questions on all of this.
-
-144
-00:06:16,985 --> 00:06:19,585
+00:06:11,571 --> 00:06:14,171
 In the next video, nobody
 asks for anything.
 
-145
-00:06:19,585 --> 00:06:21,283
+143
+00:06:14,171 --> 00:06:15,868
 There's one office with six computers,
 
-146
-00:06:21,283 --> 00:06:23,585
+144
+00:06:15,868 --> 00:06:18,171
 and something on them
 that shouldn't be there.
 
-147
-00:06:23,585 --> 00:06:25,789
+145
+00:06:18,171 --> 00:06:20,374
 We'll see how it got in,
 four different ways,
 
-148
-00:06:25,789 --> 00:06:27,645
+146
+00:06:20,374 --> 00:06:22,231
 and how far it went each time.
 
-149
-00:06:27,645 --> 00:06:28,465
+147
+00:06:22,231 --> 00:06:23,051
 See you there.

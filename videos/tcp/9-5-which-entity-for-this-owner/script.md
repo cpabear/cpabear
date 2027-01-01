@@ -310,4 +310,4 @@ Here is the whole playbook on one screen. [r1] Pick a C corporation [r1b] for re
 
 ## Where to go next (outro)
 
-That's how to match an owner to the right entity and price the cost to switch later. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on formation and liquidation. [next] Next up, we turn to tax planning for C corporations, starting with what a loss carryover is worth and when to use it. [date] See you there.
+[links] That's how to match an owner to the right entity and price the cost to switch later. [next] Next up, we turn to tax planning for C corporations, starting with what a loss carryover is worth and when to use it. [date] See you there.

@@ -353,4 +353,4 @@ Keep these six checkpoints in mind so you step back, prove every story, and [ti1
 
 ## Where to go next (outro)
 
-A strong final review catches the stories that single-account tests never see. [links] Explore the Analytical Procedures chapter, practice questions, and simulations free on cpabear.com. [next] Next, we see what happens when management says no to a confirmation, plus side agreements and electronic confirmation platforms. [date] See you there.
+[links] A strong final review catches the stories that single-account tests never see. [next] Next, we see what happens when management says no to a confirmation, plus side agreements and electronic confirmation platforms. [date] See you there.

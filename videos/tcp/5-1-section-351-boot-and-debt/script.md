@@ -195,4 +195,4 @@ answers
 
 ## Where to go next (outro)
 
-So when somebody trades property for stock, look for the cash, look at the debt, and ask why they borrowed. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this. [next] In the next video, Marisol won't be the only owner. We'll see how somebody else's shares can make her whole gain taxable. [date] See you there.
+[links] So when somebody trades property for stock, look for the cash, look at the debt, and ask why they borrowed. [next] In the next video, Marisol won't be the only owner. We'll see how somebody else's shares can make her whole gain taxable. [date] See you there.

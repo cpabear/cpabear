@@ -342,4 +342,4 @@ Here it is on one screen. [r1] If the cause was there at year-end, [r1b] adjust 
 
 ## Where to go next (outro)
 
-In a question like this, write two dates at the top of your paper: the day the year ended, and the day the statements were issued. [links] The full chapter is free on cpabear.com, along with practice questions, and simulations where you sort events like these. [next] In the next video, we'll put a price on things that aren't for sale, and see the three levels of fair value. [date] See you there.
+[links] In a question like this, write two dates at the top of your paper: the day the year ended, and the day the statements were issued. [next] In the next video, we'll put a price on things that aren't for sale, and see the three levels of fair value. [date] See you there.

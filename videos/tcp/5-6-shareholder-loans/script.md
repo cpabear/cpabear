@@ -184,4 +184,4 @@ Ask what a bank would say to each one. [x1] If you only get paid when there are 
 
 ## Where to go next (outro)
 
-So if you lend money to your own company, do it the way a stranger would. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this. [next] In the next video, a company doesn't fail, but its owner is ready to stop. We'll close it down, and tax the same gain twice. [date] See you there.
+[links] So if you lend money to your own company, do it the way a stranger would. [next] In the next video, a company doesn't fail, but its owner is ready to stop. We'll close it down, and tax the same gain twice. [date] See you there.

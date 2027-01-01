@@ -338,4 +338,4 @@ Here's the whole thing. [r1] For travel, gifts, and a car, [k1] write it down, a
 
 ## Where to go next (outro)
 
-So write it down on the day it happens, and add up the accounts before you say that they're too small. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on records and what they prove. [next] In the next video, somebody files late, and pays late, too. We'll see how the two penalties fit together. [date] See you there.
+[links] So write it down on the day it happens, and add up the accounts before you say that they're too small. [next] In the next video, somebody files late, and pays late, too. We'll see how the two penalties fit together. [date] See you there.

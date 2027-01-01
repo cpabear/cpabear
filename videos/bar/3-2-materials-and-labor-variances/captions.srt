@@ -623,33 +623,24 @@ labor should have cost.
 It leaves out both strips.
 
 141
-00:08:50,272 --> 00:08:54,037
+00:08:50,264 --> 00:08:54,029
 So the next time somebody
 shows you a variance of zero,
 
 142
-00:08:54,037 --> 00:08:56,912
+00:08:54,029 --> 00:08:56,954
 draw the rectangle before you go home.
 
 143
-00:08:56,912 --> 00:08:59,621
-The full chapter is free on cpabear.com,
-
-144
-00:08:59,621 --> 00:09:04,552
-along with practice questions and a
-simulation about a change of supplier.
-
-145
-00:09:04,552 --> 00:09:07,661
+00:08:56,954 --> 00:09:00,064
 In the next video, we'll
 do the same for overhead,
 
-146
-00:09:07,661 --> 00:09:12,192
+144
+00:09:00,064 --> 00:09:04,594
 and we'll meet a variance that has
 nothing to do with what anybody spent.
 
-147
-00:09:12,192 --> 00:09:13,185
+145
+00:09:04,594 --> 00:09:05,588
 See you there.

@@ -350,4 +350,4 @@ So, here's how you get to a number. [r1] A mistake is material if it would chang
 
 ## Where to go next (outro)
 
-Grizzly's number is $200,000. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you set materiality for several clients. [next] In the next video, three mistakes of $80,000 get past us, and we'll see why nobody tests with the full $200,000. [date] See you there.
+[links] Grizzly's number is $200,000. [next] In the next video, three mistakes of $80,000 get past us, and we'll see why nobody tests with the full $200,000. [date] See you there.

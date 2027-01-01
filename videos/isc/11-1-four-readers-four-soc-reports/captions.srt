@@ -636,28 +636,20 @@ It's the SOC 3.
 That's the one for the public.
 
 143
-00:06:38,597 --> 00:06:41,557
+00:06:38,598 --> 00:06:41,558
 So before you pick a report,
 ask who's going to open it.
 
 144
-00:06:41,557 --> 00:06:44,027
-The full chapter is free on cpabear.com,
-
-145
-00:06:44,027 --> 00:06:46,897
-with practice questions and a simulation.
-
-146
-00:06:47,237 --> 00:06:50,986
+00:06:41,723 --> 00:06:45,471
 In the next video, we'll take three
 promises that Polar makes to its
 
-147
-00:06:50,986 --> 00:06:54,897
+145
+00:06:45,471 --> 00:06:49,383
 customers, and see which criteria
 each one brings into its SOC 2.
 
-148
-00:06:54,897 --> 00:06:55,717
+146
+00:06:49,383 --> 00:06:50,203
 See you there.

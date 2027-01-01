@@ -334,4 +334,4 @@ Here are the steps. [r1] First, work out what the gift counts for. [r1b] It's th
 
 ## Where to go next (outro)
 
-So draw the two lines, and look at where the gift ends. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, one corporation gets a dividend from another, and we'll see the deduction that keeps the same profit from being taxed again and again. [date] See you there.
+[links] So draw the two lines, and look at where the gift ends. [next] In the next video, one corporation gets a dividend from another, and we'll see the deduction that keeps the same profit from being taxed again and again. [date] See you there.

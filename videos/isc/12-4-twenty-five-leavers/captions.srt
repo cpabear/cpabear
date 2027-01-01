@@ -608,34 +608,24 @@ And what would you do next?
 Get every reset that office did.
 
 139
-00:06:00,854 --> 00:06:04,294
+00:06:00,854 --> 00:06:04,307
 So before you count failures,
 look at when they happened.
 
 140
-00:06:04,294 --> 00:06:08,360
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-141
-00:06:08,360 --> 00:06:12,434
-and a simulation where you test
-who got access, and who lost it.
-
-142
-00:06:12,434 --> 00:06:14,730
+00:06:04,307 --> 00:06:06,603
 In the next video, 25
 customers leave Polar,
 
-143
-00:06:14,730 --> 00:06:17,254
+141
+00:06:06,603 --> 00:06:09,127
 and their data is
 supposed to go with them.
 
-144
-00:06:17,254 --> 00:06:18,414
+142
+00:06:09,127 --> 00:06:10,287
 We'll look for it anyway.
 
-145
-00:06:18,414 --> 00:06:19,214
+143
+00:06:10,287 --> 00:06:11,087
 See you there.

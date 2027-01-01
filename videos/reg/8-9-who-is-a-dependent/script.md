@@ -321,4 +321,4 @@ So always start with the child's tests. [r1] A child is [k1] under 19, or a full
 
 ## Where to go next (outro)
 
-So take each person, test them as a child, and then as a relative. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with six new clients, where you find each one's filing status and dependents. [next] Now we know who's on the return. In the next video, we'll start on the numbers, and go from gross income down to adjusted gross income. [date] See you there.
+[links] So take each person, test them as a child, and then as a relative. [next] Now we know who's on the return. In the next video, we'll start on the numbers, and go from gross income down to adjusted gross income. [date] See you there.

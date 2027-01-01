@@ -308,4 +308,4 @@ Here is the whole exit map on one screen. [r1] Voluntary revocation [r1b] requir
 
 ## Where to go next (outro)
 
-That's leaving S corporation status, splitting the year, and using the transition window before it closes. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on S corporation planning. [next] Next up, we move into property transactions, starting with boot and mortgages in a like-kind exchange. [date] See you there.
+[links] That's leaving S corporation status, splitting the year, and using the transition window before it closes. [next] Next up, we move into property transactions, starting with boot and mortgages in a like-kind exchange. [date] See you there.

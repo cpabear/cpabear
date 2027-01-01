@@ -321,4 +321,4 @@ Let's review [ti1] all four holes on one screen. [z1] For a gap period, remember
 
 ## Where to go next (outro)
 
-A clean cover page never replaces reading what a SOC 1 report leaves out. [links] The full SOC Reports chapter, practice questions, and simulation are free on cpabear.com. [next] In the next video, we start the audit evidence unit and ask a question every audit turns on: which evidence would you trust? [date] See you there.
+[links] A clean cover page never replaces reading what a SOC 1 report leaves out. [next] In the next video, we start the audit evidence unit and ask a question every audit turns on: which evidence would you trust? [date] See you there.

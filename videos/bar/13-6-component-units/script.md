@@ -214,4 +214,4 @@ Start with the housing authority. [x1] It serves the public and pays its own bon
 
 ## Next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll take one county from its fund balances to its net position, one adjustment at a time. [date] See you there.
+[links] [next] In the next video, we'll take one county from its fund balances to its net position, one adjustment at a time. [date] See you there.

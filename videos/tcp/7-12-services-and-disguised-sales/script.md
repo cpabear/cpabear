@@ -287,4 +287,4 @@ Here it is on one screen. [r1] A capital interest for services is ordinary incom
 
 ## Where to go next (outro)
 
-That is how partnership law handles services and disguised sales. [links] The full Partnerships chapter, practice questions, and a simulation are free on cpabear.com. [next] In the next video, we see how a partnership chooses its required tax year, and what actually ends a partnership today. [date] See you there.
+[links] That is how partnership law handles services and disguised sales. [next] In the next video, we see how a partnership chooses its required tax year, and what actually ends a partnership today. [date] See you there.

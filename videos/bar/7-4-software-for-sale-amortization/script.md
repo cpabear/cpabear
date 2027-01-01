@@ -226,4 +226,4 @@ answers
 
 ## Where to go next (outro)
 
-So with software for sale, prove it, take the bigger number, and then test it. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] We called a lot of things research and development today. In the next video, we'll put a laboratory on one side and a factory on the other, and decide what really belongs there. [date] See you soon.
+[links] So with software for sale, prove it, take the bigger number, and then test it. [next] We called a lot of things research and development today. In the next video, we'll put a laboratory on one side and a factory on the other, and decide what really belongs there. [date] See you soon.

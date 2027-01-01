@@ -171,4 +171,4 @@ answers
 
 ## Where to go next (outro)
 
-So it isn't only how much you have. It's which dollar goes where. [links] The full chapter is free on cpabear.com, along with more practice questions, and a simulation with education credits and student loan interest. [next] In the next video, Milo has a will that leaves everything to Ada, and an old form that says something else. We'll see which one wins. [date] See you there.
+[links] So it isn't only how much you have. It's which dollar goes where. [next] In the next video, Milo has a will that leaves everything to Ada, and an old form that says something else. We'll see which one wins. [date] See you there.

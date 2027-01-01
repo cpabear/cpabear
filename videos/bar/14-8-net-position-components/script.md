@@ -165,4 +165,4 @@ Look for the asset. [w1] The notes paid for a lawsuit. [x1] When you lose in cou
 
 ## The end of the series (outro)
 
-And that's the last video in the BAR series. We started with one company's income statement, and we've ended with everything that a city owns and owes. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you work out all three parts for another city. [date] If there's a topic that you're still not sure about, go back to its video, and then do its questions. Good luck on the exam.
+[links] And that's the last video in the BAR series. We started with one company's income statement, and we've ended with everything that a city owns and owes. [date] If there's a topic that you're still not sure about, go back to its video, and then do its questions. Good luck on the exam.

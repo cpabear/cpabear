@@ -301,4 +301,4 @@ So when something [ti1] pulls on you, go in this order. [r1] Is there a rule? Th
 
 ## Send-off (outro)
 
-Now you know what to do when there's no rule for it. [links] For questions and a simulation on this, go to cpabear.com. [next] Next time, there are rules, and lots of them: we'll go through a firm, person by person, to see who's covered, and what they may own. [date] See you there.
+[links] Now you know what to do when there's no rule for it. [next] Next time, there are rules, and lots of them: we'll go through a firm, person by person, to see who's covered, and what they may own. [date] See you there.

@@ -720,28 +720,19 @@ whole profit ordinary.
 Only the bargain element is.
 
 162
-00:10:09,457 --> 00:10:15,054
+00:10:09,462 --> 00:10:15,065
 So for Dana, the ISO is the better
 path, as long as she can wait.
 
 163
-00:10:15,054 --> 00:10:19,854
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-164
-00:10:19,854 --> 00:10:23,134
-and a simulation on both kinds of options.
-
-165
-00:10:23,134 --> 00:10:27,652
+00:10:15,065 --> 00:10:19,583
 In the next video, Kodiak skips the
 options and just gives her the stock,
 
-166
-00:10:27,652 --> 00:10:30,574
+164
+00:10:19,583 --> 00:10:22,505
 and she has 30 days to make a bet on it.
 
-167
-00:10:30,574 --> 00:10:31,626
+165
+00:10:22,505 --> 00:10:23,557
 See you there.

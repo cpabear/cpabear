@@ -333,4 +333,4 @@ Here's the whole contract. [w1] Start at [ti1] $500,000. [w2] Take off the rebat
 
 ## Where to go next (outro)
 
-So before you use the number on an invoice, ask how much of it the company really expects to keep. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll take a price and split it between the promises, and see what happens when only some of them deserve the discount. [date] See you there.
+[links] So before you use the number on an invoice, ask how much of it the company really expects to keep. [next] In the next video, we'll take a price and split it between the promises, and see what happens when only some of them deserve the discount. [date] See you there.

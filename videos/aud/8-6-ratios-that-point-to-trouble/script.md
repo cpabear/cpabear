@@ -306,4 +306,4 @@ So a ratio shows you [ti1] where to look. [r1] You have to look [r1b] at the sta
 
 ## Send-off (outro)
 
-So when a ratio moves, ask what could have pushed it. [links] For practice questions and simulations on this, go to cpabear.com. [next] Next time, we write to somebody outside the company, and ask if a balance is real. And we make sure that nobody gets in between. [date] See you there.
+[links] So when a ratio moves, ask what could have pushed it. [next] Next time, we write to somebody outside the company, and ask if a balance is real. And we make sure that nobody gets in between. [date] See you there.

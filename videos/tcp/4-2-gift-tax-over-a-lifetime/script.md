@@ -174,4 +174,4 @@ Add up the lifetime. [a1] $12 million, [a2] and $4 million, makes $16 million. [
 
 ## Where to go next (outro)
 
-So before you tax a gift, ask what came before it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that corrects a draft Form 709. [next] So far, a gift has just been an amount. In the next video, Rosa has to choose what to give, and one property saves a lot more than another one that's worth the same. [date] See you there.
+[links] So before you tax a gift, ask what came before it. [next] So far, a gift has just been an amount. In the next video, Rosa has to choose what to give, and one property saves a lot more than another one that's worth the same. [date] See you there.

@@ -343,4 +343,4 @@ Here's the whole thing. [r1] State law creates an LLC, and [r1b] protects its me
 
 ## Where to go next (outro)
 
-When a question says LLC, it hasn't told you how the business is taxed yet. Look for the number of members, and for a form. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. [next] In the next video, we'll stay with the S corporation, and see who can be one, and how to elect it on time. [date] See you there.
+[links] When a question says LLC, it hasn't told you how the business is taxed yet. Look for the number of members, and for a form. [next] In the next video, we'll stay with the S corporation, and see who can be one, and how to elect it on time. [date] See you there.

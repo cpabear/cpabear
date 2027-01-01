@@ -165,4 +165,4 @@ answers
 
 ## Where to go next (outro)
 
-So before anybody puts it in the owner's name, look at what it's worth, and what it cost. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this. [next] In the next video, money goes back and forth between a company and its owner, and they call it a loan. We'll see when the tax law believes them, and what happens when nobody pays it back. [date] See you there.
+[links] So before anybody puts it in the owner's name, look at what it's worth, and what it cost. [next] In the next video, money goes back and forth between a company and its owner, and they call it a loan. We'll see when the tax law believes them, and what happens when nobody pays it back. [date] See you there.

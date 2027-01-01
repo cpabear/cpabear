@@ -239,4 +239,4 @@ answers
 
 ## Where to go next (outro)
 
-So don't start with the amount. Ask who got the money, and when they can use it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a spouse who isn't a citizen. [next] Rosa's taxable gifts didn't cost her any tax. In the next video, somebody gives away millions, and we'll find the point where the tax finally starts. [date] See you there.
+[links] So don't start with the amount. Ask who got the money, and when they can use it. [next] Rosa's taxable gifts didn't cost her any tax. In the next video, somebody gives away millions, and we'll find the point where the tax finally starts. [date] See you there.

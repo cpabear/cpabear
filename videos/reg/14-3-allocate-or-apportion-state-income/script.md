@@ -324,4 +324,4 @@ Here's the whole thing. [r1] Business income is [r1b] [r1c] shared among the sta
 
 ## Where to go next (outro)
 
-So before you use any formula, ask what the property was used for. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll build the formula itself, for a company that makes skis. The same company, with the same sales, can owe tax in one state on 30% of its profit, or on 50%. [date] See you there.
+[links] So before you use any formula, ask what the property was used for. [next] In the next video, we'll build the formula itself, for a company that makes skis. The same company, with the same sales, can owe tax in one state on 30% of its profit, or on 50%. [date] See you there.

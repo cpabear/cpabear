@@ -298,4 +298,4 @@ Here's all of it on one screen. [r1] The sale inside the group [r1b] comes out, 
 
 ## Where to go next (outro)
 
-So if you only remember one thing from this video, a group earns its profit when somebody outside buys, and not a day before. [links] There's a free chapter on cpabear.com, with practice questions, and a simulation where you work out the group's amounts. [next] Toys get sold in a year or two. But what if the parent sells its subsidiary a piece of land, or a truck that will run for years? That's the next video. [date] See you there.
+[links] So if you only remember one thing from this video, a group earns its profit when somebody outside buys, and not a day before. [next] Toys get sold in a year or two. But what if the parent sells its subsidiary a piece of land, or a truck that will run for years? That's the next video. [date] See you there.

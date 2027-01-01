@@ -360,4 +360,4 @@ Here it is on one screen: bring every payment [ti1] back to today. [r1] For one 
 
 ## Where to go next (outro)
 
-So the next time somebody promises you money later, ask what it's worth today. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll put present value to work on notes payable, starting with a truck that seems to come with no interest. [date] See you there.
+[links] So the next time somebody promises you money later, ask what it's worth today. [next] In the next video, we'll put present value to work on notes payable, starting with a truck that seems to come with no interest. [date] See you there.

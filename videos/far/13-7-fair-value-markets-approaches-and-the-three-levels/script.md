@@ -340,4 +340,4 @@ Here it is on one screen. [r1] Fair value is the price to sell, in an [r1b] orde
 
 ## Where to go next (outro)
 
-So fair value isn't what you paid, and it isn't what you think. It's what the market would pay you, in an orderly sale, today. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you pick the market, and name the level. [next] In the next video, the same thing sells for two prices in two markets, and we'll see which one counts. [date] See you there.
+[links] So fair value isn't what you paid, and it isn't what you think. It's what the market would pay you, in an orderly sale, today. [next] In the next video, the same thing sells for two prices in two markets, and we'll see which one counts. [date] See you there.

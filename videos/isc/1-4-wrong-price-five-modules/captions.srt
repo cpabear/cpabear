@@ -556,38 +556,29 @@ Looking at something is a lot
 less dangerous than changing it.
 
 124
-00:05:58,441 --> 00:06:01,628
+00:05:58,469 --> 00:06:01,655
 So when a number's wrong in one of
 these systems, ask where it came in,
 
 125
-00:06:01,628 --> 00:06:03,621
+00:06:01,655 --> 00:06:03,649
 and then follow it all the way down.
 
 126
-00:06:03,781 --> 00:06:06,108
-The full chapter is free on cpabear.com,
-
-127
-00:06:06,108 --> 00:06:09,061
-along with practice
-questions on all of this.
-
-128
-00:06:09,161 --> 00:06:12,061
+00:06:03,769 --> 00:06:06,669
 In the next video, the order
 doesn't come from a clerk at all.
 
-129
-00:06:12,061 --> 00:06:14,044
+127
+00:06:06,669 --> 00:06:08,652
 It comes straight from
 the customer's computer,
 
-130
-00:06:14,044 --> 00:06:16,781
+128
+00:06:08,652 --> 00:06:11,389
 and we'll see what has to be
 checked when there's no paper.
 
-131
-00:06:16,781 --> 00:06:17,641
+129
+00:06:11,389 --> 00:06:12,249
 See you there.

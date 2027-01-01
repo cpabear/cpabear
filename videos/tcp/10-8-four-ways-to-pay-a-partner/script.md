@@ -202,4 +202,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time that somebody says "just write her a check," ask which kind. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where a partner compares fixed pay with a bigger share. [next] In the next video, Ravi trades one building for another. He gets $50,000 of cash, and he's taxed on a gain of $200,000. The rest of it is hiding in the mortgages. [date] See you there.
+[links] So the next time that somebody says "just write her a check," ask which kind. [next] In the next video, Ravi trades one building for another. He gets $50,000 of cash, and he's taxed on a gain of $200,000. The rest of it is hiding in the mortgages. [date] See you there.
