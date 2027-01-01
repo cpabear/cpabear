@@ -116,7 +116,16 @@ A `SELECT` query reads the table and builds a separate result: here, 40 rows, so
 
 <Picture name="keyboard" />
 
-The shortest useful query has two parts, and it reads almost like English: show me everything from the Customers table. `SELECT` says which columns you want, and the star means all of them. `FROM` says which table to read. Press Run to see the answer, which is the whole table.
+The shortest useful query has two parts, and it reads almost like English: show me everything from the Customers table. `SELECT` says which columns you want, and the star means all of them. `FROM` says which table to read.
+
+```breakdown
+SELECT
+* | every column
+FROM
+Customers | the table to read
+```
+
+Press Run to see the answer, which is the whole table.
 
 ```sql db=bear-sales
 SELECT * FROM Customers
@@ -169,7 +178,16 @@ How many rows and how many columns does the result have, respectively?
 
 ### Keeping Some of the Rows {/* #keeping-some-of-the-rows */}
 
-`WHERE` adds a test. The database puts the test to each row, one at a time, and keeps only the rows that pass:
+`WHERE` adds a test. The database puts the test to each row, one at a time, and keeps only the rows that pass.
+
+```breakdown
+WHERE
+State | the column to test
+= | how to compare
+'IL' | the value to look for
+```
+
+This query keeps the customers in Illinois:
 
 ```sql db=bear-sales
 SELECT CustomerName, State
@@ -296,7 +314,15 @@ Text goes in single quotes, and the names of columns do not. The text also has t
 
 ### Putting the Rows in Order {/* #putting-the-rows-in-order */}
 
-A table has no order of its own. Unless a query asks for one, the rows may come back in any order. `ORDER BY` goes last and sorts the result:
+A table has no order of its own. Unless a query asks for one, the rows may come back in any order. `ORDER BY` goes last and sorts the result.
+
+```breakdown
+ORDER BY
+Amount | the column to sort by
+DESC | the largest first
+```
+
+Here are the open invoices, from the largest to the smallest:
 
 ```sql db=bear-sales
 SELECT InvoiceID, Amount
@@ -314,11 +340,17 @@ ORDER BY Amount DESC
 | 5008 | 6000 |
 | 5007 | 4000 |
 
-`DESC` is short for descending, the largest first. Take it out and run the query again, and the smallest comes first.
+`DESC` is short for descending. Take it out and run the query again, and the smallest comes first.
 
 ### Counting and Adding Up {/* #counting-and-adding-up */}
 
-So far, each row of a result has been a row of the table. A query can also turn many rows into one answer. `COUNT(*)` counts the rows, and `SUM(Amount)` adds up a column:
+So far, each row of a result has been a row of the table. A query can also turn many rows into one answer. `COUNT(*)` counts the rows, and `SUM(Amount)` adds up a column. `AS` names the answer, which would have no good name otherwise:
+
+```breakdown
+SUM(Amount) | the answer to work out
+AS
+Total | the name to show over it
+```
 
 ```sql db=bear-sales
 SELECT COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
@@ -330,7 +362,7 @@ WHERE Status = 'Open'
 |---:|---:|
 | 6 | 110000 |
 
-Bear Co. has six open invoices for \$110,000. `AS` gives a column of the result a name. `WHERE` does its work first, so only the open invoices are counted. Delete that line, and the same query covers the whole table: 8 invoices for \$131,500.
+Bear Co. has six open invoices for \$110,000. `WHERE` does its work first, so only the open invoices are counted. Delete that line, and the same query covers the whole table: 8 invoices for \$131,500.
 
 What if you want the count and the total for each status? `GROUP BY` sorts the rows into piles, one for each different value, and gives back one row for each pile:
 
@@ -880,7 +912,17 @@ The auditor wants entries that are not AP and not AR. By De Morgan's law, `NOT (
 
 `CustomerName LIKE 'P%'` returns Polar Inc. and Panda Industries, the names that begin with P. `CustomerName LIKE '%Inc.'` returns Polar Inc. and Grizzly Inc., the names that end in "Inc.". `AccountCode LIKE '4_0'` would match 400, 410, and 4X0, but not 4000. Whether `LIKE` treats capital and small letters as the same depends on the database's settings, so a pattern test on names should not assume it.
 
-Date ranges deserve special care. This query asks for December 2026 invoices:
+Date ranges deserve special care, because `BETWEEN` keeps both of its ends:
+
+```breakdown
+InvoiceDate | the column to test
+BETWEEN
+'2026-12-01' | the first value to keep
+AND
+'2026-12-31' | the last value to keep
+```
+
+This query asks for December 2026 invoices:
 
 ```sql db=bear-sales
 SELECT InvoiceID, InvoiceDate, Amount
@@ -1089,7 +1131,17 @@ What total does the query return?
 
 NULL also spreads through arithmetic. Any calculation that includes a NULL returns NULL: if Sun Bear Sporting's credit limit is unknown, then so is `CreditLimit - 18000`, and so is `CreditLimit * 1.10`. A query that lists each customer's limit after a planned 10% increase shows NULL for Sun Bear Sporting, with no error, and any later test on the new limit drops the row. Aggregate functions behave differently: `SUM(CreditLimit)` skips the NULL and adds the other four limits, but `CreditLimit + 5000` on Sun Bear's row has no value to add to.
 
-The function **`COALESCE`** replaces a NULL with a value you choose. It returns the first of its arguments that is not NULL, so `COALESCE(CreditLimit, 0)` returns the limit where there is one and 0 where there is not. (SQL Server also offers `ISNULL`, and Oracle `NVL`, for the same job.) That makes a NULL row behave like a known value, which helps or hurts depending on the objective. In a credit review, `WHERE COALESCE(CreditLimit, 0) < 25000` returns Kodiak Partners and Sun Bear Sporting, treating a customer with no limit on file as a customer approved for no credit, which is what the review needs. In a summary, though, `AVG(COALESCE(CreditLimit, 0))` returns \$32,000, the \$160,000 of limits divided by all 5 customers, which mixes a limit nobody set into the average. Replace a NULL only when the replacement means what the procedure needs, and say in the workpapers what was replaced.
+The function **`COALESCE`** replaces a NULL with a value you choose. It returns the first of its arguments that is not NULL, so `COALESCE(CreditLimit, 0)` returns the limit where there is one and 0 where there is not. (SQL Server also offers `ISNULL`, and Oracle `NVL`, for the same job.)
+
+```breakdown
+COALESCE(
+CreditLimit | the value to use
+,
+0 | or this, if it is NULL
+)
+```
+
+That makes a NULL row behave like a known value, which helps or hurts depending on the objective. In a credit review, `WHERE COALESCE(CreditLimit, 0) < 25000` returns Kodiak Partners and Sun Bear Sporting, treating a customer with no limit on file as a customer approved for no credit, which is what the review needs. In a summary, though, `AVG(COALESCE(CreditLimit, 0))` returns \$32,000, the \$160,000 of limits divided by all 5 customers, which mixes a limit nobody set into the average. Replace a NULL only when the replacement means what the procedure needs, and say in the workpapers what was replaced.
 
 <MultipleChoice id="MCQ-ISC-00233">
 
@@ -1366,6 +1418,12 @@ GROUP BY CustomerID
 
 The two filters are often used together, and the difference between them changes the answer:
 
+```breakdown
+WHERE Status = 'Open' | which invoices to add up
+GROUP BY CustomerID | a total for each customer
+HAVING SUM(Amount) > 20000 | which totals to keep
+```
+
 ```sql db=bear-sales
 SELECT CustomerID, COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
 FROM Invoices
@@ -1563,6 +1621,17 @@ What does the result show for the claims with no approver?
 <Picture name="aging-piles" />
 
 Many audit summaries sort rows into categories that no column holds: invoices by size, receivables by age. The **`CASE`** expression builds the category row by row. It tests its `WHEN` conditions in the order written, returns the result of the **first** one that is true, and ignores the rest. If none is true, it returns the `ELSE` value, or NULL when there is no `ELSE`.
+
+```breakdown
+CASE
+WHEN
+Amount >= 20000 | the test for a row
+THEN
+'Large' | the answer if it passes
+ELSE
+'Small' | the answer if none does
+END
+```
 
 ```sql db=bear-sales
 SELECT CASE WHEN Amount >= 20000 THEN 'Large'

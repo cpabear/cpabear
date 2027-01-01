@@ -105,7 +105,16 @@ svg h=272 w=760
 <text class="ax" x="480" y="238">Panda Industries</text>
 ```
 
-A query does the same for every row at once:
+A query does the same for every row at once. `JOIN` names the second table, and `ON` says what its rows have to match:
+
+```breakdown
+FROM
+Invoices | the first table
+JOIN
+Customers | the table to add
+ON
+Invoices.CustomerID = Customers.CustomerID | how a row finds its match
+```
 
 ```sql db=bear-sales
 SELECT Invoices.InvoiceID, Customers.CustomerName, Invoices.Amount
@@ -150,7 +159,15 @@ The `ON` condition says which rows belong together: a foreign key in one table e
 
 ### Inner Joins {/* #inner-joins */}
 
-The join above is an **inner join** (written `INNER JOIN` or just `JOIN`), which returns only rows that have a match in **both** tables. This query lists open invoices with customer names, with the short aliases that most queries use:
+The join above is an **inner join** (written `INNER JOIN` or just `JOIN`), which returns only rows that have a match in **both** tables. Most queries give each table a short alias, which saves writing its whole name before every column:
+
+```breakdown
+Invoices | the table
+AS
+i | its name in this query
+```
+
+This query lists open invoices with customer names:
 
 ```sql db=bear-sales
 SELECT i.InvoiceID, c.CustomerName, i.Amount
@@ -332,6 +349,14 @@ The `FROM` clause lists both tables, but no condition links an invoice to its cu
 A **left join** (`LEFT JOIN`, also called a left outer join) returns **every** row from the first (left) table, matched where possible, with NULLs where the second table has no match. Changing the join type in the query above returns all six open invoices, with invoice 5007 showing a NULL customer name.
 
 A left join followed by a test for NULL is the standard way to find unmatched records, one of the most useful queries in auditing:
+
+```breakdown
+FROM Invoices AS i | keeps every invoice
+LEFT JOIN Customers AS c | adds its customer, or NULL
+
+ON i.CustomerID = c.CustomerID | how they match
+WHERE c.CustomerID IS NULL | keeps the ones that found none
+```
 
 ```sql db=bear-sales
 -- Invoices whose customer does not exist
@@ -553,7 +578,16 @@ The right join keeps every row of Customers, the table on its right, and matches
 
 ### Subqueries {/* #subqueries */}
 
-A **subquery** is a query inside another query, usually in the `WHERE` clause. This one returns invoices billed to Illinois customers (5001, 5003, and 5006):
+A **subquery** is a query inside another query, usually in the `WHERE` clause. The database runs the one in parentheses first and gives its answer to the other:
+
+```breakdown
+WHERE CustomerID IN | needs a list
+(
+SELECT CustomerID FROM Customers WHERE State = 'IL' | makes the list
+)
+```
+
+This one returns invoices billed to Illinois customers (5001, 5003, and 5006):
 
 ```sql db=bear-sales
 SELECT InvoiceID, Amount
@@ -703,6 +737,14 @@ The subquery runs on its own and returns the average of every claim in the table
 #### EXISTS and NOT EXISTS {/* #exists-and-not-exists */}
 
 `EXISTS` asks a yes-or-no question about each row of the outer query: does the subquery find at least one row? The subquery usually refers to the outer row, so in effect it runs once for each:
+
+```breakdown
+WHERE NOT EXISTS | true if it finds no row
+(
+SELECT 1 FROM Invoices AS i
+WHERE i.CustomerID = c.CustomerID | for this customer
+)
+```
 
 ```sql db=bear-sales
 -- Customers with no invoices
@@ -874,6 +916,26 @@ Text fields are where data from different people and systems disagrees: extra sp
 | `LEFT()`, `RIGHT()` | Take characters from one end | `LEFT('40100', 1)` | 4 |
 | `CONCAT()` | Join strings together | `CONCAT('CA', '-', 103)` | CA-103 |
 | `REPLACE()` | Replace every occurrence of some text | `REPLACE('12-3456789', '-', '')` | 123456789 |
+
+What goes between the parentheses is always in the same order:
+
+```breakdown
+SUBSTRING(
+'Panda Industries' | the text to take from
+,
+1 | the character to start at
+,
+5 | how many to take
+)
+
+REPLACE(
+'12-3456789' | the text to change
+,
+'-' | what to look for
+,
+'' | what to put in its place
+)
+```
 
 String functions most often appear in a join condition or a `WHERE` clause, where they decide whether a match is found. Consider a common fraud test: matching Bear Co.'s vendor addresses to its employee addresses, which can reveal an employee billing the company through a fictitious vendor.
 
@@ -1058,6 +1120,15 @@ Which `WHERE` clause returns entries 901 through 904 and no others?
 | **Data control (DCL)** | `GRANT`, `REVOKE` | Give or remove access rights | Logical access and segregation of duties |
 
 `UPDATE` and `DELETE` act on every row their `WHERE` clause selects, so the `WHERE` clause is the whole control:
+
+```breakdown
+UPDATE
+Customers | the table to change
+SET
+CreditLimit = 75000 | the new value
+WHERE
+CustomerID = 102 | which rows to change
+```
 
 ```sql db=bear-sales
 UPDATE Customers SET CreditLimit = 75000 WHERE CustomerID = 102;  -- changes Grizzly Inc. only

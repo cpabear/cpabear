@@ -171,6 +171,13 @@ A numeric type stores a number's value, and a leading zero adds nothing to the v
 
 A **view** is a saved query that users and programs can read as though it were a table. It stores no data of its own. Each time someone reads it, the database runs the query against the tables underneath, the **base tables**, so a view always shows their current contents. Bear Co. could define a view of its open receivables:
 
+```breakdown
+CREATE VIEW
+OpenInvoices | the name people read it by
+AS
+SELECT ... FROM Invoices WHERE Status = 'Open' | the query it runs each time
+```
+
 ```sql db=bear-sales
 CREATE VIEW OpenInvoices AS
 SELECT InvoiceID, CustomerID, InvoiceDate, Amount
@@ -957,6 +964,18 @@ Each rule becomes one or more constraints in the table definitions, with `UNIQUE
 | `CHECK` | Domain integrity | A negative invoice amount, or a status typed as "Pd" |
 | `UNIQUE` | Uniqueness of an alternate key | The same vendor set up twice, so one invoice can be paid to each record |
 | Data type | Domain integrity | Amounts stored as text that sort wrongly; dates that cannot be compared |
+
+In a schema, a field's rules follow its name and its data type. This is how Invoices declares its CustomerID:
+
+```breakdown
+CustomerID | the field
+INTEGER | its data type
+NOT NULL | never empty
+REFERENCES Customers (CustomerID) | always a customer on file
+
+ON DELETE RESTRICT | a customer with invoices cannot be deleted
+ON UPDATE CASCADE | a new customer number reaches the invoices
+```
 
 Here is the sample database with every rule written in. It is a fuller version of the Invoices definition in [SQL Joins and Query Review](./sql-joins-and-query-review.md#commands-that-change-data-or-structure), and it runs as shown in SQLite:
 
