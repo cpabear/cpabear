@@ -162,26 +162,6 @@ image tax-return 1:1 w=380
 
 So there are three questions here. [r1] First, is it really a loan? Think about what a bank would ask for. If it fails that, treat it as stock. [r2] Second, is anybody paying enough interest? If they aren't, act as if it was paid, and follow it in both directions. [r3] And third, did it go bad? For a person, that's almost always a short-term capital loss, and only when all of it is gone.
 
-## One from the book (question)
-
-Here's one from the chapter. Dana puts money into Bear Co., and calls it a loan. You want the one fact that helps her. [stop] Stop the video here, and pick one. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which fact would a bank like?
-[left 64]
-answers
-- @x1 Bear Co. repays the advance only when its earnings permit ;; An owner waits for profits, and a bank doesn't
-- @x2 Dana's advances are fourteen times Bear Co.'s total equity ;; Too much debt for the money behind it
-- @x3 Dana lets interest and principal go unpaid without protest ;; A bank would protest
-- @ok The advance is due on a fixed date and bears a market rate ;; The first things that a bank would ask for
-[right]
-image refund-check 1:1 w=380
-```
-
-Ask what a bank would say to each one. [x1] If you only get paid when there are profits, you're an owner. A bank wants its money either way. [x2] Fourteen dollars of debt for every dollar of equity is far too thin. [x3] And if nobody complains when the payments stop, nobody was really lending. So all three of those point to stock. [ok] A fixed date and a market rate are what a real lender would ask for first, and that's the one that helps Dana. If she loses this, Bear's interest payments turn into dividends, and it can't deduct them.
-
 ## Where to go next (outro)
 
 [links] So if you lend money to your own company, do it the way a stranger would. [next] In the next video, a company doesn't fail, but its owner is ready to stop. We'll close it down, and tax the same gain twice. [date] Tell a friend what you learned today.

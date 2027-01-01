@@ -3,7 +3,6 @@ number: 12.5
 title: Deleted on the screen, // alive on the backup
 subtitle: Two promises to forget a customer
 bear: member
-question: MCQ-ISC-01206
 links: SOC 2 Control Cases: the chapter, a simulation on confidentiality and privacy, and practice questions
 ---
 
@@ -137,30 +136,6 @@ image tracker 1:1 w=350
 ```
 
 So that's four customers whose data was still there, and three different answers. [r1] Two had a legal hold, and you saw the notices, so the control worked. [r2] One got skipped, once, and that's an operating deviation. [r3] And at Panda, the script was never going to reach the backups, so that's a design deficiency. It looks the same on the screen every time. You have to ask why it's there.
-
-## One from the book (question)
-
-Here's one from the book. It's Grizzly this time, with another promise, and other backups. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Count back from the promise
-[left 50]
-table
-- @a1 Everything gone by | Day 75
-- @a2 Last backup kept for | 30 days
-- (total) @a3 Run the script by | Day 45
-small @a4 One key for all 1,400 customers, so nobody can destroy it for one of them.
-[right]
-answers
-- @x1 30 days ;; How long a backup is kept
-- @ok 45 days
-- @x3 75 days ;; In time for the live system only
-- @x4 105 days ;; Added the 30, instead of counting back
-```
-
-Start at the end. [a1] Everything has to be gone by day 75, and that includes the backups. [a2] The last backup that has the customer in it is kept for 30 days after the script runs. [a3] So count back 30 days, and you get [ok] day 45. [x1] What about 30? That's how long a backup is kept, and not a deadline. [x3] If you wait for day 75, the live system's clean in time, but the backups go on until day 105. [x4] And 105 adds the 30 days, when you have to take them off. [a4] Why can't Grizzly just destroy the key? Because there's one key for all 1,400 customers, and the other 1,399 still need it.
 
 ## Where to go next (outro)
 

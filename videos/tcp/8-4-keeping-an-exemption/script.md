@@ -162,26 +162,6 @@ recap
 
 So here's all of it. [h1] There are two tests, [h1b] one for the papers, and one for what it really does. [h2] Apply within 27 months, [h2b] and it counts from the first day. [h3] To be a public charity, it usually needs one-third from the public, [h3b] and one person only counts up to 2%. [h4] For campaigns and for insiders, [h4b] no amount is allowed. [h5] Miss the return three years in a row, [h5b] and it's gone. [h6] And if an insider is overpaid, [h6b] the tax is on the insider.
 
-## One from the book (question)
-
-Here's one from the chapter. A public charity might do four different things. Three are allowed, and the other one can take away its exemption, even if it only happens once. For each of them, ask how much is allowed. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one has no safe amount?
-[left 64]
-answers
-- @ok Publishing a statement that endorses a candidate ;; Any part in a campaign is too much
-- @x1 Lobbying for a state literacy bill with 2% of its budget ;; A small part is allowed
-- @x2 Selling advertising in its monthly magazine ;; Taxed, but it keeps the exemption
-- @x3 Paying its director what similar charities pay ;; That is fair pay for the work
-[right]
-image museum-cafe 1:1 w=380
-```
-
-It's the endorsement. [ok] That's taking part in a campaign, and one statement is enough. [x1] The bill is lobbying, and it's only 2% of the budget. That isn't a substantial part, so it's fine. [x2] Selling ads is a business, and the charity will probably pay tax on it. But it's a side business, so it keeps its exemption. [x3] And there's nothing wrong with paying a director. It's only a problem when it's more than the job is worth.
-
 ## Where to go next (outro)
 
 [links] So if somebody asks what an organization can get away with, start with how much is allowed. For a couple of things, it's none. [next] In the next video, the museum starts to make money in other ways, like a gift shop, and a parking lot. When does a charity pay tax like a business? [date] Think it over until then.

@@ -155,30 +155,6 @@ image bond 1:1 w=360
 
 So here's the routine. [r1] Get the rate, [r1b] and add the 3.8% if they owe it. [r2] To see what a taxable bond leaves, [r2b] multiply. [r3] To turn a tax-free yield into a taxable one, [r3b] divide. [r4] And if there's a state in the question, [r4b] look at who issued the bond.
 
-## One from the book (question)
-
-Try this one from the chapter. Morgan's a lot like Milo, with a different bracket and two other bonds. The question wants one yield turned into the other kind. Before you start, decide which rate to use, and whether to multiply or divide. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Divide by what Morgan gets to keep
-[left 56]
-table Morgan's interest | Rate
-- @a Income tax | 35.0%
-- @b Net investment income tax | 3.8%
-- (total) @c Combined | 38.8%
-eq 4% ÷ (1 - 0.388) | @e **= 6.54%**
-[right]
-answers
-- @x1 5.55% ;; Multiplies
-- @x2 6.15% ;; Leaves out the 3.8%
-- @ok 6.54%
-- @x3 10.31% ;; Divides by the tax rate
-```
-
-[a] The bracket is 35%, [b] and Morgan owes the 3.8%, [c] so it's 38.8% on taxable interest. That leaves 61.2%. [e] Divide the 4% by that, and [ok] you get 6.54%. The corporate bond pays only 6%, so Morgan should take the city's. [x1] 5.55% comes from multiplying. [x2] 6.15% forgets the net investment income tax. [x3] And 10.31% divides by the tax rate itself, not by what's left after it.
-
 ## Where to go next (outro)
 
 [links] So don't ask what it pays. Ask what you keep. [next] In the next video, there's a college bill to pay, and three different places to pay it from. Which dollar pays for what can be worth $2,500.

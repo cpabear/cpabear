@@ -3,7 +3,6 @@ number: 3.2
 title: Materials and labor // variances as rectangles
 subtitle: One strip for the price, and one for the quantity
 bear: scale
-question: MCQ-BAR-00139
 ---
 
 ## The labor cost exactly $900 (hook)
@@ -188,31 +187,6 @@ recap
 ```
 
 Here's how to work any of these. [r1] First, find what was allowed. [r1b] It's the units made, times the standard quantity. [r2] The strip on the side is the extra quantity, [r2b] always at the standard price. [r3] The strip on top is the extra price, [r3b] on the whole actual quantity. [r4] If a company bought more than it used, [r4b] read which one the price variance goes by. [r5] And you don't need a formula for the sign. [r5b] If it raised the cost, it's unfavorable.
-
-## One that runs backward (question)
-
-Here's one from the book, and it runs backward. You get the two variances for Kodiak's labor, and you have to find what it paid. Start with what Kodiak was allowed, and watch the signs. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# From the standard back to the payroll
-[left 56]
-table Kodiak's labor | Cost
-- @a 6,000 hours × $22 | $132,000
-- @b Efficiency variance, favorable | (4,400)
-- @c Actual hours × $22 | $127,600
-- @d Rate variance, unfavorable | 2,900
-- (total) @e Payroll | $130,500
-[right]
-answers
-- @x1 $124,700 ;; Subtracts the $2,900
-- @x2 $127,600 ;; Leaves out the rate variance
-- @ok $130,500
-- @x3 $132,000 ;; Leaves out both
-```
-
-Kodiak made 4,000 units, and each one is allowed an hour and a half. [a] So that's 6,000 hours, at $22, or $132,000. [b] The efficiency variance is favorable. The crew was faster than it had to be, so take $4,400 off. [c] That gets us to $127,600, and that's the actual hours at the standard rate. Then add the strip on top. [d] The rate variance is unfavorable, so Kodiak paid more than standard. Add $2,900, [e] and [ok] the payroll was $130,500. [x1] If you got $124,700, you took the rate variance off when you should have added it. [x2] $127,600 stops one step too early. [x3] And $132,000 is what the labor should have cost. It leaves out both strips.
 
 ## Where to go next (outro)
 

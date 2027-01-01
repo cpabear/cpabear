@@ -170,32 +170,6 @@ image section-351-control 1:1 w=360
 
 So here's the way to work these. [r1] [r1b] First, make sure it's real estate, for a business or an investment, on both sides. [r2] Net the loans. [r2b] If you paid cash, that comes off, too. [r3] If you got cash, that's boot, [r3b] no matter how much debt you took on. [r4] Then you're taxed on the boot or the gain, [r4b] whichever is smaller. [r5] And your basis [r5b] is what the new building's worth, less the gain that's still waiting.
 
-## One from the book (question)
-
-Here's one from the practice set. Two companies trade buildings, each with a mortgage, and there's no cash this time. Find the boot, and then find the gain. Don't stop after the first one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The gain is smaller than the boot
-[left 54]
-table tight Bear Co. | Amount
-- @a1 The warehouse it gets | $400,000
-- @a2 The mortgage that is gone | 300,000
-- @a3 The mortgage it takes on | (200,000)
-- @a4 Its old basis | (440,000)
-- (total) @a5 Its whole gain | $60,000
-text @a6 Boot is $100,000, so **all $60,000** is taxed
-[right]
-answers
-- @x1 $0 ;; Calls it an even trade
-- @ok $60,000
-- @x2 $100,000 ;; Taxes more than the gain
-- @x3 $260,000 ;; Skips the mortgage it takes on
-```
-
-Start with the boot. Bear gets rid of $300,000 of debt and takes on $200,000, so that's $100,000. Now the gain. [a1] Bear gets a warehouse that's worth $400,000, [a2] it gets rid of its mortgage, [a3] and it takes on the other one. That comes to $500,000. [a4] Take off its basis, [a5] and the gain is only $60,000. [a6] That's smaller than the boot, so it's all taxed. [ok] $60,000. Now the wrong answers. [x1] If you got zero, you saw that each side is worth $200,000 after its mortgage, so you called it even. It's even, but Bear still has less debt. [x2] $100,000 taxes the boot, even where there's no gain. [x3] And $260,000 leaves out the mortgage that Bear takes on.
-
 ## Where to go next (outro)
 
 [links] So the next time somebody says that no cash changed hands, ask about the loans. [next] Ravi and Elsa traded on the same day, and most exchanges don't work that way. In the next video, we'll sell one building first and find the other one later, and there'll be a clock running. [date] Have a good day.

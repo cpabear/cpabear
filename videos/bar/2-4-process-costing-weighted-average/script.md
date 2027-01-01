@@ -3,7 +3,6 @@ number: 2.4
 title: Process costing 1: // equivalent units and // the weighted average
 subtitle: What does a gallon cost when some are half done?
 bear: painting
-question: MCQ-BAR-00090
 ---
 
 ## What did a gallon cost? (hook)
@@ -144,32 +143,6 @@ recap
 ```
 
 What you just did has a name. It's a production cost report, and it always has the same five steps. [r1] Follow the gallons, [r1b] and make sure that they add up. [r2] Count the equivalent units, [r2b] once for materials, and once for conversion. [r3] Add up the costs. [r3b] For the weighted average, that's both months. [r4] Divide, [r4b] to get the cost of one unit. [r5] And then assign it, [r5b] to what's finished and to what isn't, until it matches the total.
-
-## One from the book (question)
-
-Here's one from the book, and it's about the first step. Grizzly Industries wants to know how many units it both started and completed in the same month. Read that part twice. Two of the numbers here are only there to pull you away from it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Started and completed leaves out the old units
-[left 56]
-table Assembly Department | Units
-- @a1 On hand, September 1 | 2,500
-- @a2 Started | 22,000
-- @a3 Left, September 30 | (3,500)
-- (total) @a4 Completed | 21,000
-- @a5 On hand, September 1 | (2,500)
-- (total) @a6 Started and completed | 18,500
-[right]
-answers
-- @ok 18,500
-- @x1 19,500 ;; Started, less the old units
-- @x2 21,000 ;; All the units completed
-- @x3 24,500 ;; Everything it worked on
-```
-
-Follow the units. [a1] There were 2,500 at the beginning, [a2] and Grizzly started 22,000. [a3] Take away the 3,500 that were left, [a4] and it completed 21,000. [a5] But 2,500 of those were started the month before. [a6] Take them out, [ok] and it's 18,500. And the percentages? You didn't need them. They're for the next step, the equivalent units. [x1] If you got 19,500, you took the old units away from the ones started, and forgot about the ones still in process. [x2] 21,000 is everything that was completed, old units included. [x3] And 24,500 is everything that the department worked on.
 
 ## Where to go next (outro)
 

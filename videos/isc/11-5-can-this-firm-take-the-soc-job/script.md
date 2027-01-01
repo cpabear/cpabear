@@ -3,7 +3,6 @@ number: 11.5
 title: Can this firm take the job?
 subtitle: Independence, scope, and what to plan for
 bear: scale
-question: MCQ-ISC-01127
 links: Planning and Performing SOC Engagements: the chapter, its practice questions, and a simulation
 ---
 
@@ -186,28 +185,6 @@ image tracker 1:1 w=340
 ```
 
 Try three more, with a new client. [v1] You audit the financial statements of one of its customers. [v2] Your staff run its backups every night. [v3] Or its management won't sign an assertion. Which one still lets you say yes? [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] Auditing a customer is fine. You don't have to be independent of the customers. [a2] Running the backups isn't. That's one of its controls, and your own staff do it. [a3] And without an assertion, there's no engagement, even if everything else is perfect.
-
-## One from the book (question)
-
-Here's Polar again, with four things that you might find in the firm's files. All four are trouble. You're looking for one threat by name. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Four problems, and four names
-[left 30]
-note @w1 Ask what your firm is ;; Its designer, its staff, its salesperson, or its friend
-note @w2 The customers, and the fee? ;; You don't need them
-image keys 1:1 w=260
-[right]
-answers
-- @x1 Firm staff designed the access review process the team now tests ;; Self-review
-- @ok The partner has worked closely with Polar's CFO for 11 years
-- @x2 Firm staff review Polar's security alerts each week as a control ;; Management participation
-- @x3 The firm promotes Polar Ledger to prospective customers at trade shows ;; Advocacy
-```
-
-[w1] For each one, ask what your firm is to Polar. [x1] If it designed the process, it's checking its own work, and that's self-review. [x2] If it goes over the alerts every week, it's doing Polar's job, and that's management participation. [x3] If it promotes the software, it's a salesperson, and that's advocacy. [ok] And if the partner's worked closely with the CFO for 11 years, they know each other very well. After that long, it's easy to take somebody's word for it. That's familiarity. [w2] And the 1,850 customers and the fee in the question? You don't need either of them.
 
 ## Where to go next (outro)
 

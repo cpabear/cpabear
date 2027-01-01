@@ -144,31 +144,6 @@ image globe 1:1 w=360
 
 So here's the order. [r1] The scholarship [r1b] goes to tuition, fees, and books. [r2] The next $4,000 comes from cash, [r2b] if the family's income is low enough for the credit. [r3] The 529 plan [r3b] picks up the rest, with the room and the meals. [r4] And before you finish, [r4b] make sure that nothing on the bill got used twice.
 
-## One from the book (question)
-
-Try this one from the chapter. Dana's money comes in several parts, like Felix's award letter. For each part, ask what it pays for, and whether Dana has to work for it. Then add up only what's taxed. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Dana is taxed on the room and the stipend
-[left 54]
-table Dana's money | Taxed
-- @a Tuition and fees, $12,000 | $0
-- @b Required books, $1,000 | 0
-- @c Room and board | 7,000
-- @d Teaching stipend | 5,000
-- (total) @e Gross income | $12,000
-[right]
-answers
-- @x1 $5,000 ;; Only the stipend
-- @x2 $7,000 ;; Only the room and board
-- @ok $12,000
-- @x3 $13,000 ;; Taxes the books, too
-```
-
-[a] Tuition and fees are tax-free, [b] and so are the books, because the courses require them. [c] The $7,000 for room and board is income. [d] So is the $5,000 for teaching. It doesn't help that every student has to do it. [e] [ok] That's $12,000. [x1] $5,000 only counts the stipend, [x2] and $7,000 only counts the room and board. [x3] $13,000 taxes the books, and that's the one that people get wrong when they've forgotten the list.
-
 ## Where to go next (outro)
 
 [links] So it isn't only how much you have. It's which dollar goes where. [next] In the next video, Milo has a will that leaves everything to Ada, and an old form that says something else. We'll see which one wins.

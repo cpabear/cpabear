@@ -3,7 +3,6 @@ number: 12.7
 title: Which opinion // on a SOC 2 report?
 subtitle: Three questions, and an answer to each one
 bear: jumping-for-joy
-question: MCQ-ISC-00813
 links: Reporting on SOC Engagements: the chapter, a simulation on opinions, and practice questions
 ---
 
@@ -135,28 +134,6 @@ table What went wrong | <Description | <Design | <Operation
 ```
 
 So here are all five of them. [r1] Something's missing from the description, and it changes the first opinion. [r2] A bad design changes the second one, and the third. [r3] Good controls that people skip change only the third. [r4] If they skip nearly all of them, it's adverse. [r5] And if you can't find out, you disclaim. So when somebody asks you whether they passed, ask them, "Which part?"
-
-## One from the book (question)
-
-Here's one from the chapters. Polar has a problem with {CC8.1|C C eight point one}, which is about changes, and its management has decided to admit it. Does that change your report? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# How far, and on what?
-[left 36]
-note @k1 How far does it go? ;; @k2 One criterion, so qualified
-note @k3 On what? ;; @k4 The controls themselves
-image torn-report 1:1 w=260
-[right]
-answers
-- @x1 Unmodified, on management's revised assertion, since it is now accurate ;; Admitting it doesn't fix it
-- @ok Qualified, expressed directly on the controls, not on the assertion
-- @x3 Qualified, expressed on management's revised assertion ;; Right word, wrong thing
-- @x4 Adverse, since management has acknowledged the problem ;; It's still one criterion
-```
-
-[k1] It's material, and it stays in one criterion, [k2] so the word is qualified. [x4] It isn't adverse. Management admitting it doesn't make it any bigger. [x1] And it isn't unmodified. Admitting it doesn't make it go away, either. [x3] So that leaves two that say "qualified." This one's about management's assertion. [k3] But what do you give your opinion on? [k4] On the controls themselves, even though management has changed what it says. [ok] So it's qualified, and directly on the controls.
 
 ## Where to go next (outro)
 

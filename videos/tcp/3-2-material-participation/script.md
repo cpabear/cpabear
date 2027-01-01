@@ -163,29 +163,6 @@ table tight Look at | The test
 
 Here are all seven. [r1] More than 500 hours. [r2] Nearly all of the work that anybody did, even if it wasn't much. [r3] More than 100 hours, and nobody did more. [r4] Over 100 in each of several, and over 500 in all. [r5] Any five of the last ten years. [r6] Any three, in personal services. [r7] And the last one looks at all of the facts, but you still need more than 100 hours. So first ask what counts as one activity. Then run down the list.
 
-## One from the book (question)
-
-Here's one from the chapter. There are four people, and only one of them materially participates. Watch for exactly 100, and for words like limited partner. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Ten years back, and seven of them count
-[left 44]
-table The retired owner | Years
-- @a1 Look at | 2016 to 2025
-- @a2 Worked full time | 2018 to 2024
-- (total) @a3 Needs 5 | Has 7
-[right]
-answers
-- @x1 A limited partner who works 400 hours... ;; Needs more than 500
-- @x2 An investor who spends 90 hours... ;; Reading is not work
-- @x3 An owner who works exactly 100 hours... ;; Needs more than 100
-- @ok A retired owner who worked there...
-```
-
-[ok] It's the retired owner, the one who didn't work at all this year. [a1] Go back 10 years, [a2] and find the years that he worked full time, 2018 through 2024. [a3] That's seven, and he only needs five. [x1] The limited partner has 400 hours. For him, it has to be more than 500, and he has no earlier years to count. [x2] The investor spends 90 hours on reports. That's too few, and it isn't the kind of work that counts. [x3] And the last one is close. The owner works exactly 100 hours, and it has to be more than 100. The employee worked just as much, so it isn't nearly all of the work, either.
-
 ## Where to go next (outro)
 
 [links] So before you call somebody an investor, ask what counts as one business, and look at the years behind them. [next] In the next video, we'll take somebody with three passive activities, net them against each other, and see why renting a building to your own business doesn't help. [date] Stretch your legs first.

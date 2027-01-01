@@ -185,198 +185,198 @@ But look for the vendor's bank account.
 It isn't on here.
 
 41
-00:02:07,017 --> 00:02:09,557
+00:02:07,018 --> 00:02:09,558
 For the second person,
 forget about the steps.
 
 42
-00:02:09,557 --> 00:02:13,377
+00:02:09,558 --> 00:02:13,378
 A data flow diagram shows you one
 thing, and that's where the data goes.
 
 43
-00:02:13,577 --> 00:02:17,077
+00:02:13,578 --> 00:02:17,078
 Anybody outside the process gets
 a plain box, like the vendor,
 
 44
-00:02:17,077 --> 00:02:18,497
+00:02:17,078 --> 00:02:18,498
 and the purchasing department.
 
 45
-00:02:18,497 --> 00:02:20,617
+00:02:18,498 --> 00:02:20,618
 They're called external entities.
 
 46
-00:02:20,617 --> 00:02:23,277
+00:02:20,618 --> 00:02:23,278
 The work itself is one rounded box.
 
 47
-00:02:23,477 --> 00:02:24,677
+00:02:23,478 --> 00:02:24,678
 The invoice comes in.
 
 48
-00:02:24,677 --> 00:02:26,477
+00:02:24,678 --> 00:02:26,478
 The order and the receipt come in.
 
 49
-00:02:26,477 --> 00:02:29,357
+00:02:26,478 --> 00:02:29,358
 And if something's wrong,
 an exception goes back out.
 
 50
-00:02:29,357 --> 00:02:31,717
+00:02:29,358 --> 00:02:31,718
 This one's called a context diagram.
 
 51
-00:02:31,857 --> 00:02:35,393
+00:02:31,858 --> 00:02:35,393
 The whole process is a single
 box, with the number zero,
 
 52
-00:02:35,393 --> 00:02:37,777
+00:02:35,393 --> 00:02:37,778
 so all it shows you is the edge.
 
 53
-00:02:39,389 --> 00:02:40,369
+00:02:39,390 --> 00:02:40,370
 Now open the box.
 
 54
-00:02:40,369 --> 00:02:42,109
+00:02:40,370 --> 00:02:42,110
 This one's called level 0.
 
 55
-00:02:42,109 --> 00:02:45,029
+00:02:42,110 --> 00:02:45,030
 There's a numbered process
 for each big piece of work.
 
 56
-00:02:45,329 --> 00:02:46,929
+00:02:45,330 --> 00:02:46,930
 One, record the invoice.
 
 57
-00:02:46,929 --> 00:02:48,429
+00:02:46,930 --> 00:02:48,430
 Two, match it.
 
 58
-00:02:48,429 --> 00:02:51,069
+00:02:48,430 --> 00:02:51,070
 And there's something
 new, the pairs of lines.
 
 59
-00:02:51,069 --> 00:02:54,249
+00:02:51,070 --> 00:02:54,250
 Those are data stores, the
 places where data is kept.
 
 60
-00:02:54,249 --> 00:02:56,689
+00:02:54,250 --> 00:02:56,690
 Recording an invoice
 reads the vendor master,
 
 61
-00:02:56,689 --> 00:02:59,229
+00:02:56,690 --> 00:02:59,230
 and matching one writes to open payables.
 
 62
-00:02:59,229 --> 00:03:00,989
+00:02:59,230 --> 00:03:00,990
 There's one rule to check.
 
 63
-00:03:00,989 --> 00:03:04,209
+00:03:00,990 --> 00:03:04,210
 Whatever crossed the edge before
 still has to cross it here.
 
 64
-00:03:04,209 --> 00:03:06,978
+00:03:04,210 --> 00:03:06,978
 The invoice comes in, the
 order and the receipt come in,
 
 65
-00:03:06,978 --> 00:03:08,709
+00:03:06,978 --> 00:03:08,710
 and the exception goes out.
 
 66
-00:03:08,709 --> 00:03:10,149
+00:03:08,710 --> 00:03:10,150
 That's called balancing.
 
 67
-00:03:11,699 --> 00:03:13,739
+00:03:11,700 --> 00:03:13,740
 And now you can answer the second person.
 
 68
-00:03:13,739 --> 00:03:16,257
+00:03:13,740 --> 00:03:16,257
 The vendor master is where
 Polar keeps its vendors,
 
 69
-00:03:16,257 --> 00:03:17,819
+00:03:16,257 --> 00:03:17,820
 and their bank accounts.
 
 70
-00:03:17,819 --> 00:03:19,259
+00:03:17,820 --> 00:03:19,260
 Process one reads it.
 
 71
-00:03:19,259 --> 00:03:22,619
+00:03:19,260 --> 00:03:22,620
 So whoever can change that file
 can change where the money goes.
 
 72
-00:03:22,619 --> 00:03:24,514
+00:03:22,620 --> 00:03:24,514
 The drawing won't tell you who that is,
 
 73
-00:03:24,514 --> 00:03:26,639
+00:03:24,514 --> 00:03:26,640
 but now you know to go and find out.
 
 74
-00:03:26,639 --> 00:03:28,339
+00:03:26,640 --> 00:03:28,340
 But there's no diamond on here.
 
 75
-00:03:28,339 --> 00:03:32,159
+00:03:28,340 --> 00:03:32,160
 You can't tell what happens first, or
 whether anybody approves anything.
 
 76
-00:03:32,159 --> 00:03:34,559
+00:03:32,160 --> 00:03:34,560
 A data flow diagram never shows that.
 
 77
-00:03:36,153 --> 00:03:38,648
+00:03:36,154 --> 00:03:38,649
 Every flow has to start
 or end at a process,
 
 78
-00:03:38,648 --> 00:03:42,233
+00:03:38,649 --> 00:03:42,234
 and every process needs
 something in, and something out.
 
 79
-00:03:42,233 --> 00:03:44,824
+00:03:42,234 --> 00:03:44,825
 So here are three little
 pieces of a data flow diagram,
 
 80
-00:03:44,824 --> 00:03:46,513
+00:03:44,825 --> 00:03:46,514
 and each one has a mistake.
 
 81
-00:03:46,513 --> 00:03:49,613
+00:03:46,514 --> 00:03:49,614
 In the first one, two
 flows go into process 4.
 
 82
-00:03:49,613 --> 00:03:52,613
+00:03:49,614 --> 00:03:52,614
 In the second, one comes out of process 5.
 
 83
-00:03:52,613 --> 00:03:56,053
+00:03:52,614 --> 00:03:56,054
 And in the third, the vendor's
 invoice goes to a data store.
 
 84
-00:03:56,333 --> 00:03:58,433
+00:03:56,334 --> 00:03:58,434
 Stop the video here, and work it out.
 
 85
@@ -609,87 +609,19 @@ give each department a column.
 And a data flow diagram can't.
 
 137
-00:06:27,278 --> 00:06:28,538
-Here's one from the chapter.
-
-138
-00:06:28,538 --> 00:06:31,158
-It's Polar again, but
-this time it's payroll,
-
-139
-00:06:31,158 --> 00:06:34,178
-and an IT auditor is
-about to plan some tests.
-
-140
-00:06:34,278 --> 00:06:37,478
-Read the three things that this
-auditor needs the drawing to show.
-
-141
-00:06:37,478 --> 00:06:39,478
-Stop the video here, and work it out.
-
-142
-00:06:48,303 --> 00:06:51,763
-The auditor wants to know who
-can read and change the data.
-
-143
-00:06:51,763 --> 00:06:53,923
-So the drawing has to show each process,
-
-144
-00:06:53,923 --> 00:06:57,263
-the data stores that it reads
-and writes, and who's outside.
-
-145
-00:06:57,643 --> 00:07:00,203
-That's a data flow diagram, at level 0.
-
-146
-00:07:00,343 --> 00:07:04,008
-A context diagram is the same kind
-of drawing, but payroll is one box,
-
-147
-00:07:04,008 --> 00:07:06,163
-and there aren't any stores in it.
-
-148
-00:07:06,523 --> 00:07:09,763
-A document flowchart follows
-the paper between departments.
-
-149
-00:07:09,763 --> 00:07:12,063
-It doesn't match each process to its data.
-
-150
-00:07:12,343 --> 00:07:15,343
-And BPMN shows who does what, and when.
-
-151
-00:07:15,583 --> 00:07:18,703
-This auditor will want that later,
-to see where the controls are.
-
-152
-00:07:20,297 --> 00:07:22,477
+00:06:27,267 --> 00:06:29,447
 So it was the same invoice every time.
 
-153
-00:07:22,477 --> 00:07:24,482
+138
+00:06:29,447 --> 00:06:31,452
 What changed was the question.
 
-154
-00:07:24,482 --> 00:07:27,556
+139
+00:06:31,452 --> 00:06:34,526
 In the next video, we'll put
 numbers on a process like this one,
 
-155
-00:07:27,556 --> 00:07:30,462
+140
+00:06:34,526 --> 00:06:37,432
 and find the one step that's
 holding up all the rest.

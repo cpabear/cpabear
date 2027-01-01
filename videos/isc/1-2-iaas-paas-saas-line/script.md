@@ -3,7 +3,6 @@ number: 1.2
 title: IaaS, PaaS, or SaaS: // where the line moves
 subtitle: What the cloud provider looks after, and what is still yours
 bear: balloons
-question: MCQ-ISC-00017
 links: IT Infrastructure: the chapter, its practice questions, and a simulation
 ---
 
@@ -135,30 +134,6 @@ image cloud-desk 1:1 w=360
 ```
 
 So here's how to read one of these questions. First, what did they buy? [r1] With infrastructure, you still patch the operating system. [r2] With a platform, you bring the code. [r3] With software, you sign in and use it. [r4] Whatever you buy, the data, the access, and the settings are yours. [r5] And in any cloud, the building and the hardware are theirs. Then find the layer that the question's asking about, and see which side it's on.
-
-## One from the book (question)
-
-Here's one from the chapter. Bear Co. uses accounting software as a service, and its controller is listing who does what. Three of these are Bear's. You're looking for the provider's. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one can Bear not do for itself?
-[left 44]
-table tight The duty | Whose
-- @d1 Decide who is an administrator | Bear
-- @d2 Label the sensitive data | Bear
-- @d3 Do the customer's own controls | Bear
-- @d4 (hl@d4+0.6) Report an incident | Provider
-[right]
-answers
-- @x1 Deciding which Bear employees get administrator rights ;; Access is always Bear's
-- @x2 Classifying Bear's data by its sensitivity ;; So is the data
-- @ok Notifying Bear promptly of a security incident affecting its data
-- @x3 Performing the complementary user entity controls in the provider's SOC report ;; User entity means Bear
-```
-
-It's software as a service, so the line is nearly at the top. What's left on Bear's side? [d1] Who gets administrator rights is about access. That's Bear's. [x1] It would be under any model. [d2] How sensitive the data is, only Bear knows. [x2] So that's Bear's too. [d3] The next one has a long name. Complementary user entity controls are the ones that the provider's report expects the customer to have. [x3] The user entity is Bear. [d4] And that leaves telling Bear about an incident. [ok] It happens inside the provider's systems, so the provider sees it first. Bear should make sure that the contract says how fast it has to hear.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 5.3
 title: A small drop in sales, // and a covenant breaks
 subtitle: How 10% turns into 45%
 bear: balloons
-question: MCQ-BAR-00292
 ---
 
 ## One skater in ten (hook)
@@ -175,31 +174,6 @@ recap
 ```
 
 So here's the story in five lines. [k1] Fixed costs don't fall with sales, [k1b] and that turned 10% into 30. [k2] Interest doesn't fall, either, [k2b] and that turned 30 into 45. [k3] Interest coverage uses operating income, so it only feels the first one. [k3b] Don't use total leverage there. [k4] To find the room, [k4b] multiply the interest by the minimum. [k5] And if the floor breaks, [k5b] the whole loan can become current.
-
-## One from the book (question)
-
-Here's one from the book. Panda Industries has the same kind of year that Koala had, and you're asked what's left of its interest coverage. Think about which costs move. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Panda's coverage falls to 3.00
-[left 52]
-table Panda Industries | Before | After
-- @a Contribution margin | $1,000,000 | @a2 $900,000
-- @b Fixed costs | (600,000) | @b2 (600,000)
-- (total) @c Operating income | $400,000 | @c2 $300,000
-- @d Interest | $100,000 | $100,000
-- (total) @e Interest coverage | 4.0 | @e2 3.0
-[right]
-answers
-- @x1 2.67 ;; Uses total leverage
-- @ok 3.00
-- @x2 3.60 ;; Drops income only 10%
-- @x3 4.00 ;; Before the drop
-```
-
-[a] Start with the contribution margin, $1,000,000. [b] Operating income is $400,000, so fixed costs have to be $600,000. [c] Now take away 10% of the sales. [a2] The margin falls by $100,000. [b2] The fixed costs stay. [c2] Operating income is $300,000. [d] Interest is still $100,000, [e] so coverage goes from 4 [e2] [ok] to 3. [x1] 2.67 uses total leverage. That one goes past the interest, down to earnings per share, and coverage stops before that. [x2] 3.60 lets operating income fall by only 10%, as if every cost moved with sales. [x3] And 4 is where Panda started.
 
 ## Where to go next (outro)
 

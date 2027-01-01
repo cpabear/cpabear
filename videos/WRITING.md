@@ -2,7 +2,7 @@
 
 The brief for whoever writes a script, and below it the one for whoever checks it. One writer takes a few videos, and somebody else checks them before they are voiced. [README.md](README.md) has the format and the commands.
 
-**Which videos this is for.** The project's owner chose this format in December 2026, after a pilot of three videos: FAR 2.3, AUD 12.3, and REG 5.1. REG, FAR, and AUD are written in it. The other sections still have the format before it (a made-up case first, a practice question at the end) until their turn comes. A change to the kit is still built, checked, and rendered on the pilots first.
+**Which videos this is for.** The project's owner chose this format in December 2026, after a pilot of three videos: FAR 2.3, AUD 12.3, and REG 5.1. REG, FAR, and AUD are written in it. The older scripts of the other sections still have the format before it (a made-up case first) until their turn comes. They ended with a practice question too, which came out in January 2027. A change to the kit is still built, checked, and rendered on the pilots first.
 
 # Writing
 
@@ -13,7 +13,7 @@ You write scripts for CPA Bear's video series: lessons of 9 to 11 minutes for so
 1. `videos/README.md`, from "The script" to "What the build checks": the format, and every block, mark, picture, and logo a screen can use.
 2. The models, script and sheets: `reg/5-1-employee-or-contractor-and-payroll-tax` all of it, then `far/2-3-discontinued-operations` (its stairs, charts, and tables) or `aud/12-3-going-concern` (its fork, quotes, and chart notes). `.venv/bin/python videos/tools/check.py reg/5-1-employee-or-contractor-and-payroll-tax` builds a draft and saves its sheets, `videos/build/<folder>/sheet-1.png` and on. Look at the ones that are there, and build a model again only if it has none, since others may be reading them.
 3. In `AGENTS.md`: "Characters that read as AI-written" and "Writing Style". Both hold for narration and screens.
-4. For each video: its entry in `videos/<section>/list.json`, its row in `videos/<section>/plan.md`, its real cases in `videos/<section>/cases.md`, and the script it has now, if there is one. That script was checked against the chapter, so its facts, numbers, and drawings are a good start. Its order, its opening, and its question are not.
+4. For each video: its entry in `videos/<section>/list.json`, its row in `videos/<section>/plan.md`, its real cases in `videos/<section>/cases.md`, and the script it has now, if there is one. That script was checked against the chapter, so its facts, numbers, and drawings are a good start. Its order and its opening are not.
 5. The chapter that teaches it (the `sources` give its path under `apps/web/docs/`). Read what the video teaches in full, and what is around it.
 6. The titles before and after yours, so you teach your part and leave theirs to them. The outro names the next video truly.
 

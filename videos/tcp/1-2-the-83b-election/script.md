@@ -137,29 +137,6 @@ image two-forms 1:1 w=360
 
 So here's what to keep. [r1] With no election, [r1b] she has wages when the stock vests, at whatever it's worth that day. [r2] With an 83(b) election, filed within 30 days, [r2b] she has wages now, and all the growth is capital gain. [r3] If she elects and then leaves, [r3b] she can only take a loss for what she really paid. [r4] And a unit [r4b] never gets the election.
 
-## One from the book (question)
-
-Now one from the chapter. Casey works for Polar Inc., and made the election on shares that cost $2 each. Then Casey leaves. Sort out which dollars Casey paid, and which ones Casey only reported. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only the $2,000 was Casey's own money
-[left 50]
-table Casey's 1,000 shares | Amount
-- (hl@b) @a Paid, at $2 | $2,000
-- @c Taxed with the election | 10,000
-- (total) @d Basis | $12,000
-[right]
-answers
-- @x0 $0 ;; Forgets what Casey paid
-- @ok $2,000
-- @x10 $10,000 ;; The income, not the price
-- @x12 $12,000 ;; The whole basis
-```
-
-[a] Casey paid $2,000 for the shares. [c] They were worth $12,000 that day, so the election taxed the other $10,000. [d] That makes the basis $12,000. Then Casey resigns before the shares vest, and Polar gives nothing back. [b] The only loss is the money that Casey really paid. [ok] That's $2,000, and it's a capital loss. Now the wrong answers. [x0] Zero goes too far. It's the income that can't be deducted, not the price. [x10] $10,000 is that income. It was taxed in 2026, and it doesn't come back. [x12] And $12,000 is the whole basis. That would be right for a sale, but not for shares that were given back.
-
 ## Where to go next (outro)
 
 [links] So for Dana, the election saves $3,600, as long as she stays and the stock goes up. [next] In the next video, we'll go back to her options, and find out what the alternative minimum tax does with her $40,000 bargain element.

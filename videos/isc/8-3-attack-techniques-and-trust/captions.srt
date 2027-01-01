@@ -91,20 +91,20 @@ one order, and got back 4,218.
 That customer didn't type a number.
 
 22
-00:01:01,771 --> 00:01:05,135
+00:01:01,771 --> 00:01:05,134
 They typed a command, and the shop
 passed it along to the database as if
 
 23
-00:01:05,135 --> 00:01:06,871
+00:01:05,134 --> 00:01:06,871
 it were part of the question.
 
 24
-00:01:06,991 --> 00:01:08,802
+00:01:06,991 --> 00:01:08,801
 That's called SQL injection,
 
 25
-00:01:08,802 --> 00:01:12,491
+00:01:08,801 --> 00:01:12,491
 because SQL is the language
 that the database speaks.
 
@@ -151,566 +151,491 @@ It can't change the question.
 That's called a parameterized query.
 
 36
-00:01:37,042 --> 00:01:38,602
+00:01:37,041 --> 00:01:38,601
 Here's a different place to type.
 
 37
-00:01:38,602 --> 00:01:41,262
+00:01:38,601 --> 00:01:41,261
 People can leave a review,
 and there are four of them.
 
 38
-00:01:41,262 --> 00:01:42,662
+00:01:41,261 --> 00:01:42,661
 They look fine, don't they?
 
 39
-00:01:43,848 --> 00:01:46,751
+00:01:43,849 --> 00:01:46,752
 But the third one has something
 in it that you can't see.
 
 40
-00:01:46,751 --> 00:01:49,091
+00:01:46,752 --> 00:01:49,092
 It's a small program,
 and the shop put it on
 
 41
-00:01:49,091 --> 00:01:51,111
+00:01:49,092 --> 00:01:51,112
 the page along with the words.
 
 42
-00:01:51,111 --> 00:01:54,951
+00:01:51,112 --> 00:01:54,952
 So when the next customer opens that
 page, it runs in their browser.
 
 43
-00:01:54,951 --> 00:01:58,251
+00:01:54,952 --> 00:01:58,252
 And they see a box that
 says, please sign in again.
 
 44
-00:01:58,531 --> 00:01:59,991
+00:01:58,532 --> 00:01:59,992
 It isn't from Panda.
 
 45
-00:01:59,991 --> 00:02:02,831
+00:01:59,992 --> 00:02:02,832
 But it's on Panda's page,
 so why wouldn't they?
 
 46
-00:02:03,151 --> 00:02:06,051
+00:02:03,152 --> 00:02:06,052
 This is cross-site scripting, or XSS.
 
 47
-00:02:06,051 --> 00:02:09,531
+00:02:06,052 --> 00:02:09,532
 The shop trusted the text again,
 but look at who gets hurt.
 
 48
-00:02:09,771 --> 00:02:12,771
+00:02:09,772 --> 00:02:12,772
 SQL injection goes after the database.
 
 49
-00:02:12,771 --> 00:02:14,991
+00:02:12,772 --> 00:02:14,992
 This one goes after the other customers.
 
 50
-00:02:14,991 --> 00:02:17,836
+00:02:14,992 --> 00:02:17,838
 So check what comes in, and
 when you show it to people,
 
 51
-00:02:17,836 --> 00:02:21,031
+00:02:17,838 --> 00:02:21,032
 show it as plain text, so
 that a browser never runs it.
 
 52
-00:02:22,591 --> 00:02:24,811
+00:02:22,593 --> 00:02:24,813
 You can also add a gift
 tag to your kettle.
 
 53
-00:02:24,811 --> 00:02:28,186
+00:02:24,813 --> 00:02:28,187
 The program set aside room for
 12 letters, counting the spaces,
 
 54
-00:02:28,186 --> 00:02:30,875
+00:02:28,187 --> 00:02:30,877
 and right next to that, it
 keeps notes for itself,
 
 55
-00:02:30,875 --> 00:02:32,771
+00:02:30,877 --> 00:02:32,773
 like what it should do next.
 
 56
-00:02:32,771 --> 00:02:34,451
+00:02:32,773 --> 00:02:34,453
 So let's write something nice.
 
 57
-00:02:34,451 --> 00:02:35,791
+00:02:34,453 --> 00:02:35,793
 Happy birthday, Mom.
 
 58
-00:02:35,791 --> 00:02:37,091
+00:02:35,793 --> 00:02:37,093
 The first 12 fit.
 
 59
-00:02:37,091 --> 00:02:40,931
+00:02:37,093 --> 00:02:40,933
 But nobody checked, so it keeps going,
 right over the program's notes.
 
 60
-00:02:41,759 --> 00:02:45,779
+00:02:41,760 --> 00:02:45,780
 So now the program looks up what
 to do next, and it says, ay mom.
 
 61
-00:02:45,939 --> 00:02:50,019
+00:02:45,940 --> 00:02:50,020
 That's sweet, but it isn't an
 instruction, so the program crashes.
 
 62
-00:02:50,159 --> 00:02:51,779
+00:02:50,160 --> 00:02:51,780
 That's a buffer overflow.
 
 63
-00:02:51,939 --> 00:02:54,379
+00:02:51,940 --> 00:02:54,380
 A buffer is just the
 room that you set aside.
 
 64
-00:02:54,379 --> 00:02:56,419
+00:02:54,380 --> 00:02:56,420
 The crash is the lucky version.
 
 65
-00:02:56,419 --> 00:02:58,671
+00:02:56,420 --> 00:02:58,673
 If what spills over happens
 to be instructions,
 
 66
-00:02:58,671 --> 00:03:00,459
+00:02:58,673 --> 00:03:00,460
 the program might follow them.
 
 67
-00:03:00,459 --> 00:03:02,459
+00:03:00,460 --> 00:03:02,460
 The fix sounds almost too simple.
 
 68
-00:03:02,459 --> 00:03:04,779
+00:03:02,460 --> 00:03:04,780
 Count the letters before
 you put them away.
 
 69
-00:03:06,399 --> 00:03:08,679
+00:03:06,401 --> 00:03:08,681
 Now we can go back to the five boxes.
 
 70
-00:03:08,679 --> 00:03:11,819
+00:03:08,681 --> 00:03:11,821
 When you pay with a gift card,
 the program does two things.
 
 71
-00:03:11,819 --> 00:03:14,279
+00:03:11,821 --> 00:03:14,281
 It reads the balance, to
 see if there's enough.
 
 72
-00:03:14,279 --> 00:03:15,959
+00:03:14,281 --> 00:03:15,961
 Then it saves the new one.
 
 73
-00:03:15,959 --> 00:03:17,999
+00:03:15,961 --> 00:03:18,001
 That takes a tiny part of a second.
 
 74
-00:03:18,259 --> 00:03:20,979
+00:03:18,261 --> 00:03:20,981
 So what if five orders come
 in at the same moment?
 
 75
-00:03:21,179 --> 00:03:23,539
+00:03:21,181 --> 00:03:23,541
 The first one reads $100.
 
 76
-00:03:23,539 --> 00:03:26,416
+00:03:23,541 --> 00:03:26,418
 So does the second, and the
 third, and all of them,
 
 77
-00:03:26,416 --> 00:03:28,779
+00:03:26,418 --> 00:03:28,781
 because nobody has saved anything yet.
 
 78
-00:03:28,779 --> 00:03:29,879
+00:03:28,781 --> 00:03:29,881
 They all pass.
 
 79
-00:03:30,079 --> 00:03:32,399
+00:03:30,081 --> 00:03:32,401
 And then they all save a balance of zero.
 
 80
-00:03:32,719 --> 00:03:39,239
+00:03:32,721 --> 00:03:39,241
 Panda ships $500 worth of kettles
 for a $100 card, so it's out $400.
 
 81
-00:03:39,559 --> 00:03:41,259
+00:03:39,561 --> 00:03:41,261
 This is a race condition.
 
 82
-00:03:41,259 --> 00:03:44,799
+00:03:41,261 --> 00:03:44,801
 Five orders raced through the gap
 between the check and the save.
 
 83
-00:03:46,349 --> 00:03:48,249
+00:03:46,351 --> 00:03:48,251
 Would it help to check what they typed?
 
 84
-00:03:48,429 --> 00:03:48,929
+00:03:48,431 --> 00:03:48,931
 No.
 
 85
-00:03:48,929 --> 00:03:51,929
+00:03:48,931 --> 00:03:51,931
 A real card, a real
 amount, a real address.
 
 86
-00:03:51,929 --> 00:03:53,869
+00:03:51,931 --> 00:03:53,871
 So the fix has to be somewhere else.
 
 87
-00:03:54,109 --> 00:03:56,709
+00:03:54,111 --> 00:03:56,711
 When the first order
 comes in, lock the card.
 
 88
-00:03:56,709 --> 00:03:57,989
+00:03:56,711 --> 00:03:57,991
 Everybody else waits.
 
 89
-00:03:58,169 --> 00:04:02,189
+00:03:58,171 --> 00:04:02,191
 It reads $100, and it saves
 zero, and then it lets go.
 
 90
-00:04:02,389 --> 00:04:05,629
+00:04:02,391 --> 00:04:05,631
 Now the second order reads the
 card, and there's nothing on it.
 
 91
-00:04:05,629 --> 00:04:07,349
+00:04:05,631 --> 00:04:07,351
 And it's the same for the rest.
 
 92
-00:04:07,349 --> 00:04:10,029
+00:04:07,351 --> 00:04:10,031
 The check and the save
 have become one step.
 
 93
-00:04:10,129 --> 00:04:11,298
+00:04:10,131 --> 00:04:11,300
 The exam likes this one,
 
 94
-00:04:11,298 --> 00:04:14,829
+00:04:11,300 --> 00:04:14,831
 because checking the input sounds
 like a good answer to everything.
 
 95
-00:04:14,929 --> 00:04:16,609
+00:04:14,931 --> 00:04:16,611
 Here, it finds nothing.
 
 96
-00:04:16,809 --> 00:04:20,864
+00:04:16,811 --> 00:04:20,865
 If Panda matches its gift card sales
 to the card balances at the end of
 
 97
-00:04:20,864 --> 00:04:22,949
+00:04:20,865 --> 00:04:22,951
 the month, it'll find the $400.
 
 98
-00:04:22,949 --> 00:04:24,709
+00:04:22,951 --> 00:04:24,711
 But the boxes will be gone.
 
 99
-00:04:26,349 --> 00:04:27,089
+00:04:26,350 --> 00:04:27,090
 One more.
 
 100
-00:04:27,089 --> 00:04:30,449
+00:04:27,090 --> 00:04:30,450
 When a kettle comes back, the
 warehouse sends the shop a message.
 
 101
-00:04:30,449 --> 00:04:36,329
+00:04:30,450 --> 00:04:36,330
 On Monday, it says that order
 10482 came back, so refund $60.
 
 102
-00:04:36,329 --> 00:04:37,229
+00:04:36,330 --> 00:04:37,230
 It's locked.
 
 103
-00:04:37,229 --> 00:04:39,449
+00:04:37,230 --> 00:04:39,450
 Nobody can read it, and
 nobody can change it.
 
 104
-00:04:39,809 --> 00:04:41,529
+00:04:39,810 --> 00:04:41,530
 On Tuesday, there's another one.
 
 105
-00:04:41,529 --> 00:04:43,269
+00:04:41,530 --> 00:04:43,270
 And on Wednesday, another.
 
 106
-00:04:43,369 --> 00:04:45,009
+00:04:43,370 --> 00:04:45,010
 How many kettles came back?
 
 107
-00:04:46,955 --> 00:04:47,515
+00:04:46,945 --> 00:04:47,505
 One.
 
 108
-00:04:47,515 --> 00:04:50,415
+00:04:47,505 --> 00:04:50,405
 Somebody recorded Monday's
 message, and sent it again.
 
 109
-00:04:50,415 --> 00:04:51,775
+00:04:50,405 --> 00:04:51,765
 That's a replay attack.
 
 110
-00:04:51,955 --> 00:04:53,895
+00:04:51,945 --> 00:04:53,885
 And notice that they never had to open it.
 
 111
-00:04:53,895 --> 00:04:56,503
+00:04:53,885 --> 00:04:56,493
 They don't know what it
 says, and they don't care,
 
 112
-00:04:56,503 --> 00:04:58,855
+00:04:56,493 --> 00:04:58,845
 so better encryption won't stop this.
 
 113
-00:04:58,855 --> 00:05:03,275
+00:04:58,845 --> 00:05:03,265
 What stops it is a time on each message,
 or a code that only works once.
 
 114
-00:05:03,275 --> 00:05:04,655
+00:05:03,265 --> 00:05:04,645
 It's like a movie ticket.
 
 115
-00:05:04,795 --> 00:05:07,675
+00:05:04,785 --> 00:05:07,665
 Once it's been torn, it
 doesn't matter how real it is.
 
 116
-00:05:09,234 --> 00:05:11,734
+00:05:09,225 --> 00:05:11,725
 There are three more names
 that you should recognize.
 
 117
-00:05:11,914 --> 00:05:14,688
+00:05:11,905 --> 00:05:14,678
 Mobile code is code that
 comes from somewhere else,
 
 118
-00:05:14,688 --> 00:05:17,914
+00:05:14,678 --> 00:05:17,905
 and runs on your device,
 like a script in a web page.
 
 119
-00:05:18,054 --> 00:05:21,638
+00:05:18,045 --> 00:05:21,629
 A covert channel gets information out
 by a path that was never meant to
 
 120
-00:05:21,638 --> 00:05:22,834
+00:05:21,629 --> 00:05:22,825
 carry a message.
 
 121
-00:05:23,014 --> 00:05:26,954
+00:05:23,005 --> 00:05:26,945
 And return-oriented programming
 doesn't bring in any code of its own.
 
 122
-00:05:26,954 --> 00:05:29,934
+00:05:26,945 --> 00:05:29,925
 It strings together pieces
 that are already in memory.
 
 123
-00:05:30,214 --> 00:05:32,514
+00:05:30,205 --> 00:05:32,505
 You don't have to know
 how to do any of this.
 
 124
-00:05:34,064 --> 00:05:37,004
+00:05:34,055 --> 00:05:36,995
 And if you're the auditor, you
 don't even have to read the code.
 
 125
-00:05:37,124 --> 00:05:39,804
+00:05:37,115 --> 00:05:39,795
 You can ask who reviews
 it before it goes live.
 
 126
-00:05:39,804 --> 00:05:41,991
+00:05:39,795 --> 00:05:41,981
 You can ask whether anybody has tested it,
 
 127
-00:05:41,991 --> 00:05:44,444
+00:05:41,981 --> 00:05:44,435
 by typing in the wrong thing on purpose.
 
 128
-00:05:44,444 --> 00:05:48,704
+00:05:44,435 --> 00:05:48,695
 And you can go back to 9:17 this
 morning, and ask who noticed.
 
 129
-00:05:50,302 --> 00:05:53,482
+00:05:50,293 --> 00:05:53,473
 So when you get one of these,
 ask what the program believed.
 
 130
-00:05:53,482 --> 00:05:57,025
+00:05:53,473 --> 00:05:57,016
 If it was the text, it's SQL injection
 when it goes to the database,
 
 131
-00:05:57,025 --> 00:06:00,802
+00:05:57,016 --> 00:06:00,793
 and cross-site scripting when it
 goes to other people's browsers.
 
 132
-00:06:00,802 --> 00:06:03,162
+00:06:00,793 --> 00:06:03,153
 If it was the length,
 it's a buffer overflow.
 
 133
-00:06:03,162 --> 00:06:06,842
+00:06:03,153 --> 00:06:06,833
 If it was two steps, one right after
 the other, it's a race condition.
 
 134
-00:06:06,842 --> 00:06:08,982
+00:06:06,833 --> 00:06:08,973
 And if it was the date, it's a replay.
 
 135
-00:06:09,082 --> 00:06:11,137
+00:06:09,073 --> 00:06:11,128
 For these two, you check what comes in,
 
 136
-00:06:11,137 --> 00:06:13,622
+00:06:11,128 --> 00:06:13,613
 and the exam calls that input validation.
 
 137
-00:06:13,622 --> 00:06:16,142
+00:06:13,613 --> 00:06:16,133
 For a race, you make
 the two steps into one.
 
 138
-00:06:16,142 --> 00:06:18,822
+00:06:16,133 --> 00:06:18,813
 And for a replay, each message works once.
 
 139
-00:06:20,375 --> 00:06:21,715
-Here's one from the chapter.
-
-140
-00:06:21,715 --> 00:06:24,475
-As you read it, ask where
-the script ends up running.
-
-141
-00:06:24,475 --> 00:06:26,475
-Stop the video here, and work it out.
-
-142
-00:06:35,357 --> 00:06:36,937
-Somebody typed it into a comment,
-
-143
-00:06:36,937 --> 00:06:40,237
-and it runs in the browser of
-every customer who opens the page.
-
-144
-00:06:40,237 --> 00:06:41,957
-So it's cross-site scripting.
-
-145
-00:06:41,957 --> 00:06:43,429
-If you picked SQL injection,
-
-146
-00:06:43,429 --> 00:06:46,425
-you saw that somebody typed
-something they shouldn't have,
-
-147
-00:06:46,425 --> 00:06:47,637
-and that's true.
-
-148
-00:06:47,637 --> 00:06:49,837
-But the database was never the target.
-
-149
-00:06:49,837 --> 00:06:52,837
-Nothing here was too long,
-so nothing overflowed.
-
-150
-00:06:52,837 --> 00:06:56,257
-And return-oriented programming
-uses code that's already there.
-
-151
-00:06:56,257 --> 00:06:58,017
-This attacker brought a script.
-
-152
-00:06:58,117 --> 00:07:01,444
-Then the script copies the thing
-that keeps each customer signed in,
-
-153
-00:07:01,444 --> 00:07:03,997
-and somebody else uses
-it to pass for them.
-
-154
-00:07:03,997 --> 00:07:05,657
-That part has a name, too.
-
-155
-00:07:05,657 --> 00:07:07,257
-It's session hijacking.
-
-156
-00:07:08,840 --> 00:07:12,420
+00:06:20,411 --> 00:06:23,991
 So the next time that a system
 says yes, ask it how it knows.
 
-157
-00:07:12,607 --> 00:07:15,807
+140
+00:06:24,178 --> 00:06:27,379
 In the next video, we'll leave the
 shop, and look at a real store.
 
-158
-00:07:15,807 --> 00:07:17,727
+141
+00:06:27,379 --> 00:06:29,299
 It's Target, in 2013.
 
-159
-00:07:17,727 --> 00:07:19,901
+142
+00:06:29,299 --> 00:06:31,472
 We'll follow one attack
 through six stages,
 
-160
-00:07:19,901 --> 00:07:23,068
+143
+00:06:31,472 --> 00:06:34,639
 and mark every place where
 somebody could've stopped it.

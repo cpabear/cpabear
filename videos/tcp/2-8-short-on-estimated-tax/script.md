@@ -153,32 +153,6 @@ image charitable-floor-lanes 1:1 w=360
 
 So if somebody's short in December, here's what you do. [r1] Find the target, [r1b] 90% of this year's tax, or last year's, whichever is lower. [r2] Divide it by four, [r2b] and check each date. [r3] If the old ones are short, [r3b] get more withheld before the end of the year. [r4] Then January's payment [r4b] can just be a check. [r5] And if the income came in late, [r5b] see if it helps to annualize it.
 
-## One from the book (question)
-
-This is Avery, on December 1. You get this year's tax, last year's tax, and last year's AGI. Find the least that Avery can have withheld. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Last year's tax is the lower target
-[left 56]
-table Avery's target | Amount
-- @a 90% of $70,000 | $63,000
-- @b 100% of last year's tax | $48,000
-table Extra withholding | Amount
-- @c The lower one | $48,000
-- @d Already being withheld | (36,000)
-- (total) @e To withhold | $12,000
-[right]
-answers
-- @ok $12,000
-- @x1 $16,800 ;; Uses 110%
-- @x2 $27,000 ;; Uses the 90%
-- @x3 $34,000 ;; Pays all of the tax
-```
-
-[a] 90% of this year's tax is $63,000. [b] Last year's AGI was $140,000, so it's 100% of last year's tax, and that's $48,000. [c] The lower one is $48,000. [d] Take off the $36,000 that's coming out already, [e] [ok] and it's $12,000. [x1] $16,800 uses 110%, but that's only if last year's AGI was over $150,000. [x2] $27,000 goes for the 90%, and that's more than Avery needs. [x3] And $34,000 pays the whole tax. You can wait until April for the rest.
-
 ## Where to go next (outro)
 
 [links] [next] So now you've got a lot of moves. What happens when a couple wants to do several of them at once? The savings don't just add up. In the next video, we'll build a whole year-end plan.

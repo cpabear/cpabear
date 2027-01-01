@@ -211,30 +211,6 @@ image farmland 1:1 w=360
 
 So here are your five questions. [q1] Are the distributions in front of the loss? [q1b] The loss comes after them. [q2] Is the property at its value, [q2b] and not at the company's basis? [q3] Is every item on the K-1 here, [q3b] even the ones that nobody can deduct? [q4] Does it start where last year ended? [q4b] Check the stock, and check each loan. [q5] And who does the company owe? [q5b] Only a loan from the owner counts.
 
-## One from the book (question)
-
-Now one from the book. There's no math in it at all. A reviewer is matching each line of a Form 7203 to a piece of paper, and most of them can come from the K-1. One of them can't. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# A K-1 cannot prove debt basis
-[left 54]
-table On the K-1 | Box
-- @a1 Tax-exempt interest | 16, code A
-- @a2 Nondeductible expenses | 16, code C
-- @a3 Distributions | 16, code D
-text @a4 For the loan, ==@a4+1 see the note==
-[right]
-answers
-- @x1 Tax-exempt interest that ...
-- @x2 Nondeductible expenses that ...
-- @x3 Nondividend distributions that ...
-- @ok Debt basis from the loan Kim made to Cub
-```
-
-A K-1 reports what the company passed through to its owner. [a1] [x1] So tax-exempt interest is on there. It's in box 16. [a2] [x2] Nondeductible expenses are right next to it. [a3] [x3] And so are the distributions. But a loan isn't a share of anything. It's a deal between Kim and the company. The most that a K-1 can tell you is what the company owes her, and not how much basis she has left. [ok] The line that needs another paper is her debt basis. [a4] You'd want the note, something from her bank to show that the money was hers, and last year's form.
-
 ## Where to go next (outro)
 
 [links] Seth's draft added up, and it was still wrong in five places. [next] In the next video, we'll go back to partnerships. A partner takes home some cash and a piece of land, and she may not owe any tax at all.

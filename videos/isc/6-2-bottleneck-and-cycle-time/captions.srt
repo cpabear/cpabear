@@ -275,23 +275,23 @@ check credit, how many then?
 Stop the video here, and work it out.
 
 63
-00:03:09,754 --> 00:03:11,234
+00:03:09,755 --> 00:03:11,235
 Today, it's 20.
 
 64
-00:03:11,234 --> 00:03:13,194
+00:03:11,235 --> 00:03:13,195
 Checking credit is the bottleneck.
 
 65
-00:03:13,194 --> 00:03:15,514
+00:03:13,195 --> 00:03:15,515
 Double that, and credit can handle 40.
 
 66
-00:03:15,514 --> 00:03:17,934
+00:03:15,515 --> 00:03:17,935
 But picking can still only do 35.
 
 67
-00:03:17,934 --> 00:03:21,774
+00:03:17,935 --> 00:03:21,775
 So the whole process goes
 from 20 to 35, not to 40.
 
@@ -458,12 +458,12 @@ Those are non-value-adding.
 The match is different.
 
 105
-00:04:53,188 --> 00:04:55,792
+00:04:53,188 --> 00:04:55,793
 The vendor doesn't care
 about it, but Grizzly does,
 
 106
-00:04:55,792 --> 00:04:59,348
+00:04:55,793 --> 00:04:59,348
 because it stops Grizzly from
 paying for goods that never came.
 
@@ -485,12 +485,12 @@ but the business needs
 them to stay in control.
 
 111
-00:05:07,908 --> 00:05:10,770
+00:05:07,908 --> 00:05:10,771
 And paying the right vendor
 the right amount, on time,
 
 112
-00:05:10,770 --> 00:05:12,888
+00:05:10,771 --> 00:05:12,888
 is what the whole process is for.
 
 113
@@ -517,12 +517,12 @@ And the ones in the middle?
 This is where people go wrong.
 
 118
-00:05:27,158 --> 00:05:30,173
+00:05:27,158 --> 00:05:30,174
 A control takes time, and
 the customer never sees it,
 
 119
-00:05:30,173 --> 00:05:31,938
+00:05:30,174 --> 00:05:31,938
 so it looks like waste.
 
 120
@@ -586,103 +586,23 @@ Never a control, just
 because it looks slow.
 
 134
-00:06:02,163 --> 00:06:03,483
-This one's from the chapter.
-
-135
-00:06:03,483 --> 00:06:06,697
-Panda Industries pays its employees
-back for what they spend,
-
-136
-00:06:06,697 --> 00:06:09,103
-and you get four steps from that process.
-
-137
-00:06:09,103 --> 00:06:11,023
-For each one, ask who it's for.
-
-138
-00:06:11,023 --> 00:06:13,083
-Stop the video here, and work it out.
-
-139
-00:06:21,961 --> 00:06:24,821
-Reports sit in a tray
-for the weekly batch.
-
-140
-00:06:24,821 --> 00:06:25,801
-Who's that for?
-
-141
-00:06:25,961 --> 00:06:26,541
-Nobody.
-
-142
-00:06:26,541 --> 00:06:28,901
-It's non-value-adding, so it should go.
-
-143
-00:06:29,221 --> 00:06:32,961
-Somebody copies every receipt,
-and then files the original too.
-
-144
-00:06:33,121 --> 00:06:35,861
-Nobody needs the copy,
-so that's waste as well.
-
-145
-00:06:36,121 --> 00:06:37,901
-The employee gets the money.
-
-146
-00:06:37,901 --> 00:06:41,034
-That's what the whole process
-is for, so it's value-adding,
-
-147
-00:06:41,034 --> 00:06:42,801
-not business value-adding.
-
-148
-00:06:42,801 --> 00:06:44,561
-That's the choice that catches people.
-
-149
-00:06:44,981 --> 00:06:48,141
-And the manager checks the report
-against the travel policy.
-
-150
-00:06:48,401 --> 00:06:51,801
-The employee wouldn't miss that
-at all, but Panda needs it.
-
-151
-00:06:51,961 --> 00:06:55,461
-So the approval is business
-value-adding, and you keep it.
-
-152
-00:06:57,031 --> 00:06:58,718
+00:06:02,154 --> 00:06:03,841
 So the new people go to approval,
 
-153
-00:06:58,718 --> 00:07:01,126
+135
+00:06:03,841 --> 00:06:06,249
 and the next thing to fix is the waiting.
 
-154
-00:07:01,126 --> 00:07:05,406
+136
+00:06:06,249 --> 00:06:10,529
 Now, back at Polar, the manual says
 that every invoice gets matched.
 
-155
-00:07:05,406 --> 00:07:07,829
+137
+00:06:10,529 --> 00:06:12,952
 In the next video, we'll
 sit down beside a clerk,
 
-156
-00:07:07,829 --> 00:07:09,586
+138
+00:06:12,952 --> 00:06:14,709
 and see what really happens.

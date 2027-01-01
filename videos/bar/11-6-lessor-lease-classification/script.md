@@ -176,28 +176,6 @@ recap
 
 So that's the whole walk. [k1] At gate 1, any one of the five tests [k1b] makes it a sales-type lease. [k2] At gate 2, you need about 90%, and you need to expect to collect. [k2b] With both, it's direct financing. [k3] Anything else [k3b] is operating. [k4] The lessee's promise [k4b] counts at both gates. [k5] An outsider's promise [k5b] counts only at the second one.
 
-## One from the book (question)
-
-Here's one from the book. Grizzly leases equipment to Panda, and all five tests at the first gate have already failed. What does Grizzly still need, to call it a direct financing lease? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Gate 2 asks about value, and about getting paid
-[left 42]
-table Gate 2 asks
-- @g1 90%, with anybody's promise
-- (hl@g2+0.8) @g2 Collection is probable
-[right]
-answers
-- @x1 The lease term is at least 75% ... ;; That would be gate 1, so sales-type
-- @x2 The residual value is guaranteed by the lessee ... ;; An outsider's promise counts, too
-- @x3 The equipment's fair value equals ... ;; That was the old standard
-- @ok Collection of the payments and any ...
-```
-
-You're at gate 2, and it has two tests. [g1] One is the 90%, with a promise from anybody who isn't related to Grizzly. [g2] The other is that Grizzly will probably collect. [ok] That's on the list, so that's the answer. [x1] A lease for 75% of the equipment's life would've gotten out at gate 1, and it'd be sales-type. [x2] The promise can come from the lessee, but it doesn't have to. That's the whole point of gate 2. [x3] And comparing fair value with the carrying amount comes from the old rules. It tells you if there's a profit, not what kind of lease you have.
-
 ## Where to go next (outro)
 
 [links] So before you compute anything for a lessor, look for the promise, and look for who made it. [next] In the next video, we'll put real numbers on the first two. The same machine gets leased twice. One time, the profit's there on the first day. The other time, you have to wait for it. [date] Before you go, put today's rule in your own words.

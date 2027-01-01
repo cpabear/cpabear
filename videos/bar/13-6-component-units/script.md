@@ -3,7 +3,6 @@ number: 13.6
 title: Who belongs // in the city's report?
 subtitle: Drawn in, set beside, or left out
 bear: flag
-question: MCQ-BAR-01028
 ---
 
 ## Three boards, and one of them is out (hook)
@@ -189,28 +188,6 @@ recap
 ```
 
 So take them in order. [k1] Is it legally separate? [k1b] If it isn't, it's part of the city, and you're done. [k2] Does the city answer for it? [k2b] Look for most of the board, plus control or money. [k3] And if not, would leaving it out mislead people? [k3b] If it would, it's in. [k4] Then ask if it's really the city, under another name. [k4b] If it is, blend it. If it isn't, set it beside.
-
-## Which one is blended? (question)
-
-Here's one from the book. It gives you four organizations, and it tells you that all four are already component units. So the first two questions are done for you. Only the last one is left. Three of these go beside the city, and one goes inside. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one of them is the city
-[left 42]
-table Looks close | But
-- @p1 The city pays | Serves the public
-- @p2 Same board | Nothing else
-[right]
-answers
-- @ok A nonprofit corporation of which Bear City is the sole corporate member
-- @x1 A housing authority that serves the public and repays its bonds from rents ;; Pays its own way
-- @x2 A transit authority whose board the mayor appoints and whose deficits the city funds ;; In, but not blended
-- @x3 A hospital governed by the city council but run by its own managers, with no financial benefit or burden ;; The same board is not enough
-```
-
-Start with the housing authority. [x1] It serves the public and pays its own bonds from rent, so it's beside. The transit authority is the tempting one. [p1] The city picks the board and covers the losses. [x2] That's why it's a component unit, but that was the second question, not the third. It serves the public, so it goes beside. [p2] The hospital has the city council as its board, and that sounds like the city. [x3] But the same board needs one more thing, a tie of money, or city staff running it. This one has neither. [ok] That leaves the nonprofit whose only member is the city. That's one of our four, and it's enough all by itself.
 
 ## Next (outro)
 

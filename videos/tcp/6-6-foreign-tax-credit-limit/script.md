@@ -166,30 +166,6 @@ image hurdles 1:1 w=360
 
 So there are five steps. [r1] Keep the income taxes, [r1b] and deduct the others. [r2] Sort the income into baskets. [r2b] [r3] Take off the costs, [r3b] with a share of the overhead. [r4] Find the lid for each basket. [r4b] [r5] Then take the smaller number, the tax or the lid, [r5b] add them up, and carry the rest.
 
-## One from the book (question)
-
-Here's one from the book. Bear Co. has the same two baskets, and the taxable income has been worked out for you. So you can start with the lids. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One basket is over, and one is under
-[left 52]
-table tight Bear Co. | General | Passive
-- @a1 Share | 30% | 5%
-- @a2 Lid | $126,000 | $21,000
-- @a3 Tax paid | 180,000 | 10,000
-- @a4 Credit | $126,000 | $10,000
-[right]
-answers
-- @ok $136,000
-- @x1 $126,000 ;; The general basket alone
-- @x2 $147,000 ;; One lid for everything
-- @x3 $190,000 ;; All of the foreign tax
-```
-
-[a1] General income is $600,000 of $2 million, or 30%, and passive income is 5%. [a2] So take 30% and 5% of the $420,000 of U.S. tax. The lids are $126,000 and $21,000. [a3] Now look at what it paid. General is way over, and passive is under. [a4] So it's $126,000, and $10,000. [ok] Together, that's $136,000. [x1] If you got $126,000, you forgot about the passive basket. [x2] With $147,000, you used one lid for everything. [x3] And $190,000 is all of the tax, with no lid at all. The other $54,000 goes back a year, and then forward.
-
 ## Where to go next (outro)
 
 [links] That's the end of groups and borders. A credit is there so that you don't pay twice, and it never pays you back more than the U.S. was going to take. [next] In the next video, we'll start on S corporations and partnerships. An owner puts property into a company, and takes some out, and only one of those trips is taxed. [date] Try explaining today's idea to somebody before then.

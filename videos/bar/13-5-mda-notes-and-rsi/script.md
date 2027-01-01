@@ -3,7 +3,6 @@ number: 13.5
 title: The rest of the annual report: // MD&A, notes, and RSI
 subtitle: What comes around the statements, and who stands behind it
 bear: textbook
-question: MCQ-BAR-00939
 links: MD&A, notes, and RSI: the three chapters and their practice questions
 ---
 
@@ -193,29 +192,6 @@ recap
 ```
 
 So here's the report, one more time. [k1] The statements and the notes [k1b] get the opinion. [k2] {MD&A|M D and A} [k2b] is {RSI|R S I}, and it comes before them. [k3] The schedules on the budget, pensions, and roads [k3b] are {RSI|R S I}, too, and they come after the notes. None of that gets an opinion. [k4] Combining statements [k4b] are supplementary information, but they aren't required. [k5] And the letter and the statistics [k5b] are read, but not audited.
-
-## Which one is basic? (question)
-
-Here's one from the book. It lists four things from a county's annual report, and you have to find the one that's part of the basic financial statements. All four are financial, and all four sound important. That isn't the test. Picture where each one sits. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The notes are always part of the basic statements
-[left 44]
-table It sits | Part
-- @p1 After the notes | RSI
-- @p2 After RSI | Supplementary
-- @p3 With the statements | ==@p4 Basic==
-[right]
-answers
-- @ok The note describing the county's pension plan
-- @x1 The budgetary comparison schedule for the general fund ;; Always RSI now
-- @x2 The combining statements for nonmajor governmental funds ;; Supplementary information
-- @x3 The schedule of changes in the net pension liability ;; Ten years of RSI
-```
-
-[p1] Two of these come after the notes, so they're {RSI|R S I}. [x1] The budget schedule is one. A county used to be able to call it a basic statement, and that's why it's here to tempt you. [x3] The schedule of changes in the net pension liability is the other one. It's required, but required doesn't mean basic. [p2] After those come the combining statements, [x2] and they're supplementary information. [p3] That leaves the note about the pension plan. [p4] Notes are always part of the basic statements. [ok] So that's the answer. It's the same pension plan as in the schedule. The place is what makes the difference.
 
 ## Next (outro)
 

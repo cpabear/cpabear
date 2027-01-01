@@ -3,7 +3,6 @@ number: 4.4
 title: What the dictionary says // and what the rows say
 subtitle: Six things wrong with one purchasing database
 bear: textbook
-question: MCQ-ISC-00211
 links: Normalization and Database Review: the chapter, its practice questions, and a simulation
 ---
 
@@ -207,36 +206,6 @@ image data-center 1:1 w=360
 ```
 
 So for each thing you find, say four things. [p1] What's the rule? [p2] What could go wrong if nobody follows it? [p3] Has it happened already? That's what the rows are for. [p4] And how do you fix it? The rows first, and then the rule.
-
-## One from the book (question)
-
-Now one from the chapter. This time it's Grizzly. Its dictionary has a rule about invoices, and 14 of them break it. You get four ways to fix that. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Fix the old ones, and stop the new ones
-[left 68]
-table | <The 14 you have | <The next one
-- @k1 Add the rule, and leave the rows | <Still no date | <Stopped
-- @k2 Say that the date's optional | <Still no date | <Gets in
-- @k3 Make the screen ask for it | <Still no date | <Gets in from a file
-- (hl@k5) @k4 Find the dates, then add the rule | <Fixed | <Stopped
-[right]
-image tracker 1:1 w=340
---- @choices
-# Only one of them does both
-[left 64]
-answers
-- @x1 Declare InvoiceDate `NOT NULL` and leave the 14 existing rows as they are ;; The 14 still have no date
-- @x2 Change the dictionary to say that InvoiceDate is optional ;; Now the dictionary's wrong, too
-- @ok Supply the 14 dates from shipping records, then declare `NOT NULL`
-- @x3 Have the billing screen require a date on each new invoice ;; A file doesn't use the screen
-[right]
-image cicd-release-gate 1:1 w=390
-```
-
-You need two things here. You need to fix the 14, and you need to stop the next one. [k1] If you add the rule and leave the rows, the 14 still don't have a date. And most databases won't even take the rule. [k2] If you say the date's optional, you've just changed the rule to match the mistake. An invoice with no date doesn't belong to any month. [k3] If the screen asks for it, that helps with whatever's typed on the screen. But a file from another system goes right around it. [k4] Or you find the 14 dates in the shipping records, and then you add the rule. [k5] That's the only one that does both. [choices] [ok] So supply the dates, and then declare it not null. [x1] [x2] [x3] The other three all leave you with 14 invoices that have no date.
 
 ## Where to go next (outro)
 

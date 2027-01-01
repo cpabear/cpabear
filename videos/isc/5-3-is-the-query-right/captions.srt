@@ -265,11 +265,11 @@ And a WHERE line keeps a row
 only when the test is true.
 
 60
-00:02:56,814 --> 00:02:57,986
+00:02:56,814 --> 00:02:57,987
 So Sun Bear is dropped,
 
 61
-00:02:57,986 --> 00:03:01,514
+00:02:57,987 --> 00:03:01,514
 and it's the customer that the
 manager most needs to hear about.
 
@@ -541,95 +541,24 @@ and compare them with something
 that didn't come from the query.
 
 122
-00:05:47,345 --> 00:05:50,505
-Here's one from the chapter, and
-this time it's about revenue.
-
-123
-00:05:50,705 --> 00:05:53,145
-The debits and credits
-are stored the same way.
-
-124
-00:05:53,145 --> 00:05:54,624
-But read what this auditor wants,
-
-125
-00:05:54,624 --> 00:05:57,105
-because it isn't everything
-in those accounts.
-
-126
-00:05:57,105 --> 00:05:59,145
-Stop the video here, and work it out.
-
-127
-00:06:08,048 --> 00:06:10,388
-Try each one on a few lines like these.
-
-128
-00:06:10,388 --> 00:06:13,068
-The auditor wants only
-the credits to revenue.
-
-129
-00:06:13,068 --> 00:06:17,328
-So the code has to start with a 4,
-and the amount has to be below zero.
-
-130
-00:06:17,508 --> 00:06:21,748
-That's a 4 and then a percent sign,
-with an amount less than zero.
-
-131
-00:06:21,848 --> 00:06:25,670
-Put the percent sign first, and
-you get the last line instead,
-
-132
-00:06:25,670 --> 00:06:27,788
-because 1104 ends with a 4.
-
-133
-00:06:27,788 --> 00:06:30,997
-An amount above zero gives you
-the debits, such as a return,
-
-134
-00:06:30,997 --> 00:06:34,028
-and that's the opposite of
-what the auditor wants.
-
-135
-00:06:34,148 --> 00:06:37,688
-And with an underscore, the code
-can have only two characters.
-
-136
-00:06:37,688 --> 00:06:40,788
-Every code at Bear has four,
-so nothing would come back.
-
-137
-00:06:42,368 --> 00:06:45,568
+00:05:47,343 --> 00:05:50,543
 A query that runs has only told
 you that it was typed correctly.
 
-138
-00:06:45,568 --> 00:06:47,733
+123
+00:05:50,543 --> 00:05:52,708
 Whether it's right is still your question.
 
-139
-00:06:47,733 --> 00:06:50,793
+124
+00:05:52,708 --> 00:05:55,768
 In the next video, we'll put
 two sales systems together.
 
-140
-00:06:50,793 --> 00:06:54,893
+125
+00:05:55,768 --> 00:05:59,868
 They should come to $10,000,000,
 and they come out $200,000 short.
 
-141
-00:06:54,893 --> 00:06:55,773
+126
+00:05:59,868 --> 00:06:00,748
 See you there.

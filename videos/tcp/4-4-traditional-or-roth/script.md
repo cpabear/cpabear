@@ -140,29 +140,6 @@ image retired 1:1 w=360
 
 So start with the rate. [r1] If it's going down, [r1b] go traditional. [r2] If it's going up, [r2b] go Roth. [r3] If it stays the same, [r3b] it's a tie, and the other things decide. [r4] She can get to her own money early [r4b] with a Roth IRA. [r5] And if she might never need it, [r5b] a Roth won't push it out to her.
 
-## One from the book (question)
-
-Try this one from the chapter. Riley's rate goes the other way from Ada's, and the money grows to two and a half times what went in. The question asks about only one of the two accounts, so watch which one it is. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Riley pays the rate at withdrawal
-[left 52]
-table The traditional 401(k) | Riley
-- @a $10,000 × 2.5 | $25,000
-- @b Tax at 32% | (8,000)
-- (total) @c Riley keeps | $17,000
-[right]
-answers
-- @x1 $13,260 ;; Taxes it twice
-- @ok $17,000
-- @x2 $19,500 ;; Uses today's 22%
-- @x3 $25,000 ;; Forgets the tax
-```
-
-It's the traditional one, so there's no tax now, and the whole $10,000 goes in. [a] It grows to $25,000. [b] The rate at withdrawal is 32%, so the tax is $8,000, [c] [ok] and Riley keeps $17,000. [x1] If you got $13,260, you taxed it on the way in, and again on the way out. [x2] $19,500 uses the 22% rate. That's also what the Roth would leave, so for Riley, the Roth is better by $2,500. [x3] And $25,000 forgets the tax completely.
-
 ## Where to go next (outro)
 
 [links] So a Roth isn't magic. It's a guess about your tax rate. [next] In the next video, Milo has some cash to put in bonds. One pays more interest than the other, and it leaves him with less. [date] If you have time for one more, make it that one.

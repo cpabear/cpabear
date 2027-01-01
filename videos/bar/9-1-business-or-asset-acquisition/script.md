@@ -3,7 +3,6 @@ number: 9.1
 title: A business, or just // a group of assets?
 subtitle: The same price on the same street, and two different answers
 bear: scale
-question: MCQ-BAR-00597
 ---
 
 ## Two bakeries (hook)
@@ -158,30 +157,6 @@ tree
 ```
 
 So here's the whole thing. [t1] Is almost all of the value in one asset, or in a group that's alike? [t2] If it is, stop. You bought assets, and there's no goodwill. [t3] If it isn't, ask if a process came with it, one that matters. [t4] If there wasn't one, you still bought assets. [t5] And if there was, it's a business.
-
-## One from the book (question)
-
-In this one, Kodiak buys an office building, and the furniture and the staff come with it. You need two things. What did Kodiak buy, and what happens to the legal costs? Go in the right order. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The staff never get a vote
-[left 44]
-eq @w1 $19,400,000 ÷ $20,000,000 | @w2 **= 97%**
-table Kodiak | Amount
-- @w3 Price | $20,500,000
-- @w4 Legal and closing | $300,000
-- (total) @w5 Cost of the assets | $20,800,000
-[right]
-answers
-- @x1 A business combination, with $500,000 of goodwill and the costs expensed ;; Skips the screen
-- @ok An asset acquisition, with no goodwill and the costs capitalized
-- @x2 An asset acquisition, with no goodwill and the costs expensed ;; The rule for a business
-- @x3 An asset acquisition, with $500,000 of goodwill and the costs capitalized ;; Assets never have goodwill
-```
-
-[w1] The assets are worth $20 million, and the building is $19,400,000 of that. [w2] That's 97%, so it's just assets, and you stop. It doesn't matter that the staff came along with their processes. [x1] If you called it a business, the staff fooled you. You skipped the screen. Now the costs. [w3] Kodiak paid $20,500,000, [w4] and $300,000 for the lawyers and the closing. [w5] All of it goes to the building and the furniture. [ok] So there's no goodwill, and the costs are capitalized. [x2] If you made them an expense, you used the rule for a business. [x3] And if you had $500,000 of goodwill, remember that you can only get goodwill with a business.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 6.5
 title: Should we // loosen credit?
 subtitle: More sales, and less money
 bear: scale
-question: MCQ-BAR-00384
 ---
 
 ## A plan to sell more (hook)
@@ -177,29 +176,6 @@ recap
 ```
 
 So the next time that somebody wants to loosen credit, go line by line. [r1] What do the new sales [r1b] leave after variable costs? [r2] What happens to bad debts, [r2b] on everything you sell? [r3] How much more are you waiting for, [r3b] and what does it cost to wait? [r4] Is there a discount, [r4b] and who takes it? [r5] And is there anything else, [r5b] like more people to collect? If you leave out the third one, almost any plan looks good.
-
-## One from the book (question)
-
-This one from the book has no numbers in it. Grizzly Inc. changes something about how it gives credit, and you have to say what it changed, and what that does to bad debts. Read what stays the same, too. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Who gets credit is a standard
-[left 50]
-table The change |
-- @a Time to pay | Still net 30
-- (hl@b+1) @b Customers | Weaker ones, too
-- @c Bad debts | Go up
-[right]
-answers
-- @x1 Collection policy; increase ;; Late payers are treated the same
-- @x2 Credit terms; increase ;; Still net 30
-- @x3 Credit standards; decrease ;; Weaker customers default more
-- @ok Credit standards; increase
-```
-
-[a] The customers still get 30 days, so the terms didn't change. [b] What changed is who can buy on credit. That's credit standards. [c] And if you sell to customers who are more likely not to pay, more of them won't. [ok] So it's credit standards, and bad debts increase. [x1] Collection policy is what you do after a customer's late. [x2] Credit terms would've been a good answer if Grizzly had gone from 30 days to 60. [x3] And a decrease has it backward. You lower your standards to get more sales, and you pay for that with more bad debts.
 
 ## Where to go next (outro)
 

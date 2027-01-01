@@ -176,30 +176,6 @@ image store 1:1 w=380
 
 So here's what each one leaves behind. [r1] If somebody bills too early, [r1a] the receivables go up, and so do the days to collect. [r2] It's the same for a sale that nobody ordered, [r2a] and you may see a credit in January. [r3] If revenue is recorded before it's earned, [r3a] the contract liability goes down, and the bills don't move. [r4] And if the growth is real, [r4a] the orders and the bills go up too. Find the one that fits. Then go to the documents and prove it.
 
-## One from the book (question)
-
-Now try one from the book. It has a small dashboard, like the ones that you just read. Bear sells subscriptions, and it bills for the whole year at the start. Look for the line that moved with the revenue. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Revenue came out of the contract liability
-[left 46]
-table In thousands | Q3 | Q4
-- @a1 Billings | $2,400 | $2,450
-- @a2 Revenue | $2,300 | $3,000
-- @a3 Receivables | $1,200 | $1,210
-- (hl@a4+0.6) @a4 Contract liability | $4,800 | $4,250
-[right]
-answers
-- @x1 Billing customers earlier ... ;; Billings would go up
-- @x2 Granting customers longer payment terms ;; Receivables would go up
-- @ok Recognizing deferred revenue before ...
-- @x3 Recording next quarter's billings ... ;; Billings would go up
-```
-
-[a2] Revenue went up by $700,000. [a1] Billings hardly moved, [a3] and neither did the receivables. [a4] But the contract liability fell by $550,000. So the revenue came from there. [ok] Bear recorded deferred revenue before it was earned. If Bear had billed customers earlier, [x1] the billings would've gone up, and the liability with them. [x2] If it had given them more time to pay, the receivables would've gone up. [x3] And if it had moved next quarter's bills into this one, you'd see it in the billings, the receivables, and the liability.
-
 ## Where to go next (outro)
 
 [links] So the next time that somebody shows you a great quarter, ask to see the line below it. [next] The next video is a simulation. You'll get a list of five sales that the data flagged, and you'll decide what to do with each one. [date] Work along with us.

@@ -3,7 +3,6 @@ number: 9.2
 title: Goodwill, and the deal // that was a bargain
 subtitle: Two bars, and a name for the gap between them
 bear: coins
-question: MCQ-BAR-01548
 ---
 
 ## Twice what the books say (hook)
@@ -173,31 +172,6 @@ recap
 ```
 
 So you have two bars. [r1] What you paid [r1b] is the cash, the shares, and any earn-out, at fair value. [r2] The bankers and the lawyers [r2b] stay out. [r3] What you got [r3b] is the net assets at fair value, with the ones that nobody recorded, and without the old goodwill. [r4] If you paid more, [r4b] the gap is goodwill. [r5] If you paid less, [r5b] check again, and then it's a gain.
-
-## One from the practice set (question)
-
-This one's from the practice set. Bear buys all of Polar, for cash. You get the old books, the fair values, and some goodwill that Polar already had. Draw the two bars before you look at the choices. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Use fair value, and leave the old goodwill out
-[left 52]
-table Bear and Polar | Amount
-- @w1 Assets at fair value | $1,600,000
-- @w2 Liabilities | (400,000)
-- (total) @w3 What Bear got | $1,200,000
-- @w4 What Bear paid | $1,500,000
-- (total) @w5 Goodwill | $300,000
-[right]
-answers
-- @x1 $150,000 ;; Counts the old goodwill
-- @ok $300,000
-- @x2 $450,000 ;; Adds the old goodwill
-- @x3 $500,000 ;; Uses the old books
-```
-
-[w1] Start with what Bear got. The assets are worth $1,600,000, [w2] less $400,000 of liabilities. [w3] That's $1,200,000. [w4] Bear paid $1,500,000. [w5] So the goodwill is $300,000, [ok] and that's the answer. The other ones are all about what you did with the old books. [x1] $150,000 counts Polar's old goodwill as something that Bear got. [x2] $450,000 adds it on top. [x3] And $500,000 uses the old amount for the assets, $1,400,000, and not what they're worth.
 
 ## Where to go next (outro)
 

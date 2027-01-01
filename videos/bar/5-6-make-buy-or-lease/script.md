@@ -3,7 +3,6 @@ number: 5.6
 title: Make, buy, or lease: // only what differs
 subtitle: Some costs stay, no matter what you choose
 bear: bicycle
-question: MCQ-BAR-00316
 ---
 
 ## Three dollars cheaper (hook)
@@ -144,31 +143,6 @@ recap
 ```
 
 So, make, buy, or lease, it's the same habit. [k1] If a cost is the same in both choices, [k1b] leave it out. [k2] If it's fixed, but it would go away, [k2b] count it. [k3] If you'd be giving up rent, [k3b] add it to the cost of making. [k4] For a lease, use cash after tax, [k4b] and the rate on the loan after tax. [k5] And anything left at the end [k5b] belongs to whoever bought it.
-
-## One from the book (question)
-
-Here's one from the book. Sloth Security is leasing some vans, and you need only the cost of the lease. There are two factors in the question. The tax rate has to change two things, not one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The lease costs $129,941 today
-[left 52]
-table Sloth's vans | Amount
-- @a Yearly payment | $50,000
-- @b After tax, × 75% | $37,500
-- @c Rate after tax, 8% × 75% | 6%
-- @d Factor, 4 years at 6% | 3.465106
-- (total) @e Cost today | $129,941
-[right]
-answers
-- @x1 $124,205 ;; Uses the 8% factor
-- @ok $129,941
-- @x2 $165,606 ;; No tax at all
-- @x3 $173,255 ;; Payment before tax
-```
-
-[a] The payment is $50,000. [b] After tax, it's $37,500. That's the first thing that the tax changes. [c] The second is the rate. 8% is really 6. [d] So use the 6% factor, [e] and [ok] you get $129,941. [x1] $124,205 has the right payment, with the wrong factor. [x2] $165,606 forgets the tax in both places. [x3] And $173,255 fixes the rate, but not the payment. If one of them is after tax, they both have to be.
 
 ## Where to go next (outro)
 

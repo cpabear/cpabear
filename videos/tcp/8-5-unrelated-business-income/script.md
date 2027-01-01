@@ -154,26 +154,6 @@ image family-papers 1:1 w=360
 
 So here's the order. [r1] Ask the three questions. It has to be a business, it has to be regular, and it has to be unrelated. [r1b] If one's missing, there's no tax. [r2] Then lift out the exceptions, [r2b] like volunteers, donated goods, and a simple thank-you. [r3] Investment income is out, too, [r3b] but check how it was paid for. [r4] A loss can only be used [r4b] against that same business. [r5] And there's one $1,000 deduction [r5b] for everything.
 
-## One from the book (question)
-
-Here's one from the chapter. It's about a different museum, and it raises money in four ways. None of them has anything to do with education, so question three is already a yes. Try the other two, and then look for an exception. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Regular, paid, and unrelated
-[left 64]
-answers
-- @ok A weekly car wash run by paid staff to fund scholarships ;; Yes to all three, and no exception
-- @x1 A weekly car wash staffed entirely by unpaid volunteers ;; Volunteers do the work
-- @x2 A car wash held by paid staff on one weekend each year ;; Not carried on regularly
-- @x3 Rent from leasing its parking lot to a car wash operator ;; Rent, and there is no debt
-[right]
-image family 1:1 w=380
-```
-
-It's the weekly car wash with paid staff. [ok] It's a business, it's there every week, and it has nothing to do with education. The scholarships are nice, but that's just where the profits go. [x1] This one's every week, too, but it's all volunteers, so it comes out. [x2] One weekend a year isn't regular. [x3] And in the last one, somebody else runs the car wash. The museum just gets rent for its land, and the question says that it has no debt, so that's out, too.
-
 ## Where to go next (outro)
 
 [links] So the next time that a charity makes some money, don't ask where it goes. Ask where it came from. [next] In the next video, we'll go back to businesses that want a profit. How much does the tax change if it's a C corporation, or a pass-through?

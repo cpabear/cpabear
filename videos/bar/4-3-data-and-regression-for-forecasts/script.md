@@ -3,7 +3,6 @@ number: 4.3
 title: Clean the data, // then read the regression
 subtitle: What a forecast can say, and what it can't
 bear: crystal-ball
-question: MCQ-BAR-00192
 links: Budgeting, Forecasting, and Projection: the chapter and its practice questions
 ---
 
@@ -179,30 +178,6 @@ image ledger 1:1 w=380
 ```
 
 What if you don't have something like rain to go by? Then you can use the past by itself. [m] A moving average takes the last few months, say three, and averages them. [m2] That's 540. It's easy, but if sales are climbing, it's always a little behind. [x] Exponential smoothing gives you a weight to choose. Say it's 0.3. And say that Cub had forecast 500 for last month, and it sold 570. [x3] So the new forecast is 30% of what really happened, and 70% of the last forecast. [x2] [x4] That's 521. With a bigger weight, it reacts faster.
-
-## What does this output support? (question)
-
-Here's one from the book. It's a shipping cost this time. You get the intercept, the coefficient, and the R square, and four conclusions. Three of them mix up something that we just did. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# R square is about the variation
-[left 40]
-table Kodiak | Output
-- @i Intercept | $6,000
-- @c Coefficient | $4.20
-- @r R square | 0.64
-- @o Orders in the data | 2,000 to 5,000
-[right]
-answers
-- @ok Orders shipped explain 64% of...
-- @x1 The correlation coefficient... ;; That's the square root, 0.80
-- @x2 About 36% of... ;; Fixed cost is the intercept
-- @x3 A month with 9,000 orders... ;; Outside the data
-```
-
-[r] R square is 0.64. [ok] So orders explain 64% of the variation in shipping cost, and that's the answer. It's almost word for word what we said about the rain. [x1] The correlation isn't 0.64. It's the square root, so it's 0.80. [x2] The other 36% isn't fixed cost. It's the part that orders don't explain. [i] The fixed part is the intercept, $6,000. [c] And the one with 9,000 orders does the math right, at $4.20 an order. [o] But the data only goes from 2,000 to 5,000. [x3] So that forecast is far outside anything it's ever seen.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 12.1
 title: Bad design, or a bad day?
 subtitle: Four findings, and two questions that sort them
 bear: questions
-question: MCQ-ISC-00527
 links: Evaluating SOC 2 Controls: the chapter, its practice questions, and simulations
 ---
 
@@ -138,32 +137,6 @@ image cicd-release-gate 1:1 w=360
 ```
 
 Let's go through them once more. [c1] Four rules with no approval. The control's good, and it was skipped, so that's an operating deviation. [c2] A patch day once a month. It was never missed, and it can't keep a promise of 7 days, so it's a design deficiency. [c3] The customer's old bookkeeper. That's not Polar's control, so it's neither. [c4] And the late tickets. They looked like deviations, until somebody asked why.
-
-## One from the book (question)
-
-Here's one from the chapters. This time it's Bear, and there are four findings again. Only one of them is a bad day. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which control was good enough, and then failed?
-[left 38]
-cap @a0 Enough, if it always worked?
-list
-- @k1 One part left out: no
-- @k2 No control at all: no
-- @k3 A rule that is too weak: no
-- @k4 A good tool, turned off: yes
-image firewall-shield-wall 1:1 w=260
-[right]
-answers
-- @x1 Vulnerability scans cover Bear's servers but not its network devices ;; Perfect scans would still miss them
-- @x2 No control reviews a user's access when the user changes jobs ;; Nothing there to have a bad day
-- @x3 Bear's password policy, configured as described, allows 4-character passwords ;; Followed perfectly, still weak
-- @ok The log monitoring tool was switched off for three weeks during an upgrade
-```
-
-[a0] Put the first question to each one. [k1] A scan that covers the servers, and leaves out the network devices? [x1] Run it perfectly, and it still leaves them out. That's design. [k2] No control when somebody changes jobs? [x2] There's nothing there that could have a bad day. A missing control is a design deficiency too. [k3] A password with four characters? [x3] The policy's followed perfectly, and the passwords are still weak. Design again. [k4] And the monitoring tool? If it had been on all year, it would've been enough. Somebody switched it off for three weeks. [ok] So that's the operating deviation, and it's the answer.
 
 ## Where to go next (outro)
 

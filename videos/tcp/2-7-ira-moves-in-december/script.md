@@ -193,30 +193,6 @@ image gift-estate-vault 1:1 w=360
 
 So here's the order. [r1] The gift goes first, [r1b] straight from the IRA, so it counts. [r2] Then he takes the rest of the RMD, [r2b] before he converts anything. [r3] Then the Roth, [r3b] and he can't undo that one. [r4] And if somebody puts money in just to convert it, look for other traditional IRAs, [r4b] because on December 31, they all count.
 
-## One from the book (question)
-
-Here's Frankie, who wants to do two of these three things. Look at the year that Frankie was born, because one of the choices depends on it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The RMD comes out before the conversion
-[left 42]
-table Frankie | 
-- @b Born | 1952
-- @b2 Turned 73 | 2025
-- @b3 First RMD | For 2025
-- @b4 This RMD is due | Dec. 31, 2026
-[right]
-answers
-- @ok Take the $20,000 RMD first...
-- @x1 Convert the $50,000 first... ;; Only $30,000 would convert
-- @x2 Convert $70,000... ;; An RMD can't convert
-- @x3 Convert the $50,000 now... ;; April 1 was for 2025
-```
-
-[ok] The $20,000 comes out first, and then Frankie converts $50,000. [x1] If Frankie converts first, the first $20,000 is the RMD, so only $30,000 of it really converts. [x2] And you can't send all $70,000 over together, because the RMD still can't go. [x3] The last one's the date. [b] Frankie was born in 1952, [b2] and turned 73 in 2025. [b3] So last year's was the first one, and that's the only one that could wait. [b4] This one's due on December 31.
-
 ## Where to go next (outro)
 
 [links] [next] So Walt just added $6,160 to his tax, and three of this year's four payment dates are gone. Is it too late to avoid a penalty? In the next video, we'll find out. [date] Catch your breath first.

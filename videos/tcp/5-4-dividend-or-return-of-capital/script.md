@@ -150,30 +150,6 @@ text @then Next is ==@bas the owner's basis==, and then ==@gn a capital gain==
 
 So before you cut up a check, look at the two balances. [c1] If they're both positive, [d1] you use both, and current goes first. [c2] If only this year is positive, [d2] you use this year, and forget about the old deficit. [c3] If this year is the one that's negative, [d3] you net them, as of the date of the check. [c4] And if they're both negative, [d4] nothing is a dividend. [then] Whatever's left goes to [bas] the owner's basis, until that's gone. And [gn] the rest is gain.
 
-## One from the book (question)
-
-Here's one from the practice set. This time it's Bear Co., and the owner is Dana. Look at the sign on each balance, and look at the date. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# By June 30, half of the loss has happened
-[left 54]
-table Bear's E&P | June 30
-- @a1 Accumulated | $100,000
-- @a2 Half of the loss | (40,000)
-- (total) @a3 Available | $60,000
-text @a4 The other $30,000 comes out of basis
-[right]
-answers
-- @ok $60,000
-- @x0 $0 ;; A loss this year is not enough
-- @x2 $20,000 ;; Takes off the whole year's loss
-- @x9 $90,000 ;; Leaves out this year's loss
-```
-
-Current is negative, and accumulated is positive. So you net them on the date of the check. [a1] Bear came into the year with $100,000. [a2] The loss for the year is $80,000, and by June 30, half of it has happened. That's $40,000. [a3] So there's $60,000 left. The check is for $90,000, [ok] and $60,000 of it is a dividend. [a4] The other $30,000 is a return of capital, and it takes Dana's basis from $50,000 down to $20,000. There's no gain. Now the wrong answers. [x0] Zero says that a loss this year rules out a dividend, and it doesn't, because there's plenty left from earlier years. [x2] $20,000 takes off the whole year's loss. [x9] And $90,000 ignores the loss, and calls the whole check a dividend.
-
 ## Where to go next (outro)
 
 [links] So when a check says "dividend" on the memo line, ask what's behind it. [next] In the next video, Grizzly hands Morgan a piece of land instead of a check. And we'll find some dividends that nobody ever declared.

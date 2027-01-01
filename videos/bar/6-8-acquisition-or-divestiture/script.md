@@ -3,7 +3,6 @@ number: 6.8
 title: Buy the competitor, // or sell the division?
 subtitle: What a business is worth, and what it is worth to you
 bear: high-five
-question: MCQ-BAR-00441
 links: Economic and Market Influences on Business: the chapter, its practice questions, and a simulation
 ---
 
@@ -156,30 +155,6 @@ recap
 ```
 
 Here's how to work any of these. [r1] Start with the whole business, [r1b] from a multiple, or from the cash. [r2] Then get to the equity. [r2b] Debt comes off, and cash goes on. [r3] If you're buying, the price can be higher than that, [r3b] but only by as much as you really expect to save. [r4] And if you're selling, compare the offer [r4b] with what you'd have if you kept it. Not with what's on the books.
-
-## One from the book (question)
-
-Here's one from the book. This time, Grizzly Industries is looking at a company, and it wants to know what the equity is worth. There's one number in there that you don't need. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Debt comes off, and cash goes on
-[left 52]
-table The target |
-- @a EBITDA × 7 | $17,500,000
-- @b Debt | (4,000,000)
-- @c Cash | 500,000
-- (total) @d Equity | $14,000,000
-[right]
-answers
-- @ok $14,000,000
-- @x1 $17,500,000 ;; The whole business
-- @x2 $18,000,000 ;; Forgets the debt
-- @x3 $22,000,000 ;; Adds the debt
-```
-
-You didn't need the revenue. The multiple goes with EBITDA. [a] 7 times $2,500,000 is $17,500,000. [b] Take off the $4,000,000 of debt, [c] and add the $500,000 of cash. [d] The equity's worth [ok] $14,000,000. [x1] If you picked 17.5, you stopped at the whole business, and somebody still has to pay the bank. [x2] 18 has the cash in it, but not the debt. [x3] And 22 adds the debt. If that were right, a company could make itself worth more just by borrowing.
 
 ## Where to go next (outro)
 

@@ -147,31 +147,6 @@ image cabin 1:1 w=360
 
 So here's what to do with one of these. [r1] [r1b] Add up every taxable gift, from all of the years. [r2] [r2b] Compare it with the exclusion amount for the year that you're in. [r3] [r3b] Only the part above it is taxed, at 40%. [r4] [r4b] When somebody dies, their lifetime gifts go on top of the estate. [r5] [r5b] And a gift tax is charged only on what the other person gets. An estate tax is charged on everything.
 
-## One from the book (question)
-
-Here's one from the chapter. Dana makes gifts in two years, and the exclusion amount goes up in between. The question asks about the second year. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Dana goes $520,000 past the 2027 line
-[left 54]
-table Dana's gifts | Amount
-- @a1 2026 | $12,000,000
-- @a2 2027 | 4,000,000
-- @a3 Exclusion for 2027 | (15,480,000)
-- (total) @a4 Over the line | $520,000
-- @a5 Tax at 40% | $208,000
-[right]
-answers
-- @x0 $0 ;; Looks at 2027 alone
-- @ok $208,000
-- @x4 $400,000 ;; Uses the 2026 line
-- @x16 $1,600,000 ;; Forgets the credit
-```
-
-Add up the lifetime. [a1] $12 million, [a2] and $4 million, makes $16 million. [a3] Take off the exclusion for 2027, $15,480,000. [a4] Dana's over by $520,000, [a5] and 40% of that [ok] is $208,000. Now the wrong ones. [x0] Zero compares only the $4 million with the line, as if every year started fresh. [x4] $400,000 uses the $15 million from 2026, so it misses the new room. [x16] And $1,600,000 taxes the whole $4 million. That's the tax before the credit, and there was still some credit left.
-
 ## Where to go next (outro)
 
 [links] So before you tax a gift, ask what came before it. [next] So far, a gift has just been an amount. In the next video, Rosa has to choose what to give, and one property saves a lot more than another one that's worth the same.

@@ -3,7 +3,6 @@ number: 5.2
 title: Joins and the missing $4,000
 subtitle: What a query leaves out, and how you find it
 bear: fishing
-question: MCQ-ISC-00248
 ---
 
 ## A list that looks right (hook)
@@ -258,28 +257,6 @@ image two-books 1:1 w=360
 ```
 
 So here's what to remember for the exam. [r1] An inner join keeps only what matches. [r2] A left join keeps everything in the first table. [r3] A right join keeps everything in the second, so it's the same thing with the tables swapped. [r4] And a full outer join keeps everything in both. That's good for a reconciliation, where something could be missing on either side. [r5] And whichever one you see, compare the count and the total with the source.
-
-## One from the book (question)
-
-Here's one from the chapter. It uses the same two tables, but this time the analyst wants every invoice, and not only the open ones. The query runs without an error. Which check would show you that something's missing? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Eight went in, and seven came out
-[left 44]
-table  | Invoices | The list
-- @n Rows | 8 | 7
-- @t Total | $131,500 | $127,500
-[right]
-answers
-- @ok Reconcile its record count and amount total to Invoices
-- @x1 Scan the result for invoices with a NULL customer name ;; An inner join never shows one
-- @x2 Run the query a second time and compare the two results ;; It drops the same row twice
-- @x3 Confirm that each customer name in the result is in Customers ;; They all came from there
-```
-
-[n] There are eight invoices, and an inner join gives back seven, since there's still no customer {199|one ninety-nine}. [t] The total drops by the same $4,000. [ok] So the answer is to compare the count and the total with the invoice table. [x1] What about looking for a name that's null? You'd need a left join for that. An inner join drops the row, so there's no blank to find. [x2] If you run it again, it drops the same row again. [x3] And every name on the list came from the customer table in the first place, so that check always passes.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 3.4
 title: Many small releases: // the gates in a CI/CD pipeline
 subtitle: Where the approval goes when nobody presses a button
 bear: rocket
-question: MCQ-ISC-00113
 links: Change Management: the chapter, its practice questions, and a simulation
 years: as recorded
 ---
@@ -176,28 +175,6 @@ image checklist 1:1 w=360
 ```
 
 So when somebody shows you a pipeline, ask four things. [r1] Does somebody other than the author approve it, before it's merged? [r2] Does a failed test really stop it? [r3] Who can change the pipeline, and who approves that? [r4] And does it log everything? If all four are good, then nobody has to press a button. And that isn't a deficiency.
-
-## One from the book (question)
-
-Here's one from the chapter. It's Polar Inc. now, and its changes go live with no manual step. You're looking for the place where somebody else says yes. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Find the person who can still say no
-[left 34]
-note @a1 A person ;; Not the author
-note @a2 Before it is live ;; So, at the merge
-image staff-class 1:1 w=260
-[right]
-answers
-- @ok When the code is merged, by a reviewer other than its author
-- @x1 In a weekly meeting that approves the changes already deployed ;; Too late
-- @x2 At release, when operations staff press the deployment button ;; There is no button
-- @x3 In the automated tests, which approve every change that passes ;; A test is not a person
-```
-
-Authorization needs two things. [a1] It has to be a person, and not the one who wrote it. [a2] And it has to happen while they can still say no. After the merge, it runs by itself, [ok] so the last chance is the merge. [x1] A weekly meeting is too late, because the changes are already running. [x2] At Polar, nobody presses a button, and that's in the question. [x3] And the tests can tell you that a change works. They can't tell you if anybody should've made it.
 
 ## Where to go next (outro)
 

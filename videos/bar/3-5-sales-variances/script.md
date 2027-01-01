@@ -3,7 +3,6 @@ number: 3.5
 title: Sales variances: price, // volume, mix, and market share
 subtitle: Sold more, made less
 bear: pie
-question: MCQ-BAR-00161
 ---
 
 ## A record season (hook)
@@ -154,29 +153,6 @@ table  | Units | Dollars
 ```
 
 So for each one, ask two things. Which units, and which dollars? [r1] Price goes by the units that sold, and the change in price. [r2] Volume is the change in units, at the planned margin. [r3] Mix compares what sold with the same total, in the planned mix. [r4] Quantity is the change in the total, at the average margin. [r5] And market size and share split that one again.
-
-## Two variances for Moon Bear (question)
-
-Here's one from the book. It's one product this time, so there's no mix. You need the price variance, and then the volume variance, in contribution margin. Watch which units go with which one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Price on what sold, volume at the planned margin
-[left 55]
-table Moon Bear | Working | Variance
-- @a Price | 11,000 × $3 | $33,000 F
-- @b Volume | 1,000 × $30 | $30,000 U
-note @c The extra $1 of cost is neither ;; It's a cost variance
-[right]
-answers
-- @ok $33,000 F; $30,000 U
-- @x1 $33,000 F; $32,000 U ;; Uses the actual margin
-- @x2 $33,000 F; $80,000 U ;; That's the revenue version
-- @x3 $36,000 F; $30,000 U ;; Uses the planned units
-```
-
-[a] The price is $3 higher, on the 11,000 tents that sold. $33,000, favorable. [b] It sold 1,000 fewer than planned, and each one was supposed to earn $80 less $50, or $30. So that's $30,000, unfavorable, [ok] and there's the answer. [x1] If you got $32,000, you used the margin that it really made. That brings the price and the cost back in. [x2] $80,000 is the lost revenue, but the question asks about contribution margin. [x3] And $36,000 gives the higher price to tents that nobody bought. [c] What about the variable cost, that went up by $1? It's real, but it's a cost variance. It isn't in either of these.
 
 ## Where to go next (outro)
 

@@ -189,30 +189,6 @@ svg h=660
 
 So here's Grizzly's $40,000, in all four places. [r1] With no hedge, it's in net income. [r2] In a fair value hedge, it's in net income, too, [r2b] but the loss on the hedged item is right beside it. [r3] In a cash flow hedge, it goes to OCI, [r3b] and it moves to net income later, when the thing that you're protecting gets there. [r4] And in a net investment hedge, it goes to OCI, [r4b] with the translation adjustment, until the investment is sold.
 
-## One from the book (question)
-
-Here's one from the book. Kodiak has a swap on its bank loan, and it wants to use hedge accounting from the first day. One of these facts gets in the way. Go back to the four requirements, and check each choice against them. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Look for the requirement that is missing
-[left 44]
-table Requirement | Met?
-- (hl@c1) @c1 In writing, on March 1 | No
-- @c2 Expected to work | Yes
-- @c3 Something that qualifies | Yes
-- @c4 A derivative | Yes
-[right]
-answers
-- @ok Kodiak documented the hedging relationship ...
-- @x1 Kodiak expects the swap to offset about 90% ... ;; Between 80% and 125%
-- @x2 The hedged interest payments are forecasted ... ;; Fine, if they are probable
-- @x3 Kodiak hedged with an interest rate swap ... ;; Any common derivative works
-```
-
-[c1] Kodiak wrote its documentation four months late, [ok] and that's the one. Hedge accounting can only start on the day that it's written down, and Kodiak is a public company, so it doesn't get any extra time. [c2] [x1] Offsetting 90% is well inside the range. [c3] [x2] Payments that haven't happened yet can be hedged, as long as they're probable. That's what a cash flow hedge is for. [c4] [x3] And a swap is a perfectly good derivative for the job. It's the usual one.
-
 ## Where to go next (outro)
 
 [links] So when you see a gain on a derivative, don't start with the entry. Start with the memo. [next] In the next video, we'll follow the first of these hedges through real entries, and you'll see a company's debt go down before it pays back a dollar.

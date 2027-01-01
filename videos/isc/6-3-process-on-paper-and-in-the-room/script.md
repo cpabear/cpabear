@@ -3,7 +3,6 @@ number: 6.3
 title: The process on paper // and the process in the room
 subtitle: Five differences, and what each one means
 bear: aud
-question: MCQ-ISC-00308
 ---
 
 ## Nobody was lying (hook)
@@ -245,30 +244,6 @@ image torn-report 1:1 w=360
 ```
 
 So here's what to do with each one. [r1] Drop an inefficiency, or let the system do it. [r2] For a deviation, ask why, and how often. [r3] For a gap, build a control. [r4] And for an old manual, write it again, and test what's new. [r5] And remember what a walkthrough can't tell you. If one invoice goes through perfectly, that says nothing about the other 17,999 that year. [r6] You'd have to test a sample.
-
-## One from the book (question)
-
-This one's from the chapter. A supervisor at Panda Industries tells you how the system stops an order when a customer's over the credit limit, and you want to know if it's true. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Is that asking, or looking?
-[left 42]
-table What you'd do | <Which is it?
-- @k1 Ask the credit manager | <Asking
-- @k2 Read the narrative | <Neither
-- @k3 Get a signed statement | <Asking
-- @k4 Trace a real order | <Looking
-[right]
-answers
-- @x1 Ask the credit manager to describe the approval process in the same detail ;; Still only words
-- @x2 Read the narrative to see whether it describes the block in the same way ;; It's what you're checking
-- @x3 Obtain a signed statement from the supervisor that the block works ;; Still only words
-- @ok Trace an actual over-limit order through the ERP and inspect its approval
-```
-
-[k1] You could ask the credit manager too. But that's two people telling you how it's supposed to work, [x1] and you still haven't seen it. [k2] You could read the narrative, but [x2] that's the very thing you're checking. [k3] A signed statement sounds strong, [x3] but it's still only the supervisor's word, in writing. [k4] So find a real order that went over the limit, and follow it. Did the system stop it? Did the credit manager approve it before it went out? [ok] That's what tracing it shows you.
 
 ## Where to go next (outro)
 

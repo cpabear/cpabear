@@ -245,53 +245,53 @@ with Tuesday's 6, and that makes 16.
 So how much does it copy on Wednesday?
 
 55
-00:02:44,391 --> 00:02:47,931
+00:02:44,392 --> 00:02:47,932
 It copies 10, and 6, and 8, so 24.
 
 56
-00:02:48,051 --> 00:02:51,291
+00:02:48,052 --> 00:02:51,291
 By now, Monday's changes have
 been copied three times.
 
 57
-00:02:51,291 --> 00:02:54,571
+00:02:51,291 --> 00:02:54,572
 And it'll keep growing every
 night, until the next full backup.
 
 58
-00:02:56,188 --> 00:02:58,568
+00:02:56,189 --> 00:02:58,569
 So what does Polar get
 for all that copying?
 
 59
-00:02:58,568 --> 00:03:00,128
+00:02:58,569 --> 00:03:00,129
 It gets an easy Thursday.
 
 60
-00:03:00,128 --> 00:03:01,968
+00:03:00,129 --> 00:03:01,969
 You restore Sunday's full backup.
 
 61
-00:03:02,108 --> 00:03:03,735
+00:03:02,109 --> 00:03:03,735
 Then you go straight to Wednesday's,
 
 62
-00:03:03,735 --> 00:03:06,488
+00:03:03,735 --> 00:03:06,489
 because it holds everything
 that changed since Sunday.
 
 63
-00:03:06,488 --> 00:03:08,908
+00:03:06,489 --> 00:03:08,909
 You don't need Monday's
 or Tuesday's at all.
 
 64
-00:03:08,908 --> 00:03:11,128
+00:03:08,909 --> 00:03:11,129
 If one of those won't
 open, it doesn't matter.
 
 65
-00:03:11,128 --> 00:03:13,348
+00:03:11,129 --> 00:03:13,349
 That's two backups in place of four.
 
 66
@@ -530,93 +530,29 @@ And whatever happened after the last
 backup, you'll have to enter again.
 
 117
-00:05:50,529 --> 00:05:51,949
-Here's one from the chapter.
-
-118
-00:05:51,949 --> 00:05:53,321
-This time it's Bear Co.,
-
-119
-00:05:53,321 --> 00:05:56,629
-and the full backup is on
-Saturday night, not Sunday.
-
-120
-00:05:56,809 --> 00:05:58,353
-Read which type the other ones are,
-
-121
-00:05:58,353 --> 00:06:00,469
-and which night Bear has to get back to.
-
-122
-00:06:00,569 --> 00:06:02,649
-Stop the video here, and work it out.
-
-123
-00:06:11,523 --> 00:06:14,703
-The last full backup was on
-Saturday, so you start there.
-
-124
-00:06:14,703 --> 00:06:18,303
-The rest are incremental, so
-you need every one since then.
-
-125
-00:06:18,463 --> 00:06:20,483
-Sunday, Monday, and Tuesday.
-
-126
-00:06:20,483 --> 00:06:23,903
-That's the full backup and all
-three incrementals, in order.
-
-127
-00:06:23,903 --> 00:06:27,023
-If you picked only Tuesday's, you
-were thinking of a differential.
-
-128
-00:06:27,163 --> 00:06:30,963
-An incremental from Tuesday has
-Tuesday's changes, and that's all.
-
-129
-00:06:30,963 --> 00:06:34,723
-Without Saturday's, you'd have the
-changes, but nothing to put them on.
-
-130
-00:06:34,723 --> 00:06:37,523
-And Saturday's alone would
-lose three days of work.
-
-131
-00:06:39,098 --> 00:06:41,938
+00:05:50,499 --> 00:05:53,339
 So when you see a backup
 question, look for one word.
 
-132
-00:06:41,938 --> 00:06:44,058
+118
+00:05:53,339 --> 00:05:55,459
 If it's incremental, you
 need the whole chain.
 
-133
-00:06:44,058 --> 00:06:47,336
+119
+00:05:55,459 --> 00:05:58,736
 If it's differential, you need
 the full one and the latest one.
 
-134
-00:06:47,336 --> 00:06:50,783
+120
+00:05:58,736 --> 00:06:02,184
 In the next video, we'll look at a
 copy that's up to date every second,
 
-135
-00:06:50,783 --> 00:06:52,636
+121
+00:06:02,184 --> 00:06:04,036
 and why it still isn't a backup.
 
-136
-00:06:52,636 --> 00:06:53,516
+122
+00:06:04,036 --> 00:06:04,916
 See you there.

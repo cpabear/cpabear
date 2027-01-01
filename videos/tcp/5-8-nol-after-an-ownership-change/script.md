@@ -166,30 +166,6 @@ image empty-lot 1:1 w=380
 
 Here it is, start to finish. [r1] First, was there an ownership change? That's more than 50 points in three years. [r2] If there was, find the gate. It's the value of the stock just before, times the rate. [r3] Then compare it with 80% of this year's income, and take the smaller one. [r4] If they ask about tax, multiply by 21%. And if the gate had room left, carry it to the next year.
 
-## One from the book (question)
-
-Here's one from the chapter. This company is called Kodiak, and it changed hands at the end of 2025. Read the last line twice, because it's asking about tax. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The gate is smaller, and then take 21%
-[left 56]
-table Kodiak in 2026 | Amount
-- @g $4,000,000 × 3.5% | $140,000
-- @p 80% of $300,000 | $240,000
-- @u The smaller one | $140,000
-- (hl@ok) @t Tax saved, at 21% | $29,400
-[right]
-answers
-- @ok $29,400
-- @x5 $50,400 ;; Only the 80% limit
-- @x6 $63,000 ;; Erases all the income
-- @x1 $140,000 ;; The loss, not the tax
-```
-
-[g] The stock was worth $4,000,000, and the rate is 3.5%. So the gate is $140,000. [p] 80% of the income is $240,000. [u] Take the smaller one, $140,000. [t] And at 21%, that saves [ok] $29,400. Now the wrong answers. [x5] $50,400 uses 80% of the income, as if nobody had bought the company. [x6] $63,000 wipes out all of the income, and neither limit would let you do that. [x1] And $140,000 is how much of the loss gets used. The question asked for the tax.
-
 ## Where to go next (outro)
 
 [links] So when somebody tries to sell you a loss, ask how fast you can use it. [next] In the next video, one company has a loss this year, and its parent has a profit. We'll see when they can put both on one tax return.

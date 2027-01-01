@@ -157,31 +157,6 @@ text @d Either way, it's worth ==@d+1.2 the tax that it saves==
 
 Here they are, side by side. [a] The business loss can go against any income, up to 80% of it. The stock loss needs a capital gain. [b] And only the stock loss has a deadline. [c] [c1] So with the first one, think about the rate, this year and next. [c2] With the second one, think about the calendar, and go find a gain. [d] And either way, multiply what it erases by the tax rate.
 
-## One from the book (question)
-
-Here's one from the book. It's a loss on capital assets again, but this one is brand new, from 2026. Before you ask how long Grizzly can keep it, ask where it goes first. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Back three years, and then forward
-[left 52]
-table Grizzly's loss | Amount
-- @a1 The loss in 2026 | $70,000
-- @a2 Back to 2023 | (15,000)
-- @a3 Back to 2024 | 0
-- @a4 Back to 2025 | (25,000)
-- (total) @a5 Forward to 2027 | $30,000
-[right]
-answers
-- @ok $30,000
-- @x4 $45,000 ;; Goes back only 2 years
-- @x6 $67,000 ;; Deducts $3,000, like a person
-- @x7 $70,000 ;; Doesn't go back at all
-```
-
-[a1] The loss is $70,000, and none of it goes against the $500,000 of ordinary income. It goes back three years, and the oldest one is first. [a2] 2023 had a gain of $15,000, so that much is used up. [a3] 2024 had none. [a4] And 2025 had $25,000. [a5] That leaves [ok] $30,000 to go forward. Now the wrong answers. [x4] $45,000 goes back only two years, and misses 2023. [x6] $67,000 takes $3,000 against ordinary income. A person could do that, but a corporation can't. [x7] And $70,000 skips the trip back, which is how it works for a business loss. By the way, Grizzly's deadline is the end of 2031.
-
 ## Where to go next (outro)
 
 [links] So when you find an old loss in the file, write two things next to it: what it's worth, and the last day that you can use it. [next] In the next video, a company wants to send a team of technicians to another state, and we'll find out what that does to its taxes there. It's a full simulation.

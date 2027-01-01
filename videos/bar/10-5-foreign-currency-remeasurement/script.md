@@ -3,7 +3,6 @@ number: 10.5
 title: Remeasurement: when the // gain goes to net income
 subtitle: Sort the balance sheet in two, and each half gets its own rate
 bear: idea
-question: MCQ-BAR-00682
 links: Foreign Currency Remeasurement // and Consolidation: the chapter, practice questions, and a simulation
 ---
 
@@ -168,26 +167,6 @@ recap
 ```
 
 So when the functional currency is the parent's, sort before you calculate. [r1] If it's a fixed number of rand, it gets today's rate. [r2] If it's a thing, it keeps the rate from day one. [r3] The cost of using it up keeps that same rate. [r4] Everything else in the income statement gets the average. [r5] And whatever's missing goes in net income.
-
-## Which one gets today's rate? (question)
-
-Here's one from the book. Same idea, but in pesos. You'll see four items from a balance sheet, and only one of them gets the rate on the balance sheet date. For each one, ask whether somebody's going to pay it in pesos. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one is paid in pesos?
-[left 64]
-answers
-- @x1 Prepaid insurance covering Year 3 ;; Used up, not collected
-- @x2 Inventory carried at cost ;; A thing, at the rate when it was bought
-- @x3 Revenue collected in advance from customers ;; Settled with goods, not pesos
-- @ok A note payable due in pesos in Year 5
-[right]
-image eoq-order-cycle 1:1 w=400
-```
-
-[x1] Start with the prepaid insurance. The pesos are already spent. All that's left is coverage, so it keeps its old rate. [x2] Inventory at cost is a thing. Old rate. [x3] Revenue collected in advance is the good trap, because it's a liability, and it feels like the loan. But the company will pay it back with goods, not with pesos. [ok] So it's the note payable. It's a fixed number of pesos, and it doesn't matter that it isn't due until Year 5. If you picked the advance from customers, you sorted by debits and credits. Sort by how it gets settled.
 
 ## Where to go next (outro)
 

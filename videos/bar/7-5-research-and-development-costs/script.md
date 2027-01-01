@@ -3,7 +3,6 @@ number: 7.5
 title: Is it research // and development?
 subtitle: The laboratory on one side, the factory on the other
 bear: idea
-question: MCQ-BAR-00579
 ---
 
 ## A boot worth zero (hook)
@@ -176,31 +175,7 @@ recap
 - @r5 The patent lawyer, the survey | @r5b Not R&D
 ```
 
-So before the question, here's all of it. [r1] If they're still finding out how, [r1b] it's research and development, and it's an expense now. [r2] If they're already making it, [r2b] it isn't. [r3] A machine that can't do anything else [r3b] is an expense, all of it. [r4] And if it has another use, [r4b] only the depreciation is. [r5] And the patent lawyer and the customer survey [r5b] are somebody else's costs.
-
-## One from the book (question)
-
-Now one from the book. Kodiak makes pumps for factories, and it did four things this year. All four of them sound like engineering. For each one, ask if Kodiak is finding out something new, or if it's making pumps. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one of them is new
-[left 40]
-table | Which side?
-- @a1 The factory | Production
-- @a2 The season | Production
-- @a3 The breakdown | Production
-- @a4 The molds | ==@ok Laboratory==
-[right]
-answers
-- @x1 Designing a new factory to produce an approved pump model ;; The pump is already approved
-- @x2 Making a seasonal design change to an existing pump ;; An old pump with a new look
-- @x3 Troubleshooting a breakdown on the production line ;; Part of keeping it running
-- @ok Designing molds that involve a new casting technology
-```
-
-[a1] The new factory is a big project. [x1] But the pump is already approved, and the factory just makes more of them. [a2] The seasonal change [x2] is to a pump that Kodiak already sells. [a3] And finding out why the line broke down [x3] is a kind of investigation, but it's only to get the line running again. [a4] That leaves the molds. Molds are often routine, and then they'd be out. But these use a new casting technology, [ok] and that's the word to look for. So that one is research and development.
+So here's all of it. [r1] If they're still finding out how, [r1b] it's research and development, and it's an expense now. [r2] If they're already making it, [r2b] it isn't. [r3] A machine that can't do anything else [r3b] is an expense, all of it. [r4] And if it has another use, [r4b] only the depreciation is. [r5] And the patent lawyer and the customer survey [r5b] are somebody else's costs.
 
 ## Where to go next (outro)
 

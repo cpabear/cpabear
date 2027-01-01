@@ -3,7 +3,6 @@ number: 1.6
 title: Stop the bad record: // edit checks and // run-to-run totals
 subtitle: Six ways to stop a mistake going in, and how to notice a loss
 bear: checklist
-question: MCQ-ISC-00045
 links: Enterprise and Accounting Information Systems: the chapter, its practice questions, and a simulation
 years: as recorded
 ---
@@ -125,28 +124,6 @@ image servers 1:1 w=360
 ```
 
 So there are three places to look. [r1] Going in, you check each record, one box at a time. Those are input controls. [r2] On the way through, you carry the totals from run to run, [r3] and you look for gaps in the numbers. Those are processing controls. [r4] Coming out, you compare it with where it came from, and somebody reads it. [r5] And after that, only the right people see it. Those are output controls.
-
-## One from the book (question)
-
-Here's one from the chapter. Kingfisher Industries runs payroll for other companies, and it's about to send a file to the bank. The question asks how to be sure that the file is complete and accurate. Hold on to those two words. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Complete and accurate means that somebody compared it
-[left 42]
-table Compare | <What it shows
-- @k1 The count | <Nobody's left out
-- @k2 The total | <The money agrees
-[right]
-answers
-- @ok Agreeing the file's count and total to the payroll register
-- @x1 Encrypting the file before sending it to the bank ;; A wrong file can be private
-- @x2 Sending the file only to addresses on a distribution list ;; That's who gets it
-- @x3 Keeping a copy of the file for the required retention period ;; That's for later
-```
-
-Complete means that nothing's missing, and accurate means that nothing's changed. So what would show you both? You'd put the file next to the payroll register. [k1] If the number of payments is the same, nobody's been left out. [k2] If the total's the same, the money agrees too. [ok] So that's the one. Agree the count and the total to the register. [x1] Encrypting it keeps it private, but you can encrypt a file that's wrong. [x2] The distribution list is about who gets it. [x3] And keeping a copy helps you later, after it's gone out. Those are all worth doing. They just don't answer this question. When you see complete and accurate, look for the choice where two things get compared.
 
 ## Where to go next (outro)
 

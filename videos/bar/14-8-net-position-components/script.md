@@ -3,7 +3,6 @@ number: 14.8
 title: Net position in three parts
 subtitle: What moves when a city borrows, builds, and gets a grant
 bear: graduate
-question: MCQ-BAR-01076
 links: Net Position and Components: the chapter, practice questions, and a simulation
 ---
 
@@ -138,30 +137,6 @@ recap
 ```
 
 When a question asks for all three, go in this order. [r1] First, get the total. [r1b] That's assets and deferred outflows, less liabilities and deferred inflows. [r2] Then do the capital assets. [r2b] Take off depreciation, and take off the debt that's really been spent on them. [r3] Then restricted, [r3b] and take off any debt that goes with that cash. [r4] And then whatever is left [r4b] is unrestricted, even if it's below zero.
-
-## One liability belongs with an asset (question)
-
-Here's the last question of the series. A city has four liabilities, and only one of them goes in with the capital assets. For each one, ask what the city got for the money, and if it's on the city's books. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# What did the city get for it?
-[left 44]
-table It paid for | Asset?
-- @w1 A court judgment | No
-- @w2 Somebody else's schools | No
-- @w3 The pension plan | No
-- (hl@w4) @w4 The use of software | Yes
-[right]
-answers
-- @x1 Notes issued to pay a court judgment ...
-- @x2 Bonds that built schools owned by a ...
-- @ok A subscription liability for cloud-based ...
-- @x3 Bonds issued to fund the city's pension ...
-```
-
-Look for the asset. [w1] The notes paid for a lawsuit. [x1] When you lose in court, you don't get a building out of it. [w2] The bonds did build something, but the schools belong to a separate district. [x2] They aren't on this city's books. [w3] The pension bonds put money in the pension plan, [x3] so that's no capital asset either. [w4] That leaves the software. You might have skipped it, because it's in the cloud, and there's nothing to touch. But it works just like a lease. The city has the right to use it, and that right is reported with its capital assets. [ok] So the subscription liability is the one that goes with them.
 
 ## The end of the series (outro)
 

@@ -122,30 +122,6 @@ cards h=180
 
 So before you move anything, ask what next year looks like. [a] If the rate's lower, or the same, income waits, and deductions go now. If it's higher, turn that around. [b] Then ask if the law's about to change. [c] And last, look at the date it really counts, because a promise isn't a payment, and money you can already take is already yours.
 
-## One from the book (question)
-
-Here's the trap that I promised. This one's about somebody who works for themselves, and wants to be paid next year. All four choices sound like they'd do it, and only one of them does. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Could Quinn have the money in December?
-[left 46]
-table What Quinn does | Could Quinn take it?
-- @a Holds the checks | Yes, already has them
-- @b Tells customers to wait | Yes, they offered
-- @c Uses a bookkeeper | Yes, through the bookkeeper
-- @d Bills in January | ==@d+0.6 No==
-[right]
-answers
-- @a Holding customers'... ;; December income
-- @b Asking customers... ;; December income
-- @c Having customers pay... ;; December income
-- @ok Waiting until January 2...
-```
-
-Ask the same thing about each one. Could Quinn have the money in December? [a] Holding the checks doesn't work. Quinn already has them. [b] Telling somebody to pay you later, when they're trying to pay you now, doesn't work either. The money was there to take. [c] And if the bookkeeper gets the money for Quinn, then Quinn got the money. [d] But nobody pays a bill they don't have. If Quinn waits, and sends the invoices on January 2, there's nothing to take until then. [ok] So that's 2027 income. You can choose when to send a bill. Once somebody's ready to pay it, you can't choose anymore.
-
 ## Where to go next (outro)
 
 [links] [next] In the next video, Arlo gives $8,000 to charity every year, and it hardly changes his tax. So we'll move two years of gifts to the same side of the line, and see what happens. [date] Let this one sink in first.

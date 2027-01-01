@@ -3,7 +3,6 @@ number: 11.6
 title: After the period ends
 subtitle: What you do about news that comes late
 bear: lantern
-question: MCQ-ISC-01143
 links: Planning and Performing SOC Engagements: the chapter, its practice questions, and a simulation
 ---
 
@@ -162,28 +161,6 @@ image three-gates 1:1 w=340
 ```
 
 Try it with Panda. Its period is all of Year 1, and you'll date your report February 20. [v1] On January 9, you learn that the backups stopped running in October. [v2] On January 28, Panda buys a rival, and moves all of that company's clients onto its system. [v3] And on April 3, a client tells you that the access list you looked at was a fake. What does each one do to your report? [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] The backups stopped in October, and that's inside the period. So it can change the description, and your opinion. [a2] Panda bought the rival in January, after the period. Your opinion stays the same, but readers may need to know. [a3] And the list was fake all along, but you heard about it after your report. So you go to Panda, and you find out if it's true.
-
-## One from the book (question)
-
-Here's Bear, with its year ended December 31, and a report dated March 6. You're picking a procedure this time. Ask which stretch each one looks at. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which stretch does it look at?
-[left 30]
-note @w1 The right stretch ;; January 1 to March 6, Year 2
-note @w2 The right job ;; Look for news
-image four-envelopes 1:1 w=260
-[right]
-answers
-- @x1 Read internal audit reports issued through December 31, Year 1 ;; It stops too soon
-- @x2 Test how the controls operated in January and February, Year 2 ;; That's testing, for another period
-- @x3 Plan to search for new facts for a year after March 6, Year 2 ;; You don't have to look any more
-- @ok Read regulatory reports and minutes through March 6, Year 2
-```
-
-[w1] The stretch we want starts after December 31, and it ends on March 6. [w2] And the job there is to look for news. [x1] Reading internal audit's reports is a good idea, but these stop on December 31, just when you should start. [x2] Testing January and February has the right months, and the wrong job. The opinion's about Year 1. [x3] Searching for a year after March 6 is more than anybody asks of you. You listen, but you don't look. [ok] So it's reading the regulators' reports and the minutes, all the way to the date of the report.
 
 ## Where to go next (outro)
 

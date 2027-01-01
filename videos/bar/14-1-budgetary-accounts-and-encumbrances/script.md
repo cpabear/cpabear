@@ -3,7 +3,6 @@ number: 14.1
 title: A budget in the ledger
 subtitle: How a city stops a purchase before it happens
 bear: piggy
-question: MCQ-BAR-01229
 links: Budgetary Accounting and Encumbrances: the chapter, practice questions, and a simulation
 ---
 
@@ -172,29 +171,6 @@ recap
 ```
 
 Let's put it together. [r1] When the budget is adopted, [r1b] debit estimated revenues, and credit appropriations. [r2] When it's changed, [r2b] record only the change. [r3] When an order goes out, [r3b] set aside the estimate. [r4] When something arrives, [r4b] undo the estimate for that part, and record what it really cost. [r5] And if an order is still open at year-end, [r5b] it isn't an expenditure, and it isn't a liability.
-
-## One order, partly filled (question)
-
-Here's one from the book. A county has ordered some laptops, and only part of the order has come. You'll see two prices. Before you do anything, decide which one the order went in at. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The open part stays at the estimate
-[left 52]
-table At the estimated $1,100 each | Amount
-- @a1 Ordered, 200 | $220,000
-- @a2 Arrived, 120 | (132,000)
-- (total) @a3 Still on order, 80 | $88,000
-[right]
-answers
-- @x1 $86,400 ;; Prices the last 80 at $1,080
-- @ok $88,000
-- @x2 $90,400 ;; Takes off the invoice
-- @x3 $220,000 ;; Waits for the whole order
-```
-
-The county ordered 200 laptops, and expected them to cost $1,100 each. [a1] So $220,000 was set aside. [a2] Then 120 came, and their estimate was $132,000. Undo that, [a3] and 80 laptops are still on order, for $88,000. [ok] That's the answer. [x1] $86,400 uses what the first ones really cost, $1,080. But the open part stays at the estimate. [x2] $90,400 takes off the invoices, and not the estimate. [x3] And $220,000 waits until everything has come. Each part comes off when it arrives.
 
 ## Where to go next (outro)
 

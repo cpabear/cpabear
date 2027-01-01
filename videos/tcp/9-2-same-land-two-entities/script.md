@@ -149,30 +149,6 @@ table | Corporation, C or S | Partnership
 
 So here's what to check before you fill in the blank. [r1] A corporation has a control test, and a partnership doesn't. [r2] In a corporation, the whole mortgage leaves her. In a partnership, her share stays with her. [r3] So she's taxed when what she got rid of is more than her basis. [r4] After that, the bank's loans never add to a shareholder's basis, but a partner gets her share. [r5] And the company takes her old basis, but a corporation adds her gain.
 
-## One from the book (question)
-
-Now one from the chapter. It's a building this time, and there are three partners, not two. The question wants Pat's basis, so be careful how much of the mortgage she takes back. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Pat takes back a third of the mortgage
-[left 54]
-table Pat's outside basis | Amount
-- @a1 Her basis in the building | $180,000
-- @a2 Mortgage taken over | (90,000)
-- @a3 One third of it | 30,000
-- (total) @a4 Outside basis | $120,000
-[right]
-answers
-- @ok $120,000
-- @x8 $180,000 ;; Leaves out the mortgage
-- @x1 $210,000 ;; Never takes it off
-- @x4 $240,000 ;; Starts at the value
-```
-
-It's a partnership, so use the right-hand column. [a1] Start with Pat's basis in the building, $180,000. [a2] Take off the whole mortgage, $90,000. [a3] Then give back a third of it, because there are three partners. That's $30,000. [a4] [ok] And you get $120,000. She let go of only $60,000 of debt, far less than her basis, so there's no gain to add. Now the wrong answers. [x8] $180,000 leaves out the mortgage. [x1] $210,000 adds her share of it, but never takes off the $90,000. [x4] And $240,000 is what the building's worth, less the mortgage. The value doesn't start a basis here.
-
 ## Where to go next (outro)
 
 [links] So when there's a big mortgage on the land, ask what the company is before you sign the deed. [next] In the next video, an owner closes her company and takes everything home. We'll do it three times, as a C corporation, an S corporation, and a partnership. [date] One video at a time.

@@ -3,7 +3,6 @@ number: 1.5
 title: Two companies, no paper: // EDI and blockchain
 subtitle: How to trust a record that nobody signed
 bear: high-five
-question: MCQ-ISC-00035
 links: Enterprise and Accounting Information Systems: the chapter, its practice questions, and a simulation
 ---
 
@@ -149,30 +148,6 @@ image cloud-shared-layers 1:1 w=360
 ```
 
 Let's match them up. [r1] A stranger's order gets stopped by checking who sent it. [r2] The same order twice gets stopped by its number. [r3] An order that never came shows up when you compare the counts. [r4] A block that somebody changed doesn't match the next one. [r5] And a block that was never true in the first place? You have to go and look at the real thing.
-
-## One from the book (question)
-
-Here's one from the chapter. Bear Co. gets its orders by {EDI|E D I}, and the controller has one worry. An order could get lost on the way, and nobody would know. Four controls are listed, and all four are good ones. Only one of them finds a lost order. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# All four are good, and one finds a lost order
-[left 46]
-table tight Control | <What it's for
-- @c1 Encrypt | <Keeps it private
-- @c2 Check the order | <Finds a bad one
-- @c3 Sign an agreement | <Says who does what
-- @c4 (hl@c4+0.6) Compare the counts | <Finds a lost one
-[right]
-answers
-- @x1 Encrypting each transmission between Bear and its trading partners ;; Private, but still lost
-- @ok Comparing the daily count of orders received with the count customers sent
-- @x2 Checking each incoming order against the customer master file and approved price list ;; It has to arrive first
-- @x3 Signing a trading partner agreement that sets out each party's duties ;; It doesn't look for anything
-```
-
-Ask what each one is for. [c1] Encryption keeps people from reading the order or changing it on the way. [x1] A lost order could be perfectly encrypted. [c2] Checking each order against the customer list and the price list finds bad orders. [x2] But it only works on orders that arrive. [c3] The agreement says who's responsible for what. [x3] It's a good thing to have, but it doesn't find a particular order. [c4] And the last one compares two numbers. The customers say how many they sent, and Bear says how many it got. [ok] If one's missing, Bear's number is lower. It's the only one of the four that would notice something that isn't there.
 
 ## Where to go next (outro)
 

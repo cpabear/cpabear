@@ -3,7 +3,6 @@ number: 4.1
 title: A star with a sale in the middle: // warehouses and schemas
 subtitle: Where the data goes when somebody asks a big question
 bear: shooting-star
-question: MCQ-ISC-00122
 links: Data Management: the chapter, its practice questions, and a simulation
 ---
 
@@ -211,30 +210,6 @@ image tracker 1:1 w=360
 ```
 
 So here's the path. [r1] The registers write one row at a time. [r2] The big questions go to a warehouse, and somebody counts what was loaded. [r3] In the middle are the numbers that you'd add up. [r4] Around it is everything that describes them. [r5] And before you use a table, know what one row stands for, because you can't take it apart.
-
-## One from the book (question)
-
-Here's one from the chapter. Polar is drawing up a star of its own, for its sales. You get a list of what it records, and one of the choices belongs in the middle. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one would you add up?
-[left 38]
-table  | <It tells you about
-- @k1 Quantity | <The sale
-- @k2 Region | <The customer
-- @k3 Category | <The product
-- @k4 Quarter | <The date
-[right]
-answers
-- @ok The quantity sold on each sales line
-- @x1 The region where each customer is located ;; Goes with the customer
-- @x2 The category each product is assigned to ;; Goes with the product
-- @x3 The fiscal quarter of each sale's date ;; Goes with the date
-```
-
-Ask the same thing about each one. Would you ever add it up? [k1] [ok] The quantity sold, yes. It's a number, and it belongs to the sale. [k2] [x1] You'd never add up regions. A region describes a customer, so it goes in the customer table. [k3] [x2] A category describes a product. In a snowflake, it might get a table of its own, but it still wouldn't be in the middle. [k4] [x3] And a quarter describes a date. All three of those are good for picking the sales that you want. They're just not what you add up at the end.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 2.2
 title: Breakeven and target profit // on one chart
 subtitle: One margin, and everything it has to pay for
 bear: flag
-question: MCQ-BAR-00067
 ---
 
 ## Double the profit (hook)
@@ -160,31 +159,6 @@ note @r5 The lines stay straight only if ;; The price, unit cost, and mix of pro
 ```
 
 Here's all of it. [r1] The contribution margin [r1b] is the price, minus every variable cost, even the ones that have nothing to do with making it. [r2] For breakeven, [r2b] divide the fixed costs by it. [r3] For a target profit, [r3b] add the target to the fixed costs first. [r4] And the margin of safety [r4b] is the sales you have, minus the sales you need. [r5] All of this counts on straight lines. If the question changes the price, or a cost, or the mix of products, the crossing moves.
-
-## One from the book (question)
-
-Here's one from the book. Bear Co. sells camping lanterns, and it has a target. You'll see a number in there that you don't need, so decide what goes on top, and what goes on the bottom, before you pick anything up. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The target goes on top, and the margin goes below
-[left 54]
-table  | Bear Co.
-- @a Price - variable cost | $18
-- @b Fixed costs | $216,000
-- @c Target income | 54,000
-- (total) @d To cover | $270,000
-- (total) @e Lanterns, at $18 each | 15,000
-[right]
-answers
-- @x1 6,000 ;; Divides by the price
-- @x2 10,000 ;; Divides by the variable cost
-- @x3 12,000 ;; Breakeven only
-- @ok 15,000
-```
-
-Start with the margin. $45, minus $27, [a] is $18 a lantern. [b] The fixed costs are $216,000, [c] and the target is $54,000. [d] So the margins have to cover $270,000. [e] Divide by $18, [ok] and it's 15,000 lanterns. [x1] If you got 6,000, you divided by the whole price, and Bear doesn't get to keep the whole price. [x2] 10,000 divides by the variable cost. [x3] And 12,000 is a real number. It's breakeven. But the question asked for a profit, so the target has to go in, too. What about the 16,000 lanterns in the budget? You didn't need them. They're for the margin of safety, and nobody asked for it.
 
 ## Where to go next (outro)
 

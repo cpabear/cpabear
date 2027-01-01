@@ -3,7 +3,6 @@ number: 13.3
 title: An enterprise fund, // with four kinds of cash flow
 subtitle: A water utility's year, sorted twice
 bear: watering-can
-question: MCQ-BAR-00904
 ---
 
 ## The same interest, somewhere else (hook)
@@ -178,29 +177,6 @@ recap
 ```
 
 Here's what to keep. [r1] The nonoperating list has [r1b] five kinds of items, and nothing else. [r2] Transfers and operating grants are [r2b] noncapital subsidies, and they get a subtotal. [r3] Cash for capital assets, or for the debt that paid for them, [r3b] is capital and related financing. [r4] The reconciliation [r4b] starts from operating income. [r5] And if no cash moved, [r5b] it goes in a separate schedule.
-
-## A gift of water mains (question)
-
-Here's one from the book. A developer builds some water mains and gives them to a city's water utility. You have to say where the gift shows up on the cash flow statement. Read the stem closely. One short sentence in it decides the answer. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# No cash moved, so it stays out of the statement
-[left 46]
-table The water mains | Amount
-- @v Acquisition value | $2,000,000
-- (hl@cash) @c0 Cash that moved | $0
-note @inc In the operating statement ;; A capital contribution
-[right]
-answers
-- @ok Only in a separate schedule of noncash activities
-- @x1 As a capital and related financing inflow ;; The right jar, but no cash went in
-- @x2 As both an inflow and an outflow of capital financing ;; Two cash flows that never happened
-- @x3 As a reconciling item for operating cash flows ;; A gift of pipes was never in operating income
-```
-
-[v] The mains are worth $2 million. [c0] But the stem says that no cash changed hands, [cash] and that's the sentence that decides it. [ok] So the gift goes only in a separate schedule of noncash activities. [x1] A capital financing inflow is tempting, because that's the right jar for pipes. But nothing went into it. [x2] Showing it as money in and money out makes up two cash flows that never happened. [x3] And it can't be a reconciling item. The reconciliation starts from operating income, and this gift was never in there. [inc] It's a capital contribution, down with the nonoperating items.
 
 ## Next (outro)
 

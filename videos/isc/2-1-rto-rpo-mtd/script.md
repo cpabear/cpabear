@@ -3,7 +3,6 @@ number: 2.1
 title: RTO, RPO, and MTD: // two clocks from one outage
 subtitle: How much you can lose, and how long you can wait
 bear: hourglass
-question: MCQ-ISC-00060
 links: Availability: the chapter, its practice questions, and a simulation
 ---
 
@@ -178,30 +177,6 @@ image alarm-watch 1:1 w=360
 ```
 
 So that's three numbers. [r1] The {RPO|R P O} looks back at the data, and it decides how often you copy. [r2] The {RTO|R T O} looks ahead at the clock, and it decides what kind of place you need. [r3] The {MTD|M T D} is the limit that the {RTO|R T O} has to stay inside. [r4] And all three come out of the business impact analysis.
-
-## One from the book (question)
-
-Here's one from the chapter. Kodiak has a billing system, and it's choosing a way to recover it. Management wants two things, not one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Fast enough first, and then the cheapest
-[left 45]
-table  | <4 hours? | <Cost
-- @h Hot | <Yes | <@hc Highest
-- @w Warm | <Maybe
-- @c Cold | <No
-- @l Cloud | <Yes | <@lc Lower
-[right]
-answers
-- @x1 A hot site leased for Kodiak's exclusive use
-- @x2 A warm site with servers and connections in place
-- @x3 A cold site with space, power, and cooling
-- @ok Cloud-based recovery started on demand
-```
-
-It wants the lowest cost that still meets the objective. So check the time first, and then the price. Who can be back in four hours? [h] The hot site can. [w] The warm site takes hours to days, so you can't count on it. [c] The cold site can't. [l] And the cloud can, because these servers can be copied and started somewhere else. That leaves two. [hc] The hot site costs the most, [lc] and in the cloud, Kodiak pays mainly for storage until it needs the servers. [ok] So it's cloud-based recovery. [x1] If you picked the hot site, you had the time right, and you missed the words lowest cost. [x2] The warm site still has to load the data, [x3] and the cold site has nothing to load it on.
 
 ## Where to go next (outro)
 

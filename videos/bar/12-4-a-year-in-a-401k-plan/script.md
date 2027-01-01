@@ -203,30 +203,6 @@ recap
 
 So for each thing that happens, ask whether the money's new, gone, or only moved. [k1] Contributions and rollovers [k1b] are new, even if a receivable is all you have so far. [k2] What the investments earn [k2b] is new, whether they were sold or not. [k3] Benefits, expenses, and loans in default [k3b] are gone. [k4] Loans that people take out and pay back [k4b] have only moved. [k5] And forfeited money [k5b] never left.
 
-## One from the book (question)
-
-Here's one from the book. Grizzly's 401(k) has four investments. Three of them are at fair value, even if it takes some work to find it. You want the other one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one isn't at fair value?
-[left 42]
-table What it uses
-- @t1 Trust | Fair value
-- @t2 Real estate | Fair value
-- @t3 Stock | Fair value
-- (hl@t4+0.8) @t4 Contract | Contract value
-[right]
-answers
-- @x1 Units of a collective trust ... ;; A practical way to get fair value
-- @ok A fully benefit-responsive investment contract
-- @x2 An interest in a real estate ... ;; Level 3 is still fair value
-- @x3 Shares of Grizzly Inc. ... ;; The easiest fair value there is
-```
-
-[t1] [x1] The trust uses net asset value, and that sounds like something else. But it's a practical way of measuring fair value, so it counts. [t2] [x2] The real estate has no market price to look up. Somebody has to estimate it. That makes it Level 3, and Level 3 is still fair value. [t3] [x3] The stock has a price on an exchange, so that's easy. [t4] That leaves the contract. [ok] People can take out a set amount, so the plan reports that amount, its contract value.
-
 ## Where to go next (outro)
 
 [links] So if somebody at Koala borrows from their 401(k), the plan is fine. If they never pay it back, that's when it shrinks. [next] In the next video, we'll leave companies behind, and find out what each service of a city really costs its taxpayers. [date] Until next time.

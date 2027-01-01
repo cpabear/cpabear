@@ -477,12 +477,12 @@ Put the two together,
 and it's Elena again.
 
 109
-00:04:37,608 --> 00:04:40,773
+00:04:37,608 --> 00:04:40,772
 That's called pseudonymization,
 and it lowers the risk,
 
 110
-00:04:40,773 --> 00:04:42,888
+00:04:40,772 --> 00:04:42,888
 but the GDPR still applies.
 
 111
@@ -496,67 +496,67 @@ even through a number, a
 location, or an online ID.
 
 113
-00:04:50,715 --> 00:04:53,195
+00:04:50,714 --> 00:04:53,194
 So who's responsible for all of this?
 
 114
-00:04:53,575 --> 00:04:55,155
+00:04:53,574 --> 00:04:55,154
 Cub is the controller.
 
 115
-00:04:55,155 --> 00:04:58,315
+00:04:55,154 --> 00:04:58,314
 It decides why it collects
 the data, and how it's used.
 
 116
-00:04:58,475 --> 00:05:02,495
+00:04:58,474 --> 00:05:02,494
 The data sits at a company called
 Ursa Cloud, and that's the processor.
 
 117
-00:05:02,615 --> 00:05:05,735
+00:05:02,614 --> 00:05:05,734
 It works on Cub's instructions,
 under a contract.
 
 118
-00:05:05,875 --> 00:05:08,275
+00:05:05,874 --> 00:05:08,274
 HIPAA had a name for a
 company like this, too.
 
 119
-00:05:08,415 --> 00:05:11,075
+00:05:08,414 --> 00:05:11,074
 That was the business
 associate, in the last video.
 
 120
-00:05:11,335 --> 00:05:14,665
+00:05:11,334 --> 00:05:14,665
 And if Ursa wants to pass some of
 the work to another processor,
 
 121
-00:05:14,665 --> 00:05:17,115
+00:05:14,665 --> 00:05:17,114
 it needs Cub's written permission first.
 
 122
-00:05:17,295 --> 00:05:20,615
+00:05:17,294 --> 00:05:20,614
 The controller doesn't only have
 to follow the six principles.
 
 123
-00:05:20,615 --> 00:05:22,955
+00:05:20,614 --> 00:05:22,954
 It has to be able to show that it does.
 
 124
-00:05:23,115 --> 00:05:25,035
+00:05:23,114 --> 00:05:25,034
 That's called accountability.
 
 125
-00:05:25,195 --> 00:05:29,595
+00:05:25,194 --> 00:05:29,594
 Some people count it as a seventh,
 but the exam's blueprint counts six.
 
 126
-00:05:31,145 --> 00:05:32,155
+00:05:31,144 --> 00:05:32,155
 Here they are in order.
 
 127
@@ -589,113 +589,29 @@ Do you still need it?
 And is it safe?
 
 134
-00:05:45,185 --> 00:05:47,822
-Here's one from the chapter,
-about where the line goes.
-
-135
-00:05:47,942 --> 00:05:49,902
-Sun Bear Analytics is in Dublin.
-
-136
-00:05:49,902 --> 00:05:52,562
-Its customers aren't, and
-neither are its servers.
-
-137
-00:05:52,562 --> 00:05:56,222
-Put each piece on its side of the
-line, and see what's left inside.
-
-138
-00:05:56,222 --> 00:05:58,262
-Stop the video here, and work it out.
-
-139
-00:06:07,095 --> 00:06:08,495
-The office is in Dublin.
-
-140
-00:06:08,495 --> 00:06:09,715
-That's inside the line.
-
-141
-00:06:09,995 --> 00:06:13,335
-The customers are in the United
-States, and so are the servers.
-
-142
-00:06:13,335 --> 00:06:15,235
-So only one thing's inside.
-
-143
-00:06:15,235 --> 00:06:16,175
-Is that enough?
-
-144
-00:06:16,175 --> 00:06:16,835
-Yes.
-
-145
-00:06:17,035 --> 00:06:20,373
-The company is established in the
-EU, so its processing is covered,
-
-146
-00:06:20,373 --> 00:06:21,755
-wherever it happens.
-
-147
-00:06:21,855 --> 00:06:23,735
-It's like the toy maker in Munich.
-
-148
-00:06:23,735 --> 00:06:27,537
-Where the people are only matters
-for a company that's outside the EU,
-
-149
-00:06:27,537 --> 00:06:28,955
-and Sun Bear isn't.
-
-150
-00:06:29,115 --> 00:06:32,075
-Moving the servers to Virginia
-doesn't move the company.
-
-151
-00:06:32,075 --> 00:06:34,055
-And nobody asks for a passport.
-
-152
-00:06:34,215 --> 00:06:37,455
-Citizenship wouldn't bring it
-in, and it wouldn't keep it out.
-
-153
-00:06:39,119 --> 00:06:42,590
+00:05:45,299 --> 00:05:48,770
 So before you argue about whose law
 it is, look at where the company is,
 
-154
-00:06:42,590 --> 00:06:44,236
+135
+00:05:48,770 --> 00:05:50,417
 and where the people are.
 
-155
-00:06:44,236 --> 00:06:46,836
+136
+00:05:50,417 --> 00:05:53,017
 In the next video, the
 rules aren't a law at all.
 
-156
-00:06:46,836 --> 00:06:48,516
+137
+00:05:53,017 --> 00:05:54,697
 A contract enforces them.
 
-157
-00:06:48,656 --> 00:06:50,994
+138
+00:05:54,837 --> 00:05:57,175
 We'll follow one card number
 through a coffee shop,
 
-158
-00:06:50,994 --> 00:06:54,496
+139
+00:05:57,175 --> 00:06:00,677
 and find out why somebody's checking
 the tablet that plays the music.

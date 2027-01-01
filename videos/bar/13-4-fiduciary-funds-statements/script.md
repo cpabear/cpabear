@@ -3,7 +3,6 @@ number: 13.4
 title: Money the city holds // for someone else
 subtitle: Four purses, and whose they are
 bear: piggy
-question: MCQ-BAR-00919
 ---
 
 ## $60 million, and almost none to spend (hook)
@@ -171,29 +170,6 @@ recap
 ```
 
 Here's what to keep. [r1] A gift or a grant to the city [r1b] goes in the city's own funds. [r2] A grant that it only passes on [r2b] goes in a custodial fund. [r3] If it's held in a trust for others, [r3b] it's in one of the three trust funds. [r4] What comes in and goes out [r4b] are additions and deductions. [r5] And in the government-wide statements, [r5b] you'll never see any of it.
-
-## Money for scholarships (question)
-
-Here's one from the book. Some residents give money to a city for scholarships, and you have to pick the fund. The choices include two fiduciary funds and two of the city's own. So start with where the money came from. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# A gift, and only the earnings may be spent
-[left 50]
-list numbers
-- @a It was a gift to the city
-- @b City staff choose who gets it
-- @c Only the earnings may be spent
-[right]
-answers
-- @ok Permanent fund
-- @x1 Private-purpose trust fund ;; The answer in older books
-- @x2 Custodial fund ;; Staff choose the recipients
-- @x3 Special revenue fund ;; If the gifts could be spent
-```
-
-[a] The money was a gift to the city. That settles most of it. It isn't fiduciary, [x1] so the private-purpose trust is out, even though older books say so. [x2] A custodial fund is out for the same reason. [b] And on top of that, city staff choose who gets the money. That leaves the city's own funds. [x3] A special revenue fund would fit if the gifts themselves could be spent. [c] But here, only the earnings can be. [ok] So it's a permanent fund.
 
 ## Next (outro)
 

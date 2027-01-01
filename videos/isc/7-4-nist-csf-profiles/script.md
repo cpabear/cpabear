@@ -3,7 +3,6 @@ number: 7.4
 title: Where you are and where // you want to be: the NIST CSF
 subtitle: A better answer to "are we secure?"
 bear: chart
-question: MCQ-ISC-00384
 years: as recorded
 ---
 
@@ -142,28 +141,6 @@ image tracker 1:1 w=360
 ```
 
 So here's what to keep. [r1] There are six functions, and they run together, with Govern in the middle. [r2] The strategy for risk has been in Govern since version 2.0. [r3] The Current Profile is where you are, the Target Profile is where you want to be, and the gap is your plan. [r4] The framework's three parts are the Core, the Profiles, and the Tiers. [r5] And privacy can go wrong when security doesn't.
-
-## One from the book (question)
-
-Here's one from the chapter. Polar Inc. checks its vendors before it signs with them, and it keeps checking afterward. Which function is that? We haven't sorted that one yet. And look at which version the question names. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Version 2.0 puts suppliers under Govern
-[left 42]
-table Checking suppliers | Function
-- @t1 Version 1.1 | Identify
-- @t2 (hl@t2+0.6) Version 2.0 | Govern
-[right]
-answers
-- @ok Govern
-- @x1 Identify ;; It was, in version 1.1
-- @x2 Protect ;; That's safeguards, like who can sign in
-- @x3 Detect ;; That's finding an attack
-```
-
-Checking a vendor before you sign, and all the way through, is supply chain risk management. [t1] In version 1.1, that was in Identify, along with the strategy. [x1] So Identify is what you'd say if you learned it a few years ago. [t2] Version 2.0 moved them both. [ok] So it's Govern. Polar's setting the rules for the companies it depends on. [x2] Protect is the safeguards themselves, like who can sign in. [x3] And Detect is about finding an attack. An unsafe vendor isn't an attack.
 
 ## Where to go next (outro)
 

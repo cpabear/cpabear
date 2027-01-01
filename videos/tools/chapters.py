@@ -71,12 +71,18 @@ def one(name):
 
 
 # ------------------------------------------------------------------ what a chapter is made from
+def shown(body):
+    """What a video shows of a question: the question and its choices. Without the explanations, a change to one does not make the video again."""
+    asks, choices = re.split(r"^(?=- )", body, maxsplit=1, flags=re.M)
+    return asks + "".join(re.findall(r"^- .*\n", re.split(r"^(?!- )\S", choices, maxsplit=1, flags=re.M)[0], re.M))
+
+
 def questions():
-    """The text of every multiple-choice question in the book and the practice sets."""
+    """What a video shows of every multiple-choice question in the book and the practice sets."""
     found = {}
     for folder in ("docs", "practice"):
         for file in (REPO / "apps/web" / folder).rglob("*.md*"):
-            for id, body in re.findall(r'<MultipleChoice id="([^"]+)">([\s\S]*?)</MultipleChoice>', file.read_text()): found[id] = body
+            for id, body in re.findall(r'<MultipleChoice id="([^"]+)">([\s\S]*?)</MultipleChoice>', file.read_text()): found[id] = shown(body)
     return found
 
 
@@ -104,7 +110,7 @@ def fingerprint(chapter, blobs, asked):
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith(folder + "/")]
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/logos/") and Path(p).stem in shown]
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/pictures/") and Path(p).stem in pictured(script)]  # the shared pictures on them
-        parts += [asked.get(id) for id in re.split(r",\s*", meta.get("question") or v.get("question") or "")]
+        if re.search(r"^## .*\(question\d*\)$", script, re.M): parts += [asked.get(id) for id in re.split(r",\s*", meta.get("question") or v.get("question") or "")]  # the list has one for videos that don't show it, too
         parts += [blobs[p] for p in sorted(blobs) if p.endswith(f"/bear-{meta.get('bear')}.webp")]
         parts.append([file.stem for file, _ in voices.spoken(REPO / folder)])
     return hashlib.sha256(json.dumps(parts, sort_keys=True).encode()).hexdigest()[:24]

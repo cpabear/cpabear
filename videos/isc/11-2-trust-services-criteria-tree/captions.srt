@@ -40,16 +40,16 @@ check those promises first.
 But check them against what?
 
 10
-00:00:31,931 --> 00:00:35,120
+00:00:31,931 --> 00:00:35,119
 In this video, we'll draw the
 criteria for a SOC 2 as a tree,
 
 11
-00:00:35,120 --> 00:00:36,920
+00:00:35,119 --> 00:00:36,919
 hang Polar's three promises on it,
 
 12
-00:00:36,920 --> 00:00:39,531
+00:00:36,919 --> 00:00:39,531
 and see how much of the
 tree they bring in.
 
@@ -59,12 +59,12 @@ Take the first one, up
 99.95 percent of the month.
 
 14
-00:00:45,068 --> 00:00:47,682
+00:00:45,068 --> 00:00:47,681
 When management promises
 something to customers,
 
 15
-00:00:47,682 --> 00:00:51,248
+00:00:47,681 --> 00:00:51,248
 in a contract or on a website,
 that's a service commitment.
 
@@ -96,12 +96,12 @@ And you test Polar's
 controls against them.
 
 22
-00:01:06,788 --> 00:01:09,285
+00:01:06,788 --> 00:01:09,284
 So the criteria are the
 same for everybody,
 
 23
-00:01:09,285 --> 00:01:12,768
+00:01:09,284 --> 00:01:12,768
 but they always ask about
 this company's own promises.
 
@@ -278,342 +278,257 @@ The system was available.
 The processing was wrong.
 
 62
-00:03:03,238 --> 00:03:06,358
+00:03:03,237 --> 00:03:06,357
 And the third: nobody sees
 your books unless you say so.
 
 63
-00:03:06,358 --> 00:03:07,898
+00:03:06,357 --> 00:03:07,897
 That's confidentiality.
 
 64
-00:03:07,898 --> 00:03:09,618
+00:03:07,897 --> 00:03:09,617
 It has only two criteria.
 
 65
-00:03:09,618 --> 00:03:13,178
+00:03:09,617 --> 00:03:13,177
 The first one asks if you know what's
 confidential, and keep it safe.
 
 66
-00:03:13,178 --> 00:03:14,498
+00:03:13,177 --> 00:03:14,497
 We'll get to the second.
 
 67
-00:03:14,498 --> 00:03:17,538
+00:03:14,497 --> 00:03:17,537
 It covers any information that's
 been marked confidential,
 
 68
-00:03:17,538 --> 00:03:21,338
+00:03:17,537 --> 00:03:21,337
 such as a customer's books, its
 prices, or its plans for next year.
 
 69
-00:03:22,888 --> 00:03:26,648
+00:03:22,887 --> 00:03:26,647
 Then, in the spring, somebody in
 sales adds a line to the website.
 
 70
-00:03:26,788 --> 00:03:29,768
+00:03:26,787 --> 00:03:29,767
 If you leave, we delete
 your data within 90 days.
 
 71
-00:03:29,768 --> 00:03:31,428
+00:03:29,767 --> 00:03:31,427
 Which branch does that belong on?
 
 72
-00:03:32,186 --> 00:03:34,106
+00:03:32,176 --> 00:03:34,096
 It's confidentiality again.
 
 73
-00:03:34,106 --> 00:03:37,184
+00:03:34,096 --> 00:03:37,174
 The second of its two criteria is
 about getting rid of information,
 
 74
-00:03:37,184 --> 00:03:38,706
+00:03:37,174 --> 00:03:38,696
 the way you said you would.
 
 75
-00:03:38,706 --> 00:03:41,766
+00:03:38,696 --> 00:03:41,756
 And it doesn't matter that
 nobody asked the auditors first.
 
 76
-00:03:41,766 --> 00:03:44,013
+00:03:41,756 --> 00:03:44,003
 Polar has published it,
 so it's a commitment,
 
 77
-00:03:44,013 --> 00:03:46,686
+00:03:44,003 --> 00:03:46,676
 and now somebody has to
 have a control for it.
 
 78
-00:03:48,265 --> 00:03:49,645
+00:03:48,256 --> 00:03:49,636
 So what's the last branch?
 
 79
-00:03:49,645 --> 00:03:52,705
+00:03:49,636 --> 00:03:52,696
 That's privacy, and it has
 eight groups of its own.
 
 80
-00:03:52,705 --> 00:03:55,909
+00:03:52,696 --> 00:03:55,899
 It's about people: what you collect
 about them, whether they were told,
 
 81
-00:03:55,909 --> 00:03:57,545
+00:03:55,899 --> 00:03:57,536
 and how you get rid of it.
 
 82
-00:03:57,545 --> 00:04:00,824
+00:03:57,536 --> 00:04:00,814
 The bakery's prices aren't about a
 person, so they're confidential,
 
 83
-00:04:00,824 --> 00:04:02,525
+00:04:00,814 --> 00:04:02,516
 but they don't belong here.
 
 84
-00:04:02,625 --> 00:04:06,485
+00:04:02,616 --> 00:04:06,476
 And right now, Polar holds very
 little about individual people.
 
 85
-00:04:06,625 --> 00:04:10,285
+00:04:06,616 --> 00:04:10,276
 So its management decides to leave
 privacy out, and it's allowed to.
 
 86
-00:04:10,485 --> 00:04:13,925
+00:04:10,476 --> 00:04:13,916
 Management picks the branches, and
 it goes by what it has promised.
 
 87
-00:04:13,925 --> 00:04:16,905
+00:04:13,916 --> 00:04:16,896
 But say that Polar starts
 running payroll for the bakery.
 
 88
-00:04:17,025 --> 00:04:20,525
+00:04:17,016 --> 00:04:20,516
 Then it has every baker's
 name, and address, and pay.
 
 89
-00:04:20,665 --> 00:04:24,105
+00:04:20,656 --> 00:04:24,096
 If it makes promises about those,
 it's time to add the branch.
 
 90
-00:04:25,761 --> 00:04:27,081
+00:04:25,751 --> 00:04:27,071
 One more thing on the tree.
 
 91
-00:04:27,081 --> 00:04:30,941
+00:04:27,071 --> 00:04:30,931
 Each criterion comes with a short
 list, called points of focus.
 
 92
-00:04:30,941 --> 00:04:33,621
+00:04:30,931 --> 00:04:33,611
 They're things that often
 matter for that criterion.
 
 93
-00:04:33,621 --> 00:04:35,701
+00:04:33,611 --> 00:04:35,691
 Now say that one of them doesn't fit,
 
 94
-00:04:35,701 --> 00:04:38,001
+00:04:35,691 --> 00:04:37,991
 because Polar doesn't
 keep anything on paper.
 
 95
-00:04:38,001 --> 00:04:39,641
+00:04:37,991 --> 00:04:39,631
 Did it miss the criterion?
 
 96
-00:04:40,450 --> 00:04:40,910
+00:04:40,440 --> 00:04:40,900
 No.
 
 97
-00:04:40,910 --> 00:04:42,970
+00:04:40,900 --> 00:04:42,960
 It's the criterion that has to be met.
 
 98
-00:04:42,970 --> 00:04:45,553
+00:04:42,960 --> 00:04:45,543
 The points of focus are there
 to help you think about it,
 
 99
-00:04:45,553 --> 00:04:48,670
+00:04:45,543 --> 00:04:48,660
 and a company can meet a criterion
 without every one of them.
 
 100
-00:04:50,266 --> 00:04:50,866
+00:04:50,256 --> 00:04:50,856
 Your turn.
 
 101
-00:04:50,866 --> 00:04:52,786
+00:04:50,856 --> 00:04:52,776
 Polar has three bad days.
 
 102
-00:04:52,786 --> 00:04:55,546
+00:04:52,776 --> 00:04:55,536
 On one, a bank's file gets loaded twice.
 
 103
-00:04:55,546 --> 00:04:58,266
+00:04:55,536 --> 00:04:58,256
 On another, the site's down
 for a whole afternoon.
 
 104
-00:04:58,266 --> 00:05:00,557
+00:04:58,256 --> 00:05:00,547
 And on the third, a
 support agent sends one
 
 105
-00:05:00,557 --> 00:05:02,766
+00:05:00,547 --> 00:05:02,756
 bakery's prices to another bakery.
 
 106
-00:05:02,766 --> 00:05:04,206
+00:05:02,756 --> 00:05:04,196
 Which branch is each one on?
 
 107
-00:05:04,206 --> 00:05:06,186
+00:05:04,196 --> 00:05:06,176
 Stop the video here, and work it out.
 
 108
-00:05:13,997 --> 00:05:17,277
+00:05:13,988 --> 00:05:17,268
 The file that's loaded twice
 is processing integrity.
 
 109
-00:05:17,457 --> 00:05:20,017
+00:05:17,448 --> 00:05:20,008
 Everything was running, and
 the answer came out wrong.
 
 110
-00:05:20,157 --> 00:05:22,497
+00:05:20,148 --> 00:05:22,488
 The site that's down is availability.
 
 111
-00:05:22,497 --> 00:05:24,697
+00:05:22,488 --> 00:05:24,688
 And the prices are confidentiality.
 
 112
-00:05:24,877 --> 00:05:27,667
+00:05:24,868 --> 00:05:27,658
 They're a company's secret, and
 they're not about a person,
 
 113
-00:05:27,667 --> 00:05:28,997
+00:05:27,658 --> 00:05:28,988
 so it isn't privacy.
 
 114
-00:05:30,563 --> 00:05:33,263
-This one's from the book,
-and it's about Polar again.
-
-115
-00:05:33,263 --> 00:05:36,048
-This time, its customers care
-mostly about one promise,
-
-116
-00:05:36,048 --> 00:05:39,163
-and management has an idea
-that would save some work.
-
-117
-00:05:39,163 --> 00:05:40,672
-Before you look at the choices,
-
-118
-00:05:40,672 --> 00:05:43,543
-decide which parts of the
-tree belong in the report.
-
-119
-00:05:43,543 --> 00:05:45,563
-Stop the video here, and work it out.
-
-120
-00:05:54,430 --> 00:05:56,364
-Management wants to cover availability,
-
-121
-00:05:56,364 --> 00:05:58,630
-and it doesn't see a need for security.
-
-122
-00:05:58,630 --> 00:05:59,930
-The branch is easy.
-
-123
-00:05:59,930 --> 00:06:03,890
-It wants availability, so
-leaving out A1 can't be right.
-
-124
-00:06:03,990 --> 00:06:05,430
-But can it leave out the trunk?
-
-125
-00:06:05,430 --> 00:06:05,970
-No.
-
-126
-00:06:05,970 --> 00:06:08,457
-The A1 criteria are never
-used by themselves,
-
-127
-00:06:08,457 --> 00:06:11,290
-because they only add
-to the common criteria.
-
-128
-00:06:11,450 --> 00:06:13,510
-And does it need all five categories?
-
-129
-00:06:13,510 --> 00:06:16,050
-No, only the ones that match its promises.
-
-130
-00:06:16,050 --> 00:06:21,030
-So it's the common criteria,
-together with A1.1 to A1.3.
-
-131
-00:06:21,030 --> 00:06:23,546
-That means that this report
-covers security, too,
-
-132
-00:06:23,546 --> 00:06:25,910
-whether management asked for it or not.
-
-133
-00:06:27,477 --> 00:06:29,677
+00:05:30,565 --> 00:05:32,765
 So when you get a
 promise, find its branch,
 
-134
-00:06:29,677 --> 00:06:32,222
+115
+00:05:32,765 --> 00:05:35,310
 and remember that the trunk comes with it.
 
-135
-00:06:32,222 --> 00:06:35,559
+116
+00:05:35,310 --> 00:05:38,647
 In the next video, we'll look at
 four companies that work for Polar,
 
-136
-00:06:35,559 --> 00:06:38,522
+117
+00:05:38,647 --> 00:05:41,610
 and decide which of them
 belong in that SOC 2 report.

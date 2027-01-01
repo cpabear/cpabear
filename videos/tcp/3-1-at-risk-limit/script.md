@@ -171,30 +171,6 @@ image basis-two-way-tanks 1:1 w=360
 
 So when a question asks what's at risk, go down the list. [r1] Cash and property, [r1b] and use the property's basis. [r2] Debt that the owner has to repay [r2b] counts. [r3] So does a bank's loan on real estate, [r3b] even if nobody's liable. [r4] With any other loan, if all that the bank can take belongs to the business, [r4b] it's in basis, and it isn't here. [r5] And if the total is below zero at the end of the year, [r5b] that's income now, and a deduction later.
 
-## One from the book (question)
-
-Now one from the chapter. Casey joins Kodiak Partners, and puts in cash and some equipment. There's a share of the debt, too. Go down the list, and then read the last line again, because it asks for the part that waits. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The equipment counts at its basis
-[left 56]
-table Casey's year-end | Amount
-- @a1 Cash | $30,000
-- @a2 Equipment, at its basis | 10,000
-- (total) @a3 At risk | $40,000
-- @a4 The rest of the $60,000 loss | $20,000
-[right]
-answers
-- @ok $20,000
-- @x0 $0 ;; Counts the debt
-- @x1 $15,000 ;; Uses the equipment's value
-- @x3 $30,000 ;; Leaves out the equipment
-```
-
-[a1] The $30,000 of cash counts. [a2] The equipment counts at its basis, $10,000. The debt has nobody liable, and it isn't the kind that qualifies, so it's out. [a3] That's $40,000 at risk. [a4] The loss is $60,000, [ok] so $20,000 waits. Now the wrong answers. [x0] Zero counts the debt. That's right for basis, where Casey has $65,000, but it's wrong here. [x1] $15,000 uses what the equipment is worth. [x3] And $30,000 counts the cash, and forgets the equipment.
-
 ## Where to go next (outro)
 
 [links] So whenever you see a debt, ask who would really lose the money. [next] Hugo runs the boats himself, so the next limit didn't touch him. In the next video, we'll count some hours, and find out who else can say that.

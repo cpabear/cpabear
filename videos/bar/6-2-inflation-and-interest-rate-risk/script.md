@@ -3,7 +3,6 @@ number: 6.2
 title: What a point // of inflation costs
 subtitle: It depends on which side of the loan you are on
 bear: balloons
-question: MCQ-BAR-00445
 ---
 
 ## Nobody sent a bill (hook)
@@ -190,31 +189,6 @@ recap
 ```
 
 So, what does a point of inflation cost? [r1] If you're holding cash, or somebody owes you money, [r1b] it buys about 1% less. [r2] If you owe money at a fixed rate, [r2b] you come out ahead. [r3] The bills in your budget [r3b] go up, and it compounds. [r4] And if you own bonds, and everybody expects that extra point, [r4b] multiply it by the duration. That's about how much the price drops.
-
-## One from the book (question)
-
-Here's one from the book. Kodiak Partners owns some bonds, and expected inflation goes up. The question never says what happens to interest rates. It gives you two facts, and you have to put them together. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# From inflation to rates, and from rates to price
-[left 56]
-table Kodiak's bonds | 
-- @a Real rate | No change
-- @b Expected inflation | Up 1%
-- @c Nominal rate | Up 1%
-- @d Price: 4.0 × 1% | Down 4%
-- (total) @e 4% × $5,000,000 | ($200,000)
-[right]
-answers
-- @ok ($200,000)
-- @x1 ($50,000) ;; Forgets the duration
-- @x2 $0 ;; Looks only at the real rate
-- @x3 $200,000 ;; The wrong direction
-```
-
-Start with the rate. [a] The real rate doesn't change, [b] and expected inflation goes up a point. [c] So the nominal rate goes up a point. That's the Fisher equation. And it's the nominal rate that moves bond prices. [d] Multiply by the duration of 4, and the price drops 4%. [e] On $5,000,000, [ok] that's a loss of $200,000. [x1] If you got a $50,000 loss, you took 1% and stopped, without the duration. [x2] Zero is there for anybody who saw that the real rate didn't change, and thought that nothing did. [x3] And a gain of $200,000 has the seesaw going the wrong way.
 
 ## Where to go next (outro)
 

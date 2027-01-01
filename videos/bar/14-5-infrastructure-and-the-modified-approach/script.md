@@ -3,7 +3,6 @@ number: 14.5
 title: Roads that are never depreciated
 subtitle: What a county has to promise, and then prove
 bear: bicycle
-question: MCQ-BAR-01015
 links: Capital Assets and Infrastructure Assets: the chapter, practice questions, and a simulation
 ---
 
@@ -165,30 +164,6 @@ recap
 ```
 
 So the roads stay at cost for as long as the county keeps them up. [z1] Repairs that keep them the same [z1b] are an expense. [z2] If the money adds capacity, or makes them better, [z2b] it's added to the asset. [z3] The supplementary information [z3b] has three assessments, and five years of costs. [z4] If the county can't keep the promise, [z4b] it starts depreciating from that point on. [z5] And if there's sudden damage, [z5b] that's an impairment question.
-
-## A city that lets its bridges go (question)
-
-Here's one from the book. A city has been using the modified approach for its bridges, and it isn't keeping them up. Think about what it should do now, and what it should do about the years before. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# From Year 6 on, and no earlier
-[left 46]
-blocks 10 ;; Year 1 | Year 10
-- @w1 gray 5
-- @w2 green 5
-text @w3 Years 1 to 5: leave them alone
-text @w4 Year 6 on: **depreciate**
-[right]
-answers
-- @x1 Keep the modified approach and explain the ... ;; It no longer qualifies
-- @x2 Restate prior years for the depreciation that ... ;; Those years were right
-- @ok Depreciate them prospectively, as a change in estimate
-- @x3 Write off the bridges' carrying amount as ... ;; They're still standing
-```
-
-The city met the rules until Year 6, and then it didn't. [w1] So the first five years were done right, [w3] and they stay the way they are. [w2] From Year 6 on, [w4] it depreciates the bridges. [ok] That's a change in estimate, and it only goes forward. [x1] It can't keep using the method and just explain the problem, because you only get to use it while you meet the rules. [x2] It doesn't restate the earlier years, since nothing was wrong with them. [x3] And it doesn't write the bridges off. They need work, but cars are still driving over them.
 
 ## Where to go next (outro)
 

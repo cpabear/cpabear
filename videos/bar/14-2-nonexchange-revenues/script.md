@@ -3,7 +3,6 @@ number: 14.2
 title: Taxes and grants: // when is it revenue?
 subtitle: Four checks, and only one of them counts today
 bear: hourglass
-question: MCQ-BAR-01196
 links: Nonexchange Revenue Transactions: the chapter, practice questions, and a simulation
 ---
 
@@ -174,29 +173,6 @@ recap
 ```
 
 So here's the order to work in. Name the money first. [r1] A tax on somebody's deal [r1b] counts when the deal happens. [r2] A property tax [r2b] counts in the year it's levied for. [r3] A grant or a gift [r3b] counts when every requirement is met. [r4] If you're in a governmental fund, [r4b] the money has to be available, too. [r5] And when cash comes early, ask what's missing. [r5b] If it's only time, it's a deferred inflow, and if it's anything else, it's a liability.
-
-## A tax on hotel rooms (question)
-
-Now you try one, from the book. This time the tax is on hotel rooms, and the question wants two things: the name of the tax, and when it's revenue. Watch for which statements it's asking about. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The guest's stay is the deal
-[left 48]
-list numbers
-- @w1 Who makes the deal? ;; @w1b A hotel and its guest
-- @w2 So what kind of tax is it? ;; @w2b A derived tax
-- @w3 When does the deal happen? ;; @w3b During the ==stay==
-[right]
-answers
-- @ok Derived tax revenue; when the guests' hotel stays occur
-- @x1 Derived tax revenue; when the hotels remit ... ;; That's only the cash
-- @x2 Imposed nonexchange revenue; when the tax rate is adopted ;; No one has stayed yet
-- @x3 Imposed nonexchange revenue; in the period ... ;; The property tax rule
-```
-
-Start with the deal. [w1] The tax falls on a room, [w1b] and that's between a hotel and its guest. [w2] So it's a tax on somebody else's deal, [w2b] and the name for that is a derived tax. [w3] The deal happens [w3b] when the guest stays. [ok] So it's derived tax revenue, when the stays occur. [x1] When the hotels send the money in, that's only the cash. [x2] The day the city sets the rate, nobody has slept anywhere, so there's nothing to count. [x3] And the period that it's levied for is the rule for property tax. By the way, these are government-wide statements, so you don't have to ask if the money came soon enough.
 
 ## Where to go next (outro)
 

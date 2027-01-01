@@ -182,30 +182,6 @@ image partnership-basis-stepup 1:1 w=360
 
 So write down the date of the deed. [r1] If the partnership sells the land, [r1b] the old gain goes to the one who put it in, whenever that is. [r2] If cash comes back to him [r2b] in the first two years, it looks like a sale. [r3] If the land goes to another partner, [r3b] or [r4] he gets other property while the land's still there, [r4b] it's seven years.
 
-## One from the book (question)
-
-Here's one from the book. It's four distributions, and only one of them is taxed. For each one, ask what moved, and who got it. [stop] Stop the video here, and pick one. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Alex gets something else, too soon
-[left 48]
-table The equipment, to Alex | Amount
-- @a Value | $90,000
-- @b His basis | (40,000)
-- (total) @c Over his basis | $50,000
-- @d Old gain in the land | $60,000
-[right]
-answers
-- @x1 Bruin distributes the land back to Alex ;; His own land
-- @x2 Bruin distributes $30,000 of cash to Alex ;; Less than his basis
-- @x3 Bruin distributes the equipment to Dana, another partner ;; Never his property
-- @ok Bruin distributes the equipment to Alex
-```
-
-It's the equipment, [ok] when it goes to Alex. The land went in during 2022, and this is 2026, so the seven years are still running. Bruin still has the land, and Alex gets other property. [a] The equipment's worth $90,000, [b] and his basis is $40,000. [c] That's $50,000 over. [d] His old gain is $60,000, so he's taxed on the smaller one, $50,000. Now the others. [x1] Getting his own land back isn't getting other property. [x2] The cash is less than his basis, and it's been more than two years. [x3] And the seven-year rule for other partners is about the land that he put in. Bruin bought that equipment, so Dana can have it.
-
 ## Where to go next (outro)
 
 [links] So before a client signs over a deed, tell them about the next seven years. [next] In the next video, Mira runs the campground, and Cedar wants to pay her for it. There are four ways to do that, and each one lands differently on her return. [date] Try the numbers yourself as we go.

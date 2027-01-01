@@ -1,14 +1,14 @@
 # The BAR series
 
-A series of 114 videos for the BAR section, about 18.2 hours in total (94 original videos plus 20 expansion lessons written in the modern `voice: Rob` format without end-of-video practice questions). The average is 9.5 minutes, and the longest is 11. The order follows the book, with six moves explained under Units.
+A series of 114 videos for the BAR section, about 18.2 hours in total (94 original videos plus 20 expansion lessons written in the modern `voice: Rob` format). The average is 9.5 minutes, and the longest is 11. The order follows the book, with six moves explained under Units.
 
-- **Lesson** (29 videos): one idea, a diagram that builds as you talk, and one question at the end.
-- **Worked problem** (60): a short rule, then one problem solved line by line, and one question at the end (11.4 asks a short problem of its own in place of a book question). These are 64% of the series.
+- **Lesson** (29 videos): one idea, and a diagram that builds as you talk.
+- **Worked problem** (60): a short rule, then one problem solved line by line. These are 64% of the series.
 - **Simulation** (5): one of the site's own simulations worked in the exam view. Another 69 videos have a simulation listed to link to as the next step.
 
 Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
 
-The questions have short stems: a median of 50 words. 64 of the 87 are 55 words or fewer, and the longest is 78. The 23 longer ones are listed under Longer questions, near the end.
+The videos ended with one of the book's questions until January 2027, when the project's owner asked for those to come out. The Question column below is for the practice videos to come. The questions have short stems: a median of 50 words. 64 of the 87 are 55 words or fewer, and the longest is 78. The 23 longer ones are listed under Longer questions, near the end.
 
 ## Units
 
@@ -82,8 +82,7 @@ They cover all three formats and all three content areas, with five kinds of pic
 1. **Open with the problem** (about 30 seconds). Use one case that carries the rule, and no side stories.
 2. **Build the picture.** Add one part at a time as you say it. Keep on-screen text to a few key words.
 3. **Work one example** with the book's companies and round numbers. Keep one company's numbers through a run of videos where the book does: Panda Industries' standard cost card in 3.2 and 3.3, Bear Co.'s budgets and its automation plan in Unit 4, Panda's working capital in 6.4 to 6.6, and Bear City in Units 13 and 14.
-4. **Pause on the question.** Show it, tell the viewer to stop the video, then solve it and say why each wrong choice is wrong.
-5. **Send them on** to the chapter section, its practice set, and the simulation.
+4. **Send them on** to the chapter section, its practice set, and the simulation.
 
 ## The videos
 

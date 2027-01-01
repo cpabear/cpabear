@@ -38,12 +38,12 @@ And was anything wrong?
 Yes, and it's going to change the opinion.
 
 10
-00:00:26,129 --> 00:00:28,699
+00:00:26,129 --> 00:00:28,700
 In this video, we'll test
 25 people who left Polar,
 
 11
-00:00:28,699 --> 00:00:32,609
+00:00:28,700 --> 00:00:32,609
 put them on a calendar, and find out
 what the late ones have in common.
 
@@ -232,69 +232,69 @@ Something was broken, and on
 the 28th, somebody fixed it.
 
 54
-00:02:26,901 --> 00:02:28,701
+00:02:26,902 --> 00:02:28,702
 So you ask what happened that month.
 
 55
-00:02:28,981 --> 00:02:32,081
+00:02:28,982 --> 00:02:32,082
 On February 10, HR's system was upgraded,
 
 56
-00:02:32,081 --> 00:02:34,941
+00:02:32,082 --> 00:02:34,942
 and the upgrade changed the
 way that it writes a date.
 
 57
-00:02:34,941 --> 00:02:37,181
+00:02:34,942 --> 00:02:37,182
 The connector couldn't
 read the new format.
 
 58
-00:02:37,181 --> 00:02:40,961
+00:02:37,182 --> 00:02:40,962
 So it rejected every single
 person who left, for 18 days,
 
 59
-00:02:40,961 --> 00:02:42,281
+00:02:40,962 --> 00:02:42,282
 until IT fixed it.
 
 60
-00:02:42,441 --> 00:02:43,261
+00:02:42,442 --> 00:02:43,262
 But wait.
 
 61
-00:02:43,461 --> 00:02:45,761
+00:02:43,462 --> 00:02:45,762
 Wasn't there an alert for exactly this?
 
 62
-00:02:45,941 --> 00:02:48,221
+00:02:45,942 --> 00:02:48,222
 There was, and it went out every day.
 
 63
-00:02:48,221 --> 00:02:50,491
+00:02:48,222 --> 00:02:50,492
 But back in January, Polar
 had moved its email,
 
 64
-00:02:50,491 --> 00:02:53,161
+00:02:50,492 --> 00:02:53,162
 and the mailing list for
 that alert got deleted.
 
 65
-00:02:53,441 --> 00:02:54,981
+00:02:53,442 --> 00:02:54,982
 Nobody was on the other end.
 
 66
-00:02:55,081 --> 00:02:56,521
+00:02:55,082 --> 00:02:56,522
 You've met both of these.
 
 67
-00:02:56,521 --> 00:03:00,141
+00:02:56,522 --> 00:03:00,142
 In 3.5, a change to a setting
 switched off a control.
 
 68
-00:03:00,141 --> 00:03:03,161
+00:03:00,142 --> 00:03:03,162
 And at Equifax, the warning
 went to an old list.
 
@@ -524,104 +524,20 @@ And whether anybody got
 hurt isn't the test.
 
 120
-00:05:06,322 --> 00:05:07,822
-Here's one from the chapters.
-
-121
-00:05:07,822 --> 00:05:12,502
-It's Bear's help desk, and three tickets
-out of 25 have something missing.
-
-122
-00:05:12,502 --> 00:05:15,262
-Which fact would tell you that
-they have the same cause?
-
-123
-00:05:15,402 --> 00:05:17,442
-Stop the video here, and work it out.
-
-124
-00:05:26,180 --> 00:05:28,453
-You're looking for a systematic cause,
-
-125
-00:05:28,453 --> 00:05:30,813
-so you want something that
-the three have in common.
-
-126
-00:05:30,813 --> 00:05:33,753
-The same month, the same
-person, or the same place.
-
-127
-00:05:34,053 --> 00:05:36,373
-Different technicians,
-in different months?
-
-128
-00:05:36,373 --> 00:05:37,493
-That's the opposite.
-
-129
-00:05:37,493 --> 00:05:39,093
-They have nothing in common.
-
-130
-00:05:39,093 --> 00:05:40,513
-They said that they forgot?
-
-131
-00:05:40,513 --> 00:05:44,253
-Forgetting is a one-time slip, and
-you only have their word for it.
-
-132
-00:05:44,253 --> 00:05:46,233
-And Bear has fixed the form since then.
-
-133
-00:05:46,613 --> 00:05:49,413
-That's nice, but it doesn't
-tell you what went wrong.
-
-134
-00:05:49,533 --> 00:05:51,133
-All three from the same office?
-
-135
-00:05:51,133 --> 00:05:54,413
-That's a place, and maybe
-nobody there was ever trained.
-
-136
-00:05:54,413 --> 00:05:55,513
-That's the answer.
-
-137
-00:05:55,653 --> 00:05:57,033
-And what would you do next?
-
-138
-00:05:57,033 --> 00:05:59,253
-Get every reset that office did.
-
-139
-00:06:00,854 --> 00:06:04,307
+00:05:06,370 --> 00:05:09,823
 So before you count failures,
 look at when they happened.
 
-140
-00:06:04,307 --> 00:06:06,603
+121
+00:05:09,823 --> 00:05:12,119
 In the next video, 25
 customers leave Polar,
 
-141
-00:06:06,603 --> 00:06:09,127
+122
+00:05:12,119 --> 00:05:14,642
 and their data is
 supposed to go with them.
 
-142
-00:06:09,127 --> 00:06:10,438
+123
+00:05:14,642 --> 00:05:15,953
 We'll look for it anyway.

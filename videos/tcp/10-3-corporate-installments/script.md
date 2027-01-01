@@ -185,30 +185,6 @@ image camp 1:1 w=340
 
 Here's the year on one screen. [r1] For April, three months, and a quarter of the tax. [r2] For June, the same three months, and half. [r3] September gets six months, and three quarters. [r4] December gets nine months, and all of it. There are other sets of months that a company can choose, but these are the standard ones. [r5] Each time, take off what's already been paid. And you never have to go past what the regular way would have you at by that date.
 
-## One from the book (question)
-
-Now one from the book. Panda doesn't have an uneven year. It just wants to pay as little as it can, on the first date and on the second. Look at how much it's made before, and be sure that you answer for one payment, and not for two. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Panda is large, so June catches up
-[left 54]
-table Panda | Amount
-- @a April: 25% of $400,000 | $100,000
-- @b June: 25% of $560,000 | $140,000
-- @c Short in April | 40,000
-- (total) @d The June payment | $180,000
-[right]
-answers
-- @x1 $100,000 ;; Uses last year's tax again
-- @x2 $140,000 ;; Forgets the $40,000
-- @ok $180,000
-- @x3 $280,000 ;; Both payments together
-```
-
-Panda has made more than $1 million a year, so it's a large corporation. [a] In April, it can still use last year's tax. A quarter of $400,000 is $100,000. [b] In June, it has to use this year's. A quarter of $560,000 is $140,000. [c] And April was $40,000 less than that, so it has to add the difference. [d] [ok] That's $180,000. [x1] $100,000 uses last year's tax a second time, and a large corporation can't do that. [x2] $140,000 is the right quarter, but it leaves out the $40,000. [x3] And $280,000 is what has to be paid by June, in total. Panda has already sent $100,000 of that.
-
 ## Where to go next (outro)
 
 [links] So when a client's money comes in late, ask what the income really was on each date. [next] In the next video, a father sells some of his shares back to the company. He thinks it's a sale. But his daughter owns shares, too, and that could turn the whole thing into a dividend. [date] See you in a minute, or see you tomorrow.

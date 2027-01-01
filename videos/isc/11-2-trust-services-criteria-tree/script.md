@@ -3,7 +3,6 @@ number: 11.2
 title: The trust services criteria, drawn as a tree
 subtitle: One trunk that is always there, and four branches
 bear: jumping-for-joy
-question: MCQ-ISC-00613
 links: Planning and Performing SOC Engagements: the chapter, its practice questions, and a simulation
 ---
 
@@ -280,28 +279,6 @@ table What happened | Branch | The promise
 ```
 
 Your turn. Polar has three bad days. [d1] On one, a bank's file gets loaded twice. [d2] On another, the site's down for a whole afternoon. [d3] And on the third, a support agent sends one bakery's prices to another bakery. Which branch is each one on? [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] The file that's loaded twice is processing integrity. Everything was running, and the answer came out wrong. [a2] The site that's down is availability. [a3] And the prices are confidentiality. They're a company's secret, and they're not about a person, so it isn't privacy.
-
-## One from the book (question)
-
-This one's from the book, and it's about Polar again. This time, its customers care mostly about one promise, and management has an idea that would save some work. Before you look at the choices, decide which parts of the tree belong in the report. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The branch needs the trunk
-[left 32]
-note @b1 The branch: A1 ;; Promised, so it's in
-note @b2 The trunk: CC1 to CC9 ;; It's in every SOC 2
-image audit 1:1 w=260
-[right]
-answers
-- @x1 Criteria A1.1 to A1.3, without the common criteria ;; A branch with no trunk
-- @x2 The common criteria, without criteria A1.1 to A1.3 ;; That's security alone
-- @ok The common criteria together with criteria A1.1 to A1.3
-- @x3 All of the criteria in the five Trust Services categories ;; Nobody asked for the other three
-```
-
-Management wants to cover availability, and it doesn't see a need for security. [b1] The branch is easy. [x2] It wants availability, so leaving out A1 can't be right. [b2] But can it leave out the trunk? [x1] No. The A1 criteria are never used by themselves, because they only add to the common criteria. [x3] And does it need all five categories? No, only the ones that match its promises. [ok] So it's the common criteria, together with A1.1 to A1.3. That means that this report covers security, too, whether management asked for it or not.
 
 ## Where to go next (outro)
 

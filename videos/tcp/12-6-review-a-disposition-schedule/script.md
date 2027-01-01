@@ -197,30 +197,6 @@ image marked-return 1:1 w=380
 
 So go in this order. [r1] First, is it all here? Start from the papers. [r2] Next, is each amount right? Use the contract price, and the tax basis, and read the buyer's name. [r3] Then ask what kind of gain it is. There's no use working that out for the wrong number. [r4] And trace every message back to a paper.
 
-## One from the book (question)
-
-Here's one from the chapter before the exercise. A reviewer has found four things that aren't on the draft. Read the question carefully, because it asks for the one that should stay off. For each one, ask if the company still owns it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one does Bear still own?
-[left 44]
-table What happened | Still Bear's?
-- @a Traded in | No, sold
-- @b Exchanged | No
-- @c Stolen | No
-- @d Moved | ==@d+0.8 Yes==
-[right]
-answers
-- @ok A packaging line moved between two of Bear's plants
-- @x1 A forklift traded in toward the purchase of a new forklift
-- @x2 A warehouse exchanged for another building in a like-kind exchange
-- @x3 A delivery truck stolen and reimbursed by Bear's insurer
-```
-
-[a] The forklift went to a dealer, [x1] so that's a sale, just like Pete's truck. [b] The warehouse was exchanged for another building. [x2] The tax on that may be put off, but Bear doesn't own the old one anymore, so it needs a line. [c] The delivery truck was stolen, [x3] and the insurance paid for it. That's a disposition, too, and there could even be a gain. [d] The packaging line only moved, from one plant to the other. Bear still owns it, [ok] so there's nothing to report. It just stays on the depreciation schedule.
-
 ## Where to go next (outro)
 
 [links] So when you review a list, start with what isn't on it. [next] In the next video, we'll come back to the buyer's name. Sometimes the buyer is a company, and you have to work out who really owns it. [date] Thanks for watching.

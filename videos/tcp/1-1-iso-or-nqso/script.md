@@ -168,31 +168,6 @@ text @two For an ISO: more than ==@two+1.5 2 years after the grant==, and more t
 
 Here are the two paths together. [r1] At the grant, nothing happens on either one. [r2] At exercise, [a2] an {NQSO|N Q S O} gives her wages, [b2] and an {ISO|I S O} gives her only an adjustment for the alternative minimum tax. [r3] So the basis is different, too. [a3] It's the value at exercise on the first path, [b3] and just the price she paid on the second. [r4] At the sale, [a4] the first path has capital gain on the rest, [b4] and the second has it on everything. [two] But only if she waits more than 2 years after the grant, and more than 1 year after she exercises.
 
-## One from the book (question)
-
-Now one from the chapter. Riley has {ISOs|I S O's} on 1,000 shares of Polar. You'll get three dates and three prices, and it asks for ordinary income. Before you touch the prices, check the dates. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Riley sold one month too soon
-[left 50]
-table tight Riley's dates
-- @d1 1 year after exercise | January 15, 2027
-- @d2 Sold | February 1, 2027
-- (hl@d3+0.6) @d3 2 years after the grant | March 1, 2027
-text @ord Ordinary: ($50 - $20) × 1,000 = $30,000
-text @cap Long-term: ($70 - $50) × 1,000 = $20,000
-[right]
-answers
-- @ok $30,000
-- @x0 $0 ;; Checks only the 1-year test
-- @x2 $20,000 ;; That is the capital gain
-- @x5 $50,000 ;; Makes all of it ordinary
-```
-
-Put the dates in order. Riley exercised on January 15, 2026, [d1] so the 1-year test ends on January 15, 2027. [d2] Riley sold on February 1. That one's fine. [d3] But the grant was March 1, 2025, so the 2-year test ends on March 1, 2027. Riley sold a month too soon. So the bargain element is ordinary income. [ord] The stock was at $50, and Riley paid $20. That's $30 a share, [ok] and $30,000. [cap] The other $20,000 is a capital gain, and it's long-term, because Riley had the shares for more than a year. Now the wrong answers. [x0] If you said zero, you probably checked the one year and forgot about the two. [x2] $20,000 is the capital gain, not the ordinary income. [x5] And $50,000 makes the whole profit ordinary. Only the bargain element is.
-
 ## Where to go next (outro)
 
 [links] So for Dana, the {ISO|I S O} is the better path, as long as she can wait. [next] In the next video, Kodiak skips the options and just gives her the stock, and she has 30 days to make a bet on it.

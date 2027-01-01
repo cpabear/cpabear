@@ -3,7 +3,6 @@ number: 2.2
 title: Full, incremental, or differential: restore Thursday morning
 subtitle: Which backups you need, and in what order
 bear: laptop
-question: MCQ-ISC-00071
 ---
 
 ## Four backups and one bad morning (hook)
@@ -180,31 +179,6 @@ image alarm-watch 1:1 w=360
 ```
 
 So whenever you get one of these, find the last full backup first. [r1] If that's the newest one, you're done. [r2] If the rest are incremental, you add every one since then, in order. [r3] If they're differential, you add only the latest one. [r4] And whatever happened after the last backup, you'll have to enter again.
-
-## One from the book (question)
-
-Here's one from the chapter. This time it's Bear Co., and the full backup is on Saturday night, not Sunday. Read which type the other ones are, and which night Bear has to get back to. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Incremental means every one since Saturday
-[left 42]
-list numbers
-- @n1 Saturday's full backup
-- @n2 Sunday's incremental
-- @n3 Monday's incremental
-- @n4 Tuesday's incremental
-image data-center 1:1 w=260
-[right]
-answers
-- @ok Saturday's full backup and all three incrementals, in order
-- @x1 Saturday's full backup and only Tuesday's incremental ;; That works for a differential
-- @x2 The Sunday, Monday, and Tuesday incrementals, without Saturday's full backup ;; Only the changes
-- @x3 Saturday's full backup alone ;; Loses Sunday, Monday, and Tuesday
-```
-
-The last full backup was on Saturday, [n1] so you start there. The rest are incremental, so you need every one since then. [n2] Sunday, [n3] Monday, [n4] and Tuesday. [ok] That's the full backup and all three incrementals, in order. [x1] If you picked only Tuesday's, you were thinking of a differential. An incremental from Tuesday has Tuesday's changes, and that's all. [x2] Without Saturday's, you'd have the changes, but nothing to put them on. [x3] And Saturday's alone would lose three days of work.
 
 ## Where to go next (outro)
 

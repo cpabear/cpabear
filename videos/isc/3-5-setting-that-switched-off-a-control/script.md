@@ -3,7 +3,6 @@ number: 3.5
 title: The setting that // switched off a control
 subtitle: It ran on every bill, and it stopped almost none of them
 bear: scale
-question: MCQ-ISC-00101
 links: Change Management: the chapter, its practice questions, and a simulation
 ---
 
@@ -138,28 +137,6 @@ image conveyor 1:1 w=360
 ```
 
 The exam has four words for this. [r1] Selected. Did the right person choose it? [r2] Implemented. Is that really what's in the system? [r3] Maintained. When it changed, did that go through change management? [r4] And monitored. Is anybody comparing it with the baseline? Changing a setting is a change like any other. It needs a ticket, even when it's only one number.
-
-## One from the book (question)
-
-Here's one from the chapter. Grizzly's buying a new payables system, and the consultant has a suggestion. Ask yourself who should be choosing. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Who knows what Grizzly can live with?
-[left 32]
-note @a1 The vendor ;; Knows the software
-note @a2 The owner ;; Knows the process
-image robot-test 1:1 w=260
-[right]
-answers
-- @ok Have process owners decide and approve each setting and record it in a baseline
-- @x1 Keep the vendor's defaults, since the vendor has tested them with many customers ;; Tested, but not for Grizzly
-- @x2 Have the consultant choose each setting, since the consultant knows the application best ;; Not theirs to choose
-- @x3 Keep the defaults at go-live, then compare the live settings with them every week ;; Checks against the wrong list
-```
-
-[a1] The vendor and the consultant both know the software. [a2] But they don't know how much risk Grizzly wants to take when it pays its bills. The people who run payables do. [ok] So they decide, somebody approves it, and it goes on the baseline. [x1] The vendor's settings did work for a lot of customers. That doesn't make them right for this one. [x2] The consultant can explain what each setting does, but it isn't their call. [x3] And the last one's a trap, because checking every week sounds great. But if nobody ever approved the list, you're only making sure that the wrong settings stay wrong.
 
 ## Where to go next (outro)
 

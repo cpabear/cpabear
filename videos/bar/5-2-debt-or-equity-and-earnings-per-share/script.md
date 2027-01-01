@@ -3,7 +3,6 @@ number: 5.2
 title: Debt or equity: which // plan earns more per share?
 subtitle: The answer flips at one level of earnings
 bear: coins
-question: MCQ-BAR-00285
 ---
 
 ## Two years, two answers (hook)
@@ -163,31 +162,6 @@ recap
 ```
 
 Let's put it together. [k1] The borrowing plan [k1b] has more interest and the same shares. [k2] The stock plan [k2b] has the same interest and more shares. [k3] The tax [k3b] cancels, as long as it's the same rate. [k4] If there's old debt, [k4b] its interest goes on both sides. [k5] And above the crossing, [k5b] borrowing earns more per share.
-
-## One from the book (question)
-
-Here's one from the book. Cub Entertainment has the same choice to make, with bigger numbers, and it already has some debt. You're looking for the crossing. Before you write anything down, decide which interest goes where. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Cub is indifferent at $1,260,000
-[left 58]
-table | Borrow | Stock
-- @a Old interest | $60,000 | $60,000
-- @b New interest | 240,000 | 0
-- @d Shares | 400,000 | 500,000
-text @e 5 × (EBIT - 300) = 4 × (EBIT - 60)
-text @f EBIT = 1,260, or **$1,260,000**
-[right]
-answers
-- @x1 $300,000 ;; Only the interest
-- @x2 $1,200,000 ;; No old interest
-- @ok $1,260,000
-- @x3 $1,500,000 ;; Old interest on one side
-```
-
-[a] Cub already owes $750,000 at 8%, so that's $60,000 of interest, and it goes under both plans. [b] The new loan adds $240,000, under one plan. So it's $300,000 of interest against $60,000. [d] The shares are 400,000 and 500,000, and that's 4 to 5 again. [e] Multiply across, in thousands again, [f] and you get [ok] $1,260,000. [x1] $300,000 is just the total interest. At that point, the borrowing plan earns nothing at all. [x2] $1,200,000 forgets the old debt. [x3] And $1,500,000 counts the old interest in the borrowing plan, but not in the stock plan. Cub pays it either way.
 
 ## Where to go next (outro)
 

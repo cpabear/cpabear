@@ -3,7 +3,6 @@ number: 8.4
 title: The stages of an attack: // Target, 2013
 subtitle: Six stages, and what could have ended each one
 bear: camera
-question: MCQ-ISC-00445
 strip: Reconnaissance | Gaining access | Escalation | Maintaining | Exploitation | Covering tracks
 links: Threats and Attacks: the chapter, its practice questions, and a simulation
 years: as recorded
@@ -195,28 +194,6 @@ note @y2 It's the same story, cut in different places ;; Most of it happens ==@y
 ```
 
 So here are the six. [r1] They look around, [r2] they get in, [r3] they get more power, [r4] and they make sure they can come back. [r5] They go and get what they came for, [r6] and they clean up. [y0] On the exam, you might also see the Cyber Kill Chain, from Lockheed Martin. That's the one that this report used. [y1] It has seven steps, and building the malware is one of them, and so is sending it. [y2] But it's the same story, [y3] and either way, there are a lot of steps before anything's stolen. The best line in the report is about that. The attacker has to finish every step. You only have to stop one.
-
-## One from the book (question)
-
-Here's one from the chapter. It walks through a few stages, and then it asks about just one part. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The password was changed, and they still got in
-[left 44]
-note @q1 What the new account does ;; Survives a password reset
-note @q2 What it reaches ;; Nothing new
-image phone-tower 1:1 w=260
-[right]
-answers
-- @ok Maintaining access
-- @x1 Gaining access ;; That was the stolen password
-- @x2 Escalation of privileges ;; That was the unpatched flaw
-- @x3 Network exploitation ;; It doesn't reach anything new
-```
-
-[q1] Look at what the new account and the hidden program do. The help desk changes the password, and it doesn't matter. [ok] That's maintaining access. [x1] They'd already gained access, with the password from the phishing. [x2] And they'd already escalated, when they used the flaw to get administrator rights. [q2] The new account doesn't get them anywhere that they couldn't already go. [x3] So it isn't network exploitation, either. It's there so that they can come back.
 
 ## Where to go next (outro)
 

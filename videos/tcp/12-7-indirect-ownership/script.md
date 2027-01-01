@@ -168,30 +168,6 @@ image two-partners 1:1 w=380
 
 So before you tell a client that they're not related, [r1] start with their own shares. [r2] Add the family's, in full, but only one step. If it's a loss, add a partner's, too. [r3] Add their share of what a company or a partnership owns, and multiply along the line. [r4] If it's more than half, they can't deduct a loss. And if the company can depreciate what it bought, a gain is ordinary.
 
-## One from the book (question)
-
-Here's one from the chapter. It's Logan's percentage that you want, so everything has to end up with him. Draw the lines before you add. And watch how the partnership's shares get to him. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two lines come through Priya
-[left 56]
-table Counted by Logan | Stock
-- @a His own shares | 30%
-- @b Priya's own shares | 10%
-- @c Kodiak: 60% × 40% | 24%
-- (total) @t Total | 64%
-[right]
-answers
-- @ok 64%
-- @x1 30% ;; Only his own
-- @x2 40% ;; Leaves out Kodiak
-- @x3 80% ;; Counts all of Kodiak's
-```
-
-[a] Logan has 300 of the 1,000 shares, so that's 30%. [b] His wife's shares count in full, and that's 10% more. [c] Then there's Kodiak. Priya owns 60% of it, and it owns 40% of Panda, so her share is 24%. Can that go on to Logan? Yes, because it came to her from a partnership, and not from family. [t] So it's 30, plus 10, plus 24, [ok] and that's 64%. [x1] 30% stops at his own name. [x2] 40% forgets what Priya owns through Kodiak. [x3] And 80% takes all of Kodiak's shares. The rest of those belong to Priya's partners, and what she counts from a partner stops with her.
-
 ## Where to go next (outro)
 
 [links] So don't ask a client how much they own. Ask who else owns some. [next] In the next video, the family doesn't sell anything. Somebody lends money, and nobody pays any interest. It's the last one in the series.

@@ -3,7 +3,6 @@ number: 11.4
 title: The controls that are left for you
 subtitle: What a SOC report expects its reader to do
 bear: member
-question: MCQ-ISC-01137
 links: Planning and Performing SOC Engagements: the chapter, its practice questions, and a simulation
 ---
 
@@ -179,29 +178,6 @@ image sql-table-join 1:1 w=340
 ```
 
 Here are four controls. [t1] Kingfisher's guard checks every badge. [t2] Illini goes over its list of users every quarter. [t3] Polar locks an account after five wrong passwords. [t4] And Polar tells Kingfisher who's left. You're writing Polar's report. Which ones do you test? [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] The guard works for Kingfisher, so that's listed, and not tested. [a2] The list of users is Illini's, so that's a {CUEC|C U E C}, and you don't test it, either. [a3] Locking the account is Polar's, so you do. [a4] And the last one's the trap. It shows up in Kingfisher's report as something for customers. But the customer is Polar, so in this report, [a4b] it's Polar's own control, and you test it.
-
-## One from the book (question)
-
-This one's about Bear, and its payroll system. Kingfisher runs Bear's data center, too, and it's carved out. You'll see four controls. Ask who does each one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Ask who does it
-[left 28]
-note @w1 A subservice organization? ;; Kingfisher
-note @w2 Bear itself? ;; Two of them
-note @w3 A user entity? ;; An employer
-image zero-trust-keycard 1:1 w=260
-[right]
-answers
-- @x1 Kingfisher restricts physical access to its data center ;; A CSOC
-- @ok Employers manage their users' accounts in the client portal
-- @x2 Bear Co. encrypts payroll files before sending them to banks ;; Bear's own, so you test it
-- @x3 Bear Co.'s vendor manager reviews Kingfisher's SOC 2® report ;; Bear's own, too
-```
-
-[w1] Who restricts access to the data center? [x1] Kingfisher does. That makes it a {CSOC|C S O C}. [w2] Who encrypts the payroll files? [x2] Bear does. That's its own control, so you test it. [x3] And who reviews Kingfisher's report? This one has Kingfisher's name in it, but look at who does the reviewing. It's Bear's vendor manager. So that's Bear's own control, too. [w3] That leaves the employers, and they're Bear's user entities. [ok] They manage their own users' accounts in the portal, and Bear counts on them to do it.
 
 ## Where to go next (outro)
 
