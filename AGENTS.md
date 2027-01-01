@@ -102,13 +102,13 @@ The mechanics stay in place, because the build checks them: every page needs a `
 ## Tech Stack
 
 - **Framework:** [Docusaurus v3](https://docusaurus.io/) (React, TypeScript, MDX)
-- **Language:** TypeScript (`~7.0`)
+- **Language:** TypeScript (`~7.1`)
 - **Node.js:** ≥ 22.0 (pinned in `.node-version` for CI and Cloudflare builds)
 - **Hosting:** Cloudflare Workers static assets, deployed with Wrangler (`wrangler.jsonc`)
 - **Monorepo:** npm workspaces. The site is in `apps/web`, the mobile app in `apps/mobile` (see [Mobile app](#mobile-app)), and the code that the site, its Worker, and the app share in `packages/core` (see [Repository Structure](#repository-structure))
 - **Package manager:** npm (use `npm ci` for installs, not `yarn`), run from the repository root, which holds the one `package-lock.json`
 - **Math rendering:** KaTeX via `remark-math` + `rehype-katex`
-- **Diagrams:** Mermaid via `@docusaurus/theme-mermaid`, pinned to Mermaid 11 with an npm `overrides` entry in the root `package.json`, the only one npm reads them from (Mermaid 12 left diagrams blank after switching color modes). `d3-transition` is a direct dependency, which `src/theme/Mermaid` loads beside Mermaid: the bundle otherwise leaves it out, and moving the pointer off a flowchart's node throws an error
+- **Diagrams:** Mermaid via `@docusaurus/theme-mermaid`, pinned to Mermaid 11 with an npm `overrides` entry in the root `package.json`, the only one npm reads them from (Mermaid 12 left diagrams blank after switching color modes, and Mermaid 13 draws every diagram in a new look that breaks the rules under [Diagrams](#diagrams); see the README). `d3-transition` is a direct dependency, which `src/theme/Mermaid` loads beside Mermaid: the bundle otherwise leaves it out, and moving the pointer off a flowchart's node throws an error
 - **Icons:** `lucide-react`
 - **UI primitives:** [Base UI](https://base-ui.com/) (`@base-ui/react`), unstyled, for the bottom sheets on phones (`Drawer`): reader settings, the exam view's settings, and Ask AI; the exam view's settings on larger screens (`Dialog`); the navbar's account menu (`Menu`); the info buttons' popovers (`Popover`, in `src/components/InfoTip`); and on the home page, the section pickers (`Select`) and the questions at the end (`Accordion`)
 - **Home page effects:** [Magic UI](https://magicui.design/) components, copied into `src/components/magicui` with their Tailwind classes rewritten as plain CSS in one CSS module (the site does not use Tailwind, whose global utilities would reach the chapters); [Motion](https://motion.dev/) (`motion`) for their animations, and `rough-notation` for the Highlighter's hand-drawn underlines
