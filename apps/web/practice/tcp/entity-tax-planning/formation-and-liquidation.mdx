@@ -62,17 +62,6 @@ Riley's new business will earn \$200,000 a year before tax. Riley pays tax at 37
 
 A C corporation pays 21% on its \$200,000 of profit, or \$42,000, leaving \$158,000. It pays out half, \$79,000, on which Riley pays 23.8%, or \$18,802. The total current tax is \$42,000 + \$18,802 = \$60,802. The \$79,000 the corporation keeps bears no second tax until it is distributed or Riley sells his stock. As a pass-through, the same profit would bear 37% × (\$200,000 - \$40,000) = \$59,200, so paying out even half of the profit leaves the C corporation slightly more expensive, and paying out all of it would cost \$42,000 + 23.8% × \$158,000 = \$79,604.
 
-```drawing
-id: FIG-TCP-00753
-# What the business keeps bears only the first tax
-text: A bar. The year's profit: $200,000: $42,000 (corporate tax), $18,802 (dividend tax), $60,198 (left for Riley) and $79,000 (kept in the business).
-stack max=200000 The year's profit: $200,000
-- gray 42000 $42,000 ;; Corporate tax
-- green 18802 $18,802 ;; Dividend // tax
-- (hatch) 60198 $60,198 ;; Left for Riley
-- dark 79000 $79,000 ;; Kept in the business
-```
-
 </MultipleChoice>
 
 ## Payroll Taxes in the Comparison {/* #payroll-taxes-in-the-comparison */}
@@ -126,18 +115,6 @@ On September 1, 2025, Pat bought newly issued stock of Cub Inc., then an S corpo
 
 Section 1202 applies only to stock issued by a C corporation. Pat's shares were issued on September 1, 2025, while Cub was an S corporation, so they can never be qualified small business stock, and Cub's later change to a C corporation does not change that. Her whole gain of \$4,500,000 - \$500,000 = \$4,000,000 is taxable, and the \$1,500,000 value at the change does not matter. Contrast an LLC that incorporates: its stock can qualify, though only the gain that arises after the conversion can be excluded. A founder who expects to sell for a large gain therefore needs C corporation stock from the start.
 
-```drawing
-id: FIG-TCP-00755
-# What counts is what Cub was when it issued the shares
-text: A timeline. September 2025: Pat buys. January 2027. February 2031: Pat sells. A period: S corporation. A period: C corporation.
-timeline 0..6 pad=60
-- 0 w=420 __September 2025__ ;; Pat buys
-- 1.33 w=420 January 2027
-- 5.42 w=420 February 2031 ;; Pat sells
-- span green 0..1.33 S corporation
-- span gray 1.33..6 C corporation
-```
-
 </MultipleChoice>
 
 ## Decision Factors {/* #decision-factors */}
@@ -159,17 +136,6 @@ Kim, Pat, and Sam expect their new software business to be profitable from its f
 
 Work through the decision factors in order. A partnership as an owner rules out an S corporation, leaving a C corporation or a partnership. The business expects profits, not losses, so passing losses through to the owners is no reason to choose a partnership. Most profits will be reinvested for years, and the founders plan to go public, which is where a C corporation fits best: reinvested profits bear only the 21% corporate tax, and the second tax waits until they are distributed, while partners and LLC members would pay tax at their own rates each year on profits they never receive. A corporation can also issue preferred stock to the fund and protects all of its owners.
 
-```drawing
-id: FIG-TCP-00756
-# The fund and the plan to reinvest decide it
-text: Questions in order. Is every owner allowed in an S corporation? (The fund is a partnership). If yes: S corporation. Do the owners want early losses? If yes: LLC. Will most of the profit be paid out? If yes: LLC. At the end: C corporation.
-fork
-- Is every owner allowed in an S corporation? ;; The fund is a partnership | Yes > S corporation
-- Do the owners want early losses? | Yes > LLC
-- Will most of the profit be paid out? | Yes > LLC
-- (end) C corporation
-```
-
 </MultipleChoice>
 
 ## Default Classification and the Check-the-Box Election {/* #default-classification-and-the-check-the-box-election */}
@@ -190,16 +156,6 @@ Sun Bear LLC, a domestic LLC with two members, elected to be taxed as a C corpor
   > This skips the first step. The corporation is treated as distributing all of its assets to its members in a liquidation, and only then are the members treated as contributing them to a new partnership.
 
 An eligible entity can change its classification on Form 8832, but once it changes, it generally cannot change again for 60 months. An election by a new entity that is effective on the day it is formed does not count as a change, so Sun Bear's 2027 election is allowed. The change is treated as a transaction, not a new label: a corporation that elects to be taxed as a partnership is treated as liquidating, distributing its assets to its members, who are then treated as contributing them to a new partnership. The liquidation brings both levels of tax, on Sun Bear's appreciated assets and on the members' gain on their interests, which makes this election expensive when the assets have grown in value.
-
-```drawing
-id: FIG-TCP-00757
-# The election is treated as three steps, and two are taxed
-text: A table. Sun Bear gives out its assets: On Sun Bear's gain. The members give up their interests: On the members' gain. The members form a partnership: None.
-table Step | Tax
-- Sun Bear gives out its assets | __On Sun Bear's gain__
-- The members give up their interests | __On the members' gain__
-- The members form a partnership | None
-```
 
 </MultipleChoice>
 
@@ -252,18 +208,6 @@ Panda Industries has 100 shares of common stock outstanding, all owned by Kim an
   > This treats the exchange as taxable because Kim is not a transferor. Her shares do not count toward control, but Alex alone owns exactly 80% of the stock, which is enough.
 
 Section 351 applies to a transfer to an existing corporation when the transferors own at least 80% of the stock immediately afterward. Kim transfers nothing, so her 100 shares do not count toward control, and Alex must meet the test alone. After the exchange, Panda has 500 shares outstanding, and Alex owns 400 of them, exactly 80%, which is enough. He recognizes none of his \$600,000 realized gain, takes a \$400,000 basis in his stock, and Panda takes a \$400,000 basis in the land. Had Alex received only 300 of 400 shares, 75%, he would have lacked control and been taxed on the whole gain unless Kim joined the exchange with property worth at least 10% of her existing stock.
-
-```drawing
-id: FIG-TCP-00759
-# Alex reaches exactly 80% alone, and that is enough
-text: Bars to compare. As it happened: 500 shares: 400 (alex: 80%) and 100 (kim: not counted). With 300 shares for Alex: 300 (alex: 75%, so all taxed) and 100 (Kim).
-stack max=500 As it happened: 500 shares
-- green 400 400 ;; Alex: 80%
-- gray 100 100 ;; Kim: not counted
-stack max=500 With 300 shares for Alex
-- (hatch) 300 300 ;; Alex: 75%, so all taxed
-- gray 100 100 ;; Kim
-```
 
 </MultipleChoice>
 
@@ -324,17 +268,6 @@ Dana and Kim form a business with equal interests. Dana contributes equipment (F
 
 Both formations start from Dana's \$50,000 carryover basis. In the partnership, Dana is relieved of \$90,000 but keeps a \$45,000 share, so her net relief of \$45,000 is less than her \$50,000 basis. She recognizes no gain, and the partnership's basis in the equipment is \$50,000. Forming an S corporation is a §351 exchange, exactly like forming a C corporation, and Dana and Kim together have control. A shareholder keeps no share of corporate debt, so the full \$90,000 is compared with Dana's \$50,000 basis, and she recognizes \$40,000 of gain under §357(c). The corporation's basis in the equipment is \$50,000 + \$40,000 = \$90,000. Dana's own basis is \$50,000 - \$90,000 + \$45,000 = \$5,000 in the partnership and \$50,000 - \$90,000 + \$40,000 = \$0 in the corporation.
 
-```drawing
-id: FIG-TCP-00761
-# Dana's gain follows the equipment into the corporation
-text: Bars to compare. In a partnership: $50,000: $50,000 (Dana's basis). In an S corporation: $90,000: $50,000 (Dana's basis) and $40,000 (Dana's gain).
-stack max=90000 In a partnership: $50,000
-- gray 50000 $50,000 ;; Dana's basis
-stack max=90000 In an S corporation: $90,000
-- gray 50000 $50,000 ;; Dana's basis
-- green 40000 $40,000 ;; Dana's gain
-```
-
 </MultipleChoice>
 
 ## Organizational, Start-Up, and Syndication Costs {/* #organizational-start-up-and-syndication-costs */}
@@ -355,18 +288,6 @@ Sloth Inc., a calendar-year C corporation, was incorporated on January 15, 2026,
   > This gives the start-up costs the full \$5,000 immediate deduction. Costs above \$50,000 reduce it dollar for dollar, and Sloth's \$7,600 of excess wipes it out.
 
 Each category is figured separately, and amortization starts with the month the business begins, April, not the month of incorporation, so 2026 has 9 months. The \$57,600 of start-up costs exceeds \$50,000 by \$7,600, more than \$5,000, so there is no immediate deduction, and all \$57,600 is amortized at \$320 a month: \$320 × 9 = \$2,880. The \$12,200 of organizational costs is under \$50,000, so Sloth deducts \$5,000 and amortizes the other \$7,200 at \$40 a month: \$5,000 + \$360 = \$5,360. The total is \$2,880 + \$5,360 = \$8,240. The \$7,000 of commissions to sell stock is never deducted; it reduces the capital Sloth raised.
-
-```drawing
-id: FIG-TCP-00762
-# The 180 months start with the business, not the charter
-text: A timeline. January 15: Incorporated. April 1: Business begins. December 31. A period: Nine months of deductions. Each month brings $320 for start-up costs and $40 for organizing.
-timeline 0..12 pad=60
-- 0.5 w=300 January 15 ;; Incorporated
-- 3 w=420 __April 1__ ;; Business begins
-- 12 w=420 December 31
-- span green 3..12 Nine months of deductions
-small Each month brings $320 for start-up costs and $40 for organizing.
-```
 
 </MultipleChoice>
 
@@ -389,18 +310,6 @@ Kodiak Corp. has owned all of the stock of Cub Inc. for nine years, and its basi
 
 Kodiak owns all of Cub's stock, more than the 80% of vote and value that §332 requires, so neither Kodiak nor Cub recognizes gain or loss on the liquidation. Kodiak takes Cub's \$350,000 basis in the land and inherits Cub's tax attributes, including its \$40,000 NOL carryforward, and its \$600,000 basis in the Cub stock disappears. The land's \$550,000 of appreciation is deferred until Kodiak sells it. Had Kodiak owned less than 80%, Cub would have recognized \$550,000 of gain on the land, and Kodiak \$1,000,000 - \$600,000 = \$400,000 on its stock.
 
-```drawing
-id: FIG-TCP-00763
-# Kodiak steps into Cub's shoes
-text: Moves to Kodiak: Cub's $350,000 basis in the land; Cub's $40,000 loss carryforward. Disappears: Kodiak's $600,000 basis in the Cub stock.
-buckets
-- Moves to Kodiak
-  - Cub's __$350,000 basis__ in the land
-  - Cub's $40,000 loss carryforward
-- Disappears
-  - Kodiak's $600,000 basis // in the Cub stock
-```
-
 </MultipleChoice>
 
 ## S Corporation {/* #s-corporation-1 */}
@@ -421,16 +330,6 @@ Polar Inc., which has always been an S corporation, is owned 60% by Jordan, whos
   > This gives Jordan all of Polar's gain because he received the equipment. An S corporation's gain passes through to every shareholder in proportion to stock, so Jordan's share is 60%.
 
 Polar recognizes \$300,000 - \$120,000 = \$180,000 of gain on distributing the equipment, as if it had sold it. It has taken \$280,000 of depreciation, more than the gain, so all \$180,000 is §1245 recapture, ordinary income. The gain passes through in proportion to stock, not to whoever receives the asset: Jordan reports 60% × \$180,000 = \$108,000 of ordinary income, and Riley the other \$72,000. Jordan's stock basis rises to \$90,000 + \$108,000 = \$198,000, and receiving equipment worth \$300,000 for his stock gives him a \$102,000 capital gain. His \$210,000 of total gain is taxed once, but in two characters. His basis in the equipment is its \$300,000 FMV.
-
-```drawing
-id: FIG-TCP-00764
-# Jordan's gain is taxed once, but in two kinds
-text: A bar. The equipment Jordan receives: $300,000: $90,000 (Jordan's basis), $108,000 (ordinary: 60% of Polar's) and $102,000 (capital gain).
-stack max=300000 The equipment Jordan receives: $300,000
-- gray 90000 $90,000 ;; Jordan's basis
-- green 108000 $108,000 ;; Ordinary: 60% of Polar's
-- dark 102000 $102,000 ;; Capital gain
-```
 
 </MultipleChoice>
 
@@ -484,23 +383,6 @@ Grizzly Partners, which has no liabilities, holds only cash and inventory. In co
   > This applies the corporate rule: gain on the value received and an FMV basis. A partner recognizes gain only when the cash received exceeds outside basis.
 
 Grizzly recognizes no gain or loss on the distribution. Pat recognizes gain only if the cash she receives exceeds her outside basis, and her \$20,000 does not. She recognizes no loss either, because the inventory absorbs all of the basis she has left. The cash reduces her \$50,000 outside basis to \$30,000. Inventory never takes a higher basis than the partnership had in it, \$40,000, and here the basis left is lower, so the inventory takes \$30,000. The \$25,000 by which the inventory's value exceeds that basis is deferred until Pat sells it.
-
-```drawing
-id: FIG-TCP-00766
-# The inventory takes the basis that is left
-text: A running total: Pat's basis, $50,000; cash, minus $20,000; inventory's basis, $30,000. Grizzly's $40,000 basis is only a ceiling.
-bridge h=360 $
-- (start) Pat's // basis | 50000
-- Cash | -20000
-- (total) Inventory's // basis | 30000
-small Grizzly's $40,000 basis is only a ceiling.
-[phone]
-table | Amount
-- Pat's basis | $50,000
-- Cash | (20,000)
-- (total) Inventory's basis | $30,000
-small Grizzly's $40,000 basis is only a ceiling.
-```
 
 </MultipleChoice>
 
@@ -597,16 +479,6 @@ Alex and Pat will reinvest the profits of their new software company and hope to
 
 Several clues point to a C corporation, the usual choice for a business reinvesting most of its profits and for founders expecting to sell their stock at a large gain after 3 to 5 years, and one of the two choices for a business needing more than one class of equity. Profits kept in the business bear only the 21% corporate rate. Stock issued by a C corporation can be qualified small business stock, so the founders may be able to exclude much or all of their gain under §1202 when they sell. The fund's preferred stock and the fund itself, a partnership, would each rule out an S corporation, and the partnership forms would tax the owners on profits they leave in the business and offer no §1202 exclusion.
 
-```drawing
-id: FIG-TCP-00769
-# All three plans fit a C corporation
-text: Keep the profits: Taxed at 21% for now. Preferred stock: Allowed. Sell in six years: Much of the gain may be excluded.
-cards h=210
-- ![safe] Keep the profits ;; Taxed at 21% for now
-- ![contract] Preferred stock ;; Allowed
-- ![handshake] Sell in six years ;; Much of the gain may be excluded
-```
-
 </MultipleChoice>
 
 ## Converting Between Entities {/* #converting-between-entities */}
@@ -627,18 +499,6 @@ Moon Bear Inc., a C corporation, is owned equally by Alex and Dana, each with a 
   > Moon Bear is taxed on the land's \$400,000 of appreciation, and Alex on his \$350,000 half of the land less his \$100,000 stock basis.
 
 An LLC with two members that files no election is a partnership, and a C corporation's conversion into a partnership is treated as a liquidation of the corporation followed by a contribution to the partnership. Moon Bear recognizes \$700,000 - \$300,000 = \$400,000 of gain, as if it sold the land, and pays 21% × \$400,000 = \$84,000, all of its cash. Alex is treated as receiving half of the land, worth \$350,000, and recognizes \$350,000 - \$100,000 = \$250,000 of capital gain under §331. He then contributes his half to the LLC tax-free under §721, with a \$350,000 basis. Dana's result is the same, so the conversion taxes all of the appreciation twice.
-
-```drawing
-id: FIG-TCP-00770
-# The conversion is taxed like a liquidation
-text: Bars to compare. The land, to Moon Bear: $700,000: $300,000 (basis) and $400,000 (Moon Bear's gain). Alex's half of the land: $350,000: $100,000 (basis) and $250,000 (Alex's gain).
-stack max=700000 The land, to Moon Bear: $700,000
-- gray 300000 $300,000 ;; Basis
-- green 400000 $400,000 ;; Moon Bear's gain
-stack max=700000 Alex's half of the land: $350,000
-- gray 100000 $100,000 ;; Basis
-- green 250000 $250,000 ;; Alex's gain
-```
 
 </MultipleChoice>
 

@@ -63,16 +63,6 @@ On Sam's draft 2026 Form 7203 for Grizzly Inc., a reviewer corrects the order of
 
 A basis error almost always changes something reported, so the last step of the review traces each correction to the return. Rebuilding the order here produces two changes. The \$3,000 by which the distribution exceeds stock basis is capital gain, reported on Form 8949 and Schedule D. The loss Sam deducts on Schedule E falls by \$5,000, and that \$5,000 carries forward under the basis limit, treated as a loss of 2027. Because Sam materially participates and is fully at risk, neither the at-risk form nor the passive activity form changes.
 
-```drawing
-id: FIG-TCP-00550
-# Each part of the correction has its own place
-text: The order is corrected: $3,000 of gain: Form 8949; $5,000 less loss: Schedule E.
-tree
-- The order is corrected
-  - $3,000 of gain ;; Form 8949
-  - $5,000 less loss ;; __Schedule E__
-```
-
 </MultipleChoice>
 
 ## Cross-Checking a Partner's Basis With the K-1 {/* #cross-checking-a-partners-basis-with-the-k-1 */}
@@ -93,17 +83,6 @@ For four partners of Kodiak Partners, the draft 2026 basis schedule ends higher 
   > A partner who bought her interest starts with a basis of her cost plus her share of liabilities, while her capital account carries over from the seller.
 
 As a rule, a partner's outside basis equals ending capital in item L plus the share of liabilities in item K1, because capital and basis move with the same items and basis also includes liabilities. There are three legitimate exceptions: a purchased or inherited interest, whose basis starts at cost or value while the capital account carries over from the former partner; a loss suspended under §704(d), which reduces capital in full while basis stops at zero; and a distribution that exceeds basis. Kim's purchase is the first. The other three differences are errors: guaranteed payments never change basis, contributed property enters at its adjusted basis, and a partner's basis includes only her share of partnership debt.
-
-```drawing
-id: FIG-TCP-00551
-# Three schedules are wrong, and Kim's is right
-text: A table. Sam: guaranteed payments: Nothing. Pat: land at its FMV: Its adjusted basis. Dana: all of a new loan: Her share of it. Kim: the price she paid: The price she paid.
-table On the schedule | What belongs there
-- Sam: guaranteed payments | Nothing
-- Pat: land at its FMV | Its adjusted basis
-- Dana: all of a new loan | Her share of it
-- Kim: the price she paid | __The price she paid__
-```
 
 </MultipleChoice>
 
@@ -166,18 +145,6 @@ Pat owns 200 shares of Polar Inc., an S corporation with no accumulated E&P: 100
 
 Each share takes an equal part of the distribution, so each block of 100 shares takes \$3,000. The 2018 shares have only \$1,000 of basis, so they go to zero, and the \$2,000 excess reduces the basis of Pat's other shares (Reg. §1.1367-1(c)(3)). Her total basis of \$16,000 covers the \$6,000 distribution, so it is tax-free. The 2025 shares end 2026 at \$15,000 - \$3,000 - \$2,000 = \$10,000, and selling them for \$14,000 produces a \$4,000 long-term capital gain. The 2018 shares she keeps have a basis of zero.
 
-```drawing
-id: FIG-TCP-00553
-# Cash over one block's basis comes out of the other
-text: Bars to compare. Shares bought in 2018: $1,000 of basis: $1,000 (used up). Shares bought in 2025: $15,000 of basis: $3,000 (own half), $2,000 (moved) and $10,000 (left when she sells).
-stack max=15000 Shares bought in 2018: $1,000 of basis
-- (hatch) 1000 $1,000 ;; Used up
-stack max=15000 Shares bought in 2025: $15,000 of basis
-- (hatch) 3000 $3,000 ;; Own half
-- (hatch) 2000 $2,000 ;; Moved
-- green 10000 $10,000 ;; Left when she sells
-```
-
 </MultipleChoice>
 
 ## S Corporation Debt Basis {/* #s-corporation-debt-basis */}
@@ -198,18 +165,6 @@ Dana owns all of Cub Inc., an S corporation with no accumulated E&P, and has adv
   > This uses the \$4,000 debt basis from the start of the year. A net increase in the year of a repayment restores debt basis immediately before the repayment.
 
 The net increase for 2026 is the \$5,000 of income less the \$2,000 distribution, or \$3,000. It restores debt basis first, from \$4,000 to \$7,000, immediately before the repayment. Stock basis takes the other \$2,000 of income, and the distribution reduces it to zero, tax-free. Cub repays the whole \$16,000 balance, so Dana recovers her \$7,000 of debt basis tax-free and has \$9,000 of income. Because the advances were made on open account rather than on a written note, the income is ordinary income, not capital gain.
-
-```drawing
-id: FIG-TCP-00554
-# With no written note, the gain is ordinary income
-text: Bars to compare. Debt basis: $7,000: $4,000 (at the start) and $3,000 (net increase). Cub repays $16,000: $7,000 (tax-free) and $9,000 (ordinary income).
-stack max=16000 Debt basis: $7,000
-- gray 4000 $4,000 ;; At the start
-- gray 3000 $3,000 ;; Net increase
-stack max=16000 Cub repays $16,000
-- gray 7000 $7,000 ;; Tax-free
-- green 9000 $9,000 ;; Ordinary income
-```
 
 </MultipleChoice>
 
@@ -312,20 +267,6 @@ Kim's outside basis in Kodiak Partners is \$10,000 immediately before a nonliqui
 
 Money reduces outside basis first: \$10,000 - \$4,000 = \$6,000. Under §732(c), inventory and unrealized receivables then take the partnership's basis in them, and take less only when the basis left is too small even for them. Here it is: the inventory takes all \$6,000, and nothing is left for the land, which takes a zero basis. Kim's outside basis falls to zero, and she recognizes no gain, because the cash did not exceed her basis; a distribution of property other than money never produces gain.
 
-```drawing
-id: FIG-TCP-00557
-# Kim's basis runs out before it reaches the land
-text: Bars to compare. Kodiak's basis in what it gives: $4,000 (cash), $8,000 (inventory) and $4,000 (land). Kim's basis of $10,000: $4,000 (cash), $6,000 (inventory) and $0 (land).
-stack max=16000 Kodiak's basis in what it gives
-- gray 4000 $4,000 ;; Cash
-- gray 8000 $8,000 ;; Inventory
-- gray 4000 $4,000 ;; Land
-stack max=16000 Kim's basis of $10,000
-- gray 4000 $4,000 ;; Cash
-- green 6000 $6,000 ;; Inventory
-- (hatch) 6000 $0 ;; Land
-```
-
 </MultipleChoice>
 
 ## An Inherited Partnership Interest {/* #an-inherited-partnership-interest */}
@@ -347,18 +288,6 @@ Dana inherits her father's interest in Kodiak Partners, a cash-method partnershi
 
 The basis of an inherited interest is its FMV at death, plus the successor's share of partnership liabilities, minus the value attributable to income in respect of a decedent (Reg. §1.742-1): \$70,000 + \$25,000 - \$4,000 = \$91,000. The decedent's own basis drops out, whether it was higher or lower, so the \$29,000 by which her father's basis exceeded hers is not carried to Dana. Without a §754 election, Kodiak's basis in its own assets does not change.
 
-```drawing
-id: FIG-TCP-00558
-# Dana starts over at the value on the day of death
-text: A table. Value at death: $70,000. Share of liabilities: 25,000. Uncollected fees: (4,000). Basis: $91,000. Her father's basis, $120,000: Drops out.
-table Dana's basis | Amount
-- Value at death | $70,000
-- Share of liabilities | 25,000
-- Uncollected fees | (4,000)
-- (total) Basis | $91,000
-- Her father's basis, $120,000 | __=yellow Drops out__
-```
-
 </MultipleChoice>
 
 ## Partnership Liabilities (§752) {/* #partnership-liabilities-752 */}
@@ -379,20 +308,6 @@ At the start of 2026, limited partner Pat's outside basis in Kodiak Partners LP 
   > This treats the refinancing as having no effect because Kodiak's total debt is unchanged. Recourse debt goes to the partner who bears the risk of loss, here Sam alone.
 
 Before the refinancing, the nonrecourse mortgage was shared by profits, \$15,000 each. The new recourse loan is allocated entirely to Sam, who bears its economic risk of loss, so Pat's share of Kodiak's liabilities falls from \$15,000 to zero. That \$15,000 decrease is a deemed distribution of money under §752(b). Her basis before it is \$8,000 + \$3,000 = \$11,000, so \$4,000 is gain under §731(a), generally capital, and her basis ends at zero. Sam's share rises by \$15,000, a deemed contribution that increases his basis.
-
-```drawing
-id: FIG-TCP-00559
-# Pat's half of the debt moves to Sam
-text: Bars to compare. Before: nonrecourse mortgage: $15,000 (Pat) and $15,000 (Sam). After: recourse loan: $30,000 (Sam). Pat's share falls by $15,000: $11,000 (her basis) and $4,000 (gain).
-stack max=30000 Before: nonrecourse mortgage
-- green 15000 $15,000 ;; Pat
-- gray 15000 $15,000 ;; Sam
-stack max=30000 After: recourse loan
-- gray 30000 $30,000 ;; Sam
-stack max=30000 Pat's share falls by $15,000
-- gray 11000 $11,000 ;; Her basis
-- green 4000 $4,000 ;; Gain
-```
 
 </MultipleChoice>
 
@@ -450,25 +365,6 @@ At the start of 2026, Pat's outside basis in Kodiak Partners is \$35,000, which 
   > Basis rises by the \$4,000 of income and falls by the \$10,000 decrease in Pat's share of liabilities, a deemed distribution of money.
 
 Pat's loan was allocated entirely to her, so her basis included all \$25,000 of it. When Kodiak repays \$10,000 of principal, her share of liabilities falls by \$10,000, a deemed distribution of money under §752(b). Her basis is \$35,000 + \$4,000 - \$10,000 = \$29,000, and because the deemed distribution does not exceed basis, she has no gain. As a lender, she gets the \$10,000 back tax-free, and the \$2,000 of interest is ordinary income to her (§707(a)); neither is counted again on the basis schedule. Her basis still includes the \$15,000 Kodiak owes her.
-
-```drawing
-id: FIG-TCP-00561
-# The repayment lowers basis, and the interest does not
-text: A running total: Start, $35,000; income, plus $4,000; principal repaid, minus $10,000; end, $29,000. The $2,000 of interest is income to Pat as a lender.
-bridge h=360 $
-- (start) Start | 35000
-- Income | 4000
-- Principal // repaid | -10000
-- (total) End | 29000
-small The $2,000 of interest is income to Pat as a lender.
-[phone]
-table | Amount
-- Start | $35,000
-- Income | 4,000
-- Principal repaid | (10,000)
-- (total) End | $29,000
-small The $2,000 of interest is income to Pat as a lender.
-```
 
 </MultipleChoice>
 
@@ -553,18 +449,6 @@ At the end of 2026, Jordan's amount at risk in Polar Leasing LP, a passive activ
   > This releases the whole carryforward. A loss suspended under the at-risk rules comes back only as the amount at risk rises, here by \$6,000.
 
 A loss suspended under the at-risk rules is treated as a deduction from the activity in the next year, and it comes back as the amount at risk rises. Jordan's contribution raises his amount at risk from zero to \$6,000, so \$6,000 of the \$12,000 clears the at-risk limit and \$6,000 stays suspended under §465. The \$6,000 that clears is a passive loss, so it next meets the passive activity limit: it offsets the \$4,000 of income from his other passive activity, and \$2,000 is suspended under §469. Jordan deducts \$4,000. Basis does not stand in the way, because the loss already reduced his basis when it cleared the basis limit in 2026.
-
-```drawing
-id: FIG-TCP-00564
-# The cash clears one limit, and then comes the next
-text: Bars to compare. Loss carried to 2027: $12,000: $6,000 (at risk again) and $6,000 (still not at risk). At the passive limit: $6,000: $4,000 (deducted) and $2,000 (passive: waits).
-stack max=12000 Loss carried to 2027: $12,000
-- gray 6000 $6,000 ;; At risk again
-- (hatch) 6000 $6,000 ;; Still not at risk
-stack max=12000 At the passive limit: $6,000
-- green 4000 $4,000 ;; Deducted
-- (hatch) 2000 $2,000 ;; Passive: waits
-```
 
 </MultipleChoice>
 

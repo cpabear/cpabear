@@ -53,23 +53,6 @@ Kim owns all of the stock of Cub Inc., an S corporation. A reviewer is tying eac
 
 The K-1 supports the items Cub passes through: income, losses, deductions, tax-exempt income, nondeductible expenses, and distributions. A shareholder loan is a transaction between Kim and Cub, so the reviewer ties debt basis to the note, the bank record showing that Kim made the advance, and the prior-year Form 7203, which shows whether earlier losses reduced it. The K-1 reports repayments of shareholder loans (box 16, code E), but not the loans themselves.
 
-```drawing
-id: FIG-TCP-00460
-# The loan is the one line with no box on the K-1
-text: A table. Tax-exempt interest: K-1, box 16, code A. Nondeductible expenses: K-1, box 16, code C. Distributions: K-1, box 16, code D. Debt basis: The note and the bank record.
-table Line of Form 7203 | What supports it
-- Tax-exempt interest | K-1, box 16, code A
-- Nondeductible expenses | K-1, box 16, code C
-- Distributions | K-1, box 16, code D
-- Debt basis | __The note and the bank record__
-[phone]
-table Line | Support
-- Tax-exempt interest | K-1, code A
-- Nondeductible expenses | K-1, code C
-- Distributions | K-1, code D
-- Debt basis | __Note, bank record__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00392">
@@ -405,23 +388,6 @@ Jordan owns all of the stock of Bear Co., an S corporation, and all of the stock
 
 Debt basis requires bona fide indebtedness that runs directly from the S corporation to the shareholder (Reg. §1.1366-2(a)(2)). In the back-to-back loan, Jordan is Polar's debtor and Bear Co.'s creditor, so Bear Co. owes him \$50,000 and he has \$50,000 of debt basis. The same money lent straight from Polar to Bear Co. creates a debt to Polar instead, and a loan from a family member creates a debt to that person. A guarantee gives nothing until Jordan pays the bank.
 
-```drawing
-id: FIG-TCP-00468
-# Bear Co. has to owe Jordan himself
-text: A table. From a bank, with his guarantee, Bear Co. owes: The bank; Jordan's debt basis: $0. From Polar, Bear Co. owes: Polar; Jordan's debt basis: 0. From his brother, Bear Co. owes: His brother; Jordan's debt basis: 0. From Jordan, who borrows from Polar, Bear Co. owes: Jordan; Jordan's debt basis: 50,000.
-table The $50,000 loan | Bear Co. owes | Jordan's debt basis
-- From a bank, with his guarantee | The bank | $0
-- From Polar | Polar | 0
-- From his brother | His brother | 0
-- From Jordan, who borrows from Polar | __Jordan__ | 50,000
-[phone]
-table Lender | Owed to | Debt basis
-- A bank | The bank | $0
-- Polar | Polar | 0
-- His brother | Brother | 0
-- Jordan | __Jordan__ | 50,000
-```
-
 </MultipleChoice>
 
 ### Partner Outside Basis {/* #partner-outside-basis */}
@@ -672,17 +638,6 @@ Sam and Pat, the members of Cub Ventures LLC, which is taxed as a partnership, s
 
 No member of an LLC is personally liable for its debts, so every LLC debt is nonrecourse unless a member takes on the risk. Sam's guarantee does that for the line of credit: if the LLC could not pay, Sam would have to, with no right to be repaid by Pat, so the \$80,000 is a recourse liability allocated to Sam. The mortgage is shared by profit ratio, \$30,000 each. Sam's share is \$110,000 and Pat's is \$30,000. The same guarantee would give an S corporation shareholder no basis until he paid on it.
 
-```drawing
-id: FIG-TCP-00475
-# Sam's guarantee makes the line of credit his alone
-text: Bars to compare. Line of credit: $80,000: $80,000 (Sam, the guarantor). Mortgage, on which nobody is liable: $60,000: $30,000 (Sam) and $30,000 (Pat).
-stack max=80000 Line of credit: $80,000
-- green 80000 $80,000 ;; Sam, the guarantor
-stack max=80000 Mortgage, on which nobody is liable: $60,000
-- green 30000 $30,000 ;; Sam
-- gray 30000 $30,000 ;; Pat
-```
-
 </MultipleChoice>
 
 #### Recourse Debt When Loss and Profit Shares Differ {/* #recourse-debt-when-loss-and-profit-shares-differ */}
@@ -808,25 +763,6 @@ Marcus, who is single, owns all of Cub Entertainment, an S corporation. His 2027
 
 The excess business loss limit applies after the basis, at-risk, and passive limits, to the loss that cleared them. Marcus's business deductions of \$400,000 exceed his business income of \$30,000 by \$370,000, and the excess over the \$264,000 threshold, \$106,000, is disallowed. He deducts the other \$294,000 in 2027, and the \$106,000 becomes part of his net operating loss carryforward to 2028. His wages are not business income for this purpose, even though they come from the same corporation.
 
-```drawing
-id: FIG-TCP-00478
-# Only business income and the threshold come off the loss
-text: A running total: Marcus's loss, $400,000; consulting income, minus $30,000; 2027 threshold, minus $264,000; excess loss, $106,000. His $100,000 of wages do not count.
-bridge h=360 $
-- (start) Marcus's // loss | 400000
-- Consulting // income | -30000
-- 2027 // threshold | -264000
-- (total) Excess // loss | 106000
-small His $100,000 of wages do not count.
-[phone]
-table | Amount
-- Marcus's loss | $400,000
-- Consulting income | (30,000)
-- 2027 threshold | (264,000)
-- (total) Excess loss | $106,000
-small His $100,000 of wages do not count.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00410">
@@ -843,16 +779,6 @@ In January 2026, Taylor buys 30% of the stock of Cub Entertainment, an S corpora
   > This suspends all of the passive loss. Passive losses are allowed to the extent of passive income, here the \$4,000 from Taylor's other activity.
 
 Taylor's stock basis is his \$40,000 cost, which includes the note, so the whole \$25,000 clears the basis limit. His amount at risk is only the \$10,000 of cash, because nonrecourse borrowing secured by the interest itself is not at risk, so \$15,000 is suspended under §465. The \$10,000 that clears the at-risk limit is passive, because Taylor does not materially participate: \$4,000 offsets his passive income, and \$6,000 is suspended under §469. He deducts \$4,000, his stock basis falls to \$15,000, and his amount at risk falls to zero.
-
-```drawing
-id: FIG-TCP-00479
-# Two limits stop all but $4,000 of Taylor's loss
-text: A bar. His share of the loss: $25,000: $4,000 (deducted), $6,000 (waits: passive) and $15,000 (waits: not at risk).
-stack max=25000 His share of the loss: $25,000
-- green 4000 $4,000 ;; Deducted
-- dark 6000 $6,000 ;; Waits: passive
-- (hatch) 15000 $15,000 ;; Waits: not at risk
-```
 
 </MultipleChoice>
 
@@ -946,15 +872,6 @@ Sam owns 40% of Grizzly Inc., an S corporation in which he does not materially p
 
 Each carryforward follows its own limit. Losses suspended under §469 are released in full when Sam sells his entire interest in a fully taxable transaction to an unrelated party, so he deducts the \$12,000 in 2027. Losses suspended under §1366(d) carry forward only while Sam owns Grizzly stock and can be used only if his basis is restored. They do not pass to the buyer, so the \$8,000 is lost. Sam also reports a \$5,000 capital gain on the sale, because his stock basis is zero.
 
-```drawing
-id: FIG-TCP-00482
-# The sale frees one loss and ends the other
-text: A table. The passive rules, Amount: $12,000; When Sam sells: Deducted. The basis limit, Amount: 8,000; When Sam sells: Lost for good.
-table Suspended under | Amount | When Sam sells
-- The passive rules | $12,000 | Deducted
-- The basis limit | 8,000 | __=yellow Lost for good__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00414">
@@ -971,25 +888,6 @@ At the start of 2027, Pat's outside basis in Kodiak Partners is zero, and she ca
   > This releases the whole carryforward. A suspended loss is deductible only to the extent Pat has basis at the end of the year.
 
 A loss suspended under §704(d) is treated as a loss of the next year, so it goes through the 2027 schedule in the usual order. Increases come first: \$10,000 of income, \$1,000 of tax-exempt interest, and the \$8,000 increase in her share of liabilities, for \$19,000. The \$4,000 distribution reduces basis to \$15,000, and the carried loss uses that, so Pat deducts \$15,000 (subject to the at-risk and passive limits) and carries \$9,000 to 2028. She also reports the \$10,000 of ordinary income.
-
-```drawing
-id: FIG-TCP-00483
-# New basis comes first, and the old loss uses it
-text: A running total: Income, $10,000; tax-exempt interest, plus $1,000; share of liabilities, plus $8,000; cash, minus $4,000; left for the loss, $15,000.
-bridge h=360 $
-- (start) Income | 10000
-- Tax-exempt // interest | 1000
-- Share of // liabilities | 8000
-- Cash | -4000
-- (total) Left for // the loss | 15000
-[phone]
-table | Amount
-- Income | $10,000
-- Tax-exempt interest | 1,000
-- Share of liabilities | 8,000
-- Cash | (4,000)
-- (total) Left for the loss | $15,000
-```
 
 </MultipleChoice>
 
@@ -1199,17 +1097,6 @@ Limited partner Pat has a 40% share of the profits, losses, and excess nonrecour
 
 Pat's outside basis includes her share of Kodiak's liabilities. The recourse loan is allocated entirely to Sam, the general partner who bears its economic risk of loss. The nonrecourse mortgage is shared by profits, so Pat's share is 40% × \$50,000 = \$20,000, and her basis is \$10,000 + \$20,000 = \$30,000. She can deduct \$30,000 under §704(d), subject to the at-risk and passive activity limits that come next, and carries the other \$50,000 forward.
 
-```drawing
-id: FIG-TCP-00489
-# The mortgage gives Pat basis, but the bank loan does not
-text: A table. Before liabilities: $10,000. 40% of the $50,000 mortgage: 20,000. The $100,000 bank loan, all Sam's: 0. Loss allowed: $30,000.
-table Pat's basis for the loss | Amount
-- Before liabilities | $10,000
-- 40% of the $50,000 mortgage | 20,000
-- The $100,000 bank loan, all Sam's | __=yellow 0__
-- (total) Loss allowed | $30,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00421">
@@ -1327,23 +1214,6 @@ On December 31, 2026, incident to their divorce, Jordan transfers all of his sha
   > This deducts the whole carried loss. Sarah takes Jordan's zero basis under §1041, so she can deduct the loss only to the extent of her own basis.
 
 A loss suspended under §1366(d) is personal to the shareholder, with one exception: when stock is transferred to a spouse, or to a former spouse incident to divorce, the loss is treated as incurred by the corporation in the next year with respect to the transferee. Sarah takes the stock at Jordan's zero basis under §1041, so the \$12,000 loss is hers for 2027. Bear Co.'s \$10,000 of income raises her basis to \$10,000, and she deducts \$10,000 of the loss, carrying \$2,000 to 2028. Jordan has nothing left to deduct.
-
-```drawing
-id: FIG-TCP-00493
-# Only a spouse or former spouse takes the losses too
-text: A table. A buyer: Lost. His child, as a gift: Lost. His heir: Lost. Sarah, in the divorce: Hers, once she has basis.
-table Jordan's stock goes to | Losses over his basis
-- A buyer | Lost
-- His child, as a gift | Lost
-- His heir | Lost
-- __Sarah, in the divorce__ | Hers, once she has basis
-[phone]
-table Stock goes to | His losses
-- A buyer | Lost
-- His child | Lost
-- His heir | Lost
-- __Sarah__ | Now hers
-```
 
 </MultipleChoice>
 

@@ -59,18 +59,6 @@ On May 1, 2026, the 121st day of the year, Panda Industries, a calendar-year S c
 
 Preferred stock with a dividend and liquidation preference is a second class of stock, so Panda's election ends on May 1. The year splits into an S short year, January 1 through April 30 (120 days), reported on Form 1120-S, and a C short year, May 1 through December 31 (245 days), reported on Form 1120. By default, the year's income is split by days, which would give the C short year \$2,000 × 245 = \$490,000. Because everyone who was a shareholder during the S short year and everyone who is a shareholder on May 1 consented to close the books, each item goes to the period in which it arose: \$260,000 passes through to the shareholders, and \$730,000 - \$260,000 = \$470,000 is taxed to Panda, annualized to figure its tax. Both returns are due on the due date of the C short-year return.
 
-```drawing
-id: FIG-TCP-00704
-# Everyone consents, so each period keeps what it earned
-text: Bars to compare. The books are closed: $260,000 (S short year) and $470,000 (C short year). If the year were split by days: $240,000 (S short year) and $490,000 (C short year).
-stack max=730000 The books are closed
-- gray 260000 $260,000 ;; S short year
-- green 470000 $470,000 ;; C short year
-stack max=730000 If the year were split by days
-- gray 240000 $240,000 ;; S short year
-- gray 490000 $490,000 ;; C short year
-```
-
 </MultipleChoice>
 
 ## Adjustments and Their Order {/* #adjustments-and-their-order */}
@@ -91,18 +79,6 @@ Sam is the sole shareholder of Grizzly Inc., an S corporation with no accumulate
   > This applies the carried loss before the distribution. Distributions reduce basis before losses, including losses carried from earlier years.
 
 A loss that exceeds basis is suspended and carries forward indefinitely. In the next year it is treated as a loss incurred in that year, so it takes its place in the usual order: increases, then distributions, then nondeductible expenses, then losses. The \$4,000 of ordinary income and \$1,000 of tax-exempt interest raise Sam's basis from zero to \$5,000. The \$3,000 distribution is tax-free and reduces basis to \$2,000. The carried loss comes last, so Sam deducts \$2,000, his basis ends at zero, and the other \$6,000 stays suspended. Had the loss come first, it would have used all \$5,000 of basis, and the whole distribution would have been capital gain.
-
-```drawing
-id: FIG-TCP-00705
-# The old loss waits its turn behind the distribution
-text: Bars to compare. Basis from 2026 income: $5,000: $3,000 (distribution, tax-free) and $2,000 (for the loss). The suspended loss: $8,000: $2,000 (deducted) and $6,000 (still suspended).
-stack max=8000 Basis from 2026 income: $5,000
-- gray 3000 $3,000 ;; Distribution, tax-free
-- green 2000 $2,000 ;; For the loss
-stack max=8000 The suspended loss: $8,000
-- green 2000 $2,000 ;; Deducted
-- (hatch) 6000 $6,000 ;; Still suspended
-```
 
 </MultipleChoice>
 
@@ -297,16 +273,6 @@ Bear Co., an S corporation that has never been a C corporation, is owned entirel
 
 Bear Co. recognizes gain as if it sold the machine for its \$60,000 FMV: \$60,000 - \$25,000 = \$35,000. The machine has \$45,000 of depreciation, more than the gain, so the whole gain is ordinary §1245 recapture, which passes through to Jordan and raises his stock basis from \$10,000 to \$45,000. The distribution then reduces basis by the machine's \$60,000 FMV: the first \$45,000 is tax-free, and the \$15,000 excess is capital gain. Jordan's basis in the machine is its \$60,000 FMV, and his stock basis ends at zero.
 
-```drawing
-id: FIG-TCP-00711
-# Bear Co.'s income adds basis, and the rest is capital gain
-text: A bar. The machine, at its value: $60,000: $10,000 (basis before), $35,000 (ordinary income, added to basis) and $15,000 (capital gain).
-stack max=60000 The machine, at its value: $60,000
-- gray 10000 $10,000 ;; Basis // before
-- dark 35000 $35,000 ;; Ordinary income, added to basis
-- green 15000 $15,000 ;; Capital gain
-```
-
 </MultipleChoice>
 
 ## Liquidating Distributions {/* #liquidating-distributions */}
@@ -399,17 +365,6 @@ At the start of 2026, Dana owns 600 of the 1,000 shares of Bear Co., a calendar-
 
 Without an election to close the books, an S corporation allocates its items per share, per day, and a seller is treated as owning the shares on the day of the sale. Bear Co. earns \$730,000 / 365 = \$2,000 a day, or \$2 a share per day. Dana's 400 kept shares are allocated \$2 × 400 × 365 = \$292,000. The 200 shares she sold are allocated \$2 × 200 × 146 = \$58,400 for January 1 through May 26. Her total is \$350,400, and Pat is allocated \$2 × 200 × 219 = \$87,600 for the rest of the year.
 
-```drawing
-id: FIG-TCP-00714
-# Dana earns on 600 shares until the sale, and then on 400
-text: A table. 400 kept, Days: 365; Income: $292,000. 200 sold, Days: 146; Income: 58,400. Dana's income, Income: $350,400. Each share earns $2 a day.
-table Dana's shares | Days | Income
-- 400 kept | 365 | $292,000
-- 200 sold | 146 | 58,400
-- (total) Dana's income | | $350,400
-small Each share earns $2 a day.
-```
-
 </MultipleChoice>
 
 ## Reviewing Stock and Debt Basis Schedules {/* #reviewing-stock-and-debt-basis-schedules */}
@@ -462,17 +417,5 @@ Four individuals each own stock in a different S corporation. During 2026, none 
   > A shareholder who claims a deduction for a share of the corporation's loss must attach the form, including a loss carried from an earlier year because of the basis limit.
 
 A shareholder tracks stock and debt basis every year but attaches Form 7203 only for a year in which the shareholder claims a deduction for a share of the corporation's loss (including a loss carried from an earlier year because of the basis limit), receives a distribution that is not reported as a dividend, disposes of any stock, or receives a repayment of a loan made to the corporation. Sam's deduction of his 2025 suspended loss is the first of these, and the form shows how much of the loss his basis now allows. Jordan's purchase and Kim's contribution change their basis records, and Alex's dividend is taxed as a dividend, but none of the three requires the form.
-
-```drawing
-id: FIG-TCP-00716
-# Any one of four events calls for Form 7203
-text: Questions in order. Is a loss deducted, even an old one? If yes: Sam attaches it. Is there a distribution other than a dividend? If yes: Attach it. Is stock sold? If yes: Attach it. Is a loan repaid? If yes: Attach it. At the end: No form: Alex, Jordan, and Kim.
-fork
-- Is a loss deducted, even an old one? | Yes > __Sam attaches it__
-- Is there a distribution other than a dividend? | Yes > Attach it
-- Is stock sold? | Yes > Attach it
-- Is a loan repaid? | Yes > Attach it
-- (end) No form: Alex, Jordan, and Kim
-```
 
 </MultipleChoice>

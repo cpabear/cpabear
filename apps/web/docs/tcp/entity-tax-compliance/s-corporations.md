@@ -34,21 +34,6 @@ Polar Inc. has been an S corporation since it was formed, and its 60 shareholder
 
 An S election terminates when the corporation stops meeting the eligibility rules: more than 100 shareholders, an ineligible shareholder, or a second class of stock. Estates are eligible shareholders, and differences in voting rights alone do not create a second class of stock. A partnership is never an eligible shareholder, so the election ends on the date of the transfer. Polar's year then splits into an S short year that ends the day before the transfer and a C short year that begins on that day.
 
-```drawing
-id: FIG-TCP-00566
-# An estate may hold the shares, and a partnership never may
-text: Eligible shareholders: U.S. citizens and residents; Estates; Certain trusts. Never eligible: Partnerships; Corporations; Nonresident aliens.
-buckets
-- Eligible shareholders
-  - U.S. citizens and residents
-  - Estates
-  - Certain trusts
-- Never eligible
-  - __Partnerships__
-  - Corporations
-  - Nonresident aliens
-```
-
 </MultipleChoice>
 
 ### The S and C Short Years {/* #the-s-and-c-short-years */}
@@ -259,18 +244,6 @@ Pat contributes land she has held as an investment for six years (adjusted basis
 
 Section 351 applies only if the transferors of property control at least 80% of the corporation immediately after the exchange. Pat is the only transferor and owns 25%, so the exchange is taxable: she recognizes a \$70,000 long-term capital gain (\$100,000 - \$30,000), her shares take a \$100,000 basis, and Kodiak's basis in the land is also \$100,000. The S election does not change this, because contributions to an S corporation follow the same §351 rules as contributions to a C corporation.
 
-```drawing
-id: FIG-TCP-00570
-# Pat's 25% is far from the 80% that Section 351 needs
-text: Bars to compare. Kodiak's stock after the exchange: 25% (Pat) and 75% (others, who transferred nothing). What the transferors need: 80%. The exchange is taxable: $100,000 less $30,000 is a $70,000 gain.
-stack max=100 Kodiak's stock after the exchange
-- green 25 25% ;; Pat
-- gray 75 75% ;; Others, who transferred nothing
-stack max=100 What the transferors need
-- dark 80 80%
-small The exchange is taxable: $100,000 less $30,000 is a $70,000 gain.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00332">
@@ -287,16 +260,6 @@ Jordan owns all of the stock of Bear Co., an S corporation, and his stock basis 
   > This adds the gain to the warehouse's basis but does not subtract the liability Bear Co. assumed, which reduces stock basis like money received.
 
 Jordan controls Bear Co., so §351 applies, but under §357(c) he recognizes gain to the extent the liability assumed exceeds his basis in the property: \$120,000 - \$90,000 = \$30,000. The basis he adds to his stock is the warehouse's basis, less the liability assumed, plus the gain recognized: \$90,000 - \$120,000 + \$30,000 = \$0, so his stock basis stays at \$40,000. Bear Co.'s basis in the warehouse is \$90,000 + \$30,000 = \$120,000. The warehouse's FMV enters neither computation.
-
-```drawing
-id: FIG-TCP-00571
-# The warehouse's basis covers only part of the mortgage
-text: A bar. The mortgage that Bear Co. takes over: $120,000: $90,000 (covered by the warehouse's basis) and $30,000 (gain). Nothing is left of the warehouse's basis to add to Jordan's stock.
-stack max=120000 The mortgage that Bear Co. takes over: $120,000
-- gray 90000 $90,000 ;; Covered by the warehouse's basis
-- green 30000 $30,000 ;; Gain
-small Nothing is left of the warehouse's basis to add to Jordan's stock.
-```
 
 </MultipleChoice>
 
@@ -396,19 +359,6 @@ In 2024, Dana advanced \$20,000 to Bear Co., her wholly owned S corporation, wit
 
 Debt basis is \$8,000 on a \$20,000 balance, so each dollar repaid carries 40 cents of basis and 60 cents of income: \$10,000 × 60% = \$6,000. An advance with no written instrument is open account debt, and its repayment is not a sale or exchange, so the income is ordinary. Had Dana taken a note, the same \$6,000 would be capital gain. Her debt basis in the remaining \$10,000 balance is \$4,000.
 
-```drawing
-id: FIG-TCP-00573
-# Each dollar repaid is 40 cents basis and 60 cents income
-text: Bars to compare. What Bear Co. owes: $20,000: $8,000 (debt basis left) and $12,000 (used by the 2025 losses). The repayment: $10,000: $4,000 (tax-free) and $6,000 (income). With no note, the income is ordinary.
-stack max=20000 What Bear Co. owes: $20,000
-- gray 8000 $8,000 ;; Debt basis left
-- (hatch) 12000 $12,000 ;; Used by the 2025 losses
-stack max=20000 The repayment: $10,000
-- gray 4000 $4,000 ;; Tax-free
-- green 6000 $6,000 ;; Income
-small With no note, the income is ordinary.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00335">
@@ -425,16 +375,6 @@ Dana owns all of the stock of Bear Co., an S corporation, and holds its \$25,000
   > This adds the year's income to stock basis, or restores debt basis only after the repayment. Net income restores debt basis first, effective immediately before the repayment.
 
 In a year when the loan is repaid, the year's net income restores debt basis first, effective immediately before the repayment. Bear Co.'s \$12,000 of income raises Dana's debt basis from \$5,000 to \$17,000, still below the note's \$25,000 face, so none of it goes to stock basis. The \$25,000 repayment then produces \$25,000 - \$17,000 = \$8,000 of gain, capital gain because the loan is evidenced by a note. Her stock basis stays at zero, and the interest on the note is ordinary income reported separately.
-
-```drawing
-id: FIG-TCP-00574
-# The year's income goes into the loan before it is repaid
-text: A bar. The repayment: $25,000: $5,000 (debt basis), $12,000 (restored by 2026 income) and $8,000 (capital gain).
-stack max=25000 The repayment: $25,000
-- gray 5000 $5,000 ;; Debt basis
-- dark 12000 $12,000 ;; Restored by 2026 income
-- green 8000 $8,000 ;; Capital gain
-```
 
 </MultipleChoice>
 
@@ -542,18 +482,6 @@ At the start of 2026, Bear Co., an S corporation, has an AAA of \$10,000 and acc
   > This treats everything beyond AAA as a dividend. Only \$25,000 of AE&P is available; the last \$5,000 is a tax-free return of basis.
 
 AAA starts at \$10,000 and rises by the \$20,000 of income to \$30,000; Jordan's contribution raises his stock basis but not AAA. The \$60,000 distribution comes out of AAA first (\$30,000, tax-free), then AE&P (\$25,000, a dividend that exhausts it), then the remaining stock basis (\$5,000, tax-free). Jordan's basis of \$15,000 + \$40,000 + \$20,000 = \$75,000 falls by the \$35,000 that came from AAA and from basis, to \$40,000.
-
-```drawing
-id: FIG-TCP-00577
-# Jordan's cash goes into stock basis, but not into AAA
-text: A table. Start of 2026, AAA: $10,000; Stock basis: $15,000. Jordan's cash, AAA: 0; Stock basis: 40,000. Income, AAA: 20,000; Stock basis: 20,000. Before the $60,000, AAA: $30,000; Stock basis: $75,000. The other $30,000 is a $25,000 dividend and $5,000 of basis.
-table | AAA | Stock basis
-- Start of 2026 | $10,000 | $15,000
-- Jordan's cash | __0__ | 40,000
-- Income | 20,000 | 20,000
-- (total) Before the $60,000 | $30,000 | $75,000
-small The other $30,000 is a $25,000 dividend and $5,000 of basis.
-```
 
 </MultipleChoice>
 
@@ -699,16 +627,6 @@ Kodiak Corp., an S corporation since it was formed, is owned entirely by Pat, wh
 
 Kodiak recognizes gain as if it sold the land for its \$150,000 FMV (§336), a \$60,000 long-term capital gain that passes through to Pat and raises her stock basis to \$100,000. Pat receives \$10,000 of cash and land worth \$150,000, but she takes the land subject to the \$50,000 mortgage, so her amount realized is \$110,000 and her capital gain on the stock is \$10,000 (§331). Her basis in the land is its full \$150,000 FMV. In total she is taxed on \$70,000, the \$110,000 of net value she received less her original \$40,000 basis.
 
-```drawing
-id: FIG-TCP-00581
-# Kodiak's gain raises the basis, so Pat's own gain is small
-text: A bar. What Pat receives, less the mortgage: $110,000: $40,000 (basis before), $60,000 (Kodiak's gain, taxed to Pat) and $10,000 (gain on the stock).
-stack max=110000 What Pat receives, less the mortgage: $110,000
-- gray 40000 $40,000 ;; Basis before
-- dark 60000 $60,000 ;; Kodiak's gain, taxed to Pat
-- green 10000 $10,000 ;; Gain on // the stock
-```
-
 </MultipleChoice>
 
 ---
@@ -818,17 +736,6 @@ Polar Inc., a calendar-year S corporation, has 1,000 shares outstanding. On Augu
 
 Polar earns \$4,000 a day (\$1,460,000 / 365), and 250 of its 1,000 shares carry a quarter of it, \$1,000 a day. The seller is treated as owning the shares through the day of the sale, so Kim owns them for the 144 days from August 10 through December 31 and is allocated \$144,000. Her basis is her \$400,000 cost plus that income, or \$544,000. The seller's shares are allocated \$221,000 for the days before the sale, which adjusts the seller's basis before the sale.
 
-```drawing
-id: FIG-TCP-00584
-# Kim's days start on August 10
-text: A timeline. August 9, day 221: Kim buys for $400,000. A period: Seller: $221,000. A period: Kim: $144,000. Cost and income make a basis of $544,000.
-timeline 0..365 pad=60
-- 221 w=520 __August 9, day 221__ ;; Kim buys for $400,000
-- span gray 0..221 Seller: $221,000
-- span green 221..365 Kim: $144,000
-small Cost and income make a basis of $544,000.
-```
-
 </MultipleChoice>
 
 ---
@@ -853,21 +760,6 @@ In 2026, Grizzly Inc., an S corporation, earned tax-exempt interest and distribu
   > The part of a distribution taxed as a dividend out of AE&P does not reduce stock basis, because Sam pays tax on it. Only the AAA layer and any return of basis do.
 
 A distribution from an S corporation with AE&P comes out of AAA first, then AE&P, then remaining basis. The AAA layer and any return of basis reduce stock basis; the dividend layer does not, because it is taxed to Sam as a dividend. The other three entries follow the rules: tax-exempt income increases basis, property distributions reduce it at FMV, and a net increase restores debt basis before stock basis. Correcting the error raises Sam's ending stock basis by the amount of the dividend.
-
-```drawing
-id: FIG-TCP-00585
-# The dividend part of the cash leaves basis alone
-text: A table. From AAA, Taxed to Sam?: No; Comes off basis?: Yes. From E&P, Taxed to Sam?: Yes, as a dividend; Comes off basis?: No. From the basis left, Taxed to Sam?: No; Comes off basis?: Yes.
-table Part of the cash | Taxed to Sam? | Comes off basis?
-- From AAA | No | Yes
-- From E&P | Yes, as a dividend | __No__
-- From the basis left | No | Yes
-[phone]
-table Cash from | Taxed? | Off basis?
-- AAA | No | Yes
-- E&P | Yes | __No__
-- Basis left | No | Yes
-```
 
 </MultipleChoice>
 
@@ -898,21 +790,6 @@ Four individuals each own stock in a different S corporation, none of which has 
   > Income items, taxable or tax-exempt, increase basis but do not by themselves require the form.
 
 Form 7203 must be attached when the shareholder claims a loss (including one carried from an earlier year), receives a nondividend distribution, disposes of stock, or receives a loan repayment. Dana's repayment is the only one of those events. A repayment of a loan whose debt basis earlier losses reduced produces gain, so the form's Part II must show her debt basis. The other three shareholders update their basis records but attach nothing for 2026.
-
-```drawing
-id: FIG-TCP-00586
-# Four events call for Form 7203
-text: Attach the form: A loss is deducted; A distribution that is not a dividend; Stock is sold; A loan is repaid. Only update the records: Income of any kind; A guarantee.
-buckets
-- Attach the form
-  - A loss is deducted
-  - A distribution that is // not a dividend
-  - Stock is sold
-  - __A loan is repaid__
-- Only update the records
-  - Income of any kind
-  - A guarantee
-```
 
 </MultipleChoice>
 

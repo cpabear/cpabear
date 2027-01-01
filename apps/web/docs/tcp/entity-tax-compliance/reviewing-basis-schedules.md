@@ -166,16 +166,6 @@ Sarah contributes land held as an investment (adjusted basis \$20,000, FMV \$90,
 
 Sarah controls Grizzly, so the contribution falls under §351, but the \$35,000 mortgage Grizzly assumes exceeds the land's \$20,000 basis. The \$15,000 excess is gain under §357(c), long-term capital gain because the land is an investment she has held for years, and it appears on her own return, not on the K-1. Her new shares take a basis of \$20,000 - \$35,000 + \$15,000 = \$0, so her total stock basis stays at \$10,000, and Grizzly's basis in the land is \$20,000 + \$15,000 = \$35,000. The land's \$90,000 FMV does not enter the calculation. Because the mortgage was not placed on the land in anticipation of the transfer, §357(b) does not treat the whole liability as boot.
 
-```drawing
-id: FIG-TCP-00594
-# The mortgage is $15,000 more than the land's basis
-text: A bar. The mortgage that Grizzly takes over: $35,000: $20,000 (covered by the land's basis) and $15,000 (gain). The new shares get a basis of $0, so Sarah's stock basis stays at $10,000.
-stack max=35000 The mortgage that Grizzly takes over: $35,000
-- gray 20000 $20,000 ;; Covered by the land's basis
-- green 15000 $15,000 ;; Gain
-small The new shares get a basis of $0, so Sarah's stock basis stays at $10,000.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00427">
@@ -711,20 +701,6 @@ Alex owns all of the stock of Polar Inc., an S corporation. A reviewer is checki
 
 Gains that Polar realizes on its own property pass through on the K-1, whatever their character. Gains that arise from Alex's own dealings with Polar do not: a §357(c) gain when he contributes property subject to liabilities in excess of its basis, capital gain on a distribution in excess of his stock basis, and gain when Polar repays a loan whose debt basis earlier losses have reduced. The K-1 reports the repayment itself (box 16, code E), but the gain comes from Alex's Form 7203.
 
-```drawing
-id: FIG-TCP-00602
-# The K-1 shows Polar's gains, not Alex's own
-text: On the K-1: Gains on property that Polar sold; Gains on property that Polar distributed. Only in Alex's own records: Repayment of a loan with reduced basis; Distributions above stock basis; Debt above the basis of contributed property.
-buckets
-- On the K-1
-  - Gains on property // that Polar sold
-  - Gains on property // that Polar distributed
-- Only in Alex's own records
-  - Repayment of a loan // with reduced basis
-  - Distributions // above stock basis
-  - Debt above the basis // of contributed property
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00435">
@@ -785,25 +761,6 @@ Dana owns all of Sun Bear Outfitters Inc., an S corporation, and has elected to 
   > This applies all of the basis to the ordinary loss. When basis falls short, it is spread pro rata over the loss and deduction items, including the charitable contributions.
 
 Distributions still come before losses: \$63,000 - \$55,000 leaves \$8,000 of stock basis. The election (under Reg. §1.1367-1(g)) puts losses and deductions ahead of nondeductible expenses, so the \$80,000 of losses and deductions meets the \$8,000 of stock basis and the full \$30,000 of debt basis, \$38,000 in all, and \$38,000 / \$80,000 = 47.5% of each item is allowed: \$34,200 of the ordinary loss and \$3,800 of the charitable contributions. The \$3,000 of nondeductible expenses finds no basis left and carries over to 2027. The election moves \$3,000 of basis from the nondeductible expenses to the loss items.
-
-```drawing
-id: FIG-TCP-00604
-# What is left for losses when they go before the expenses
-text: A running total: Stock basis, $63,000; distributions, minus $55,000; debt basis, plus $30,000; left for losses, $38,000. That is 47.5% of the $80,000, so $34,200 of the $72,000 loss.
-bridge h=360 $
-- (start) Stock // basis | 63000
-- Distributions | -55000
-- Debt basis | +30000
-- (total) Left for // losses | 38000
-small That is 47.5% of the $80,000, so $34,200 of the $72,000 loss.
-[phone]
-table | Amount
-- Stock basis | $63,000
-- Distributions | (55,000)
-- Debt basis | 30,000
-- (total) Left for losses | $38,000
-small That is 47.5% of the $80,000, so $34,200 of the $72,000 loss.
-```
 
 </MultipleChoice>
 
@@ -890,21 +847,6 @@ A reviewer is checking how four draft basis schedules value land that moved betw
   > A contribution to a partnership adds the property's adjusted basis to outside basis under §722, not its FMV.
 
 Contributions to either kind of entity come in at the property's adjusted basis, less any liabilities assumed, so the built-in gain stays with both the owner's basis and the entity's basis in the property. Distributions differ. An S corporation recognizes gain on distributing appreciated property, which passes through and raises stock basis, and the distribution then reduces stock basis by the property's FMV, which becomes the shareholder's basis in it. A partnership recognizes no gain, and the partner takes the property at the partnership's basis, limited to outside basis; that same amount comes off outside basis.
-
-```drawing
-id: FIG-TCP-00607
-# Land goes in at basis, and how it comes out differs
-text: A table. Put in by an owner, S corporation: At its basis; Partnership: At its basis. Gain when paid out, S corporation: Yes; Partnership: No. Taken off the owner's basis, S corporation: Its FMV; Partnership: The partnership's basis.
-table Land | S corporation | Partnership
-- Put in by an owner | At its basis | At its basis
-- Gain when paid out | Yes | No
-- (total) Taken off the owner's basis | __Its FMV__ | The partnership's basis
-[phone]
-table Land | S corp. | Partnership
-- Put in | At basis | At basis
-- Gain, paid out | Yes | No
-- (total) Comes off | __At FMV__ | At basis
-```
 
 </MultipleChoice>
 

@@ -148,25 +148,6 @@ In 2026, Riley became a limited partner in Kodiak Partners by contributing \$40,
 
 Riley's amount at risk was \$40,000 of cash less the \$40,000 of loss that cleared it, or \$0 at the end of 2026. In 2027 it rises by the \$10,000 of income and falls by the \$4,000 distribution, to \$6,000 at year end, so \$6,000 of the \$15,000 carryforward clears the at-risk limit and \$9,000 stays suspended. Basis does not bind: it was \$60,000 - \$55,000 = \$5,000 at the end of 2026 and is \$11,000 at the end of 2027. The \$6,000 then moves to the passive activity rules, where the \$10,000 of passive income from the same partnership absorbs it.
 
-```drawing
-id: FIG-TCP-00155
-# The income of 2027 puts $6,000 at risk again
-text: A running total: End of 2026, $0; income, plus $10,000; distribution, minus $4,000; at risk, end of 2027, $6,000. $6,000 of the $15,000 suspended loss clears, and $9,000 still waits.
-bridge h=340 $
-- (start) End of 2026 | 0
-- Income | +10000
-- Distribution | -4000
-- (total) At risk, // end of 2027 | 6000
-small $6,000 of the $15,000 suspended loss clears, and $9,000 still waits.
-[phone]
-table | Amount
-- End of 2026 | $0
-- Income | 10,000
-- Distribution | (4,000)
-- (total) At risk, end of 2027 | $6,000
-small $6,000 of the $15,000 suspended loss clears, and $9,000 still waits.
-```
-
 </MultipleChoice>
 
 ### When the Amount at Risk Falls Below Zero {/* #when-the-amount-at-risk-falls-below-zero */}
@@ -191,25 +172,6 @@ Toni, a limited partner in Kodiak Partners, had nothing at risk at the end of 20
   > This recaptures all of the losses deducted earlier. Recapture equals the amount by which the amount at risk is below zero, here \$10,000, and those losses only cap it.
 
 Toni's amount at risk was zero at the end of 2025. In 2026 it rises by the \$5,000 of income and falls by the \$15,000 distribution, to negative \$10,000 at year end, so Toni includes \$10,000 in gross income, well within the \$20,000 of losses allowed in earlier years. The distribution itself is tax-free under the basis rules, because Toni's basis of \$30,000 + \$5,000 = \$35,000 exceeds it. The \$10,000 recaptured is treated as a deduction from the partnership in 2027, allowed as Toni's amount at risk increases.
-
-```drawing
-id: FIG-TCP-00156
-# What Toni took out below zero comes back as income
-text: A running total: At risk, end of 2025, $0; income, plus $5,000; distribution, minus $15,000; at risk, end of 2026, $10,000. Toni includes the $10,000 below zero. Earlier losses of $20,000 allow all of it.
-bridge h=340 $
-- (start) At risk, // end of 2025 | 0
-- Income | +5000
-- Distribution | -15000
-- (total) At risk, // end of 2026 | -10000
-small Toni includes the $10,000 below zero. Earlier losses of $20,000 allow all of it.
-[phone]
-table | Amount
-- At risk, end of 2025 | $0
-- Income | 5,000
-- Distribution | (15,000)
-- (total) At risk, end of 2026 | ($10,000)
-small Toni includes the $10,000 below zero. Earlier losses of $20,000 allow all of it.
-```
 
 </MultipleChoice>
 
@@ -358,19 +320,6 @@ Lane worked full time in 2018, 2019, and 2020 for Honeycomb & Hollow, a partners
 
 A taxpayer materially participates by meeting any one of the seven tests, and two of them look back. Test 5 requires material participation in any 5 of the 10 preceding years, and Lane has only 3. Test 6 applies to a personal service activity, such as an accounting practice, and requires material participation in any 3 prior years, whether or not consecutive. Lane meets it, so Lane's share of the firm's 2026 income is nonpassive even though Lane did no work that year, and passive losses from Lane's other activities cannot offset it.
 
-```drawing
-id: FIG-TCP-00160
-# Three earlier years are enough for an accounting firm
-text: A table. Any business, Years needed: 5 of the last 10; Lane's 3 years: Too few. Personal service firm, Years needed: Any 3 earlier years; Lane's 3 years: Enough.
-table Test | Years needed | Lane's 3 years
-- Any business | 5 of the last 10 | Too few
-- Personal service firm | Any 3 earlier years | __Enough__
-[phone]
-table Test | Needed | Lane
-- Any business | 5 of the last 10 | 3: no
-- Personal service | Any 3 | __3: yes__
-```
-
 </MultipleChoice>
 
 #### Grouping Activities {/* #grouping-activities */}
@@ -397,16 +346,6 @@ Shea owns two bakeries in the same town that share a manager, suppliers, and a p
   > The grouped bakeries are one activity, and Shea's 420 + 95 = 515 hours meet the 500-hour test.
 
 Two businesses that form an appropriate economic unit, here bakeries with common ownership, a shared manager, shared suppliers, and one payroll system in the same town, may be grouped as one activity under Reg. §1.469-4 if the grouping is disclosed. The material participation tests then apply to the combined activity. Shea's 515 hours exceed 500, so the activity is nonpassive under test 1. Tested separately, neither bakery would qualify, and their income or loss would be passive.
-
-```drawing
-id: FIG-TCP-00161
-# Only together do the bakeries pass 500 hours
-text: A bar. Grouped: 515 hours: 420 hours (first bakery), 95 hours (second) and 500 hours.
-stack max=600 Grouped: 515 hours
-- gray 420 420 hours ;; First bakery
-- green 95 95 hours ;; Second
-- (mark) 500 500 hours
-```
 
 </MultipleChoice>
 
@@ -628,23 +567,6 @@ Which of the following taxpayers qualifies as a real estate professional for the
 
 A real estate professional must spend more than 750 hours during the year in real property trades or businesses in which the taxpayer materially participates, and those hours must be more than half of all the personal services the taxpayer performs. Only the retiree meets both: 800 hours, and no other work. Employee hours count only for a more-than-5% owner, and spouses cannot combine hours to qualify, although a spouse's hours do count toward material participation in the rentals.
 
-```drawing
-id: FIG-TCP-00166
-# Only the retiree passes both tests
-text: A table. Retiree, Real property hours: 800; Fails: Neither. Accountant, Real property hours: 900; Fails: More than half of all work. Leasing agent, owns no stock, Real property hours: 0 that count; Fails: Over 750 hours. Two spouses, Real property hours: 400 and 500; Fails: Over 750 hours, alone.
-table Who | Real property hours | Fails
-- Retiree | 800 | __Neither__
-- Accountant | 900 | More than half of all work
-- Leasing agent, owns no stock | 0 that count | Over 750 hours
-- Two spouses | 400 and 500 | Over 750 hours, alone
-[phone]
-table Who | Hours | Fails
-- Retiree | 800 | __Neither__
-- Accountant | 900 | Half of work
-- Leasing agent | 0 | 750 hours
-- Each spouse | 400, 500 | 750 hours
-```
-
 </MultipleChoice>
 
 #### Limits on the \$25,000 Allowance {/* #limits-on-the-25000-allowance */}
@@ -797,16 +719,6 @@ Kai and Lee file jointly for 2026. Kai's sole proprietorship, in which Kai mater
 
 The excess business loss limit is the last hurdle, so it counts only business losses that cleared the basis, at-risk, and passive activity limits. Kai's \$750,000 loss qualifies, Lee's suspended \$60,000 does not, and the couple has no business income: wages and interest do not count. The excess over the \$512,000 threshold, \$238,000, becomes part of their NOL carryforward to 2027, and \$512,000 of the loss offsets their wages and interest in 2026.
 
-```drawing
-id: FIG-TCP-00170
-# The cap lets $512,000 of Kai's loss through
-text: A bar. Kai's loss: $750,000: $512,000 (against wages and interest in 2026) and $238,000 (carried to 2027). Lee's $60,000 is suspended by an earlier limit, so it is not counted.
-stack max=750000 Kai's loss: $750,000
-- gray 512000 $512,000 ;; Against wages and interest in 2026
-- green 238000 $238,000 ;; Carried to 2027
-small Lee's $60,000 is suspended by an earlier limit, so it is not counted.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00135">
@@ -823,25 +735,6 @@ Drew and Jesse file jointly for 2026. Drew's sole proprietorship has an \$800,00
   > This uses the \$256,000 threshold for other filers. A married couple filing jointly uses the \$512,000 threshold.
 
 The limit compares the couple's combined business deductions with their combined business income plus the threshold. Drew's \$800,000 loss exceeds Jesse's \$120,000 of S corporation income by \$680,000, and \$680,000 - \$512,000 = \$168,000 is the excess business loss, carried to 2027 as part of the couple's NOL. The other \$632,000 of the loss is allowed in 2026: \$120,000 offsets the S corporation income and \$512,000 offsets the wages and dividends, which are not business income and so do not reduce the excess.
-
-```drawing
-id: FIG-TCP-00171
-# Business income comes off first, then the threshold
-text: A running total: Drew's loss, $800,000; Jesse's S corporation income, minus $120,000; joint threshold, minus $512,000; excess business loss, $168,000. Wages and dividends are not business income.
-bridge h=360 $
-- (start) Drew's // loss | 800000
-- Jesse's S // corporation income | -120000
-- Joint // threshold | -512000
-- (total) Excess // business loss | 168000
-small Wages and dividends are not business income.
-[phone]
-table | Amount
-- Drew's loss | $800,000
-- Jesse's S corporation income | (120,000)
-- Joint threshold | (512,000)
-- (total) Excess business loss | $168,000
-small Wages and dividends are not business income.
-```
 
 </MultipleChoice>
 
@@ -1114,23 +1007,6 @@ None of the following owners is a real estate professional. Which of the followi
 
 A rental activity is passive whatever the owner's participation, unless the owner is a real estate professional who materially participates, so the year-long lease of the house produces passive income. Dividends are portfolio income. A property rented by the night is not a rental activity, so the owner's 600 hours make it nonpassive under the 500-hour test. And the self-rental rule makes net rent from property used in the owner's own business nonpassive, so it cannot absorb passive losses.
 
-```drawing
-id: FIG-TCP-00178
-# Only the long lease is passive by definition
-text: A table. Dividends: Portfolio income. Cottage by the night, 600 hours: A business: nonpassive. Rent from the owner's own company: Self-rental: nonpassive. House leased for a year: A rental: passive.
-table Income | How the rules see it
-- Dividends | Portfolio income
-- Cottage by the night, 600 hours | A business: nonpassive
-- Rent from the owner's own company | Self-rental: nonpassive
-- House leased for a year | __A rental: passive__
-[phone]
-table Income | Kind
-- Dividends | Portfolio
-- Cottage by the night | Nonpassive
-- Rent from own company | Nonpassive
-- House leased for a year | __Passive__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00143">
@@ -1176,18 +1052,6 @@ For 2026, Finley's only passive activities are Activity A, with \$10,000 of net 
   > This assigns the whole \$30,000 suspended loss to Activity B. Activity C's loss carries its proportionate share, \$7,500, which the sale of B does not release.
 
 The 2026 net passive loss is \$10,000 - \$30,000 - \$10,000 = (\$30,000), suspended and allocated to the loss activities in proportion to their losses: \$22,500 to B (30/40) and \$7,500 to C (10/40). The fully taxable sale of all of B to an unrelated buyer in 2027 releases B's \$22,500. It first offsets the \$5,000 gain on the sale, and Finley has no other passive income, so the remaining \$17,500 is nonpassive. C's \$7,500 stays suspended.
-
-```drawing
-id: FIG-TCP-00180
-# The sale frees only B's share, and the gain takes $5,000
-text: Bars to compare. Suspended for 2026: $30,000: $22,500 (activity B) and $7,500 (activity C). Released when B is sold in 2027: $22,500: $5,000 (against the gain) and $17,500 (nonpassive loss).
-stack max=30000 Suspended for 2026: $30,000
-- gray 22500 $22,500 ;; Activity B
-- (hatch) 7500 $7,500 ;; Activity C
-stack max=30000 Released when B is sold in 2027: $22,500
-- gray 5000 $5,000 ;; Against // the gain
-- green 17500 $17,500 ;; Nonpassive loss
-```
 
 </MultipleChoice>
 
@@ -1289,14 +1153,5 @@ In 2026, Skyler sells Skyler's entire limited partnership interest in Kodiak Par
   > This releases all the losses and ignores the gain. The sale to a brother releases nothing, and even a release would first offset the \$10,000 gain.
 
 A disposition releases suspended losses only if it is a fully taxable disposition of the entire interest to an unrelated party. A brother is a related party, so the losses are not released. The \$10,000 gain on the sale is passive income, which the suspended losses offset in the ordinary netting, and the other \$30,000 stays suspended. Skyler can use it against passive income until the brother sells the interest to an unrelated party, which releases the rest.
-
-```drawing
-id: FIG-TCP-00184
-# A sale to a brother sets no losses free
-text: A bar. Skyler's suspended losses: $40,000: $10,000 (against the gain) and $30,000 (suspended until the brother sells to an outsider).
-stack max=40000 Skyler's suspended losses: $40,000
-- gray 10000 $10,000 ;; Against the gain
-- (hatch) 30000 $30,000 ;; Suspended until the brother sells to an outsider
-```
 
 </MultipleChoice>

@@ -54,23 +54,6 @@ Which of the following exchanges by Bear Co. qualifies for nonrecognition as a l
 
 For real property, "like kind" refers to the nature of the property, not its grade or quality, so any U.S. real property held for business or investment can be exchanged for any other. What disqualifies an exchange is the kind of property (personal property, stocks, or partnership interests), how it is held (inventory or personal use), or its location (U.S. real property for foreign real property).
 
-```drawing
-id: FIG-TCP-00247
-# Three ways for an exchange to miss the rule
-text: A table. Apartment building, For: Vacant land; Problem: None. Delivery trucks, For: Newer trucks; Problem: Not real property. Lots for customers, For: Farmland; Problem: Held for sale. Warehouse in Ohio, For: Warehouse in Mexico; Problem: Foreign property.
-table Bear gives up | For | Problem
-- Apartment building | Vacant land | __None__
-- Delivery trucks | Newer trucks | Not real property
-- Lots for customers | Farmland | Held for sale
-- Warehouse in Ohio | Warehouse in Mexico | Foreign property
-[phone]
-table Bear gives up | Problem
-- Apartment building | __None__
-- Delivery trucks | Not real property
-- Lots for customers | Held for sale
-- Ohio for Mexico | Foreign property
-```
-
 </MultipleChoice>
 
 ### Boot {/* #boot */}
@@ -158,17 +141,6 @@ Polar Inc. exchanges land held for investment (adjusted basis \$500,000, FMV \$4
   > This carries over the land's basis without subtracting the cash received. Boot received reduces the basis of the new property.
 
 Polar's realized loss is \$350,000 + \$50,000 - \$500,000 = (\$100,000). Receiving boot can trigger gain, but never loss, so Polar recognizes nothing and defers the whole loss. Its basis in the warehouse is \$500,000 - \$50,000 (boot received) + \$0 (boot given) + \$0 (gain recognized) = \$450,000, the \$350,000 FMV plus the \$100,000 deferred loss. Polar could have deducted the loss only by selling the land for cash in a separate transaction.
-
-```drawing
-id: FIG-TCP-00249
-# The loss stays in the new basis
-text: A bar. The land's basis: $500,000: $350,000 (what the warehouse is worth), $100,000 (deferred loss) and $50,000 (cash). The cash comes out, and the other $450,000 is the warehouse's basis.
-stack max=500000 The land's basis: $500,000
-- gray 350000 $350,000 ;; What the warehouse is worth
-- green 100000 $100,000 ;; Deferred loss
-- dark 50000 $50,000 ;; Cash
-small The cash comes out, and the other $450,000 is the warehouse's basis.
-```
 
 </MultipleChoice>
 
@@ -259,17 +231,6 @@ Polar Inc. owns a factory (adjusted basis \$400,000, FMV \$700,000) subject to a
   > This recognizes the whole realized gain. A like-kind exchange is taxed only to the extent of net boot received.
 
 Polar's amount realized is the \$590,000 distribution center plus the \$150,000 of mortgage relief, less the \$40,000 of cash paid, or \$700,000, so its realized gain is \$300,000. Liability relief is boot received, and the cash Polar pays offsets it: \$150,000 - \$40,000 = \$110,000 of net boot received. Polar recognizes the lesser of \$110,000 or \$300,000. Its basis in the distribution center is \$400,000 - \$150,000 + \$40,000 + \$110,000 = \$400,000, which is the \$590,000 FMV less the \$190,000 deferred gain.
-
-```drawing
-id: FIG-TCP-00251
-# Cash paid offsets the mortgage relief
-text: A running total: Mortgage relief, $150,000; cash Polar pays, minus $40,000; net boot, $110,000. The realized gain is $300,000, so all $110,000 is taxed.
-bridge h=360 $
-- (start) Mortgage // relief | 150000
-- Cash Polar // pays | -40000
-- (total) Net boot | 110000
-small The realized gain is $300,000, so all $110,000 is taxed.
-```
 
 </MultipleChoice>
 
@@ -599,15 +560,6 @@ Polar Inc. exchanges a warehouse it has used in its business for six years (adju
 
 Polar's amount realized is the \$570,000 office building plus \$30,000 of cash, less \$18,000 of exchange expenses, or \$582,000, so its realized gain is \$582,000 - \$350,000 = \$232,000. The expenses first reduce the cash boot: \$30,000 - \$18,000 = \$12,000. Polar recognizes the lesser of \$12,000 or \$232,000. Its basis in the office building is \$350,000 - \$12,000 + \$12,000 = \$350,000, which is the \$570,000 FMV less the \$220,000 deferred gain.
 
-```drawing
-id: FIG-TCP-00258
-# The exchange expenses come out of the cash first
-text: A bar. Cash Polar receives: $30,000: $18,000 (commissions and fees) and $12,000 (taxed).
-stack max=30000 Cash Polar receives: $30,000
-- gray 18000 $18,000 ;; Commissions and fees
-- green 12000 $12,000 ;; Taxed
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00648">
@@ -624,17 +576,6 @@ Kodiak Partners exchanges land it holds for investment (adjusted basis \$260,000
   > This is the building's FMV, its basis only if the exchange were taxable. The \$126,000 realized gain is deferred and reduces basis.
 
 Kodiak's amount realized is the \$400,000 building less \$14,000 of exchange expenses, or \$386,000, so its realized gain is \$386,000 - \$260,000 = \$126,000. It received no boot, so it recognizes nothing, and the expenses, having no boot to reduce, are added to basis: \$260,000 + \$14,000 = \$274,000. Check: the \$400,000 FMV less the \$126,000 deferred gain is \$274,000.
-
-```drawing
-id: FIG-TCP-00259
-# With no cash to reduce, the costs go into basis
-text: A bar. The rental building's FMV: $400,000: $260,000 (the land's basis), $126,000 (deferred gain) and $14,000 (costs). The old basis and the costs make the new basis, $274,000.
-stack max=400000 The rental building's FMV: $400,000
-- gray 260000 $260,000 ;; The land's basis
-- (hatch) 126000 $126,000 ;; Deferred gain
-- green 14000 $14,000 ;; Costs
-small The old basis and the costs make the new basis, $274,000.
-```
 
 </MultipleChoice>
 
@@ -716,17 +657,6 @@ In 2027, thieves steal a delivery truck that Bear Co. had used in its business f
 
 Section 1033 lets an owner defer a gain from an involuntary conversion by reinvesting the proceeds; it does not apply to losses. Bear's theft loss is \$30,000 - \$22,000 = \$8,000, deductible because the truck was business property, and it enters Bear's netting of casualty and theft gains and losses on property held more than one year. The new truck is simply a purchase, with a \$40,000 cost basis and a new holding period.
 
-```drawing
-id: FIG-TCP-00261
-# A loss is deducted now, even with a new truck
-text: Bars to compare. The old truck's basis: $30,000: $22,000 (insurance) and $8,000 (theft loss). The new truck's basis: $40,000 (what it cost).
-stack max=40000 The old truck's basis: $30,000
-- gray 22000 $22,000 ;; Insurance
-- green 8000 $8,000 ;; Theft loss
-stack max=40000 The new truck's basis
-- dark 40000 $40,000 ;; What it cost
-```
-
 </MultipleChoice>
 
 ### Direct Conversion versus Proceeds Received {/* #direct-conversion-versus-proceeds-received */}
@@ -750,15 +680,6 @@ The city condemns a parking garage that Polar Inc. owns and uses in its business
   > This taxes the gain because Polar made no election. The election matters only when proceeds are received; a direct conversion defers the gain automatically.
 
 Polar realizes a \$220,000 gain (\$520,000 - \$300,000), but it received replacement property instead of cash, so the conversion is direct. No gain is recognized, whether or not Polar elects, and the new garage takes the old garage's \$300,000 basis, its \$520,000 value less the \$220,000 deferred gain. The election under §1033 matters only when the owner receives insurance proceeds or a condemnation award and has to decide whether to reinvest them.
-
-```drawing
-id: FIG-TCP-00262
-# The new garage takes over the old one's basis
-text: A bar. The new garage is worth $520,000: $300,000 (basis, carried over) and $220,000 (gain, not taxed now).
-stack max=520000 The new garage is worth $520,000
-- green 300000 $300,000 ;; Basis, carried over
-- (hatch) 220000 $220,000 ;; Gain, not taxed now
-```
 
 </MultipleChoice>
 
@@ -866,17 +787,6 @@ A fire destroys a packaging machine that Polar Inc. has used in its business for
   > This is the machine's cost, which would be its basis only if Polar had not elected to defer the gain.
 
 Polar's realized gain is \$200,000 - \$80,000 = \$120,000. It recognizes gain only to the extent the proceeds exceed the cost of the replacement, and it spent \$30,000 more than it received, so it recognizes nothing and defers all \$120,000. The replacement's basis is \$230,000 - \$120,000 = \$110,000: the old basis plus the \$30,000 of new money. Because the replacement is also §1245 property, the deferral covers the depreciation recapture too, and the old machine's holding period tacks on.
-
-```drawing
-id: FIG-TCP-00265
-# The old basis, plus the new money
-text: A bar. The new machine cost $230,000: $80,000 (the old basis), $30,000 (new money) and $120,000 (deferred gain). Without the deferred gain, the basis is $110,000.
-stack max=230000 The new machine cost $230,000
-- gray 80000 $80,000 ;; The old basis
-- green 30000 $30,000 ;; New money
-- (hatch) 120000 $120,000 ;; Deferred gain
-small Without the deferred gain, the basis is $110,000.
-```
 
 </MultipleChoice>
 
@@ -1204,15 +1114,6 @@ In March 2027, Riley sells for \$500,000 shares of Grizzly Inc. stock that she h
 
 Riley's gain is \$500,000 - \$300,000 = \$200,000. A taxpayer defers a capital gain by investing an amount equal to the gain, not the whole proceeds, in a QOF within 180 days, so Riley defers \$150,000 and recognizes the other \$50,000 as long-term capital gain in 2027. Under the rules for gains invested after 2026, the deferred \$150,000 is taxed at the earlier of a sale of the QOF investment or 5 years after the investment. If Riley holds it 5 years, her basis increases by 10% of the deferred gain, so \$135,000 is taxed in 2032.
 
-```drawing
-id: FIG-TCP-00272
-# Only the gain that went into the fund is deferred
-text: A bar. Riley's gain: $200,000: $150,000 (in the fund: deferred) and $50,000 (taxed in 2027).
-stack max=200000 Riley's gain: $200,000
-- (hatch) 150000 $150,000 ;; In the fund: deferred
-- green 50000 $50,000 ;; Taxed in 2027
-```
-
 </MultipleChoice>
 
 ---
@@ -1477,16 +1378,6 @@ Bear Co. exchanges a warehouse it uses in its business (adjusted basis \$300,000
 
 Bear's realized gain is \$450,000 + \$50,000 - \$300,000 = \$200,000. A lease of real property with at least 30 years remaining is treated as real property, so the warehouse-for-lease exchange qualifies. The van is personal property and is boot, so Bear recognizes the lesser of \$50,000 or \$200,000. The van takes a basis equal to its \$50,000 FMV, and the lease takes \$300,000 - \$50,000 + \$0 + \$50,000 = \$300,000, its \$450,000 FMV less the \$150,000 deferred gain.
 
-```drawing
-id: FIG-TCP-00277
-# A 35-year lease counts as real property, and a van does not
-text: A bar. Bear receives $500,000: $450,000 (lease: like kind) and $50,000 (van: boot). A lease needs at least 30 years left.
-stack max=500000 Bear receives $500,000
-- gray 450000 $450,000 ;; Lease: like kind
-- green 50000 $50,000 ;; Van: boot
-small A lease needs at least 30 years left.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00668">
@@ -1569,16 +1460,6 @@ In March 2026, Casey exchanges a rental building (adjusted basis \$100,000, FMV 
 
 Casey and her father are related, and he disposed of the building within 2 years of the exchange. But the related party rule has an exception for involuntary conversions, so Casey's \$200,000 gain stays deferred. Her father's basis in the building is the \$180,000 carryover basis of the land he gave up, so his realized gain is \$320,000 - \$180,000 = \$140,000. He recognizes the lesser of that gain or the \$30,000 of proceeds he did not reinvest and defers \$110,000, so his basis in the new building is \$290,000 - \$110,000 = \$180,000.
 
-```drawing
-id: FIG-TCP-00280
-# Only the insurance that was not reinvested is taxed
-text: A bar. Casey's father receives $320,000: $290,000 (new rental building) and $30,000 (taxed). A fire is an exception to the 2-year rule, so Casey's $200,000 stays deferred.
-stack max=320000 Casey's father receives $320,000
-- gray 290000 $290,000 ;; New rental building
-- green 30000 $30,000 ;; Taxed
-small A fire is an exception to the 2-year rule, so Casey's $200,000 stays deferred.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00671">
@@ -1595,15 +1476,6 @@ On May 1, 2026, Ursa Security transfers a commercial building (adjusted basis \$
   > The \$80,000 Ursa received is boot, so that much of the \$500,000 realized gain is recognized, and its basis is \$400,000 - \$80,000 + \$80,000.
 
 Ursa's realized gain is \$820,000 + \$80,000 - \$400,000 = \$500,000. The QI used only \$820,000 of the proceeds for the replacement, and the \$80,000 it paid Ursa is cash boot, so Ursa recognizes the lesser of \$80,000 or \$500,000. Its basis in the replacement is \$400,000 - \$80,000 + \$0 + \$80,000 = \$400,000, which is the building's \$820,000 FMV less the \$420,000 deferred gain. Both deadlines were met: June 1 is within 45 days after May 1, and September 15 is within 180 days.
-
-```drawing
-id: FIG-TCP-00281
-# The cash left over is boot
-text: A bar. The intermediary holds $900,000: $820,000 (buys the new building) and $80,000 (to Ursa: taxed).
-stack max=900000 The intermediary holds $900,000
-- gray 820000 $820,000 ;; Buys the new building
-- green 80000 $80,000 ;; To Ursa: // taxed
-```
 
 </MultipleChoice>
 
@@ -1703,18 +1575,6 @@ In 2026, Polar Inc. has two transactions. It exchanges investment land (adjusted
   > This is the total realized gain on both transactions, as if neither deferral applied.
 
 In the exchange, Polar realizes \$260,000 + \$40,000 - \$100,000 = \$200,000 and recognizes the lesser of the \$40,000 of cash boot or that gain. In the fire, it realizes \$400,000 - \$150,000 = \$250,000 and recognizes the lesser of that gain or the \$20,000 of proceeds not reinvested. Its total recognized gain is \$40,000 + \$20,000 = \$60,000, and it defers \$160,000 + \$230,000 = \$390,000.
-
-```drawing
-id: FIG-TCP-00285
-# Each event is taxed on what was not rolled over
-text: Bars to compare. Land exchange: $200,000 gain: $40,000 (cash: taxed) and $160,000 (deferred). Fire: $250,000 gain: $20,000 (taxed) and $230,000 (deferred).
-stack max=250000 Land exchange: $200,000 gain
-- green 40000 $40,000 ;; Cash: taxed
-- (hatch) 160000 $160,000 ;; Deferred
-stack max=250000 Fire: $250,000 gain
-- green 20000 $20,000 ;; Taxed
-- (hatch) 230000 $230,000 ;; Deferred
-```
 
 </MultipleChoice>
 

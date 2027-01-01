@@ -347,16 +347,6 @@ Sam's single-member LLC owns equipment (FMV \$200,000, adjusted basis \$80,000) 
 
 When a disregarded entity elects to be taxed as a corporation, its owner is treated as contributing all of the entity's assets and liabilities to a new corporation for its stock. Sam owns all of the stock, so §351 applies, and the loan, which had a business purpose, is not boot under §357(b). But the \$120,000 loan exceeds the \$80,000 basis of the equipment, so Sam recognizes \$40,000 of gain under §357(c). The corporation's basis in the equipment is \$80,000 + \$40,000 = \$120,000, and Sam's stock basis is \$80,000 - \$120,000 + \$40,000 = \$0.
 
-```drawing
-id: FIG-TCP-00670
-# Sam is taxed on the loan that the basis does not cover
-text: A bar. The loan: $120,000: $80,000 (the equipment's basis) and $40,000 (gain). The gain brings the corporation's basis up to $120,000.
-stack max=120000 The loan: $120,000
-- gray 80000 $80,000 ;; The equipment's basis
-- green 40000 $40,000 ;; Gain
-small The gain brings the corporation's basis up to $120,000.
-```
-
 </MultipleChoice>
 
 ---
@@ -398,15 +388,6 @@ Alex transfers equipment (FMV \$120,000, adjusted basis \$70,000) to newly forme
 
 Dana receives her shares only for services, so she is not a transferor, but Alex alone owns exactly 80% of Bear Co.'s stock immediately after the exchange, and §351 applies. His realized gain is \$120,000 - \$70,000 = \$50,000, but he recognizes only the \$20,000 of cash boot. His stock basis is \$70,000 - \$20,000 of boot + \$20,000 of gain = \$70,000, and Bear Co.'s basis in the equipment is \$70,000 + \$20,000 = \$90,000. Dana has \$25,000 of ordinary income for her services.
 
-```drawing
-id: FIG-TCP-00671
-# Alex is taxed now only up to the cash
-text: A bar. Alex's gain on the equipment: $50,000: $20,000 (taxed now: the cash) and $30,000 (waits in the stock's basis).
-stack max=50000 Alex's gain on the equipment: $50,000
-- green 20000 $20,000 ;; Taxed now: the cash
-- (hatch) 30000 $30,000 ;; Waits in the stock's basis
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00505">
@@ -423,23 +404,6 @@ Riley transfers land (FMV \$500,000, adjusted basis \$300,000) to newly formed P
   > This treats the tainted liability as disqualifying the whole exchange. The liability becomes boot, but §351 still covers the rest of the exchange.
 
 Riley owns all of Polar's stock after the transfer, so §351 applies. Normally a corporation's assumption of a liability is not boot, and gain arises only if liabilities exceed basis under §357(c), which they do not here. But Riley borrowed against the land just before the transfer for a personal purpose, so the assumption has no business purpose, and §357(b) treats the entire \$100,000 as boot. His realized gain is \$500,000 - \$300,000 = \$200,000, of which he recognizes the \$100,000 of boot. His stock basis is \$300,000 - \$100,000 liability + \$100,000 gain = \$300,000, and Polar's basis in the land is \$300,000 + \$100,000 = \$400,000.
-
-```drawing
-id: FIG-TCP-00672
-# The mortgage lowers basis, and the gain restores it
-text: A running total: Land's basis, $300,000; mortgage, treated as cash, minus $100,000; gain, because of it, plus $100,000; stock's basis, $300,000.
-bridge h=360 $
-- (start) Land's // basis | 300000
-- Mortgage, treated // as cash | -100000
-- Gain, because // of it | +100000
-- (total) Stock's // basis | 300000
-[phone]
-table | Amount
-- Land's basis | $300,000
-- Mortgage, treated as cash | (100,000)
-- Gain, because of it | 100,000
-- (total) Stock's basis | $300,000
-```
 
 </MultipleChoice>
 
@@ -658,16 +622,6 @@ Alex and Dana form Grizzly Partners, each contributing \$120,000 of cash. At for
 
 A partnership interest received for services is not a §721 contribution of property. If it is a capital interest, the service partner has ordinary income equal to the FMV of the capital share: if Grizzly liquidated right after formation, Kim would receive 20% × \$240,000 = \$48,000. A profits interest, which would receive nothing in an immediate liquidation, generally is not taxed when received if it meets the safe harbor, so Riley reports nothing now and is taxed on his share of profits as they are earned.
 
-```drawing
-id: FIG-TCP-00677
-# What each would get if the business closed on day one
-text: A bar. The partnership's cash: $240,000: $48,000 (kim: 20% of capital) and $192,000 (alex and Dana). Riley would get nothing, so Riley has no income yet.
-stack max=240000 The partnership's cash: $240,000
-- green 48000 $48,000 ;; Kim: 20% of capital
-- gray 192000 $192,000 ;; Alex and Dana
-small Riley would get nothing, so Riley has no income yet.
-```
-
 </MultipleChoice>
 
 ### Organizational, Start-Up, and Syndication Costs {/* #organizational-start-up-and-syndication-costs */}
@@ -846,17 +800,6 @@ Jordan owns all of the stock of Bruin Inc., which has been an S corporation sinc
 
 Bruin recognizes \$200,000 - \$80,000 = \$120,000 of gain on distributing the equipment, all of it ordinary §1245 recapture because it is less than the \$180,000 of depreciation taken. The gain passes through to Jordan as ordinary income and raises his stock basis to \$270,000. He then receives \$200,000 of equipment for his stock and recognizes a \$70,000 capital loss. His net economic gain is \$50,000, but it comes as \$120,000 of ordinary income and a \$70,000 capital loss, which offsets ordinary income only up to \$3,000 a year if he has no capital gains. His basis in the equipment is \$200,000.
 
-```drawing
-id: FIG-TCP-00682
-# A $50,000 gain arrives as income and a loss
-text: A running total: Ordinary income, $120,000; capital loss on the stock, minus $70,000; net gain, $50,000. Against ordinary income, the loss counts only up to $3,000 a year.
-bridge h=360 $
-- (start) Ordinary // income | 120000
-- Capital loss // on the stock | -70000
-- (total) Net gain | 50000
-small Against ordinary income, the loss counts only up to $3,000 a year.
-```
-
 </MultipleChoice>
 
 #### Built-In Gains Tax in a Liquidation {/* #built-in-gains-tax-in-a-liquidation */}
@@ -949,18 +892,6 @@ Riley joined Bruin Partners years ago by contributing only cash. Bruin, which ha
   > This ignores the cash. Cash is applied against outside basis first, so only \$30,000 is left for the land.
 
 Bruin recognizes no gain or loss on the distribution. Riley recognizes no gain, because the \$70,000 of cash does not exceed his \$100,000 outside basis, and no loss, because he received land, not only cash, receivables, and inventory. The cash reduces his outside basis to \$30,000, which becomes his basis in the land, \$15,000 less than Bruin's inside basis. The \$30,000 by which the land's value exceeds that basis is deferred until Riley sells the land.
-
-```drawing
-id: FIG-TCP-00685
-# The land takes what the cash leaves
-text: Bars to compare. Riley's basis: $100,000: $70,000 (cash) and $30,000 (land). The land's value: $60,000: $30,000 (basis) and $30,000 (taxed when it is sold).
-stack max=100000 Riley's basis: $100,000
-- gray 70000 $70,000 ;; Cash
-- green 30000 $30,000 ;; Land
-stack max=100000 The land's value: $60,000
-- green 30000 $30,000 ;; Basis
-- (hatch) 30000 $30,000 ;; Taxed when it is sold
-```
 
 </MultipleChoice>
 
@@ -1203,17 +1134,6 @@ Bear Co., a calendar-year C corporation that uses LIFO, elects S status effectiv
 
 Under §1363(d), a C corporation that uses LIFO and elects S status includes its LIFO recapture amount, the excess of the FIFO value of its inventory over the LIFO value at the end of its last C year, in income for that year: \$1,100,000 - \$800,000 = \$300,000. The added tax, 21% × \$300,000 = \$63,000, is payable in four equal installments of \$15,750: the first by the original due date of the 2026 return and the others with the returns for 2027, 2028, and 2029. The tax on Bear's other \$500,000 of income is due in full with the 2026 return as usual. Bear increases the basis of its inventory by the \$300,000 included in income.
 
-```drawing
-id: FIG-TCP-00690
-# The tax on the LIFO recapture is paid in four parts
-text: A bar. 21% of $300,000: $63,000: $15,750 (2026 return), $15,750 (2027), $15,750 (2028) and $15,750 (2029).
-stack max=63000 21% of $300,000: $63,000
-- green 15750 $15,750 ;; 2026 return
-- gray 15750 $15,750 ;; 2027
-- gray 15750 $15,750 ;; 2028
-- gray 15750 $15,750 ;; 2029
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00524">
@@ -1290,23 +1210,6 @@ Bear Co., which has always been a C corporation, has no liabilities and has asse
   > Bear Co. pays \$252,000 on its \$1,200,000 gain, and Jordan pays 23.8% on the \$1,248,000 by which the \$1,748,000 he receives exceeds his basis, \$297,024.
 
 Bear Co. recognizes \$2,000,000 - \$800,000 = \$1,200,000 of gain on the asset sale and pays 21%, or \$252,000, leaving \$1,748,000 to distribute. Jordan recognizes \$1,748,000 - \$500,000 = \$1,248,000 of capital gain and pays 23.8%, or \$297,024. The total is \$549,024, which is \$192,024 more than the \$357,000 that a sale of the stock would cost.
-
-```drawing
-id: FIG-TCP-00692
-# Two taxes come out before Jordan keeps anything
-text: A running total: Value of the assets, $2,000,000; Bear Co.'s tax, minus $252,000; Jordan's tax, minus $297,024; Jordan keeps, $1,450,976.
-bridge h=360 $
-- (start) Value of // the assets | 2000000
-- Bear Co.'s // tax | -252000
-- Jordan's // tax | -297024
-- (total) Jordan // keeps | 1450976
-[phone]
-table | Amount
-- Value of the assets | $2,000,000
-- Bear Co.'s tax | (252,000)
-- Jordan's tax | (297,024)
-- (total) Jordan keeps | $1,450,976
-```
 
 </MultipleChoice>
 
@@ -1458,23 +1361,6 @@ Pat, Kim, and Jordan form Spirit Bear Partners as equal partners. Pat contribute
 
 Under §721, Pat recognizes no gain unless her net liability relief exceeds the basis of what she contributed. She is relieved of the \$90,000 mortgage and picks up a one-third share, \$30,000, so her net relief is \$60,000, well under her \$180,000 basis. Her outside basis is \$180,000 - \$90,000 + \$30,000 = \$120,000, and Spirit Bear takes a carryover \$180,000 basis in the building.
 
-```drawing
-id: FIG-TCP-00697
-# Pat gives up the mortgage but takes back a third
-text: A running total: Building's basis, $180,000; mortgage, minus $90,000; Pat's third of it, plus $30,000; outside basis, $120,000.
-bridge h=360 $
-- (start) Building's // basis | 180000
-- Mortgage | -90000
-- Pat's third // of it | +30000
-- (total) Outside // basis | 120000
-[phone]
-table | Amount
-- Building's basis | $180,000
-- Mortgage | (90,000)
-- Pat's third of it | 30,000
-- (total) Outside basis | $120,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00531">
@@ -1589,21 +1475,6 @@ Andean Partners decides to incorporate. It transfers all of its assets (FMV \$90
   > This treats the incorporation as a taxable sale, like the conversion of a C corporation into a partnership. A partnership's incorporation is a §351 exchange.
 
 The partnership is the transferor and owns all of Andean Inc.'s stock immediately afterward, so §351 applies. The corporation's assumption of business liabilities is not boot, but the \$400,000 of liabilities exceeds the \$300,000 basis of the assets, so \$100,000 of gain is recognized under §357(c). The gain passes through to the partners. Andean Inc. takes a \$400,000 basis in the assets, \$300,000 plus the gain, and the stock's basis is \$300,000 - \$400,000 + \$100,000 = \$0.
-
-```drawing
-id: FIG-TCP-00701
-# Debts above the basis are taxed on the way in
-text: A running total: Liabilities taken over, $400,000; basis of the assets, minus $300,000; gain, $100,000.
-bridge h=360 $
-- (start) Liabilities // taken over | 400000
-- Basis of // the assets | -300000
-- (total) Gain | 100000
-[phone]
-table | Amount
-- Liabilities taken over | $400,000
-- Basis of the assets | (300,000)
-- (total) Gain | $100,000
-```
 
 </MultipleChoice>
 
