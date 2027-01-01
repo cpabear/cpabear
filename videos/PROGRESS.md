@@ -1,14 +1,14 @@
 # Where the series stands
 
-As of December 31, 2026. All 809 scripts are written and checked. What is left is the voice, and the new format for the older scripts in the three discipline sections.
+As of January 1, 2027. All 810 scripts are written and checked. What is left is the voice, and the new format for the older scripts in the three discipline sections.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 147 REG scripts, all 174 FAR scripts, and all 184 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 502 of them wait for Rob: the owner asked for no voice yet. The 53 new discipline expansion scripts (20 in BAR, 13 in ISC, and 20 in TCP) are also in the new `voice: Rob` format and wait for the owner's word; the older BAR, ISC, and TCP scripts wait for the owner's word before any rewrite or voicing. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 147 REG scripts, all 174 FAR scripts, and all 184 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 502 of them wait for Rob: the owner asked for no voice yet. The 53 new discipline expansion scripts (20 in BAR, 13 in ISC, and 20 in TCP), and ISC 4.5, are also in the new `voice: Rob` format and wait for the owner's word; the older BAR, ISC, and TCP scripts wait for the owner's word before any rewrite or voicing. Every script that changes needs a new recording, so the counts below will change too.
 
-**The series is to grow by 246 lessons.** All 246 are written: all 84 in AUD, all 62 in FAR, all 47 in REG, all 20 in BAR, all 13 in ISC, and all 20 in TCP. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
+**The series is to grow by 246 lessons.** All 246 are written: all 84 in AUD, all 62 in FAR, all 47 in REG, all 20 in BAR, all 13 in ISC, and all 20 in TCP. [TODO.md](../TODO.md) has the steps, with links to the plan and the list. One more is outside that plan: ISC 4.5, which teaches SQL from the beginning. The owner asked for it on January 1, 2027, since most candidates have never seen a query.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
-In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. So have the 248 new ones: AUD 1.4 and 1.5, on assertions, the 61 core lessons of December 29 and 30, 2026, the 53 discipline lessons (20 in BAR, 13 in ISC, and 20 in TCP), and the 132 remaining core expansion lessons (28 REG, 40 FAR, and 64 AUD) of December 31, 2026. The AUD, FAR, and REG videos after the first 61 moved to later numbers; the 53 new discipline lessons and the 132 remaining core lessons were appended at the ends of their units without renumbering any existing video.
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. So have the 249 new ones: ISC 4.5, AUD 1.4 and 1.5, on assertions, the 61 core lessons of December 29 and 30, 2026, the 53 discipline lessons (20 in BAR, 13 in ISC, and 20 in TCP), and the 132 remaining core expansion lessons (28 REG, 40 FAR, and 64 AUD) of December 31, 2026. The AUD, FAR, and REG videos after the first 61 moved to later numbers; the 53 new discipline lessons and the 132 remaining core lessons were appended at the ends of their units without renumbering any existing video.
 
 | Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
@@ -16,9 +16,9 @@ In the current design, 503 videos were rendered before the rewrite: 213 with the
 | AUD | 184 | 1 | 183 | None | None (Rob: $20) |
 | REG | 147 | 1 | 146 | None | None (Rob: $16) |
 | BAR | 114 | 5 | 109 | None | 139,000 (+20 Rob: $2.50) |
-| ISC | 91 | 78 | 13 | None | None (Rob: $1.50) |
+| ISC | 92 | 78 | 14 | None | None (Rob: $1.60) |
 | TCP | 99 | 5 | 94 | None | 116,000 (+20 Rob: $2.00) |
-| **All** | **809** | **91** | **718** | **None** | **255,000 (plus Rob: $61)** |
+| **All** | **810** | **91** | **719** | **None** | **255,000 (plus Rob: $61)** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -155,15 +155,16 @@ Some of these tell a story that isn't over, so look it up again before you voice
 | 13. A government's statements | 9 of 10 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8, 13.9, 13.10 | 10,700 (+2 Rob) |
 | 14. A government's transactions | 9 of 9 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 14.9 | 12,000 (+1 Rob) |
 
-### ISC: 13 expansion videos with Rob, about 119,800 characters, or about $1.50
+### ISC: 14 new videos with Rob, about 127,500 characters, or about $1.60
 
-All 78 original ISC videos already have Rob's voice. The 13 new expansion lessons below use `voice: Rob` in the modern format and wait for voicing until the project's owner says so.
+All 78 original ISC videos already have Rob's voice. The 13 expansion lessons and 4.5, below, use `voice: Rob` in the modern format and wait for voicing until the project's owner says so. When 4.5 is voiced, record the outro of 4.4 again too: its last sentence, about the first line being nearly the last one to run, describes 5.1, which used to come next.
 
 | Unit | To voice | Videos | Characters |
 |---|---:|---|---:|
 | 1. Infrastructure, the cloud, and ERP systems | 2 of 8 | 1.7, 1.8 | 17,900 |
 | 2. Availability | 1 of 6 | 2.6 | 8,900 |
 | 3. Change management | 2 of 7 | 3.6, 3.7 | 18,400 |
+| 4. Data and databases | 1 of 5 | 4.5 | 7,700 |
 | 6. Business processes | 1 of 5 | 6.5 | 9,000 |
 | 8. Threats and attacks | 1 of 6 | 8.6 | 9,900 |
 | 9. Defenses, and how to test them | 3 of 13 | 9.11, 9.12, 9.13 | 27,300 |

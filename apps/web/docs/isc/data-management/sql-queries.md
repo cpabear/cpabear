@@ -93,7 +93,7 @@ You have probably asked the same kinds of questions of a spreadsheet, with click
 
 Two things are different. First, a query says what you want, not how to get it. There are no steps to program: you describe the result, and the database works out how to find it. Second, a query is text, so it can be saved, reviewed, and run again next month with exactly the same logic. For an auditor, that makes it evidence. Clicks in a spreadsheet leave no record of how a list was made, and a query is that record.
 
-A `SELECT` query also only reads. Its result is a new table for you to look at, and the tables in the database stay as they were. Other commands do change data, and [the next chapter](./sql-joins-and-query-review.md#commands-that-change-data-or-structure) covers them.
+A `SELECT` query also only reads. Its result is a new table for you to look at, and the tables in the database stay as they were. That is why an auditor's access usually allows `SELECT` and nothing else. Other commands do change data, and [the next chapter](./sql-joins-and-query-review.md#commands-that-change-data-or-structure) covers them.
 
 <MultipleChoice id="MCQ-ISC-01224">
 
@@ -275,6 +275,8 @@ WHERE Status = 'Open' AND Amount > 10000
 
 Notice that Status is tested and not shown. `WHERE` can test any column of the table, whether or not `SELECT` names it. So you cannot tell from a result alone how it was filtered, and a reviewer asks for the query, not only for the list.
 
+Mind the edge of a test, too. `Amount > 10000` means more than \$10,000, so an invoice for exactly \$10,000 is left out. `Amount >= 10000` means at least \$10,000, and keeps it.
+
 <MultipleChoice id="MCQ-ISC-01226">
 
 Kodiak Corp.'s Vendors table stores each vendor's state as a two-letter code in the State column. An analyst wants the vendors in Texas. Which of the following `WHERE` clauses returns them?
@@ -418,6 +420,8 @@ svg h=528 w=760
 ```
 
 Now add up the piles. The counts come to 8 and the totals to \$131,500, the same as the whole table, so no invoice was lost on the way. Reviewers make that check all the time, and you will see it again and again in this chapter and the next.
+
+A pile with nothing in it does not show at all. Suppose an invoice could also be Canceled, and none were. The result would have no row for Canceled, not even one with a zero, so a list of groups never says what is missing from it.
 
 <MultipleChoice id="MCQ-ISC-01227">
 
