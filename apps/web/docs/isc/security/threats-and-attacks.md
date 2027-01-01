@@ -569,17 +569,17 @@ Both models carry the same lesson: the earlier in the chain the defender detects
 ```drawing
 # Stop the attack while it is still getting in
 text: Six stages of a cyber-attack in order: reconnaissance, gaining access, escalation of privileges, maintaining access, network exploitation, and covering tracks. Reconnaissance is hard to detect. An alert while the attacker gains access or escalates privileges stops the attack before any data leaves. By network exploitation, the attacker is taking the data.
-svg h=416
-<rect x="286" y="0" width="540" height="388" fill="var(--tint)" />
-<text x="556" y="48" text-anchor="middle" font-weight="500" fill="var(--green-text)">Alerts here save the data</text>
-<picture name="magnifier" x="130" y="224" width="150" height="150" /><picture name="green-key" x="414" y="224" width="150" height="150" /><picture name="crown" x="698" y="224" width="150" height="150" /><picture name="open-door" x="982" y="224" width="150" height="150" /><picture name="network" x="1266" y="224" width="150" height="150" /><picture name="eraser" x="1550" y="224" width="150" height="150" />
-<trail y="266" stops="130, 414, 698, 982, 1266, 1550" />
-<text class="sm" x="130" y="330" text-anchor="middle">Reconnaissance</text>
-<text class="sm" x="414" y="330" text-anchor="middle"><tspan x="414">Gaining</tspan><tspan x="414" dy="42">access</tspan></text>
-<text class="sm" x="698" y="330" text-anchor="middle"><tspan x="698">Escalation of</tspan><tspan x="698" dy="42">privileges</tspan></text>
-<text class="sm" x="982" y="330" text-anchor="middle"><tspan x="982">Maintaining</tspan><tspan x="982" dy="42">access</tspan></text>
-<text class="sm" x="1266" y="330" text-anchor="middle"><tspan x="1266">Network</tspan><tspan x="1266" dy="42">exploitation</tspan></text>
-<text class="sm" x="1550" y="330" text-anchor="middle"><tspan x="1550">Covering</tspan><tspan x="1550" dy="42">tracks</tspan></text>
+svg h=514
+<rect x="286" y="0" width="540" height="514" fill="#ecffef" />
+<text x="556" y="76" text-anchor="middle" font-weight="500" fill="var(--green-text)">Alerts here save the data</text>
+<picture name="magnifier" x="130" y="270" width="150" height="150" /><picture name="green-key" x="414" y="270" width="150" height="150" /><picture name="crown" x="698" y="270" width="150" height="150" /><picture name="open-door" x="982" y="270" width="150" height="150" /><picture name="network" x="1266" y="270" width="150" height="150" /><picture name="eraser" x="1550" y="270" width="150" height="150" />
+<trail y="330" stops="130, 414, 698, 982, 1266, 1550" />
+<text class="sm" x="130" y="414" text-anchor="middle">Reconnaissance</text>
+<text class="sm" x="414" y="414" text-anchor="middle"><tspan x="414">Gaining</tspan><tspan x="414" dy="42">access</tspan></text>
+<text class="sm" x="698" y="414" text-anchor="middle"><tspan x="698">Escalation of</tspan><tspan x="698" dy="42">privileges</tspan></text>
+<text class="sm" x="982" y="414" text-anchor="middle"><tspan x="982">Maintaining</tspan><tspan x="982" dy="42">access</tspan></text>
+<text class="sm" x="1266" y="414" text-anchor="middle"><tspan x="1266">Network</tspan><tspan x="1266" dy="42">exploitation</tspan></text>
+<text class="sm" x="1550" y="414" text-anchor="middle"><tspan x="1550">Covering</tspan><tspan x="1550" dy="42">tracks</tspan></text>
 [phone]
 timeline 0..6
 - 0 Reconnaissance ;; Hard to detect

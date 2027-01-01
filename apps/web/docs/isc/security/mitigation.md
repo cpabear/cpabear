@@ -31,29 +31,29 @@ The chapter starts with protecting networks and remote access, then vulnerabilit
 ```drawing
 # The malware stays on the factory floor
 text: Kingfisher Industries' two networks with a wall between them. On the factory floor, malware has infected a machine and can spread to others there. It cannot cross to the finance systems on the other side.
-svg h=294
+svg h=356
 <text x="0" y="34" font-weight="500">Factory floor</text>
 <text x="890" y="34" font-weight="500" fill="var(--green-text)">Finance systems</text>
-<rect x="0" y="60" width="790" height="160" fill="var(--track)" />
-<rect x="890" y="60" width="790" height="160" fill="var(--tint)" />
-<path d="M840 46V234" fill="none" stroke="var(--text)" stroke-width="7" />
-<picture name="bug" x="132" y="207" width="134" height="134" />
-<picture name="factory" x="395" y="207" width="134" height="134" />
-<picture name="factory" x="658" y="207" width="134" height="134" />
-<picture name="ledger" x="1022" y="207" width="134" height="134" />
-<picture name="bank" x="1285" y="207" width="134" height="134" />
-<picture name="database" x="1548" y="207" width="134" height="134" />
-<text class="ax" x="0" y="276">Malware can spread here</text>
-<text x="890" y="276">It cannot cross into this network</text>
+<rect x="0" y="60" width="790" height="222" fill="var(--track)" />
+<rect x="890" y="60" width="790" height="222" fill="#ecffef" />
+<path d="M840 46V296" fill="none" stroke="var(--text)" stroke-width="7" />
+<picture name="bug" x="132" y="238" width="134" height="134" />
+<picture name="factory" x="395" y="238" width="134" height="134" />
+<picture name="factory" x="658" y="238" width="134" height="134" />
+<picture name="ledger" x="1022" y="238" width="134" height="134" />
+<picture name="bank" x="1285" y="238" width="134" height="134" />
+<picture name="database" x="1548" y="238" width="134" height="134" />
+<text class="ax" x="0" y="338">Malware can spread here</text>
+<text x="890" y="338">It cannot cross into this network</text>
 [phone]
-svg h=580 w=760
+svg h=672 w=760
 <text x="0" y="34" font-weight="500">Factory floor</text>
-<rect x="0" y="58" width="760" height="150" fill="var(--track)" /><picture name="bug" x="130" y="196" width="124" height="124" /><picture name="factory" x="380" y="196" width="124" height="124" /><picture name="factory" x="630" y="196" width="124" height="124" />
-<text class="ax" x="0" y="256">Malware can spread here</text>
-<path d="M0 290H760" fill="none" stroke="var(--text)" stroke-width="7" />
-<text x="0" y="350" font-weight="500" fill="var(--green-text)">Finance systems</text>
-<rect x="0" y="374" width="760" height="150" fill="var(--tint)" /><picture name="ledger" x="130" y="512" width="124" height="124" /><picture name="bank" x="380" y="512" width="124" height="124" /><picture name="database" x="630" y="512" width="124" height="124" />
-<text x="0" y="572">It cannot cross into this network</text>
+<rect x="0" y="58" width="760" height="196" fill="var(--track)" /><picture name="bug" x="130" y="218" width="124" height="124" /><picture name="factory" x="380" y="218" width="124" height="124" /><picture name="factory" x="630" y="218" width="124" height="124" />
+<text class="ax" x="0" y="302">Malware can spread here</text>
+<path d="M0 336H760" fill="none" stroke="var(--text)" stroke-width="7" />
+<text x="0" y="396" font-weight="500" fill="var(--green-text)">Finance systems</text>
+<rect x="0" y="420" width="760" height="196" fill="#ecffef" /><picture name="ledger" x="130" y="580" width="124" height="124" /><picture name="bank" x="380" y="580" width="124" height="124" /><picture name="database" x="630" y="580" width="124" height="124" />
+<text x="0" y="664">It cannot cross into this network</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00466">

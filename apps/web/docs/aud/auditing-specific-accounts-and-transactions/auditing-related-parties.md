@@ -293,12 +293,12 @@ A related party that management never disclosed is a serious finding. The audito
 # What the auditor does about a related party that nobody disclosed
 text: Four steps on a line. Tell the engagement team promptly. Ask management for every transaction with that party. Ask why the controls did not identify it. Test the transactions with substantive procedures.
 slide: aud/11.7/hidden
-svg h=374
-<trail y="194" stops="180, 620, 1060, 1480" />
-<picture name="team" x="180" y="160" width="160" height="160" /><text x="180" y="260" text-anchor="middle" font-weight="500">Tell the team</text><text x="180" y="308" text-anchor="middle">Promptly</text>
-<picture name="handshake" x="620" y="160" width="160" height="160" /><text x="620" y="260" text-anchor="middle" font-weight="500">Get every deal</text><text x="620" y="308" text-anchor="middle">From management</text>
-<picture name="magnifier" x="1060" y="160" width="160" height="160" /><text x="1060" y="260" text-anchor="middle" font-weight="500">Ask what failed</text><text x="1060" y="308" text-anchor="middle">Why did controls miss it?</text>
-<picture name="checklist" x="1480" y="160" width="160" height="160" /><text x="1480" y="260" text-anchor="middle" font-weight="500">Test the deals</text><text x="1480" y="308" text-anchor="middle">Substantively</text>
+svg h=422
+<trail y="220" stops="180, 620, 1060, 1480" />
+<picture name="team" x="180" y="160" width="160" height="160" /><text x="180" y="308" text-anchor="middle" font-weight="500">Tell the team</text><text x="180" y="356" text-anchor="middle">Promptly</text>
+<picture name="handshake" x="620" y="160" width="160" height="160" /><text x="620" y="308" text-anchor="middle" font-weight="500">Get every deal</text><text x="620" y="356" text-anchor="middle">From management</text>
+<picture name="magnifier" x="1060" y="160" width="160" height="160" /><text x="1060" y="308" text-anchor="middle" font-weight="500">Ask what failed</text><text x="1060" y="356" text-anchor="middle">Why did controls miss it?</text>
+<picture name="checklist" x="1480" y="160" width="160" height="160" /><text x="1480" y="308" text-anchor="middle" font-weight="500">Test the deals</text><text x="1480" y="356" text-anchor="middle">Substantively</text>
 [phone]
 list numbers
 - Tell the team ;; Promptly
