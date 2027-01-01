@@ -60,15 +60,6 @@ The production department of Panda Industries has planned from its own demand es
 
 A budget does four jobs: planning, coordination, control, and performance evaluation. Coordination is the one at work when one department's plan feeds the next: the sales budget sets the production budget, which sets the direct materials budget and the purchases that go with it. Panda's shortages and overstocks came from departments planning in isolation, from different starting points. Building production and purchasing from one sales budget fixes that. Control and performance evaluation come later, when actual results are compared with the budget.
 
-```drawing
-id: FIG-BAR-00804
-# Each plan now starts from the one before it
-text: A table. Production, Was built from: Its own guess at demand; Is now built from: The sales budget. Purchases, Was built from: The prior year's usage; Is now built from: The production plan.
-table Plan | Was built from | Is now built from
-- Production | Its own guess at demand | The sales budget
-- Purchases | The prior year's usage | The production plan
-```
-
 </MultipleChoice>
 
 ## The Master Budget {/* #the-master-budget */}
@@ -89,16 +80,6 @@ Cub Co. budgets sales of 15,000 units at \$60 each for the second quarter of Yea
   > This bases commissions and shipping on the 16,500 units to be produced. Selling costs follow the units sold, from the sales budget, not the production budget.
 
 The selling and administrative budget is built from the sales budget, not the production budget, because commissions and shipping vary with the units sold. Variable expenses are 15,000 × \$60 × 5% = \$45,000 of commissions and 15,000 × \$2 = \$30,000 of shipping, a total of \$75,000. Adding the \$40,000 of fixed expenses gives \$115,000. The budget keeps the variable and fixed parts apart so a flexible budget can be prepared later. When these expenses move into the cash budget, the \$8,000 of depreciation drops out, leaving \$107,000 of cash payments.
-
-```drawing
-id: FIG-BAR-00805
-# Commissions and shipping follow the 15,000 units sold
-text: A bar. Selling and administrative expense: $115,000: $45,000 (commissions), $30,000 (shipping) and $40,000 (fixed).
-stack max=115000 Selling and administrative expense: $115,000
-- green 45000 $45,000 ;; Commissions
-- green 30000 $30,000 ;; Shipping
-- gray 40000 $40,000 ;; Fixed
-```
 
 </MultipleChoice>
 
@@ -281,22 +262,6 @@ Cub Co. used 200 direct labor hours to make the first unit of a new drone and 32
 
 Under the cumulative average-time model, the average time per unit for all units made so far falls to a fixed percentage each time cumulative output doubles. The first doubling gives the rate: the average for 2 units is 320 ÷ 2 = 160 hours, 80% of the first unit's 200. At 4 units, the average is 160 × 0.80 = 128 hours, so the first 4 units take 4 × 128 = 512 hours in total, and units 3 and 4 take 512 - 320 = 192 of them.
 
-```drawing
-id: FIG-BAR-00811
-# The first doubling gives the rate for the second
-text: A table. 1, Average hours: 200; Total hours: 200. 2, Average hours: 160, or 80% of 200; Total hours: 320. 4, Average hours: 128, or 80% of 160; Total hours: 512.
-table Units made | Average hours | Total hours
-- 1 | 200 | 200
-- 2 | 160, or 80% of 200 | 320
-- 4 | 128, or 80% of 160 | __512__
-[phone]
-table Units | Average | Total
-- 1 | 200 | 200
-- 2 | 160 | 320
-- 4 | 128 | __512__
-small Each average is 80% of the one before it.
-```
-
 </MultipleChoice>
 
 ## Projection Techniques: Pro Forma Financial Statements {/* #projection-techniques-pro-forma-financial-statements */}
@@ -360,25 +325,6 @@ Kodiak Partners projects Year 2 sales of \$6,000,000, all on credit, and a gross
   > This divides sales by the payables turnover. Payables arise from purchases, which are measured at cost, not at selling prices.
 
 Each working capital balance is projected from the flow that drives it, and accounts payable are driven by purchases. Cost of goods sold is 60% of sales, \$3,600,000. Purchases equal cost of goods sold plus ending inventory less beginning inventory: \$3,600,000 + \$700,000 - \$500,000 = \$3,800,000. A payables turnover of 8 means purchases are eight times the payables balance, so projected payables are \$3,800,000 ÷ 8 = \$475,000. The receivables turnover is used for receivables instead: \$6,000,000 ÷ 10 = \$600,000.
-
-```drawing
-id: FIG-BAR-00813
-# Payables follow what Kodiak buys, not what it sells
-text: A running total: Cost of goods sold, $3,600,000; ending inventory, plus $700,000; beginning inventory, minus $500,000; purchases, $3,800,000. An eighth of purchases is $475,000.
-bridge h=360 min=3000000 $
-- (start) Cost of // goods sold | 3600000
-- Ending // inventory | +700000
-- Beginning // inventory | -500000
-- (total) Purchases | 3800000
-small The columns start at $3,000,000. An eighth of purchases is $475,000.
-[phone]
-table | Amount
-- Cost of goods sold | $3,600,000
-- Ending inventory | 700,000
-- Beginning inventory | (500,000)
-- (total) Purchases | $3,800,000
-small An eighth of purchases is $475,000.
-```
 
 </MultipleChoice>
 

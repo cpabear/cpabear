@@ -42,18 +42,6 @@ An analyst at Panda Industries tests sales orders exported from the ERP system a
 
 Exporting the orders from the ERP system is collecting. Checking each line against the company's rules (a quantity cannot be negative, and an order cannot ship before it is placed) and resolving the exceptions with the people who know the facts is scrubbing. If the analyst skipped this step, the bad lines would flow into the sales forecast and every budget built on it, and later into the variance analysis: garbage in, garbage out.
 
-```drawing
-id: FIG-BAR-00671
-# Scrubbing stops a bad line before it spreads
-text: A timeline. Export: Orders leave the ERP system. Scrub: Test each line against the rules. Forecast: Sales for next year. Budgets: Built on the forecast. Variances: Measured from the budgets.
-timeline 0..4
-- 0 w=300 Export ;; Orders leave the ERP system
-- 1 w=300 __Scrub__ ;; Test each line against the rules
-- 2 w=300 Forecast ;; Sales for next year
-- 3 w=300 Budgets ;; Built on the forecast
-- 4 w=300 Variances ;; Measured from the budgets
-```
-
 </MultipleChoice>
 
 ---
@@ -86,17 +74,6 @@ Bear Co. is preparing its budgets for Year 2. Which of the following belongs to 
   > Selling and administrative costs are operating expenses, so their budget is part of the operating budget.
 
 Budgets fall into three types. The operating budget plans revenue, production, and operating expenses: the sales, production, materials, labor, overhead, and selling and administrative budgets. The financial budget shows what those plans mean for cash and financial position: the cash budget, the budgeted balance sheet, and the budgeted statement of cash flows. The capital budget plans long-term investments in plant, equipment, and other capital assets.
-
-```drawing
-id: FIG-BAR-00672
-# The cash budget sits with the financial plans
-text: Bear's budgets for Year 2: Operating: Sales, production, and expenses; Financial: Cash, the balance sheet, and cash flows; Capital: Plant and equipment.
-tree
-- Bear's budgets for Year 2
-  - Operating ;; Sales, production, and expenses
-  - __Financial__ ;; Cash, the balance sheet, and cash flows
-  - Capital ;; Plant and equipment
-```
 
 </MultipleChoice>
 
@@ -158,25 +135,6 @@ Cub Co. budgets sales of 20,000 units for the first quarter of Year 2. It expect
   > This adds the \$6 overhead rate to the \$24 wage rate. Variable overhead applied on labor hours belongs in the manufacturing overhead budget, not the direct labor budget.
 
 The production budget comes first: 20,000 units to sell + 4,500 desired ending units - 3,000 on hand = 21,500 units to make. Those take 21,500 × 0.5 = 10,750 direct labor hours, so budgeted labor cost is 10,750 × \$24 = \$258,000. The \$6 overhead rate is used in the manufacturing overhead budget, which would show 10,750 × \$6 = \$64,500 of variable overhead for the same hours.
-
-```drawing
-id: FIG-BAR-00673
-# Labor follows the units made, not the units sold
-text: A running total: To sell, 20,000; wanted at the end, plus 4,500; on hand at the start, minus 3,000; to make, 21,500. At 0.5 hour each and $24 an hour, labor costs $258,000.
-bridge h=360
-- (start) To sell | 20000
-- Wanted at // the end | +4500
-- On hand at // the start | -3000
-- (total) To make | 21500
-small At 0.5 hour each and $24 an hour, labor costs $258,000.
-[phone]
-table Finished goods | Units
-- To sell | 20,000
-- Wanted at the end | 4,500
-- On hand at the start | (3,000)
-- (total) To make | 21,500
-small At 0.5 hour each and $24 an hour, labor costs $258,000.
-```
 
 </MultipleChoice>
 
@@ -349,17 +307,6 @@ Polar Inc. borrowed \$60,000 from its bank on March 1 at an annual interest rate
 
 The financing section shows the repayment and the interest in the month they are paid. The loan was outstanding for four months (March, April, May, and June), so the interest is \$60,000 × 12% × 4/12 = \$2,400. Ending cash is \$140,000 - \$60,000 - \$2,400 = \$77,600, comfortably above the \$25,000 minimum, so Polar can repay in full.
 
-```drawing
-id: FIG-BAR-00677
-# Four months of interest fall due on one day
-text: A timeline. March 1: Borrows $60,000. June 30: Pays $60,000 and $2,400 of interest. A period: 4 months at $600. June's $140,000, less $62,400, leaves $77,600.
-timeline 0..4
-- 0 w=420 March 1 ;; Borrows $60,000
-- 4 w=420 June 30 ;; Pays $60,000 and $2,400 of interest
-- span green 0..4 4 months at $600
-small June's $140,000, less $62,400, leaves $77,600.
-```
-
 </MultipleChoice>
 
 ---
@@ -441,16 +388,6 @@ Bear Co.'s chief financial officer believes that managers have built slack into 
 
 Incremental budgeting is quick, but because it starts from last year's numbers, it carries forward whatever slack and inefficiency they contain. Zero-based budgeting starts each expense at zero and makes managers justify it, which removes the slack but takes much longer to prepare. Rolling and activity-based budgets answer other problems: keeping a full planning horizon in view, and budgeting overhead from its cost drivers.
 
-```drawing
-id: FIG-BAR-00679
-# Where each budget starts decides what happens to slack
-text: A table. Starts from, Incremental: Last year's amounts; Zero-based: Zero. Managers justify, Incremental: The increase; Zero-based: Every expense. Old slack, Incremental: Carried forward; Zero-based: Taken out.
-table | Incremental | Zero-based
-- Starts from | Last year's amounts | Zero
-- Managers justify | The increase | Every expense
-- Old slack | Carried forward | __Taken out__
-```
-
 </MultipleChoice>
 
 ---
@@ -507,15 +444,6 @@ Kodiak Partners regressed its monthly shipping cost on the number of orders ship
   > The arithmetic follows the formula (\$6,000 + \$4.20 × 9,000), but 9,000 orders is far outside the 2,000 to 5,000 orders in the data. The cost formula is reliable only within that range.
 
 The cost formula is Shipping Cost = \$6,000 + \$4.20 × Orders, so a month with 4,000 orders should cost about \$6,000 + \$16,800 = \$22,800. The $R^2$ of 0.64 means orders explain 64% of the month-to-month variation in shipping cost, and the correlation coefficient is its square root, 0.80. Two cautions limit what the output supports: the formula should not be stretched beyond the 2,000 to 5,000 orders it was fitted on, and a strong fit shows that two things move together, not that one causes the other.
-
-```drawing
-id: FIG-BAR-00680
-# What the 0.64 says about shipping cost
-text: A bar. Month-to-month variation in shipping cost: 64% (explained by orders shipped) and 36% (everything else).
-stack max=100 Month-to-month variation in shipping cost
-- green 64 64% ;; Explained by orders shipped
-- gray 36 36% ;; Everything else
-```
 
 </MultipleChoice>
 
@@ -591,25 +519,6 @@ What amount should Bear forecast for sales in the third quarter of Year 2?
   > Year 2 sales are \$4,000,000 × 1.20 = \$4,800,000, an average of \$1,200,000 a quarter, and \$1,200,000 × 1.25 = \$1,500,000.
 
 Start with the annual forecast: \$4,000,000 × 1.20 = \$4,800,000. An average quarter is \$4,800,000 ÷ 4 = \$1,200,000. The third-quarter index of 1.25 means that quarter typically runs 25% above average, so the forecast is \$1,200,000 × 1.25 = \$1,500,000. The four quarters' forecasts (\$900,000, \$1,020,000, \$1,500,000, and \$1,380,000) add back to \$4,800,000 because the indexes sum to 4.00.
-
-```drawing
-id: FIG-BAR-00682
-# The index lifts the third quarter above the average
-text: Columns. First: $900,000. Second: $1,020,000. Third: $1,500,000. Fourth: $1,380,000. An average quarter of the $4,800,000 year is $1,200,000.
-columns h=380 $
-- gray First | 900000
-- gray Second | 1020000
-- green Third | 1500000
-- gray Fourth | 1380000
-small An average quarter of the $4,800,000 year is $1,200,000.
-[phone]
-table Quarter | Index | Forecast
-- First | 0.75 | $900,000
-- Second | 0.85 | 1,020,000
-- Third | 1.25 | __1,500,000__
-- Fourth | 1.15 | 1,380,000
-- (total) Year 2 | 4.00 | $4,800,000
-```
 
 </MultipleChoice>
 
@@ -936,25 +845,6 @@ What were the mean absolute deviation of Panda's forecasts and the direction of 
 
 The errors, actual minus forecast, are -\$20,000, -\$30,000, +\$10,000, and -\$20,000. Without their signs they total \$80,000, so MAD is \$80,000 ÷ 4 = \$20,000. With their signs they total -\$60,000, an average of -\$15,000: the forecasts exceeded actual sales by \$15,000 a quarter on average. Panda's forecasts are biased upward, and the analyst should look for the optimistic assumption behind them.
 
-```drawing
-id: FIG-BAR-00689
-# Drop the signs for accuracy, and keep them for bias
-text: A table. First, Actual less forecast: -$20,000; Without the sign: $20,000. Second, Actual less forecast: -30,000; Without the sign: 30,000. Third, Actual less forecast: 10,000; Without the sign: 10,000. Fourth, Actual less forecast: -20,000; Without the sign: 20,000. Average, Actual less forecast: -$15,000; Without the sign: $20,000.
-table Quarter | Actual less forecast | Without the sign
-- First | -$20,000 | $20,000
-- Second | -30,000 | 30,000
-- Third | 10,000 | 10,000
-- Fourth | -20,000 | 20,000
-- (total) Average | __-$15,000__ | __$20,000__
-[phone]
-table Quarter | Error | No sign
-- First | -$20,000 | $20,000
-- Second | -30,000 | 30,000
-- Third | 10,000 | 10,000
-- Fourth | -20,000 | 20,000
-- (total) Average | __-$15,000__ | __$20,000__
-```
-
 </MultipleChoice>
 
 ---
@@ -1147,17 +1037,6 @@ Bear Co. projects Year 2 sales of \$6,000,000, up from \$5,000,000 in Year 1. Cu
 
 The percentage-of-sales method projects the items that move with sales at their historical percentages: current assets of 30% × \$6,000,000 = \$1,800,000 and spontaneous liabilities of 12% × \$6,000,000 = \$720,000. The note payable stays at \$480,000 because it is a financing decision, not a spontaneous liability. Projected current liabilities are \$1,200,000, so the current ratio is 1.50. The long-term debt is not a current liability and does not enter the ratio. The analyst would then compare 1.50 with Bear's history, its industry, and any covenant minimum.
 
-```drawing
-id: FIG-BAR-00694
-# Each $1.00 due within a year has $1.50 behind it
-text: Bars to compare. Current assets, 30% of sales: $1,800,000. Current liabilities: $1,200,000: $720,000 (12% of sales) and $480,000 (the note, which stays as it is).
-stack max=1800000 Current assets, 30% of sales
-- green 1800000 $1,800,000
-stack max=1800000 Current liabilities: $1,200,000
-- gray 720000 $720,000 ;; 12% of sales
-- dark 480000 $480,000 ;; The note, which stays as it is
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00208">
@@ -1174,17 +1053,5 @@ Kodiak Partners' pro forma income statement for Year 2 shows interest expense of
   > This uses today's SOFR of 5.0%. The projection should reflect the rate expected over Year 2, 4.5%.
 
 Interest on a variable-rate loan should be tested against the expected path of its benchmark rate. With SOFR expected to average 4.5%, the loan's rate is 4.5% + 2% = 6.5%, and interest is 6.5% × \$8,000,000 = \$520,000. The projection's \$420,000 understates interest expense by \$100,000, so the analyst should find the assumption that produced it, such as an outdated rate, and correct it. Inflation forecasts test projected cost increases, not interest on a loan tied to SOFR.
-
-```drawing
-id: FIG-BAR-00695
-# The projection leaves out $100,000 of interest
-text: Bars to compare. At the expected rate, 6.5% of $8,000,000: $360,000 (SOFR, 4.5%) and $160,000 (the extra 2%). In the projection: $420,000 and $100,000.
-stack max=520000 At the expected rate, 6.5% of $8,000,000
-- gray 360000 $360,000 ;; SOFR, 4.5%
-- dark 160000 $160,000 ;; The extra 2%
-stack max=520000 In the projection
-- gray 420000 $420,000
-- (hatch) 100000 __$100,000__
-```
 
 </MultipleChoice>

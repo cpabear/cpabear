@@ -57,21 +57,6 @@ Kodiak Partners' board states, "We accept moderate risk in pursuit of steady rev
 
 The framework sets limits at two levels. The board sets the risk appetite, a broad statement about the entity as a whole: here, moderate risk in pursuit of revenue growth. Management translates the appetite into tolerances, specific and measurable limits on variation around individual objectives, such as the 30% cap on variable-rate debt. Risk capacity, the \$40,000,000 loss Kodiak could absorb, is the outer boundary that both must stay within.
 
-```drawing
-id: FIG-BAR-00751
-# The closer to the work, the more exact the limit
-text: A table. Capacity, Who sets it: Its finances; At Kodiak: A $40,000,000 loss. Appetite, Who sets it: The board; At Kodiak: Moderate risk. Tolerance, Who sets it: Management; At Kodiak: 30% of total debt.
-table Limit | Who sets it | At Kodiak
-- Capacity | Its finances | A $40,000,000 loss
-- Appetite | The board | Moderate risk
-- __Tolerance__ | Management | 30% of total debt
-[phone]
-table Limit | Set by | At Kodiak
-- Capacity | Its finances | $40,000,000
-- Appetite | The board | Moderate risk
-- __Tolerance__ | The CFO | 30% of debt
-```
-
 </MultipleChoice>
 
 ---
@@ -220,16 +205,6 @@ Grizzly Industries rates a plant fire and a supplier strike as equally likely. E
 
 COSO's principle 12 prioritizes risks using agreed criteria: adaptability, complexity, velocity, persistence, and recovery. The facts make Grizzly's two risks equal in likelihood, first-month cost, speed of onset, the response available, and Grizzly's ability to recover. They differ only in how long the effect lasts, a year against a few weeks, which is persistence.
 
-```drawing
-id: FIG-BAR-00753
-# The two risks differ only in how long they last
-text: Bars to compare. The fire: A year. The strike: A few weeks.
-stack max=52 The fire
-- green 52 A year
-stack max=52 The strike
-- gray 4 A few weeks
-```
-
 </MultipleChoice>
 
 ### Risk Responses {/* #risk-responses */}
@@ -260,16 +235,6 @@ Kodiak Partners must pay a Canadian supplier 5,000,000 Canadian dollars in six m
   > The forward contract transfers the currency risk to the bank, which takes the other side of the exchange. COSO lists hedging, along with insurance and outsourcing, as ways to share a risk.
 
 COSO's ERM framework names five risk responses: accept, avoid, pursue, reduce, and share. Kodiak keeps the purchase but passes the effect of currency movements to a counterparty, which is sharing. The risk does not disappear: the bank bears it, and Kodiak gives up any gain if the Canadian dollar falls. What remains is the residual risk, which the hedge brings back within Kodiak's tolerance.
-
-```drawing
-id: FIG-BAR-00754
-# Kodiak keeps the purchase, and the bank takes the swings
-text: Questions in order. Does Kodiak give up the purchase? If yes: Avoid. Does it bear the currency's swings itself? If yes: Accept. At the end: Share: the bank bears them.
-fork
-- Does Kodiak give up the purchase? | Yes > Avoid
-- Does it bear the currency's swings itself? | Yes > Accept
-- (end) Share: the bank bears them
-```
 
 </MultipleChoice>
 
@@ -609,18 +574,6 @@ Polar Inc. has an \$8,000,000 loan at SOFR plus 1.5%, with the rate reset and in
 
 However high SOFR goes, the cap holds Polar's cost at no more than 4.5% + 1.5% + 0.5% = 6.5%, and if SOFR had fallen, Polar would have paid less. The 4% SOFR on the day Polar bought the cap does not enter the calculation.
 
-```drawing
-id: FIG-BAR-00760
-# The cap pays part of the interest, for a small premium
-text: Bars to compare. Interest on the loan: $600,000: $480,000 (left for Polar) and $120,000 (paid by the cap). Polar's cost: $520,000: $480,000 (interest) and $40,000 (premium).
-stack max=600000 Interest on the loan: $600,000
-- gray 480000 $480,000 ;; Left for Polar
-- (hatch) 120000 $120,000 ;; Paid by the cap
-stack max=600000 Polar's cost: $520,000
-- gray 480000 $480,000 ;; Interest
-- green 40000 $40,000 ;; Premium
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00341">
@@ -727,16 +680,6 @@ Kodiak Partners sells about €10,000,000 of products a year to European custome
 
 A natural hedge matches revenues and expenses, or assets and liabilities, in the same foreign currency so that their changes in value offset. Buying materials in euros gives Kodiak euro outflows to set against its euro inflows. Forward contracts and options also reduce the exposure, but they use derivatives. Invoicing in dollars does not hedge the risk; it shifts it to the customers.
 
-```drawing
-id: FIG-BAR-00763
-# Euros going out offset the euros coming in
-text: Questions in order. Does it use a contract with a bank? If yes: A forward or an option. Does it only move the risk to customers? If yes: Billing them in dollars. At the end: A natural hedge: buying in euros.
-fork
-- Does it use a contract with a bank? | Yes > A forward or an option
-- Does it only move the risk to customers? | Yes > Billing them in dollars
-- (end) A natural hedge: buying in euros
-```
-
 </MultipleChoice>
 
 ### Liquidity Risk {/* #liquidity-risk */}
@@ -818,19 +761,6 @@ Panda Industries is preparing a SWOT analysis before deciding whether to expand 
   > Turnover is a condition inside Panda that works against it, which makes it a weakness.
 
 SWOT sorts factors on two dimensions: internal or external, and favorable or unfavorable. Strengths and weaknesses are internal, describing the company itself; opportunities and threats are external, describing its environment. All four choices are unfavorable, so the test is where each one comes from. Only employee turnover arises inside Panda, so it is the weakness; the other three are threats.
-
-```drawing
-id: FIG-BAR-00764
-# Only one of the four starts inside Panda
-text: Inside: a weakness: High employee turnover. Outside: threats: A recession; A competitor's lower prices; Proposed tariffs.
-buckets
-- Inside: a weakness
-  - __High employee turnover__
-- Outside: threats
-  - A recession
-  - A competitor's lower prices
-  - Proposed tariffs
-```
 
 </MultipleChoice>
 
@@ -1021,16 +951,6 @@ Grizzly Industries has net income of \$1,200,000 and 400,000 common shares outst
 
 At \$40 a share, \$2,000,000 buys 50,000 shares, leaving 350,000. Net income falls by \$160,000 × (1 - 25%) = \$120,000, to \$1,080,000, so EPS rises from \$3.00 to \$3.09. The rule predicts the direction: the bonds cost 6% after tax, below the 7.5% earnings yield (\$3.00 ÷ \$40). The debt-to-equity ratio, which will rise, does not enter the calculation.
 
-```drawing
-id: FIG-BAR-00768
-# The shares bought earn more than the bonds cost
-text: Columns. The bonds, after tax: 6%. The shares, $3.00 on $40: 7.5%. So earnings per share rise, from $3.00 to $3.09.
-columns h=380 %
-- gray The bonds, // after tax | 6%
-- green The shares, // $3.00 on $40 | 7.5%
-small So earnings per share rise, from $3.00 to $3.09.
-```
-
 </MultipleChoice>
 
 ---
@@ -1066,17 +986,6 @@ Polar Inc. estimates a 10% chance each year that a disruption at its single supp
 
 Inherent risk is the 10% chance before Polar acts. Adding a second supplier is a reduce response, because it lowers the likelihood of the event, and the 3% chance that remains is residual risk. Management then compares the residual risk with its tolerance, here the five-day limit, to decide whether a further response is needed.
 
-```drawing
-id: FIG-BAR-00769
-# The 3% is what remains after Polar acts
-text: Bars to compare. With one supplier: 10% (inherent risk). With two: 3% (residual risk) and 7% (taken away).
-stack max=10 With one supplier
-- gray 10 10% ;; Inherent risk
-stack max=10 With two
-- green 3 3% ;; Residual risk
-- (hatch) 7 7% ;; Taken away
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00350">
@@ -1110,19 +1019,6 @@ Panda Industries closes a dyeing plant in a region with chronic water shortages 
   > Sharing transfers part of a risk to another party, as insurance or hedging does. Panda removed the exposure rather than passing it on.
 
 The COSO and WBCSD guidance brings ESG risks into the same ERM process as other risks, with the same five responses. Water scarcity is an environmental risk. Avoiding a risk means exiting the activity that creates it, which is what closing the plant does; installing water recycling, as Panda's competitors did, would have been a reduce response.
-
-```drawing
-id: FIG-BAR-00770
-# Panda leaves the risk, and its competitors shrink it
-text: A table. Panda, What it does: Moves the work away; The plant: Closed; Response: Avoid. Competitors, What it does: Recycle the water; The plant: Kept; Response: Reduce.
-table | What it does | The plant | Response
-- Panda | Moves the work away | Closed | __Avoid__
-- Competitors | Recycle the water | Kept | Reduce
-[phone]
-table | The plant | Response
-- Panda | Closed | __Avoid__
-- Competitors | Kept, with recycling | Reduce
-```
 
 </MultipleChoice>
 

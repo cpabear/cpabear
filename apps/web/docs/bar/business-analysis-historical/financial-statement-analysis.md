@@ -90,16 +90,6 @@ What was the percentage change in Grizzly's net revenue from Year 2 to Year 3?
 
 Horizontal analysis measures each change against the prior period: (\$3,240,000 - \$2,700,000) ÷ \$2,700,000 = 20.0%. Revenue grew 12.5% from Year 1 to Year 2 (\$300,000 ÷ \$2,400,000), so growth sped up in Year 3. Net income is not needed for the revenue trend.
 
-```drawing
-id: FIG-BAR-00445
-# Each year's growth is measured from the year before
-text: Columns. Year 1: $2,400,000. Year 2, up 12.5%: $2,700,000. Year 3, up 20.0%: $3,240,000.
-columns h=360 $
-- gray Year 1 | 2400000
-- gray Year 2, // up 12.5% | 2700000
-- green Year 3, // up 20.0% | 3240000
-```
-
 </MultipleChoice>
 
 #### Trend Indexes and a Base Year {/* #trend-indexes-and-a-base-year */}
@@ -300,17 +290,6 @@ What was Panda's quick ratio at December 31, Year 2?
 
 Quick assets are \$45,000 + \$30,000 + \$75,000 = \$150,000. Current liabilities are \$90,000 + \$30,000 + \$30,000 = \$150,000, so the quick ratio is 1.00. The current ratio, which adds inventory and prepaid insurance, is \$280,000 ÷ \$150,000 = 1.87. Much of Panda's comfortable current ratio rests on \$130,000 of inventory and prepaid insurance, which the quick ratio strips out.
 
-```drawing
-id: FIG-BAR-00448
-# The quick assets just match what is due
-text: Panda Industries' current assets of $280,000: $150,000 of cash, short-term investments, and net receivables, and $130,000 of inventory and prepaid insurance. Current liabilities are $150,000, the same as the quick assets.
-stack max=280000 Current assets: $280,000
-- green 150000 $150,000 ;; Cash, investments, and receivables
-- gray 130000 $130,000 ;; Inventory and prepaid insurance
-stack max=280000 Current liabilities
-- dark 150000 $150,000
-```
-
 </MultipleChoice>
 
 ### Profitability Ratios {/* #profitability-ratios */}
@@ -484,16 +463,6 @@ Cub Entertainment's Year 2 sales were \$1,200,000, of which \$240,000 were cash 
 
 Receivables turnover is net credit sales divided by average net receivables: (\$1,200,000 - \$240,000) ÷ [(\$100,000 + \$140,000) ÷ 2] = \$960,000 ÷ \$120,000 = 8.0 times. Days sales outstanding is 365 ÷ 8.0 = 45.6 days. If Cub's credit terms are net 30, customers are paying about two weeks late on average.
 
-```drawing
-id: FIG-BAR-00451
-# Cash sales never become receivables
-text: A bar. Sales of $1,200,000: $960,000 (on credit: 8.0 times the average receivables) and $240,000 (in cash: left out). 365 days ÷ 8.0 is 45.6 days.
-stack max=1200000 Sales of $1,200,000
-- green 960000 $960,000 ;; On credit: 8.0 times the average receivables
-- (hatch) 240000 $240,000 ;; In cash: left out
-small 365 days ÷ 8.0 is 45.6 days.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00008">
@@ -575,23 +544,6 @@ Kodiak Partners uses LIFO. For Year 2 it reported sales of \$5,000,000, cost of 
 
 FIFO cost of goods sold is LIFO cost of goods sold less the increase in the LIFO reserve during the year: \$3,800,000 - (\$350,000 - \$250,000) = \$3,700,000. Gross profit on a FIFO basis is \$5,000,000 - \$3,700,000 = \$1,300,000, or 26.0% of sales, against 24.0% as reported. Operating expenses do not affect the gross margin.
 
-```drawing
-id: FIG-BAR-00453
-# FIFO takes the growth of the reserve out of cost
-text: A table. Sales, As reported, LIFO: $5,000,000; On a FIFO basis: $5,000,000. Cost of goods sold, As reported, LIFO: (3,800,000); On a FIFO basis: (3,700,000). Gross profit, As reported, LIFO: $1,200,000; On a FIFO basis: $1,300,000. Gross margin, As reported, LIFO: 24.0%; On a FIFO basis: 26.0%.
-table Year 2 | As reported, LIFO | On a FIFO basis
-- Sales | $5,000,000 | $5,000,000
-- Cost of goods sold | (3,800,000) | __(3,700,000)__
-- (total) Gross profit | $1,200,000 | $1,300,000
-- Gross margin | 24.0% | 26.0%
-[phone]
-table In thousands | LIFO | FIFO
-- Sales | $5,000 | $5,000
-- Cost of goods sold | (3,800) | __(3,700)__
-- (total) Gross profit | $1,200 | $1,300
-- Gross margin | 24.0% | 26.0%
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00010">
@@ -608,23 +560,6 @@ Polar Inc. uses LIFO, and a competitor that is identical in every other way uses
   > The current ratio is right, but turnover is higher under LIFO, because cost of goods sold is higher and inventory is lower.
 
 When prices rise, LIFO charges the most recent costs to cost of goods sold and leaves older, lower costs in inventory. Polar's cost of goods sold is higher and its inventory lower than its competitor's, so its inventory turnover is higher. With taxes ignored, current liabilities are the same for both companies, so Polar's lower inventory gives it a lower current ratio. Restating Polar on a FIFO basis with its LIFO reserve removes both differences.
-
-```drawing
-id: FIG-BAR-00454
-# When prices rise, LIFO leaves the old costs in inventory
-text: A table. Cost of goods sold, Polar, on LIFO: New, higher costs; Competitor, on FIFO: Older, lower costs. Inventory, Polar, on LIFO: Old, lower costs; Competitor, on FIFO: Newer, higher costs. Inventory turnover, Polar, on LIFO: Higher; Competitor, on FIFO: Lower. Current ratio, Polar, on LIFO: Lower; Competitor, on FIFO: Higher.
-table | Polar, on LIFO | Competitor, on FIFO
-- Cost of goods sold | New, higher costs | Older, lower costs
-- Inventory | Old, lower costs | Newer, higher costs
-- Inventory turnover | __Higher__ | Lower
-- Current ratio | __Lower__ | Higher
-[phone]
-table | LIFO | FIFO
-- Cost of goods sold | New, higher | Older, lower
-- Inventory | Old, lower | Newer, higher
-- Turnover | __Higher__ | Lower
-- Current ratio | __Lower__ | Higher
-```
 
 </MultipleChoice>
 
@@ -765,16 +700,6 @@ For Year 2, Polar Inc. reported a net profit margin of 6%, an operating margin o
 
 The three-component DuPont model multiplies net profit margin, asset turnover, and the equity multiplier. Because assets equal liabilities plus equity, average assets are 1.5 + 1 = 2.5 times average equity, so ROE = 6% × 1.5 × 2.5 = 22.5%. In dollars, if revenue were \$3,000,000, net income would be \$180,000, average assets \$2,000,000, and average equity \$800,000, and \$180,000 ÷ \$800,000 = 22.5%. The operating margin is not needed, because the three-component model starts from the net profit margin.
 
-```drawing
-id: FIG-BAR-00456
-# Each dollar of equity carries $2.50 of assets
-text: A bar. Average assets, for each $1.00 of equity: $1.00 (equity) and $1.50 (liabilities). 6% margin × 1.5 turnover × 2.5 is 22.5%.
-stack max=2.5 Average assets, for each $1.00 of equity
-- green 1 $1.00 ;; Equity
-- gray 1.5 $1.50 ;; Liabilities
-small 6% margin × 1.5 turnover × 2.5 is 22.5%.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00013">
@@ -791,15 +716,6 @@ For Year 2, Kodiak Partners reported revenue of \$2,000,000, earnings before int
   > Earnings before taxes are \$300,000 - \$60,000 = \$240,000, and \$240,000 ÷ \$300,000 of EBIT = 0.80.
 
 The interest burden is EBT ÷ EBIT: Kodiak keeps 80% of its operating income after paying interest. The full decomposition is tax burden 0.75 (\$180,000 ÷ \$240,000) × interest burden 0.80 × operating margin 15% (\$300,000 ÷ \$2,000,000) × asset turnover 1.25 (\$2,000,000 ÷ \$1,600,000) × financial leverage 2.0 (\$1,600,000 ÷ \$800,000) = 22.5%, which matches net income of \$180,000 ÷ average equity of \$800,000. A lower interest burden ratio means more of operating income goes to lenders, which offsets part of the boost that leverage gives ROE.
-
-```drawing
-id: FIG-BAR-00457
-# Interest takes a fifth of Kodiak's operating income
-text: A bar. Earnings before interest and taxes: $300,000: $240,000, or 80% (left before taxes) and $60,000 (interest).
-stack max=300000 Earnings before interest and taxes: $300,000
-- green 240000 $240,000, or 80% ;; Left before taxes
-- dark 60000 $60,000 ;; Interest
-```
 
 </MultipleChoice>
 
@@ -831,21 +747,6 @@ Grizzly Inc.'s Eastern division had Year 2 sales of \$8,000,000, operating incom
   > The margin stays at 10%, and turnover rises to \$8,000,000 ÷ \$4,000,000 = 2.0, so ROI is 10% × 2.0.
 
 ROI is operating margin times asset turnover. The margin is \$800,000 ÷ \$8,000,000 = 10% in both years. Turnover rises from \$8,000,000 ÷ \$5,000,000 = 1.6 to \$8,000,000 ÷ \$4,000,000 = 2.0, so ROI rises from 16.0% to 20.0%, which is also \$800,000 ÷ \$4,000,000. Interest on corporate debt is left out, because ROI measures operating performance.
-
-```drawing
-id: FIG-BAR-00458
-# The same income from fewer assets
-text: A table. Operating income, Year 2: $800,000; Year 3: $800,000. Average operating assets, Year 2: 5,000,000; Year 3: 4,000,000. Return on investment, Year 2: 16.0%; Year 3: 20.0%.
-table Eastern division | Year 2 | Year 3
-- Operating income | $800,000 | $800,000
-- Average operating assets | 5,000,000 | __4,000,000__
-- (total) Return on investment | 16.0% | 20.0%
-[phone]
-table In thousands | Year 2 | Year 3
-- Income | $800 | $800
-- Assets | 5,000 | __4,000__
-- (total) Return | 16.0% | 20.0%
-```
 
 </MultipleChoice>
 
@@ -1047,15 +948,6 @@ Bear Co. issued bonds at a discount and amortizes the discount to interest expen
   > Amortization increases interest expense, and so lowers net income, without using cash. The indirect method adds it back, as it does depreciation.
 
 Interest expense on bonds issued at a discount equals the cash coupon plus the discount amortization. Net income reflects the full expense, but only the coupon is paid in cash, so the indirect method adds the amortization back to net income in operating activities. The bond proceeds were a financing inflow when the bonds were issued, and the face amount will be a financing outflow when it is repaid.
-
-```drawing
-id: FIG-BAR-00462
-# Part of the interest expense was never paid in cash
-text: The year's interest expense as a bar in two parts, with no amounts: the coupon, which is paid in cash, and the smaller discount amortization, which takes no cash and is added back to net income.
-stack max=100 Interest expense for the year
-- gray 82 Coupon ;; Paid in cash
-- green 18 Discount ;; No cash: added back
-```
 
 </MultipleChoice>
 
@@ -1315,17 +1207,6 @@ Cub Entertainment's days sales outstanding rose from 30 days in Year 1 to 42 day
 
 Days sales outstanding is 365 divided by receivables turnover, and turnover is net credit sales divided by average receivables. With credit sales flat, a rise from 30 to 42 days means average receivables grew by 40%: customers are paying more slowly. An analyst would next look at the aging schedule and ask whether the allowance for credit losses has kept pace.
 
-```drawing
-id: FIG-BAR-00467
-# Twelve more days of sales are waiting to be collected
-text: Bars to compare. Year 1: 30 days. Year 2, on the same credit sales: 30 days and 12 more (40% more receivables).
-stack max=42 Year 1
-- gray 30 30 days
-stack max=42 Year 2, on the same credit sales
-- gray 30 30 days
-- green 12 12 more ;; 40% more receivables
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00024">
@@ -1372,20 +1253,6 @@ Bear Co. used \$200,000 of cash to buy back shares of its own common stock, whic
   > Paying cash to shareholders does not reduce net income, and the smaller equity raises ROE rather than lowering it. Debt-to-equity also rises as equity falls.
 
 Treasury stock is a reduction of stockholders' equity, so the repurchase lowers both cash and equity by \$200,000 and leaves liabilities unchanged. With net income unchanged and average equity lower, ROE rises; with liabilities unchanged and equity lower, debt-to-equity rises. In DuPont terms the net profit margin is unchanged. Asset turnover rises, but only because the cash paid out shrank total assets, and the equity multiplier rises because assets and equity fell by the same \$200,000 and equity is the smaller of the two. Neither reflects better operations: the higher ROE comes from a smaller, more leveraged balance sheet.
-
-```drawing
-id: FIG-BAR-00469
-# Equity is the bottom of both ratios
-text: A table. Return on equity, Top: Net income: no change; Bottom: Equity: smaller; Result: Higher. Debt-to-equity, Top: Liabilities: no change; Bottom: Equity: smaller; Result: Higher.
-table Ratio | Top | Bottom | Result
-- Return on equity | Net income: no change | Equity: __smaller__ | Higher
-- Debt-to-equity | Liabilities: no change | Equity: __smaller__ | Higher
-[phone]
-table Ratio | Top | Bottom
-- Return on equity | No change | __Smaller__
-- Debt-to-equity | No change | __Smaller__
-small The bottom of both is equity, so both ratios rise.
-```
 
 </MultipleChoice>
 
@@ -1477,15 +1344,5 @@ Grizzly Inc.'s analyst is combining sales data from two subsidiaries. One subsid
   > Timeliness, whether data is current enough for the analysis, is a quality the data should have, not one of the three attributes that describe it. The problem here is how the dates are encoded, not how old the data is.
 
 Data is described by its structure (how it is organized), its format (data types and encoding), and its source (where it comes from). Writing day and month in different orders is a format difference. Unless the analyst converts both files to one date format, such as YYYY-MM-DD, sales will land in the wrong months and any trend analysis will be wrong.
-
-```drawing
-id: FIG-BAR-00472
-# One date in two files, a month apart
-text: A timeline. March 4: 03/04 in one system. April 3: 03/04 in the other. A period: Sales land in the wrong month.
-timeline 0..40
-- 3 ^ w=420 March 4 ;; 03/04 in one system
-- 33 ^ w=420 April 3 ;; 03/04 in the other
-- span green 3..33 Sales land in the wrong month
-```
 
 </MultipleChoice>

@@ -444,16 +444,6 @@ Which project should Bear choose, and why?
 
 Both projects clear the 12% required return, so the question is which one to take. IRR favors North, but a percentage says nothing about scale: North earns 25% on \$100,000, while South earns 18% on four times as much. NPV measures the dollars of value added, and South adds \$27,049 more. IRR also assumes that cash flows are reinvested at the IRR itself, which is less realistic than NPV's assumption of reinvestment at the required return. When the two rank mutually exclusive projects differently, follow NPV.
 
-```drawing
-id: FIG-BAR-00294
-# A lower percentage, but of four times as much money
-text: Bars to compare. North adds: $34,042 (25% on $100,000). South adds: $61,091 (18% on $400,000).
-stack max=61091 North adds
-- gray 34042 $34,042 ;; 25% on $100,000
-stack max=61091 South adds
-- green 61091 $61,091 ;; 18% on $400,000
-```
-
 </MultipleChoice>
 
 ### Mutually Exclusive Projects with Unequal Lives {/* #mutually-exclusive-projects-with-unequal-lives */}
@@ -579,18 +569,6 @@ What is the project's discounted payback period?
 | 4 | 10,245 | 69,073 |
 
 Discounted payback = 3 + (\$60,000 - \$58,828) ÷ \$10,245 = 3.11 years. A project that pays back in present value terms within its life has a positive NPV, here \$9,073, but like simple payback, the measure ignores whatever comes after the cost is recovered.
-
-```drawing
-id: FIG-BAR-00296
-# Year 4 has to supply only the last $1,172
-text: A bar. The $60,000 cost, recovered at present value: $27,273 (Year 1), $16,529 (Year 2), $15,026 (Year 3) and $1,172. That is 0.11 of the $10,245 that Year 4 brings.
-stack max=60000 The $60,000 cost, recovered at present value
-- gray 27273 $27,273 ;; Year 1
-- gray 16529 $16,529 ;; Year 2
-- gray 15026 $15,026 ;; Year 3
-- green 1172 $1,172
-small That is 0.11 of the $10,245 that Year 4 brings.
-```
 
 </MultipleChoice>
 
@@ -743,15 +721,6 @@ Bear Co.'s Northern division reports operating income (EBIT) of \$1,200,000 and 
   > NOPAT is \$1,200,000 × (1 - 25%) = \$900,000, and the capital charge is 11% × \$6,000,000 = \$660,000, so EVA is \$900,000 - \$660,000.
 
 EVA = NOPAT - (WACC × invested capital) = \$900,000 - \$660,000 = \$240,000. NOPAT is operating income after tax but before interest, because the charge for capital at the WACC already covers the return that both lenders and shareholders require. Subtracting interest as well would charge the lenders' return twice. The division earns \$240,000 more than its capital costs, so it is creating value.
-
-```drawing
-id: FIG-BAR-00299
-# What is left once all of the capital is paid for
-text: A bar. Operating income after tax: $900,000: $660,000 (11% on $6,000,000) and $240,000 (economic value added).
-stack max=900000 Operating income after tax: $900,000
-- gray 660000 $660,000 ;; 11% on $6,000,000
-- green 240000 $240,000 ;; Economic value added
-```
 
 </MultipleChoice>
 
@@ -922,23 +891,6 @@ Of the fixed overhead, \$2 per unit is the salary of a supervisor whom Polar wou
 
 Making the part costs Polar \$420,000 a year that it could avoid (20,000 × \$21) plus the \$50,000 of rent it gives up, \$470,000 in all, or \$23.50 per unit. At any price below \$23.50, buying raises operating income. At the supplier's \$22 price, buying saves \$1.50 per unit, or \$30,000 a year, before qualitative factors such as quality and reliability of supply.
 
-```drawing
-id: FIG-BAR-00302
-# What Polar saves on each unit sets its top price
-text: A running total: Materials, labor, variable overhead, $19; supervisor, plus $2; rent from the space, plus $2.5; highest price, $23.5.
-bridge h=360 $
-- (start) Materials, labor, // variable overhead | 19
-- Supervisor | +2
-- Rent from // the space | +2.50
-- (total) Highest price | 23.50
-[phone]
-table Saved on each unit | Amount
-- Materials, labor, variable overhead | $19.00
-- Supervisor | 2.00
-- Rent from the space | 2.50
-- (total) Highest price | $23.50
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00313">
@@ -1005,16 +957,6 @@ Bear Co. may replace a packing machine that has four years of depreciation left 
 
 The new machine's depreciation is \$200,000 ÷ 4 = \$50,000 a year, \$35,000 more than the old machine's \$15,000. The incremental cash flow is \$45,000 × (1 - 30%) + \$35,000 × 30% = \$31,500 + \$10,500 = \$42,000 a year. The \$40,000 sale price of the old machine affects the initial outlay, not the annual flows.
 
-```drawing
-id: FIG-BAR-00304
-# Two sources make up the $42,000 a year
-text: A bar. Extra cash each year, after 30% tax: $31,500 (savings of $45,000, less tax) and $10,500 (tax on $35,000). The $35,000 is the extra depreciation, which lowers taxable income.
-stack max=42000 Extra cash each year, after 30% tax
-- green 31500 $31,500 ;; Savings of $45,000, less tax
-- gray 10500 $10,500 ;; Tax on $35,000
-small The $35,000 is the extra depreciation, which lowers taxable income.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00315">
@@ -1031,17 +973,6 @@ If Sloth Security replaces its servers, it can sell the new ones for \$30,000 at
   > This adds the old servers' after-tax salvage value instead of subtracting it. Sloth receives it only if it keeps the old servers, so replacing them gives it up.
 
 The terminal flow in a replacement is the difference between the two salvage values, each after tax. Because both sets would be fully depreciated, each sale price is a taxable gain: (\$30,000 - \$8,000) × (1 - 25%) = \$16,500. The \$20,000 of annual savings belongs in the annual cash flows, not the terminal flow.
-
-```drawing
-id: FIG-BAR-00305
-# Replacing gives up what the old servers would bring
-text: Bars to compare. New servers, after tax: $22,500. Old servers, after tax: $6,000 and $16,500 (what replacing adds).
-stack max=22500 New servers, after tax
-- gray 22500 $22,500
-stack max=22500 Old servers, after tax
-- gray 6000 $6,000
-- green 16500 $16,500 ;; What replacing adds
-```
 
 </MultipleChoice>
 
@@ -1131,20 +1062,6 @@ Grizzly Industries is estimating the value of a European call option on its comm
 
 In the Black-Scholes model, a call option is worth more when the stock price, the time to expiration, the risk-free rate, or the volatility is higher, and less when the exercise price or the expected dividends are higher. Dividends work against the holder of a call because they move value out of the stock, through a lower share price, to the shareholders who receive them.
 
-```drawing
-id: FIG-BAR-00307
-# What lifts a call, and what weighs on it
-text: A call is worth more with a higher: Stock price; Risk-free rate; Volatility. And worth less with a higher: Exercise price; Expected dividend.
-buckets
-- A call is worth more with a higher
-  - Stock price
-  - Risk-free rate
-  - Volatility
-- And worth less with a higher
-  - Exercise price
-  - __Expected dividend__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00318">
@@ -1205,15 +1122,6 @@ Polar Inc.'s common stock trades at \$62 a share. A European put option on the s
   > This treats the whole price as intrinsic value, which is true only at expiration. With three months left, part of the price is time value.
 
 A put's intrinsic value is the exercise price less the stock price, but not less than zero: \$70 - \$62 = \$8.00, so the put is in the money. Time value is the rest of the price, \$10.50 - \$8.00 = \$2.50. The 30% volatility helps explain why buyers pay for time value, but it is not needed to split the price.
-
-```drawing
-id: FIG-BAR-00309
-# Most of the put's price is value it has already
-text: A bar. The put's price: $10.50: $8.00 (intrinsic value: $70 less $62) and $2.50 (time value).
-stack max=10.5 The put's price: $10.50
-- green 8 $8.00 ;; Intrinsic value: $70 less $62
-- gray 2.5 $2.50 ;; Time value
-```
 
 </MultipleChoice>
 
@@ -1437,17 +1345,6 @@ Polar Inc. is evaluating a project that requires \$500,000 today and then produc
 
 A profitability index below 1.0 means that the present value of the inflows is less than the outlay, so the NPV is negative, here -\$40,000. For a project whose outlay comes first and whose later cash flows are all positive, NPV falls as the rate rises, so the IRR, the rate where NPV is zero, must be below 10%. PI, NPV, and IRR all reject the project. The payback period does not change that conclusion.
 
-```drawing
-id: FIG-BAR-00314
-# At 10%, the inflows are worth less than they cost
-text: Bars to compare. Paid today: $500,000. Inflows, at present value: $460,000 and $40,000 short.
-stack max=500000 Paid today
-- gray 500000 $500,000
-stack max=500000 Inflows, at present value
-- green 460000 $460,000
-- (hatch) 40000 $40,000 short
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00325">
@@ -1492,17 +1389,6 @@ Sun Bear Co. may replace a machine with a book value of \$20,000 and four years 
 
 The initial outlay is the new machine's cost less the after-tax proceeds from the old one: \$100,000 - \$12,000 - (\$20,000 - \$12,000) × 25% = \$86,000. Each year's incremental cash flow is \$30,000 × 75% + (\$25,000 - \$5,000) × 25% = \$22,500 + \$5,000 = \$27,500. NPV = \$27,500 × 3.169865 - \$86,000 = \$87,171 - \$86,000 = \$1,171, so the replacement adds a little value. The old machine's book value matters only through the tax effect of selling it.
 
-```drawing
-id: FIG-BAR-00316
-# The savings are worth just more than the outlay
-text: Bars to compare. The new machine's $100,000: $86,000 (net outlay) and $14,000 (sale of $12,000, tax of $2,000). Cash saved: $27,500 a year, at present value: $87,171.
-stack max=100000 The new machine's $100,000
-- gray 86000 $86,000 ;; Net outlay
-- (hatch) 14000 $14,000 ;; Sale of $12,000, tax of $2,000
-stack max=100000 Cash saved: $27,500 a year, at present value
-- green 87171 $87,171
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00327">
@@ -1519,15 +1405,6 @@ Kodiak Partners needs equipment that costs \$200,000, has a four-year life, and 
   > This discounts the tax savings at the 8% pretax loan rate. Because the comparison is with borrowing, the cash flows are discounted at the after-tax cost of debt, 8% × 75% = 6%.
 
 Depreciation is \$200,000 ÷ 4 = \$50,000 a year, which saves \$12,500 of tax a year. Discounted at the after-tax cost of debt, 6%, the after-tax loan payments have a present value equal to the \$200,000 borrowed, and the tax savings are worth \$12,500 × 3.465106 = \$43,314. The present value of the after-tax cost of buying is \$200,000 - \$43,314 = \$156,686. Kodiak would lease only if the after-tax lease payments, discounted at 6%, are worth less than that.
-
-```drawing
-id: FIG-BAR-00317
-# Depreciation pays for more than a fifth of the price
-text: A bar. The after-tax loan payments: worth $200,000: $156,686 (cost of buying) and $43,314 (tax savings).
-stack max=200000 The after-tax loan payments: worth $200,000
-- green 156686 $156,686 ;; Cost of buying
-- (hatch) 43314 $43,314 ;; Tax savings
-```
 
 </MultipleChoice>
 

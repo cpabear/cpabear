@@ -106,18 +106,6 @@ Polar Inc. can buy the right to a stream of royalties. The first payment, \$54,0
 
 A payment that grows at a constant rate forever is a growing perpetuity, worth the next payment divided by the required return less the growth rate, provided the return exceeds the growth rate. The next payment is the \$54,000 received one year from today, so the value is \$54,000 ÷ (0.09 - 0.03) = \$54,000 ÷ 0.06 = \$900,000. That is a value as of today, one period before the first payment, so it needs no further discounting. The cost of debt is not used, because the royalties are discounted at Polar's required return on the investment.
 
-```drawing
-id: FIG-BAR-00399
-# The value lands one year before the first payment
-text: A timeline. Today: $900,000. Year 1: $54,000. Year 2: $55,620. Year 3: $57,289. Forever: 3% a year.
-timeline 0..4
-- 0 Today ;; __$900,000__
-- 1 Year 1 ;; $54,000
-- 2 Year 2 ;; $55,620
-- 3 Year 3 ;; $57,289
-- 4 Forever ;; 3% a year
-```
-
 </MultipleChoice>
 
 ## Estimating the Cash Flows {/* #estimating-the-cash-flows */}
@@ -178,17 +166,6 @@ Sun Bear Co. has a 25% income tax rate and a 10% required return. Compared with 
   > This treats the larger early depreciation as a cost that lowers the machine's value. Depreciation is not a cash flow; its only cash effect is the tax it saves, which now comes sooner.
 
 The depreciation tax shield comes from the deductions on the tax return. Over the machine's life, either method deducts its \$500,000 cost, so the undiscounted tax savings are \$500,000 × 25% = \$125,000 either way. What changes is timing: the accelerated method moves deductions, and the tax they save, into the early years, and money saved sooner is worth more at a 10% required return. The present value of the tax shield rises, and with it the NPV, though the pretax cash flows do not change.
-
-```drawing
-id: FIG-BAR-00401
-# The same tax saved, only sooner
-text: A table. Deducted in all, Straight-line: $500,000; Accelerated: $500,000. Tax saved in all, Straight-line: $125,000; Accelerated: $125,000. When it is saved, Straight-line: Evenly; Accelerated: Mostly early. Worth today, Straight-line: Less; Accelerated: More.
-table | Straight-line | Accelerated
-- Deducted in all | $500,000 | $500,000
-- Tax saved in all | $125,000 | $125,000
-- When it is saved | Evenly | Mostly early
-- (total) Worth today | Less | __More__
-```
 
 </MultipleChoice>
 
@@ -300,20 +277,6 @@ Depreciation is \$100,000 ÷ 4 = \$25,000 a year. It is not a cash outflow, so e
 
 Payback = 2 + (\$100,000 - \$85,000) ÷ \$55,000 = 2.27 years. Simple payback ignores the time value of money, so the 12% required return is not used.
 
-```drawing
-id: FIG-BAR-00404
-# Depreciation goes back on top of each year's income
-text: Columns. Year 1: $15,000 (Net income), $25,000 (Depreciation). Year 2: $20,000 (Net income), $25,000 (Depreciation). Year 3: $30,000 (Net income), $25,000 (Depreciation). Year 4: $35,000 (Net income), $25,000 (Depreciation). Years 1 and 2 bring $85,000. The last $15,000 is 0.27 of Year 3.
-columns h=380 $ stacked
-- (legend) gray Net income
-- (legend) green Depreciation
-- Year 1 | 15000 | 25000
-- Year 2 | 20000 | 25000
-- Year 3 | 30000 | 25000
-- Year 4 | 35000 | 25000
-small Years 1 and 2 bring $85,000. The last $15,000 is 0.27 of Year 3.
-```
-
 </MultipleChoice>
 
 ## Accounting Rate of Return (ARR) {/* #accounting-rate-of-return-arr */}
@@ -334,25 +297,6 @@ Sloth Security is considering equipment that costs \$130,000, has a six-year lif
   > This uses the after-tax cash flow, \$13,500 + \$20,000 = \$33,500. ARR uses accounting income, after depreciation, not cash flow.
 
 Depreciation is (\$130,000 - \$10,000) ÷ 6 = \$20,000 a year. Income before tax is \$38,000 - \$20,000 = \$18,000, and net income is \$18,000 × (1 - 25%) = \$13,500. The average investment is (\$130,000 + \$10,000) ÷ 2 = \$70,000. ARR = \$13,500 ÷ \$70,000 = 19.29%. The 12% required return plays no part, because ARR ignores the time value of money.
-
-```drawing
-id: FIG-BAR-00405
-# From cash inflow to the income that ARR uses
-text: A running total: Net cash inflow, $38,000; depreciation, minus $20,000; tax at 25%, minus $4,500; net income, $13,500. On the average investment of $70,000, that is 19.29%.
-bridge h=360 $
-- (start) Net cash // inflow | 38000
-- Depreciation | -20000
-- Tax at 25% | -4500
-- (total) Net income | 13500
-small On the average investment of $70,000, that is 19.29%.
-[phone]
-table | Amount
-- Net cash inflow | $38,000
-- Depreciation | (20,000)
-- Tax at 25% | (4,500)
-- (total) Net income | $13,500
-small On the average investment of $70,000, that is 19.29%.
-```
 
 </MultipleChoice>
 
@@ -404,16 +348,6 @@ Sun Bear Co.'s Western division earns NOPAT of \$480,000 on invested capital of 
   > This adds the project's NOPAT to the division's but not its capital, \$540,000 ÷ \$3,000,000. The \$500,000 invested joins the division's invested capital.
 
 The division now earns 16% (\$480,000 ÷ \$3,000,000), and the project would earn 12% (\$60,000 ÷ \$500,000). With the project, ROI falls to \$540,000 ÷ \$3,500,000 = 15.43%. EVA rises by \$60,000 - (10% × \$500,000) = \$10,000, because the project's 12% return exceeds the 10% WACC. The project lowers ROI but raises EVA, so a manager judged on ROI might turn down a project that creates value for Sun Bear.
-
-```drawing
-id: FIG-BAR-00407
-# The project earns $10,000 more than its capital costs
-text: A bar. What the project adds to NOPAT: $60,000: $50,000 (10% on its $500,000) and $10,000 (EVA). ROI still falls, from 16% to 15.43%, since the project earns 12%.
-stack max=60000 What the project adds to NOPAT: $60,000
-- gray 50000 $50,000 ;; 10% on its $500,000
-- green 10000 $10,000 ;; EVA
-small ROI still falls, from 16% to 15.43%, since the project earns 12%.
-```
 
 </MultipleChoice>
 

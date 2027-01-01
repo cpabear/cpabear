@@ -194,16 +194,6 @@ Panda Industries makes solar-powered camping lamps. This year, the government be
 
 A subsidy lowers producers' costs, so supply increases; a fading fad is a change in tastes, so demand decreases. An increase in supply lowers price and raises quantity, and a decrease in demand lowers both. The two shifts agree on price, which falls, and disagree on quantity, which is indeterminate without knowing which shift is larger.
 
-```drawing
-id: FIG-BAR-00777
-# The two changes agree on price and disagree on quantity
-text: A table. The subsidy: more supply, Price: Falls; Quantity: Rises. The fading fad: less demand, Price: Falls; Quantity: Falls. Both together, Price: Falls; Quantity: Cannot tell.
-table | Price | Quantity
-- The subsidy: more supply | Falls | Rises
-- The fading fad: less demand | Falls | Falls
-- (total) Both together | __Falls__ | Cannot tell
-```
-
 </MultipleChoice>
 
 ### Price Elasticity of Demand {/* #price-elasticity-of-demand */}
@@ -267,16 +257,6 @@ Polar Inc. raises the price of its insulated jackets from \$45 to \$55. Monthly 
 
 The average quantity is (11,250 + 8,750) ÷ 2 = 10,000 jackets, and the average price is (\$45 + \$55) ÷ 2 = \$50. Quantity falls 25% while price rises 20%, so PED is -1.25. Because its absolute value exceeds 1, demand is elastic, and the price increase lowers total revenue from \$506,250 (11,250 × \$45) to \$481,250 (8,750 × \$55). Revenue is not profit, though. The \$20 variable cost does not affect elasticity, but it shows that contribution margin rises, from \$281,250 (11,250 × \$25) to \$306,250 (8,750 × \$35), so the price increase may still be worth making.
 
-```drawing
-id: FIG-BAR-00778
-# Sales fall by a larger share than the price rises
-text: Bars to compare. Price: up $10 on an average of $50: 20%. Jackets sold: down 2,500 on an average of 10,000: 25%.
-stack max=25 Price: up $10 on an average of $50
-- gray 20 20%
-stack max=25 Jackets sold: down 2,500 on an average of 10,000
-- green 25 25%
-```
-
 </MultipleChoice>
 
 ### Cross-Price and Income Elasticity {/* #cross-price-and-income-elasticity */}
@@ -307,23 +287,6 @@ When the price of fuel canisters rose from \$8 to \$10, sales of Bear Co.'s \$60
   > This drops the sign. Stove sales fell when the canister price rose, so the elasticity is negative, which marks complements, not substitutes.
 
 Cross-price elasticity is the percentage change in the quantity demanded of one good divided by the percentage change in the price of another: -10% ÷ 25% = -0.40. The negative sign means the goods are complements. Buyers use the canisters with the stoves, so a higher canister price makes a stove more expensive to own and lowers demand for it. The \$60 stove price does not enter the calculation; it would matter for the stoves' own price elasticity, which measures the response to a change in the stove's own price.
-
-```drawing
-id: FIG-BAR-00779
-# The sign tells how two products go together
-text: A table. Stove sales fall, Elasticity: Negative; The products are: Complements. Stove sales rise, Elasticity: Positive; The products are: Substitutes. Nothing happens, Elasticity: Zero; The products are: Unrelated. Here, a 25% higher price goes with 10% fewer stoves: -0.40.
-table When canisters cost more | Elasticity | The products are
-- __Stove sales fall__ | Negative | Complements
-- Stove sales rise | Positive | Substitutes
-- Nothing happens | Zero | Unrelated
-small Here, a 25% higher price goes with 10% fewer stoves: -0.40.
-[phone]
-table Stove sales | Elasticity | Products
-- __Fall__ | Negative | Complements
-- Rise | Positive | Substitutes
-- Stay | Zero | Unrelated
-small When canisters cost more. Here, 25% more goes with 10% fewer stoves.
-```
 
 </MultipleChoice>
 
@@ -466,24 +429,6 @@ Cub Entertainment pays \$400,000 for Year 1 of a cleaning contract whose price r
   > The price grows 4% a year for two years: \$400,000 × 1.04 × 1.04 = \$432,640.
 
 To project a future expense, grow today's cost at the expected inflation rate for each year until it is paid. The contract costs \$400,000 × 1.04 = \$416,000 in Year 2 and \$416,000 × 1.04 = \$432,640 in Year 3. The 6% loan rate does not enter the projection; with 4% inflation, it shows that the loan's real cost is only about 2%.
-
-```drawing
-id: FIG-BAR-00782
-# Two increases by Year 3, the second a little larger
-text: A running total: Year 1, $400,000; 4% in Year 2, plus $16,000; 4% in Year 3, plus $16,640; Year 3, $432,640.
-bridge h=360 min=380000 $
-- (start) Year 1 | 400000
-- 4% in // Year 2 | +16000
-- 4% in // Year 3 | +16640
-- (total) Year 3 | 432640
-small The columns start at $380,000.
-[phone]
-table | Amount
-- Year 1 | $400,000
-- 4% in Year 2 | 16,000
-- 4% in Year 3 | 16,640
-- (total) Year 3 | $432,640
-```
 
 </MultipleChoice>
 
@@ -744,17 +689,6 @@ Grizzly Industries buys equipment from a German supplier and owes €400,000, du
 
 The forward contract fixes Grizzly's cost at 400,000 × \$1.12 = \$448,000, however the euro moves. Without it, Grizzly would have bought euros at the \$1.17 spot rate on the settlement date, paying \$468,000, so the hedge saved \$20,000. Had the euro instead fallen below \$1.12, Grizzly would still have paid \$448,000 and given up the saving. A hedge buys certainty, not profit.
 
-```drawing
-id: FIG-BAR-00787
-# The forward locks in the cost before the euro climbs
-text: Bars to compare. With the forward, at $1.12: $448,000. Without it, at $1.17: $448,000 and $20,000 (what the hedge saves).
-stack max=468000 With the forward, at $1.12
-- gray 448000 $448,000
-stack max=468000 Without it, at $1.17
-- gray 448000 $448,000
-- green 20000 $20,000 ;; What the hedge saves
-```
-
 </MultipleChoice>
 
 ### Measuring Net Transaction Exposure {/* #measuring-net-transaction-exposure */}
@@ -1007,15 +941,6 @@ Kodiak Partners makes cleaning products that are sold under retailers' own brand
 
 Buyer power is high when a few customers buy a large share of an industry's output and can switch sellers at little cost. Three retailers taking 85% of Kodiak's output, each able to move its business easily, can demand lower prices, and Kodiak has little choice but to accept them. Its many suppliers, by contrast, have little power over it.
 
-```drawing
-id: FIG-BAR-00793
-# Three customers hold most of Kodiak's sales
-text: A bar. Who buys Kodiak's output: 85% (three retail chains, each free to leave) and 15% (all others).
-stack max=100 Who buys Kodiak's output
-- green 85 85% ;; Three retail chains, each free to leave
-- gray 15 15% ;; All others
-```
-
 </MultipleChoice>
 
 ---
@@ -1083,15 +1008,6 @@ Grizzly Industries is considering buying all of the shares of a competitor. The 
   > This adds the debt, as when moving from equity value to enterprise value. Moving from enterprise value to equity value runs the other way: subtract debt and add cash.
 
 An EBITDA multiple values the business before any financing, so it gives enterprise value: \$2,500,000 × 7 = \$17,500,000. Equity value is enterprise value minus debt plus cash: \$17,500,000 - \$4,000,000 + \$500,000 = \$14,000,000. The revenue figure is not used, because the multiple is applied to EBITDA. Grizzly would then compare the \$14,000,000 (plus a realistic estimate of synergies) with the price the sellers ask for their shares.
-
-```drawing
-id: FIG-BAR-00794
-# The debt comes out of the $17,500,000 first
-text: A bar. The whole business: 7 times EBITDA: $3,500,000 (debt, less cash) and $14,000,000 (equity).
-stack max=17500000 The whole business: 7 times EBITDA
-- gray 3500000 $3,500,000 ;; Debt, less cash
-- green 14000000 $14,000,000 ;; Equity
-```
 
 </MultipleChoice>
 
@@ -1237,16 +1153,6 @@ Polar Inc. sold its insulated jackets for \$50 in Year 1, when the Consumer Pric
 
 To find a real price, divide the nominal price by the price index, with the base year at 1.00: \$60 ÷ 1.25 = \$48. Although Polar raised its price 20% in nominal terms, its real price fell 4%, from \$50 to \$48, because prices in general rose 25%. In terms of purchasing power, customers pay less for a jacket than they did in Year 1, and if Polar's costs have risen with inflation, each jacket's revenue buys less of its inputs.
 
-```drawing
-id: FIG-BAR-00797
-# The price tag went up, and the real price went down
-text: Columns. Year 1: $50. Year 4, as marked: $60. Year 4, in Year 1 dollars: $48.
-columns h=380 $
-- gray Year 1 | 50
-- gray Year 4, // as marked | 60
-- green Year 4, in // Year 1 dollars | 48
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00445">
@@ -1264,16 +1170,6 @@ Kodiak Partners holds a bond portfolio with a market value of \$5,000,000 and a 
 
 The Fisher relationship says the nominal rate is approximately the real rate plus expected inflation. If the required real rate stays the same and expected inflation rises 1 point, nominal rates rise about 1 point. The approximate change in value is -4.0 × 0.01 × \$5,000,000 = -\$200,000. This is how inflation erodes the value of fixed-income investments: their payments are fixed in nominal dollars, so higher expected inflation lowers what those payments are worth today.
 
-```drawing
-id: FIG-BAR-00798
-# How higher inflation reaches the bonds
-text: A timeline. Expected inflation: Up 1 point. Market interest rates: Up 1 point, as the real rate holds. The portfolio: Down 4%, or $200,000.
-timeline 0..2
-- 0 w=440 Expected inflation ;; Up 1 point
-- 1 w=440 Market interest rates ;; Up 1 point, as the real rate holds
-- 2 w=440 __The portfolio__ ;; Down 4%, or $200,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00446">
@@ -1290,15 +1186,6 @@ Polar Inc. owns a subsidiary in Germany whose functional currency is the euro. T
   > This translates only the €16,000,000 of assets at the new rate. The liabilities are also translated at the current rate, and their dollar value rises too, so the adjustment is based on net assets.
 
 Under the current rate method, assets and liabilities are translated at the current rate and equity at historical rates. The subsidiary's net assets are €16,000,000 - €6,000,000 = €10,000,000, and with no income or dividends they did not change during the year. At \$1.06 they were worth \$10,600,000; at \$1.10 they are worth \$11,000,000. The \$400,000 difference is the translation adjustment, reported in other comprehensive income, not net income. This is translation exposure: it changes reported equity but not the parent's cash flows.
-
-```drawing
-id: FIG-BAR-00799
-# Only the net €10,000,000 moves with the euro
-text: A bar. The subsidiary's assets: €16,000,000: €6,000,000 (offset by liabilities) and €10,000,000 (up $0.04 for each euro).
-stack max=16000000 The subsidiary's assets: €16,000,000
-- gray 6000000 €6,000,000 ;; Offset by liabilities
-- green 10000000 €10,000,000 ;; Up $0.04 for each euro
-```
 
 </MultipleChoice>
 
@@ -1344,17 +1231,6 @@ Sloth Security's business, installing home alarm systems, takes little capital a
   > Substitutes are different products that meet the same need, such as security cameras that homeowners install themselves. Nothing in the facts concerns them.
 
 Barriers to entry, such as large capital requirements, proprietary technology, licenses, and brand loyalty, protect an industry's profits. Alarm installation has almost none, so new installers keep arriving and competing for customers, which limits how much Sloth can charge. Industries with low barriers to entry, like general retail, tend to earn lower margins.
-
-```drawing
-id: FIG-BAR-00801
-# Nothing stands in a new installer's way
-text: Questions in order. Does it take a lot of capital? If yes: Few can enter. Does it take special technology? If yes: Few can enter. Does it take a license? If yes: Few can enter. At the end: New installers keep coming.
-fork
-- Does it take a lot of capital? | Yes > Few can enter
-- Does it take special technology? | Yes > Few can enter
-- Does it take a license? | Yes > Few can enter
-- (end) New installers keep coming
-```
 
 </MultipleChoice>
 
