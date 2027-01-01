@@ -69,6 +69,16 @@ Morgan holds ether as an investment and stakes it on the Ethereum network. On Au
 
 A staking reward is ordinary income equal to the digital asset's fair market value when the taxpayer gains control of it: \$2,500 for 2026. That amount becomes the ether's basis, and its holding period starts on August 2, 2026. The later fall in value does not reduce the income already reported. The sale on May 3, 2027, produces a \$2,000 - \$2,500 = \$500 capital loss, short-term because Morgan held the ether less than one year. It offsets capital gains and, beyond them, up to \$3,000 a year of other income.
 
+```drawing
+id: FIG-TCP-01110
+# The fall in value counts only when Morgan sells
+text: A timeline. August 1, 2026: $2,500: income. December 31, 2026: $1,900: nothing to report. May 3, 2027: $2,000: a $500 loss.
+timeline 0..9
+- 0 w=420 August 1, 2026 ;; $2,500: income
+- 5 w=420 December 31, 2026 ;; $1,900: nothing to report
+- 9 w=420 May 3, 2027 ;; $2,000: a $500 loss
+```
+
 </MultipleChoice>
 
 ## What Qualifies {/* #what-qualifies */}
@@ -99,6 +109,19 @@ What is Kai's net Section 1231 gain for 2027?
 
 Livestock held for draft, breeding, dairy, or sporting purposes is §1231 property only if it is held long enough: 24 months or more for cattle and horses, and 12 months or more for other livestock. Poultry never qualifies. The dairy cattle, held 30 months, and the breeding hogs, held 14 months, qualify, so Kai's net §1231 gain is \$12,000 + \$3,000 = \$15,000. The horses, held only 20 months, and the chickens fall outside §1231, so their \$9,000 of gain is ordinary income.
 
+```drawing
+id: FIG-TCP-01111
+# The horses fall four months short
+text: Columns. Dairy cattle: 24 (Months needed), 30 (Months held). Breeding horses: 24 (Months needed), 20 (Months held). Breeding hogs: 12 (Months needed), 14 (Months held). Chickens never qualify, however long they are held.
+columns h=360
+- (legend) gray Months needed
+- (legend) green Months held
+- Dairy cattle | 24 | 30
+- Breeding horses | 24 | 20
+- Breeding hogs | 12 | 14
+small Chickens never qualify, however long they are held.
+```
+
 </MultipleChoice>
 
 ## The §1231 Netting Process {/* #the-1231-netting-process */}
@@ -128,6 +151,27 @@ Riley had no Section 1231 losses in the prior five years. What is Riley's net Se
   > This leaves out the theft loss, treating casualty and theft losses as always ordinary. They are netted with the casualty gain first, and because the gain is larger, both join the main netting.
 
 Casualty and theft gains and losses on business property held more than one year are netted among themselves first: \$40,000 - \$15,000 = \$25,000. Because the casualty gain exceeds the loss, the net \$25,000 joins the main §1231 netting; had the loss been larger, both items would have been ordinary and stayed out. The main netting is \$25,000 - \$10,000 - \$6,000 = \$9,000, a net §1231 gain, all long-term capital gain because Riley has no §1231 losses in the lookback period.
+
+```drawing
+id: FIG-TCP-01112
+# A net casualty gain joins the other sales
+text: A running total: Fire, $40,000; theft, minus $15,000; parking lot, minus $10,000; van, minus $6,000; Section 1231 gain, $9,000. The fire and the theft are netted first. Their $25,000 is a gain, so it joins.
+bridge h=360 $
+- (start) Fire | 40000
+- Theft | -15000
+- Parking lot | -10000
+- Van | -6000
+- (total) Section 1231 // gain | 9000
+small The fire and the theft are netted first. Their $25,000 is a gain, so it joins.
+[phone]
+table | Amount
+- Fire | $40,000
+- Theft | (15,000)
+- Parking lot | (10,000)
+- Van | (6,000)
+- (total) Section 1231 gain | $9,000
+small The fire and the theft are netted first. Their $25,000 is a gain, so it joins.
+```
 
 </MultipleChoice>
 
@@ -160,6 +204,24 @@ Jordan deducted each loss as an ordinary loss. In 2027, he sells land used in hi
   > Only the 2024 loss falls in the 5-year lookback period, so \$12,000 of the gain is ordinary income and the other \$38,000 is long-term capital gain.
 
 A net §1231 gain is ordinary income to the extent of nonrecaptured net §1231 losses from the prior 5 years. For 2027, those years are 2022 through 2026, and the only loss in them is the \$12,000 loss from 2024, which no later gain has recaptured. So \$12,000 of the \$50,000 gain is ordinary income and \$50,000 - \$12,000 = \$38,000 is long-term capital gain. The 2021 loss is outside the period and no longer affects Jordan's §1231 gains.
+
+```drawing
+id: FIG-TCP-01113
+# The 2021 loss is one year too old to count
+text: A timeline. A period: The 5 years that the lookback reaches. $20,000 loss: Out of reach. $12,000 loss: Recaptured in 2027. $50,000 gain.
+timeline pad=0 0..7
+- year gray 0..1 2021
+- year gray 1..2 2022
+- year gray 2..3 2023
+- year gray 3..4 2024
+- year gray 4..5 2025
+- year gray 5..6 2026
+- year gray 6..7 2027
+- span green 1..6 The 5 years that the lookback reaches
+- 0.8 w=300 $20,000 loss ;; Out of reach
+- 3.8 w=420 __$12,000 loss__ ;; Recaptured in 2027
+- 6.8 w=300 $50,000 gain
+```
 
 </MultipleChoice>
 
@@ -231,6 +293,17 @@ In 2027, Ellis, who is single, sells for \$14,000 a machine used in his sole pro
   > This measures the machine's loss from its \$60,000 cost. Depreciation reduced the machine's basis to \$22,000, so its loss is only \$8,000.
 
 The machine's adjusted basis is \$60,000 - \$38,000 = \$22,000, so its sale for \$14,000 produces an \$8,000 loss. A sale at a loss has nothing to recapture, so the whole loss is a §1231 loss, and with no other §1231 items it is a net §1231 loss, ordinary and fully deductible. The stock is a capital asset, so its \$20,000 loss is a long-term capital loss: with no capital gains, Ellis deducts \$3,000 of it and carries \$17,000 over. The total deduction is \$8,000 + \$3,000 = \$11,000.
+
+```drawing
+id: FIG-TCP-01114
+# The $3,000 limit holds back only the stock's loss
+text: Bars to compare. The machine's loss: $8,000: $8,000 (deducted). The stock's loss: $20,000: $3,000 (deducted) and $17,000 (carried over).
+stack max=20000 The machine's loss: $8,000
+- green 8000 $8,000 ;; Deducted
+stack max=20000 The stock's loss: $20,000
+- green 3000 $3,000 ;; Deducted
+- (hatch) 17000 $17,000 ;; Carried over
+```
 
 </MultipleChoice>
 
@@ -316,6 +389,24 @@ In 2027, Morgan, who is single, sells a warehouse used in her business since 201
 
 The warehouse gain is all §1231 gain, and with no other §1231 transactions and no lookback, it is all long-term capital gain: \$80,000 of unrecaptured §1250 gain and \$40,000 taxed at 0%, 15%, or 20%. The gold coins are collectibles, so their \$15,000 gain is 28% gain. The \$35,000 short-term loss nets against these gains, for a net capital gain of \$120,000 + \$15,000 - \$35,000 = \$100,000, and it reduces the highest-rate gain first: all \$15,000 of the 28% gain, then \$20,000 of the unrecaptured §1250 gain. That leaves \$80,000 - \$20,000 = \$60,000 taxed at up to 25% and \$40,000 at 0%, 15%, or 20%.
 
+```drawing
+id: FIG-TCP-01115
+# The stock's loss uses up the highest-rate gain first
+text: A table. 28%: gold coins, Gain: $15,000; Loss: ($15,000); Left: $0. Up to 25%, Gain: 80,000; Loss: (20,000); Left: 60,000. 0%, 15%, or 20%, Gain: 40,000; Loss: 0; Left: 40,000. Total, Gain: $135,000; Loss: ($35,000); Left: $100,000.
+table Taxed at | Gain | Loss | Left
+- 28%: gold coins | $15,000 | ($15,000) | $0
+- Up to 25% | 80,000 | (20,000) | __60,000__
+- 0%, 15%, or 20% | 40,000 | 0 | 40,000
+- (total) Total | $135,000 | ($35,000) | $100,000
+[phone]
+table Taxed at | Gain | Left
+- 28%: gold coins | $15,000 | $0
+- Up to 25% | 80,000 | __60,000__
+- 0%, 15%, or 20% | 40,000 | 40,000
+- (total) Total | $135,000 | $100,000
+small The $35,000 loss takes $15,000, then $20,000.
+```
+
 </MultipleChoice>
 
 ## Putting It Together: The Order of Operations {/* #putting-it-together-the-order-of-operations */}
@@ -387,6 +478,18 @@ Kai, who is single, bought two stocks on a stock exchange several years ago as i
 
 Stock that becomes completely worthless is treated as sold for nothing on the last day of the year, so the Honey Labs shares produce a \$30,000 long-term capital loss for 2027. Kai bought them on an exchange rather than from the company, so §1244 cannot make the loss ordinary. The Kodiak Freight shares have only declined in value, which is not deductible until Kai sells them. Netting the \$30,000 loss against the \$10,000 gain leaves a \$20,000 net capital loss. Kai deducts \$3,000 against ordinary income for 2027 and carries the other \$17,000 to 2028 as a long-term capital loss.
 
+```drawing
+id: FIG-TCP-01116
+# Only the stock worth nothing counts as sold
+text: Bars to compare. Honey Labs, which cost $30,000: $30,000 (loss for 2027). Kodiak Freight, which cost $50,000: $45,000 (no loss until Kai sells) and $5,000 (value). After the $10,000 gain and the $3,000 deduction, $17,000 carries over.
+stack max=50000 Honey Labs, which cost $30,000
+- green 30000 $30,000 ;; Loss for 2027
+stack max=50000 Kodiak Freight, which cost $50,000
+- (hatch) 45000 $45,000 ;; No loss until Kai sells
+- gray 5000 $5,000 ;; Value
+small After the $10,000 gain and the $3,000 deduction, $17,000 carries over.
+```
+
 </MultipleChoice>
 
 ## Section 1202 Qualified Small Business Stock {/* #section-1202-qualified-small-business-stock */}
@@ -408,6 +511,18 @@ In August 2025, Quinn paid \$400,000 for newly issued common stock of Grizzly In
 
 Quinn's gain is \$1,600,000 - \$400,000 = \$1,200,000, well under the per-issuer cap, the greater of the indexed \$15,000,000 dollar cap or 10 times basis. Grizzly is a manufacturer, and its \$40 million of gross assets is within the \$75,000,000 limit for stock issued after July 4, 2025, so the stock is qualified small business stock. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4, and 100% after 5. Quinn held the shares from August 2025 to October 2028, about 3 years and 2 months, so \$600,000 is excluded, and the other \$600,000 is included in gross income and taxed at a maximum 28% rate.
 
+```drawing
+id: FIG-TCP-01117
+# Quinn sold 10 months before the next step
+text: A timeline. August 2025: Quinn buys. August 2028: 50% excluded. October 2028: Quinn sells. August 2029: 75% excluded. August 2030: 100% excluded.
+timeline 0..5
+- 0 w=420 August 2025 ;; Quinn buys
+- 3 w=420 August 2028 ;; 50% excluded
+- 3.2 ^ w=420 __October 2028__ ;; Quinn sells
+- 4 w=420 August 2029 ;; 75% excluded
+- 5 w=420 August 2030 ;; 100% excluded
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-01171">
@@ -424,6 +539,17 @@ In 2027, Dana pays cash for four blocks of stock. Each issuer is a domestic corp
   > Manufacturing is a qualified business, the shares are acquired at original issuance, and \$70 million of gross assets is within the limit for stock issued after July 4, 2025.
 
 Qualified small business stock is stock of a domestic C corporation acquired at original issuance for money, property, or services, where the corporation's gross assets did not exceed the limit when the stock was issued and at least 80% of its assets are used in an active qualified business. For stock issued after July 4, 2025, the gross assets limit is \$75,000,000, indexed after 2026 to \$77,390,000 for 2027, so \$70 million qualifies, though it would have exceeded the \$50,000,000 limit for older stock. Only the newly issued shares of the bicycle maker meet every test: the founder's shares were not acquired from the corporation, the S corporation is not a C corporation, and an accounting practice is a service business.
+
+```drawing
+id: FIG-TCP-01118
+# Each of the other blocks fails a different test
+text: Questions in order. Was it bought from the company itself? If no: Out: the founder's shares. Is the company a C corporation? If no: Out: the S corporation. Is its business something other than services? If no: Out: the accounting firm. At the end: In: the bicycle maker's new shares.
+fork
+- Was it bought from the company itself? | No > Out: the founder's shares
+- Is the company a C corporation? | No > Out: the S corporation
+- Is its business something other than services? | No > Out: the accounting firm
+- (end) In: the bicycle maker's new shares
+```
 
 </MultipleChoice>
 
@@ -467,6 +593,16 @@ In 2027, Logan sells investment land with an adjusted basis of \$120,000 to an u
 
 Gross profit is \$400,000 - \$120,000 = \$280,000. With no mortgage, the contract price is the \$400,000 selling price, so the gross profit percentage is \$280,000 ÷ \$400,000 = 70%. Logan recognizes 70% × \$100,000 = \$70,000 in 2027, and \$70,000 more as each installment arrives in 2028, 2029, and 2030, for \$280,000 in all. The \$18,000 of interest (6% × \$300,000) is ordinary interest income for 2028, separate from the gain.
 
+```drawing
+id: FIG-TCP-01119
+# Not all of the 2028 money is gain
+text: A bar. Logan receives $118,000 in 2028: $30,000 (basis), $70,000 (gain: 70% of the payment) and $18,000 (interest).
+stack max=118000 Logan receives $118,000 in 2028
+- gray 30000 $30,000 ;; Basis
+- green 70000 $70,000 ;; Gain: 70% of the payment
+- dark 18000 $18,000 ;; Interest
+```
+
 </MultipleChoice>
 
 ## Installment Sale with a Mortgage {/* #installment-sale-with-a-mortgage */}
@@ -509,6 +645,17 @@ In 2027, Riley sells business equipment (Section 1245 property) to an unrelated 
 
 Riley's gain is \$160,000 - \$50,000 = \$110,000. Section 1245 recapture is the lesser of the gain or the depreciation taken, so all \$110,000 is ordinary income, and recapture is recognized in the year of sale whatever the payment schedule. The recapture is added to basis in computing gross profit, which leaves \$160,000 - \$50,000 - \$110,000 = \$0 of gain for the installment method. The four later installments are a tax-free recovery of basis, and only the interest on them is taxable.
 
+```drawing
+id: FIG-TCP-01120
+# Riley is taxed years before the money arrives
+text: Columns. 2027: $20,000 (Payments), $110,000 (Gain taxed). 2028 to 2031: $140,000 (Payments), $0 (Gain taxed).
+columns h=360 $
+- (legend) gray Payments
+- (legend) green Gain taxed
+- 2027 | 20000 | 110000
+- 2028 to 2031 | 140000 | 0
+```
+
 </MultipleChoice>
 
 ## Related Party Installment Sales {/* #related-party-installment-sales */}
@@ -530,6 +677,18 @@ On June 1, 2026, Rowan sells investment land with a basis of \$100,000 to his da
 
 Avery is Rowan's daughter, so the second disposition rule applies: if she resells the land within 2 years of the June 1, 2026, sale, Rowan is treated as receiving, at the time of the resale, the lesser of the resale price or the \$300,000 contract price, minus the payments already received, and he reports the gain on that amount at once. A cash sale on December 1, 2027, 18 months after the first sale, does that. A sale on December 1, 2028, falls outside the 2-year window. The exceptions are narrow: a resale after the death of either party, an involuntary conversion, or a showing that neither sale had a principal purpose of avoiding tax.
 
+```drawing
+id: FIG-TCP-01121
+# A resale within 2 years reaches back to Rowan
+text: A timeline. June 1, 2026: Rowan sells to Avery. December 1, 2027: A resale counts. June 1, 2028: 2 years are up. December 1, 2028: Too late to count. A period: The rule reaches these 2 years.
+timeline 0..30
+- 0 w=420 June 1, 2026 ;; Rowan sells to Avery
+- 18 w=420 __December 1, 2027__ ;; A resale counts
+- 24 ^ w=420 June 1, 2028 ;; 2 years are up
+- 30 w=420 December 1, 2028 ;; Too late to count
+- span green 0..24 The rule reaches these 2 years
+```
+
 </MultipleChoice>
 
 ## Selling or Giving Away an Installment Note {/* #selling-or-giving-away-an-installment-note */}
@@ -550,5 +709,16 @@ In 2025, Parker sold investment land held for 8 years, with a basis of \$120,000
   > The canceled note is valued at its \$180,000 face amount, because the obligor is Parker's son, and its basis is \$180,000 - 60% × \$180,000 = \$72,000.
 
 Parker's gross profit percentage is (\$300,000 - \$120,000) ÷ \$300,000 = 60%. After the 2026 installment, the unpaid balance is \$180,000, and the note's basis is that balance less the gain still deferred: \$180,000 - 60% × \$180,000 = \$72,000. Canceling a note is a disposition other than a sale, measured by the note's fair market value, but when the obligor is related to the holder, the value is treated as no less than the face amount. Parker recognizes \$180,000 - \$72,000 = \$108,000, all of the gain still deferred, as long-term capital gain like the gain on the land.
+
+```drawing
+id: FIG-TCP-01122
+# Between relatives, the note counts at its full face
+text: Bars to compare. The note's value: $150,000. What Parker is treated as receiving: $180,000: $72,000 (basis) and $108,000 (gain taxed in 2027).
+stack max=180000 The note's value
+- gray 150000 $150,000
+stack max=180000 What Parker is treated as receiving: $180,000
+- gray 72000 $72,000 ;; Basis
+- green 108000 $108,000 ;; Gain taxed in 2027
+```
 
 </MultipleChoice>

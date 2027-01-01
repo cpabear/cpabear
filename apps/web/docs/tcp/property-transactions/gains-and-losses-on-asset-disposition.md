@@ -71,6 +71,17 @@ On March 10, 2026, Avery, a sole proprietor, bought a machine for her business f
 
 Avery's adjusted basis is \$50,000 - \$18,000 = \$32,000, so her gain is \$54,000 - \$32,000 = \$22,000. Her holding period began March 11, 2026, and ended with the sale on March 10, 2027: exactly one year, which is not more than one year. Depreciable business property held one year or less is neither a capital asset nor §1231 property, so all \$22,000 is ordinary income. Selling one day later would have made \$18,000 §1245 recapture and \$4,000 §1231 gain.
 
+```drawing
+id: FIG-TCP-01014
+# One day decides how the last $4,000 is taxed
+text: Bars to compare. Sold March 10, 2027: held exactly one year: $22,000 (ordinary income). Sold March 11, 2027: held more than one year: $18,000 (ordinary income: recapture) and $4,000 (Section 1231 gain).
+stack max=22000 Sold March 10, 2027: held exactly one year
+- dark 22000 $22,000 ;; Ordinary income
+stack max=22000 Sold March 11, 2027: held more than one year
+- dark 18000 $18,000 ;; Ordinary income: recapture
+- green 4000 $4,000 ;; Section // 1231 gain
+```
+
 </MultipleChoice>
 
 ### Digital Assets Received as Income {/* #digital-assets-received-as-income */}
@@ -142,6 +153,21 @@ What is Avery's net Section 1231 gain for 2027?
 
 Section 1231 property is depreciable property and real property used in a trade or business and held more than one year. The parking lot and the truck qualify, so the net §1231 gain is \$40,000 - \$12,000 = \$28,000. The machine's \$5,000 loss is an ordinary loss, because business property held one year or less is an ordinary asset, and the investment land's \$25,000 gain is a long-term capital gain.
 
+```drawing
+id: FIG-TCP-01015
+# Sort the sales first, then net only one group
+text: Section 1231: Parking lot: $40,000; Truck: ($12,000); Net: $28,000. Ordinary: Machine, held 8 months: ($5,000). Capital: Investment land: $25,000.
+buckets
+- Section 1231
+  - Parking lot: $40,000
+  - Truck: ($12,000)
+  - Net: __$28,000__
+- Ordinary
+  - Machine, held // 8 months: ($5,000)
+- Capital
+  - Investment land: $25,000
+```
+
 </MultipleChoice>
 
 ### The §1231 Netting Process {/* #the-1231-netting-process */}
@@ -180,6 +206,17 @@ Dana had no Section 1231 losses in the prior five years. What is Dana's net Sect
   > This keeps the casualty gain in §1231 and drops the casualty loss. The two are netted together first, and their net loss is ordinary.
 
 Casualty and theft gains and losses on business property held more than one year are netted first. Here the \$25,000 loss exceeds the \$10,000 gain, so both are ordinary, a \$15,000 net ordinary loss. The rest of the netting is the land's \$60,000 gain less the equipment's \$8,000 loss, a \$52,000 net §1231 gain, all long-term capital gain because Dana has no §1231 losses in the lookback period. Had the casualty gain exceeded the casualty loss, the net casualty gain would have joined the main netting.
+
+```drawing
+id: FIG-TCP-01016
+# The casualties net to a loss, so they stay out
+text: A table. Gain, Fire and flood: $10,000; Sales: $60,000. Loss, Fire and flood: (25,000); Sales: (8,000). Net, Fire and flood: ($15,000); Sales: $52,000. Kind, Fire and flood: Ordinary; Sales: Section 1231.
+table | Fire and flood | Sales
+- Gain | $10,000 | $60,000
+- Loss | (25,000) | (8,000)
+- (total) Net | ($15,000) | $52,000
+- Kind | Ordinary | __Section 1231__
+```
 
 </MultipleChoice>
 
@@ -267,6 +304,25 @@ In 2027, Polar has a net Section 1231 gain of \$45,000. What amount of the 2027 
   > This counts both losses but forgets that the 2024 gain already recaptured \$12,000 of the 2022 loss.
 
 The lookback period for 2027 is 2022 through 2026. Polar deducted \$37,000 of net §1231 losses as ordinary in those years, and \$12,000 of them was recaptured when the 2024 gain was treated as ordinary income. The remaining \$25,000 makes \$25,000 of the 2027 gain ordinary income, and the other \$20,000 is long-term capital gain. After 2027, no nonrecaptured losses remain.
+
+```drawing
+id: FIG-TCP-01017
+# What is left of the old losses to recapture in 2027
+text: A running total: Loss of 2022, $30,000; recaptured in 2024, minus $12,000; loss of 2025, plus $7,000; ordinary in 2027, $25,000. The other $20,000 of the 2027 gain is long-term capital gain.
+bridge h=360 $
+- (start) Loss of 2022 | 30000
+- Recaptured // in 2024 | -12000
+- Loss of 2025 | +7000
+- (total) Ordinary // in 2027 | 25000
+small The other $20,000 of the 2027 gain is long-term capital gain.
+[phone]
+table | Amount
+- Loss of 2022 | $30,000
+- Recaptured in 2024 | (12,000)
+- Loss of 2025 | 7,000
+- (total) Ordinary in 2027 | $25,000
+small The other $20,000 of the 2027 gain is long-term capital gain.
+```
 
 </MultipleChoice>
 
@@ -373,6 +429,19 @@ In 2024, Panda Industries bought a machine for \$150,000 and placed it in servic
 
 The machine's adjusted basis is \$150,000 - \$125,000 = \$25,000, so the gain is \$165,000 - \$25,000 = \$140,000. Section 1245 makes the gain ordinary income up to the total depreciation, \$125,000, whatever the method. The remaining \$15,000, the excess of the sale price over original cost, is §1231 gain that joins the year's §1231 netting.
 
+```drawing
+id: FIG-TCP-01018
+# Only the price above cost is Section 1231 gain
+text: Bars to compare. The machine cost $150,000: $25,000 (basis left) and $125,000 (depreciation). Panda sells it for $165,000: $25,000 (basis), $125,000 (recapture) and $15,000 (Section 1231).
+stack max=165000 The machine cost $150,000
+- gray 25000 $25,000 ;; Basis left
+- dark 125000 $125,000 ;; Depreciation
+stack max=165000 Panda sells it for $165,000
+- gray 25000 $25,000 ;; Basis
+- dark 125000 $125,000 ;; Recapture
+- green 15000 $15,000 ;; Section // 1231
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00687">
@@ -421,6 +490,18 @@ Grizzly has no other Section 1231 transactions in 2027 and none in the prior fiv
 
 Machine A's adjusted basis is \$100,000 - \$70,000 = \$30,000, so its gain is \$20,000, all §1245 recapture because it is less than the depreciation taken. Machine B's adjusted basis is \$80,000 - \$30,000 = \$50,000, so its sale for \$35,000 produces a \$15,000 loss. Recapture can never create or increase a loss, so that loss is a §1231 loss, and with no other §1231 transactions it is a net §1231 loss, which is ordinary. Grizzly reports \$20,000 of ordinary income and a \$15,000 ordinary loss.
 
+```drawing
+id: FIG-TCP-01019
+# Machine B's loss does not shrink Machine A's recapture
+text: Bars to compare. Machine A, sold for $50,000: $30,000 (basis) and $20,000 (gain: all recapture). Machine B, sold for $35,000: $35,000 (basis that the price covers) and $15,000 (Section 1231 loss).
+stack max=50000 Machine A, sold for $50,000
+- gray 30000 $30,000 ;; Basis
+- green 20000 $20,000 ;; Gain: all recapture
+stack max=50000 Machine B, sold for $35,000
+- gray 35000 $35,000 ;; Basis that the price covers
+- (hatch) 15000 $15,000 ;; Section 1231 loss
+```
+
 </MultipleChoice>
 
 ### Gifts, Inheritances, and Recapture {/* #gifts-inheritances-and-recapture */}
@@ -450,6 +531,16 @@ Pat gives her son, Drew, a machine she has used in her business. It cost Pat \$5
 
 Pat's basis at the time of the gift was \$50,000 - \$30,000 = \$20,000, and because the machine was worth more than that, Drew takes it as his basis. After his \$5,000 of depreciation, his basis is \$15,000, and his gain is \$56,000 - \$15,000 = \$41,000. A gift does not trigger recapture, but the donor's depreciation carries over, so Drew's recapture is the lesser of the gain or the \$35,000 of total depreciation: \$35,000 of ordinary income. The remaining \$6,000 is §1231 gain, and Drew's holding period includes Pat's.
 
+```drawing
+id: FIG-TCP-01020
+# Pat's depreciation comes along with the gift
+text: A bar. Drew's gain: $41,000: $30,000 (ordinary: Pat's depreciation), $5,000 (ordinary: Drew's) and $6,000 (Section 1231).
+stack max=41000 Drew's gain: $41,000
+- dark 30000 $30,000 ;; Ordinary: Pat's depreciation
+- gray 5000 $5,000 ;; Ordinary: // Drew's
+- green 6000 $6,000 ;; Section // 1231
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00690">
@@ -466,6 +557,19 @@ Kai inherits a delivery truck from his father, who used it in his business. The 
   > This treats the inheritance as clearing all recapture. Depreciation Kai claims after inheriting the truck is recaptured like any other.
 
 Kai's basis is the truck's \$30,000 value at his father's death, less his own \$6,000 of depreciation, or \$24,000, so his gain is \$32,000 - \$24,000 = \$8,000. His father's \$45,000 of depreciation disappeared at death. Kai's own \$6,000 is recaptured as ordinary income, and the other \$2,000 is §1231 gain. Inherited property is treated as held more than one year, so the truck qualifies as §1231 property however soon Kai sells it.
+
+```drawing
+id: FIG-TCP-01021
+# Kai's recapture starts over at the father's death
+text: Bars to compare. Kai's basis at the death: what the truck was worth: $30,000. Kai sells it for $32,000: $24,000 (basis), $6,000 (recapture) and $2,000. The $2,000 above Kai's first basis is Section 1231 gain.
+stack max=32000 Kai's basis at the death: what the truck was worth
+- gray 30000 $30,000
+stack max=32000 Kai sells it for $32,000
+- gray 24000 $24,000 ;; Basis
+- dark 6000 $6,000 ;; Recapture
+- green 2000 $2,000
+small The $2,000 above Kai's first basis is Section 1231 gain.
+```
 
 </MultipleChoice>
 
@@ -534,6 +638,20 @@ In 2027, Riley, a sole proprietor, sells an office building to an unrelated buye
 
 The adjusted basis is \$600,000 - \$230,000 = \$370,000 for the building and \$0 for the improvements, so the gain is \$700,000 - \$370,000 = \$330,000. The building's straight-line depreciation produces no §1250 recapture. The improvements are §1250 property, and the regulations treat bonus depreciation as not straight-line, so the excess depreciation, \$90,000 - \$12,000 = \$78,000, is ordinary income. Of the remaining \$252,000 of §1231 gain, \$242,000 (the rest of the \$320,000 of depreciation) is unrecaptured §1250 gain, and \$10,000 is taxed at 0%, 15%, or 20%.
 
+```drawing
+id: FIG-TCP-01022
+# Only the bonus above straight-line is ordinary
+text: Bars to compare. Depreciation on the improvements: $90,000: $78,000 (above straight-line) and $12,000 (straight-line). The whole gain: $330,000: $78,000 (ordinary), $242,000 (other depreciation: up to 25%) and $10,000. The last $10,000 is taxed at 0%, 15%, or 20%.
+stack max=330000 Depreciation on the improvements: $90,000
+- green 78000 $78,000 ;; Above // straight-line
+- gray 12000 $12,000 ;; Straight-line
+stack max=330000 The whole gain: $330,000
+- green 78000 $78,000 ;; Ordinary
+- dark 242000 $242,000 ;; Other depreciation: up to 25%
+- gray 10000 $10,000
+small The last $10,000 is taxed at 0%, 15%, or 20%.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00693">
@@ -550,6 +668,17 @@ In 2027, Casey, a sole proprietor, sells a retail building to an unrelated buyer
   > This recaptures the building's straight-line depreciation too, as if the whole building were §1245 property. Only the roof's §179 deduction is recaptured in full.
 
 The building's adjusted basis is \$500,000 - \$140,000 = \$360,000, and the roof's is \$0, so the gain is \$620,000 - \$360,000 = \$260,000. A roof expensed under §179 is §1245 property to the extent of the deduction, so the \$120,000 of gain attributable to it is ordinary income. The rest of the gain, \$140,000, comes from the building, which was depreciated straight-line, so it has no §1250 recapture. That \$140,000 is §1231 gain, all of it unrecaptured §1250 gain because it does not exceed the building's depreciation.
+
+```drawing
+id: FIG-TCP-01023
+# The roof's write-off comes back as ordinary income
+text: A table. Written off, Building: Straight-line; Roof: Section 179. Gain, Building: $140,000; Roof: $120,000. Ordinary income, Building: 0; Roof: 120,000. Section 1231 gain, Building: $140,000; Roof: $0.
+table | Building | Roof
+- Written off | Straight-line | Section 179
+- Gain | $140,000 | $120,000
+- Ordinary income | 0 | __120,000__
+- (total) Section 1231 gain | $140,000 | $0
+```
 
 </MultipleChoice>
 
@@ -657,6 +786,18 @@ In 2027, Quinn, who is single, sells two business properties held more than one 
   > The building's unrecaptured §1250 gain is \$200,000, but the 25% portion cannot exceed the \$160,000 net §1231 gain.
 
 The building has no §1250 recapture, so its whole \$250,000 gain is §1231 gain, of which \$200,000, the lesser of the gain or the depreciation, is unrecaptured §1250 gain. Netting with the \$90,000 land loss leaves a \$160,000 net §1231 gain, all long-term capital gain because there is no lookback recapture. The 25% portion is limited to the net §1231 gain, so all \$160,000 is taxed at up to 25%, and nothing is left for the 0%, 15%, and 20% rates.
+
+```drawing
+id: FIG-TCP-01024
+# The land's loss uses up the low-rate gain first
+text: Bars to compare. The building's gain: $250,000: $200,000 (at up to 25%) and $50,000 (at 0%, 15%, or 20%). After the land's loss: $160,000: $160,000 (at up to 25%) and $90,000 (the loss).
+stack max=250000 The building's gain: $250,000
+- gray 200000 $200,000 ;; At up to 25%
+- dark 50000 $50,000 ;; At 0%, 15%, // or 20%
+stack max=250000 After the land's loss: $160,000
+- green 160000 $160,000 ;; At up to 25%
+- (hatch) 90000 $90,000 ;; The loss
+```
 
 </MultipleChoice>
 
@@ -767,6 +908,18 @@ Bear's 2024 return reported a net Section 1231 loss of \$15,000, and Bear had no
 
 Recapture comes first. The equipment's \$50,000 gain is less than its depreciation, so all of it is §1245 recapture. The warehouse has no §1250 recapture, but §291 makes 20% × \$150,000 = \$30,000 ordinary, leaving \$170,000 of §1231 gain. Netting with the \$40,000 land loss gives a \$130,000 net §1231 gain, and the lookback makes \$15,000 of it ordinary. Ordinary income is \$50,000 + \$30,000 + \$15,000 = \$95,000, and the other \$115,000 is long-term capital gain.
 
+```drawing
+id: FIG-TCP-01025
+# Three rules fill the ordinary column
+text: A table. Equipment, all recapture, Ordinary: $50,000; Long-term: $0. Warehouse, Section 291, Ordinary: 30,000; Long-term: 170,000. Land loss, Ordinary: 0; Long-term: (40,000). Lookback for 2024, Ordinary: 15,000; Long-term: (15,000). Total, Ordinary: $95,000; Long-term: $115,000.
+table | Ordinary | Long-term
+- Equipment, all recapture | $50,000 | $0
+- Warehouse, Section 291 | 30,000 | 170,000
+- Land loss | 0 | (40,000)
+- Lookback for 2024 | 15,000 | (15,000)
+- (total) Total | $95,000 | $115,000
+```
+
 </MultipleChoice>
 
 ---
@@ -836,6 +989,22 @@ In 2021, Cub Outfitters Inc., a domestic operating company that had received \$8
 
 Sam acquired his shares directly from Cub for money, and Cub's capitalization was within \$1,000,000, so his \$90,000 loss qualifies. Worthless stock is treated as sold on the last day of the year. The \$90,000 is within the \$100,000 annual limit for a joint return, so all of it is ordinary. Priya bought her Sloth shares from a founder, not from Sloth, so her \$35,000 loss is a long-term capital loss, deductible against capital gains and then up to \$3,000 of ordinary income.
 
+```drawing
+id: FIG-TCP-01026
+# Whom the shares were bought from decides the loss
+text: A table. Bought from, Sam's Cub stock: Cub itself; Priya's Sloth stock: A founder. Loss, Sam's Cub stock: $90,000; Priya's Sloth stock: $35,000. Kind of loss, Sam's Cub stock: Ordinary; Priya's Sloth stock: Long-term capital.
+table | Sam's Cub stock | Priya's Sloth stock
+- Bought from | __Cub itself__ | A founder
+- Loss | $90,000 | $35,000
+- (total) Kind of loss | Ordinary | Long-term capital
+[phone]
+table | Sam | Priya
+- Stock | Cub | Sloth
+- Bought from | __Cub itself__ | A founder
+- Loss | $90,000 | $35,000
+- (total) Kind | Ordinary | Capital
+```
+
 </MultipleChoice>
 
 ### Worthless Stock {/* #worthless-stock */}
@@ -863,6 +1032,17 @@ In September 2026, Morgan, who is single, paid \$30,000 for shares of Honey Supp
 
 A security that becomes completely worthless during the year is treated as sold for \$0 on the last day of that year. Morgan's holding period runs from September 2026 to December 31, 2027, more than one year, so her \$30,000 loss is a long-term capital loss for 2027. She bought the shares from another shareholder rather than from Honey, so §1244 cannot make the loss ordinary. With no capital gains, she deducts \$3,000 against ordinary income for 2027 and carries the rest forward.
 
+```drawing
+id: FIG-TCP-01027
+# The sale is dated December 31, not April
+text: A timeline. September 2026: Morgan buys. April 2027: Shares worthless. December 31, 2027: Treated as sold for $0. A period: Held more than one year: long-term.
+timeline 0..16
+- 0 w=420 September 2026 ;; Morgan buys
+- 7 w=420 April 2027 ;; Shares worthless
+- 16 w=420 __December 31, 2027__ ;; Treated as sold for $0
+- span green 0..16 Held more than one year: long-term
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00701">
@@ -879,6 +1059,16 @@ Bear Co. owns 85% of the voting stock and 85% of the value of Kodiak Corp., a ma
   > Bear owns at least 80% of Kodiak's vote and value, and Kodiak's receipts all come from active sources, so the whole loss is ordinary.
 
 A domestic corporation that owns at least 80% of the voting power and value of a subsidiary, more than 90% of whose gross receipts have come from active sources, treats the subsidiary's worthless stock as an ordinary loss. Bear meets both tests, so it deducts all \$400,000 against its ordinary income for 2027. Its \$50,000 of capital gains is unaffected and remains taxable.
+
+```drawing
+id: FIG-TCP-01028
+# Kodiak's stock passes both tests for an ordinary loss
+text: Questions in order. Does Bear own at least 80%? (85% of the votes and the value). If no: Capital loss. Are over 90% of receipts active? (All come from product sales). If no: Capital loss. At the end: A $400,000 ordinary loss.
+fork
+- Does Bear own at least 80%? ;; 85% of the votes and the value | No > Capital loss
+- Are over 90% of receipts active? ;; All come from product sales | No > Capital loss
+- (end) A $400,000 ordinary loss
+```
 
 </MultipleChoice>
 
@@ -944,6 +1134,17 @@ In August 2025, Avery paid \$3,000,000 for newly issued common stock of Polar In
 
 Avery's gain is \$38,000,000 - \$3,000,000 = \$35,000,000. Polar's \$60 million of gross assets is within the \$75,000,000 limit for stock issued after July 4, 2025, and Avery held the stock more than 5 years, so the exclusion is 100%, up to the per-issuer cap. The cap is the greater of the \$16,500,000 dollar cap or 10 × \$3,000,000 = \$30,000,000. Avery excludes \$30,000,000, and the other \$5,000,000 is long-term capital gain.
 
+```drawing
+id: FIG-TCP-01029
+# Ten times Avery's basis beats the dollar cap
+text: Columns. Dollar cap: $16,500,000. 10 times the basis: $30,000,000. Avery's gain: $35,000,000. The $5,000,000 of gain over the higher cap is taxed.
+columns h=360 $
+- gray Dollar cap | 16500000
+- green 10 times // the basis | 30000000
+- gray Avery's gain | 35000000
+small The $5,000,000 of gain over the higher cap is taxed.
+```
+
 </MultipleChoice>
 
 ### Rolling Over QSBS Gain (§1045) {/* #rolling-over-qsbs-gain-1045 */}
@@ -968,6 +1169,19 @@ In October 2025, Jordan paid \$400,000 for newly issued stock of Bear Co. that i
   > This recognizes the whole gain. The §1045 election defers gain to the extent Jordan reinvests in other QSBS within 60 days.
 
 Jordan's gain is \$1,000,000 - \$400,000 = \$600,000. He held the stock more than 6 months, so §1045 lets him recognize gain only to the extent the amount realized exceeds the cost of replacement QSBS bought within 60 days: \$1,000,000 - \$800,000 = \$200,000. The other \$400,000 of gain is deferred and reduces his basis in the Polar stock to \$800,000 - \$400,000 = \$400,000. Jordan held the Bear stock only about 14 months, so §1202 excludes nothing on this sale.
+
+```drawing
+id: FIG-TCP-01030
+# Only the money that Jordan kept is taxed
+text: Bars to compare. Jordan gets $1,000,000 for the Bear stock: $800,000 (put into Polar stock) and $200,000 (kept). The same $1,000,000: $400,000 (basis), $400,000 (gain that waits) and $200,000 (gain taxed).
+stack max=1000000 Jordan gets $1,000,000 for the Bear stock
+- gray 800000 $800,000 ;; Put into Polar stock
+- dark 200000 $200,000 ;; Kept
+stack max=1000000 The same $1,000,000
+- gray 400000 $400,000 ;; Basis
+- (hatch) 400000 $400,000 ;; Gain that waits
+- green 200000 $200,000 ;; Gain taxed
+```
 
 </MultipleChoice>
 
@@ -1024,6 +1238,27 @@ In 2027, Casey sells investment land with an adjusted basis of \$90,000 to an un
 
 Gross profit is the selling price less the adjusted basis and selling expenses: \$300,000 - \$90,000 - \$15,000 = \$195,000. With no mortgage, the contract price is the \$300,000 selling price, so the gross profit percentage is 65%. Casey recognizes 65% × \$60,000 = \$39,000 in 2027 and the same amount as each later installment arrives, \$195,000 in all. Interest on the note is ordinary income, reported separately.
 
+```drawing
+id: FIG-TCP-01031
+# Every payment is 65% gain
+text: Columns. 2027: $21,000 (Basis and selling costs), $39,000 (Gain). 2028: $21,000 (Basis and selling costs), $39,000 (Gain). 2029: $21,000 (Basis and selling costs), $39,000 (Gain). 2030: $21,000 (Basis and selling costs), $39,000 (Gain). 2031: $21,000 (Basis and selling costs), $39,000 (Gain).
+columns h=360 $ stacked
+- (legend) gray Basis and selling costs
+- (legend) green Gain
+- 2027 | 21000 | 39000
+- 2028 | 21000 | 39000
+- 2029 | 21000 | 39000
+- 2030 | 21000 | 39000
+- 2031 | 21000 | 39000
+[phone]
+stack max=300000 The $300,000 price
+- gray 105000 $105,000 ;; Basis and // selling costs
+- green 195000 $195,000 ;; Gain: 65%
+stack max=60000 Each of five $60,000 payments
+- gray 21000 $21,000 ;; Basis // and costs
+- green 39000 $39,000 ;; Gain: 65%
+```
+
 </MultipleChoice>
 
 ### Installment Sale with a Mortgage {/* #installment-sale-with-a-mortgage */}
@@ -1058,6 +1293,19 @@ In 2027, Kai sells investment land with an adjusted basis of \$200,000 to an unr
 
 Gross profit is \$500,000 - \$200,000 = \$300,000. The \$100,000 mortgage does not exceed Kai's \$200,000 basis, so it is not a payment, and the contract price is \$500,000 - \$100,000 = \$400,000. The gross profit percentage is \$300,000 ÷ \$400,000 = 75%. Kai recognizes 75% × \$80,000 = \$60,000 in 2027 and 75% of each \$80,000 installment later, \$300,000 in all.
 
+```drawing
+id: FIG-TCP-01032
+# The mortgage is part of the price but not a payment
+text: Bars to compare. The price: $500,000: $400,000 (contract price: cash and note) and $100,000 (mortgage). The contract price: $400,000: $300,000 (gain: 75%) and $100,000 (basis). So 75% of the $80,000 paid in 2027, or $60,000, is gain.
+stack max=500000 The price: $500,000
+- gray 400000 $400,000 ;; Contract price: cash and note
+- (hatch) 100000 $100,000 ;; Mortgage
+stack max=500000 The contract price: $400,000
+- green 300000 $300,000 ;; Gain: 75%
+- gray 100000 $100,000 ;; Basis
+small So 75% of the $80,000 paid in 2027, or $60,000, is gain.
+```
+
 </MultipleChoice>
 
 ### Mortgage Exceeding Basis {/* #mortgage-exceeding-basis */}
@@ -1085,6 +1333,18 @@ In 2027, Jordan sells investment land with an adjusted basis of \$150,000 to an 
   > The \$100,000 by which the mortgage exceeds basis is a deemed payment, and the gross profit percentage is 100%, so the \$50,000 of cash and the deemed payment are all gain.
 
 Gross profit is \$500,000 - \$150,000 = \$350,000. The buyer assumes a \$250,000 mortgage, which exceeds Jordan's basis by \$100,000, and that excess is treated as a payment in the year of sale. The contract price is \$500,000 - \$250,000 + \$100,000 = \$350,000, so the gross profit percentage is 100%. In 2027 Jordan recognizes the \$50,000 of cash plus the \$100,000 deemed payment, or \$150,000, and each later \$50,000 installment is all gain.
+
+```drawing
+id: FIG-TCP-01033
+# The mortgage above basis counts as a payment
+text: Bars to compare. The mortgage: $250,000: $150,000 (up to Jordan's basis) and $100,000 (above basis). Payments in 2027: $150,000, all of it gain: $100,000 (mortgage above basis) and $50,000 (cash).
+stack max=250000 The mortgage: $250,000
+- gray 150000 $150,000 ;; Up to Jordan's basis
+- green 100000 $100,000 ;; Above basis
+stack max=250000 Payments in 2027: $150,000, all of it gain
+- green 100000 $100,000 ;; Mortgage above basis
+- dark 50000 $50,000 ;; Cash
+```
 
 </MultipleChoice>
 
@@ -1162,6 +1422,17 @@ In 2027, Derek makes four sales, each for a note payable over five years with ad
 
 The installment method reports a gain as payments arrive when at least one payment is received after the year of sale. It is not available for publicly traded stock or securities, for losses, or, generally, for depreciable property sold to a controlled entity, where all payments are treated as received in the year of sale. A gain on land sold to a child qualifies, although the second disposition rule would accelerate Derek's remaining gain if his daughter resold the land within 2 years.
 
+```drawing
+id: FIG-TCP-01034
+# Three of Derek's sales drop out along the way
+text: Questions in order. Is there a gain? If no: Out: land sold at a loss. Is it publicly traded stock? If yes: Out: the investment shares. Is it depreciable, sold to his own company? If yes: Out: the equipment. At the end: In: land sold to the daughter.
+fork
+- Is there a gain? | No > Out: land sold at a loss
+- Is it publicly traded stock? | Yes > Out: the investment shares
+- Is it depreciable, sold to his own company? | Yes > Out: the equipment
+- (end) In: land sold to the daughter
+```
+
 </MultipleChoice>
 
 ### Related Party Installment Sales {/* #related-party-installment-sales */}
@@ -1197,6 +1468,17 @@ On March 1, 2026, Riley sells investment land with an adjusted basis of \$60,000
   > This applies the gross profit percentage to the whole resale price. The \$50,000 Riley received and reported in 2026 is subtracted first.
 
 Riley's gross profit percentage is (\$200,000 - \$60,000) ÷ \$200,000 = 70%, so she recognized 70% × \$50,000 = \$35,000 in 2026. Her son resold the land within 2 years, so by the end of 2027 she is treated as having received the lesser of the \$180,000 resale price or the \$200,000 contract price, less the \$50,000 received in 2026. That \$130,000, which includes the \$37,500 installment, brings 70% × \$130,000 = \$91,000 of gain in 2027. Later installments are not taxed until Blake's total payments exceed \$180,000.
+
+```drawing
+id: FIG-TCP-01035
+# The son's resale counts as money paid to Riley
+text: A bar. The $200,000 price, as Riley is treated as receiving it: $50,000 (2026), $130,000 (2027: up to the $180,000 resale price) and $20,000 (later). Of each amount, 70% is gain: $91,000 in 2027.
+stack max=200000 The $200,000 price, as Riley is treated as receiving it
+- gray 50000 $50,000 ;; 2026
+- green 130000 $130,000 ;; 2027: up to the $180,000 resale price
+- (hatch) 20000 $20,000 ;; Later
+small Of each amount, 70% is gain: $91,000 in 2027.
+```
 
 </MultipleChoice>
 
@@ -1246,6 +1528,18 @@ In 2027, Polar Inc., a C corporation, sells investment land with a basis of \$15
 
 Polar's gain is \$500,000 - \$150,000 = \$350,000. Under the installment method, its gross profit percentage would be \$350,000 ÷ \$500,000 = 70%, so it would recognize only \$70,000 in 2027, and \$50,000 of its expiring carryover would go unused. By electing out on its timely filed return, Polar recognizes all \$350,000 in 2027. The carryover offsets \$120,000 of it, the principal Polar collects from 2028 on is a recovery of the note's basis, and the interest is taxable as it accrues.
 
+```drawing
+id: FIG-TCP-01036
+# Electing out uses the carryover before it expires
+text: Bars to compare. Electing out: $350,000 of gain in 2027: $120,000 (offset by the carryover) and $230,000 (not offset). Installment method: $70,000 of gain in 2027: $70,000 (offset) and $50,000 (carryover that expires unused).
+stack max=350000 Electing out: $350,000 of gain in 2027
+- green 120000 $120,000 ;; Offset by the carryover
+- gray 230000 $230,000 ;; Not offset
+stack max=350000 Installment method: $70,000 of gain in 2027
+- green 70000 $70,000 ;; Offset
+- (hatch) 50000 $50,000 ;; Carryover that expires unused
+```
+
 </MultipleChoice>
 
 ### Selling or Giving Away an Installment Note {/* #selling-or-giving-away-an-installment-note */}
@@ -1278,6 +1572,18 @@ In 2025, Avery sold investment land held for 10 years, with a basis of \$240,000
   > This treats the note's whole value as gain. The note carries \$144,000 of Avery's basis in the land, which she recovers without tax.
 
 Avery's gross profit percentage is (\$600,000 - \$240,000) ÷ \$600,000 = 60%. After the 2026 installment, the unpaid balance is \$360,000, and the note's basis is that balance less the gain still deferred: \$360,000 - 60% × \$360,000 = \$144,000. Giving the note away is a disposition other than a sale, so Avery recognizes its \$340,000 fair market value less its basis, or \$196,000, a long-term capital gain like the gain on the land. Only a transfer at death, or to a spouse, would have carried the deferral over.
+
+```drawing
+id: FIG-TCP-01037
+# The gift brings in the gain that was waiting
+text: Bars to compare. Still owed on the note: $360,000: $144,000 (basis) and $216,000 (gain not yet taxed). The note is worth $340,000: $144,000 (basis) and $196,000 (taxed in 2027).
+stack max=360000 Still owed on the note: $360,000
+- gray 144000 $144,000 ;; Basis
+- (hatch) 216000 $216,000 ;; Gain not yet taxed
+stack max=360000 The note is worth $340,000
+- gray 144000 $144,000 ;; Basis
+- green 196000 $196,000 ;; Taxed in 2027
+```
 
 </MultipleChoice>
 
@@ -1329,6 +1635,17 @@ In 2023, Riley's father bought 1 bitcoin as an investment for \$30,000. In May 2
 
 Exchanging the bitcoin for ether is a sale of the bitcoin for the ether's \$100,000 value. Because the bitcoin was worth more than her father's basis when he gave it to her, Riley takes his \$30,000 basis, and her gain is \$100,000 - \$30,000 = \$70,000. A donee who takes the donor's basis adds the donor's holding period to her own, so Riley is treated as holding the bitcoin since 2023, and the gain is long-term capital gain. Her basis in the ether is \$100,000.
 
+```drawing
+id: FIG-TCP-01038
+# The father's basis and his years come with the gift
+text: A timeline. 2023: The father pays $30,000. May 2027: Gift to Riley. July 2027: Exchanged at $100,000. A period: Riley's holding period.
+timeline 0..4.2
+- 0 w=420 2023 ;; The father pays $30,000
+- 3.9 ^ w=420 May 2027 ;; Gift to Riley
+- 4.2 w=420 July 2027 ;; Exchanged at $100,000
+- span green 0..4.2 Riley's holding period
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00715">
@@ -1371,6 +1688,25 @@ In 2024, Jamie deducted a net Section 1231 loss of \$30,000 as an ordinary loss.
 
 Recapture comes first. The equipment's basis is \$50,000, so its gain is \$90,000, of which \$70,000 is §1245 ordinary income and \$20,000 is §1231 gain. The land produces a \$45,000 §1231 gain, and the truck, with a \$20,000 basis, a \$10,000 §1231 loss. The net §1231 gain is \$20,000 + \$45,000 - \$10,000 = \$55,000. Jamie's 2024 loss has not been recaptured, so \$30,000 of the net gain is ordinary income, and the other \$25,000 is long-term capital gain.
 
+```drawing
+id: FIG-TCP-01039
+# What is left after recapture, a loss, and the lookback
+text: A running total: Equipment, after recapture, $20,000; land, plus $45,000; truck loss, minus $10,000; lookback for 2024, minus $30,000; long-term capital gain, $25,000.
+bridge h=360 $
+- (start) Equipment, // after recapture | 20000
+- Land | +45000
+- Truck loss | -10000
+- Lookback // for 2024 | -30000
+- (total) Long-term // capital gain | 25000
+[phone]
+table | Amount
+- Equipment, after recapture | $20,000
+- Land | 45,000
+- Truck loss | (10,000)
+- Lookback for 2024 | (30,000)
+- (total) Long-term capital gain | $25,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00717">
@@ -1387,6 +1723,18 @@ In 2027, Grizzly Inc., a C corporation, sells an office building to an unrelated
   > This applies §291 to all \$275,000 of depreciation without first subtracting the \$65,000 of §1250 recapture, so that depreciation is counted twice.
 
 Grizzly's adjusted basis is \$780,000 - \$200,000 = \$580,000 for the building and \$0 for the improvements, so the gain is \$980,000 - \$580,000 = \$400,000. Bonus depreciation is not straight-line, so the excess on the improvements, \$75,000 - \$10,000 = \$65,000, is §1250 recapture. Section 291 then makes ordinary 20% of the excess of what §1245 would have recaptured (the lesser of the gain or the \$275,000 of total depreciation) over the §1250 recapture: 20% × (\$275,000 - \$65,000) = \$42,000. Ordinary income is \$65,000 + \$42,000 = \$107,000, and the other \$293,000 is §1231 gain.
+
+```drawing
+id: FIG-TCP-01040
+# Two rules make $107,000 of the gain ordinary
+text: Bars to compare. All the depreciation: $275,000: $65,000 (bonus above straight-line) and $210,000 (the rest). Ordinary income: $107,000: $65,000 (all of it) and $42,000 (20% of the rest).
+stack max=275000 All the depreciation: $275,000
+- green 65000 $65,000 ;; Bonus above // straight-line
+- gray 210000 $210,000 ;; The rest
+stack max=275000 Ordinary income: $107,000
+- green 65000 $65,000 ;; All of it
+- dark 42000 $42,000 ;; 20% of the rest
+```
 
 </MultipleChoice>
 
@@ -1422,6 +1770,17 @@ Ellis, a sole proprietor, owns 80% of the stock of Kodiak Inc. In 2027, he sells
 
 The equipment's basis is \$100,000 - \$60,000 = \$40,000, so its gain is \$70,000. The first \$60,000 is §1245 recapture, and because Ellis controls Kodiak and Kodiak can depreciate the equipment, §1239 makes the other \$10,000 ordinary as well. The land's gain is \$70,000 - \$50,000 = \$20,000. Land is not depreciable, so §1239 does not reach it, and its gain is §1231 gain.
 
+```drawing
+id: FIG-TCP-01041
+# Section 1239 takes the gain that recapture leaves
+text: Bars to compare. The equipment's gain: $70,000, all ordinary: $60,000 (recapture) and $10,000 (Section 1239). The land's gain: $20,000: $20,000 (Section 1231 gain).
+stack max=70000 The equipment's gain: $70,000, all ordinary
+- gray 60000 $60,000 ;; Recapture
+- dark 10000 $10,000 ;; Section // 1239
+stack max=70000 The land's gain: $20,000
+- green 20000 $20,000 ;; Section 1231 gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00720">
@@ -1438,6 +1797,25 @@ In 2023, Jesse paid \$140,000 for newly issued stock of Honey Security Inc., a d
   > This treats the whole loss as ordinary. Section 1244 limits the ordinary loss to \$100,000 a year on a joint return, and the excess is a capital loss.
 
 Jesse bought the shares directly from Honey Security for money, and its capitalization was within \$1,000,000, so the stock qualifies under §1244. Worthless stock is treated as sold on the last day of the year, so the \$140,000 loss is taken in 2027. The ordinary loss is limited to \$100,000 on a joint return, and the other \$40,000 is a long-term capital loss. It offsets Rowan's \$5,000 gain, leaving a \$35,000 net capital loss, of which \$3,000 is deducted against ordinary income and \$32,000 carries over to 2028.
+
+```drawing
+id: FIG-TCP-01042
+# Where Jesse's $140,000 loss goes
+text: A running total: The loss, $140,000; ordinary loss, minus $100,000; Rowan's gain, minus $5,000; against other income, minus $3,000; carried over to 2028, $32,000.
+bridge h=360 $
+- (start) The loss | 140000
+- Ordinary // loss | -100000
+- Rowan's // gain | -5000
+- Against other // income | -3000
+- (total) Carried over // to 2028 | 32000
+[phone]
+table | Amount
+- The loss | $140,000
+- Ordinary loss | (100,000)
+- Rowan's gain | (5,000)
+- Against other income | (3,000)
+- (total) Carried over to 2028 | $32,000
+```
 
 </MultipleChoice>
 
@@ -1456,6 +1834,22 @@ In March 2023, Dana paid \$200,000 for newly issued stock of Polar Inc., a domes
 
 Polar's stock is qualified small business stock, but for stock acquired before July 5, 2025, the §1202 exclusion requires a holding period of more than 5 years. Dana held hers from March 2023 to June 2027, about 4 years and 3 months, so nothing is excluded. The newer 50%, 75%, and 100% tiers apply only to stock acquired after July 4, 2025. Dana's \$800,000 gain is long-term capital gain taxed at 0%, 15%, or 20%. Had she wanted to defer it, she could have reinvested the proceeds in other qualified small business stock within 60 days under §1045.
 
+```drawing
+id: FIG-TCP-01043
+# Dana's stock is too old for the new tiers
+text: A table. After 3 years, Dana's 2023 stock: 0%; Bought after July 4, 2025: 50%. After 4 years, Dana's 2023 stock: 0%; Bought after July 4, 2025: 75%. After more than 5 years, Dana's 2023 stock: 100%; Bought after July 4, 2025: 100%.
+table Share excluded | Dana's 2023 stock | Bought after July 4, 2025
+- After 3 years | 0% | 50%
+- After 4 years | __0%__ | 75%
+- After more than 5 years | 100% | 100%
+[phone]
+table Excluded after | Dana's stock | Newer stock
+- 3 years | 0% | 50%
+- 4 years | __0%__ | 75%
+- Over 5 years | 100% | 100%
+small Newer stock is stock bought after July 4, 2025.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00722">
@@ -1472,6 +1866,17 @@ In March 2026, Pat, a sole proprietor, sold land used in her business since 2012
   > This skips the lookback rule for gain reported under the installment method. Installment gain on §1231 property joins the netting for the year it is recognized, and the lookback applies to it.
 
 Pat's gross profit percentage is (\$400,000 - \$100,000) ÷ \$400,000 = 75%, so each \$40,000 payment brings \$30,000 of §1231 gain. In 2026, that \$30,000 was her net §1231 gain, and the lookback made all of it ordinary income, recapturing \$30,000 of the 2025 loss. In 2027, another \$30,000 is recognized, and the remaining \$20,000 of the loss makes \$20,000 of it ordinary. The other \$10,000 is long-term capital gain, and no unrecaptured losses remain.
+
+```drawing
+id: FIG-TCP-01044
+# It takes two years of gain to recapture the old loss
+text: Columns. Gain of 2026: $30,000 (Ordinary income). Gain of 2027: $20,000 (Ordinary income), $10,000 (Long-term capital gain).
+columns h=360 $ stacked
+- (legend) dark Ordinary income
+- (legend) green Long-term capital gain
+- Gain of 2026 | 30000
+- Gain of 2027 | 20000 | 10000
+```
 
 </MultipleChoice>
 
@@ -1490,6 +1895,23 @@ In 2027, Sasha, a sole proprietor, sells a warehouse that cost \$500,000 in 2011
 
 The warehouse's adjusted basis is \$500,000 - \$200,000 = \$300,000, so the gain is \$500,000, with no §1250 recapture because the depreciation was straight-line. The gross profit percentage is \$500,000 ÷ \$800,000 = 62.5%, so Sasha recognizes 62.5% × \$160,000 = \$100,000 in 2027. Of the total gain, \$200,000 is unrecaptured §1250 gain, which the regulations treat as received first, so all \$100,000 recognized in 2027 is taxed at up to 25%, as is the \$100,000 recognized in 2028. The gain recognized after that is taxed at 0%, 15%, or 20%.
 
+```drawing
+id: FIG-TCP-01045
+# The 25% layer fills the first two years
+text: Columns. 2027 Up to 25%: $100,000. 2028 Up to 25%: $100,000. 2029 0%, 15%, or 20%: $100,000. 2030 0%, 15%, or 20%: $100,000. 2031 0%, 15%, or 20%: $100,000.
+columns h=360 $
+- green 2027 // Up to 25% | 100000
+- green 2028 // Up to 25% | 100000
+- gray 2029 // 0%, 15%, or 20% | 100000
+- gray 2030 // 0%, 15%, or 20% | 100000
+- gray 2031 // 0%, 15%, or 20% | 100000
+[phone]
+table Year | Gain | Taxed at
+- 2027 | $100,000 | __Up to 25%__
+- 2028 | 100,000 | Up to 25%
+- 2029 to 2031 | 300,000 | 0%, 15%, or 20%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00724">
@@ -1507,6 +1929,19 @@ On April 1, 2026, Dana sold investment land with an adjusted basis of \$80,000 t
 
 Dana's gross profit percentage is (\$200,000 - \$80,000) ÷ \$200,000 = 60%. Without the exception, the resale within 2 years would treat Dana as receiving the \$200,000 contract price, which is less than the \$220,000 resale price, minus the \$40,000 received in 2026, and would accelerate \$96,000 of gain into 2027. But a resale after the death of either party is not treated as a second disposition, so Dana reports only 60% × \$40,000 = \$24,000 in 2027 and the same amount as each later installment arrives.
 
+```drawing
+id: FIG-TCP-01046
+# The son's death turns the 2-year rule off
+text: A timeline. April 1, 2026: Sold to the son. January 2027: The son dies. June 2027: The estate resells. April 1, 2028: 2 years are up. A period: A resale counts. A period: A resale does not count.
+timeline 0..24
+- 0 w=420 April 1, 2026 ;; Sold to the son
+- 9.5 w=420 January 2027 ;; The son dies
+- 14.5 ^ w=420 __June 2027__ ;; The estate resells
+- 24 w=420 April 1, 2028 ;; 2 years are up
+- span gray 0..9.5 A resale counts
+- span green 9.5..24 A resale does not count
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00725">
@@ -1523,5 +1958,19 @@ In 2025, Kai's father sold investment land with a basis of \$100,000 to an unrel
   > This treats the whole payment as income. The note carries his father's basis, so 25% of each payment is a tax-free recovery of basis.
 
 The father's gross profit percentage was (\$400,000 - \$100,000) ÷ \$400,000 = 75%. A note that passes at death is not disposed of, so no gain was triggered on the father's final return, and the note gets no stepped-up basis, because the deferred gain is income in respect of a decedent. Kai reports the gain as his father would have: 75% × \$100,000 = \$75,000 in 2027, and the same when the last installment arrives. Depreciation recapture works the other way: a transfer at death wipes it out.
+
+```drawing
+id: FIG-TCP-01047
+# Kai reports the gain that the father had left
+text: A timeline. A period: The father: $75,000 a year. A period: Kai: $75,000 a year. January 2027: The father dies.
+timeline pad=0 0..4
+- year gray 0..1 2025
+- year gray 1..2 2026
+- year gray 2..3 2027
+- year gray 3..4 2028
+- span gray 0..2 The father: $75,000 a year
+- span green 2..4 Kai: $75,000 a year
+- 2 w=420 January 2027 ;; The father dies
+```
 
 </MultipleChoice>

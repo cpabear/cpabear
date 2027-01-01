@@ -148,6 +148,16 @@ In 2026, Riley sold an office building to an unrelated buyer for \$420,000, not 
 
 Basis is reduced by depreciation allowed or allowable, so the building's adjusted basis is \$390,000 - \$80,000 = \$310,000, not \$330,000, and the gain is \$110,000. With straight-line depreciation there is no §1250 recapture, so all of it is §1231 gain. Unrecaptured §1250 gain is the lesser of the gain or the depreciation, \$80,000, taxed at up to 25%; the other \$30,000 is taxed at 0%, 15%, or 20%. Because the depreciation was missed on two consecutive returns, Riley can deduct the missing \$20,000 by filing Form 3115, the application for a change in accounting method, with the 2026 return, so all \$80,000 has been deducted by the time the gain is taxed.
 
+```drawing
+id: FIG-TCP-01078
+# Depreciation that Riley never claimed still cuts the basis
+text: A bar. The price: $420,000: $310,000 (basis, after all $80,000 allowable), $80,000 (at up to 25%) and $30,000 (above the cost).
+stack max=420000 The price: $420,000
+- gray 310000 $310,000 ;; Basis, after all $80,000 allowable
+- green 80000 $80,000 ;; At up to 25%
+- dark 30000 $30,000 ;; Above // the cost
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00769">
@@ -164,6 +174,21 @@ In 2026, Quinn, a sole proprietor, traded in a heavy pickup (gross vehicle weigh
   > This records the gain but keeps the draft's \$44,000 basis for the new truck. Once the trade-in is a sale, the new truck is a purchase at its full \$70,000 cost.
 
 Since 2018, a trade-in of a vehicle is a sale. Quinn sells the old truck for the \$30,000 allowance against a \$4,000 basis, a \$26,000 gain, all §1245 recapture because it is less than the \$51,000 of depreciation taken; it goes on Form 4797 and on to Schedule 1 as ordinary gain. The new truck is a purchase at \$70,000, and because Quinn acquired it after January 19, 2025, all of it qualifies for 100% bonus depreciation, so Schedule C net profit falls by \$26,000. The two changes offset in adjusted gross income before the deduction for self-employment tax, but \$26,000 moves out of self-employment income, because gain reported on Form 4797 is not self-employment income.
+
+```drawing
+id: FIG-TCP-01079
+# The $26,000 moves out of self-employment income
+text: A table. Bonus depreciation, Draft: ($44,000); Corrected: ($70,000); Change: ($26,000). Gain on the old truck, Draft: 0; Corrected: 26,000; Change: 26,000. Income, Draft: ($44,000); Corrected: ($44,000); Change: $0.
+table | Draft | Corrected | Change
+- Bonus depreciation | ($44,000) | ($70,000) | __($26,000)__
+- Gain on the old truck | 0 | 26,000 | __26,000__
+- (total) Income | ($44,000) | ($44,000) | $0
+[phone]
+table | Draft | Corrected
+- Bonus depreciation | ($44,000) | ($70,000)
+- Gain on the old truck | 0 | 26,000
+- (total) Income | ($44,000) | ($44,000)
+```
 
 </MultipleChoice>
 
@@ -293,6 +318,18 @@ Jordan owns 30% of the stock of Grizzly Inc., a C corporation, and Jordan's daug
 
 Jordan owns 30% directly and 40% through family attribution from his daughter, 70% in all, so he and Grizzly are related under §267, and Grizzly is his controlled entity under §1239. Computed asset by asset, the building's \$80,000 gain is all ordinary income under §1239, which makes the §291 computation unnecessary, and the land's \$40,000 loss is disallowed. Jordan's basis in the land is his \$120,000 cost; if he later sells it at a gain, the \$40,000 disallowed loss reduces that gain.
 
+```drawing
+id: FIG-TCP-01080
+# One price, two assets, and two rules against Grizzly
+text: Bars to compare. The building, sold for $380,000: $300,000 (basis) and $80,000 (ordinary). The land, with a basis of $160,000: $120,000 (price) and $40,000 (disallowed loss).
+stack max=380000 The building, sold for $380,000
+- gray 300000 $300,000 ;; Basis
+- green 80000 $80,000 ;; Ordinary
+stack max=380000 The land, with a basis of $160,000
+- gray 120000 $120,000 ;; Price
+- (hatch) 40000 $40,000 ;; Disallowed loss
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00771">
@@ -309,6 +346,18 @@ Cub Outfitters Inc., a C corporation, has a \$300,000 capital loss carryover fro
   > This treats the whole warehouse gain as ordinary. Section 291 makes only 20% of the lesser of the gain or the depreciation ordinary.
 
 The machine's \$100,000 gain is less than its depreciation, so all of it is §1245 recapture. The warehouse has no §1250 recapture, because it was depreciated straight-line, but §291 makes 20% of the lesser of the gain or the depreciation, 20% × \$80,000 = \$16,000, ordinary income. The net §1231 gain is \$150,000 + \$64,000 = \$214,000, and only a capital gain, including a net §1231 gain, can absorb a corporation's capital loss carryover. The carryover used falls to \$214,000, leaving \$300,000 - \$214,000 = \$86,000 to carry to 2027.
+
+```drawing
+id: FIG-TCP-01081
+# Ordinary income cannot use up the old capital loss
+text: Bars to compare. The gains: $330,000: $214,000 (net Section 1231 gain) and $116,000 (recapture: ordinary). The $300,000 carryover: $214,000 (used in 2026) and $86,000 (left for 2027).
+stack max=330000 The gains: $330,000
+- green 214000 $214,000 ;; Net Section 1231 gain
+- dark 116000 $116,000 ;; Recapture: ordinary
+stack max=330000 The $300,000 carryover
+- green 214000 $214,000 ;; Used in 2026
+- gray 86000 $86,000 ;; Left for 2027
+```
 
 </MultipleChoice>
 
@@ -372,6 +421,18 @@ In 2026, Morgan, who is single, sold a rental property held for 12 years to an u
 
 The sale must be split between land and building, using the contract allocation. The land's gain is \$250,000 - \$150,000 = \$100,000. The building's adjusted basis is \$600,000 - \$180,000 = \$420,000, so its gain is \$650,000 - \$420,000 = \$230,000. The building was depreciated straight-line, so it has no §1250 recapture, and the lesser of its gain or its depreciation, \$180,000, is unrecaptured §1250 gain. The total \$330,000 is a net §1231 gain, so all of it is long-term capital gain: \$180,000 taxed at up to 25%, entered on Schedule D, line 19, and \$150,000 taxed at 0%, 15%, or 20%.
 
+```drawing
+id: FIG-TCP-01082
+# One line on the draft hid the 25% layer
+text: Bars to compare. The draft: all land: $330,000 (at 0%, 15%, or 20%). Split by asset: $180,000 (building: at up to 25%), $50,000 (building) and $100,000 (land).
+stack max=330000 The draft: all land
+- gray 330000 $330,000 ;; At 0%, 15%, or 20%
+stack max=330000 Split by asset
+- green 180000 $180,000 ;; Building: at up to 25%
+- gray 50000 $50,000 ;; Building
+- dark 100000 $100,000 ;; Land
+```
+
 </MultipleChoice>
 
 ---
@@ -426,6 +487,19 @@ In 2026, Kodiak Corp. sold equipment to an unrelated buyer for \$200,000: \$40,0
 
 The gain is \$200,000 - (\$50,000 adjusted basis + \$10,000 of selling expenses) = \$140,000. It exceeds the \$100,000 of depreciation, so \$100,000 is §1245 recapture, recognized in full in 2026 in Form 4797, Part III, and on Form 6252, line 12. The other \$40,000 is installment gain: the gross profit percentage is \$40,000 ÷ \$200,000 = 20%, so the \$40,000 down payment brings \$8,000. Kodiak reports \$108,000 for 2026 and \$8,000 with each of the four later payments.
 
+```drawing
+id: FIG-TCP-01083
+# Recapture does not wait for the payments
+text: Columns. 2026: $108,000. 2027: $8,000. 2028: $8,000. 2029: $8,000. 2030: $8,000. In 2026, $100,000 is recapture, and $8,000 is 20% of the cash at closing.
+columns h=360 $
+- green 2026 | 108000
+- gray 2027 | 8000
+- gray 2028 | 8000
+- gray 2029 | 8000
+- gray 2030 | 8000
+small In 2026, $100,000 is recapture, and $8,000 is 20% of the cash at closing.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00776">
@@ -443,6 +517,24 @@ Jesse, who is single, paid \$80,000 in 2019 for stock issued to him directly by 
 
 The stock qualifies under §1244: Jesse is the original holder, the stock was issued for cash, and the corporation raised \$1,000,000 or less. Worthless stock is treated as sold on the last day of 2026, so \$50,000 of the \$80,000 loss is an ordinary loss in Form 4797, Part II, and \$30,000 is a long-term capital loss. The land's \$12,000 gain is a net §1231 gain, which becomes long-term capital gain on Schedule D. The capital items net to an \$18,000 loss; Jesse deducts \$3,000 of it against ordinary income, and \$15,000 carries to 2027.
 
+```drawing
+id: FIG-TCP-01084
+# Where Jesse's $80,000 loss ends up
+text: Columns. Ordinary loss: $50,000. Against the land's gain: $12,000. Against other income: $3,000. Carried to 2027: $15,000.
+columns h=360 $
+- gray Ordinary // loss | 50000
+- gray Against the // land's gain | 12000
+- gray Against // other income | 3000
+- green Carried // to 2027 | 15000
+[phone]
+table Where the loss goes | Amount
+- Ordinary loss | $50,000
+- Against the land's gain | 12,000
+- Against other income | 3,000
+- Carried to 2027 | __15,000__
+- (total) Total | $80,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00777">
@@ -459,6 +551,19 @@ In 2026, Pat, who is single, sold an office building on leased land, held for ni
   > The building's gain reflects \$100,000 of depreciation, and the current year's long-term capital loss reduces the gain taxed at the lower rates, not this layer.
 
 The building's \$150,000 gain is a net §1231 gain, so it is long-term capital gain, and the part that reflects depreciation, the lesser of the gain or the \$100,000 of depreciation, is unrecaptured §1250 gain. Pat's \$30,000 long-term capital loss reduces the net capital gain to \$120,000. A long-term capital loss from the current year is netted against the gain taxed at 0%, 15%, or 20%, so \$100,000 remains taxed at up to 25% and \$20,000 at the lower rates.
+
+```drawing
+id: FIG-TCP-01085
+# Pat's stock loss comes off the lower-taxed layer
+text: Bars to compare. The building's gain: $150,000: $100,000 (at up to 25%) and $50,000 (at 0%, 15%, or 20%). After the $30,000 loss on the stock: $100,000 (at up to 25%), $20,000 (lower rates) and $30,000 (the loss).
+stack max=150000 The building's gain: $150,000
+- gray 100000 $100,000 ;; At up to 25%
+- dark 50000 $50,000 ;; At 0%, 15%, or 20%
+stack max=150000 After the $30,000 loss on the stock
+- green 100000 $100,000 ;; At up to 25%
+- dark 20000 $20,000 ;; Lower // rates
+- (hatch) 30000 $30,000 ;; The loss
+```
 
 </MultipleChoice>
 

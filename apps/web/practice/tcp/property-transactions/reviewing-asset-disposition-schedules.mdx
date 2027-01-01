@@ -27,6 +27,25 @@ In 2026, Emery sold a small office building leased to tenants, and its land, to 
 
 The draft used cash to seller, the price after the selling costs and after the mortgage payoff. Paying off Emery's own mortgage from the proceeds does not reduce what he realized, so the gross sales price is the \$1,200,000 on Form 1099-S. The building and land must be split, because the building goes in Part III and the land in Part I. The appraisal puts 25% of the price, \$300,000, on the land, and the \$72,000 of selling costs is split the same way: \$18,000 to the land and \$54,000 to the building. The land's gain is \$300,000 - \$18,000 - \$210,000 = \$72,000, a §1231 gain in Form 4797, Part I.
 
+```drawing
+id: FIG-TCP-01136
+# Paying off Emery's own loan does not cut the price
+text: A running total: Price, $1,200,000; selling costs, minus $72,000; mortgage payoff, minus $400,000; cash to seller, $728,000. The land's $300,000, less $18,000 of the costs and its $210,000 basis, is a $72,000 gain.
+bridge h=360 $
+- (start) Price | 1200000
+- Selling costs | -72000
+- Mortgage // payoff | -400000
+- (total) Cash to // seller | 728000
+small The land's $300,000, less $18,000 of the costs and its $210,000 basis, is a $72,000 gain.
+[phone]
+table | Amount
+- Price | $1,200,000
+- Selling costs | (72,000)
+- Mortgage payoff | (400,000)
+- (total) Cash to seller | $728,000
+small The land's $300,000, less $18,000 of the costs and its $210,000 basis, is a $72,000 gain.
+```
+
 </MultipleChoice>
 
 ## Messages Raised by the Software {/* #messages-raised-by-the-software */}
@@ -48,6 +67,24 @@ In 2026, Polar Inc. sold a machine to an unrelated buyer for \$90,000: \$30,000 
 
 The machine's adjusted basis is \$100,000 - \$70,000 = \$30,000, so the gain is \$90,000 - \$30,000 = \$60,000. It is less than the \$70,000 of depreciation, so all of it is §1245 recapture, and recapture is recognized in the year of sale even on an installment sale. The reviewer computes the recapture in Form 4797, Part III, for 2026 and enters \$60,000 on Form 6252, line 12, which leaves a gross profit of zero for the installment method. The payments in 2027 and 2028 bring only interest income. The draft's percentage, figured from the gain before recapture, would have deferred \$40,000 of ordinary income to those years.
 
+```drawing
+id: FIG-TCP-01137
+# All of Polar's gain is taxed in the first year
+text: Columns. 2026: $20,000 (The draft), $60,000 (Correct). 2027: $20,000 (The draft), $0 (Correct). 2028: $20,000 (The draft), $0 (Correct).
+columns h=360 $
+- (legend) gray The draft
+- (legend) green Correct
+- 2026 | 20000 | 60000
+- 2027 | 20000 | 0
+- 2028 | 20000 | 0
+[phone]
+table Gain | The draft | Correct
+- 2026 | $20,000 | __$60,000__
+- 2027 | 20,000 | 0
+- 2028 | 20,000 | 0
+- (total) Total | $60,000 | $60,000
+```
+
 </MultipleChoice>
 
 ## Solution {/* #solution */}
@@ -68,6 +105,23 @@ In 2026, Sawyer, a sole proprietor, sold business land held since 2015 to an unr
   > This is the balance before 2026. The corrected 2026 return makes the whole \$30,000 gain ordinary income, which recaptures that much more of the 2022 loss.
 
 A net §1231 gain is ordinary income up to the nonrecaptured net §1231 losses of the prior five years. Before 2026, \$50,000 - \$12,000 = \$38,000 of the 2022 loss was nonrecaptured. Sawyer's 2026 net §1231 gain of \$30,000 is less than that, so all of it is ordinary income, not the long-term capital gain the draft reports, and the nonrecaptured loss falls to \$38,000 - \$30,000 = \$8,000. The lookback for 2027 covers 2022 through 2026, so the \$8,000 is still in it: up to \$8,000 of a 2027 net §1231 gain would be ordinary income.
+
+```drawing
+id: FIG-TCP-01138
+# Two years of gains use up most of the 2022 loss
+text: A running total: 2022 loss, $50,000; 2024 gain, minus $12,000; 2026 gain, minus $30,000; left for 2027, $8,000.
+bridge h=360 $
+- (start) 2022 loss | 50000
+- 2024 gain | -12000
+- 2026 gain | -30000
+- (total) Left for // 2027 | 8000
+[phone]
+table | Amount
+- 2022 loss | $50,000
+- 2024 gain | (12,000)
+- 2026 gain | (30,000)
+- (total) Left for 2027 | $8,000
+```
 
 </MultipleChoice>
 
@@ -110,6 +164,16 @@ Blake owns 75% of the stock of Grizzly Inc., a C corporation. In 2026, Grizzly s
   > This applies §1239 because Blake controls Grizzly. Section 1239 reaches only property that is depreciable in the buyer's hands, and a personal residence is not.
 
 The building's adjusted basis is \$275,000 - \$95,000 = \$180,000, so its gain is \$310,000 - \$180,000 = \$130,000. Blake owns more than 50% of Grizzly, so the two are related, but §1239 makes a gain ordinary only when the property is depreciable in the buyer's hands. Blake lives in the house, so §1239 does not apply, and the building is characterized as it would be on a sale to an unrelated buyer. Straight-line depreciation leaves no §1250 recapture, but §291 makes a corporation treat 20% of the lesser of the gain or the depreciation as ordinary income: 20% × \$95,000 = \$19,000. The other \$111,000 is §1231 gain. The land is a separate asset, and its \$20,000 gain is §1231 gain; had it been sold at a loss, §267 would have disallowed the loss.
+
+```drawing
+id: FIG-TCP-01139
+# How Blake uses the house decides the tax
+text: Questions in order. Does Blake control Grizzly? (75% of the stock). If no: As if to a stranger. Will Blake depreciate the house? (It is a home). If yes: All $130,000 is ordinary. At the end: As if to a stranger: $19,000 is ordinary.
+fork
+- Does Blake control Grizzly? ;; 75% of the stock | No > As if to a stranger
+- Will Blake depreciate the house? ;; It is a home | Yes > All $130,000 is ordinary
+- (end) As if to a stranger: $19,000 is ordinary
+```
 
 </MultipleChoice>
 
