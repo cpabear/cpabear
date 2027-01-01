@@ -12,6 +12,7 @@ export const DASHBOARD_API = {
   adminUsers: "/api/admin/users",
   adminHistory: "/api/admin/history",
   adminUsage: "/api/admin/usage",
+  adminTraffic: "/api/admin/traffic",
 } as const;
 
 /** How much history the book keeps for each reader. */

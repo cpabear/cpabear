@@ -1,6 +1,5 @@
-import React, { useState, type KeyboardEvent, type PointerEvent } from "react";
-import type { AdminUsage, AskedCounts } from "@cpabear/core/account/protocol";
-import { plural, styles, Tabs } from "./shared";
+import React, { useState, type KeyboardEvent, type PointerEvent, type ReactNode } from "react";
+import { styles } from "./shared";
 import { Bone, rowsOf, TabBones } from "./Skeletons";
 
 /** "Dec 24", for a UTC date such as 2026-12-24. */
@@ -11,9 +10,6 @@ export const formatDay = (day: string): string =>
     timeZone: "UTC",
   });
 
-const split = (day: AskedCounts): string =>
-  `${pickedOf(day).toLocaleString()} suggested, ${day.typed.toLocaleString()} custom`;
-
 /** A round number at or a little over the largest count, for the top of the
  *  axis: 4, 5, 8, 10, 20, 40, 50, ... */
 function niceMax(max: number): number {
@@ -22,41 +18,52 @@ function niceMax(max: number): number {
   return [1, 2, 4, 5, 8, 10].map((n) => n * unit).find((n) => n >= max)!;
 }
 
-/** The questions a reader picked rather than typed: the suggested ones, and the
- *  follow-ups offered under an answer. */
-export const pickedOf = ({ suggested, saved, followups }: AskedCounts): number =>
-  suggested + saved + followups;
-
-const SHOWN = [
-  { value: "all", label: "All" },
-  { value: "picked", label: "Suggested" },
-  { value: "typed", label: "Custom" },
-] as const;
-type Shown = (typeof SHOWN)[number]["value"];
+export type DayBar = {
+  /** A UTC date, such as 2026-12-24. */
+  day: string;
+  count: number;
+  /** The count in words, such as "12 questions". */
+  label: string;
+  /** What else to say about the day, such as "9 suggested, 3 custom". */
+  note?: string;
+  /** The day's row of the table, after its date. */
+  cells: number[];
+};
 
 /**
- * The questions asked each day, as bars: all of them, or only the suggested
- * ones or the readers' own. Pointing at a day, or moving to it with the arrow
- * keys, shows its numbers over the chart, and the same numbers are in a table
- * under it.
+ * A count for each day, as bars, oldest first. Pointing at a day, or moving to
+ * it with the arrow keys, shows its numbers over the chart, and the same
+ * numbers are in a table under it.
  */
-export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): React.JSX.Element {
+export default function DayBars({
+  title,
+  tabs,
+  days,
+  most,
+  columns,
+}: {
+  title: string;
+  /** What to count, when there is a choice. */
+  tabs: ReactNode;
+  days: DayBar[];
+  /** The largest count that the scale has to hold, when it is not one of
+   *  `days`. */
+  most?: number;
+  /** The table's columns, after the day. */
+  columns: string[];
+}): React.JSX.Element {
   const [picked, setPicked] = useState<number | null>(null);
-  const [shown, setShown] = useState<Shown>("all");
-  const countOf = (day: AskedCounts): number =>
-    shown === "all" ? day.questions : shown === "typed" ? day.typed : pickedOf(day);
-  // One scale for all three, so that they can be compared.
-  const top = niceMax(Math.max(...daily.map((day) => day.questions)));
-  const at = picked === null ? null : Math.min(picked, daily.length - 1);
-  const day = at === null ? null : daily[at];
+  const top = niceMax(most ?? Math.max(...days.map((day) => day.count)));
+  const at = picked === null ? null : Math.min(picked, days.length - 1);
+  const day = at === null ? null : days[at];
 
   const point = (event: PointerEvent<HTMLDivElement>) => {
     const box = event.currentTarget.getBoundingClientRect();
     const share = (event.clientX - box.left) / box.width;
-    setPicked(Math.max(0, Math.min(daily.length - 1, Math.floor(share * daily.length))));
+    setPicked(Math.max(0, Math.min(days.length - 1, Math.floor(share * days.length))));
   };
   const move = (event: KeyboardEvent) => {
-    const last = daily.length - 1;
+    const last = days.length - 1;
     const from = at ?? last;
     const next = {
       ArrowLeft: Math.max(0, from - 1),
@@ -71,36 +78,36 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
 
   return (
     <figure className={styles.chart}>
-      <figcaption className={styles.sectionTitle}>Questions each day</figcaption>
-      <Tabs label="Which questions" options={SHOWN} value={shown} onChange={setShown} />
+      <figcaption className={styles.sectionTitle}>{title}</figcaption>
+      {tabs}
       <div className={styles.chartFrame}>
         <span className={styles.chartTop}>{top.toLocaleString()}</span>
         <div
           className={styles.chartBars}
           role="slider"
           tabIndex={0}
-          aria-label="Questions each day"
+          aria-label={title}
           aria-valuemin={0}
-          aria-valuemax={daily.length - 1}
-          aria-valuenow={at ?? daily.length - 1}
+          aria-valuemax={days.length - 1}
+          aria-valuenow={at ?? days.length - 1}
           aria-valuetext={
             day
-              ? `${formatDay(day.day)}: ${plural(countOf(day), "question")}, ${split(day)}`
+              ? `${formatDay(day.day)}: ${[day.label, day.note].filter(Boolean).join(", ")}`
               : undefined
           }
           onPointerMove={point}
           onPointerDown={point}
           onPointerLeave={() => setPicked(null)}
-          onFocus={() => setPicked((before) => before ?? daily.length - 1)}
+          onFocus={() => setPicked((before) => before ?? days.length - 1)}
           onBlur={() => setPicked(null)}
           onKeyDown={move}
         >
-          {daily.map((each, i) => (
+          {days.map((each, i) => (
             <span key={each.day} className={styles.chartDay} data-on={i === at ? "" : undefined}>
               <span
                 className={styles.chartBar}
-                style={{ height: `${(countOf(each) / top) * 100}%` }}
-                data-none={countOf(each) === 0 ? "" : undefined}
+                style={{ height: `${(each.count / top) * 100}%` }}
+                data-none={each.count === 0 ? "" : undefined}
               />
             </span>
           ))}
@@ -108,21 +115,21 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
             <span
               className={styles.chartTip}
               style={{
-                left: `clamp(6rem, ${((at! + 0.5) / daily.length) * 100}%, calc(100% - 6rem))`,
+                left: `clamp(6rem, ${((at! + 0.5) / days.length) * 100}%, calc(100% - 6rem))`,
               }}
               aria-hidden
             >
-              <strong>{plural(countOf(day), "question")}</strong>
+              <strong>{day.label}</strong>
               <span>
                 {formatDay(day.day)}
-                {shown === "all" && day.questions > 0 ? `: ${split(day)}` : null}
+                {day.note ? `: ${day.note}` : null}
               </span>
             </span>
           ) : null}
         </div>
         <span className={styles.chartEnds}>
-          <span>{formatDay(daily[0].day)}</span>
-          <span>{formatDay(daily.at(-1)!.day)}</span>
+          <span>{formatDay(days[0].day)}</span>
+          <span>{formatDay(days.at(-1)!.day)}</span>
         </span>
       </div>
       <details className={styles.chartTable}>
@@ -132,7 +139,7 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
             <thead>
               <tr>
                 <th scope="col">Day</th>
-                {["Suggested", "Custom", "All", "Readers"].map((label) => (
+                {columns.map((label) => (
                   <th key={label} scope="col" className={styles.alignRight}>
                     {label}
                   </th>
@@ -140,10 +147,10 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
               </tr>
             </thead>
             <tbody>
-              {[...daily].reverse().map((row) => (
+              {[...days].reverse().map((row) => (
                 <tr key={row.day}>
                   <td>{formatDay(row.day)}</td>
-                  {[pickedOf(row), row.typed, row.questions, row.readers].map((count, i) => (
+                  {row.cells.map((count, i) => (
                     <td key={i} className={styles.alignRight}>
                       {count.toLocaleString()}
                     </td>
@@ -159,11 +166,18 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
 }
 
 /** The chart while its numbers load: its frame, with gray bars. */
-export function ChartBones(): React.JSX.Element {
+export function ChartBones({
+  title,
+  tabs,
+}: {
+  title: string;
+  /** The widths of its tabs. */
+  tabs: string[];
+}): React.JSX.Element {
   return (
     <div className={styles.chart}>
-      <div className={styles.sectionTitle}>Questions each day</div>
-      <TabBones widths={["1.25rem", "4rem", "3.25rem"]} />
+      <div className={styles.sectionTitle}>{title}</div>
+      <TabBones widths={tabs} />
       <div className={styles.chartFrame}>
         <span className={styles.chartTop}>
           <Bone width="1.5rem" />

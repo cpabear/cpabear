@@ -3,13 +3,14 @@ import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import { Reader } from "./adminActions";
 import { request } from "./api";
-import DailyChart, { ChartBones, formatDay, pickedOf } from "./DailyChart";
+import DayBars, { ChartBones, formatDay } from "./DayBars";
 import Shell from "./Shell";
 import {
   DASHBOARD_API,
   USAGE_DAYS,
   type AdminReader,
   type AdminUsage,
+  type AskedCounts,
   type UsageDays,
 } from "@cpabear/core/account/protocol";
 import { Message, Pager, plural, styles, Tabs } from "./shared";
@@ -21,6 +22,11 @@ import css from "./study.module.css";
 // day, how often each suggested question is picked, and each reader's share. It
 // counts suggested questions, readers' own, and both together. What they asked
 // is on /admin/questions (QuestionsPage.tsx).
+
+/** The questions a reader picked rather than typed: the suggested ones, and the
+ *  follow-ups offered under an answer. */
+const pickedOf = ({ suggested, saved, followups }: AskedCounts): number =>
+  suggested + saved + followups;
 
 const PERIODS = USAGE_DAYS.map((days) => ({ value: days, label: `Last ${days} days` }));
 
@@ -123,7 +129,7 @@ function UsageBones(): React.JSX.Element {
             </div>
           ))}
         </dl>
-        <ChartBones />
+        <ChartBones title={CHART} tabs={["1.25rem", "4rem", "3.25rem"]} />
         <div className={css.block}>
           <h2 className={styles.sectionTitle}>By suggested question</h2>
           <div className={styles.tableWrap}>
@@ -275,6 +281,44 @@ function Totals({ totals }: { totals: AdminUsage["totals"] }): React.JSX.Element
         </div>
       ))}
     </dl>
+  );
+}
+
+const CHART = "Questions each day";
+
+const SHOWN = [
+  { value: "all", label: "All" },
+  { value: "picked", label: "Suggested" },
+  { value: "typed", label: "Custom" },
+] as const;
+type Shown = (typeof SHOWN)[number]["value"];
+
+/** The questions asked each day: all of them, or only the suggested ones or
+ *  the readers' own. */
+function DailyChart({ daily }: { daily: AdminUsage["daily"] }): React.JSX.Element {
+  const [shown, setShown] = useState<Shown>("all");
+  return (
+    <DayBars
+      title={CHART}
+      tabs={<Tabs label="Which questions" options={SHOWN} value={shown} onChange={setShown} />}
+      // One scale for all three, so that they can be compared.
+      most={Math.max(...daily.map((day) => day.questions))}
+      columns={["Suggested", "Custom", "All", "Readers"]}
+      days={daily.map((day) => {
+        const picked = pickedOf(day);
+        const count = { all: day.questions, picked, typed: day.typed }[shown];
+        return {
+          day: day.day,
+          count,
+          label: plural(count, "question"),
+          note:
+            shown === "all" && count > 0
+              ? `${picked.toLocaleString()} suggested, ${day.typed.toLocaleString()} custom`
+              : undefined,
+          cells: [picked, day.typed, day.questions, day.readers],
+        };
+      })}
+    />
   );
 }
 

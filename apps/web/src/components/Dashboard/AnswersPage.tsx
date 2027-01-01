@@ -81,11 +81,23 @@ function Answers(): React.JSX.Element {
   const question = params.get("question");
   const user = params.get("user");
   const visit = params.get("visit");
-  const [days, setDays] = useState<StudyDays>(30);
-  const period = <Tabs label="Period" options={PERIODS} value={days} onChange={setDays} />;
+  // One reader's answers show from the start, and the lists of everyone's for
+  // the last month.
+  const one = user || visit;
+  const [chosen, setDays] = useState<Record<"one" | "all", StudyDays>>({ one: 0, all: 30 });
+  const shown = one ? "one" : "all";
+  const days = chosen[shown];
+  const period = (
+    <Tabs
+      label="Period"
+      options={PERIODS}
+      value={days}
+      onChange={(next) => setDays({ ...chosen, [shown]: next })}
+    />
+  );
 
   if (question) return <OneQuestion key={question} id={question} days={days} period={period} />;
-  if (user || visit) {
+  if (one) {
     return (
       <>
         {period}

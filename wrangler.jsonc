@@ -57,7 +57,12 @@
     "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>",
     // Keeps data about how people use the site (apps/web/worker/siteData.ts). Previews
     // leave it out, so that they add nothing to the shared database.
-    "SITE_DATA": "on"
+    "SITE_DATA": "on",
+    // Where /admin/traffic finds the site in Cloudflare Web Analytics
+    // (apps/web/worker/traffic.ts): the account's ID and the site's tag. They
+    // open nothing without CLOUDFLARE_ANALYTICS_TOKEN, a secret.
+    "ANALYTICS_ACCOUNT": "1739340826a42e1131ca2f53210cbdd4",
+    "ANALYTICS_SITE": "67615d97f34445b4a373d9433dfdf680"
   },
   // Requests with that data from one address: at most 60 a minute. Workers in
   // the account that share a namespace ID share its counts.
@@ -74,7 +79,8 @@
   // GITHUB_CLIENT_SECRET, APPLE_CLIENT_ID, APPLE_TEAM_ID, APPLE_KEY_ID,
   // APPLE_PRIVATE_KEY, ADMIN_EMAILS, the comma-separated emails of the
   // book's admins, who have no daily limit (see "Ask AI" in AGENTS.md), and
-  // OAUTH_PROXY_SECRET, which lets previews sign in through production. They
+  // OAUTH_PROXY_SECRET, which lets previews sign in through production, and
+  // CLOUDFLARE_ANALYTICS_TOKEN, which reads the site's traffic. They
   // are not listed as required, so the book still deploys without them; Ask
   // AI then says it is not available.
   // Pull request previews get their own workers.dev URLs, which Cloudflare
@@ -102,7 +108,9 @@
       // matches one label, so the pattern needs two.
       "AUTH_HOSTS": "*.*.workers.dev",
       "OAUTH_PROXY_URL": "https://cpabear.com",
-      "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>"
+      "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>",
+      "ANALYTICS_ACCOUNT": "1739340826a42e1131ca2f53210cbdd4",
+      "ANALYTICS_SITE": "67615d97f34445b4a373d9433dfdf680"
     }
   }
 }

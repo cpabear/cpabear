@@ -22,6 +22,7 @@ import {
   MessagesSquare,
   PawPrint,
   Shapes,
+  TrendingUp,
   UserRound,
   Users,
   VenetianMask,
@@ -43,6 +44,7 @@ export type DashboardPage =
   | "history"
   | "users"
   | "all-history"
+  | "traffic"
   | "usage"
   | "questions"
   | "answers"
@@ -56,6 +58,7 @@ const PAGES: { key: DashboardPage; label: string; to: string; icon: typeof UserR
   { key: "history", label: "History", to: "/account/history", icon: History },
   { key: "users", label: "Users", to: "/admin", icon: Users, admin: true },
   { key: "all-history", label: "Readers' history", to: "/admin/history", icon: History, admin: true },
+  { key: "traffic", label: "Site traffic", to: "/admin/traffic", icon: TrendingUp, admin: true },
   { key: "usage", label: "Ask AI usage", to: "/admin/usage", icon: ChartColumn, admin: true },
   {
     key: "questions",

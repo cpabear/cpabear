@@ -14,6 +14,7 @@ import { handleHistory } from "./history";
 import { apiError, json, onOwnHost } from "./http";
 import { isAdmin, planOf, questionLimit } from "./plans";
 import { handleSiteData } from "./siteData";
+import { handleAdminTraffic } from "./traffic";
 import { readUsage } from "./usage";
 import { handleVideos } from "./videos";
 
@@ -32,7 +33,9 @@ import { handleVideos } from "./videos";
 //                         (worker/history.ts)
 //   /api/admin/*          the admin pages' readers, history, and Ask AI usage
 //                         (worker/admin.ts), and what readers ask and how they
-//                         answer the practice questions (worker/adminStudy.ts)
+//                         answer the practice questions (worker/adminStudy.ts),
+//                         and how many people come to the site
+//                         (worker/traffic.ts)
 //   /api/admin/videos/*   the videos' review page, and /api/videos/*, where
 //                         the workflow that renders them uploads them
 //                         (worker/videos.ts)
@@ -96,6 +99,9 @@ export default {
       }
       if (pathname === DASHBOARD_API.adminUsage && request.method === "GET") {
         return await handleAdminUsage(request, env);
+      }
+      if (pathname === DASHBOARD_API.adminTraffic && request.method === "GET") {
+        return await handleAdminTraffic(request, env);
       }
       if (
         (Object.values(STUDY_API) as string[]).includes(pathname) &&
