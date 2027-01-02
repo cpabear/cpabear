@@ -1,14 +1,16 @@
 # The TCP series
 
-A series of 99 videos for the TCP section (79 original videos plus 20 expansion lessons in the modern Rob format), about 16.2 hours in total. The average is 9.8 minutes. The order follows the book, with four small moves explained under Units.
+A series of 99 videos for the TCP section (79 original videos plus 20 expansion lessons in the modern Rob format), about 16.2 hours in total. The average is 9.8 minutes, and the longest is 13. The order follows the book, with four small moves explained under Units.
 
-- **Worked problem** (85 videos): a short rule, then one problem solved line by line. TCP is mostly computation, so most of the series is this. A planning video sets two or three choices side by side, with the tax on each.
-- **Lesson** (8): one idea, and a diagram that builds as you talk.
-- **Simulation** (6): one of the site's own simulations worked in the exam view. Another 55 videos have a simulation listed to link to as the next step.
+- **Worked problem** (91): a short rule, then one problem solved line by line. TCP is mostly computation, so most of the series is this. A planning video sets two or three choices side by side, with the tax on each.
+- **Lesson** (8 videos): one idea, and a diagram that builds as you talk.
+- **Worked case**: six of the worked problems (2.6, 6.3, 8.3, 9.4, 10.2, and 12.3) take one case through several rules in a row. They were simulations until January 2027, and have a company and numbers of their own now.
 
-Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
+No video has a practice question or a simulation in it (see [WRITING.md](../WRITING.md)). The Question and Simulation columns below are for practice videos to come. 61 videos have a simulation listed.
 
-The videos ended with one of the book's questions until January 2027, when the project's owner asked for those to come out. The Question column below is for the practice videos to come. The questions have short stems: a median of 53 words and at most 79, and none has a table. 41 of the 72 are 55 words or fewer, and 19 are over 60. Each of the longer ones is there because no shorter question in the chapter or its practice set tests the video's main point; almost all of them have one short amount for each choice. For five topics the shortest question is over 75 words, close to the limit of 80: working abroad (1.5), the cost of the next dollar (2.2), the at-risk limit (3.1), hot assets (7.6), and one year's tax by entity (9.1). State apportionment has none under 85, so its video is a simulation.
+Every length is what the script comes to at the usual pace of the voice, so a recording can differ a little. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
+
+The questions in the Question column have short stems: a median of 53 words and at most 79, and none has a table. 41 of the 72 are 55 words or fewer, and 19 are over 60. Each of the longer ones is there because no shorter question in the chapter or its practice set tests the video's main point; almost all of them have one short amount for each choice. For five topics the shortest question is over 75 words, close to the limit of 80: working abroad (1.5), the cost of the next dollar (2.2), the at-risk limit (3.1), hot assets (7.6), and one year's tax by entity (9.1). State apportionment has none under 85, so its video (10.2) has none.
 
 ## Units
 
@@ -81,10 +83,12 @@ None of the five is a lesson, since only seven videos are, and the first scripts
 
 ## A pattern for each video
 
-1. **Open with the problem** (about 30 seconds). Use one client and one decision, and no side stories.
+[WRITING.md](../WRITING.md) has the shape of a video. In this section:
+
+1. **Open with the topic:** what it is and what it decides, in plain words. Then use one client and one decision, and no side stories.
 2. **Build the picture.** Add one part at a time as you say it. Keep on-screen text to a few key words.
 3. **Work one example** with the book's companies and people, and round numbers. In a planning video, work each path to its tax, and then compare them.
-4. **Send them on** to the chapter section, its practice set, and the simulation.
+4. **Send them off** with the idea in one sentence, then the next video. The end screen shows the chapter and its practice, and the voice does not.
 
 ## The videos
 
@@ -267,7 +271,7 @@ Real case for 12.8: Dickman v. Commissioner, 1984: parents lent money to their s
 | 12.3 | Review a draft Form 4797 | Worked problem | 11 | A draft form beside the papers behind it, corrected line by line, until both totals agree |  | TBS-TCP-00044 | [How to Review Asset Disposition Schedules](https://cpabear.com/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#accuracy-amount-realized-and-adjusted-basis), [Review Exercise: Asset Disposition Schedules](https://cpabear.com/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#review-checklist), [Gains and Losses on Asset Disposition](https://cpabear.com/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition#reviewing-asset-disposition-schedules) |
 | 12.4 | Installment sales: how much gain in each year | Worked problem | 10 | Payments as columns, one for each year, split into gain and return of basis, with recapture all in the first | [TCP-00708](https://cpabear.com/ref/MCQ-TCP-00708) | TBS-TCP-00046 | [Gains and Losses on Asset Disposition](https://cpabear.com/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition#basic-installment-sale) |
 | 12.5 | Small business stock that fails, or soars | Worked problem | 9 | A stock certificate with two endings: a loss split at the yearly limit, and a gain mostly left out | [TCP-00700](https://cpabear.com/ref/MCQ-TCP-00700) | TBS-TCP-00059 | [Gains and Losses on Asset Disposition](https://cpabear.com/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-3) |
-| 12.6 | Review a year of sales: the trade-in nobody entered | Worked problem | 11 | Invoices and closing statements checked one by one against a draft schedule, until one has no line | [TCP-01178](https://cpabear.com/ref/MCQ-TCP-01178) | TBS-TCP-00080 | [Review Exercise: Asset Disposition Schedules](https://cpabear.com/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#exercise-1-logan), [How to Review Asset Disposition Schedules](https://cpabear.com/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition) |
+| 12.6 | Review a year of sales: the trade-in nobody entered | Worked problem | 9 | Invoices and closing statements checked one by one against a draft schedule, until one has no line | [TCP-01178](https://cpabear.com/ref/MCQ-TCP-01178) | TBS-TCP-00080 | [Review Exercise: Asset Disposition Schedules](https://cpabear.com/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#exercise-1-logan), [How to Review Asset Disposition Schedules](https://cpabear.com/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition) |
 | 12.7 | Related or not: the shares you own without owning them | Worked problem | 10 | A family, a partnership, and a company joined by lines, with the percentages multiplied along each line | [TCP-00784](https://cpabear.com/ref/MCQ-TCP-00784) | TBS-TCP-00048 | [Related Party Transactions](https://cpabear.com/textbook/tcp/property-transactions/related-party-transactions#irc-267b) |
 | 12.8 | Loans inside a family, and the interest nobody paid | Worked problem | 9 | A loop drawn as a dashed line, from lender to borrower as a gift and back again as interest | [TCP-00818](https://cpabear.com/ref/MCQ-TCP-00818) | TBS-TCP-00060 | [Related Party Transactions](https://cpabear.com/textbook/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872), [Equity Compensation, AMT, and Special Income Rules](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning#imputed-interest-on-below-market-loans) |
 | 12.9 | One building, every layer of gain | Worked problem | 13 | One commercial warehouse gain stacked side by side for an individual and a C corporation, from Section 1250 and Section 291 through the 25% layer, Section 1231 netting, and the five-year lookback |  |  | [Gains and Losses on Asset Disposition](https://cpabear.com/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition#putting-it-together-the-order-of-operations) |
@@ -280,7 +284,7 @@ Ten, all from opinions that were opened, and noted above with their units: Crumm
 
 ## What stays in the text
 
-These have no video of their own. Most are narrow rules, or topics that the TCP blueprint does not name:
+When the first videos were planned, these topics got none of their own. The lessons added since then cover some of them, so search the scripts before you call a topic missing (`grep -rli "vacation home" videos/tcp`). Most are narrow rules, or topics that the TCP blueprint does not name:
 
 - **Individuals:** the self-employment tax and the sale of a home (REG has videos on both), vacation homes, and Trump accounts
 - **Personal financial planning:** rollovers and early withdrawals, SEP and SIMPLE IRAs, annuities, and selling a life insurance policy

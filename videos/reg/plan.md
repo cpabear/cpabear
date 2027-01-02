@@ -1,35 +1,37 @@
 # The REG series
 
-A series of 147 videos for the REG section, about 25.3 hours in total. The average is 10.4 minutes, and the longest is 12. The order follows the book, with four small moves explained under Units.
+A series of 147 videos for the REG section, about 25.5 hours in total. The average is 10.4 minutes, and the longest is 13. The order follows the book, with four small moves explained under Units.
 
-- **Lesson** (44 videos): one idea, a diagram that builds as you talk, and one question at the end. Most of the business law and ethics videos are lessons, each told as a short story with two or three parties and a decision at the end.
-- **Worked problem** (97): a short rule, then one problem solved line by line, and one question at the end. Most of the tax videos are worked problems.
-- **Simulation** (6): one of the site's own simulations worked in the exam view. Another 67 videos have a simulation listed to link to as the next step.
+- **Lesson** (44 videos): one idea, and a diagram that builds as you talk. Most of the business law and ethics videos are lessons, each told as a short story with two or three parties and a decision at the end.
+- **Worked problem** (103): a short rule, then one problem solved line by line. Most of the tax videos are worked problems.
+- **Worked case**: six of the worked problems (2.5, 4.5, 7.6, 10.6, 11.5, and 12.7) take one case through several rules in a row. They were simulations until January 2027, and have a company and numbers of their own now.
 
-Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
+No video has a practice question or a simulation in it (see [WRITING.md](../WRITING.md)). The Question and Simulation columns below are for practice videos to come. 73 videos have a simulation listed.
 
-The questions have short stems: a median of 54 words and at most 83, counting any table. 82 of the 112 are 60 words or fewer.
+Every length is what the script comes to at the usual pace of the voice, so a recording can differ a little. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
+
+The questions in the Question column have short stems: a median of 54 words and at most 83, counting any table. 82 of the 112 are 60 words or fewer.
 
 ## Units
 
 | Unit | Videos | Minutes |
 |---|---:|---:|
-| 0. Start here | 1 | 10 |
+| 0. Start here | 1 | 11 |
 | 1. Tax practice and the audit | 11 | 104 |
-| 2. Positions, penalties, and the accountant's liability | 11 | 114 |
-| 3. Agency, contracts, and sales of goods | 15 | 147 |
-| 4. Debtors and creditors | 6 | 61 |
-| 5. Federal rules and business structures | 8 | 83 |
+| 2. Positions, penalties, and the accountant's liability | 11 | 113 |
+| 3. Agency, contracts, and sales of goods | 15 | 146 |
+| 4. Debtors and creditors | 6 | 62 |
+| 5. Federal rules and business structures | 8 | 87 |
 | 6. Basis, gains, and losses | 12 | 125 |
-| 7. Depreciation and amortization | 7 | 73 |
-| 8. Income and filing status | 11 | 113 |
-| 9. Deductions, K-1s, and loss limits | 13 | 140 |
-| 10. Tax, credits, and the finished return | 11 | 116 |
-| 11. Book income and the C corporation | 12 | 128 |
-| 12. Partnerships and LLCs | 12 | 124 |
+| 7. Depreciation and amortization | 7 | 76 |
+| 8. Income and filing status | 11 | 116 |
+| 9. Deductions, K-1s, and loss limits | 13 | 138 |
+| 10. Tax, credits, and the finished return | 11 | 121 |
+| 11. Book income and the C corporation | 12 | 131 |
+| 12. Partnerships and LLCs | 12 | 126 |
 | 13. S corporations | 11 | 112 |
-| 14. Exempt organizations and states | 6 | 61 |
-| **Total** | **147** | **1,518** |
+| 14. Exempt organizations and states | 6 | 60 |
+| **Total** | **147** | **1,528** |
 
 Three topics leave the book's order, each so that a viewer meets the idea it rests on first:
 
@@ -51,7 +53,7 @@ The first video is left out of that split. Every content group and topic in the 
 
 ## Make these five first
 
-They cover all three formats and four of the five content areas, with five kinds of picture, so they will show what works before you commit to the rest.
+They cover both formats and four of the five content areas, with five kinds of picture, so they will show what works before you commit to the rest.
 
 | Video | Why |
 |---|---|
@@ -63,11 +65,12 @@ They cover all three formats and four of the five content areas, with five kinds
 
 ## A pattern for each video
 
-1. **Open with the problem** (about 30 seconds). Use one case that carries the rule, and no side stories.
+[WRITING.md](../WRITING.md) has the shape of a video. In this section:
+
+1. **Open with the topic:** what it is and what it decides, in plain words. Then use one case that carries the rule, and no side stories.
 2. **Build the picture.** Add one part at a time as you say it. Keep on-screen text to a few key words.
 3. **Work one example** with the book's companies and people, and round numbers. In a law video, tell the story, stop at the decision, and then decide it.
-4. **Pause on the question.** Show it, tell the viewer to stop the video, then solve it and say why each wrong choice is wrong.
-5. **Send them on** to the chapter section, its practice set, and the simulation.
+4. **Send them off** with the idea in one sentence, then the next video. The end screen shows the chapter and its practice, and the voice does not.
 
 ## The videos
 
@@ -126,14 +129,14 @@ Real case for 3.4: Leonard v. Pepsico, decided in 1999 and affirmed on appeal: a
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
 | 3.1 | Actual, apparent, and ratified authority | Lesson | 10 | Triangle of principal, agent, and seller, with the line that binds drawn three ways | [REG-00101](https://cpabear.com/ref/MCQ-REG-00101) | TBS-REG-00011 | [Agency](https://cpabear.com/textbook/reg/business-law/agency#actual-authority) |
-| 3.2 | Who is liable: hidden principals, duties, and torts | Lesson | 10 | The delivery driver's route drawn as a map, with the detour and the frolic | [REG-00105](https://cpabear.com/ref/MCQ-REG-00105) | TBS-REG-00012 | [Agency](https://cpabear.com/textbook/reg/business-law/agency#the-agents-duties) |
-| 3.3 | Who is bound? Six cases | Worked problem | 10 | The same triangle six times, with a line to whoever owes the money | [REG-01341](https://cpabear.com/ref/MCQ-REG-01341) |  | [Agency](https://cpabear.com/textbook/reg/business-law/agency#liability-to-third-parties), [Agency](https://cpabear.com/textbook/reg/business-law/agency#torts) |
+| 3.2 | Who is liable: hidden principals, duties, and torts | Lesson | 9 | The delivery driver's route drawn as a map, with the detour and the frolic | [REG-00105](https://cpabear.com/ref/MCQ-REG-00105) | TBS-REG-00012 | [Agency](https://cpabear.com/textbook/reg/business-law/agency#the-agents-duties) |
+| 3.3 | Who is bound? Six cases | Worked problem | 9 | The same triangle six times, with a line to whoever owes the money | [REG-01341](https://cpabear.com/ref/MCQ-REG-01341) |  | [Agency](https://cpabear.com/textbook/reg/business-law/agency#liability-to-third-parties), [Agency](https://cpabear.com/textbook/reg/business-law/agency#torts) |
 | 3.4 | Offer and acceptance, by mail | Lesson | 9 | Timeline of letters crossing: each marked when sent and when received | [REG-00121](https://cpabear.com/ref/MCQ-REG-00121) | TBS-REG-00013 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#offer) |
-| 3.5 | Consideration: settling a debt for less | Lesson | 8 | A balance scale: what each side gives up, for a debt in dispute and one that is not | [REG-00123](https://cpabear.com/ref/MCQ-REG-00123) |  | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#consideration) |
+| 3.5 | Consideration: settling a debt for less | Lesson | 10 | A balance scale: what each side gives up, for a debt in dispute and one that is not | [REG-00123](https://cpabear.com/ref/MCQ-REG-00123) |  | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#consideration) |
 | 3.6 | Void, voidable, or not in writing | Lesson | 10 | One contract document stamped void, voidable, or unenforceable as the facts change | [REG-00119](https://cpabear.com/ref/MCQ-REG-00119) |  | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#capacity-and-legality) |
 | 3.7 | Strangers with rights in the contract | Worked problem | 10 | Two names on a contract, and a third person who steps in from outside | [REG-01351](https://cpabear.com/ref/MCQ-REG-01351) |  | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#the-parol-evidence-rule), [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#third-party-rights) |
-| 3.8 | When a contract is finished: performance and discharge | Lesson | 8 | Questions in order, Yes or No, from full performance to impossibility | [REG-00141](https://cpabear.com/ref/MCQ-REG-00141) | TBS-REG-00015 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance) |
-| 3.9 | A builder walks away: breach and damages | Worked problem | 9 | Bridge from the contract price to the damages, one cost or saving at a time | [REG-00965](https://cpabear.com/ref/MCQ-REG-00965) | TBS-REG-00016 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance) |
+| 3.8 | When a contract is finished: performance and discharge | Lesson | 10 | Questions in order, Yes or No, from full performance to impossibility | [REG-00141](https://cpabear.com/ref/MCQ-REG-00141) | TBS-REG-00015 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance) |
+| 3.9 | A builder walks away: breach and damages | Worked problem | 10 | Bridge from the contract price to the damages, one cost or saving at a time | [REG-00965](https://cpabear.com/ref/MCQ-REG-00965) | TBS-REG-00016 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance) |
 | 3.10 | Goods change the rules: firm offers and the battle of the forms | Lesson | 10 | Purchase order and invoice side by side, with the terms that clash marked | [REG-00228](https://cpabear.com/ref/MCQ-REG-00228) | TBS-REG-00014 | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#overview) |
 | 3.11 | Who bears the loss when the goods burn | Lesson | 9 | A truck on a road from seller to buyer, with the point where the risk passes | [REG-00236](https://cpabear.com/ref/MCQ-REG-00236) |  | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#delivery-terms) |
 | 3.12 | Warranties and remedies: covering the loss | Worked problem | 10 | Bar in parts: contract price, cover price, and the gap the seller pays | [REG-00261](https://cpabear.com/ref/MCQ-REG-00261) | TBS-REG-00072 | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#express-warranties) |
@@ -349,7 +352,7 @@ A topic whose sections the chapter keeps short stays short in the video too, and
 
 ## What stays in the text
 
-These sections have no video of their own. Most are narrow rules, or topics that the REG blueprint does not name:
+When the first videos were planned, these sections got none of their own. The lessons added since then cover some of them, so search the scripts before you call a topic missing (`grep -rli "kiddie tax" videos/reg`). Most are narrow rules, or topics that the REG blueprint does not name:
 
 - **Not named in the blueprint:** the alternative minimum tax and its credit, forming a corporation (Section 351), corporate distributions and earnings and profits, the corporate penalty taxes, and the chapter on venture capital
 - **Ethics and procedures:** what it takes to get a license, the PCAOB, math error notices, interest, and moving a license to another state

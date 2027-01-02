@@ -1,35 +1,37 @@
 # The BAR series
 
-A series of 114 videos for the BAR section, about 18.2 hours in total (94 original videos plus 20 expansion lessons written in the modern `voice: Rob` format). The average is 9.5 minutes, and the longest is 11. The order follows the book, with six moves explained under Units.
+A series of 114 videos for the BAR section, about 18.5 hours in total (94 original videos plus 20 expansion lessons written in the modern `voice: Rob` format). The average is 9.8 minutes, and the longest is 12. The order follows the book, with six moves explained under Units.
 
-- **Lesson** (29 videos): one idea, and a diagram that builds as you talk.
-- **Worked problem** (60): a short rule, then one problem solved line by line. These are 64% of the series.
-- **Simulation** (5): one of the site's own simulations worked in the exam view. Another 69 videos have a simulation listed to link to as the next step.
+- **Lesson** (36 videos): one idea, and a diagram that builds as you talk.
+- **Worked problem** (78): a short rule, then one problem solved line by line.
+- **Worked case**: five of the worked problems (1.5, 5.7, 8.4, 11.5, and 13.8) take one case through several rules in a row. They were simulations until January 2027, and have a company and numbers of their own now.
 
-Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
+No video has a practice question or a simulation in it (see [WRITING.md](../WRITING.md)). The Question and Simulation columns below are for practice videos to come. 74 videos have a simulation listed.
 
-The videos ended with one of the book's questions until January 2027, when the project's owner asked for those to come out. The Question column below is for the practice videos to come. The questions have short stems: a median of 50 words. 64 of the 87 are 55 words or fewer, and the longest is 78. The 23 longer ones are listed under Longer questions, near the end.
+Every length is what the script comes to at the usual pace of the voice, so a recording can differ a little. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
+
+The questions in the Question column have short stems: a median of 50 words. 64 of the 87 are 55 words or fewer, and the longest is 78. The 23 longer ones are listed under Longer questions, near the end.
 
 ## Units
 
 | Unit | Videos | Minutes |
 |---|---:|---:|
-| 0. Start here | 1 | 6 |
-| 1. Reading a company's results | 10 | 95 |
-| 2. What a product costs | 7 | 65 |
-| 3. Variances | 5 | 48 |
-| 4. Budgets, forecasts, and what-ifs | 7 | 69 |
-| 5. Raising money and spending it | 9 | 89 |
-| 6. Risk, working capital, and the economy | 12 | 117 |
-| 7. Intangibles, software, and research | 6 | 57 |
-| 8. Revenue contracts and stock compensation | 9 | 87 |
-| 9. Buying a business | 5 | 50 |
-| 10. Groups and foreign subsidiaries | 6 | 56 |
+| 0. Start here | 1 | 10 |
+| 1. Reading a company's results | 10 | 99 |
+| 2. What a product costs | 7 | 63 |
+| 3. Variances | 5 | 50 |
+| 4. Budgets, forecasts, and what-ifs | 7 | 71 |
+| 5. Raising money and spending it | 9 | 91 |
+| 6. Risk, working capital, and the economy | 12 | 116 |
+| 7. Intangibles, software, and research | 6 | 55 |
+| 8. Revenue contracts and stock compensation | 9 | 84 |
+| 9. Buying a business | 5 | 45 |
+| 10. Groups and foreign subsidiaries | 6 | 60 |
 | 11. Derivatives and leases | 12 | 118 |
-| 12. Public companies and benefit plans | 6 | 57 |
-| 13. A government's statements | 10 | 97 |
-| 14. A government's transactions | 9 | 82 |
-| **Total** | **114** | **1,093** |
+| 12. Public companies and benefit plans | 6 | 60 |
+| 13. A government's statements | 10 | 103 |
+| 14. A government's transactions | 9 | 87 |
+| **Total** | **114** | **1,112** |
 
 Six topics leave the book's order, each so that a viewer meets the idea it rests on first:
 
@@ -67,7 +69,7 @@ The first video is left out of that split. Every content group and topic in the 
 
 ## Make these five first
 
-They cover all three formats and all three content areas, with five kinds of picture, and three of them open with a real case, so they will show what works before you commit to the rest.
+They cover both formats and all three content areas, with five kinds of picture, and three of them open with a real case, so they will show what works before you commit to the rest.
 
 | Video | Why |
 |---|---|
@@ -79,10 +81,12 @@ They cover all three formats and all three content areas, with five kinds of pic
 
 ## A pattern for each video
 
-1. **Open with the problem** (about 30 seconds). Use one case that carries the rule, and no side stories.
+[WRITING.md](../WRITING.md) has the shape of a video. In this section:
+
+1. **Open with the topic:** what it is and what it decides, in plain words. Then use one case that carries the rule, and no side stories.
 2. **Build the picture.** Add one part at a time as you say it. Keep on-screen text to a few key words.
 3. **Work one example** with the book's companies and round numbers. Keep one company's numbers through a run of videos where the book does: Panda Industries' standard cost card in 3.2 and 3.3, Bear Co.'s budgets and its automation plan in Unit 4, Panda's working capital in 6.4 to 6.6, and Bear City in Units 13 and 14.
-4. **Send them on** to the chapter section, its practice set, and the simulation.
+4. **Send them off** with the idea in one sentence, then the next video. The end screen shows the chapter and its practice, and the voice does not.
 
 ## The videos
 
@@ -111,7 +115,7 @@ Real case for 1.7: ADT, December 2018: the headline of its first-quarter release
 | 1.7 | What the SEC will not let a company say | Lesson | 10 | An earnings release marked up like an editor's draft, one rule for each mark | [BAR-00035](https://cpabear.com/ref/MCQ-BAR-00035) | TBS-BAR-00062 | [Non-Financial and Non-GAAP Measures of Performance](https://cpabear.com/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures) |
 | 1.8 | The balanced scorecard: training today, profit next year | Lesson | 9 | Four levels joined from the bottom up, with one measure climbing through them | [BAR-00046](https://cpabear.com/ref/MCQ-BAR-00046) | TBS-BAR-00010 | [Non-Financial and Non-GAAP Measures of Performance](https://cpabear.com/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#common-non-financial-measures) |
 | 1.9 | Read a dashboard without being fooled | Lesson | 9 | Truncated vs. zero-based axis, outlier check, and completeness reconciliation |  |  | [Financial Statement Analysis](https://cpabear.com/textbook/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs) |
-| 1.10 | Productivity, benchmarks, and the measures in MD&A | Lesson | 10 | Partial vs. total factor productivity columns, peer benchmarking steps, and lease normalization |  |  | [Non-Financial and Non-GAAP Measures of Performance](https://cpabear.com/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity) |
+| 1.10 | Productivity, benchmarks, and the measures in MD&A | Worked problem | 10 | Partial vs. total factor productivity columns, peer benchmarking steps, and lease normalization |  |  | [Non-Financial and Non-GAAP Measures of Performance](https://cpabear.com/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity) |
 
 ### 2. What a product costs
 
@@ -120,10 +124,10 @@ Real case for 1.7: ADT, December 2018: the headline of its first-quarter release
 | 2.1 | Fixed, variable, or mixed: the high-low method | Worked problem | 9 | A year of utility bills as dots, with a line through the busiest and slowest months | [BAR-00058](https://cpabear.com/ref/MCQ-BAR-00058) | TBS-BAR-00072 | [Managerial and Cost Accounting](https://cpabear.com/textbook/bar/business-analysis-historical/managerial-and-cost-accounting#fixed-variable-and-mixed-costs) |
 | 2.2 | Breakeven and target profit on one chart | Worked problem | 9 | Sales line and total cost line that cross, with the target profit marked above the crossing | [BAR-00067](https://cpabear.com/ref/MCQ-BAR-00067) | TBS-BAR-00012 | [Managerial and Cost Accounting](https://cpabear.com/textbook/bar/business-analysis-historical/managerial-and-cost-accounting#cost-volume-profit-cvp-analysis) |
 | 2.3 | Job costing: an overhead rate set before the year begins | Worked problem | 9 | Job cost sheet filled in, then an overhead T account with a balance left at year-end | [BAR-00102](https://cpabear.com/ref/MCQ-BAR-00102) | TBS-BAR-00008 | [Job Order and Process Costing](https://cpabear.com/textbook/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate) |
-| 2.4 | Process costing 1: equivalent units and the weighted average | Worked problem | 10 | Mixing tank with finished and half-finished units, counted as whole ones | [BAR-00090](https://cpabear.com/ref/MCQ-BAR-00090) | TBS-BAR-00007 | [Job Order and Process Costing](https://cpabear.com/textbook/bar/business-analysis-historical/costing-methods#process-costing) |
+| 2.4 | Process costing 1: equivalent units and the weighted average | Worked problem | 9 | Mixing tank with finished and half-finished units, counted as whole ones | [BAR-00090](https://cpabear.com/ref/MCQ-BAR-00090) | TBS-BAR-00007 | [Job Order and Process Costing](https://cpabear.com/textbook/bar/business-analysis-historical/costing-methods#process-costing) |
 | 2.5 | Process costing 2: FIFO, and why the two answers differ | Worked problem | 9 | The same tank with last month's work shaded out, and the two unit costs side by side | [BAR-00096](https://cpabear.com/ref/MCQ-BAR-00096) |  | [Job Order and Process Costing](https://cpabear.com/textbook/bar/business-analysis-historical/costing-methods#fifo) |
 | 2.6 | Activity-based costing: the product that was losing money | Worked problem | 9 | Overhead poured once through a single rate, then again through four activity pools | [BAR-00107](https://cpabear.com/ref/MCQ-BAR-00107) | TBS-BAR-00006 | [Activity-Based, Absorption, and Variable Costing](https://cpabear.com/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc) |
-| 2.7 | A profit made by building inventory | Worked problem | 10 | Units on a shelf with fixed overhead packed inside, beside two incomes that differ by that amount | [BAR-00117](https://cpabear.com/ref/MCQ-BAR-00117) | TBS-BAR-00005 | [Activity-Based, Absorption, and Variable Costing](https://cpabear.com/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing) |
+| 2.7 | A profit made by building inventory | Worked problem | 9 | Units on a shelf with fixed overhead packed inside, beside two incomes that differ by that amount | [BAR-00117](https://cpabear.com/ref/MCQ-BAR-00117) | TBS-BAR-00005 | [Activity-Based, Absorption, and Variable Costing](https://cpabear.com/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing) |
 
 ### 3. Variances
 
@@ -172,8 +176,8 @@ Real case for 5.9: Meta: net income of \$39.4 billion in 2021, and no long-term 
 | 6.1 | One risk, from SWOT to a response | Lesson | 10 | Heat map with one risk placed on it, then moved by each response in turn | [BAR-00332](https://cpabear.com/ref/MCQ-BAR-00332) | TBS-BAR-00053 | [Risk Management](https://cpabear.com/textbook/bar/business-analysis-prospective/risk-management#swot-analysis) |
 | 6.2 | What a point of inflation costs | Worked problem | 10 | A dollar that buys less each year, beside a bond whose price falls as rates rise | [BAR-00445](https://cpabear.com/ref/MCQ-BAR-00445) |  | [Economic and Market Influences on Business](https://cpabear.com/textbook/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values) |
 | 6.3 | Fix it, cap it, or lock it in | Worked problem | 10 | Interest cost lines against the market rate: floating, swapped, capped, and collared | [BAR-01460](https://cpabear.com/ref/MCQ-BAR-01460) | TBS-BAR-00017 | [Risk Management](https://cpabear.com/textbook/bar/business-analysis-prospective/risk-management#interest-rate-risk), [Economic and Market Influences on Business](https://cpabear.com/textbook/bar/business-analysis-prospective/economic-and-market-influences#measuring-net-transaction-exposure) |
-| 6.4 | What one day of the cash cycle is worth | Worked problem | 9 | Cash tied up as a wall of blocks, one block for each day, with blocks taken away | [BAR-00364](https://cpabear.com/ref/MCQ-BAR-00364) | TBS-BAR-00018 | [Working Capital Management](https://cpabear.com/textbook/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle) |
-| 6.5 | Should we loosen credit? | Worked problem | 9 | Two stacks weighed: the margin on new sales against carrying cost, bad debts, and collection | [BAR-00384](https://cpabear.com/ref/MCQ-BAR-00384) |  | [Managing Receivables, Inventory, and Payables](https://cpabear.com/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy) |
+| 6.4 | What one day of the cash cycle is worth | Worked problem | 10 | Cash tied up as a wall of blocks, one block for each day, with blocks taken away | [BAR-00364](https://cpabear.com/ref/MCQ-BAR-00364) | TBS-BAR-00018 | [Working Capital Management](https://cpabear.com/textbook/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle) |
+| 6.5 | Should we loosen credit? | Worked problem | 10 | Two stacks weighed: the margin on new sales against carrying cost, bad debts, and collection | [BAR-00384](https://cpabear.com/ref/MCQ-BAR-00384) |  | [Managing Receivables, Inventory, and Payables](https://cpabear.com/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy) |
 | 6.6 | How much to order, and when to pay for it | Worked problem | 10 | Saw-tooth line of stock with the reorder point and safety stock marked, then the days a discount buys | [BAR-00404](https://cpabear.com/ref/MCQ-BAR-00404) | TBS-BAR-00071 | [Managing Receivables, Inventory, and Payables](https://cpabear.com/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#economic-order-quantity) |
 | 6.7 | Will a higher price raise revenue? | Lesson | 10 | Revenue gained and lost when a ferry ticket and a cruise ticket each go up 20%, and supply and demand lines that move | [BAR-00423](https://cpabear.com/ref/MCQ-BAR-00423) | TBS-BAR-00019 | [Economic and Market Influences on Business](https://cpabear.com/textbook/bar/business-analysis-prospective/economic-and-market-influences#supply-and-demand) |
 | 6.8 | Buy the competitor, or sell the division? | Worked problem | 9 | Bridge from EBITDA times a multiple to what the shares are worth, and synergies beside the premium | [BAR-00441](https://cpabear.com/ref/MCQ-BAR-00441) | TBS-BAR-00021 | [Economic and Market Influences on Business](https://cpabear.com/textbook/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces) |
@@ -341,7 +345,7 @@ Two short questions test one step of their video rather than the whole problem: 
 
 ## What stays in the text
 
-These sections have no video of their own. Most are narrow rules, or a second method for a problem that a video already solves:
+When the first videos were planned, these sections got none of their own. The lessons added since then cover some of them, so search the scripts before you call a topic missing (`grep -rli "spoiled units" videos/bar`). Most are narrow rules, or a second method for a problem that a video already solves:
 
 - **Costs and budgets:** joint products, spoiled units, operation costing, service department costs, labor mix and yield, when to investigate a variance, budget approaches, seasonal indexes, learning curves, and forecast accuracy
 - **Analysis tools:** productivity measures, same-store sales, after-tax and cash breakeven, standard deviation, decision trees, Monte Carlo simulation, and classification models

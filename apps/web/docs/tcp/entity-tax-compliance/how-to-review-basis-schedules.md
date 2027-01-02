@@ -49,9 +49,9 @@ Kim owns all of the stock of Cub Inc., an S corporation. A reviewer is tying eac
 - Nondividend distributions that reduce stock basis
   > Box 16, code D of the K-1 reports distributions, with an attached statement for any property, so the K-1 supports this line.
 - [o] Debt basis from the loan Kim made to Cub
-  > The K-1 does not report loans from shareholders. Debt basis needs the note or loan agreement, evidence that Kim advanced her own money, and last year's Form 7203 for any reduction.
+  > Item I of the K-1 gives the balance of Kim's loans to Cub, but not her basis in them. Debt basis needs the note or loan agreement, evidence that Kim advanced her own money, and last year's Form 7203 for any reduction.
 
-The K-1 supports the items Cub passes through: income, losses, deductions, tax-exempt income, nondeductible expenses, and distributions. A shareholder loan is a transaction between Kim and Cub, so the reviewer ties debt basis to the note, the bank record showing that Kim made the advance, and the prior-year Form 7203, which shows whether earlier losses reduced it. The K-1 reports repayments of shareholder loans (box 16, code E), but not the loans themselves.
+The K-1 supports the items Cub passes through: income, losses, deductions, tax-exempt income, nondeductible expenses, and distributions. A shareholder loan is a transaction between Kim and Cub, so the reviewer ties debt basis to the note, the bank record showing that Kim made the advance, and the prior-year Form 7203, which shows whether earlier losses reduced it. The K-1 reports the balance of a shareholder's loans (item I) and the repayments (box 16, code E), but it does not show debt basis, which is less than the balance once losses have used part of it.
 
 </MultipleChoice>
 

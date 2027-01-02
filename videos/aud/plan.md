@@ -1,36 +1,38 @@
 # The AUD series
 
-A series of 184 videos for the AUD section, about 30.3 hours in total. The average is 9.9 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
+A series of 184 videos for the AUD section, about 29.9 hours in total. The average is 9.7 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
 
-- **Lesson** (24 videos): one idea, a diagram that builds as you talk, and one question at the end.
-- **Worked problem** (154): one case, with something to look at from start to finish. A document is marked up, a schedule is filled in line by line, a sample is worked with numbers, or facts are sorted until there is a decision. One question at the end.
-- **Simulation** (6): one of the site's own simulations worked in the exam view. Another 67 videos have a simulation listed to link to as the next step.
+- **Lesson** (24 videos): one idea, and a diagram that builds as you talk.
+- **Worked problem** (160): one case, with something to look at from start to finish. A document is marked up, a schedule is filled in line by line, a sample is worked with numbers, or facts are sorted until there is a decision.
+- **Worked case**: six of the worked problems (3.3, 6.12, 7.7, 10.2, 12.6, and 13.4) take one case through several rules in a row. They were simulations until January 2027, and have a company and numbers of their own now.
 
-Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
+No video has a practice question or a simulation in it (see [WRITING.md](../WRITING.md)). The Question and Simulation columns below are for practice videos to come. 73 videos have a simulation listed.
 
-The questions have short stems: a median of 48 words, and none over 61.
+Every length is what the script comes to at the usual pace of the voice, so a recording can differ a little. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
+
+The questions in the Question column have short stems: a median of 48 words, and none over 61.
 
 ## Units
 
 | Unit | Videos | Minutes |
 |---|---:|---:|
-| 0. Start here | 1 | 6 |
+| 0. Start here | 1 | 10 |
 | 1. Foundations | 8 | 77 |
-| 2. Ethics and independence | 14 | 138 |
-| 3. Accepting, documenting, and communicating | 13 | 130 |
-| 4. Planning and materiality | 9 | 86 |
-| 5. Risk, fraud, and the law | 13 | 133 |
-| 6. Internal control | 20 | 200 |
-| 7. Evidence and data | 11 | 110 |
-| 8. Tests, analytics, and confirmations | 16 | 158 |
-| 9. Sampling | 9 | 89 |
-| 10. Cash, investments, revenue, and inventory | 10 | 98 |
-| 11. Liabilities, estimates, and sensitive areas | 13 | 130 |
-| 12. Finishing the audit | 14 | 142 |
-| 13. The auditor's report | 10 | 101 |
-| 14. Other reporting | 8 | 77 |
-| 15. Reviews, attestation, and government audits | 15 | 144 |
-| **Total** | **184** | **1,820** |
+| 2. Ethics and independence | 14 | 133 |
+| 3. Accepting, documenting, and communicating | 13 | 124 |
+| 4. Planning and materiality | 9 | 93 |
+| 5. Risk, fraud, and the law | 13 | 123 |
+| 6. Internal control | 20 | 191 |
+| 7. Evidence and data | 11 | 108 |
+| 8. Tests, analytics, and confirmations | 16 | 156 |
+| 9. Sampling | 9 | 86 |
+| 10. Cash, investments, revenue, and inventory | 10 | 104 |
+| 11. Liabilities, estimates, and sensitive areas | 13 | 128 |
+| 12. Finishing the audit | 14 | 138 |
+| 13. The auditor's report | 10 | 94 |
+| 14. Other reporting | 8 | 78 |
+| 15. Reviews, attestation, and government audits | 15 | 149 |
+| **Total** | **184** | **1,792** |
 
 Six topics leave the book's order, each so that a viewer meets the idea it rests on first, or sees two halves of one subject together:
 
@@ -54,7 +56,7 @@ Videos 0.1 and 1.3 to 1.5 (assertions, which every area uses) are left out of th
 
 ## Make these five first
 
-They cover all three formats, three of the four content areas, and five kinds of picture, so they will show what works before you commit to the rest.
+They cover both formats, three of the four content areas, and five kinds of picture, so they will show what works before you commit to the rest.
 
 | Video | Why |
 |---|---|
@@ -66,11 +68,12 @@ They cover all three formats, three of the four content areas, and five kinds of
 
 ## A pattern for each video
 
-1. **Open with the problem** (about 30 seconds). Use one case that carries the rule, and no side stories.
+[WRITING.md](../WRITING.md) has the shape of a video. In this section:
+
+1. **Open with the topic:** what it is and what it decides, in plain words. Then use one case that carries the rule, and no side stories.
 2. **Put the thing on the screen**: the letter, the report, the flowchart, or the schedule. Mark it up as you talk, one mark at a time. If a screen would only list text, change the plan for that screen.
 3. **Come to a decision.** End each case with what the auditor does next, and why the easy answer is wrong.
-4. **Pause on the question.** Show it, tell the viewer to stop the video, then solve it and say why each wrong choice is wrong.
-5. **Send them on** to the chapter section, its practice set, and the simulation.
+4. **Send them off** with the idea in one sentence, then the next video. The end screen shows the chapter and its practice, and the voice does not.
 
 ## The videos
 
@@ -101,13 +104,13 @@ Real case for 2.2: Ernst & Young, 2016: the firm agreed to pay \$4.975 million a
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 2.1 | The seven threats and what to do about them | Worked problem | 9 | Decision tree: identify the threat, evaluate it, apply a safeguard, or walk away | [AUD-01259](https://cpabear.com/ref/MCQ-AUD-01259) | TBS-AUD-00001 | [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach) |
+| 2.1 | The seven threats and what to do about them | Worked problem | 10 | Decision tree: identify the threat, evaluate it, apply a safeguard, or walk away | [AUD-01259](https://cpabear.com/ref/MCQ-AUD-01259) | TBS-AUD-00001 | [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach) |
 | 2.2 | Independence 1: who is covered, and what they may own | Worked problem | 10 | Map of a firm's two offices and an engagement team, each person ruled in or out in turn | [AUD-00016](https://cpabear.com/ref/MCQ-AUD-00016) | TBS-AUD-00061 | [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#who-must-be-independent) |
-| 2.3 | Independence 2: extra services, fees, gifts, and lawsuits | Worked problem | 9 | Table of client requests, with the ruling on each filled in line by line | [AUD-00018](https://cpabear.com/ref/MCQ-AUD-00018) |  | [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services) |
-| 2.4 | Client secrets, client records, and referral fees | Worked problem | 8 | Folder of client papers sorted into must return, may charge for, and may keep | [AUD-00028](https://cpabear.com/ref/MCQ-AUD-00028) | TBS-AUD-00071 | [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools) |
-| 2.5 | What the SEC and PCAOB add for public companies | Lesson | 9 | Table of services against two columns, private client and issuer, that fills in yes and no | [AUD-00057](https://cpabear.com/ref/MCQ-AUD-00057) | TBS-AUD-00002 | [SEC, PCAOB, and Other Independence Rules](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#sec-independence-rules) |
+| 2.3 | Independence 2: extra services, fees, gifts, and lawsuits | Worked problem | 10 | Table of client requests, with the ruling on each filled in line by line | [AUD-00018](https://cpabear.com/ref/MCQ-AUD-00018) |  | [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services) |
+| 2.4 | Client secrets, client records, and referral fees | Worked problem | 9 | Folder of client papers sorted into must return, may charge for, and may keep | [AUD-00028](https://cpabear.com/ref/MCQ-AUD-00028) | TBS-AUD-00071 | [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools) |
+| 2.5 | What the SEC and PCAOB add for public companies | Lesson | 10 | Table of services against two columns, private client and issuer, that fills in yes and no | [AUD-00057](https://cpabear.com/ref/MCQ-AUD-00057) | TBS-AUD-00002 | [SEC, PCAOB, and Other Independence Rules](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#sec-independence-rules) |
 | 2.6 | Partner rotation and the cooling-off year | Worked problem | 9 | Timeline of ten audits, with one bar for each partner's years on and years off | [AUD-00062](https://cpabear.com/ref/MCQ-AUD-00062) |  | [SEC, PCAOB, and Other Independence Rules](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#partner-rotation) |
-| 2.7 | One auditor, four rulebooks: AICPA, SEC, GAO, and DOL | Worked problem | 9 | Matrix of four rulebooks against one set of facts, a column ruled at a time | [AUD-00053](https://cpabear.com/ref/MCQ-AUD-00053) | TBS-AUD-00052 | [SEC, PCAOB, and Other Independence Rules](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-sets-the-rules) |
+| 2.7 | One auditor, four rulebooks: AICPA, SEC, GAO, and DOL | Worked problem | 10 | Matrix of four rulebooks against one set of facts, a column ruled at a time | [AUD-00053](https://cpabear.com/ref/MCQ-AUD-00053) | TBS-AUD-00052 | [SEC, PCAOB, and Other Independence Rules](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-sets-the-rules) |
 | 2.8 | Which services can the auditor also do? | Worked problem | 10 | Two columns, a private client and a public one, that fill in service by service | [AUD-01281](https://cpabear.com/ref/MCQ-AUD-01281) |  | [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services), [SEC, PCAOB, and Other Independence Rules](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide) |
 | 2.9 | Twelve independence cases | Worked problem | 10 | Twelve short cases, each settled by one question | [AUD-01267](https://cpabear.com/ref/MCQ-AUD-01267) |  | [Independence Cases](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases), [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#financial-interests), [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#actual-or-threatened-litigation) |
 | 2.10 | Threats and safeguards | Worked problem | 9 | What to do when no rule fits: name the threat, weigh it, and look for a safeguard |  |  | [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach), [Code of Professional Conduct](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-six-principles) |
@@ -228,15 +231,15 @@ Real cases:
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 8.1 | Testing a control: how, when, and how often | Lesson | 9 | Timeline of the year with the interim test and the months left over shaded | [AUD-00495](https://cpabear.com/ref/MCQ-AUD-00495) | TBS-AUD-00026 | [Tests of Controls](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/tests-of-controls#when-tests-of-controls-are-required) |
+| 8.1 | Testing a control: how, when, and how often | Lesson | 10 | Timeline of the year with the interim test and the months left over shaded | [AUD-00495](https://cpabear.com/ref/MCQ-AUD-00495) | TBS-AUD-00026 | [Tests of Controls](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/tests-of-controls#when-tests-of-controls-are-required) |
 | 8.2 | Controls tested in October, or last year | Worked problem | 10 | A year as a line, with the months tested and the months left, then three years of it | [AUD-01505](https://cpabear.com/ref/MCQ-AUD-01505) |  | [Tests of Controls](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/tests-of-controls#testing-at-an-interim-date), [Tests of Controls](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits) |
 | 8.3 | Test a review that a manager does | Worked problem | 10 | A signed report, and the questions that the signature does not answer | [AUD-01502](https://cpabear.com/ref/MCQ-AUD-01502) |  | [Tests of Controls](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/tests-of-controls#testing-management-review-controls), [Tests of Controls](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/tests-of-controls#evaluating-operating-effectiveness-and-deviations) |
 | 8.4 | Substantive analytical procedures: expect a number first | Worked problem | 10 | Rent from 400 apartments, expected against recorded, with the threshold as a band around the expectation | [AUD-00532](https://cpabear.com/ref/MCQ-AUD-00532) | TBS-AUD-00027 | [Analytical Procedures](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/analytical-procedures#step-1-determine-suitability) |
 | 8.5 | Set the expectation before you look | Worked problem | 10 | Interest, payroll, and rent, each expected first, with the threshold as a band around it | [AUD-01522](https://cpabear.com/ref/MCQ-AUD-01522) |  | [Analytical Procedures](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/analytical-procedures#step-3-develop-an-expectation), [Analytical Procedures](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/analytical-procedures#step-4-set-the-threshold-and-compare) |
 | 8.6 | Ratios that point to trouble, at the start and at the end | Worked problem | 9 | Two years in columns, with days in receivables and gross margin computed and read | [AUD-00525](https://cpabear.com/ref/MCQ-AUD-00525) | TBS-AUD-00010 | [Analytical Procedures](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/analytical-procedures#ratios-that-point-to-misstatements) |
 | 8.7 | Confirmations 1: keep control of the request | Lesson | 9 | Path of one request from the auditor to the bank and back, with the places a client could step in | [AUD-00570](https://cpabear.com/ref/MCQ-AUD-00570) | TBS-AUD-00067 | [External Confirmations](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/external-confirmations#forms-of-confirmation-requests) |
-| 8.8 | Confirmations 2: what the replies tell you | Worked problem | 9 | Five replies as marked-up slips, each sorted into timing, misstatement, or follow up | [AUD-00577](https://cpabear.com/ref/MCQ-AUD-00577) | TBS-AUD-00028 | [External Confirmations](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/external-confirmations#exceptions) |
-| 8.9 | Internal auditors and specialists: how much can you lean on them? | Lesson | 9 | Scale that tips as competence, objectivity, and the risk of the area change | [AUD-00585](https://cpabear.com/ref/MCQ-AUD-00585) | TBS-AUD-00019 | [Using the Work of Others](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-the-function) |
+| 8.8 | Confirmations 2: what the replies tell you | Worked problem | 10 | Five replies as marked-up slips, each sorted into timing, misstatement, or follow up | [AUD-00577](https://cpabear.com/ref/MCQ-AUD-00577) | TBS-AUD-00028 | [External Confirmations](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/external-confirmations#exceptions) |
+| 8.9 | Internal auditors and specialists: how much can you lean on them? | Lesson | 10 | Scale that tips as competence, objectivity, and the risk of the area change | [AUD-00585](https://cpabear.com/ref/MCQ-AUD-00585) | TBS-AUD-00019 | [Using the Work of Others](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-the-function) |
 | 8.10 | Whose expert is it? | Worked problem | 10 | One land appraisal, by management's appraiser and then by the auditor's | [AUD-00587](https://cpabear.com/ref/MCQ-AUD-00587) |  | [Using the Work of Others](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists), [Using the Work of Others](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#working-with-an-auditors-specialist) |
 | 8.11 | Group audits: who does the work, and who signs | Lesson | 10 | Parent and three subsidiaries, each with its auditor, and the two forms the report can take | [AUD-01555](https://cpabear.com/ref/MCQ-AUD-01555) | TBS-AUD-00065 | [Group Audits](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/group-audits), [Forming an Opinion and Reporting](https://cpabear.com/textbook/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149) |
 | 8.12 | Planning and checking a group audit | Worked problem | 11 | A parent and its components, with the work and the materiality shared out | [AUD-00595](https://cpabear.com/ref/MCQ-AUD-00595) |  | [Group Audits](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/group-audits#key-ideas-in-sas-149), [Group Audits](https://cpabear.com/textbook/aud/audit-evidence-and-procedures/group-audits#when-a-component-auditor-falls-short) |
@@ -372,7 +375,7 @@ Ten, all from sources that were opened, and noted above with their units: Ernst 
 
 ## What stays in the text
 
-These sections have no video of their own. Most are narrow rules, or a second account that is tested the same way as one that has a video:
+When the first videos were planned, these sections got none of their own. The lessons added since then cover some of them, so search the scripts before you call a topic missing (`grep -rli "discovery sampling" videos/aud`). Most are narrow rules, or a second account that is tested the same way as one that has a video:
 
 - **Ethics and general principles:** the six principles in full, the PCAOB's ethics rule EI 1000, state boards, the details of recurring audits, and the steps a CPA takes when an employer or a client breaks a law
 - **Planning and risk:** using accounting policies to find risks, engagement team roles, and the amended fraud standard (SAS 151)
@@ -403,7 +406,7 @@ In December 2026 the owner chose the pilot's format for this section too, after 
 | 2.7 | Who is a "member of the firm" for DOL; other ties that DOL bans (promoter, underwriter, director, employee); a plan audit where the bank certifies the investments (ERISA section 103(a)(3)(C)); GAGAS: ethical principles, and the 2024 revision; state boards' own rules |
 | 3.1 | FASB, GASB, FASAB, and IASB frameworks presumed acceptable, and the factors for judging another; a special purpose framework brings in AU-C 800; SAS 147: ask the predecessor about fraud and noncompliance, and document it; the predecessor chooses which papers to show, and may ask for a letter first (AU-C 510); learning later what would have meant declining: tell the firm promptly (AU-C 220); the standards by name (AU-C 210; AS 2101, AS 1301, AS 2610) |
 | 3.2 | A change to agreed-upon procedures is the exception, whose report may name the work done; how much audit work is left before agreeing to a change; a new letter after a change in law; a reminder may be oral or written, and is documented; AU-C 210 against AS 1301 |
-| 3.3 | Which passages match the six required elements; nonissuer's reminder against issuer's letter every year; (a simulation, so little room) |
+| 3.3 | Which passages match the six required elements; nonissuer's reminder against issuer's letter every year |
 | 3.4 | Departing from a presumptively mandatory requirement: justify it and the alternative procedures; what counts as a significant finding, with the alternatives considered; small audits (one combined document, and no evidence of review for a sole practitioner); current file against permanent file |
 | 3.5 | New procedures after the report date (a subsequently discovered fact), and how to label the addition; the usual reasons for additions (discovered fact, inspection, peer review); access controls, an audit trail, and complete scans; the standards by name (AU-C 230, AS 1215, AS 1000) |
 | 3.6 | A practice that is acceptable but not the most appropriate is communicated, and is no misstatement; for issuers, alternative treatments and the auditor's preference (Regulation S-X 2-07); uncorrected misstatements with their aggregate effect, prior periods included, and which corrected ones to report; one member or a subgroup against the whole board; poor two-way communication may mean a modified opinion or withdrawal; management's consultations with other accountants |

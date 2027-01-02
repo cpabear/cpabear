@@ -1,6 +1,6 @@
 # Real cases for the AUD videos
 
-What the videos may say about real companies, governments, and charities. Each entry was opened at its source on December 28 or 29, 2026. A script says what is here and no more, in the words that its "Careful" line allows, and names the source in its "For the slide's source line" words. A case belongs to the video that it stands under, and not every video needs one: use a case where it shows the topic faster than the made-up company does.
+What the videos may say about real companies, governments, and charities. Each entry was opened at its source on December 28 or 29, 2026, or, for the cases that the proofreading of January 2027 added, by January 2, 2027. A script says what is here and no more, in the words that its "Careful" line allows, and names the source in its "For the slide's source line" words. A case belongs to the video that it stands under, and not every video needs one: use a case where it shows the topic faster than the made-up company does.
 
 - **The best case of a video comes first.** The others are there to choose from.
 - **"Ours"** marks arithmetic that the source does not print. Say "about".
@@ -127,6 +127,26 @@ No real case. Those that show what a test did or missed belong to the videos on 
 - Source: https://www.sec.gov/newsroom/press-releases/2017-142 (opened, yes)
 
 Wirecard is not here: FAR 3.2 already uses its missing Philippine bank balances.
+
+## 1.7 What bias looks like in an audit
+
+### A wheel of numbers moves people's answers (no logo)
+- What happened: Amos Tversky and Daniel Kahneman described an experiment in Science in 1974. People watched a wheel of numbers stop, and were then asked what percentage of the countries in the United Nations were African. The wheel's number moved their answers.
+- What it shows: Anchoring. Paying people to be accurate did not help.
+- Figures: A wheel that stopped at 10: a median answer of 25%. At 65: 45%.
+- For the slide's source line: Tversky and Kahneman, Science, 1974
+- Careful: It was a laboratory experiment, not an audit.
+- Source: https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf
+
+## 1.8 Who sets the rules, and what they ask for
+
+### New York City's auditor follows GAAS (no logo)
+- What happened: New York City has sold bonds to the public, and its auditor, Grant Thornton, reported in October 2026 that it had audited the city "in accordance with auditing standards generally accepted in the United States of America".
+- What it shows: A government is a nonissuer even when the public owns its bonds.
+- Figures: $52.7 billion of general obligation bonds on June 30, 2026.
+- For the slide's source line: The City of New York, annual report for fiscal 2026
+- Careful: Other bonds come on top of the $52.7 billion, so say "general obligation bonds" on the slide.
+- Source: https://comptroller.nyc.gov/wp-content/uploads/2026/11/3-Managements-Discussion-and-Analysis-FY26-1.pdf and https://comptroller.nyc.gov/wp-content/uploads/2026/11/2-Independent-Auditors-Report-FY26-1.pdf
 
 ## 2.1 The seven threats and what to do about them
 
@@ -338,6 +358,26 @@ No real case found for a valuation service. The trust case in 2.9 has a bookkeep
 
 Also checked: Deloitte (2015), whose consulting arm paid a trustee of three funds that Deloitte audited, for about $1.1 million in all (https://www.sec.gov/news/press-release/2015-137, opened, yes). The trust case above is a better fit. Nothing real was found on late fees or on gifts: leave those to the made-up companies.
 
+## 2.10 Threats and safeguards
+
+### A partner and a client's CFO become close friends (no logo)
+- What happened: In 2016, the SEC said that an Ernst & Young partner and the CFO of a public audit client had become such close friends that they "stayed overnight at each other's homes on multiple occasions."
+- What it shows: No rule names friends, and a friendship can still cost a firm its independence. Under the AICPA Code, it would be a familiarity threat.
+- Figures: $9.3 million, for this case and one other.
+- For the slide's source line: SEC press release, September 2016
+- Careful: Settled without admitting or denying: say "the SEC said". The amount covers two cases. Name no person.
+- Source: https://www.sec.gov/newsroom/press-releases/2016-187
+
+## 2.13 What the PCAOB adds
+
+### Sprint's auditor and its executives' tax shelters (no logo)
+- What happened: Sprint's auditor had also recommended tax shelters to the company's two top executives, for the taxes on their own stock options. When that came out in 2003, both left, and many shareholders voted against keeping the auditor. In October, the audit committee chose a new one.
+- What it shows: Why tax work for people in financial reporting oversight roles is barred for a public client.
+- Figures: 38% of the shareholders voted against the auditor.
+- For the slide's source line: Accounting Today, 2003
+- Careful: The PCAOB's rule came in July 2005, so nobody broke it. Name no person.
+- Source: https://www.accountingtoday.com/news/sprint-hangs-up-on-e-amp-y and https://lasvegassun.com/news/2003/oct/15/sprint-replaces-auditor/
+
 ## 3.1 Should we take this client?
 
 ### Super Micro's auditor walks out (logo: supermicro)
@@ -375,7 +415,7 @@ Also checked: Deloitte (2015), whose consulting arm paid a trustee of three fund
 - Careful: this is a city, a nonissuer, audited under GAAS and Government Auditing Standards, so the letter has more in it (the single audit, federal awards) than a company's. The first quotation is cut: in the letter it goes on "that an audit conducted in accordance with" the standards "will always detect a material misstatement when it exists". On a slide, put three dots after "guarantee". The letter names its engagement partner: leave the name out. The city, not the firm, is the point: the firm need not be named.
 - Source: https://public.destinyhosted.com/elmirdocs/2025/CC/20250617_330/2465_FY25_Audit_Engagement_Letter.pdf (opened, yes; the whole letter read)
 
-## 3.3 Simulation: review a draft engagement letter
+## 3.3 Fix this engagement letter
 
 ### One clause from a real letter (no logo) - optional, ten seconds
 - What happened: Flagstaff, Arizona, publishes its auditor's engagement letter too, dated May 27, 2025. Its list of what management must provide includes "unrestricted access to persons within the City from whom we determine it necessary to obtain audit evidence".
@@ -608,6 +648,34 @@ Also checked: Deloitte (2015), whose consulting arm paid a trustee of three fund
 - For the slide's source line: Marks and Spencer Group plc, annual report 2026, independent auditor's report, pages 106 and 107
 - Careful: these are two years' audits, not a revision in the middle of one: say "from one year to the next". The year before used 4.3% of £875.5 million, so the percentage changed too, from 4.3% to 5.0%, and so did the definition of the profit. British standards, by Deloitte. If 4.1 tells the story, open this with "Back to M&S".
 - Source: as in 4.1 (opened, yes)
+
+## 4.8 What a company watches tells you what it might fake
+
+### Waste Management's trucks (no logo)
+- What happened: In 2002, the SEC charged the founder of Waste Management and five other former top officers with fraud. Among other things, it said that from 1992 to 1997 they had put off depreciation on the garbage trucks with longer lives and higher salvage values that had no support.
+- What it shows: Depreciation that slows down for no reason is something an analytical procedure in planning can catch.
+- Figures: The company restated in February 1998, and said that it had misstated its earnings before taxes by about $1.7 billion.
+- For the slide's source line: SEC litigation release 17435, 2002
+- Careful: The $1.7 billion is for every reason, not only the trucks. Say "the SEC said". Name no person. REG 7.6 uses it too.
+- Source: https://www.sec.gov/litigation/litreleases/lr-17435
+
+### Under Armour moves orders up (logo: under-armour)
+- What happened: In 2021, the SEC found that Under Armour, whose own forecasts were below what analysts expected, had moved up orders that customers had asked to receive in later quarters, six quarters in a row from the third quarter of 2015.
+- What it shows: Which number a company is watching tells the auditor where to look at the end of a quarter.
+- Figures: $408 million of orders, and a $9 million penalty.
+- For the slide's source line: SEC press release, May 2021
+- Careful: The SEC did not say that the sales were fake. Settled without admitting or denying. BAR 8.3 uses it too.
+- Source: https://www.sec.gov/newsroom/press-releases/2021-78
+
+## 4.9 Materiality for one item, and for an odd year
+
+### Irish Continental Group changes its benchmark (no logo)
+- What happened: For 2019, the auditor of the group that runs Irish Ferries set materiality from profit. For 2020, when the pandemic kept travelers at home, it wrote that profit "could not be reliably estimated", and used revenue.
+- What it shows: When profit is near zero or cannot be estimated, the auditor moves to another benchmark.
+- Figures: 2019: 2.8 million euros, about 6% of profit before tax and unusual items. 2020: 2.1 million euros, about 0.8% of revenue.
+- For the slide's source line: Irish Continental Group, annual reports for 2019 and 2020
+- Careful: These audits followed Ireland's version of the international standards, not U.S. ones.
+- Source: https://icg.ie/annual-reports/2019/financial-statements/independent-auditors-report.html and https://icg.ie/annual-reports/2020/financial-statements/independent-auditors-report.html
 
 ## 5.1 The audit risk model, with numbers
 
@@ -945,7 +1013,7 @@ Mellon is the better fit, since the video is about the mail and the lockbox. The
 
 Use the syrup for the count, and the standard costs only if the video spends time on them.
 
-## 6.12 Simulation: walk through a payroll process
+## 6.12 Walk through a payroll process
 
 ### Atlanta looks for ghosts (no logo), one short case
 - What happened: in 2026, Atlanta's city auditor went looking for ghost employees, people who are paid and do not work there, in a payroll of more than 8,000. The auditor found none. But 13 people in human resources could manage pay in the system, and 8 of those 13 could also create an employee.
@@ -984,6 +1052,36 @@ No real case. A company's risk and control matrix is an internal paper that nobo
 ## 6.15 One company's order-to-cash controls
 
 No real case. The video is one long example, the made-up Bear Co., and a real company beside it would only make the two hard to tell apart.
+
+## 6.17 From the top down
+
+### Hertz reports its own tone at the top (logo: hertz)
+- What happened: In July 2015, Hertz restated its results for 2012, 2013, and earlier periods, and reported eleven material weaknesses. One was "an inconsistent and sometimes inappropriate tone at the top".
+- What it shows: The control environment can be the weakness, in the company's own words.
+- Figures: Eleven material weaknesses.
+- For the slide's source line: SEC order against Hertz, December 31, 2018
+- Careful: The words are the company's, which the order quotes. Settled without admitting or denying. Name no person.
+- Source: https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf
+
+## 6.18 Controls over property and equipment
+
+### Computers that nobody could find (no logo)
+- What happened: In 2008, the Government Accountability Office counted the computer equipment at the headquarters of the Indian Health Service, a federal agency. Many of the items on the books were lost, stolen, or unaccounted for.
+- What it shows: Only a comparison of the list with what is there can show that something is missing.
+- Figures: 1,140 of 3,155 items, or about 36%.
+- For the slide's source line: GAO-08-727, 2008
+- Careful: "Lost, stolen, or unaccounted for" is GAO's phrase for all of them together, so don't say stolen alone.
+- Source: https://www.gao.gov/products/gao-08-727
+
+## 6.19 Spreadsheets, the cloud, AI, and cyberattacks
+
+### Clorox takes orders by hand (no logo)
+- What happened: In August 2023, Clorox found that someone had gotten into its computer systems. It took some of them offline, processed orders by hand, and ran short of products in stores.
+- What it shows: What the failure of IT does to a company's results.
+- Figures: Net sales fell 20% in the quarter ended September 30, 2023, mainly because of the attack, which cost about $24 million in that quarter.
+- For the slide's source line: Clorox's Form 10-Q for September 30, 2023
+- Careful: "Mainly because of" the attack, not only.
+- Source: https://www.sec.gov/Archives/edgar/data/21076/000002107623000048/clx-20230930.htm
 
 ## 7.1 Which evidence would you trust?
 
@@ -1090,7 +1188,7 @@ A pair: one case for each direction.
 - Careful: both companies settled without admitting or denying. "Look too smooth" is our reading.
 - Source: https://www.sec.gov/newsroom/press-releases/2020-226 (opened, yes)
 
-## 7.7 Simulation: test the journal entries
+## 7.7 Test the journal entries
 
 ### Interface needs one more penny (logo: interface), one short case
 - What happened: Interface makes carpet tiles. In October 2015, the first draft of its quarter came to 2 cents a share less than the 31 cents that analysts expected. The SEC found that a manager told the staff to find "a pick up of about 740k". Entries were made by hand that same day. It was still just short, so a last entry took back $225,000 of a bonus. That was worth a fifth of a cent, just enough to round up to 31.
@@ -1539,6 +1637,16 @@ For the arithmetic (tested in full, added as found; the rest projected), New Ham
 
 Spare: Carolinas Medical Center in Charlotte, HHS OIG A-04-16-04049, January 2018: 240 of 3,088 claims in six groups. All 10 claims of one risky kind were tested, and in the three groups set by amount the share tested rose with the size: 80 of 1,803 small (4%), 50 of 673 medium (7%), 40 of 237 large (17%) (percentages ours). The hospital disputed some findings. https://oig.hhs.gov/documents/audit/7190/A-04-16-04049-Complete%20Report.pdf (opened, yes)
 
+## 9.8 Choosing the population and the sample
+
+### The Literary Digest's huge, wrong sample (no logo)
+- What happened: In 1936, the magazine mailed ballots to 10 million people. Almost 2.4 million came back, and they said that Alf Landon would win with 54% of the vote. Franklin Roosevelt won with more than 60%.
+- What it shows: A large sample does not make up for a list that leaves people out, or for ballots that don't come back.
+- Figures: 10 million ballots, 2.4 million answers, 54% for Landon.
+- For the slide's source line: Lohr and Brick, 2017
+- Careful: Both problems played a part: the list, and who answered.
+- Source: https://doi.org/10.1515/spp-2016-0006
+
 ## 10.1 Lapping and kiting: money that is in two places
 
 ### Interlogic Outsourcing and KeyBank: a kite of more than $100 million (logo: keybank)
@@ -1561,7 +1669,7 @@ Spare: Carolinas Medical Center in Charlotte, HHS OIG A-04-16-04049, January 201
 
 No real lapping case fits. The ones that turned up are small theft cases known only from Justice Department releases, whose site turns automated requests away. Keep lapping with the book's own company.
 
-## 10.2 Simulation: a bank reconciliation and four transfers
+## 10.2 A bank reconciliation, line by line
 
 ### Patisserie Valerie: deposits "in transit" with no date (logo: patisserie-valerie, new)
 - What happened: Patisserie Valerie was a chain of cake shops in Britain. Its auditor was Grant Thornton UK. For three years, the bank reconciliations had millions of pounds of deposits that were on the books and not yet at the bank. In 2016, one account had 543,261 pounds in it, by the bank's own letter, and 10.6 million pounds of reconciling items. More than 300 of the deposits were dated after year-end. The auditor didn't follow them up. In September 2021, Britain's regulator fined the firm 2.34 million pounds.
@@ -1821,6 +1929,16 @@ Not used: Hasbro and Toys "R" Us (2018). News reports only, not opened at the so
 - Careful: settled without admitting or denying. The rule is the SEC's for the proxy statement and the annual report (deals over $120,000 with executives' families), not GAAP's note and not the auditor's standard. The pay was not said to be too high. Name nobody, and do not guess who is who. A short second beat, beside Leo.
 - Source: https://www.sec.gov/files/litigation/admin/2024/34-99693.pdf (opened, yes)
 
+## 11.8 Related parties that nobody mentioned
+
+### Refco's loan that came and went (no logo)
+- What happened: In October 2005, Refco, a broker, announced that it had been owed about $430 million by a company that its own chief executive controlled. The SEC said that just before quarters and years ended, short-term loans moved the debt to somebody else, and that a few days later they were reversed.
+- What it shows: A large loan that begins just before year-end and is undone just after it may hide a related party.
+- Figures: About $430 million.
+- For the slide's source line: Refco's announcement, October 2005, and SEC litigation release 20460
+- Careful: The chief executive pleaded guilty to criminal charges in 2008. Say "the chief executive", not a name.
+- Source: https://www.sec.gov/Archives/edgar/data/0001321746/000110465905048112/a05-17426_1ex99d2.htm and https://www.sec.gov/litigation/litreleases/lr-20460
+
 ## 12.1 After year-end: adjust, disclose, or leave it out?
 
 ### Starbucks: a year's profit, gone after year-end (logo: starbucks)
@@ -1880,7 +1998,7 @@ Not used: Hasbro and Toys "R" Us (2018). News reports only, not opened at the so
 - Careful: Fannie Mae settled without admitting or denying it, so say "the SEC said". About the auditor, stay with the report that Fannie Mae's board ordered from a law firm: it says that KPMG would note an audit difference of about $199 million, and it saw no evidence that KPMG had looked at qualitative aspects, such as the bonus goals. It adds that the audit committee heard of the difference a year later, in February 2000. Don't say that KPMG broke a rule: the SEC's guidance on qualitative materiality (SAB 99) came out in August 1999, after this audit. Name no executive. Two smaller entries also helped to reach the target; the last one, for $3.9 million, moved EPS from $3.2285 to $3.2309. That is a good second beat, if there's time.
 - Source: https://www.sec.gov/files/litigation/complaints/2006/comp19710.pdf (a scan; paragraphs 18 to 25 read), https://www.sec.gov/news/press/2006/2006-80.htm, and https://www.sec.gov/Archives/edgar/data/0000310522/000095013306000889/w17889exv99w2.txt (the law firm's report, in Fannie Mae's 8-K of 2006; only parts of it were read) (opened, yes)
 
-## 12.6 Simulation: uncorrected misstatements and a loan covenant
+## 12.6 Small errors that hide a broken loan covenant
 
 One short case at most, before the simulation or in the recap.
 
@@ -2007,7 +2125,7 @@ Lifeway and the SEC's other 2019 cases are told in 4.4, so they aren't repeated.
 - Careful: The adverse opinion comes from the state's accounting rules, not from the city's troubles, and many New Jersey towns have the same one. Under the AICPA's standards. The effects are "not reasonably determinable" but "presumed to be material", the report says. Public companies are no help here: the SEC doesn't accept statements with a qualified or adverse opinion for a GAAP problem. The notes for 14.4 (group h) offer the same report as a spare: use it in one of the two.
 - Source: https://www.acnj.gov/_Content/pdf/budgets/Audit-2024.pdf (opened, yes; pages 1 to 4 of Part 1, dated October 30, 2025)
 
-## 13.4 Simulation: write a qualified report
+## 13.4 Write a qualified report: the numbers, then the words
 
 One short case at most.
 

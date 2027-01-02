@@ -590,7 +590,7 @@ The Bruins also own Grizzly Inc. shares worth \$24,000 (basis \$6,000, held nine
 
 <MultipleChoice id="MCQ-TCP-00096">
 
-In 2026, Sasha earns a \$120,000 salary. Through payroll, Sasha defers \$20,000 into a traditional 401(k) and, through the employer's cafeteria plan, contributes \$4,000 to an HSA and \$2,000 to a health FSA. Sasha has no other compensation. What are Sasha's 2026 Medicare wages?
+In 2026, Sasha earns a \$120,000 salary. Through payroll, Sasha defers \$20,000 into a traditional 401(k) and, through the employer's cafeteria plan, contributes \$4,000 to an HSA and \$2,000 to a limited-purpose health FSA. Sasha has no other compensation. What are Sasha's 2026 Medicare wages?
 
 - \$94,000
   > This subtracts the 401(k) deferral too, which gives the wages subject to income tax. Pretax 401(k) deferrals are still subject to FICA.

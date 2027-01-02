@@ -1,6 +1,6 @@
 # Real cases for the REG videos
 
-What the videos may say about real companies, courts, and official figures. Each entry was opened at its source in December 2026. A script says what is here and no more, in the words that its "Careful" line allows, and names the source in its "For the slide's source line" words. A case belongs to the video that it stands under.
+What the videos may say about real companies, courts, and official figures. Each entry was opened at its source in December 2026, or, for the cases that the proofreading of January 2027 added, by January 2, 2027. A script says what is here and no more, in the words that its "Careful" line allows, and names the source in its "For the slide's source line" words. A case belongs to the video that it stands under.
 
 - **"Opened, yes"** means that the page or the filing itself was read. Where only a part of it could be, the entry says so. Court opinions were read at static.case.law (Harvard's library of court reports) unless another address is given.
 - **The best case of a video comes first,** and a video takes one to three. "Spare" ones are there to choose from.
@@ -10,7 +10,7 @@ What the videos may say about real companies, courts, and official figures. Each
 - **IRS Publications 4801 and 5385** are estimates that the IRS makes from samples, for tax year 2023, the newest there is. Say "about", round them, and give the year. There were about 160.6 million individual returns for 2023, which every percentage of "all returns" uses. The law has changed since, and "Careful" says where that matters.
 - **Look again before a video is recorded** at what was still open: Coca-Cola's appeal (1.7), FedEx's refund (2.6), the bills on wash sales and digital assets (6.4, 8.5), and Lehman's payments (4.5).
 
-## 0.1 How the REG exam works
+## 0.1 How the REG exam works and how to use this series
 ### The AICPA's own pass rate (no logo)
 - What happened: In 2025, the latest full year, 63.12% of the REG exams taken were passed. By quarter: 62.03%, 63.58%, 66.05%, and 60.73%.
 - What it shows: REG had the highest pass rate of the three core sections in 2025.
@@ -19,7 +19,7 @@ What the videos may say about real companies, courts, and official figures. Each
 - Careful: These are for exams taken before the 2027 blueprints. Say "in 2025". Do not say that REG is easy, or the highest of all six (TCP and ISC were higher). The AICPA also shows 2026 so far (first three quarters: REG 66.32%), which is not a full year.
 - Source: https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates (opened, yes)
 
-## 1.1 Who may practice before the IRS, and who is a preparer
+## 1.1 Who may practice, and who is a preparer
 ### The IRS tried to test tax preparers, and lost (no logo)
 - What happened: In 2011, the IRS made rules for paid tax return preparers. They would have to pass a certification exam, pay a fee each year, and take at least 15 hours of courses a year. The IRS estimated that this would reach 600,000 to 700,000 preparers. Three independent preparers sued. In February 2014, the federal appeals court in Washington, D.C., ruled against the IRS.
 - What it shows: Preparing a return is not practice before the IRS. The law lets the IRS regulate people who represent taxpayers, and a preparer who only fills in a return does not represent anyone.
@@ -44,7 +44,7 @@ What the videos may say about real companies, courts, and official figures. Each
 - Careful: The report gives about 73,400 employees, seasonal ones included. That is not a count of tax professionals, so do not call it one.
 - Source: https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm (opened, yes)
 
-## 1.2 Circular 230 and a client's mistake
+## 1.2 A client's mistake: what Circular 230 makes you do
 ### H&R Block and the education credit form (logo: h-r-block)
 - What happened: In early 2013, some tax software, including some of H&R Block's, sent the IRS an education credit form (Form 8863) filled in the wrong way. The IRS had changed how yes-or-no questions on it had to be answered, and the software had not kept up. About 600,000 returns, across several software companies, were held up, and refunds were delayed by up to six weeks. H&R Block said that clients were being contacted, and its chief executive told them, "we made a mistake when the tax return was sent to the IRS."
 - What it shows: When a return already filed has an error, the preparer tells the client promptly: what went wrong, and what it means for them.
@@ -98,7 +98,7 @@ Swaps, checked, one line each:
 - Ridgely v. Lew, 55 F. Supp. 3d 89 (D.D.C., July 16, 2014): already in the chapter. Quote: "the IRS lacks statutory authority to regulate the preparation and filing of Ordinary Refund Claims". https://static.case.law/f-supp-3d/55/cases/0089-01.json (opened, yes)
 - No case found for returning a client's records. None of the IRS's published decisions that we could search turns on it.
 
-## 1.4 Preparer penalties
+## 1.4 Preparer penalties, line by line
 ### The meals that were free (no logo)
 - What happened: A CPA who specialized in tax returns for ship crews deducted the cost of their meals. Their employers had given them the meals for free. In 2000, the Tax Court ruled against two of the CPA's clients. The CPA stopped for ocean crews for a while, then claimed it again, and claimed it for tugboat and barge crews too. In 2009, a federal appeals court upheld an order of 2007 that barred the CPA for good from preparing returns with that deduction, and made the CPA tell the clients that the advice was wrong.
 - What it shows: An unreasonable position. The court found that it had less than a one in three chance of being upheld, that the good-faith defense failed, and that a court can order a preparer to stop.
@@ -155,7 +155,7 @@ Dropped: the 2007 suits over Jackson Hewitt franchises. The Justice Department's
 
 Swap, for "the software did it": a Houston preparer opened accounts for clients in tax software, so each client seemed to have filed alone. 14 months in prison, and $244,824 to be paid back. IRS release of October 30, 2026: https://www.irs.gov/compliance/criminal-investigation/ghost-preparer-sentenced-for-role-in-tax-return-scheme (opened, yes)
 
-## 1.6 State boards: license, permit, and discipline
+## 1.6 State boards: the license, the permit, and discipline
 ### Arthur Andersen loses its Texas license (no logo found)
 - What happened: Arthur Andersen was Enron's auditor. In November 2001, the Texas State Board of Public Accountancy opened an investigation. On August 16, 2002, it revoked the firm's license in Texas and fined it $1,000, the most the law allowed. Its executive director said that no national firm had ever lost its license before.
 - What it shows: Only a state board can take a license away. A firm needs its own license, apart from its CPAs', and the board can take it.
@@ -181,7 +181,7 @@ Swap, for "the software did it": a Houston preparer opened accounts for clients 
 - Careful: These were training exams, not the ethics exam or the CPA Exam. The $50 million also covered changing past audit work after the firm got stolen information about inspections, so do not say that it was for the training exams alone.
 - Source: https://www.sec.gov/news/press-release/2019-95 (opened, yes)
 
-## 1.7 From an IRS audit to Tax Court
+## 1.7 From audit to court
 ### Coca-Cola (logo: coca-cola)
 - What happened: On September 17, 2015, the IRS sent Coca-Cola a notice of deficiency for about $3.3 billion of tax for 2007 through 2009. That December, Coca-Cola went to Tax Court, without paying first. In 2020, the court ruled mostly for the IRS, and in August 2024 it set the tax at $2.7 billion. With interest, that came to about $6.0 billion, which Coca-Cola paid in September 2024 so that interest would stop. In October 2024, it appealed. The appeals court heard the case on June 25, 2026.
 - What it shows: The whole path: a notice of deficiency, a petition within 90 days, Tax Court without paying first, then the appeals court. And interest runs while you fight.
@@ -199,7 +199,7 @@ Swap, for "the software did it": a Houston preparer opened accounts for clients 
 - Careful: Say "proposed" or "is seeking". Nothing has been decided, and Microsoft disagrees. What it got were notices of proposed adjustment, which come before a 30-day letter or a notice of deficiency, so do not call them either. Microsoft said that up to $10 billion could come off for tax it has already paid.
 - Source: https://www.sec.gov/Archives/edgar/data/789019/000119312523254151/d530324d8k.htm (opened, yes); status: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R19.htm (opened, yes); the quote: https://blogs.microsoft.com/on-the-issues/2023/10/11/update-irs-audit/ (opened, yes)
 
-## 1.8 How long the IRS has
+## 1.8 How long the IRS has: three years, six years, or forever
 ### Honest too late (no logo)
 - What happened: Two partners in an electrical contracting business filed false returns for 1965 through 1969. In 1971, they filed honest amended returns and paid the tax. In 1977, the IRS sent them bills for fraud penalties. They said that three years had run since the honest returns. In 1984, the Supreme Court ruled for the IRS: after a fraudulent return, there is no time limit.
 - What it shows: Fraud means forever, and a later honest return does not start the clock.
@@ -217,7 +217,17 @@ Swap, for "the software did it": a Houston preparer opened accounts for clients 
 
 Dropped: United States v. Home Concrete (2012). It said that overstating basis does not open the six-year period, and in 2015 Congress changed the law so that it does. The chapter does not teach the point, and the case is no longer the law, so it would only confuse.
 
-## 2.1 How sure do you have to be?
+## 1.9 Who can punish a CPA, and how
+
+### KPMG is punished twice for one thing (logo: kpmg)
+- What happened: In June 2019, KPMG paid a penalty to the SEC, because its people had changed past audit work after they got stolen information about coming inspections, and had cheated on training exams. In November 2020, the California Board of Accountancy disciplined the firm because the SEC had.
+- What it shows: Each body acts for itself. Only the state board controls the license.
+- Figures: $50 million to the SEC. $1.3 million to California, with a 30-day suspension put on hold during three years of probation.
+- For the slide's source line: SEC press release, 2019, and California Board of Accountancy, 2020
+- Careful: 1.3 and 5.5 show other facts about the firm. Name no person.
+- Source: https://www.sec.gov/newsroom/press-releases/2019-95 and https://www.dca.ca.gov/cba/outreach/2020/11022020_nr.pdf
+
+## 2.1 How sure do you have to be: return positions and disclosure
 ### Long-Term Capital, the hedge fund (no logo)
 - What happened: Long-Term Capital, a hedge fund firm in Greenwich, Connecticut, had two winners of the Nobel Prize in economics among its founders. On its 1997 return, it claimed a loss of $106 million on stock that it had sold for about $1 million. It said that it had relied on a law firm's tax opinion. The written opinion was dated January 27, 1999, more than nine months after the return was due. In 2004, a federal court threw out the loss and upheld the penalties. An appeals court agreed in 2005.
 - What it shows: An opinion is not authority. Substantial authority comes from the law itself, and the support has to be there when the return is filed.
@@ -227,7 +237,7 @@ Dropped: United States v. Home Concrete (2012). It said that overstating basis d
 - Careful: The penalty upheld was 40%, for a gross valuation misstatement, and in the alternative 20% for a substantial understatement; do not add the two. Name neither the law firm nor any person. The firm said that it had oral advice before it filed, and the court did not believe that it covered this. Do not say that an opinion never helps: relying on good advice in good faith can be reasonable cause.
 - Source: https://static.case.law/f-supp-2d/330/cases/0122-01.json (330 F. Supp. 2d 122, Aug. 27, 2004; opened, yes); the appeal: https://static.case.law/f-appx/150/cases/0040-01.json (150 F. App'x 40, 2d Cir., Sept. 27, 2005; opened, yes)
 
-## 2.2 Records, and the FBAR
+## 2.2 Proof and foreign accounts: records and the FBAR
 ### Bittner: a fine for each report, not each account (no logo)
 - What happened: A taxpayer with accounts abroad did not file the required reports on time for five years, 2007 through 2011. The late reports covered 272 accounts. The government asked for $2.72 million, or $10,000 for each account. In 2023, the Supreme Court said that the penalty is for each report, not each account: at most $50,000.
 - What it shows: The FBAR penalty when it is not willful counts reports. One report covers all of the accounts.
@@ -301,7 +311,7 @@ Dropped: UBS's 2009 agreement ($780 million). The Justice Department's page coul
 - For the slide's source line: IRS Data Book, 2025 (Table 4-2)
 - Source: https://www.irs.gov/pub/irs-pdf/p55b.pdf (opened, yes)
 
-## 2.5 Penalties for three clients (simulation)
+## 2.5 Tax penalties for three clients
 Nothing. The three clients are the cases, and a real one would take time from the work.
 
 ## 2.6 Which authority wins
@@ -331,7 +341,15 @@ Nothing. The three clients are the cases, and a real one would take time from th
 
 Dropped: Mayo Foundation v. United States (2011). It upheld a tax regulation by deferring to the Treasury, the reasoning that Loper Bright ended, so it would teach the old rule.
 
-## 2.7 When a client sues the accountant
+### Why the Tax Court ruled against Jack Golsen (no logo)
+- What happened: Golsen deducted interest for 1962 on loans against a life insurance plan. The Fifth Circuit had allowed the deduction on such plans, and the Tenth Circuit had not. His appeal would go to the Tenth Circuit, so the Tax Court followed that court, and he lost.
+- What it shows: The Tax Court follows the court of appeals that an appeal would go to. 1.11 uses it too.
+- Figures: $12,441 of interest.
+- For the slide's source line: Golsen v. Commissioner, Tax Court, 1970
+- Careful: The rule binds the Tax Court case by case, by where the taxpayer's appeal goes.
+- Source: 54 T.C. 742 (1970)
+
+## 2.7 When a client sues
 ### Colonial Bank and PwC (logo: pwc)
 - What happened: Colonial was one of the 25 largest banks in the United States. In August 2009, it failed, after a fraud by its largest customer and some of the bank's own employees that had run since 2002. PwC had audited it and missed the fraud. In December 2017, a federal judge found PwC negligent, and in July 2018 ordered it to pay $625 million. In March 2019, PwC settled for $335 million.
 - What it shows: Negligence, part by part: a duty to the client, a breach of it, and a loss that the breach caused. The judge found that PwC did not plan its audits to find fraud, and in 2003 and 2004 did not look at a single loan file of that customer.
@@ -350,7 +368,7 @@ Dropped: Mayo Foundation v. United States (2011). It upheld a tax regulation by 
 
 Dropped: Willie Nelson and Price Waterhouse. The sources disagree on the amount and on how it ended.
 
-## 2.8 Who else can sue
+## 2.8 Who else can sue the accountant
 ### Ultramares v. Touche (no logo)
 - What happened: A rubber importer needed loans. Its accountants, Touche, certified its balance sheet for the end of 1923 and gave it 32 signed copies to show to others. The company was in fact broke, with more than $700,000 of fake receivables on its books. A lender that had relied on the balance sheet lost its money and sued. In 1931, New York's highest court said that a lender who was a stranger to the accountants could not sue for ordinary negligence, but it could sue for fraud.
 - What it shows: The strict rule for negligence, and that fraud, or gross negligence that amounts to it, is open to anyone who relied.
@@ -369,7 +387,7 @@ Dropped: Willie Nelson and Price Waterhouse. The sources disagree on the amount 
 - Careful: California's rule. The court left a claim open to those the auditor meant to influence with the report, much like the chapter's Restatement rule but a little narrower, so do not use the case as the example of that rule. Say "an expert said" for the $3 million.
 - Source: https://static.case.law/cal-4th/3/cases/0370-01.json (3 Cal. 4th 370, Aug. 27, 1992; opened, yes)
 
-## 2.9 Confidentiality and privilege
+## 2.9 What a client tells you: confidentiality and privilege
 ### United States v. Arthur Young (no logo)
 - What happened: The IRS was auditing the oil company Amerada Hess for 1972 through 1974, and found questionable payments of $7,830 from a "special disbursement account". It ordered the company's auditor, Arthur Young, to hand over its files, with its papers on what tax the company might still owe. The company told Arthur Young not to. In 1984, the Supreme Court said that it had to.
 - What it shows: Federal law has no privilege for what a client tells its accountant. An auditor works for the public too.
@@ -527,7 +545,7 @@ Swap, for detours and frolics: Clover v. Snowbird Ski Resort (Utah Supreme Court
 - Careful: English law, but the point is the same as the chapter's. It was decided in December 1892 and printed in the 1893 reports, so both years are seen. No jokes about influenza.
 - Source: https://en.wikisource.org/wiki/Carlill_v_Carbolic_Smoke_Ball_Company (the judges' opinions; opened, yes). The Pepsi opinion above quotes the ad and compares the two cases.
 
-## 3.5 Consideration, and settling a debt for less
+## 3.5 Consideration: settling a debt for less
 ### Con Edison and five $35 checks (logo: con-edison)
 - What happened: A Con Edison customer in New York thought that his electric bills for the summers of 1968, 1969, and 1970 were far too high. He wrote to the company's president, explained the dispute, and sent five checks for $35 each. Each said that it was payment in full. Con Edison cashed them and then sued him for the rest. In 1971, the court found that the meter had been right all along, and Con Edison still lost.
 - What it shows: When a debt is honestly disputed, cashing a check marked "paid in full" settles it. That is accord and satisfaction. It does not matter that the customer turned out to be wrong.
@@ -624,7 +642,7 @@ Swap, for detours and frolics: Clover v. Snowbird Ski Resort (Utah Supreme Court
 
 Swap, a sports contract that could be assigned: Munchak Corp. v. Cunningham (4th Cir., 1972). The basketball star Billy Cunningham signed with the Carolina Cougars. The team was sold, and he said that his contract couldn't be handed to the new owner without his consent. The court said that it could: the contract barred a move to another club, not a new owner of the same one. It is an exception to the rule that personal services can't be assigned, so it takes more explaining than the drink machines. The main fight was about other things. https://static.case.law/f2d/457/cases/0721-01.json (457 F.2d 721; opened, yes)
 
-## 3.8 When a contract is finished
+## 3.8 When a contract is finished: performance and discharge
 ### The Gap and its rent in 2020 (logo: gap)
 - What happened: Gap rented space for a Gap and a Banana Republic on 59th Street in Manhattan. In March 2020 it closed its stores for the pandemic, and it stopped paying rent. It argued that the lease was over, because the pandemic had made it impossible or pointless. But from June 2020 it was allowed to hand orders to customers at the curb, and it did so there. In March 2021, a federal court in New York ruled for the landlord.
 - What it shows: Impossibility and frustration of purpose are narrow. If you can still perform, and it only costs more or earns less, you still owe.
@@ -653,7 +671,7 @@ Swap, a sports contract that could be assigned: Munchak Corp. v. Cunningham (4th
 
 Dropped: Taylor v. Caldwell (the music hall that burned). I could not open the opinion.
 
-## 3.9 Breach of contract and damages
+## 3.9 A builder walks away: breach and damages
 ### Tyson is ordered to buy IBP (logo: tyson-foods)
 - What happened: On January 1, 2001, Tyson, the chicken company, agreed to buy IBP, the country's biggest beef company, for $30 a share. It had just won an auction for it. Then both companies had a bad winter, and Tyson called the deal off. In June 2001, a Delaware court said that Tyson had no right to, and ordered it to go through with the purchase. Tyson acquired IBP that year.
 - What it shows: Specific performance. A court makes a party carry out the deal only when what was sold is unique and money would not make up for it, as with a whole company.
@@ -681,7 +699,7 @@ Dropped: Taylor v. Caldwell (the music hall that burned). I could not open the o
 
 Dropped: Twitter v. Musk (it never came to a decision, and it is about a living public figure). Adobe and Figma (as I understand it, the $1 billion fee was owed because regulators would not clear the deal and not for a breach, so it is not liquidated damages; I did not open a source).
 
-## 3.10 Goods change the rules
+## 3.10 Goods change the rules: firm offers and the battle of the forms
 ### Gateway and the terms in the box (no logo found)
 - What happened: Gateway sold computers and put a page of terms in the box. The page said that keeping the computer for more than five days meant agreeing to it, including to settle fights by arbitration and not in court. A buyer sued. In 2000, a federal court in Kansas said that the terms in the box were not part of the deal.
 - What it shows: The battle of the forms when one side is not a merchant. Added terms are only proposals, and they stay out unless the buyer expressly agrees. Keeping the computer was not agreeing.
@@ -718,7 +736,7 @@ Dropped: Twitter v. Musk (it never came to a decision, and it is about a living 
 - Careful: News only. The shipping terms were not made public, so do not say that Volkswagen bore the risk under its contracts, or that the buyers did not. Say only that the company said its insurance covered it. NPR says that it was unclear how many cars were aboard, so say "could carry 4,000". Do not give a cause for the fire.
 - Source: https://www.npr.org/2022/03/01/1083790442/porsche-volkswagen-cargo-ship-sinks (opened, yes)
 
-## 3.12 Warranties and remedies
+## 3.12 Warranties and remedies: covering the loss
 ### Ford's shatterproof windshield (logo: ford)
 - What happened: In May 1930, a man in Washington State bought a new Ford. Ford's booklets said that its windshield would not shatter. That October, a pebble from a passing car hit it, and the glass flew into his eye. In 1932, the state's highest court said that he could rely on what Ford had printed.
 - What it shows: An express warranty. A statement of fact about the goods, in a brochure, is a promise that the seller has to keep.
@@ -800,7 +818,7 @@ Dropped: Twitter v. Musk (it never came to a decision, and it is about a living 
 
 No case found for stopping goods in transit. Rejection has none of its own here either.
 
-## 4.1 Co-sureties
+## 4.1 Co-sureties: who pays how much
 ### Own 20% and you usually sign: the SBA's guarantee (no logo)
 No famous company's guarantee was a clean fit, so this is an official rule, form, and figure.
 - What happened: The Small Business Administration backs loans that banks make to small businesses. Its rule says that people who own at least 20% of the business generally must guarantee the loan. So a company with four equal owners can have four guarantors on one loan. Its guarantee form says that the bank may go to a guarantor first, and that everyone who signs is liable for all of it.
@@ -823,7 +841,7 @@ No famous company's guarantee was a clean fit, so this is an official rule, form
 - Careful: One filing was ended by mistake, not all of them: there were 28, and this was the main one. So do not say that the lenders lost all of the collateral or all $1.5 billion. JPMorgan was the agent for a group of lenders, so say "JPMorgan and the other lenders". GM had paid the $1.5 billion back during the bankruptcy, and the lawsuit was to take that money back for the other creditors, so do not say that the lenders were never paid. Do not call anyone careless in the court's name.
 - Source: https://static.case.law/f3d/777/cases/0100-01.json (777 F.3d 100; opened, yes); https://static.case.law/a3d/103/cases/1010-01.json (103 A.3d 1010, Delaware Supreme Court, 2014; opened, yes); the settlement: https://www.sec.gov/Archives/edgar/data/40730/000119312519219955/d780880d10q.htm (Motors Liquidation Company's 10-Q for June 30, 2019; opened, yes)
 
-## 4.3 Who gets the collateral
+## 4.3 Who gets the collateral: priority and default
 ### Sears and the second line (logo: sears)
 - What happened: Sears filed for bankruptcy in October 2018. It owed about $2.68 billion to two lines of lenders, and for both the collateral was mostly the goods in its stores. The first line was paid in full. For the second, the bankruptcy judge valued the collateral at $2.147 billion. After $1.96 billion for the claims ahead, that left $187 million. The second line had already got more than that, so it got no more. In 2022, a federal appeals court agreed.
 - What it shows: Two lenders can hold the same collateral, but not the same place in line. The first is paid in full before the second gets a dollar.
@@ -849,7 +867,7 @@ No famous company's guarantee was a clean fit, so this is an official rule, form
 
 Left out on purpose: Sports Authority (565 B.R. 292), where suppliers and lenders fought over goods on consignment. It is close to the inventory PMSI rule, but it turned on an exception (the lender knew about the goods), which would confuse the simple rule.
 
-## 4.4 Bankruptcy: which chapter, what's in the pot, what's wiped out
+## 4.4 Bankruptcy: which chapter, what is kept, what is discharged
 ### Delta: chapter 11, and still flying (logo: delta)
 - What happened: Delta Air Lines filed under chapter 11 on September 14, 2005. It kept flying while it worked out a plan. The court approved the plan on April 25, 2007, and Delta came out of bankruptcy on April 30. People it owed got shares in the new Delta. The old shares were canceled, and the old shareholders got nothing.
 - What it shows: Chapter 11 is a reorganization. The company usually keeps running itself, creditors are paid under a plan, and owners come last.
@@ -888,7 +906,7 @@ Left out on purpose: Sports Authority (565 B.R. 292), where suppliers and lender
 - Careful: News only. The quote is the reporter's summary of the law, so for the rule use the chapter's words (made before the discharge, and filed with the court) and not the quote. The story does not say in so many words that Sears failed to file the agreements, so do not say it either.
 - Source: https://www.cbsnews.com/news/sears-to-pay-60m-fraud-fine (opened, yes)
 
-## 4.5 Simulation: distribute a bankrupt company's assets
+## 4.5 Distribute a bankrupt company's assets
 ### Lehman Brothers: about 44 cents on the dollar (logo: lehman-brothers)
 - What happened: Lehman Brothers, the investment bank, filed for bankruptcy on September 15, 2008. Its plan took effect on March 6, 2012, and it has paid creditors in rounds ever since. By June 2025, there had been 30 rounds. The parent company's general unsecured creditors had got about 43.75 cents for each dollar they were owed.
 - What it shows: The end of the line. Unsecured creditors share what is left, each in proportion to its claim, and it is often less than they are owed.
@@ -897,7 +915,7 @@ Left out on purpose: Sports Authority (565 B.R. 292), where suppliers and lender
 - Careful: The case is not over, so say "by June 2025" and never "in the end they got". The percentage is for the parent company, Lehman Brothers Holdings: its other companies paid other shares. It is chapter 11, and the simulation is about chapter 7's order. The two rates are for two classes under the plan, which does not follow the simple order exactly, so use only the one number, "about 44 cents".
 - Source: https://www.sec.gov/Archives/edgar/data/806085/000119312525191036/d11066dex991.htm (opened, yes)
 
-## 5.2 Counting employees for the ACA
+## 5.2 Counting employees for the Affordable Care Act
 
 ### Olive Garden's owner tests shorter hours (logo: olive-garden)
 - What happened: Darden Restaurants owned Olive Garden and Red Lobster. In 2012, before the health law's employer rule took effect, it ran a test in four markets with more workers on part-time status, which means less than 30 hours a week. In December 2012, it said that it would not change the status of its full-time employees. Its own surveys found that the test hurt morale and customer satisfaction.
@@ -922,7 +940,7 @@ Left out on purpose: Sports Authority (565 B.R. 292), where suppliers and lender
 - Careful: It is a 2014 figure, so date it. The release says "employees" for short. The real count is full-time employees and full-time equivalents, as the chapter says.
 - Source: https://home.treasury.gov/news/press-releases/jl2290 (opened, yes)
 
-## 5.3 Foreign Corrupt Practices Act
+## 5.3 Paying officials abroad: the FCPA
 
 Every Siemens amount in the old script checks out.
 
@@ -953,7 +971,7 @@ Every Siemens amount in the old script checks out.
 - Careful: Name no person. I could not open the Justice Department's page, so don't give a total for the bribes.
 - Source: https://www.sec.gov/news/press-release/2020-265 (opened, yes)
 
-## 5.4 General partners: authority, liability, winding up
+## 5.4 Partners: authority, liability, and winding up
 
 ### Laventhol & Horwath: partners pay out of their own pockets (no logo, the firm is gone)
 - What happened: Laventhol & Horwath was the seventh-largest accounting firm in the country, and it was a partnership. It failed in November 1990, under a pile of lawsuits, and filed for bankruptcy. Under the plan that was confirmed in 1992, 629 current and former partners had to pay in $47 million of their own money (the source gives the plan, not what was collected in the end, so say "had to pay"). The average was about $75,000, and the most was $391,400. People who had already retired or resigned had to pay, too.
@@ -980,7 +998,7 @@ Every Siemens amount in the old script checks out.
 - Careful: The court called them "coadventurers", in a joint venture, with duties like those of partners.
 - Source: https://static.case.law/ny/249/cases/0458-01.json (opened, yes)
 
-## 5.5 Who pays when the business fails
+## 5.5 Who pays when the business fails: LP, LLC, LLP, or corporation
 
 ### The Big Four are all LLPs (no logo needed)
 - What happened: The four best-known accounting firms in the United States all have the same three letters in their legal names: Deloitte & Touche LLP, Ernst & Young LLP, KPMG LLP, and PricewaterhouseCoopers LLP.
@@ -1007,7 +1025,7 @@ Every Siemens amount in the old script checks out.
 
 Arthur Andersen LLP: dropped. The Supreme Court's 2005 opinion is about shredded documents, and says nothing about what its partners owed.
 
-## 5.6 Directors' duties, derivative suits, piercing the veil
+## 5.6 Directors' duties, derivative suits, and piercing the veil
 
 ### Smith v. Van Gorkom: two hours (no logo)
 - What happened: On September 20, 1980, the board of Trans Union, a public company, agreed to sell the whole company for $55 a share. The day before, its stock had closed at $37.25. The chief executive explained the deal for 20 minutes. The directors had no papers about it in front of them. The meeting lasted about two hours. The chief executive signed the contract that evening, and he hadn't read it. In 1985, the Delaware Supreme Court said that the directors were grossly negligent.
@@ -1044,7 +1062,7 @@ Arthur Andersen LLP: dropped. The Supreme Court's 2005 opinion is about shredded
 - Careful: Call him "the owner". He is a private person. In 1991 the same court sent the case back, because an unpaid bill alone isn't enough: there also has to be some fraud or injustice. That was proved at trial. It is Illinois law. The meetings: "none" is true of all his companies but one.
 - Source: https://static.case.law/f2d/941/cases/0519-01.json (opened, yes) and https://static.case.law/f2d/993/cases/1309-01.json (opened, yes)
 
-## 5.7 Payroll deposits and the penalty that lands on a person
+## 5.7 Payroll deposits, and the penalty that lands on a person
 
 ### The treasurer who was told not to pay (no logo)
 - What happened: Eden Marketing, a small company that sold skin care products, owed payroll taxes. In May 1978 its treasurer had $8,000 of them paid. The chief executive ordered him not to pay the IRS any more, and over that summer the treasurer signed at least 36 checks to other creditors. When the company had no assets left, the IRS assessed the treasurer for the withheld taxes of two quarters. He lost in a federal appeals court.
@@ -1054,7 +1072,7 @@ Arthur Andersen LLP: dropped. The Supreme Court's 2005 opinion is about shredded
 - Careful: He is a private person, so call him "the treasurer".
 - Source: https://static.case.law/f2d/711/html/0729-01.html (opened, yes)
 
-## 6.1 Cost basis and adjusted basis
+## 6.1 What it cost: cost basis and adjusted basis
 
 ### NVIDIA's 10-for-1 split (logo: nvidia)
 - What happened: On June 7, 2024, NVIDIA split its stock 10 for 1. Shareholders got nine more shares for each one that they owned. NVIDIA filed a form with the IRS that says what it did to their basis: the split isn't taxed, the total basis stays the same, and each share now has 10% of the old basis.
@@ -1087,7 +1105,7 @@ Apple's 4-for-1 split (2020) shows the same thing. I kept Apple for 6.3.
 - Careful: The family and the 100 shares are made up. The $329.22 is an average that Apple paid over four weeks, not a closing price, so say "about $330 a share in September 2026". Estate tax is a separate question. The gain escapes income tax only.
 - Source: https://investor.apple.com/faq/default.aspx (opened, yes) and https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm (opened, yes)
 
-## 6.4 Wash sales and converted homes
+## 6.4 Wash sales and homes turned into rentals
 
 ### Bitcoin, and a bill that would change the rule (no logo)
 - What happened: Today, the wash sale rule covers only stock and securities. You can sell bitcoin at a loss, buy it right back, and still deduct the loss. A bill in Congress would end that. H.R. 10357, the Digital Asset Tax Certainty Act, was introduced in the House on September 14, 2026. Two days later, the House Ways and Means Committee approved it, 38 to 5.
@@ -1178,7 +1196,7 @@ No company fits.
 - Careful: These are prices of NEW houses, so say "a new house". The limit is on the gain, not on the price, so don't compare them as if they were the same thing. Before 1997 there was a different rule, a one-time $125,000 for people 55 and older. The November figure is an early estimate, and Census revises those.
 - Source: https://www.law.cornell.edu/uscode/text/26/121 (the notes on the 1997 amendment; opened, yes), https://www.census.gov/construction/nrs/pdf/newressales.pdf (December 23, 2026; opened, yes), and https://fred.stlouisfed.org/series/MSPNHSUS (May 1997; the data; opened, yes)
 
-## 6.9 Losses that never count
+## 6.9 Losses that never count: relatives, personal property, and hobbies
 
 ### McWilliams: he sells, she buys (no logo)
 - What happened: In 1940 and 1941, a man looked after his wife's money as well as his own. Several times, he told his broker to sell a stock for one of them, and to buy the same number of shares of it for the other. It all went through the stock exchange, so they sold to strangers and bought from strangers, at the market price. They deducted the losses. In 1947, the Supreme Court said no.
@@ -1218,7 +1236,7 @@ No company fits.
 - Careful: These are the numbers in the financial statements, not on the tax return. The 2025 change is for "a subset" of the servers and networking equipment, so say "some of them". The tax side (computers are 5-year property) is the chapter's, not Amazon's.
 - Source: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm (opened, yes) and https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm (opened, yes)
 
-## 7.2 Section 179, bonus, and MACRS
+## 7.2 Section 179, then bonus, then MACRS
 
 ### Amazon's tax bill falls (logo: amazon)
 - What happened: In 2025, a new tax law brought back 100% bonus depreciation, for property from January 20, 2025. Amazon buys a lot of equipment. It says that the law "significantly decreased" its cash taxes that year. It paid $12.3 billion of income taxes in 2024, and $8.3 billion in 2025.
@@ -1308,7 +1326,7 @@ No company fits.
 
 Not looked for further: a case on research costs under Sections 174 and 174A. The rules of 2025 are too new for one.
 
-## 7.6 Simulation: review a depreciation schedule
+## 7.6 Review a depreciation schedule
 
 ### Waste Management's garbage trucks (logo: wm)
 - What happened: In March 2002, the SEC sued the founder of Waste Management and five other former officers. It said that from 1992 to 1997, they had made profits look bigger than they were. One of the ways was depreciation: they said that the garbage trucks would last longer, and be worth more at the end, than they had any reason to think. The company had already corrected its profits by about $1.7 billion, in 1998. At the time, that was the largest correction ever.
@@ -1393,7 +1411,7 @@ Not looked for further: a case on research costs under Sections 174 and 174A. Th
 - Careful: the commission's own plan had slightly different thresholds from the law that passed, so say "its plan". "About half" is of all beneficiaries, and the 80% is only of those whose benefits are on a filed return, so do not put the two side by side. The 85% tier came later, from a 1993 law. The income tested is provisional income, not AGI.
 - Source: https://www.congress.gov/crs_external_products/RL/PDF/RL32552/RL32552.42.pdf (opened, yes); https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
 
-## 8.4 Damages, gifts, and canceled debt
+## 8.4 In or out: damages, gifts, and canceled debt
 
 ### The McDonald's coffee case (logo: mcdonalds)
 - What happened: In 1994, a New Mexico jury found for a customer who was badly burned by McDonald's coffee. It set her compensatory damages at $200,000, cut to $160,000 because it found her 20% at fault. It added $2.7 million of punitive damages, which the judge cut to $480,000. The two sides then settled, and kept the terms private.
@@ -1469,7 +1487,7 @@ Not looked for further: a case on research costs under Sections 174 and 174A. Th
 - Careful: splitting income between a husband and wife on a joint return came later, in 1948. Do not say that the contract was made to save tax: there was no income tax in 1901.
 - Source: https://www.law.cornell.edu/supremecourt/text/281/111 (opened, yes)
 
-## 8.7 Income in the year of death
+## 8.7 The final return: income in the year of death
 
 - No case. Nothing real we found is both about this rule and respectful enough to use. The made-up family in the script does the job better.
 - If the opening needs one figure: 3,072,666 people died in the United States in 2024. For most people with income that year, someone else has to file a last return. For the slide's source line: Centers for Disease Control and Prevention, National Center for Health Statistics, 2024. Source: https://www.cdc.gov/nchs/fastats/deaths.htm (opened, yes)
@@ -1548,7 +1566,7 @@ Not looked for further: a case on research costs under Sections 174 and 174A. Th
 - Careful: the car's own identification number decides, not the model, and there are other conditions. Do not say that every Atlas qualifies.
 - Source: https://www.volkswagen-newsroom.com/en/volkswagen-group-of-america-chattanooga-4071 and https://www.volkswagen-newsroom.com/en/volkswagen-de-mexico-4070 (the writer opened both)
 
-## 9.2 IRA and HSA contributions
+## 9.2 Putting money away: IRA and HSA contributions
 
 ### Half a million people put too much in an HSA (official figure, no logo)
 - What happened: About 515,000 returns for 2023 reported too much money in an HSA, and about 398,000 of them paid the 6% excise tax on it. For Roth IRAs it was about 139,000 returns, and for traditional IRAs about 62,000.
@@ -1579,7 +1597,7 @@ Not looked for further: a case on research costs under Sections 174 and 174A. Th
 - Careful: the amounts vary with the employee's level, so say "some employees".
 - Source: https://usbenefits.microsoft.com/us/en/health-savings-account.html (the writer opened it)
 
-## 9.3 Standard or itemized, medical, and state taxes
+## 9.3 Standard or itemized: medical costs and state taxes
 
 ### Nine in ten do not itemize (official figure, no logo)
 - What happened: For 2017, about 31% of returns itemized. For 2018, the first year of the larger standard deduction, about 11% did. For 2023, about 9%.
@@ -1662,7 +1680,7 @@ Not looked for further: a case on research costs under Sections 174 and 174A. Th
 - Careful: the release rests on preliminary results. Give no amount per share.
 - Source: https://s1.q4cdn.com/588671402/files/doc_news/2026/01/20260114-PSA-Announces-Tax-Treatment-of-2025-Dividends.pdf (the writer opened it)
 
-## 9.7 Where K-1 items go
+## 9.7 A K-1 arrives: where each item goes
 
 ### Enterprise Products Partners, a partnership on the stock exchange (logo: enterprise-products)
 - What happened: Enterprise runs pipelines, and it is a partnership whose units trade on the New York Stock Exchange. It generally pays no federal income tax itself. Each owner gets a Schedule K-1, and reports a share of the income whether or not Enterprise pays out any cash. For 2024 it declared $2.10 a unit in cash.
@@ -1707,7 +1725,7 @@ Not looked for further: a case on research costs under Sections 174 and 174A. Th
 - Careful: a Form 8582 does not mean that a loss was disallowed.
 - Source: https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
 
-## 9.9 Passive losses and the rental allowance
+## 9.9 Passive losses and the $25,000 rental allowance
 
 ### The power plant worker with seven rentals (no logo)
 - What happened: A man worked about 1,900 hours at a nuclear power plant in New Jersey in 2007, and looked after his own rentals: four apartments and three houses. He deducted all of a $40,490 rental loss, as a real estate professional. His own count of his rental hours was 645.5, and the rule asks for more than 750. He said that he was on call the rest of the time. In 2010, the Tax Court said that being on call does not count. He did take an active part, so he got a share of the $25,000 allowance: $9,172.
@@ -1805,7 +1823,7 @@ For hobbies, nothing new: 6.9 has the Stuller horses, and a fourth story here wo
 - Source: https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
 - No case: the figures do more here than any case we found.
 
-## 10.3 Schedule C and self-employment tax
+## 10.3 Schedule C and the self-employment tax
 
 ### Etsy's sellers (logo: etsy)
 - What happened: Etsy had 5.6 million active sellers at the end of 2025. In its latest survey of them, 89% were businesses of one, and 97% ran the business from home.
@@ -1823,7 +1841,7 @@ For hobbies, nothing new: 6.9 has the Stuller horses, and a fourth story here wo
 - Careful: a partner can owe self-employment tax too, so the 21.9 million are not all sole proprietors.
 - Source: https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
 
-## 10.4 Additional Medicare tax and NIIT
+## 10.4 Two surtaxes: 0.9% and 3.8%
 
 ### A threshold that stands still (official figure, no logo)
 - What happened: The net investment income tax began in 2013, and about 3.1 million returns paid it that year, $16.5 billion. For 2017 it was about 4.5 million. For 2023 it was about 8.1 million returns, $39.3 billion. The $200,000 and $250,000 thresholds never moved.
@@ -1993,7 +2011,7 @@ For equity method earnings against dividends, FAR 6.6 already tells Coca-Cola's 
 - Careful: The inventory rule still stands. The bad debt part is old law: the reserve method it argued about is gone for most taxpayers, and only specific write-offs count now, as the chapter says. Inventory isn't in the chapter's trial balance table, so use this for the idea, or as a spare.
 - Source: https://static.case.law/us/439/cases/0522-01.json (439 U.S. 522, January 16, 1979, unanimous; opened, yes)
 
-## 11.5 Simulation: review a draft Schedule M-1
+## 11.5 Review a draft Schedule M-1
 
 None. Nothing real is short enough to help here. If a line is wanted, point back to 11.3's Amazon figures.
 
@@ -2194,7 +2212,7 @@ None. Nothing real is short enough to help here. If a line is wanted, point back
 
 Not used: Commissioner v. Tufts is told in TCP 7.6. Crane v. Commissioner was about one owner, not a partner.
 
-## 12.7 Simulation: review a draft Form 1065
+## 12.7 Review a draft Form 1065
 
 None. Nothing real is short enough to help here.
 

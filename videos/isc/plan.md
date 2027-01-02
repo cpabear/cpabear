@@ -1,35 +1,37 @@
 # The ISC series
 
-A series of 92 videos for the ISC section (78 original voiced videos, 13 expansion lessons in the modern Rob format, and 4.5, which teaches SQL from the beginning in that format), about 14.5 hours in total. The average is 9.5 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
+A series of 92 videos for the ISC section (78 original voiced videos, 13 expansion lessons in the modern Rob format, and 4.5, which teaches SQL from the beginning in that format), about 13.8 hours in total. The average is 9.0 minutes, and the longest is 11. The order follows the book, with the moves explained under Units.
 
-- **Lesson** (26 videos): one idea, and a drawing that builds as you talk.
-- **Worked problem** (47): one case, with something to look at from start to finish. A query is run, a schedule is worked, a document is marked up, or a test is carried to its conclusion.
-- **Simulation** (5): one of the site's own simulations worked in the exam view. Another 52 videos have a simulation listed to link to as the next step.
+- **Lesson** (30 videos): one idea, and a drawing that builds as you talk.
+- **Worked problem** (62): one case, with something to look at from start to finish. A query is run, a schedule is worked, a document is marked up, or a test is carried to its conclusion.
+- **Worked case**: five of the worked problems (2.5, 5.5, 9.3, 10.9, and 12.9) take one case through several rules in a row. They were simulations until January 2027, and have a company and numbers of their own now.
+
+No video has a practice question or a simulation in it (see [WRITING.md](../WRITING.md)). The Question and Simulation columns below are for practice videos to come. 57 videos have a simulation listed.
 
 More than half of this exam tests remembering and understanding, so the danger is a series of word lists. Every video here has a system, a document, or a timeline to draw instead, and the list of terms stays in the chapter.
 
-Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
+Every length is what the script comes to at the usual pace of the voice, so a recording can differ a little. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
 
-The videos ended with one of the book's questions until January 2027, when the project's owner asked for those to come out. The Question column below is for the practice videos to come. The questions have short stems: a median of 47 words. 62 of the 72 are 55 words or fewer, and the longest is 76. The 10 longer ones are listed under Longer questions, near the end.
+The questions in the Question column have short stems: a median of 47 words. 62 of the 72 are 55 words or fewer, and the longest is 76. The 10 longer ones are listed under Longer questions, near the end.
 
 ## Units
 
 | Unit | Videos | Minutes |
 |---|---:|---:|
-| 0. Start here | 1 | 6 |
-| 1. Infrastructure, the cloud, and ERP systems | 8 | 75 |
-| 2. Availability | 6 | 59 |
-| 3. Change management | 7 | 66 |
-| 4. Data and databases | 5 | 47 |
-| 5. SQL and combined data | 5 | 50 |
-| 6. Business processes | 5 | 46 |
-| 7. Laws and frameworks | 6 | 55 |
-| 8. Threats and attacks | 6 | 59 |
-| 9. Defenses, and how to test them | 13 | 124 |
-| 10. Confidentiality, privacy, and incident response | 10 | 96 |
-| 11. Planning a SOC engagement | 11 | 104 |
+| 0. Start here | 1 | 10 |
+| 1. Infrastructure, the cloud, and ERP systems | 8 | 73 |
+| 2. Availability | 6 | 54 |
+| 3. Change management | 7 | 60 |
+| 4. Data and databases | 5 | 44 |
+| 5. SQL and combined data | 5 | 42 |
+| 6. Business processes | 5 | 47 |
+| 7. Laws and frameworks | 6 | 59 |
+| 8. Threats and attacks | 6 | 57 |
+| 9. Defenses, and how to test them | 13 | 111 |
+| 10. Confidentiality, privacy, and incident response | 10 | 93 |
+| 11. Planning a SOC engagement | 11 | 94 |
 | 12. Testing and reporting in a SOC engagement | 9 | 85 |
-| **Total** | **92** | **872** |
+| **Total** | **92** | **829** |
 
 Seven topics leave the book's order, each so that a viewer meets the idea it rests on first, or sees two halves of one subject together:
 
@@ -67,7 +69,7 @@ The first video is left out of that split, and a video that covers tasks in two 
 
 ## Make these five first
 
-They cover all three formats and all three content areas, with five kinds of picture, so they will show what works before you commit to the rest.
+They cover both formats and all three content areas, with five kinds of picture, so they will show what works before you commit to the rest.
 
 | Video | Why |
 |---|---|
@@ -79,11 +81,13 @@ They cover all three formats and all three content areas, with five kinds of pic
 
 ## A pattern for each video
 
-1. **Open with the problem** (about 30 seconds). Use one case, and say what AUD covered if the topic began there.
+[WRITING.md](../WRITING.md) has the shape of a video. In this section:
+
+1. **Open with the topic:** what it is and what it is for, in plain words. Use one case, and say what AUD covered if the topic began there.
 2. **Draw the system.** Add one part at a time as you say it. Name a term when the viewer can already see the thing it names.
 3. **Make something happen to it.** A record goes missing, a server fails, or an attacker gets in. Show what the attack does and which control stops it, never how to carry it out.
 4. **Come to a decision.** End with what the CPA concludes or recommends, and why the easy answer is wrong.
-5. **Send them on** to the chapter section, its practice set, and the simulation.
+5. **Send them off** with the idea in one sentence, then the next video. The end screen shows the chapter and its practice, and the voice does not.
 
 Keep one company's facts through a run of videos where the book does: Bear Co.'s sample database in 4.2, 4.5, 5.1, 5.2, and 5.3, Bear's payroll system in 11.7, and Polar's SOC 2 engagement from its draft description (11.8) through the four control cases (12.3 to 12.5).
 
@@ -121,8 +125,8 @@ Real case for 2.3: GitLab, 2017: an engineer deleted about 300 GB from the live 
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 2.1 | RTO, RPO, and MTD: two clocks from one outage | Lesson | 10 | Timeline with one outage in the middle, lost data measured to its left and hours down to its right, and three kinds of site placed by how soon they start | [ISC-00060](https://cpabear.com/ref/MCQ-ISC-00060) | TBS-ISC-00072 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery) |
-| 2.2 | Full, incremental, or differential: restore Thursday morning | Worked problem | 10 | Week of backups as bars on a timeline, each as long as what it copies, with the copies that one restore needs ringed for each plan | [ISC-00071](https://cpabear.com/ref/MCQ-ISC-00071) | TBS-ISC-00005 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#data-backup-types) |
+| 2.1 | RTO, RPO, and MTD: two clocks from one outage | Lesson | 9 | Timeline with one outage in the middle, lost data measured to its left and hours down to its right, and three kinds of site placed by how soon they start | [ISC-00060](https://cpabear.com/ref/MCQ-ISC-00060) | TBS-ISC-00072 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery) |
+| 2.2 | Full, incremental, or differential: restore Thursday morning | Worked problem | 9 | Week of backups as bars on a timeline, each as long as what it copies, with the copies that one restore needs ringed for each plan | [ISC-00071](https://cpabear.com/ref/MCQ-ISC-00071) | TBS-ISC-00005 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#data-backup-types) |
 | 2.3 | A mirror is not a backup | Lesson | 9 | Two disks side by side as a deletion crosses from one to the other, then a third copy, somewhere else, that still has the file | [ISC-00850](https://cpabear.com/ref/MCQ-ISC-00850) |  | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#mirroring-and-replication) |
 | 2.4 | What 99.9 percent allows | Worked problem | 8 | Bar of a 720-hour month with the allowed downtime cut from its end, then a line of running and repair time that gives MTBF and MTTR | [ISC-00070](https://cpabear.com/ref/MCQ-ISC-00070) | TBS-ISC-00053 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#measures-of-system-availability) |
 | 2.5 | One flooded server room, worked from start to finish | Worked problem | 9 | Line of one Thursday's backups with the lost ones gone gray, then the hours of the recovery laid end to end against the RTO |  | TBS-ISC-00063 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#business-impact-analysis-bia) |
@@ -159,11 +163,11 @@ Real cases:
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 5.1 | Read a query in the order it runs | Worked problem | 10 | Query in a code block with a number beside each clause, and eight invoices that drop out and gather into groups as each number lights | [ISC-00228](https://cpabear.com/ref/MCQ-ISC-00228) | TBS-ISC-00011 | [SQL Queries](https://cpabear.com/textbook/isc/data-management/sql-queries#reading-a-select-query) |
-| 5.2 | Joins and the missing \$4,000 | Worked problem | 10 | Two tables matched row by row, then a bridge from \$110,000 of open invoices down to the \$106,000 that the join returns | [ISC-00248](https://cpabear.com/ref/MCQ-ISC-00248) | TBS-ISC-00074 | [SQL Joins and Query Review](https://cpabear.com/textbook/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins) |
-| 5.3 | The query ran. Is the answer right? | Worked problem | 10 | Three queries in code blocks with one line marked in each, beside the rows that the line lost: the credits, the blank limits, and the addresses typed two ways | [ISC-00267](https://cpabear.com/ref/MCQ-ISC-00267) |  | [SQL Joins and Query Review](https://cpabear.com/textbook/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness), [SQL Queries](https://cpabear.com/textbook/isc/data-management/sql-queries#filtering-rows-with-where) |
+| 5.1 | Read a query in the order it runs | Worked problem | 9 | Query in a code block with a number beside each clause, and eight invoices that drop out and gather into groups as each number lights | [ISC-00228](https://cpabear.com/ref/MCQ-ISC-00228) | TBS-ISC-00011 | [SQL Queries](https://cpabear.com/textbook/isc/data-management/sql-queries#reading-a-select-query) |
+| 5.2 | Joins and the missing \$4,000 | Worked problem | 8 | Two tables matched row by row, then a bridge from \$110,000 of open invoices down to the \$106,000 that the join returns | [ISC-00248](https://cpabear.com/ref/MCQ-ISC-00248) | TBS-ISC-00074 | [SQL Joins and Query Review](https://cpabear.com/textbook/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins) |
+| 5.3 | The query ran. Is the answer right? | Worked problem | 9 | Three queries in code blocks with one line marked in each, beside the rows that the line lost: the credits, the blank limits, and the addresses typed two ways | [ISC-00267](https://cpabear.com/ref/MCQ-ISC-00267) |  | [SQL Joins and Query Review](https://cpabear.com/textbook/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness), [SQL Queries](https://cpabear.com/textbook/isc/data-management/sql-queries#filtering-rows-with-where) |
 | 5.4 | Two sales systems, one customer list | Worked problem | 8 | Two customer lists as overlapping circles with 40 shared customers, then a bar of \$10,000,000 rebuilt from both and found \$200,000 short | [ISC-00133](https://cpabear.com/ref/MCQ-ISC-00133) | TBS-ISC-00014 | [Data Management](https://cpabear.com/textbook/isc/data-management#data-integration) |
-| 5.5 | Two queries, one question: pick the right one | Worked problem | 12 | Two queries side by side with the one line that differs marked in each, and the rows that each one brings back from the same eight sales |  | TBS-ISC-00017 | [SQL Joins and Query Review](https://cpabear.com/textbook/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins) |
+| 5.5 | Two queries, one question: pick the right one | Worked problem | 8 | Two queries side by side with the one line that differs marked in each, and the rows that each one brings back from the same eight sales |  | TBS-ISC-00017 | [SQL Joins and Query Review](https://cpabear.com/textbook/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins) |
 
 ### 6. Business processes
 
@@ -298,11 +302,11 @@ Four more videos have a short question on the second half of their topic, becaus
 
 ## Real cases
 
-Ten, all from sources that were opened, and noted above with their units: Capital One (1.3), Public Health England (1.6), GitLab (2.3), TSB (3.3), Knight Capital (3.4), Target (8.4), Equifax (9.4), the SEC's X account (9.6), Morgan Stanley Smith Barney (10.4), and Change Healthcare (10.8). Target and Equifax each carry a whole video, and the others need only a sentence or two at the start. The Target report says "appears" and "reportedly" in places, and Change Healthcare's account is its parent company's own, so a script should keep those words. None of the videos needs to name an individual.
+Ten, all from sources that were opened, and noted above with their units: Capital One (1.3), Public Health England (1.6), GitLab (2.3), TSB (3.3), Knight Capital (3.4), Target (8.4), Equifax (9.4), the SEC's X account (9.6), Morgan Stanley Smith Barney (10.4), and Change Healthcare (10.8). The proofreading of January 2027 added five more, whose facts and sources are in the Threats and Attacks chapter: the false video call at Arup (8.1), WannaCry and Britain's hospitals (8.2), the SQL injections behind the largest American data breach case of its time (8.3), SolarWinds (8.5), and the Mirai botnet (8.6). Target and Equifax each carry a whole video, and the others need only a sentence or two at the start. The Target report says "appears" and "reportedly" in places, and Change Healthcare's account is its parent company's own, so a script should keep those words. None of the videos needs to name an individual.
 
 ## What stays in the text
 
-These sections have no video of their own. Most are details of a topic that has one:
+When the first videos were planned, these sections got none of their own. The lessons added since then cover some of them, so search the scripts before you call a topic missing (`grep -rli "subqueries" videos/isc`). Most are details of a topic that has one:
 
 - **Infrastructure and ERP:** operating systems, servers, and end-user devices one by one, and integrated suites against best-of-breed systems
 - **Availability:** RAID levels in detail, and protecting the primary site from fire and power loss
