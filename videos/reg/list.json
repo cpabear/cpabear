@@ -2140,7 +2140,7 @@
     "title": "Which exempt organization is it",
     "folder": "14-1-types-of-exempt-organizations",
     "type": "lesson",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "Six organizations sorted into columns by type, then by whether a gift is deductible",
     "question": "MCQ-REG-00859",
     "simulation": "TBS-REG-00060",
@@ -2187,7 +2187,7 @@
     "title": "Apportionment: three factors or one",
     "folder": "14-4-state-apportionment-factors",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "Three fractions filled in side by side, averaged, then reweighted",
     "question": "MCQ-REG-00870",
     "simulation": "TBS-REG-00058",
@@ -2204,11 +2204,12 @@
     "title": "Charities, foundations, and everyone else",
     "folder": "14-5-charities-foundations-and-everyone-else",
     "type": "lesson",
-    "minutes": 10,
-    "visual": "Public charities, private foundations, other 501(c) groups, and prohibited acts",
+    "minutes": 11,
+    "visual": "One $200,000 gift sent to a public charity or to a family foundation, then what each group still owes",
     "chapter": "Tax-Exempt Organizations",
     "sources": [
       "/textbook/reg/taxation-of-entities/tax-exempt-organizations#private-foundations",
+      "/textbook/reg/taxation-of-entities/tax-exempt-organizations#unrelated-business-income-tax",
       "/textbook/reg/taxation-of-entities/tax-exempt-organizations#other-section-501c-organizations"
     ]
   },
@@ -2216,13 +2217,14 @@
     "number": "14.6",
     "title": "State tax: one business, several companies",
     "folder": "14-6-state-tax-one-business-several-companies",
-    "type": "worked",
-    "minutes": 10,
-    "visual": "Unitary combined reporting, business vs. nonbusiness gains, and state adjustments",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A chair factory and its sister shop, taxed apart and then as one business",
     "chapter": "State and Local Taxation",
     "sources": [
       "/textbook/reg/taxation-of-entities/state-and-local-taxation#combined-reporting",
-      "/textbook/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income"
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income",
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#pass-through-entity-taxes"
     ]
   }
 ]

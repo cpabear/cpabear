@@ -1,347 +1,243 @@
 ---
 number: 14.6
 title: State tax: one business, // several companies
-subtitle: Combined reporting, gains on business property, and state adjustments
+subtitle: Combined reporting, state taxable income, and pass-through entity tax
 bear: bicycle
 voice: Boyd
 spoken: shine
 links: State and Local Taxation: the chapter, its practice questions, and a simulation
 ---
 
-## One business split across companies (hook)
+## Two companies, one business (hook)
 
 ```screen
-# One business can span __@ti1 several companies__
+# Two companies, and __@ti1* one business__
+svg h=590
+<g data-at="h1"><picture name="chair-factory" x="340" y="390" width="440" height="380" /><text x="340" y="468" text-anchor="middle" font-weight="500">Grizzly Manufacturing Inc.</text><text class="ax" x="340" y="520" text-anchor="middle" hl="h1b">State M: it makes the chairs</text></g>
+<road y="230" from="610" to="960" data-at="h2" />
+<g data-at="h2"><picture name="chair-shop" x="1240" y="390" width="440" height="380" /><text x="1240" y="468" text-anchor="middle" font-weight="500">Grizzly Sales Inc.</text><text class="ax" x="1240" y="520" text-anchor="middle" hl="h2b">State N: it sells them</text></g>
+--- @pr
+# Most of the profit is __@ti2=yellow in State N__
+stack max=2000000 Grizzly Manufacturing Inc., in State M
+- @p1 green 250000 __@p1b $250,000__
+stack max=2000000 Grizzly Sales Inc., in State N
+- @p2 gray 1750000 __@p2b $1,750,000__
+text @p3 State N has __@p3b=yellow no income tax__
+```
+
+One business can be split into several companies, and a state may still tax them [ti1] as one. [h1] Say that Grizzly Manufacturing makes chairs at a factory in [h1b] State M. [h2] It sells all of them to its sister company, Grizzly Sales, in [h2b] State N, and Grizzly Sales sells them to the customers. [pr] This year, the two companies made $2 million. [p1] But only [p1b] $250,000 of that is on Grizzly Manufacturing's books. [p2] The other [p2b] $1,750,000 is on its sister's books, [ti2] in State N, [p3] and State N has [p3b] no income tax. So is that small part all that State M can tax? [title] In this video, we'll see [unit] what makes two companies one business, [comb] and how a state can tax them as one. Then we'll go through [steps] the five steps to a state's taxable income. [ptet] And last, we'll see why a partnership or an S corporation may want to pay its owners' state tax.
+
+## What makes them one business (unit)
+
+```screen
+# A __@ti1* unitary business__
 [left 38]
-image shops 1:1 w=500
+image company-behind-company 1:1 w=490
 [right]
-big @h1 Separate corporations, // __@h1b one integrated business__
+big Several companies // that __@a0 work as one__
 list plain
-- @h2 Separate returns can park profit // in __@h2b=yellow a no-tax state__
-- @h3 Many states require __@h3b* combined reporting__ // for a __@h3c* unitary business__
---- @bnd
-# Bendix sold __@ti2 ASARCO shares__ for a $211.5 million gain
+- @a1 __@a1b The same owner__ controls them all, // usually with more than half of each
+- @a2 They __@a2b work together__, // and depend on each other
+--- @sig
+# Three signs that they __@ti2 work together__
+cards h=250
+- @s1 ![chair-factory] One needs the other ;; One makes the chairs, // and one sells them
+- @s2 ![boss] The same people decide ;; One head office // runs both
+- @s3 ![materials-labor-overhead] They share the costs ;; They buy supplies // together
+--- @ben
+# Owning shares __@ti3=yellow is not enough__
 [left 38]
-image shares 1:1 w=480
+image depletion-mine-fleet 1:1 w=500
 [right]
-big @b1 Michigan company buys // __@b1b 20.6%__ of a __@b1c mining company__
+big Bendix made parts // for cars and airplanes
 list plain
-- @b2 The two companies had // __@b2b nothing to do__ with each other
-- @b3 New Jersey taxed a share of the // __@b3b $211.5 million gain__
---- @sup
-# 1992: the Supreme Court said __@ti3=yellow* New Jersey could not__
+- @b2 It bought 20.6% of __@b2b a mining company__
+- @b3 It sold the shares in 1981. // Its gain: __@b3b $211.5 million__
+--- @nj
+# So New Jersey __@b4b* could not tax a share__
 [left 38]
-image gavel 1:1 w=480
+image judge 1:1 w=480
 [right]
-big @s1 Not part of Bendix's // __@s1b unitary business__
 list plain
-- @s2 Pure investment property is // __@s2b* not business income__
-- @s3 So other states cannot // __@s3b apportion__ that gain
+- @b4 Bendix worked in New Jersey, and // the state __@b4a wanted a part__ of the gain
+- @b5 But the two companies had __@b5b=yellow nothing to do // with each other's business__
 small Allied-Signal v. Director, Division of Taxation, U.S. Supreme Court, 1992
 ```
 
-Many corporate groups run [ti1] one business through several separate corporations. [h1] One company makes the goods, and a sister sells them, forming [h1b] one integrated business. [h2] Under separate returns, intercompany pricing can park profit in [h2b] a no-tax state. [h3] So many states require [h3b] combined reporting whenever commonly owned companies run as [h3c] a unitary business. [bnd] One Supreme Court case marks the boundary. [b1] Bendix, in Michigan, bought [b1b] 20.6% of [ti2] ASARCO, a [b1c] mining company, in 1977 and 1978, and sold in 1981 for a [b3b] $211.5 million gain. [b2] The two businesses had [b2b] nothing to do with each other. [b3] Still, New Jersey taxed a share of that gain. [sup] In 1992, the Supreme Court ruled [ti3] New Jersey couldn't tax it. [s1] Because mining wasn't part of Bendix's [s1b] unitary business, [s2] the shares were pure investment property, [s2b] not business income, [s3] so New Jersey couldn't [s3b] apportion the gain. [title] In this video, we'll test [unitary] unitary groups, compare [combined] separate and combined reporting, and check [border] online Public Law {86-272|eighty-six, two seventy-two}. Then we'll sort [gains] property gains, walk [compute] five steps to state taxable income, and finish with [ptet] pass-through entity taxes.
+Two companies like these are called [ti1] a unitary business. That means several companies that [a0] work as one. It takes two things. [a1] First, [a1b] the same owner controls them all, which usually means more than half of each one. [a2] Second, they [a2b] work together, and they depend on each other. [sig] How can you tell that they [ti2] work together? [s1] One needs the other, as when one makes the chairs, and one sells them. [s2] The same people decide, so one head office runs both. [s3] And they share the costs, like buying their supplies together. [ben] Just owning some shares [ti3] isn't enough. Bendix made parts for cars and airplanes, [b2] and it bought 20.6% of [b2b] a mining company. [b3] In 1981, it sold the shares, and its gain was [b3b] $211.5 million. [nj] [b4] Bendix also worked in New Jersey, and the state [b4a] wanted to tax a part of that gain. [b5] But the two companies had [b5b] nothing to do with each other's business. So in 1992, the Supreme Court said that New Jersey [b4b] couldn't tax a share.
 
-## What makes a unitary group (unitary)
-
-```screen
-# Two tests make __@ti1* a unitary business__
-stairs
-- @u1 Are the companies // __@u1b commonly owned__? | @u1n No > Separate companies, // no combined report
-- @u2 Are their operations // __@u2b* integrated__? | @u2n No > Separate businesses, // no combined report
-- @u3 (end) __@u3b* Unitary group__: // combine and apportion
---- @four
-# Test four pairs __@ti2 side by side__
-table Pair of corporations | Unitary group?
-- @f1 Furniture maker + wholly owned sales subsidiary | __@f1b* Yes__
-- @f2 Furniture maker + unrelated retailer buying output | __@f2b=yellow No__ (unrelated)
-- @f3 Furniture maker + 10%-owned lumber supplier | __@f3b=yellow No__ (only 10%)
-- @f4 Parent's hotel chain + unrelated farm run apart | __@f4b=yellow No__ (not integrated)
---- @why
-# Both tests must be __@ti3 met together__
-buckets h=210
-- @w1 ![factory] __@w1b* Common ownership__
-  - @w2 Related corporations under // one parent or group
-  - @w3 Trading together alone is not enough
-- @w4 ![delivery-truck] __@w4b* Interdependence__
-  - @w5 Operations contribute // to one another
-  - @w6 Unrelated sister divisions stay apart
-```
-
-To require combined reporting, a state looks for [ti1] a unitary business using two tests. [u1] First, are the corporations [u1b] commonly owned? [u1n] Independent companies trading together never form a unitary group. [u2] Second, are their operations [u2b] integrated, interdependent, or contributing to one another? [u2n] Separate unrelated businesses aren't unitary either. [u3] Pass both tests for a [u3b] unitary group. [four] Run four exam pairs [ti2] side by side. [f1] A furniture maker and its wholly owned sales subsidiary? [f1b] Yes. [f2] A furniture maker and an unrelated retailer? [f2b] No, unrelated. [f3] A furniture maker and a 10%-owned lumber supplier? [f3b] No, only 10%. [f4] One parent owning a hotel chain and a farm run completely apart? [f4b] No, not integrated. [why] Both tests must be [ti3] met together: [w1] [w1b] common ownership [w2] under one parent, [w3] not just trading, [w4] plus [w4b] interdependence where [w5] operations feed each other, [w6] keeping unrelated sister divisions apart.
-
-## Separate vs. combined reporting (combined)
+## How a state taxes them as one (comb)
 
 ```screen
-# Grizzly Corp.'s two subsidiaries work __@ti1 as one__
-svg h=500
-<g data-at="g1"><picture name="factory" x="210" y="310" width="320" height="290" /><text x="210" y="384" text-anchor="middle" font-weight="500">Grizzly Manufacturing Inc.</text><text class="ax" x="210" y="434" text-anchor="middle" hl="g1b">State M: $250,000</text></g>
-<road y="170" from="410" to="1110" class="green" data-at="g2" /><text x="760" y="128" text-anchor="middle" data-at="g2" hl="g2b">Sells all output to sister</text>
-<g data-at="g2"><picture name="warehouse" x="1310" y="310" width="320" height="290" /><text x="1310" y="384" text-anchor="middle" font-weight="500">Grizzly Sales Inc.</text><text class="ax" x="1310" y="434" text-anchor="middle" hl="g2c=yellow">State N (no tax): $1,750,000</text></g>
---- @elim
-# Eliminating internal sales leaves __@ti1b* $2,000,000__
-stack max=2000000 Combined operating profit: $2,000,000
-- @e1 green 250000 __@e1b $250,000__ ;; State M
-- @e2 dark 1750000 __@e2b=yellow $1,750,000__ ;; State N (no tax)
-text @e3 Internal transfer pricing __@e3b* disappears__ when both companies combine
---- @steps
-# Combined reporting works in __@ti2 four steps__
-svg h=380
-<trail y="180" stops="t1 160, t2 580, t3 1000, t4 1420" />
-<g data-at="t1"><icon name="users" x="160" y="50" size="78" /><text x="160" y="250" text-anchor="middle" font-weight="500" hl="t1b">1. Identify</text><text class="ax" x="160" y="298" text-anchor="middle">The unitary</text><text class="ax" x="160" y="342" text-anchor="middle">group</text></g>
-<g data-at="t2"><icon name="layers" x="580" y="50" size="78" /><text x="580" y="250" text-anchor="middle" font-weight="500" hl="t2b">2. Combine</text><text class="ax" x="580" y="298" text-anchor="middle">Eliminate</text><text class="ax" x="580" y="342" text-anchor="middle">internal sales</text></g>
-<g data-at="t3"><icon name="pie-chart" x="1000" y="50" size="78" /><text x="1000" y="250" text-anchor="middle" font-weight="500" hl="t3b">3. Apportion</text><text class="ax" x="1000" y="298" text-anchor="middle">Use factors</text><text class="ax" x="1000" y="342" text-anchor="middle">of every member</text></g>
-<g data-at="t4"><icon name="file-text" x="1420" y="50" size="78" /><text x="1420" y="250" text-anchor="middle" font-weight="500" hl="t4b">4. Report</text><text class="ax" x="1420" y="298" text-anchor="middle">Nexus members</text><text class="ax" x="1420" y="342" text-anchor="middle">report share</text></g>
+# Why is so little of the profit __@ti0 in State M__?
+table One chair | Costs it | Sells it for | Its profit
+- @z1 Grizzly Manufacturing Inc. | __@z1a $35__ | __@z1b $40__ | __@z1c=yellow* $5__
+- @z2 Grizzly Sales Inc. | __@z2a $40__ | __@z2b $75__ | __@z2c* $35__
+text @z3 The two sisters choose __@z3b the $40__ between themselves
+--- @sep
+# One at a time, State M gets __@ti1=yellow very little__
+[left 38]
+image tax-return 1:1 w=470
+[right]
+big In some states, each company // files __@c0 on its own__
+list plain
+- @c1 State M taxes the factory's company: // __@c1b $250,000__
+- @c2 The other only __@c2b ships chairs there__, // so it may owe State M __@c2c=yellow nothing__
+--- @tog
+# With __@ti2* combined reporting__, it starts from all of it
+[left 38]
+image one-return-many-companies 1:1 w=490
+[right]
+eq @d1 $250,000 + $1,750,000 | @d2 = ((@d2b $2,000,000))
+list plain
+- @d3 State M cannot tax __@d3b=yellow the whole $2,000,000__
+- @d4 It taxes __@d4b* its share__ of it
+--- @ic
+# Their sales to each other __@ti3=yellow do not count__
+svg h=560
+<g data-at="e1"><picture name="chair-factory" x="220" y="380" width="360" height="320" /><text x="220" y="456" text-anchor="middle" font-weight="500">Grizzly Manufacturing Inc.</text></g>
+<road y="220" from="430" to="600" data-at="e2" />
+<g data-at="e2"><text class="ax" x="515" y="300" text-anchor="middle" hl="e2b=yellow">Left out</text></g>
+<g data-at="e2"><picture name="chair-shop" x="800" y="380" width="360" height="320" /><text x="800" y="456" text-anchor="middle" font-weight="500">Grizzly Sales Inc.</text></g>
+<road y="220" from="1010" to="1180" data-at="e3" />
+<g data-at="e3"><text class="ax" x="1095" y="300" text-anchor="middle" hl="e3b">Counts</text></g>
+<g data-at="e3"><picture name="waiting-line" x="1380" y="380" width="360" height="320" /><text x="1380" y="456" text-anchor="middle" font-weight="500">The customers</text></g>
 --- @fac
-# Combine __@ti3 both companies' factors__ in State M
-table State M combined factors | State M | Everywhere | Ratio
-- @p1 Property | $6,000,000 | $10,000,000 | __@p1b 60%__
-- @p2 Payroll | 2,000,000 | 5,000,000 | __@p2b 40%__
-- @p3 Sales | 6,000,000 | 20,000,000 | __@p3b 30%__
---- @wt
-# State M __@ti3b double-weights sales__
-eq @p4 (60% + 40% + 30% + 30%) ÷ 4 | @p5 = ((@p5b* 40%))
-list plain
-- @p6 Sales counts __@p6b twice__ in the numerator
-- @p7 Total weight in the denominator is __@p7b four__
-- @p8 Combined State M factor: __@p8b* 40%__
+# Use the factors of __@ti4* the whole group__
+table Of everything that both companies have | In State M
+- @f1 Property | __@f1b 60%__
+- @f2 Payroll | __@f2b 40%__
+- @f3 Sales to customers | __@f3b 30%__
+text @f4 State M __@f4b counts sales twice__
+--- @avg
+# State M's share is __@ti5* 40%__
+eq @g1 60% + 40% + 30% + 30% | @g2 = ((@g2b=black 160%))
+eq @g3 160% ÷ 4 | @g4 = ((@g4b=black 40%))
+eq @g5 $2,000,000 × 40% | @g6 = ((@g6b* $800,000))
 --- @cmp
-# Separate vs. combined: __@ti4 $250,000 or $800,000__
-columns h=370 $
-- (legend) green Operating profit taxed by State M
-- @c1 Separate // reporting | ((@c1b=black 250000))
-- @c2 Combined // reporting | ((@c2b* 800000))
-text @c3 Combined: 40% × $2,000,000 = __@c3b* $800,000__
+# State M taxes __@ti6 more than three times as much__
+columns h=350 $
+- (legend) green Income that State M can tax
+- @k1 Each on // its own | ((@k1b=black 250000))
+- @k2 Combined | ((@k2b* 800000))
+text @k3 If one of them had a loss, it could tax __@k3b=yellow less__
+--- @con
+# It is not __@ti7 a consolidated return__
+table | Federal // consolidated return | State // combined report
+- @l1 How much is owned? | __@l1b At least 80%__ | __@l1c Usually more than half__
+- @l2 Do they work together? | __@l2b=yellow* They do not have to__ | __@l2c* They have to__
 ```
 
-Watch Grizzly Corp., whose two subsidiaries work [ti1] as one unitary business. [g1] Grizzly Manufacturing Inc. operates in State M and shows [g1b] $250,000 of profit on its books. [g2] It [g2b] sells all its output to Grizzly Sales Inc. in no-tax State N, which shows [g2c] $1,750,000. [elim] Eliminating those internal sales leaves [ti1b] $2,000,000 of combined operating profit: [e1] [e1b] $250,000 on State M's books [e2] plus [e2b] $1,750,000 on State N's books. [e3] The internal transfer price [e3b] disappears once they combine. [steps] State M applies combined reporting in [ti2] four steps: [t1] [t1b] identify the unitary group, [t2] [t2b] combine income and eliminate internal sales, [t3] [t3b] apportion using every member's factors, [t4] and [t4b] nexus members report their share. [fac] Combine [ti3] both companies' factors in State M. [p1] Property is $6 million over $10 million: [p1b] 60%. [p2] Payroll is $2 million over $5 million: [p2b] 40%. [p3] Sales are $6 million over $20 million: [p3b] 30%. [wt] State M [ti3b] double-weights sales. [p4] Add 60%, 40%, 30%, and 30% again, and divide by four, [p5] giving [p5b] 40%. [p6] Sales counts [p6b] twice, [p7] making total weight [p7b] four, [p8] yielding [p8b] 40%. [cmp] Compare the result: [ti4] $250,000 or $800,000. [c1] Separate reporting taxes just [c1b] $250,000. [c2] Combined reporting takes [c3] 40% of $2,000,000, taxing [c2b] [c3b] $800,000.
+Why is so little of the profit [ti0] in State M? Look at one chair. [z1] It costs Grizzly Manufacturing [z1a] $35 to make, and it sells the chair to its sister for [z1b] $40. So its profit is only [z1c] $5. [z2] For Grizzly Sales, the chair costs [z2a] $40, and a customer pays [z2b] $75, so its profit is [z2c] $35. [z3] The two sisters chose [z3b] that $40 themselves, and it puts most of the profit where there's no tax. [sep] In some states, each company files [c0] on its own. [c1] Then State M taxes Grizzly Manufacturing, on its [c1b] $250,000. [c2] Its sister has no people and no property there. It only [c2b] ships chairs into the state, so it may owe State M [c2c] nothing. That's [ti1] very little, for the state where every chair is made. [tog] But many states use [ti2] combined reporting. They treat the two companies as one. [d1] So you add the two incomes, [d2] and you start from [d2b] $2 million. [d3] State M can't tax [d3b] the whole $2 million. [d4] It can only tax [d4b] its share. [ic] Before we find that share, there's one thing to leave out. [e1] Grizzly Manufacturing [e2] sells its chairs to its sister. Inside one business, that's like moving them from one room to another, so [e2b] [ti3] leave it out. [e3] Only the sale to the customers [e3b] counts. [fac] Now, the share. Use the factors of [ti4] the whole group, and not just one company. [f1] State M has [f1b] 60% of the group's property, [f2] [f2b] 40% of its payroll, [f3] and [f3b] 30% of its sales. [f4] And State M [f4b] counts sales twice. [avg] [g1] So add 60, 40, 30, and 30 again, [g2] and you get [g2b] 160. [g3] Divide by four, [g4] and State M's share is [g4b] [ti5] 40%. [g5] 40% of $2 million [g6] is [g6b] $800,000. [cmp] So look at what combined reporting did. [k1] On its own return, the factory's company had [k1b] $250,000. [k2] Combined, State M can tax [k2b] $800,000. That's [ti6] more than three times as much. [k3] It can go the other way, too. If one of the companies had a loss, State M could end up with [k3b] less. [con] Don't mix this up with [ti7] a consolidated return, which is federal. [l1] For that one, a parent has to own [l1b] at least 80% of each company. For a combined report, it's [l1c] usually more than half. [l2] The companies on a consolidated return [l2b] don't have to work together. Here, [l2c] they do.
 
-## Crossing the border online: P.L. 86-272 (border)
-
-```screen
-# Public Law 86-272 protects __@ti1 soliciting orders__
-[left 44]
-image pl86272-border 3:2 w=600
-[right]
-big @o1 Written in 1959, // long before __@o1b online sales__
-list plain
-- @o2 Protects only __@o2b* soliciting orders__ // for tangible personal property
-- @o3 Orders approved and shipped // __@o3b from outside the state__
---- @notax
-# What Public Law 86-272 __@ti1b=yellow* never__ blocks
-[left 38]
-image bills 1:1 w=480
-[right]
-list ticks
-- (x@x1) @x1 __@x1b=yellow* Sales taxes__
-- (x@x2) @x2 __@x2b=yellow* Gross receipts taxes__
-- (x@x3) @x3 __@x3b=yellow* Services__ or __@x3c=yellow* digital goods__
---- @safe
-# Online actions still __@ti2* protected__
-[left 38]
-image laptop 1:1 w=480
-[right]
-big @w1 Passive solicitation only
-list plain
-- @w2 Static __@w2b product catalogs__ and order forms
-- @w3 Static frequently asked questions
-- @w4 Shopping-cart cookies strictly // for __@w4b solicitation__
---- @brk
-# Online actions that __@ti2b=yellow* break protection__
-[left 38]
-image headphones 1:1 w=480
-[right]
-list ticks
-- (x@b1) @b1 Interactive __@b1b=yellow* post-sale support chat__
-- (x@b2) @b2 Cookies for __@b2b=yellow market research__
-- (x@b3) @b3 Online __@b3b=yellow non-sales job applications__
-- (x@b4) @b4 Selling __@b4b=yellow* digital goods__ or streaming
---- @note
-# Follow __@ti3 the facts in the question__
-[left 38]
-image region 1:1 w=480
-[right]
-big @n1 Modern multistate guidance
-list plain
-- @n2 Several states treat interactive // web contact as __@n2b in-state activity__
-- @n3 Not every state has adopted // that guidance yet
-- @n4 Always flag __@n4b=yellow* services or digital goods__
-```
-
-Remember nexus and Public Law {86-272|eighty-six, two seventy-two}, which protects [ti1] soliciting orders. [o1] Written in 1959 before [o1b] online sales, [o2] it shields net income tax only when in-state activity is strictly [o2b] soliciting orders for tangible personal property, [o3] approved and shipped [o3b] from outside the state. [notax] Know what it [ti1b] never blocks: [x1] [x1b] sales taxes, [x2] [x2b] gross receipts taxes, [x3] or sellers of [x3b] services or [x3c] digital goods. [safe] Under modern Multistate Tax Commission guidance, some online actions stay [ti2] protected [w1] as passive solicitation: [w2] static [w2b] product catalogs and order forms, [w3] static FAQs, [w4] and shopping-cart cookies strictly for [w4b] solicitation. [brk] Other actions [ti2b] break protection: [b1] interactive [b1b] post-sale support chat, [b2] cookies for [b2b] market research, [b3] online [b3b] non-sales job applications, [b4] and selling [b4b] digital goods or streaming. [note] On the exam, follow [ti3] the facts in the question. [n1] [n2] Where a state adopts this guidance, interactive web contact creates [n2b] in-state activity. [n3] Not every state has adopted it yet, [n4] though [n4b] services and digital goods are never protected anywhere.
-
-## Gains on business property vs. investments (gains)
+## Five steps to a state's taxable income (steps)
 
 ```screen
-# Grizzly Manufacturing Inc. sells __@ti1 two properties__
-cards h=200
-- @a1 ![warehouse] __@a1b* Warehouse__ ;; Used 10 years. // Gain: __@a1c $600,000__
-- @a2 ![farmland] __@a2b* Empty land__ ;; Pure investment. // Gain: __@a2c $200,000__
-- @a3 ![shares] __@a3b* Stock portfolio__ ;; Unrelated shares. // Divs: __@a3c $100,000__
---- @two
-# Two tests define __@ti1b business income__
-buckets h=210
-- @k1 ![register] __@k1b* Transactional test__
-  - @k2 Regular sales in normal operations
-  - @k3 Like selling inventory to customers
-- @k4 ![warehouse] __@k4b* Functional test__
-  - @k5 Property used as an __@k5b integral part__ // of the business
-  - @k6 Catches the __@k6b* $600,000 warehouse gain__
---- @test
-# The __@ti2 functional test__ sorts property gains
-buckets h=210
-- @t1 ![warehouse] __@t1b* Business income__
-  - @t2 Property used in the business
-  - @t3 Warehouse ($600k): __@t3b* apportioned 40%__
-- @t4 ![farmland] __@t4b=yellow* Nonbusiness income__
-  - @t5 Pure investment property
-  - @t6 Land ($200k): __@t6b* allocated 100%__ to State M
---- @dom
-# Nonbusiness dividends go to __@ti2b commercial domicile__
-[left 38]
-image office 1:1 w=480
-[right]
-big @d1 Commercial domicile is // __@d1b headquarters__
-list plain
-- @d2 Grizzly Corp.'s headquarters is // in __@d2b State H__
-- @d3 All $100,000 of dividends allocate // to __@d3b State H__
-- @d4 State M taxes __@d4b $0__ of those dividends
---- @bar
-# Compare what __@ti3 State M__ taxes from each sale
-stack max=600000 $600,000 warehouse gain (used in business: apportioned)
-- @s1 green 240000 __@s1b $240,000__ ;; State M's 40% share
-- @s2 gray 360000 $360,000 ;; Other states' 60%
-stack max=600000 $200,000 investment land gain (never used: allocated)
-- @s3 green 200000 __@s3b* $200,000__ ;; 100% to State M, where land sits
-```
-
-Now add asset sales to Grizzly's year. Grizzly Manufacturing Inc. sells [ti1] two properties in State M, and the group earns dividends. [a1] A [a1b] warehouse used ten years for inventory sells at a [a1c] $600,000 gain. [a2] [a2b] Empty investment land in State M sells at a [a2c] $200,000 gain. [a3] And an unrelated [a3b] stock portfolio pays [a3c] $100,000 in dividends. [two] States use two tests to define [ti1b] business income. [k1] The [k1b] transactional test covers [k2] regular sales in daily operations, [k3] like selling inventory. [k4] The [k4b] functional test covers [k5] property used as an [k5b] integral part of operations, [k6] which catches the [k6b] $600,000 warehouse gain even though Grizzly rarely sells buildings. [test] So the [ti2] functional test sorts the two real estate gains. [t1] [t1b] Business income covers [t2] property used in operations, [t3] so the $600,000 warehouse gain is [t3b] apportioned at 40% to State M. [t4] [t4b] Nonbusiness income covers [t5] pure investments, [t6] so the $200,000 land gain is [t6b] allocated 100% to State M where it sits. [dom] What about the dividends? Nonbusiness dividends go to [ti2b] commercial domicile, [d1] meaning [d1b] headquarters. [d2] Grizzly's headquarters is in [d2b] State H, [d3] so all $100,000 allocates to [d3b] State H, [d4] giving State M [d4b] zero. [bar] Compare [ti3] State M's slice. [s1] From the $600,000 business warehouse gain, State M gets 40%, or [s1b] $240,000, [s2] while other states share the rest. [s3] From the $200,000 investment land gain, State M gets all [s3b] $200,000.
-
-## Five steps to state taxable income (compute)
-
-```screen
-# Five steps to __@ti1 state taxable income__
-svg h=380
-<trail y="180" stops="s1 150, s2 455, s3 760, s4 1065, s5 1370" />
-<g data-at="s1"><icon name="file-text" x="150" y="55" size="72" /><text x="150" y="250" text-anchor="middle" font-weight="500" hl="s1b">1. Federal</text><text class="ax" x="150" y="298" text-anchor="middle">Start with</text><text class="ax" x="150" y="340" text-anchor="middle">federal TI</text></g>
-<g data-at="s2"><icon name="sliders-horizontal" x="455" y="55" size="72" /><text x="455" y="250" text-anchor="middle" font-weight="500" hl="s2b">2. Modify</text><text class="ax" x="455" y="298" text-anchor="middle">+ / - state</text><text class="ax" x="455" y="340" text-anchor="middle">adjustments</text></g>
-<g data-at="s3"><icon name="minus-circle" x="760" y="55" size="72" /><text x="760" y="250" text-anchor="middle" font-weight="500" hl="s3b">3. Remove</text><text class="ax" x="760" y="298" text-anchor="middle">Pull out</text><text class="ax" x="760" y="340" text-anchor="middle">nonbusiness</text></g>
-<g data-at="s4"><icon name="percent" x="1065" y="55" size="72" /><text x="1065" y="250" text-anchor="middle" font-weight="500" hl="s4b">4. Apportion</text><text class="ax" x="1065" y="298" text-anchor="middle">Multiply by</text><text class="ax" x="1065" y="340" text-anchor="middle">state factor</text></g>
-<g data-at="s5"><icon name="plus-circle" x="1370" y="55" size="72" /><text x="1370" y="250" text-anchor="middle" font-weight="500" hl="s5b*">5. Allocate</text><text class="ax" x="1370" y="298" text-anchor="middle">Add state's</text><text class="ax" x="1370" y="340" text-anchor="middle">nonbusiness</text></g>
---- @facts
-# Grizzly Corp.'s __@ti1b federal return and state facts__
-doc Combined federal return and state facts ;; Grizzly Corp. group
-- @d1 Combined federal taxable income | $2,900,000
-- @d2 State income taxes deducted federally | 120,000
-- (hl@d3b) @d3 Other states' bond interest (excluded federally) | 30,000
-- @d4 U.S. Treasury interest (included federally) | 50,000
-- @d5 Nonbusiness items inside federal income | 300,000
+# From federal income to __@ti1 state income__
+list numbers
+- @m1 Start with __@m1b federal taxable income__
+- @m2 Make __@m2b the state's changes__
+- @m3 Take out __@m3b nonbusiness income__
+- @m4 __@m4b Apportion__ what is left
+- @m5 Add __@m5b this state's__ nonbusiness income
 --- @mod
-# Steps 1 and 2: __@ti2 state modifications__
-bridge h=400 $
-- @b1 (start) Federal // income | ((@b1b=black 2900000))
-- @b2 + State // taxes | +120000
-- @b3 + Other // bonds | +30000
-- @b4 - U.S. // Treasuries | -50000
-- @b5 (total) Modified // income | ((@b5b* 3000000))
-text @b6 States tax __@b6b other states' bonds__, never __@b6c U.S. Treasuries__
---- @rem
-# Step 3: remove __@ti2b nonbusiness income__
-eq @r1 $3,000,000 - $300,000 | @r2 = ((@r2b* $2,700,000))
+# Steps 1 and 2: __@ti2 three changes__
+table On the federal return | In State M
+- @o1 State income tax __@o1b was deducted__ | __@o1c* Add it back__
+- @o2 Other states' bond interest __@o2b was left out__ | __@o2c* Add it__
+- @o3 Treasury interest __@o3b was taxed__ | __@o3c=yellow* Take it off__
+--- @br
+# State M starts from __@ti8* $3,000,000__
+bridge h=420 $
+- (start) @n1 Federal | ((@n1b=black 2900000))
+- @n2 State // income tax | +120000
+- @n3 Other states' // bonds | +30000
+- @n4 Treasury // interest | -50000
+- (total) @n5 After the // changes | ((@n5b* 3000000))
+--- @out
+# Step 3: take out __@ti3 what is not from chairs__
+table Nonbusiness income | Amount | Goes to
+- @q1 Gain on empty land | __@q1b $200,000__ | __@q1c* State M__, where the land is
+- @q2 Dividends on shares | __@q2b $100,000__ | __@q2c=yellow* State H__, the head office
+eq @q3 $3,000,000 - $300,000 | @q4 = ((@q4b $2,700,000))
+--- @fin
+# Steps 4 and 5: __@ti4 apportion, then add__
+eq @r1 $2,700,000 × 40% | @r2 = ((@r2b=black $1,080,000))
+eq @r3 $1,080,000 + $200,000 | @r4 = ((@r4b* $1,280,000))
 list plain
-- @r3 Pull out $200,000 State M land gain
-- @r4 Pull out $100,000 State H dividends
-- @r5 Keep __@r5b* $600,000 warehouse gain__ in business income
---- @app
-# Step 4: apportion __@ti3 business income__
-eq @e1 $2,700,000 × 40% | @e2 = ((@e2b* $1,080,000))
-list plain
-- @e3 Includes $2,000,000 operating profit
-- @e4 Includes $600,000 warehouse gain
-- @e5 State M's apportioned share: __@e5b* $1,080,000__
---- @alloc
-# Step 5: add __@ti3b State M allocations__
-eq @a1 $1,080,000 + $200,000 | @a2 = ((@a2b* $1,280,000))
-list plain
-- @a3 Add State M's __@a3b* $200,000 land gain__
-- @a4 Leave out State H's __@a4b $100,000 dividends__
---- @trp
-# Three exam traps on __@ti4 the final number__
-table State M taxable income | Amount
-- @x1 __@x1b Correct five-step answer__ | ((@x1c* $1,280,000))
-- @x2 Wrong: apportion all $3,000,000 (no allocation) | __@x2b=yellow $1,200,000__
-- @x3 Wrong: skip state modifications | __@x3b=yellow $1,240,000__
-- @x4 Wrong: allocate the $600k warehouse gain to State M | __@x4b=yellow $1,640,000__
+- @r5 State M's own land gain __@r5b is added in full__
+- @r6 The dividends __@r6b=yellow are not State M's__
+--- @bad
+# Skip a step, and __@ti5=yellow the answer is wrong__
+table What you skipped | What you would get
+- @t1 Step 2, the state's changes | __@t1b=yellow $1,240,000__
+- @t2 Step 3, taking out nonbusiness income | __@t2b=yellow $1,200,000__
+- @t3 Step 5, adding the land gain | __@t3b=yellow $1,080,000__
+- (total) @t4 All five steps | __@t4b* $1,280,000__
 ```
 
-Now put all five steps together for [ti1] state taxable income. [s1] [s1b] Start with federal taxable income. [s2] [s2b] Apply state modifications. [s3] [s3b] Remove all nonbusiness income. [s4] [s4b] Apportion business income. [s5] And [s5b] add this state's allocated items. [facts] Check Grizzly's [ti1b] federal return and state facts. [d1] Combined federal taxable income is $2,900,000. [d2] It deducted $120,000 of state income taxes, [d3] excluded [d3b] $30,000 of other states' bond interest, [d4] and included $50,000 of U.S. Treasury interest. [d5] Nonbusiness items inside federal income total $300,000. [mod] Run Steps 1 and 2 for [ti2] state modifications. [b1] Start at [b1b] $2,900,000. [b2] Add back $120,000 of state taxes. [b3] Add back $30,000 of other states' bonds. [b4] Subtract $50,000 of U.S. Treasuries, [b5] reaching [b5b] $3,000,000. [b6] States tax [b6b] other states' bonds, never [b6c] U.S. Treasuries. [rem] In Step 3, remove [ti2b] nonbusiness income: [r1] $3,000,000 minus $300,000 equals [r2] [r2b] $2,700,000. [r3] Pull out the land gain [r4] and the dividends, [r5] keeping the [r5b] $600,000 warehouse gain inside business income. [app] Step 4: apportion [ti3] business income. [e1] $2,700,000 times 40% [e2] equals [e2b] $1,080,000, [e3] covering operating profit [e4] and the warehouse gain [e5] for [e5b] $1,080,000. [alloc] Step 5: add [ti3b] State M allocations. [a1] Add [a3] [a3b] State M's $200,000 land gain, [a2] giving [a2b] $1,280,000. [a4] State H's [a4b] $100,000 dividends stay out. [trp] Watch three traps on [ti4] the final number. [x1] [x1b] Done right: [x1c] $1,280,000. [x2] Apportioning all $3,000,000 gives [x2b] $1,200,000. [x3] Skipping modifications gives [x3b] $1,240,000. [x4] Allocating the warehouse gives [x4b] $1,640,000.
+That was a simple year, because all of the income came from chairs. Most years, there are [ti1] five steps. [m1] You start with [m1b] federal taxable income. [m2] You make [m2b] the state's own changes. [m3] You take out [m3b] nonbusiness income, which doesn't come from the group's business. [m4] You [m4b] apportion what's left, which means using the state's formula. [m5] And you add the nonbusiness income that belongs to [m5b] this state. [mod] Let's do it for the next year, and begin with State M's [ti2] three changes. [o1] The group [o1b] deducted its state income tax on the federal return. State M doesn't allow that, [o1c] so you add it back. [o2] Interest on other states' bonds [o2b] was left out of federal income. State M taxes it, [o2c] so you add it. [o3] And interest on Treasury bonds [o3b] was in federal income. State M doesn't tax it, [o3c] so you take it off. [br] Now put in the amounts. [n1] The group's federal taxable income is [n1b] $2.9 million. [n2] Add back $120,000 of state income tax, [n3] add $30,000 of interest on other states' bonds, [n4] and take off $50,000 of Treasury interest. [n5] State M starts from [n5b] [ti8] $3 million. [out] In step three, you take out [ti3] what didn't come from chairs. [q1] The group sold some empty land, which it only held as an investment. The gain was [q1b] $200,000, and it belongs to [q1c] State M, where the land is. [q2] It also got [q2b] $100,000 of dividends, on shares that have nothing to do with its business. Those go to [q2c] State H, where the head office is. [q3] Take both out, [q4] and [q4b] $2.7 million is left. [fin] In step four, you [ti4] apportion it. [r1] State M's share is 40% again, [r2] so that's [r2b] $1,080,000. [r3] In step five, [r5] you add the land gain, [r5b] all of it, [r4] and you get [r4b] $1,280,000. [r6] You don't add the dividends, because they [r6b] aren't State M's. [bad] What if you [ti5] skip a step? [t1] Without the state's changes, you'd get [t1b] $1,240,000. [t2] If you apportion everything, and never take out the nonbusiness income, it's [t2b] $1,200,000. [t3] And if you forget to add the land gain, it's [t3b] $1,080,000. [t4] Do all five, and it's [t4b] $1,280,000.
 
-## Pass-through entity taxes (ptet)
+## When a business pays its owners' tax (ptet)
 
 ```screen
-# Individuals face __@ti1=yellow a SALT cap__ on Schedule A
+# Usually, __@ti1 the owner__ pays the state tax
 [left 38]
-image two-wallets 1:1 w=480
+image partners 1:1 w=500
 [right]
-big @s1 State and local tax (__@s1b SALT__) cap
+big Maya owns 60% of a bakery, // and it is __@u0 an S corporation__
 list plain
-- @s2 Caps personal state tax deductions // on __@s2b Schedule A__
-- @s3 Phases back down to __@s3b=yellow $10,000__ // for high-income owners
---- @how
-# A pass-through can elect __@ti1b* PTET__ instead
-[left 38]
-image partners 1:1 w=480
-[right]
-big @p1 Pass-through entity tax (__@p1b PTET__)
-list plain
-- @p2 S corp or partnership __@p2b* pays and deducts__ // the state tax federally
-- @p3 Deducted outside the owners' // __@p3b SALT cap__
-- @p4 Owners get a __@p4b state credit or exclusion__
---- @ex
-# Bear Co. elects __@ti2 PTET__ on $500,000 of income
-table Maya owns 60% of Bear Co. (S corporation) | Without PTET | With PTET
-- @m1 Bear Co. ordinary income before state tax | $500,000 | $500,000
-- @m2 Entity-level state tax deducted | 0 | __@m2b (30,000)__
-- @m3 Ordinary income passed through | $500,000 | $470,000
-- (total) @m4 Maya's 60% K-1 income | $300,000 | ((@m4b* $282,000))
+- @u1 The bakery's profit: __@u1b $500,000__
+- @u2 Her share of it: __@u2b $300,000__
+- @u3 The state tax on her share: __@u3b $18,000__
 --- @cap
-# Maya's __@ti3 Schedule A__ stays clean
+# Her deduction for it has __@ti2=yellow a cap__
+table Who pays the state tax | A cap? | Deducted, of her $18,000
+- @v1 Maya, on her own return | __@v1b=yellow* Yes__ | __@v1c=yellow* $0__
+- @v2 The bakery, on its return | __@v2b* No__ | __@v2c* $18,000__
+text @v3 A tax that the business pays is // a __@v3b* pass-through entity tax__
+--- @ex
+# The bakery pays __@ti3 $30,000__
+table The bakery's year | Maya pays | The bakery pays
+- @w1 Its profit | $500,000 | $500,000
+- @w2 State tax that it pays | $0 | __@w2b ($30,000)__
+- @w3 What is left | $500,000 | __@w3b $470,000__
+- (total) @w4 Maya's 60% | __@w4b $300,000__ | __@w4c* $282,000__
+text @w5 The __@w5b* $18,000__ was deducted after all
+--- @own
+# Nothing is __@ti4 counted twice__
 [left 38]
-image tax-return 1:1 w=480
+image entity-pays-state-tax 1:1 w=490
 [right]
 list plain
-- @c1 Her $18,000 share of PTET // lowered her __@c1b* K-1 income__
-- @c2 It never hits her __@c2b individual SALT cap__
-- @c3 Her Schedule A deducts only her // __@c3b $15,000__ home property tax
-- @c4 Never deduct the $18,000 __@c4b=yellow* a second time__
---- @ptrap
-# Who can elect __@ti4 PTET__?
-[left 38]
-image signing 1:1 w=480
-[right]
-big @q1 Made at the __@q1b entity level__
-list plain
-- @q2 Available to __@q2b* partnerships__ and __@q2c* S corporations__
-- @q3 Not available to __@q3b=yellow sole proprietorships__ // or __@q3c=yellow C corporations__
+- @x1 Maya's state gives her __@x1b a credit__, // or does not tax that income again
+- @x2 She __@x2b=yellow does not deduct__ the $18,000 herself
+--- @who
+# Who can __@ti5 choose__ to do this?
+list ticks
+- (v@y1) @y1 __@y1b* A partnership__
+- (v@y2) @y2 __@y2b* An S corporation__
+- (x@y3) @y3 A __@y3b=yellow C corporation__, which pays its own tax
+- (x@y4) @y4 A __@y4b=yellow sole proprietorship__, which is not separate from its owner
 ```
 
-One last state-tax tool helps partnerships and S corporations. [s1] Individuals face [ti1] a state and local tax cap, or [s1b] SALT cap, [s2] on [s2b] Schedule A, [s3] which phases back down to [s3b] $10,000 for high earners. [how] So many states let a pass-through elect [ti1b] [p1] [p1b] PTET, a pass-through entity tax. [p2] The S corporation or partnership [p2b] pays and deducts the state tax on Form 1120-S or Form 1065, [p3] completely outside the owners' [p3b] SALT cap. [p4] Owners then get a [p4b] state credit or exclusion. [ex] Check Bear Co., an S corporation electing [ti2] PTET. [m1] Before state tax, Bear Co. earns $500,000, and Maya owns 60%. [m2] It deducts [m2b] $30,000 of PTET. [m3] Ordinary income drops to $470,000, [m4] so Maya's 60% K-1 falls from $300,000 to [m4b] $282,000. [cap] Check [ti3] Maya's Schedule A. [c1] Her $18,000 share lowered her [c1b] K-1 income, [c2] never touching her [c2b] SALT cap. [c3] On Schedule A, she deducts just her [c3b] $15,000 home property tax, [c4] and never deducts the $18,000 [c4b] a second time. [ptrap] Finally, remember who can elect [ti4] PTET: [q1] the annual election is made at the [q1b] entity level [q2] by [q2b] partnerships and [q2c] S corporations, [q3] never by [q3b] sole proprietorships or [q3c] C corporations.
+The last part is about partnerships and S corporations. Say that Maya owns 60% of a bakery, and it's [u0] an S corporation. [u1] Its profit is [u1b] $500,000, [u2] so her share is [u2b] $300,000. [u3] Her state wants [u3b] $18,000 of tax on that, and usually, [ti1] the owner is the one who pays it. [cap] So who should pay? [v1] If Maya does, she can deduct it on her federal return, but that deduction [ti2] has [v1b] a cap. Say that her property tax already uses it up. Then she can deduct [v1c] nothing for the $18,000. [v2] If the bakery pays, [v2b] there's no cap, so [v2c] all of it is deducted. [v3] So many states let the business choose to pay, and that's called a [v3b] pass-through entity tax. [ex] Say that the bakery chooses it, and pays [ti3] $30,000 for all of its owners. [w1] The profit is still $500,000. [w2] But now it deducts [w2b] the $30,000, [w3] and [w3b] $470,000 is left. [w4] Maya's 60% was [w4b] $300,000, and now it's [w4c] $282,000. [w5] So the [w5b] $18,000 was deducted after all. [own] And nothing is [ti4] counted twice. [x1] Maya's state gives her [x1b] a credit for the tax, or it doesn't tax that income again. [x2] And she [x2b] doesn't deduct the $18,000 herself, because the bakery already did. [who] Who can [ti5] choose this? [y1] [y1b] A partnership can, [y2] and so can [y2b] an S corporation. [y3] A [y3b] C corporation can't, because it pays its own tax anyway. [y4] And a [y4b] sole proprietorship can't, because it isn't separate from its owner.
 
 ## All of it on one screen (recap)
 
 ```screen
-# Multistate corporate and pass-through tax
+# State tax, when __@ti1 one business__ is several
 recap
-- @r1 :users: Unitary group | __@r1b* Commonly owned__ and __@r1c* integrated__
-- @r2 :layers: Combined reporting | Combine income, __@r2b* apportion__ together
-- @r3 :globe: Online P.L. 86-272 | Static safe; __@r3b=yellow* chat__ and __@r3c=yellow* digital goods__ break it
-- @r4 :warehouse: Property gains | Functional test: business __@r4b* apportioned__
-- @r5 :calculator: Five-step income | Federal, __@r5b* mods__, apportion, __@r5c* + allocations__
-- @r6 :shield-check: PTET election | Entity deducts state tax __@r6b* outside SALT cap__
+- @ca :users: Unitary business | @ca2 __@ca3* Same owner__, and __@ca4* they work together__
+- @cb :layers: Combined reporting | @cb2 Add the incomes, and __@cb3* take a share__
+- @cc :percent: The factors | @cc2 __@cc3* The whole group's__
+- @cd :repeat: Sales to each other | @cd2 __@cd3=yellow* Left out__
+- @ce :list-ordered: Five steps | @ce2 Change, take out, __@ce3* apportion__, and add
+- @cf :store: Pass-through entity tax | @cf2 The business deducts it, __@cf3* with no cap__
 ```
 
-Here's the toolkit. [r1] A unitary group needs [r1b] common ownership and [r1c] integrated operations. [r2] Combined reporting pools income, drops internal sales, and [r2b] apportions together. [r3] Online under Public Law {86-272|eighty-six, two seventy-two}, static pages stay safe, while [r3b] support chat and [r3c] digital goods break protection. [r4] Business property gains are [r4b] apportioned; pure investments are allocated. [r5] State income follows five steps: federal, [r5b] modifications, remove nonbusiness, apportion, and [r5c] add allocations. [r6] And PTET lets pass-throughs deduct state tax [r6b] outside the SALT cap.
+Let's put it all together. [ca] A unitary business is several companies with [ca2] [ca3] the same owner, [ca4] and they work together. [cb] With combined reporting, [cb2] you add up their incomes, [cb3] and the state takes its share. [cc] For that share, use the factors of [cc2] [cc3] the whole group, [cd] and [cd2] [cd3] leave out what the companies sell to each other. [ti1] [ce] There are five steps. [ce2] Start with federal income, make the state's changes, take out nonbusiness income, [ce3] apportion, and add this state's own. [cf] And with a pass-through entity tax, [cf2] the business deducts the state tax [cf3] with no cap.
 
 ## The end of the REG series (outro)
 
-[links] That wraps up our entire REG video series, from ethics and business law all the way through individuals, business entities, exempt groups, and multistate tax. Revisit any topic that feels shaky, practice the rules until they feel automatic, and trust your preparation. [date] Thank you for studying with us, and best of luck on exam day.
+[links] And that's the last video in the REG series. We started with who may speak to the IRS for a client, and we've ended with two companies that a state can tax as one. If one of these topics still feels hard, go back and watch it again. It gets easier every time. [date] Thank you for studying with us, and good luck on the exam.
