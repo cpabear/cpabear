@@ -2347,3 +2347,23 @@ One short case at most.
 - For the slide's source line: Stanford University, Uniform Guidance report, fiscal year 2024, finding 2024-001
 - Careful: a small matter of paperwork, and the opinion on compliance was unmodified. The report prints the Assistance Listing Number of the Pell Grant as 84.033, which looks like a slip (Pell is 84.063), so give no number. Its other finding, 2024-002, was still open the next year.
 - Source: https://doresearch.stanford.edu/sites/default/files/2025-05/Stanford%20Uniform%20Guidance%20Report_FY2024_2025-05-29-FINAL.pdf (opened, yes); the next year: https://doresearch.stanford.edu/sites/default/files/2026-05/Stanford%20University%20FY25%20Uniform%20Guidance%20Report_FINAL_2026-MAY-15.pdf (opened, yes)
+
+## 15.13 Three reports // on the same claim
+
+### Novolex's review of its emissions (no logo)
+- What happened: Novolex, a packaging company, publishes an accountants' review report on its 2024 greenhouse gas emissions.
+- What it shows: how to tell a review of subject matter from an examination: the work is "substantially less in extent than" an examination's, the accountants "performed inquiries" and "performed analytical procedures", and the report ends with "we are not aware of any material modifications that should be made".
+- Figures: 28,481 metric tons of direct emissions from burning gas at its own sites.
+- For the slide's source line: Novolex, limited assurance report on 2024 emissions
+- Careful: the report also describes an inherent limitation, since another acceptable way to measure emissions could have given materially different amounts.
+- Source: https://novolex.com/content/PDF/Novolex-2024-Limited-Assurance-Report.pdf (opened, yes)
+
+## 15.15 Yellow Book findings, // training, and peer review
+
+### A New York school district's doors (no logo)
+- What happened: in 2022, the New York State Comptroller's office issued a performance audit, under Government Auditing Standards, of how the Mount Pleasant Blythedale Union Free School District buys goods and services. The auditors found no indication that the district had asked for bids before it bought automatic doors for $25,611.
+- What it shows: a finding with its criteria (competitive bids for purchase contracts of more than $20,000), its condition, the views of officials, and the auditors' answer to them.
+- Figures: $25,611; the $20,000 line in state law.
+- For the slide's source line: New York State Comptroller, report 2022M-86
+- Careful: a finding about a rule for buying, not about theft. Name no person. The superintendent said that the purchase fell under the district's own "Special Circumstance" provision, and the auditors disagreed, so give both sides.
+- Source: https://www.osc.ny.gov/files/local-government/audits/2022/pdf/mount-pleasant-blythedale-union-free-school-district-2022-86.pdf (opened, yes)

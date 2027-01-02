@@ -116,7 +116,9 @@ We are not independent with respect to Panda Industries.
 
 <Picture name="notes-empty" />
 
-Three things changed. The first paragraph no longer mentions "the related notes," because there are none. A new paragraph warns that the statements are not designed for users who are not informed about the omitted matters. And a last paragraph states that the accountant is **not independent**. The accountant may give the reason, as in "because a member of the engagement team's immediate family had a direct financial interest in Panda Industries," but does not have to. If the accountant gives reasons, **all** of them must be described.
+Three things changed. The first paragraph no longer mentions "the related notes," because there are none. A new paragraph warns that the statements are not designed for users who are not informed about the omitted matters. And a last paragraph states that the accountant is **not independent**. The accountant may give the reason, as in "because a member of the engagement team's immediate family had a direct financial interest in Panda Industries," but does not have to. If the accountant gives reasons, **all** of them must be described. Suppose that one partner's spouse owns shares in the client and another partner owes it money. The report may name both ties or neither, but naming only the shares would leave readers thinking that nothing else is wrong.
+
+What the new paragraph leaves out matters as well. It does not list the missing notes, and it does not limit who may use the report. Leaving out a **single** note is another matter: readers can see that a set of statements has no notes, but not that one of nine is missing, so the accountant treats it as a [known departure](#known-departures-in-a-compilation-report).
 
 :::warning[Common Trap]
 
@@ -358,6 +360,19 @@ A review is not designed to find going concern problems, but it does cover the s
 
 If the accountant concludes that **substantial doubt** remains after management's plans, and the statements disclose it adequately, the SSARS review standard requires a **separate section** in the review report headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern." The section draws attention to the note that describes the conditions and management's plans, states that the conclusion is **not modified** with respect to the matter, and says that substantial doubt exists, with no conditional language. When management's plans alleviate the doubt and the notes describe the matter adequately, the report needs no such section, though the accountant may add an emphasis-of-matter paragraph. If the disclosure is inadequate, the statements depart from GAAP, and the accountant treats the departure like any other, with a qualified or adverse conclusion.
 
+```drawing
+id: FIG-AUD-01745
+# Two questions decide what the review report says
+text: Two questions, in order, about a company that may not survive the next year. Do the notes explain it well enough? If not, the conclusion is qualified or adverse. Does substantial doubt remain after management's plans? If not, the report needs nothing more, and an emphasis-of-matter paragraph is optional. If it does, the conclusion is unmodified and the report has a separate section on the doubt.
+slide: aud/15.14/doubt/4
+fork
+- Do the notes explain it well enough? | No > Qualified or adverse conclusion
+- Does substantial doubt remain, after management's plans? | No > Nothing more is required
+- (end) Unmodified, with a section of its own
+```
+
+Under GAAP, management looks **one year ahead** from the date the statements are issued (or available to be issued), not from year-end. For a December 31, 20X2, balance sheet and statements available on March 15, 20X3, the question is whether the company can meet its obligations through March 15, 20X4.
+
 <Picture name="bank" />
 
 **Example:** Polar Inc. lost its largest customer during 20X2 and breached a covenant on its bank loan, which the bank may now call. Note 2 describes the conditions and management's plan to refinance, which does not alleviate the doubt. Birch & Burrow's review report keeps its unmodified conclusion and adds a going concern section that points readers to Note 2.
@@ -397,6 +412,24 @@ Birch & Burrow CPAs compiles Panda Industries' financial statements. The stateme
 The going concern rules differ by engagement. In a review, the SSARSs require a separate going concern section when substantial doubt remains and is adequately disclosed. In a compilation, which gives no assurance, the accountant may add an emphasis-of-matter paragraph but need not. Because Panda's Note 4 is adequate, there is no departure to describe and no reason to withdraw, so the paragraph is Birch & Burrow's choice.
 
 </MultipleChoice>
+
+### The Same Problem, Compiled or Reviewed {/* #the-same-problem-compiled-or-reviewed */}
+
+Missing notes, a lack of independence, and substantial doubt can each turn up in a compilation or in a review, and the answer depends on which it is. A compilation gives no assurance, so most of the time the accountant only has to tell the reader. A review gives limited assurance, so the conclusion has to hold up.
+
+| Problem | Compilation | Review |
+|---|---|---|
+| **Substantially all notes are left out** | Allowed if it is not meant to mislead; one more paragraph says so | A departure from GAAP: qualified conclusion, or adverse if the effect is pervasive |
+| **One required note is left out** | A departure from GAAP, described in a separate paragraph | A departure from GAAP: usually a qualified conclusion, with the missing facts in the basis section if practicable |
+| **The accountant is not independent** | Allowed; the last paragraph says so | Not allowed: decline or withdraw |
+| **Substantial doubt remains, and a note explains it** | An emphasis-of-matter paragraph is optional | Unmodified conclusion, with a separate section on the doubt |
+
+**Example:** Polar Bakery LLC's reviewed statements leave out the note on its leased ovens, which is material but not pervasive. They do have a note on a \$300,000 loan that the bank can now call, and substantial doubt remains. One problem does not replace the other, so the report has both answers:
+
+1. **The missing note** leads to a qualified conclusion, and the basis section describes the lease.
+2. **The doubt** gets its own section, which points to the note and says that substantial doubt exists.
+
+If the statements had been compiled instead, with no notes at all and by a CPA who is not independent, the report would have three paragraphs: the usual one without "the related notes," the one on the omitted disclosures, and the statement that the accountant is not independent.
 
 ### Dating the Review Report {/* #dating-the-review-report */}
 
@@ -458,6 +491,8 @@ Every attestation report is built from the same three pieces: the **subject matt
 The practitioner can also report on **management's assertion** instead of the subject matter itself. The opinion then reads "In our opinion, management's assertion that the schedule ... is presented in accordance with the criteria ... is **fairly stated**, in all material respects." Either form is acceptable when management has provided a written assertion. If the practitioner finds a material misstatement, the report is qualified or adverse, and an assertion-based report must then report directly on the subject matter rather than on the assertion.
 
 A **review** of the same schedule under the SSAEs would use the review report's negative wording ("we are not aware of any material modifications that should be made to the schedule"), state that a review is substantially less in extent than an examination, and include an informative summary of the work performed as the basis for the conclusion.
+
+Novolex, a packaging company, publishes [a review report](https://novolex.com/content/PDF/Novolex-2024-Limited-Assurance-Report.pdf) of this kind on its 2024 emissions, which included 28,481 metric tons of direct emissions from burning gas at its own sites. All three signs are there. The report says that the procedures in a review are "substantially less in extent than" an examination's. It sums up the work: the accountants "performed inquiries," tested computations on a sample basis, and "performed analytical procedures." And it ends with "we are not aware of any material modifications that should be made." It also describes an inherent limitation, since another acceptable way to measure emissions could have given materially different amounts.
 
 :::tip[Exam Tip]
 
@@ -670,8 +705,10 @@ An agreed-upon procedures report normally lists every exception, because the pra
 | Compilation | SSARSs | None | "We do not express an opinion, a conclusion, nor provide any assurance" | Not required | Not required; disclose its absence |
 | Review of financial statements | SSARSs | Limited | "We are not aware of any material modifications" | Independent Accountant's Review Report | Required |
 | Examination | SSAEs | Reasonable | "In our opinion ... in all material respects" | Independent Accountant's Report | Required |
-| Review of subject matter | SSAEs | Limited | "We are not aware of any material modifications" | Independent Accountant's Report | Required |
-| Agreed-upon procedures | SSAEs | None | "The procedures and the associated findings are as follows" | Independent Accountant's Report | Required |
+| Review of subject matter | SSAEs | Limited | "We are not aware of any material modifications" | Independent Accountant's Review Report | Required |
+| Agreed-upon procedures | SSAEs | None | "The procedures and the associated findings are as follows" | Independent Accountant's Report | Required, of the responsible party |
+
+The titles in the table are examples. What the standards require is the word "independent," so a title does not tell the reports apart: an examination and agreed-upon procedures often share one, and so do the two kinds of review. The key wording does. For a review, look also at what the report compares it with: an **audit** when it covers financial statements, and an **examination** when it covers anything else.
 
 :::tip[Exam Tip]
 
@@ -695,6 +732,18 @@ A CPA's report on Kodiak Corp.'s schedule of on-time delivery statistics compare
 Find the assurance sentence first. "Not aware of any material modifications" is negative assurance, so the engagement is a review. Two kinds of review use that sentence: a review of a nonissuer's financial statements under the SSARSs (Statements on Standards for Accounting and Review Services), and a review of other subject matter under the SSAEs (Statements on Standards for Attestation Engagements). This report covers a schedule of statistics measured against criteria in Note 1 and compares itself with an examination rather than an audit, so it is an attestation review under the SSAEs. Remember that the SSAEs do not permit a review of prospective financial information, internal control, or compliance.
 
 </MultipleChoice>
+
+### One Problem in Three Reports {/* #one-problem-in-three-reports */}
+
+The three attestation reports treat the same problem differently. Suppose that Bear Co.'s schedule reports 42,000 tons of emissions, and that a CPA examines it, reviews it, or performs agreed-upon procedures on it.
+
+| Problem | Examination | Review | Agreed-upon procedures |
+|---|---|---|---|
+| One plant is off by 410 tons, about 1%, which is not material | Nothing: the opinion stays unmodified | Nothing: the conclusion stays unmodified | Listed as a finding, to the ton |
+| A plant with 5,000 tons is missing, which is material, and management will not add it | Qualified opinion, or adverse if pervasive | Qualified conclusion, or adverse if pervasive | Listed as a finding, if a procedure turns it up |
+| The plants' meter records are gone, so there is no evidence | Qualified opinion or disclaimer | Withdraw: a review has no disclaimer | The report describes what could not be performed |
+
+So the only report that mentions the small difference is the one that gives no assurance. An opinion and a conclusion speak of what is **material**, while findings are facts, and every one is listed unless the engaging party agreed to a threshold. For the material error, the modified opinion or conclusion is on the **schedule itself**, even when management has provided an assertion, because an assertion that is materially wrong cannot be called fairly stated.
 
 ## Review Questions {/* #review-questions */}
 

@@ -452,6 +452,13 @@ chart h=520 x=0..3 y=0..18:6 $ xt="0 Now, 1 Year 1, 2 Year 2, 3 Year 3"
 small Revenue, in millions of dollars
 ```
 
+The opinion on Grizzly's forecast has two parts. The forecast is presented in accordance with the AICPA's guidelines for a forecast (not GAAP, which is for historical statements), and its underlying assumptions are suitably supported and provide a reasonable basis for it. The opinion never says that the results will be achieved. The report adds two warnings to make that plain:
+
+- There will usually be differences between the forecasted and the actual results, and **those differences may be material**.
+- The practitioner has **no responsibility to update the report** for events and circumstances after its date.
+
+So if the CPA reports on the forecast on November 15 and a storm closes Grizzly's largest plant the next March, the CPA does nothing to the report, however far sales fall. A report on a projection makes two changes. The assumptions provide a reasonable basis **given the hypothetical assumptions**, such as selling abroad, and an **alert restricts the use** of the report to the parties who may use the projection.
+
 <MultipleChoice id="MCQ-AUD-01140">
 
 Grizzly Inc. prepares financial statements for the next three years based on the hypothetical assumption that it builds a second plant, and it engages its CPA to examine them. Grizzly's historical statements are audited, and the CPA finds the assumptions reasonable. To which of the following may Grizzly appropriately give the statements and the CPA's examination report?
@@ -490,7 +497,7 @@ The compilation option for prospective statements is not an attestation engageme
 
 <Picture name="what-if" />
 
-The compilation report has the usual SSARS compilation report elements, including the statement that the accountant expresses no opinion, conclusion, or assurance, and adds two statements: the **forecasted or projected results may not be achieved**, and the accountant **assumes no responsibility to update the report** for events and circumstances occurring after its date. Two presentation requirements act as gatekeepers. The accountant does not issue a compilation report on prospective information that leaves out the **summary of significant assumptions**, and does not issue one on a projection that leaves out either the **identification of the hypothetical assumptions** or a **description of the limitations** on the presentation's usefulness.
+The compilation report has the usual SSARS compilation report elements, including the statement that the accountant expresses no opinion, conclusion, or assurance, and adds two statements: the **forecasted or projected results may not be achieved**, and the accountant **assumes no responsibility to update the report** for events and circumstances occurring after its date. Two presentation requirements act as gatekeepers. The accountant does not issue a compilation report on prospective information that leaves out the **summary of significant assumptions**, and does not issue one on a projection that leaves out either the **identification of the hypothetical assumptions** or a **description of the limitations** on the presentation's usefulness. The same two requirements apply when the accountant only [prepares](./accounting-and-review-services.md#preparing-prospective-financial-information) the information, an engagement with no report, in which a statement on each page says that no assurance is provided.
 
 **Example:** Kodiak Corp. asks its CPA to compile a forecast of its next two years' results. Kodiak's draft lists projected sales and expenses but no assumptions, so the CPA asks Kodiak to add the summary of significant assumptions (unit sales growth of 4%, a 2% price increase, and stable labor costs) before issuing any report. Once Kodiak adds it, the CPA's report states that the forecasted results may not be achieved and that the CPA assumes no responsibility to update the report.
 
@@ -589,6 +596,28 @@ A review gives a negative-form conclusion on the same three matters. The report 
 <Picture name="banker" />
 
 **Example:** Grizzly Inc. acquires a smaller company and presents a pro forma income statement as if the acquisition had occurred at the start of the year. Management assumes, among other things, that the \$1,000,000 loan used to pay for the acquisition would have carried 6% interest for the full year. The practitioner considers whether that assumption is a reasonable basis, checks that the adjustment adds \$60,000 of interest expense, and checks that the pro forma column adds the adjustment to the historical amounts correctly. The opinion does not say whether Grizzly's historical statements are fairly presented; the audit report on them does that.
+
+A mistake can sit in just one of the three. Kodiak Resorts Inc. buys Polar Foods Inc. in October, Year 2, with a \$2,000,000 loan at 6%. Kodiak's audited pretax income for Year 2 is \$3,000,000, and Polar Foods' is \$800,000. A full year of interest is \$2,000,000 × 6% = \$120,000, so pro forma pretax income is \$3,680,000:
+
+```drawing
+id: FIG-AUD-01744
+# The loan would have cost interest all year
+text: A running total of Kodiak Resorts Inc.'s pro forma pretax income. Kodiak's own, $3,000,000; Polar Foods' is added, plus $800,000; the loan's interest comes off, minus $120,000; the pro forma amount is $3,680,000.
+slide: aud/15.12/math
+bridge h=420 $
+- (start) Kodiak // Resorts | 3000000
+- Polar Foods | +800000
+- Interest on // the loan | -120000
+- (total) Pro forma | 3680000
+[phone]
+table | Pretax income
+- Kodiak Resorts | $3,000,000
+- Polar Foods | 800,000
+- Interest on the loan | (120,000)
+- (total) Pro forma | $3,680,000
+```
+
+Suppose that management's column shows \$3,920,000 instead. The 6% rate is a reasonable assumption, and the \$120,000 adjustment follows from it, so the first two parts of the opinion hold. The third does not: the column added the interest instead of subtracting it.
 
 <MultipleChoice id="MCQ-AUD-01144">
 
