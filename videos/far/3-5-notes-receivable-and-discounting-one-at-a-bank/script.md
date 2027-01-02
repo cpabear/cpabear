@@ -116,9 +116,10 @@ small @c1 The columns start at $9,000
 --- @ef
 # This is __@ef+0.4* the effective interest method__
 table Interest income | Effective interest | Split evenly
-- @y1 Year 1 | $1,000 | @y1 $1,050
-- @y2 Year 2 | $1,100 | @y1 $1,050
-text @y1 The dollars change, and __@y2 the rate stays at 10%__
+- @y1 Year 1 | $1,000 | @y3 __@y3+0.3=yellow $1,050__
+- @y2 Year 2 | $1,100 | @y3 $1,050
+- @y4 (total) Both years | $2,100 | $2,100
+text @y5 The dollars change, and __@y6 the rate stays at 10%__
 --- @ye
 # At the first year-end, __@ti2 the discount gets smaller__
 journal December 31, Year 1
@@ -131,6 +132,7 @@ statement Kodiak Corp. ;; Balance sheet, December 31 | Year 1
 - @b2 __@b2+0.3 Less unamortized discount__ | (1,100)
 - @b3 (double) __@b3+0.3 Notes receivable, net__ | $11,000
 text @nol __@nol+0.3=yellow Never a liability__ or a deferred credit
+text @alw It needs __@alw+0.5 an allowance__ for credit losses, too
 --- @err
 # What if all $12,100 __@ti4=yellow went to sales__?
 table Year 1 | Right | Wrong
@@ -140,7 +142,7 @@ table Year 1 | Right | Wrong
 text @w4 Year 1 is __@h1=yellow $1,100 too high__, and Year 2 is __@h2=yellow $1,100 too low__
 ```
 
-So how does Kodiak earn it? [c1] The note starts at $10,000. [i1] In the first year, it earns [m1] 10% of that, [k1] $1,000, and now the note is at $11,000. [i2] In the second year, it earns [m2] 10% of [k11] $11,000, so [k2] $1,100. [c3] And that [ti1] brings it to [k3] $12,100, just when the bakery pays. [ef] This is the effective interest method. [y1] Don't split the $2,100 evenly. The dollars go up each year, because [y2] the rate stays the same. [ye] Each year, part of the discount turns into income. [j1] Debit the discount, and [ti2] it gets smaller. [j2] Credit interest income. [bs] On the balance sheet, Kodiak shows [b1] the note at its face amount, [b2] and [ti3] subtracts what's left of the discount, [b3] so the note is at $11,000. [nol] The discount never goes with the liabilities. [err] What if somebody puts the whole $12,100 [ti4] in sales? [w1] Sales should be [r1] $10,000, and they're [r2] $12,100. [w2] The [r3] $1,000 of interest isn't there. [w3] So Year 1's income is [r4] $12,100, and that's [w4] [h1] $1,100 too high. Then Year 2 gets no interest, so it's [h2] $1,100 too low.
+So how does Kodiak earn it? [c1] The note starts at $10,000. [i1] In the first year, it earns [m1] 10% of that, [k1] $1,000, and now the note is at $11,000. [i2] In the second year, it earns [m2] 10% of [k11] $11,000, so [k2] $1,100. [c3] And that [ti1] brings it to [k3] $12,100, just when the bakery pays. [ef] This is called the effective interest method. [y1] Year 1 gets $1,000, [y2] and Year 2 gets $1,100. [y3] Don't just split the interest evenly, at $1,050 a year. [y4] It's the same $2,100 in the end, but [y5] the dollars should go up each year, because [y6] the rate stays the same. [ye] So at the end of Year 1, part of the discount turns into income. [j1] Debit the discount for $1,000, and [ti2] it gets smaller. [j2] Credit interest income for the same amount. No cash has come in yet. [bs] On the balance sheet, Kodiak shows [b1] the note at its face amount, [b2] and [ti3] subtracts what's left of the discount, [b3] so the note is at $11,000. [nol] The discount never goes with the liabilities. [alw] And like any receivable, a note needs an allowance for credit losses, too. [err] What if somebody puts the whole $12,100 [ti4] in sales? [w1] Sales should be [r1] $10,000, and they're [r2] $12,100. [w2] The [r3] $1,000 of interest isn't there. [w3] So Year 1's income is [r4] $12,100, and that's [w4] [h1] $1,100 too high. Then Year 2 gets no interest, so it's [h2] $1,100 too low.
 
 ## When the rate is far too low (low)
 
@@ -239,10 +241,10 @@ table
 table What went wrong | The charge | Proceeds
 - @tr1 12% of __@tr1+0.3=yellow* the $60,000__ | $6,000 | @tr1b $60,000
 - @tr2 12% for __@tr2+0.3=yellow* all 12 months__ | $7,920 | @tr2b $58,080
-- @tr3 (total) __@tr3+0.2=arrow The right way__ | $6,600 | ((@tr3+0.8 $59,400))
+- @tr3 (total) 12% of __@tr3b $66,000__, for __@tr3c 10 months__ | $6,600 | ((@tr3c+1 $59,400))
 ```
 
-Now back to the bakery's $60,000 note. [mar] It's March 1, and Kodiak needs cash. [bk1] It still has [k60] the note, [bk2] and it has earned [bk3] two months of interest. So it takes the note to [ban] the bank, and [ti1] discounts it. [wd] The word has a new meaning here. It means giving a note to a bank for cash, before it's due. [tl] How much will the bank pay? It works back [ti2] from the end. [end0] On December 31, the bakery will pay the face amount and a full year of interest, [k66] $66,000. [wt] And from March 1, the bank has to wait [wt2] 10 months for it. [tb] That takes four steps. [m1] First, the maturity value, [v1] $66,000. [m2] Second, the bank discount. That's the bank's charge, and this bank wants [p12] 12% a year. Take 12% of the maturity value, for [m10] ten-twelfths of a year, and that's [v2] $6,600. [m3] Third, subtract. [ti3] The bank keeps its charge, and Kodiak gets [v3] $59,400. [tr] Two mistakes are common here. One is to take the 12% on [tr1] the $60,000. [tr1b] But the bank is waiting for all $66,000. The other is to charge for [tr2] all 12 months, [tr2b] when only 10 are left. [tr3] Use the maturity value, and the time that's left.
+Now back to the bakery's $60,000 note. [mar] It's March 1, and Kodiak needs cash. [bk1] It still has [k60] the note, [bk2] and it has earned [bk3] two months of interest. So it takes the note to [ban] the bank, and [ti1] discounts it. [wd] The word has a new meaning here. It means giving a note to a bank for cash, before it's due. [tl] How much will the bank pay? It works back [ti2] from the end. [end0] On December 31, the bakery will pay the face amount and a full year of interest, [k66] $66,000. [wt] And from March 1, the bank has to wait [wt2] 10 months for it. [tb] That takes four steps. [m1] First, the maturity value, [v1] $66,000. [m2] Second, the bank discount. That's the bank's charge, and this bank wants [p12] 12% a year. Take 12% of the maturity value, for [m10] ten-twelfths of a year, and that's [v2] $6,600. [m3] Third, subtract. [ti3] The bank keeps its charge, and Kodiak gets [v3] $59,400. [tr] Two mistakes are common here. One is to take the 12% on [tr1] the $60,000. [tr1b] But it's waiting for the interest, too. The other is to charge for [tr2] all 12 months, [tr2b] when only 10 are left. [tr3] So use the maturity value, [tr3b] $66,000, and the time that's left, [tr3c] 10 months.
 
 ## How big is the loss? (loss)
 
@@ -270,7 +272,7 @@ journal March 1
 - @e4 Cr __@e4+0.4 Interest receivable__ | 1,000
 ```
 
-The fourth step is the gain or loss. It's tempting to say that Kodiak lost [ti2] $600, the difference between $60,000 and $59,400. But look at [bks] what's on Kodiak's books. [face] There's the face amount, [f60] $60,000. [earned] And there's the interest that it has already earned, [k1] $1,000. So it's giving up [k61] $61,000. [cash] The bank pays [k59] $59,400, [gap] so the loss is [k16] [ti1] $1,600. [chk] Now check it [ti3] from the other side. The bank charges [c66] $6,600. [c1] The bakery still has [c50] $5,000 of interest to pay, and now the bank will get it. That covers part of the charge. [c2] Kodiak pays the rest, [c16] $1,600. [ent] In the entry, [e1] debit cash for what came in, [e2] and debit the loss. [e3] Then take off the note, [e4] and [ti4] its interest with it.
+The fourth step is the gain or loss. It's tempting to say that Kodiak lost [ti2] $600, the difference between $60,000 and $59,400. But look at [bks] what's on Kodiak's books. [face] There's the face amount, [f60] $60,000. [earned] And there's the interest that it has already earned, [k1] $1,000. So it's giving up [k61] $61,000. [cash] The bank pays [k59] $59,400, [gap] so the loss is [k16] [ti1] $1,600. [chk] Now check it [ti3] from the other side. The bank charges [c66] $6,600. [c1] The bakery still has [c50] $5,000 of interest to pay, and now the bank will get it. That covers part of the charge. [c2] Kodiak pays the rest, [c16] $1,600. [ent] Here's the entry. [e1] Debit cash for the $59,400 that came in, [e2] and debit the loss, $1,600. [e3] Then take off the $60,000 note, [e4] and [ti4] its interest with it, $1,000.
 
 ## When the bank wants less (rates)
 
@@ -311,6 +313,15 @@ journal March 1, with recourse
 - @ent+0.4 Cr Notes receivable | 60,000
 - @ent+0.4 Cr Interest receivable | 1,000
 - @r1 Cr __@r1+0.4 Recourse liability__ | 300
+--- @dis
+# In December, the bakery __@dis1=yellow does not pay__
+[left 38]
+image torn-contract 1:1 w=480
+[right]
+big @dis2 The note is __@dis2+0.3 dishonored__
+list plain
+- @dis3 Kodiak Corp. pays the bank __@dis3b $66,000__
+- @dis4 The bakery now owes it // __@dis5* an account receivable__
 --- @sl
 # All of this is for __@ti3 a sale__
 buckets h=200
@@ -322,7 +333,7 @@ buckets h=200
   - @b2 The $59,400 is __@b2b* a borrowing__
 ```
 
-One more thing can change the loss. A bank may take a note [ti1] with recourse. [iff] That means that if the bakery doesn't pay in December, Kodiak has to. [prm] That promise is [lia] a liability, [fv] and it's recorded at fair value. Say that's [k3] $300. [ent] So the entry gets one more line. [r1] Credit a recourse liability for $300. [r2] Kodiak now gets less out of the deal, so [ti2] the loss goes up by $300, too, to $1,900. [sl] All of this works only if the transfer counts as [ti3] a sale. [s1] Then the note [s1b] leaves the balance sheet, [s2] and there's [s2b] a gain or a loss. [b1] If it doesn't count, the note [b1b] stays, [b2] and the $59,400 is [b2b] a borrowing. The next video is about how to tell.
+One more thing can change the loss. A bank may take a note [ti1] with recourse. [iff] That means that if the bakery doesn't pay in December, Kodiak has to. [prm] That promise is [lia] a liability, [fv] and it's recorded at fair value. Say that's [k3] $300. [ent] So the entry gets one more line. [r1] Credit a recourse liability for $300. [r2] Kodiak now gets less out of the deal, so [ti2] the loss goes up by $300, too, to $1,900. [dis] And if the bakery [dis1] really doesn't pay? The note is [dis2] dishonored. [dis3] Kodiak has to pay the bank [dis3b] all $66,000. [dis4] And it puts that on the bakery's account, as [dis5] an account receivable, because the bakery still owes the money. [sl] All of this works only if the transfer counts as [ti3] a sale. [s1] Then the note [s1b] leaves the balance sheet, [s2] and there's [s2b] a gain or a loss. [b1] If it doesn't count, the note [b1b] stays, [b2] and the $59,400 is [b2b] a borrowing. The next video is about how to tell.
 
 ## The whole thing on one screen (recap)
 

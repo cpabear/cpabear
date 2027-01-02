@@ -14,8 +14,8 @@ links: Reconciliations and Rollforwards: the chapter, practice questions, and si
 # A proof of cash checks __@ti1 a whole month__
 cards h=210
 - @c1 ![coin-jar] __@c1+0.3 Opening // balance__
-- @c2 ![jar-pour] __@c2+0.3 Cash in__
-- @c3 ![postbox] __@c3+0.3 Cash out__
+- @c2 ![jar-pour] __@c2+0.3 Cash in__ ;; @c2b Receipts
+- @c3 ![postbox] __@c3+0.3 Cash out__ ;; @c3b Disbursements
 - @c4 ![safe] __@c4+0.3 Closing // balance__
 text @c5 A bank reconciliation checks __@c5b* only the last one__
 --- @on
@@ -38,7 +38,7 @@ list plain
 small New York State Comptroller, City of Oneida audit 2026M-58, September 2026
 ```
 
-A proof of cash is a bank reconciliation for [ti1] a whole month. It checks [c1] the balance at the start, [c2] the cash that came in, [c3] the cash that went out, [c4] and the balance at the end. [c5] An ordinary bank reconciliation checks [c5b] only that last number. [on] Is that enough? The City of Oneida, New York, reconciled its bank accounts [ti2] every month. [o1] But for one of them, nobody had [o1b] worked out which deposits were still on their way to the bank. [o1c] The number was [o1d] whatever made the two sides agree. [pl] State auditors called it [ti3] a plug. [o2] In June 2025, it was [o2b] $39,361 too high. [o3] And the city's outside accountant said that it was off by the same amount [o3b] every month since January. [title] In this video, we'll see [agree] how a balance can be right when the month is wrong, and [rule] the rule that every item follows. We'll correct [last this] the bank's side and [new own] the company's, [meet] until they meet. Then come [record] the entries, and [years] transfers around year-end.
+A proof of cash is a bank reconciliation for [ti1] a whole month. It checks [c1] the balance at the start, [c2] the cash that came in, called [c2b] receipts, [c3] the cash that went out, called [c3b] disbursements, [c4] and the balance at the end. [c5] An ordinary bank reconciliation checks [c5b] only that last number. [on] Is that enough? The City of Oneida, New York, reconciled its bank accounts [ti2] every month. [o1] But for one of them, nobody had [o1b] worked out which deposits were still on their way to the bank. [o1c] The number was [o1d] whatever made the two sides agree. [pl] State auditors called it [ti3] a plug. [o2] In June 2025, it was [o2b] $39,361 too high. [o3] And the city's outside accountant said that it was off by the same amount [o3b] every month since January. [title] In this video, we'll see [agree] how a balance can be right when the month is wrong, and [rule] the rule that every item follows. We'll correct [last this] the bank's side and [new own] the company's, [meet] until they meet. Then come [record] the entries, and [years] transfers around year-end.
 
 ## Right balance, wrong month (agree)
 
@@ -154,8 +154,8 @@ table Deposits in transit | Bank's side
 stack max=66000 June's cash out
 - @o1 gray 58000 $58,000 ;; Paid by the bank
 - @o2 green 8000 __@o2b + $8,000__
-stack max=66000 June 30 balance
-- @o4 gray 26000 What is left
+stack @o3 max=66000 June 30 balance at the bank: __@o3b $34,000__
+- @o4 gray 26000 $26,000 ;; What is left
 - @o5 (hatch) 8000 __@o6 - $8,000__
 text @o7 When more goes out, __@o7b* less is left__
 --- @bs
@@ -169,7 +169,7 @@ table tight Main account | May 31 | Cash in | Cash out | June 30
 - @b6 (total) Bank, corrected | $29,000 | $64,000 | $61,000 | ((@b7 $32,000))
 ```
 
-Now, what's on its way on June 30? [e1] That evening, Grizzly drops off $6,000. [ti1] It's June's cash, but the bank won't add it until July. [e2] So [e2b] add it to the cash in, [e3] and [e3b] to the closing balance. [oc] The checks are where people get lost. In June, Grizzly wrote $8,000 of checks that the bank hasn't paid yet. [ti2] Which way do they go? [o1] Look at June's cash out. The bank only knows about $58,000. [o2] Grizzly paid [o2b] $8,000 more, so add it. [o4] And the closing balance? [o5] That $8,000 is already spent, so [o6] subtract it. [o7] When more goes out, [o7b] less is left. [bs] [b1] Now put it together. [b2] May's deposits: up at the start, down in the cash in. [b3] June's: up, and up. [b4] May's checks: down, and down. [b5] And June's: up in the cash out, and down at the end. [b6] Add each column, and then check the last row across. [ti3] $29,000, plus $64,000, less $61,000, is [b7] $32,000.
+Now, what's on its way on June 30? [e1] That evening, Grizzly drops off $6,000. [ti1] It's June's cash, but the bank won't add it until July. [e2] So [e2b] add it to the cash in, [e3] and [e3b] to the closing balance. [oc] The checks are where people get lost. In June, Grizzly wrote $8,000 of checks that the bank hasn't paid yet. [ti2] Which way do they go? [o1] Look at June's cash out. The bank only knows about $58,000. [o2] Grizzly paid [o2b] $8,000 more, so add it. [o3] And the closing balance? The bank says [o3b] $34,000. [o5] But $8,000 of that is already spent, so [o6] subtract it, and [o4] $26,000 is left, before you add the deposit. [o7] When more goes out, [o7b] less is left. [bs] [b1] Now put it together. [b2] May's deposits: up at the start, down in the cash in. [b3] June's: up, and up. [b4] May's checks: down, and down. [b5] And June's: up in the cash out, and down at the end. [b6] Add each column, and then check the last row across. [ti3] $29,000, plus $64,000, less $61,000, is [b7] $32,000.
 
 ## The books: what the bank knew first (new)
 
@@ -193,14 +193,14 @@ table New to the books | Cash out | June 30
 --- @nw
 # Why not take it off __@ti3 the cash in__?
 statement Grizzly Inc.'s bank statement ;; June | Cash out
-- @w1 > Checks, and the transfer | $57,100
+- @w1 > Checks and other payments | $57,100
 - @w2 > __@w2+0.2=yellow Returned check__ | 800
 - @w3 > Fee | 100
 - @w4 (total) Total | $58,000
 text @w5 The books have to put it __@w6* in the same column__
 ```
 
-Now the company's side. Last month's books were right, so everything here is new in June. [g0] The bank collected $2,000 that a customer owed on a note, [ti1] and Grizzly hasn't recorded it. [g1] So [g1b] add $2,000 to the cash in, [g2] and [g2b] to the closing balance. [bc] Then a customer's $800 check [ti2] came back unpaid. [h1] The bank took that money out again, so it's [h2] [h2b] more cash out, [h3] [h3b] and less at the end. [h4] A $100 fee works the same way: [h5] [h5b] more out, [h6] [h6b] less left. [nw] But the money from that check never came. So why not take it off [ti3] the cash in? On the bank statement, [w1] the cash out has the checks that it paid, [w2] and the returned check is there, too, [w3] with [w4] the fee. [w5] The books have to put it [w6] in the same column, or the two middle columns will never meet.
+Now the company's side. Last month's books were right, so everything here is new in June. [g0] The bank collected $2,000 that a customer owed on a note, [ti1] and Grizzly hasn't recorded it. [g1] So [g1b] add $2,000 to the cash in, [g2] and [g2b] to the closing balance. [bc] Then a customer's $800 check [ti2] came back unpaid. [h1] The bank took that money out again, so it's [h2] [h2b] more cash out, [h3] [h3b] and less at the end. [h4] A $100 fee works the same way: [h5] [h5b] more out, [h6] [h6b] less left. [nw] But the money from that check never came. So why not take it off [ti3] the cash in? On the bank statement, [w1] the cash out has checks and other payments, [w2] and the returned check is there, too, [w3] with [w4] the fee. [w5] The books have to put it [w6] in the same column, or the two middle columns will never meet.
 
 ## The books: an error and a transfer (own)
 
@@ -309,18 +309,11 @@ timeline pad=0 0..8
 text @w6 On December 31, cash is __@w6b $4,000 too low__
 --- @fx
 # Together, cash is __@ti6=yellow $5,000 too high__
-[left 48]
-table December 31 | Effect on cash
-- @fx1 Transfer 2, in both | +$9,000
-- @fx2 Transfer 3, in neither | (4,000)
-- @fx3 (total) Net overstatement | ((@fx3b $5,000))
-[right]
-journal Move both late sides into December
-- @fx4 Dr __@fx4b Cash, payroll account__ | 4,000
-- @fx5 Dr __@fx5b Cash transfer clearing__ | 5,000
-- @fx6 Cr __@fx6b Cash, main account__ | 9,000
-[full]
-text @fx7 Cash drops by __@fx7b* $5,000__, and both transfers land in Year 1
+table Move the late side into December | Main | Payroll | Total cash
+- @fx1 Transfer 2: __@fx1b the payment__ | ((@fx1c=black -$9,000)) | | -$9,000
+- @fx2 Transfer 3: __@fx2b the receipt__ | | ((@fx2c=black +$4,000)) | +$4,000
+- @fx3 (total) The correction | -$9,000 | +$4,000 | ((@fx3b -$5,000))
+text @fx4 A list that stops on December 31 __@fx5=yellow* misses both__
 --- @ac
 # Acreage's cash __@ti4=yellow did not stay__
 [left 38]
@@ -345,7 +338,7 @@ list plain
 small Acreage's own records, in millions, December 31, 2019. It settled without admitting or denying the findings.
 ```
 
-Around year-end, list every transfer with [ti1] four dates: when it went out and when it came in, in the books and at the bank. [v4] Look at [v4b] the books' two dates first. [v1] In the first transfer, [v1b] both are in December, so cash is right. [v2] The second one goes out [v5] on January 2, [v3] and the third comes in [v6] on January 2. [wn] Where's the second transfer on December 31? [w1] It's already in payroll, [w2] and it hasn't left the main account. [ti2] It's in both, [w3] so cash is [w3b] $9,000 too high. [wm] The third one is the other way around. [w4] It has left the main account, [w5] and it isn't in payroll yet. [ti3] It's in neither, [w6] so cash is [w6b] $4,000 too low. [fx] Together, [fx1] $9,000 too high [fx2] and $4,000 too low leave December 31 cash [ti6] [fx3] [fx3b] $5,000 too high. To fix it, move the late side of each transfer into December: [fx4] debit [fx4b] payroll cash for $4,000, [fx6] credit [fx6b] the main account for $9,000, [fx5] and clear [fx5b] the $5,000 transfer clearing balance. [fx7] Total cash drops by [fx7b] $5,000, and both transfers land in Year 1. [ac] Sometimes, every date is right. The SEC found that the cannabis company Acreage got [a1] [a1b] about $4.2 million from a related business [a2] on December 26, 2019, [a2b] and [a3] eight days later, [ti4] [a3b] it went back. [a4] The SEC called that [a4b] a round-trip transfer of cash. [cc] In Acreage's own records, cash at year-end went from [c1] $26.5 million [c2] to [ti5] $30.7 million. [c3] Employees spoke up, and that inflated figure never reached [c3b] the published statements. [c4] So always look at [c4b] January, too.
+Around year-end, list every transfer with [ti1] four dates: when it went out and when it came in, in the books and at the bank. [v4] Look at [v4b] the books' two dates first. [v1] In the first transfer, [v1b] both are in December, so cash is right. [v2] The second one goes out [v5] on January 2, [v3] and the third comes in [v6] on January 2. [wn] Where's the second transfer on December 31? [w1] It's already in payroll, [w2] and it hasn't left the main account. [ti2] It's in both, [w3] so cash is [w3b] $9,000 too high. [wm] The third one is the other way around. [w4] It has left the main account, [w5] and it isn't in payroll yet. [ti3] It's in neither, [w6] so cash is [w6b] $4,000 too low. [fx] $9,000 too high and $4,000 too low leave cash [ti6] $5,000 too high. To fix it, move the late side of each one into December. [fx1] For the second transfer, that's [fx1b] the payment: [fx1c] take $9,000 out of the main account. [fx2] For the third, it's [fx2b] the receipt: [fx2c] add $4,000 to payroll. [fx3] Total cash goes down by [fx3b] $5,000. And look at where those late sides were. They were both in January. So [fx4] a list that stops on December 31 [fx5] misses them both. [ac] Sometimes, every date is right. The SEC found that the cannabis company Acreage got [a1] [a1b] about $4.2 million from a related business [a2] on December 26, 2019, [a2b] and [a3] eight days later, [ti4] [a3b] it went back. [a4] The SEC called that [a4b] a round-trip transfer of cash. [cc] In Acreage's own records, cash at year-end went from [c1] $26.5 million [c2] to [ti5] $30.7 million. [c3] Employees spoke up, and that inflated figure never reached [c3b] the published statements. [c4] So always look at [c4b] January, too.
 
 ## The whole thing on one screen (recap)
 

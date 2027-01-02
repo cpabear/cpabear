@@ -542,6 +542,16 @@ Receivables from customers follow a broader rule. Installment and other deferred
 
 Grizzly Inc.'s control account shows \$188,000 at December 31, Year 2: customer debit balances of \$200,000 less credit balances of \$12,000 from overpayments. With an allowance for credit losses of \$8,000, Grizzly reports trade accounts receivable of \$192,000 (\$200,000 - \$8,000) and a current liability of \$12,000.
 
+One entry moves the credit balances out, which brings the control account up to the \$200,000 that customers owe:
+
+```journal
+Dec 31, Year 2
+Dr. Accounts receivable[a] 12,000
+    Cr. Customers' credit balances[l] 12,000
+```
+
+An amount that is not from a customer comes out the other way. If the control account also held a \$15,000 loan to an officer, Grizzly would debit Loan to officer and credit Accounts receivable for \$15,000, and then ask when the loan is due, to decide whether it is current.
+
 <MultipleChoice id="MCQ-FAR-00183">
 
 At December 31, Year 2, Polar Co.'s accounts receivable account had a balance of \$272,000, made up of the following:
@@ -868,6 +878,47 @@ A **rollforward** explains how a balance moved from the beginning of the period 
 
 If the cash collected were unknown, you could solve for it as the amount that makes the column foot to \$200,000.
 
+<RealExample logos="t-mobile" title="The expense is not the change in the allowance">
+
+T-Mobile began 2025 with an allowance of \$176 million on its accounts receivable, such as customers' monthly bills, and ended the year with \$226 million. The allowance grew by only \$50 million, but the credit loss expense was \$694 million, because \$654 million of accounts were written off during the year. The last \$10 million came with receivables that it bought from another company ([Form 10-K for 2025, Note 4](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R14.htm)).
+
+```drawing
+id: FIG-FAR-01685
+# The allowance fills up, and most of it is used
+text: T-Mobile's allowance on its accounts receivable in 2025, in millions. It starts at $176, the expense adds $694, write-offs take away $654, receivables it bought add $10, and it ends at $226.
+bridge h=360 $
+- (start) January 1 | 176
+- Expense | +694
+- Written off | -654
+- Bought | +10
+- (total) December 31 | 226
+small In millions
+[phone]
+table In millions | Allowance
+- January 1 | $176
+- Expense | __694__
+- Written off | (654)
+- Bought | 10
+- (total) December 31 | $226
+```
+
+</RealExample>
+
+Sometimes two amounts are missing at once, usually the write-offs and the cash collected. Start with the allowance, where only the write-offs are missing, and then take them to accounts receivable. Kodiak Supply Co.'s records for Year 3 show:
+
+| Year 3 | Allowance | Accounts receivable |
+| --- | --: | --: |
+| Beginning balance | \$50,000 | \$540,000 |
+| Credit loss expense | 34,000 | |
+| Credit sales | | 2,700,000 |
+| Recoveries | 4,000 | 4,000 |
+| Write-offs | ? | ? |
+| Cash collected | | ? |
+| **Ending balance** | **\$46,000** | **\$602,000** |
+
+- **Write-offs:** \$50,000 + \$34,000 + \$4,000 - \$46,000 = **\$42,000**.
+- **Cash collected:** \$540,000 + \$2,700,000 + \$4,000 - \$42,000 - \$602,000 = **\$2,600,000**, which includes the \$4,000 of recoveries.
+
 The same logic applies to the **accounts receivable subledger**, which lists each customer's balance. The subledger total should equal the general ledger control account. When it does not, trace each difference to its source, such as a credit memo entered in the subledger but not posted to the ledger. Adjust the general ledger only for errors in the ledger itself, and correct subledger errors in the subledger. [Exercise 2 in Reconciliations and Rollforwards](../reconciliations/reconciliations-and-rollforwards.md#exercise-2-polar-co-trade-receivables) carries Polar Co. into the next year: it builds the rollforward from the sales journal, cash receipts, credit memos, write-offs, and recoveries, reconciles the subledger to the ledger, and recomputes the allowance on the corrected aging.
 
 <MultipleChoice id="MCQ-FAR-00189">
@@ -962,6 +1013,33 @@ bridge h=340 max=51000 min=38000 $
 - (total) At maturity | 50000
 small The columns start at $38,000
 ```
+
+A note that pays some interest, but far too little, works the same way, with more payments to count. Say that the customer's \$50,000 note pays 2% each year-end, while the market rate is still 8%. Discount every payment at 8%, not at 2%:
+
+- **Principal:** \$50,000 × 0.857339 (the present value of \$1 in two years) = \$42,867.
+- **Interest:** \$1,000 a year × 1.783265 (the present value of an ordinary annuity of \$1 for two years) = \$1,783.
+- **Sale:** \$42,867 + \$1,783 = **\$44,650**, which leaves a discount of \$5,350.
+
+Interest income for the first year is 8% of \$44,650, or \$3,572. The customer pays \$1,000 of it in cash, and the rest comes out of the discount:
+
+```journal
+End of Year 1
+Dr. Cash[a] 1,000
+Dr. Discount on notes receivable[ca] 2,572
+    Cr. Interest income[r] 3,572
+```
+
+The note is then carried at \$47,222, so the second year's interest is \$3,778, and the last \$2,778 of the discount is used up as the note comes due.
+
+<RealExample logos="t-mobile, john-deere" title="Two sellers that draw the line at a year">
+
+T-Mobile lets customers pay for a phone in installments, generally over 24 months, with no stated interest. When a plan runs longer than 12 months, T-Mobile works out the interest itself and takes it off the receivable. At the end of 2025, customers owed it about \$8.63 billion on these plans. About \$0.57 billion of that was interest it had not earned yet, so it carried them at about \$8.06 billion, before its allowance for credit losses ([Form 10-K for 2025, Note 4](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R14.htm)).
+
+Deere & Company, which makes John Deere tractors, gives its dealers time to pay, some of it free of interest. When the free period is a year or less, it leaves the sale at the full price. When it is longer, Deere takes the interest out of the sale at a market rate and records it as interest income over time ([Form 10-K for fiscal 2025](https://s22.q4cdn.com/253594569/files/doc_financials/2025/ar/2025-Deere-Company-Annual-Report.pdf)).
+
+Both stop where the practical expedient does: a year or less stays at the full price, and anything longer is split into a sale and a loan.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00191">
 

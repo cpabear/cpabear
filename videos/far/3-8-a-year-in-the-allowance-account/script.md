@@ -5,374 +5,336 @@ subtitle: Aging, write-offs, recoveries, and the year-end adjustment
 bear: piggy
 voice: Gillian
 spoken: shine
-strip: Write-offs | Recoveries | Aging target | Credit loss entry
+strip: Write-offs | Recovery | Aging | Expense
 links: Cash and Receivables: the chapter, practice questions, and simulations
 ---
 
-## One account, a whole year of entries (hook)
+## One account, a whole year (hook)
 
 ```screen
-# One contra-asset tracks __@ti1 expected credit losses__
-[left 44]
-image allowance-aging-buckets 4:3 w=560
-[right]
-big @ce ASC 326: __@ce2* current expected // credit losses (CECL)__
-list plain
-- @h0 Records __@h0b* lifetime expected losses__ // from day one
-- @h1 Reduces gross receivables to // __@h1b what you expect to collect__
---- @mv
-# The allowance __@ti4 moves all year long__
-[left 38]
-image ledger 1:1 w=450
-[right]
-list plain
-- @h1c Opens with a __@h1d credit balance__
-- @h2 Drops when accounts are __@h2b written off__
-- @h3 Rises when cash __@h3b comes back__
-- @h4 Trued up to the __@h4b* aging target__
---- @yr
-# Four events move the allowance __@ti2 through a year__
-cards h=170
-- @c1 ![invoice] __@c1b Write-offs__ ;; Remove bad bills
-- @c2 ![check] __@c2b Recoveries__ ;; Cash comes back
-- @c3 ![aging-piles] __@c3b Aging__ ;; Set the target
-- @c4 ![report] __@c4b Year-end entry__ ;; Close the gap
---- @why
-# The aging total is __@ti3=yellow* never the expense__ alone
-buckets h=190
-- @w1 ![plan] Balance sheet target
-  - @w1b Ending allowance // from the __@w1c* aging schedule__
-- @w2 ![receipts] Income statement expense
-  - @w2b Whatever adjustment // __@w2c* reaches that target__
+# The allowance for credit losses __@ti1* moves all year__
+text @df What a company __@df1 does not expect to collect__ from its customers
+buckets h=210
+- @in ![jar-pour] __@in+0.3 It goes up__
+  - @in1 With __@in1b the expense__
+  - @in2 When a customer // __@in2b pays after all__
+- @ou ![use-it-or-lose-it] __@ou+0.3 It goes down__
+  - @ou1 When a bill // __@ou1b is written off__
+--- @tm
+# __@tm+0.2 T-Mobile's__ allowance, through 2025
+logo t-mobile
+bridge h=330 $
+- @m1 (start) Start of // 2025 | 176
+- @m2 Expense | ((@m2b=black +694))
+- @m3 Written // off | ((@m3b=black -654))
+- @m4 On bills // it bought | ((@m4b=black +10))
+- @m5 (total) End of // 2025 | ((@m5b 226))
+small In millions, on its accounts receivable, from T-Mobile's Form 10-K for 2025, Note 4
+--- @x
+# The expense is __@x1* a number of its own__
+logo t-mobile
+table T-Mobile in 2025 | In millions
+- @x2 __@x2+0.3 Written off__ | $654
+- @x3 __@x3+0.3 In the allowance at year-end__ | 226
+- @x4 (total) __@x4+0.3=arrow The expense__ | ((@x4b $694))
 ```
 
-When a firm sells on credit, some buyers will never pay. [ce] Under ASC 326, the [ce2] current expected credit losses model, or CECL, one contra-asset tracks [ti1] those expected losses. [h0] You record [h0b] lifetime expected losses on day one, [h1] cutting gross receivables down to [h1b] what the firm expects to collect. [mv] That account [ti4] moves all year long. [h1c] It starts with an opening [h1d] credit balance. [h2] It drops when bad accounts are [h2b] written off. [h3] It rises when an old customer [h3b] pays after all. [h4] On December 31, you true it up to the [h4b] aging target. [yr] Follow those four events [ti2] through a year: [c1] [c1b] write-offs, [c2] [c2b] recoveries, [c3] [c3b] aging, and [c4] [c4b] the year-end entry. [why] Keep one rule first. [w1] Aging sets [w1b] the balance sheet [w1c] ending balance, [ti3] never the expense alone. [w2] Credit loss expense is [w2b] whatever entry [w2c] gets you there. [title] In this video, we'll trace [open] Kodiak Supply Co. from day one through [writeoffs] write-offs and [recoveries] a recovery, build [aging] an aging schedule with a bankrupt account, book [adjust] the year-end entry, solve [rollforward] a rollforward backward, and work [expedient] the practical expedient.
+When a company sells on credit, some of that money never comes in. [df] The allowance for credit losses is the part that it [df1] doesn't expect to collect. And that number [ti1] moves all year. [in] It goes up [in1] with [in1b] the expense that the company records, [in2] and when somebody [in2b] pays after all. [ou] It goes down [ou1] when a customer's bill [ou1b] is written off. [tm] Here's a real one. T-Mobile's customers owe it for their monthly bills. [m1] It started 2025 with an allowance of $176 million. [m2] Its expense for the year added [m2b] $694 million. [m3] It wrote off [m3b] $654 million. [m4] Some bills that it bought from another company [m4b] added $10 million. [m5] And it ended the year at [m5b] $226 million. [x] So there are three numbers here. [x2] One is what it wrote off. [x3] One is what's in the allowance at the end. [x4] And the expense, [x4b] $694 million, [x1] isn't either of those. [title] In this video, we'll follow one company's allowance through a year, [open] from January 1. We'll write off [writeoffs] a bill, [recoveries] get some money back, [aging] find out how much the allowance needs, and [adjust] record the expense. Then we'll [rollforward] work backward, and [expedient] use a shortcut.
 
-## Opening balances and the year's events (open)
+## Where the year starts (open)
 
 ```screen
-# __@ti1 Kodiak Supply Co.__ opens Year 2
+# __@ti1 Kodiak Supply Co.__ sells tools to builders
 [left 38]
-image warehouse 1:1 w=480
+image tool-cabinet 1:1 w=480
 [right]
-statement Kodiak Supply Co. ;; January 1, Year 2 |
-- @s1 __@s1b Accounts receivable, gross__ | ((@v1 $480,000))
-- @s2 Less: allowance for credit losses | ((@v2=black (18,000)))
-- @s3 (double) __@s3b=arrow Accounts receivable, net__ | ((@v3 $462,000))
-text @s4 The allowance carries a normal __@s4b* credit balance__
---- @tl
-# Four events move the balance __@ti2 across Year 2__
-timeline pad=0 0..13.5 w=290
-- @tl year green 0..13 Year 2
-- @t1 1.6 __@t1b January 1__ ;; Opening credit: // $18,000
-- @t2 5.0 ^ __@t2b May__ ;; Write-offs total // $23,000
-- @t3 8.8 __@t3b October__ ;; Recovery of // $3,000
-- @t4 12.6 ^ __@t4b December 31__ ;; Aging target: // __@t4c $50,000__
+big @a1 They have __@a1b 30 days to pay__
+list plain
+- @a2 Some of them __@a2b never will__
+- @a3 Nobody knows __@a3b which ones__
+--- @bs
+# On January 1, it expects to collect __@ti2* $462,000__
+statement Kodiak Supply Co. ;; Balance sheet, January 1 | Year 2
+- @s1 __@s1+0.3 Accounts receivable__ | ((@s1b=black $480,000))
+- @s2 __@s2+0.3 Less: allowance for credit losses__ | ((@s2b=black (18,000)))
+- @s3 (double) __@s3+0.3 Accounts receivable, net__ | $462,000
+text @s4 The allowance lowers an asset, so it is normally __@s4b* a credit__
 ```
 
-Meet [ti1] Kodiak Supply Co., a wholesale hardware seller that gives buyers 30 days to pay. [s1] On January 1 of Year 2, [s1b] gross receivables are [v1] $480,000. [s2] Its allowance opens at [v2] $18,000, [s3] so [s3b] net receivables are [v3] $462,000. [s4] Because it cuts an asset, the allowance has a normal [s4b] credit balance. [tl] Here is [ti2] Year 2 on a timeline. [t1] We open on [t1b] January 1 at $18,000. [t2] By [t2b] May and through the year, Kodiak writes off $23,000 of bad accounts. [t3] In [t3b] October, a customer written off in Year 1 sends $3,000. [t4] On [t4b] December 31, aging calls for a [t4c] $50,000 ending balance.
+[ti1] Kodiak Supply Company sells tools to builders. [a1] It gives them [a1b] 30 days to pay. [a2] Most of them will, and some of them [a2b] never will. [a3] But on the day of a sale, nobody knows [a3b] which ones. [bs] So here's its balance sheet on January 1 of Year 2. [s1] Builders owe it [s1b] $480,000. [s2] The allowance is [s2b] $18,000. [s3] So it expects to collect [ti2] $462,000. [s4] The allowance lowers an asset, so its normal balance is [s4b] a credit.
 
-## Mid-year write-offs (writeoffs)
+## A bill that will never be paid (writeoffs)
 
 ```screen
 strip 1
-# A write-off removes __@ti1 one bad account__
+# In May, one customer __@ti1 closes for good__
 [left 38]
-image invoice 1:1 w=460
+image closed-office 1:1 w=480
 [right]
-big @w1 In May, one shop // __@w1b closes for good__
+big @w1 It owes __@w1b $6,000__
 list plain
-- @w2 Unpaid bill: __@w2b $6,000__
-- @w3 Kodiak Supply Co. takes it out // of __@w3b* both accounts__
-- @w4 __@w4b=yellow* No expense__ is booked today
+- @w2 Kodiak Supply Co. __@w2b* writes off__ the bill
+- @w3 There is __@w3b=yellow* no expense__ today
+- @w4 That came earlier, // __@w4b with the allowance__
 --- @je
-# Debit the allowance, __@ti2=yellow* never expense__
+# The write-off __@ti2 uses up some of the allowance__
 journal May, Year 2
 - @j1 Dr __@j1b Allowance for credit losses__ | 6,000
 - @j2 Cr __@j2b Accounts receivable__ | 6,000
-note @j3 Why zero income impact? ;; Expense was already booked when the __@j3b* allowance was built__.
 --- @net
-# Net receivables __@ti3* do not move__
-table Effect of the $6,000 write-off | Before | After
-- @n1 Accounts receivable, gross | $500,000 | @n2 ((@n2b $494,000))
-- @n3 Less: allowance for credit losses | (18,000) | @n4 ((@n4b (12,000)))
-- @n5 (total) __@n5b=arrow Accounts receivable, net__ | ((@n6=black $482,000)) | @n7 ((@n7b $482,000))
-text @n8 Both drop by $6,000: __@n8b* net AR and net income stay flat__
+# The net amount __@ti3* does not move__
+table On the day of the write-off | Before | After
+- @n1 __@n1+0.3 Accounts receivable__ | $500,000 | @n4 ((@n4b=black $494,000))
+- @n2 __@n2+0.3 Allowance__ | (18,000) | @n5 ((@n5b=black (12,000)))
+- @n3 (total) __@n3+0.3 Net__ | $482,000 | @n6 ((@n6b $482,000))
+text @n4 Both lines fall by __@n4b+0.3 $6,000__
 --- @all
-strip done 1 @a3 -$23,000
-# Total write-offs __@ti4 tip the account into a debit__
-[left 58]
+strip done 1 @a2b -$23,000
+# The write-offs take the allowance __@ti4=yellow* below zero__
+[left 50]
 tacct Allowance for credit losses
-- @a1 right Jan 1 | 18,000
-- @a2 left Write-offs | __@a2b 23,000__
-- @a3 left (total) Debit balance | ((@a3b=black 5,000))
+- @a1 right January 1 | 18,000
+- @a2 left Written off | __@a2b 23,000__
+- @a3 left (total) So far | ((@a3b=black 5,000))
 [right]
-image empty-bucket 1:1 w=390
-text @a4 Write-offs drained // all $18,000 and __@a4b* went $5,000 past zero__
+list plain
+- @a4 This is called __@a4b a debit balance__
+- @a5 The books are __@a5b not wrong__
+- @a6 It lost __@a6b* more than it expected__
 ```
 
-Start with mid-year write-offs. [w1] In May, one shop [w1b] closes its doors for good, [w2] owing Kodiak [w2b] $6,000. [w3] Kodiak writes off [ti1] that specific bad account by pulling it out of [w3b] both accounts. [w4] Watch the classic exam trap: there is [w4b] no expense on this entry. [je] [j1] Debit [j1b] Allowance for credit losses for $6,000, [j2] and credit [j2b] Accounts receivable for $6,000. You [ti2] never hit expense here, [j3] because Kodiak already booked it when the [j3b] allowance was built. [net] Check the balance sheet before and after. [n1] Suppose gross receivables stood at $500,000, [n3] less the $18,000 allowance, [n5] [n5b] or [n6] $482,000 net. [n2] Afterward, gross drops to [n2b] $494,000 [n4] and the allowance drops to [n4b] $12,000. [n7] Net receivables stay right at [n7b] $482,000. They [ti3] do not move, [n8] and [n8b] net income stays flat too. [all] Now add up the full year. [a1] Opening was $18,000. [a2] Total write-offs hit [a2b] $23,000. [a4] That empties the account and goes [a4b] $5,000 past zero, [a3] leaving a [a3b] $5,000 debit. It has [ti4] tipped to the debit side.
+Write-offs come first. In May, one customer [ti1] closes for good. [w1] It owes Kodiak [w1b] $6,000, and that money isn't coming. [w2] So Kodiak [w2b] writes off the bill. [w3] There's [w3b] no expense today. [w4] Kodiak always expected to lose some money, and it recorded that expense earlier, [w4b] when it built the allowance. [je] So the write-off just [ti2] uses up some of it. [j1] Debit [j1b] the allowance for $6,000. [j2] And credit [j2b] accounts receivable, because nobody's going to pay that bill. [net] Now look at the balance sheet that day. [n1] Customers owed $500,000, [n2] the allowance was $18,000, [n3] and the net was $482,000. [n4] The write-off takes [n4b] $6,000 off the first line, [n5] and [n5b] $6,000 off the second. [n6] So [n6b] the net [ti3] doesn't move. [all] More customers fail later on. [a1] The allowance started the year at $18,000. [a2] Over the whole year, Kodiak writes off [a2b] $23,000. [a3] So the account is [a3b] $5,000 [ti4] below zero. [a4] That's called [a4b] a debit balance. [a5] It doesn't mean that [a5b] the books are wrong. [a6] It means that Kodiak lost [a6b] more than it expected to.
 
-## An unexpected recovery (recoveries)
+## An old customer pays after all (recoveries)
 
 ```screen
 strip 2
-# In October, an old customer __@ti1 pays after all__
+# In October, some money __@ti1 comes back__
 [left 38]
-image cash 1:1 w=460
+image postbox 1:1 w=480
 [right]
-big @rc1 __@rc1b $3,000__ arrives from // a Year 1 write-off
+big @c1 An old customer sends __@c1b $3,000__
 list plain
-- @rc2 Step 1: __@rc2b* undo the write-off__ // to put the bill back
-- @rc3 Step 2: __@rc3b* record the cash__ // like any payment
-- @rc4 __@rc4b=yellow* Never credit revenue__ or a gain
---- @rje
-# A recovery takes __@ti2 two journal entries__
+- @c2 It was written off __@c2b last year__
+- @c3 This is called __@c3b* a recovery__
+- @c4 First, __@c4b undo the write-off__
+- @c5 Then __@c5b record the cash__
+--- @rj
+# A recovery takes __@ti2 two entries__
 journal October, Year 2
 - @r1 Dr __@r1b Accounts receivable__ | 3,000
-- @r2 Cr __@r2b Allowance for credit losses__ | 3,000
+- @r2 Cr __@r2b* Allowance for credit losses__ | 3,000
 - @r3 Dr __@r3b Cash__ | 3,000
 - @r4 Cr __@r4b Accounts receivable__ | 3,000
-text @r5 Going through AR keeps the __@r5b customer's payment history__
---- @rnet
-# What does a recovery do to __@ti3 net receivables__?
-table After reinstating and collecting $3,000 | Change
-- @rn1 Accounts receivable, gross | $0 (up $3,000, then down $3,000)
-- @rn2 Allowance for credit losses | +$3,000 credit
-- @rn3 (total) __@rn3b=arrow Accounts receivable, net__ | ((@rn4 -$3,000))
-- @rn5 Cash | ((@rn6 +$3,000))
-text @rn7 Total assets stay flat, and __@rn7b* net income stays flat__
---- @rt
-strip done 2 @t4 +$3,000
-# Before year-end, the allowance sits at a __@ti4* $2,000 debit__
-[left 58]
-tacct Allowance for credit losses
-- @t1 right Jan 1 | 18,000
-- @t2 left Write-offs | 23,000
-- @t3 right Recoveries | __@t3b 3,000__
-- @t4 left (total) Unadjusted | ((@t4b=black 2,000))
-[right]
-list plain
-- @t5 Credits: __@t5b $21,000__
-- @t6 Debits: __@t6b $23,000__
-- @t7 Net balance: // __@t7b=yellow* $2,000 debit__
+text @r5 There is __@r5b=yellow no gain__, and no revenue
+--- @rn
+strip done 2 @q3b +$3,000
+# One asset __@ti3 turned into another__
+table After both entries | Change
+- @q1 __@q1+0.3 Cash__ | ((@q1b=black +$3,000))
+- @q2 __@q2+0.3 Accounts receivable__ | @q2b $0
+- @q3 __@q3+0.3 Allowance__, a bigger credit | ((@q3b=black +$3,000))
+- @q4 (total) __@q4+0.3 Accounts receivable, net__ | ((@q4b=black -$3,000))
+text @q5 Net income __@q5b* does not change__
 ```
 
-In October, a shop written off in Year 1 [ti1] pays after all, [rc1] sending [rc1b] $3,000. [rc2] Take two steps. First, [rc2b] undo the write-off to put the account back. [rc3] Second, [rc3b] record the cash. [rc4] A recovery [rc4b] never creates revenue or a gain. [rje] Here are the [ti2] two entries. [r1] Debit [r1b] Accounts receivable for $3,000, [r2] and credit [r2b] Allowance for credit losses for $3,000. [r3] Next, debit [r3b] Cash, [r4] and credit [r4b] Accounts receivable for $3,000. [r5] Going through receivables keeps [r5b] the customer's payment record intact. [rnet] Check the balance sheet effect. [rn1] Gross receivables go up and down by $3,000. [rn2] The allowance rises by $3,000, [rn3] [rn3b] so [ti3] net receivables fall [rn4] $3,000, [rn5] while cash rises [rn6] $3,000. [rn7] Total assets and [rn7b] net income stay flat. [rt] Update the T-account. [t1] Opening $18,000 [t3] plus the [t3b] $3,000 recovery [t5] gives [t5b] $21,000 of credits, [t2] against [t6] [t6b] $23,000 of debits. [t4] Right before adjustment, Kodiak holds a [t4b] [ti4] $2,000 debit, [t7] [t7b] still $2,000 under zero.
+In October, some money [ti1] comes back. [c1] An old customer sends Kodiak [c1b] $3,000. [c2] Kodiak had written that bill off [c2b] last year. [c3] This is called [c3b] a recovery, and it takes two steps. [c4] First, you [c4b] undo the write-off. [c5] Then you [c5b] record the cash. [rj] So there are [ti2] two entries. [r1] Put the $3,000 back in [r1b] accounts receivable, [r2] and back in [r2b] the allowance. [r3] After that, it's a payment like any other. Debit [r3b] cash, [r4] and credit [r4b] accounts receivable. [r5] There's [r5b] no gain here, and no revenue. [rn] So what changed? [q1] Cash is up by [q1b] $3,000. [q2] Accounts receivable went up, [q2b] and came right back down. [q3] The allowance is [q3b] $3,000 bigger, [q4] so the net is [q4b] $3,000 smaller. [ti3] One asset turned into another, [q5] and net income [q5b] didn't change.
 
-## Year-end aging and a bankrupt account (aging)
+## How much does the allowance need? (aging)
 
 ```screen
 strip 3
-# Sort accounts by age, and __@ti1 pull out outliers__
-[left 44]
-image allowance-aging-buckets 4:3 w=560
+# One customer is __@ti1=yellow bankrupt__
+[left 38]
+image builder 1:1 w=470
 [right]
-big @bk Dec 31 gross AR: __@bk2 $540,000__
+big @b1 Pinecrest Builders owes __@b1b $40,000__, // __@b1c more than 90 days late__
 list plain
-- @bk3 ASC 326 pools accounts with // __@bk3b* shared risk__
-- @bk4 Pinecrest Builders owes __@bk4b $40,000__ // (over 90 days) and is bankrupt
-- @bk5 Pull it out and measure it // __@bk5b* by itself__
---- @ind
-# Measure Pinecrest Builders __@ti2 by itself__
-[left 38]
-image worried 1:1 w=440
+- @b0 All customers owe __@b0b $540,000__
+- @b2 The others are __@b2b a pool__: they are alike
+- @b3 This one __@b3b is not like them__ now
+- @b4 Estimate its loss __@b4b* by itself__
+--- @pi
+# How much of its $40,000 __@ti2 will be lost__?
+stack max=40000 Pinecrest Builders
+- @p1 gray 10000 __@p1b $10,000__ ;; Should come in: 25%
+- @p2 green 30000 __@p2b $30,000__ ;; Expected loss: 75%
+text @p3 The allowance needs __@p3b* the 75%__, not the 25%
+--- @ag
+# The other $500,000: __@ag0 how late__ is each bill?
+[left 44]
+image allowance-aging-buckets 4:3 w=580
 [right]
-table Pinecrest Builders ($40,000 owed) | Amount
-- @p1 Expected to collect (25%) | ((@p1b=black $10,000))
-- @p2 Expected loss (__@p2c* 75%__) | ((@p2b $30,000))
-text @p3 Use the __@p3b* expected loss rate__, not the collection rate
---- @pool
-# Age the remaining __@ti3 $500,000__ shared pool
-table tight December 31, Year 2 (shared pool) | Balance | Loss rate | Allowance
-- @g1 Current | $300,000 | 1% | @g1b $3,000
-- @g2 1 to 30 days past due | 120,000 | 5% | @g2b 6,000
-- @g3 31 to 90 days past due | 50,000 | 10% | @g3b 5,000
-- @g4 Over 90 days (ex. Pinecrest) | 30,000 | 20% | @g4b 6,000
-- @g5 (total) __@g5b=arrow Shared pool subtotal__ | $500,000 | | ((@g5c $20,000))
---- @tot
-strip done 3 @st2 $50,000
-# Required ending allowance: __@ti4* $50,000__
-stack max=50000 Required allowance at December 31, Year 2
-- @st1 gray 20000 __@st1b $20,000__ ;; Shared pool ($500,000)
-- @st2 green 30000 __@st2b $30,000__ ;; Pinecrest Builders ($40,000)
-eq @st3 $20,000 + $30,000 | @st4 = ((@st4b $50,000))
---- @trap
-# Two aging traps that __@ti5=yellow cost easy points__
-table What went wrong | Required allowance
-- @tr1 Left Pinecrest inside // the 20% pool too | ((@tr1b=black $58,000)) ;; __@tr1c=yellow Double-counts $8,000__
-- @tr2 Used the 25% collection // rate as the loss rate | ((@tr2b=black $30,000)) ;; __@tr2c=yellow $20,000 too low__
-- @tr3 (total) __@tr3b=arrow Pull out, then apply 75%__ | ((@tr3c $50,000))
---- @pct
-# One single rate works __@ti6 the exact same way__
-[left 38]
-image scale 1:1 w=440
-[right]
-big @pc1 Percentage of receivables approach
-eq @pc2 $500,000 × 4% | @pc3 = ((@pc3b $20,000))
-text @pc4 Still gives the __@pc4b* required ending balance__, // never the expense by itself
+big @ag1 This is __@ag1b* an aging schedule__
+list plain
+- @ag2 Not due yet: __@ag2b most will be paid__
+- @ag3 Over 90 days late: __@ag3b=yellow many won't__
+- @ag4 So the loss rate __@ag4b goes up__
+--- @po
+# The pool is expected to lose __@g5b $20,000__
+table tight December 31, Year 2 | Owed | Loss rate | Expected loss
+- @g1 __@g1+0.3 Not due yet__ | $300,000 | 1% | @g1b ((@g1b+0.2=black $3,000))
+- @g2 __@g2+0.3 1 to 30 days late__ | 120,000 | 5% | @g2b ((@g2b+0.2=black 6,000))
+- @g3 __@g3+0.3 31 to 90 days late__ | 50,000 | 10% | @g3b ((@g3b+0.2=black 5,000))
+- @g4 __@g4+0.3 Over 90 days late__ | 30,000 | 20% | @g4b ((@g4b+0.2=black 6,000))
+- @g5 (total) The pool | $500,000 | | @g5b ((@g5b+0.2 $20,000))
+--- @to
+strip done 3 @st3 $50,000
+# The allowance needs __@ti4* $50,000__
+stack max=50000 On December 31, Year 2
+- @st1 gray 20000 __@st1b $20,000__ ;; The pool
+- @st2 green 30000 __@st2b $30,000__ ;; Pinecrest Builders
+text @st4 This is a balance. It is __@st4b=yellow* not the expense__.
+--- @tr
+# Two ways to get that __@ti5=yellow wrong__
+table The mistake | You get
+- @t1 Leave Pinecrest Builders __@t1b=yellow in the pool, too__ ;; @t1d 20% of $40,000 is $8,000, counted twice | @t1c ((@t1c+0.2=black $58,000))
+- @t2 Use __@t2b=yellow the 25%__ that should come in | @t2c ((@t2c+0.2=black $30,000))
+- @t3 (total) __@t3+0.3=arrow Once, by itself, at 75%__ | ((@t3b $50,000))
 ```
 
-Now it's December 31, and [bk] gross receivables are [bk2] $540,000. [bk3] Under ASC 326, you estimate losses in pools with [bk3b] shared risk. [bk4] One over-90-day buyer, Pinecrest Builders, owes [bk4b] $40,000 and filed for bankruptcy. It no longer fits the pool. [bk5] So [ti1] pull it out and measure it [bk5b] by itself. [ind] Look at Pinecrest [ti2] alone. [p1] Kodiak expects to collect 25%, or [p1b] $10,000. [p2] So the expected loss is [p2c] 75%, [p2b] or $30,000. [p3] Check whether a problem gives the collection rate or [p3b] the loss rate. [pool] Now age the other [ti3] $500,000. [g1] Current balances of $300,000 at 1% need [g1b] $3,000. [g2] One to 30 days at 5% need [g2b] $6,000. [g3] Thirty-one to 90 days at 10% need [g3b] $5,000. [g4] The $30,000 left over 90 days at 20% needs [g4b] $6,000. [g5] [g5b] The pool totals [g5c] $20,000. [tot] Add both parts: [st1] [st1b] $20,000 for the pool [st2] plus [st2b] $30,000 for Pinecrest [st3] [st4] gives a [ti4] required balance of [st4b] $50,000. [trap] Dodge [ti5] two traps here. [tr1] Leaving Pinecrest in the 20% pool gives [tr1b] $58,000 and [tr1c] counts $8,000 twice. [tr2] Using the 25% collection rate gives [tr2b] $30,000, [tr2c] $20,000 too low. [tr3] [tr3b] Pull it out, apply 75%, and land on [tr3c] $50,000. [pct] And if a question skips the aging table and gives one single rate, it works [ti6] the exact same way. [pc1] Under the percentage of receivables approach, [pc2] 4% of the $500,000 pool [pc3] gives [pc3b] $20,000. [pc4] Either way, that number is [pc4b] the ending balance you need, not the expense.
+Now it's December 31. [b0] Kodiak's customers owe it [b0b] $540,000. But one of them, [b1] Pinecrest Builders, owes [b1b] $40,000. It's [b1c] more than 90 days late, and now it's [ti1] bankrupt. [b2] Kodiak estimates the loss on the others together, as [b2b] a pool, because they're alike. [b3] Pinecrest [b3b] isn't like them anymore. [b4] So take it out, and estimate its loss [b4b] by itself. [pi] How much [ti2] will be lost? [p1] Kodiak's lawyer thinks that 25% will come in, [p1b] $10,000. [p2] So it expects to lose the other 75%, [p2b] $30,000. [p3] Read that part twice. You may be told what should come in, and the allowance needs [p3b] what won't. [ag] That leaves the other $500,000. Here, Kodiak asks [ag0] how late each bill is, and sorts them by that. [ag1] The result is called [ag1b] an aging schedule. [ag2] If a bill isn't due yet, [ag2b] it'll probably be paid. [ag3] If it's over 90 days late, [ag3b] it may never be. [ag4] So the loss rate [ag4b] goes up with age. [po] [g1] $300,000 isn't due yet. At 1%, that's [g1b] $3,000. [g2] One to 30 days late, 5% is [g2b] $6,000. [g3] 31 to 90 days late, 10% is [g3b] $5,000. [g4] And over 90 days, 20% is [g4b] $6,000. [g5] That's [g5b] $20,000 for the pool. [to] Put the two together. [st1] [st1b] $20,000 for the pool, [st2] and [st2b] $30,000 for Pinecrest. [st3] The allowance needs [ti4] $50,000. [st4] That's a balance, and it's [st4b] not the expense. [tr] Two mistakes [ti5] are easy to make here. [t1] If you leave Pinecrest [t1b] in the pool, too, [t1d] you count another 20% of its $40,000. That's $8,000 twice, [t1c] so you get $58,000. [t2] If you use [t2b] the 25% as its loss, [t2c] you get $30,000. [t3] Count it once, by itself, and it's [t3b] $50,000.
 
-## The year-end credit loss entry (adjust)
+## The expense for the year (adjust)
 
 ```screen
 strip 4
-# Crossing zero makes the expense __@ti1* $52,000__
-[left 58]
+# The expense is __@ti1* $52,000__
+[left 50]
 tacct Allowance for credit losses
-- @e1 right Jan 1 | 18,000
-- @e2 left Write-offs | 23,000
-- @e3 right Recoveries | 3,000
-- @e4 left Unadjusted | 2,000
+- @e1 right January 1 | 18,000
+- @e2 left Written off | 23,000
+- @e3 right Recovered | 3,000
 - @e5 right Expense | ((@e5b 52,000))
-- @e6 right (total) Dec 31 | 50,000
+- @e6 right (total) At the end | 50,000
 [right]
-big @e7 Two steps to $50,000
+big @e4 So far: __@e4b=yellow $2,000 below zero__
 list plain
-- @e8 __@e8b $2,000__ clears // the debit to zero
-- @e9 __@e9b $50,000__ builds // the ending credit
---- @je
-strip done 4 @j2 $52,000
-# Record the __@ti2 December 31 adjusting entry__
+- @e7 Needed: __@e7b $50,000__
+- @e8 __@e8b $2,000__ gets back to zero
+- @e9 __@e9b $50,000__ more gets there
+--- @ms
+# What if it just records __@ms1=yellow the $50,000__?
+table | Done right | The mistake
+- @ms2 Before the entry | $2,000 debit | $2,000 debit
+- @ms3 Expense | $52,000 | ((@ms3b=black $50,000))
+- @ms4 (total) The allowance | $50,000 | ((@ms4b $48,000))
+text @ms5 Net receivables and income are both __@ms5b=yellow* $2,000 too high__
+--- @en
+strip done 4 @y1b $52,000
+# The entry __@ti2 fills the gap__
 journal December 31, Year 2
-- @j1 Dr __@j1b Credit loss expense__ | 52,000
-- @j2 Cr __@j2b Allowance for credit losses__ | 52,000
-note @j3 Balance sheet drives expense ;; Aging sets the __@j3b* ending allowance__, and expense plugs the gap.
---- @stm
-# Where both numbers land __@ti3 on the statements__
-statement Kodiak Supply Co. ;; Year 2 statements |
-- @b1 (label) __@b1b Balance sheet, December 31__ |
-- @b2 > Accounts receivable, gross | $540,000
-- @b3 > Less: allowance for credit losses | (50,000)
-- @b4 (total) > __@b4b=arrow Accounts receivable, net__ | ((@b4c $490,000))
-- @b5 (label) __@b5b Income statement, Year 2__ |
-- @b6 > __@b6b Credit loss expense__ | ((@b6c $52,000))
---- @cmp
-# Compare a credit start with __@ti4 a debit start__
-svg h=420
-<g><line x1="280" y1="56" x2="280" y2="255" style="stroke:var(--line);stroke-width:3" /><line x1="280" y1="322" x2="280" y2="410" style="stroke:var(--line);stroke-width:3" /><text x="280" y="34" text-anchor="middle" style="fill:var(--quiet)">Zero</text></g>
-<g><line x1="1400" y1="56" x2="1400" y2="410" style="stroke:var(--line);stroke-width:3" /><text x="1400" y="34" text-anchor="middle" style="fill:var(--quiet)">Target: $50,000</text></g>
-<text x="414" y="118" data-at="c1">From $6,000 credit</text>
-<g data-at="c1"><bar x="414" y="142" width="980" class="gray" height="68" /></g>
-<text x="1390" y="118" text-anchor="end" font-weight="500" data-at="c1" hl="c1b">Expense: $44,000</text>
-<text x="235" y="298" data-at="c2">From $2,000 debit</text>
-<g data-at="c2"><bar x="235" y="322" width="1159" class="green" height="68" /></g>
-<text x="1390" y="298" text-anchor="end" font-weight="500" data-at="c2" hl="c2b">Expense: $52,000</text>
---- @mist
-# What if Kodiak Supply Co. __@ti5=yellow books $50,000 straight__?
-[left 38]
-image jar-pour 1:1 w=440
-[right]
-table December 31, Year 2 | Right | Mistake
-- @m1 Unadjusted debit | ($2,000) | ($2,000)
-- @m2 Credit loss expense | 52,000 | ((@m2b=black 50,000))
-- @m3 (total) Ending allowance | $50,000 | ((@m3b $48,000))
-text @m4 Expense is __@m4b=yellow $2,000 too low__, // and net AR is __@m4c=yellow* $2,000 too high__
+- @y1 Dr __@y1b Credit loss expense__ | 52,000
+- @y2 Cr __@y2b Allowance for credit losses__ | 52,000
+text @y3 From $2,000 below zero, up to __@y3+0.8* $50,000__
+--- @sm
+# Two statements, __@ti3 two different numbers__
+statement Kodiak Supply Co. ;; From its statements | Year 2
+- (label) Balance sheet, December 31
+- @z1 > __@z1+0.3 Accounts receivable__ | $540,000
+- @z2 > __@z2+0.3 Less: allowance for credit losses__ | ((@z2b (50,000)))
+- @z3 (total) > __@z3+0.3 Accounts receivable, net__ | $490,000
+- (label) Income statement
+- @z4 > __@z4+0.3 Credit loss expense__ | ((@z4b $52,000))
+--- @si
+# First, check __@ti4 which side it is on__
+table To reach $50,000 | Before the entry | Expense
+- @k1 Written off: $23,000 | __@k1b $2,000 debit__ | $52,000
+- @k2 Written off: $15,000 | @k2b __@k2c $6,000 credit__ | @k2d ((@k2d+0.2 $44,000))
+text @k3 A debit: __@k3b* add it__. A credit: __@k3c* subtract it__.
 ```
 
-Now close the T-account. [e1] Opening $18,000, [e2] write-offs of $23,000, [e3] and recoveries of $3,000 [e4] leave a $2,000 debit. [e6] Aging calls for a $50,000 credit. [e7] Cross zero in two steps. [e8] First, [e8b] $2,000 gets back to zero. [e9] Then [e9b] $50,000 builds the ending credit. [e5] So expense is [e5b] [ti1] $52,000. [je] Book the [ti2] December 31 entry. [j1] Debit [j1b] Credit loss expense for $52,000, [j2] and credit [j2b] Allowance for credit losses for $52,000. [j3] Aging locks in [j3b] the ending allowance, and expense plugs the gap. [stm] See where both land [ti3] on the statements. [b1] On the [b1b] balance sheet, [b2] gross receivables of $540,000 [b3] less the $50,000 allowance [b4] [b4b] gives [b4c] $490,000 net. [b5] On the [b5b] income statement, [b6] [b6b] expense is [b6c] $52,000. [cmp] Change one fact. [c1] Had write-offs been just $15,000, Kodiak would hold a $6,000 credit, needing only [c1b] $44,000 of expense. [c2] From a [ti4] $2,000 debit, it takes [c2b] $52,000. [mist] What if someone [ti5] books $50,000 straight? [m1] From a $2,000 debit, [m2] adding [m2b] $50,000 [m3] ends at [m3b] $48,000. [m4] Expense is [m4b] $2,000 too low, and net receivables are [m4c] $2,000 too high.
+So what's the expense? Go back to the account. [e1] It started at $18,000. [e2] Write-offs took out $23,000, [e3] and the recovery put back $3,000. [e4] So it's [e4b] $2,000 below zero. [e7] But it needs [e7b] $50,000. [e8] It takes [e8b] $2,000 just to get back to zero, [e9] and then [e9b] $50,000 more. [e5] So the expense is [e5b] [ti1] $52,000, [e6] and the account ends where it should. [ms] What if Kodiak had just recorded [ms1] the $50,000? [ms2] It was $2,000 below zero, [ms3] so after [ms3b] $50,000 of expense, [ms4] the allowance would be only [ms4b] $48,000. [ms5] Then net receivables and income are both [ms5b] $2,000 too high. [en] So the right entry [ti2] fills the whole gap. [y1] Debit [y1b] credit loss expense for $52,000, because that's what these losses cost Kodiak this year. [y2] And credit [y2b] the allowance, [y3] to bring it up to $50,000. [sm] Now there are two statements, and [ti3] two different numbers. [z1] On the balance sheet, customers owe $540,000. [z2] Take off the allowance, [z2b] $50,000, [z3] and the net is $490,000. [z4] And the income statement has the expense, [z4b] $52,000. [si] So before you record the expense, check [ti4] which side the account is on. [k1] Kodiak had [k1b] a $2,000 debit. [k2] But say that it had written off only $15,000. [k2b] Then it would have [k2c] $6,000 left, as a credit, [k2d] and it would need only $44,000 more. [k3] So [k3b] add a debit to the balance that you need, and [k3c] subtract a credit.
 
-## Solving backward for missing write-offs (rollforward)
+## Two accounts, two missing numbers (rollforward)
 
 ```screen
 strip off
-# In Year 3, solve backward for __@ti1 missing write-offs__
-[left 38]
-image magnifier 1:1 w=440
-[right]
-table Allowance rollforward, Year 3 | Amount
-- @f1 Beginning balance (Jan 1) | $50,000
-- @f2 Add: credit loss expense | 34,000
-- @f3 Add: recoveries | 4,000
-- @f4 Less: write-offs | __@f4b=yellow Unknown__
-- @f5 (total) Ending balance (Dec 31) | $46,000
---- @br
-# Credits add in; __@ti2 only write-offs drain it__
-bridge h=360 $
-- @b1 (start) Jan 1 | 50,000
-- @b2 Expense | +34,000
-- @b3 Recoveries | +4,000
-- @b4! Write-offs | -42,000
-- @b5 (total) Dec 31 | 46,000
-eq @b6 $50,000 + $34,000 + $4,000 - $46,000 | @b7 = ((@b7b $42,000))
---- @dw
-# Direct write-off is __@ti3=yellow* not GAAP__ when losses are material
-buckets h=190
-- @d1 ![plan] Allowance method (CECL)
-  - @d1b Year 3 expense: __@d1c* $34,000__
-  - @d1d Matches losses to // the __@d1e period of sale__
-- @d2 ![bills] Direct write-off method
-  - @d2b Write-offs less recoveries: // __@d2c=yellow $38,000__ ($42,000 - $4,000)
-  - @d2d Waits for default: // __@d2e=yellow wrong period__
+# In Year 3, __@ti1=yellow two numbers are missing__
+table Year 3 | Allowance | Receivables
+- @f1 At the start | $50,000 | $540,000
+- @f2 Expense | 34,000 |
+- @f3 Credit sales | | 2,700,000
+- @f4 Recoveries | 4,000 | 4,000
+- @f5 Written off | __@f5b=yellow ?__ | __@f5b=yellow ?__
+- @f6 Cash collected | | __@f6b=yellow ?__
+- @f7 (total) At the end | $46,000 | $602,000
+--- @al
+# Start with the allowance: __@ti2 only one is missing__
+bridge h=330 $
+- @h1 (start) Start of // Year 3 | 50000
+- @h2 Expense | +34000
+- @h3 Recoveries | +4000
+- @h5! Written // off | -42000
+- @h4 (total) End of // Year 3 | 46000
+eq @h3b $50,000 + $34,000 + $4,000 = ((@h3c=black $88,000))
+eq @h4b $88,000 - $46,000 = ((@h5+0.4 $42,000))
+--- @rc
+# Then the cash collected is __@ti3* $2,600,000__
+table tight Accounts receivable | Year 3
+- @i1 __@i1+0.3 At the start__ | $540,000
+- @i2 __@i2+0.3 Credit sales__ | 2,700,000
+- @i3 __@i3+0.3 Recoveries, put back__ | 4,000
+- @i4 __@i4b* Written off__ | (42,000)
+- @i6! __@i6+0.3=arrow Cash collected__ | ((@i6+0.5 (2,600,000)))
+- @i5 (double) __@i5+0.3 At the end__ | $602,000
+text @i7 The cash includes __@i7b the $4,000__ that came back
 ```
 
-Simulations also run the T-account backward for [ti1] missing write-offs. [f1] In Year 3, Kodiak starts at $50,000. [f2] Expense is $34,000, [f3] and recoveries add $4,000. [f5] Ending allowance is $46,000. [f4] What are the [f4b] unknown write-offs? [br] Build the bridge. [b1] Start at $50,000, [b2] add $34,000 of expense, [b3] and add $4,000 of recoveries: $88,000 in. [b5] Only $46,000 stays at December 31, [b6] and [ti2] only write-offs pull it down. [b4] [b7] Subtract $46,000 from $88,000, and write-offs are [b7b] $42,000. [dw] Notice one quick contrast. [d1] Under CECL, Year 3 expense is [d1b] [d1c] $34,000, [d1d] putting losses in [d1e] the period of sale. [d2] Direct write-off would book [d2b] write-offs less recoveries, [d2c] $38,000, [d2d] waiting for default in [d2e] the wrong period. When losses are material, direct write-off is [ti3] not GAAP.
+An exam question may leave numbers out, and ask you to find them. In Kodiak's Year 3, [ti1] two are missing. Here are its two accounts, side by side. [f1] You have where they started, [f7] and where they ended. [f2] You have the expense, [f3] the credit sales, [f4] and the recoveries, which go in both. [f5] We don't know [f5b] what it wrote off, [f6] and we don't know [f6b] how much cash it collected. [al] Start with the allowance, because [ti2] only one number is missing there. [h1] It began with $50,000. [h2] The expense added $34,000, [h3] and recoveries added $4,000. [h3b] That's [h3c] $88,000. [h4] But only $46,000 is left, [h4b] so Kodiak wrote off the difference, [h5] $42,000. [rc] Now take that to accounts receivable. [i1] It began with $540,000. [i2] Add $2,700,000 of credit sales, [i3] and the $4,000 that was put back. [i4] Take off the write-offs that [i4b] you just found. [i5] $602,000 is still owed at the end. [i6] So the rest was collected, and that's [ti3] $2,600,000. [i7] It includes [i7b] the $4,000 from old customers.
 
-## The practical expedient (expedient)
+## A shortcut, and who can use it (expedient)
 
 ```screen
-# Current trade AR: __@ti1 the practical expedient__
+# There is __@ti1 a shortcut__ for the estimate
 [left 38]
-image weigh-dates 1:1 w=450
+image january-payment 1:1 w=480
 [right]
-big @pe1 CECL shortcut: skip the forecast
+big @pe __@pe+0.3* The practical expedient__
 list plain
-- @pe2 For __@pe2b* current trade AR and contract assets__ // from customer contracts
-- @pe3 Assumes Dec 31 conditions // __@pe3b* stay the same__
-- @pe4 __@pe4b=yellow Still adjust__ history for // today, and __@pe4c disclose__ it
---- @priv
-# Private entities get __@ti2 one extra election__
+- @pe1 For __@pe1b current__ receivables and contract // assets from sales to customers
+- @pe2 Any company: assume that // __@pe2b today's conditions last__
+- @pe3 Not public: also count // __@pe3b who paid after year-end__
+--- @fa
+# Customers owe $200,000, __@ti2 and the loss rate is 3%__
+stack max=200000 Owed on December 31
+- @u1 green 140000 __@u1b $140,000__ ;; Paid by February 20
+- @u2 gray 60000 __@u2b $60,000__ ;; Still not paid
+text @u3 February 20: the day when __@u3b the statements are ready__
+--- @pu
+# The same customers, __@ti3 two allowances__
+table Both use the shortcut | Public | Not public
+- @v1 Counts later payments? | @v1b __@v1b+0.2=yellow No__ | @v3 __@v3+0.2* Yes__
+- @v2 Needs an allowance | @v2b $200,000 | @v4 $60,000
+- @v5 (total) Allowance, at 3% | @v5b ((@v5b+0.2=black $6,000)) | @v6 ((@v6+0.2 $1,800))
+--- @ds
+# The notes have to __@ti4 tell the reader__
 [left 38]
-image mailbox 1:1 w=440
+image read-between-numbers 1:1 w=480
 [right]
-big @pr1 Use __@pr1b* subsequent cash collections__
-list plain
-- @pr2 Allowed __@pr2b=yellow* only__ with // the practical expedient
-- @pr3 Paid by the __@pr3b* cutoff date__? // Needs zero allowance
-- @pr4 Cutoff is on or before statements // are __@pr4b ready to issue__
---- @fac
-# __@ti5 $200,000__ at 3%, with __@f14 $140,000 paid__ by Feb 20
-stack max=200000 December 31 current trade AR: $200,000
-- @fa1 green 140000 __@fa1b $140,000__ ;; Paid Jan 1 to Feb 20, Year 3
-- @fa2 gray 60000 __@fa2b $60,000__ ;; Still unpaid on Feb 20
-text @fa3 Historical rate adjusted for Dec 31 conditions: __@fa3b* 3%__
---- @pbe
-# Same receivables, __@ti3 two different allowances__
-table Public vs. private entity (3% rate) | Public company | Private company
-- @c1 Practical expedient elected? | Yes | Yes
-- @c2 Subsequent collections excluded? | __@c2b=yellow No__ | __@c2c* Yes ($140,000)__
-- @c3 Balance needing allowance | $200,000 | @c3b $60,000
-- @c4 (total) __@c4b=arrow Required allowance (3%)__ | ((@c4c=black $6,000)) | @c4d ((@c4e $1,800))
---- @scope
-# Watch the __@ti4 scope and disclosures__
-buckets h=190
-- @sc1 ![calendar] What must be disclosed
-  - @sc1b Policy election for // the __@sc1c practical expedient__
-  - @sc1d Private entities: both elections // plus the __@sc1e* cutoff date__
-- @sc2 ![loan] What is not eligible
-  - @sc2b __@sc2c=yellow* Long-term notes receivable__
-  - @sc2d Loans outside // customer revenue contracts
+list ticks
+- (v@d1) @d1 That it used __@d1b the practical expedient__
+- (v@d2) @d2 That it counted __@d2b later payments__
+- (v@d3) @d3 __@d3b The date__ when it stopped counting
 ```
 
-One newer CECL rule shows up often: [ti1] the practical expedient for short-term receivables. [pe1] Under current U.S. GAAP, any firm may skip a macro forecast [pe2] for [pe2b] current trade receivables and contract assets from customer contracts. [pe3] It assumes December 31 conditions [pe3b] stay the same over the asset's short life. [pe4] It must [pe4b] still adjust past rates for current conditions and [pe4c] disclose it. [priv] A private company or not-for-profit gets [ti2] one extra election: [pr1] [pr1b] subsequent cash collections. [pr2] That option works [pr2b] only alongside the practical expedient. [pr3] Balances collected by the [pr3b] cutoff date need zero allowance, [pr4] up to when statements are [pr4b] ready to issue. [fac] Test both on [ti5] $200,000 of current trade receivables [fa3] at a [fa3b] 3% loss rate. [fa1] Customers pay [f14] [fa1b] $140,000 by February 20, Year 3, [fa2] leaving [fa2b] $60,000 unpaid. [pbe] Compare the two entities. [c1] Both elect the practical expedient. [c2] The public firm [c2b] cannot deduct later collections, [c3] so 3% of $200,000 [c4] [c4b] equals [c4c] $6,000. [c2c] The private firm excludes the $140,000 paid, [c3b] applies 3% to $60,000, [c4d] and books [c4e] $1,800. [ti3] Same bills, two allowances. [scope] Catch [ti4] scope and disclosures. [sc1] Disclose [sc1b] [sc1c] the practical expedient, [sc1d] and private entities disclose both elections plus [sc1e] the cutoff date. [sc2] Never use either shortcut on [sc2b] [sc2c] long-term notes receivable [sc2d] or non-customer loans.
+Last, there's [ti1] a shortcut for the estimate. It's called [pe] the practical expedient. [pe1] It works only for [pe1b] current receivables, and contract assets, from sales to customers. [pe2] Any company can use it. It skips the forecast, and assumes that the conditions on December 31 [pe2b] will last. [pe3] A company that isn't public can then do one more thing. It can count [pe3b] who paid after year-end. [fa] Try it with some numbers. Customers owe $200,000, [ti2] and the loss rate is 3%. [u1] By February 20, they've paid [u1b] $140,000, [u2] and [u2b] $60,000 is still out. [u3] That's also the day when [u3b] the statements are ready. [pu] [v1] A public company [v1b] can't count those payments. [v2] So [v2b] it needs an allowance on all $200,000, [v5] and 3% of that is [v5b] $6,000. [v3] A private company can, if it chooses to. [v4] So it needs one only on the $60,000, [v6] and that's $1,800. [ti3] The same customers, and two allowances. [ds] And the notes have to [ti4] tell the reader. [d1] They say that the company used [d1b] the practical expedient. [d2] If it also counted [d2b] later payments, they say that, [d3] and give [d3b] the date when it stopped counting.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# A full year in __@ti1 the allowance account__
+# __@ti1 One year__ in the allowance
 recap
-- @r1 :scissors: Write-offs | __@z1* No expense__, and net AR stays flat
-- @r2 :undo-2: Recoveries | Reinstate AR and allowance, __@z2* no gain__
-- @r3 :users: Bankrupt outliers | Pull from pool; measure __@z3* by itself__
-- @r4 :calculator: Year-end expense | Move unadjusted (watch __@z4* debits__) to target
-- @r5 :search: Rollforward plug | Opening + expense + recoveries - ending = __@z5* write-offs__
-- @r6 :mail-check: Practical expedient | Skip forecast; private firms may cut __@z6* paid bills__
+- @r1 :scissors: A write-off | @r1b __@z1* No expense__, and the same net
+- @r2 :undo-2: A recovery | @r2b Back in the allowance, __@z2* no gain__
+- @r3 :user-x: A bankrupt customer | @r3b Out of the pool, __@z3* by itself__
+- @r4 :calculator: The expense | @r4b __@z4* Whatever fills the gap__
+- @r5 :search: A missing number | @r5b Start where __@z5* only one__ is missing
+- @r6 :calendar-check: The shortcut | @r6b Later payments: __@z6* not for public companies__
 ```
 
-Here is [ti1] the whole year on one screen. [r1] Write-offs bring [z1] no expense and leave net receivables flat. [r2] Recoveries undo the write-off before cash, with [z2] no gain. [r3] Pull bankrupt buyers out of the pool and measure each [z3] by itself. [r4] Check for a credit or [z4] debit before plugging year-end expense to the target. [r5] Run the rollforward backward when [z5] write-offs are missing. [r6] And use the practical expedient, with private firms able to exclude [z6] bills paid before the cutoff.
+Here's [ti1] the year on one screen. [r1] A write-off [r1b] has [z1] no expense, and leaves the net the same. [r2] A recovery [r2b] goes back in the allowance, with [z2] no gain. [r3] A bankrupt customer [r3b] comes out of the pool, and you estimate it [z3] by itself. [r4] The expense [r4b] is [z4] whatever fills the gap, so check for a debit balance. [r5] When numbers are missing, [r5b] start with the account where [z5] only one is. [r6] And with the shortcut, [r6b] a public company [z6] can't count later payments.
 
 ## Where to go next (outro)
 
-[links] Track the allowance T-account before touching December 31, and every CECL entry clicks. [next] In the next video, a buyer signs a note with no interest or a low rate, and we'll split the sale from the loan and sort out nontrade receivables. [date] See you in a minute, or see you tomorrow.
+[links] So follow the account from January 1, and by December 31, it'll tell you what the expense is. [next] In the next video, a customer signs a note that says nothing about interest, and we'll find the interest that's hiding in it. [date] See you in a minute, or see you tomorrow.

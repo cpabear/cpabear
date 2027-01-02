@@ -62,7 +62,7 @@ list plain
 - @sl Subledger: __@sl2* each customer__
 - @bo Every sale and payment goes in __@bo2 both__
 --- @doc
-# On December 31, __@ti2=yellow they do not match__
+# On December 31, they are __@ti2=yellow $1,000 apart__
 [left 41]
 doc General ledger ;; Accounts receivable
 - @d1 (total) One total | ((@d1b=black $118,000))
@@ -124,15 +124,14 @@ So which record is right? To find out, build [bl] a third number, [rf] with a ro
 
 ```screen
 # The rollforward ends at __@ti1* $115,000__
-bridge h=460 max=360 $
-- @b0 (start) Beginning | 100
-- @b1 Credit sales | ((@b1b=black +240))
-- @b2 Recoveries | ((@b2b=black +2))
-- @b3 Collections | ((@b3b=black -205))
-- @b4 Credit memos | ((@b4b=black -14))
-- @b5 Write-offs | ((@b5b=black -8))
-- @b6 (total) Ending | ((@b6b 115))
-small @b0 In thousands
+bridge h=460 max=360000 $
+- @b0 (start) Beginning | 100000
+- @b1 Credit sales | ((@b1b=black +240000))
+- @b2 Recoveries | ((@b2b=black +2000))
+- @b3 Collections | ((@b3b=black -205000))
+- @b4 Credit memos | ((@b4b=black -14000))
+- @b5 Write-offs | ((@b5b=black -8000))
+- @b6 (total) Ending | ((@b6b 115000))
 --- @rv
 # Why does a recovery __@rv1 go up first__?
 journal A shop that was written off pays $2,000
@@ -200,6 +199,7 @@ image shipping-log 1:1 w=520
 [right]
 big @lg Polar Co.'s __@lg+0.4* shipping log__
 list plain
+- @cu0 All three numbers say __@cu1 $115,000__
 - @o1 __@o1a $5,000 of tents__ left on a truck
 - @o2 FOB (free on board) shipping point: // __@o2b sold when they left__
 --- @tl
@@ -225,7 +225,7 @@ stack max=120000 Accounts receivable
 text @n3 To find it, you had to __@n3b look outside the books__
 ```
 
-So now both records say $115,000, and so does the rollforward. But [ti1] are they right? Not yet. [lg] Look at the shipping log. [o1] Tents worth [o1a] $5,000 left on a truck. [o2] The terms were FOB shipping point, so they were [o2b] sold when they left. [tl] And when was that? [o1b] On December 31. [o3] But nobody typed the invoice until [o3b] January 4, and that's [tl1] in the next year. [o4] So the sales journal, the ledger, and the subledger [o4b] all missed it. [en] It [ti2] belongs to this year. [e1] Debit accounts receivable, [e2] and credit sales, for $5,000. [e3] The tents are gone, too, so record their cost, $3,000, [e4] and take them out of inventory. [nw] [n1] Add that to the [n1b] $115,000, [n2] and the right balance is [ti3] $120,000. All three numbers agreed, and they were all missing the same thing. [n3] To find it, you had to [n3b] look outside the books.
+So now [cu0] both records say [cu1] $115,000, and so does the rollforward. But [ti1] are they right? Not yet. [lg] Look at the shipping log. [o1] Tents worth [o1a] $5,000 left on a truck. [o2] The terms were FOB shipping point, so they were [o2b] sold when they left. [tl] And when was that? [o1b] On December 31. [o3] But nobody typed the invoice until [o3b] January 4, and that's [tl1] in the next year. [o4] So the sales journal, the ledger, and the subledger [o4b] all missed it. [en] It [ti2] belongs to this year. [e1] Debit accounts receivable, [e2] and credit sales, for $5,000. [e3] The tents are gone, too, so record their cost, $3,000, [e4] and take them out of inventory. [nw] [n1] Add that to the [n1b] $115,000, [n2] and the right balance is [ti3] $120,000. All three numbers agreed, and they were all missing the same thing. [n3] To find it, you had to [n3b] look outside the books.
 
 ## Run the allowance again (aging)
 
@@ -244,9 +244,10 @@ statement Polar Co. ;; Balance sheet, December 31 | Year 1
 - @s1 __@s1+0.3 Accounts receivable__ | $120,000
 - @s2 __@s2+0.3 Less allowance for credit losses__ | (4,350)
 - @s3 (double) __@s3+0.3 Accounts receivable, net__ | $115,650
+text @lr The new sale: __@lr+0.5 1%__. The extra invoice: __@lr2 10%__
 ```
 
-There's one more number to fix. Polar had already worked out its allowance, from an aging of [ti1] the wrong balances. So run it again. [a1] The new sale isn't due yet, [a1b] so that line goes up to $85,000. [a2] The next line [a2b] doesn't change. [a3] The invoice that was in there twice was 31 to 90 days past due, [a3b] so that line drops to $10,000. [a4] The oldest accounts are the same. [a5] The total [a5b] goes to $120,000. [a6] And the allowance [a7] was $4,500. [a8] Now, it's $4,350. [bs] So receivables went up, and the allowance [ti2] went down. The new sale has a 1% loss rate, and the extra invoice had 10%. [s1] Polar reports $120,000, [s2] less the allowance, [s3] and that's $115,650.
+There's one more number to fix. Polar had already worked out its allowance, from an aging of [ti1] the wrong balances. So run it again. [a1] The new sale isn't due yet, [a1b] so that line goes up to $85,000. [a2] The next line [a2b] doesn't change. [a3] The invoice that was in there twice was 31 to 90 days past due, [a3b] so that line drops to $10,000. [a4] The oldest accounts are the same. [a5] The total [a5b] goes to $120,000. [a6] And the allowance [a7] was $4,500. [a8] Now, it's $4,350. [bs] So receivables went up, and the allowance [ti2] went down. That's because [lr] the new sale has a loss rate of 1%, and the extra invoice had [lr2] 10%. [s1] Polar reports $120,000, [s2] less the allowance, [s3] and that's $115,650.
 
 ## Which differences need an entry? (kinds)
 
@@ -254,7 +255,7 @@ There's one more number to fix. Polar had already worked out its allowance, from
 # Does the ledger __@ti1 need an entry__?
 table What you find |
 - @k1 The ledger __@k1b missed a write-off__ | @k1c! __@k1c+0.2* Entry__
-- @k2 A payment posted to // __@k2b the wrong customer__ (totals still match) | @k2c! __@k2c+0.2=yellow* No entry__: move it
+- @k2 A payment posted to // __@k2b the wrong customer__ | @k2c! __@k2c+0.2=yellow* No entry__: move it
 - @k3 One report was run __@k3b in January__ | @k3c! __@k3c+0.2=yellow* No entry__: run it again
 - @k4 Nobody can __@k4b explain it__ | @k4c! __@k4c+0.2=yellow* No entry__: keep looking
 --- @cl
@@ -275,7 +276,7 @@ table A payment |
 eq @c8 $540 ÷ 9 = $60, with __@c8b nothing left over__
 ```
 
-So when you find an error or a difference, does the ledger [ti1] need an entry? Try four. [k1] The ledger [k1b] missed a write-off. [k1c] The ledger is wrong, so yes, it needs an entry. [k2] In the subledger, a payment is posted to [k2b] the wrong customer. Notice that the subledger total still matches the control account, so you catch that through customer statements or the aging, not a total mismatch. [k2c] The ledger is right, so there's no entry; just move it in the subledger. [k3] One of the two reports was run [k3b] in January, so it has January's payments in it. [k3c] Nothing is wrong. Run it again, as of December 31. [k4] And what if nobody can [k4b] explain it? [k4c] Then don't make an entry yet. Keep looking. [cl] And [ti2] the size can help. [c1] If the difference is the same as one item, [c1b] it's probably in only one record. [c2] If it's twice an item, [c2b] somebody may have added it, when it should be subtracted. [c3] And if it divides evenly by 9, [c3b] look for two digits that were switched. [c4] Here's how [c4b] that works. [c5] Say that a shop paid [c5b] $2,930, [c6] and somebody typed [c6b] $2,390. [c7] That's off by [c7b] $540. [c8] Divide it by 9, and you get 60, [c8b] with nothing left over.
+So when you find an error or a difference, does the ledger [ti1] need an entry? Try four. [k1] The ledger [k1b] missed a write-off. [k1c] The ledger is wrong, so yes, it needs an entry. [k2] In the subledger, one shop's payment was posted to [k2b] another shop. The totals still match, so you may not find it until the first shop gets a bill that it has already paid. [k2c] The ledger is right, so there's no entry. Just move the payment in the subledger. [k3] One of the two reports was run [k3b] in January, so it has January's payments in it. [k3c] Nothing is wrong. Run it again, as of December 31. [k4] And what if nobody can [k4b] explain it? [k4c] Then don't make an entry yet. Keep looking. [cl] And [ti2] the size can help. [c1] If the difference is the same as one item, [c1b] it's probably in only one record. [c2] If it's twice an item, [c2b] somebody may have added it, when it should be subtracted. [c3] And if it divides evenly by 9, [c3b] look for two digits that were switched. [c4] Here's how [c4b] that works. [c5] Say that a shop paid [c5b] $2,930, [c6] and somebody typed [c6b] $2,390. [c7] That's off by [c7b] $540. [c8] Divide it by 9, and you get 60, [c8b] with nothing left over.
 
 ## Going down without a collection (reduce)
 
@@ -305,6 +306,7 @@ table tight Accounts receivable | Year 2
 - @y5 __@y5b* Accounts factored__ | (40,000)
 - @y6 __@y6+0.3=arrow Collections__ | ((@y7! (230,000)))
 - @y2e (double) __@y2e+0.3 Ending balance__ | $130,000
+eq @gn $420,000 - $130,000 = __@gn+1 $290,000__ went away
 --- @y8
 # __@y8a=yellow The wrong answers__ come from the other lines
 table What went wrong | Collections
@@ -313,7 +315,7 @@ table What went wrong | Collections
 - @y11 (total) __@y11+0.2=arrow The right answer__ | ((@y11+0.9 $230,000))
 ```
 
-One last thing. Receivables can go down [ti1] without a collection. [n1] If a shop signs a note for what it owes, [n1b] that balance moves to [n1c] notes receivable. [n2] If Polar factors some accounts, and it's a sale, [n2b] they leave [n2c] at face. [n3] But if it only pledges them, [n3b] [n3c] nothing comes off. They're still Polar's. [fa] What does [fa1] at face mean? Say that Polar sells $40,000 of accounts to a factor. [fa2] It gets $37,600 of cash, [fa3] and the rest is a loss. [fa4] But the shops owed the full amount, so [fa4b] that's what comes off. [fa5] In the rollforward, use [fa5b] $40,000. [y2] The exam may leave out one number, and ask you for it. So how much did Polar [ti2] collect in Year 2? [y0] It starts with $120,000, [y1] and sells $300,000 on credit. [y2e] It ends with $130,000. So $290,000 went away. [y3] $5,000 was write-offs. [y4] $15,000 [y4b] became a note, [y5] and $40,000 [y5b] was factored. [y6] The rest is collections, [y7] $230,000. [y8] Watch for [y8a] the wrong answers. [y9] If you forget [y9b] the note and the factoring, you get $285,000. [y10] If you take off only [y10b] the cash from the factor, you get $232,400. [y11] The right answer is $230,000.
+One last thing. Receivables can go down [ti1] without a collection. [n1] If a shop signs a note for what it owes, [n1b] that balance moves to [n1c] notes receivable. [n2] If Polar factors some accounts, and it's a sale, [n2b] they leave [n2c] at face. [n3] But if it only pledges them, [n3b] [n3c] nothing comes off. They're still Polar's. [fa] What does [fa1] at face mean? Say that Polar sells $40,000 of accounts to a factor. [fa2] It gets $37,600 of cash, [fa3] and the rest is a loss. [fa4] But the shops owed the full amount, so [fa4b] that's what comes off. [fa5] In the rollforward, use [fa5b] $40,000. [y2] The exam may leave out one number, and ask you for it. So how much did Polar [ti2] collect in Year 2? [y0] It starts with $120,000, [y1] and sells $300,000 on credit. That's $420,000. [y2e] It ends with $130,000, [gn] so $290,000 went away. [y3] $5,000 was write-offs. [y4] $15,000 [y4b] became a note, [y5] and $40,000 [y5b] was factored. [y6] The rest is collections, [y7] $230,000. [y8] Watch for [y8a] the wrong answers. [y9] If you forget [y9b] the note and the factoring, you get $285,000. [y10] If you take off only [y10b] the cash from the factor, you get $232,400. [y11] The right answer is $230,000.
 
 ## The whole thing on one screen (recap)
 
@@ -332,4 +334,4 @@ Here it is on one screen. [ti1] Find the difference, explain it, and then fix it
 
 ## Where to go next (outro)
 
-[links] So when two records are only $1,000 apart, don't assume that it's a small problem. [next] In the next video, we'll start on inventory, with goods that are still on the truck. [date] Bring a calculator.
+[links] So when two records are only $1,000 apart, don't assume that it's a small problem. [next] In the next video, we'll follow one account, the allowance for credit losses, through a whole year. [date] Bring a calculator.

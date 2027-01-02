@@ -235,6 +235,8 @@ timeline pad=0 0..10
 - 7.2 w=440 January 4 ;; __=yellow The ledger records it__
 ```
 
+One kind of error never shows up as a difference between the totals. If Polar posts a \$900 payment from one customer to another customer's account, the subledger's total is right, and so is the ledger, but two customers' balances are wrong. The fix is a move within the subledger, with no ledger entry. It still matters, because the aging schedule is built from those balances: the customer that paid may look past due, and the allowance may come out wrong.
+
 One refinement matters for fixed assets and other accounts where the ledger takes amounts from the subledger. If depreciation is computed in the fixed asset register and posted to the ledger, an error in the register's cost flows into the ledger's depreciation. Correct the subledger first, then check what the ledger took from it.
 
 <MultipleChoice id="MCQ-FAR-00906">
