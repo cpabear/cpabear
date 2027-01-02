@@ -227,6 +227,37 @@ stack max=55000 Bought back for $55,000: a financing arrangement
 - green 5000 $5,000 ;; Interest
 ```
 
+**If it is a lease,** Grizzly is the lessor. It keeps the bikes among its assets and depreciates them. On the first day, it owes the \$40,000 that it will pay back, and the other \$10,000 is rent received in advance, which becomes revenue over the year:
+
+```journal
+The first day
+Dr. Cash[a] 50,000
+    Cr. Repurchase liability[l] 40,000
+    Cr. Unearned rent[l] 10,000
+```
+
+**If it is a financing arrangement,** the bikes stay in Grizzly's inventory at cost. The cash is a loan, and interest brings it up to the buyback price. Over more than one year, each year's interest is the same rate on a growing balance, as on any loan.
+
+```journal
+The first day
+Dr. Cash[a] 50,000
+    Cr. Financing liability[l] 50,000
+```
+
+```journal
+During the year
+Dr. Interest expense[x] 5,000
+    Cr. Financing liability[l] 5,000
+```
+
+```journal
+The buyback
+Dr. Financing liability[l] 55,000
+    Cr. Cash[a] 55,000
+```
+
+A call option is a right, so Grizzly may let it run out. Then the dealer keeps the bikes, and the sale happens on that day: the \$55,000 liability becomes revenue, and the cost of the bikes moves from inventory to cost of goods sold.
+
 With a put option, the customer decides, so you also have to ask whether the customer has a good reason to use it. Say that the dealer paid \$50,000 and may make Grizzly buy the bikes back in a year, if the dealer wants:
 
 | Grizzly has to pay | Expected market value then | What the dealer will do | Accounting |
@@ -486,6 +517,15 @@ An option to buy more goods or services later, such as loyalty points or a disco
 
 Bear Co. sells \$9,000 of goods and awards loyalty points. Taking into account the points it expects customers never to redeem, Bear estimates the SSP of the points at \$1,000. It allocates \$8,100 to the goods (\$9,000 × \$9,000 ÷ \$10,000), recognized now, and \$900 to the points, recorded as a contract liability. When customers have redeemed half of the points Bear expects to be redeemed, Bear recognizes \$450 of the \$900 as revenue.
 
+A voucher works the same way, but only the part of the discount that other customers do not get counts. Panda Retail Inc. sells a bike helmet for \$360, its usual price, with a voucher for 35% off the next purchase. Anybody can get 10% off at the time, so the voucher is worth an **extra 25%**. Panda expects customers to use 80% of these vouchers, for purchases of about \$200:
+
+- **SSP of the voucher:** 25% × \$200 × 80% = \$40.
+- **Together:** \$360 + \$40 = \$400, so the helmet is 90% of the total and the voucher 10%.
+- **The helmet:** \$360 × 90% = **\$324** of revenue now.
+- **The voucher:** \$360 × 10% = **\$36**, a contract liability until the customer uses the voucher or it expires.
+
+Had the voucher given the same 10% that anybody gets, it would be only an offer, and all \$360 would be revenue now.
+
 A **gift card** is a prepayment for future goods or services, so the cash received is a contract liability. Some cards are never redeemed, and the unredeemed amount is called **breakage**. If the entity expects to be entitled to breakage, it recognizes the expected breakage as revenue in proportion to the pattern of redemptions. If it does not, it recognizes breakage only when the chance of redemption becomes remote. Amounts the entity must remit to a state under unclaimed property laws are a liability, never revenue.
 
 Cub Entertainment sells \$10,000 of gift cards and expects \$1,000 (10%) never to be redeemed. During the year, customers redeem \$4,500 of cards, half of the \$9,000 Cub expects to be redeemed, so Cub also recognizes half of the expected breakage (\$500):
@@ -507,6 +547,8 @@ stack max=10000 After $4,500 is redeemed (half of $9,000)
 - (hatch) 5000 $5,000 ;; Contract liability left
 - green 500 $500 ;; Breakage recognized
 ```
+
+In the second year, measure again from the start. Customers redeem another \$3,600, so \$8,100 of the \$9,000 has now been used, or 90%. Breakage to date is 90% of \$1,000, or \$900, and \$500 of it was recognized in the first year. So the second year has \$3,600 + \$400 = \$4,000 of revenue, and the liability falls to \$1,000.
 
 <RealExample logos="starbucks" title="Gift cards that nobody will use">
 
@@ -675,6 +717,50 @@ timeline 0..12 pad=60
 ```
 
 </MultipleChoice>
+
+### One Contract With Many Parts {/* #one-contract-with-many-parts */}
+
+Contracts with several of these features at once are where the five steps pay off. On July 1, Year 1, Polar Ovens Inc. signs a contract with a bakery. It delivers ovens, with a standard one-year warranty, and software that the bakery installs and uses as it is, both on that day, and it gives two years of support. The bakery pays \$380,000 and a nonrefundable setup fee of \$20,000 at once. It will pay a \$50,000 bonus if nothing breaks down by December 31.
+
+<Picture name="bakery" />
+
+1. **Contract.** Both sides agreed, the terms are clear, and the cash is in.
+2. **Promises.** Three: the ovens, the software, and the support. The warranty only says that the ovens work, so it is a cost to accrue. Setting up the account gives the bakery nothing it can use, so that is not a promise either, and the fee is a part of the price. (If the bakery renews the support, it pays the fee again.)
+3. **Price.** \$380,000 + \$20,000 = **\$400,000**. The bonus will be \$50,000 or nothing. The ovens are a new model with no record, so Polar cannot say that it would probably avoid a significant reversal, and it leaves the bonus out for now. Interest on the support paid in advance is too small to matter.
+4. **Shares.** Sold alone, the three cost \$250,000, \$150,000, and \$100,000, or 50%, 30%, and 20% of the total. So they get \$200,000, \$120,000, and \$80,000. The setup fee is spread over all three, and so is the discount.
+5. **Revenue.** The ovens and the software are revenue on July 1, \$320,000 in all. The support is revenue over 24 months, \$20,000 of it by December 31.
+
+On December 31, nothing has broken down, and the bonus is earned. It goes to the three promises in the **same shares as at the start**, even if prices have changed since. What is already delivered is revenue at once:
+
+| The bonus | Share | Amount | Revenue now | Later |
+|---|---:|---:|---:|---:|
+| Ovens | 50% | \$25,000 | \$25,000 | - |
+| Software | 30% | 15,000 | 15,000 | - |
+| Support, 6 of 24 months | 20% | 10,000 | 2,500 | \$7,500 |
+| **Total** | **100%** | **\$50,000** | **\$42,500** | **\$7,500** |
+
+```journal
+December 31, Year 1
+Dr. Accounts receivable[a] 50,000
+    Cr. Revenue[r] 42,500
+    Cr. Contract liability[l] 7,500
+```
+
+The whole contract brings in \$450,000, and 85% of it is revenue in the first six months:
+
+| Revenue | Year 1 | Year 2 | Year 3 |
+|---|---:|---:|---:|
+| Ovens | \$225,000 | - | - |
+| Software | 135,000 | - | - |
+| Support | 22,500 | \$45,000 | \$22,500 |
+| **Total** | **\$382,500** | **\$45,000** | **\$22,500** |
+
+The contract liability on December 31, Year 1, proves the work: \$80,000 - \$20,000 + \$7,500 = \$67,500, which is 18 more months of support at \$3,750.
+
+Two facts would change the answer:
+
+- **Software that the bakery only uses online,** and never gets, is a service over the 24 months. Year 1 would have 6/24 of its \$135,000, or \$33,750, and total revenue of \$281,250.
+- **Support that the bakery can renew without a new setup fee** may be a material right. That would be a fourth promise, and a part of the price would wait for it.
 
 ---
 

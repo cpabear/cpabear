@@ -171,6 +171,24 @@ Kodiak Corp. agrees to sell a hotel 100 coffee makers for \$100 each. After Kodi
 
 Either way, the first 60 stay at \$100 each. Under the prospective method, it does not matter which coffee maker goes out next: recording the 40 at \$100 first, and then the 20 at \$70, would put revenue in the wrong year.
 
+The bills still follow the order. Say that by year-end, Kodiak has shipped the 40 old ones and billed them at \$100, for \$4,000. Its revenue is 40 × \$90 = \$3,600, and the other \$400 is a contract liability. The last 20 go out next year: Kodiak bills them at \$70, for \$1,400, and the \$400 brings their revenue to \$1,800, which is \$90 each again.
+
+```journal
+By year-end
+Dr. Accounts receivable[a] 4,000
+    Cr. Sales revenue[r] 3,600
+    Cr. Contract liability[l] 400
+```
+
+```journal
+Next year
+Dr. Accounts receivable[a] 1,400
+Dr. Contract liability[l] 400
+    Cr. Sales revenue[r] 1,800
+```
+
+A change does not have to add anything. Say that the hotel orders no more coffee makers and only gets a lower price, \$95, for the 40 still to come. Nothing distinct is added, so this cannot be a separate contract. What is left is distinct from what was delivered, so the change is prospective: the 40 bring in \$95 each, and the first 60 stay at \$100.
+
 <Picture name="hotel-kitchen" />
 
 A half-finished job is different. Kodiak is also building the hotel a custom kitchen for \$100,000, a single performance obligation. The work is 50% complete, and Kodiak has recognized \$50,000, when the hotel asks for a bigger kitchen and agrees to a price of \$120,000. Next to the bigger job, the same work is only 45% complete. What is left is not distinct from what is already built, so Kodiak cannot start over. Revenue to date becomes \$120,000 × 45% = \$54,000, and the \$4,000 difference is revenue on the day of the change:
@@ -348,6 +366,44 @@ stack max=220500 Paid before delivery: revenue of $220,500
 - green 20500 $20,500 ;; Interest expense
 ```
 
+The rate is the one that the two parties would use in a **separate loan** on the day the contract starts. It reflects the credit of whoever borrows: the customer when it pays late, and the seller when the customer pays early. Once it is set, it does not change, even if market rates move.
+
+**Paid late.** On January 1, Year 1, Kodiak Roasters Inc. delivers a coffee roaster with a cash price of \$200,000. The customer will pay \$233,280 on December 31, Year 2, which is 8% a year. Revenue is the cash price, all in Year 1, and the note then earns interest, which is reported apart from revenue:
+
+| | Note, start of year | Interest income at 8% | Note, end of year |
+|---|---:|---:|---:|
+| Year 1 | \$200,000 | \$16,000 | \$216,000 |
+| Year 2 | 216,000 | 17,280 | **\$233,280** |
+
+```journal
+January 1, Year 1
+Dr. Notes receivable[a] 200,000
+    Cr. Sales revenue[r] 200,000
+```
+
+```journal
+December 31, Year 1
+Dr. Notes receivable[a] 16,000
+    Cr. Interest income[r] 16,000
+```
+
+Recording a sale of \$233,280 would overstate revenue by \$33,280. If you know only the later payment, work back with the present value factor for 8% and two years: \$233,280 × 0.857339 = \$200,000.
+
+**Paid early.** On the same day, a hotel that is still being built pays Kodiak \$150,000 for coffee machines that it will get on December 31, Year 2. Kodiak would pay 6% to borrow. The cash is a contract liability, and it grows until delivery:
+
+| | Liability, start of year | Interest expense at 6% | Liability, end of year |
+|---|---:|---:|---:|
+| Year 1 | \$150,000 | \$9,000 | \$159,000 |
+| Year 2 | 159,000 | 9,540 | **\$168,540** |
+
+```journal
+December 31, Year 1
+Dr. Interest expense[x] 9,000
+    Cr. Contract liability[l] 9,000
+```
+
+At delivery, the whole \$168,540 is revenue, \$18,540 more than the cash. Do not discount the \$150,000: cash that came in today is already worth what it says.
+
 Not every gap between payment and delivery requires a financing adjustment. Under U.S. GAAP, a contract does **not** have a significant financing component (or no adjustment is needed) in four situations:
 
 - **One-year practical expedient:** At contract inception, the entity expects the period between customer payment and transfer of the promised good or service to be **one year or less**.
@@ -404,6 +460,12 @@ Noncash consideration, such as goods, services, or shares received from the cust
 
 Specific GAAP guidance (eligible for testing January 1, 2027) addresses payment in equity instruments. When an entity receives shares or share options from a customer as payment, it applies this noncash consideration guidance, and not the derivatives or equity securities rules, until its right to receive or keep the instruments is unconditional. Only then does the entity account for them as an investment under those other rules. For example, Polar Co. agrees to provide a year of consulting in exchange for 1,000 shares of its customer's stock, worth \$20 per share at contract inception. The transaction price is \$20,000, recognized as Polar performs, and a rise or fall in the share price does not change it. Once Polar's right to the shares is unconditional, it accounts for them as an equity investment under the equity securities rules.
 
+So a change in the share price can reach the income statement, but not as revenue. Say that Kodiak Roasters Inc. runs a cafe chain's coffee bars for a year that starts on April 1, Year 1. On that day, the chain pays with 4,000 of its own shares, worth \$25 each, which are Kodiak's to keep. By December 31, they are worth \$32:
+
+- **Price:** 4,000 × \$25 = \$100,000, and it stays there.
+- **Year 1 revenue:** nine of the 12 months are done, so \$100,000 × 9/12 = **\$75,000**. The other \$25,000 is a contract liability.
+- **The shares:** they gained 4,000 × \$7 = \$28,000, a **gain on an investment**.
+
 <MultipleChoice id="MCQ-FAR-00512">
 
 On April 1, Year 1, Polar Co. agreed to provide a customer with one year of consulting services, performed evenly, in exchange for 2,000 shares of the customer's stock. The shares were worth \$15 each at contract inception and \$18 each at December 31, Year 1. Polar's standalone selling price for the services is \$28,000. What amount of revenue should Polar recognize for Year 1?
@@ -452,6 +514,21 @@ Dr. Revenue (contra)[cr]       50,000
 Procter & Gamble, which makes Tide and Pampers, sells to stores and also gives them money back, such as allowances on the price and funds to promote its products. That money comes off its own sales: in its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/R29.htm), its sales are "recorded net of trade promotion spending." On June 30, 2026, it [still owed](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/R49.htm) \$4.1 billion for marketing and promotion, an amount that covers more than its payments to stores.
 
 </RealExample>
+
+One payment can have two parts. In Year 1, Kodiak Roasters Inc. sells \$800,000 of coffee to a supermarket chain, which has paid for it. Kodiak pays the chain \$45,000 for a good place on the shelf, and \$35,000 for ads in the chain's magazine. Other magazines would charge \$25,000 for the same ads.
+
+- **The shelf** gives Kodiak nothing distinct, so all \$45,000 comes off revenue.
+- **The ads** are a distinct service worth \$25,000, which is advertising expense.
+- **The extra \$10,000** buys nothing, so it comes off revenue, too.
+- **Revenue** is \$800,000 - \$45,000 - \$10,000 = **\$745,000**.
+
+```journal
+Dr. Revenue (contra)[cr]       55,000
+Dr. Advertising expense[x]     25,000
+    Cr. Cash[a]                        80,000
+```
+
+**When does revenue go down?** At the later of two dates: when the company recognizes the revenue from the sale, and when it pays or promises to pay. A promise made in January to pay for December's sales reduces revenue in January, unless the company already meant to make the payment in December, in which case it was variable consideration from the start.
 
 Some companies pay customers in equity, for example warrants that vest as the customer buys more. This **share-based consideration payable to a customer** is measured under the stock compensation rules and also reduces the transaction price. Clarified GAAP guidance (eligible for testing January 1, 2027) highlights three points for these awards: vesting conditions based on the customer's purchases (including purchases by the customer's own customers) are **performance conditions**; the entity must **estimate forfeitures** rather than recognize them as they occur; and the variable consideration constraint does not apply. Awards to employees and other nonemployees are unaffected.
 
@@ -1283,6 +1360,14 @@ Dr. Provision for loss on contract[l]  80,000
 ```
 
 Year 3 reports **\$0** gross profit or loss because the entire contract loss was recognized in Year 2. (Some companies charge the Year 2 accrual directly to Construction expense or Contract costs rather than a separate Loss on long-term contract line; both produce the same operating income and balance sheet provision.)
+
+The estimate can get worse more than once. Each time, the rest of the loss is recognized in the year it becomes evident, and not as the work goes on.
+
+<RealExample logos="boeing" title="Air Force One at a fixed price">
+
+Boeing agreed to turn two 747s into the new Air Force One, which it calls the VC-25B, under a fixed-price contract. The work has cost more than planned, so in a program of about \$4 billion, [Boeing added](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/R105.htm) \$379 million to its expected loss in 2024 and another \$60 million in 2025. Its [accounting policy](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/R39.htm) is the rule above: when a contract is expected to lose money, "a provision for the entire reach-forward loss on the long-term contract is recognized."
+
+</RealExample>
 
 ### Satisfaction at a Point in Time {/* #satisfaction-at-a-point-in-time */}
 
