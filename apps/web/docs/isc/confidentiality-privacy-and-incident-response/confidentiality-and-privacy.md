@@ -925,6 +925,8 @@ The confidentiality category has two criteria: C1.1, identifying and maintaining
 | **P7** | Quality | Personal information is kept accurate, complete, and relevant |
 | **P8** | Monitoring and enforcement | The entity monitors compliance and handles privacy inquiries and complaints |
 
+P4 follows personal information to the end of its life in three criteria: P4.1 limits its use to the purposes identified, P4.2 is about keeping it no longer than those purposes need, and P4.3 is about disposing of it securely. So a finding about customer data that outlived its deletion date belongs to P4.3 for the personal information in it and to C1.2 for the confidential information.
+
 <MultipleChoice id="MCQ-ISC-00559">
 
 After an intrusion exposed 8,000 customers' records, Polar Inc. notified its regulator on time but never told the customers, although it had committed to do so within 30 days. Its privacy notice clearly describes how it collects and uses personal information. To which group of SOC 2® privacy criteria does this finding relate?
