@@ -76,6 +76,40 @@ Form 4562, line 22, should equal the depreciation deducted on the return, wherev
 
 </MultipleChoice>
 
+### When the Two Lists Do Not Agree {/* #when-the-two-lists-do-not-agree */}
+
+<Picture name="canoe-shop" />
+
+Step 1 compares two lists of the same assets, and a difference between them is the most useful thing a review can find, because it says that an input is wrong before anyone looks at a rate. Keep going until the whole difference is explained. Two errors can partly hide each other, so the first asset that looks odd is seldom the whole answer.
+
+> **Example:** Tundra Canoes Inc. makes wooden canoes. Its final 2025 schedule had two machines that cost \$90,000. The 2026 draft adds \$215,000 of purchases and takes nothing off, so it ends at \$305,000. The book fixed-asset register says \$265,000. Three papers explain the \$40,000:
+>
+> 1. **A forklift sold in September.** It cost \$40,000 in 2024 and comes off the list. It is on the half-year convention, so it gets half of its third year: \$40,000 × 17.49% × ½ = **\$3,498**, not the draft's \$6,996.
+> 2. **A copier bought in February and sold in July.** Its \$10,000 comes off too. Property placed in service and disposed of in the same year gets no depreciation, so the draft's \$10,000 of bonus depreciation becomes **\$0**, and the full cost is its basis in the sale.
+> 3. **A second bill for a router.** The draft has the machine's price, \$110,000, and not the \$10,000 for freight and setup. Its cost is **\$120,000**.
+
+```drawing
+id: FIG-REG-01397
+# Three papers explain the whole difference
+text: The draft's ending cost is $305,000. Take off $40,000 for the forklift that was sold and $10,000 for the copier that was sold, and add $10,000 for the router's second bill. That leaves $265,000, which is the book register.
+slide: reg/7.6/papers/5
+bridge h=360 $
+- (start) The draft | 305000
+- Forklift, // sold | -40000
+- Copier, // sold | -10000
+- Router's // second bill | +10000
+- (total) The register | 265000
+[phone]
+table | Cost
+- The draft | $305,000
+- Forklift, sold | (40,000)
+- Copier, sold | (10,000)
+- Router's second bill | 10,000
+- (total) The register | $265,000
+```
+
+The same papers can change more than the asset they belong to. The router's bill is dated September 15, and the draft uses that date, but the installer's report says that the machine was tested and ready on October 20. Tundra's other purchases that count in the [40% test](./cost-recovery-depreciation-and-amortization.md#mid-quarter-convention) cost \$80,000, all before October. So the last quarter goes from 0% of the total to \$120,000 ÷ \$200,000 = 60%, and the mid-quarter convention applies to everything Tundra placed in service in 2026 instead of the half-year convention. That is why step 2 comes before step 4: one wrong date can change the rate of every asset bought that year. The two machines from 2024 keep the half-year convention.
+
 ### Validation Checks and Diagnostics {/* #validation-checks-and-diagnostics */}
 
 <Picture name="invoice" />

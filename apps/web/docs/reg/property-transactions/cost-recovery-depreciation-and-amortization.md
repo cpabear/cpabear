@@ -129,6 +129,14 @@ stack max=100 Apartments: 90% of the space
 
 </MultipleChoice>
 
+#### Improvements Inside a Store or an Office {/* #improvements-inside-a-store-or-an-office */}
+
+Most work on a building is depreciated like the building. A new roof on a store is 39-year property, and so is a new wing. Work on the inside is treated better. **Qualified improvement property (QIP)** is an improvement that the taxpayer makes to the interior of a nonresidential building after the building was first placed in service, such as new walls, floors, lighting, or plumbing in a store. It is 15-year property and eligible for bonus depreciation, although its method is straight-line, like the building's. Three kinds of work never count, even when they are inside: enlarging the building, elevators and escalators, and the building's internal structural framework. Improvements to apartments do not count either, because the building is residential.
+
+The building itself uses the mid-month convention, described below. QIP does not, and neither do land improvements such as a parking lot. They follow the half-year or the mid-quarter convention with the year's equipment, and their cost counts in the 40% test.
+
+> **Example:** Panda Industries owns an office building that has been in use for years. In June 2026 it spends \$90,000 on new interior walls and lighting and \$75,000 on an elevator. The walls and lighting are QIP, and the elevator is 39-year property. If Panda elects out of bonus depreciation for 15-year property and the half-year convention applies, its 2026 depreciation on the QIP is \$90,000 ÷ 15 × 1/2 = **\$3,000**.
+
 ### Methods {/* #methods */}
 
 | Property | Method |
@@ -1056,6 +1064,8 @@ Eligible property includes:
 - Certain improvements to nonresidential buildings: roofs, HVAC systems, fire protection and alarm systems, and security systems
 
 Because Section 179 covers these building improvements, which bonus depreciation does not (except for QIP), it remains useful even with 100% bonus depreciation.
+
+The property also has to be **bought**, new or used. Property that came as a gift or an inheritance does not qualify, and neither does property bought from a spouse, a parent, or a child. If Grizzly's owner buys a used tractor for \$50,000 from a neighbor, the owner can expense it, but the same tractor bought from the owner's father cannot be expensed. [Section 179 Property Must Be Purchased](./how-to-review-a-depreciation-schedule.md#section-179-property-must-be-purchased) has the full list.
 
 ```drawing
 id: FIG-REG-00116

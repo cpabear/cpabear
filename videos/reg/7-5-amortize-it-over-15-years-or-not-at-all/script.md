@@ -31,15 +31,22 @@ list plain
 --- @spl
 # Almost all of the price was __@ti3 for the players__
 logo milwaukee-brewers
-table What it paid for | Price | Old tax law
-- @s1 149 players | ((@s1x $10.2 million)) | __@s1y Over five years__
-- @s2 The franchise | ((@s2x=black $0.5 million)) | __@s2y=yellow Never__
-- Equipment and supplies | $0.1 million |
+table What it paid for | Price
+- @s1 149 players | ((@s1x $10.2 million))
+- @s2 The franchise | ((@s2x=black $0.5 million))
+- @s3 Equipment and supplies | ((@s3x=black $0.1 million))
+--- @why
+# Why put so much __@ti4 on the players__?
+logo milwaukee-brewers
+table Old tax law | Deducted
+- @s1w Players' contracts | __@s1y* Over five years__
+- @s2w The franchise | __@s2y=yellow* Never__
+text @s5 The IRS said the players were worth __@s5x=yellow zero__
 text @s4 A court let the $10.2 million __@s4x* stand__
 small Selig v. United States, federal appeals court in Chicago, 1984
 ```
 
-When a business buys something that it can't touch, like goodwill, a license, or a customer list, [ti1] how does it deduct the cost? [h1] For most of these, it takes [h2] 15 years, with the same amount every month. [h3] For a few, there's [h4] no deduction at all. It used to be much harder. [brew] In [ti2] 1970, Bud Selig's group bought a baseball team, [b1] for [b1x] $10.8 million. [b2] It was a bankrupt team [b2x] from Seattle, [b3] and six days later, it played its first game as [b3x] the Milwaukee Brewers. [spl] Now look at [ti3] the price. [s1] The contract put [s1x] $10.2 million on the players, [s2] and only [s2x] half a million on the franchise. Why? Under the old law, you could deduct the players' contracts [s1y] over five years, and the franchise, [s2y] never. The IRS said that the players were worth zero. [s4] But in 1984, a federal appeals court let the $10.2 million [s4x] stand. [title] In this video, we'll see [rule] what changed that, and then [price] buy a radio station, one item at a time. We'll find out [month] when the 15 years start, [out] what isn't in them, and [drop] what happens when you stop using something. Then there's [own] what a company makes itself, [research] and its research, and at the end, [form] one table for all of it.
+When a business buys something that it can't touch, like goodwill, a license, or a customer list, [ti1] how does it deduct the cost? [h1] For most of these, it takes [h2] 15 years, with the same amount every month. [h3] For a few, there's [h4] no deduction at all. It used to be much harder. [brew] In [ti2] 1970, Bud Selig's group bought a baseball team, [b1] for [b1x] $10.8 million. [b2] It was a bankrupt team [b2x] from Seattle, [b3] and six days later, it played its first game as [b3x] the Milwaukee Brewers. [spl] Now look at [ti3] the price. [s1] The contract put [s1x] $10.2 million on the players, [s2] and only [s2x] half a million on the franchise. [s3] The last [s3x] $100,000 was for equipment. [why] Why so much for [ti4] the players? Under the old law, you could deduct [s1w] the players' contracts [s1y] over five years, [s2w] and the franchise, [s2y] never. [s5] The IRS said that the players were worth [s5x] zero. [s4] But in 1984, a federal appeals court let the $10.2 million [s4x] stand. [title] In this video, we'll see [rule] what changed that, and then [price] buy a radio station, one item at a time. We'll find out [month] when the 15 years start, [out] what isn't in them, and [drop] what happens when you stop using something. Then there's [own] what a company makes itself, [research] and its research, and at the end, [form] one table for all of it.
 
 ## What ended the arguments (rule)
 
@@ -102,7 +109,7 @@ stack max=3000000 The price: $3,000,000
 - @u2 gray 750000 __@u2x $750,000__ ;; Everything else
 ```
 
-Let's buy a business. [k1] Kodiak Media pays [k1x] $3 million for [ti1] a radio station. [k2] The sale closes on [k2x] September 14, 2026, [k3] and the price covers [k3x] everything there. So what did it buy? [fo] Let's take [ti2] the four big ones first. [c1] There's [c1x] a broadcast license from the government, for $900,000. [c2] There's [c2x] goodwill, for 720. [c3] There's [c3x] a list of the companies that advertise there, [c4] and [c4x] the station's name, for 180 each. [th] Then there are three things for [ti3] $90,000 each. [c5] The seller made [c5x] a promise not to compete with the station for two years. [c6] There's [c6x] the workforce, a trained team that's already in place. [c7] And there's [c7x] custom software, which somebody wrote just for this station. [sum] All seven are [ti4] Section 197 intangibles. [u1] Together, they cost [u1x] $2,250,000. [u2] And there's [u2x] $750,000 of other things, which we'll come back to.
+Let's buy a business. [k1] Kodiak Media pays [k1x] $3 million for [ti1] a radio station. [k2] The sale closes on [k2x] September 14, 2026, [k3] and the price covers [k3x] everything there. So what did it buy? [fo] Let's take [ti2] the four big ones first. [c1] There's [c1x] a broadcast license from the government, for $900,000. [c2] There's [c2x] goodwill, for $720,000. [c3] There's [c3x] a list of the companies that advertise there, [c4] and [c4x] the station's name, for $180,000 each. [th] Then there are three things for [ti3] $90,000 each. [c5] The seller made [c5x] a promise not to compete with the station for two years. [c6] There's [c6x] the workforce, a trained team that's already in place. [c7] And there's [c7x] custom software, which somebody wrote just for this station. [sum] All seven are [ti4] Section 197 intangibles. [u1] Together, they cost [u1x] $2,250,000. [u2] And there's [u2x] $750,000 of other things, which we'll come back to.
 
 ## When the 15 years start (month)
 
@@ -270,15 +277,15 @@ table What it could choose | 2025 | 2026 | 2027 | 2028
 - @q3 Keep the five years | __@q3x 48,000__ | 48,000 | 48,000 | 24,000
 ```
 
-Let's look at research. In 2026, Kodiak Media makes [ti1] an app for its stations, and writing software [r0] counts as research. [r1] It spends [r1x] $300,000 in the United States, [r2] and [r2x] 180 in Canada, [r3] and the app comes out in [r3x] October. [us] For the work in the United States, [ti2] it has a choice. [u1] The usual rule is to [u1x] deduct it now, [u1y] all $300,000. [u2] If it wants less this year, it can choose 10 years, which gives [u2x] $30,000. [u3] Or it can choose 60 months, from the month that the app starts to pay off. That's three months this year, or [u3x] $15,000. [ab] For the work in Canada, [ti3] there's no choice. [c1] It's 15 years, [c2] so $12,000 a year, [c3] and the first year is only half, [c4] [c4x] $6,000. [c5] And if the project fails, there's no loss. The 15 years [c5x] just go on. [old] What about older costs? From 2022 through 2024, companies had to spread U.S. research over [ti4] five years. [h1] In 2023, Kodiak Media spent [h1x] $240,000. [h2] It deducted half a year of that in 2023, [h3] and a full year in 2024, [h4] so it still had [h4x] $168,000. [ch] Then the law changed, and it had [ti5] three choices. [q1] It could take it [q1x] all in 2025, [q2] or [q2x] half in 2025 and half in 2026. [q3] Or it could just [q3x] keep the five years.
+Let's look at research. In 2026, Kodiak Media makes [ti1] an app for its stations, and writing software [r0] counts as research. [r1] It spends [r1x] $300,000 in the United States, [r2] and [r2x] $180,000 in Canada, [r3] and the app comes out in [r3x] October. [us] For the work in the United States, [ti2] it has a choice. [u1] The usual rule is to [u1x] deduct it now, [u1y] all $300,000. [u2] If it wants less this year, it can choose 10 years, which gives [u2x] $30,000. [u3] Or it can choose 60 months, from the month that the app starts to pay off. That's three months this year, or [u3x] $15,000. [ab] For the work in Canada, [ti3] there's no choice. [c1] It's 15 years, [c2] so $12,000 a year, [c3] and the first year is only half, [c4] [c4x] $6,000. [c5] And if the project fails, there's no loss. The 15 years [c5x] just go on. [old] What about older costs? From 2022 through 2024, companies had to spread U.S. research over [ti4] five years. [h1] In 2023, Kodiak Media spent [h1x] $240,000. [h2] It deducted half a year of that in 2023, [h3] and a full year in 2024, [h4] so it still had [h4x] $168,000. [ch] Then the law changed, and it had [ti5] three choices. [q1] It could take it [q1x] all in 2025, [q2] or [q2x] half in 2025 and half in 2026. [q3] Or it could just [q3x] keep the five years.
 
 ## Years, start, and form (form)
 
 ```screen
 # Which __@ti1 number of years__, and from when?
-table tight Cost | Years | It starts | On the form
+table tight Cost | Years | It starts | Form 4562
 - @z1 __@z1x Section 197__ | __@z1y 15__ | __@z1z The month you buy it__ | Amortization
-- @z2 __@z2x Off-the-shelf software__ | __@z2y 3__ | The month it is ready | __@z2z Line 16__
+- @z2 __@z2x Off-the-shelf software__ | __@z2y 3__ | __@z2w The month it is ready__ | __@z2z Line 16__
 - @z3 __@z3x U.S. research__ | __@z3y At once__ | The same year |
 - @z4 __@z4x Foreign research__ | __@z4y 15__ | __@z4z The middle of the year__ | Amortization
 - @z5 __@z5x Land and stock__ | __@z5y=yellow None__ | |
@@ -294,7 +301,7 @@ buckets h=230
 small The new form was still the IRS's draft in December 2026
 ```
 
-Let's put it all in [ti1] one table. [z1] [z1x] Section 197 is [z1y] 15 years, from [z1z] the month you buy it. [z2] [z2x] Off-the-shelf software is [z2y] three years, on [z2z] line 16 of Form 4562. [z3] [z3x] Research in the United States comes off [z3y] at once, unless you choose to spread it. [z4] [z4x] Foreign research is [z4y] 15 years, from [z4z] the middle of the year. [z5] And for [z5x] land and stock, there's [z5y] nothing. [fm] And [ti2] where does amortization go? [l0] For 2025, it's [l0x] Part {VI|six} of that form. [l1] If it starts this year, it's [l1x] line 42, [l2] and if it started earlier, [l2x] line 43. [l3] For 2026, the IRS has drafted [l3x] a new form just for this. [l4] There, Kodiak Media's $50,000 goes with [l4x] what starts this year, [l5] and next year, it moves to [l5x] what started earlier.
+Let's put it all in [ti1] one table. [z1] [z1x] Section 197 is [z1y] 15 years, from [z1z] the month you buy it. [z2] [z2x] Off-the-shelf software is [z2y] three years, from [z2w] the month it's ready. That one is depreciation, and it goes on [z2z] line 16 of Form 4562. [z3] [z3x] Research in the United States comes off [z3y] at once, unless you choose to spread it. [z4] [z4x] Foreign research is [z4y] 15 years, from [z4z] the middle of the year. [z5] And for [z5x] land and stock, there's [z5y] nothing. [fm] And [ti2] where does amortization go? [l0] For 2025, it's [l0x] Part {VI|six} of that form. [l1] If it starts this year, it's [l1x] line 42, [l2] and if it started earlier, [l2x] line 43. [l3] For 2026, the IRS has drafted [l3x] a new form just for this. [l4] There, Kodiak Media's $50,000 goes with [l4x] what starts this year, [l5] and next year, it moves to [l5x] what started earlier.
 
 ## The whole thing on one screen (recap)
 
@@ -313,4 +320,4 @@ Here are [ti1] six questions to ask. [y1] Did it come with a business? [y1b] The
 
 ## Where to go next (outro)
 
-[links] It doesn't matter how long something will really last. What matters is what it is, and how you got it. [next] In the next video, somebody else has filled in a whole depreciation schedule, and it's your job to find what's wrong with it. [date] Get some paper for that one.
+[links] It doesn't matter how long something will really last. What matters is what it is, and how you got it. [next] In the next video, we'll take a whole depreciation schedule and check it, line by line, against the papers behind it. [date] Get some paper for that one.
