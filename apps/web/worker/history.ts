@@ -7,9 +7,16 @@ import {
   type HistorySettingsRequest,
   type PracticeResults,
 } from "@cpabear/core/account/protocol";
-import { readPlace, readSession, SESSION_PATH } from "@cpabear/core/practice/session";
+import {
+  questionSession,
+  readPlace,
+  readQuestion,
+  readSession,
+  SESSION_PATH,
+  type Session,
+} from "@cpabear/core/practice/session";
 import { currentUser } from "./auth";
-import { loadPage, loadPracticeCatalog, pageAtPath } from "./context";
+import { loadPage, loadPracticeCatalog, loadQuestion, pageAtPath } from "./context";
 import type { Env } from "./env";
 import { apiError, fromOwnSite, json, readJson } from "./http";
 
@@ -119,12 +126,22 @@ type Subject = {
   title: string;
 };
 
+/** The practice session a query asks for. One of a single question is named
+ *  from the chapter that the build has it in. */
+async function sessionAt(env: Env, query: string): Promise<Session | null> {
+  const catalog = await loadPracticeCatalog(env);
+  const id = readQuestion(query);
+  if (!id) return readSession(catalog, query);
+  const question = await loadQuestion(env, id);
+  return question && questionSession(catalog, id, question.page);
+}
+
 /** The chapter, practice set, or practice session at a path, or null when it
  *  is none of them. */
 async function subjectAt(env: Env, sent: string): Promise<Subject | null> {
   if (sent.startsWith(`${SESSION_PATH}?`)) {
     const query = sent.slice(SESSION_PATH.length, SESSION_MAX);
-    const session = readSession(await loadPracticeCatalog(env), query);
+    const session = await sessionAt(env, query);
     if (!session) return null;
     const { picks } = session;
     const chapters = picks.flatMap((pick) => pick.chapters);

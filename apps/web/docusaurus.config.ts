@@ -234,7 +234,9 @@ const config: Config = {
         "document.documentElement.setAttribute('data-ask-ai','off');}" +
         "if(document.documentElement.classList.contains('plugin-id-practice')&&" +
         "(((history.state||{}).state||{}).practiceView||" +
-        "localStorage.getItem('cpabear-practice-view'))!=='book'){" +
+        // A link to one question opens in the exam view.
+        "(/[?&]question=/.test(location.search)?'exam':" +
+        "localStorage.getItem('cpabear-practice-view')))!=='book'){" +
         "document.documentElement.setAttribute('data-practice-view','exam');}" +
         "}catch(e){}})();",
     },

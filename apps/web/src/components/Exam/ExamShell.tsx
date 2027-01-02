@@ -301,7 +301,7 @@ export default function ExamShell(props: ExamShellProps) {
           <HeaderRibbon
             title={exam.title}
             // As in the exam, Close leaves at once, without asking.
-            actions={preview ? { practice: preview.href } : { settings, onClose }}
+            actions={preview ? { practice: preview.href } : { questionId: item.id, settings, onClose }}
           />
           <Toolbar
             timer={<ToolbarTimer clock={clock} exam={exam} item={item} />}

@@ -6,6 +6,7 @@ import {
   getPracticeView,
   setPracticeView,
   showExam,
+  showPracticeView,
   usePracticeView,
   type PracticeView,
 } from "./settings";
@@ -28,6 +29,20 @@ export function useSwitchView(): (view: PracticeView) => void {
     },
     [history],
   );
+}
+
+/** For a page that opens in the exam view, whichever view the reader prefers: a
+ *  link to one question. Until its questions are found, the screen's bands cover
+ *  the site. A step that has a view already, as after a reload, keeps it. */
+export function useOpenInExamView(): void {
+  const { state } = useLocation<ViewState>();
+  useIsomorphicLayoutEffect(() => {
+    const view = state?.practiceView ?? "exam";
+    showPracticeView(view);
+    if (view === "book") return undefined;
+    showExam(true);
+    return () => showExam(false);
+  }, []);
 }
 
 /** Shows the view that the step the reader is on has, or gives a new step the

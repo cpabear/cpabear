@@ -11,7 +11,7 @@ import ChapterPicker, {
 } from "@site/src/components/ChapterPicker";
 import StartPanel, { StartSetting } from "@site/src/components/ChapterPicker/StartPanel";
 import {
-  number,
+  picksAction,
   picksList,
   picksName,
   plural,
@@ -86,7 +86,7 @@ export default function PickerPage({
           to={(exam) => pickerUrl(exam, deck)}
         />
         <div className={styles.columns}>
-          <div className={styles.main}>
+          <div>
             {shuffleSetting(true)}
             <ChapterPicker
               section={section}
@@ -106,9 +106,8 @@ export default function PickerPage({
           <StartPanel
             quick={{
               to: studyUrl(section.id, seed),
-              label: ["Study all", "cards"],
-              detail: `All ${plural(total, `${code} card`)}, shuffled, right away.`,
-              short: `All ${plural(total, `${code} card`)}, shuffled`,
+              label: { panel: "Study all cards", bar: "Study all" },
+              detail: `All ${plural(total, `${code} card`)}, shuffled`,
             }}
             own={{
               title: "Your own deck",
@@ -118,10 +117,11 @@ export default function PickerPage({
                   ? { name: picksName(catalog, picks), list: picksList(catalog, picks) }
                   : null,
               detail: `${plural(cards, "card")}${shuffle ? ", shuffled" : ""}`,
-              hint: "Tick chapters in the list, and they show up here.",
-              shortHint: "Tick chapters to build one",
               to: chapters.length > 0 ? start(deck) : null,
-              label: chapters.length > 0 ? [`Study ${number(cards)}`, cards === 1 ? "card" : "cards"] : ["Study", ""],
+              label: {
+                panel: chapters.length > 0 ? `Study ${plural(cards, "card")}` : "Study",
+                bar: picksAction("Study", chapters.length),
+              },
               onClear: () => history.replace(pickerUrl(section.id, "")),
               setting: shuffleSetting(false),
             }}

@@ -156,6 +156,14 @@
   margin-left: 14px;
 }
 
+/* What copying a link came to, beside its button. */
+.exam-ribbon__said {
+  align-self: center;
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
 /* The ribbon's buttons are text or an icon alone on it, in the middle of its
    height, with no fill until they are pointed at. */
 .exam .exam-ribbon__button {

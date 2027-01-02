@@ -11,6 +11,7 @@ import ChapterPicker, {
 import StartPanel from "@site/src/components/ChapterPicker/StartPanel";
 import {
   number,
+  picksAction,
   picksList,
   picksName,
   plural,
@@ -52,8 +53,8 @@ const pageUrl = (section: string, from: string) =>
  * /practice/<section>: how to practice (PracticeOptions.tsx), then what: any
  * chapters of the section, whole parts of the book, or all of it, from the same
  * index as the flashcards page (src/components/ChapterPicker). Beside them are
- * the two ways to start a session (SessionPage.tsx): with what is ticked, or at
- * once, with nothing to pick.
+ * the two ways to start a session (SessionPage.tsx): at once, with nothing to
+ * pick, or with what is ticked.
  */
 export default function PracticeSectionPage({
   catalog,
@@ -119,7 +120,7 @@ export default function PracticeSectionPage({
         />
         <SectionTabs current={sectionId} picks={picks} to={(id) => pageUrl(id, from)} />
         <div className={picker.columns}>
-          <div className={picker.main}>
+          <div>
             <PracticeOptions available={all} unit={`${one}s`} />
             <ChapterPicker
               section={section}
@@ -143,9 +144,11 @@ export default function PracticeSectionPage({
                 seed,
                 version: versionOf(catalog, [sectionId]),
               }),
-              label: [`Start ${QUICK.count}`, "questions"],
-              detail: `${QUICK.count} random multiple-choice questions from all of ${code}, right away.`,
-              short: `${QUICK.count} random questions, all of ${code}`,
+              label: {
+                panel: `Start ${QUICK.count} questions`,
+                bar: `Start ${QUICK.count} questions`,
+              },
+              detail: `${QUICK.count} random MCQs from all of ${code}`,
             }}
             own={{
               title: "Your own session",
@@ -155,12 +158,13 @@ export default function PracticeSectionPage({
                   ? { name: picksName(catalog, picks), list: picksList(catalog, picks) }
                   : null,
               detail: stuck
-                ? `enter 1 to ${number(all)} for the number of ${one}s`
+                ? `enter a number from 1 to ${number(all)}`
                 : `${drawn < all ? `${number(drawn)} of ` : ""}${plural(all, one)}${options.random ? ", shuffled" : ""}`,
-              hint: "Tick chapters in the list, and they show up here.",
-              shortHint: "Tick chapters to build one",
               to: all > 0 && !stuck ? start(from) : null,
-              label: all > 0 && !stuck ? [`Start ${number(drawn)}`, drawn === 1 ? one : `${one}s`] : ["Start", ""],
+              label: {
+                panel: all > 0 && !stuck ? `Start ${plural(drawn, one)}` : "Start",
+                bar: picksAction("Practice", chapters.length),
+              },
               onClear: () => history.replace(pageUrl(sectionId, "")),
             }}
           />

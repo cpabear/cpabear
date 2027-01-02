@@ -33,7 +33,8 @@ import {
 // custom.css hides the site under it. A script in docusaurus.config.ts sets it
 // before the page paints, so the page does not flash first: keep the key and
 // the value in sync with it, and with where a step in the browser's history
-// keeps its view (examScreen.ts).
+// keeps its view, and which addresses open in the exam view whatever the reader
+// chose (examScreen.ts).
 
 export type PracticeView = "exam" | "book";
 export type ExamTimer = "question" | "test" | "off";
@@ -69,6 +70,8 @@ const typed = createSetting<string>("cpabear-practice-count", "", (saved) =>
 export const getPracticeView = view.get;
 export const usePracticeView = view.use;
 export const setPracticeView = view.set;
+/** Shows a view that the reader did not pick, which their choice outlasts. */
+export const showPracticeView = view.setForNow;
 
 /** What the exam view's timer times. */
 export const useExamTimer = timer.use;

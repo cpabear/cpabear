@@ -77,6 +77,7 @@ describe("placeOf", () => {
       `${SITE}/terms`,
       `${SITE}/account`,
       `${SITE}/blueprint/2027`,
+      `${SITE}/practice/session?question=MCQ-FAR-00012`,
       `${SITE}/textbooks/far/assets/no-such-chapter`,
       "mailto:info@cpabear.com",
       "javascript:alert(1)",

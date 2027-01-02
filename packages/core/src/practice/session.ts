@@ -27,6 +27,14 @@ import { readSeed, shuffled } from "../shuffle";
 // order; a corrected one shows its new text.) What follows the # is the
 // question the reader is on, which SessionPage.tsx keeps up to date.
 //
+// A session of one question, to share it or to open it alone, names just the
+// question:
+//
+//   /practice/session?question=MCQ-FAR-01113
+//
+// It says nothing of the chapter, so it goes on working when the question moves
+// to another one. Whoever reads it finds the chapter (questionSession below).
+//
 // The build writes the questions' IDs and first words, and the catalog of
 // chapters (apps/web/plugins/practice-pages.ts). The Worker reads addresses with this
 // file too, for the reader's history, so keep it free of React and browser
@@ -141,6 +149,8 @@ export type SessionOptions = {
 export type Session = {
   picks: Pick<PracticeChapter>[];
   options: SessionOptions;
+  /** The only question, in a session of one. */
+  question: string | null;
   /** "Inventory", "All of FAR", or "Cash and 5 more chapters". */
   name: string;
   /** The name with its exam section: "FAR: Inventory". */
@@ -195,11 +205,53 @@ export function readSession(catalog: PracticeCatalog, search: string): Session |
   return {
     picks,
     options,
+    question: null,
     name,
     title: picks.length === 1 && !whole ? `${picks[0].exam.toUpperCase()}: ${name}` : name,
     url: sessionUrl(writePicks(catalog, uids), options),
   };
 }
+
+/** The address of a session of one question, by its ID. */
+export const questionUrl = (id: string): string => `${SESSION_PATH}?question=${id}`;
+
+/** The question a query asks for alone, or null when it asks for none. */
+export const readQuestion = (search: string): string | null =>
+  readPlace(new URLSearchParams(search).get("question"));
+
+/** The session of one question, from the chapter it is in, or null when there is
+ *  no such chapter. */
+export function questionSession(
+  catalog: PracticeCatalog,
+  question: string,
+  uid: string,
+): Session | null {
+  const picks = readPicks(catalog, uid);
+  const chapter = picks[0]?.chapters[0];
+  if (chapter?.uid !== uid) return null;
+  const { exam } = picks[0];
+  return {
+    picks,
+    options: {
+      kind: question.startsWith("TBS-") ? "tbs" : "mcq",
+      textbook: true,
+      count: null,
+      random: false,
+      seed: 1,
+      version: versionOf(catalog, [exam]),
+    },
+    question,
+    name: chapter.title,
+    title: `${exam.toUpperCase()}: ${chapter.title}`,
+    url: questionUrl(question),
+  };
+}
+
+/** The chapter of a section that a question is in, or null. */
+export const chapterWith = (index: SectionIndex, question: string): string | null =>
+  Object.keys(index).find((uid) =>
+    [...index[uid].mcq, ...index[uid].tbs].some(([id]) => id === question),
+  ) ?? null;
 
 /** How many questions of each kind some chapters have, with these options. */
 export function countQuestions(
@@ -226,7 +278,7 @@ export type SessionItem = {
 /** The questions of a session. In the book's order, each chapter's
  *  multiple-choice questions come before its simulations. */
 export function sessionItems(
-  { picks, options }: Session,
+  { picks, options, question }: Session,
   indexes: ReadonlyMap<string, SectionIndex>,
 ): SessionItem[] {
   const { kind, textbook, count, random, seed, version } = options;
@@ -247,6 +299,7 @@ export function sessionItems(
       ];
     }),
   );
+  if (question) return all.filter((item) => item.id === question);
   if (!random && count === null) return all;
   const then = all.filter((item) => isIn(version, item.id));
   const drawn = shuffled(then, seed, (item) => item.id).slice(0, count ?? then.length);

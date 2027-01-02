@@ -46,9 +46,8 @@ const LENGTH_OPTIONS: Option<PracticeLength>[] = [
   { value: "custom", label: "Custom" },
 ];
 
-/** How to practice: the view, picked by a small picture of each, the kind of
- *  question, and how they are drawn, and under those, the exam view's
- *  timer. */
+/** How to practice: the view, picked by a small picture of each, and under it
+ *  the kind of question, how they are drawn, and the exam view's timer. */
 export default function PracticeOptions({
   available,
   unit,
@@ -84,10 +83,10 @@ export default function PracticeOptions({
         />
       </div>
       {/* Only the exam view has a timer. */}
-      <div className={styles.timer}>
+      <div>
         <TimerKind disabled={view === "book"} />
       </div>
-      <div className={styles.timer}>
+      <div>
         <TimerPace disabled={view === "book"} kinds={kind} />
       </div>
     </div>

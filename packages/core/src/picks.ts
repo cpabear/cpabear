@@ -107,6 +107,11 @@ export function picksList<C extends Chapter>(catalog: Catalog<C>, picks: Pick<C>
   });
 }
 
+/** What a button that starts the chapters picked says, where it has no room for
+ *  more: "Select Chapters" while there are none, and then "Study 3 Chapters". */
+export const picksAction = (verb: string, chapters: number): string =>
+  chapters === 0 ? "Select Chapters" : `${verb} ${plural(chapters, "Chapter")}`;
+
 export const number = (n: number): string => n.toLocaleString("en-US");
 /** "1 chapter", "12 chapters". */
 export const plural = (n: number, one: string): string => `${number(n)} ${one}${n === 1 ? "" : "s"}`;

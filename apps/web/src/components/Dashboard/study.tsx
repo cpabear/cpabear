@@ -4,7 +4,7 @@ import { Download } from "lucide-react";
 import { STUDY_API, type ChapterName, type Download as File } from "@cpabear/core/account/study";
 import { cardChapter } from "@cpabear/core/flashcards/address";
 import { studyUrl } from "@cpabear/core/flashcards/session";
-import { SESSION_PATH } from "@cpabear/core/practice/session";
+import { questionUrl } from "@cpabear/core/practice/session";
 import SectionCode from "@site/src/components/SectionCode";
 import { Bone } from "./Skeletons";
 
@@ -28,10 +28,8 @@ export function Text({ children }: { children: string }): React.JSX.Element {
 export function placeOf(id: string): string {
   const deck = cardChapter(id);
   if (deck) return studyUrl(deck, null, { key: id });
-  // A simulation has no page of its own: a session of its section's opens on it.
-  if (id.startsWith("TBS-")) {
-    return `${SESSION_PATH}?from=${id.split("-")[1].toLowerCase()}&type=tbs#${id}`;
-  }
+  // A simulation is on no page of the book, so it opens alone.
+  if (id.startsWith("TBS-")) return questionUrl(id);
   return `/question?id=${id}`;
 }
 

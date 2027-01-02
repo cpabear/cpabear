@@ -16,13 +16,15 @@ import { useHistory, useLocation } from "@docusaurus/router";
 import { HtmlClassNameProvider } from "@docusaurus/theme-common";
 import { getAskState, onLeaveToSignIn } from "@site/src/components/AskAI/store";
 import { examSection } from "@cpabear/core/sections";
-import { indexes } from "./data";
-import { useExamScreen, useSwitchView } from "./examScreen";
+import { findChapter, indexes } from "./data";
+import { useExamScreen, useOpenInExamView, useSwitchView } from "./examScreen";
 import { keepWork, useKeptWork } from "./keptWork";
 import { useQuestionStore } from "./questionStore";
 import { usePracticeRecord } from "./record";
 import {
+  questionSession,
   readPlace,
+  readQuestion,
   readSession,
   sessionExam,
   sessionItems,
@@ -46,22 +48,27 @@ const AHEAD = 4;
  * is (PracticeSet.tsx). A session can hold a whole exam section, so its
  * questions load chapter by chapter as the reader nears them. The question the
  * reader is on goes after the # of the address, so a reload, a bookmark, and
- * the reader's history go back to it.
+ * the reader's history go back to it. An address may also name one question
+ * alone, which is how a question is shared.
  */
 export default function SessionPage({ catalog }: { catalog: PracticeCatalog }): React.JSX.Element {
   const isBrowser = useIsBrowser();
   const { search } = useLocation();
   // The static page has no query, and neither may the first render over it.
-  const session = useMemo(
-    () => (isBrowser ? readSession(catalog, search) : null),
-    [catalog, isBrowser, search],
+  const question = isBrowser ? readQuestion(search) : null;
+  const drawn = useMemo(
+    () => (isBrowser && !question ? readSession(catalog, search) : null),
+    [catalog, isBrowser, question, search],
   );
+  const [found, setFound] = useState<Found | null>(null);
+  const one = found?.question === question ? found : null;
+  const session = question ? (one?.session ?? null) : drawn;
   return (
     // The class that marks the practice sets' pages, which the reader settings
     // and the script in the head look for.
     <HtmlClassNameProvider className="plugin-id-practice">
       <Layout
-        title={session?.title ?? "Practice session"}
+        title={question ?? session?.title ?? "Practice session"}
         description="Practice questions for the CPA exam."
         noFooter
       >
@@ -71,12 +78,59 @@ export default function SessionPage({ catalog }: { catalog: PracticeCatalog }): 
         <main className={styles.session} data-pagefind-ignore="all">
           {!isBrowser ? null : session ? (
             <PracticeSession key={session.url} session={session} />
+          ) : question && !one ? (
+            <Finding key={question} catalog={catalog} question={question} onFound={setFound} />
+          ) : one?.lost ? (
+            <Lost />
           ) : (
             <Nothing />
           )}
         </main>
       </Layout>
     </HtmlClassNameProvider>
+  );
+}
+
+/** A question on its own, once it has been looked for. */
+type Found = {
+  question: string;
+  /** Null when there is no such question. */
+  session: Session | null;
+  /** It could not be looked for. */
+  lost: boolean;
+};
+
+/** Finds the chapter of a question that an address names alone. */
+function Finding({
+  catalog,
+  question,
+  onFound,
+}: {
+  catalog: PracticeCatalog;
+  question: string;
+  onFound: (found: Found) => void;
+}): null {
+  useOpenInExamView();
+  useEffect(() => {
+    let current = true;
+    findChapter(question).then(
+      (uid) =>
+        current &&
+        onFound({ question, session: uid ? questionSession(catalog, question, uid) : null, lost: false }),
+      () => current && onFound({ question, session: null, lost: true }),
+    );
+    return () => {
+      current = false;
+    };
+  }, [catalog, question, onFound]);
+  return null;
+}
+
+function Lost(): React.JSX.Element {
+  return (
+    <div className={styles.message}>
+      <p role="alert">The questions could not be loaded. Try reloading the page.</p>
+    </div>
   );
 }
 
@@ -174,11 +228,7 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
   if (items?.length === 0) return <Nothing />;
   return (
     <>
-      {lost ? (
-        <div className={styles.message}>
-          <p role="alert">The questions could not be loaded. Try reloading the page.</p>
-        </div>
-      ) : null}
+      {lost ? <Lost /> : null}
       {bookOpened && items && total ? (
         <SessionBook
           session={session}
