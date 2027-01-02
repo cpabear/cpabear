@@ -40,7 +40,8 @@ image kay-cast 1:1 w=520 | @ka Kay
 list plain
 - @k1 She is __@k1b a mountain guide__
 - @k2 For months, she had __@k2b=yellow no pay__
-- @k3 She owes __@k3b* $75,000__, // and a car loan on top of that
+- @k3 She owes __@k3b* $75,000__
+- @k4 There is also __@k4b=black a car loan__
 --- @vol
 # Who can __@ti2 start the case__?
 table | Voluntary | Involuntary
@@ -52,11 +53,12 @@ note @i4 Nobody can do it to __@i4b a farmer__ or a nonprofit corporation
 # How many creditors __@ti3 does it take__?
 buckets h=170
 - @n1 ![team] 12 creditors, or more
-  - @n1+0.4 __@n1b* 3 of them__ have to join
+  - @n1+0.4 __@n1b* 3__ have to join
 - @n2 ![boss] Fewer than 12
   - @n2+0.4 __@n2b* One__ is enough
-big @n3 Together, they are owed at least __@n3b $21,050__
-text @n4 Only __@n4b the unsecured part__ counts // (cases filed on or after April 1, 2025)
+big @n3 They are owed at least __@n3b $21,050__
+text @n4 Only __@n4b the unsecured part__ counts, __@n5=yellow not what collateral covers__
+small For cases filed on or after April 1, 2025
 --- @stay
 # On March 1, __@ti4 the calls stop__
 [left 38]
@@ -70,7 +72,7 @@ list
 - (v@s4) @s4 So does collecting __@s4b=yellow child support__
 ```
 
-[ka] Kay is [k1] [k1b] a mountain guide. Last fall, she [ti1] broke a leg, [k2] and for months, she had [k2b] no pay. [k3] Now she owes [k3b] $75,000, and that's without her car loan. [vol] So who can [ti2] start the case? [v1] [v1b] Kay can. That's a voluntary case, [v2] and it can be under any of the three chapters. She doesn't even have to owe more than she owns. [v3] But first, she has to get [v3b] credit counseling. [i1] Or [i1b] the people she owes can file against her. That's involuntary. [i2] It works [i2b] only under Chapters 7 and 11, [i3] and generally only if she [i3b] isn't paying her debts as they come due. [i4] Nobody can do that to [i4b] a farmer, or to a nonprofit corporation. [cnt] And how many creditors [ti3] does it take? [n1] If she has 12 or more, [n1b] 3 of them have to join. [n2] If she has fewer, [n2b] one is enough. [n3] Together, they have to be owed at least [n3b] $21,050, a figure that changes every three years, [n4] and only [n4b] the unsecured part counts. [stay] Kay files for herself, on March 1, and [ti4] the calls stop. [s0] That's called [s0b] the automatic stay. [s1] [s1b] Lawsuits have to stop. [s2] Nobody can take her pay, or [s2b] her car, unless the court allows it. [s3] But [s3b] a criminal case would go on, [s4] and so would collecting [s4b] child support.
+[ka] Kay is [k1] [k1b] a mountain guide. Last fall, she [ti1] broke a leg. She couldn't climb, [k2] so for months, she had [k2b] no pay. [k3] Now she owes [k3b] $75,000, on credit cards, medical bills, and more. [k4] And on top of that, there's [k4b] a car loan. [vol] So who can [ti2] start the case? [v1] [v1b] Kay can. That's a voluntary case, [v2] and it can be under any of the three chapters. She doesn't even have to owe more than she owns. [v3] But first, she has to get [v3b] credit counseling. [i1] Or [i1b] the people she owes can file against her. That's involuntary. [i2] It works [i2b] only under Chapters 7 and 11, [i3] and generally only if she [i3b] isn't paying her debts as they come due. [i4] Nobody can do that to [i4b] a farmer, or to a nonprofit corporation. [cnt] And how many creditors [ti3] does it take? [n1] If she has 12 or more, [n1b] 3 of them have to join. [n2] If she has fewer, [n2b] one is enough. [n3] Together, they have to be owed at least [n3b] $21,050, a figure that changes every three years. [n4] And only [n4b] the unsecured part counts. If a lender has collateral, [n5] the part that the collateral covers is left out. [stay] Kay files for herself, on March 1, and [ti4] the calls stop. [s0] That's called [s0b] the automatic stay. [s1] [s1b] Lawsuits have to stop. [s2] Nobody can take her pay, or [s2b] her car, unless the court allows it. [s3] But [s3b] a criminal case would go on, [s4] and so would collecting [s4b] child support.
 
 ## Three ways to pay (chapters)
 
@@ -115,7 +117,7 @@ fork
 - @q5 (end) Usually, it is Chapter 13
 ```
 
-Now, which chapter? [a1] Canoo made [a1b] electric vans, and in January 2025, it filed under [ti1] Chapter 7. [a2] That means that [a2b] a trustee takes over, and sells what there is. [a3] Canoo said that its assets [a3b] "will be liquidated and claims paid." For a company, that's the end. [del] Delta, the airline, filed under [ti2] Chapter 11, in 2005, [d1] and it [d1b] kept flying. [d2] In Chapter 11, the same people usually stay in charge. They're called [d2b] the debtor in possession. [d3] They write a plan, and [d3b] a court has to confirm it. [d4] Under Delta's plan, the people it owed got shares in the new Delta, and the old shareholders [d4b] got nothing. [thr] And [ti3] Chapter 13 is only for people. [t1] They need [t1b] a regular income, [t2] and debts [t2b] under a limit. [t3] They keep [t3b] what they own, [t4] and pay their creditors over [t4b] 3 to 5 years. [mt] Kay would like to use Chapter 7. Can she? There's [ti4] a means test. [q1] First, are her debts mostly [q1b] consumer debts? They are. A lot of it is credit cards and medical bills. [q2] Next, is her income above [q2b] the state's median? After all those months with no pay, [q3] it isn't, so [q3b] she can use Chapter 7. [q4] If it were, the last question would be whether she can pay back [q4b] a meaningful part. [q5] And if she can, it's usually Chapter 13.
+Now, which chapter? [a1] Canoo made [a1b] electric vans, and in January 2025, it filed under [ti1] Chapter 7. [a2] That means that [a2b] a trustee takes over, and sells what there is. [a3] Canoo said that its assets [a3b] "will be liquidated and claims paid." For a company, that's the end. [del] Delta, the airline, filed under [ti2] Chapter 11, in 2005, [d1] and it [d1b] kept flying. [d2] In Chapter 11, the same people usually stay in charge. They're called [d2b] the debtor in possession. [d3] They write a plan, and [d3b] a court has to confirm it. [d4] Under Delta's plan, the people it owed got shares in the new Delta, and the old shareholders [d4b] got nothing. [thr] And [ti3] Chapter 13 is only for people. [t1] They need [t1b] a regular income, [t2] and debts [t2b] under a limit. [t3] They keep [t3b] what they own, [t4] and pay their creditors over [t4b] 3 to 5 years. [mt] Kay would like to use Chapter 7. Can she? There's [ti4] a means test. [q1] First, are her debts mostly [q1b] consumer debts, for herself and her home, and not for a business? They are. A lot of it is credit cards and medical bills. [q2] Next, is her income above [q2b] the state's median, which is the income in the middle? After all those months with no pay, [q3] it isn't, so [q3b] she can use Chapter 7. [q4] If it were, the last question would be whether she can pay back [q4b] a meaningful part. [q5] And if she can, it's usually Chapter 13.
 
 ## What goes into the pot (estate)
 
@@ -135,10 +137,10 @@ cards h=230
 - @k2 ![camp-gear] Work gear ;; __@k2b* Exempt__
 - @s1 ![snowmobile] Snowmobile ;; Sold: __@s1b=yellow $9,000__
 - @s2 ![piggybank] Savings ;; Taken: __@s2b=yellow $3,000__
-text @hm If she owned a home, __@hmb part of its value__ could be exempt, too
+text @hm Often exempt, too: part of the value of a home, // and __@hmb money in a retirement account__
 ```
 
-When Kay files, everything goes into [ti1] the bankruptcy estate. [e1] That's what she owns on [e1b] the day she files, [e2] and anything the trustee can [e2b] get back from somebody else. [e3] Then she can take some of it back out, because it's [e3b] exempt. [cut] So what does she [ti2] get to keep? [k1] Her furniture is [k1b] exempt. [k2] So are the tents and ropes that she needs [k2b] for work. [hm] If she owned a home, [hmb] part of its value could be exempt, too. [s1] But she also has a snowmobile. It isn't exempt, so the trustee sells it for [s1b] $9,000. [s2] And from her savings, the trustee takes [s2b] $3,000.
+When Kay files, everything goes into [ti1] the bankruptcy estate. [e1] That's what she owns on [e1b] the day she files, [e2] and anything the trustee can [e2b] get back from somebody else. [e3] Then she can take some of it back out, because it's [e3b] exempt. [cut] So what does she [ti2] get to keep? [k1] Her furniture is [k1b] exempt. [k2] So are the tents and ropes that she needs [k2b] for work. [hm] If she owned a home, part of its value could be exempt, too. And so could money in [hmb] a retirement account. [s1] But she also has a snowmobile. It isn't exempt, so the trustee sells it for [s1b] $9,000. [s2] And from her savings, the trustee takes [s2b] $3,000.
 
 ## Money that comes later (after)
 
@@ -184,7 +186,7 @@ table | Chapter 7 | Chapter 13
 
 ```screen
 # At the end, she gets __@ti1* a discharge__
-table Kay's debts | Amount | Go away?
+table Her debts: $75,000 | Amount | Go away?
 - @x1 Credit cards | $30,000 | @x1b __@x1c* Yes__
 - @x2 Medical bills | 12,000 | @x2b __@x2c* Yes__
 - @x3 Student loan | 18,000 | @x3b __@x3c=yellow No__, unless undue hardship
@@ -228,6 +230,12 @@ cards h=280
 - @o2 ![splashed-car] __@o2b=yellow Harm__ ;; On purpose
 - @o3 ![statehouse] __@o3b=yellow Fines__ ;; Owed to // a government
 - @o4 ![envelope] __@o4b=yellow Unlisted__ ;; Left off her list
+--- @prs
+# Some spending __@ti7=yellow counts as fraud__
+cards h=230
+- @p1 ![television] Luxury goods ;; __@p1b=yellow* More than $900__ ;; In the last __@p1c* 90 days__
+- @p2 ![cash] Cash advances ;; __@p2b=yellow* More than $1,250__ ;; In the last __@p2c* 70 days__
+small For cases filed on or after April 1, 2025
 --- @co
 # In Chapter 7, a company __@ti5=yellow gets no discharge__
 [left 38]
@@ -239,7 +247,7 @@ list plain
 - @o7 The rest is not paid, // unless __@o7b=yellow somebody else signed for it__
 ```
 
-What about the $75,000 that she owes? At the end of the case, Kay gets [ti1] a discharge, and most of her debts go away. [x1] Her credit cards [x1b] [x1c] do, [x2] and so [x2b] [x2c] do her medical bills. [x3] Her student loan [x3b] [x3c] doesn't, unless paying it would be an undue hardship. [x4] Child support [x4b] [x4c] doesn't. [x5] And of her income taxes, for two different years, [x5b] [x5c] some of them do. [tax] It depends on how old they are: [ti2] an old one can go away. [u00] So go back [u0] [u0b] 3 years from the day she files. [u1] One of her returns was due in [u1b] April 2022, and she filed it on time. [u3] That's before the 3 years, so that tax can [u3b] go away. [u2] The other one was due in [u2b] April 2024. [u4] That's recent, so it [u4b] stays. [u5] And if she never filed a return, or filed a false one, [u5b] the tax stays, however old it is. [sum] So out of [z0] $75,000, [z1] almost two thirds, [z1b] $47,000, [ti3] can be wiped out. [z2] The other [z2b] $28,000 can't. [z3] The $27,000 in the pot [z3b] pays some of her debts, [z4] and whatever is left of that $28,000, [z4b] she still owes. [srs] And when a debt is gone, it's gone: [ti6] nobody can ask her for it. [b1] Some of Sears's credit card customers had [b1b] their debts wiped out in bankruptcy, [b2] and Sears [b2b] went on collecting. [b3] In 1999, the news was that it had agreed to pay a fine of [b3b] $60 million. [oth] Four more kinds of debt [ti4] don't go away. [o1] [o1b] Money she got by fraud, [o2] [o2b] harm that she did on purpose, [o3] [o3b] fines, [o4] and debts that she [o4b] left off her list. [co] And what about a company, like Canoo? [o5] In Chapter 7, only [o5b] people get a discharge, so [ti5] a company doesn't. [o6] Its property is sold, and [o6b] it goes out of business. [o7] The rest of its debts just aren't paid, unless [o7b] somebody else signed for them.
+What about the $75,000 that she owes? At the end of the case, Kay gets [ti1] a discharge, and most of her debts go away. [x1] Her credit cards [x1b] [x1c] do, [x2] and so [x2b] [x2c] do her medical bills. [x3] Her student loan [x3b] [x3c] doesn't, unless paying it would be an undue hardship. [x4] Child support [x4b] [x4c] doesn't. [x5] And of her income taxes, for two different years, [x5b] [x5c] some of them do. [tax] It depends on how old they are: [ti2] an old one can go away. [u00] So go back [u0] [u0b] 3 years from the day she files. [u1] One of her returns was due in [u1b] April 2022, and she filed it on time. [u3] That's before the 3 years, so that tax can [u3b] go away. [u2] The other one was due in [u2b] April 2024. [u4] That's recent, so it [u4b] stays. [u5] And if she never filed a return, or filed a false one, [u5b] the tax stays, however old it is. [sum] So out of [z0] $75,000, [z1] almost two thirds, [z1b] $47,000, [ti3] can be wiped out. [z2] The other [z2b] $28,000 can't. [z3] The $27,000 in the pot [z3b] pays some of her debts, [z4] and whatever is left of that $28,000, [z4b] she still owes. [srs] And when a debt is gone, it's gone: [ti6] nobody can ask her for it. [b1] Some of Sears's credit card customers had [b1b] their debts wiped out in bankruptcy, [b2] and Sears [b2b] went on collecting. [b3] In 1999, the news was that it had agreed to pay a fine of [b3b] $60 million. [oth] Four more kinds of debt [ti4] don't go away. [o1] [o1b] Money that she got by fraud, like a lie to a lender. [o2] [o2b] Harm that she did on purpose. [o3] [o3b] Fines that she owes to a government. [o4] And debts that she [o4b] left off her list, because then that creditor may never hear about the case. [prs] And some spending [ti7] counts as fraud, unless she can show that it wasn't. [p1] One kind is luxury goods: [p1b] more than $900 from one store, [p1c] in the 90 days before she files. [p2] The other is cash advances, which is cash taken out on a credit card: [p2b] more than $1,250, [p2c] in the last 70 days. [co] And what about a company, like Canoo? [o5] In Chapter 7, only [o5b] people get a discharge, so [ti5] a company doesn't. [o6] Its property is sold, and [o6b] it goes out of business. [o7] The rest of its debts just aren't paid, unless [o7b] somebody else signed for them.
 
 ## One debt she wants to pay (promise)
 
@@ -299,7 +307,7 @@ timeline -1..10 pad=40
 text @t4 It does not start on __@t4b=yellow the day of the discharge__
 ```
 
-Now go back to the snowmobile. Say that Kay [ti1] hides it in the woods, and tells the trustee that it's gone. [w1] She's trying to save [w1b] $9,000. [w2] But the debts that would have gone away were [w2b] $47,000. [w3] And she can lose [w3b] the whole discharge, not only a part of it. [gr] A few other things can [ti2] cost her the discharge, too. [y1] [y1b] Giving property away, to keep it from the people she owes. [y2] Having [y2b] no explanation for something that's missing. [y3] Or coming back [y3b] too soon. [egt] After a Chapter 7 discharge, there's no second one for 8 years, and that runs [ti3] from filing to filing. [t1] Kay filed this case in [t1b] March 2026. [t2] So for [t3] another Chapter 7 discharge, she can't file until [t2b] March 2034. [t4] The 8 years don't start on [t4b] the day of the discharge.
+Now go back to the snowmobile. Say that Kay [ti1] hides it in the woods, and tells the trustee that it's gone. [w1] She's trying to save [w1b] $9,000. [w2] But the debts that would have gone away were [w2b] $47,000. [w3] And she can lose [w3b] the whole discharge, not only a part of it. [gr] A few other things can [ti2] cost her the discharge, too. [y1] One is [y1b] giving property away, to keep it from the people she owes. [y2] Another is that something is missing, and she has [y2b] no explanation for it. [y3] And the third is that she comes back [y3b] too soon. [egt] After a Chapter 7 discharge, there's no second one for 8 years, and that runs [ti3] from filing to filing. [t1] Kay filed this case in [t1b] March 2026. [t2] So for [t3] another Chapter 7 discharge, she can't file until [t2b] March 2034. [t4] The 8 years don't start on [t4b] the day of the discharge.
 
 ## The whole thing on one screen (recap)
 
@@ -318,4 +326,4 @@ So in every case, ask what she keeps, and [ti1] what she still owes. [r1] A case
 
 ## Where to go next (outro)
 
-[links] So Kay starts again with her tents, her car, and a lot less to pay. [next] In the next video, a whole company goes under. We'll hand out its last $126,850, one creditor at a time.
+[links] So Kay starts again with her tents, her car, and a lot less to pay. [next] In the next video, a company goes bankrupt, a canoe maker. We'll hand out what's left, one creditor at a time, until every dollar has gone to somebody. [date] See you there.
