@@ -5,208 +5,271 @@ subtitle: Doubling the exclusion, qualifying trusts, and valuing family shares
 bear: pie
 voice: Reece
 spoken: shine
-strip: Gift splitting | Future interests | Minors' trusts | Business discounts
-links: Gift Taxation: the chapter, practice questions, and a simulation
+links: Gift Taxation Compliance and Planning: the chapter, its practice questions, and a simulation
 ---
 
-## Two levers behind gift tax planning (hook)
+## Gifts that don't count (hook)
 
 ```screen
-# Gift tax planning turns on __@ti1 who gives__ and __@ti2 when it vests__
-[left 42]
-image gift-estate-vault 3:2 w=540
-[right]
-big @sys One unified tax: __@ex15 $15,000,000__ (2026, OBBBA)
-list plain
-- @a1 __@a1b Annual exclusion__: $19,000 per donee in 2026 // ($20,000 in 2027), __@a1c* present interests only__
-- @a2 __@a2b Gift splitting__: married couples double it // to __@a2c $38,000__ per donee
-- @a3 __@a3b Valuation discounts__: minority business // interests worth less than pro rata value
---- @claire
-# Meet __@ti3 one couple__ planning 2026 gifts
-[left 38]
-image couple 1:1 w=480 | @cl Claire | @dv David
-[right]
-big @us Married U.S. citizens, in 2026
-list plain
-- @fam Two adult children, __@fam2 Hannah and Eli__, // and a granddaughter, Zoe
-- @biz Claire owns 100% of // __@biz2 Pinecone Bakery LLC__ ($4,000,000)
-- @goal Goal: pass wealth while using // __@goal2* as little exclusion as possible__
-```
-
-The federal gift tax and estate tax share [sys] one unified rate schedule and one lifetime basic exclusion amount: [ex15] $15,000,000 in 2026 under {OBBBA|O B B B A}, indexed to $15,480,000 in 2027. The donor, never the recipient, owes any tax once cumulative gifts cross that line. Good planning turns on [ti1] who is treated as the giver, [ti2] when the recipient can actually use the property, and how family business shares are valued. [a1] First, the [a1b] annual exclusion shelters $19,000 per recipient in 2026, rising to $20,000 in 2027, only for [a1c] present interests. [a2] Second, [a2b] gift splitting lets a married couple double that exclusion to [a2c] $38,000 per person. [a3] Third, [a3b] valuation discounts lower the gift value of minority business slices. [claire] Meet [ti3] one couple planning their 2026 gifts. [cl] Claire and [dv] David are [us] married U.S. citizens. [fam] They have [fam2] two adult children, Hannah and Eli, plus an eight-year-old granddaughter, Zoe. [biz] Claire owns 100% of [biz2] Pinecone Bakery LLC, worth $4,000,000. [goal] Their goal is to pass wealth while using [goal2] as little lifetime exclusion as possible. [title] In this video, we'll see [split] who can split gifts, [future] why future interests lose the exclusion, [minors] three ways to qualify gifts to minors, and [minority combine] how minority discounts stack with splitting.
-
-## Who can split gifts (split)
-
-```screen
-strip 1
-# Four rules govern __@ti1 gift splitting__
-stairs
-- @q1 Married when // __@q1b the gift is made__? | @q1c No > Cannot split
-- @q2 Both U.S. citizens // or __@q2b residents__? | @q2c No > Cannot split
-- @q3 Both consent on // __@q3b Form 709__? | @q3c No > Cannot split
-- @fn (end) Split __@fn+0.2* all third-party // gifts 50/50__
---- @calc
-# Splitting cuts taxable gifts from __@ti2 $42,000 to $12,000__
-[left 34]
-image split-share 1:1 w=400
-[right]
-table Claire's 2026 gifts | No split | Split
-- @s1 Hannah ($50,000) | $31,000 | ((@sp1 $12,000))
-- @s2 Eli ($30,000) | 11,000 | ((@sp2 $0))
-- @stot (total) Combined taxable | ((@ns4=black $42,000)) | ((@sp4 $12,000))
-small @each Each spouse reports $25,000 to Hannah ($6,000 taxable) and $15,000 to Eli ($0)
---- @traps
-strip done 1 @all All or nothing
-# Three __@ti3 gift-splitting traps__ to watch for
-cards h=220
-- @all ![tax-return] __@all+0.2 All or nothing__ ;; Applies to __@all2* every third-party gift__ // both spouses make that year
-- @fil ![marked-return] __@fil+0.2 Always file Form 709__ ;; Required even when // __@fil2=yellow* taxable gifts are $0__
-- @cit ![wedding] __@cit+0.2 Noncitizen spouse__ ;; Must be citizen or __@cit2 resident__ // to split; no marital deduction
-```
-
-Start with [ti1] gift splitting. Even when every dollar comes from one spouse's separate account, a married couple can elect to treat gifts to third parties as made half by each. Four requirements decide eligibility. [q1] They must be married to each other [q1b] when the gift is made; [q1c] marrying later that year does not qualify an earlier gift. [q2] Both must be U.S. citizens or [q2b] U.S. residents, [q2c] or splitting is unavailable. [q3] Both spouses must consent on [q3b] Form 709, [q3c] due April 15 of the next year, and extending the income tax return extends Form 709 too. [fn] Once elected, it splits every third-party gift {50/50|fifty-fifty}. [calc] Run the numbers. Claire uses her own savings to give $50,000 to Hannah and $30,000 to Eli, while David gives nothing. [s1] Without splitting, Hannah leaves $31,000 taxable after one $19,000 exclusion, [s2] Eli leaves $11,000, [stot] totaling [ns4] $42,000. [each] With splitting, each spouse reports $25,000 to Hannah and $15,000 to Eli. Each takes a $19,000 exclusion per child, leaving [sp1] $6,000 each for Hannah, or $12,000 combined, and [sp2] zero for Eli. Splitting cuts combined taxable gifts [ti2] from $42,000 to [sp4] $12,000. [traps] Watch [ti3] three exam traps. [all] Splitting is all or nothing: if David also gave $40,000 to his brother, splitting covers [all2] every third-party gift both spouses make that year. [fil] Electing to split [fil2] always requires Form 709, even if taxable gifts drop to zero. [cit] And a nonresident alien spouse cannot split gifts; moreover, gifts to a noncitizen spouse get no marital deduction, only a $194,000 exclusion in 2026 ($201,000 in 2027), while a noncitizen [cit2] resident can still split.
-
-## Present interest versus future interest (future)
-
-```screen
-strip 2
-# Zoe must wait until 30, so her trust gets __@ti1=yellow no exclusion__
-timeline 8..30 pad=120
-- @age8 8 __@a8 Age 8__ ;; Claire puts $20,000 in trust
-- @wait span gray 8..30 __@wt=yellow* Future interest: $0 annual exclusion__
-- @age30 30 __@a30 Age 30__ ;; Trust distributes principal and income
-text @file Any future interest __@fl2=yellow* always requires Form 709__, even for $100
---- @half
-strip done 2 @hf2 $0 exclusion
-# Splitting a future interest __@ti2 does not fix it__
+# Every year, some gifts __@ti1* don't count__
 [left 38]
 image gift 1:1 w=450
 [right]
-big @hf Claire and David split // Zoe's __@h20 $20,000__ trust gift
+big @a1 The annual exclusion in 2026: // __@a1b $19,000__ for each person
 list plain
-- @hf1 Half of a future interest is // __@hf1b=yellow* still a future interest__
-- @hf2 Claire reports __@c10 $10,000__ taxable; // David reports __@d10 $10,000__ taxable
-- @hf3 Combined taxable gift stays __@t20 $20,000__
---- @edu
-# Contrast: __@ti3 direct tuition__ and __@ti4 529 plans__
+- @a2 Up to that, there is __@a2b no gift tax__
+- @a3 Anything over it is __@a3b a taxable gift__
+- @a4 Taxable gifts use up __@a4b $15,000,000__, // the exclusion for a whole life
+--- @fam
+# Claire and David __@ti2 have three people in mind__
 [left 38]
-image university 1:1 w=460
+image couple 1:1 w=470 | @cl Claire | @dv David
 [right]
-big @ed Two education moves that work
+big @g0 The money comes from Claire
 list plain
-- @ed1 __@ed1b Direct tuition__ (Section 2503(e)): // paid to the school, __@ed1c* not a gift at all__
-- @ed2 __@ed2b 529 plan__: present interest; // 5-year election shelters __@ed2c* $95,000__ ($190,000 split)
-- @ed3 Catch: the 5-year election __@ed3b=yellow uses up__ // Zoe's exclusion for all five years
+- @g1 Hannah, their daughter: __@g1b $60,000__
+- @g2 Eli, their son: __@g2b $30,000__
+- @g3 Zoe, Hannah's 8-year-old: // __@g3b $20,000, in a trust__
+--- @three
+# Three ways to have __@ti3 less of it count__
+cards h=230
+- @w1 ![split-share] __@w1+0.2 Split the gifts__ ;; With your husband or wife
+- @w2 ![open-gate] __@w2+0.2 Open up the trust__ ;; For a child
+- @w3 ![twice-sliced-pie] __@w3+0.2 Give a small piece__ ;; Of a company
 ```
 
-Next comes present interest versus future interest. The annual exclusion covers only a present interest, meaning the recipient has an immediate right to use, possess, or enjoy the property. A transfer a donor can still revoke is not a completed gift yet, so assume Claire's trust is irrevocable. [age8] Suppose she transfers $20,000 into an irrevocable trust for her [a8] eight-year-old granddaughter, Zoe. [age30] The trust accumulates income until Zoe turns [a30] 30, with no right to withdraw earlier. [wait] Because Zoe must wait, it is a [wt] future interest with [ti1] zero annual exclusion. [file] Worse, any future interest [fl2] always requires Form 709, even for $100. [half] What if Claire and David elect gift splitting on Zoe's trust? [hf] Splitting divides the [h20] $20,000 in half, [hf1] [ti2] yet half of a future interest is [hf1b] still a future interest. [hf2] Claire reports [c10] $10,000 taxable, David reports [d10] $10,000 taxable, [hf3] and combined taxable gifts stay [t20] $20,000. [edu] Contrast [ed] two education moves that work. [ed1] First, [ti3] [ed1b] paying tuition directly to a college, or medical care directly to a provider, under Section 2503(e) is [ed1c] not a gift at all, with no cap; writing a check to the student fails, and room, board, and books never qualify. [ed2] Second, [ti4] [ed2b] 529 plans qualify as present interests, and a five-year election shelters five exclusions at once: [ed2c] $95,000 in 2026, or $190,000 split. [ed3] Remember that election [ed3b] uses Zoe's exclusion for all five years, so any extra birthday check is taxable.
+Every year, you can give some money away, and [ti1] the gift tax won't count it. [a1] In 2026, that's [a1b] $19,000 for each person you give to. It's called the annual exclusion. [a2] Up to that, there's [a2b] no gift tax. [a3] Anything over it is [a3b] a taxable gift. [a4] You still don't pay right away. It uses up part of [a4b] $15,000,000, the amount that you can give over your whole life. [fam] [cl] Claire and [dv] David are married, and they [ti2] have three people in mind. [g0] All the money comes from Claire. [g1] $60,000 [g1b] goes to their daughter, Hannah. [g2] $30,000 [g2b] goes to their son, Eli. [g3] And $20,000 goes in a trust [g3b] for Hannah's little girl, Zoe, who's 8. [three] There are three ways to have [ti3] less of that count. [w1] Split the gifts with your husband or wife. [w2] Open up the trust, so that Zoe's gift gets the exclusion. [w3] Or give a small piece of a company. [title] In this video, we'll see [who] which couples can split a gift, [split] and how much it saves them. Then we'll look at [future] Zoe's trust, [minors] and three ways to fix it. And we'll finish with [piece] a family bakery, [stack] and use everything at once.
 
-## Three ways to qualify gifts to minors (minors)
+## Which couples can split a gift (who)
 
 ```screen
-strip 3
-# Three ways to give to a minor __@ti1 and keep the exclusion__
-cards h=190
-- @utma ![parent-child] __@utma+0.2 Custodial account__ ;; Uniform Transfers to // Minors: __@u2* present interest__
-- @s25 ![childcare] __@s25+0.2 Section 2503(c) trust__ ;; Spend before 21; // pays __@s25b* at age 21__
-- @crm ![signing] __@crm+0.2 Crummey power__ ;; Short withdrawal right: // __@crmb* lasts past 21__
---- @comp
-strip done 3 @c0 $0 with both
-# $60,000 to an irrevocable trust for __@ti2 three grandchildren__
-table Each gets a $20,000 withdrawal right | Exclusions | Taxable gifts
-- @m1 No Crummey power | $0 | ((@t60=black $60,000))
-- @m2 With Crummey power (no split) | 57,000 | ((@t3 $3,000))
-- @m3 Crummey power plus gift splitting | 60,000 | ((@c0 $0))
-text @grd A minor's __@grd2* guardian__ can hold the withdrawal right, even if nobody uses it
---- @crule
-# Check the __@ti3 three conditions__ of a Section 2503(c) trust
+# Half of it is __@ti1 treated as David's gift__
+stack max=60000 What Claire gives to Hannah: $60,000
+- @b1 dark 60000 __@b1b $60,000__ ;; All of it is Claire's money
+stack @b0 max=60000 What the gift tax sees, if they split
+- @b2 green 30000 __@b2b $30,000__ ;; From Claire
+- @b3 gray 30000 __@b3b $30,000__ ;; From David
+text @b4 Two people give, so there are __@b4b two exclusions__
+--- @can
+# Three questions __@ti2 before they split__
+stairs
+- @q1 Were they married // __@q1b when the gift was made__? | No > No splitting
+- @q2 Is each one a U.S. // citizen __@q2b or resident__? | No > No splitting
+- @q3 Did __@q3b both agree__, // on Form 709? | No > No splitting
+- @q4 (end) They can // split their gifts
+--- @alien
+# What if David were __@ti4 not a U.S. citizen__?
 [left 38]
-image contract 1:1 w=460
+image passport 1:1 w=430
 [right]
-big @c25 Section 2503(c) minors' trust
+list plain
+- @al1 If he lives here, as a resident, // they __@al1b can still split__
+- @al2 But Claire can't give __@al2b him__ as much // as she likes, tax-free
+- @al3 In 2026, the most is __@al3b $194,000__
+- @al4 For a citizen, there is __@al4b no limit__
+--- @rules
+# Two things __@ti3=yellow people forget__
+buckets h=230
+- @r1 ![one-gift-for-each] __@r1+0.2* All, or nothing__
+  - @r2 Splitting covers __@r2b every gift__ // that year to anybody else
+  - @r3 David's gifts count, too
+- @r4 ![tax-return] __@r4+0.2* There is a form to file__
+  - @r5 Splitting always takes __@r5b Form 709__
+  - @r6 __@r6b=yellow Even if no gift is taxable__
+```
+
+Splitting a gift is a choice that a married couple can make. Take Hannah's $60,000. [b1] [b1b] Every dollar is Claire's. [b0] But if they split it, the gift tax acts as if each of them gave half. So [b2] [b2b] $30,000 comes from Claire, [b3] and [b3b] $30,000 is [ti1] treated as David's gift, though he paid nothing. [b4] And now there are two people giving, so there are [b4b] two exclusions. [can] Can any couple do that? There are three questions [ti2] to ask. [q1] Were they married [q1b] when the gift was made? If you give in March and marry in June, you can't split that gift. [q2] Is each of them a U.S. citizen, [q2b] or a resident? [q3] And did [q3b] both of them agree to it, on the gift tax return, Form 709? [q4] Claire and David can say yes to all three. [alien] But look at that second one. What if David were [ti4] not a citizen? [al1] If he lives here, as a resident, [al1b] they can still split. [al2] What changes is Claire's gifts to [al2b] him. [al3] In 2026, she can give him up to [al3b] $194,000 before it counts. [al4] If he were a citizen, there'd be [al4b] no limit at all. [rules] And there are two things that [ti3] people forget. [r1] You can't choose which gifts to split. It's all or nothing. [r2] It covers [r2b] every gift that either one makes to anybody else that year. [r3] So if David gives his brother a car, that's split, too. [r4] The second thing is the form. [r5] When you split, you have to file [r5b] Form 709, [r6] [r6b] even if nothing is taxable in the end.
+
+## What splitting saves (split)
+
+```screen
+# Without splitting, Claire has __@ti1 one exclusion each__
+table Claire's gifts in 2026 | Hannah | Eli
+- @a1 She gives | $60,000 | $30,000
+- @a2 Her exclusion | __@a2b (19,000)__ | __@a2c (19,000)__
+- @a3 (total) Taxable gift | ((@a3b=black $41,000)) | ((@a3c=black $11,000))
+- @a4 Both together | | __@a4b=yellow $52,000__
+--- @sp
+# With splitting, there are __@ti2* two for each child__
+table Each of them gives half | Hannah | Eli
+- @b1 Half of the gift | __@b1b $30,000__ | __@b1c $15,000__
+- @b2 The exclusion, up to $19,000 | (19,000) | __@b2b (15,000)__
+- @b3 (total) Taxable, for each of them | ((@b3b $11,000)) | ((@b3c $0))
+- @b4 Taxable, for the two of them | __@b4b $22,000__ | $0
+--- @save
+# Splitting takes __@ti3 $30,000__ off the total
+stack max=52000 Taxable without splitting: $52,000
+- @s1 dark 52000 __@s1b $52,000__ ;; All of it is Claire's
+stack @s0 max=52000 Taxable with splitting: $22,000
+- @s2 green 11000 __@s2b $11,000__ ;; Claire's
+- @s3 gray 11000 __@s3b $11,000__ ;; David's
+- @s4 (hatch) 30000 ((@s4b $30,000)) ;; Gone
+text @s5 Eli's $4,000 of room on each side __@s5b=yellow cannot move to Hannah__
+```
+
+So how much does it save? First, [ti1] without splitting. [a1] Claire gives $60,000 and $30,000. [a2] She takes one exclusion [a2b] for Hannah, and one [a2c] for Eli. [a3] That leaves [a3b] $41,000 taxable for Hannah, and [a3c] $11,000 for Eli. [a4] Together, that's [a4b] $52,000. [sp] Now split them, and there are [ti2] two exclusions for each child. [b1] Half of Hannah's gift is [b1b] $30,000, and half of Eli's is [b1c] $15,000. [b2] Each parent takes off $19,000 for Hannah. For Eli, they only need [b2b] $15,000. [b3] So each parent has a taxable gift of [b3b] $11,000 to Hannah, [b3c] and nothing to Eli. [b4] For the two of them, that's [b4b] $22,000. [save] Let's put those side by side. [s1] Without splitting, [s1b] $52,000 was taxable. [s0] With it, [s2] [s2b] $11,000 is Claire's, [s3] and [s3b] $11,000 is David's. [s4] The other [s4b] $30,000 [ti3] is gone from the total. [s5] One small thing. Each parent had $4,000 of exclusion left for Eli, but it [s5b] can't move to Hannah. Every person has their own.
+
+## A gift for later (future)
+
+```screen
+# Zoe has to __@ti1=yellow wait 22 years__
+timeline 8..32 pad=120
+- @now 8 w=420 Age 8 ;; Claire puts in $20,000
+- @wait span gray 8..30 __@wb=yellow* Zoe can't touch it__
+- @then 30 w=420 Age 30 ;; The trust pays her
+list plain
+- @p1 The exclusion is only for __@p1b a present interest__, // something that she can use now
+- @p2 This is __@p2b=yellow a future interest__, so it gets __@p2c=yellow $0__
+--- @fix
+# Splitting __@ti2=yellow doesn't fix it__
+table Zoe's trust | Claire | David
+- @c1 Half of the gift | $10,000 | $10,000
+- @c2 The exclusion | __@c2b=yellow 0__ | __@c2c=yellow 0__
+- @c3 (total) Taxable gift | ((@c3b=black $10,000)) | ((@c3c=black $10,000))
+text @c4 Together, it is still __@c4b=yellow* $20,000__
+--- @small
+# Even a small one __@ti3 goes on the form__
+[left 38]
+image tax-return 1:1 w=430
+[right]
+big @d1 A gift of $100 to this trust // still takes __@d1b* Form 709__
+list plain
+- @d2 There is __@d2b no exclusion__ to cover it
+- @d3 The same $100 in cash __@d3b would not need one__
+```
+
+Now for Zoe's trust. [now] She's 8, and Claire puts in $20,000. [then] The trust pays her when she's 30. [wait] Until then, [wb] she can't touch it. So she has to [ti1] wait 22 years. [p1] And the annual exclusion is only for [p1b] a present interest, something that she can use right away. [p2] What Zoe has is [p2b] a future interest. So its exclusion is [p2c] zero, and all $20,000 is taxable. [fix] Can splitting help? It [ti2] doesn't fix it. [c1] Each parent is treated as giving half, $10,000. [c2] But half of a future interest is still a future interest, so Claire gets [c2b] no exclusion, [c2c] and neither does David. [c3] She has a taxable gift of [c3b] $10,000, and so [c3c] does he. [c4] Together, it's [c4b] the same $20,000. [small] And there's the form again. [d1] If Claire put only $100 in this trust, she'd still have to file [d1b] [ti3] Form 709. [d2] There's [d2b] no exclusion to cover it. [d3] If she handed Zoe $100 in cash, she [d3b] wouldn't need to.
+
+## Three ways to fix it (minors)
+
+```screen
+# Three ways to give to a child __@ti1* and keep the exclusion__
+cards h=230
+- @k1 ![piggy-bank-with-guardian] __@k1+0.2 A custodian__ ;; __@k1b An adult holds it__, // __@k1c until 18 or 21__
+- @k2 ![locked-fund] __@k2+0.2 A 2503(c) trust__ ;; It pays out at 21
+- @k3 ![open-gate] __@k3+0.2 A Crummey power__ ;; A short time to // take the gift out
+--- @cc
+# A 2503(c) trust __@ti2 has three rules__
+[left 38]
+image locked-fund 1:1 w=450
+[right]
 list numbers
-- @r1 Trustee may spend __@r1b principal and income__ // for the child before age 21
-- @r2 Everything left passes to the child // __@r2b* at age 21__
-- @r3 If the child dies early, passes to // __@r3b the child's estate__ (or as appointed)
-```
-
-Donors rarely want a young child managing cash directly, yet they still want the annual exclusion. The law provides [ti1] three ways to qualify gifts to minors. [utma] First, a custodial account under the state's Uniform Transfers to Minors Act: a custodian manages the property until statutory age, and it counts as a [u2] present interest. [s25] Second, a Section 2503(c) minors' trust qualifies even without immediate withdrawal rights, provided anything left passes outright [s25b] at age 21. [crm] Third, a {Crummey|crummy} withdrawal power gives each beneficiary a temporary window, like 30 days, to withdraw each new contribution, which creates a present interest while letting the trust [crmb] last well past age 21. [comp] Test $60,000 placed into an irrevocable trust for [ti2] three grandchildren, each holding a $20,000 withdrawal right. [m1] Without that power, it is a future interest: zero exclusions, [t60] $60,000 taxable. [m2] With the {Crummey|crummy} power, three $19,000 exclusions shelter $57,000, leaving just [t3] $3,000 taxable. [m3] Add gift splitting, and each spouse gives $10,000 per child, cutting taxable gifts to [c0] zero, though Form 709 is still due to split. [grd] A minor's [grd2] guardian can exercise the right, and it still qualifies even if no child ever withdraws a dollar. [crule] For [c25] a Section 2503(c) trust, verify [ti3] all three conditions: [r1] the trustee may spend [r1b] principal and income before 21, [r2] the balance passes outright [r2b] at age 21, [r3] and on earlier death it passes to [r3b] the child's estate or as appointed.
-
-## Gifting minority interests in a family business (minority)
-
-```screen
-strip 4
-# Claire gives __@ti1 two 10% slices__ of Pinecone Bakery LLC
-[left 38]
-image bakery 1:1 w=460
-[right]
-big @pb Pinecone Bakery LLC: __@v4m $4,000,000__
+- @m1 Until 21, the trustee __@m1b may spend it on the child__
+- @m2 At 21, the child __@m2b gets all that is left__
+- @m3 If the child dies first, // it goes to __@m3b the child's estate__
+text @m4 So it doesn't work // if Zoe has to wait __@m4b=yellow until 30__
+--- @cr
+# A Crummey power lets the trust __@ti3* go on past 21__
+timeline 8..32 pad=120
+- @n1 8 w=420 Age 8 ;; $20,000 goes in
+- @n3 span gray 10..30 The trust keeps it
+- @n4 30 w=420 Age 30 ;; It pays Zoe
 list plain
-- @pb1 Gives __@p10 10%__ to Hannah and __@p10b 10%__ to Eli
-- @pb2 Pro rata value: __@pr4 $400,000__ each ($800,000 total)
-- @pb3 Claire keeps __@k80* 80% control__
---- @disc
-# Why a willing buyer pays __@ti2 less than $400,000__
-buckets h=180
-- @lc ![unequal-shares] Lack of control
-  - @lc1 Cannot set __@lc1b pay or distributions__
-  - @lc2 Cannot __@lc2b force a sale__
-- @lm ![stake] Lack of marketability
-  - @lm1 Closely held: __@lm1b no public market__
-  - @lm2 Hard to find an __@lm2b outside buyer__
-text @sep Each 10% gift is valued __@sep2* on its own__, even though the family keeps 100%
---- @app
-# A __@ti3 25% appraised discount__ trims each gift by $100,000
-stack max=400000 Pro rata value of one 10% interest: $400,000
-- @val green 300000 __@v30 $300,000__ ;; Appraised gift value (75%)
-- @dsc (hatch) 100000 __@v10=yellow* $100,000__ ;; Combined 25% discount
-eq @both Two 10% gifts: 2 × $300,000 | @b600 = ((@g60 **$600,000**)) instead of $800,000
-note @irs Qualified appraisal required ;; The IRS frequently challenges large discounts, so an independent appraisal must back them up.
+- @n2 __@n2b* For 30 days__, she __@n5b could take the gift out__
+- @n6 Nobody has to use it. __@n6b Having it is enough__
+--- @res
+# What it does for __@ti4 Zoe's $20,000__
+table Taxable, for the couple | Not split | Split
+- @o1 With no Crummey power | $20,000 | __@o1b=yellow $20,000__
+- @o2 With one | ((@o2b=black $1,000)) | ((@o2c $0))
+text @o3 Split, each of them gives $10,000, __@o3b under the $19,000__
 ```
 
-Now move to the family business. [pb] Claire owns 100% of Pinecone Bakery LLC, worth [v4m] $4,000,000. [pb1] In 2026, she gives [ti1] a [p10] 10% interest to Hannah and a [p10b] 10% interest to Eli. [pb2] Pro rata, each slice is [pr4] $400,000, or $800,000 in all, [pb3] while Claire keeps [k80] 80% control. [disc] A gift is valued at what a willing buyer would pay a willing seller for the exact interest transferred, which is [ti2] well below $400,000 for two reasons. [lc] First, lack of control: a 10% minority owner cannot [lc1] [lc1b] set salaries or force distributions, [lc2] and cannot [lc2b] force a sale of the company. [lm] Second, lack of marketability: [lm1] closely held business units have [lm1b] no public stock exchange, [lm2] making it difficult to find [lm2b] an outside buyer. [sep] Crucially, each 10% gift is valued [sep2] on its own, even though Claire and her children still hold 100% together. [app] Suppose a qualified appraiser supports a combined [ti3] 25% discount. [val] Each slice drops from $400,000 to [v30] $300,000, [dsc] removing [v10] $100,000 from each gift. [both] Across both children, total gift value drops from $800,000 [b600] to [g60] $600,000. [irs] Always back discounts with a qualified appraisal, because the IRS frequently challenges aggressive ones.
+So how do you give to a child, [ti1] and keep the exclusion? There are three ways. [k1] One is a custodian. [k1b] An adult looks after the money, under a state's law on gifts to minors. The child takes over [k1c] at 18 or 21, in most states, and that still counts as a present interest. [k2] The second is a trust named after its section of the law, {2503(c)|25 O 3 C}. [k3] And the third is a {Crummey|crummy} power, [cc] but first, the {2503(c)|25 O 3 C} trust. It [ti2] has three rules. [m1] Until the child is 21, the trustee [m1b] may spend the money on the child. [m2] At 21, the child [m2b] gets everything that's left. [m3] And if the child dies before that, it goes to [m3b] the child's estate. [m4] So it's no use to Claire, who wants Zoe to wait [m4b] until she's 30. [cr] For that, she needs a {Crummey|crummy} power, which lets the trust [ti3] go on past 21. [n1] When the $20,000 goes in, [n2] Zoe gets a short time, [n2b] say 30 days. In those days, she [n5b] could take the gift out. A parent can do that for her. [n3] After that, the trust keeps it, [n4] until she's 30. [n6] And nobody has to use the right. [n6b] Having it is enough. [res] So what does that do for [ti4] Zoe's $20,000? [o1] Without the power, it's [o1b] all taxable, split or not. [o2] With it, Claire takes off $19,000, and [o2b] $1,000 is left. [o3] And if they split it, each of them gives $10,000, [o3b] well under the limit, [o2c] so nothing is taxable.
 
-## Combining discounts and gift splitting (combine)
+## A small piece of the bakery (piece)
 
 ```screen
-strip done 4 @t524 $524,000 taxable
-# Stack __@ti1 discounts__ and __@ti2 gift splitting__ together
-bridge h=340 $ max=840000
-- @br0 (start) Pro rata // value (20%) | 800000
-- @br1 25% appraisal // discounts | -200000
-- @br2 Claire's two // exclusions | -38000
-- @br3 David's split // exclusions | -38000
-- @br4 (total) green Combined // taxable gifts | ((@t524 524000))
-small @f709 Each spouse reports $262,000 of taxable gifts on Form 709 (__@s276 $276,000 less__ than pro rata value)
---- @est
-# The __@ti3 estate-tax payoff__ and the __@ti4 basis trade-off__
+# A year later, Claire gives away __@ti1 part of her bakery__
 [left 38]
-image estate 1:1 w=450
+image bakery 1:1 w=470
 [right]
+big @v1 Pinecone Bakery is worth __@v1b $2,000,000__
 list plain
-- @es1 All __@es1b* future growth__ on that 20% slice // stays outside Claire's taxable estate
-- @es2 Above the $15,000,000 exclusion, // growth avoids __@es2b* 40% estate tax__
-- @es3 Trade-off: children take __@es3b=yellow* carryover basis__, // losing the step-up at death
+- @v2 In 2027, she gives // Hannah __@v2b 20%__, and Eli __@v2c 20%__
+- @v3 Each one's share of the value: __@v3b $400,000__
+- @v4 But each gift __@v4b* is worth less__
+--- @why
+# Why would a buyer __@ti2=yellow pay less__ for 20%?
+buckets h=230
+- @x1 ![board] __@x1+0.2 No control__
+  - @x2 Claire still has __@x2b 60%__
+  - @x3 Hannah can't set the pay, // __@x3b or make the bakery sell__
+- @x4 ![closed-office] __@x4+0.2 No easy way to sell__
+  - @x5 No stock market __@x5b for a family bakery__
+  - @x6 A buyer may __@x6b take years to find__
+--- @val
+# The gift is worth __@ti3* $320,000__
+stack max=400000 20% of the bakery: $400,000
+- @y1 green 320000 __@y1b $320,000__ ;; What a buyer would pay
+- @y2 (hatch) 80000 __@y2b $80,000__ ;; The discount: 20%
+list plain
+- @y3 Look at __@y3b each gift on its own__, // though the family has all of the bakery
+- @y4 Claire needs __@y4b a good appraisal__: // the IRS often argues about this
 ```
 
-Watch what happens when Claire and David stack [ti1] valuation discounts and [ti2] gift splitting on the same transfer. [br0] Twenty percent of Pinecone Bakery starts at $800,000 pro rata. [br1] The 25% appraisal discounts subtract $200,000, down to $600,000. [br2] Because outright business units are present interests, Claire subtracts two $19,000 exclusions, or $38,000. [br3] Gift splitting adds David's two $19,000 exclusions, another $38,000. [br4] Combined taxable gifts land at [t524] $524,000, [f709] or $262,000 on each Form 709, saving [s276] $276,000 of lifetime exclusion immediately. [est] Always check both sides of the long-term math. [es1] For [ti3] estate tax, every dollar of [es1b] future appreciation on that 20% slice grows outside Claire's estate. [es2] If her estate exceeds the $15,000,000 basic exclusion amount, keeping that growth out saves [es2b] 40% estate tax. [es3] On [ti4] the income-tax side, the children take Claire's [es3b] carryover basis instead of a stepped-up basis at death, so donors well below the exclusion often save more by holding low-basis property until death.
+The last way is for a family with a company. [v1] Claire owns Pinecone Bakery, and it's worth [v1b] $2,000,000. [v2] [ti1] The next year, in 2027, she gives Hannah [v2b] 20% of it, and Eli [v2c] 20%. [v3] So you'd say that each gift is [v3b] $400,000. [v4] But the law asks what a stranger would pay for that piece, and that [v4b] is less. [why] Why would anybody [ti2] pay less? [x1] First, there's no control. [x2] Claire still has [x2b] 60% of the bakery. [x3] So with 20%, Hannah can't set anybody's pay, [x3b] or make the bakery sell. [x4] And second, there's no easy way to sell her piece. [x5] There's no stock market [x5b] for a family bakery, [x6] and a buyer [x6b] may take years to find. [val] So say that an appraiser takes off 20% for those two reasons. [y1] The gift is worth [y1b] [ti3] $320,000, [y2] and the [y2b] $80,000 is a discount. [y3] You look at [y3b] each gift on its own. It doesn't matter that the family still has all of the bakery between them. [y4] But Claire needs [y4b] a good appraisal, because the IRS often argues about discounts like this one.
 
-## The whole thing on one screen (recap)
+## All of it at once (stack)
 
 ```screen
-strip off
-# Gift splitting, trusts, and discounts, __@ti1 in brief__
+# Do these gifts __@ti4 get the exclusion__?
+[left 38]
+image bear-cubs 1:1 w=450
+[right]
+big @z1 Hannah and Eli own their pieces __@z1b right now__
+list plain
+- @z2 So each one is __@z2b a present interest__
+- @z3 In 2027, the exclusion is __@z3b $20,000__
+- @z4 Claire has 2, and David has 2: // __@z4b $80,000__ in all
+--- @br
+# Discounts first, __@ti1 then the exclusions__
+bridge h=350 $ max=840000
+- @br0 (start) 40% of // the bakery | 800000
+- @br1 The // discounts | -160000
+- @br2 Claire's // exclusions | -40000
+- @br3 David's // exclusions | -40000
+- @br4 (total) green Taxable, // together | ((@br4b 560000))
+
+--- @each
+# Each of them uses up __@ti2 $280,000__
+[left 38]
+image tax-return 1:1 w=430
+[right]
+eq @e1 $560,000 | @e1+0.4 ÷ 2 | @e2 = ((@e2+0.3 $280,000))
+list plain
+- @e3 Each of them files __@e3b a Form 709__
+- @e4 No tax is due yet, because each one // still has __@e4b millions of exclusion__ left
+- @e5 $800,000 less $560,000: // they saved __@e5b $240,000__ of it
+--- @deal
+# It isn't __@ti3 all good news__
+buckets h=230
+- @f1 ![estate] __@f1+0.2 Good for the estate tax__
+  - @f2 From now on, all the growth // __@f2b* belongs to the children__
+  - @f3 Claire's estate never counts it
+- @f4 ![heirs-get-a-fresh-price] __@f4+0.2=yellow Bad for the income tax__
+  - @f5 They keep __@f5b Claire's old basis__
+  - @f6 If they'd inherited it, they'd get // __@f6b a new basis, its value then__
+text @f7 If Claire will never owe estate tax, __@f7b waiting may save more__
+```
+
+Now let's use everything at once. Do these gifts [ti4] get the exclusion? Yes. [z1] Hannah and Eli own their pieces [z1b] right now. [z2] So each one is [z2b] a present interest. [z3] In 2027, the exclusion is [z3b] $20,000 for each person. [z4] Claire has two, one for each child. If they split, David has two as well. That's [z4b] $80,000 in all. [br] Now put it together. [br0] She gives away 40% of the bakery, and that's $800,000. [br1] The discounts come off first, and that's $160,000. [ti1] Then come the exclusions, [br2] $40,000 for Claire, [br3] and $40,000 for David. [br4] That leaves [br4b] $560,000 taxable for the two of them. [each] [e1] So cut that in half, [e2] and each of them uses up [ti2] $280,000. [e3] Each of them files [e3b] a Form 709. [e4] But nobody pays yet, because they both have [e4b] millions of their exclusion left. [e5] And $800,000 less $560,000 is [e5b] $240,000 that they saved. [deal] Should everybody do this, then? It isn't [ti3] all good news. [f1] It's good for the estate tax. [f2] From now on, the growth on those pieces [f2b] belongs to the children, [f3] so Claire's estate never counts it. [f4] But it can be bad for the income tax. [f5] The children keep [f5b] Claire's old basis. [f6] If they'd inherited the bakery, they'd get [f6b] a new one, its value at her death. [f7] So if Claire will never owe any estate tax, [f7b] waiting may save the family more.
+
+## The ideas on one screen (recap)
+
+```screen
+# Have __@ti1 less of the gift__ count
 recap
-- @r1 :users: Gift splitting | @r1b Married citizens/residents; __@z1* all gifts__ on Form 709
-- @r2 :clock: Future interest | @r2b __@z2=yellow* $0 exclusion__, even if split; always file Form 709
-- @r3 :shield: Minors' gifts | @r3b Custodial, __@z3* Section 2503(c)__ (at 21), or __@z3b Crummey__
-- @r4 :graduation-cap: Tuition / 529 | @r4b Direct tuition __@z4* not a gift__; 529 5-year election
-- @r5 :percent: Business slices | @r5b __@z5* Lack of control__ and __@z5b marketability__; valued alone
-- @r6 :scale: Estate vs. basis | @r6b Saves 40% estate tax on growth; __@z6=yellow* carryover basis__
+- @r1 :users: Split a gift | @r1b __@r1c* Two exclusions__ for each person
+- @r2 :file-pen: The rules for it | @r2b __@r2c* All or nothing__, and always Form 709
+- @r3 :clock: A future interest | @r3b __@r3c=yellow* No exclusion__, split or not
+- @r4 :baby: A gift to a child | @r4b A custodian, a 2503(c) trust, or __@r4c* a Crummey power__
+- @r5 :cake-slice: A small piece of a company | @r5b __@r5c* Less than its share__ of the value
+- @r6 :scale: The price of giving early | @r6b The children keep __@r6c=yellow* the old basis__
 ```
 
-Here are the six rules [ti1] on one screen. [r1] Gift splitting requires married U.S. citizens or residents consenting on Form 709, and covers [r1b] [z1] all third-party gifts for the year. [r2] A future interest gets [r2b] [z2] zero annual exclusion, even if split, and always requires Form 709. [r3] Qualify gifts to minors with a custodial account, a [r3b] [z3] Section 2503(c) trust paying out at 21, or a [z3b] {Crummey|crummy} withdrawal power. [r4] Direct tuition and medical payments are [r4b] [z4] not gifts, while 529 plans allow a five-year exclusion election. [r5] Minority family business shares qualify for appraised [r5b] [z5] lack-of-control and [z5b] marketability discounts, valued gift by gift. [r6] And weigh 40% estate-tax savings against the donee's [r6b] [z6] carryover basis.
+So here's how to have [ti1] less of a gift count. [r1] Split it, [r1b] and there are [r1c] two exclusions for each person. [r2] It's [r2b] [r2c] all or nothing, and it always takes Form 709. [r3] A future interest [r3b] gets [r3c] no exclusion, split or not. [r4] For a child, [r4b] use a custodian, a {2503(c)|25 O 3 C} trust, or [r4c] a {Crummey|crummy} power. [r5] A small piece of a company [r5b] is worth [r5c] less than its share, because of control, and because it's hard to sell. [r6] And when you give early, [r6b] the children keep [r6c] the old basis.
 
 ## Where to go next (outro)
 
-[links] Check who splits the gift, whether the recipient holds a present interest, and how each business slice is valued before filing Form 709. [next] In the next video, we put five retirement plans side by side to see which one shelters the most income.
+[links] If you can explain why splitting helped Hannah but not Zoe, you've got the hard part. [next] In the next video, Gabe works for his own small company, and he wants to put away as much as he can for retirement. We'll put five plans side by side, and see which one lets him save the most.

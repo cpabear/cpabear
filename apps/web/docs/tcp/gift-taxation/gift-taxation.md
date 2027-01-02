@@ -285,6 +285,8 @@ A married couple can elect to **split gifts**, treating every gift either spouse
 
 > **Example:** Sam and Pat are married and want to make gifts to their three children in 2026. By splitting gifts, they can give each child up to **\$38,000** (2 × \$19,000) with no taxable gift, even if all the money comes from Sam. That is \$114,000 for the three children.
 
+Three points are easy to miss. The election is all or nothing: a couple cannot split the gift to one child and leave out a gift to another, and a gift that the other spouse made to somebody else that year is split too. A spouse who is not a citizen can still split gifts if he or she is a U.S. resident, although gifts between the two spouses then follow the rules under [Marital Deduction](#marital-deduction). And each exclusion belongs to one donee. If a couple splits a \$30,000 gift to a son and a \$60,000 gift to a daughter in 2026, each spouse uses only \$15,000 of the \$19,000 exclusion for the son, and the other \$4,000 cannot be used for the daughter. Each spouse still makes a taxable gift to her of \$30,000 - \$19,000 = \$11,000.
+
 Splitting does not turn a future interest into a present one. Each spouse is treated as giving half of it, and neither half gets an annual exclusion, so splitting leaves the total of the taxable gifts from it unchanged.
 
 > **Example:** In 2026, Morgan gives \$48,000 of cash to a daughter and \$12,000 to a trust in which a grandson has only a future interest. Morgan makes no other gifts, and Morgan's spouse makes none.
@@ -296,6 +298,8 @@ Splitting does not turn a future interest into a present one. Each spouse is tre
 > | **Total** | **\$41,000** | **\$11,000** | **\$22,000** |
 >
 > Splitting saves \$19,000 of taxable gifts, one more exclusion for the daughter's gift and nothing for the trust. Each spouse files a Form 709. (One return, with the other spouse's consent on it, is enough only when a single spouse made all of the year's gifts, every gift was a present interest, and no donee got more than twice the annual exclusion.)
+
+What does help the trust is a present interest. Had the grandson been given a Crummey power over the \$12,000, Morgan's exclusion would have covered all of it, split or not. For a larger gift, the two work together: \$24,000 to a trust with a withdrawal right leaves \$24,000 - \$19,000 = \$5,000 taxable without splitting, and nothing taxable with it, since each spouse is treated as giving \$12,000.
 
 ### Tuition and Medical Payments {/* #tuition-and-medical-payments */}
 
@@ -786,12 +790,24 @@ That makes gifts of business interests an efficient way to shrink an estate. The
 ```drawing
 id: FIG-TCP-00037
 # A 10% interest counts for less than 10% of Polar
-text: One of the two 10% interests in Polar Inc. that Lee gives away, a tenth of the company's $5,000,000 value, or $500,000. The $150,000 discount for a small stake that is hard to sell comes off first, then the $19,000 annual exclusion. The taxable gift is $331,000.
+text: One of the two 10% interests in Polar Holdings LLC that Lee gives away, a tenth of the company's $5,000,000 value, or $500,000. The $150,000 discount for a small stake that is hard to sell comes off first, then the $19,000 annual exclusion. The taxable gift is $331,000.
 stack max=500000 A tenth of Polar's value: $500,000
 - green 331000 $331,000 ;; Taxable gift
 - (hatch) 150000 $150,000 ;; Discount of 30%
 - gray 19000 $19,000 ;; Annual // exclusion
 ```
+
+A married owner can use the discount, the annual exclusions, and gift splitting together, in that order. An outright gift of an interest in the business is generally a present interest, so it gets the exclusion.
+
+> **Example:** Suppose that Lee is married and splits the two gifts with his spouse.
+>
+> - **Value after the discount:** 2 × \$350,000 = \$700,000
+> - **Annual exclusions:** 2 donors × 2 donees × \$19,000 = \$76,000
+> - **Taxable gifts:** \$700,000 - \$76,000 = **\$624,000**, or \$312,000 for each spouse
+>
+> Without the discount and the split, \$1,000,000 - (2 × \$19,000) = \$962,000 would be taxable, so the two together take \$338,000 off. Each spouse files a Form 709, and neither owes tax while any basic exclusion amount is left.
+
+The price of giving early is basis. The children take over Lee's basis in the interests, while heirs would get a new basis at his death. For an owner who will never owe estate tax, keeping the interests may save the family more (see [Giving Appreciated Property](#giving-appreciated-property)).
 
 <MultipleChoice id="MCQ-TCP-00165">
 

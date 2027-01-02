@@ -478,16 +478,13 @@
     "title": "Insurance, titles, and beneficiary forms",
     "folder": "4-7-titles-and-beneficiary-forms",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "A will and a beneficiary form as two documents, both pointing at the same account",
     "question": "MCQ-TCP-00203",
     "simulation": "TBS-TCP-00014",
     "chapter": "Personal Financial Planning",
     "sources": [
       "/textbook/tcp/personal-financial-planning#life-insurance",
-      "/textbook/tcp/personal-financial-planning#long-term-care-insurance",
-      "/textbook/tcp/personal-financial-planning#umbrella-liability-policies",
-      "/textbook/tcp/personal-financial-planning#disability-insurance",
       "/textbook/tcp/personal-financial-planning#forms-of-ownership",
       "/textbook/tcp/personal-financial-planning#beneficiary-designations",
       "/textbook/tcp/personal-financial-planning#inherited-iras"
@@ -498,8 +495,8 @@
     "title": "Splitting gifts, and gifts for the future",
     "folder": "4-8-splitting-gifts-and-future-gifts",
     "type": "worked problem",
-    "minutes": 11,
-    "visual": "A present-interest timeline, a 25% minority-discount bar, and a bridge stacking valuation discounts with gift splitting",
+    "minutes": 10,
+    "visual": "A present-interest timeline, a 20% minority-discount bar, and a bridge stacking valuation discounts with gift splitting",
     "chapter": "Gift Taxation Compliance and Planning",
     "sources": [
       "/textbook/tcp/gift-taxation#gift-splitting",
@@ -512,12 +509,14 @@
     "title": "Compare the retirement plans",
     "folder": "4-9-compare-retirement-plans",
     "type": "worked problem",
-    "minutes": 11,
-    "visual": "A Solo 401(k) stacked bar, an age 60-63 catch-up timeline, and a five-plan comparison schedule with a side-by-side contribution chart",
+    "minutes": 10,
+    "visual": "A solo 401(k) bar, the catch-up by age as columns, what each plan costs for a staff, and five plans side by side by amount and by feature",
     "chapter": "Personal Financial Planning",
     "sources": [
       "/textbook/tcp/personal-financial-planning#preparing-a-retirement-plan-comparison-schedule",
-      "/textbook/tcp/personal-financial-planning#employer-plans-defined-contribution-versus-defined-benefit"
+      "/textbook/tcp/personal-financial-planning#employer-plans-defined-contribution-versus-defined-benefit",
+      "/textbook/tcp/personal-financial-planning#401k-plans",
+      "/textbook/tcp/personal-financial-planning#sep-and-simple-iras"
     ]
   },
   {
@@ -525,12 +524,13 @@
     "title": "Annuities, rollovers, and early withdrawals",
     "folder": "4-10-annuities-rollovers-withdrawals",
     "type": "worked problem",
-    "minutes": 12,
-    "visual": "Split payment bars for the annuity exclusion ratio and LIFO ordering, two transfer roads contrasting direct versus 60-day rollovers with 20% withholding, and a six-card exception grid around age 59 1/2",
+    "minutes": 10,
+    "visual": "A $80,000 rollover split into the check and the 20% withheld, a 12-month timeline between IRAs, the exceptions to the additional tax side by side, and annuity bars for the exclusion ratio and earnings-first withdrawals",
     "chapter": "Personal Financial Planning",
     "sources": [
       "/textbook/tcp/personal-financial-planning#annuities",
-      "/textbook/tcp/personal-financial-planning#traditional-ira"
+      "/textbook/tcp/personal-financial-planning#traditional-ira",
+      "/textbook/tcp/personal-financial-planning#rollovers-and-mandatory-withholding"
     ]
   },
   {
@@ -538,8 +538,8 @@
     "title": "Insurance as a plan",
     "folder": "4-11-insurance-as-a-plan",
     "type": "lesson",
-    "minutes": 12,
-    "visual": "A transfer-for-value bridge and MEC earnings-first bar, stacked disability bars exposing the pretax cafeteria plan trap, an age-capped long-term care table, and stacked lawsuit columns for personal umbrella layers",
+    "minutes": 10,
+    "visual": "A cash value bar, a normal policy beside one paid too fast, a transfer-for-value bridge, disability benefits split by who paid the premiums, and a bridge showing the gap under an umbrella policy",
     "chapter": "Personal Financial Planning",
     "sources": [
       "/textbook/tcp/personal-financial-planning#insurance-for-risk-mitigation",

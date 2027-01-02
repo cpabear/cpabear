@@ -5,208 +5,270 @@ subtitle: Five plans side by side, from an IRA to a pension
 bear: coins
 voice: Tegan
 spoken: shine
-strip: IRAs | 401(k) | SEP & SIMPLE | Defined benefit
-links: Personal Financial Planning: the chapter, practice questions, and a simulation
+links: Personal Financial Planning: the chapter, its practice questions, and a simulation
 ---
 
-## Five plans, one comparison schedule (hook)
+## One owner, five plans (hook)
 
 ```screen
-# Five retirement plans answer __@ti1 four questions__
-[left 40]
-image roth-trad-buckets 1:1 w=480
-[right]
-big @five From an IRA to a pension
-list plain
-- @q1 __@q1b Who is eligible__: individual, small firm, or solo owner
-- @q2 __@q2b How much fits__: employee deferrals, employer match, catch-ups
-- @q3 __@q3b Who bears the risk__: employee or employer
-- @q4 __@q4b What rules apply__: vesting, loans, and early withdrawals
---- @gabe
-# Meet __@ti2 one owner__ comparing all five in 2026
+# Which plan lets Gabe __@ti1 save the most__?
 [left 38]
 image owner 1:1 w=470
 [right]
-big @gb Gabe, age 52, single (24% bracket)
+big @g1 Gabe is 52, and he owns // __@g1b Kodiak Design Inc.__
 list plain
-- @co Sole owner of // __@co2 Kodiak Design Inc.__ (an S corporation)
-- @sal W-2 salary: __@s120 $120,000__, with no other employees yet
-- @idx Limits are indexed yearly; // we use __@y26* 2026 limits__ as facts
+- @g2 It pays him a salary of __@g2b $120,000__
+- @g3 The company has __@g3b nobody else__
+- @g4 Money he saves __@g4b usually isn't taxed yet__
+--- @two
+# The plans come __@ti2 in two kinds__
+buckets h=230
+- @k1 ![piggybank] __@k1+0.2 He opens it himself__
+  - @k2 __@k2b An IRA__
+- @k3 ![office] __@k3+0.2 His company sets it up__
+  - @k4 A 401(k), a SEP, or a SIMPLE
+  - @k5 __@k5b A pension__
 ```
 
-Choosing a retirement plan goes far beyond Traditional versus Roth. An earlier video showed that your tax rate at withdrawal decides between pretax and Roth. Here, we compare [five] the five major plan structures side by side, answering [ti1] four questions on every exam comparison schedule: [q1] [q1b] who qualifies for each plan, [q2] [q2b] how much money fits inside, [q3] [q3b] who bears the investment risk, [q4] and [q4b] what rules govern vesting, loans, and early access. [gabe] Meet [ti2] Gabe. [gb] Gabe is 52, single, and in the 24% bracket. [co] He is the sole owner of [co2] Kodiak Design Inc., an S corporation, [sal] paying himself a [s120] $120,000 W-2 salary in 2026 with no other employees yet; note that S corporation distributions never count as earned income for retirement plans. [idx] Dollar limits index yearly, so the exam gives them as facts; we use [y26] 2026 limits here. [title] In this video, we'll compare [iras] Traditional and Roth IRAs, [plan401k] 401(k) and Solo 401(k) plans, [sepsimple] small-employer plans, and [pension] defined benefit pensions, then assemble [schedule] the full comparison schedule.
+There are five common ways to save for retirement. Which one lets you [ti1] save the most? [g1] Let's ask for Gabe. He's 52, and he owns [g1b] a small company, Kodiak Design Inc. [g2] It pays him a salary of [g2b] $120,000, [g3] and [g3b] nobody else works there. [g4] Money that he puts in these plans [g4b] usually isn't taxed until he takes it out, so he wants to put in all he can. [two] The five plans come [ti2] in two kinds. [k1] One kind, he opens himself. [k2] That's [k2b] an IRA. [k3] The other kind, his company sets up. [k4] That's a 401(k), a {SEP|sep}, or a {SIMPLE|simple} IRA. [k5] And it's [k5b] a pension. [title] In this video, we'll see how much Gabe can save with [ira] an IRA, [solo] a 401(k), [small] and two plans for small companies. Then [staff] he hires some people, and that changes things. After that, we'll look at [pension] a pension, [schedule] and put all five side by side.
 
-## Traditional and Roth IRAs (iras)
+## An IRA (ira)
 
 ```screen
-strip 1
-# Individual IRAs share __@ti1 one combined limit__
-cards h=220
-- @tr ![piggybank] __@tr+0.2 Traditional IRA__ ;; Deductible unless covered // by a plan and __@tr2 MAGI too high__
-- @ro ![safe] __@ro+0.2 Roth IRA__ ;; Never deductible; direct // contributions __@ro2 phase out__
-eq @lim 2026 limit: $7,500 + $1,100 age-50 catch-up | @tot = ((@i86 **$8,600**))
-small @conv Combined limit; due April 15 (no extensions)
---- @convb
-# Roth conversions ignore income caps, __@ti2 not the pro rata rule__
+# An IRA is __@ti1 his own__, and it's small
 [left 38]
-image tax-shelter 1:1 w=450
+image piggybank 1:1 w=430
 [right]
-big @bk Backdoor Roth conversion rules
+big @a1 The most for 2026: __@a1b $7,500__
 list plain
-- @bk1 __@bk1b Anyone can convert__ a Traditional IRA to Roth, // at any income, with __@bk1c no 10% extra tax__
-- @bk2 __@bk2b=yellow* Pro rata trap__: combines all Traditional, // SEP, and SIMPLE IRAs (not 401(k)s)
-- @bk3 Each conversion starts its own // __@bk3b 5-year clock__ for early withdrawals
---- @rules
-strip done 1 @i86b $8,600
-# Know the IRA rules on __@ti3 withdrawals, RMDs, and loans__
+- @a2 At 50 or older, he can add __@a2b $1,100__
+- @a3 That makes ((@a3b $8,600)) for Gabe
+- @a4 It is one limit __@a4b=yellow for all his IRAs together__
+--- @good
+# What an IRA __@ti2 can't do__
+[left 34]
+image closed-door 1:1 w=380
+[right]
+list plain
+- @b1 He puts the money in, and __@b1b nobody adds to it__
+- @b2 He __@b2b=yellow can't borrow__ from it
+- @b3 With a plan at work, a traditional IRA // __@b3b may not be deductible__
+- @b4 With a high income, he __@b4b can't pay into a Roth IRA__
+```
+
+Start with the one that he opens himself. An IRA is [ti1] his own account, with no company in it. But it's small. [a1] For 2026, the most that you can put in is [a1b] $7,500. [a2] If you're 50 or older, you can add [a2b] $1,100 to that. It's called a catch-up. [a3] So for Gabe, the most is [a3b] $8,600. [a4] And that's one limit [a4b] for all of his IRAs together, the traditional ones and the Roth ones. [good] There are some things that an IRA [ti2] can't do. [b1] The money is all his own, because [b1b] no company adds to it. [b2] He [b2b] can't borrow from it. [b3] And if he also has a plan at work, and a higher income, his traditional IRA [b3b] may not be deductible. [b4] With a high income, he [b4b] can't pay into a Roth IRA at all. So it's a good place to start, but Gabe wants more.
+
+## A 401(k) for one person (solo)
+
+```screen
+# In a 401(k), money comes __@ti1 from two sides__
+buckets h=230
+- @c1 ![employer-contribution-only] __@c1+0.2 The worker__
+  - @c2 Puts in part of the pay, up to __@c2b $24,500__
+  - @c3 At 50 or older, __@c3b $8,000 more__
+- @c4 ![office] __@c4+0.2 The company__
+  - @c5 Can add up to __@c5b 25% of the pay__
+  - @c6 __@c6b* Gabe is on both sides__
+--- @sum
+# Gabe puts in ((@ti2 $62,500)) as worker and as company
+stack max=62500 His 401(k) for 2026
+- @d1 green 24500 __@d1b $24,500__ ;; From his pay
+- @d2 green 8000 __@d2b $8,000__ ;; Catch-up
+- @d3 gray 30000 __@d3b $30,000__ ;; From the company
+eq @e1 25% of $120,000 | @e2 = ((@e2+0.3=black $30,000))
+text @e3 It is called __@e3b* a solo 401(k)__: for an owner with no staff, // __@e3c except a husband or wife__
+--- @limit
+# Two limits __@ti3 to check__
 [left 38]
-image calendar 1:1 w=450
+image height-bar 1:1 w=450
 [right]
-big @ir Key IRA mechanics
 list plain
-- @ear Early withdrawal before 59½: __@e10=yellow* 10% extra tax__ // (Roth returns __@rcb contributions first__)
-- @rmd Traditional IRA __@rm2 RMDs__ start at 73 (75 if born 1960+); // Roth IRA has __@rm3* none during life__
-- @lon IRAs __@ln0=yellow* cannot make loans__ to the owner
-- @gb1 Gabe's IRA ceiling at age 52: __@i86b $8,600__
-```
-
-Start with individual accounts: [tr] Traditional IRAs and [ro] Roth IRAs. Both share [ti1] one combined annual limit. [lim] For 2026, the base limit is $7,500 plus a $1,100 catch-up at age 50 or older, [tot] totaling [i86] $8,600, [conv] due April 15 with no extensions. A Traditional IRA is deductible unless the taxpayer or spouse has a workplace plan and [tr2] modified AGI exceeds the phase-out range; nondeductible contributions create basis. A Roth IRA is never deductible, and direct contributions [ro2] phase out at higher modified AGI. [convb] What if a high earner wants money in a Roth IRA anyway? [bk] Watch [ti2] the Roth conversion rules. [bk1] [bk1b] Anyone can convert a Traditional IRA to a Roth at any income, with [bk1c] no 10% early tax, though conversions cannot be undone. [bk2] The [bk2b] pro rata trap aggregates all Traditional, {SEP|sep}, and {SIMPLE|simple} IRAs at year-end, so existing pretax IRA balances make most of a backdoor conversion taxable, whereas a 401(k) stays outside that pool. [bk3] And each conversion starts its own [bk3b] five-year clock before age {59½|59 and a half}. [rules] Keep [ir] three IRA rules straight on [ti3] withdrawals, required distributions, and loans. [ear] Pulling earnings before {59½|59 and a half} triggers a [e10] 10% extra tax, though Roth IRAs return [rcb] contributions first, tax-free and penalty-free, and exceptions waive only the 10% tax. [rmd] Traditional IRAs require [rm2] {RMDs|R M D's} at 73, or 75 if born in 1960 or later; Roth IRAs have [rm3] no lifetime RMDs. [lon] IRAs [ln0] cannot make loans. [gb1] At [i86b] $8,600, an IRA is only a starter bucket.
-
-## 401(k) and Solo 401(k) plans (plan401k)
-
-```screen
-strip 2
-# In a Solo 401(k), Gabe contributes __@ti1 as employee and employer__
-stack max=65000 Gabe's 2026 Solo 401(k) on a $120,000 W-2 salary (age 52)
-- @emp green 24500 __@v24 $24,500__ ;; Employee deferral
-- @er gray 30000 __@v30 $30,000__ ;; Employer (25% of W-2)
-- @cup green 8000 __@v8 $8,000__ ;; Age-50 catch-up
-eq @sum $24,500 + $30,000 + $8,000 | @k62 = ((@t625 **$62,500**))
-small @cap7 Base cap is $72,000 before catch-ups; Roth 401(k) has no lifetime RMDs since 2024
---- @catch
-# Catch-ups jump at __@ti2 ages 60-63__, with __@ti3 Roth rules__
-timeline 50..65 pad=90
-- @a50 50 __@t50 Age 50+__ ;; $8,000 catch-up
-- @s60 span green 60..63 __@t60* $11,250__
-- @a64 64 __@t64 Age 64+__ ;; Back to $8,000
-text @sup Ages 60 through 63 jump to a __@sup2* $11,250 super catch-up__ ($65,750 for Gabe)
-note @r150 New for 2026: mandatory Roth catch-up ;; Prior-year FICA wages from the employer over __@w150=yellow* $150,000__: 401(k) catch-ups must be __@rth Roth__.
---- @perks
-strip done 2 @k625 $62,500
-# Three __@ti4 401(k) advantages__ over an IRA
-cards h=220
-- @ln ![banker] __@ln+0.2 Plan loans__ ;; Lesser of __@ln5* $50,000__ or // greater of 50% vested or $10,000
-- @ro ![check] __@ro+0.2 Direct rollover__ ;; Avoids mandatory __@w20=yellow* 20% withholding__ // and the 60-day clock
-text @a55 Extras: __@a55b* age-55 separation exception__ (no 10% tax), still-working RMD delay, and __@k625 $62,500__ shelter
-```
-
-Now scale up to a 401(k). With no other employees, Gabe opens a Solo 401(k) and contributes [ti1] wearing both hats. [emp] As employee, he defers [v24] $24,500 from W-2 pay by December 31. [er] As employer, Kodiak Design Inc. adds 25% of his W-2 wages, or [v30] $30,000, [cap7] keeping the $54,500 base well within the $72,000 annual cap. [cup] At age 52, he adds an [v8] $8,000 catch-up. [sum] Add all three, [k62] and Gabe shelters [t625] $62,500, with a Roth 401(k) option carrying no lifetime RMDs since 2024. [catch] Watch two catch-up rules. [a50] At [t50] age 50 and up, the 2026 catch-up is $8,000. [s60] At [ti2] ages 60 through 63, [t60] it jumps to [sup] [sup2] $11,250, pushing Gabe's Solo 401(k) to $65,750, [a64] before returning to $8,000 at [t64] age 64. [r150] Starting in 2026, [ti3] employees whose prior-year FICA wages from that employer exceeded [w150] $150,000 must make 401(k) catch-ups as [rth] Roth. Gabe's $120,000 stays under, keeping his catch-up pretax. [perks] Employer 401(k) plans also beat IRAs on [ti4] three access rules. [ln] Plans may lend up to the lesser of [ln5] $50,000 or the greater of half the vested balance or $10,000; on a $90,000 balance with $70,000 vested, the limit is $35,000. [ro] Direct rollovers skip mandatory [w20] 20% withholding, whereas indirect rollovers force you to replace that 20% out of pocket within 60 days. [a55] Leaving a job at [a55b] age 55 or older waives the 10% early tax on that plan, non-5% owners delay RMDs from a current employer's plan while still working, and Gabe locks in [k625] $62,500.
-
-## SEP and SIMPLE IRAs (sepsimple)
-
-```screen
-strip 3
-# Small-employer IRA plans: __@ti1 SEP__ versus __@ti2 SIMPLE__
-buckets h=190
-- @sep ![coins] SEP IRA (Simplified Employee Pension)
-  - @sp1 __@sp1b Employer only__: up to 25% of W-2 (cap $72,000)
-  - @sp2 __@sp2b Discretionary__, 100% vested; __@sp2c=yellow* no catch-up__
-  - @sp3 Gabe at $120,000 W-2: __@sp30* $30,000__ (extended due date)
-- @smp ![w2] SIMPLE IRA (100 or fewer employees)
-  - @sm1 Employee deferral: __@sm1b $17,000__ + __@sm1c $4,000__ (50+)
-  - @sm2 __@sm2b* Mandatory employer__: 3% match or 2% nonelective
-  - @sm3 Gabe (3% match = $3,600): __@sm24* $24,600__
---- @traps
-# Two exam traps on __@ti3 SEP and SIMPLE__ IRAs
+- @f1 The 25% is of __@f1b his salary__. Profit that // the company pays out __@f1c=yellow doesn't count__
+- @f2 Both sides together, without the // catch-up: at most __@f2b $72,000__
+- @f3 Gabe has __@f3b $54,500__, so he is fine
+--- @age
+# The catch-up __@ti4 changes with his age__
+columns h=340 max=13000 $
+- @h1 gray Age // 50 to 59 | __@h1b 8000__
+- @h2 green Age // 60 to 63 | ((@h2b 11250))
+- @h3 gray Age 64 // and older | __@h3b 8000__
+--- @roth
+# With high pay, the catch-up __@ti5=yellow has to be Roth__
 [left 38]
-image calculator-tape 1:1 w=450
+image catch-up-payment 1:1 w=460
 [right]
+big @h5 Was last year's pay from the company // over __@h5b $150,000__?
 list plain
-- @se __@se1 Sole proprietor SEP__: effective rate is // __@se2* 20%__ after half of SE tax // ($100,000 profit: $92,935 × 20% = __@se3 $18,587__)
-- @t25 __@t25b SIMPLE IRA 2-year penalty__: early withdrawal // in first 2 years triggers __@t25c=yellow* 25% extra tax__ // (and __@t25d no age-55 exception__)
---- @hire
-strip done 3 @cost $30,000 / $24,600
-# What if Gabe __@ti4 hires three employees__ ($60,000 each)?
-[left 40]
-image team 3:2 w=480
+- @h6 Then there is __@h6b=yellow no deduction__ for the catch-up
+- @h7 Gabe earns $120,000, so __@h7b he can choose__
+--- @loan
+# Unlike an IRA, a 401(k) can __@ti6 lend him money__
+[left 38]
+image banker 1:1 w=450
 [right]
-table Cost on $180,000 staff pay | Staff cost
-- @h1 SEP IRA (same 25% for all) | ((@c45=black $45,000))
-- @h2 SIMPLE IRA (3% match) | ((@c54 $5,400))
-- @h3 SIMPLE IRA (2% nonelective) | ((@c36 $3,600))
-text @cost Solo 401(k) ends once staff join; // __@h4* payroll shifts the winner__
+big @l1 Up to half of what is his, // and __@l1b never over $50,000__
+list plain
+- @l2 With $80,000 in the plan: ((@l2b $40,000))
+- @l3 He pays it back __@l3b to his own account__
 ```
 
-Small employers often skip 401(k) testing and choose IRA-based plans: [ti1] a {SEP|sep} IRA or [ti2] a {SIMPLE|simple} IRA, both defined contribution plans with 100% immediate vesting. [sep] A {SEP|sep}, or Simplified Employee Pension, is [sp1] [sp1b] employer-only, up to 25% of W-2 pay capped at $72,000. [sp2] Deposits are [sp2b] discretionary and can wait until the extended return due date, with [sp2c] no employee deferral and no catch-up. [sp3] On Gabe's $120,000 salary, a {SEP|sep} hits [sp30] $30,000. [smp] A {SIMPLE|simple} IRA covers employers with 100 or fewer staff. [sm1] For 2026, workers defer [sm1b] $17,000 plus [sm1c] $4,000 at age 50 or older, or $5,250 at ages 60 to 63. [sm2] Each year the employer must contribute a [sm2b] 3% dollar-for-dollar match or a 2% nonelective deposit for every eligible worker. [sm3] With a $3,600 match, Gabe puts in [sm24] $24,600. [traps] Watch [ti3] two classic traps. [se] For a [se1] sole proprietor, the {SEP|sep} reduces its own base, turning 25% into [se2] 20% of net profit after subtracting half of self-employment tax; on $100,000 profit, that equals [se3] $18,587. [t25] And in a [t25b] {SIMPLE|simple} IRA, an early withdrawal during the first two years carries a [t25c] 25% extra tax instead of 10%, with [t25d] no age-55 exception because it is still an IRA. [hire] Now suppose Gabe [ti4] hires three employees earning $60,000 each, ending his Solo 401(k). [h1] A 25% {SEP|sep} requires the same rate for everyone, costing [c45] $45,000 for staff. [h2] A {SIMPLE|simple} 3% match costs at most [c54] $5,400, [h3] or [c36] $3,600 at 2% nonelective. [cost] Once [h4] staff arrive, payroll reshapes the decision.
+Next, a 401(k). The company sets it up, and money can come in [ti1] from two sides. [c1] The worker puts in part of the pay, [c2] up to [c2b] $24,500 in 2026. [c3] At 50 or older, it's [c3b] $8,000 more. [c4] And the company can add money, too, [c5] up to [c5b] 25% of the pay. [c6] Now think about Gabe. He's the worker, and he owns the company, so [c6b] he's on both sides. [sum] As the worker, [d1] he puts in [d1b] $24,500, [d2] and [d2b] $8,000 of catch-up. [d3] As the company, he adds [d3b] $30,000. [e1] That's 25% [e2] of his $120,000 salary. Altogether, it's [ti2] $62,500. [e3] This is called [e3b] a solo 401(k). It's for an owner with no staff, [e3c] though a husband or wife can work there, too. [limit] There are two limits [ti3] to check. [f1] The 25% is of [f1b] his salary. If the company also pays him some of its profit, [f1c] that doesn't count. [f2] And without the catch-up, both sides together can't go over [f2b] $72,000. [f3] Gabe has [f3b] $54,500 there, so he's fine. [age] The catch-up [ti4] changes with his age. [h1] From 50, it's [h1b] $8,000. [h2] For the four years from 60 to 63, it goes up to [h2b] $11,250. [h3] And at 64, it goes back [h3b] to $8,000. [roth] And one rule is new in 2026. [h5] If the company paid you more than [h5b] $150,000 last year, [ti5] your catch-up has to be a Roth one. [h6] So there's [h6b] no deduction for it now. [h7] Gabe earns $120,000, so [h7b] he can choose. [loan] A 401(k) can do something else that an IRA can't. It can [ti6] lend him money. [l1] The most is half of what's his, [l1b] and never over $50,000. [l2] If he has $80,000 in the plan, he could borrow [l2b] $40,000, [l3] and pay it back [l3b] to his own account.
 
-## Defined benefit pension plans (pension)
+## Two plans for small companies (small)
 
 ```screen
-strip 4
-# A defined benefit plan promises __@ti1 a formula__, not a contribution
+# A SEP: __@ti1 only the company__ puts money in
+[left 38]
+image office 1:1 w=430
+[right]
+big @j1 Up to 25% of his pay: ((@j1b $30,000))
+list plain
+- @j2 Nothing from his own pay, and __@j2b=yellow no catch-up__
+- @j3 In a bad year, __@j3b* it can pay nothing__
+- @j4 But everybody gets __@j4b the same percentage__
+--- @smp
+# A SIMPLE IRA: the company __@ti2 has to add something__
+[left 38]
+image employer-contribution-only 1:1 w=450
+[right]
+big @m1 For a company with __@m1b 100 workers or fewer__
+list plain
+- @m2 It matches what workers put in, // up to __@m2b 3% of their pay__
+- @m3 Or it gives __@m3b 2% to everybody__, // even to those who put in nothing
+--- @gsim
+# Gabe could put in ((@ti3 $25,550)) with a SIMPLE IRA
+stack max=25550 His SIMPLE IRA for 2026
+- @n1 green 18100 __@n1b $18,100__ ;; From his pay
+- @n2 green 3850 __@n2b $3,850__ ;; Catch-up
+- @n3 gray 3600 __@n3b $3,600__ ;; 3% match
+list plain
+- @n4 Those limits are for a company with __@n4b 25 workers or fewer__
+- @n5 With more, they are usually __@n5b $17,000 and $4,000__
+--- @trap
+# Both are built on IRAs, __@ti4 with one trap__
+[left 38]
+image early-door-with-exceptions 1:1 w=430
+[right]
+big @o1 The money is the worker's own, __@o1b right away__
+list plain
+- @o2 Taking it out young costs // an extra __@o2b 10%__, as with any IRA
+- @o3 In the first 2 years of a SIMPLE IRA, // it costs an extra __@o3b=yellow* 25%__
+```
+
+Many small companies want something easier to run. One is a {SEP|sep} IRA, a simplified employee pension. [ti1] Only the company puts money in. [j1] It can put in up to 25% of Gabe's pay, and that's [j1b] $30,000. [j2] He can't add anything from his own pay, and there's [j2b] no catch-up. [j3] But in a bad year, [j3b] the company can pay nothing. [j4] But everybody who qualifies gets [j4b] the same percentage. Remember that one. [smp] The second is called a {SIMPLE|simple} IRA, [m1] for companies with [m1b] 100 workers or fewer. Workers put in part of their pay, as in a 401(k), and the company [ti2] has to add something. [m2] Either it matches what they put in, up to [m2b] 3% of their pay. [m3] Or it gives [m3b] 2% to everybody, even to those who put in nothing. [gsim] So what could Gabe do? [n1] [n1b] $18,100 from his pay, [n2] [n2b] $3,850 of catch-up, [n3] and a match of [n3b] $3,600, 3% of his salary. That's [ti3] $25,550. [n4] Those are the limits for a company with [n4b] 25 workers or fewer. [n5] With more workers, they're usually [n5b] $17,000 and $4,000. [trap] Both of these plans are built on IRAs, [ti4] and there's one trap. [o1] The good part is that the company's money is the worker's own [o1b] right away. [o2] But taking money out young costs an extra [o2b] 10%. [o3] And in the first two years of a {SIMPLE|simple} IRA, it's [o3b] 25%.
+
+## When Gabe hires (staff)
+
+```screen
+# Now Gabe __@ti1 hires three people__
+[left 42]
+image three-workers 3:2 w=540
+[right]
+big @p1 Each one earns __@p1b $60,000__
+list plain
+- @p2 The pay adds up to __@p2b $180,000__
+- @p3 A solo 401(k) __@p3b=yellow no longer works__, // since he isn't the only one
+--- @cost
+# What would each plan __@ti2 cost him for the staff__?
+columns h=270 max=50000 $
+- @q1 dark SEP: // 25% for all | ((@q1b=black 45000))
+- @q2 gray SIMPLE: // a 3% match | ((@q2b=black 5400))
+- @q3 green SIMPLE: // 2% for all | ((@q3b 3600))
+list plain
+- @q0 Once the staff qualify, they get __@q0b the same 25%__
+- @q4 A SEP gives Gabe __@q4b $30,000__, and his staff even more
+- @q5 If he watches the cost, __@q5b* a SIMPLE IRA is far cheaper__
+--- @sole
+# With no company, 25% __@ti3 becomes 20%__
+table A SEP for somebody who is self-employed | Amount
+- @s1 Profit of the business | $100,000
+- @s2 Half of the self-employment tax | __@s2b (7,065)__
+- @s3 (total) What counts as pay | __@s3b $92,935__
+- @s4 The most for the SEP, at 20% | ((@s4b $18,587))
+text @s5 The payment itself __@s5b lowers the pay__ that it is based on
+```
+
+Things change when [ti1] Gabe hires people. Say that he takes on three. [p1] Each one earns [p1b] $60,000, [p2] and that's [p2b] $180,000 in all. [p3] A solo 401(k) [p3b] no longer works, because he isn't the only one now. So what would the other plans [cost] cost him [ti2] for the staff? [q1] With a {SEP|sep}, everybody gets the same percentage. If Gabe takes 25%, [q0] then once they've been there long enough to qualify, [q0b] so do they. That costs [q1b] $45,000. [q2] With a {SIMPLE|simple} IRA, a 3% match costs at most [q2b] $5,400. [q3] Giving everybody 2% costs [q3b] $3,600. [q4] So the {SEP|sep} puts away [q4b] $30,000 for Gabe, and even more for his staff. [q5] If he's watching the cost, [q5b] a {SIMPLE|simple} IRA is far cheaper. [sole] Here's another case. What if you work for yourself, with no company and no salary? Then the 25% [ti3] becomes 20%. [s1] Start from the profit, say $100,000. [s2] Take off [s2b] half of the self-employment tax. [s3] That leaves [s3b] $92,935, [s4] and 20% of it is [s4b] $18,587. [s5] Why is it lower? Because the payment itself [s5b] comes off the income that it's based on.
+
+## A pension (pension)
+
+```screen
+# A pension __@ti1 turns it around__
+buckets h=230
+- @t1 ![coins] __@t1+0.2 The plans so far__
+  - @t2 You know __@t2b what goes in__
+  - @t3 What comes out depends // on __@t3b the investments__
+  - @t7 __@t7b Defined contribution__
+- @t4 ![retired] __@t4+0.2 A pension__
+  - @t5 You know __@t5b* what comes out__
+  - @t6 The company pays in // __@t6b whatever it takes__
+  - @t8 __@t8b Defined benefit__
+--- @risk
+# So who loses __@ti2 when the market falls__?
+table | Defined contribution | Defined benefit
+- @u0 An example | A 401(k) | A pension
+- @u1 Who takes the risk | __@u1b The worker__ | __@u1c* The company__
+- @u2 What it costs the company | __@u2b Easy to plan__ | __@u2c=yellow Can jump__
+- @u3 If the worker leaves | __@u3b Usually moves along__ | __@u3c Usually stays there__
+--- @old
+# Why would Gabe __@ti3 want one__?
 [left 38]
 image retired 1:1 w=450
 [right]
-table Feature | Defined contribution | Defined benefit
-- @p1 Benefit | Account balance | __@p1b* Years × pay formula__
-- @p2 Investment risk | Employee | __@p2b=yellow* Employer__
-- @p3 Annual cost | Predictable % | __@p3b Variable, potentially large__
-- @p4 Portability | Portable (rollover) | __@p4b=yellow Generally not portable__
---- @trade
-strip done 4 @db95 $95,000+
-# High deductions, in exchange for __@ti2 mandatory funding__
-[left 36]
-image scale 1:1 w=420
-[right]
-big @db Gabe at 52: up to __@db95* $95,000__ a year
+big @w1 It could take __@w1b $95,000__ a year
 list plain
-- @d1 Not capped by 25% or // the __@d1b $72,000__ DC ceiling
-- @d2 Funded by an actuary, with // __@d2b annual actuarial fees__
-- @d3 Best for __@d3b older, high-profit owners__
-- @d4 Risk if profits dip: __@d4b=yellow* mandatory funding__
+- @w2 The $72,000 limit __@w2b doesn't apply__
+- @w3 He has __@w3b fewer years to save__, // so each year's payment is bigger
+- @w4 But it has to be paid // __@w4b=yellow* in a bad year, too__
 ```
 
-All four plans so far are defined contribution plans where employees bear investment risk. The fifth option flips the model: [ti1] a defined benefit pension plan. [p1] Instead of a fixed deposit, the employer promises a retirement benefit [p1b] set by a formula of years of service and pay. [p2] That shifts [p2b] investment risk squarely onto the employer. [p3] Market drops force bigger deposits, making cost [p3b] variable and potentially large. [p4] And traditional pensions are [p4b] generally not portable when workers leave. [trade] Why open one? [db] Because an actuary calculates funding backward from the promised benefit, at age 52 Gabe's deductible deposit could reach [db95] $95,000 a year. [d1] It is not capped by 25% of pay or the [d1b] $72,000 defined contribution ceiling. [d2] The trade-off is [ti2] mandatory funding and [d2b] annual actuarial fees. [d3] It shines for [d3b] older owners with steady, high profits and few or younger staff. [d4] If revenue swings, [d4b] mandatory funding can squeeze the business.
+The last plan is a pension, and it [ti1] turns everything around. [t1] In the plans so far, you know [t2] [t2b] what goes in. [t3] What comes out depends on [t3b] how the investments do. [t7] They're called [t7b] defined contribution plans. [t4] With a pension, [t5] you know [t5b] what comes out. The company promises a payment for life, based on the worker's pay and years of service. [t6] And it has to put in [t6b] whatever it takes to keep that promise. [t8] That's [t8b] a defined benefit plan. [risk] So who loses [ti2] when the market falls? [u0] [u1] In a 401(k), [u1b] the worker does. With a pension, it's [u1c] the company, because the promise doesn't change. [u2] That makes a 401(k) [u2b] easy to plan for, while the cost of a pension [u2c] can jump. [u3] And a 401(k) [u3b] usually moves along with a worker who leaves. A pension [u3c] usually stays behind. [old] So why would Gabe [ti3] want one? [w1] Because it can be much bigger. Say that an actuary, the person who works out the payments, tells him to put in [w1b] $95,000 a year. [w2] He can, because the $72,000 limit [w2b] doesn't apply here. [w3] At 52, he has [w3b] fewer years to save, so each payment has to be large. [w4] But the company has to pay it [w4b] in a bad year, too.
 
-## The comparison schedule (schedule)
+## All five, side by side (schedule)
 
 ```screen
-strip off
-# Gabe's 2026 shelter at __@ti1 age 52__ on a $120,000 W-2
-columns h=320 max=105000 $
+# How much can Gabe __@ti1 put away in 2026__?
+columns h=330 max=105000 $
 - @c1 gray IRA | ((@v1=black 8600))
-- @c2 gray SIMPLE // IRA | ((@v2=black 24600))
-- @c3 gray SEP // IRA | ((@v3=black 30000))
-- @c4 gray Solo // 401(k) | ((@v4=black 62500))
-- @c5 green Defined // benefit | ((@v5 95000))
-text @sav At 24%, the Solo 401(k) saves __@s15* $15,000__ in income tax vs. __@s72 $7,200__ for a SEP
+- @c2 gray SIMPLE | ((@v2=black 25550))
+- @c3 gray SEP | ((@v3=black 30000))
+- @c4 dark Solo // 401(k) | ((@v4=black 62500))
+- @c5 green Pension | ((@v5 95000))
+text @v6 At a 24% tax rate, $62,500 saves him __@v6b $15,000__ of tax this year
 --- @grid
-# Five plans on __@ti2 one comparison schedule__
-table tight Plan | Funded by | Catch-up | Risk & vesting | Best fit
-- @g1 IRA | Individual | $1,100 | Employee; 100% | Starter
-- @g2 SIMPLE | Emp + 3%/2% | $4,000 | Employee; 100% | Small + staff
-- @g3 SEP IRA | Employer | __@g3n=yellow None__ | Employee; 100% | Flexible
-- @g4 401(k) / Solo | Both hats | $8k / $11.25k | Employee; vests | __@g4b* Max DC__
-- @g5 Pension | Employer | Built in | __@g5b=yellow Employer__; vests | __@g5c* Older owner__
+# What __@ti2 each plan is like__
+table Plan | Who pays in | Whose money is it?
+- @x1 IRA | __@x1b The saver__ | __@x1c His, right away__
+- @x2 SIMPLE | __@x2b Both__ | __@x2c His, right away__
+- @x3 SEP | __@x3b The company__ | __@x3c His, right away__
+- @x4 401(k) | __@x4b Both__ | __@x4c=yellow The company's part may take years__
+- @x5 Pension | __@x5b Usually the company__ | __@x5c=yellow It may take years__
+--- @pick
+# So which one __@ti3 would you pick__?
+table What the owner says | The plan
+- @y1 No plan at work | __@y1b An IRA__
+- @y2 Staff, and a small budget | __@y2b A SIMPLE IRA__
+- @y3 Good years and bad ones | __@y3b A SEP__
+- @y4 Alone, and saving a lot | __@y4b* A solo 401(k)__
+- @y5 Older, with high profits | __@y5b A pension__
 ```
 
-Put all five side by side for Gabe [ti1] at age 52 on his $120,000 W-2 salary. [c1] An IRA stops at [v1] $8,600. [c2] A {SIMPLE|simple} IRA reaches [v2] $24,600. [c3] A {SEP|sep} IRA hits [v3] $30,000. [c4] A Solo 401(k) more than doubles the {SEP|sep} to [v4] $62,500 by stacking employee deferral, employer share, and catch-up. [c5] And a defined benefit pension can reach [v5] $95,000 or more. [sav] At Gabe's 24% marginal rate, choosing a Solo 401(k) over a {SEP|sep} saves [s15] $15,000 of federal income tax against [s72] $7,200. [grid] Here is the complete [ti2] five-plan comparison schedule. [g1] IRAs are simple starter buckets with the smallest cap. [g2] {SIMPLE|simple} IRAs control employer payroll cost when a small business has staff. [g3] {SEP|sep} IRAs offer flexible, discretionary employer deposits with [g3n] no catch-up. [g4] 401(k) and Solo 401(k) plans deliver [g4b] the highest defined contribution shelter, plan loans, and ages 60 to 63 super catch-ups. [g5] And defined benefit pensions put investment risk on the [g5b] employer to unlock the largest deductions for [g5c] older, high-income owners.
+Now let's put all five side by side. Before he hires anybody, how much can Gabe [ti1] put away? [c1] An IRA stops at [v1] $8,600. [c2] A {SIMPLE|simple} IRA takes [v2] $25,550. [c3] A {SEP|sep} takes [v3] $30,000. [c4] The solo 401(k) takes [v4] $62,500, more than double the {SEP|sep}. [c5] And the pension could take [v5] $95,000. [v6] What's that worth to him? If he pays tax at 24%, the solo 401(k) saves [v6b] $15,000 this year. [grid] But the amount isn't everything. Look at [ti2] what each plan is like. [x1] In an IRA, [x1b] the saver pays in, [x1c] and it's his right away. [x2] In a {SIMPLE|simple} IRA, [x2b] both sides do, [x3] and in a {SEP|sep}, it's [x3b] only the company. [x2c] [x3c] The worker owns all of it at once. [x4] In a 401(k), [x4b] both sides can pay in, [x4c] but a worker may have to stay some years to keep the company's part. That's called vesting. [x5] A pension is [x5b] usually paid by the company, [x5c] and that can take years, too. [pick] So listen to what the owner tells you, and you'll know [ti3] which one to pick. [y1] No plan at work? [y1b] An IRA. [y2] Staff, and a small budget? [y2b] A {SIMPLE|simple} IRA. [y3] Good years and bad ones? [y3b] A {SEP|sep}, because it can skip a year. [y4] Alone, and wants to save a lot? [y4b] A solo 401(k). [y5] Older, with high profits every year? [y5b] A pension.
 
-## The whole thing on one screen (recap)
+## The plans on one screen (recap)
 
 ```screen
-# Five retirement plans, __@ti1 rule by rule__
+# Who pays in, __@ti1 and how much__?
 recap
-- @r1 :piggy-bank: Trad / Roth IRA | @r1b Combined limit; __@z1* no loans__; Roth skips RMDs
-- @r2 :layers: 401(k) / Solo | @r2b Both hats; __@z2* ages 60-63 super catch-up__
-- @r3 :alert-triangle: 2026 Roth rule | @r3b Prior FICA over __@z3=yellow* $150,000__: Roth catch-up
-- @r4 :briefcase: SEP IRA | @r4b Employer only, __@z4* 25% W-2 (20% SE)__; same rate
-- @r5 :users: SIMPLE IRA | @r5b Up to 100 staff; 3% / 2%; __@z5=yellow* 25% 2-yr tax__
-- @r6 :landmark: Defined benefit | @r6b Formula benefit; __@z6* employer bears risk__
+- @r1 :piggy-bank: An IRA | @r1b His own, and __@r1c* the smallest__
+- @r2 :users: A 401(k) | @r2b Two sides: __@r2c* pay, and 25% from the company__
+- @r3 :briefcase: A SEP | @r3b Only the company, __@r3c* the same percentage for all__
+- @r4 :handshake: A SIMPLE IRA | @r4b The company must add __@r4c* 3% or 2%__
+- @r5 :landmark: A pension | @r5b The company __@r5c* takes the risk__
 ```
 
-Here are all six takeaways [ti1] on one screen. [r1] Traditional and Roth IRAs share one combined limit, allow [r1b] [z1] no loans, and Roth IRAs skip lifetime RMDs while conversions follow the pro rata rule. [r2] A 401(k) or Solo 401(k) stacks employee and employer deposits, allows plan loans, and adds [r2b] [z2] a larger catch-up at ages 60 through 63. [r3] Starting in 2026, prior-year FICA wages over [r3b] [z3] $150,000 make 401(k) catch-ups Roth only. [r4] A {SEP|sep} IRA is employer-only, up to [r4b] [z4] 25% of W-2 pay or 20% of adjusted net self-employment profit, same rate for every eligible worker. [r5] A {SIMPLE|simple} IRA covers firms up to 100 staff, mandates a 3% match or 2% nonelective deposit, and charges a [r5b] [z5] 25% early tax during the first two years. [r6] And a defined benefit pension promises a formula benefit where [r6b] [z6] the employer bears investment risk for the largest deduction.
+Here are the five again, with [ti1] who pays in, and how much. [r1] An IRA [r1b] is the saver's own, and it's [r1c] the smallest. [r2] A 401(k) [r2b] takes money from two sides, [r2c] part of the pay, and up to 25% from the company. [r3] A {SEP|sep} [r3b] comes only from the company, with [r3c] the same percentage for everybody. [r4] In a {SIMPLE|simple} IRA, [r4b] the company has to add something, [r4c] a 3% match or 2% for all. [r5] And with a pension, [r5b] the promise is fixed, so it's the company that [r5c] takes the risk.
 
 ## Where to go next (outro)
 
-[links] Match the plan to the owner's age, profit, and staff count, and the right choice stands out immediately. [next] Next up, we look at getting money back out of these accounts through annuities, rollovers, and early withdrawal rules.
+[links] You don't have to memorize the dollar limits. They change every year, and the exam gives them to you. What matters is who pays in, and what the percentage is taken from. [next] In the next video, we go the other way, and take money out. We'll see how much of each payment is taxed, and how moving an account the wrong way can cost you thousands. [date] Until then, think about which plan you'd want.
