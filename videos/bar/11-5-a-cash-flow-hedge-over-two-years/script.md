@@ -1,252 +1,352 @@
 ---
 number: 11.5
-title: Simulation: a cash flow hedge over two years
-subtitle: Ashgrove Hospitality, five entries and three amounts
+title: A cash flow hedge, // from the first day to the last
+subtitle: One ferry company, three years, and every entry
 bear: laptop
-strip: Year 1 | Year 2 | Three amounts | Proof
-links: This simulation and the chapter
+spoken: shine
+links: Derivatives and Hedge Accounting: the chapter, its practice questions, and a simulation
 ---
 
-## Two values on one day (hook)
+## The swap swings, and the cost does not (hook)
 
 ```screen
-# One swap, one day, and two values
-[left 46]
-image notes 1:1 w=440
+# A cash flow hedge __@h0* can run for years__
+[left 40]
+image ferry 1:1 w=500
 [right]
-table December 31, Year 2
-- @b Before it settles | $25,845 asset
-- @a After it settles | $24,155 liability
-text @q Which one goes in your entry?
+list plain
+- @h1 Bear Ferries Inc. owes __@h1b $3,000,000__
+- @h2 The rate on the loan __@h2b=yellow moves with the market__
+- @h3 So it has __@h3b* an interest rate swap__
+--- @sw
+# The swap's value __@ti1 swings__
+chart h=560 x=0..3 y=-40000..120000:40000 $ xt="0 Day one, 1 Year 1, 2 Year 2, 3 Year 3" right=300
+- @ti1 line green 0,0 1,112000 2,-29000 3,0
+- @s1 (hl@s1b) dot dark 1,112000 at=1.08,116000 ;; $112,000, an asset
+- @s2 (hl@s2b) dot dark 2,-29000 at=2.1,-33000 ;; -$29,000, a liability
+- @s3 dot dark 3,0 at=3.05,4000 ;; $0
+--- @ie
+# The cost of the loan __@ti2* never moves__
+columns h=430 $ max=180000
+- @i1 green Year 1 | 150000
+- @i2 green Year 2 | 150000
+- @i3 green Year 3 | ((@i3b 150000))
 ```
 
-Ashgrove Hospitality runs hotels, and it has a swap. On December 31, Year 2, its dealer sends two quotes for that swap. [b] One says that it's an asset, worth $25,845. [a] The other says that it's a liability, of $24,155. It's the same swap, on the same day, and both quotes are right. [q] So which one do you use? [title] Let's work the whole simulation, and at the end, we'll prove the last number without the dealer's help.
+A cash flow hedge [h0] can run for years, with entries in every one of them. Here's one. [h1] Bear Ferries owes [h1b] $3,000,000, [h2] and the interest rate on that loan [h2b] moves with the market. [h3] So it also has [h3b] an interest rate swap. [sw] Now look at that swap. [ti1] [s1] After one year, it's an asset, worth [s1b] $112,000. [s2] After two years, it's a liability of [s2b] $29,000. [s3] And after three, it's gone. [ie] But the cost of the loan? [i1] $150,000 in Year 1, [i2] $150,000 in Year 2, [i3] and [ti2] [i3b] $150,000 in Year 3. [title] In this video, we'll make that happen, one entry at a time. We'll start with [deal day1 rates] the contracts and the rates. Then we'll do [y1] Year 1, [y2v y2c y2r aoci] Year 2, [y3] and Year 3. And at the end, we'll see [flat early] what the hedge changed, and what happens if it ends early.
 
-## What is on the screen (view)
+## The loan and the swap (deal)
 
 ```screen
-# Know where everything is before you start
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1
-- @open (until@none) box 2008,228,940,1392 ;; 1
-- @none (until@ent) box 68,1262,1800,52 ;; 2
-- @ent box 84,1314,1802,388 ;; 3
+# The loan's rate is __@ti0 SOFR plus 2%__
+[left 38]
+image floating-rate-buoy 1:1 w=480
 [right]
-list numbers
-- @exh Exhibits ;; Each opens beside the task
-- @none No Entry Required ;; It can be the answer
-- @ent One table for each entry ;; It has more lines than you need
+table The loan | Terms
+- @a1 Borrowed on January 1, Year 1 | ((@a1b=black $3,000,000))
+- @a2 Due | __@a2b In three years__
+- @a3 Interest, each December 31 | __@a3b SOFR + 2%__
 [full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+small @a3c SOFR: the secured overnight financing rate, a market rate
+--- @sp
+# The swap trades SOFR for __@ti1 a fixed 3%__
+[left 40]
+image swap-partners 1:1 w=500
+[right]
+list plain
+- @b1 Bear Ferries Inc. pays the bank __@b1b 3%__
+- @b2 The bank pays Bear Ferries Inc. __@b2b SOFR__
+- @b3 Both on __@b3b $3,000,000__, every December 31
+--- @fi
+# Together, they cost __@ti2* 5%__
+table What Bear Ferries Inc. pays | Rate
+- @c1 On the loan | __@c1b SOFR + 2%__
+- @c2 To the bank | __@c2b + 3%__
+- @c3 From the bank | __@c3b - SOFR__
+- (total) @c4 In all | ((@c4b 5%))
+text @c5 5% of $3,000,000 is __@c5b* $150,000 a year__
 ```
 
-This is the simulation, in our practice exam view. It's linked below the video. [exh] There are three exhibits along the top: the loan, the swap, and the hedge file. [open] This one's the hedge file, and it has the market data. Then there are five events, and you write an entry for each. [none] See this box? Sometimes nothing gets recorded, and then you check it. [ent] The table has more lines than any entry needs, so empty lines don't mean that you've missed something. Below the entries, there are three amounts to fill in.
+Start with the loan. On January 1, Year 1, Bear Ferries borrows [a1] [a1b] $3,000,000. [a2] It's due [a2b] in three years. [a3] Every December 31, it pays interest at {SOFR|so-fer}, [a3b] [ti0] plus 2%. It's a market rate, so nobody knows [a3c] what it'll be next year. [sp] So on the same day, the company signs a swap with a bank. [b1] Bear Ferries pays the bank [b1b] [ti1] a fixed 3%, [b2] and the bank pays back [b2b] {SOFR|so-fer}. [b3] Both are figured on [b3b] $3,000,000, on the same day that the interest is due. [fi] Put the two together. [c1] On the loan, the company pays [c1b] {SOFR|so-fer} plus 2%. [c2] It pays the bank [c2b] another 3%, [c3] and it gets [c3b] {SOFR|so-fer} back. [c4] What's left is [c4b] [ti2] 5%. [c5] And 5% of $3,000,000 is [c5b] $150,000 a year.
 
-## Put it on a line (plan)
+## Day one: a memo, and one entry (day1)
 
 ```screen
-# Match each rate to the year it is for
-timeline 0..3 pad=150
-- @y1 span gray 0..1 SOFR 4%
-- @y2 span green 1..2 SOFR 5%
-- @y3 span gray 2..3 SOFR 3.5%
-- @d0 0 Year 1 starts ;; Swap: $0
-- @d1 1 Year 1 ends ;; $92,971 asset
-- @d2 2 Year 2 ends ;; $25,845 asset, // then $24,155 liability
-- @d3 3 Year 3 ends ;; Loan is due
-[left 50]
-note @loan The loan, $5,000,000 ;; Pays SOFR + 1%
+# First, __@ti0 write the hedge down__
+[left 38]
+image signing 1:1 w=480
 [right]
-note @swap The swap, on $5,000,000 ;; Pays 4%, receives SOFR
+list ticks
+- @m1 What is hedged: __@m1b the loan's interest__
+- @m2 With what: __@m2b the swap__
+- @m3 Against what: __@m3b changes in SOFR__
+- @m4 How you will __@m4b test that it works__
 [full]
-text @br ~~@brx The 6.2% borrowing rate~~
+text @m5 Without this on day one, there is __@m5b=yellow* no hedge accounting__
+--- @en
+# The loan __@ti2 gets an entry__
+journal January 1, Year 1
+- @e1 Dr __@e1b Cash__ | 3,000,000
+- @e2 Cr __@e2b Notes payable__ | 3,000,000
+text @e4 Hedging it __@e4b changes nothing here__
+--- @ns
+# The swap __@ti1 gets no entry__
+[left 38]
+image empty-page 1:1 w=470
+[right]
+table The swap on day one | Amount
+- @n1 Paid to sign it | ((@n1b=black $0))
+- @n2 Fair value | ((@n2b=black $0))
+[full]
+text @n3 Its $3,000,000 is a notional amount: // __@n3b=yellow* a number to multiply by__
 ```
 
-Before you write anything, get the facts onto one line. [loan] From the loan: $5,000,000, at {SOFR|so-fer} plus 1%. [swap] From the swap: Ashgrove pays 4%, and it receives {SOFR|so-fer}. Now the market data, and be careful here. After the first one, each rate is set on December 31, for the year after. [y1] So 4% is for Year 1. [y2] The 5% has a date in Year 1, but it's for Year 2. [y3] And 3.5% is for Year 3. Then add the swap's values. [d0] It starts at zero. [d1] After a year, it's an asset of $92,971. [d2] And at the end of Year 2, there are those two quotes, before and after the settlement. [d3] A year later, both contracts are over. [br] The file also gives you a borrowing rate of 6.2%. Nothing here uses it, [brx] so let it go.
+On day one, [ti0] write the hedge down. [m1] What's being hedged? [m1b] The interest on the loan. [m2] With what? [m2b] The swap. [m3] Against what risk? [m3b] Changes in {SOFR|so-fer}. [m4] And how will you [m4b] test that it works? Here, that's easy, because the amount, the dates, and the rate all match. [m5] Some private companies get more time. But otherwise, if this isn't on paper from the start, [m5b] you can't use hedge accounting. [en] Now the entries. [ti2] The loan gets one. [e1] Debit [e1b] cash, [e2] and credit [e2b] notes payable, for $3,000,000. [e4] The hedge [e4b] doesn't change it. [ns] And the swap? [n1] The company paid [n1b] nothing to sign it, [n2] and it's worth [n2b] nothing yet. So [ti1] there's no entry. [n3] Its $3,000,000 is a notional amount. Nobody lends it, and nobody owes it. It's only [n3b] a number to multiply by.
 
-## Your turn first (try)
+## Put each rate with its year (rates)
 
 ```screen
-# Try it before we work it
-[left 58]
-list numbers
-- @go Open the simulation linked below the video
-- @time Give yourself about 20 minutes
-- @no Finish every entry before you open **Show Correct Answer**
-[right]
-countdown Come back when you're done
-image forecast-hedge-shield 1:1 w=290
+# SOFR is set __@ti0 a year ahead__
+timeline 0..3 pad=110
+- @y1 span gray 0..1 Year 1: SOFR 3%
+- @y2 span green 1..2 Year 2: SOFR 5%
+- @y3 span gray 2..3 Year 3: SOFR 2%
+- @d0 0 January 1, // Year 1
+- @d1 1 December 31, // Year 1
+- @d2 2 December 31, // Year 2
+- @d3 3 December 31, // Year 3
+text @t1 The rate set on December 31, Year 1, is __@t1b* for Year 2__
+--- @cm
+# Compare each year's rate __@ti1 with the fixed 3%__
+table | Year 1 | Year 2 | Year 3
+- @r1 Gets SOFR | 3% | 5% | 2%
+- @r2 Pays | 3% | 3% | 3%
+- (total) @r3 On $3,000,000 | @r4 ((@r4b=black $0)) | @r5 ((@r5b $60,000)) | @r6 ((@r6b=black -$30,000))
 ```
 
-Try the simulation yourself first. You'll get much more out of this. [go] Open it from the link below. [time] Give yourself about 20 minutes, [no] and don't look at the correct answers until every entry is done. [stop] Stop the video here, and come back when you're done. [pause 8]
+Next, put each rate with its own year. Be careful. [ti0] Each rate is set on the day before its year begins. [d0] [y1] On the first day, {SOFR|so-fer} is 3%. That's for Year 1. [d1] On December 31, Year 1, it's reset to 5%. [y2] The date says Year 1, [t1] but the rate is [t1b] for Year 2. [d2] A year later, it drops to 2%. [y3] That's for Year 3, [d3] and then everything ends. [cm] Now compare each rate [ti1] with the fixed 3%. [r1] The company gets {SOFR|so-fer}, [r2] and it pays 3%. [r3] [r4] In Year 1, those are equal, so [r4b] no cash moves. [r5] In Year 2, it gets 2% more than it pays. On $3,000,000, that's [r5b] $60,000, coming in. [r6] And in Year 3, it gets 1% less. That's [r6b] $30,000, going out.
 
-## Nothing, and then a gain (year1)
+## Year 1: a gain that waits (y1)
 
 ```screen
-strip 1
-# Entry 1: the swap costs nothing and is worth nothing
-[left 68]
-table January 1, Year 1
-- @up Paid up front | $0
-- @fv Fair value | $0
-- (total) @ans Entry | None
-note @not Not the $5,000,000 ;; @notx The notional amount is only there to multiply by
-[right]
-image currency-option-floor 1:1 w=380
---- @two
-strip done 1 @oci $92,971 in OCI
-# Entry 2: the whole change goes to OCI
-[left 66]
+# At the end of Year 1, the swap __@ti0 is worth something__
+timeline 0..2 pad=130
+- @v0 0 December 31, // Year 1 ;; __@v3b* About $112,000__
+- @v1 1 A year later ;; __@v1b $60,000__ coming in
+- @v2 2 Two years later ;; __@v2b $60,000__ coming in
+text @v3 That is what both payments are __@v3c worth today, at 5%__
+--- @en
+# The whole gain __@ti1 goes to OCI__
 journal December 31, Year 1
-- @dr! Dr Interest rate swap | 92,971
-- @oci! Cr Other comprehensive income | 92,971
-[right]
-note @v0 From $0 to $92,971 ;; The swap's new value
-note @no No settlement ;; 4% in, and 4% out
-image city-bond 1:1 w=310
+- @e1 Dr __@e1b Interest rate swap__ | 112,000
+- @e2 Cr __@e2b* Other comprehensive income (OCI)__ | 112,000
+text @e3 It is for interest __@e3b that has not happened yet__
+--- @ic
+# So Year 1's interest __@ti2 is not touched__
+table Interest expense | Year 1
+- @i1 On the loan, at SOFR (3%) + 2% | ((@i1b=black $150,000))
+- @i2 From the swap | ((@i2b=black 0))
+- (total) @i3 For the year | ((@i3b $150,000))
 ```
 
-Welcome back. Entry 1 is the day the swap starts. [up] Ashgrove pays nothing for it, [fv] and it's worth nothing yet. [not] But there's a $5,000,000 notional amount in the exhibit, and it's tempting to record that. Don't. Nobody lends it, and nobody pays it. [notx] You multiply by it, and that's all. [ans] So check No Entry Required. [two] Entry 2 is December 31, Year 1. [v0] The swap was worth zero, and now it's worth $92,971. [dr] Debit the swap, because it's an asset now. And the credit? This is a cash flow hedge, so it goes to OCI, [oci] all of it. [no] There's no settlement to record, because {SOFR|so-fer} was 4% for Year 1, and 4% is what Ashgrove pays.
+Now it's December 31, Year 1. {SOFR|so-fer} just went up to 5%, so [ti0] the swap is worth something. Why? [v0] If the rate stays there, the bank will pay [v1] [v1b] $60,000 in a year, [v2] and [v2b] another $60,000 the year after. [v3] Discount those back to today [v3c] at 5%, and together they're worth about [v3b] $112,000. [en] [e1] Debit [e1b] the swap. [e2] And the credit goes to [e2b] other comprehensive income, or OCI. [ti1] All of it. [e3] The gain is for interest [e3b] that hasn't happened yet. [ic] Now Year 1's interest. [i1] {SOFR|so-fer} was 3%, plus 2%, so the loan cost [i1b] $150,000. [i2] The swap didn't pay or collect [i2b] anything. [i3] So [ti2] interest expense is [i3b] $150,000.
 
-## One day, two steps (year2)
+## Year 2, step one: the new value (y2v)
 
 ```screen
-strip 2
-# First the value moves, and then the cash comes in
-[left 66]
+# At the end of Year 2, __@ti0 look at the swap before the cash__
+[left 38]
+image seesaw 1:1 w=480
+[right]
+table Just before it settles | Amount
+- @v1 Coming in today, for Year 2 | ((@v1b=black $60,000))
+- @v2 $30,000 going out in a year, worth today | ((@v2b=black (29,000)))
+- (total) @v3 The swap is worth | ((@v3b $31,000))
+--- @dn
+# It fell __@ti1 by $81,000__
 bridge h=440 $
-- @s (start) Start of Year 2 | 92971
-- @m Change in value | -67126
-- @c Cash received | -50000
-- @e (total) End of Year 2 | -24155
-[right]
-list plain
-- @w1 Year 2's cash is due ;; $50,000 coming in
-- @w2 Year 3 goes the other way ;; Ashgrove will pay
-image working-capital-pipes 1:1 w=290
-```
-
-Now December 31, Year 2, the day with two quotes. Here's why there are two. Two things happen to the swap that day, one after the other. [s] It starts the year as an asset of $92,971. [m] First, its value changes. By the end of the year, it's down to $25,845, and that's the quote before the settlement. Why did it fall? A year ago, it looked like two good years. [w1] Now only one of them is left, and it's due today. [w2] And {SOFR|so-fer} for Year 3 is only 3.5%, so next year, Ashgrove will be the one that pays. [c] Then the bank pays what it owes for Year 2, $50,000, and that takes the swap below zero. [e] It's a liability of $24,155, and that's the second quote.
-
-## Entries 3 and 4 (settle)
-
-```screen
-strip 2
-# Entry 3 stops at the first quote
-[left 62]
-journal Before the settlement
-- @d3! Dr Other comprehensive income | 67,126
-- @c3! Cr Interest rate swap | 67,126
-[right]
-table The swap
-- @f1 Start of the year | $92,971
-- @f2 First quote | 25,845
-- (total) @f3 Down | @a3! $67,126
-[full]
-note @trap Not $117,126 ;; @trap2 That hides the cash inside a loss
---- @four
-strip 2
-# Entry 4 is only the cash
-[left 60]
-journal The settlement
-- @d4! Dr Cash | 50,000
-- @c4! Cr Interest rate swap | 50,000
-[right]
-table Year 2
-- @g1 Receives | 5%
-- @g2 Pays | 4%
-- @g3 Difference | 1%
-- (total) @g4 On $5,000,000 | @a4! $50,000
-```
-
-So entry 3 stops at the first quote. [f1] Take $92,971, [f2] less $25,845. [f3] The swap went down by [a3] $67,126. [d3] The debit goes to OCI, because that's where the gain was, [c3] and the credit is to the swap. [trap] What if you went straight to the second quote? You'd get $117,126. [trap2] That number has $50,000 of cash inside it, and cash isn't a loss. [four] Entry 4 is that cash. [g1] For Year 2, Ashgrove receives 5% [g2] and pays 4%. [g3] That's 1% [g4] on $5,000,000, [a4] or $50,000. [d4] Debit cash, [c4] and credit the swap, because the bank just paid part of what the swap was worth.
-
-## Entry 5 (reclass)
-
-```screen
-strip done 2 @a5b Down $117,126
-# Entry 5 moves the gain to interest expense
-[left 60]
+- @b1 (start) Start of // Year 2 | 112000
+- @b2 Change in value | -81000
+- @b3 (total) Before // the cash | 31000
+text @b4 Two good years became __@b4b only one__
+--- @en
+# A drop in value __@ti2 comes out of OCI__
 journal December 31, Year 2
-- @d5! Dr Other comprehensive income | 50,000
-- @c5! Cr Interest expense | 50,000
+- @e1 Dr __@e1b* Other comprehensive income__ | 81,000
+- @e2 Cr __@e2b Interest rate swap__ | 81,000
+text @e3 That is __@e3b where the gain went__
+```
+
+Year 2 is the busy one, so we'll take three steps. Step one is the new value, [ti0] before any cash moves. On December 31, {SOFR|so-fer} drops to 2%. So what is the swap worth? [v1] The bank owes [v1b] $60,000 for Year 2, and it pays that today. [v2] But for Year 3, it's the company that will owe $30,000. At 2%, that's worth [v2b] $29,000 today. [v3] Take one from the other, and the swap is worth [v3b] $31,000. [dn] [b1] It started the year at $112,000. [b3] Now it's at $31,000, [b2] so it fell [ti1] by $81,000. [b4] A year ago, two good years were coming. [b4b] Now there's only one, and it's due today. [en] Here's the entry. [e1] Debit [e1b] OCI for $81,000, [ti2] [e3] because that's [e3b] where the gain went. [e2] And credit [e2b] the swap.
+
+## Year 2, step two: the cash (y2c)
+
+```screen
+# Then __@ti0 the bank pays__
+[left 38]
+image settled-in-cash 1:1 w=480
+[right]
+journal December 31, Year 2
+- @e1 Dr __@e1b Cash__ | 60,000
+- @e2 Cr __@e2b Interest rate swap__ | 60,000
+[full]
+text @e3 The cash is __@e3b=yellow not a new gain__. // It is __@e3c* part of the swap's value__, paid out
+--- @lb
+# Now the swap is __@ti1=yellow a liability__
+bridge h=440 $
+- @b1 (start) Before // the cash | 31000
+- @b2 Cash received | -60000
+- @b3 (total) After // the cash | -29000
+text @b5 It is what Bear Ferries Inc. owes __@b5b for Year 3__
+--- @mi
+# One day, and __@ti2* two values__
+buckets h=210
+- @c1 ![scale] Before the cash: __@c1b $31,000__
+  - @c2 Use it for __@c2b the change in value__
+- @c3 ![cash] After the cash: __@c3b -$29,000__
+  - @c4 Use it for __@c4b the balance sheet__
+text @c5 From $112,000 straight to -$29,000 is __@c5a $141,000__, // and $60,000 of that __@c5b=yellow is cash__
+```
+
+Step two is the cash. [ti0] The bank pays its $60,000. [e1] Debit [e1b] cash, [e2] and credit [e2b] the swap. [e3] Why not credit a gain? Because this [e3b] isn't a new one. That payment [e3c] was already in the swap's value. [lb] So look at the swap now. [b1] It was worth $31,000, [b2] and $60,000 just came out of it. [b3] It's at negative $29,000, so [ti1] it's a liability. [b5] That's what the company owes [b5b] for Year 3. [mi] So the swap has two values on one day, and you need [ti2] both. [c1] Use the value before the cash, [c1b] $31,000, [c2] for [c2b] the change in value. [c3] Use the value after the cash, [c3b] negative $29,000, [c4] for [c4b] the balance sheet. [c5] Go straight from one year-end to the next, and you'd get a loss of [c5a] $141,000. But $60,000 of that [c5b] is just cash.
+
+## Year 2, step three: the interest (y2r)
+
+```screen
+# Year 2's interest __@tia is here__, so __@ti0* the gain can leave__
+journal December 31, Year 2
+- @e1 Dr __@e1b Other comprehensive income__ | 60,000
+- @e2 Cr __@e2b* Interest expense__ | 60,000
+list plain
+- @e3 How much? The part __@e3b that was for Year 2__
+- @e4 Which line? The one __@e4b that was hedged__
+- @e5 This is a __@e5b reclassification__: out of equity, into net income
+--- @ic
+# Year 2 costs __@ti1 $150,000__, too
+table Interest expense | Year 2
+- @i1 On the loan, at SOFR (5%) + 2% | ((@i1b=black $210,000))
+- @i2 From OCI | ((@i2b=black (60,000)))
+- (total) @i3 For the year | ((@i3b $150,000))
+text @i4 That is 5% of the loan: __@i4b* 3% from the swap, and 2% on top__
+```
+
+Step three is the one that people forget. Year 2's interest [tia] is an expense now, so the gain that was waiting for it [ti0] can leave. [e3] How much? [e3b] The part that was for Year 2, and that's the same $60,000. [e1] Debit [e1b] OCI, [e2] and credit [e2b] interest expense. [e4] It goes there because that's the line [e4b] that was hedged. [e5] It's called [e5b] a reclassification, because an amount moves out of equity and into net income. [ic] Now look at Year 2's interest. [i1] {SOFR|so-fer} was 5%, plus 2%, so the loan cost [i1b] $210,000. [i2] Take off [i2b] the $60,000, [i3] and you're at [ti1] [i3b] $150,000. [i4] Don't expect 3%. The swap fixed {SOFR|so-fer} at 3%, [i4b] but the other 2% is always there.
+
+## OCI is the year, and AOCI is the balance (aoci)
+
+```screen
+# OCI is __@ti0 what happened this year__
+table Other comprehensive income | Year 2
+- @o1 The swap lost value | ((@o1b=black -$81,000))
+- @o2 Moved to interest expense | ((@o2b=black -60,000))
+- (total) @o3 OCI for Year 2 | ((@o3b -$141,000))
+--- @ac
+# AOCI is __@ti1 what is left in equity__
+table Accumulated OCI (AOCI) | Amount
+- @a1 At the start of Year 2 | ((@a1b=black $112,000))
+- @a2 OCI for Year 2 | ((@a2b=black -141,000))
+- (total) @a3 At the end of Year 2 | ((@a3b -$29,000))
+--- @ck
+# Now check it: __@ti2* the two should match__
+[left 38]
+image scale 1:1 w=480
+[right]
+table December 31, Year 2 | Amount
+- @c1 The swap, a liability | ((@c1b $29,000))
+- @c2 AOCI, a loss in equity | ((@c2b $29,000))
+[full]
+text @c3 What waits in equity is __@c3b only for Year 3__
+```
+
+Keep two totals apart. OCI is [ti0] what happened this year. [o1] In Year 2, the swap lost [o1b] $81,000. [o2] Then you moved [o2b] another $60,000 to interest expense, and that takes OCI down, too. [o3] So OCI for Year 2 is [o3b] negative $141,000. [ac] AOCI is accumulated OCI, [ti1] what's left in equity. [a1] It started the year at [a1b] $112,000. [a2] Take off [a2b] the $141,000, [a3] and it's [a3b] negative $29,000. [ck] And here's a check for a hedge like this one. [c1] The swap is a liability of [c1b] $29,000. [c2] AOCI is a loss of [c2b] $29,000. [ti2] They match, [c3] because what still waits is [c3b] only for Year 3. If they don't, an entry is missing.
+
+## Year 3: the other way around (y3)
+
+```screen
+# In Year 3, __@ti0=yellow Bear Ferries Inc. pays the bank__
+table December 31, Year 3 | Amount
+- @v1 The swap, at the start of the year | ((@v1b=black -$29,000))
+- @v2 The swap, just before it settles | ((@v2b=black -$30,000))
+- (total) @v3 One more loss, to OCI | ((@v3b -$1,000))
+--- @cs
+# The cash __@ti1 ends the swap__
+journal The settlement
+- @e1 Dr __@e1b Interest rate swap__ | 30,000
+- @e2 Cr __@e2b Cash__ | 30,000
+journal The reclassification
+- @e3 Dr __@e3b* Interest expense__ | 30,000
+- @e4 Cr __@e4b Other comprehensive income__ | 30,000
+--- @ic
+# The loss __@ti2 makes interest go up__
+table Interest expense | Year 3
+- @i1 On the loan, at SOFR (2%) + 2% | ((@i1b=black $120,000))
+- @i2 From OCI | ((@i2b=black 30,000))
+- (total) @i3 For the year | ((@i3b $150,000))
+text @i4 The swap and AOCI are both __@i4b* at zero__
+```
+
+Year 3 has the same steps, but now [ti0] the company pays. [v1] The swap starts the year at [v1b] negative $29,000. [v2] The payment is a year closer now, so just before it settles, it's [v2b] negative $30,000. [v3] That's [v3b] one more thousand of loss, and it goes to OCI. [cs] Then the cash. [e1] Debit [e1b] the swap, [e2] and credit [e2b] cash for $30,000. [ti1] The swap is over. And last, the reclassification. It's a loss this time, [e3] so you debit [e3b] interest expense, [e4] and credit [e4b] OCI. [ic] [i1] {SOFR|so-fer} was only 2%, plus 2%, so the loan cost [i1b] $120,000. [i2] The loss [ti2] [i2b] adds $30,000, [i3] and it's [i3b] $150,000 again. [i4] The swap is at zero, and so is AOCI, [i4b] because there's nothing left to wait for.
+
+## What the hedge changed (flat)
+
+```screen
+# Without hedge accounting, __@ti0=yellow the cost jumps around__
+columns h=470 $ max=320000
+- @g1 dark Year 1 // $150,000 - $112,000 | ((@g1b=black 38000))
+- @g2 dark Year 2 // $210,000 + $81,000 | ((@g2b=black 291000))
+- @g3 dark Year 3 // $120,000 + $1,000 | ((@g3b=black 121000))
+text @g0 Each year's interest, with the swap's gain or loss __@g0b in earnings__
+--- @wi
+# With it, each year __@ti1* looks the same__
+table Cost in earnings | Without | With
+- @w1 Year 1 | $38,000 | ((@w1b $150,000))
+- @w2 Year 2 | 291,000 | ((@w2b 150,000))
+- @w3 Year 3 | 121,000 | ((@w3b 150,000))
+- (total) @w4 All three years | ((@w4a=black $450,000)) | ((@w4b=black $450,000))
+text @w5 Hedge accounting changes the year, __@w5b* not the total__
+```
+
+What if nobody had written that memo on day one? Then the swap's gains and losses go [g0] [g0b] straight to earnings. [g1] In Year 1, take the $112,000 gain off the interest, and it looks like the loan cost [g1b] $38,000. [g2] In Year 2, add the $81,000 loss, and it's [g2b] $291,000. [ti0] [g3] And in Year 3, it's [g3b] $121,000. [wi] With hedge accounting, it's [w1] [w1b] $150,000, [w2] [w2b] $150,000, [w3] and [ti1] [w3b] $150,000. Now add up [w4] each column. [w4a] $450,000, [w4b] and $450,000. [w5] So hedge accounting doesn't change what the loan costs. It changes [w5b] which year the gain or loss lands in.
+
+## What if the swap ends early? (early)
+
+```screen
+# Suppose the swap ends __@ti0 after Year 1__
+[left 38]
+image torn-contract 1:1 w=480
 [right]
 list plain
-- @w1 Same amount as the cash
-- @w2 Same line as the interest
-image bond 1:1 w=310
+- @p1 The bank pays its value, __@p1b $112,000__
+- @p2 The swap __@p2b is off the books__
+- @p3 But __@p3b* AOCI still holds $112,000__
+--- @qu
+# Now ask: __@ti1 will the interest still come?__
+buckets h=220
+- @q1 ![loan] The loan __@q1b is still there__
+  - @q2 The gain __@q2b stays in AOCI__
+  - @q3 To interest expense, // __@q3b* in Years 2 and 3__
+- @q4 ![check] The loan __@q4b is paid off, too__
+  - @q5 The interest __@q5b=yellow probably will not happen__
+  - @q6 All $112,000 goes // __@q6b* to earnings now__
 ```
 
-Entry 5 is the one from our last video. The cash is in, but AOCI doesn't know that yet. Year 2's interest is now an expense, so the gain that was waiting for it comes out. [w1] How much? The same as the settlement. [d5] Debit OCI for $50,000. [c5] And the credit is to interest expense, [w2] because that's the line it was protecting. [a5b] Not to a gain, and not to cash again.
+One more case. Suppose the company ends the swap [ti0] after Year 1. [p1] The bank pays what it's worth, [p1b] $112,000. [p2] The swap [p2b] is off the books. [p3] But AOCI [p3b] still holds $112,000. Where does that go? [qu] Ask one question. [ti1] Will the interest still come? [q1] If the loan [q1b] is still there, yes. [q2] So the gain [q2b] stays in AOCI, [q3] and it moves to interest expense [q3b] over Years 2 and 3, as that interest is recorded. [q4] But suppose that the company [q4b] pays off the loan, too. [q5] Then that interest [q5b] probably won't happen, so there's nothing to wait for. [q6] The whole $112,000 [q6b] goes to earnings right away.
 
-## The three amounts (amounts)
-
-```screen
-strip 3
-# Interest expense comes to 5%, not 4%
-[left 68]
-table Interest expense for Year 2
-- @i1 The loan, at 5% + 1% | $300,000
-- @i2 From AOCI | (50,000)
-- (total) @i3 Net of the hedge | @i3a! $250,000
-note @i4 If you got $200,000 ;; @i5 You left out the 1% that Ashgrove pays on top of SOFR
-[right]
-image loan 1:1 w=380
---- @oci2
-strip done 3 @a7 AOCI: -$24,155
-# OCI is for the year, and AOCI is what is left
-[left 68]
-table The swap in equity | Amount
-- @o1 Change in value, entry 3 | -67,126
-- @o2 Moved to interest expense, entry 5 | -50,000
-- (total) @o3 OCI for Year 2 | @o3a! ==@o3a+0.5 -117,126==
-- @o4 AOCI at the start of the year | 92,971
-- (total) @o5 AOCI at the end of the year | @a7! ==@a7+0.5 -24,155==
-[right]
-image banker 1:1 w=380
-```
-
-Part 2 asks for three amounts. First, interest expense, net of the hedge. [i1] The loan is at {SOFR|so-fer} plus 1%, so that's 6% for Year 2, or $300,000. [i2] Take off the $50,000 from entry 5, [i3] and it's [i3a] $250,000. That's 5% of the loan: the 4% that the swap locked in, and the 1% on top, which Ashgrove always pays. [i4] If you got $200,000, [i5] you left out that 1%. [oci2] Next is OCI for Year 2. Two of your entries touched it. [o1] Entry 3 took it down by $67,126, [o2] and entry 5 took it down by another $50,000. [o3] Together, that's [o3a] negative $117,126. If you stopped at $67,126, you forgot that moving a gain out of OCI counts, too. [o4] Then AOCI. It started the year at $92,971. [o5] Take off the $117,126, [a7] and it's negative $24,155.
-
-## Prove it (check)
+## The steps to remember (recap)
 
 ```screen
-strip 4
-# What will Ashgrove pay in Year 3?
-[left 68]
-table The one payment that is left
-- @p1 Pays 4%, receives 3.5% | 0.5%
-- @p2 On $5,000,000 | $25,000
-- (total) @p3 Worth today, at 3.5% | ==@p3+2.5 $24,155==
-note @p4 AOCI matches the swap ;; @p5 Everything older has already gone to interest expense
-[right]
-image bank 1:1 w=380
---- @flat
-strip done 4 @t3 $250,000 a year
-# The hedge did its job in every year
-table Interest expense | Year 1 | Year 2 | Year 3
-- @t1 On the loan | $250,000 | $300,000 | $225,000
-- @t2 From AOCI | 0 | (50,000) | 25,000
-- (total) @t3 For the year | $250,000 | $250,000 | $250,000
-```
-
-Now let's prove that last number without the dealer. After the settlement, the swap has one payment left. [p1] In Year 3, Ashgrove pays 4% and receives 3.5%. [p2] Half a percent of $5,000,000 is $25,000, and it'll owe that a year from now. [p3] Divide by 1.035 to bring it back to today, and you get $24,155. That's the liability. [p4] And AOCI is the same amount, [p5] because everything older has already gone to interest expense. So whenever you've finished a year, compare AOCI with the swap. If they don't match, go back to your entries. [flat] One more look, at all three years. [t1] The loan's interest goes from $250,000 up to $300,000, and then down to $225,000. [t2] The swap gives back $50,000 in Year 2, and it takes $25,000 in Year 3. [t3] And interest expense is $250,000 every time. That's what Ashgrove wanted.
-
-## The habits to keep (recap)
-
-```screen
-# Five habits for a hedge simulation
+# The same steps, __@ti0 every year__
 recap
-- @r1 Put the rates on a line | @r1b Each with the year it is for
-- @r2 Leave the notional alone | @r2b It is only for multiplying
-- @r3 Split the settlement day | @r3b Value first, then cash
-- @r4 Keep the 1% on the loan | @r4b The swap does not cover it
-- @r5 Compare AOCI with the swap | @r5b They should match
+- @k1 Day one | @k1b __@k1c* Write the memo__, and leave the notional alone
+- @k2 The rates | @k2b __@k2c* Put each one__ with its own year
+- @k3 The new value | @k3b __@k3c* The change goes to OCI__, before the cash
+- @k4 The cash | @k4b __@k4c* Goes against the swap__, not to a gain
+- @k5 The interest | @k5b __@k5c* Move that year's part__ out of OCI
+- @k6 The check | @k6b __@k6c* AOCI matches the swap__
 ```
 
-So here's what to take to your next one. [r1] Put the rates on a line, [r1b] each with the year that it's for. [r2] Leave the notional amount alone. [r2b] You multiply by it, and that's all. [r3] On the settlement day, do two steps: [r3b] the value first, and then the cash. [r4] Keep the extra 1% on the loan, [r4b] because the swap doesn't cover it. [r5] And at the end, compare AOCI with the swap, [r5b] because they should match.
+So here are the steps, [ti0] the same every year. [k1] On day one, [k1b] [k1c] write the memo, and leave the notional amount alone. [k2] Put each rate [k2b] [k2c] with its own year. [k3] At year-end, find the new value first. [k3b] [k3c] The change goes to OCI. [k4] Then the cash [k4b] [k4c] goes against the swap. [k5] Then move [k5b] [k5c] that year's part out of OCI, to interest expense. [k6] And at the end, check that [k6b] [k6c] AOCI matches the swap.
 
 ## Where to go next (outro)
 
-[links] So both quotes were right. You just had to ask, before the cash, or after? [next] In the next video, we'll go back to leases, but this time, you're the one who owns the building.
+[links] The swap went up, and then it came back down. But with every entry in its place, the loan cost the same each year. [next] In the next video, we'll go back to leases, but this time, you're the one who owns the truck.
