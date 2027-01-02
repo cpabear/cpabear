@@ -263,6 +263,11 @@ stack max=350000 Sam's gain: $350,000
 - (hatch) 250000 $250,000 ;; Deferred
 ```
 
+Cash changes the answer in different ways, depending on which way it goes:
+
+- **Sam pays cash.** If Priya's building were worth \$540,000, Sam would pay her \$40,000 to make the trade even. Cash paid offsets debt relief, so Sam's net boot falls to \$100,000 - \$40,000 = **\$60,000**.
+- **Sam receives cash.** If Priya's building were worth \$700,000 with a \$320,000 mortgage, she would pay Sam \$20,000. Sam now takes on more debt than he gives up, so he has no net debt relief. The **\$20,000** is still boot, because new debt cancels old debt, and never the cash that the taxpayer receives.
+
 <MultipleChoice id="MCQ-TCP-00641">
 
 Polar Inc. exchanges an office building (adjusted basis \$250,000, FMV \$600,000, subject to a \$100,000 mortgage) for Grizzly Inc.'s warehouse (FMV \$650,000, subject to a \$180,000 mortgage). Each company assumes the other's mortgage, and Grizzly also pays Polar \$30,000 of cash. Both properties are held for use in a business. What amount of gain does Polar recognize?
@@ -297,6 +302,20 @@ table | Mortgages | Cash
 If the parties to a like-kind exchange are **related** (under the §267(b) or §707(b)(1) definitions: family members, controlled entities, and so on), both must keep the property they received for at least **2 years**. If either one disposes of it sooner, the exchange is disqualified, and the gain that was deferred becomes taxable in the year of the later disposition. The rule stops related parties from swapping a high-basis property and a low-basis property so that the one with high basis can sell for cash with little gain. Exceptions apply for dispositions after the death of either party, for involuntary conversions, and when tax avoidance was not a principal purpose.
 
 > **Example:** Blake exchanges investment land (basis \$100,000, FMV \$250,000) with his sister Harper for her rental building (FMV \$250,000). Fourteen months later, Harper sells the land for \$260,000. Because siblings are related and the sale came within 2 years, Blake must recognize his \$150,000 deferred gain in the year Harper sells.
+
+The numbers show what the rule is there to stop. Say that Harper's basis in the rental building was \$245,000. After the swap, that basis follows her into the land, so on her \$260,000 sale she has a gain of only \$15,000. Had Blake sold the land to the same buyer himself, his gain would have been \$160,000. Without the 2-year rule, the family could sell low-basis land and report the gain of a high-basis building.
+
+```drawing
+id: FIG-TCP-01178
+# The swap moves Harper's high basis onto the land
+text: Two bars, each a sale of the land for $260,000. If Blake sells it, $100,000 is his basis and $160,000 is gain. If they swap first and Harper sells it, $245,000 is her basis, from her building, and only $15,000 is gain.
+stack max=260000 Blake sells the land for $260,000
+- gray 100000 $100,000 ;; His basis
+- green 160000 $160,000 ;; Gain
+stack max=260000 They swap, and Harper sells it
+- gray 245000 $245,000 ;; Her basis, from her building
+- green 15000 __$15,000__ ;; Gain
+```
 
 The [Related Party Transactions](/textbook/tcp/property-transactions/related-party-transactions) chapter explains who is related and how constructive ownership is counted.
 
@@ -335,6 +354,8 @@ small Morgan's deferred $280,000 is taxed in 2027, the year of the sale.
 
 Most exchanges are not simultaneous. In a **deferred exchange** (also called a Starker exchange), the taxpayer transfers the relinquished property first and receives the replacement property later. A **qualified intermediary (QI)** holds the sale proceeds in between, so the taxpayer never touches the cash.
 
+The name comes from [*Starker v. United States*](https://law.resource.org/pub/us/case/reporter/F2/602/602.F2d.1341.77-2826.html), which the Ninth Circuit decided in 1979. In 1967, T. J. Starker and two members of his family deeded 1,843 acres of Oregon timberland to the Crown Zellerbach Corporation. He received no land that day, only a credit of \$1,502,500 on Crown's books and its promise to provide other real estate within five years or pay the balance in cash. By May 1969, Crown had bought 12 parcels that he picked. The IRS argued that a trade spread over two years was not an exchange. The court disagreed, and his gain could wait on 10 of the 12 parcels. The other two did not qualify, because Crown had conveyed them to his daughter rather than to him. An exchange could then stay open for years, so in 1984 Congress added the two deadlines below.
+
 ```mermaid
 %% FIG-TCP-00126
 flowchart TD
@@ -351,6 +372,8 @@ flowchart TD
 | **180-day exchange period** | Receive the replacement property within 180 days after the transfer **or** by the due date (with extensions) of the return for that year, **whichever is earlier** |
 | **Three-property rule** | Identify up to 3 properties of any value |
 | **200% rule** | Or identify any number of properties whose total FMV does not exceed 200% of the relinquished property's FMV |
+
+Both periods start on the day of the transfer and run together, so a taxpayer who uses all 45 days to identify has 135 more to receive, not 180 more. The return's due date matters only when the transfer comes late in the year. Suppose an individual transfers a building on November 16, 2026. Day 180 is May 15, 2027, but the 2026 return is due on April 15, which is day 150. If the return is filed on time without an extension, the exchange period ends on April 15. An extension moves the due date to October 15, so the full 180 days come back, but never more than 180.
 
 :::warning
 
@@ -439,6 +462,45 @@ fork
 ```
 
 </MultipleChoice>
+
+#### Identifying the Replacement Property {/* #identifying-the-replacement-property */}
+
+<Picture name="envelope" />
+
+An identification is a document, not an intention. The taxpayer signs a written description that leaves no doubt about the property, such as a street address, and sends it before day 45 ends to the person who will transfer the replacement property or to another party to the exchange, usually the QI. A phone call does not count, and neither does a note to the taxpayer's own attorney or accountant. The taxpayer can revoke an identification and name something else, but also only in writing and only until day 45. Property actually received within the 45 days counts as identified.
+
+Naming too much is as bad as naming nothing. If the list still breaks both the three-property rule and the 200% rule when the 45 days end, the taxpayer is treated as having identified **no property at all**, apart from what was already received. One exception softens this: the identification stands if, by the end of the exchange period, the taxpayer receives properties worth at least **95%** of the total value of everything on the list.
+
+> **Example:** Elsa transfers a warehouse worth \$600,000 and names four small buildings worth \$1,500,000 in total. Four are too many for the three-property rule, and the total is over the 200% limit of \$1,200,000. Unless she receives at least \$1,425,000 of them, she has no exchange, and her whole gain is taxed. If she crosses one building off the list in writing by day 45, three are left, and their value no longer matters.
+
+```drawing
+id: FIG-TCP-01179
+# Four buildings are over the limit
+text: Two bars. The limit is $1,200,000, twice the $600,000 warehouse that Elsa transferred. Her four buildings are worth $1,500,000 in total, which is over the limit.
+stack max=1500000 The limit: 200% of $600,000
+- green 1200000 $1,200,000
+stack max=1500000 Elsa's four buildings
+- gray 1500000 __=yellow $1,500,000__ ;; Over the limit
+```
+
+#### The Intermediary, and Money It Does Not Spend {/* #the-intermediary-and-money-it-does-not-spend */}
+
+<Picture name="safe" />
+
+The QI has to be independent. It cannot be the taxpayer, a related party (here, more than 10% common ownership is enough), or anyone who has been the taxpayer's employee, attorney, accountant, investment banker or broker, or real estate agent or broker within the 2 years before the transfer. Helping the taxpayer only with like-kind exchanges does not disqualify someone, and neither do the routine services of a bank, a title insurer, or an escrow company. The exchange agreement is signed before the sale closes, and it has to keep the taxpayer from receiving, pledging, or borrowing the money in the meantime.
+
+Money that is left over goes back to the taxpayer at the end of the exchange, and it is **boot**. The exchange still qualifies, but the gain is taxed up to that amount.
+
+> **Example:** A QI sells Elsa's warehouse (adjusted basis \$240,000) for \$600,000 and buys her an office building for \$570,000. The other \$30,000 comes back to her.
+
+| Step | Calculation | Amount |
+|---|---|--:|
+| **Realized gain** | \$570,000 + \$30,000 - \$240,000 | **\$360,000** |
+| **Recognized gain** | min(\$30,000, \$360,000) | **\$30,000** |
+| **Deferred gain** | \$360,000 - \$30,000 | **\$330,000** |
+| **Basis of office building** | \$240,000 - \$30,000 + \$0 + \$30,000 | **\$240,000** |
+
+Check: \$570,000 - \$330,000 deferred gain = \$240,000. If the office building had cost \$640,000, Elsa would have added \$40,000 of her own, received no boot, and deferred all \$360,000. Her basis would be \$240,000 + \$40,000 = \$280,000.
 
 ### Reverse Exchanges {/* #reverse-exchanges */}
 
@@ -1126,19 +1188,21 @@ Riley's gain is \$500,000 - \$300,000 = \$200,000. A taxpayer defers a capital g
 
 <Picture name="three-gates" />
 
-When you review a disposition, ask three questions in order:
+When you review a disposition, ask three questions in order, and stop at the first yes:
 
 1. **Was the property involuntarily converted** (casualty, theft, condemnation, or sale under threat of condemnation)? If so, gain is deferred to the extent the proceeds were reinvested in qualifying property within the replacement period and the owner elected §1033. Otherwise, it is taxable.
 2. **If not, was business or investment real property exchanged for other like-kind real property**, directly or through a qualified intermediary within the 45-day and 180-day deadlines? If so, gain is recognized only to the extent of net boot received.
-3. **If neither applies**, the disposition is a taxable sale, unless the client reinvested a capital gain in a qualified opportunity fund.
+3. **If not, did the client transfer the property to a corporation for its stock**, and do the client and anyone else who transferred property in the same plan own at least 80% of the corporation right afterward? If so, §351 applies, and gain is recognized only to the extent of boot received. The [Formation](../entity-tax-planning/formation-and-liquidation.md#c-corporation-351) section covers the test. Property contributed to a partnership for an interest in it is generally not taxed either.
+4. **If none of these applies**, the disposition is a taxable sale, unless the client reinvested a capital gain in a qualified opportunity fund.
 
 ```drawing
 id: FIG-TCP-00131
-# When both answers are no, the gain is taxed
-text: Two questions in order. Was the property involuntarily converted? If yes, Section 1033 can defer the gain on what is reinvested. If no, was it real property exchanged for like-kind real property? If yes, Section 1031 defers all of the gain but the net boot. If no, it is a taxable sale.
+# When every answer is no, the gain is taxed
+text: Three questions in order. Was the property involuntarily converted? If yes, Section 1033 can defer the gain on what is reinvested. If no, was it real property exchanged for like-kind real property? If yes, Section 1031 defers all of the gain but the net boot. If no, did it go to a corporation that the client controls, for stock? If yes, Section 351 defers all of the gain but the boot. If no, it is a taxable sale.
 fork
 - Was it involuntarily converted? | Yes > Section 1033 defers what is reinvested
 - Was real property exchanged for like-kind real property? | Yes > Section 1031 defers all but the net boot
+- Did it go to a controlled corporation for stock? | Yes > Section 351 defers all but the boot
 - (end) A taxable sale
 ```
 
@@ -1218,7 +1282,9 @@ timeline 0..5.4
 | **Insurance claim or condemnation award** | The conversion event and the proceeds |
 | **Replacement purchase agreement** | Cost and date of the replacement, to test the replacement period |
 | **Appraisals** | FMV of the properties, especially in related party exchanges |
-| **Use and holding records** | The property was held for business or investment, not personal use or inventory |
+| **Use and holding records**, such as leases and prior returns | The property was held for business or investment, not personal use or inventory |
+| **Stock records** | Who controls the corporation right after a transfer of property for stock |
+| **Letter or notice from the government** | The condemnation threat was real, and it came before the sale |
 
 <MultipleChoice id="MCQ-TCP-00664">
 
@@ -1341,6 +1407,26 @@ stack max=500000 The new warehouse cost $440,000
 
 This is a **taxable sale**. It is not a §1031 exchange, because Reese received the cash and no qualified intermediary was involved; a sale followed by a separate purchase is not an exchange. It is not a §1033 conversion, because the sale was voluntary. Reese recognizes the full \$70,000 gain, and the new land's basis is its \$160,000 cost.
 
+The timing of the second purchase does not matter, even if it comes the next day. To defer the gain, Reese needed an exchange agreement with a qualified intermediary before the sale closed, so that the buyer's cash went to the intermediary. Once Reese has the cash, it is too late.
+
+### Example 11: A Building Transferred to the Client's Own Corporation {/* #example-11-a-building-transferred-to-the-clients-own-corporation */}
+
+> **Example:** Boyd starts a corporation and transfers a building to it (adjusted basis \$320,000, FMV \$500,000). He receives all of its stock, worth \$460,000, and \$40,000 of cash. The draft return treats the transfer as a sale to the corporation and taxes the whole gain.
+
+<Picture name="shares" />
+
+The building was not converted, and Boyd did not receive real estate for it, so neither §1033 nor §1031 applies. But he transferred property to a corporation for its stock, and he owns 100% of it right afterward. The draft stopped before the third question: **§351** defers all of the gain except the boot.
+
+| Step | Calculation | Amount |
+|---|---|--:|
+| **Realized gain** | \$460,000 + \$40,000 - \$320,000 | **\$180,000** |
+| **Recognized gain** | min(\$40,000, \$180,000) | **\$40,000** |
+| **Deferred gain** | \$180,000 - \$40,000 | **\$140,000** |
+| **Boyd's basis in the stock** | \$320,000 - \$40,000 + \$40,000 | **\$320,000** |
+| **Corporation's basis in the building** | \$320,000 + \$40,000 | **\$360,000** |
+
+The deferred gain now waits in two places. Boyd's stock is worth \$460,000 and has a basis of \$320,000, and the corporation's building is worth \$500,000 and has a basis of \$360,000. Each is \$140,000 apart.
+
 ---
 
 ## Summary {/* #summary */}
@@ -1352,6 +1438,7 @@ This is a **taxable sale**. It is not a §1031 exchange, because Reese received 
 | **§1031: Basis of new property** | Old basis - boot received + boot given + gain recognized (equals FMV - deferred gain) |
 | **§1031: Holding period** | Tacks from the relinquished property |
 | **§1031: Deferred exchanges** | Identify within **45 days**; receive within **180 days** or by the return due date, if earlier; use a qualified intermediary |
+| **§1031: Identification** | In a signed writing, up to 3 properties of any value, or any number worth no more than 200% of the property transferred; a list that breaks both rules counts as no list |
 | **§1031: Related parties** | Both must hold the property received for **2 years**, or the deferred gain is triggered |
 | **§1033: Events** | Casualty, theft, condemnation, or threat of condemnation |
 | **§1033: Election** | Elective for proceeds received; automatic for direct conversions |
