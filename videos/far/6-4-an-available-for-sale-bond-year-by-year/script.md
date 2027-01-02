@@ -24,10 +24,10 @@ list plain
 --- @whr
 # Where did the money __@ti2 go__?
 logo berkshire-hathaway
-stack max=1.97 What it paid: about $2 billion
-- @s1 gray 0.84 $0.84 billion ;; Interest it got
-- @s3 (hatch) 0.87 __@s3b=yellow* $0.87 billion__ ;; Lost
-- @s2 gray 0.26 $0.26 billion ;; The sale
+stack max=1970 What it paid: about $2 billion
+- @s1 gray 840 __@s1b $840 million__ ;; Interest it got
+- @s3 (hatch) 870 __@s3b=yellow* $870 million__ ;; Lost
+- @s2 gray 260 __@s2b $260 million__ ;; The sale
 small Rounded and before tax, from Berkshire Hathaway's shareholder letter for 2013
 --- @bef
 # Most of the loss __@ti3 came before the sale__
@@ -40,7 +40,7 @@ list plain
 - @s6 It goes in net income // __@s6b* before any sale__
 ```
 
-Berkshire Hathaway once [ti1] bought about $2 billion of bonds [h1] from [h1b] a power company in Texas. [h2] The company's future hung on [h2b] the price of natural gas, [h3] and then [h3b] that price fell. [whr] So where did the money [ti2] go? [s1] About $840 million came back as interest. [s2] In 2013, Berkshire sold the bonds, and got $260 million. [s3] It lost the rest, [s3b] about $870 million. [bef] But that didn't all show up on the day of the sale. [s4] When a borrower might [s4b] not pay it all back, [s5] that's [s5b] a credit loss, [s6] and it goes in net income [s6b] right away. So most of the loss [ti3] came before the sale. [title] In this video, we'll take one bond from start to finish. We'll [buy] buy it, and do the work for [first] Year 1 and [second] Year 2. Then comes [bad] a bad year, and we'll find [credit] the credit loss, [limit] its limit, and [both] what the statements show. Last, we'll [sell] sell it, [total] add everything up, and look at [real] two real ones.
+Berkshire Hathaway once [ti1] bought about $2 billion of bonds [h1] from [h1b] a power company in Texas. [h2] The company's future hung on [h2b] the price of natural gas, [h3] and then [h3b] that price fell. [whr] So where did the money [ti2] go? [s1] About [s1b] $840 million came back as interest. [s2] In 2013, Berkshire sold the bonds, and got [s2b] $260 million. [s3] It lost the rest, [s3b] about $870 million. [bef] But that didn't all show up on the day of the sale. [s4] When a borrower might [s4b] not pay it all back, [s5] that's [s5b] a credit loss, [s6] and it goes in net income [s6b] right away. So most of the loss [ti3] came before the sale. [title] In this video, we'll take one bond from start to finish. We'll [buy] buy it, and do the work for [first] Year 1 and [second] Year 2. Then comes [bad] a bad year, and we'll find [credit] the credit loss, [limit] its limit, and [both] what the statements show. Last, we'll [sell] sell it, [total] add everything up, and look at [real] two real ones.
 
 ## Kodiak Corp. buys a bond (buy)
 
@@ -106,7 +106,7 @@ cards h=230
 text @q3 Together, they are $95,000, __@q3b* the fair value__
 ```
 
-Here's Year 1. 10% of $90,000 is [i1b] $9,000 of interest income. [i2] $7,000 of it comes in cash. [i3] The other [i3b] $2,000 is added to the bond, [i4] and that [ti1] raises amortized cost to [i4b] $92,000. [fv] Now for the second job. [g1] On December 31, the bond's fair value is [g1b] $95,000. [g2] Take away [g2b] amortized cost, [g3] and it's worth [ti2] [g3b] $3,000 more. [g3c] That's a gain, in OCI. [ent] So there are [ti3] two entries. For the interest, [e1] debit [e1b] cash, [e2] debit [e2b] the investment for $2,000, [e3] and credit [e3b] interest income. For the fair value, [e4] debit [e4b] an account of its own, the fair value adjustment, [e5] and credit [e5b] OCI. [kep] Keep the two accounts [ti4] apart. [q1] The investment has [q1b] amortized cost, so next year's interest is easy. [q2] The adjustment has [q2b] the gap. [q3] Together, they're [q3b] the fair value.
+Here's Year 1. 10% of $90,000 is [i1b] $9,000 of interest income. [i2] $7,000 of it comes in cash. [i3] The other [i3b] $2,000 is added to the bond, [i4] and that [ti1] raises amortized cost to [i4b] $92,000. [fv] Now for the second job. [g1] On December 31, the bond's fair value is [g1b] $95,000. [g2] Take away [g2b] amortized cost, [g3] and it's worth [ti2] [g3b] $3,000 more. [g3c] That's a gain, in OCI. [ent] So there are [ti3] two entries. For the interest, [e1] debit [e1b] cash for $7,000, [e2] debit [e2b] the investment for $2,000, [e3] and credit [e3b] interest income for all $9,000. For the fair value, [e4] debit [e4b] an account of its own, the fair value adjustment, for $3,000, [e5] and credit [e5b] an unrealized gain, in OCI. [kep] Keep the two accounts [ti4] apart. [q1] The investment has [q1b] amortized cost, so next year's interest is easy. [q2] The adjustment has [q2b] the gap. [q3] Together, they're [q3b] the fair value.
 
 ## Year 2: the gap is a balance (second)
 
@@ -155,7 +155,7 @@ tacct Fair value adjustment
 text @t4 The other side of the $4,000 is __@t4b* a loss in OCI__
 ```
 
-In Year 2, start with the interest again. It [ti0] grows a little, [n4] because 10% is now on [n4b] $92,000. [n1] That's [n1b] $9,200. [n2] The cash is [n2b] $7,000 again, [n3] so [n3b] $2,200 goes on the bond. [slp] [a2] Amortized cost is now [a2b] $94,200. [a1] But the price [ti1] slips, and the bond is worth [a1b] $93,200. [a3] So the gap is now [a3b] a loss of $1,000. [bal] Is that the loss for the year? No, and here's what many people miss. The gap is [ti2] a balance. It's like the water in a tank. You check the level now, and compare it with the last mark. [c1] The gap is now [c1b] a loss of $1,000. [c2] But the books still have [c2b] a gain of $3,000 from Year 1. [c3] To get from one to the other, OCI needs [c3b] a loss of $4,000. [c3c] So that's the number for Year 2. [why] It looks like too much, because the price fell only $1,800. But the gap closes [ti3] from both sides. [w1] The price fell by $1,800, [w2] and amortized cost went up by [w2b] $2,200. [w3] That part isn't lost. It's [w3b] in net income, as interest. [adj] You can see it in the account. [t1] It had [t1b] $3,000 on the left. [t2] Credit it for [t2b] $4,000, [t4] with [t4b] a loss in OCI on the other side, [t3] and it [ti4] ends at [t3b] $1,000, on the right.
+In Year 2, start with the interest again. It [ti0] grows a little, [n4] because 10% is now on [n4b] $92,000. [n1] That's [n1b] $9,200. [n2] The cash is [n2b] $7,000 again, [n3] so [n3b] $2,200 goes on the bond. [slp] [a2] Amortized cost is now [a2b] $94,200. [a1] But the price [ti1] slips, and the bond is worth [a1b] $93,200. [a3] So the gap is now [a3b] a loss of $1,000. [bal] Is that the loss for the year? No, and here's what many people miss. The gap is [ti2] a balance. It's like the water in a tank. You check the level now, and compare it with the last mark. [c1] The gap is now [c1b] a loss of $1,000. [c2] But the books still have [c2b] a gain of $3,000 from Year 1. [c3] To get from one to the other, OCI needs [c3b] a loss of $4,000. [c3c] So that's the number for Year 2. [why] It looks like too much, because the price fell only $1,800. But the gap closes [ti3] from both sides. [w1] The price fell by $1,800, [w2] and amortized cost went up by [w2b] $2,200. [w3] That part isn't lost. It's [w3b] in net income, as interest. [adj] You can see it in the account for the fair value adjustment. [t1] It had [t1b] $3,000 on the left. [t2] Now credit it for [t2b] $4,000. [t4] The other side of that entry is [t4b] a loss in OCI. [t3] And the account [ti4] ends at [t3b] $1,000, on the right, just as it should.
 
 ## Year 3: the borrower is in trouble (bad)
 
@@ -189,6 +189,7 @@ strip 3
 image bike-line 1:1 w=470
 [right]
 list plain
+- @wz The gap is __@wzb $12,000__
 - @w0 If Kodiak Corp. planned to sell, // it would be __@w0b=yellow* all in net income__
 - @w1 It does not __@w1b plan to sell__
 - @w2 It probably will not __@w2b have to__
@@ -222,7 +223,7 @@ journal December 31, Year 3
 - @m4 Cr __@m4b Fair value adjustment__ | 3,000
 ```
 
-Is all $12,000 [ti0] a credit loss? [w0] If Kodiak planned to sell, it would [w0b] all go in net income. [w1] But it doesn't [w1b] plan to, [w2] and it probably won't [w2b] have to. [w3] So the gap can be [w3b] split in two. [est] The question is how much it will [ti1] never get. [p1] Start with [p1b] amortized cost. [p2] Kodiak still expects some cash, and at the bond's own 10%, that cash is worth [p2b] $88,620 today. [p3] So the credit loss is [p3b] $8,000. [spl] Now the gap goes to [ti2] two places. [k1] The [k1b] credit loss, $8,000, goes in net income. [k2] [k2b] The rest, $4,000, belongs in AOCI, the running total of OCI. [k3] But remember, that's a balance, too. AOCI [k3b] already has a loss of $1,000. [k5] So OCI gets [k5b] $3,000 [k5c] this year. [cj] Here's the entry. [m1] Debit [m1b] credit loss expense for $8,000, [m2] and debit [m2b] OCI for $3,000. [m3] Credit [ti3] [m3b] an allowance for the credit loss, [m4] and credit [m4b] the fair value adjustment for the rest.
+[wz] So the gap is [wzb] $12,000. Is all of it [ti0] a credit loss? [w0] If Kodiak planned to sell, the question wouldn't matter. It would [w0b] all go in net income. [w1] But it doesn't [w1b] plan to, [w2] and it probably won't [w2b] have to. [w3] So the gap can be [w3b] split in two. [est] The question is how much it will [ti1] never get. [p1] Start with [p1b] amortized cost. [p2] Kodiak still expects some cash, and at the bond's own 10%, that cash is worth [p2b] $88,620 today. [p3] So the credit loss is [p3b] $8,000. [spl] Now the gap goes to [ti2] two places. [k1] The [k1b] credit loss, $8,000, goes in net income. [k2] [k2b] The rest, $4,000, belongs in AOCI, the running total of OCI. [k3] But remember, that's a balance, too. AOCI [k3b] already has a loss of $1,000. [k5] So OCI gets [k5b] $3,000 [k5c] this year. [cj] Here's the entry. [m1] Debit [m1b] credit loss expense for $8,000, [m2] and debit [m2b] OCI for $3,000. [m3] Credit [ti3] [m3b] an allowance for the credit loss, [m4] and credit [m4b] the fair value adjustment for the rest.
 
 ## The allowance has a limit (limit)
 
@@ -233,23 +234,23 @@ strip done 3
 image box-shelf 1:1 w=490
 [right]
 table If the credit loss is | $8,000 | $14,000
-- @q1 The gap | $12,000 | @q1 $12,000
+- @q1 The gap | $12,000 | ((@q1b=black $12,000))
 - @q2 Allowance | 8,000 | ((@q2c 12,000))
-- @q3 Ending AOCI | (4,000) | ((@q3b=black 0))
-- @q4 Year 3 OCI | (3,000) | ((@q4b +$1,000))
+- @q3 What AOCI should be | (4,000) | ((@q3b=black 0))
+- @q4 OCI for Year 3 | (3,000) | ((@q4b=black 1,000))
 --- @rev
 strip done 3
 # If the price recovers, it can __@ti2 go back down__
 table | Year 3 | If the gap shrinks
 - @r1 The gap | $12,000 | ((@r1b=black $5,000))
-- @r2 Allowance | 8,000 | ((@r2b=black 5,000))
-- @r3 (total) Credit loss expense | $8,000 | ((@r3c ($3,000)))
+- @r2 Allowance, at most | 8,000 | ((@r2b=black 5,000))
+- @r3 (total) In net income | ($8,000) | ((@r3c $3,000))
 list plain
 - @r4 The allowance never goes __@r4b=yellow* below zero__
-- @r5 A gain past amortized cost goes __@r5b* in OCI__
+- @r5 Above amortized cost, a gain goes __@r5b* in OCI__
 ```
 
-There's a limit, though. Say the credit loss came to $14,000. [q1] The gap is still $12,000, [q2] so the allowance [ti1] stops at [q2c] $12,000, since Kodiak could sell today and lose no more than that. [q3] Ending AOCI is [q3b] zero. [q4] Because AOCI held a $1,000 loss from Year 2, Year 3 OCI records a [q4b] plus $1,000 reversal to clear AOCI back to zero. [rev] The allowance is re-estimated each year, so it can also [ti2] go back down. [r1] If the price recovers and the gap shrinks to [r1b] $5,000, [r2] the allowance caps at [r2b] $5,000, [r3] and at least [r3c] $3,000 reverses through net income. [r4] It never goes [r4b] below zero; [r5] any gain past amortized cost goes [r5b] in OCI.
+There's a limit, though. What if the credit loss had come to $14,000? [q1] The gap would still be [q1b] $12,000. Kodiak could sell today, and lose no more than that. [q2] So the allowance [ti1] stops at [q2c] $12,000. [q3] Then nothing is left for AOCI, so its balance should be [q3b] zero. [q4] But it still has a $1,000 loss from Year 2. To clear that out, OCI gets [q4b] a gain of $1,000. [rev] The allowance can also [ti2] go back down. Say that next year, the price comes up, [r1] and the gap is only [r1b] $5,000. [r2] The allowance can't be more than the gap, so it goes down to [r2b] $5,000, or less. [r3] That puts [r3c] $3,000 back in net income. [r4] But the allowance never goes [r4b] below zero. [r5] If the price climbs above amortized cost, that gain goes [r5b] in OCI.
 
 ## Year 3 on the statements (both)
 
@@ -288,11 +289,11 @@ What does a reader see? On the balance sheet, the bond is [ti1] [b1] [b1b] at fa
 
 ```screen
 strip 4
-# In January, a buyer __@ti1 makes an offer__
+# In Year 4, a buyer __@ti1 makes an offer__
 [left 38]
 image bond-offer 1:1 w=490
 [right]
-table January, Year 4 |
+table January 2, Year 4 |
 - @o1 Sold for | ((@o1b=black $84,620))
 - @o2 Amortized cost | ((@o2b=black (96,620)))
 - @o3 Allowance | ((@o3b=black 8,000))
@@ -300,7 +301,7 @@ table January, Year 4 |
 --- @sj
 strip 4
 # The allowance __@ti2 goes with the bond__
-journal January, Year 4
+journal January 2, Year 4
 - @u1 Dr __@u1b Cash__ | 84,620
 - @u2 Dr __@u2b* Allowance for credit losses__ | 8,000
 - @u3 Dr __@u3b* Loss on sale (net income)__ | 4,000
@@ -308,13 +309,13 @@ journal January, Year 4
 --- @rj
 strip done 4 @v3 OCI: +$4,000
 # And the old loss __@ti3 comes out of AOCI__
-journal January, Year 4
+journal January 2, Year 4
 - @v1 Dr __@v1b Fair value adjustment__ | 4,000
 - @v2 Cr __@v2b* Reclassification adjustment (OCI)__ | 4,000
 text @v4 The same $4,000 is __@v4b not counted twice__
 ```
 
-In January of Year 4, a buyer [ti1] makes an offer that Kodiak didn't expect, and it sells. [o1] The price is [o1b] $84,620, the same as at year-end. [o2] Take away [o2b] amortized cost, [o3] but add back [o3b] the allowance, because that $8,000 was already in net income. [o4] The loss on the sale is [o4b] $4,000. [sj] In the entry, the allowance [ti2] goes with the bond. [u1] Debit [u1b] cash. [u2] Debit [u2b] the allowance for $8,000, [u3] and debit [u3b] the loss for $4,000. [u4] Then credit [u4b] the investment, at amortized cost. [rj] One thing is left. That $4,000 loss was sitting in AOCI, so it [ti3] comes out. [v1] Debit [v1b] the fair value adjustment, [v2] and credit [v2b] a reclassification adjustment, in OCI. [v3] OCI goes up by $4,000, [v4] so the loss is [v4b] not counted twice.
+On January 2 of Year 4, a buyer [ti1] makes an offer that Kodiak didn't expect, and it sells. [o1] The price is [o1b] $84,620, the same as at year-end. [o2] Take away [o2b] amortized cost, [o3] but add back [o3b] the allowance, because that $8,000 was already in net income. [o4] The loss on the sale is [o4b] $4,000. [sj] In the entry, the allowance [ti2] goes with the bond. [u1] Debit [u1b] cash. [u2] Debit [u2b] the allowance for $8,000, [u3] and debit [u3b] the loss for $4,000. [u4] Then credit [u4b] the investment, at amortized cost. [rj] One thing is left. That $4,000 loss was sitting in AOCI, so it [ti3] comes out. [v1] Debit [v1b] the fair value adjustment, [v2] and credit [v2b] a reclassification adjustment, in OCI. [v3] OCI goes up by $4,000, [v4] so the loss is [v4b] not counted twice.
 
 ## All the years together (total)
 
@@ -363,13 +364,13 @@ list plain
 chart h=440 x=0..3.5 y=94000..102000:2000 $ xt="0 Bought, 1 End of 2021, 2 End of 2022, 3 End of 2023"
 - (hl@f1b) @f1 line gray 0,99674 1,99778 2,99887 3,99996 at=0.9,101300 dur=2 ;; Amortized cost
 - (hl@f2b) @f2 line green 0,99674 1,98750 2,95313 3,99875 at=0.9,96200 dur=2 ;; Fair value
-- @f3! span 2,99887 2,95313 dx=0 anchor=start ;; $4,574
+- @f3! span 2,99887 2,95313 dx=0 anchor=start ;; $4,600
 - (hl@f4b) @f4 dot green 3,99875 at=3.02,98300 ;; Almost gone
-text @f5 As an AFS bond, its loss goes to OCI, and __@f5b* comes back through OCI__
-small U.S. Treasury, auction of January 2021 and FedInvest prices (CUSIP 91282CBE0). // Amortized cost is worked out from the auction price.
+text @f5 For an AFS bond, the loss __@f5b* comes back through OCI__
+small Rounded, from U.S. Treasury auction results and prices
 ```
 
-So why was most of Berkshire's loss in net income before the sale? [z1] Because its write-downs [ti1] came before it. [z1b] They were about $1 billion in 2010, [z2] and less in each of the next three years. [z3] The rule was older then, and a write-down was final. Today, there's an allowance, and it [z3b] can be reversed. [tre] And what if [ti2] the borrower pays? [t1] Here's a real three-year Treasury note, for each [t1b] $100,000. [t2] In January 2021, it cost [t2b] a little less than that. [t3] Then interest rates [t3b] went up. [clo] [f1] [f1b] Amortized cost hardly moved, [f2] but [f2b] fair value dropped. [f3] By the end of 2022, the gap was more than $4,500. [f4] A year later, it was [f4b] almost gone, and in January 2024 the Treasury paid all $100,000. So the gap can [ti3] close by itself. If its owner had called it available for sale, [f5] the loss would have gone to OCI, and [f5b] come back through OCI.
+So why was most of Berkshire's loss in net income before the sale? [z1] Because its write-downs [ti1] came before it. [z1b] They were about $1 billion in 2010, [z2] and less in each of the next three years. [z3] The rule was older then, and a write-down was final. Today, there's an allowance, and it [z3b] can be reversed. [tre] And what if [ti2] the borrower pays? [t1] Here's a real three-year Treasury note, for each [t1b] $100,000. [t2] In January 2021, it cost [t2b] a little less than that. [t3] Then interest rates [t3b] went up. [clo] [f1] [f1b] Amortized cost hardly moved, [f2] but [f2b] fair value dropped. [f3] By the end of 2022, the gap was about $4,600. [f4] A year later, it was [f4b] almost gone. Two weeks after that, the note ended, and the Treasury paid all of it back. So the gap can [ti3] close by itself. If its owner had called it available for sale, [f5] the loss would have gone to OCI, and [f5b] come back through OCI.
 
 ## The whole thing on one screen (recap)
 
