@@ -665,7 +665,7 @@ MD&A explains why balances and results changed, both government-wide and for eac
 | Topic | Key rule | What the exam tests |
 |---|---|---|
 | **Placement and status** | **Required supplementary information (RSI)** presented **before** the basic financial statements (unlike budgetary, pension, and OPEB RSI, which follow the notes) | Distinguishing MD&A (RSI before the statements) from basic statements and other RSI |
-| **Five required sections (GASB 103)** | (1) Introduction, (2) Financial Summary, (3) Detailed Analyses, (4) Significant Capital Asset and Long-Term Financing Activity, and (5) Currently Known Facts, Decisions, or Conditions | Identifying which topics are mandatory and recognizing that boilerplate explanations do not meet the "why" requirement |
+| **Five required sections (GASB 103)** | (1) Overview of the Financial Statements, (2) Financial Summary, (3) Detailed Analyses, (4) Significant Capital Asset and Long-Term Financing Activity, and (5) Currently Known Facts, Decisions, or Conditions | Identifying which topics are mandatory and recognizing that boilerplate explanations do not meet the "why" requirement |
 | **Scope limits** | Focuses on the **primary government** (component units mentioned only when significant), restricts content to the five required topics, and bars speculative forecasts or mere projections | Spotting items that must be excluded from MD&A (unverified forecasts or non-required commentary) |
 
 ---

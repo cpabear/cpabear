@@ -451,6 +451,20 @@ The statement of activities has a format found nowhere else in accounting. For e
 | **Capital grants and contributions** (program) | Restricted to the capital purposes of a function | Federal grant for bridge construction |
 | **General revenues** | Not tied to a specific function | Property taxes, sales taxes, unrestricted state aid, unrestricted investment earnings |
 
+The net figure can point the other way from the cost. Kodiak Falls spends \$3,000,000 a year on its parks and \$1,200,000 on its library. Park visitors pay \$2,500,000 for tickets and passes, the library charges nothing, and each has a \$100,000 state operating grant. So the parks cost taxpayers \$400,000, and the smaller library costs them \$1,100,000.
+
+```drawing
+id: FIG-BAR-01519
+# The library costs taxpayers more than the parks
+text: Two services of a city on one scale. Parks cost $3,000,000, of which $2,600,000 comes from tickets, passes, and a grant, which leaves $400,000 for taxpayers. The library costs $1,200,000, of which $100,000 comes from a grant, which leaves $1,100,000 for taxpayers.
+stack max=3000000 Parks: $3,000,000
+- gray 2600000 $2,600,000 ;; Tickets, passes, and a grant
+- green 400000 $400,000 ;; Taxpayers
+stack max=3000000 Library: $1,200,000
+- gray 100000
+- green 1100000 $1,100,000 ;; Taxpayers
+```
+
 :::tip[Exam Tip]
 
 **All taxes are general revenues**, even taxes dedicated to a specific program, such as a gasoline tax earmarked for roads. Program revenues come from the program's own charges or from grants and contributions restricted to it.

@@ -30,6 +30,8 @@ MD&A is the only RSI that comes before the basic financial statements. Everythin
 
 The auditor's role explains why the distinction matters. The basic financial statements receive an audit opinion. For RSI, the auditor only inquires of management about how it was prepared, compares it with the statements and with what was learned in the audit, and reports in a separate RSI section of the auditor's report. No opinion is expressed on RSI. If RSI is omitted or departs from GASB requirements, the auditor says so in that section, but the opinion on the basic financial statements is **not** modified.
 
+A missing note is different. The notes are part of the basic financial statements, so statements that leave out a required disclosure depart from GAAP, and if the omission is material, the auditor modifies the opinion.
+
 <MultipleChoice id="MCQ-BAR-01001">
 
 Grizzly County's annual report omits the 10-year schedule of changes in the net pension liability that GASB requires. Honeycomb & Hollow LLP has concluded that the county's basic financial statements are otherwise presented fairly in all material respects. How does the omission affect the auditor's report?

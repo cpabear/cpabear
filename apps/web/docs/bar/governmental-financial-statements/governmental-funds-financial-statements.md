@@ -833,7 +833,34 @@ When a government leases equipment or a building as lessee under GASB 87, it get
 
 <Picture name="big-copier" />
 
-For example, on January 1, Year 2, Bear City's general fund leases copiers for three years, with payments of \$20,000 due each December 31. At a 5% discount rate, the initial lease liability is \$20,000 × 2.723248 = \$54,465. On January 1, the general fund reports a capital outlay expenditure and an other financing source of \$54,465. On December 31, it reports debt service expenditures of \$2,723 for interest (5% of \$54,465) and \$17,277 for principal. The government-wide statements instead report a lease asset, which is amortized, and a lease liability.
+For example, on January 1, Year 2, Bear City's general fund leases copiers for three years, with payments of \$20,000 due each December 31. At a 5% discount rate, the initial lease liability is \$20,000 × 2.723248 = \$54,465. On January 1, the general fund reports a capital outlay expenditure and an other financing source of \$54,465. On December 31, it reports debt service expenditures of \$2,723 for interest (5% of \$54,465) and \$17,277 for principal. The fund's entries are:
+
+```journal
+Jan 1
+Dr. Expenditures (Capital Outlay)[xp] 54,465
+Cr. Other Financing Source (Lease)[ofs] 54,465
+```
+
+```journal
+Dec 31
+Dr. Expenditures (Debt Service, Interest)[xp] 2,723
+Dr. Expenditures (Debt Service, Principal)[xp] 17,277
+Cr. Cash[a] 20,000
+```
+
+The government-wide statements instead report a lease asset, which is amortized, and a lease liability. So the same lease gives two very different amounts for Year 2. The fund reports \$54,465 + \$20,000 = \$74,465 of expenditures. The government-wide statements report amortization of \$54,465 ÷ 3 = \$18,155 and interest of \$2,723, for \$20,878 of expense. In Years 3 and 4, the fund reports only the \$20,000 payment.
+
+```drawing
+id: FIG-BAR-01520
+# The fund shows the whole lease on day one
+text: Bear City's copier lease in Year 2. The general fund reports $74,465 of expenditures: $54,465 of capital outlay when the lease starts, and $20,000 of debt service. The government-wide statements report $20,878 of expense: $18,155 of amortization and $2,723 of interest.
+stack max=74465 Expenditures in the fund: $74,465
+- gray 54465 $54,465 ;; Capital outlay
+- green 20000 $20,000 ;; Debt service
+stack max=74465 Expense government-wide: $20,878
+- dark 18155 $18,155 ;; Amortization
+- green 2723 $2,723 ;; Interest
+```
 
 <MultipleChoice id="MCQ-BAR-00870">
 
@@ -1014,7 +1041,45 @@ fork
 
 A payment to a refunding bond escrow agent is an other financing use when it comes from the proceeds of the refunding bonds: the new debt brings resources in as an other financing source, and the same resources go out to retire the old debt. A government can also defease bonds with money it already has, by placing existing resources, such as cash accumulated in the debt service fund, in an irrevocable trust with an escrow agent that will pay the old bonds' principal and interest. No new debt comes in to offset that payment, so it is reported as a **debt service expenditure**. The same is true of any part of an escrow deposit that comes from existing resources rather than from refunding bond proceeds.
 
-For example, Bear City issues \$4,000,000 of refunding bonds at par and deposits \$4,300,000 with an escrow agent: the \$4,000,000 of proceeds and \$300,000 already in its debt service fund. The debt service fund reports a \$4,000,000 other financing source for the refunding bonds, a \$4,000,000 other financing use for the payment to the escrow agent from the proceeds, and a \$300,000 debt service expenditure for the payment from existing resources. In the government-wide statements, the old bonds are removed and the new bonds are reported as a liability.
+For example, Bear City issues \$4,000,000 of refunding bonds at par and deposits \$4,300,000 with an escrow agent: the \$4,000,000 of proceeds and \$300,000 already in its debt service fund. The debt service fund reports a \$4,000,000 other financing source for the refunding bonds, a \$4,000,000 other financing use for the payment to the escrow agent from the proceeds, and a \$300,000 debt service expenditure for the payment from existing resources:
+
+```journal
+Dr. Cash[a] 4,000,000
+Cr. Other Financing Source (Refunding Bonds Issued)[ofs] 4,000,000
+```
+
+```journal
+Dr. Other Financing Use (Payment to Escrow Agent)[ofu] 4,000,000
+Dr. Expenditures (Debt Service)[xp] 300,000
+Cr. Cash[a] 4,300,000
+```
+
+In the government-wide statements, the old bonds are removed and the new bonds are reported as a liability. The price paid to retire the old bonds (the **reacquisition price**) is rarely the same as their **net carrying amount**, which is the face amount plus any unamortized premium or less any unamortized discount. A business would report the difference at once as a gain or loss. A government defers it, because it has only replaced one debt with another:
+
+- **Price higher than the carrying amount:** the difference is a **deferred outflow of resources**, which adds to interest expense over time.
+- **Price lower than the carrying amount:** it is a **deferred inflow of resources**, which reduces interest expense over time.
+
+Either one is recognized over the remaining life of the old debt or the life of the new debt, whichever is **shorter**. Suppose Bear City's old bonds had a net carrying amount of \$4,120,000 and 9 years left, and the new bonds run for 12 years. The deferred outflow is \$4,300,000 - \$4,120,000 = \$180,000, and it adds \$180,000 ÷ 9 = \$20,000 a year to interest expense.
+
+```journal
+Dr. Bonds Payable (Old Bonds)[l] 4,120,000
+Dr. Deferred Outflow (Loss on Refunding)[do] 180,000
+Cr. Cash[a] 4,300,000
+```
+
+```drawing
+id: FIG-BAR-01521
+# One payment, split two ways
+text: Bear City pays $4,300,000 to the escrow agent. In the debt service fund, the $4,000,000 that came from the new bonds is an other financing use, and the $300,000 that came from the city's own cash is a debt service expenditure. Government-wide, $4,120,000 removes the old bonds, and $180,000 is a deferred outflow of resources.
+stack max=4300000 In the fund, by where the money came from
+- gray 4000000 $4,000,000 ;; Financing use: the new bonds
+- green 300000 $300,000 ;; Expenditure: its own cash
+stack max=4300000 Government-wide, by what it paid for
+- gray 4120000 $4,120,000 ;; The old bonds
+- green 180000 $180,000 ;; Deferred outflow
+```
+
+Proprietary funds defer the difference in the same way (see [Deferred Amounts From Debt Refundings](proprietary-funds-financial-statements.md#deferred-amounts-from-debt-refundings)).
 
 <MultipleChoice id="MCQ-BAR-00874">
 
@@ -1088,6 +1153,8 @@ svg h=540 w=760
 <text x="0" y="458">Nonmajor funds</text><text x="760" y="458" text-anchor="end" font-weight="500">$1,150,000</text><bar x="0" y="476" width="128" height="40" class="gray" />
 small Total assets of each fund
 ```
+
+Both percentages must come from the **same element**. Suppose Polar Harbor's fire station fund, a capital projects fund, spends \$5,000,000. That is 27% of the \$18,600,000 that all governmental funds spend, and 23% of the \$22,000,000 of expenditures and expenses once the enterprise funds are added. One element clears both lines, so the fund is major, and its other elements do not matter. A fund that passes the 10% part only on assets and the 5% part only on revenues is not major.
 
 <MultipleChoice id="MCQ-BAR-00875">
 
@@ -1461,7 +1528,7 @@ Fund balance changes by revenues less expenditures, plus other financing sources
 |---|---|---|
 | **Five fund types (GRaSPP)** | General Fund, Special Revenue, Capital Projects, Debt Service, and Permanent Funds | Selecting the right fund type for a restriction, capital project, bond repayment, or permanent endowment |
 | **Focus and basis** | **Current financial resources** focus and **modified accrual** basis: revenues recognized when measurable and available (60-day rule for property taxes); capital outlays and bond principal are **expenditures** | Recognizing why capital assets and general long-term debt stay off the governmental fund balance sheet |
-| **Two required statements** | Balance Sheet (Assets + Deferred outflows = Liabilities + Deferred inflows + Fund balances in 5 GASB 54 layers) and Statement of Revenues, Expenditures, and Changes in Fund Balances (GASB 103 separates short-term and long-term items) | Classifying nonspendable, restricted, committed, assigned, and unassigned fund balance, plus other financing sources and uses |
+| **Two required statements** | Balance Sheet (Assets + Deferred outflows = Liabilities + Deferred inflows + Fund balances in 5 GASB 54 layers) and Statement of Revenues, Expenditures, and Changes in Fund Balances (GASB 103 shows unusual or infrequent items on their own, just before the net change) | Classifying nonspendable, restricted, committed, assigned, and unassigned fund balance, plus other financing sources and uses |
 | **Major fund thresholds** | General Fund is always major; another governmental fund is major if it meets **10%** of total governmental funds AND **5%** of governmental + enterprise funds on the same element (assets + deferred outflows, liabilities + deferred inflows, revenues, or expenditures) | Testing whether a fund qualifies as a major fund and must get its own column |
 | **Reconciliation** | Required summary reconciliation on the face of the statements (or accompanying schedule) tying total governmental fund balances and net change to government-wide governmental activities | Identifying which conversion items add vs. subtract in the reconciliation |
 
