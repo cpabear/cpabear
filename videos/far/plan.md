@@ -61,7 +61,7 @@ Question and simulation IDs are from the book. Each source link opens the sectio
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 0.1 | How the FAR exam works and how to use this series | Lesson | 6 | Blueprint wheel: three areas and their weights |  |  | [Financial Accounting and Reporting](https://cpabear.com/textbook/far#what-the-2027-blueprint-covers) |
+| 0.1 | How the FAR exam works and how to use this series | Lesson | 11 | Blueprint wheel: three areas and their weights |  |  | [Financial Accounting and Reporting](https://cpabear.com/textbook/far#what-the-2027-blueprint-covers) |
 
 ### 1. Foundations
 

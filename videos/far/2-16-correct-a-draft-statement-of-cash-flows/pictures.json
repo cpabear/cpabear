@@ -1,4 +1,24 @@
 {
-  "old-shelving": {"shape": "wide", "shows": "Tall gray steel warehouse shelving that has been taken apart: a neat stack of long steel beams, tied with two green straps, lies on a low flat trailer with small black wheels, and one last empty shelf unit still stands on the floor beside it. The whole thing fits inside the picture with empty space around it. Nobody there, and no words."},
-  "door-order": {"shape": "square", "heads": [[0.24, 0.05], [0.77, 0.06]], "bears": ["brown", "panda"], "shows": "Two bears at a wooden shop counter, seen from the side, with plenty of space between them. On the left, a brown bear in a white hard hat and a green safety vest puts a small stack of plain green banknotes on the counter. On the right, a giant panda in a gray apron writes on a white order pad with plain gray lines. Nothing stands behind or above their heads. No words and no numbers."}
+  "old-shelving": {
+    "shape": "wide",
+    "shows": "Tall gray steel warehouse shelving that has been taken apart: a neat stack of long steel beams, tied with two green straps, lies on a low flat trailer with small black wheels, and one last empty shelf unit still stands on the floor beside it. The whole thing fits inside the picture with empty space around it. Nobody there, and no words."
+  },
+  "door-order": {
+    "shape": "square",
+    "heads": [
+      [
+        0.24,
+        0.05
+      ],
+      [
+        0.77,
+        0.06
+      ]
+    ],
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "Two bears at a wooden shop counter, seen from the side, with plenty of space between them. On the left, a brown bear in a white hard hat and a green safety vest puts a small stack of plain green banknotes on the counter. On the right, a giant panda in a gray apron writes on a white order pad with plain gray lines. Nothing stands behind or above their heads. No words and no numbers."
+  }
 }

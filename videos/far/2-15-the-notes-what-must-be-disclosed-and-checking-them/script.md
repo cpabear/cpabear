@@ -130,7 +130,17 @@ table Note 4 | Useful life | Cost | Depreciation | Net
 - @n4 (double) Total | | $1,180,000 | ($380,000) | $800,000
 text @n5 It also gives __@n5b* the year's expense__: $60,000
 --- @debt
-# The debt note looks __@ti3 five years ahead__
+# The debt note gives __@ti5 the terms__
+[left 40]
+image bank-loan-on-the-building 1:1 w=470
+[right]
+doc Note 5 ;; Bank loan
+- @b1 __@b1b Owed__ | $250,000
+- @b2 __@b2b Interest rate__ | 6%
+- @b3 __@b3b Collateral__ | The building
+- @b4 __@b4b Covenant__ | Current assets at least // __@b4c twice current liabilities__
+--- @fiv
+# It also looks __@ti3 five years ahead__
 svg h=440
 <g data-at="d1"><text x="158" y="44" text-anchor="middle" ring="d1b">$50,000</text><column x="63" y="74" width="190" height="270" class="green" /><text class="ax" x="158" y="400" text-anchor="middle">Next year</text></g>
 <g data-at="d2"><text x="474" y="44" text-anchor="middle">$50,000</text><column x="379" y="74" width="190" height="270" class="gray" /><text class="ax" x="474" y="400" text-anchor="middle">In 2 years</text></g>
@@ -149,7 +159,7 @@ table Bruin Co.'s truck lease | Amount
 image delivery-truck 1:1 w=400
 ```
 
-Next, each big account gets a note of its own. [ti1] Bruin makes rocking chairs, so its inventory note has three parts: [i1] [i1b] raw materials, [i2] [i2b] work in process, [i3] and [i3b] finished goods, [i4] with [i4b] a total. It also names the method, and any write-down. [ppe] The note on property goes [ti2] class by class: [n1] [n1b] the building, [n2] [n2b] the machines, [n3] and [n3b] the land. Each one has its cost, its accumulated depreciation, and its useful life. [n4] And the total is $800,000. [n5] It also gives [n5b] the depreciation expense for the year, which is $60,000. [debt] The debt note has interest rates, collateral, and covenants. And it looks [ti3] five years ahead. Bruin owes $250,000. [d1] It pays [d1b] $50,000 next year, [d2] and the same in each of the four years after that. [d3] So next year's payment should match [d3b] the current portion on the balance sheet. [lea] A lease note [ti4] looks ahead in the same way. [s1] Bruin leases its trucks, and it will pay $100,000 over [s1b] the next five years. [s2] But $13,000 of that is interest that [s2b] hasn't been recognized yet. [s3] Take that out, and you should get [s3b] the lease liability on the balance sheet.
+Next, each big account gets a note of its own. [ti1] Bruin makes rocking chairs, so its inventory note has three parts: [i1] [i1b] raw materials, [i2] [i2b] work in process, [i3] and [i3b] finished goods, [i4] with [i4b] a total. It also names the method, and any write-down. [ppe] The note on property goes [ti2] class by class: [n1] [n1b] the building, [n2] [n2b] the machines, [n3] and [n3b] the land. Each one has its cost, its accumulated depreciation, and its useful life. [n4] And the total is $800,000. [n5] It also gives [n5b] the depreciation expense for the year, which is $60,000. [debt] The debt note gives [ti5] the terms: [b1] what Bruin [b1b] owes, [b2] [b2b] the interest rate, [b3] and [b3b] the collateral, which is what it pledged to the bank. [b4] It also gives the [b4b] covenants, which are promises. Bruin promised to keep its current assets at [b4c] twice its current liabilities, or more. [fiv] Then the note looks [ti3] five years ahead. [d1] Bruin pays [d1b] $50,000 next year, [d2] and the same in each of the four years after that, until the whole loan is repaid. [d3] So next year's payment should match [d3b] the current portion on the balance sheet. [lea] A lease note [ti4] looks ahead in the same way. [s1] Bruin leases its trucks, and it will pay $100,000 over [s1b] the next five years. [s2] But $13,000 of that is interest that [s2b] hasn't been recognized yet. [s3] Take that out, and you should get [s3b] the lease liability on the balance sheet.
 
 ## The income tax note (tax)
 
@@ -174,21 +184,37 @@ bridge h=430 max=2450 $
 small In millions of dollars, from CVS Health's Form 10-K for 2025, Note 12
 --- @rate
 # Public companies also __@ti3 reconcile the rate__
-bridge h=340 max=275 $
-- @u1 (start) Tax // at 21% | ((@u1b=black 210))
-- @u2 State // taxes | ((@u2b +40))
-- @u3 Research // credit | ((@u3b -30))
-- @u4 Fines | ((@u4b +15))
-- @u5 (total) Tax // expense | ((@u5b 235))
-text @u6 Shown in __@u6c percentages and dollars__ across eight categories; // items of __@u6b* $10,500__ or more (5% × $210,000) are broken out
-small In thousands, if Bruin Co. were public ($1,000,000 pretax). Non-public companies give qualitative disclosures.
+bridge h=400 max=275000 $
+- @u1 (start) Tax // at 21% | ((@u1b=black 210,000))
+- @u2 State // taxes | ((@u2b +40,000))
+- @u3 Research // credit | ((@u3b -30,000))
+- @u4 Fines | ((@u4b +15,000))
+- @u5 (total) Tax // expense | ((@u5b 235,000))
+text @u0 If Bruin Co. were public, with __@u0b $1,000,000__ of income before tax
+--- @rtb
+# That table has __@ti4 rules of its own__
+[left 38]
+image rewritten-rate-table 1:1 w=450
+[right]
+list
+- @r1 __@r1b Percentages and dollars__, side by side
+- @r2 The same __@r2b eight categories__ // for every public company
+- @r3 A line for items of __@r3b* 5% or more__ // of the tax at 21%: __@r3c $10,500__
+text @r4 Not public? Explain it __@r4b in words__
 ```
 
-A new rule has made the income tax note longer. Every company now has to split up [ti1] the income taxes that it paid. [t1] It shows [t1b] federal, state, and foreign, [t2] and any one place that got [t2b] 5 percent or more of the total. [t3] It also splits its pretax income into [t3b] domestic and foreign, [t4] and its tax expense into [t4b] federal, state, and foreign. [cvs] Look at {CVS|C V S} Health's for 2025. [v1] [v1b] $1,583 million federal, [v2] [v2b] 457 state, [v3] and [v3b] 126 foreign. [v4] That adds up to [v4b] $2,166 million, and [ti2] it's the same number that's on its statement of cash flows. [rate] Public companies also have to [ti3] reconcile the rate, in a table. Say that Bruin was public, and earned $1,000,000 before tax. [u1] At 21 percent, its tax would be [u1b] $210,000. [u2] State taxes [u2b] add 40, [u3] a research credit [u3b] takes off 30, [u4] and fines that it can't deduct [u4b] add 15. [u5] So its expense is [u5b] $235,000. [u6] The table reports [u6c] both percentages and dollars across eight standard categories, and any qualifying item that's at least 5 percent of the $210,000, or [u6b] $10,500, has to be broken out on its own. Non-public companies don't print the table; they give qualitative disclosures instead.
+A new rule has made the income tax note longer. Every company now has to split up [ti1] the income taxes that it paid. [t1] It shows [t1b] federal, state, and foreign, [t2] and any one place that got [t2b] 5 percent or more of the total. [t3] It also splits its pretax income into [t3b] domestic and foreign, [t4] and its tax expense into [t4b] federal, state, and foreign. [cvs] Look at {CVS|C V S} Health's for 2025. [v1] [v1b] $1,583 million federal, [v2] [v2b] 457 state, [v3] and [v3b] 126 foreign. [v4] That adds up to [v4b] $2,166 million, and [ti2] it's the same number that's on its statement of cash flows. [rate] Public companies also have to [ti3] reconcile the rate. That's a table that shows why their tax isn't simply 21 percent of their income. [u0] Say that Bruin was public, and earned [u0b] $1,000,000 before tax. [u1] At 21 percent, its tax would be [u1b] $210,000. [u2] State taxes [u2b] add $40,000. [u3] A research credit [u3b] takes off $30,000. [u4] And fines that it can't deduct [u4b] add $15,000. [u5] So its expense is [u5b] $235,000. [rtb] The table has [ti4] rules of its own. [r1] It shows [r1b] percentages and dollars, side by side. [r2] Every public company uses the same [r2b] eight categories, such as state taxes, and tax credits. [r3] And an item usually gets its own line if it's [r3b] 5 percent or more of the tax at 21 percent. For Bruin, that's [r3c] $10,500. [r4] A company that isn't public doesn't need the table. It explains the big differences [r4b] in words.
 
 ## Related parties (rel)
 
 ```screen
+# Who is __@ti5 a related party__?
+cards h=230
+- @p1 ![shareholders] The main // __@p1b owners__
+- @p2 ![boss] The top // __@p2b managers__
+- @p3 ![family] Their // __@p3b close families__
+- @p4 ![company-behind-company] Affiliates, // __@p4b* under one control__
+--- @rnt
 # Bruin Co. rents its workshop from __@ti1 the boss's sister__
 [left 50]
 image family-landlord 4:3 w=620 up=70 | @who The boss | @sis His sister
@@ -224,7 +250,7 @@ table What Bruin Co. has | Related party note?
 - @y4 Another company with the same owner | __@y4b=yellow* Yes, if__ that could change results a lot
 ```
 
-Next are related parties: the owners, the managers, their close families, and affiliates. Say that Bruin rents its workshop from [sis] [ti1] the sister of [who] its chief executive. Is that a fair rent? You can't tell, so the note gives you the facts: [k1] who [k1b] they are, [k2] what [k2b] the deal is, [k3] the [k3b] amounts, [k4] and what's [k4b] still owed. [enr] Enron had a note like this for 2000. [e0] It described deals with partnerships that [e0b] one of its own senior officers ran. And it said that management believed the terms were [ti2] [e1] "reasonable compared to those which could have been negotiated with unrelated third parties." [e2] In [e2b] December 2001, Enron filed for bankruptcy. [fair] So who can say that a deal was [ti3] at arm's length, like a deal between strangers? [f1] Only a company that [f1b] can support it. [f2] If it can't, it should [f2b] leave that sentence out. [not] And not every deal [ti4] needs this note. [y1] Ordinary salaries and bonuses [y1b] don't. [y2] Sales that are eliminated in consolidation [y2b] don't, in the consolidated statements. [y3] A big supplier [y3b] isn't a related party just because it's big. [y4] But say that the same owner controls Bruin and another company. If that could [y4b] change Bruin's results a lot, the control itself needs a note, even with no deals at all.
+Next are [ti5] related parties. They're too close to a company to deal with it like strangers. [p1] They include its main [p1b] owners, [p2] its top [p2b] managers, [p3] [p3b] their close families, [p4] and affiliates, which are companies under [p4b] one control. [rnt] Say that Bruin rents its workshop from [sis] [ti1] the sister of [who] its chief executive. Is that a fair rent? You can't tell, so the note gives you the facts: [k1] who [k1b] they are, [k2] what [k2b] the deal is, [k3] the [k3b] amounts, [k4] and what's [k4b] still owed. [enr] Enron had a note like this for 2000. [e0] It described deals with partnerships that [e0b] one of its own senior officers ran. And it said that management believed the terms were [ti2] [e1] "reasonable compared to those which could have been negotiated with unrelated third parties." [e2] In [e2b] December 2001, Enron filed for bankruptcy. [fair] So who can say that a deal was [ti3] at arm's length, like a deal between strangers? [f1] Only a company that [f1b] can support it. [f2] If it can't, it should [f2b] leave that sentence out. [not] And not every deal [ti4] needs this note. [y1] Ordinary salaries and bonuses [y1b] don't. [y2] Sales that are eliminated in consolidation [y2b] don't, in the consolidated statements. [y3] A big supplier [y3b] isn't a related party just because it's big. [y4] But say that the same owner controls Bruin and another company. If that could [y4b] change Bruin's results a lot, the control itself needs a note, even with no deals at all.
 
 ## Risks and estimates (risk)
 
@@ -255,14 +281,14 @@ big @j1 Losing a customer // is __@j1b* always possible__
 text @j2 So ask one thing: // would it __@j2b hurt badly__?
 --- @uni
 # A union contract takes __@ti4 two percentages__
-stack max=200 Bruin Co.'s 200 workers
+stack max=200 Bruin Co.'s 200 workers: __@l0 120__ have a union contract
 - @l1 green 50 __@l2b=yellow 25%__ ;; In a union, contract // ends within a year
 - @l1 green 70 35% ;; In a union, with // a longer contract
 - @l3 gray 80 40% ;; Not in a union
 text @l4 So the note says __@l4b* 60%__, and __@l4c* 25%__
 ```
 
-Now, the risks. Two things are [ti1] in every set of notes: [g1] [g1b] what the company does, [g2] and that its numbers [g2b] rest on estimates. [g3] And if it's reasonably possible that an estimate will change [g3b] within a year, by a material amount, the notes have to say that, too. [hot] Then there's the hotel chain that buys [ti2] 40 percent of Bruin's chairs. [h1] That's a [h1b] concentration. [h2] It can be one customer, one supplier, one region, or [h2b] one union contract. [h3] If losing it would hurt [h3b] badly, and soon, it has to be disclosed. [lose] Can Bruin say that the hotels would never leave? [ti3] No. [j1] Under GAAP, losing a customer is [j1b] always at least reasonably possible. [j2] So the only question is whether it would [j2b] hurt badly. [uni] For a union, the note gives [ti4] two percentages. Bruin has 200 workers. [l1] 120 of them have a union contract, and for 50 of those, [l2b] it ends within a year. [l3] The other 80 aren't in the union. [l4] So the note says [l4b] 60 percent, and [l4c] 25 percent.
+Now, the risks. Two things are [ti1] in every set of notes: [g1] [g1b] what the company does, [g2] and that its numbers [g2b] rest on estimates. [g3] And if it's reasonably possible that an estimate will change [g3b] within a year, by a material amount, the notes have to say that, too. [hot] Then there's the hotel chain that buys [ti2] 40 percent of Bruin's chairs. [h1] That's a [h1b] concentration. [h2] It can be one customer, one supplier, one region, or [h2b] one union contract. [h3] If losing it would hurt [h3b] badly, and soon, it has to be disclosed. [lose] Can Bruin say that the hotels would never leave? [ti3] No. [j1] Under GAAP, losing a customer is [j1b] always at least reasonably possible. [j2] So the only question is whether it would [j2b] hurt badly. [uni] For a union, the note gives [ti4] two percentages. Bruin has 200 workers, and [l0] 120 of them have a union contract. [l1] For 50 of those, [l2b] it ends within a year. [l3] The other 80 aren't in the union. [l4] So the note says [l4b] 60 percent, and [l4c] 25 percent.
 
 ## Check the numbers (check)
 
@@ -306,7 +332,7 @@ To check a set of notes, you have to know [ti4] where each number should show up
 table Ask | In Bruin Co.'s draft
 - @s1 Did it __@s1b follow its policies__? | @s1c Says FIFO, and __@s1d=yellow uses average cost__
 - @s2 Did it __@s2b leave something out__? | @s2c __@s2d=yellow No word__ about the hotel chain
-- @s3 Do the words __@s3b fit the statements__? | @s3c A loan that __@s3d=yellow does not fit__
+- @s3 Do the words __@s3b fit the statements__? | @s3c The bank loan __@s3d=yellow does not fit__
 --- @call
 # The bank can call the loan, and it is shown as __@ti2 noncurrent__
 [left 40]
@@ -315,10 +341,10 @@ image loan 1:1 w=440
 list plain
 - @a1 The note: a covenant was broken, // and the bank __@a1b can demand its money__
 - @a2 The balance sheet: __@a2b=yellow noncurrent__
-- @a3 Both can be right only with // __@a3b* a waiver that qualifies__
+- @a3 Both can be right only if the bank // gave it __@a3b* more than a year__
 ```
 
-The numbers agree now. But you still have to [ti1] read the words, and ask three things. [s1] First, did the company [s1b] follow its own policies? [s1c] Note 1 says FIFO, but the inventory schedule [s1d] uses average cost. [s2] Second, did it [s2b] leave something out? [s2c] There's [s2d] no word about the hotel chain. [s3] And third, do the words [s3b] fit the statements? [s3c] One loan [s3d] doesn't. [call] [a1] Bruin broke a covenant, and the note says that the bank [a1b] can demand its money now. [a2] But the balance sheet still shows the loan as [ti2] [a2b] noncurrent. [a3] Those two can only both be right if the bank gave Bruin [a3b] a waiver that qualifies, and then the note has to say that.
+The numbers agree now. But you still have to [ti1] read the words, and ask three things. [s1] First, did the company [s1b] follow its own policies? [s1c] Note 1 says FIFO, but the inventory schedule [s1d] uses average cost. [s2] Second, did it [s2b] leave something out? [s2c] There's [s2d] no word about the hotel chain. [s3] And third, do the words [s3b] fit the statements? [s3c] The bank loan [s3d] doesn't. [call] [a1] Bruin broke a covenant, and the note says that the bank [a1b] can demand its money now. [a2] But the balance sheet still shows the loan as [ti2] [a2b] noncurrent. [a3] Those two can only both be right if the bank gave up that right for [a3b] more than a year, and then the note has to say that.
 
 ## The whole thing on one screen (recap)
 
@@ -337,4 +363,4 @@ Here it is on one screen. [r1] Note 1 [r1b] gives [z1] methods, not amounts. [r2
 
 ## Where to go next (outro)
 
-[links] So read each note with the statements beside it. When the two disagree, one of them is wrong. [next] In the next video, we'll go back to cash flows, and work a whole simulation: a draft statement with somebody else's mistakes in it. [date] Keep a calculator nearby.
+[links] So read each note with the statements beside it. When the two disagree, one of them is wrong. [next] In the next video, we'll go back to cash flows, and correct a draft statement that's full of somebody else's mistakes. [date] Keep a calculator nearby.

@@ -1,11 +1,11 @@
 ---
 number: 2.17
-title: Simulation: // find the errors in a note
-subtitle: Two draft notes, ten passages to check
+title: Find the errors // in a note
+subtitle: Two draft notes, corrected one sentence at a time
 bear: chapters
 voice: Brendon
 spoken: shine
-links: This simulation, more like it, and the chapter
+links: Notes to Financial Statements: the chapter, its practice questions, and a simulation
 ---
 
 ## What the notes are for (hook)
@@ -15,375 +15,346 @@ links: This simulation, more like it, and the chapter
 [left 38]
 image notes 1:1 w=480
 [right]
-big @n1 They come after the financial // statements, and explain them
+big @n1 They come after the financial // statements, and __@n1b explain them__
 list plain
-- @n2 How the numbers __@n2+0.4 were made__
-- @n3 What the numbers __@n3+0.5* don't show__
+- @n2 How the numbers __@n2b were made__
+- @n3 What the numbers __@n3b* don't show__
 --- @ua
-# __@ti2 Under Armour__ leases an aircraft
+# __@ti2 Under Armour__ leases a plane
 logo under-armour
 [left 38]
 image plane 1:1 w=480
 [right]
-big @u1 Controlled by its own // __@u1+0.8 chief executive officer (CEO)__
+big @u1 From an entity that its own // __@u1b chief executive officer controls__
 list plain
-- @u2 Lease payments: __@u2+0.5* $1.6 million__ // in fiscal 2026
-- @u3 How do its readers know? // __@u4+0.3 A note says so__
+- @u2 Lease payments: __@u2b $1.6 million__ // in fiscal 2026
+- @u3 How do its readers know? // __@u3b* A note says so__
 small Under Armour's Form 10-K for fiscal 2026, Note 18
---- @ev
-# Check __@ti3 three things__ in every sentence
-cards h=230
-- @v1 ![filing-cabinet] __@v1+0.3 It belongs__ ;; In this note
-- @v2 ![checklist] __@v2+0.3 It's right__ ;; Every word of it
-- @v3 ![receipts] __@v3+0.3 It has support__ ;; Somebody can prove it
 ```
 
-[ti1] What are the notes to the financial statements for? [n1] They come after the statements, and explain them. [n2] They say how the numbers were made, [n3] and they tell you what the numbers don't show. [ua] Take [ti2] Under Armour. [u1] It leases an aircraft from an entity that its own chief executive officer, or CEO, controls. [u2] In fiscal 2026, the lease payments were $1.6 million. [u3] How do its readers know? [u4] A note says so. [ev] People depend on these notes, so you check [ti3] three things in every sentence. [v1] It has to belong in that note. [v2] Every word has to be right. [v3] And somebody has to be able to prove it. [title] In this video, we'll review two draft notes, one passage at a time. We'll see [view] what's on the screen, and check [estimates equivalents inventory] three accounting policies. Then we'll look at [keep] two passages to leave alone, [purchases cuts control] and at the deals with related parties. At the end, [missing] we'll look for what the draft left out.
+What are [ti1] the notes to the financial statements for? [n1] They come after the statements, and [n1b] explain them. [n2] They say how the numbers [n2b] were made, [n3] and they tell you what the numbers [n3b] don't show. [ua] Take [ti2] Under Armour. [u1] It leases a plane from an entity that its own [u1b] chief executive officer controls. [u2] In fiscal 2026, the lease payments were [u2b] $1.6 million. [u3] How do its readers know? [u3b] A note says so. So people depend on the words, and the words have to be right. [title] In this video, we'll correct two draft notes, one sentence at a time. First, we'll see [plan] what to ask about each sentence. In one note, we'll check [esti] the estimates, [cash] the cash equivalents, [inven] and the inventory. In the other, we'll look at [rela] a deal with the family, [cuts] three sentences that have to go, [ctrl] and an owner with two companies. Then we'll ask [miss] what's missing, and read [done] the finished notes.
 
-## What is on the screen (view)
+## Three questions for each sentence (plan)
 
 ```screen
-# __@ti1 Ashgrove Specialty Foods Inc.__ has a draft
-[left 38]
-image soup-pot 1:1 w=500
+# __@a0 Panda Tea Co.__ has two draft notes
+[left 46]
+image two-shops 4:3 w=620
 [right]
-big @a1 Soups and sauces, // for grocery chains
+big @a1 It sells tea, in its own shops // and to hotels
 list plain
-- @a2 A staff accountant drafted // __@a2+0.7 two of the notes__
-- @a3 __@a3+0.2* You review them__
---- @shot
-# The task is __@ti2 the draft itself__
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 39,400,1912,155 ;; 1
-- @open (until@pass) box 2008,230,940,1400 ;; 1
-- @pass box 190,1568,1514,96 ;; 2
-[right]
-list numbers
-- @exh Exhibits ;; A policies manual, // and an email
-- @pass Underlined text ;; __@pass+1 A passage__ to check: // click it
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
---- @ch
-# Each passage opens __@ti3 a list__
-shot choices.png w=1300
-- @orig (until@del) box 24,228,1522,58 ;; 1
-- @del (until@rest) box 24,290,1522,58 ;; 2
-- @rest box 24,352,1522,186 ;; 3
---- @ex
-# What is __@ti4 in the exhibits__?
-cards h=260
-- @e1 ![notes] __@e1+0.3 The policies manual__ ;; How the company // does its accounting
-- @e2 ![letter] __@e2+0.3* The controller's email__ ;; Who owns what, // and what was paid
+- @a2 __@a2b Note 1__: how it does its accounting
+- @a3 __@a3b Note 8__: its deals with __@a3c* related parties__
+text @a4 Too close to be strangers: __@a4b owners__, // __@a4c managers__, and __@a4d their families__
+--- @gd
+# What should a good note __@b0 look like__?
+buckets h=180
+- @b1 ![signpost] Note 1: __@b1b the methods__
+  - @b2 No amounts
+  - @b3 No promises
+- @b4 ![contract] Note 8: __@b4b the facts__
+  - @b5 Who, what, and how much
+  - @b6 No opinions
 --- @qs
-# Ask __@ti5* two questions__ about each passage
-fork
-- @q1 Does it belong // in this note? | @q1n No > Delete it
-- @q2 Can you support // every word? | @q2n No > Replace it, // or delete it
-- @q3 (end) Keep it
+# Ask __@c0 three questions__, in this order
+table Ask this | If the answer is no
+- @c1 Does it belong in this note? | @c1n __@c1n+0.2=yellow Delete it__
+- @c2 Is every word right? | @c2n __@c2n+0.2 Correct it__
+- @c3 Can the company prove it? | @c3n __@c3n+0.2=yellow Delete it__
+big @c4 Three times yes? __@c4b* Leave it alone__
 ```
 
-[ti1] Ashgrove Specialty Foods [a1] makes soups and sauces for grocery chains. [a2] A staff accountant has drafted two of the notes to its financial statements, [a3] and you have to review them. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] There are two exhibits along the top. [open] Click one, and it opens beside the task. [pass] The task is [ti2] the draft itself, and the underlined text is what you check. [ch] Click it, and you get [ti3] a list. [orig] You can keep the original text, [del] you can delete it, [rest] or you can pick another one. [ex] What's [ti4] in the exhibits? [e1] The manual says how the company does its accounting. [e2] The controller's email says who owns what, and what was paid. [qs] For each passage, ask [ti5] two questions. [q1] Does it belong in this note? [q1n] If it doesn't, delete it, even when it's true. [q2] Can you support every word with the exhibits? [q2n] If you can't, replace it. And if no choice can be supported, delete it. [q3] If both answers are yes, keep it.
+[a0] Panda Tea Co. sells tea, [a1] in its own shops, and to hotels. Somebody has drafted two of its notes. [a2] [a2b] Note 1 says how the company does its accounting. [a3] [a3b] Note 8 is about its deals with [a3c] related parties. [a4] Those are people and companies that are too close to be strangers, like the main [a4b] owners, the top [a4c] managers, [a4d] and their families. [gd] So what should those notes [b0] look like when they're done? [b1] Note 1 gives [b1b] the methods. [b2] It doesn't give amounts, [b3] and it doesn't make promises. [b4] Note 8 gives [b4b] the facts: [b5] who the other side is, what the deal was, how much, and what's still owed. [b6] It doesn't give opinions. [qs] For each sentence, ask [c0] three questions. [c1] Does it belong in this note? [c1n] If it doesn't, delete it, even if it's true. That comes first, because you don't want to correct a sentence that has to go. [c2] Next, is every word right? [c2n] If not, correct it. [c3] And can the company prove it? [c3n] If it can't, delete it. [c4] When all three answers are yes, [c4b] leave it alone.
 
-## No promises about estimates (estimates)
+## No promises about estimates (esti)
 
 ```screen
-# The statements are full of __@ti1 estimates__
+# The statements are full of __@d0 estimates__
 cards h=230
-- @c1 ![waiting-bill] Bad debts ;; Who __@c1+0.6 won't pay__?
-- @c2 ![factory-machine] Useful lives ;; How long will it __@c2+0.8 last__?
-- @c3 ![warranty-fix] Warranties ;; How many will __@c3+0.6 come back__?
-text @c4 Nobody knows, so a company has to __@c4+0.4 estimate__
+- @d1 ![waiting-bill] Bad debts ;; Who __@d1b won't pay__?
+- @d2 ![factory-machine] Useful lives ;; How long will it __@d2b last__?
+- @d3 ![warranty-fix] Warranties ;; What will __@d3b come back__?
+text @d4 Nobody knows yet, so a company has to __@d4b estimate__
 --- @dr
-# The draft makes __@ti2=yellow a promise__
+# The draft makes __@e0=yellow a promise__
 [left 50]
 doc Note 1, draft ;; Use of estimates
-- @d1 Actual results __@d1+0.5=yellow "will not differ // materially"__ from these estimates
+- @e1 Actual results __@e1b=yellow will be close // to these estimates__
 [right]
-cap @d3 The answer
-big @d3 Actual results __@d3+0.6* could differ__ // from those estimates.
-text @d4 In __@d4+0.3 every set__ of GAAP statements
---- @tl
-# What if an estimate __@ti3 was wrong__?
-timeline pad=0 0..48
-- @tl+0.2 year gray 0..12 Year 1
-- @tl+0.2 year gray 12..24 Year 2
-- @tl+0.2 year gray 24..36 Year 3
-- @tl+0.2 year gray 36..48 Year 4
-- @t1 span gray 0..24 The old estimate
-- @t2 span green 24..48 __@t2+0.4 The new one__
-text @t3 The earlier years __@t3+0.5* stay as they are__
-text @t4 A prior period adjustment is for __@t5=yellow an error__
-```
-
-The first passage is about [ti1] estimates. [c1] Nobody knows yet which customers won't pay, [c2] how long a machine will last, [c3] or how many products will come back for repair. [c4] So a company has to estimate. [dr] The draft says that actual results [d1] "will not differ materially" from the estimates. [ti2] That's a promise, and nobody can support it. [d3] The answer is that actual results could differ from those estimates. [d4] Every set of GAAP statements has to say that. [tl] So what happens when an estimate [ti3] was wrong? [t1] Say that a company used one estimate for two years, [t2] and in Year 3, it knows more. It uses the new estimate this year, and after that. [t3] It doesn't go back and change the earlier years. [t4] One of the choices calls this a prior period adjustment, but that's for [t5] an error, and not for a new estimate.
-
-## Three months, from the day you buy (equivalents)
-
-```screen
-# How close to cash is __@ti1 almost cash__?
-[left 38]
-image bank 1:1 w=480
-[right]
-big @b1 Cash equivalents: safe, and // very close to being paid
+cap @e2 Corrected
+big @e2 Actual results __@e2b* could differ__ // from these estimates
 list plain
-- @b2 The draft: __@b2+0.6=yellow one year or less__
-- @b3 The manual: __@b3+0.6* three months or less__
-- @b4 Counted from __@b4+0.6* the day it was bought__
---- @n
-# This note __@ti2=yellow never becomes__ a cash equivalent
-timeline pad=0 0..12
-- @n+0.2 year gray 0..8 Year 2
-- @n+0.2 year gray 8..12 Year 3
-- @n1 4 __@n1+0.3 September 1__ ;; Bought
-- @n2 9 __@n2+0.3 February 1__ ;; Paid back
-- @n1+0.5 span green 4..9 __@n4 Five months__
-- @n3 8 ^ __@n3+0.4 December 31__ ;; One month left
-text @n5 __@n5+0.6=yellow "Remaining"__ maturity is one of the choices: __@n6=yellow wrong day__
---- @ow
-# What counts is the time __@ti3* left when you buy__
-buckets h=210
-- @w1 ![calendar] Bought with __@w1+0.4=yellow five months__ left
-  - @w2 An investment, // even in the last month
-- @w3 ![hourglass] Bought with __@w3+0.4 two months__ left
-  - @w4 A cash equivalent, // even if it began as // a one-year note
+- @e3 __@e3b Every set__ of GAAP statements says it
+- @e4 A new estimate is for now and // later, __@e4b not for the past__
 ```
 
-The next passage is about cash equivalents. [b1] These are investments so safe, and so close to being paid, that they're [ti1] almost cash. [b2] The draft allows one year or less. [b3] The manual says three months or less, and that's the usual limit under GAAP. [b4] You count from the day the company buys it. [n] Let's see why that matters. [n1] A company buys a note on September 1, [n2] and it gets paid on February 1. [n4] That's five months. [n3] On December 31, only one month is left. Is it a cash equivalent now? No. [ti2] It never becomes one. [n5] One of the choices goes by the time remaining on the balance sheet date, and that's [n6] the wrong day. [ow] What counts is [ti3] the time left when you buy. [w1] With five months left, [w2] it's an investment, even in its last month. [w3] With two months left, [w4] it's a cash equivalent, even if it began as a one-year note.
+Start with Note 1. Its first sentence is about [d0] estimates. [d1] Nobody knows yet which customers [d1b] won't pay, [d2] how long a machine will [d2b] last, [d3] or how many products will [d3b] come back for repair. [d4] So a company has to [d4b] estimate. [dr] The draft says that [e1] actual results [e1b] will be close to these estimates. That's [e0] a promise, and nobody can prove it. [e2] The corrected sentence says that actual results [e2b] could differ from the estimates. [e3] [e3b] Every set of financial statements under GAAP has to say that. [e4] And when a company learns more, it uses the new estimate from then on. It [e4b] doesn't go back and change the past.
 
-## The right rule, in the right note (inventory)
+## Almost cash (cash)
 
 ```screen
-# Which rule goes with __@ti1 FIFO__?
-big @i0 The draft: the lower of cost and __@i0+0.7=yellow market__
-buckets h=200
-- @i1 ![packages] LIFO, or the retail method
-  - @i1b The lower of cost // and __@i1b+0.5 market__
-- @i2 ![soup-pot] FIFO: this company
-  - @i2b The lower of cost // and __@i2b+0.6* net realizable value__
-small Last-in, first-out (LIFO). First-in, first-out (FIFO).
---- @nrv
-# What is __@ti2 net realizable value__?
+# Three months, from __@f0 which day__?
 [left 50]
-table One pallet of soup | Amount
-- @r1 It will sell for | $1,000
-- @r2 To finish and sell it | (150)
-- (total) @r3 Net realizable value | ((@r3+0.5 $850))
+doc Note 1, draft ;; Cash equivalents
+- @f2 Investments that are due // in three months or less, // __@f2b=yellow counted from year-end__
+[right]
+big @f1 Safe, and __@f1b very close to cash__
+list plain
+- @f3 Three months is __@f3b right__
+- @f4 The day is __@f4b=yellow wrong__
+- @f5 Count from __@f5b* the day you buy it__
+--- @tb
+# A Treasury bill, bought with __@g0 six months__ left
+timeline pad=0 6..14
+- @tb+0.2 year gray 6..12 Year 2
+- @tb+0.2 year gray 12..14 Year 3
+- @g1 7 __@g1b August 1__ ;; Bought, for $50,000
+- @g2 13 __@g2b January 31__ ;; The bill is paid
+- @g3 12 ^ __@g3b=yellow December 31__ ;; One month left
+text @g4 Six months when it was bought, so it is __@g4b* an investment__
+--- @cs
+# One word in a policy __@h0 moves $50,000__
+table At December 31 | Draft | Correct
+- @h1 Cash in the bank | $90,000 | $90,000
+- @h2 Treasury bill | __@h2b=yellow 50,000__ | @h3 __@h3b=black None__
+- (total) @h4 Cash and cash equivalents | ((@h4b=black $140,000)) | @h5 ((@h5b $90,000))
+```
+
+The next sentence is about cash equivalents. [f1] These are investments that are safe, and [f1b] very close to being cash. [f2] The draft says three months or less, [f2b] counted from year-end. [f3] Three months is [f3b] right. [f4] But the day is [f4b] wrong. [f0] You count from [f5] [f5b] the day that the company buys it. [tb] Here's why that matters. Panda Tea bought a Treasury bill, which is a short loan to the government. [g1] It paid $50,000 on [g1b] August 1. [g2] The government pays it back on [g2b] January 31, so it had [g0] six months left. [g3] On [g3b] December 31, there's only one month left. Is it a cash equivalent now? No. [g4] It had six months when the company bought it, so it's [g4b] an investment, right to the end. [cs] Look at what that does to the balance sheet. [h1] The company has $90,000 in the bank. [h2] The draft's rule [h2b] adds the bill, [h4] and shows [h4b] $140,000. [h3] The right rule [h3b] leaves it out, [h5] and shows [h5b] $90,000. So a few wrong words [h0] moved $50,000.
+
+## The right rule, in the right note (inven)
+
+```screen
+# The inventory rule is __@i0=yellow only half there__
+[left 50]
+doc Note 1, draft ;; Inventory
+- @i1 At __@i1b=yellow cost__, first-in, first-out (FIFO)
+- @i2 Tea, $120,000, // and teapots, $80,000
+[right]
+cap @i3 Corrected, for FIFO
+big @i3 The __@i3b lower__ of cost and // __@i3c* net realizable value__
+text @i4 With LIFO or the retail method, // it is the lower of cost __@i4b and market__
+--- @nr
+# A case of tea is worth __@j0 less than it cost__
+[left 50]
+table One case of tea | Amount
+- @j1 It will sell for | $520
+- @j2 To pack it and sell it | (60)
+- (total) @j3 Net realizable value | ((@j3b $460))
 [right]
 columns h=330 $
-- @r4 gray Cost | 900
-- @r5 green Reported | 850
+- @j4 gray Cost | 500
+- @j5 green Reported | 460
 --- @am
-# The amounts __@am2 are right__, and they __@ti3=yellow don't belong__
+# The amounts are right, but __@k0=yellow not here__
 buckets h=190
-- @p1 ![signpost] Note 1 says __@p1+0.4 how__
-  - @p1b The methods
-  - @p1b+0.6 The rules
-- @p3 ![ledger] Note 4 says __@p3+0.4 how much__
-  - @p3+0.9 Raw materials, $412,000
-  - @p3+1.3 Finished goods, $968,000
---- @p4
-# So you __@p4+0.6* delete a true sentence__
-[left 40]
-image strike-line 1:1 w=520
-[right]
-big @p5 True isn't enough
-list plain
-- @p5+0.8 Note 1 is __@p5+1.2=yellow the wrong place__
-- @p6 The amounts are __@p6+0.5 still in Note 4__
-```
-
-Inventory has two passages. The first says that it's measured at [i0] the lower of cost and market. [i1] That rule is for LIFO, last-in, first-out, [i1b] or for the retail method. [i2] This company uses [ti1] FIFO, first-in, first-out, [i2b] so the answer is the lower of cost and net realizable value. [nrv] What's [ti2] net realizable value? Say that a pallet of soup cost $900. [r1] It will sell for $1,000, [r2] and it takes $150 to finish it and sell it. [r3] That leaves $850. [r4] It's less than the cost, [r5] so the company reports $850. [am] The second passage gives the amounts of raw materials and finished goods. They're [am2] right, but they [ti3] don't belong here. [p1] Note 1 says how the company does its accounting. [p1b] It's for methods and rules. [p3] Note 4 says how much, and it has these amounts already. [p4] So you delete a true sentence. [p5] Being true isn't enough when it's in the wrong place, [p6] and readers can still find the amounts in Note 4.
-
-## Two passages to leave alone (keep)
-
-```screen
-# __@k9* Keep both:__ they __@ti1 match the manual__
-buckets h=210
-- @k1 ![factory] Property and equipment
-  - @k2 At __@k2+0.2 cost__, not fair value
-  - @k3 Straight-line, over 5 to 30 years
-  - @k4 Land is __@k4+0.3 not depreciated__
-- @k5 ![delivery-truck] Revenue
-  - @k6 When __@k6+0.3 control__ passes
-  - @k7 That is __@k7+0.3 on delivery__
-  - @k8 Not the order, the shipment, // or __@k8+1.7=yellow the payment__
---- @sc
-# That is __@ti2 all of Note 1__
-stack max=6 Six passages
-- @s1 green 3 __@s1+0.4 3 replaced__ ;; Estimates, cash equivalents, // the inventory rule
-- @s2 dark 1 __@s2+0.3 1 deleted__ ;; Amounts
-- @s3 gray 2 __@s3+0.3 2 kept__ ;; Property, revenue
-text @s4 [Original text] is __@s4+0.8* an answer, too__
-```
-
-The next two passages [ti1] match the manual. [k1] Property and equipment [k2] is at cost, [k3] depreciated by the straight-line method over 5 to 30 years, [k4] and land isn't depreciated. [k5] Revenue is recognized [k6] when control passes to the customer, [k7] and that's on delivery. [k8] The other choices go by the order, the shipment, or the payment. [k9] So keep both. [sc] That's [ti2] all of Note 1. [s1] You replaced three passages, [s2] deleted one, [s3] and kept two. [s4] So don't change something only because you were asked to check it.
-
-## Bought from the CEO's other company (purchases)
-
-```screen
-# Who is __@ti1 a related party__ here?
-[left 40]
-image martin 1:1 w=520 | @m1 Martin Ostrander
-[right]
-tree
-- @m2 The CEO owns
-  - @m3 70% of Ashgrove Specialty Foods Inc.
-  - @m4 All of Cedar Hollow Packaging LLC
-  - @m5 85% of Brookfield Kitchens
---- @ne
-# What does the note __@ti2 have to say__?
-[left 38]
-image jars-cartons 1:1 w=480
-[right]
-list numbers
-- @x1 Who the other side is, and __@x1+0.7 the connection__
-- @x2 __@x2+0.2 What__ was bought or sold
-- @x3 __@x3+0.2* How much__, this year
-- @x4 What is __@x4+0.4* still owed__ at year-end
-[full]
-text @x5 Not here: __@x6=yellow normal pay__, like the CEO's salary
---- @ta
-# What was bought, and __@ti3 what was paid__?
-tacct Owed to Cedar Hollow Packaging LLC
-- @y1 right Purchases | ((@y1+0.8=black 1,860,000))
-- @y2 left Paid | ((@y2+0.8=black 1,712,000))
-- @y3 right (total) Ending | ((@y3+0.6 148,000))
---- @y4
-# The draft has __@y4+0.5=yellow the wrong amount__
+- @k1 ![signpost] Note 1 says __@k1b how__
+  - @k2 FIFO
+  - @k2+0.5 The lower of cost // and net realizable value
+- @k3 ![ledger] Note 3 says __@k3b how much__
+  - @k4 Tea, $120,000
+  - @k4b Teapots, $80,000
+text @k6 So you delete __@k6b* a true sentence__
+--- @al
+# One sentence can __@k5 stay as it is__
 [left 50]
-doc Note 9, draft ;; Cedar Hollow Packaging LLC
-- @y4+0.8 Payments were $1,712,000
-- @y5 __@y5+0.4=yellow No amounts were due__
+doc Note 1, draft ;; The shops
+- @k7 __@k7b Straight-line__ depreciation, // over 20 years
 [right]
-cap @y6 The answer
-big @y6 Purchases were __@y6+0.8* $1,860,000__
-big @y7 The company owed __@y7+0.4* $148,000__
+list ticks
+- @m7 It is a method, so __@m7b it belongs__
+- @m8 It is __@m8b right__
+- @m9 The records __@m9b* prove it__
 ```
 
-Note 9 is about [ti1] related parties. [m1] This is Martin Ostrander, [m2] Ashgrove's CEO. [m3] He owns 70% of Ashgrove. [m4] He also owns all of Cedar Hollow Packaging, which sells Ashgrove its jars and cartons, [m5] and 85% of Brookfield Kitchens. [ne] What does the note about Cedar Hollow [ti2] have to say? [x1] It says who the other side is, and what the connection is. [x2] It says what was bought, [x3] how much it was this year, [x4] and what's still owed. [x5] Martin's salary as the CEO doesn't go here, because [x6] normal pay is left out. [ta] Now look at the amounts. [y1] Ashgrove bought $1,860,000 of jars and cartons this year, [y2] and it [ti3] paid $1,712,000. [y3] So it still owes $148,000. [y4] The draft gives the payments, [y5] and says that nothing is due. [y6] The answer gives the purchases, [y7] and the amount that's still owed.
+Inventory has two sentences, one with the rule, [i2] and one with the amounts. [i1] Start with the rule. It says that inventory is [i1b] at cost, by the first-in, first-out method, or FIFO. That's [i0] only half of it. [i3] With FIFO, inventory is at the [i3b] lower of cost and [i3c] net realizable value. [i4] With last-in, first-out, or LIFO, and with the retail method, it's the lower of cost [i4b] and market. [nr] So what's net realizable value? Take a case of tea that cost $500. [j1] It will sell for $520, [j2] but it takes $60 to pack it and sell it. [j3] That leaves [j3b] $460. [j4] It's [j0] less than the cost, [j5] so the company reports $460. [am] Now the second sentence, with the amounts. They're right, but they [k0] don't belong here. [k1] Note 1 says [k1b] how the company does [k2] its accounting. [k3] Note 3 says [k3b] how much, and it has them already: [k4] $120,000 of tea, [k4b] and $80,000 of teapots. [k6] So you delete [k6b] a true sentence. [al] The last one is about the shops. [k7] They use [k7b] straight-line depreciation, over 20 years. [m7] That's a method, so [m7b] it belongs in Note 1. [m8] It's [m8b] right, [m9] and the company's records [m9b] prove it. So leave it alone. [k5] You don't have to change every sentence that you check.
 
-## Two sentences to delete (cuts)
+## A deal with the family (rela)
 
 ```screen
-# Is the price __@ti1 at arm's length__?
-[left 48]
-image handshake 4:3 w=600
-[right]
-big @z1 The price that __@z1+0.5 two strangers__ // would agree on
-list plain
-- @z2 The CEO __@z2+0.5=yellow set the prices__ himself
-- @z3 __@z3+0.2=yellow Nobody compared__ them // with another supplier's
-- @z4 No support: __@z4+0.6* delete it__
---- @mb
-# "Management believes" is __@ti2=yellow the same claim__
-buckets h=200
-- @b5 ![boss] __@b5+0.3 Management believes__ it
-  - @b6 Still no support
-- @b7 ![invoice] __@b7+0.5 Prices from other suppliers__ // show it
-  - @b8 Then the sentence __@b8+0.4* could stay__
---- @lg
-# Inside __@ti3 the same group__
+# The tea comes from __@l0 the owner's brother__
 [left 38]
-image delivery-truck 1:1 w=480
+image farmer 1:1 w=500
 [right]
-big @g1 The company owns // __@g1+3.4 all of Ashgrove Logistics LLC__
-table Deliveries | Amount
-- @g2 Ashgrove Logistics LLC's revenue | $2,100,000
-- @g3 The company's expense | (2,100,000)
-- (total) @g4 Consolidated | ((@g4+0.4 $0))
---- @g5
-# Which statements __@ti4 is this note for__?
-buckets h=210
-- @g5+0.3 ![three-folders] The consolidated statements
-  - @g7 Nothing is left, so __@g7+0.7* delete it__
-- @g6 ![delivery-truck] Ashgrove Logistics LLC's own
-  - @g8 There, it would be __@g8+0.5 disclosed__
-```
-
-The next sentence says that Cedar Hollow's prices are the same as [ti1] at arm's length. [z1] That means the price that two strangers would agree on. [z2] But the email says that Martin set the prices himself, [z3] and nobody has compared them with another supplier's. [z4] The company can't support this sentence, so delete it. [mb] One of the choices begins with [b5] "Management believes." [ti2] That's the same claim, [b6] and it still has no support. [b7] If the company had prices from other suppliers, and they were the same, [b8] then the sentence could stay. [lg] The other one to delete is about deliveries. [g1] Ashgrove Logistics charged $2,100,000 for them. But the company owns all of it, and [ti3] in consolidated statements, the two are one group. [g2] One side's revenue [g3] is the other side's expense, [g4] so both are eliminated. [g5] This note is [ti4] for the consolidated statements, [g7] so there's nothing left to disclose, and you delete it. [g6] If Ashgrove Logistics had statements of its own, [g8] it would be disclosed there.
-
-## No transactions, but still related (control)
-
-```screen
-# __@ti1 Brookfield Kitchens__ sells soup, too
-[left 42]
-image rival-soups 1:1 w=520
-[right]
-big @o1 The CEO owns 85% of it
 list plain
-- @o2 It sells to __@o2+0.6 the same chains__
-- @o3 __@o3+0.3=yellow No transactions__ with the company
-- @o4 So the draft says: // __@o4+0.7=yellow not a related party__
---- @or
-# One person can decide __@ti2 who gets the order__
-tree
-- @f1 A grocery chain wants soup
-  - @f2 Ashgrove Specialty Foods Inc. ;; He owns 70%
-  - @f3 Brookfield Kitchens ;; He owns 85%
-text @f4 That can change the company's results // __@f4+1* without any transaction__
---- @an
-# So the note __@ti3 has to say it__
-[left 50]
-doc Note 9, corrected ;; Brookfield Kitchens
-- @h1 The majority stockholder also __@h1+0.8 controls__ Brookfield Kitchens, a competitor
-- @h2 No transactions in Year 2
-- @h3 This control could __@h3+0.8* significantly affect__ the Company's results
+- @l1 One owner has __@l1b 60%__ of Panda Tea Co. // and runs it
+- @l2 The owner's brother has __@l2b Bamboo Hill Farm__
+- @l3 Close family: __@l3b* a related party__
+text @l4 The draft: "We paid __@l4b=yellow a local farm__ $565,000"
+text @l5 True, but it hides __@l5b=yellow* who that is__
+--- @pu
+# What was bought, and __@m0 what is owed__?
+[left 54]
+tacct Owed to Bamboo Hill Farm
+- @m1a right Start | 0
+- @m1 right Bought | ((@m1b=black 640,000))
+- @m2 left Paid | ((@m2b=black 565,000))
+- @m3 right (total) End | ((@m3b 75,000))
 [right]
-big @h4 The rule
 list plain
-- @h4 The same person __@h4+1 controls both__
-- @h5 It could make __@h5+0.4 a significant difference__
-- @h6 Then __@h6+0.3* disclose it__
-```
-
-The last passage is about Martin's third company, [ti1] Brookfield Kitchens. [o1] He owns 85% of it. [o2] It makes soups, too, and sells them to the same grocery chains. [o3] But it had no transactions with Ashgrove this year, [o4] so the draft says that it isn't a related party. [or] Is that right? No. [f1] Say that a grocery chain wants soup. [ti2] Martin can decide who gets the order, [f2] Ashgrove [f3] or Brookfield. [f4] So he can change Ashgrove's results without any transaction between them. [an] That's why the note [ti3] has to say it. [h1] He controls a competitor. [h2] There were no transactions, [h3] but this control could significantly affect the results. [h4] The rule is about control. When the same person controls both companies, [h5] and that could make a significant difference, [h6] you disclose it, even in a year with no transactions.
-
-## What did the draft leave out? (missing)
-
-```screen
-# Read __@ti1 the email__ again
-table In the email | Where it goes
-- @j1 Cedar Hollow Packaging LLC | Note 9: __@j1+0.7 purchases, amount owed__
-- @j2 Brookfield Kitchens | Note 9: __@j2+0.6 the control__
-- @j3 Ashgrove Logistics LLC | Eliminated
-- @j4 Inventory amounts | Note 4
-- @j5 Harlan Farms: __@j6 45%__ of the tomatoes | __@j5+0.9=yellow Nowhere yet__
---- @hf
-# Is __@ti2 Harlan Farms__ a related party?
-[left 38]
-image tomatoes 1:1 w=480
-[right]
-big @l1 __@l1+0.2=yellow No.__ It's only a big supplier
-list plain
-- @l2 But it may be __@l2+0.5* a concentration__
-- @l3 Too much depends on __@l3+0.6 one source__
+- @m4 The draft gives __@m4b=yellow the payments__
+- @m5 The note needs __@m5b* the purchases__, // and what is still owed
 --- @co
-# When do you disclose __@ti3 a concentration__?
-fork
-- @o5 Would losing it cause // a severe impact? | @o6 No > Nothing to disclose
-- @o7 Is that reasonably possible // within a year? | @o7+1.4 No > Nothing to disclose
-- @o8 (end) Disclose it
-text @o9 If it's easy to replace, the first answer is __@o9+2=yellow no__
+# Now the sentence gives __@o0 all four facts__
+[left 54]
+doc Note 8, corrected ;; Tea purchases
+- @o1 From __@o1b the main owner's brother__
+- @o2 __@o2b Tea bought__ | __@o3b $640,000__
+- @o4 __@o4b Owed__ at year-end | __@o4c $75,000__
+[right]
+list ticks
+- @o1 Who
+- @o2 What
+- @o3 How much
+- @o4 Still owed
 ```
 
-An error can also be something that isn't there. So read [ti1] the email again, and ask where each fact went. [j1] Cedar Hollow is in Note 9, [j2] and now Brookfield is, too. [j3] The deliveries are eliminated, [j4] and the inventory is in Note 4. [j5] That leaves Harlan Farms, a farm that grows [j6] 45% of the company's tomatoes. [hf] Is it [ti2] a related party? [l1] No. Buying a lot from somebody doesn't make them one. [l2] But it may be a concentration. [l3] That means too much depends on one source. [co] When do you have to disclose [ti3] a concentration? [o5] Ask if losing it would cause a severe impact, [o7] and if that's reasonably possible within a year. [o8] If both are yes, it goes in a note. The email doesn't say, so you'd ask the controller. [o9] If other farms could easily replace this one, [o6] there's nothing to disclose.
+Now go to Note 8. Panda Tea has one main owner, [l1] who has [l1b] 60% of it, and runs it. [l2] The owner's brother has [l2b] Bamboo Hill Farm, [l0] and that's where the company buys its tea. [l3] Close family of a main owner is [l3b] a related party. [l4] But the draft only says that the company paid [l4b] a local farm $565,000. [l5] That's true, but it hides [l5b] who that is, and it's the first thing that a reader wants to know. [pu] The amount isn't right, either. [m1a] The company owed the farm nothing when the year started. [m1] Then it bought [m1b] $640,000 of tea from the farm. [m2] It paid [m2b] $565,000, [m3] so it [m0] still owes [m3b] $75,000. [m4] The draft gives [m4b] the payments. [m5] The note needs [m5b] the purchases, and what's still owed. [co] So write it again, with [o0] all four facts. [o1] Who is it? [o1b] The brother of the main owner. [o2] What was the deal? [o2b] Tea. [o3] How much? [o3b] $640,000. [o4] And what's [o4b] still owed? [o4c] $75,000.
 
-## Six habits for a note (recap)
+## Three sentences that have to go (cuts)
 
 ```screen
-# __@ti1 Six habits__ for reviewing a note
-recap
-- @r1 :mail-open: Read the exhibits first | @r1b They __@r1b+0.4* support every word__
-- @r2 :scissors: Delete what doesn't belong | @r2b __@r2b+0.2* Even if it's true__
-- @r3 :badge-check: No promises | @r3b Actual results __@r3b+0.5* could differ__
-- @r4 :receipt: Purchases, not payments | @r4b And what is __@r4b+0.6* still owed__
-- @r5 :scale: Prove the price, or cut it | @r5b "Believes" is __@r5b+0.6* not support__
-- @r6 :users: Look for control | @r6b __@r6b+0.4* With no transactions__, too
+# "Any farm would charge __@p0=yellow the same price__"
+[left 46]
+image handshake 4:3 w=580
+[right]
+big @p1 At arm's length: a price that // __@p1b two strangers__ would agree on
+list plain
+- @p2 __@p2b=yellow Nobody asked__ another farm
+- @p3 No proof, so __@p3b* delete it__
+text @p4 With prices from other farms, it __@p4b could stay__
+--- @el
+# Panda Tea Co. owns __@q1b all of Panda Teapots LLC__
+[left 40]
+image company-behind-company 1:1 w=520
+[right]
+table Teapots | Amount
+- @q2 Panda Teapots LLC sold | $210,000
+- @q3 Panda Tea Co. bought | (210,000)
+- (total) @q4 Consolidated | ((@q4b $0))
+text @q7 In consolidated statements, // the two are __@q7b one group__
+text @q5 Nothing is left, so __@q5b* delete it__
+--- @pa
+# The owner's salary is __@s0 ordinary pay__
+[left 38]
+image boss 1:1 w=500
+[right]
+big @s1 "We paid our chief executive // __@s1b $180,000__"
+list plain
+- @s2 Salaries, bonuses, travel money: // __@s2b=yellow not in this note__
+- @s3 So __@s3b* delete it__
 ```
 
-Here are [ti1] six habits to take with you. [r1] Read the exhibits first, [r1b] because every word needs support. [r2] Delete what doesn't belong, [r2b] even if it's true. [r3] Don't make promises about estimates. [r3b] Actual results could differ. [r4] For a related party, give the purchases, and not the payments, [r4b] with the amount that's still owed. [r5] If nobody can prove that a price is fair, cut the sentence. [r5b] Believing it isn't support. [r6] And look for control, [r6b] even when there were no transactions.
+The next three sentences don't need correcting. They have to go. The first says that any other farm would charge [p0] the same price. [p1] That's a claim that the deal was at arm's length, which means a price that [p1b] two strangers would agree on. [p2] But [p2b] nobody asked another farm. [p3] The company can't prove it, so [p3b] delete it. [p4] If it had prices from other farms, and they were the same, the sentence [p4b] could stay. [el] The second is about teapots. Panda Tea owns [q1b] all of Panda Teapots LLC, [q2] and that company sold it $210,000 of teapots. [q7] But in consolidated statements, the two count as [q7b] one group. [q3] One side's sale is the other side's purchase, so both are eliminated, [q4] and what's left is [q4b] zero. [q5] There's nothing to disclose, so [q5b] delete it. [pa] The third gives the owner's salary for running the company, [s1] [s1b] $180,000. [s2] [s0] Ordinary pay for the job, like salaries, bonuses, and travel money, [s2b] isn't part of this note. [s3] So [s3b] delete that, too.
+
+## One owner, two companies (ctrl)
+
+```screen
+# The owner also has __@t0 Cub Coffee Co.__
+[left 38]
+image martin 1:1 w=500
+[right]
+list plain
+- @t1 Both sell to __@t1b the same hotels__
+- @t2 __@t2b=yellow No deals__ with each other this year
+- @t3 The draft __@t3b=yellow says nothing__ about it
+--- @hw
+# One person decides __@v0 who gets the hotel__
+tree
+- @v1 A hotel wants a new drink
+  - @v2 Panda Tea Co. ;; The owner has 60%
+  - @v3 Cub Coffee Co. ;; The owner has all of it
+text @v4 The results change, __@v4b* without any deal__
+--- @nt
+# So the note has to __@w0 tell the reader__
+[left 50]
+doc Note 8, added ;; Cub Coffee Co.
+- @w1 The main owner also __@w1b controls // Cub Coffee Co.__, a competitor
+- @w2 __@w2b No transactions__ in Year 2
+[right]
+big @w3 The rule is about __@w3b* control__
+list plain
+- @w4 One person __@w4b controls both__
+- @w5 The results could __@w5b change a lot__
+- @w6 So disclose it, __@w6+0.5* even with no deals__
+```
+
+So far, each related party had a deal. What about one without any? The owner of Panda Tea [t0] also has Cub Coffee Co. [t1] The two sell to [t1b] the same hotels. [t2] But they had [t2b] no deals with each other this year, [t3] so the draft [t3b] says nothing. Is that fine? It isn't. [hw] [v1] Say that a big hotel wants a new drink for its guests. Both companies could offer one. [v0] One person can decide [v2] if Panda Tea goes after it, [v3] or Cub Coffee does. [v4] So the owner can make Panda Tea's results better or worse, [v4b] without any deal between the two. [nt] That's why the note has to [w0] tell the reader. [w1] It says that the same owner [w1b] controls a competitor. [w2] It can say that there were [w2b] no transactions. [w3] The rule here is about [w3b] control. [w4] When the same person [w4b] controls both companies, [w5] and the results could [w5b] be very different because of it, you [w6] disclose the control, and the reader can judge what it means.
+
+## What is missing? (miss)
+
+```screen
+# Go back to __@x0 the company's files__
+[left 36]
+image missing-names-in-list 1:1 w=440
+[right]
+table In the files | In the notes?
+- @x1 Tea from the farm | Yes, Note 8
+- @x2 Cub Coffee Co. | Yes, now
+- @x3 $40,000 lent to the finance director | @x3b __@x3c=yellow No__
+- @x4 70% of the tea is from one farm | @x4b __@x4c=yellow No__
+--- @ln
+# A loan is not __@y0=yellow ordinary pay__
+[left 38]
+image friend-loan 1:1 w=480
+[right]
+big @y1 The finance director // owes the company __@y1b $40,000__
+list plain
+- @y2 Top managers are __@y2b related parties__
+- @y3 So the loan __@y3b* goes in Note 8__
+--- @cn
+# Too much depends on __@z0 one farm__
+fork
+- @z1 Would losing the farm // hurt badly, and soon? | @z1n No > Nothing to disclose
+- @z2 Is that reasonably possible // within a year? | @z2n No > Nothing to disclose
+- @z3 (end) Disclose a concentration
+```
+
+Your three questions have a limit. They only check the sentences that are there. So go back to [x0] the company's files, and ask where each fact went. [x1] The tea is in Note 8, [x2] and so is Cub Coffee now. [x3] But the company lent $40,000 to its finance director, [x3b] and that [x3c] isn't in any note. [x4] It also gets 70% of its tea from one farm, [x4b] and that [x4c] isn't there, either. [ln] Take the loan. [y1] The finance director still owes [y1b] $40,000. [y2] Top managers are [y2b] related parties, and a loan [y0] isn't ordinary pay. [y3] So it [y3b] goes in Note 8. [cn] The farm is a different matter. It's a related party, but it's also a concentration, which means that too much depends on [z0] one source. [z1] Ask if losing the farm would hurt the company badly, and soon. [z1n] If not, there's nothing more to disclose. [z2] Then ask if that's reasonably possible within a year. [z2n] If it isn't, you can stop there, too. [z3] But if both answers are yes, the company tells its readers about the risk in another note.
+
+## The finished notes (done)
+
+```screen
+# Every sentence __@aa0 has a reason to be here__
+[left 50]
+doc Note 1 ;; Accounting policies
+- @aa1 Actual results __@aa1b could differ__
+- @aa2 Cash equivalents: three // months or less, __@aa2b when bought__
+- @aa3 Inventory: FIFO, lower of cost // and __@aa3b net realizable value__
+- @aa4 Shops: __@aa4b straight-line__, 20 years
+[right]
+doc Note 8 ;; Related parties
+- @bb1 Tea, from the owner's brother | __@bb1b $640,000__
+- @bb2 Still owed for it | __@bb2b 75,000__
+- @bb3 Loan to the finance director | __@bb3b 40,000__
+- @bb4 The owner also __@bb4b controls // Cub Coffee Co.__
+--- @sl
+# People slip in __@cc0=yellow two places__
+buckets h=210
+- @cc1 ![strike-line] A true sentence
+  - @cc2 __@cc2b=yellow Hard to delete__
+  - @cc3 But in __@cc3b* the wrong note__
+- @cc4 ![missing-names-in-list] A missing sentence
+  - @cc5 __@cc5b=yellow Not in the draft__
+  - @cc6 You find it __@cc6b* in the files__
+```
+
+Here are the finished notes, and [aa0] every sentence has a reason to be there. [aa1] In Note 1, actual results [aa1b] could differ. [aa2] Cash equivalents have three months or less, counted from [aa2b] when they were bought. [aa3] Inventory has [aa3b] the whole rule, and no amounts. [aa4] And the sentence about the shops [aa4b] didn't change. [bb1] Note 8 has [bb1b] $640,000 of tea from the owner's brother, [bb2] and the [bb2b] $75,000 that's still owed. [bb3] It has the [bb3b] $40,000 loan. [bb4] And it says that the owner [bb4b] controls Cub Coffee. [sl] People slip in [cc0] two places. [cc1] One is a true sentence. [cc2] It's [cc2b] hard to delete something that's right, [cc3] but it can still be in [cc3b] the wrong note. [cc4] The other is a missing sentence. [cc5] You can read the draft ten times, and [cc5b] you won't see it. [cc6] You only find it [cc6b] in the files.
+
+## On one screen (recap)
+
+```screen
+# How to correct a note
+recap
+- @re1 :scissors: Does it belong? | @re1b If not, delete it, __@re1c* even if it's true__
+- @re2 :spell-check: Is every word right? | @re2b One word can __@re2c* move the numbers__
+- @re3 :badge-check: Can you prove it? | @re3b No proof, __@re3c* no sentence__
+- @re4 :users: Related parties | @re4b Who, what, how much, __@re4c* and still owed__
+- @re5 :search: What is missing? | @re5b Go back __@re5c* to the files__
+```
+
+Here it is on one screen. [re1] Does the sentence belong in this note? [re1b] If it doesn't, delete it, [re1c] even if it's true. [re2] Is every word right? [re2b] One wrong word can [re2c] move the numbers. [re3] Can the company prove it? [re3b] If there's no proof, [re3c] there's no sentence. [re4] For related parties, [re4b] say who, what, how much, [re4c] and what's still owed. [re5] And to find what's missing, [re5b] go back [re5c] to the files.
 
 ## Where to go next (outro)
 
-[links] A note can sound right and still be wrong, so go back to the exhibits for every word. [next] In the next video, we'll look at what counts as cash.
+[links] A note can sound fine and still be wrong, so check its words the way you'd check a number. [next] In the next video, we'll build a whole balance sheet from a trial balance.

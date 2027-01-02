@@ -45,7 +45,7 @@ list plain
 small FedEx's Form 10-K for fiscal 2025. The $3.2 billion is the change in property and equipment, at cost.
 ```
 
-A statement of cash flows [ti1] explains one change: how [a1] [a1b] last year's cash became [a2] [a2b] this year's cash. [a3] And you can work out [a3b] everything in between from two balance sheets and a few facts. [fdx] Here's FedEx, in the year that ended in May 2025. [f0] It started with [c0] $6.5 billion of cash. [f1] Its operations brought in [c1] $7 billion. [f2] It used [c2] $4.1 billion for investing, [f3] and about [c3] $4 billion for financing. [f4] Exchange rates added a little, [f5] and it ended with [c5] $5.5 billion. [ti2] Three totals explain almost the whole year. [pln] But finding the numbers behind those totals takes some care. [p1] That year, FedEx spent [p1c] $4.1 billion on planes, trucks, and other property. [p2] On its balance sheet, the cost of its property and equipment rose by only [p2c] $3.2 billion. The change in an account [ti3] isn't the cash. [p3] Something else [p3b] ran through it, and your job is to find out what. [title] In this video, we'll see [why] what two balance sheets can tell you, and [have] meet a company that makes kayaks. Then we'll fill in its statement: [equip sale] investing, [debt divs] financing, and [oper] operating. [stmt] We'll check the total, and then [seller] change one fact.
+A statement of cash flows [ti1] explains one change: how [a1] [a1b] last year's cash became [a2] [a2b] this year's cash. [a3] And you can work out [a3b] everything in between from two balance sheets and a few facts. [fdx] Here's FedEx, in the year that ended in May 2025. [f0] It started with [c0] $6.5 billion of cash. [f1] Its operations brought in [c1] $7 billion. [f2] It used [c2] $4.1 billion for investing, [f3] and about [c3] $4 billion for financing. [f4] Exchange rates added a little, [f5] and it ended with [c5] $5.5 billion. [ti2] Three totals explain almost the whole year. [pln] But the numbers behind them take some care. [p1] That year, FedEx spent [p1c] $4.1 billion on planes, trucks, and other property. [p2] On its balance sheet, the cost of its property and equipment rose by only [p2c] $3.2 billion. The change in an account [ti3] isn't the cash. [p3] Something else [p3b] ran through it, and your job is to find out what. [title] In this video, we'll see [why] what two balance sheets can tell you, and [have] meet a company that makes kayaks. Then we'll fill in its statement: [equip sale] investing, [debt divs] financing, and [oper] operating. [stmt] We'll check the total, and then [seller] change one fact.
 
 ## What two balance sheets can tell you (why)
 
@@ -64,18 +64,9 @@ table When this goes up | Cash goes | Because
 - @r2 A liability | __@r2b Up__ | Someone lent it, or is waiting
 - @r3 Equity | __@r3b Up__ | A profit, or money from owners
 text @r4 Explain every other change, and you have explained __@r4b* cash__
---- @plan
-# So here is __@ti3 the plan__
-svg h=430
-<trail y="268" stops="s1 150, s2 470, s3 790, s4 1110, s5 1430" />
-<g data-at="s1"><picture name="checklist" x="150" y="220" width="190" height="190" /><text class="sm" x="150" y="332" text-anchor="middle">List every<tspan x="150" dy="42">change</tspan></text></g>
-<g data-at="s2"><picture name="kayak-mold" x="470" y="220" width="190" height="190" /><text class="sm" x="470" y="332" text-anchor="middle">Investing</text></g>
-<g data-at="s3"><picture name="bank" x="790" y="220" width="190" height="190" /><text class="sm" x="790" y="332" text-anchor="middle">Financing</text></g>
-<g data-at="s4"><picture name="kayak-buyer" x="1110" y="220" width="190" height="190" /><text class="sm" x="1110" y="332" text-anchor="middle">Operating</text></g>
-<g data-at="s5"><picture name="scale" x="1430" y="220" width="190" height="190" /><text class="sm" x="1430" y="332" text-anchor="middle">Check<tspan x="1430" dy="42">the total</tspan></text></g>
 ```
 
-What can they tell you? Start with this: [ti1] a balance sheet always balances. [e1] Cash and the other assets [e2] equal liabilities plus equity. [e3] So if cash changed, [e3b] something else on the page changed with it. [tbl] And each account [ti2] tells you which way cash went. [r1] When another asset goes up, cash goes [r1b] down, because money went into that asset. [r2] When a liability goes up, cash goes [r2b] up. Somebody lent the company money, or is still waiting to be paid. [r3] And when equity goes up, cash goes [r3b] up, too, from a profit, or from the owners. [r4] So explain every other change, and you've explained [r4b] cash. [plan] That gives us [ti3] a plan. [s1] List every change. [s2] Do investing, [s3] and financing, first, because that's where numbers are missing. [s4] Operating takes what's left. [s5] And at the end, the total has to match the change in cash.
+What can they tell you? Start with this: [ti1] a balance sheet always balances. [e1] Cash and the other assets [e2] equal liabilities plus equity. [e3] So if cash changed, [e3b] something else on the page changed with it. [tbl] And each account [ti2] tells you which way cash went. [r1] When another asset goes up, cash goes [r1b] down, because money went into that asset. [r2] When a liability goes up, cash goes [r2b] up. Somebody lent the company money, or is still waiting to be paid. [r3] And when equity goes up, cash goes [r3b] up, too, from a profit, or from the owners. [r4] So explain every other change, and you've explained [r4b] cash.
 
 ## Sun Bear Co.'s two balance sheets (have)
 
@@ -102,23 +93,22 @@ statement Statement of cash flows
 [right]
 image two-cash-boxes 4:3 w=520
 --- @lst
-# Then __@ti3 list the change__ in every other account
-[left 49]
-table tight Assets | Last // year | This // year | Change
-- @l1 Receivables | 50 | 62 | 12
-- @l1 Inventory | 70 | 64 | (6)
-- @l2 Equipment | 300 | 380 | 80
-- @l2 Depreciation | (90) | (105) | (15)
-[right]
-table tight Liabilities // and equity | Last // year | This // year | Change
-- @l3 Accounts payable | 45 | 52 | 7
-- @l3 Dividends payable | 5 | 10 | 5
-- @l4 Note payable | 120 | 130 | 10
-- @l5 Stock and APIC | 150 | 170 | 20
-- @l5 Retained earnings | 50 | 105 | 55
-[full]
-text @l6 Nine changes, and each one gets __@l6b* explained once__
-small In thousands of dollars. APIC: additional paid-in capital. Depreciation: the accumulated balance.
+# Then __@ti3 list the change__ in every other asset
+table Assets | Last year | This year | Change
+- @l1 Receivables | $50,000 | $62,000 | __@l1b=black $12,000__
+- @l2 Inventory | 70,000 | 64,000 | __@l2b=black (6,000)__
+- @l3 Equipment | 300,000 | 380,000 | __@l3b=black 80,000__
+- @l4 Accumulated depreciation | (90,000) | (105,000) | __@l4b=black (15,000)__
+--- @lia
+# And in every __@ti5 liability, and equity__
+table Liabilities and equity | Last year | This year | Change
+- @l5 Accounts payable | $45,000 | $52,000 | __@l5b=black $7,000__
+- @l6 Dividends payable | 5,000 | 10,000 | __@l6b=black 5,000__
+- @l7 Note payable | 120,000 | 130,000 | __@l7b=black 10,000__
+- @l8 Stock and APIC | 150,000 | 170,000 | __@l8b=black 20,000__
+- @l9 Retained earnings | 50,000 | 105,000 | __@l9b=black 55,000__
+text @l0 Nine changes, and each one gets __@l0b* explained once__
+small APIC: additional paid-in capital
 --- @fac
 # And here are __@ti4 the facts__ for the year
 cards h=165
@@ -128,9 +118,10 @@ cards h=165
 - @f2c ![cash] Cash from it ;; __@f2y $26,000__
 - @f3 ![bank] Borrowed ;; __@f3w $40,000__, a note
 - @f4 ![shares] New stock ;; __@f4w All sold for cash__
+text @f5 Investing and financing first: // __@f5b* numbers are missing__ there
 ```
 
-Our company is [ti1] Sun Bear, and it makes kayaks. [h1] Its cash went from [h1b] $40,000 [h2] to [h2b] $66,000. [h3] So the statement has to explain [h3b] $26,000. [bott] Start by writing down [ti2] the end of the statement, because you already have it. [x1] An increase of $26,000, [x2] the $40,000 it started with, [x3] and the $66,000 at the end. [x4] Our job is the three totals above: [x4b] operating, [x4c] investing, [x4d] and financing. [lst] Next, [ti3] list the change in every other account. [l1] Receivables and inventory. [l2] Equipment, and its depreciation. [l3] Two payables. [l4] The note. [l5] And in equity, the stock, and retained earnings. [l6] That's nine changes, in thousands, and we'll explain [l6b] each one once. [fac] We also get [ti4] a few facts. [f1] Sun Bear earned [f1w] $80,000 [f1b] after [f1x] $45,000 of depreciation. [f2] It sold an old machine that had cost [f2w] $50,000, with [f2x] $30,000 of depreciation on it, [f2c] for [f2y] $26,000 in cash. [f3] It borrowed [f3w] $40,000 on its note. [f4] And [f4w] all of its new stock was sold for cash.
+Our company is [ti1] Sun Bear, and it makes kayaks. [h1] Its cash went from [h1b] $40,000 [h2] to [h2b] $66,000. [h3] So the statement has to explain [h3b] $26,000. [bott] Start by writing down [ti2] the end of the statement, because you already have it. [x1] An increase of $26,000, [x2] the $40,000 it started with, [x3] and the $66,000 at the end. [x4] Our job is the three totals above: [x4b] operating, [x4c] investing, [x4d] and financing. [lst] Next, [ti3] list the change in every other account. [l1] Receivables went up by [l1b] $12,000, [l2] and inventory went down by [l2b] $6,000. [l3] Equipment went up by [l3b] $80,000, [l4] and the depreciation on it by [l4b] $15,000. [lia] Then do [ti5] the other side. [l5] Accounts payable went up by [l5b] $7,000, [l6] and dividends payable by [l6b] $5,000. [l7] The note went up by [l7b] $10,000. [l8] In equity, the stock went up by [l8b] $20,000, [l9] and retained earnings by [l9b] $55,000. [l0] That's nine changes, and we'll explain [l0b] each one once. [fac] We also get [ti4] a few facts. [f1] Sun Bear earned [f1w] $80,000 [f1b] after [f1x] $45,000 of depreciation. [f2] It sold an old machine that had cost [f2w] $50,000, with [f2x] $30,000 of depreciation on it, [f2c] for [f2y] $26,000 in cash. [f3] It borrowed [f3w] $40,000 on its note. [f4] And [f4w] all of its new stock was sold for cash. [f5] We'll do investing and financing first, because that's where [f5b] numbers are missing.
 
 ## Equipment: find the missing number (equip)
 
@@ -170,7 +161,7 @@ list plain
 - @d6 On the exam, any of these // __@d6b can be the missing one__
 ```
 
-[ti1] Equipment went up by $80,000. Is that what Sun Bear spent? [k1] No. New machines came in, [k2] but an old one went out, at its full cost of $50,000. [k3] The $80,000 is only [k3b] what's left of the two. [acc] When a number is missing, draw [ti2] the T account, and solve it. [beg] Equipment starts at $300,000, [endb] and ends at $380,000. [sold] The old machine takes out $50,000. [m1] With nothing bought, the account would be down to [m1b] $250,000. [m2] But it's at [m2b] $380,000. [buy] So Sun Bear must have bought [buy2] $130,000 of equipment. That's the number for the statement. [dep] Its depreciation works [ti3] the same way. [d1] It starts at $90,000. [d2] This year's expense adds $45,000. [d3] The old machine takes its $30,000 with it, [d4] and that leaves $105,000. [d5] It fits, so [d5b] that change is explained, too. [d6] On the exam, any of these four [d6b] can be the one that's missing.
+[ti1] Equipment went up by $80,000. Is that what Sun Bear spent? [k1] No. New machines came in, [k2] but an old one went out, at its full cost of $50,000. [k3] The $80,000 is only [k3b] what's left of the two. [acc] When a number is missing, draw [ti2] the T account, and solve it. [beg] Equipment starts at $300,000, [endb] and ends at $380,000. [sold] The old machine takes out $50,000. [m1] With nothing bought, the account would be down to [m1b] $250,000. [m2] But it's at [m2b] $380,000. [buy] So Sun Bear must have bought [buy2] $130,000 of equipment. [dep] Its depreciation works [ti3] the same way. [d1] It starts at $90,000. [d2] This year's expense adds $45,000. [d3] The old machine takes its $30,000 with it, [d4] and that leaves $105,000. [d5] It fits, so [d5b] that change is explained, too. [d6] On the exam, any of these four [d6b] can be the one that's missing.
 
 ## The sale, the gain, and investing (sale)
 
@@ -261,7 +252,7 @@ list plain
 - @q3 So __@q3b* $20,000 came in__, // from the owners
 ```
 
-Next is the note. [beg] It went from $120,000 [endb] to $130,000. [n1] So did Sun Bear borrow $10,000? [n1b] No. [bor] We know that it borrowed [bor2] $40,000. [rep] To end at $130,000, it must have paid back [rep2] $30,000. That's [ti1] two events, [n2] and the statement shows [n2b] both, on separate lines. [net] In general, cash flows are reported gross. But two kinds [ti2] may be shown net. [w1] The first is fast and large, [w1a] like some investments, loans, and debt, [w1b] with an original maturity of [w1c] three months or less. [w2] The second is money that a company only holds for its customers, [w2a] such as [w2b] the deposits in a bank. [sixty] So what if Sun Bear had borrowed with [ti3] 60-day notes? [y2] It could show one line, net borrowings of [y2b] $10,000. [z1] With six-month notes, it has to show [z1b] the $40,000 and [z1c] the $30,000. [z3] [z4] The financing total [z4b] is the same either way. [stk] The stock is [ti4] only one event. [q1] Common stock and additional paid-in capital went up by [q1b] $20,000. [q2] All of it was [q2b] sold for cash, [q3] so [q3b] $20,000 came in.
+Next is the note. [beg] It went from $120,000 [endb] to $130,000. [n1] So did Sun Bear borrow $10,000? [n1b] No. [bor] We know that it borrowed [bor2] $40,000. [rep] To end at $130,000, it must have paid back [rep2] $30,000. That's [ti1] two events, [n2] and the statement shows [n2b] both, on separate lines. [net] That's the general rule: show what came in and what went out. But for two kinds of cash flows, you [ti2] may show only the difference, which is the net amount. [w1] The first kind is fast and large, [w1a] like some investments, loans, and debt, [w1b] with an original maturity of [w1c] three months or less. [w2] The second is money that a company only holds for its customers, [w2a] such as [w2b] the deposits in a bank. [sixty] So what if Sun Bear had borrowed with [ti3] 60-day notes? [y2] It could show one line, net borrowings of [y2b] $10,000. [z1] With six-month notes, it has to show [z1b] the $40,000 and [z1c] the $30,000. [z3] [z4] The financing total [z4b] is the same either way. [stk] The stock is [ti4] only one event. [q1] Common stock and additional paid-in capital went up by [q1b] $20,000. [q2] All of it was [q2b] sold for cash, [q3] so [q3b] $20,000 came in.
 
 ## Dividends take two accounts (divs)
 
@@ -327,7 +318,7 @@ list tight
 - (v@c4) @c4 Dividends payable
 ```
 
-Dividends take two accounts. [beg] Retained earnings starts at $50,000, [ni] and net income adds $80,000. [t1] With no dividends, it would be at [t1b] $130,000. [endb] [t2] But it's only at [t2b] $105,000. [dec] So Sun Bear [ti1] declared [dec2] $25,000 of dividends. [dcl] Can that go on the statement? No, because declared [ti2] isn't paid. [v1] When the board declares a dividend, it [v1b] makes a promise. [v2] The [v2b] cash goes out later, [v3] and the statement wants [v3b] what was paid. [pay] So go to the second account, dividends payable. [p1] Sun Bear owed $5,000 from last year. [p2] It declared $25,000 more, so it owed [p2b] $30,000 in all. [p3] At the end of the year, it still owed [p3b] $10,000. [p4] So it [ti3] paid [p4b] $20,000. [fin] And that finishes [ti4] financing. [s1] $40,000 borrowed, [s2] $30,000 repaid, [s3] $20,000 from the stock, [s4] and $20,000 of dividends paid. [s5] So [s5b] financing brought in $10,000, and four more changes are explained: [c1] the note, [c2] the stock, [c3] retained earnings, [c4] and dividends payable.
+Dividends take two accounts. [beg] Retained earnings starts at $50,000, [ni] and net income adds $80,000. [t1] With no dividends, it would be at [t1b] $130,000. [endb] [t2] But it's only at [t2b] $105,000. [dec] So Sun Bear [ti1] declared [dec2] $25,000 of dividends. [dcl] Can that go on the statement? No, because declared [ti2] isn't paid. [v1] When the board declares a dividend, it [v1b] makes a promise. [v2] The [v2b] cash goes out later, [v3] and the statement wants [v3b] what was paid. [pay] So go to the second account, dividends payable. [p1] Sun Bear owed $5,000 from last year. [p2] It declared $25,000 more, so it owed [p2b] $30,000 in all. [p3] At the end of the year, it still owed [p3b] $10,000. [p4] So it [ti3] paid [p4b] $20,000. [fin] And that finishes [ti4] financing. [s1] Sun Bear borrowed $40,000, [s2] and repaid $30,000. [s3] The stock brought in $20,000, [s4] and the dividends took $20,000. [s5] So [s5b] financing brought in $10,000. And four more changes are explained: [c1] the note, [c2] the stock, [c3] retained earnings, [c4] and dividends payable.
 
 ## What is left is operating (oper)
 
@@ -342,15 +333,14 @@ cards h=240
 strip 3
 strip done 3 @b6 +$120,000
 # So start from __@ti2 net income__
-bridge h=400 max=135 $
-- @b0 (start) Net // income | ((@b0b=black 80))
-- @b1 Depre- // ciation | ((@b1b +45))
-- @b2 Gain | ((@b2b -6))
-- @b3 Receiv- // ables | ((@b3b -12))
-- @b4 Inventory | ((@b4b +6))
-- @b5 Payables | ((@b5b +7))
-- @b6 (total) Operating | ((@b6b 120))
-small In thousands of dollars
+bridge h=400 max=135000 $
+- @b0 (start) Net // income | ((@b0b=black 80,000))
+- @b1 Depre- // ciation | ((@b1b +45,000))
+- @b2 Gain | ((@b2b -6,000))
+- @b3 Receiv- // ables | ((@b3b -12,000))
+- @b4 Inventory | ((@b4b +6,000))
+- @b5 Payables | ((@b5b +7,000))
+- @b6 (total) Operating | ((@b6b 120,000))
 --- @miss
 strip done 3
 # __@ti3 All nine changes__ are explained
@@ -369,7 +359,7 @@ list
 - (v) __@ms1b=yellow* Dividends payable__: a payable, // but __@ms2b=yellow* not an operating one__
 ```
 
-So what's left on our list? [ti1] Three changes, and all of them are operating. [o1] Receivables went up by $12,000. [o1b] Customers have their kayaks, but they haven't paid yet, so [o1c] subtract. [o2] Inventory went down by $6,000. [o2b] Sun Bear sold more than it replaced, so [o2c] add. [o3] And accounts payable went up by $7,000. [o3b] That's not paid yet, so [o3c] add. [br] Now start from [ti2] net income, [b0] [b0b] $80,000. [b1] Add back [b1b] $45,000 of depreciation, which used no cash. [b2] Take out [b2b] the $6,000 gain, because that cash is already in investing. [b3] Subtract [b3b] the receivables, [b4] add [b4b] the inventory, [b5] and add [b5b] the payables. [b6] Operations brought in [b6b] $120,000. [miss] [ms0] And now [ti3] all nine changes are explained. Be careful with [ms1b] dividends payable. It's a payable, but it's [ms2b] not an operating one, and we've already used it in financing.
+So what's left on our list? [ti1] Three changes, and all of them are operating. [o1] Receivables went up by $12,000. [o1b] Customers have their kayaks, but they haven't paid yet, so [o1c] subtract. [o2] Inventory went down by $6,000. [o2b] Sun Bear sold more than it replaced, so [o2c] add. [o3] And accounts payable went up by $7,000. [o3b] That's not paid yet, so [o3c] add. [br] Now start from [ti2] net income, [b0] [b0b] $80,000. [b1] Add back [b1b] $45,000 of depreciation, which used no cash. [b2] Take out [b2b] the $6,000 gain, because that cash is already in investing. [b3] Subtract [b3b] $12,000 for receivables, [b4] add [b4b] $6,000 for inventory, [b5] and add [b5b] $7,000 for payables. [b6] Operations brought in [b6b] $120,000. [miss] [ms0] And now [ti3] all nine changes are explained. Be careful with [ms1b] dividends payable. It's a payable, but it's [ms2b] not an operating one. It's owed to the owners, and we've already used it in financing.
 
 ## The statement, and the check (stmt)
 
@@ -379,12 +369,12 @@ strip done 4 @net +$26,000
 # Here is __@ti1 the whole statement__
 [left 52]
 statement Operating activities
-- @o Net income | $80,000
-- Depreciation | 45,000
-- Gain on the sale | (6,000)
-- Increase in receivables | (12,000)
-- Decrease in inventory | 6,000
-- Increase in payables | 7,000
+- @o __@ob Net income__ | $80,000
+- @o3 __@o3b Depreciation__ | 45,000
+- @o4 __@o4b Gain on the sale__ | (6,000)
+- @o5 __@o5b Increase in receivables__ | (12,000)
+- @o5+0.2 Decrease in inventory | 6,000
+- @o5+0.4 Increase in payables | 7,000
 - @o2 (total) Net cash provided | $120,000
 [right]
 statement The three totals
@@ -403,11 +393,11 @@ image magnifier 1:1 w=420
 table Off by | Look for
 - @m1 __@m1b $5,000__ | @m1c The dividends __@m1d=yellow declared__
 - @m2 __@m2b $6,000__ | @m2c __@m2d=yellow The gain__, left in operating
-- @m3 __@m3b $14,000__ | @m3c Payables, __@m3d=yellow the wrong way__
+- @m3 __@m3b $14,000__ | @m3c Payables' $7,000, __@m3d=yellow the wrong way__
 - @m4 __@m4b $50,000__ | @m4c __@m4d=yellow The change__ in equipment
 ```
 
-Here's [ti1] the whole statement. [o] Net income, and its adjustments: [o2] [o2b] operating brought in $120,000. [i] [ib] Investing used $104,000. [f] [fb] Financing brought in $10,000. [net] Together, that's an increase of $26,000. [c1] Add the $40,000 at the start of the year, [c2] and [c2b] you get $66,000, just as the balance sheet says. [off] What if your total doesn't match? Then [ti3] the size of the miss is a clue. [m1] If you're off by [m1b] $5,000, [m1c] you used the dividends [m1d] declared, not the ones paid. [m2] If it's [m2b] $6,000, [m2c] you left [m2d] the gain in operating. [m3] [m3b] $14,000 is twice $7,000, [m3c] so payables went [m3d] the wrong way. [m4] And if it's [m4b] $50,000, [m4c] you used [m4d] the change in equipment, and not what the company bought.
+Here's [ti1] the whole statement. [o] It starts with [ob] net income. [o3] Then it adds back [o3b] depreciation, [o4] takes out [o4b] the gain, [o5] and adjusts for [o5b] the three accounts. [o2] So [o2b] operating brought in $120,000. [i] [ib] Investing used $104,000. [f] [fb] Financing brought in $10,000. [net] Together, that's an increase of $26,000. [c1] Add the $40,000 at the start of the year, [c2] and [c2b] you get $66,000, just as the balance sheet says. [off] What if your total doesn't match? Then [ti3] the size of the miss is a clue. [m1] If you're off by [m1b] $5,000, [m1c] you used the dividends [m1d] declared, not the ones paid. [m2] If it's [m2b] $6,000, [m2c] you left [m2d] the gain in operating. [m3] [m3b] $14,000 is twice $7,000, [m3c] so the payables went [m3d] the wrong way. [m4] And if it's [m4b] $50,000, [m4c] you used [m4d] the change in equipment, and not what the company bought.
 
 ## Change one fact: the seller lends (seller)
 
@@ -434,7 +424,7 @@ table Sun Bear Co. | Cash loan | Seller's note
 - @t2 Investing | (104,000) | ((@t2b (64,000)))
 - @t3 Financing | 10,000 | ((@t3b (30,000)))
 - @t4 (double) Increase in cash | $26,000 | ((@t4b $26,000))
-small Both columns end with the same cash, $66,000.
+text @t2a The __@t2c=yellow $40,000__ leaves both sections
 --- @prf
 # A total that matches __@t5b=yellow* does not prove__ every line
 [left 40]
@@ -445,7 +435,7 @@ list plain
 - @t7 The facts say __@t7b* what was cash__, // and what was not
 ```
 
-Now let's change one fact: who lent the $40,000. Say that it was [who] [ti1] the seller of a new machine, and not a bank. [w1] [sun] Sun Bear [w1b] signed a note for part of the price, [w2] and [w2b] no cash changed hands. [w3] Both balance sheets are still [w3b] exactly the same. So is the statement the same, too? [ent] Look at the entry. [j1] Debit [j1b] equipment, [j2] credit [j2b] note payable. There's [ti2] no cash in it. [j3] So it [j3b] stays off the statement, and it's [j4] disclosed, as a noncash investing and financing activity. [cmp] Now compare the two. [t1] Operating doesn't change. [t2] Investing has only $90,000 of purchases, so it used [t2b] $64,000. [t3] Financing loses the $40,000 that came in, so it used [t3b] $30,000. [t4] And [ti3] the total is still [t4b] $26,000. [prf] So a total that matches [t5b] doesn't prove that every line is right. [t6] Balance sheets only give you [t6b] the changes. [t7] You need the facts to know [t7b] which of them were cash.
+Now let's change one fact: who lent the $40,000. Say that it was [who] [ti1] the seller of a new machine, and not a bank. [w1] [sun] Sun Bear [w1b] signed a note for part of the price, [w2] and [w2b] no cash changed hands. [w3] Both balance sheets are still [w3b] exactly the same. So is the statement the same, too? [ent] Look at the entry. [j1] Debit [j1b] equipment for $40,000, [j2] and credit [j2b] note payable for the same $40,000. There's [ti2] no cash in it. [j3] So it [j3b] stays off the statement, and it's [j4] disclosed, as a noncash investing and financing activity. [cmp] Now compare the two. [t1] Operating doesn't change. [t2a] In investing, [t2c] $40,000 less went out, [t2] so it used only [t2b] $64,000. [t3] In financing, that $40,000 never came in, so it used [t3b] $30,000. [t4] And [ti3] the total is still [t4b] $26,000. [prf] So a total that matches [t5b] doesn't prove that every line is right. [t6] Balance sheets only give you [t6b] the changes. [t7] You need the facts to know [t7b] which of them were cash.
 
 ## The whole thing on one screen (recap)
 
