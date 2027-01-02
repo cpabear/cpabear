@@ -1068,6 +1068,43 @@ columns h=340
 
 </MultipleChoice>
 
+#### Where Help Counts {/* #where-help-counts */}
+
+The two measures point to different fixes. Capacity says where more people would raise the output, and cycle time says what makes one invoice slow.
+
+**Example:** Eight people at **Grizzly Inc.** enter invoices, six match them, and four approve them, and each person can do 15 an hour. So the steps can handle 120, 90, and 60 an hour. Grizzly hires two people and, because matching looks the busiest, puts both of them there. Follow one four-hour morning:
+
+- **Before:** Matching finishes 90 × 4 = 360 invoices. Approval gets through 60 × 4 = 240 of them, and 120 are waiting at noon.
+- **After:** Matching finishes 120 × 4 = 480. Approval still gets through 240, and **240** are waiting.
+
+The same two people at approval would have raised the whole process from 60 invoices an hour to 90.
+
+```drawing
+id: FIG-ISC-00798
+# Help in the wrong place only makes the pile bigger
+text: Invoices in a four-hour morning. Before, matching finishes 360, approval gets through 240, and 120 wait. With two more people at matching, it finishes 480, approval still gets through 240, and 240 wait.
+stack max=480 Before: 360 matched
+- green 240 240 ;; Approved
+- gray 120 120 ;; Waiting
+stack max=480 Two more people at matching: 480 matched
+- green 240 240 ;; Approved
+- gray 240 __240__ ;; Waiting
+```
+
+Hiring is not the only way to relieve a bottleneck. Grizzly could take work away from it, with a rule in the ERP system that approves small invoices that match, or let approvers work on a phone rather than wait until they are back at a desk.
+
+That second change also shortens the wait, which is what the cycle time is made of. Take the invoice with 12 minutes of work in a 2,400-minute cycle. If everyone worked twice as fast, the cycle would be 2,394 minutes, which no one would notice. If two days of waiting went away, it would be 2,400 - 960 = 1,440 minutes, or three days instead of five.
+
+```drawing
+id: FIG-ISC-00799
+# Cut the waiting, not the work
+text: Two bars for the 2,400-minute cycle of one invoice. Working twice as fast leaves 2,394 minutes. Taking out two days of waiting leaves 1,440.
+stack max=2400 Everyone works twice as fast
+- gray 2394 2,394 minutes ;; Nearly five days
+stack max=2400 Two days of waiting go away
+- green 1440 1,440 minutes ;; Three days
+```
+
 ---
 
 ## Summary {/* #summary */}

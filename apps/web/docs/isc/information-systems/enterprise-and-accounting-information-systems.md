@@ -1087,6 +1087,30 @@ Outsourcing can lower cost and bring in specialized skills, but the entity keeps
 
 </MultipleChoice>
 
+### One Gap, from Finding to Fix {/* #one-gap-from-finding-to-fix */}
+
+<Picture name="open-gate" />
+
+Reconciling a process and improving it are two halves of one job, and a single finding can run through both. At **Grizzly Inc.**, the manual says that one clerk enters each vendor bill and someone else pays it. A walkthrough shows that the ERP system lets the clerk who entered a bill pay it too, so a clerk could make up a bill and pay it.
+
+1. **Name it.** No one skipped a step, so this is not a deviation. The system was never set up to keep the two duties apart, so one clerk could do both even on a day when everything goes right. It is a **control gap**, a missing segregation of duties.
+2. **Ask who would catch it.** A [compensating control](../data-management/reconciling-and-improving-processes.md#compensating-controls) covers the same risk, is done by someone else, and is precise and frequent enough. The controller's weekly match of every payment to its bill qualifies. It makes the gap less serious, but the gap is still reported and still fixed.
+3. **Ask how often it happened.** The walkthrough followed one bill on one day. [Process mining](../data-management/reconciling-and-improving-processes.md#process-mining) reads the ERP system's event log for all 3,000 bills of the year and finds 42 that one clerk both entered and paid. Someone now inspects the support for those 42.
+4. **Close it in the system.** No good reason exists for one clerk to do both, so the system should **block** it rather than only [warn](../data-management/reconciling-and-improving-processes.md#blocking-and-warning-controls). A warning suits a case with real exceptions, such as two bills for the same amount on the same day, and then someone else reviews the warnings that were passed. To rely on the block all year, test that it works, and test the IT general controls over who can change it.
+5. **Count everything the fix brings.** An approval workflow that sends each bill to a second person costs \$30,000 to set up and \$5,000 a year. It saves 100 clerk hours a year at \$40, which does not even cover the fee. But Grizzly buys \$250,000 a month on terms of 2/10, net 30, and its approvals now take 16 days, too late for the 2% discount. With the workflow, it could pay 60% of its bills within 10 days.
+
+| | Clerk time only | With the discounts |
+|---|---:|---:|
+| Discounts: \$250,000 × 12 × 60% × 2% | | \$36,000 |
+| Clerk time: 100 hours × \$40 | \$4,000 | 4,000 |
+| Yearly fee | (5,000) | (5,000) |
+| **Net benefit a year** | **(\$1,000)** | **\$35,000** |
+| Three years | (\$3,000) | \$105,000 |
+| Setup cost | (30,000) | (30,000) |
+| **3-year net benefit** | **(\$33,000)** | **\$75,000** |
+
+Counted on clerk time alone, the fix looks like a loss. Count every benefit that comes from the change and can be estimated fairly, and count it for every option that would bring it.
+
 ---
 
 ## Summary {/* #summary */}

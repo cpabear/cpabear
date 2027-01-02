@@ -191,6 +191,14 @@ A control compensates only if it addresses the same risk, is performed by someon
 
 **Example:** Polar Inc.'s AP clerks can change vendor records, a control gap the case below describes. A monthly review, by someone outside AP and Purchasing, of a system report listing every vendor master change, with a call to each vendor whose bank account changed, would compensate: it addresses the risk of redirected payments, it is independent, and it would catch a changed bank account within a month. The gap would still be reported and closed by fixing the clerks' roles, but until then a redirected payment would be far less likely to go unnoticed.
 
+**Example:** **Grizzly Inc.**'s ERP system lets the clerk who enters a vendor's bill pay it too, so a clerk could make up a bill and pay it. Three other checks exist, and only the last one compensates:
+
+| Existing check | Done by someone else? | Precise and frequent enough? |
+|---|---|---|
+| The clerk signs each payment | No: the clerk checks the clerk | |
+| A manager compares total spending with the budget each quarter | Yes | No: a made-up bill of \$900 does not show in \$750,000 |
+| The controller matches every payment to its bill each week | Yes | Yes: every payment, within a week |
+
 <MultipleChoice id="MCQ-ISC-00312">
 
 Kodiak Corp.'s ERP system lets the cash receipts clerk, who posts customer payments, also issue credit memos to customer accounts, so the clerk could keep a customer's check and hide the theft with a credit memo. Until the clerk's role is changed, which of the following existing controls would best compensate for this weakness?
@@ -274,6 +282,33 @@ A walkthrough traces one transaction down each path; **process mining** looks at
 From those fields the software **discovers** the process as it actually ran: a map of every path the cases took, how many cases took each one, and how long they waited between steps. **Conformance checking** then compares each case with the documented process and lists every case that departed from it, such as invoices paid without a match, payments released before approval, or invoices approved by the user who entered them. Where a walkthrough of Polar Inc.'s accounts payable found one large invoice released by a clerk, conformance checking of a year's events would list every such invoice, with the user who released it.
 
 Process mining sees only what the system records. An approval given by email, a spreadsheet kept on the side, or a step done on paper leaves no event, so mining complements the walkthrough rather than replacing it: the walkthrough shows how people work and why, and mining shows how often each path occurs across the whole population.
+
+**Example:** A walkthrough at **Grizzly Inc.** shows that the clerk who enters a bill can also pay it. Did anyone ever do that? The event log answers. Here are its lines for two of the year's bills:
+
+| Case ID | Activity | Timestamp | User |
+|---|---|---|---|
+| 407 | Entered | May 6, 9:05 | Clerk 4 |
+| 407 | Paid | May 7, 10:30 | Clerk 7 |
+| 408 | Entered | May 7, 9:12 | Clerk 4 |
+| 408 | Paid | May 7, 9:18 | **Clerk 4** |
+
+Two people handled bill 407, as the manual requires, and one clerk handled bill 408 alone. Conformance checking asks the same question of all 3,000 bills and finds 42 like bill 408. That is not proof of 42 frauds. It is a list of 42 bills whose support someone should now inspect.
+
+```drawing
+id: FIG-ISC-00800
+# Mining finds every bill that one clerk handled alone
+text: Grizzly Inc. had 3,000 bills in the year. For 2,958 of them, one person entered the bill and another paid it. For 42, the same clerk did both.
+svg h=520
+<picture name="invoice" x="200" y="310" width="250" height="250" /><text x="200" y="372" text-anchor="middle" font-weight="500">3,000 bills</text>
+<path d="M350 230C460 230 460 110 570 110" fill="none" stroke="var(--road)" stroke-width="5" /><path d="M350 230C460 230 460 400 570 400" fill="none" stroke="var(--road)" stroke-width="5" />
+<picture name="clerk" x="690" y="200" width="190" height="190" /><road y="120" from="810" to="960" /><picture name="signing" x="1080" y="200" width="190" height="190" /><text x="1240" y="110">Two people</text><text x="1240" y="164" font-weight="500">2,958 bills</text>
+<picture name="clerk" x="690" y="490" width="190" height="190" /><road y="410" from="810" to="960" /><picture name="clerk" x="1080" y="490" width="190" height="190" /><text x="1240" y="400">The same clerk</text><text x="1240" y="454" font-weight="500">42 bills</text>
+[phone]
+table Who entered and who paid? | Bills
+- Two people | 2,958
+- The same clerk | __42__
+- (total) The year's bills | 3,000
+```
 
 <MultipleChoice id="MCQ-ISC-00316">
 
