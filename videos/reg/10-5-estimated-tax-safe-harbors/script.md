@@ -107,10 +107,10 @@ text @n3 "Tax" means __@n3b* all of it__: the 0.9% and the 3.8% count, too
 --- @r0
 # Two safe harbors: __@ti2* use the smaller one__
 buckets h=210
-- @r1 ![calendar] This year's tax
+- @r1 ![calendar] This year's tax, 2026
   - @r1b __@r1x 90%__ of $30,000
   - @r1c ((@r1d=black $27,000))
-- @r2 ![tax-return] Last year's tax
+- @r2 ![tax-return] Last year's tax, 2025
   - @r2b __@r2x 100%__ of $24,000
   - @r2c ((@r2d $24,000))
 --- @q0
@@ -137,7 +137,7 @@ table Her tax for 2026 | Enough
 - @j2 ((@j2a=black $70,000)) | ((@j2b $24,000))
 ```
 
-How much does Sadie have to send? Start with the tax that she [ti1] expects for 2026. [n0] It's $30,000. [n1] That's [n1b] $12,000 of income tax, [n2] and [n2b] $18,000 of self-employment tax. [n3] For this rule, tax means [n3b] all of it, with the two extra taxes on high incomes, too. [r0] Now, there are two safe harbors, and she can use [ti2] the smaller one. [r1] The first is [r1b] [r1x] 90% of this year's tax. [r1c] For her, that's [r1d] $27,000. [r2] The second is [r2b] [r2x] 100% of last year's tax. [r2c] In 2025, her tax was [r2d] $24,000, so that's the smaller one. [q0] Divide it by four, and she sends [ti3] $6,000 on each date: [q1] [q1b] April, [q2] [q2b] June, [q3] [q3b] September, [q4] and [q4b] January. [l0] Now there's no penalty, but she [ti4] still owes the rest. [l1] She's paid [l1b] $24,000, [l2] and the last [l2b] $6,000 is due with her return, in April 2027. [l3] A safe harbor keeps the penalty away, but it [l3b] doesn't lower the tax. [j0] So why is last year's tax so useful? Because it's [ti5] a number that she already knows. [j1] If this year goes as she expects, [j1b] $24,000 is enough. [j2] And if a hotel orders 5,000 boxes of candles, and her tax goes up to [j2a] $70,000, [j2b] $24,000 is still enough.
+How much does Sadie have to send? Start with the tax that she [ti1] expects for 2026. [n0] It's $30,000. [n1] That's [n1b] $12,000 of income tax, [n2] and [n2b] $18,000 of self-employment tax. [n3] For this rule, tax means [n3b] all of it, with the two extra taxes on high incomes, too. [r0] Now, there are two safe harbors, and she can use [ti2] the smaller one. [r1] The first is [r1b] [r1x] 90% of this year's tax. [r1c] For her, that's [r1d] $27,000. [r2] The second is [r2b] [r2x] 100% of last year's tax. [r2c] In 2025, her tax was [r2d] $24,000, so that's the smaller one. [q0] Divide it by four, and that's $6,000. So she sends [ti3] the same amount on each date: [q1] [q1b] April, [q2] [q2b] June, [q3] [q3b] September, [q4] and [q4b] January. [l0] Now there's no penalty, but she [ti4] still owes the rest. [l1] She's paid [l1b] $24,000, [l2] and the last [l2b] $6,000 is due with her return, in April 2027. [l3] A safe harbor keeps the penalty away, but it [l3b] doesn't lower the tax. [j0] So why is last year's tax so useful? Because it's [ti5] a number that she already knows. [j1] If this year goes as she expects, [j1b] $24,000 is enough. [j2] And if a hotel orders candles for every room, and her tax goes up to [j2a] $70,000, [j2b] $24,000 is still enough.
 
 ## If last year's income was higher (higher)
 
@@ -213,7 +213,7 @@ list plain
 - @e4 Its rate: the federal // short-term rate, __@e4b* plus 3 points__
 - @e5 It works like interest, // but __@e5b=yellow she cannot deduct it__
 --- @f0
-# What if she pays it all __@ti4=yellow in January__?
+# What if she pays all $24,000 __@ti4=yellow in January__?
 columns h=330 $ lines=2
 - (legend) gray Short by, on each date
 - @f1 April 15 | ((@f1b=black 6000))
@@ -221,9 +221,18 @@ columns h=330 $ lines=2
 - @f3 Sept. 15 | ((@f3b=black 18000))
 - @f4 January 15 | 0
 text @f5 A big payment at the end __@f5b=yellow* does not fix__ the dates before it
+--- @ai
+# What if most of her candles sell __@ti6 in December__?
+[left 40]
+image sadie 1:1 w=500
+[right]
+list plain
+- @ai1 Each payment can be on // __@ai1b what she has earned by then__
+- @ai2 The __@ai2b* annualized income method__
+- @ai3 She shows it on __@ai3b Form 2210__
 ```
 
-Now let's follow Sadie through the year. [m1] In April, she pays [m1b] $6,000. Then, in June, [ti1] her wax melter breaks, [m2] and she has to buy a new one, so she pays [m2b] nothing. [m3] By September, she's caught up, and she pays [m3b] $12,000. [m4] In January, she pays the last [m4b] $6,000. [c0] That's $24,000, so is she safe? Not completely, because [ti2] one date was short. [c0b] Each date gets a test of its own. [c1] In April, she needed $6,000, and she'd paid it, so she was short by [c1b] nothing. [c2] By June, she needed $12,000, and she'd paid only half. She was short by [c2b] $6,000. [c3] By September, she was [c3b] fine again, [c4] and in January, [c4b] too. [e0] So she owes a penalty, but only for that gap. It [ti3] works like interest. [e1] She was short by $6,000 for three months. [e2] The real rate changes, so let's assume [e2r] 7% a year. [e2b] For three months, [e3] that's about [e3b] $105. [e4] There are two things to know about [ti5] this penalty. Its rate is the federal short-term rate, [e4b] plus 3 points. [e5] And she [e5b] can't deduct what she pays. [f0] What if she waits, and pays all $24,000 [ti4] in January? [f1] Then she's short by [f1b] $6,000 in April, [f2] [f2b] $12,000 in June, [f3] and [f3b] $18,000 in September. [f4] In January, she's even. [f5] But a big payment at the end [f5b] doesn't fix the dates before it.
+Now let's follow Sadie through the year. [m1] In April, she pays [m1b] $6,000. Then, in June, [ti1] her wax melter breaks, [m2] and she has to buy a new one, so she pays [m2b] nothing. [m3] By September, she's caught up, and she pays [m3b] $12,000. [m4] In January, she pays the last [m4b] $6,000. [c0] That's $24,000, so is she safe? Not completely, because [ti2] one date was short. [c0b] Each date gets a test of its own. [c1] In April, she needed $6,000, and she'd paid it, so she was short by [c1b] nothing. [c2] By June, she needed $12,000, and she'd paid only half. She was short by [c2b] $6,000. [c3] By September, she was [c3b] fine again, [c4] and in January, [c4b] too. [e0] So she owes a penalty, but only for that gap. It [ti3] works like interest. [e1] She was short by $6,000 for three months. [e2] The real rate changes, so let's assume [e2r] 7% a year. [e2b] For three months, [e3] that's about [e3b] $105. [e4] There are two things to know about [ti5] this penalty. Its rate is the federal short-term rate, [e4b] plus 3 points. [e5] And she [e5b] can't deduct what she pays. [f0] What if she waits, and pays all $24,000 [ti4] in January? [f1] Then she's short by [f1b] $6,000 in April, [f2] [f2b] $12,000 in June, [f3] and [f3b] $18,000 in September. [f4] In January, she's even. [f5] But a big payment at the end [f5b] doesn't fix the dates before it. [ai] One more case. What if most of her candles sell [ti6] in December? In April, she hasn't earned much yet. [ai1] So she can work out each payment on [ai1b] what she's earned by then, and pay less early in the year. [ai2] That's [ai2b] the annualized income method, [ai3] and she shows it on [ai3b] Form 2210, with her return.
 
 ## Why tax from a job is different (job)
 
@@ -307,7 +316,7 @@ list plain
 - @v6 The 110% rule __@v6b* never applies to him__
 ```
 
-Some people get most of their money at one time of the year. This is [wy] Wyatt. He's a farmer, and his income comes [ti1] at the harvest. [z1] To use his rules, at least [z1b] two-thirds of his gross income has to be from farming, [z2] this year [z2b] or last year. [z3] The same goes for [z3b] commercial fishing. [v0] And he doesn't have four dates. He can [ti2] use one of two. [v1] The first is [v1b] January 15. Say that his tax for 2026 is $45,000. [v3] By then, he pays two-thirds of it, and not 90%. That's [v3b] $30,000. [v2] Or he can skip that, and go to [v2b] March 1. [v4] If he files his return, and pays [v4b] all $45,000 by then, there's no penalty. [v5] And for January, he can still use [ti3] last year's tax. It's 100% of it, [v5b] if that's less. [v6] The 110% rule [v6b] never applies to him, however high his income was.
+Some people get most of their money at one time of the year. This is [wy] Wyatt. He's a farmer, and his income comes [ti1] at the harvest. [z1] To use his rules, at least [z1b] two-thirds of his gross income has to be from farming, [z2] this year [z2b] or last year. [z3] The same goes for [z3b] commercial fishing. [v0] And he doesn't have four dates. He can [ti2] use one of two. [v1] The first is [v1b] January 15. Say that his tax for 2026 is $45,000. [v3] By then, he pays only two-thirds of it. That's [v3b] $30,000. [v2] Or he can skip that, and go to [v2b] March 1. [v4] If he files his return, and pays [v4b] all $45,000 by then, there's no penalty. [v5] And for January, he can still use [ti3] last year's tax. It's 100% of it, [v5b] if that's less. [v6] The 110% rule [v6b] never applies to him, however high his income was.
 
 ## Safe harbors on one screen (recap)
 
@@ -316,7 +325,7 @@ Some people get most of their money at one time of the year. This is [wy] Wyatt.
 recap
 - @t1 :calendar-days: Four dates | __@t1b* April, June, September, January__
 - @t2 :shield-check: Pay the smaller | __@t2b* 90% of this year__, or __@t2c* 100% of last__
-- @t3 :trending-up: A high AGI last year | 100% __@t3b* becomes 110%__
+- @t3 :trending-up: Last year's AGI above $150,000 | 100% __@t3b* becomes 110%__
 - @t4 :calendar-x: Each date has its own test | __@t4b* A late payment__ does not fix it
 - @t5 :briefcase: Tax from a job | Counts __@t5b* evenly over the year__
 - @t6 :tractor: Farmers and fishermen | __@t6b* January 15 or March 1__

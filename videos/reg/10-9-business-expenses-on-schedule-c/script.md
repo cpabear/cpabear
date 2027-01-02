@@ -1,327 +1,326 @@
 ---
 number: 10.9
 title: Business expenses // on Schedule C
-subtitle: Meals, travel, home office, bad debts, and what is never deductible
+subtitle: Meals, trips, a home office, bad debts, and what never counts
 bear: laptop
 voice: Gillian
 spoken: shine
-links: Sole Proprietorship: the chapter, practice questions, and a simulation
+links: Sole Proprietorship: the chapter, its practice questions, and a simulation
 ---
 
-## Ordinary, necessary, and limited (hook)
+## How much of a cost counts? (hook)
 
 ```screen
-# Schedule C taxes profit, __@ti1 not every dollar coming in__
-[left 38]
-image receipts 1:1 w=480
+# A business can deduct __@ti1 what it costs to run__
+[left 40]
+image painter 1:1 w=520 | @el Elena
 [right]
-big @h1 Every deduction must be // __@h1b* ordinary and necessary__
 list plain
-- @h2 Ordinary: __@h2b common and accepted__ // in the trade
-- @h3 Necessary: __@h3b helpful and appropriate__ // for the business
-- @h4 Tax law still __@h4b=yellow* caps or bars__ // everyday outlays
---- @cat
-# Four expense traps __@ti2 tested again and again__
-cards h=200
-- @c1 ![customer-lunch] __@c1b Meals & gifts__ ;; 100%, 50%, 0%
-- @c2 ![plane] __@c2b Travel & logs__ ;; Strict receipts
-- @c3 ![house] __@c3b Home office__ ;; Order and cap
-- @c4 ![invoice] __@c4b Bad debts__ ;; Basis decides
---- @nv0
-# Plus Trap 5: outlays __@ti3=yellow barred outright__
-[left 38]
-image wallet 1:1 w=460
-[right]
-big @v1 Paying from a business account // __@v1b=yellow* does not make it deductible__
-list plain
-- @v2 Federal income tax, fines, and club dues // get __@v2b=yellow zero__
-- @v3 Some costs move to __@v3b another schedule__
+- @h1 She paints signs for shops, // and her business is __@h1b Polar Co.__
+- @h2 She is __@h2b the only owner__
+- @h3 So its income and costs go on // __@h3b* Schedule C__ of her Form 1040
+--- @tw
+# Each cost on Schedule C __@ti2 saves two taxes__
+buckets h=230
+- @w1 ![tax-return] __@w1b* Income tax__
+- @w2 ![retired] __@w2b* Self-employment tax__
+  - @w2c For __@w2d Social Security // and Medicare__
+--- @cn
+# How much of a cost __@ti3 counts__?
+cards h=230
+- @c1 ![wall-paint] __@c1b All of it__ ;; Paint, brushes, // and wages
+- @c2 ![customer-lunch] __@c2b Half of it__ ;; Lunch with // a client
+- @c3 ![gift] __@c3b Up to a limit__ ;; A gift to // a client
+- @c4 ![truck-fine] __@c4b=yellow None of it__ ;; A parking fine
 ```
 
-A sole proprietor reports business income and expenses on Schedule C, so [ti1] you don't pay tax on every dollar coming in. [h1] Every deduction must be [h1b] ordinary and necessary. [h2] Ordinary means [h2b] common and accepted in that trade; [h3] necessary means [h3b] helpful and appropriate for running the business. [h4] Even then, tax law [h4b] caps or bars several everyday outlays. [cat] On the exam, [ti2] four expense traps return again and again: [c1] [c1b] meals and gifts with fixed rates, [c2] [c2b] travel with strict logs, [c3] a [c3b] home office with an income cap, [c4] and [c4b] bad debts ruled by basis. [nv0] Plus Trap 5: costs [ti3] barred outright. [v1] Paying from a business account [v1b] never makes a personal or barred cost deductible. [v2] Fines, club dues, and federal tax get [v2b] zero, [v3] while other outlays move to [v3b] another schedule. [title] Let's follow one sole proprietor through [meals] meals and entertainment, [travel] travel, gifts, and logs, and [home] the home office limit. Then we'll sort [baddebt] cash versus accrual bad debts, [loans] business versus personal loans, [never] barred items, and [summary] her clean Schedule C.
+When you run a business of your own, [ti1] you can deduct what it costs to run. [el] This is Elena. [h1] She paints signs for shops, and her business is called [h1b] Polar Co. [h2] She's [h2b] the only owner, [h3] so the business has no return of its own. Its income and its costs go on [h3b] Schedule C of her Form 1040. [tw] Every cost there [ti2] saves two taxes. [w1] It lowers her [w1b] income tax, [w2] and it lowers her [w2b] self-employment tax, [w2c] the one that pays for [w2d] Social Security and Medicare. [cn] So [ti3] how much of a cost counts? [c1] For paint, brushes, and wages, it's [c1b] all of it. [c2] For lunch with a client, it's [c2b] half. [c3] A gift to a client counts [c3b] up to a limit. [c4] And for a parking fine, she gets [c4b] nothing. [title] In this video, we'll go through Elena's costs for 2026. We'll do [meals] her meals, [trip] a trip with two extra days, [car] her car, and [records] her gifts. Then we'll see [home] what can limit a home office, [baddebt] what to do when a client never pays, and [loans] what happens to a bad loan. At the end, we'll take out [never] what never counts, and [summary] add it all up.
 
-## Meals, parties, and entertainment (meals)
+## Who eats, and why? (meals)
 
 ```screen
-# Meet Elena, sole proprietor of __@ti1 Polar Co.__
+# A meal depends on __@ti1 who eats, and why__
+cards h=230
+- @m1 ![customer-lunch] __@m1b Half__ ;; Lunch with a client, // or __@m1c meals on a trip__
+- @m3 ![party] __@m3b* All of it__ ;; A party for // __@m3c all her employees__
+- @m4 ![stage] __@m4b=yellow Nothing__ ;; __@m4c Entertainment__, // like tickets to a show
+text @m2 Elena or an employee has to __@m2b be there__, and it can't be lavish
+--- @lu
+# Lunch at work __@ti2=yellow counts for nothing now__
 [left 38]
-image painter 1:1 w=480 | @el Elena
+image waiter 1:1 w=440
 [right]
+big @u0 She brings lunch in, // for __@u0b her own convenience__
 list plain
-- @e1 Runs a design studio on the // __@e1b* cash method__
-- @e2 In 2026, spends __@e2b $8,400__ on meals, // a party, and tickets
-- @e3 Every bill has a clear // __@e3b business purpose__
---- @rt
-# Three rates: __@ti2 100%, 50%, or 0%__
-columns h=350 max=100 %
-- @r1 green All-employee // holiday party | ((@r1b 100%))
-- @r2 gray Client meals and // travel meals | ((@r2b=black 50%))
-- @r3 gray Entertainment and // on-site lunches | __@r3b=yellow 0%__
-text @r4 Meals must not be lavish, with __@r4b Elena or an employee present__
---- @ch
-# Starting in 2026, on-premises lunches drop to __@ti3=yellow 0%__
-[left 38]
-image customer-lunch 1:1 w=460
-[right]
-list plain
-- @m1 Meals on the premises for // the __@m1b employer's convenience__
-- @m2 Through 2025: 50%. // From 2026: __@m2b=yellow* 0% deductible__
-- @m3 Employees still __@m3b exclude them__ // from wages
-- @m4 Meals sold to customers stay // __@m4b 100% deductible__
+- @u1 Through 2025: __@u1b half__
+- @u2 Starting in 2026: __@u2b=yellow* nothing__
+- @u3 Her employees __@u3b still pay no tax__ on it
 --- @tb
-# Only __@ti4 $4,500__ of Elena's $8,400 counts
-table Polar Co. meals and events (2026) | Paid | Rate | Deduct
-- @t1 Client lunches (Elena present) | $3,000 | 50% | __@t1b $1,500__
-- @t2 Meals on business travel | 1,200 | 50% | __@t2b 600__
-- @t3 Holiday party for all employees | 2,400 | 100% | __@t3b 2,400__
-- @t4 Basketball tickets for clients | 800 | 0% | __@t4b=yellow 0__
-- @t5 On-premises employee lunches | 1,000 | 0% | __@t5b=yellow 0__
-- (total) @t6 Total | $8,400 | | ((@t6b $4,500))
+# So what can Elena __@ti3 deduct__?
+table Her meals in 2026 | She paid | Counts | She deducts
+- @t1 Lunches with clients | $3,600 | 50% | ((@t1b=black $1,800))
+- @t2 Meals on trips | 900 | 50% | ((@t2b=black 450))
+- @t3 The holiday party | 2,000 | 100% | ((@t3b=black 2,000))
+- @t4 Tickets to a show | 600 | 0% | ((@t4b=black 0))
+- @t5 Lunch at work | 1,500 | 0% | ((@t5b=black 0))
+- (total) @t6 Total | $8,600 | | ((@t6b $4,250))
 ```
 
-[el] Meet Elena. She owns [ti1] Polar Company, a graphic design studio, [e1] on the [e1b] cash method. [e2] In 2026, she spends [e2b] $8,400 on meals, a staff party, and tickets, [e3] all with a clear [e3b] business purpose. [rt] Tax law sorts those bills into [ti2] three rates. [r1] A holiday party or picnic open to all staff is [r1b] 100% deductible. [r2] Client meals and business travel meals are [r2b] 50%, [r4] if not lavish and with [r4b] Elena or an employee present. [r3] Entertainment, like sports tickets or golf, is [r3b] zero even when business is discussed. [ch] Watch the 2026 rule change: on-premises lunches drop to [ti3] zero. [m1] Meals brought in for the [m1b] employer's convenience or an on-site cafeteria [m2] fall from 50% to [m2b] 0% starting in 2026. [m3] Staff still [m3b] exclude them from wages, [m4] and meals sold to customers stay [m4b] fully deductible. [tb] Total Elena's sheet. [t1] Client lunches give [t1b] $1,500, [t2] travel meals [t2b] $600, [t3] and the holiday party [t3b] $2,400. [t4] Basketball tickets get [t4b] zero, [t5] and on-premises lunches get [t5b] zero. [t6] Out of $8,400, she deducts [ti4] [t6b] $4,500.
+Start with her meals. It all depends on [ti1] who eats, and why. [m1] When Elena takes a client to lunch, [m1b] half of it counts, [m1c] and so does half of a meal on a business trip. [m2] She has to [m2b] be there, or somebody who works for her, and it can't be lavish. [m3] A holiday party counts [m3b] in full, if it's for [m3c] all of her employees. [m4] And [m4c] entertainment, like tickets to a show, [m4b] gets her nothing. [lu] Here's one that changed. Sometimes Elena brings in lunch for her helpers, [u0] so that they can keep working. The law calls that a meal for [u0b] the employer's convenience. [u1] Through 2025, [u1b] half of it counted. [u2] Starting in 2026, [ti2] it's [u2b] nothing. [u3] The helpers [u3b] still don't pay tax on it, though. [tb] So what can she [ti3] deduct? [t1] Half of the lunches with clients is [t1b] $1,800. [t2] Half of the meals on her trips is [t2b] $450. [t3] The party is [t3b] $2,000. [t4] The tickets are [t4b] zero, [t5] and so is [t5b] lunch at work. [t6] She paid $8,600, and she deducts [t6b] $4,250.
 
-## Travel, gifts, and strict records (travel)
+## A trip with two extra days (trip)
 
 ```screen
-# Business travel counts; __@ti1=yellow commuting never does__
+# She works for four days, and __@ti1=yellow stays two more__
+timeline pad=0 0..6
+- @d1 year green 0..4 __@d1b A trade show__
+- @d2 year gray 4..6 __@d2b The beach__
 buckets h=210
-- @v1 ![plane] Travel away from home
-  - @v1 Airfare ($900) + hotel ($1,100): // __@v1b* 100% deductible__ ($2,000)
-  - @v2 Meals on the trip: __@v2b 50%__
-- @v3 ![commuter] Driving and commuting
-  - @v3 Home to regular studio: // __@v3b=yellow* 0% personal cost__
-  - @v4 Business driving: __@v4b actual costs__ // or __@v4c standard mileage__
---- @gf
-# Business gifts stop at __@ti2* $25 per person__ each year
+- @d3 ![plane] Airfare: $600
+- @d4 ![beach-hotel] Hotel: __@d4b $200 a night__
+--- @rt
+# The trip is __@ti2 mainly for business__
+table What she paid | Deduct
+- @r1 Airfare, there and back: $600 | ((@r1b $600))
+- @r2 Hotel, 4 nights of work: $800 | ((@r2b 800))
+- @r3 Hotel, 2 nights at the beach: $400 | ((@r3b=black 0))
+- (total) @r4 Total: $1,800 | ((@r4b $1,400))
+--- @ot
+# What if she had worked for __@ti3 only two days__?
 [left 38]
-image gift 1:1 w=460
+image beach-hotel 1:1 w=460
 [right]
 list plain
-- @g0 Cap is __@g0b* $25 per recipient__ // per year, total
-- @g0c Incidental __@g0d shipping, wrapping,__ // and engraving sit outside the cap
-- @g0e A second gift to the same client // adds __@g0f=yellow $0__
---- @gs
-# Elena sends 10 clients a __@ti5 $40 basket plus $8 shipping__
-stack max=48 Per client: $40 basket + $8 shipping
-- @g1 green 25 __@g1b $25__ ;; Gift cap
-- @g2 green 8 __@g2b $8__ ;; Shipping
-- @g3 (hatch) 15 __@g3b=yellow $15__ ;; Disallowed
-eq @g4 10 clients × $33 | @g5 = ((@g5b $330)) deducted
---- @pr
-# Imprinted giveaways at $4 or less are __@ti3* not gifts__
+- @o1 The trip is __@o1b=yellow mainly her own__
+- @o2 The airfare: __@o2b=yellow none of it__
+- @o3 Her costs for __@o3b the two days of work__ still count
+small For a trip inside the United States
+```
+
+In March, Elena flies to another city. [d1] She works at [d1b] a trade show for four days, [d2] and then [ti1] she stays two more days, [d2b] at the beach. [d3] The flight was $600, [d4] and the hotel is [d4b] $200 a night. So what counts? [rt] First, ask what the trip is mainly for. Four days out of six are work, so it's [ti2] mainly for business. [r1] Then the whole flight counts, [r1b] $600, both ways. [r2] The hotel counts for the nights of work, [r2b] $800. [r3] The two nights at the beach are her own, [r3b] so they don't. [r4] She deducts [r4b] $1,400. [ot] What if she had worked for [ti3] only two days, and spent four at the beach? [o1] Then the trip is [o1b] mainly her own, [o2] and [o2b] none of the flight counts. [o3] She could still deduct what she spent on [o3b] the two days of work.
+
+## Her car (car)
+
+```screen
+# Driving to work __@ti1=yellow never counts__
+buckets h=230
+- @a1 ![commuter] __@a1b=yellow Commuting__
+  - @a1c From home to a regular workplace: // __@a1d=yellow a personal cost__
+- @a2 ![house] __@a2b* A business drive__
+  - @a2c Elena's studio is at home, // so __@a2d a drive to a client counts__
+--- @ac
+# She can use __@ti2 what the car really costs__
+[left 38]
+image receipts 1:1 w=460
+[right]
+table Elena's car in 2026 |
+- @b1 All of her miles | 10,000
+- @b2 Miles for business | ((@b2b=black 4,000))
+- @b3 The share for business | ((@b3b=black 40%))
+- @b4 Gas, repairs, and depreciation | ((@b4b=black $8,000))
+- (total) @b5 She can deduct | ((@b5b $3,200))
+--- @sm
+# Or she can __@ti3 count the miles__
+table The IRS's rate in 2026 | Miles | Deduct
+- @s1 January to June: __@s1b 72.5 cents__ | 2,000 | ((@s1c=black $1,450))
+- @s2 July to December: __@s2b 76 cents__ | 2,000 | ((@s2c=black 1,520))
+- (total) @s3 The standard mileage rate | 4,000 | ((@s3b $2,970))
+text @s4 The rate __@s4b already includes__ gas, repairs, and depreciation
+--- @wh
+# Which one __@ti4 gives her more__?
+columns h=340 $
+- @v1 green What the car // really costs | ((@v1b 3200))
+- @v2 gray The standard // mileage rate | ((@v2b=black 2970))
+text @s5 Parking and tolls are __@s5b* extra__, with either one
+```
+
+Next, her car. [a1] Driving from home to a regular workplace is called [a1b] commuting. [a1c] It's [a1d] a personal cost, so [ti1] it never counts. [a2] But Elena's studio is at home, [a2c] and that's her main place of business. So when she drives from there [a2d] to a client, it's [a2b] a business drive. [ac] There are two ways to work out her deduction. The first is [ti2] what the car really costs. [b1] She drove 10,000 miles in 2026, [b2] and [b2b] 4,000 were for business. [b3] That's [b3b] 40%. [b4] The car cost her [b4b] $8,000, with gas, repairs, and depreciation, [b5] so her share is [b5b] $3,200. [sm] The other way is to [ti3] count the miles, and use the IRS's rate. [s1] For the first half of 2026, it's [s1b] 72.5 cents a mile, so 2,000 miles are [s1c] $1,450. [s2] For the second half, it's [s2b] 76 cents, [s2c] $1,520. [s3] Together, that's [s3b] $2,970. [s4] The rate [s4b] already covers gas, repairs, and depreciation, so she can't add those. [wh] So which one [ti4] gives her more? [v1] The real costs, [v1b] $3,200, [v2] against [v2b] $2,970. She takes the first. [s5] And with either one, parking and tolls are [s5b] extra.
+
+## Gifts, and the proof (records)
+
+```screen
+# A gift counts __@ti1 up to $25 a person__
+stack max=50 For each client: a $45 basket, and $5 to ship it
+- @g1 green 25 __@g1b $25__ ;; The limit for a year
+- @g2 green 5 __@g2b $5__ ;; Extra
+- @g3 (hatch) 20 __@g3b $20__ ;; Not deducted
+eq @g4 14 clients | @g4b × $30 | @g5 = ((@g5b $420))
+--- @pn
+# Some small things __@ti4* are not gifts__
 [left 38]
 image calendar 1:1 w=460
 [right]
-big @p1 300 wall calendars with // __@p1b Polar Co.'s name__
 list plain
-- @p2 Cost: __@p2b $3 each__ ($4 or less)
-- @p3 Handed out widely: // __@p3b* 100% deductible__
-- @p4 Deduction: 300 × $3 = ((@p4b $900))
+- @g6 Calendars with __@g6b her name on them__
+- @g7 They cost __@g7b $4 or less__ each
+- @g8 So they __@g8b* count in full__
 --- @lg
-# Strict proof for __@ti4 travel, gifts, and car use__
+# No proof, __@ti2=yellow no deduction__
 [left 38]
-image logbook 1:1 w=460
+image logbook 1:1 w=480
 [right]
+big @l0 For trips, gifts, and cars
 list plain
-- @s0 Log __@s0b at or near the time__: // amount, date, place, and purpose
-- @s0c Receipt required for // __@s0d* all lodging__
-- @s0e Receipt required for any // other cost of __@s0f* $75 or more__
+- @l1 Write it down __@l1b* at the time__: // how much, when, where, and why
+- @l2 Keep the receipt for __@l2b every hotel__
+- @l3 And for anything else // of __@l3b $75 or more__
 --- @rc
-# Test three items against __@ti6 the strict proof rule__
-table Polar Co. records (2026) | Proof | Allowed?
-- @s1 $180 hotel bill on a trip | No receipt | __@s1b=yellow* $0__ (lodging needs receipt)
-- @s2 Business miles guessed at year-end | No log | __@s2b=yellow* $0__ (no later estimates)
-- @s3 $60 cab fare, logged on time | Purpose noted | __@s3b* $60__ (under $75)
+# Which of these __@ti3 would count__?
+table In her notes, with no receipt | Does it count?
+- @s1 A train ticket: $90 | __@s1b=yellow No, it's $75 or more__
+- @s2 One night in a hotel: $70 | __@s2b=yellow No, it's a hotel__
+- @s3 Parking: $40 | __@s3b* Yes__
 ```
 
-Next come travel, gifts, and logs. [v1] On a trade-show trip, Elena's airfare and hotel are [v1b] 100% deductible for $2,000, [v2] while trip meals stay at [v2b] 50%. [v3] Driving from home to a regular studio is [ti1] commuting, a [v3b] personal cost. [v4] True business driving takes [v4b] actual costs or the [v4c] standard mileage rate. [gf] Business gifts cap at [ti2] [g0] [g0b] $25 per recipient per year. [g0c] Incidental [g0d] shipping, wrapping, and engraving sit outside the cap, [g0e] while a second gift to the same person adds [g0f] zero. [gs] Elena sends 10 clients a [ti5] $40 basket plus $8 shipping. [g1] She deducts [g1b] $25 for the basket [g2] plus [g2b] $8 for shipping, [g3] losing [g3b] $15. [g4] Across 10 clients, [g5] she deducts [g5b] $330. [pr] Promotional giveaways follow a separate rule. [p1] Elena distributes 300 calendars imprinted with [p1b] Polar Company's name. [p2] At [p2b] $3 each, $4 or less, [p3] they're [ti3] not gifts and are [p3b] 100% deductible, [p4] adding [p4b] $900. [lg] Finally, travel, gifts, and car use face [ti4] strict proof. [s0] Log amount, date, place, and business purpose [s0b] at or near the time. [s0c] Keep a receipt for [s0d] every lodging bill [s0e] and any other item of [s0f] $75 or more. [rc] Test [ti6] three items. [s1] A $180 hotel bill without a receipt gets [s1b] zero. [s2] Year-end mileage guesses get [s2b] zero. [s3] A $60 cab fare logged on time is [s3b] allowed.
+Elena sends each of her 14 clients a gift basket. It costs $45, and $5 to ship. [g1] A business gift counts [ti1] up to [g1b] $25 a person, for the whole year. [g2] The [g2b] $5 for shipping is extra, and so is wrapping. [g3] The other [g3b] $20 is lost. [g4] So for 14 clients, [g4b] at $30 each, [g5] she deducts [g5b] $420. [pn] She also hands out calendars, [g6] with [g6b] her name printed on them. [g7] They cost [g7b] $4 or less, [ti4] so they aren't gifts at all, [g8] and they [g8b] count in full. [lg] But none of this works [ti2] without proof. [l0] The rules are strict for trips, gifts, and cars. [l1] She has to write it down [l1b] at the time: how much, when, where, and why. A guess in December isn't enough, even a good one. [l2] She needs the receipt for [l2b] every hotel, [l3] and for anything else of [l3b] $75 or more. [rc] Here are three costs that she wrote down that day, but she lost the receipts. Which ones [ti3] would count? [s1] A train ticket for $90? [s1b] No, because it's $75 or more. [s2] One night in a hotel for $70? [s2b] No, because it's a hotel. [s3] And $40 for parking? [s3b] Yes. Her notes are enough.
 
-## Home office order and income limit (home)
-
-```screen
-# First, the room must pass __@ti1 three tests__
-stairs
-- @a1 Used __@a1b* exclusively__ // for business? | @a1+1.5 No > No deduction
-- @a2 Used __@a2b* regularly__? | @a2+1.2 No > No deduction
-- @a3 __@a3b* Principal place__, // client office, or separate? | @a3+1.8 No > No deduction
-- @a4 (end) Home office // deduction allowed
---- @md
-# Two methods for a __@ti2 400-square-foot studio__
-[left 36]
-image house 1:1 w=440
-[right]
-columns h=320 $
-- @m1 green Simplified: // $5 × 300 cap | ((@m1b 1500))
-- @m2 gray Regular: // 20% of home | ((@m2b=black 3600))
-text @m3 Simplified caps at __@m3b* 300 sq ft__; taxes and interest stay on Schedule A
---- @or
-# When profit is tight, Form 8829 runs __@ti3 in strict order__
-svg h=380
-<trail y="200" stops="o1 210, o2 720, o3 1230" />
-<g data-at="o1"><icon name="landmark" x="210" y="80" size="68" class="green" /><text x="210" y="275" text-anchor="middle" hl="o1b*">1. Interest &amp; taxes</text><text class="ax" x="210" y="325" text-anchor="middle">$2,500 business share</text></g>
-<g data-at="o2"><icon name="zap" x="720" y="80" size="68" class="green" /><text x="720" y="275" text-anchor="middle" hl="o2b*">2. Operating costs</text><text class="ax" x="720" y="325" text-anchor="middle">$1,500 utilities, repairs</text></g>
-<g data-at="o3"><icon name="trending-down" x="1230" y="80" size="68" class="green" /><text x="1230" y="275" text-anchor="middle" hl="o3b*">3. Depreciation</text><text class="ax" x="1230" y="325" text-anchor="middle">$1,200 on the home</text></g>
-text @o4 Sideline: $8,000 income - $4,500 other costs = __@o4b $3,500 limit__
---- @lm
-# Operating costs and depreciation __@ti4=yellow* cannot create a loss__
-table Tight-profit sideline (Form 8829) | Cost | Allowed | Carryforward
-- @l1 Limit before home office | | ((@l1b=black $3,500)) |
-- @l2 1. Mortgage interest & taxes | $2,500 | __@l2b 2,500__ | $0
-- @l3 2. Utilities, insurance, repairs | 1,500 | __@l3b 1,000__ | __@l3c 500__
-- @l4 3. Home depreciation | 1,200 | __@l4b=yellow 0__ | __@l4c 1,200__
-- (total) @l5 Total | $5,200 | ((@l5b $3,500)) | ((@l5c=black $1,700))
---- @cf
-# What happens to disallowed costs __@ti5 next year__?
-table Home office method | Excess above income limit
-- @f1 __@f1b Regular method__ (Form 8829) | __@f1c* Carries forward__ to next year
-- @f2 __@f2b Simplified method__ | __@f2c=yellow* Lost forever__
-```
-
-Now look at the home office deduction. Before picking a method, the room must pass [ti1] three tests: [a1] used [a1b] exclusively for business, [a2] used [a2b] regularly, [a3] and either the [a3b] principal place of business, a regular client meeting room, or a separate structure. [a4] Elena's studio passes. [md] Suppose it's [ti2] 400 square feet, or 20% of her home. [m1] The simplified method pays $5 a square foot up to 300 square feet, [m1b] $1,500 max. [m3] Even at 400 square feet it stops at [m3b] 300, leaving mortgage interest and taxes on Schedule A. [m2] The regular method takes 20% of actual home costs on Form 8829, say [m2b] $3,600. [or] When profit is tight, Form 8829 runs [ti3] in strict order. [o4] Say a sideline earns $8,000 with $4,500 of other costs, leaving a [o4b] $3,500 limit. [o1] First come [o1b] interest and taxes, $2,500; [o2] second, [o2b] operating costs, $1,500; [o3] third, [o3b] home depreciation, $1,200. [lm] [l1] From [l1b] $3,500, [l2] interest and taxes take [l2b] $2,500, leaving $1,000. [l3] Operating costs use [l3b] $1,000, blocking [l3c] $500. [l4] Depreciation gets [l4b] zero, blocking [l4c] $1,200. [l5] The deduction stops at [l5b] $3,500, leaving [l5c] $1,700 blocked, because operating costs and depreciation [ti4] cannot create a loss. [cf] What happens to that excess [ti5] next year? [f1] Under the [f1b] regular method, it [f1c] carries forward. [f2] Under the [f2b] simplified method, excess is [f2c] lost forever.
-
-## Bad debts: cash versus accrual (baddebt)
+## When a home office is limited (home)
 
 ```screen
-# A bad debt deduction requires __@ti1* tax basis__
+# The simplified method is __@ti1 $5 a square foot__
 [left 38]
-image invoice 1:1 w=460
-[right]
-big @b1 A client owes Polar Co. // ((@b1b=black $8,000)) and goes bankrupt
-list plain
-- @b2 Business bad debt: __@b2b* ordinary deduction__ // on Schedule C
-- @b3 Allowed when a __@b3b specific receivable__ // turns worthless
---- @ca
-# Only an __@ti2* accrual-method__ business deducts an unpaid bill
-table Uncollected $8,000 client fee | In income? | Basis | Schedule C
-- @c1 __@c1b Accrual method__ | Yes, when billed | $8,000 | ((@c1c $8,000))
-- @c2 __@c2b Cash method__ (Elena) | __@c2c=yellow No__ | $0 | ((@c2d=black $0))
-text @c3 Cash method: __@c3b=yellow* no deduction__ for income never reported
---- @pt
-# Partly worthless? __@ti3 Only business debts qualify__
-table Worthless in part | Allowed now?
-- @q1 Accrual client settles $10,000 bill for $7,000 | __@q1b* $3,000__ on Schedule C
-- @q2 Personal loan likely to repay half | __@q2b=yellow* $0__ until wholly worthless
-```
-
-Next is a classic Schedule C trap: bad debts. [b1] A client owes Polar Company [b1b] $8,000, goes bankrupt, and won't pay. [b2] A business bad debt is an [b2b] ordinary deduction on Schedule C [b3] when a [b3b] specific receivable turns worthless, but it requires [ti1] tax basis. [ca] Compare both methods. [c1] Under the [c1b] accrual method, the $8,000 was already taxed when billed, giving $8,000 of basis and an [c1c] $8,000 deduction. [c2] Elena uses the [c2b] cash method: she [c2c] never reported the unpaid bill, so her basis and deduction are [c2d] zero. [c3] You [ti2] cannot deduct an unpaid fee on the cash method when you [c3b] never reported it as income. [pt] Also watch partial worthlessness: [ti3] only business bad debts qualify. [q1] If an accrual client settles a $10,000 bill for $7,000, the owner deducts [q1b] $3,000 now. [q2] A personal loan gets [q2b] zero until wholly worthless.
-
-## Business loans versus personal loans (loans)
-
-```screen
-# Lending cash is different: __@ti1 cash creates basis__
-[left 38]
-image friend-loan 1:1 w=480
+image house 1:1 w=480
 [right]
 list plain
-- @l1 Cash out of pocket has basis // under __@l1b* cash or accrual__
-- @l2 Why the loan was made // decides __@l2b* which form__ it goes on
---- @th
-# Elena's three worthless debts in 2026 __@ti2 (cash method)__
-table Worthless in 2026 | Basis | Treatment
-- @w1 $8,000 unpaid design fee | $0 | __@w1b=yellow $0__ (never income)
-- @w2 $5,000 cash lent to paper supplier | $5,000 | __@w2b* $5,000 ordinary__, Schedule C
-- @w3 $1,500 cash lent to her brother | $1,500 | __@w3b $1,500 STCL__, Schedule D
-small STCL: short-term capital loss
---- @fk
-# Follow one fork for __@ti3 every worthless debt__
-fork
-- @k1 Unpaid bill on the cash method? | @k1+1.3 Yes > $0 (no basis)
-- @k2 Made for a business reason? | @k2+1.3 Yes > Ordinary loss, Schedule C
-- @k3 Personal loan wholly worthless? | @k3+1.3 No > Wait until wholly worthless
-- @k4 (end) Short-term capital loss on __@k4b* Schedule D__
-```
-
-Lending cash works differently, because [ti1] cash out of pocket creates basis. [l1] That holds under [l1b] either the cash or accrual method, [l2] and why Elena lent the money decides [l2b] which form it goes on. [th] Compare Elena's three worthless debts in 2026, [ti2] all on the cash method. [w1] The $8,000 unpaid fee gets [w1b] zero. [w2] A $5,000 cash loan to keep her paper supplier open is a business bad debt: [w2b] $5,000 ordinary on Schedule C. [w3] A $1,500 loan to her brother under a written note is personal, going on Schedule D as a [w3b] $1,500 short-term capital loss. [fk] Use one fork for [ti3] any bad debt. [k1] Cash-method unpaid fee? Zero. [k2] Business loan or accrual bill? Ordinary deduction on Schedule C. [k3] Personal loan? Wait until wholly worthless, [k4] then claim a short-term capital loss on [k4b] Schedule D.
-
-## What is never deductible (never)
-
-```screen
-# Three outlays __@ti1=yellow* never allowed__ on Schedule C
-cards h=220
-- @n1 ![government] __@n1b Federal // income tax__
-- @n2 ![truck-fine] __@n2b Fines and // penalties__
-- @n3 ![clubhouse] __@n3b Country and // social clubs__
---- @nv2
-# Three more outlays __@ti5=yellow* never allowed__
-cards h=220
-- @n4 ![commuter] __@n4b Commuting // from home__
-- @n5 ![insurance] __@n5b Owner's life // insurance__
-- @n6 ![envelope] __@n6b Political gifts, // lobbying, bribes__
---- @tx
-# Watch look-alike taxes: __@ti2 only one counts__
-table Paid by Polar Co. in 2026 | Amount | Schedule C?
-- @x1 Employer payroll tax on staff wages | $3,000 | __@x1b* Yes ($3,000)__
-- @x2 State penalty for late sales tax return | 1,500 | __@x2b=yellow No ($0)__
-- @x3 Estimated federal income tax on profit | 10,000 | __@x3b=yellow No ($0)__
---- @hi
-# Elena's health insurance belongs __@ti3 on Schedule 1__
+- @e0 A room used __@e0b only for business__, // and __@e0c regularly__
+- @e1 Her studio: __@e1b 240 square feet__
+- @e2 The limit: 300 square feet, // or __@e2b $1,500__
+eq @e3 240 × $5 | @e3b = ((@e3c $1,200))
+--- @rg
+# The regular method uses __@ti4 what the room costs__
+[left 38]
+image form 1:1 w=460
+[right]
+big @y0 Form 8829, __@y0b in this order__
+list numbers
+- @y1 Mortgage interest // and property tax
+- @y2 Utilities, insurance, // and repairs
+- @y3 Depreciation
+--- @sl
+# In a slow year, __@ti2=yellow there isn't room for it all__
+table After her other costs: __@sl1=yellow $4,000__ | Cost | Deduct | Wait
+- @f1 Mortgage interest, property tax | $2,800 | ((@f1b=black $2,800)) | $0
+- @f2 Utilities, insurance, repairs | 1,900 | ((@f2b=black 1,200)) | @f2c 700
+- @f3 Depreciation | 1,100 | ((@f3b=black 0)) | @f3c 1,100
+- (total) @f4 Total | $5,800 | ((@f4b $4,000)) | @f5 ((@f5b=black $1,800))
+text @f6 The last two __@f6b=yellow can't make a loss__
+--- @wt
+# What happens to what is __@ti3 over the limit__?
 buckets h=210
-- @i1 ![medicine] Self-employed health insurance ($6,000)
-  - @i1 __@i1b=yellow Not on Schedule C__
-  - @i2 Adjustment on __@i2b* Schedule 1__
-- @i3 ![tax-return] Why the line matters
-  - @i3 Cuts __@i3b income tax__ and AGI
-  - @i4 Cuts income tax, // __@i4b=yellow* not SE tax__
-small SE tax: self-employment tax
---- @hb
-# No profit motive? Hobby expenses are __@ti4=yellow $0__
-table Hobby activity (2026) | Treatment
-- @u1 Gross receipts minus COGS | __@u1b Taxable__ as other income, Schedule 1
-- @u2 All other hobby expenses | __@u2b=yellow* $0 permanently__ (not even itemized)
-small COGS: cost of goods sold
+- @k1 ![form] The regular method
+  - @k1b It __@k1c* goes on to next year__
+- @k2 ![calculator-tape] The simplified method
+  - @k2b It is __@k2c=yellow lost__
 ```
 
-Now cut out costs [ti1] never allowed on Schedule C. [n1] [n1b] Federal income tax on business profit. [n2] [n2b] Government fines and penalties, barred on public policy grounds. [n3] [n3b] Country and social club dues, even if Elena meets clients there. [nv2] [ti5] Three more are also barred: [n4] [n4b] commuting from home, [n5] [n5b] life insurance naming Elena or her family as beneficiary, [n6] and [n6b] political gifts, most lobbying, bribes, and kickbacks. [tx] Watch look-alike taxes, because [ti2] only one counts. [x1] Employer payroll tax on staff wages is [x1b] deductible on Schedule C. [x2] A late state sales tax penalty gets [x2b] zero, [x3] and estimated federal income tax gets [x3b] zero. [hi] Also watch Elena's $6,000 health insurance: it belongs [ti3] on Schedule 1. [i1] [i1b] Keeping it off Schedule C [i2] as a [i2b] Schedule 1 adjustment [i3] cuts [i3b] AGI and income tax, [i4] [i4b] not self-employment tax. [hb] Finally, without a profit motive, it's a hobby: [u1] receipts minus COGS are [u1b] taxable on Schedule 1, [u2] and all other costs are [ti4] [u2b] permanently zero.
+Now her studio. [e0] It's a room at home that she uses [e0b] only for business, and [e0c] regularly, so she can have a home office deduction. [e1] It's [e1b] 240 square feet. The simplified method gives her [ti1] $5 a square foot. [e2] It stops at 300 square feet, so nobody gets more than [e2b] $1,500 that way. [e3] Hers is 240 times $5, [e3b] which makes [e3c] $1,200, and that's what she takes this year. [rg] The regular method uses the room's share of [ti4] what her home really costs. [y0] It goes on Form 8829, [y0b] in a set order. [y1] Mortgage interest and property tax come first, [y2] then utilities, insurance, and repairs, [y3] and then depreciation. [sl] The order matters [ti2] in a slow year. Say that after her other costs, she has only [sl1] $4,000 left. [f1] Interest and property tax take [f1b] $2,800, so there's $1,200 left. [f2] The utilities and the rest are $1,900, but only [f2b] $1,200 fits. [f2c] The other $700 has to wait. [f3] And there's [f3b] no room for depreciation, [f3c] so $1,100 waits, too. [f6] Those last two [f6b] can't make a loss. [f4] So she deducts [f4b] $4,000, [f5] and [f5b] $1,800 is over the limit. [wt] What happens [ti3] to that? [k1] With the regular method, [k1b] it [k1c] goes on to next year. [k2] With the simplified method, [k2b] anything over the limit is [k2c] lost.
 
-## Putting Elena's Schedule C together (summary)
+## A client who never pays (baddebt)
 
 ```screen
-# From $68,280 paid to __@ti1 $41,230 on Schedule C__
-bridge h=410 $
-- @s1 (start) Total paid | ((@s1b=black 68280))
-- @s2 Meals, gifts cut | ((@s2b=black -4050))
-- @s3 Banned items | ((@s3b=black -15500))
-- @s4 Moved elsewhere | ((@s4b=black -7500))
-- @s5 (total) Schedule C | ((@s5b 41230))
-small Moved elsewhere: $6,000 health insurance (Schedule 1) and $1,500 personal loan (Schedule D)
---- @sc
-# Every allowed line on __@ti2 Elena's 2026 Schedule C__
-doc Schedule C deductions ;; Polar Co., 2026
-- @d1 Rent, supplies, and staff payroll taxes | $27,000
-- @d2 Travel ($2,000), meals, and party ($4,500) | 6,500
-- @d4 Client gifts ($330) and calendars ($900) | 1,230
-- @d5 Home office (simplified method) | 1,500
-- @d6 Supplier business bad debt | 5,000
-- (total) @d7 Total Schedule C deductions | ((@d7b $41,230))
---- @db
-# Every Schedule C dollar __@ti3* pays twice__
+# A client owes her $6,500, and __@ti1=yellow will never pay__
 [left 38]
-image tax-return 1:1 w=460
+image invoice 1:1 w=480
 [right]
-big @d8 Cuts __@d8b* income tax__ // and __@d8c* self-employment tax__
+big @i1 Can she deduct // __@i1b a bad debt__?
 list plain
-- @d9 Schedule C lowers __@d9b net profit__ directly
-- @d10 Schedule 1 adjustments cut // __@d10b income tax only__
+- @i2 Only if the $6,500 // was __@i2b* in her income__ first
+--- @mt
+# It depends on __@ti2 how she counts income__
+table The $6,500 bill | Cash method | Accrual method
+- @j1 Income | @j1c ((@j1b=black $0)) | @j2 ((@j2b=black $6,500))
+- @j3 Bad debt | @j3c ((@j3b=yellow $0)) | @j4 ((@j4b=black (6,500)))
+- (total) @j5 Taxed in the end | @j5 $0 | @j5 $0
+text @j6 Elena uses __@j6b the cash method__, so there is no deduction
 ```
 
-Let's tie Elena's 2026 ledger together and move from $68,280 paid to [ti1] $41,230 on Schedule C. [s1] Start with [s1b] $68,280 of cash paid, excluding the $8,000 unpaid bill. [s2] Subtract [s2b] $4,050 for meal, entertainment, on-site lunch, and gift caps. [s3] Subtract [s3b] $15,500 for federal estimated tax, the state penalty, and club dues. [s4] Subtract [s4b] $7,500 moved elsewhere: health insurance to Schedule 1, and her brother's loan to Schedule D. [s5] That leaves [s5b] $41,230. [sc] Here's [ti2] the clean Schedule C: [d1] $27,000 for rent, supplies, and staff payroll taxes; [d2] $6,500 for travel, meals, and the holiday party; [d4] $1,230 for gifts and calendars; [d5] $1,500 for her home office; [d6] and $5,000 for the supplier loan, [d7] totaling [d7b] $41,230. [db] Getting the line right [ti3] pays twice. [d8] Schedule C cuts both [d8b] income tax and [d8c] self-employment tax [d9] by lowering [d9b] net profit, [d10] while Schedule 1 cuts [d10b] income tax only.
+[ti1] A client owes Elena $6,500. Then the client goes bankrupt, and will never pay. [i1] Can she deduct that as [i1b] a bad debt? [i2] Only if the $6,500 was [i2b] in her income first. [mt] So it depends on [ti2] how she counts income. [j1] [j1c] On the cash method, she counts it when the money comes in. It never did, so her income from this bill is [j1b] zero. [j3] [j3c] There's nothing to take back, so her deduction is [j3b] zero, too. [j2] On the accrual method, she'd have counted [j2b] $6,500 when she did the work. [j4] Then she could deduct [j4b] the $6,500. [j5] Either way, she isn't taxed on money that she never got. [j6] But Elena uses [j6b] the cash method, so she has no deduction here.
 
-## Six Schedule C checks on one screen (recap)
+## A loan is different (loans)
 
 ```screen
-# Sort every cost __@ti1 before it hits Schedule C__
-recap
-- @r1 :utensils: Meals | Client __@r1b* 50%__, party __@r1c* 100%__, on-site __@r1d=yellow* 0%__
-- @r2 :gift: Gifts & logs | __@r2b* $25__ + shipping; receipts __@r2c* lodging & $75+__
-- @r3 :house: Home office | __@r3b* Taxes/int., operating, depr.__ (carryforward)
-- @r4 :file-x: Unpaid bills | __@r4b* Accrual only__; cash gets $0
-- @r5 :banknote: Cash loans | Business __@r5b* Sch. C__; personal __@r5c* Sch. D__ (wholly)
-- @r6 :ban: Never allowed | __@r6b=yellow* Fines, clubs, fed tax__; health on Sch. 1
+# A loan is __@ti1 her own cash__
+buckets h=230
+- @l1 ![delivery-truck] Her supplier: ((@l1b=black $4,000))
+  - @l2 For __@l2b the business__
+  - @l3 __@l3b* Schedule C__: an ordinary deduction
+- @l4 ![handshake] Her brother: ((@l4b=black $2,200))
+  - @l5 For __@l5b a personal reason__
+  - @l6 __@l6b* Schedule D__: a short-term capital loss
+--- @fk
+# So ask __@ti3 three questions__
+fork
+- @q1 Was it in her income, or cash that she lent? | @q1b No > No deduction
+- @q2 Did she have a business reason? | @q2b Yes > Schedule C, even for a part
+- @q3 Is all of it lost? | @q3b No > Wait
+- @q4 (end) Schedule D: a short-term capital loss
 ```
 
-Before any bill hits Schedule C, run [ti1] six checks. [r1] Client and travel meals are [r1b] 50%, all-staff parties are [r1c] 100%, and entertainment plus 2026 on-site lunches are [r1d] zero. [r2] Gifts cap at [r2b] $25 plus shipping, and travel requires logs plus receipts for [r2c] all lodging and $75 or more. [r3] Regular home office runs in order: [r3b] interest and taxes, operating costs, then depreciation, with carryforward. [r4] Unpaid fees qualify only on the [r4b] accrual method. [r5] Worthless cash loans go on [r5b] Schedule C if business, or [r5c] Schedule D if personal and wholly worthless. [r6] And keep [r6b] fines, club dues, federal tax, and commuting out, with health insurance on Schedule 1.
+But a loan is different, because she hands over [ti1] her own cash. So either method will do. [l1] She lent [l1b] $4,000 to the store that sells her paint, [l2] so that it could stay open. That's for [l2b] the business. Now the store has closed, and the money is gone. [l3] It's an ordinary deduction on [l3b] Schedule C. [l4] She also lent her brother [l4b] $2,200, with a signed note, [l5] and that was [l5b] personal. [l6] When he can't pay, it goes on [l6b] Schedule D, as a short-term capital loss. [fk] So for any bad debt, ask [ti3] three questions. [q1] Was it in her income, or was it cash that she lent? [q1b] If it was neither, there's no deduction. [q2] Did she have a business reason? [q2b] Then it goes on Schedule C, even if only part of it is lost. [q3] If it's personal, is all of it lost? [q3b] If not, she has to wait. [q4] If it is, it goes on Schedule D.
+
+## What never goes on it (never)
+
+```screen
+# These __@ti1=yellow never count__
+cards h=230
+- @n1 ![government] __@n1b Federal // income tax__
+- @n2 ![truck-fine] __@n2b Fines__ ;; Paid to // a government
+- @n3 ![tennis-school] __@n3b Club dues__ ;; Even to // meet clients
+--- @nv
+# And __@ti2=yellow neither do these__
+cards h=230
+- @n4 ![insurance] __@n4b Insurance // on her life__ ;; Paid to her family
+- @n5 ![campaign-stage] __@n5b Politics__ ;; And most // lobbying
+- @n6 ![wallet] __@n6b Money for herself__ ;; It is not // a salary
+--- @ot2
+# Some count, but __@ti3 on another form__
+table Elena's own costs | Where
+- @o1 Her health insurance | __@o1b* Schedule 1__
+- @o2 Her retirement plan | __@o2b* Schedule 1__
+- @o3 A gift to a charity | __@o3b* Schedule A__
+text @o4 They don't cut __@o4b=yellow her self-employment tax__
+```
+
+Some things [ti1] never go on Schedule C, even if the business paid for them. [n1] [n1b] Federal income tax isn't a business cost. [n2] Neither is [n2b] a fine that she pays to a government. [n3] And [n3b] club dues don't count, even if she meets her clients there. [nv] And [ti2] neither do these. [n4] One is [n4b] insurance on her life that would pay her family. [n5] Another is [n5b] political gifts, and most lobbying. [n6] The last is [n6b] money that she takes out for herself. That isn't a salary. [ot2] And some things do count, [ti3] but on another form. [o1] Her health insurance [o1b] and [o2] what she puts in her own retirement plan [o2b] go on Schedule 1. [o3] A gift to a charity goes on [o3b] Schedule A, if she itemizes. [o4] So those can lower her income tax, [o4b] but not her self-employment tax.
+
+## Elena's Schedule C (summary)
+
+```screen
+# Now add up __@ti1 her costs__
+doc Schedule C, expenses ;; Polar Co., 2026
+- @x1 Paint, wages, and payroll taxes | ((@x1b=black $27,000))
+- @x2 Meals | ((@x2b=black 4,250))
+- @x3 The trip | ((@x3b=black 1,400))
+- @x4 Her car | ((@x4b=black 3,200))
+- @x5 Gifts | ((@x5b=black 420))
+- @x6 Home office | ((@x6b=black 1,200))
+- @x7 The loan to her supplier | ((@x7b=black 4,000))
+- (total) @x8 Total | ((@x8b $41,470))
+--- @pf
+# So her profit is __@ti2 $58,530__
+stack max=100000 What came in: $100,000
+- @y1 gray 41470 __@y1b $41,470__ ;; Her costs
+- @y2 green 58530 __@y2b $58,530__ ;; Net profit
+text @y3 She pays __@y3b* both taxes__ on the profit, and not on what came in
+```
+
+Now add up [ti1] everything that counts. [x1] Her paint, her helpers' wages, and the payroll taxes on them are [x1b] $27,000. [x2] Then there's [x2b] $4,250 for meals, [x3] [x3b] $1,400 for the trip, [x4] [x4b] $3,200 for the car, [x5] [x5b] $420 for gifts, [x6] and [x6b] $1,200 for the studio. [x7] The loan to her supplier is [x7b] $4,000. [x8] That makes [x8b] $41,470. [pf] Elena took in $100,000. [y1] Take off [y1b] her costs, [y2] and her net profit is [ti2] [y2b] $58,530. [y3] That's what goes on to [y3b] both taxes.
+
+## The whole thing on one screen (recap)
+
+```screen
+# How much of it __@ti1 counts__?
+recap
+- @z1 :utensils: Meals | Half, a party in full, __@z1b=yellow* lunch at work not at all__
+- @z2 :plane: A trip | Mainly for business: __@z2b* the whole flight__
+- @z3 :notebook-pen: Proof | __@z3b* At the time__, with hotel receipts
+- @z4 :house: Home office | __@z4b* In order__, with no loss from it
+- @z5 :file-x: An unpaid bill | Only if it was __@z5b* in her income__
+- @z6 :hand-coins: A bad loan | Business, __@z6b* Schedule C__; personal, __@z6c* Schedule D__
+```
+
+Here's the whole thing. For every cost, ask [ti1] how much of it counts. [z1] Meals are half, a party for everybody is all of it, and [z1b] lunch at work is nothing. [z2] If a trip is mainly for business, [z2b] the whole flight counts. [z3] Write things down [z3b] at the time, and keep the receipt for every hotel. [z4] A home office goes [z4b] in order, and its running costs can't make a loss. [z5] An unpaid bill counts only if it was [z5b] in her income first. [z6] And a bad loan goes on [z6b] Schedule C if it was for the business, and on [z6c] Schedule D if it was personal.
 
 ## Where to go next (outro)
 
-[links] Sorting what belongs on Schedule C, what moves to another schedule, and what gets zero protects both income tax and self-employment tax. [next] In the next video, we put source documents beside a draft Form 1040 and clear the messages on a return's deductions.
+[links] When you aren't sure about a cost, ask what it was for, and then ask for the proof. [next] In the next video, somebody has drafted a couple's return, and the software has questions about their deductions. [date] See you there.

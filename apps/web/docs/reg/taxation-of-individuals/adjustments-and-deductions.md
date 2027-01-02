@@ -97,9 +97,9 @@ stack max=800 Tom, who only coaches: $300
 
 <Picture name="graduate" />
 
-A taxpayer may deduct up to **\$2,500** a year of interest on a qualified education loan, meaning a loan taken out solely to pay qualified higher education expenses. The \$2,500 is fixed by statute, but the deduction phases out over an indexed MAGI range. It is not available to a taxpayer who files MFS or who is claimed as someone else's dependent.
+A taxpayer may deduct up to **\$2,500** a year of interest on a qualified education loan, meaning a loan taken out solely to pay qualified higher education expenses. The \$2,500 is fixed by statute, but the deduction phases out over an indexed MAGI range, which for 2026 is [\$85,000 to \$100,000, or \$175,000 to \$205,000 on a joint return](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf). It is not available to a taxpayer who files MFS or who is claimed as someone else's dependent.
 
-> **Example:** Marcus pays \$3,200 of interest on his federal student loans. His MAGI is below the phase-out range, so he deducts the \$2,500 maximum.
+> **Example:** Marcus pays \$3,200 of interest on his federal student loans. His MAGI is below the phase-out range, so he deducts the \$2,500 maximum. If he were single with MAGI of \$91,000, he would be \$6,000 into a range that is \$15,000 wide, so 40% of the \$2,500 would be lost, and he would deduct \$1,500.
 
 <MultipleChoice id="MCQ-REG-00450">
 

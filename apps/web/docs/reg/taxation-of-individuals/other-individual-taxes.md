@@ -190,6 +190,8 @@ An employer must withhold the extra 0.9% on an employee's wages above \$200,000,
 
 A joint return is where the withholding and the tax come apart. Lola earns \$170,000 and Oliver earns \$130,000. Neither employer withholds the extra 0.9%, because neither pays more than \$200,000. But the couple's \$300,000 of wages is \$50,000 over the joint threshold, so they owe \$50,000 × 0.9% = \$450 with their return.
 
+Withholding can also go too far. Yara earns \$230,000, and her husband has no pay. Her employer must withhold 0.9% of the \$30,000 above \$200,000, or \$270, although the couple files jointly and is under the \$250,000 threshold. They owe no additional Medicare tax, so the \$270 comes back as a credit for tax withheld on their return.
+
 ```drawing
 id: FIG-REG-00184
 # Two salaries under $200,000 can still go over the line
@@ -301,6 +303,8 @@ columns h=300 $
 - green Net investment // income | 45000
 - gray MAGI above // the threshold | 60000
 ```
+
+Income that is not itself investment income can still raise this tax, because it raises MAGI. Suppose a joint couple has \$40,000 of investment income and MAGI of \$260,000, so the 3.8% applies to the \$10,000 above the threshold, for a tax of \$380. If they then take a taxable \$25,000 from a traditional IRA, their net investment income is still \$40,000, but their MAGI is \$35,000 above the threshold, and the tax goes up to 3.8% × \$35,000 = \$1,330. Interest on a city's bonds does neither: it is not net investment income, and it is not in MAGI.
 
 A high-income taxpayer can owe all three taxes at once: regular income tax, the 3.8% NIIT on investment income, and the 0.9% additional Medicare tax on earned income.
 
@@ -552,6 +556,8 @@ columns h=300
 - Sept. 15 | 0 | 500
 - Jan. 15 | 2000 | 500
 ```
+
+Two special rules help with the timing. Someone whose income comes late in the year, such as a candle maker who sells most of her candles in December, may use the **annualized income installment method**, which bases each payment on the income earned by then, and shows the computation on Form 2210 with the return. And no penalty applies to the fourth installment if the taxpayer files the return and pays all of the tax by January 31.
 
 The penalty is easy to run into. About 15 million [returns for 2023](https://www.irs.gov/pub/irs-pdf/p4801.pdf), almost 1 in 10, had one. The penalties came to \$5.3 billion, or about \$350 each on average.
 

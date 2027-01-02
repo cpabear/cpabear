@@ -68,6 +68,60 @@ Working the message means tracing the amount to its source and classifying it. M
 
 </MultipleChoice>
 
+### Messages About Deductions {/* #messages-about-deductions */}
+
+A message about a deduction usually has one of six causes, and each has its own answer. Knowing the list keeps a reviewer from treating every message as a number to change.
+
+| Cause | Example | What to do |
+|---|---|---|
+| Counted twice | HSA money that came through the employer (box 12, code W), deducted again on Form 8889 | Deduct only what the taxpayer put in |
+| Income too high | An IRA deduction for someone with a retirement plan at work | Take out the deduction, and report the contribution on Form 8606 |
+| Typed over | The highest SALT cap entered by hand, for a couple whose cap has phased down | Remove the entry, so the software works out the limit from AGI |
+| Over a limit | Interest on a loan larger than the mortgage limit | Deduct the share that the limit allows, after checking the loan's date |
+| Missing paper | A gift of \$250 or more with no letter from the charity | Ask for the letter before the return is filed |
+| Nothing wrong | Student loan interest paid, and a deduction of zero | Leave it, and write a note |
+
+The fifth cause has a deadline. A donor must have the charity's written acknowledgment by the day the return is filed or by its due date with extensions, whichever comes first. A letter that arrives after that does not save the deduction, and a bank statement does not replace it.
+
+The last one is easy to get wrong, because a zero beside an amount that was really paid looks like a mistake. For 2026, the deduction for student loan interest shrinks as MAGI goes from \$85,000 to \$100,000, or from \$175,000 to \$205,000 on a joint return, and is gone above that ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)). For a couple with more income, zero is the right answer.
+
+> **Example:** Ingrid and Tobias file jointly for 2026. Their draft shows total income of \$567,000, adjustments of \$15,000, and itemized deductions of \$106,465, for taxable income of \$445,535. The reviewer fixes AGI first:
+>
+> 1. **HSA:** the draft deducts \$8,000, but \$6,000 of it is in box 12 with code W. The deduction is **\$2,000**.
+> 2. **IRA:** the draft deducts \$7,000 for Tobias, who has a plan at work. At their income, the deduction is **zero**.
+> 3. **AGI:** \$567,000 - \$2,000 = **\$565,000**.
+>
+> Then come the deductions that depend on AGI, and the others:
+>
+> 1. **State and local taxes:** they paid \$45,000. The cap is \$40,400 - 30% × (\$565,000 - \$505,000) = **\$22,400**, not the \$40,400 that someone typed in.
+> 2. **Mortgage interest:** on a \$1,000,000 loan from 2021, they paid \$56,000. Three-quarters of it counts (\$750,000 ÷ \$1,000,000), or **\$42,000**.
+> 3. **Gifts:** \$12,825 of gifts, less 0.5% of AGI (\$2,825), is **\$10,000**, now that the letter for one of them is in the file.
+>
+> Itemized deductions are \$74,400, and taxable income is \$565,000 - \$74,400 = **\$490,600**. That is \$45,065 more than the draft. Had the reviewer worked out the SALT cap from the draft's AGI of \$552,000, it would have been \$26,300, which is why AGI comes first.
+
+```drawing
+id: FIG-REG-01417
+# Each fix raises the income that is taxed
+text: Taxable income starts at $445,535 on the draft. Taking out $6,000 of HSA money that was counted twice, $7,000 for the IRA, $18,000 of state and local taxes over the cap, $14,000 of mortgage interest over the limit, and $65 of gifts brings it to $490,600.
+bridge h=420 min=430000 max=495000 $
+- (start) Draft | 445535
+- HSA | +6000
+- IRA | +7000
+- State and // local taxes | +18000
+- Mortgage // interest | +14000
+- Gifts | +65
+- (total) Correct | 490600
+[phone]
+table | Taxable income
+- Draft | $445,535
+- HSA | 6,000
+- IRA | 7,000
+- State and local taxes | 18,000
+- Mortgage interest | 14,000
+- Gifts | 65
+- (total) Correct | $490,600
+```
+
 ### Information Returns That Do Not Match {/* #information-returns-that-do-not-match */}
 
 <Picture name="two-savers" />
@@ -424,6 +478,10 @@ Two more information returns feed the income lines. **Form 1099-R** reports dist
 - **Rollovers.** A direct rollover (code G) to a traditional IRA or another employer plan is not taxable. When an employer plan pays an eligible rollover distribution to the participant instead, it must withhold 20%, and only the amount the participant deposits in an IRA or another plan within 60 days escapes tax. To roll over the whole distribution, the participant must make up the withheld amount from other funds; any part not rolled over is taxable.
 - **Early distributions.** Code 1 means the participant was under 59½ and the payer knows of no exception. The taxable amount not rolled over also bears the 10% additional tax unless an exception applies, such as separation from an employer's service in or after the year the employee turns 55 (for an employer plan, not an IRA), disability, or a series of substantially equal periodic payments.
 - **Basis.** Nondeductible IRA contributions tracked on Form 8606 come out tax free in proportion to the value of all of the taxpayer's traditional, SEP, and SIMPLE IRAs, so a taxpayer with basis owes tax on less than the gross distribution.
+
+A rollover from one IRA to another has one more limit. When the owner receives the money and puts it back within 60 days, that can be done only **once in any 12 months**, counting all of the owner's IRAs together. A second distribution in that time is taxable, even if it is put back on time. The limit does not cover money that goes straight from one IRA custodian to the other, a rollover from or to an employer plan, or a conversion to a Roth IRA.
+
+The count covers all of a person's IRAs because of a case that the Tax Court decided in 2014, [*Bobrow v. Commissioner*](https://www.journalofaccountancy.com/issues/2014/may/rollover-contribution-ira/). The taxpayer took \$65,064 from one IRA in April 2008 and \$65,064 from a second one in June, and repaid each. An IRS publication had read the limit as one rollover for each IRA. The court read the law as one rollover for each taxpayer, so the June distribution could not be rolled over. The [IRS](https://www.irs.gov/pub/irs-drop/a-14-15.pdf) applied that reading to distributions from January 1, 2015.
 
 **Form SSA-1099** reports Social Security benefits in box 5. The taxable part comes from the provisional income computation in [Gross Income](./gross-income.md#retirement-income-and-social-security), and because provisional income includes tax-exempt interest, an error on line 2a can change taxable benefits too.
 
@@ -792,16 +850,16 @@ small The law looks at all of them together.
 
 Line 1a takes box 1 of each Form W-2, and box 1 is already net of the pay that is excluded from income tax: elective deferrals to a 401(k) or 403(b) plan (box 12, code D or E), employer HSA contributions (code W), and pretax health premiums. Boxes 3 and 5, Social Security and Medicare wages, are often higher, because elective deferrals are still subject to payroll taxes. The other box 12 codes need the same care. Code C, the taxable cost of group-term life coverage over \$50,000, is already included in box 1. Code DD, the cost of employer-sponsored health coverage, is reported for information only and is never taxable. A draft that uses box 5, or adds box 12 amounts to box 1, overstates wages.
 
-Suppose that a Form W-2 shows \$84,300 in box 1, \$91,500 in box 5, and \$7,200 in box 12 with code D. The deferral is the whole difference between the two boxes, and line 1a takes the \$84,300.
+Suppose that a Form W-2 shows \$90,000 in box 1, \$100,000 in box 5, and \$10,000 in box 12 with code D. The deferral is the whole difference between the two boxes, and line 1a takes the \$90,000.
 
 ```drawing
 id: FIG-REG-00194
 # Box 1 leaves out the 401(k) deferral
-text: A bar of the $91,500 of Medicare wages in box 5, in two parts. The first $84,300 is box 1, which goes on line 1a. The other $7,200 was deferred into a 401(k), so income tax does not apply to it yet.
+text: A bar of the $100,000 of Medicare wages in box 5, in two parts. The first $90,000 is box 1, which goes on line 1a. The other $10,000 was deferred into a 401(k), so income tax does not apply to it yet.
 slide: reg/10.6/wages/2
-stack max=91500 Box 5, Medicare wages: $91,500
-- green 84300 $84,300 ;; Box 1, for line 1a
-- (hatch) 7200 $7,200 ;; 401(k)
+stack max=100000 Box 5, Medicare wages: $100,000
+- green 90000 $90,000 ;; Box 1, for line 1a
+- (hatch) 10000 $10,000 ;; 401(k)
 ```
 
 <MultipleChoice id="MCQ-REG-00611">

@@ -256,8 +256,7 @@ small If it is the only income on her return
 list ticks
 - @x1 It goes on __@x1b* Schedule 1__, not on Schedule C
 - @x2 The self-employment tax is __@x2b still $5,652__
-- @x3 The __@x3b=yellow QBI deduction__ does not cut it, either
-small QBI: qualified business income
+- @x3 The __@x3b deduction for qualified business income__ // __@x4=yellow does not cut it__, either
 --- @wq
 # What if her insurance went __@ti3=yellow on Schedule C__?
 [left 38]
@@ -269,7 +268,7 @@ table Self-employment tax | Amount
 - (total) @g3 Too low by | ((@g3b $565))
 ```
 
-An employer deducts its half of these taxes. So Karen [ti1] takes half of hers off her income. [b1] Start with [b1b] $40,000. [b2] Half of the tax is [b2b] $2,826. [b3] Take off her health insurance, [b3b] $4,000. [b4] If that's the only income on her return, her adjusted gross income is [b4b] $33,174. [wr] But the half doesn't change [ti2] the self-employment tax itself. [x1] It goes on [x1b] Schedule 1, not on Schedule C. [x2] So that tax is [x2b] still $5,652. [x3] And [x3b] the QBI deduction doesn't cut it, either. That one is only for the income tax. [wq] And what if she put her health insurance [ti3] on Schedule C by mistake? [g1] The right tax is [g1b] $5,652. [g2] With $4,000 less profit, it comes to [g2b] $5,087. [g3] So that tax would be [g3b] $565 too low.
+An employer deducts its half of these taxes. So Karen [ti1] takes half of hers off her income. [b1] Start with [b1b] $40,000. [b2] Half of the tax is [b2b] $2,826. [b3] Take off her health insurance, [b3b] $4,000. [b4] If that's the only income on her return, her adjusted gross income is [b4b] $33,174. [wr] But the half doesn't change [ti2] the self-employment tax itself. [x1] It goes on [x1b] Schedule 1, not on Schedule C. [x2] So that tax is [x2b] still $5,652. [x3] And many owners also get [x3b] a deduction for qualified business income. [x4] It doesn't cut this tax, either. It's only for the income tax. [wq] And what if she put her health insurance [ti3] on Schedule C by mistake? [g1] The right tax is [g1b] $5,652. [g2] With $4,000 less profit, it comes to [g2b] $5,087. [g3] So that tax would be [g3b] $565 too low.
 
 ## Change a few facts (job)
 

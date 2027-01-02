@@ -5,7 +5,7 @@ subtitle: Every box has a line, and some boxes are not income
 bear: books
 voice: Tegan
 spoken: shine
-links: Reviewing a Form 1040: the chapter, practice questions, and a simulation
+links: How to Review Form 1040: the chapter, its practice questions, and a simulation
 ---
 
 ## The IRS has a copy (hook)
@@ -32,7 +32,7 @@ table Total income, 2026 |
 text @d3 They entered __@d3b=yellow* every box__ as income
 ```
 
-To review a return, you match it to its W-2s and 1099s, because the IRS has [ti1] a copy of them, too. [f1] In fiscal year 2025, it got about [f1b] 4.5 billion forms like these. [f2] A computer matches them with people's returns. [f3] The IRS closed about [f3b] 987,000 cases where it had sent a notice about a difference, [f4] and assessed about [f4b] $5.9 billion more, with interest. [cp] So here's a stack to match. [cp1] It belongs to Astrid and Linus, who file together. [d1] On their first draft, their income is [d1b] $243,850. [ti2] But they really had [d2] [d2b] $86,420. What happened? [d3] They entered [d3b] every box as income. [title] In this video, we'll find [stack] the right line for each box, and [looks] the boxes that only look like income. We'll see what to do when [differ] a form is wrong, with a real case about [painter] a house painter, or when [none] there's no form at all. Then we'll find [basis] a missing basis, [sum] add it all up, and [letter] answer a letter from the IRS.
+To review a return, you match it to its W-2s and 1099s, because the IRS has [ti1] a copy of them, too. [f1] In fiscal year 2025, it got about [f1b] 4.5 billion forms like these. [f2] A computer matches them with people's returns. [f3] The IRS closed about [f3b] 987,000 cases where it had sent a notice about a difference, [f4] and assessed about [f4b] $5.9 billion more, with interest. [cp] So here's a stack to match. [cp1] It belongs to Astrid and Linus, who file together. [d1] On their first draft, their income is [d1b] $243,850. [ti2] But they really had [d2] [d2b] $86,420. What happened? [d3] They entered [d3b] every box as income. [title] In this video, we'll find [stack] the right line for each box, and [looks] the boxes that only look like income. We'll see what to do when [differ] a form is wrong, with a real case about [painter] a house painter, or when [none] there's no form at all. Then we'll look at [more] three more forms, find [basis] a missing basis, [sum] add it all up, and [letter] answer a letter from the IRS.
 
 ## One box, one line (stack)
 
@@ -99,9 +99,10 @@ timeline pad=0 0..2
 - @g0 year gray 1..2 2026
 - @g1 0.5 They paid the state too much ;; And took // __@g1b the standard deduction__
 - @g2 1.4 The state sent back $780 ;; Form 1099-G: __@g2b* not income__
+text @g3 If they had __@g3b itemized__, and deducted that tax, // the refund __@g3c=yellow could be income__
 ```
 
-The other boxes are harder. [w1] Go back to Astrid's W-2. [w2] Box 12 has [w2b] $14,200, with code {DD|D D}. [w3] That's what her health plan cost, and it's there [w3b] for information only. [ti1] It isn't pay, so it goes nowhere. [dv] On the dividend form, box {1a|1 A} is $1,900, [v1] and box {1b|1 B} is [v1b] $1,500. But 1b is [ti2] inside 1a. [v2] It's the part that gets lower rates. [v3] The draft added the two, and got [v3b] $3,400. [rl] Next, the {Form 1099-R|Form ten ninety-nine R}, for $62,000. Code G means a direct rollover, so the money went [ti3] straight into an IRA. [r1] The whole amount goes on line {5a|5 A}. [r2] The draft [r2b] taxed all of it, but line {5b|5 B} is [r2c] zero. [r3] And you [r3b] check the rollover box, so the IRS can see why. [rf] Last, a state tax refund of $780. [g0] Is that income? Look at the year before. [g1] In 2025, they took [g1b] the standard deduction. So the state gave back a tax that [ti4] they never deducted, [g2] and that [g2b] isn't income.
+The other boxes are harder. [w1] Go back to Astrid's W-2. [w2] Box 12 has [w2b] $14,200, with code {DD|D D}. [w3] That's what her health plan cost, and it's there [w3b] for information only. [ti1] It isn't pay, so it goes nowhere. [dv] On the dividend form, box {1a|1 A} is $1,900, [v1] and box {1b|1 B} is [v1b] $1,500. But 1b is [ti2] inside 1a. [v2] It's the part that gets lower rates. [v3] The draft added the two, and got [v3b] $3,400. [rl] Next, the {Form 1099-R|Form ten ninety-nine R}, for $62,000. Code G means a direct rollover, so the money went [ti3] straight into an IRA. [r1] The whole amount goes on line {5a|5 A}. [r2] The draft [r2b] taxed all of it, but line {5b|5 B} is [r2c] zero. [r3] And you [r3b] check the rollover box, so the IRS can see why. [rf] Last, a state tax refund of $780. [g0] Is that income? Look at the year before. [g1] In 2025, they took [g1b] the standard deduction. So the state gave back a tax that [ti4] they never deducted, [g2] and that [g2b] isn't income. [g3] If they had [g3b] itemized, and that tax had lowered their tax bill, [g3c] some or all of the refund would be income. So check last year's return first.
 
 ## Three ways to disagree (differ)
 
@@ -117,7 +118,7 @@ cards h=230
 image receipts 1:1 w=460
 [right]
 table What the school paid Linus |
-- @n1 On its Form 1099-NEC | ((@n1b=black $41,000))
+- @n1 On its __@n1c Form 1099-NEC__ | ((@n1b=black $41,000))
 - (total) @n2 His invoices and bank deposits | ((@n2b $4,100))
 --- @st
 # So he takes __@ti3 four steps__
@@ -128,7 +129,7 @@ list numbers
 - @t4 Keep __@t4b the proof__
 ```
 
-So why would a form and a return [ti1] not agree, when nobody made a mistake on the return? [c1] The form can be [c1b] wrong. [c2] The income can be [c2b] somebody else's, like a brother's share of a joint account. Then you report it all, and subtract his part. [c3] Or there's [c3b] no form at all. [nc] Take the first one. The music school's form says that it paid Linus [n1] [n1b] $41,000. [n2] His invoices and his bank deposits say [n2b] $4,100. Somebody typed [ti2] one zero too many. [st] So he takes [ti3] four steps. [t1] He asks for [t1b] a corrected form. [t2] He reports [t2b] the right amount, even if the new form is late. [t3] If it is, he attaches [t3b] a statement to his Schedule C that explains the difference. [t4] And he keeps [t4b] the proof. Why is that so important?
+So why would a form and a return [ti1] not agree, when nobody made a mistake on the return? [c1] The form can be [c1b] wrong. [c2] The income can be [c2b] somebody else's, like a brother's share of a joint account. Then you report it all, and subtract his part. [c3] Or there's [c3b] no form at all. [nc] Take the first one. [n1] The music school sent [n1c] a 1099-NEC, the form for people who aren't employees. It says that the school paid Linus [n1b] $41,000. [n2] His invoices and his bank deposits say [n2b] $4,100. Somebody typed [ti2] one zero too many. [st] So he takes [ti3] four steps. [t1] He asks for [t1b] a corrected form. [t2] He reports [t2b] the right amount, even if the new form is late. [t3] If it is, he attaches [t3b] a statement to his Schedule C that explains the difference. [t4] And he keeps [t4b] the proof. Why is that so important?
 
 ## A painter and a wrong form (painter)
 
@@ -154,7 +155,7 @@ text @k4 The IRS __@k4b=yellow taxed the whole gap__, because of the form
 [left 40]
 image judge 1:1 w=460
 [right]
-big @q1 The IRS's notice // "__@q1b=line lacks any 'ligaments of fact.'__"
+big @ct In 1991, a court said that // the IRS's notice "__@q1b=line lacks any 'ligaments of fact.'__"
 list plain
 - @q2 He still owed tax // on __@q2b the $3,125__
 - @q3 And lost $7,462 of supplies: // __@q3b=yellow no receipts__
@@ -168,7 +169,7 @@ buckets h=210
   - @lw3+0.4 __@lw3b* More than the form__
 ```
 
-Because the IRS may believe the form. A house painter had [ti1] the same problem. [p1] For 1984, he'd reported [p1b] $10,800 from one contractor. [p2] The contractor's 1099 said [p2b] $35,305. [wh] So what could the contractor [ti2] prove? [k1] It had checks for the $10,800, [k2] and for $3,125 more, which the painter agreed he'd missed. [k3] It said that the rest was cash, but it had [k3b] no records. [k4] The IRS still [k4b] taxed him on all of it, because of the form. In 1991, [ct] a federal appeals court said that the form alone was [ti3] not enough. [q1] The IRS's notice, it said, [q1b] "lacks any ligaments of fact." But this doesn't mean that you can ignore a 1099. [q2] He still owed tax on [q2b] the $3,125, [q3] and he lost a deduction for supplies, because he had [q3b] no receipts. [lw] Since then, Congress has written [ti4] a rule. [lw1] If you reasonably [lw1b] dispute a form, and it gets to court, [lw2] and you've cooperated [lw2b] fully, [lw3] the IRS has to bring [lw3b] more than the form.
+Because the IRS may believe the form. A house painter had [ti1] the same problem. [p1] For 1984, he'd reported [p1b] $10,800 from one contractor. [p2] The contractor's 1099 said [p2b] $35,305. [wh] So what could the contractor [ti2] prove? [k1] It had checks for the $10,800, [k2] and for $3,125 more, which the painter agreed he'd missed. [k3] It said that the rest was cash, but it had [k3b] no records. [k4] The IRS still [k4b] taxed him on all of it, because of the form. [ct] In 1991, a federal appeals court said that the form alone was [ti3] not enough. The IRS's notice, it said, [q1b] "lacks any ligaments of fact." But this doesn't mean that you can ignore a 1099. [q2] He still owed tax on [q2b] the $3,125, [q3] and he lost a deduction for supplies, because he had [q3b] no receipts. [lw] Since then, Congress has written [ti4] a rule. [lw1] If you reasonably [lw1b] dispute a form, and it gets to court, [lw2] and you've cooperated [lw2b] fully, [lw3] the IRS has to bring [lw3b] more than the form.
 
 ## Income with no form (none)
 
@@ -180,7 +181,7 @@ image coin-jar 1:1 w=440
 big @e1 $850 in cash, from the neighbors
 list plain
 - @e2 Neighbors send __@e2b no form__
-- @e3 A business sends one only // from __@e3b $2,000__ a year, up from $600
+- @e3 For 2026, a business sends one only // from __@e3b $2,000__, up from __@e3c=black $600__
 - @e4 Linus __@e4b* reports all of it__
 --- @mi
 # People get more wrong when __@ti3 nobody reports it__
@@ -196,23 +197,48 @@ table Schedule C | Draft | Correct
 - @z1 The music school | $41,000 | $4,100
 - @z2 The neighbors | 0 | ((@z2b=black 850))
 - @z3 Tools and travel | (950) | (950)
-- (total) @z4 Net profit, line 31 | $40,050 | ((@z4b $4,000))
+- (total) @z4 Net profit, line 31 | ((@z4c=black $40,050)) | ((@z4b $4,000))
 [right]
 image piano-tuner 1:1 w=400
 ```
 
-Now the opposite. Linus also tuned pianos for his neighbors, [e1] for $850 in cash. [e2] Neighbors [e2b] don't send a form. [e3] And for 2026, a business generally sends one only if it paid him [e3b] $2,000 or more. That used to be $600. So more income comes with no form now, but it's [ti1] still income, and [e4] he [e4b] reports all of it. [mi] Not everybody does. The IRS estimates how much income people get wrong. [mi1] For wages, it's about 1%. [mi2] With a form but no withholding, it's 6%. [mi3] And when [ti3] nobody reports it, or almost nobody, it's 55%. That's why you ask. [sc] Put that on his Schedule C. [z1] It has $4,100 from the school, [z2] and [z2b] $850 from the neighbors. [z3] Take off $950 for tools and travel. [z4] His net profit is [z4b] $4,000, so now [ti2] it's right. The draft had more than $40,000.
+Now the opposite. Linus also tuned pianos for his neighbors, [e1] for $850 in cash. [e2] Neighbors [e2b] don't send a form. [e3] And for 2026, a business generally sends one only if it paid him [e3b] $2,000 or more. That used to be [e3c] $600. So more income comes with no form now, but it's [ti1] still income, and [e4] he [e4b] reports all of it. [mi] Not everybody does. The IRS estimates how much income people get wrong. [mi1] For wages, it's about 1%. [mi2] With a form but no withholding, it's 6%. [mi3] And when [ti3] nobody reports it, or almost nobody, it's 55%. That's why you ask. [sc] Put that on his Schedule C. [z1] It has $4,100 from the school, [z2] and [z2b] $850 from the neighbors. [z3] Take off $950 for tools and travel. [z4] His net profit is [z4b] $4,000, so now [ti2] it's right. The draft had [z4c] $40,050.
+
+## Three forms they didn't get (more)
+
+```screen
+# What about __@ti1 unemployment and gambling__?
+buckets h=210
+- @v1 ![closed-office] Form 1099-G, box 1
+  - @v1 Unemployment pay
+  - @v1b __@v1b All of it is income__
+- @v2 ![lottery-balls] Form W-2G
+  - @v2 Gambling winnings
+  - @v2b __@v2b All of it is income__
+  - @v3 Losses: __@v3b=yellow only if you itemize__
+--- @hs
+# What did __@ti2 the health savings__ pay for?
+buckets h=200
+- @h1 ![pretax-pharmacy] Medical bills
+  - @h1 __@h1b* Not income__
+- @h2 ![boat] Anything else
+  - @h2 __@h2b Income__
+  - @h3 Plus __@h3b=yellow 20% more__, before age 65
+small @hs Form 1099-SA shows only how much came out
+```
+
+Before the last form, here are three that Astrid and Linus didn't get, but that you should know. [v1] A 1099-G can also show [ti1] unemployment pay, in box 1. [v1b] All of that is income. [v2] And a W-2G shows what somebody won at gambling. [v2b] That's all income, too. [v3] You never subtract the losses there. They're an itemized deduction, so without itemizing, [v3b] you get nothing for them. [hs] The third one is a 1099-SA, for money that came out of [ti2] a health savings account. It only says how much. [h1] If it paid medical bills, it [h1b] isn't income. [h2] If it paid for anything else, it's [h2b] income, [h3] and there's [h3b] an extra 20% tax, unless the owner is 65 or disabled. So ask for the receipts.
 
 ## Two sales with no basis (basis)
 
 ```screen
 # The broker left the basis __@ti1 blank__
 doc Form 1099-B ;; Two sales in 2026
-- @b1 Grizzly Inc. shares: proceeds | $38,000
+- @b1 Grizzly Inc. shares: proceeds | ((@b4=black $38,000))
 - @b1 Cost or other basis | __@b1b=yellow Blank__
 - @b2 A mutual fund: proceeds | $31,000
 - @b2 Cost or other basis | __@b2b=yellow Blank__
-text @b3 A blank __@b3b* does not mean zero__
+text @b3 A blank basis __@b3b* does not mean zero__
 --- @ih
 # She __@ti2 inherited__ the Grizzly Inc. shares
 [left 38]
@@ -237,14 +263,15 @@ stack max=31000 The fund, sold for $31,000
 - @j2 dark 6400 __@j2b $6,400__ ;; Reinvested
 - @j3 green 4600 __@j3b $4,600__ ;; Gain
 text @j4 They paid tax on those dividends in the years they came: __@j4b* part of the basis__
+text @j5 The draft left them out, so its gain was __@j5b=yellow $11,000__
 --- @fm
 # Where does __@ti4 the right basis__ go?
 table Form 8949 | Blank on the form | Reported wrong
-- @m1 Column (e), basis | __@m1b* The right one__ | The broker's
-- @m2 Columns (f) and (g) | Nothing | __@m2b* Code B, and the difference__
+- @m1 Column (e), basis | __@m1b* The right one__ | @m3 __@m3b The broker's__
+- @m2 Columns (f) and (g) | Nothing | Code B, and __@m2b* the difference__
 ```
 
-The last form is from the broker, for two sales. [b1] It shows what they got, but the basis is [b1b] blank, [b2] [b2b] twice. [ti1] [b3] And a blank [b3b] doesn't mean zero. [ih] Take the Grizzly shares first. [i1] Astrid sold them for $38,000. But she had [ti2] inherited them from her aunt, [i2] so her basis is what they were worth when her aunt died, [i2b] $36,500. [i3] Her gain is only [i3b] $1,500. [i8] On {Form 8949|Form eighty-nine forty-nine}, [i5] you list the shares, [i6] and for the date, you write the word [i8t] [i6b] inherited. [i7] Then the two amounts, [i9] and the gain. She only held them for four months, but inherited property is always [i4b] long-term. [fd] The fund is different. [j1] They paid $20,000 for it. [j2] Then, for years, the fund kept their dividends, and [ti3] bought more shares with them. That was [j2b] $6,400. [j4] They paid tax on those dividends in the years they came, so they're [j4b] part of the basis. [j3] The gain is [j3b] $4,600, not $11,000. [fm] So where does [ti4] the right basis go? [m1] When the form is blank, it goes [m1b] in column {(e)|E}. [m2] When the broker reported a wrong one to the IRS, you leave it there, and [m2b] adjust it with code B.
+Now the last form in their stack, from the broker, for two sales. [b1] It shows what they got for some shares of Grizzly Inc., but the basis is [ti1] [b1b] blank. [b2] And for a mutual fund, [b2b] it's blank again. [b3] A blank basis [b3b] doesn't mean zero. But the draft used zero for the shares, so it taxed all [b4] $38,000. [ih] Take those shares first. [i1] Astrid sold them for $38,000. But she had [ti2] inherited them from her aunt, [i2] so her basis is what they were worth when her aunt died, [i2b] $36,500. [i3] Her gain is only [i3b] $1,500. [i8] On {Form 8949|Form eighty-nine forty-nine}, [i5] you list the shares, [i6] and for the date, you write the word [i8t] [i6b] inherited. [i7] Then the two amounts, [i9] and the gain. She only held them for four months, but inherited property is always [i4b] long-term. [fd] The fund is different. [j1] They paid $20,000 for it. [j2] Then, for years, the fund kept their dividends, and [ti3] bought more shares with them. That was [j2b] $6,400. [j4] They paid tax on those dividends in the years they came, so they're [j4b] part of the basis. [j3] The gain is [j3b] $4,600. [j5] The draft forgot those dividends, and had [j5b] $11,000. [fm] So where does [ti4] the right basis go on Form 8949? [m1] When the broker's form is blank, [m1b] the right one goes in column {(e)|E}, and there's nothing to adjust. [m3] When the broker reported a wrong one to the IRS, [m3b] you leave the broker's number there. [m2] Then you put code B in column {(f)|F}, and [m2b] the difference in column {(g)|G}.
 
 ## What they really had (sum)
 
@@ -255,9 +282,9 @@ bridge h=430 $
 - @l2 Health // plan | -14,200
 - @l3 Dividends | -1,500
 - @l4 Rollover | -62,000
-- @l5 Gains | -42,900
+- @l5 Gains | ((@l5b=black -42,900))
 - @l6 Refund | -780
-- @l7 Pianos | -36,050
+- @l7 Pianos | ((@l7b=black -36,050))
 - @l8 (total) Line 9 | 86,420
 --- @se
 # The piano work changes __@ti2 one more line__
@@ -271,7 +298,7 @@ table Schedule SE |
 image calculator-tape 1:1 w=380
 ```
 
-Now correct the draft. [l1] It started at $243,850. [l2] The health plan comes out, [l3] and the dividends that were counted twice. [l4] So does the rollover. [l5] The gains lose almost $43,000, [l6] the refund goes, [l7] and the piano work loses $36,050. [l8] So the total income on line 9 is [ti1] $86,420. [se] The piano work changes [ti2] one more line. [se1] On $4,000 of profit, [se2] Linus owes [se2b] $565 of self-employment tax, [se3] and half of that comes off their income. [se4] So their AGI is [se4b] $86,137.
+Now correct the draft. [l1] It started at $243,850. [l2] The health plan comes out, [l3] and the dividends that were counted twice. [l4] So does the rollover. [l5] The gains lose [l5b] $42,900, [l6] the refund goes, [l7] and the piano work loses [l7b] $36,050. [l8] So the total income on line 9 is [ti1] $86,420. [se] The piano work changes [ti2] one more line. [se1] On $4,000 of profit, [se2] Linus owes [se2b] $565 of self-employment tax, [se3] and half of that comes off their income. [se4] So their AGI is [se4b] $86,137.
 
 ## A letter from the IRS (letter)
 
@@ -313,7 +340,7 @@ table When the form shows | The return shows
 - @o4 No basis | The sale, with __@o4b the right one__
 ```
 
-What if Astrid had [ti1] left the Grizzly shares off, because an inheritance isn't income? [x1] Then the return shows nothing, [x2] and the broker's form shows $38,000. [x3] So she could get a letter that adds [x3b] all of it. [x4] The right change is [x4b] $1,500. [cp2] The letter is called a {CP2000|C P two thousand}. It's [ti2] a proposal, not a bill. [y1] If they agree, they [y1b] sign it, and [y2] they don't need to amend the return if nothing else changes. [y3] If they don't, they send [y3b] a signed statement [y4] and [y4b] copies of the proof. [tm] When? [y7] The answer is due [y7b] within [y7c] 30 days. [y5] If they never answer, a [y5b] notice of deficiency comes next, [y6] and then they have [y6b] 90 days to go to Tax Court. [y8] And if the same mistake is in an earlier year, they [y8b] amend that return, too. [ow] It's better to let [ti3] the return explain itself. [o1] Show the rollover, and [o1b] check the box. [o2] Show all of the interest, and subtract [o2b] somebody else's share. [o3] Attach [o3b] the statement. [o4] And show the sale, with [o4b] the right basis.
+What if Astrid had [ti1] left the Grizzly shares off, because an inheritance isn't income? [x1] Then the return shows nothing, [x2] and the broker's form shows $38,000. [x3] So she could get a letter that adds [x3b] all of it to her income. [x4] The right change is [x4b] $1,500. [cp2] The letter is called a {CP2000|C P two thousand}. It's [ti2] a proposal, not a bill. [y1] If they agree, they [y1b] sign it, and [y2] they don't need to amend the return if nothing else changes. [y3] If they don't, they send [y3b] a signed statement [y4] and [y4b] copies of the proof. [tm] How long do they have? [y7] The answer is due [y7b] within [y7c] 30 days of the date on the letter. [y5] If they never answer, the IRS sends a [y5b] notice of deficiency, by certified mail. [y6] Then they have [y6b] 90 days to take it to Tax Court, before there's a bill. [y8] And if they made the same mistake in an earlier year, they don't wait for another letter. They [y8b] amend that return, too. [ow] But it's better to let [ti3] the return explain itself. [o1] If there's a rollover, show all of it, and [o1b] check the box. [o2] If some of the interest is somebody else's, show it all, and then subtract [o2b] their share. [o3] If a form has too much pay, attach [o3b] a statement. [o4] And if it has no basis, list the sale anyway, with [o4b] the right one.
 
 ## The whole thing on one screen (recap)
 
@@ -324,7 +351,7 @@ recap
 - @u2 :eye-off: Not income | Code DD, box 1b, a rollover, __@u2b* some refunds__
 - @u3 :file-x: A wrong form | __@u3b* The right amount__, and a statement
 - @u4 :hand-coins: No form | __@u4b* Still income__
-- @u5 :circle-help: A blank basis | __@u5b* Not zero__: look for the cost
+- @u5 :circle-help: A blank basis | __@u5b* Not zero__: find the real one
 - @u6 :mail-open: A CP2000 | A proposal: __@u6b* answer in 30 days__
 ```
 

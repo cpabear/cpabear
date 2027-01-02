@@ -140,6 +140,43 @@ buckets
 
 </MultipleChoice>
 
+#### Business travel {/* #business-travel */}
+
+<Picture name="beach-hotel" />
+
+Travel is a business expense when the owner has to be away from home overnight for the business. Trips often mix work with a few days of vacation, and then the first question is what the trip is **mainly** for. How the days are spent is an important part of the answer.
+
+- **Mainly for business.** The whole cost of getting there and back is deductible. Hotels are deductible for the nights of work, and meals on those days at 50%. What the extra personal days cost is not.
+- **Mainly personal.** None of the cost of getting there and back is deductible. Costs at the destination that belong to the business, such as a day's fee for a trade show, still are.
+
+These are the rules for a trip inside the United States. A trip abroad that lasts more than a week, with a quarter or more of the days spent on personal matters, may need its airfare divided between the two.
+
+> **Example:** Elena paints signs as a sole proprietor. She flies to another city for \$600, works at a trade show for four days, and then stays two more days at the beach. The hotel is \$200 a night. The trip is mainly for business, so she deducts the whole \$600 airfare and four nights of the hotel, \$800, for a total of \$1,400. The two nights at the beach, \$400, are personal. Had she worked for two days and spent four at the beach, the trip would be mainly personal, and none of the airfare would be deductible.
+
+```drawing
+id: FIG-REG-01418
+# The work days carry the whole flight
+text: A bar of the $1,800 that Elena pays for a trip with four days of work and two at the beach. She deducts the $600 airfare and $800 for four nights of the hotel. The other two nights, $400, are not deductible.
+slide: reg/10.9/trip/2
+stack max=1800 Elena's trip: $1,800
+- green 600 $600 ;; Airfare, both ways
+- green 800 $800 ;; Hotel, four nights of work
+- (hatch) 400 $400 ;; Two nights at the beach
+```
+
+#### Using a car for business {/* #using-a-car-for-business */}
+
+Driving from home to a regular workplace is **commuting**, a personal cost, however long the drive is. Driving between two workplaces or from a workplace to a client is business. When the owner's home is the principal place of business, as with a qualifying home office, the drive from home to a client is business too.
+
+There are two ways to measure the deduction:
+
+- **Actual costs.** Add up gas, oil, repairs, insurance, registration, and depreciation for the year, and deduct the share that the business miles are of all the miles.
+- **The standard mileage rate.** Multiply the business miles by the IRS's rate for the year. For 2026 there are [two rates](https://www.irs.gov/tax-professionals/standard-mileage-rates): 72.5 cents a mile from January through June, and 76 cents a mile from July through December. The rate already covers gas, repairs, insurance, and depreciation, so none of those is added to it. For a car that the owner has bought, the rate has to be chosen in the first year the car is used in the business. In later years the owner may switch to actual costs.
+
+Parking and tolls on business trips are deductible on top of either method.
+
+> **Example:** In 2026 Elena drives 10,000 miles, of which 4,000 are for business, half of them in each half of the year. Her actual costs, with depreciation, are \$8,000. Under the actual cost method she deducts 4,000 / 10,000 = 40% of them, or \$3,200. The standard mileage rate would give her 2,000 × \$0.725 + 2,000 × \$0.76 = \$1,450 + \$1,520 = \$2,970.
+
 #### Home office deduction {/* #home-office-deduction */}
 
 The table above allows a home office used regularly and exclusively for the business. The space must also be one of three kinds of place: the owner's principal place of business, which includes a room where the owner does the business's administrative and management work if there is no other fixed location for it; a place where the owner regularly meets clients; or a separate structure, such as a detached studio, used in connection with the business. The owner then chooses between two methods each year.

@@ -92,6 +92,7 @@ svg h=600
 <g data-at="c2" data-fx="fade"><column x="210" y="62" width="300" height="16" class="green" /></g>
 <g data-at="c2"><text x="175" y="74" text-anchor="end" ring="c2b">$1,600</text><text class="ax" x="175" y="124" text-anchor="end">The last</text></g>
 <g data-at="c3"><text x="545" y="74" hl="c3b">$352 of tax</text><text class="ax" x="545" y="124">At 22%</text></g>
+<g data-at="c1"><text class="ax" x="904" y="74" hl="c1b">He stops at $52,000</text></g>
 <g data-at="c4"><text x="904" y="380">These two layers</text><text x="904" y="432" hl="c4b">did not change</text></g>
 --- @dd
 # Bram's tax is __@ti4 the three layers together__
@@ -114,7 +115,7 @@ svg h=560
 <g data-at="e3"><text x="0" y="530">The amounts change every year.</text></g><g data-at="e4"><text x="560" y="530" hl="e4b">The exam gives them to you.</text></g>
 ```
 
-Now fill the stack, from the bottom. [a1] For a single person in 2026, the first [a1b] $12,400 is taxed [ti1] at 10%. [a2] That's [a2b] $1,240. [a3] A single person with [a4] a much higher income pays the same $1,240 here. [bb] [b1] The 12% bracket goes up to [b1b] $50,400. [b2] So the next [b2b] $38,000 is taxed [ti2] at 12%, [b3] and that's [b3b] $4,560. [cc] The 22% bracket starts there, but Bram's income stops at $52,000. [c2] So he has only [c2b] $1,600 in it. That's the thin layer at the top, [ti3] at 22%, [c3] and it costs him [c3b] $352. [c4] And look at the other two layers. They [c4b] didn't change. [dd] So work out each layer, and [ti4] add them up. [d1] [d1b] $1,240, [d2] [d2b] $4,560, [d3] and [d3b] $352. [d4] Bram's tax is [d4b] $6,152. [ee] There are [ti5] seven rates in all, [e1] from [e1b] 10% [e2] up to [e2b] 37%. [e3] The rates stay the same, but the amounts change every year. So [e4] the exam [e4b] gives them to you, and your job is to fill the layers.
+Now fill the stack, from the bottom. [a1] For a single person, the first [a1b] $12,400 is taxed [ti1] at 10%. [a2] That's [a2b] $1,240. [a3] A single person with [a4] a much higher income pays the same $1,240 here. [bb] [b1] The 12% bracket goes up to [b1b] $50,400. [b2] So the next [b2b] $38,000 is taxed [ti2] at 12%, [b3] and that's [b3b] $4,560. [cc] The 22% bracket starts there, [c1] but Bram's income [c1b] stops at $52,000. [c2] So he has only [c2b] $1,600 in it. That's the thin layer at the top, [ti3] at 22%, [c3] and it costs him [c3b] $352. [c4] And look at the other two layers. They [c4b] didn't change. [dd] So work out each layer, and [ti4] add them up. [d1] [d1b] $1,240, [d2] [d2b] $4,560, [d3] and [d3b] $352. [d4] Bram's tax is [d4b] $6,152. [ee] There are [ti5] seven rates in all, [e1] from [e1b] 10% [e2] up to [e2b] 37%. [e3] The rates stay the same, but the amounts change every year. So [e4] the exam [e4b] gives them to you, and your job is to fill the layers.
 
 ## What a raise really costs (raise)
 
@@ -166,22 +167,29 @@ columns h=340 $
 - @t2 green Layer by layer | ((@t2b 6152))
 --- @xx
 # A deduction comes __@ti3 off the top__
-[left 38]
+[left 36]
 image scissors 1:1 w=400
 [right]
 big @x1 $1,000 more to deduct
 list plain
 - @x2 It saves Bram __@x2b 22%__ of $1,000
 - @x3 That is __@x3b* $220__, not $1,000
+--- @cp
+# One limit, for people __@cp1 in the 37% bracket__
+cap What $1,000 more of itemized deductions saves, from 2026 on
+columns h=330 max=400 $
+- @cp2 gray At the 37% top rate | 370
+- @cp3 green What the law allows | ((@cp3b 350))
+text @cp4 The benefit __@cp4b* stops at 35%__
 ```
 
-Now for the rates. The exam [ti1] asks for two of them. [m1] The [m1b] marginal rate [m2] is the tax on [m2b] his next dollar. [m3] For Bram, that's [m3b] 22%. [v1] The [v1b] average rate, also called the effective rate, [v2] is all of his tax, over [v2b] all of his taxable income. [v3] That's only [v3b] 11.8%, because most of his income is in the lower layers. [tt] The mistake is to put the top rate [ti2] on everything. [t1] 22% of $52,000 would be [t1b] $11,440. [t2] Layer by layer, it was [t2b] $6,152. [xx] The marginal rate also tells you what a deduction is worth. [ti3] It comes off the top of the stack. [x1] If Bram finds another $1,000 to deduct, [x2] he saves [x2b] 22% of it. [x3] That's [x3b] $220.
+Now for the rates. The exam [ti1] asks for two of them. [m1] The [m1b] marginal rate [m2] is the tax on [m2b] his next dollar. [m3] For Bram, that's [m3b] 22%. [v1] The [v1b] average rate, also called the effective rate, [v2] is all of his tax, over [v2b] all of his taxable income. [v3] That's only [v3b] 11.8%, because most of his income is in the lower layers. [tt] The mistake is to put the top rate [ti2] on everything. [t1] 22% of $52,000 would be [t1b] $11,440. [t2] Layer by layer, it was [t2b] $6,152. [xx] The marginal rate also tells you what a deduction is worth. [ti3] It comes off the top of the stack. [x1] If Bram finds another $1,000 to deduct, [x2] he saves [x2b] 22% of it. [x3] That's [x3b] $220. [cp] There's one limit, and it's only for people [cp1] in the 37% bracket. [cp2] $1,000 more of itemized deductions should save them $370. [cp3] But from 2026 on, the law lets them save only [cp3b] $350. [cp4] Their benefit [cp4b] stops at 35%.
 
 ## How high most people go (people)
 
 ```screen
 # Most returns stop __@ti1 at 12% or lower__
-cap Share of 2023 returns, by the highest rate that they reached
+cap Share of 2023 returns, by __@p0 the highest rate__ that they reached
 columns h=310 max=70
 - @p1 green 12% or less | ((@p1b 68%))
 - @p2 gray 22% | ((@p2b=black 21%))
@@ -194,12 +202,11 @@ small Rounded, from IRS Statistics of Income, Table 3.4, tax year 2023
 buckets h=210
 - @p6 ![ladder] A return that reaches 37%
   - @p6b It __@p6c still has // the lower layers__
-  - @p6d From 2026, itemized deductions // cap at a __@p6e=yellow 35% benefit__
 - @p7 ![coins] The returns that are missing
   - @p7b Taxed at __@p7c* special rates__, // such as those for gains
 ```
 
-So how high do most people go? The IRS sorted the returns for 2023 by the highest rate that each one reached. [p1] About [p1b] two thirds of them stopped [ti1] at 12% or lower. [p2] About [p2b] 21% stopped at 22%, as Bram did. [p3] For [p3b] 7%, the top was 24%. [p4] For [p4b] 3%, it was higher, [p5] and fewer than [p5b] 1 return in 100 reached 37%. [pp] There are [ti2] two things to add. [p6] A return that reaches 37% [p6b] [p6c] still has all the lower layers. [p6d] And starting in 2026, the tax benefit of itemized deductions caps at [p6e] 35% in that top bracket. [p7] And the chart doesn't add up to 100%, [p7b] because some returns were taxed at [p7c] special rates, such as the ones for long-term gains. Those come next.
+So how high do most people go? The IRS sorted the returns for 2023 by [p0] the highest rate that each one reached. [p1] About [p1b] two thirds of them stopped [ti1] at 12% or lower. [p2] About [p2b] 21% stopped at 22%, as Bram did. [p3] For [p3b] 7%, the top was 24%. [p4] For [p4b] 3%, it was higher, [p5] and fewer than [p5b] 1 return in 100 reached 37%. [pp] There are [ti2] two things to add. [p6] A return that reaches 37% [p6b] [p6c] still has all the lower layers. [p7] And the chart doesn't add up to a full 100%, [p7b] because some returns were taxed at [p7c] special rates, such as the ones for long-term gains. Those come next.
 
 ## Long-term gain goes on top (top)
 
@@ -212,7 +219,7 @@ list plain
 - @de2 She teaches swimming, and she is __@de3 single__
 - @o1 Ordinary income: __@o1b $34,450__
 - @g1 Gain on some stock: __@g1b $25,000__
-- @g2 She held it for three years: __@g2b* long-term__
+- @g2 She held it for more than a year: __@g2b* long-term__
 small Her income is after the standard deduction
 --- @uu
 # Ordinary income __@ti2 goes in first__
@@ -238,6 +245,7 @@ svg h=600
 <g data-at="n2"><text x="775" y="186" hl="n2b">Below it: 0%</text></g>
 <g data-at="n3"><text x="775" y="58" hl="n3b">Above it: 15%</text></g>
 <g data-at="n4"><text class="ax" x="1134" y="162" hl="n4b=yellow">Not $50,400</text></g>
+<g data-at="n5"><text class="ax" x="1134" y="216" hl="n5">A schedule of its own</text></g>
 --- @hh
 # Most long-term gain has __@ti4* three rates__
 table Taxable income in 2026 | Single | Joint return
@@ -248,7 +256,7 @@ text @h4 The question __@h4b gives you these amounts__, too
 small Up to 25% for depreciation on real estate, and up to 28% for coins and art
 ```
 
-Now meet [de] Della. [de2] She teaches swimming, and [de3] she's single, too. [o1] After the standard deduction, she has [o1b] $34,450 of ordinary income from her job. [g1] And she [ti1] sold some stock, at a gain of [g1b] $25,000. [g2] She'd held it for three years, so it's [g2b] a long-term gain, with lower rates of its own. [uu] [u1] Her pay, [u1b] the ordinary income, [ti2] goes in first. [u2] It fills the brackets from the bottom, at [u2b] 10%, and then 12%. [u3] The [u3b] long-term gain [u4] goes on [u4b] top, [u5] even if she [u5b] sold the stock in January, before she'd earned any pay. [ll] Then draw [ti3] a line. [n1] For a single person in 2026, it's at [n1b] $49,450 of taxable income. [n2] The part of the gain below the line is taxed at [n2b] 0%. [n3] The part above it is taxed at [n3b] 15%. [n4] And be careful. This isn't where [n4b] the 12% bracket ends. Gains have a schedule of their own. [hh] For most of them, there are [ti4] three rates. [h1] [h1b] 0%, up to [h1c] $49,450, or [h1d] $98,900 on a joint return. [h2] Then [h2b] 15%, all the way up to [h2c] $545,500. [h3] And [h3b] 20% above that. [h4] Here, too, the question [h4b] gives you the amounts.
+Now meet [de] Della. [de2] She teaches swimming, and [de3] she's single, too. [o1] After the standard deduction, she has [o1b] $34,450 of ordinary income from her job. [g1] And she [ti1] sold some stock, at a gain of [g1b] $25,000. [g2] She'd held it for more than a year, so it's [g2b] a long-term gain, with lower rates of its own. [uu] [u1] Her pay, [u1b] the ordinary income, [ti2] goes in first. [u2] It fills the brackets from the bottom, at [u2b] 10%, and then 12%. [u3] The [u3b] long-term gain [u4] goes on [u4b] top, [u5] even if she [u5b] sold the stock in January, before she'd earned any pay. [ll] Then draw [ti3] a line. [n1] For a single person, it's at [n1b] $49,450 of taxable income. [n2] The part of the gain below the line is taxed at [n2b] 0%. [n3] The part above it is taxed at [n3b] 15%. [n4] And be careful. It isn't at [n4b] $50,400, where the 12% bracket ends. [n5] Long-term gain has a schedule of its own. [hh] For most of them, there are [ti4] three rates. [h1] [h1b] 0%, up to [h1c] $49,450, or [h1d] $98,900 on a joint return. [h2] Then [h2b] 15%, all the way up to [h2c] $545,500. [h3] And [h3b] 20% above that. [h4] Here, too, the question [h4b] gives you the amounts.
 
 ## Work out Della's tax (della)
 
@@ -343,11 +351,17 @@ big @am1 __@am1b* Alternative minimum tax__ (AMT)
 list plain
 - @am2 The tax again, with // __@am2b fewer deductions__
 - @am3 Two rates: __@am3b 26%, then 28%__
-- @am4 Paid only if it comes out // __@am4b higher than the regular tax__
-- @am5 From 2026, exemption phases out at __@am5b 50%__ // above __@am5c $500,000__ ($1,000,000 joint)
+- @am4 Is it higher than the regular tax? // __@am4b* Pay the difference, too__
+--- @ex
+# Most people are protected by __@ex0 an exemption__
+chart h=360 left=130 x=0..800 y=0..90:45 $ xt="0 $0, 250 $250, 500 $500, 680 $680"
+- @ex1 line green 0,90.1 500,90.1 680.2,0 800,0 at=180,55 to=300 ;; $90,100 is exempt
+- @ex2 (ring@ex2b) dot dark 500,90.1 at=540,78 ;; $500,000
+small Single, 2026, in thousands. On a joint return, it starts to shrink at $1,000,000.
+text @ex3 Then $1 more of income takes away __@ex3b* 50 cents__ of it
 ```
 
-So what goes [ti1] on top? [f1] First, [f1b] net capital gain. That's her long-term gain, less any net short-term loss. [f2] And [f2b] qualified dividends, which use the same line and the same three rates. [f3] A [f3b] short-term gain stays off the top. It goes in with her pay, [f4] and so do interest, and [f4b] dividends that aren't qualified. [sh] So say that Della had sold her stock [ti2] after one year or less. [x4] The gain would go through the ordinary brackets, and her tax would be [x4b] $7,791, [x5] instead of [x5b] $5,386. [x6] Waiting saved her [x6b] $2,405. [am] And for some people, there's [ti3] a second count. [am1] It's the [am1b] alternative minimum tax, or AMT. [am2] They work out the tax again, with [am2b] fewer deductions, [am3] at [am3b] 26%, and then 28%. Long-term gains keep their lower rates. [am4] If the answer is [am4b] higher than the regular tax, they pay the difference, too. [am5] Starting in 2026, the exemption phases out twice as fast, at [am5b] 50%, starting at [am5c] $500,000 single or $1,000,000 on a joint return.
+So what goes [ti1] on top? [f1] First, [f1b] net capital gain. That's her long-term gain, less any net short-term loss. [f2] And [f2b] qualified dividends, which use the same line and the same three rates. [f3] A [f3b] short-term gain stays off the top. It goes in with her pay, [f4] and so do interest, and [f4b] dividends that aren't qualified. [sh] So say that Della had sold her stock [ti2] after one year or less. [x4] The gain would go through the ordinary brackets, and her tax would be [x4b] $7,791, [x5] instead of [x5b] $5,386. [x6] Waiting saved her [x6b] $2,405. [am] And for some people, there's [ti3] a second count. [am1] It's the [am1b] alternative minimum tax, or AMT. [am2] They work out the tax again, with [am2b] fewer deductions, [am3] at [am3b] 26%, and then 28%. Long-term gains keep their lower rates. [am4] If the answer is higher than the regular tax, they [am4b] pay the difference, too. [ex] Most people never pay it, because [ex0] an exemption protects them. [ex1] In 2026, that's the first $90,100 for a single person. [ex2] But above [ex2b] $500,000, or $1,000,000 on a joint return, it starts to shrink. [ex3] Every extra dollar takes away [ex3b] 50 cents of it, until it's gone.
 
 ## The stack on one screen (recap)
 
