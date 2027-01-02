@@ -5,345 +5,308 @@ subtitle: Three classic employee theft schemes and the test that catches each
 bear: coffee
 voice: Wren
 spoken: shine
-strip: Skimming | Ghosts | False vendors | Inventory
 links: Fraud Risk: the chapter, practice questions, and simulations
 ---
 
-## Theft behind the numbers (hook)
+## Stealing from your own company (hook)
 
 ```screen
-# Employee theft leaves __@ti1 tracks in the books__
+# Some people __@ti1 steal from their own company__
 [left 38]
-image kept-money 1:1 w=480
+image pocket 1:1 w=480
 [right]
-big @ma __@ma+0.3* Misappropriation of assets__
+big @m1 __@m1b* Misappropriation of assets__
 list plain
-- @st Stealing or misusing // __@st2 the company's assets__
-- @any By employees __@any2 at any level__
-- @cov Almost always hidden // with __@cov2* false records__
---- @why
-# Why __@ti2 an auditor__ cares about theft
-cards h=200
-- @c1 ![hardware-shop] The asset ;; Cash or goods // __@c1b go missing__
-- @c2 ![fake-receipt] The cover-up ;; Fake entries // __@c2b* distort statements__
-- @c3 ![audit] Our job ;; Match __@c3b* the test__ // to the scheme
---- @rule
-# One rule guides __@ti3 every fraud test__
+- @m2 Stealing or misusing __@m2b what the company owns__
+- @m3 It can be anyone, __@m3b at any level__
+--- @jo
+# A thief has __@jo1 two jobs__
+buckets h=230
+- @j1 ![cash] __@j1b Take it__
+  - @j2 Money or goods leave the company
+- @j3 ![fake-receipt] __@j3b Hide it__
+  - @j4 So that __@j4b the books look right__
+  - @j5 This is __@j5b* where you find them__
+--- @qu
+# So ask __@qu1 two questions__ about every theft
 [left 38]
 image magnifier 1:1 w=460
 [right]
-big @fl Follow __@fl2* where the money goes__
-list plain
-- @gn Generic tests __@gn2=yellow miss hidden theft__
-- @mt Design procedures aimed at // __@mt2* the asset and cover-up__
+list numbers
+- @q1 Where did __@q1b* the money go__?
+- @q2 What changed in the books // __@q2b* to hide it__?
 ```
 
-When an employee steals from an employer, auditing standards call it [ma] misappropriation of assets. [st] That means stealing or misusing [st2] what the company owns, [any] and employees [any2] at any level can do it. [cov] Because thieves rarely leave an obvious hole in the ledger, theft almost always comes with [cov2] false records to hide the loss, [ti1] leaving tracks in the books. [why] That is why [ti2] an auditor cares. [c1] Cash or inventory [c1b] goes missing. [c2] The cover-up entries [c2b] distort the financial statements. [c3] And our job is to match [c3b] the right test to the scheme. [rule] One rule guides [ti3] every fraud test. [fl] Follow [fl2] where the money goes. [gn] Generic audit work [gn2] misses hidden theft, [mt] so you aim each test straight at [mt2] the asset at risk and the record hiding it. [title] In this video, we'll audit one company to see [invite] what invites theft, then walk through [skimming] skimming cash and fake credits, [ghosts] ghost employees on payroll, [vendors] false vendors and expense abuse, and [inventory] stolen inventory. Then we'll see [respond] what an auditor must do when theft turns up.
+Some people steal [ti1] from their own company. Auditors have a long name for it: [m1] [m1b] misappropriation of assets. [m2] It means stealing or misusing [m2b] what the company owns. [m3] And it can be anyone, [m3b] at any level. [jo] A thief has [jo1] two jobs. [j1] The first is to [j1b] take it. [j2] Money or goods leave the company. [j3] The second is to [j3b] hide it, [j4] so that [j4b] the books look right. [j5] And that's usually [j5b] where you find them, because hiding leaves a mark. [qu] So for every theft, ask [qu1] two questions. [q1] Where did [q1b] the money go? [q2] And what changed in the books [q2b] to hide it? [title] In this video, we'll look inside one company. First, we'll see [chance] what gives a thief a chance. Then we'll take three classic schemes: [skim] cash that never reaches the books, with [cover] a false credit to cover it, [ghosts] workers who don't exist, and [vendors] a supplier that's only a name. After that, [goods] we'll count the goods, and see [after] what you do once you find a theft.
 
-## What invites theft (invite)
+## What gives a thief a chance (chance)
 
 ```screen
-# Meet __@ti1 Kodiak Hardware Co.__
+# We audit __@k0 Kodiak Hardware Co.__
 [left 38]
-image hardware-shop 1:1 w=480
+image hardware-shop 1:1 w=500
 [right]
-big Kodiak Hardware Co.
+big @k1 It sells __@k1b tools__
 list plain
-- @sz __@sz2 $12,000,000__ in annual sales
-- @emp __@emp2 120 employees__, main yard // and a remote branch
-- @mat Overall materiality: __@mat2 $200,000__
-- @aud Audited by __@aud2 Bear Partners LLP__
---- @as1
-# Opportunity one: __@ti2* the assets themselves__
+- @k2 One big store, and __@k2b a small one far away__
+- @k3 120 people work there
+- @k4 Material means about ((@k4b $200,000))
+--- @th
+# First, __@th1 what is easy to steal__?
+cards h=230
+- @t1 ![cash] __@t1b Cash__ ;; The easiest // thing to take
+- @t2 ![ratio-toolbox] __@t2b Small tools__ ;; Worth a lot, and // __@t2c easy to sell__
+- @t3 ![laptop-thief] __@t3b No name on it__ ;; Nobody can prove // __@t3c whose it is__
+--- @wk
+# Then, __@wk1 who is not watching__?
 [left 38]
-image chip 1:1 w=460
-[right]
-list plain
-- @i1 Large amounts of __@i1b* cash__
-- @i2 __@i2b* Small, high-value__ inventory
-- @i3 __@i3b Easily convertible__ items // like computer chips
-- @i4 __@i4b Unmarked__ movable equipment
---- @as2
-# Opportunity two: __@ti3* weak controls__
-[left 38]
-image no-review 1:1 w=460
+image open-door 1:1 w=460
 [right]
 list plain
-- @w1 Poor __@w1b* segregation of duties__
-- @w2 __@w2b Unreviewed__ senior expenses
-- @w3 Weak oversight at __@w3b remote sites__
-- @w4 Poor screening, late reconciliations, // and __@w4b no mandatory vacations__
---- @beh
-# Warning signs in __@ti4 employee behavior__
+- @w1 One person __@w1b has two jobs__ // that should be split
+- @w2 No boss visits __@w2b the small store__
+- @w3 Nobody checks __@w3b a manager's travel costs__
+- @w4 Nobody __@w4b* has to take a vacation__
+- @w5 A theft often needs __@w5b the thief there every day__
+--- @si
+# A sign is not __@si1=yellow proof__
 [left 38]
-image hammock 1:1 w=460
+image unused-vacation 1:1 w=480
 [right]
 list plain
-- @b1 __@b1b Living beyond__ their means
-- @b2 __@b2b=yellow* Refusing to take vacation__
-- @b3 __@b3b Guarding duties__ from others
-- @b4 Missing records, __@b4b excessive credits__
-text @prf Risk factors __@prf2=yellow do not prove theft__: // they tell you __@prf3* where to look__
+- @s1 A life that costs __@s1b more than the pay__
+- @s2 A clerk who __@s2b never takes a day off__
+- @s3 Missing papers, and __@s3b too many credits__
+- @s4 They tell you __@s4b* where to look__
 ```
 
-Our firm is [aud] [aud2] Bear Partners, auditing [ti1] Kodiak Hardware Co. for Year 2. [sz] Kodiak has [sz2] $12 million in sales, [emp] [emp2] 120 employees across a main yard and a remote branch, [mat] and materiality of [mat2] $200,000. [as1] Auditing standards split misappropriation opportunities into two groups. First is [ti2] the assets themselves. [i1] Large amounts of [i1b] cash on hand. [i2] [i2b] Small, valuable, high-demand inventory. [i3] [i3b] Easily convertible items like computer chips or copper fittings. [i4] And [i4b] unmarked movable tools. [as2] Second is [ti3] weak controls over those assets. [w1] Poor [w1b] segregation of duties. [w2] [w2b] Unreviewed senior travel and expense reimbursements. [w3] Light supervision at [w3b] remote locations. [w4] Inadequate applicant screening, late reconciliations, and [w4b] no mandatory vacations. [beh] We also watch for [ti4] behavioral warning signs. [b1] Someone [b1b] living beyond their pay. [b2] A clerk [b2b] refusing to take vacation, [b3] and [b3b] guarding duties from coworkers. [b4] Plus missing papers or [b4b] excessive credits and voids. [prf] Risk factors [prf2] do not prove theft, [prf3] they show where to look.
+Our company is [k0] Kodiak Hardware Co. [k1] It sells [k1b] tools, [k2] with one big store, and [k2b] a small one far away. [k3] 120 people work there, [k4] and material means about [k4b] $200,000. [th] The auditing standards say that a chance to steal has two parts. First, [th1] what's easy to steal? [t1] [t1b] Cash is the easiest. [t2] Then there are [t2b] small tools that are worth a lot, and are [t2c] easy to sell. [t3] And if something has [t3b] no name on it, nobody can prove [t3c] whose it is. [wk] Then, [wk1] who isn't watching? Those are the weak controls. [w1] One person [w1b] has two jobs that should be split. [w2] No boss ever visits [w2b] the small store. [w3] Nobody checks [w3b] a manager's travel costs. [w4] And nobody [w4b] has to take a vacation. Why does that matter? [w5] Because a theft often needs [w5b] the thief there every day, to keep it hidden. [si] There are signs in people, too. [s1] Somebody lives a life that costs [s1b] more than the pay. [s2] A clerk [s2b] never takes a day off. [s3] Papers are missing, or there are [s3b] too many credits. But a sign isn't [si1] proof. [s4] It only tells you [s4b] where to look.
 
-## Skimming cash and fake credits (skimming)
-
-```screen
-strip 1
-# __@ti1 Skimming__ takes cash before it hits the books
-[left 38]
-image register 1:1 w=460
-[right]
-big @sk __@sk2* Skimming__
-list plain
-- @bf Counter cash stolen __@bf2 before recording__
-- @lap Or customer checks kept and hidden // with __@lap2* lapping__ or __@cr2* fake credits__
-- @shf One clerk holds __@shf2 custody and records__
---- @cr
-# Kodiak Hardware Co.'s credits __@ti2=yellow more than tripled__
-[left 52]
-columns h=420 $
-- (legend) gray Sales credit memos
-- @y1 Year 1 | ((@y1b=black $18,000))
-- @y2 Year 2 | ((@y2b $64,000))
-[right]
-big @up Up __@up2 $46,000__
-list plain
-- @cm Same customers, // __@cm2 same return policy__
-- @cl One clerk opens checks // and __@cl2 posts credit memos__
---- @skt
-# The tests that __@ti3 catch cash theft__
-strip done 1 @skt $46,000
-table If a clerk may be | The test that finds it
-- @t1 Taking counter cash | __@t1b* Count cash__ near year-end
-- @t2 Hiding stolen checks // with false credits | __@t2b* Confirm account activity__ // and __@t2c* credit memos__
-- @t3 Pocketing checks on // written-off accounts | __@t3b* Analyze recoveries__ // of write-offs
---- @sktrp
-# Why __@ti4=yellow generic tests__ miss stolen checks
-[left 38]
-image invoice 1:1 w=460
-[right]
-list
-- (x@gn1) @gn1 Footing sales or counting stock // __@gn1b=yellow never finds__ unrecorded checks
-- (v@gn2) @gn2 Asking the customer directly // exposes __@gn2b* fake credits__ immediately
-```
-
-Scheme one is [sk] [sk2] skimming and cash diversion. [bf] In classic [ti1] skimming, a cashier pockets walk-in cash [bf2] before it enters the register. [lap] At the receivables desk, a clerk keeps incoming customer checks and hides the gap through [lap2] lapping, crediting a later customer's check to an earlier account, or by posting [cr2] fake credit memos. [shf] Both thrive when one clerk holds both [shf2] custody of cash and customer recordkeeping. [cr] Look at Kodiak's credit memos. [y1] Year 1 totaled [y1b] $18,000. [y2] Year 2 jumped to [y2b] $64,000, [ti2] more than triple last year. [up] That is [up2] $46,000 higher, [cm] with the [cm2] same customers and return policy. [cl] One clerk both opens incoming checks and [cl2] posts customer credit memos. [skt] Here are [ti3] the tests that catch cash theft. [t1] For counter cash, [t1b] count cash on hand near year-end. [t2] For stolen checks hidden by fake credits, [t2b] confirm account activity and [t2c] credit memos directly with customers. [t3] For checks stolen on written-off accounts, [t3b] analyze recoveries of written-off accounts. [sktrp] Notice why [ti4] generic tests fail. [gn1] Footing sales journals or counting boxes [gn1b] never spots missing checks, [gn2] whereas a customer quickly tells you those [gn2b] credits were fake.
-
-## Ghost employees on payroll (ghosts)
+## Scheme one: cash that never gets recorded (skim)
 
 ```screen
-strip 2
-# Two workers on payroll __@ti1=yellow do not exist__
+# Skimming: the cash leaves __@sk1 before it is recorded__
 [left 38]
-image ghost-employee-payroll 1:1 w=460
-[right]
-big @gh __@gh2* Ghost employees__
-list plain
-- @hr Clerk adds workers without // __@hr2* Human Resources (HR)__ approval
-- @pay Two fake workers, $3,500 a month // for six months: __@pay2 $42,000__
-- @dd Direct deposits route to // __@dd2 the clerk's bank account__
---- @ghid
-# __@ti2 $42,000 hides__ inside $6,000,000 of payroll
-stack max=6000000 Kodiak Hardware Co.'s Year 2 payroll
-- @tot gray 5958000 $5,958,000 ;; Real payroll
-- @ghs green 42000 __@ghs2 $42,000__ ;; 0.7% ghosts
-text @sml Only __@sml2 0.7% of total payroll__: // high-level totals __@sml3=yellow barely move__
---- @gtrap
-# Why __@ti3=yellow three tempting tests__ miss ghosts
-table Tempting procedure | Why it fails
-- @f1 Recompute gross pay | __@f1b=yellow Math is right__ on fake hours
-- @f2 Confirm accrued pay // with payroll processor | __@f2b=yellow Processor pays__ whoever // is in the payroll file
-- @f3 Compare total payroll // to Year 1 and budget | __@f3b=yellow 0.7% disappears__ inside // a $6,000,000 total
---- @gtest
-# Run a __@ti4* computer search__ on payroll
-strip done 2 @gtest $42,000
-[left 52]
-doc Payroll master file ;; Duplicate check
-- @d1 E. Park | Acct 8841, 19 Pine
-- @d2 (hl@d2b) J. Vance | Acct 8841, 19 Pine
-- @d3 (hl@d3b) R. Cole | Acct 8841, 19 Pine
-[right]
-list
-- (v@s1) @s1 Search for __@s1b* duplicate bank accounts__
-- (v@s2) @s2 Search for duplicate // __@s2b addresses or tax IDs__
---- @ghr
-# Cross-check against __@ti5 independent HR files__
-[left 38]
-image pay-stubs 1:1 w=460
-[right]
-list
-- (v@h1) @h1 Match payroll master file to // __@h1b* HR personnel records__
-- (v@h2) @h2 Observe __@h2b paycheck distribution__ // or badge checks without notice
-- (v@h3) @h3 Fix the control: __@h3b* HR approves__ // every new hire
-```
-
-Scheme two is [gh] [gh2] ghost employees. [hr] At Kodiak, the payroll clerk can add names to the payroll file with no [hr2] Human Resources, or HR, approval. [pay] Two names [ti1] do not exist, paid $3,500 a month each for six months, totaling [pay2] $42,000, [dd] sent straight to [dd2] the clerk's bank account. [ghid] Watch why [ti2] $42,000 hides so easily. [tot] Kodiak's real payroll is almost $6 million, [ghs] so [ghs2] $42,000 is just seven-tenths of one percent. [sml] At [sml2] seven-tenths of a percent, top-line payroll [sml3] barely moves. [gtrap] That explains why [ti3] three exam traps miss ghosts. [f1] Recomputing gross pay tests arithmetic, and [f1b] the math on fake hours checks out. [f2] Confirming with an outside payroll processor agrees with the books, because [f2b] the processor pays whoever is in Kodiak's file. [f3] And comparing total payroll to budget fails because [f3b] $42,000 disappears inside $6 million. [gtest] Instead, run a [ti4] computer search on payroll records. [s1] Look for [s1b] duplicate bank accounts [s2] and duplicate [s2b] addresses or tax identification numbers. [d1] On Kodiak's file, E. Park shares account 8841 and 19 Pine [d2] with [d2b] J. Vance [d3] and [d3b] R. Cole. [ghr] You also check [ti5] independent HR files. [h1] Compare payroll against [h1b] HR personnel records, [h2] observe [h2b] paycheck distribution or badge checks without notice, [h3] and to prevent it, require [h3b] HR approval for every new hire.
-
-## False vendors and expense abuse (vendors)
-
-```screen
-strip 3
-# Bills kept __@ti1=yellow just below__ the approval line
-[left 38]
-image pocket 1:1 w=460
-[right]
-big @fv __@fv2* Fictitious vendors__
-eq @fv 12 bills | @amt × $4,500 | @v54 = ((@v54b $54,000))
-list plain
-- @lim Second approval starts at __@lim2 $5,000__
-- @shl Every bill from Pinecrest Tools // stays at __@shl2 $4,500__
---- @vtest
-# Join the __@ti2 vendor list__ to the __@ti2b employee list__
-[left 42]
-image sql-table-join 1:1 w=440
-[right]
-doc Cross-file match ;; Kodiak Hardware Co.
-- @m1 Pinecrest Tools | __@m1b 44 Cedar Rd__
-- @m2 Payables clerk | __@m2b 44 Cedar Rd__
-text @vn1 Match addresses, phones, // and __@vn1b* bank accounts__
---- @vvch
-# Vouch bills to __@ti3 receiving reports__
-strip done 3 @vvch $54,000
-[left 38]
-image fake-receipt 1:1 w=460
-[right]
-list
-- (v@vc1) @vc1 Vouch shell invoices to // __@vc1b* independent receiving reports__
-- (v@vc2) @vc2 Verify whether __@vc2b goods ever arrived__ // at the loading dock
-- (v@vc3) @vc3 Separate vendor setup from // __@vc3b payment approval__
---- @exp
-# Do not overlook __@ti4 senior management expenses__
-[left 38]
-image boss 1:1 w=460
+image register 1:1 w=480
 [right]
 list plain
-- @ex1 Unreviewed travel and // __@ex1b* reimbursement claims__ invite theft
-- @ex2 Review the __@ex2b level and propriety__ // of senior expense reports
-- @ex3 Check authorization and value of // __@ex3b* loans to officers__ and related parties
-```
-
-Scheme three is [fv] [fv2] fictitious vendors and expense abuse. A payables clerk at Kodiak creates a shell supplier called Pinecrest Tools. [lim] Second approval starts at [lim2] $5,000, [shl] so every bogus bill stays at [shl2] $4,500, [ti1] just below the approval line. [amt] Twelve bills times $4,500 [v54] equals [v54b] $54,000 in Year 2. [vtest] How do you catch a false vendor? Join [ti2] the vendor master file against [ti2b] the employee master file. [vn1] Search for shared [vn1b] addresses, phone numbers, or bank accounts. [m1] Pinecrest Tools lists [m1b] 44 Cedar Road, [m2] the exact home address of Kodiak's [m2b] payables clerk. [vvch] Next, [vc1] vouch those invoices to [ti3] [vc1b] independent receiving reports. [vc2] Check whether [vc2b] any goods actually reached the loading dock. Here, zero tools arrived. [vc3] On the control side, separate vendor creation from [vc3b] payment approval. [exp] Remember that employee theft also includes [ti4] senior management expenses. [ex1] Unreviewed travel and [ex1b] reimbursement claims let executives bill personal spending to the company. [ex2] Auditing standards highlight reviewing the [ex2b] level and propriety of senior expense reports, [ex3] and checking the authorization and carrying value of [ex3b] loans to officers and related parties.
-
-## Stolen goods and surprise counts (inventory)
-
-```screen
-strip 4
-# Which asset __@ti1 walks out the door__?
-cards h=240
-- @h1 ![warehouse] Steel shelving racks ;; __@h1b 500 pounds each__, // at the main yard
-- @h2 ![chip] Handheld laser levels ;; __@h2b=yellow* $1,200 each__, // unlocked remote branch
---- @hid
-# How thieves __@ti2 hide missing stock__
-[left 38]
-image ledger 1:1 w=460
-[right]
-list plain
-- @hd1 Alter __@hd1b* perpetual inventory records__ // to match the lower shelf count
-- @hd2 Post __@hd2b bogus scrap or damage__ write-offs
-- @hd3 Move stock before __@hd3b announced counts__
---- @invt
-# Count where they __@ti3* do not expect you__
-strip done 4 @invt $24,000
-[left 38]
+- @a1 A customer pays ((@a1b $60)) in cash for a saw
+- @a2 The cashier __@a2b records nothing__
+- @a3 The money goes __@a3b=yellow into a pocket__
+- @a4 The drawer and the books __@a4b still agree__
+--- @sh
+# But __@sh1 the shelf__ doesn't agree
+[left 34]
 image watched-count 1:1 w=460
 [right]
-list plain
-- @unp Build __@unp2* unpredictability__ into the audit
-- @rem Observe counts __@rem2 without advance notice__ // at remote branches
-- @anl Analyze __@anl2* inventory shortages__ // by location and product type
-- @fnd Missing: 20 laser levels, __@fnd2 $24,000__
+table Saws at the small store | Number
+- @h1 There to sell | 240
+- @h2 Left on the shelf | -50
+- @h3 (total) So they sold | ((@h3b=black 190))
+- @h4 Sales in the register | ((@h4b=black 165))
+- @h5 (total) Missing | ((@h5b 25))
+text @h6 25 × $60 = ((@h6b $1,500))
 ```
 
-Scheme four is physical inventory theft. Ask which asset [ti1] walks out the door. [h1] Kodiak's main yard keeps [h1b] 500-pound steel shelving racks, bulky and hard to steal. [h2] Its remote branch keeps [h2b] $1,200 handheld laser levels in an unlocked back room, small and easy to resell. [hid] Once stock disappears, how do thieves [ti2] hide it? [hd1] They alter [hd1b] perpetual inventory records so the books match the shorter shelf, [hd2] post [hd2b] bogus scrap write-offs, [hd3] or shift items before [hd3b] announced count dates. [invt] If Bear Partners visits only the main warehouse every year with three weeks' notice, thieves stay one step ahead. Auditing standards require [unp] [unp2] unpredictability: count [ti3] where they do not expect you. [rem] Observe year-end counts [rem2] without advance notice at remote branches never visited before, [anl] and analyze [anl2] inventory shortages by location and product type. [fnd] Our surprise branch count finds 20 missing laser levels worth [fnd2] $24,000.
+Scheme one is skimming. That means that the cash leaves [sk1] before it's recorded. [a1] A customer pays [a1b] $60 in cash for a saw. [a2] The cashier [a2b] records nothing, [a3] and the money goes [a3b] into a pocket. [a4] At night, you can count the drawer, and it [a4b] still agrees with the books. So how would you ever find it? [sh] Look at [sh1] the shelf. [h1] This year, the small store had 240 saws to sell. [h2] There are 50 left. [h3] So it sold [h3b] 190. [h4] But the register shows only [h4b] 165. [h5] That's [h5b] 25 missing, [h6] and at $60 each, it's [h6b] $1,500. Either the cash went, or the saws did. Now you know where to look.
 
-## When theft turns up (respond)
+## The false credit that covers a theft (cover)
 
 ```screen
-strip off
-# Below materiality does __@ti1=yellow not mean ignore it__
-stack max=200000 Kodiak Hardware Co.'s Year 2 findings
-- @s1 green 46000 $46k ;; Credits
-- @s2 green 42000 $42k ;; Ghosts
-- @s3 green 54000 $54k ;; Vendor
-- @s4 green 24000 $24k ;; Tools
-stack max=200000 Overall materiality
-- @mt gray 200000 __@mt2 $200,000__
-text @im Total is __@im2 $166,000__: still evaluate __@im3* integrity and representations__
---- @who1
-# First: tell __@ti2* management__ about any fraud
+# A stolen check leaves __@co1 a customer who still owes__
 [left 38]
-image boss 1:1 w=460
+image drawer-check 1:1 w=480
 [right]
 list plain
-- @m1 Communicate __@m1b* any identified fraud__, // even when immaterial
-- @m2 Deliver on a __@m2b timely basis__
-- @m3 Go to an appropriate level, // usually __@m3b* at least one level above__
---- @who2
-# Second: when __@ti3* TCWG__ must hear
-[left 38]
-image board 1:1 w=460
+- @c1 Harbor Homes sends a check for ((@c1b $4,000))
+- @c2 One clerk __@c2b opens the mail__, // and __@c2c keeps the customers' accounts__
+- @c3 The clerk __@c3b=yellow steals the check__
+- @c4 So the books say that Harbor Homes // __@c4b still owes $4,000__
+--- @cm
+# So the clerk writes __@cm1=yellow a false credit memo__
+[left 46]
+doc Credit memo ;; Kodiak Hardware Co.
+- @d1 Customer | Harbor Homes
+- @d2 (hl@d2b) Reason | Goods returned
+- @d3 Amount | $4,000
+- @d4 (hl@d4b) Still owed | $0
 [right]
-big @g0 Those charged with governance (__@g0b TCWG__)
+text @d5 A credit memo lowers // __@d5b* what a customer owes__
+--- @yr
+# The credits __@yr1=yellow tripled__. The sales did not.
+columns h=340 $
+- @y1 gray Year 1 | $18,000
+- @y2 green Year 2 | ((@y2b $58,000))
+small Credit memos for returned goods
+text @y3 That is __@y3b* $40,000 more__, with the same customers
+--- @ct
+# Which question __@ct1 finds it__?
+table You ask the customer | The customer says | 
+- @e1 "What do you owe?" | "Nothing" | @e2 The books agree
+- @e3 "Did you return $4,000 // of goods?" | __@e4* "No, we never did"__ | @e5 __@e5b* Found__
+text @e6 So confirm the __@e6b* credits__, and not only the balance
+--- @wo
+# Watch the customers that __@wo1 you gave up on__
+[left 38]
+image mailbox 1:1 w=480
+[right]
 list plain
-- @g1 Fraud involving __@g1b* management__
-- @g2 Employees with __@g2b* significant ICFR roles__
-- @g3 Or any fraud causing // a __@g3b* material misstatement__
---- @wfk
-# Does Kodiak Hardware Co.'s theft __@ti4 reach TCWG__?
-fork
-- @fk1 Are officers __@fk1b clear of it__? ;; Clerks stole $166,000, below $200,000 materiality | No > Tell TCWG right away
-- @fk2 (no) Are their control roles __@fk2b minor__? ;; Payroll and payables hold significant ICFR roles | @fk3 No > __@fk3b* Tell TCWG anyway__
-- (end) Management only is enough
---- @pub1
-# Issuer rule one: __@ti5* PCAOB tests of details__
-[left 38]
-image pcaob-board 1:1 w=460
-[right]
-big PCAOB fraud risk standard
-list
-- (v@p1) @p1 __@p1b* Tests of details__ are always required // for every fraud risk
-- (x@p1c) @p1c Substantive analytics alone are // __@p1d=yellow* never enough__
---- @pub2
-# Issuer rule two: __@ti6* SOX Section 302__
-[left 38]
-image signs-report 1:1 w=460
-[right]
-big CEO and CFO certifications
-list plain
-- @p2 Must disclose __@p2b* any fraud__, // material or not
-- @p2c Covering management or // significant __@p2d ICFR__ staff
-- @p2e Disclosed to both the __@p2f auditors // and the audit committee__
---- @cnf
-# Outside the company: __@ti7=yellow confidentiality holds__
-[left 38]
-image locked-files 1:1 w=460
-[right]
-list
-- (x@c1) @c1 Do __@c1b=yellow not call police__ or regulators // on your own
-- (v@c2) @c2 Exceptions only for __@c2b law, subpoena__, // __@c2c successor inquiry__, or government rules
-- (v@c3) @c3 If management refuses to act, // consider __@c3b* withdrawing__
+- @g1 You write off what they owe
+- @g2 Months later, __@g2b one of them pays__
+- @g3 __@g3b=yellow Nobody is waiting__ for that money
+- @g4 So look at __@g4b* money that came in late__
 ```
 
-Add up Kodiak's Year 2 findings. [s1] $46,000 in fake credits, [s2] $42,000 in ghosts, [s3] $54,000 to a shell vendor, [s4] and $24,000 in missing tools. [im] That totals [im2] $166,000, [mt] below overall materiality of [mt2] $200,000. Can we ignore it? No. Below materiality [ti1] never means ignore fraud. Because fraud is rarely isolated, evaluate what it means for [im3] management's integrity, written representations, and control deficiencies. [who1] Now, who must hear? First, tell [ti2] management. [m1] Bring [m1b] any identified fraud, even a small immaterial theft, [m2] to management on a [m2b] timely basis, [m3] usually [m3b] at least one level above the people involved. [who2] Second, [g0] those charged with governance, or [g0b] [ti3] {TCWG|T C W G}, must hear whenever fraud involves [g1] [g1b] management, [g2] employees with [g2b] significant roles in internal control over financial reporting, called ICFR, [g3] or anyone else causing a [g3b] material misstatement. [wfk] Run Kodiak's theft through the tree to see if it [ti4] reaches {TCWG|T C W G}. [fk1] Are officers [fk1b] clear of it, and is it under materiality? Yes, clerks took $166,000, below $200,000. [fk2] Are their control roles [fk2b] minor? [fk3] No, our payroll and payables clerks hold significant ICFR roles, so Bear Partners must [fk3b] tell {TCWG|T C W G} anyway. [pub1] Remember two extra rules for public companies. First, [ti5] PCAOB rules: [p1] [p1b] tests of details are always required for every fraud risk, even when you also test controls. [p1c] Substantive analytics alone are [p1d] never enough. [pub2] Second, [ti6] Sarbanes-Oxley, or SOX, Section 302. [p2] The CEO and CFO certify disclosing [p2b] any fraud, material or not, [p2c] involving management or significant [p2d] ICFR staff [p2e] to both [p2f] the auditors and the audit committee. [cnf] Outside the company, [ti7] confidentiality holds. [c1] You do [c1b] not call law enforcement on your own. [c2] Outside reporting happens only under [c2b] a legal duty, a subpoena, [c2c] a successor inquiry with permission, or government audit rules. [c3] And if management will not act, consider [c3b] withdrawing.
+Now say that the customer pays by check. [c1] Harbor Homes sends one for [c1b] $4,000. [c2] At Kodiak, one clerk [c2b] opens the mail, and also [c2c] keeps the customers' accounts. [c3] The clerk [c3b] steals the check. [c4] But now there's a problem. The books say that Harbor Homes [c4b] still owes $4,000, [co1] and it would complain. [cm] So the clerk writes [cm1] a false credit memo. [d5] A credit memo is a note that lowers [d5b] what a customer owes. [d1] This one is for Harbor Homes. [d2] The reason is [d2b] goods returned. [d3] It's for $4,000, [d4] so now they owe [d4b] nothing. [yr] And it wasn't the only one. [y1] In Year 1, Kodiak had $18,000 of credits. [y2] In Year 2, it's [y2b] $58,000. They more than [yr1] tripled, and sales didn't grow. [y3] That's [y3b] $40,000 more, from the same customers. Which question [ct] would [ct1] find it? [e1] Ask the customer, "What do you owe?" They say, "Nothing." [e2] And the books agree. [e3] But ask, "Did you return $4,000 of goods?" [e4] They say, "No, we never did." [e5] And [e5b] you've found it. [e6] So you confirm the [e6b] credits, and not only the balance. [wo] One more place to look is the customers that [wo1] you gave up on. [g1] You write off what they owe. [g2] Then months later, [g2b] one of them pays. [g3] [g3b] Nobody is waiting for that money, so it's easy to take. [g4] So you look at any [g4b] money that came in late on those accounts.
 
-## Match the scheme to the test (recap)
+## Scheme two: workers who don't exist (ghosts)
 
 ```screen
-# How employees steal, and __@ti1 how you find it__
+# A __@gh1* ghost employee__ gets paid, and isn't there
+[left 38]
+image ghost-employee-payroll 1:1 w=500
+[right]
+big The payroll clerk __@f1=yellow adds two names__
+eq @f2 2 names | @f3 × $3,500 a month | @f4 × 6 months
+eq @f5 = ((@f5+0.3 $42,000))
+list plain
+- @f6 The pay goes to __@f6b=yellow the clerk's own bank__
+--- @hi
+# It hides inside __@hi1 $6 million__ of payroll
+stack max=6000000 All the payroll in Year 2
+- @i1 gray 5958000 $5,958,000 ;; Real people
+- @i2 green 42000 __@i2b* $42,000__ ;; Ghosts
+text @i3 It is only __@i3b* 0.7%__, so __@i3c=yellow comparing totals__ won't find it
+--- @te
+# Which test __@te1 finds a ghost__?
+table What you do | What you learn
+- @n1 Work out the pay again | __@n1b=yellow The math is right__
+- @n2 Look for one bank account // under two names | __@n2b* Three names, one account__
+- @n4 Look for one address, // or one tax number | __@n4b* Found the same way__
+- @n3 Compare with the list // from human resources | __@n3b* Two people nobody hired__
+--- @hr
+# The fix: __@hr1 split the two jobs__
+buckets h=230
+- @o1 ![id-badge] __@o1b Human resources (HR)__
+  - @o2 Adds __@o2b new people__
+- @o3 ![pay-stubs] __@o3b Payroll__
+  - @o4 __@o4b Pays them__, and can't add anyone
+```
+
+Scheme two is a [gh1] ghost employee, somebody who gets paid, and isn't there. Kodiak's payroll clerk [f1] adds two names. [f2] Two names, [f3] at $3,500 a month, [f4] for six months, [f5] is $42,000. [f6] And all of it goes to [f6b] the clerk's own bank account. [hi] It's easy to hide inside [hi1] $6 million of payroll. [i1] Nearly all of that goes to real people. [i2] The ghosts took [i2b] $42,000. [i3] That's only [i3b] 0.7%. So [i3c] comparing this year's total with last year's won't find it. [te] Which test [te1] would find a ghost? [n1] You could work out the pay again. But [n1b] the math is right. It's the person who's wrong. [n2] Instead, let the computer look for one bank account under two names. It finds [n2b] three names with one account: the clerk, and the two ghosts. [n4] You can look for one address, or one tax number, [n4b] the same way. [n3] Then compare the payroll with the list from human resources, or HR. There are [n3b] two people that nobody hired. [hr] So how does a company stop this? It [hr1] splits the two jobs. [o1] [o1b] HR adds [o2] [o2b] new people. [o3] [o3b] Payroll [o4] [o4b] pays them, and can't add anyone.
+
+## Scheme three: a supplier that is only a name (vendors)
+
+```screen
+# A __@ve1* fictitious vendor__ sends bills, and nothing else
+[left 38]
+image two-names-on-the-door 1:1 w=480
+[right]
+big @p1 __@p1b Pinecrest Tools__ is a name // that a clerk made up
+list plain
+- @p2 It sends bills for tools
+- @p3 __@p3b=yellow No tools__ ever come
+--- @li
+# Every bill stays __@li1=yellow just under the line__
+svg h=520
+<text x="0" y="60" hl="l1">A second person signs from $5,000</text>
+<rect x="0" y="118" width="1500" height="5" fill="var(--ink)" data-at="l1" data-fx="fade" />
+<g data-at="l2" data-fx="fade"><column x="10" y="160" width="95" height="260" class="green" /><column x="135" y="160" width="95" height="260" class="green" /><column x="260" y="160" width="95" height="260" class="green" /><column x="385" y="160" width="95" height="260" class="green" /></g>
+<g data-at="l2+0.4" data-fx="fade"><column x="510" y="160" width="95" height="260" class="green" /><column x="635" y="160" width="95" height="260" class="green" /><column x="760" y="160" width="95" height="260" class="green" /><column x="885" y="160" width="95" height="260" class="green" /></g>
+<g data-at="l2+0.8" data-fx="fade"><column x="1010" y="160" width="95" height="260" class="green" /><column x="1135" y="160" width="95" height="260" class="green" /><column x="1260" y="160" width="95" height="260" class="green" /><column x="1385" y="160" width="95" height="260" class="green" /></g>
+<text x="10" y="490" data-at="l2" data-fx="fade" hl="l2b">12 bills</text>
+<text x="385" y="490" data-at="l3" data-fx="fade" hl="l3b">$4,500 each</text>
+<text x="885" y="490" data-at="l4" data-fx="fade" hl="l4b*">$54,000 in all</text>
+--- @ma
+# Put __@ma1 two lists__ side by side
+table | Address | Bank account
+- @u1 __@u1b Pinecrest Tools__ | __@u3* 44 Cedar Road__ | __@u4* Ends in 207__
+- @u2 __@u2b The payables clerk__ | __@u3* 44 Cedar Road__ | __@u4* Ends in 207__
+text @u5 Match the vendor list with __@u5b* the employee list__
+--- @rr
+# Then ask if __@rr1 anything ever came__
+[left 38]
+image goods-received 1:1 w=480
+[right]
+list plain
+- @v1 A receiving report says // __@v1b that goods arrived__
+- @v2 Look for one behind __@v2b each bill__
+- @v3 12 bills, and __@v3b* no reports__
+```
+
+Scheme three is a [ve1] fictitious vendor, which is a supplier that doesn't exist. [p1] [p1b] Pinecrest Tools is a name that one of Kodiak's clerks made up. [p2] It sends bills for tools, [p3] but [p3b] no tools ever come. And the clerk is careful. [li] At Kodiak, a second person has to sign any bill from [l1] $5,000. [l2] So there are [l2b] 12 bills, [l3] and every one is for [l3b] $4,500. That's [li1] just under the line. [l4] Together, they add up to [l4b] $54,000. How do you find it? [ma] You put [ma1] two lists side by side. [u1] This is [u1b] Pinecrest Tools, on the vendor list. [u2] And this is [u2b] the payables clerk, who pays the bills. [u3] They have the same address, [u4] and the same bank account. [u5] So match the vendor list with [u5b] the employee list. [rr] Then ask if [rr1] anything ever came. [v1] When goods arrive, somebody writes a receiving report. It says [v1b] that they really came. [v2] Look for one behind [v2b] each bill. [v3] Here, there are 12 bills, and [v3b] no reports.
+
+## When the goods walk out (goods)
+
+```screen
+# __@go1 Count__ where nobody expects you
+[left 38]
+image ratio-toolbox 1:1 w=480
+[right]
+table Laser levels | Books | Counted
+- @x1 Big store | 300 | 298
+- @x2 Small store | 90 | ((@x2b 70))
+list plain
+- @x3 20 missing, at $1,200: ((@x3b $24,000))
+--- @sg
+# Compare the shortages __@x4* by place__
+[left 50]
+columns h=340 max=25
+- @x5 gray Big store | 0.7%
+- @x6 green Small store | ((@x6b 22%))
+small Laser levels that are missing
+[right]
+list plain
+- @x7 Compare by __@x7b kind of product__, too
+- @x8 Go to some stores __@x8b* without warning__
+```
+
+Goods can walk out, too. Kodiak sells laser levels, and they fit in a bag. [go1] So we count them. [x1] The big store should have 300, and it has 298. [x2] The small store should have 90. It has [x2b] 70. [x3] That's 20 missing, and at $1,200 each, it's [x3b] $24,000. [sg] So compare the shortages [x4] by place. [x5] At the big store, almost nothing is missing. [x6] At the small one, it's [x6b] 22%. [x7] Compare them by [x7b] kind of product, too. [x8] And go to some stores [x8b] without warning. If people know that you're coming, they can fix the shelf first.
+
+## What you do when you find it (after)
+
+```screen
+# Together, it is __@af1=yellow still under material__
+stack max=200000 What the thefts add up to
+- @z1 green 40000 $40,000 ;; Credits
+- @z2 green 42000 $42,000 ;; Ghosts
+- @z3 green 54000 $54,000 ;; Vendor
+- @z4 green 24000 $24,000 ;; Levels
+stack max=200000 What is material
+- @z5 gray 200000 $200,000
+text @z6 ((@z6b $160,000)) is less, but you __@z6c* can't ignore it__
+--- @wt
+# A small theft can __@wt1 say a lot__
+list numbers
+- @b1 __@b1b People__ ;; Can you still trust __@b1c what they told you__?
+- @b2 __@b2b Controls__ ;; How did it stay hidden __@b2c all year__?
+- @b3 __@b3b Your plan__ ;; Is there __@b3c more of it__ somewhere?
+--- @wh
+# Who do you __@wh1 tell__?
+table Who did it | Who you tell
+- @r1 Anyone, for __@r1b any amount__ | @r2 __@r2b Management__, above that person
+- @r3 A manager, or someone // with __@r3b a key control job__ | @r4 __@r4b* Those charged // with governance__, too
+- @r5 Anyone, if it makes // a __@r5b material misstatement__ | @r6 __@r6b* Those charged // with governance__, too
+text @r7 The payroll clerk has a key control job: __@r7b* tell the board__
+```
+
+Let's add up what we found. [z1] $40,000 of new credits, if they're all false. [z2] $42,000 for the ghosts. [z3] $54,000 for the made-up vendor. [z4] And $24,000 of levels. [z5] Material is $200,000. [z6] And all of it together is [z6b] $160,000, [af1] so it's still under. But you [z6c] can't ignore it. [wt] A small theft can [wt1] say a lot. [b1] Think about [b1b] the people. Can you still trust [b1c] what they told you? [b2] Think about [b2b] the controls. How did this stay hidden [b2c] all year? [b3] And think about [b3b] your plan. Is there [b3c] more of it somewhere? [wh] Then, who do you [wh1] tell? [r1] For a theft by anyone, and of [r1b] any amount, [r2] you tell [r2b] management, at a level above that person. [r3] If it was a manager, or someone with [r3b] a key control job, [r4] you also tell [r4b] those charged with governance. That's usually the board. [r5] And it's the same for anyone, if the fraud makes [r5b] a material misstatement. [r6] You tell [r6b] them, too. [r7] Kodiak's payroll clerk has a key control job, [r7b] so the board hears about this one.
+
+## Match the theft with its test (recap)
+
+```screen
+# How employees steal
 recap
-- @r1 :gem: Opportunities | __@z1* Small, valuable assets__ and weak controls
-- @r2 :receipt-text: Skimming and credits | __@z2* Count cash__ and __@z2b* confirm credits__
-- @r3 :user-x: Ghost employees | __@z3* Search duplicates__ and match HR files
-- @r4 :building-2: False vendors | __@z4* Match vendor to staff__ and vouch bills
-- @r5 :eye: Stolen inventory | __@z5* Unannounced counts__ at remote sites
-- @r6 :megaphone: Who hears | __@z6* Management__ for any; __@z6b* TCWG__ for big roles
+- @ra :door-open: The chance | @rab Things that are easy to steal, and __@rac* weak controls__
+- @rb :banknote: Skimming | @rbb __@rbc* Compare the sales__ with the goods that left
+- @rc :receipt-text: False credits | @rcb Ask customers about __@rcc* each credit__
+- @rd :user-x: Ghosts | @rdb Same __@rdc* bank account__, and no HR file
+- @re :building-2: False vendors | @reb Vendors that __@rec* match employees__
+- @rf :megaphone: Who hears | @rfb Management always, and sometimes __@rfc* the board__
 ```
 
-Let's tie [ti1] every scheme to its test. [r1] Misappropriation thrives on [z1] small, valuable assets and weak controls. [r2] For skimming and fake credits, [z2] count cash near year-end and [z2b] confirm credit memos with customers. [r3] For ghost employees, [z3] search payroll for duplicate bank accounts or addresses and match against HR files. [r4] For false vendors, [z4] match the vendor list against employees and vouch bills to receiving reports. [r5] For stolen stock, run [z5] unannounced counts at remote branches. [r6] And whenever fraud turns up, tell [z6] management for any amount, and tell [z6b] {TCWG|T C W G} for management, significant control roles, or material misstatements.
+Let's match each theft with its test. [ra] A thief needs a chance. [rab] That's something easy to steal, and [rac] weak controls. [rb] For skimming, [rbb] [rbc] compare the sales with the goods that left. [rc] For false credits, [rcb] ask the customers about [rcc] each credit. [rd] For ghosts, [rdb] look for the same [rdc] bank account, and no HR file. [re] For false vendors, [reb] look for the ones that [rec] match your employees. [rf] And when you find a theft, [rfb] management always hears about it, and sometimes [rfc] the board does, too.
 
 ## Where to go next (outro)
 
-[links] Knowing how thieves hide their tracks lets you pick the one test that breaks the cover-up open. [next] In the next video, a company breaks the law, and we trace who has to be told, from management to the board to the SEC, and what that does to the auditor's report.
+[links] So when something is stolen, look for the place where somebody had to hide it. [next] In the next video, it's the company itself that may have broken the law, and we'll see who has to be told. [date] Hope to see you there.

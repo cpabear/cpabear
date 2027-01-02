@@ -5,328 +5,273 @@ subtitle: Management, the board, and the SEC, and what it does to the report
 bear: biplane
 voice: Reece
 spoken: shine
-strip: Inside | Outside | Section 10A | Report
 links: Compliance with Laws and Regulations: the chapter, practice questions, and simulations
 ---
 
-## Two questions when a law is broken (hook)
+## When a company breaks a law (hook)
 
 ```screen
-# Noncompliance raises __@ti1 two urgent questions__
+# An auditor finds that a company __@ti1 may have broken a law__
 [left 38]
 image law-books 1:1 w=480
 [right]
-big @nc __@nc2* Noncompliance__
+big It has two names
 list plain
-- @q1 __@q1b* Who has to be told__, inside or outside?
-- @q2 What does it do to __@q2b* the auditor's report__?
-small @pca AICPA calls it noncompliance; PCAOB calls it illegal acts
---- @def
-# What counts as __@ti2 the company's__ noncompliance?
-cards h=240
-- @c1 ![dump-drums] __@c1b* On the company's behalf__ ;; Intentional __@c1c or by mistake__
-- @c2 ![wallet] __@c2b=yellow Personal misconduct__ ;; Unrelated to business: // __@c2c=yellow does not count__
---- @law
-# You are __@ti3=yellow an auditor, not a lawyer__
+- @n1 The AICPA says __@n1b* noncompliance__
+- @n2 The PCAOB says __@n2b* an illegal act__
+- @n3 Done by the company, or __@n3b for it__
+--- @ca
+# Your first idea may be __@ca1 to make a phone call__
 [left 38]
-image lawyer 1:1 w=460
+image phonecall 1:1 w=480
 [right]
 list
-- (x@lg) @lg The auditor does __@lg2=yellow not decide legal guilt__
-- (v@ev) @ev Focus on __@ev2* statement effects__ // and required notices
-- (v@cs) @cs You may suggest that the client // __@cs2 consult legal counsel__
+- (x@c1) @c1 Call the police? __@c1b=yellow Usually not__
+- (x@c2) @c2 Keep quiet about it? __@c2b=yellow No__
+- (v@c3) @c3 Tell __@c3b* the right people, in the right order__
 ```
 
-When a client breaks a law, [nc] [nc2] noncompliance is the AICPA term, [pca] while PCAOB standards call it illegal acts. Either way, finding one raises [ti1] two urgent questions. [q1] [q1b] Who has to be told, inside or outside? [q2] And what does it do to [q2b] the auditor's report? [def] First, know what counts as [ti2] the company's noncompliance. [c1] It covers acts by the entity or [c1b] on its behalf, whether intentional [c1c] or by mistake. [c2] It excludes [c2b] personal misconduct unrelated to business, like a director's own taxes. [c2c] That does not count. [law] Second, you are [ti3] an auditor, not a lawyer. [lg] You do [lg2] not make legal determinations. [ev] You evaluate [ev2] statement effects and required communications, [cs] and you may suggest that management [cs2] consult legal counsel. [title] In this video, we'll follow one public company through [case] a suspected bribe, then trace [inside] who hears inside, [noclar] ethics and confidentiality, [outside] four outside exceptions, [sec10a] Section 10A's exact clocks, [fines] penalty accounting, and [report] every report ending.
+Sometimes an auditor finds that a company [ti1] may have broken a law. It has two names. [n1] The AICPA calls it [n1b] noncompliance. [n2] The PCAOB calls it [n2b] an illegal act. [n3] It means that the company did it, or that somebody did it [n3b] for the company. So who has to be told? [ca] Your first idea may be [ca1] to make a phone call. [c1] Do you call the police? [c1b] Usually not. [c2] So do you keep quiet about it? [c2b] No. [c3] You tell [c3b] the right people, in the right order. [title] In this video, we'll follow one public company, step by step. We'll start with [clue] a strange bill. Then we'll see [inside] who hears about it first, [secret] why outsiders usually don't, and [doors] four times when they do. We'll work through [clock] a law that gives the board one business day. And at the end, we'll see [fine] what it does to the numbers, and [report] to your report.
 
-## What turned up at Grizzly Logistics Inc. (case)
+## A strange bill (clue)
 
 ```screen
-# Meet __@ti1 Grizzly Logistics Inc.__
+# We audit __@k0 Grizzly Logistics Inc.__
 [left 38]
-image office 1:1 w=460
+image ship 1:1 w=500
 [right]
-big Grizzly Logistics Inc.
+big @k1 It moves goods __@k1b around the world__
 list plain
-- @iss A public freight company: an __@iss2* SEC issuer__
-- @mat Year 2 overall materiality: __@mat2 $200,000__
-- @aud Audited by __@aud2 Bear Partners LLP__
---- @fee
-# A customs fee __@ti2=yellow nearly four times normal__
-[left 38]
-image consultant 1:1 w=450
+- @k2 Its shares are __@k2b sold to the public__
+- @k3 So we follow __@k3b the PCAOB's standards__
+- @k4 Material means about ((@k4b $200,000))
+--- @bi
+# One agent costs __@bi1=yellow far more__ than the others
+[left 52]
+columns h=360 $
+- @b1 gray Most agents | ((@b1b=black $2,000))
+- @b2 green This one | ((@b2b $15,000))
+small What one agent charges a month
 [right]
-columns h=320 %
-- (legend) gray Foreign agent commission rate
-- @u4 Usual rate | ((@u4b=black 4%))
-- @u15 This agent | ((@u15b 15%))
-text @amt __@amt2 $180,000__ paid, __@nsv=yellow no services listed__: // possible __@fcp* FCPA__ violation
---- @stp
-# Four immediate steps __@ti3 when you spot a clue__
-svg h=420
-<trail y="250" stops="s1 190, s2 590, s3 990, s4 1390" />
-<g data-at="s1"><icon name="search" x="190" y="130" size="64" /><text x="190" y="324" text-anchor="middle" hl="s1b">Understand</text><text class="ax" x="190" y="374" text-anchor="middle">What happened</text></g>
-<g data-at="s2"><icon name="coins" x="590" y="130" size="64" /><text x="590" y="324" text-anchor="middle" hl="s2b">Evaluate</text><text class="ax" x="590" y="374" text-anchor="middle">Fines and notes</text></g>
-<g data-at="s3"><icon name="messages-square" x="990" y="130" size="64" /><text x="990" y="324" text-anchor="middle" hl="s3b">Discuss</text><text class="ax" x="990" y="374" text-anchor="middle">Leaders and board</text></g>
-<g data-at="s4"><icon name="clipboard-list" x="1390" y="130" size="64" /><text x="1390" y="324" text-anchor="middle" hl="s4b">Reassess</text><text class="ax" x="1390" y="374" text-anchor="middle">Audit risk and reps</text></g>
+list plain
+- @b3 The bill says __@b3b=yellow nothing about the work__
+- @b4 It could be __@b4b* a bribe__ // to a foreign official
+--- @fc
+# A U.S. law __@fc1=yellow forbids that__
+[left 38]
+image offer 1:1 w=480
+[right]
+big @fc2 The __@fc2b* FCPA__
+text @fc3 The Foreign Corrupt Practices Act
+list plain
+- @fc4 No __@fc4b bribes to foreign officials__
+- @fc5 Public companies must keep // __@fc5b records that show the truth__
+--- @sm
+# Is it too small __@sm1 to matter__?
+eq @s1 12 months | @s2 × $15,000 | @s3 = ((@s3+0.3 $180,000)) | @s4 under $200,000
+stack max=1080000 What it could cost
+- @s4 gray 180000 $180,000 ;; Paid
+- @s5 (hatch) 900000 __@s5b* A fine__ ;; It could be far more
+text @s6 So count __@s6b* the fine__, too, and not only the payment
+--- @ju
+# You are __@ju1 not the judge__
+[left 38]
+image judge 1:1 w=480
+[right]
+list plain
+- @j1 A court decides __@j1b if it was a crime__
+- @j2 You ask __@j2b* what it does to the statements__
+- @j3 You can suggest that the company // __@j3b talks to its lawyers__
 ```
 
-Our client is [ti1] Grizzly Logistics Inc. [iss] It is a public freight company registered with the Securities and Exchange Commission, an [iss2] SEC issuer. [mat] Year 2 materiality is [mat2] $200,000, [aud] and our firm is [aud2] Bear Partners. [fee] Testing selling expenses, we hit a red flag. [u4] Grizzly normally pays foreign customs agents [u4b] 4%. [u15] One agent received [u15b] 15%, [ti2] nearly four times normal. [amt] The company paid [amt2] $180,000 on invoices with [nsv] no services listed, pointing to possible bribery under the Foreign Corrupt Practices Act, or [fcp] FCPA. [stp] When a clue surfaces, take [ti3] four steps right away. [s1] [s1b] Understand the act and circumstances. [s2] Gather information to [s2b] evaluate fines and disclosures. [s3] [s3b] Discuss it with management and governance, and suggest counsel. [s4] And [s4b] reassess audit risk and written representations, documenting everything.
+Our company is [k0] Grizzly Logistics Inc. [k1] It moves goods [k1b] around the world. [k2] Its shares are [k2b] sold to the public, [k3] so we follow [k3b] the PCAOB's standards. [k4] And material means about [k4b] $200,000. Now, when goods cross a border, an agent does the paperwork. [bi] And one agent costs [bi1] far more than the others. [b1] Most of them charge about [b1b] $2,000 a month. [b2] This one charges [b2b] $15,000. [b3] And the bill says [b3b] nothing about the work. [b4] It could be [b4b] a bribe to a foreign official. [fc] A U.S. law [fc1] forbids that. [fc2] You'll see its initials, the [fc2b] FCPA. [fc3] That's the Foreign Corrupt Practices Act. [fc4] It says no [fc4b] bribes to foreign officials. [fc5] And public companies have to keep [fc5b] records that show the truth. But [sm] is it too small [sm1] to matter? [s1] It's 12 months, [s2] at $15,000 each. [s3] That's $180,000, [s4] so what Grizzly paid is under our $200,000. [s5] But if this was a bribe, there could be [s5b] a fine, and that could be far more. [s6] So when you ask if an illegal act is material, count [s6b] the fine, too. And remember, [ju] you're [ju1] not the judge. [j1] A court decides [j1b] if it was a crime. [j2] You ask [j2b] what it does to the statements. [j3] And you can suggest that the company [j3b] talks to its lawyers.
 
-## Who hears inside the company (inside)
+## Who hears about it first (inside)
 
 ```screen
-strip 1
-# Start inside with __@ti1 those charged with governance__
-fork
-- @f1 More than __@f1b clearly inconsequential__? ;; Not trivial | @f1n No > No duty to report
-- @f2 Are leaders __@f2b clear of it__? ;; Not involved | @f2n No > __@f2c* Go one level higher__
-- @f3 (end) Tell __@f3b* those charged with governance (TCWG)__
---- @urg
-# Intentional and material? __@ti2* Do not wait__
+# Start inside, and __@in1 go above the people involved__
+svg h=620
+<g data-at="p1" data-fx="fade"><picture name="boss" x="170" y="600" width="230" height="200" /><text x="310" y="500" hl="p1b=yellow">Head of operations</text><text class="ax" x="310" y="546">Approved the payments</text></g>
+<g data-at="p2" data-fx="fade"><picture name="signs-report" x="560" y="400" width="230" height="200" /><text x="700" y="300">The CEO</text><text class="ax" x="700" y="346" hl="p2b">A level above</text></g>
+<g data-at="p3" data-fx="fade"><picture name="board" x="960" y="210" width="270" height="200" /><text x="1120" y="100" hl="p3b*">The audit committee</text><text class="ax" x="1120" y="146" hl="p3c">It oversees the reporting</text></g>
+--- @tc
+# The AICPA says __@tc1* those charged with governance__
+table Where you are | Who that is
+- @g1 A public company | __@g1b The audit committee__
+- @g2 A company without one | __@g2b The board__
+- @g3 A very small company | __@g3b Often the owner__
+--- @wo
+# When do they __@wo1 have to hear__?
+table What you found | PCAOB | AICPA
+- @w1 A tiny thing: __@w1b clearly inconsequential__ | @w1c No need | @w1d No need
+- @w2 Anything more | @w2b __@w2c* As soon as you can__ | @w3 __@w3b Tell them__
+- @w4 On purpose, and material | @w5 __@w5b* As soon as you can__ | @w6 __@w6b* As soon as you can__
+text @w7 PCAOB: always __@w7b* before your report__
+--- @nh
+# What if __@nh1=yellow nobody is higher__?
 [left 38]
-image board 1:1 w=460
+image shop 1:1 w=480
+[right]
+big @h1 A small company // with __@h1b one owner__
+list plain
+- @h2 The owner is the manager, __@h2b and the whole board__
+- @h3 The owner did it
+- @h4 So think about __@h4b* a lawyer of your own__
+--- @tr
+# Now look again at __@tr1 what you were told__
+[left 38]
+image covered-eyes 1:1 w=480
 [right]
 list plain
-- @im Believed __@im2* intentional and material__
-- @as Communicate __@as2* as soon as practicable__
-- (x@hd) @hd Do __@hd2=yellow not hold it__ for routine // end-of-audit letters
---- @vp
-# Never send it back to __@ti3=yellow someone involved__
-[left 38]
-image boss 1:1 w=460
-[right]
-list plain
-- @inv Grizzly Logistics Inc.'s operations chief // __@inv2 approved the $180,000__
-- (x@no) @no Do __@no2=yellow not ask that officer__ to look into it
-- (v@ac) @ac Escalate straight to the // independent __@ac2* audit committee__
---- @top
-# What if __@ti4=yellow nobody sits higher__?
-[left 38]
-image lawyer-reply-scales 1:1 w=460
-[right]
-big Founder-owned private company
-list plain
-- @fd Founder is both __@fd2 management and board__
-- @lg No higher authority? // Consider __@lg2* obtaining legal advice__
-- @wd Also weigh __@wd2* withdrawing__ from the audit
---- @intg
-# Question __@ti5 management's integrity__
-strip done 1 @intg Audit committee
-[left 38]
-image locked-files 1:1 w=450
-[right]
-list plain
-- @rp Management represents it disclosed all // __@rp2 known or suspected noncompliance__
-- @tr If leaders took part, can we trust // __@tr2=yellow any representation__?
-- @co Reassess whether to __@co2 continue the audit__
+- @r1 Managers sign that __@r1b they told you everything__
+- @r2 This one __@r2b=yellow didn't__
+- @r3 What else __@r3b can't you trust__?
+- @r4 If it is bad enough, __@r4b* you leave__
 ```
 
-First, who hears inside the company? [f1] Ask if it is more than [f1b] clearly inconsequential. [f1n] If trivial, no report is required. [f2] Next, ask if leaders are [f2b] clear of it. [f3] If they are, tell [ti1] [f3b] those charged with governance, or {TCWG|T C W G}. [f2n] If management or governance may be involved, [f2c] go one level higher. [urg] Timing counts too. [im] When an act looks [im2] intentional and material, [as] tell them [as2] as soon as practicable. [hd] [ti2] Do not wait and [hd2] do not save it for routine closing letters. [vp] At Grizzly, [inv] the head of operations [inv2] approved the $180,000. [no] Because that officer is involved, [ti3] never send it back and [no2] do not ask them to investigate. [ac] Bear Partners goes straight to the independent [ac2] audit committee. [top] Change one fact. In a private firm where [fd] one founder is both [fd2] management and the entire board, [ti4] nobody sits higher. [lg] Then consider [lg2] obtaining legal advice [wd] and [wd2] withdrawing. [intg] Anytime management is involved, [ti5] question their integrity. [rp] Management signs that it disclosed all [rp2] known or suspected noncompliance. [tr] Can we trust [tr2] any representation now? [co] We weigh whether we can [co2] continue the audit.
+So who hears about it first? You start inside the company, and [in1] you go above the people involved. [p1] At Grizzly, the [p1b] head of operations approved these payments. So you don't go back there, and ask that person to look into it. [p2] You go [p2b] a level above, to the CEO. [p3] And you make sure that [p3b] the audit committee knows. [p3c] It oversees the reporting, and the audit. [tc] The AICPA has a wider name for people like that: [tc1] those charged with governance. [g1] At a public company, it's [g1b] the audit committee. [g2] Without one, it's [g2b] the board. [g3] And at a very small company, it's [g3b] often the owner. [wo] But when do they [wo1] have to hear about it? [w1] The standards leave out a tiny thing, which they call [w1b] clearly inconsequential. [w1c] The PCAOB doesn't ask you to report that, [w1d] and the AICPA doesn't, either. [w2] For anything more, the PCAOB wants the audit committee to know [w2b] [w2c] as soon as you can. [w3] The AICPA says to [w3b] tell them, [w4] but it hurries you when it looks like somebody did it on purpose, and it's material. [w5] [w5b] So then, [w6] [w6b] it's the same under both. [w7] And the PCAOB always wants it done [w7b] before your report. [nh] Now, what if [nh1] nobody is higher? [h1] Take a small company with [h1b] one owner. [h2] The owner is the manager, [h2b] and the whole board. [h3] And the owner did it. [h4] Then you think about [h4b] a lawyer of your own. [tr] And whoever did it, look again at [tr1] what you were told. [r1] At the end of an audit, managers sign that [r1b] they told you everything. [r2] But this one [r2b] didn't. [r3] So what else [r3b] can't you trust? [r4] If it's bad enough, [r4b] you leave.
 
-## Ethics and confidentiality (noclar)
+## Why outsiders don't hear it (secret)
 
 ```screen
-# What the AICPA's __@ti1* NOCLAR__ rule asks for
+# What you learn in an audit is __@se1* confidential__
+cards h=230
+- @x1 ![newspaper] __@x1b A reporter__ ;; Asks what // you found // __@x1c=yellow Say nothing__
+- @x2 ![bank] __@x2b The bank__ ;; Asks if the loan // is safe // __@x2c=yellow Say nothing__
+- @x3 ![government] __@x3b A regulator__ ;; You could // just call // __@x3c=yellow Not on your own__
+--- @no
+# The ethics rule does not __@no1=yellow change that__
 [left 38]
-image audit 1:1 w=460
+image locked-files 1:1 w=480
 [right]
-big @no __@no2* NOCLAR__
-small Noncompliance With Laws and Regulations
+big @o1 __@o1b NOCLAR__, in the AICPA's Code
 list plain
-- @io Under the AICPA __@io2 Integrity and Objectivity__ Rule
-- @st Understand it and __@st2 discuss it internally__
-- @fa Consider further action, // including __@fa2* withdrawal__
---- @conf
-# Confidentiality __@ti2=yellow still comes first__
-buckets h=190
-- @us ![locked-files] __@usb* AICPA Code (U.S.)__
-  - @u1 Does __@u1b=yellow* not override__ // client confidentiality
-  - @u2 Need __@u2b consent or legal duty__ // to go outside
-- @in ![globe] __@inb International ethics__
-  - @i1 Allows outside reporting // __@i1b in the public interest__
-  - @i2 __@i2b=yellow Exam trap__: keep these // two rules apart
---- @noout
-# Who you __@ti3=yellow cannot__ call on your own
-cards h=190
-- @p1 ![newspaper] The press ;; __@p1b=yellow Breaches__ // confidentiality
-- @p2 ![phonecall] Donors or banks ;; __@p2b=yellow No exception__ // for inquiries
-- @p3 ![government] A regulator ;; __@p3b=yellow Only if law__ // requires it
+- @o2 Look into it, and __@o2b talk to management__
+- @o3 You may __@o3b have to leave__ the client
+- @o4 You still __@o4b* keep it confidential__
 ```
 
-Before going outside, check the ethics rule. [no] Under the AICPA Code, [no2] [ti1] NOCLAR means Noncompliance With Laws and Regulations. [io] It sits in the [io2] Integrity and Objectivity Rule. [st] Understand the act and [st2] discuss it internally with management and governance, [fa] then weigh further action including [fa2] withdrawal. [conf] Now spot the exam trap. [in] [inb] International ethics rules allow reporting severe acts outside [i1] [i1b] in the public interest. [us] The [usb] U.S. AICPA Code does [u1] [u1b] not override client confidentiality. [ti2] Confidentiality still comes first. [u2] Without [u2b] consent or a legal duty, you stay silent outside. [i2] [i2b] Never confuse the U.S. rule with the international rule. [noout] So who can you [ti3] not call on your own? [p1] Not the press, which [p1b] breaches confidentiality. [p2] Not a donor or lender asking questions, because there is [p2b] no exception for outside inquiries. [p3] And not a regulator, [p3b] unless law or audit rules require it.
+What about people outside the company? What you learn in an audit is [se1] confidential. [x1] Say that [x1b] a reporter calls, and asks what you found. [x1c] You say nothing. [x2] [x2b] The bank asks if its loan to Grizzly is safe. [x2c] You say nothing. [x3] And what about [x3b] a regulator? You could just pick up the phone. But [x3c] not on your own. You need a law, or a rule, that says so. [no] And the ethics rule doesn't [no1] change that. [o1] The AICPA's Code has a rule about this, called [o1b] NOCLAR. It's short for noncompliance with laws and regulations. [o2] It says that you look into it, and [o2b] talk to management. [o3] In the end, you may [o3b] have to leave the client. [o4] But you still [o4b] keep it confidential.
 
-## Four exceptions outside the company (outside)
+## Four times when outsiders do (doors)
 
 ```screen
-strip 2
-# Only __@ti1 four paths__ open the door outside
-list numbers
-- @e1 __@e1b* Successor auditor__ ;; With client permission
-- @e2 __@e2b* Subpoena__ ;; Compelled by a court
-- @e3 __@e3b* Government audits__ ;; Yellow Book and single audits
-- @e4 __@e4b* Section 10A__ ;; Public companies to the SEC
---- @suc
-# Exception one: __@ti2 the next auditor__
-[left 38]
-image predecessor-auditor-handover 1:1 w=460
-[right]
-list plain
-- @bf AICPA rule: successor asks __@bf2* before accepting__ // about fraud and NOCLAR
-- @dc Must __@dc2 document__ the inquiries
-- @pm Predecessor answers only // with __@pm2* client permission__
---- @sub
-# Exceptions two and three: __@ti3 courts and grants__
-strip done 2 @sub 4 exceptions
-cards h=240
-- @k1 ![gavel] __@k1b* Subpoena__ ;; A court compels // the auditor to answer
-- @k2 ![yellow-book-four-pillars] __@k2b* Government audits__ ;; Yellow Book and single audits may // require reporting to __@k2c the agency__
+# Four doors can __@do1 open__
+table Who asks | What lets you answer
+- @d1 __@d1b The next auditor__ | __@d1c* The client's permission__
+- @d2 __@d2b A court__ | __@d2c* A subpoena__, an order to answer
+--- @dr
+# Two more open __@dr1 because a rule says so__
+table Who hears | Which rule
+- @d3 __@d3b A government agency__ | __@d3c* Government audit rules__, as with a grant
+- @d4 __@d4b The SEC__ | __@d4c* Section 10A__, for public companies
 ```
 
-When does the door open outside? Only on [ti1] four paths. [e1] A [e1b] successor auditor's inquiries. [e2] A court [e2b] subpoena. [e3] [e3b] Government audits under the Yellow Book or single audit rules. [e4] And [e4b] Section 10A for public companies. [suc] Look at exception one, [ti2] the next auditor. [bf] Under AICPA standards, a successor asks the predecessor about fraud and NOCLAR [bf2] before accepting, [dc] and must [dc2] document those inquiries. [pm] Because confidentiality still applies, the predecessor answers only with [pm2] client permission. [sub] Next come [ti3] courts and grants. [k1] A valid [k1b] subpoena compels disclosure in legal proceedings. [k2] And in [k2b] government audits under the Yellow Book or single audits, rules may require reporting material noncompliance directly to [k2c] the funding agency. Now let's trace exception four at Grizzly Logistics Inc.
+There are four times when outsiders do hear about it. Think of them as [do1] four doors. [d1] [d1b] The next auditor can ask you, before they take your old client. You answer if you have [d1c] the client's permission. [d2] [d2b] A court can send you [d2c] a subpoena, which is an order to answer. [dr] Two more doors open [dr1] because a rule says so. [d3] [d3b] A government agency can hear about it, if the company spends its money, as with a grant. Then [d3c] the government's audit rules can make you report it. [d4] And the last one is [d4b] the SEC. That's [d4c] Section 10A, and it's only for public companies. Grizzly is one, so let's go through that door.
 
-## Section 10A's exact clocks (sec10a)
+## One business day (clock)
 
 ```screen
-strip 3
-# Three triggers escalate __@ti1 Section 10A__ to __@ti1b the board__
+# At a public company, __@c01 a law takes over__
+[left 38]
+image government 1:1 w=500
+[right]
+big @c02 __@c02b* Section 10A__
+list plain
+- @c03 It is part of __@c03b a U.S. securities law__
+- @c04 You have told management
+- @c05 __@c05b The audit committee__ knows
+--- @cq
+# Now it asks __@cl1 three questions__
 stairs
-- @q1 Is the illegal act // __@q1b material__? | @q1n No > Stops
-- @q2 Did leaders fail // to __@q2b fix it__? | @q2n No > __@q2c* Stops__
-- @q3 Modified report // or __@q3b resignation__? | @q3n No > Stops
-- @q4 (end) Report to // __@q4b* full board__
---- @act
-# If the board fixes it, __@ti2 Section 10A stops__
-[left 38]
-image shield 1:1 w=460
-[right]
-list plain
-- @st1 First step: inform management and // __@st1b the audit committee__
-- @st2 If they take __@st2b* timely and appropriate // remedial action__
-- @st3 No report to full board // and __@st3b* no report to the SEC__
---- @clk
-# Two __@ti3* one-business-day__ clocks
-svg h=560
-<g data-at="clk"><picture name="audit" x="180" y="300" width="260" height="220" /><text x="180" y="350" text-anchor="middle">Bear Partners LLP</text></g>
-<g data-at="mon"><picture name="board" x="790" y="300" width="260" height="220" /><text x="790" y="350" text-anchor="middle">Full board</text></g>
-<g data-at="tue"><picture name="government" x="1400" y="300" width="260" height="220" /><text x="1400" y="350" text-anchor="middle">The SEC</text></g>
-<text class="ax" x="485" y="92" text-anchor="middle" data-at="mon">Monday</text>
-<arrow x="340" y="116" width="290" class="green" data-at="mon+0.3" text="Our report" />
-<text class="ax" x="1095" y="92" text-anchor="middle" data-at="tue">By Tuesday</text>
-<arrow x="950" y="116" width="290" class="green" data-at="tue+0.3" text="Board notice" />
-<arrow x="340" y="216" width="290" class="gray" way="back" data-at="cpy" text="A copy" />
-<text class="ax" x="180" y="424" data-at="noc">No copy by the end of Tuesday?</text>
-<arrow x="180" y="446" width="1220" class="green" data-at="wed" text="By Wednesday: auditor furnishes report to the SEC" />
---- @trp
-# Two Section 10A __@ti4=yellow exam traps__
-strip done 3 @trp 1 + 1 days
-buckets h=190
-- @t1 ![government] __@t1b* Report goes to the SEC__
-  - @r1 __@r1b=yellow Not the PCAOB__
-  - @r2 PCAOB oversees audit firms, // not Section 10A notices
-- @t2 ![leaving] __@t2b* Resigning does not end it__
-  - @r3 Auditor __@r3b may resign__
-  - @r4 Must still furnish report // __@r4b* within one business day__
+- @q1 Is it // material? | @q1b No > Stop here
+- @q2 Did the top people // fail to fix it in time? | @q2b No > Stop here
+- @q3 Will it change your report, // or make you resign? | @q3b No > Stop here
+- @q4 (end) Report to the // whole board
+--- @we
+# Now __@we1 the clock__ starts
+timeline 0..5 pad=0
+- @t1 0.6 w=300 __@t1b Friday__ ;; You report to // the whole board
+- @t2 span gray 1..3 The weekend doesn't count
+- @t3 3.3 w=330 __@t3b Monday__ ;; The board tells the SEC, // and __@t3c sends you a copy__
+- @t4 4.5 w=300 __@t4b Tuesday__ ;; No copy? __@t4c* You send // your report__ to the SEC
+--- @tp
+# Two things people __@tp1=yellow get wrong__
+buckets h=230
+- @u1 ![revolving-door] __@u1b "I can just resign"__
+  - @u2 You can leave
+  - @u3 You still __@u3b* send the report__
+- @u4 ![four-regulators-desk] __@u4b "It goes to the PCAOB"__
+  - @u5 The PCAOB watches over auditors
+  - @u6 This goes __@u6b* to the SEC__
 ```
 
-Under the Securities Exchange Act, [ti1] Section 10A governs issuer escalation. Once management and the audit committee know, three triggers send it [ti1b] to the full board. [q1] Is the illegal act [q1b] material? [q1n] If not, it stops. [q2] Did senior management and the board fail to [q2b] fix it in time? [q2n] If they acted, it [q2c] stops. [q3] Will that failure cause a modified report or [q3b] resignation? [q3n] If not, it stops. [q4] When all three are yes, report directly to the [q4b] full board of directors. [act] Notice that variation. [st1] Once we inform management and [st1b] the audit committee, [st2] if they take [st2b] timely and appropriate remedial action, [ti2] Section 10A stops. [st3] No report goes to the full board and [st3b] nothing goes to the SEC. [clk] If Grizzly's board fails to act, Section 10A starts [ti3] two one-business-day clocks. [mon] On Monday, Bear Partners delivers its formal report to the full board. [tue] By Tuesday, one business day later, the board must notify the SEC [cpy] and send us a copy. [noc] No copy by Tuesday's close? [wed] By Wednesday, one business day later, Bear Partners furnishes its report to the SEC itself. [trp] Watch [ti4] two exam traps. [t1] The [t1b] report goes to the SEC, [r1] [r1b] never the PCAOB. [r2] The PCAOB inspects audit firms, not issuer Section 10A notices. [t2] Second, [t2b] resigning does not stop the clock. [r3] You [r3b] may resign, [r4] but if no copy arrived, you must still furnish your report to the SEC [r4b] within one business day.
+At a public company, [c01] a law takes over. [c02] It's called [c02b] Section 10A, [c03] and it's part of [c03b] a U.S. securities law. [c04] By now, you've told management, [c05] and [c05b] the audit committee knows. [cq] Now Section 10A asks [cl1] three questions. [q1] Is the act material, with the fine counted in? [q1b] If not, you stop here. [q2] Did the top managers and the board fail to fix it in time? [q2b] If they did fix it, you stop. [q3] And will that change your report, or make you resign? [q3b] If not, you stop. [q4] But if it's yes three times, you report to the whole board. [we] And now [we1] the clock starts. [t1] Say that you give the board your report on [t1b] Friday. It has one business day to tell the SEC, [t2] and the weekend doesn't count. [t3] So by the end of [t3b] Monday, the board has to tell the SEC, and [t3c] send you a copy of that notice. [t4] What if no copy comes? Then you have one business day. By the end of [t4b] Tuesday, [t4c] you send your own report to the SEC. [tp] There are two things that people [tp1] get wrong. [u1] The first is, [u1b] "I can just resign." [u2] You can leave the client. [u3] But if that copy never came, you still [u3b] send the report. [u4] And the other is, [u4b] "It goes to the PCAOB." [u5] The PCAOB watches over auditors. [u6] This goes [u6b] to the SEC.
 
-## How fines hit the numbers (fines)
+## What it does to the numbers (fine)
 
 ```screen
-# A possible fine is __@ti1 a loss contingency__
-table Likelihood of fine | Required U.S. GAAP accounting
-- @pb __@pb2 Probable__, estimable | __@pb3* Accrue__ best estimate (or minimum)
-- @pn Probable, __@pn2 no estimate__ | __@pn3* Disclose__ only
-- @rp __@rp2 Reasonably possible__ | __@rp3* Disclose__ only, no accrual
-- @rm __@rm2 Remote__ | __@rm3 Neither__ accrue nor disclose
---- @rng
-# Grizzly Logistics Inc. has __@ti2* a best estimate__
-stack max=1200000 FCPA penalty range: $500,000 to $1,200,000
-- @ac green 750000 __@ac2* $750,000__ ;; Best estimate: accrue now
-- @ex (hatch) 450000 __@ex2* Up to $450,000 more__ ;; Disclose in notes
-text @min Use the __@min2 $500,000 minimum__ only if // __@min3=yellow no number in the range__ is better
---- @und
-# Accruing only the low end __@ti3=yellow breaks GAAP__
-eq @b1 $750,000 needed | @b2 - $500,000 booked | @b3 = ((@b3b $250,000 short))
-stack max=250000 Understatement vs. materiality
-- @b3 green 250000 $250,000 ;; Liability understated
-stack max=250000
-- @mt gray 200000 __@mt2 $200,000__ ;; Overall materiality
---- @omd
-# Skipping a disclosure is __@ti4=yellow still a misstatement__
-[left 38]
-image fine-notice 1:1 w=460
-[right]
+# A fine is probable. __@fi1 How much__ do you record?
+stack max=1500000 What the lawyers say
+- @a1 green 900000 __@a1b* $900,000__ ;; Their best guess: record it
+- @a2 (hatch) 600000 __@a2b* $600,000__ ;; It could be more: put it in the notes
 list plain
-- @om1 Fine is only __@om1b reasonably possible__
-- @om2 Accrue __@om2b $0__, but __@om2c* disclose__ the range
-- @om3 Leaving out that note is // __@om3b=yellow* a GAAP departure__
+- @a3 The lawyers say __@a3b $500,000 to $1,500,000__
+--- @wi
+# What if the lawyers had said __@wi1 something else__?
+table What they say | What you do
+- @a6 Probable, with a best guess | __@a6b Record the best guess__
+- @a4 Probable, with no best guess | __@a4b* Record the lowest__, $500,000
+- @a5 Only reasonably possible | __@a5b* Record nothing__, and use the notes
+--- @sh
+# Grizzly Logistics Inc. recorded __@sh1=yellow too little__
+bridge h=360 $
+- @e1 (start) Should be | 900000
+- @e2 Recorded | -500000
+- @e3 (total) Short by | 400000
+text @e4 That is more than our $200,000, so it is __@e4b* material__
 ```
 
-Before picking the audit opinion, check how a penalty hits the numbers under U.S. GAAP. [ti1] A possible fine is a loss contingency. [pb] If [pb2] probable and estimable, [pb3] accrue the best estimate inside the range, or the minimum only if no number is better, and disclose any excess. [pn] If probable with [pn2] no estimate, [pn3] disclose only. [rp] If [rp2] reasonably possible, [rp3] disclose without accruing. [rm] If [rm2] remote, [rm3] do neither. [rng] Counsel says Grizzly's FCPA fine is probable, from $500,000 to $1,200,000, with [ac] [ac2] $750,000 as [ti2] the best estimate. Grizzly accrues $750,000 [ex] and discloses up to [ex2] $450,000 more. [min] Accruing the [min2] $500,000 minimum applies only when [min3] no number in the range is better. [und] Suppose Grizzly books only $500,000. [b1] $750,000 needed [b2] minus $500,000 booked [b3] leaves liabilities [b3b] $250,000 short, [mt] above [mt2] $200,000 materiality. That [ti3] breaks GAAP materially. [omd] And watch the disclosure trap. [om1] Even if a fine is only [om1b] reasonably possible, [om2] you accrue [om2b] zero, but must [om2c] disclose it. [om3] [ti4] Skipping that disclosure is [om3b] still a GAAP departure.
+Now, what does it do to the numbers? Grizzly's lawyers say that a fine is probable. So [fi1] how much do you record? [a3] They say that it'll be somewhere from [a3b] $500,000 to $1,500,000. [a1] And their best guess is [a1b] $900,000, so that's what Grizzly should record. [a2] It could be [a2b] $600,000 more than that, and that goes in the notes. [wi] What if the lawyers had said [wi1] something else? [a6] With a best guess, you [a6b] record it. [a4] With no best guess, you [a4b] record the lowest number, $500,000. [a5] And if a fine were only reasonably possible, you'd [a5b] record nothing, and put it in the notes. [sh] But Grizzly took the lowest number, and its lawyers did have a best guess. So it recorded [sh1] too little. [e1] It should be $900,000. [e2] It recorded $500,000. [e3] So it's $400,000 short. [e4] That's more than our $200,000, so the mistake is [e4b] material.
 
-## What it does to the audit report (report)
+## What it does to your report (report)
 
 ```screen
-strip 4
-# Breaking a law can still end __@ti1* unmodified__
+# A company can break a law and __@re1 get a clean report__
+table What happened | Your opinion
+- @y1 They record it, and explain it | __@y1b* Unmodified__
+- @y2 They won't fix a material mistake | __@y2b* Qualified, or adverse__
+- @y3 You can't get the evidence | __@y3b* Qualified, or a disclaimer__
+text @y4 The opinion is about the statements, __@y4b* not about good behavior__
+--- @bl
+# What if the company __@bl1=yellow blocks you__?
 [left 38]
-image signs-report 1:1 w=460
-[right]
-big @cl __@cl2* Unmodified (unqualified) opinion__
-list plain
-- @ok Fine is __@ok2 properly accrued__ // and disclosed under GAAP
-- @st Statements are __@st2 fairly presented__
-- @sp Opinion covers __@sp2 the statements__, // not flawless operations
---- @mis
-# Refusing to fix it: __@ti2* qualified or adverse__
-[left 38]
-image adverse-vs-disclaimer-twin 1:1 w=460
-[right]
-table Material GAAP departure | Opinion
-- @q1 Material, __@q1b not pervasive__ | __@q1c* Qualified__
-- @q2 Material __@q2b and pervasive__ | __@q2c* Adverse__
-note @eom Never use __@eom2=yellow emphasis-of-matter__ // for an omitted disclosure
---- @scp
-# Blocked from lawyers: __@ti3* scope limitation__
-[left 38]
-image scope-limitation-locked-door 1:1 w=460
+image scope-limitation-locked-door 1:1 w=500
 [right]
 list plain
-- @bl Management __@bl2 blocks access__ // to outside legal counsel
-- @ev Auditor __@ev2 lacks evidence__ // on the act or penalty
-- @op Result: __@op2* qualified or disclaimer__, // __@op3=yellow not adverse__
---- @gc
-# License revoked? Check __@ti4* going concern__
-strip done 4 @gc Report matched
-[left 38]
-image going-concern-lifeline 1:1 w=460
-[right]
-list plain
-- @rv Regulator moves to revoke // a __@rv2 vital operating license__
-- @sd Raises __@sd2 substantial doubt__ // about staying in business
-- @sc Adequate notes: __@sc2* unmodified__ // plus __@sc3* going concern__ (PCAOB paragraph)
+- @y6 They hide the agent's bills from you
+- @y7 PCAOB: usually __@y7b* a disclaimer__
+- @y5 They won't accept your report
+- @y8 Then __@y8b* you leave__, and tell the board why
 ```
 
-Now match every ending to the audit report. [cl] Can a client break a law and still get [ti1] an [cl2] unmodified, or unqualified, opinion? Yes. [ok] If Grizzly [ok2] properly accrues the $750,000 and discloses the rest, [st] the statements are [st2] fairly presented. [sp] The opinion covers [sp2] the statements, not spotless operations. [mis] What if management refuses to fix a material misstatement or omitted disclosure? [q1] If material [q1b] and not pervasive, [q1c] [ti2] qualified. [q2] If material [q2b] and pervasive, [q2c] adverse. [eom] Never use an [eom2] emphasis-of-matter paragraph to paper over a missing disclosure. [scp] What if management [bl] [bl2] blocks Bear Partners from speaking with outside lawyers, [ev] leaving us [ev2] without evidence? [op] That is a [ti3] scope limitation: [op2] qualified or disclaimer, [op3] never adverse. [gc] Finally, what if a regulator moves to revoke [rv] a [rv2] vital operating license, [sd] raising [sd2] substantial doubt about [ti4] going concern? [sc] With adequate notes, the opinion stays [sc2] unmodified, plus a separate [sc3] going concern section, or explanatory paragraph under PCAOB rules.
+And last, what does it do to your report? This may surprise you. A company can break a law and [re1] get a clean report. [y1] Say that Grizzly records the $900,000, and explains the rest in the notes. Then your opinion is [y1b] unmodified. [y2] If it won't fix a material mistake, your opinion is [y2b] qualified. Or it's adverse, if the mistake affects the statements widely. [y3] And if you can't get the evidence, it's [y3b] qualified, or a disclaimer, which means no opinion at all. [y4] So the opinion is about the statements, [y4b] not about good behavior. [bl] But what if the company [bl1] blocks you? [y6] Say that they hide the agent's bills from you. [y7] Then the PCAOB says that you usually give [y7b] a disclaimer. [y5] And if they won't accept the report that you have to give? [y8] Then [y8b] you leave, and you tell the board why.
 
-## From discovery to the final report (recap)
+## Who has to be told (recap)
 
 ```screen
-strip off
-# Who has to be told, and __@ti1 what the report says__
+# Who has to be told about an illegal act?
 recap
-- @r1 :building-2: Inside | Tell __@z1* TCWG__ above trivial; bypass anyone involved
-- @r2 :lock: Confidentiality | AICPA NOCLAR __@z2=yellow* never overrides__ confidentiality
-- @r3 :door-open: Four paths | __@z3* Successor__, subpoena, government rules, Section 10A
-- @r4 :clock: Section 10A | Board gets __@z4* 1 business day__; then auditor gets __@z4b* 1 day__
-- @r5 :coins: Fines | Accrue __@z5* best estimate__ (or minimum); notes count
-- @r6 :file-check: Report | __@z6* Unmodified__ if fixed; __@z6b* qualified, adverse, or disclaimer__
+- @ra :search: Is it material? | @rab Count the payment, and __@rac* the fine__
+- @rb :building: Inside first | @rbb Go __@rbc* above the people involved__
+- @rc :lock: Outside | @rcb __@rcc* Confidential__, but for four doors
+- @rd :calendar-clock: Section 10A | @rdb __@rdc* One business day__ for the board
+- @re :scale: The fine | @reb Probable: record __@rec* the best guess__
+- @rf :file-check: The report | @rfb Clean, if the __@rfc* statements are right__
 ```
 
-Let's review [ti1] every path on one screen. [r1] Inside, tell [z1] {TCWG|T C W G} about anything above clearly inconsequential, promptly if intentional and material, bypassing anyone involved. [r2] Under AICPA NOCLAR, ethics [z2] never override confidentiality. [r3] Go outside only on four paths: [z3] successor inquiries with permission, a subpoena, government audit rules, or Section 10A. [r4] Under Section 10A, if remedial action fails, the board gets [z4] one business day to tell the SEC, and if no copy arrives, the auditor gets [z4b] one business day to report to the SEC, even after resigning. [r5] For fines, accrue the [z5] best estimate, or minimum when no guess is better, and never omit disclosures. [r6] And the report stays [z6] unmodified if fixed, or [z6b] qualified, adverse, or disclaimed when misstatements or scope limits remain.
+Let's put it on one screen. [ra] To ask if it's material, [rab] count the payment, and [rac] the fine. [rb] Tell people inside first, [rbb] and go [rbc] above the people involved. [rc] For people outside, [rcb] it's [rcc] confidential, but for four doors. [rd] With Section 10A, [rdb] the board has [rdc] one business day to tell the SEC, and if it doesn't, you have one. [re] If a fine is probable, [reb] record [rec] the best guess. [rf] And your report can still be clean, [rfb] if the [rfc] statements are right.
 
 ## Where to go next (outro)
 
-[links] Knowing where the escalation ladder stops protects both investors and your client's confidentiality. [next] That wraps up risk assessment, fraud, and compliance. In the next video, we open internal control by walking through the five parts of COSO inside one small company.
+[links] So you're not the police, and you're not the judge. But you do have to tell the right people, and on time. [next] That's the end of this part. In the next video, we'll look at what should stop all of this from happening, which is internal control, in one small company. [date] Take a short walk first, if you can.
