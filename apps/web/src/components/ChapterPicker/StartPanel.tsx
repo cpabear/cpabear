@@ -61,7 +61,9 @@ export default function StartPanel({
         </div>
         <Button to={quick.to} icon={Zap} label={quick.label} main={picked === null} />
       </section>
-      <div className={styles.wave} aria-hidden />
+      <div className={styles.or} aria-hidden>
+        OR
+      </div>
       <section className={styles.way}>
         <div>
           <div className={styles.head}>
