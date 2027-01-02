@@ -1,25 +1,25 @@
 ---
 number: 6.12
-title: Simulation: // walk through a payroll process
-subtitle: Six controls on paper, and two that hold up
+title: Walk through // a payroll process
+subtitle: One person's pay, from the hire form to the ledger
 bear: checklist
 voice: Reece
 spoken: shine
-links: This simulation, more like it, and the chapter
+links: Business Processes and Walkthroughs: the chapter, its practice questions, and a simulation
 ---
 
-## Follow one paycheck (hook)
+## Follow one person's pay (hook)
 
 ```screen
-# What is __@ti1* a walkthrough__?
-svg h=300
-<trail y="150" stops="w1 170, w2 580, w3 1000, w4 1410" />
-<g data-at="w1"><icon name="user-round-plus" x="170" y="66" size="50" /><text x="170" y="216" text-anchor="middle">Hired</text></g>
-<g data-at="w2"><icon name="clock" x="580" y="66" size="50" /><text x="580" y="216" text-anchor="middle">Works</text></g>
-<g data-at="w3"><icon name="banknote" x="1000" y="66" size="50" /><text x="1000" y="216" text-anchor="middle">Gets paid</text></g>
-<g data-at="w4"><icon name="book-open" x="1410" y="66" size="50" /><text x="1410" y="216" text-anchor="middle">In the books</text></g>
+# A walkthrough follows __@ti1 one person's pay__
+svg h=330
+<trail y="210" stops="w1 170, w2 580, w3 1000, w4 1410" />
+<g><picture name="signing" x="170" y="180" width="200" height="170" /><text x="170" y="276" text-anchor="middle" hl="w1">Hired</text></g>
+<g><picture name="ski-maker" x="580" y="180" width="200" height="170" /><text x="580" y="276" text-anchor="middle" hl="w2">Works</text></g>
+<g><picture name="pay-stubs" x="1000" y="180" width="200" height="170" /><text x="1000" y="276" text-anchor="middle" hl="w3">Gets paid</text></g>
+<g><picture name="ledger" x="1410" y="180" width="200" height="170" /><text x="1410" y="276" text-anchor="middle" hl="w4">In the books</text></g>
 list numbers
-- @des Is each control __@des+0.4* designed well__?
+- @des Would each control __@des+0.9* work__?
 - @imp And is it __@imp+0.6* in use__?
 --- @atl
 # Atlanta looked for __@gh ghost employees__
@@ -30,7 +30,7 @@ big @gh2 Paid, but they don't work there
 list plain
 - @cnt More than __@cnt+0.4=black 8,000__ people on the payroll
 - @none "We __@none+0.5=line did not identify__ any ghost employees"
-small @none City of Atlanta, City Auditor's Office, Ghost Employees, June 2026
+small City of Atlanta, City Auditor's Office, Ghost Employees, June 2026
 --- @hr0
 # But __@ti3=yellow one person could do both__
 svg h=240
@@ -48,69 +48,31 @@ svg h=240
 <g data-at="hr"><icon name="user-round" x="1368" y="70" size="86" /></g>
 <g data-at="hr"><icon name="user-round" x="1486" y="70" size="86" /></g>
 <g data-at="eig" data-fx="sweep"><path d="M22 148H942" stroke="var(--green)" stroke-width="8" /></g>
-<g data-at="hr"><text x="1580" y="210" text-anchor="end">13 can enter some payroll data</text></g>
-<g data-at="eig"><text x="22" y="210" hl="eig2*">8 of them can also create an employee</text></g>
+<g data-at="hr"><text x="1580" y="210" text-anchor="end">13 could manage pay</text></g>
+<g data-at="eig"><text x="22" y="210" hl="eig2*">8 of them could also create an employee</text></g>
 text @inc The auditor said that these "__@inc2=line could be incompatible__"
-text @les So look at the design __@les2* before anything goes wrong__
-small @hr0 City of Atlanta, City Auditor's Office, Ghost Employees, June 2026
+text @les So look at the controls __@les2* before anything goes wrong__
+small City of Atlanta, City Auditor's Office, Ghost Employees, June 2026
 ```
 
-A [ti1] walkthrough follows one transaction through a company, from where it begins to where it ends up in the books. In payroll, [w1] somebody gets hired, [w2] works some hours, [w3] and gets paid, [w4] and the pay goes in the books. At each step, the auditor asks two things about the controls. [des] Is it designed well? [imp] And is it really in use? [atl] Here's why the design matters. In 2026, Atlanta's city auditor looked for [gh] ghost employees: [gh2] people who get paid, and don't work there. [cnt] The city pays more than 8,000 people, [none] and the auditor found no ghosts. [hr0] But look at who could do what. [hr] 13 people in human resources could enter some payroll data, [eig] and [eig2] 8 of them could also create an employee. [ti3] One person could do both, [inc] and the auditor said that [inc2] could be incompatible. [les] So you look at the design [les2] before anything goes wrong. [title] In this video, we'll walk through a payroll in a simulation, and decide what's wrong with each control. We'll see [view] what's on the screen, and [plan] three questions that work for every control. Then we'll take [hires] new hires, [rates] pay rates, [leavers] and people who leave, [hours] then hours, [codes] and department codes. At the end, we'll [pay] work out one person's pay, [after] and see what a walkthrough can't tell you.
+In a payroll [ti1] walkthrough, the auditor follows one person's pay through a company. [w1] Somebody gets hired, [w2] works some hours, [w3] and gets paid, [w4] and the pay goes in the books. At each step, we ask two things about the controls. [des] Would this control work? [imp] And is it really in use? [atl] Here's why that matters. In 2026, Atlanta's city auditor looked for [gh] ghost employees: [gh2] people who get paid, and don't work there. [cnt] The city has more than 8,000 people on its payroll, [none] and the auditor found no ghosts. [hr0] But look at who could do what. [hr] 13 people in human resources could manage pay, [eig] and [eig2] 8 of them could also create an employee. [ti3] One person could do both, [inc] and the auditor said that [inc2] could be incompatible. [les] So you look at the controls [les2] before anything goes wrong. [title] In this video, we'll see [plan] who does what in payroll. Then we'll follow one person's pay at a ski company, from [hired] the hire, [hours] and the hours, [rate] to the rate. We'll ask what happens [leave] when somebody leaves, and follow the money [send] to the bank, [books] and into the ledger. Last, we'll fill in [result] one page with what we found.
 
-## What is on the screen (view)
-
-```screen
-# __@ti1 Jevington Upholstery Inc.__ makes sofas
-[left 38]
-image upholsterer 1:1 w=500
-[right]
-big @em It has __@em+0.4 230 employees__
-list plain
-- @con Its controller wrote down // __@con+1.0 six controls__ over their pay
-- @days We spent __@days+0.4 three days__ there, // and went to look
---- @shot
-# There are __@ti2 three exhibits__ and two columns
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1
-- @open (until@colb) box 2010,231,936,1398 ;; 1
-- @colb (until@colc) box 602,1243,581,408 ;; 2
-- @colc box 1183,1243,660,408 ;; 3
-[right]
-list numbers
-- @exh Exhibits ;; Each opens beside the task
-- @colb Column B ;; Your __@colb+0.6 conclusion__
-- @colc Column C ;; The risk that is __@colc+0.9 still open__
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
---- @ex
-# What is __@ti3 in the exhibits__?
-cards h=230
-- @e1 ![notes] The narrative ;; What the controller __@e1+1.0 says__
-- @e2 ![plan] Our notes ;; What we __@e2+0.8* saw__
-- @e3 ![pay-stubs] One person's pay ;; __@e3+0.9 One week__, for part 2
-```
-
-[ti1] Jevington Upholstery makes sofas and chairs. It has [em] 230 employees, and we audit it. [con] Its controller wrote down six controls over their pay. [days] Then we spent three days there, and went to look. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti2] three exhibits along the top. [open] Click one, and it opens beside the task. [colb] Column B is your conclusion, [colc] and column C is the risk that's still open. [ex] So what's [ti3] in the exhibits? [e1] The narrative is what the controller says. [e2] The notes are what we saw. [e3] And the last one is one person's pay for one week. Leave that for part 2.
-
-## Three questions for every control (plan)
+## Four jobs, and three questions (plan)
 
 ```screen
 # Payroll is __@ti1* four jobs__, kept apart
-cards h=190
-- @j1 ![signing] HR ;; __@j1b Hires__ people, // and sets their pay
-- @j2 ![boss] Supervisors ;; __@j2+0.4 Approve__ hours
-- @j3 ![typing] Payroll ;; __@j3+0.4 Works out__ the pay
-- @j4 ![bank] The treasurer ;; __@j4+0.4 Sends__ the pay
+svg h=442
+<g data-at="j1"><rect x="2" y="2" width="410" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="207" y="53" text-anchor="middle">Human resources</text><text x="207" y="97" text-anchor="middle" hl="j1+1.5">Names and pay rates</text></g>
+<g data-at="j2"><rect x="2" y="218" width="410" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="207" y="269" text-anchor="middle">Supervisors</text><text x="207" y="313" text-anchor="middle" hl="j2+0.7">Approved hours</text></g>
+<g data-at="j3"><path d="M416 62L490 62L490 150L572 150M557.5 141.1L572 150L557.5 158.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M416 278L490 278L490 190L572 190M557.5 181.1L572 190L557.5 198.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="580" y="110" width="390" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="775" y="161" text-anchor="middle">Payroll</text><text x="775" y="205" text-anchor="middle" hl="j3+1.4">Works out the pay</text></g>
+<g data-at="j4"><path d="M974 170L1122 170M1107.5 161.1L1122 170L1107.5 178.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="1130" y="110" width="448" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1354" y="161" text-anchor="middle">The treasurer</text><text x="1354" y="205" text-anchor="middle" hl="j4+0.7">Sends the pay</text></g>
+<g data-at="j5"><rect x="1130" y="318" width="448" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1354" y="369" text-anchor="middle">An accountant</text><text x="1354" y="413" text-anchor="middle" hl="j5+1.6">Reconciles the account</text><path d="M1354 312L1354 236" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M1345.1 250.5L1354 236L1362.9 250.5" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /></g>
 --- @wr
 # What can __@ti2=yellow go wrong__?
-[left 38]
-image pay-stubs 1:1 w=460
-[right]
-list plain
-- @r1 We pay somebody who doesn't work there: // __@r1b* occurrence__
-- @r2 We pay the wrong amount: // __@r2b* accuracy__
-- @r3 The pay goes in the wrong account: // __@r3b* classification__
+cards h=250
+- @r1 ![ghost-employee-payroll] We pay somebody // not on the staff ;; __@r1b* Occurrence__
+- @r2 ![overtime] We pay // the wrong amount ;; __@r2b* Accuracy__
+- @r3 ![ledger] The pay goes in // the wrong account ;; __@r3b* Classification__
 --- @fk
 # Ask __@ti3* three questions__, in order
 fork
@@ -120,236 +82,277 @@ fork
 - @ok (end) Designed effectively and implemented
 ```
 
-Payroll is [ti1] four jobs, and different people do them. [j1] HR, or human resources, [j1b] hires people, and sets their pay. [j2] Supervisors approve hours. [j3] Payroll works out the pay, [j4] and the treasurer sends it. [wr] And what can [ti2] go wrong? [r1] We pay somebody who doesn't work there. That's [r1b] occurrence. [r2] We pay the wrong amount, which is [r2b] accuracy. [r3] Or the pay goes in the wrong account. That's [r3b] classification. [fk] So take one control at a time, and read it in both exhibits. Then ask [ti3] three questions. [q1] Would it work, if everybody did it just as it's written? [x1] If not, the design is the problem. [q2] Did we see it? [x2] If we only asked about it, there's no conclusion yet. [q3] And is that what really happens? [x3] If not, it's a good design that isn't implemented. [ok] If you get to the end, the control passes, and column C is None.
+Payroll is [ti1] four jobs, and different people do them. [j1] Human resources, or HR, decides who is on the payroll, and at what rate. [j2] Supervisors approve the hours. [j3] Payroll takes both, and works out the pay. [j4] And the treasurer sends it. [j5] Then an accountant outside all four jobs reconciles the payroll bank account. [wr] So what can [ti2] go wrong? [r1] We could pay somebody who doesn't work there. That's [r1b] occurrence. [r2] We could pay the wrong amount, which is [r2b] accuracy. [r3] Or the pay goes in the wrong account, and that's [r3b] classification. [fk] At each control, ask [ti3] three questions. [q1] Would it work, if everybody did it just as it's written? [x1] If not, the design is the problem. [q2] Did we see it? [x2] If we only asked about it, there's no conclusion yet. [q3] And is that what really happens? [x3] If not, it's a good design that isn't implemented. [ok] If you get to the end, the control passes.
 
-## New hires (hires)
-
-```screen
-# The narrative says that __@ti0 HR is in charge__
-[left 38]
-image signing 1:1 w=480
-[right]
-list numbers
-- @n1 The HR director __@n1+0.6 signs a form__
-- @n2 HR __@n2+0.3 adds the person__
-- @n3 The system __@n3+0.3 stops anybody else__
-text Would it work? __@yes* Yes__
---- @one
-# Which came first, __@ti1 the form or the employee__?
-timeline 0..10
-- @t1 2.4 w=420 September 22 ;; The HR director // __@t1+0.8 signs a form__
-- @t2 7.4 w=420 September 24 ;; HR __@t2+0.4 adds the employee__
-text @fs The form came __@fs+0.3* first__, as the narrative says
---- @tr
-# Then __@ti2 a payroll clerk tried__
-[left 38]
-image refused 1:1 w=500
-[right]
-list ticks
-- @ref The system __@ref+0.3 refused__
-- @hc We saw it, and it's __@hc+0.8 what really happens__
-table Column B | Column C
-- @hb __@hb+0.2* Designed effectively__ // and implemented | @hn __@hn+0.3* None__
-```
-
-Control 1 is new hires, and [ti0] HR is in charge. [n1] The HR director signs a form, [n2] and then HR adds the person. [n3] The system stops anybody outside HR. Would that work? [yes] Yes. [one] So what did we see? We picked one new employee, and asked [ti1] which came first. [t1] The form was signed on September 22, [t2] and HR added the person on the 24th. [fs] So the form came first. [tr] Then [ti2] we asked a payroll clerk to add somebody, [ref] and the system refused. [hc] We saw it ourselves, and it's what really happens. [hb] So it's designed effectively and implemented, [hn] and column C is None.
-
-## Pay rates (rates)
+## The hire (hired)
 
 ```screen
-# __@ti1 The paper__ and __@ti2=yellow the system__ disagree
-table What the narrative says | What we saw
-- @ra HR changes a rate, // from __@ra+0.8 a signed form__ | @rc A payroll clerk __@rd=yellow changed one, // and saved it__
-- @rb Payroll can only __@rb+0.8 read__ the rates | @re Payroll could do it // __@re+1.2=yellow since June__
---- @an
-# So the paper is fine, and __@ti3=yellow the system isn't__
+# We audit __@ti1 Kodiak Ski Co.__
 [left 38]
-image typing 1:1 w=480
+image ski-factory 1:1 w=490
 [right]
-table Column B | Column C
-- @an1 __@an1+0.2* Designed effectively__, // but __@an2=yellow* not implemented__ | @ar Pay at a rate that // HR __@ar+1.1=yellow* didn't approve__
+big @k1 It has __@k1+0.3 120 employees__
 list
-- (x@tp) @tp Not the risk about people who // __@tp+1.2=yellow don't work there__
-text @tq A clerk still __@tq+0.4 can't add a person__
-```
-
-Control 2 is pay rates. [ti1] On paper, [ra] HR changes a rate from a signed form, [rb] and payroll can only read the rates. That would work, too. But look at [ti2] the system. [rc] We asked a payroll clerk to change somebody's rate, [rd] and it saved. The clerk changed it back. [re] But payroll has been able to do that since a software update in June. [an] So the paper is fine, and [ti3] the system isn't. [an1] The control is designed effectively, [an2] but not implemented. [ar] And the open risk is pay at a rate that HR didn't approve. [tp] Don't pick the one about people who don't work there. [tq] A clerk still can't add a person. They can only change what a real one gets.
-
-## People who leave (leavers)
-
-```screen
-# The pay went on for __@ti1=yellow almost three more weeks__
-timeline -0.8..14 pad=0
-- @l0 0 w=300 July 1 ;; The quarter // begins
-- @l2 10 w=340 __@l2+1.0 September 10__ ;; A manager // leaves
-- @l3 13 ^ w=360 __@l3+0.3 September 30__ ;; HR removes them
-- @sp span green 10..13 Still paid
-text @sal A salary needs __@sal+0.4 no hours__ to approve, so nothing stopped it
---- @w
-# Did HR __@ti2 do something wrong__?
+- @k2 It makes skis, and __@k2+0.9 sells them__ in a shop
+- @k3 In November, we pick __@k3+0.9* one of them__
+--- @san
+# We follow Sanna, __@sk who makes skis__
 [left 38]
-image leaving 1:1 w=500
+image ski-maker 1:1 w=490
 [right]
-list plain
-- @w1 No, it did what __@w1+0.6 the narrative says__
-- @w2 __@w2+0.2=yellow The narrative__ is the problem
-table Column B | Column C
-- @lb __@lb+0.6=yellow* Not designed // effectively__ | @lr Pay to somebody who // __@lr+0.7=yellow* doesn't work there__
-text @fx Better: take people off __@fx+1.2* right away__
+big @on Step one: the hire
+list numbers
+- @on1 HR's director __@on1+0.6 signs a form__
+- @on2 Only HR can __@on2+0.5 add a person__
+--- @frm
+# So look at __@ti2 Sanna's form__
+doc Hire form ;; Kodiak Ski Co.
+- @f1 Name, and job | __@f1+0.3 Sanna__, ski maker
+- @f2 Pay rate | ((@f2+0.3 $30.00 an hour))
+- @f3 Signed by the HR director | __@f3+0.4 March 3__
+- @f4 Added to the payroll by HR | __@f4+0.3 March 5__
+text @f5 The form came __@f5+0.3* first__
+--- @tr
+# Then __@ti3 a payroll clerk tried__
+[left 38]
+image refused 1:1 w=480
+[right]
+text @ref Add a made-up employee? __@ref+2.0 The system refused__
+list
+- (v@y1) @y1 It would __@y1+0.3 work__
+- (v@y2) @y2 We __@y2+0.2 saw it__
+- (v@y3) @y3 It's what __@y3+0.2 really happens__
+big @y4 __@y4* Designed effectively, and implemented__
 ```
 
-Control 3 is people who leave. HR takes them off the payroll once a quarter, on the last day. [l0] So in the quarter that began on July 1, [l3] HR did that on September 30. [l2] But one manager had left on September 10, [sp] and the pay went on for [ti1] almost three more weeks. [sal] The manager had a salary, with no hours to approve, so nothing stopped it. [w] Did HR [ti2] do something wrong? [w1] No. It did just what the narrative says. [w2] The narrative is the problem. If you leave in early July, you could be paid for almost three months. [lb] So this one isn't designed effectively, [lr] and the risk is pay to somebody who doesn't work there. [fx] A better design would take people off right away.
+Our client is [ti1] Kodiak Ski. [k1] It has 120 employees. [k2] Some make skis, and some sell them in a shop. [k3] It's November, and we pick one person to follow. [san] This is Sanna, [sk] who makes skis. [on] Step one is the hire. At Kodiak Ski, nobody goes on the payroll until [on1] HR's director signs a form, [on2] and only HR can add a person. [frm] So look at [ti2] Sanna's form. [f1] It has the name and the job, [f2] and the pay rate, $30 an hour. [f3] The HR director signed it on March 3, [f4] and HR added Sanna on March 5. [f5] So the form came first. [tr] Then [ti3] we asked a payroll clerk to add a made-up employee, [ref] while we watched, and the system refused. Now ask the three questions. [y1] Would it work? Yes. [y2] Did we see it? Yes. [y3] And it's what really happens. [y4] So it's designed effectively, and implemented.
 
-## Hours, and HR's list (hours)
+## The hours (hours)
 
 ```screen
-# A person approves, and __@ti0 the system checks__
+# Step two: __@ti1 the hours__
 [left 38]
 image shifts 1:1 w=480
 [right]
-list plain
-- @m1 __@m1+0.3 Supervisors approve__ the hours // every Monday
-- @m2 __@m2+0.3 The system leaves out__ // what isn't approved
-text @m3 We __@m3+0.3* watched a supervisor__ do it
+list numbers
+- @m1 Supervisors __@m1+0.5 approve the hours__
+- @m2 The system __@m2+0.4 leaves out__ what nobody approved
+--- @wk
+# How long did __@ti2 Sanna work__?
+doc Time record: Sanna ;; Week ended November 7
+- @h1 Hours worked | ((@h1+0.5 46))
+- @h2 Up to 40 | 40
+- @h3 Over 40 | __@h3+0.4 6__
+- @h4 Approved by the supervisor | __@h4+0.5* November 9__
 --- @sn
-# We __@ti1 tried one without approval__
-[left 56]
-doc Test payroll run ;; Jevington Upholstery Inc.
-- @h1 Approved hours | __@h1+0.6 In the run__
-- @h2 An unapproved record | __@h3=yellow Left out__
-[right]
-table Column B | Column C
-- @h4 __@h4+0.4* Designed // effectively and // implemented__ | @h5 __@h5+0.2* None__
---- @c5
-# Does anybody __@ti2 compare the two lists__?
-[left 38]
-image empty-file 1:1 w=500
-[right]
-list
-- (v@g1) @g1 We asked: __@g1+0.8 every month__, they say
-- (x@g2) @g2 A copy? __@g2+0.5=yellow Nothing is kept__
-- (x@g3) @g3 Did we watch one? __@g3+0.6=yellow No__
---- @iq
-# Somebody's word is __@ti3=yellow never enough__
-table Column B | Column C
-- @ib __@ib+0.3=yellow* No conclusion yet__: // the only evidence is inquiry | @ir Pay to somebody who // __@ir+0.7=yellow* doesn't work there__
-[left 50]
-image @nx1 calendar 1:1 w=260
-text @nx1 __@nx1+0.3 Watch__ the next one
-[right]
-image @nx2 bills 1:1 w=260
-text @nx2 Ask them to __@nx2+0.6 keep a copy__
+# We __@ti3 tried one without approval__
+table A test pay run | What the system did
+- @t1 Sanna's 46 hours, approved | __@t1+0.5 Paid__
+- @t2 Hours that nobody approved | __@t2+1.0=yellow Left out__
+big @t3 __@t3* Designed effectively, and implemented__
 ```
 
-Control 4 is hours. [m1] Every Monday, supervisors approve them, and then [ti0] the system checks. [m2] It leaves out what isn't approved. [m3] We watched a supervisor do it. [sn] Then we [ti1] tried one without approval. [h1] The approved hours went into the payroll run, [h2] and the one record that nobody had approved [h3] was left out. [h4] So this one's designed effectively and implemented, [h5] and column C is None. [c5] Control 5 looks just as good. Each month, somebody in HR [ti2] compares the names on the payroll with HR's own list of employees. Do they really? [g1] We asked, and they said yes, every month. [g2] Can we see one? Nothing is kept. [g3] Did we watch one? No. [iq] So all we have is somebody's word. The exam calls that inquiry, and it's [ti3] never enough by itself. [ib] There's no conclusion yet, [ir] and the risk that this one was meant to stop is still open. What would you do next? [nx1] Watch the next comparison, [nx2] or ask them to keep a copy.
+Step two is [ti1] the hours. [m1] Every Monday, supervisors approve the hours for the week before, [m2] and the system leaves out what nobody approved. [wk] Sanna had [ti2] a long week. [h1] It was 46 hours: [h2] 40 regular hours, [h3] and 6 hours over that, which cost more. [h4] The supervisor approved them on November 9, and we watched. [sn] Then we [ti3] asked for a test run, with one record that nobody had approved. [t1] Sanna's hours were in the run, [t2] and the other record was left out. [t3] So this control passes, too.
 
-## Department codes (codes)
+## The rate (rate)
 
 ```screen
-# The code says __@ti1 where the pay goes__
-[left 48]
-image @k1 upholsterer 1:1 w=380
-text @k1 They make sofas: // the pay goes into __@k1+1.6* inventory__
-[right]
-image @k2 sofa-showroom 1:1 w=380
-text @k2 They sell sofas: // the pay is __@k2+1.0* an expense__
---- @tot
-# The total __@ti2=yellow looks fine__
-svg h=430
-<g data-at="tot"><text x="0" y="40" font-weight="500">In the books: $1,912,000</text><text x="1580" y="40" class="sm" style="fill:var(--quiet)" text-anchor="end">Not to scale</text></g>
-<g data-at="tot" data-fx="sweep"><bar x="0" y="64" width="1080" class="gray" lines="74" /><bar x="1090" y="64" width="490" class="dark" lines="33" /></g>
-<g data-at="tot"><text x="0" y="186" class="sm" style="fill:var(--quiet)">Production</text><text x="1090" y="186" class="sm" style="fill:var(--quiet)">Selling and administrative</text></g>
-<g data-at="fix"><text x="0" y="270" font-weight="500" hl="same*">With the right code: still $1,912,000</text></g>
-<g data-at="fix" data-fx="sweep"><bar x="0" y="294" width="950" class="gray" lines="65" /><bar x="960" y="294" width="120" class="green" lines="8" /><bar x="1090" y="294" width="490" class="dark" lines="33" /></g>
-<g data-at="mv"><text x="960" y="416" class="sm">An upholsterer who moved to sales</text></g>
-text @bud The budget was __@bud+0.5 $1,900,000__, so nobody asks
---- @kb
-# This check could __@ti3=yellow never find a wrong code__
+# Work out __@ti1 Sanna's pay__ yourself
+table Week ended November 7 | Gross pay
+- @a1 40 hours × $30 | $1,200
+- @a2 6 hours × __@a2b $45__ | @a3 270
+- (total) @a4 Gross pay | ((@a4+0.4 $1,470))
+text @a5 Doing it again yourself is __@a5+0.9* reperformance__
+--- @reg
+# The payroll register has __@ti2=yellow $98 more__
+table | We get | The register
+- 40 hours | $1,200 | @b1 $1,280
+- 6 hours | 270 | @b2 288
+- (total) Gross pay | $1,470 | @b3 ((@b3+0.5=black $1,568))
+--- @wh
+# So __@ti3 which rate__ did payroll use?
 [left 38]
 image magnifier 1:1 w=460
 [right]
-big @kb+0.6 It looks at the total, // and the total doesn't change
-table Column B | Column C
-- @kc __@kc+0.2=yellow* Not designed // effectively__ | @kr Pay in // __@kr+0.5=yellow* the wrong account__
-```
-
-Control 6 is department codes. Your code says [ti1] where your pay goes. [k1] If you make sofas, your pay goes into inventory. [k2] If you sell them, it's an expense. To check, somebody compares total payroll with the budget, once a quarter. [tot] The total was $1,912,000, [bud] and the budget was $1,900,000. That [ti2] looks fine. [mv] But one upholsterer had moved to sales in July, and still had the old code. [fix] Now fix the code, and watch the total. [same] It doesn't change. The pay only moves from one side to the other. [kb] So this check could [ti3] never find a wrong code, because it looks at the total. [kc] It isn't designed effectively, [kr] and the risk is pay in the wrong account.
-
-## Part 2: one week of pay (pay)
-
-```screen
-# How much should __@ti1 Leopold Farran__ get?
+eq @c1 $1,280 ÷ 40 hours = ((@c2 $32 an hour))
+text @c3 HR's form says __@c3+0.5=yellow $30__
+--- @log
+# Who __@ti4 changed the rate__?
+doc Change log: pay rates ;; Kodiak Ski Co.
+- @d1 Sanna | __@d1+0.9 $30.00 to $32.00__
+- @d2 Date | October 4
+- @d3 Changed by | __@d3+0.2=yellow A payroll clerk__
+- @d4 Form from HR | __@d4+0.4=yellow None__
+text @d5 The supervisor sent an e-mail, and __@d6=yellow that isn't a form__
+--- @pap
+# The paper is fine, and __@ti5=yellow the system isn't__
+buckets h=230
+- @e1 ![notes] What the procedure says
+  - @e2 Only HR __@e2+0.2 changes a rate__
+  - @e3 Payroll can only __@e3+0.3 read it__
+- @e4 ![typing] What we saw
+  - @e5 Payroll can __@e5+0.3=yellow change a rate__
+--- @ccl
+# So what do we __@e6 write down__?
 [left 38]
-image upholsterer 1:1 w=500 | @leo Leopold Farran
+image price-list 1:1 w=460
 [right]
-list plain
-- @lh Worked __@lh+0.3 44 hours__ in one week
-- @lr1 HR signed a rate of __@lr1+0.8 $24.00 an hour__
-- @lo Over 40 hours, the rate is __@lo+1.3 1.5 times__
---- @tb
-# The register is __@df=yellow* $115 too high__
-table Gross pay for the week | At HR's rate | In the register
-- @p1 40 hours | __@p1b $960__ | @s1 $1,060
-- @p2 4 hours at 1.5 times | __@p2b 144__ | @s2 159
-- (total) @p3 Gross pay | ((@p3+0.4 $1,104)) | @s3 ((@s3+0.4=black $1,219))
-text @net The net pay in the bank file __@net+0.8=yellow answers neither question__
---- @wy
-# Where did the __@ti2 $115__ come from?
-[left 40]
-image overtime 1:1 w=460
-[right]
-eq @wy1 $1,060 ÷ 40 hours = __@wy1b=yellow $26.50 an hour__
-text @wy2 HR __@wy2+0.1=yellow never signed__ that rate
-text @wy3 It's what can happen when // __@wy3+0.9* control 2__ isn't in use
+big @e6a Designed effectively, but __@e6b=yellow* not implemented__
+list
+- (!) @e7 The open risk: pay at a rate that // HR __@e7b* didn't approve__
+- @e8 For any of the __@e8+0.3 120 people__
 ```
 
-Part 2 is about [ti1] [leo] Leopold Farran, an upholsterer [lh] who worked 44 hours in one week. [lr1] The rate that HR signed is $24.00 an hour, [lo] and hours over 40 get one and a half times that. [tb] So what should gross pay be? [p1] 40 hours at $24 is [p1b] $960. [p2] The other 4 hours are at $36, so that's [p2b] $144. [p3] Gross pay is $1,104, and that's your first answer. The payroll register has [s1] $1,060, [s2] and $159, [s3] which is $1,219. [df] So it's $115 too high, and that's your second answer. [net] Leave the net pay alone. It's there to distract you. [wy] And where did [ti2] the $115 come from? [wy1] Divide $1,060 by 40 hours, and you get [wy1b] $26.50 an hour. [wy2] HR never signed that. [wy3] It's what can happen when control 2 isn't in use.
+Step three: [ti1] work out the pay yourself. [a1] 40 hours at $30 is $1,200. [a2] Over 40 hours, the rate is one and a half times that, [a2b] $45, [a3] so 6 hours make $270. [a4] Gross pay is $1,470. [a5] When an auditor does the work again like this, it's called reperformance. [reg] Now look at the payroll register. [b1] It has $1,280 [b2] and $288. [b3] That's $1,568, so it's [ti2] $98 too high. [wh] So [ti3] which rate did payroll use? [c1] Divide $1,280 by 40 hours, and it's [c2] $32 an hour. [c3] But HR's form says $30. [log] So we ask for the log, to see [ti4] who changed it. [d1] Sanna's rate went from $30 to $32 [d2] on October 4. [d3] A payroll clerk did it, [d4] and there's no form from HR. [d5] Sanna's supervisor had sent payroll an e-mail about a raise. Maybe the raise is fine, [d6] but an e-mail isn't a form from HR. [pap] [e1] The written procedure says that [e2] only HR changes a rate, [e3] and payroll can only read it. That would work, if the system did the same. [e4] But in the real system, [ti5] [e5] payroll can change a rate, and it did. [ccl] So what do we [e6] write down? [e6a] It's designed effectively, but [e6b] not implemented. [e7] And one risk is still open: pay at a rate that [e7b] HR didn't approve, [e8] for any of the 120 people.
 
-## What a walkthrough can't tell you (after)
+## When somebody leaves (leave)
 
 ```screen
-# __@ti1* Two of the six__ hold up
-table tight Control | Conclusion | Open risk
-- @z1 1. New hires | __@z1+0.2* Designed and implemented__ | None
-- @z2 2. Pay rates | Not implemented | Unapproved rate
-- @z3 3. People who leave | Not designed effectively | Not an employee
-- @z4 4. Hours | __@z4+0.2* Designed and implemented__ | None
-- @z5 5. HR's list | No conclusion yet | Not an employee
-- @z6 6. Department codes | Not designed effectively | Wrong account
+# What if the manager __@ti1=yellow forgets__?
+[left 38]
+image leaving 1:1 w=490
+[right]
+list numbers
+- @g1 The manager __@g1+0.6 sends HR a form__
+- @g2 HR takes the person __@g2+0.5 off the payroll__
+text @g3 Ask: __@g3+0.9* when did that last go wrong?__
+--- @em
+# Emil left, and __@ti2=yellow the pay went on__
+timeline 0..6 pad=0
+- @l1 1 w=380 __@l1+0.7 September 12__ ;; Emil leaves
+- @l2 5 w=380 __@l2+0.5 October 10__ ;; HR gets the form
+- @l3 span green 1..5 Still paid: 4 weeks
+eq @l4 4 weeks × $1,500 = | @l5 ((@l5+0.4 $6,000))
+text @l6 Emil had a salary, so there were __@l6+1.2 no hours to approve__
+--- @two
+# Would __@ti3 HR's own list__ find it?
+table In September | Emil
+- @n1 On the payroll register | Yes
+- @n2 On HR's list of employees | __@n2+0.8=yellow Yes__
+text @n3 The two lists agree, and __@n3+0.9=yellow both are wrong__
+big @n4 __@n4=yellow* Not designed effectively__
+text @n5 The open risk: pay to somebody who __@n5+1.7* doesn't work there__
+--- @mg
+# Who would know? __@ti4 Emil's manager__
+[left 38]
+image empty-file 1:1 w=480
+[right]
+list
+- (v@o1) @o1 Managers could check the names // of __@o1+1.0 their own staff__
+- (!) @o2 We asked: they do it __@o2+0.9 every payday__
+- (x@o3) @o3 But __@o3+0.4=yellow nothing is signed or kept__
+big @o4 __@o4=yellow* No conclusion yet__
+text @o5 Somebody's word is __@o5+0.3* only inquiry__
+```
+
+Sanna still works here. But a walkthrough also asks about the people who leave. [g1] At Kodiak Ski, the manager sends HR a form, [g2] and HR takes the person off the payroll. So what if the manager [ti1] forgets? [g3] A good question is, when did that last go wrong? HR tells us about Emil, [em] who worked in the office. [l1] Emil left on September 12. [l2] The manager forgot the form, and HR only got it on October 10. [l3] So [ti2] the pay went on for four weeks. [l4] At $1,500 a week, [l5] that's $6,000. [l6] Emil had a salary, so there were no hours to approve, and nothing stopped it. [two] Now, every month, HR compares the payroll register [ti3] with its own list of employees. Would that find Emil? [n1] Emil was on the register. [n2] But nobody had told HR, so Emil was on HR's list, too. [n3] The two lists agree, and both are wrong. [n4] So these controls aren't designed effectively. [n5] The open risk is pay to somebody who doesn't work there. [mg] So who would know that Emil had left? [ti4] Emil's manager. [o1] If managers checked the names of their own staff, one of them would see Emil's. [o2] Payroll tells us that they do, every payday. [o3] Can we see one? Nothing is signed, and nothing is kept. [o4] So there's no conclusion yet. [o5] All we have is somebody's word. That's inquiry, and it's never enough by itself.
+
+## The money goes out (send)
+
+```screen
+# The treasurer sends __@ti1 what was approved__
+table Payday, November 13 | Net pay
+- @p1 The approved register | $118,400
+- @p2 The file for the bank | __@p2+1.0 $118,400__
+text @p3 The treasurer compares them, __@p3+0.5* and then releases the pay__
+--- @acc
+# A total can't show __@ti2=yellow everything__
+[left 38]
+image bank 1:1 w=460
+[right]
+list
+- @s1 A new account number? // __@s1b* The employee confirms it__
+- @s2 The payroll bank account: // __@s2b* an accountant__ reconciles it
+text @s4 We __@s4+0.4 looked at the last one__ of each
+big @s3 __@s3* Designed effectively, and implemented__
+```
+
+Step four is the money. [p1] The controller approves the register, and net pay comes to $118,400. [p2] Payroll makes a file for the bank, and somebody could change that file after the approval. [p3] So the treasurer compares the two totals, [ti1] and only then releases the pay. We watched this one, and the totals agree. [acc] But a total can't show [ti2] everything. [s1] If somebody changes Sanna's account number, the total stays the same. So before a new number is used, [s1b] the employee confirms it. [s2] And who checks the payroll bank account? Not payroll, and not the treasurer. [s2b] An accountant reconciles it every month. [s4] We looked at the last one of each. [s3] So these are designed effectively, and implemented.
+
+## Into the ledger (books)
+
+```screen
+# Where does __@ti1 Sanna's pay__ go?
+[left 48]
+image @u1 ski-maker 1:1 w=380
+text @u1 Sanna makes skis: // the pay goes into __@u1+1.3* inventory__
+[right]
+image @u2 ski-shop 1:1 w=380
+text @u2 Others sell them: // their pay is __@u2+1.0* an expense__
+--- @cd
+# One wrong code, and __@ti2=yellow the same total__
+table Gross pay for the week | Coded right | Sanna coded wrong
+- @v1 Making skis | $98,000 | @v2 __@v2+2.0=yellow $96,432__
+- @v1b Shop and office | 58,000 | @v3 __@v3+1.0=yellow 59,568__
+- (total) @v4 Total | $156,000 | @v5 ((@v5+0.3=black $156,000))
+text @v7 A check of the total __@v7+0.9=yellow would never find it__
+text @v6 The cost accountant compares __@v6b* each code with the job__
+--- @je
+# And __@ti3 the pay is in the books__
+journal Week ended November 7
+- @z1 Dr Work in process | 98,000
+- @z2 Dr Selling and administrative expense | 58,000
+- @z3 Cr Wages payable | 118,400
+- @z3 Cr Withholdings payable | 37,600
+text @z4 At year-end, accounting adds __@z4+0.8* the days not yet paid__
+```
+
+The last step is the books, and a code on Sanna's record says [ti1] where the pay goes. [u1] Sanna makes skis, so the pay goes into inventory. [u2] For the people who sell them, it's an expense. [cd] So what if the code is wrong? [v1] This week, the people who make skis earned $98,000, [v1b] and everybody else earned $58,000. [v2] Now give Sanna the shop's code. The first number drops to $96,432, [v3] and the second goes up to $59,568. [v4] But look at [ti2] the total. [v5] It's still $156,000. [v7] So a check of the total would never find it. [v6] So at Kodiak Ski, the cost accountant looks at [v6b] each code, and compares it with the person's job. We did that again for Sanna, and it's right. [je] And here's [ti3] the entry. [z1] Sanna's pay is in this $98,000. [z2] The rest is an expense, [z3] and what's owed is a liability. We follow it to the ledger, and the walkthrough is done. [z4] At year-end, accounting also adds the days that people have worked, and haven't been paid for.
+
+## One page at the end (result)
+
+```screen
+# __@ti1 What we found__
+table tight Control | Conclusion | The open risk
+- @aa1 The hire | __@aa1+0.2 Designed and implemented__ | None
+- @aa1 The hours | __@aa1+0.6 Designed and implemented__ | None
+- @aa3 Pay rates | __@aa3+0.4=yellow Not implemented__ | @aa3b __@aa3b Accuracy__
+- @aa4 People who leave | __@aa4+0.5=yellow Not designed effectively__ | @aa4b __@aa4b Occurrence__
+- @aa5 The managers' check | __@aa5+0.6=yellow No conclusion yet__ | @aa5b __@aa5b Occurrence__
+- @aa1 The payment | __@aa1+1.2 Designed and implemented__ | None
+- @aa1 The codes | __@aa1+1.6 Designed and implemented__ | None
+--- @slip
+# Two places to __@ti2=yellow slip__
+[left 38]
+image policy-and-practice-side-by-side 1:1 w=480
+[right]
+list
+- (x@bb1) @bb1 "HR followed the procedure, so it's fine" ;; __@bb2 The procedure itself can be wrong__
+- (x@bb3) @bb3 "They told us, so it's in use" ;; __@bb4 You have to see it__
+--- @nx
+# So __@ti3 what do we do__ about it?
+cards h=220
+- @cc1 ![review-talk] Tell Kodiak Ski Co. ;; Payroll can __@cc1+1.6 change rates__
+- @cc2 ![audit] Suggest a check ;; Somebody outside // __@cc2+1.8 reviews rate changes__
+- @cc3 ![magnifier] Do more ourselves ;; Test __@cc3+1.2* rates__, // and __@cc4* people who left__
 --- @yr
-# Did those two work __@ti2 all year__?
+# Did the good ones work __@ti4 all year__?
 [left 38]
 image calendar 1:1 w=460
 [right]
 list
-- (x@o1) @o1 A walkthrough can't say: we saw them // work __@o1+1.2=yellow a few times, in October__
-- (v@o2) @o2 To rely on them, we test them // __@o2+0.9* across the year__
-text @o3 Automated, with good general IT controls? // __@o3b One look may be enough__
---- @els
-# Would __@ti3 something else__ catch it?
-cards h=220
-- @s1 ![boss] The manager ;; Reviews the pay // of __@s1+0.9 their own staff__
-- @s2 ![audit] Somebody outside payroll ;; Reviews every // __@s2+0.9 change in rates__
-- @s3 ![bank] Somebody outside // all four jobs ;; Reconciles // __@s3+2.4 the bank account__
+- (x@dd1) @dd1 A walkthrough can't say: we saw // them __@dd1+1.6=yellow once, in November__
+- (v@dd2) @dd2 To rely on them, we test them // __@dd2+0.9* across the year__
+text @dd3 Automated, with good general IT controls? // __@dd4 One look may be enough__
 ```
 
-Here's the whole grid, and [ti1] two of the six hold up. [z1] New hires, [z4] and hours. [z2] Pay rates aren't controlled the way the paper says. [z3] [z6] Two have a bad design, [z5] and on one, we've only asked. [yr] So did those two work [ti2] all year? [o1] A walkthrough can't say. We saw them work a few times, in October. [o2] To rely on them, the auditor tests them across the year. [o3] An automated control can be different. If the general IT controls are good, [o3b] one look may be enough. [els] And before you decide how bad a gap is, ask if [ti3] something else would catch it. [s1] A manager could review the pay of their own staff. [s2] Somebody outside payroll could review every change in rates, [s3] and somebody outside all four jobs, so not the treasurer, should reconcile the payroll bank account.
+Now put it on one page, [ti1] with every control we looked at. [aa1] The hire, the hours, the payment, and the codes all pass. [aa3] Pay rates are good on paper, and not in use, [aa3b] so accuracy is open. [aa4] When people leave, the design doesn't work, [aa4b] and that's occurrence. [aa5] The managers' check would help with that, but so far, it's only somebody's word, [aa5b] so that's still open. [slip] There are two places to [ti2] slip here. [bb1] HR followed the procedure, so you might say that it's fine. [bb2] But the procedure itself can be wrong. [bb3] Or they told you that they do it, so it's in use. [bb4] No, you have to see it. [nx] So [ti3] what do we do about it? [cc1] We tell Kodiak Ski that payroll can change rates, and that people stay on too long. [cc2] We can suggest a check, where somebody outside payroll reviews every rate change. [cc3] And we plan more work of our own, on rates, [cc4] and on people who left. [yr] And did the good controls work [ti4] all year? [dd1] A walkthrough can't say. We only saw them work once or twice, in November. [dd2] To rely on them, we test them across the year. [dd3] An automated control can be different. If the general IT controls are good, [dd4] one look may be enough.
 
 ## Recap (recap)
 
 ```screen
-# For __@ti1 every control__
+# Recap: __@ti1 a payroll walkthrough__
 recap
-- @u1 :file-text: Read it in both exhibits | What they say, and __@u1b* what you saw__
-- @u2 :pencil-ruler: Design | Would it work, __@u2b* just as written__?
-- @u3 :eye: Implementation | You have to __@u3b* see it__
-- @u4 :message-circle: They only told you | __@u4b* No conclusion__ yet
-- @u5 :shield-alert: The open risk | What __@u5b* this control__ was meant to stop
-- @u6 :calendar-days: A walkthrough | Not a test of __@u6b* the whole year__
+- @ee1 :route: The path | __@ee1b* Hire, hours, rate, payment, ledger__
+- @ee2 :users: The jobs | __@ee2b* Kept apart__
+- @ee3 :pencil-ruler: Design | __@ee3b* Would it work as written?__
+- @ee4 :eye: Implementation | __@ee4b* You have to see it__
+- @ee5 :message-circle: They only told you | __@ee5b* No conclusion yet__
+- @ee6 :calendar-days: The whole year | __@ee6b* Needs more tests__
 ```
 
-Let's put it together. For [ti1] every control, [u1] read it in both exhibits: what they say, and [u1b] what you saw. [u2] For design, ask if it would work [u2b] just as it's written. [u3] For implementation, you have to [u3b] see it. [u4] If somebody only told you about it, there's [u4b] no conclusion yet. [u5] The open risk is the one that [u5b] this control was meant to stop. [u6] And a walkthrough isn't a test of [u6b] the whole year.
+Let's put [ti1] it together. [ee1] Follow one person's pay, [ee1b] from the hire to the ledger. [ee2] The people who hire, approve, pay, and check [ee2b] are kept apart. [ee3] For design, ask [ee3b] if it would work as it's written. [ee4] For implementation, [ee4b] you have to see it. [ee5] If they only told you, [ee5b] there's no conclusion yet. [ee6] And for the whole year, [ee6b] you need more tests.
 
 ## Send-off (outro)
 
-[links] HR did everything that it was told, and somebody still got paid for almost three weeks of nothing. [next] Next time, another company does the work. So how do you check the controls of a company that isn't your client? [date] Until then, see what you'd say.
+[links] So in a walkthrough, ask what they do, and then ask to see the last one. [next] Next time, another company does the payroll. So how do you check the controls of a company that isn't your client? [date] Until then, see what you'd say.

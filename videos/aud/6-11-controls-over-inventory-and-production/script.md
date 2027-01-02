@@ -21,12 +21,13 @@ list numbers
 - @q1 Who said that it __@q1+0.6* could move__?
 - @q2 Who __@q2+0.3* wrote it down__?
 --- @que
-# In 2012, a check of a warehouse __@ti2 found water__
+# In July 2012, a routine check __@ti2 found water__
 [left 38]
 image syrup-barrels 1:1 w=490
 [right]
 list plain
-- @s1 A __@s1+0.4 routine__ inventory check in Quebec
+- @s0 Quebec's producers __@s0+1.2 keep syrup__ in a warehouse
+- @s1 It did a __@s1+0.4 routine__ inventory check
 - @s2 The barrels should have held __@s2+1.0 maple syrup__
 text @s3 It found "...__@s3+0.5=line barrels containing water__ // __@s3+1.4=line instead of maple syrup__"
 small Supreme Court of Canada, Case in Brief, // 2022 SCC 10, March 31, 2022
@@ -41,7 +42,7 @@ list
 text @w4 A barrel of water // __@w4+0.9=yellow* still counts as one barrel__
 ```
 
-Inventory moves, and at every move, the controls over it [ti1] ask two things. Here are [g1] the materials, [g2] and production, [g3] and the finished goods, [g4] and the truck that takes them away. So, [q1] who said that it could move? [q2] And who wrote it down? If nobody did, the books and the shelf stop agreeing. [que] Here's how far that can go. Quebec's maple syrup producers have a federation, and it keeps syrup in a warehouse. In July 2012, it did [s1] a routine inventory check. [s2] The barrels should have held maple syrup. [ti2] Some of them [s3] held water. [worth] The syrup had been stolen, and it was worth [w1] over $18 million, [w2] in Canadian dollars. [w3] The police arrested 16 people. [w4] And look at the problem for a count. A barrel of water still counts as one barrel. [title] In this video, we'll follow [paper] a few boards through a plant, from [issue] the storeroom [make] to production, and look for [gap] papers that are missing. We'll see [count] who should count, and what [cost] one wrong cost can do, [stale] when nobody updates it. Then we'll [match] match each mistake with its control.
+Inventory moves, and at every move, the controls over it [ti1] ask two things. Here are [g1] the materials, [g2] and production, [g3] and the finished goods, [g4] and the truck that takes them away. So, [q1] who said that it could move? [q2] And who wrote it down? If nobody did, the books and the shelf stop agreeing. [que] Here's how far that can go. [s0] Quebec's maple syrup producers have a federation, and it keeps syrup in a warehouse. In July 2012, it did [s1] a routine inventory check. [s2] The barrels should have held maple syrup. [ti2] Some of them [s3] held water. [worth] The syrup had been stolen, and it was worth [w1] over $18 million, [w2] in Canadian dollars. [w3] The police arrested 16 people. [w4] And look at the problem for a count. A barrel of water still counts as one barrel. [title] In this video, we'll follow [paper] a few boards through a plant, from [issue] the storeroom [make] to production, and look for [gap] papers that are missing. We'll see [count] who should count, and what [cost] one wrong cost can do, [stale] when nobody updates it. Then we'll [match] match each mistake with its control.
 
 ## Five stops, and four papers (paper)
 
@@ -57,16 +58,16 @@ big @b3 __@b3+0.4* 5 boards__ in each one
 --- @all
 # Between two stops, there's __@ti2 a paper__
 svg h=430
-<trail y="180" stops="p1 110, p2 450, p3 790, p4 1130, p5 1470" />
-<g><icon name="truck" x="110" y="20" size="76" /><text x="110" y="142" text-anchor="middle">Vendor</text></g>
-<g><icon name="warehouse" x="450" y="20" size="76" /><text x="450" y="142" text-anchor="middle">Storeroom</text></g>
-<g><icon name="factory" x="790" y="20" size="76" /><text x="790" y="142" text-anchor="middle">Production</text></g>
-<g><icon name="package" x="1130" y="20" size="76" /><text x="1130" y="142" text-anchor="middle">Warehouse</text></g>
-<g><icon name="store" x="1470" y="20" size="76" /><text x="1470" y="142" text-anchor="middle">Customer</text></g>
-<text x="280" y="250" text-anchor="middle" hl="r1">Receiving</text><text x="280" y="296" text-anchor="middle" hl="r1">report</text>
-<text x="620" y="250" text-anchor="middle" hl="r2">Materials</text><text x="620" y="296" text-anchor="middle" hl="r2">requisition</text>
-<text x="960" y="250" text-anchor="middle" hl="r3">Move</text><text x="960" y="296" text-anchor="middle" hl="r3">ticket</text>
-<text x="1300" y="250" text-anchor="middle" hl="r4">Shipping</text><text x="1300" y="296" text-anchor="middle" hl="r4">document</text>
+<trail y="246" stops="p1 110, p2 450, p3 790, p4 1130, p5 1470" />
+<g><picture name="sawmill" x="110" y="150" width="210" height="150" /><text x="110" y="208" text-anchor="middle">Vendor</text></g>
+<g><picture name="boards" x="450" y="150" width="200" height="150" /><text x="450" y="208" text-anchor="middle">Storeroom</text></g>
+<g><picture name="factory-machine" x="790" y="150" width="200" height="150" /><text x="790" y="208" text-anchor="middle">Production</text></g>
+<g><picture name="warehouse" x="1130" y="150" width="210" height="150" /><text x="1130" y="208" text-anchor="middle">Warehouse</text></g>
+<g><picture name="shop" x="1470" y="150" width="200" height="150" /><text x="1470" y="208" text-anchor="middle">Customer</text></g>
+<text x="280" y="316" text-anchor="middle" hl="r1">Receiving</text><text x="280" y="362" text-anchor="middle" hl="r1">report</text>
+<text x="620" y="316" text-anchor="middle" hl="r2">Materials</text><text x="620" y="362" text-anchor="middle" hl="r2">requisition</text>
+<text x="960" y="316" text-anchor="middle" hl="r3">Move</text><text x="960" y="362" text-anchor="middle" hl="r3">ticket</text>
+<text x="1300" y="316" text-anchor="middle" hl="r4">Shipping</text><text x="1300" y="362" text-anchor="middle" hl="r4">document</text>
 --- @beg
 # We start with __@ti3 600 boards__
 [left 38]
@@ -120,7 +121,7 @@ svg h=500
 <many name="rows-3" count="4" across="4" x="1120" y="0" size="46" step="58" green="0" data-at="m2" />
 <many name="rows-3" count="2" across="2" x="1120" y="232" size="46" step="58" green="0" data-at="m3" />
 <text x="0" y="424" hl="m1+0.6">94 are finished</text>
-<text x="1120" y="112" hl="m2+0.6">4 are scrapped</text>
+<text x="1120" y="112" hl="m2+0.6">4 are scrapped: 98 in all</text>
 <text x="1120" y="344" hl="m3+0.7">2 have no record</text>
 --- @brd
 # Follow the boards, and __@ti2 10 are missing__
@@ -155,7 +156,7 @@ list
 - (v@i3) @i3 Units started, compared with __@i3+1.2* finished and scrapped__
 ```
 
-So 500 boards go in, and they should make [ti1] 100 bookcases. [m1] 94 come out. [m2] Four were scrapped: boards crack, and somebody wrote scrap tickets for them. That's 98. [m3] So what about the other two? [brd] Look at [ti2] the boards. [n1] Cal gave out 500. [n2] The finished bookcases used 470. [n3] The scrap tickets have 20. [n4] And 10 boards have no record at all. [where] So [ti3] where are they? [h1] Maybe they were scrapped, and nobody reported it. [h2] Maybe they're on a workbench, in a bookcase that's half built. [h3] Or somebody took them home. [h4] The papers can't tell you which. [h5] But each move was written down when it happened, so somebody can ask this week, and not a year from now. [wip] And if nobody asks, [ti4] the cost stays in the books. Work in process is the cost of what's started, and not finished. At $6 a board, [i5] $3,000 went in. [i6] The finished bookcases took out $2,820, [i7] and the scrap, $120. [i8] $60 is still there, [i1] for bookcases that may never exist. That's existence again. [wip2] So production [ti5] writes down its scrap: [i2] a ticket for every board that's ruined. [i3] And somebody compares what was started with what was finished and scrapped.
+So 500 boards go in, and they should make [ti1] 100 bookcases. [m1] 94 come out. [m2] Four were scrapped: boards crack, and somebody wrote scrap tickets for them. That's 98. [m3] So what about the other two? [brd] Look at [ti2] the boards. [n1] Cal gave out 500, for 100 bookcases. [n2] The 94 that are finished used 470. [n3] The scrap tickets have 4 bookcases, so that's 20 boards. [n4] And 2 bookcases, or 10 boards, have no record at all. [where] So [ti3] where are they? [h1] Maybe they were scrapped, and nobody reported it. [h2] Maybe they're on a workbench, in a bookcase that's half built. [h3] Or somebody took them home. [h4] The papers can't tell you which. [h5] But each move was written down when it happened, so somebody can ask this week, and not a year from now. [wip] And if nobody asks, [ti4] the cost stays in the books. Work in process is the cost of what's started, and not finished. At $6 a board, [i5] $3,000 went in. [i6] The finished bookcases took out $2,820, [i7] and the scrap, $120. [i8] $60 is still there, [i1] for bookcases that may never exist. That's existence again. [wip2] So production [ti5] writes down its scrap: [i2] a ticket for every board that's ruined. [i3] And somebody compares what was started with what was finished and scrapped.
 
 ## A number that isn't there (gap)
 
@@ -166,7 +167,7 @@ doc Move ticket 341 ;; Order 77, production to warehouse
 - @t2 Counted by the warehouse | ((@t2+0.7 40))
 - @t3 Signed | __@t3+0.3 Finished goods warehouse__
 text @t4 Now they're __@t4+0.4* the warehouse's to look after__
-text @t5 And production __@t5+0.5 can't report too many__
+text @t5 Production can't report too many: the warehouse would __@t6* count fewer__
 --- @seq
 # Accounting has 341, 342, and 344. __@ti2 Where is 343?__
 svg h=350
@@ -188,7 +189,7 @@ buckets h=200
   - @x3 Revenue: __@x3+0.3* completeness__
 ```
 
-The finished bookcases go to the warehouse on a move ticket. And the warehouse does something [ti1] before it signs. [t1] The ticket says 40 bookcases. [t2] So the warehouse counts them, and gets 40, [t3] and only then signs. [t4] From here on, they're the warehouse's to look after. [t5] And production can't report bookcases that it never finished, because the warehouse would count fewer. [seq] These tickets are numbered, too, and accounting looks at [ti2] the numbers. [u1] It has 341, [u2] 342, [u4] and 344. [u3] So where's 343? [u5] Maybe it was voided. [u6] Or maybe some bookcases came in, and nobody told accounting. [means] So what can [ti3] a missing paper mean? [v1] Without the move ticket, [v2] the goods are here, and not in the books. [v3] Finished goods are too low, and that's completeness. [x1] Without the shipping document, [x2] the goods are gone, and maybe nobody sent a bill. [x3] Then a sale is missing, so revenue fails completeness.
+The finished bookcases go to the warehouse on a move ticket. And the warehouse does something [ti1] before it signs. [t1] The ticket says 40 bookcases. [t2] So the warehouse counts them, and gets 40, [t3] and only then signs. [t4] From here on, they're the warehouse's to look after. [t5] And production can't report bookcases that it never finished, because the warehouse [t6] would count fewer. [seq] These tickets are numbered, too, and accounting looks at [ti2] the numbers. [u1] It has 341, [u2] 342, [u4] and 344. [u3] So where's 343? [u5] Maybe it was voided. [u6] Or maybe some bookcases came in, and nobody told accounting. [means] So what can [ti3] a missing paper mean? [v1] Without the move ticket, [v2] the goods are here, and not in the books. [v3] Finished goods are too low, and that's completeness. [x1] Without the shipping document, [x2] the goods are gone, and maybe nobody sent a bill. [x3] Then a sale is missing, so revenue fails completeness.
 
 ## Who keeps, who records, who counts (count)
 
@@ -224,7 +225,7 @@ list
 text @z3 So count them, and __@z3+0.5* open a few__
 ```
 
-So the papers say what should be there. Somebody still has to look. That takes [ti1] three jobs. [j1] Cal keeps the goods. [j2] Iris keeps the records. [j3] And somebody else counts, and compares the two. Why not let Cal [both] [ti2] keep the records, too? [o1] Say that there are 100 boards. [o2] Cal takes 10 home, [o3] and writes down 90. [o4] The count agrees, and nobody ever knows. [diff] Now, in the warehouse, the records say 34 bookcases, [ti3] and the count says 33. Don't just change the records. [y1] First, somebody counts again. [y2] Then Iris looks for a paper that was never entered, like a shipment. [y3] If there isn't one, it's written off. [y4] And whoever approves that keeps neither the goods nor the records. [open] And remember the syrup: a count has to [ti4] look inside. [z1] A barrel can hold water, [z2] and a box can be empty. [z3] So count them, and open a few.
+So the papers say what should be there. Somebody still has to look. That takes [ti1] three jobs. [j1] Cal keeps the goods. [j2] Iris keeps the records. [j3] And somebody else counts, and compares the two. Why not let Cal [both] [ti2] keep the records, too? [o1] Say that there are 100 boards. [o2] Cal takes 10 home, [o3] and writes down 90. [o4] The count agrees with the records, so nobody ever knows that 10 are gone. [diff] Now, in the warehouse, the records say 34 bookcases, [ti3] and the count says 33. Don't just change the records. [y1] First, somebody counts again. [y2] Then Iris looks for a paper that was never entered, like a shipment. [y3] If there isn't one, it's written off. [y4] And whoever approves that keeps neither the goods nor the records. [open] And remember the syrup: a count has to [ti4] look inside. [z1] A barrel can hold water, [z2] and a box can be empty. [z3] So count them, and open a few.
 
 ## One cost, in every bookcase (cost)
 
@@ -280,7 +281,7 @@ text @n4 GAAP: a standard cost has to be __@n4+0.6 close to the real cost__
 --- @var
 # The variance __@ti3 was there all along__
 text @v1 A variance is __@v1+0.3 the difference__ from the standard
-eq @v1b 600 boards × $2 | @v2 = ((@v2+0.3 $1,200))
+eq @v1b 600 boards × $2 | @v2 = ((@v2+0.3 $1,200)) unfavorable
 list
 - @v3 Once? A question about __@v3+0.6 one purchase__
 - (!) @v4 Every month? __@v4+0.5* The standard is wrong__
@@ -310,7 +311,7 @@ Now say that [ti1] boards go up to $8, and stay there. Nobody updates the file. 
 ## Match the mistake and the control (match)
 
 ```screen
-# On the exam, __@ti1 match these__
+# Four mistakes. __@ti1 Which control__ for each?
 table What went wrong | Wrong assertion | What stops or finds it
 - @r1 Boards left with no paper | @r1b __@r1b+0.2 Existence__ | @r1c __@r1c+0.2* Requisitions__
 - @r2 Scrap nobody reported | @r2b __@r2b+0.2 Existence__ | @r2c __@r2c+0.2* Scrap tickets__
@@ -318,7 +319,7 @@ table What went wrong | Wrong assertion | What stops or finds it
 - @r4 A stale standard cost | @r4b __@r4b+0.2 Valuation__ | @r4c __@r4c+0.2* Reviews, and variances__
 ```
 
-On the exam, you may get [ti1] a mistake, and have to pick the control. So let's match them. [r1] Boards left the storeroom with no paper. [r1b] That's existence, [r1c] and the control is an approved requisition. [r2] Boards were ruined, and nobody said so. [r2b] Existence again, [r2c] and scrap tickets. [r3] Finished bookcases never got into the records. [r3b] That's completeness, [r3c] so look for gaps in the numbered move tickets. [r4] And a standard cost that's out of date is [r4b] valuation. [r4c] Review the standards, and look into the variances.
+So let's put the mistakes together, and ask [ti1] which control stops each one, or finds it. [r1] Boards left the storeroom with no paper. [r1b] That's existence, [r1c] and the control is an approved requisition. [r2] Boards were ruined, and nobody said so. [r2b] Existence again, [r2c] and scrap tickets. [r3] Finished bookcases never got into the records. [r3b] That's completeness, [r3c] so look for gaps in the numbered move tickets. [r4] And a standard cost that's out of date is [r4b] valuation. [r4c] Review the standards, and look into the variances.
 
 ## Recap (recap)
 
@@ -337,4 +338,4 @@ Let's put [ti1] it together. [w1] Every move has [w1b] a paper, and somebody's a
 
 ## Send-off (outro)
 
-[links] So whenever something moves, look for the paper, and for the person who said that it could go. [next] Next, a simulation: we'll walk through a payroll process, and look at six controls. [date] See how far you get before we answer.
+[links] So whenever something moves, look for the paper, and for the person who said that it could go. [next] Next, we'll walk one person's pay through a ski company, from the day they're hired to the money in the bank. [date] Look at your own pay stub first.

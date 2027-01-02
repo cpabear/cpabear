@@ -47,6 +47,7 @@ cards h=220
 - @sig ![clear] Over __@sig+0.2* significant risks__
 - @jnl ![ledger] Over __@jnl+0.2* journal entries__
 - @rly ![magnifier] The ones you // __@rly+0.6* plan to test__
+text @oth And __@oth+0.5* any others__ that you think matter
 text @des For each: is it __@des+0.4* a good design__, and is it __@imp* in use__?
 --- @mor
 # You need something __@mor+0.6 more than asking__
@@ -57,7 +58,7 @@ cards h=220
 text @enu A walkthrough is __@nrq=yellow* not required__, but it is __@enu* usually enough__
 ```
 
-You could just ask a manager [asc] how sales work, and you'd get a good answer. But [sup] it's what's supposed to happen. That isn't [prf] proof, so [nev] asking alone is never enough. [whi] For a private company, the AICPA's rules tell you which controls to look at. [sig] The ones over significant risks. [jnl] The ones over journal entries. [rly] The ones that you plan to test, and any others that you think matter. [des] For each one, you decide if it's a good design, and [imp] if it's in use. And [mor] for that, you need more than asking. [ins] You inspect, so you look at the paper. [obs] You observe somebody doing it. [rep] Or you reperform it, so you do it again yourself. A walkthrough can do all three. It's [nrq] not required, but if it goes beyond asking, it's [enu] usually enough.
+You could just ask a manager [asc] how sales work, and you'd get a good answer. But [sup] it's what's supposed to happen. That isn't [prf] proof, so [nev] asking alone is never enough. [whi] For a private company, the AICPA's rules tell you which controls to look at. [sig] The ones over significant risks. [jnl] The ones over journal entries. [rly] The ones that you plan to test, [oth] and any others that you think matter. [des] For each one, you decide if it's a good design, and [imp] if it's in use. And [mor] for that, you need more than asking. [ins] You inspect, so you look at the paper. [obs] You observe somebody doing it. [rep] Or you reperform it, so you do it again yourself. A walkthrough can do all three. It's [nrq] not required, but if it goes beyond asking, it's [enu] usually enough.
 
 ## Which sale do we follow? (pick)
 
@@ -129,7 +130,7 @@ eq @tot $163,400 - $150,000 | = ((@ovr+0.4 $13,400))
 stack @new max=66 Sales to new customers, in their first 12 months
 - @new green 4.25 $4.25 million ;; __@new+1.4* Checked__
 stack @est max=66 Sales to everybody else
-- @est (hatch) 61.75 $61.75 million ;; __@est+1.2=yellow* Not checked__
+- @est (hatch) 61.75 $61.75 million, __@pct about 94%__ ;; __@est+1=yellow* Not checked__
 text @mon The credit manager looks at who is late // __@mon+0.8 once a month__, and resets the limits __@yrl once a year__
 --- @old2
 # This one is __@old2+0.8=yellow* a problem with the design__
@@ -143,7 +144,7 @@ list plain
 - @wrd For now, we __@wrd+0.3* write it down__
 ```
 
-Next, credit. [lim] Sun Bear can owe Bear Co. up to $150,000. [owe] It already owes $128,400. [add] And this order adds $35,000. [tot] So that's $163,400, and [ovr] it's $13,400 over the limit. [sto2] Did the system stop it? No. We ask the credit manager why, and then we look at the setting ourselves. [new] The system only checks new customers, in their first 12 months. [est] Everybody else goes through, and that's about 94% of sales. [mon] The credit manager looks at who's late once a month, and [yrl] resets the limits once a year. So nothing's broken here. [old2] The problem is the design. [wkd] The system does what it was built to do, [bgp] and that leaves out most of the sales. [aye] So at the end of the year, we'll compare every customer's balance with its limit. [wrd] We write that down, and we keep walking.
+Next, credit. [lim] Sun Bear can owe Bear Co. up to $150,000. [owe] It already owes $128,400. [add] And this order adds $35,000. [tot] So that's $163,400, and [ovr] it's $13,400 over the limit. [sto2] Did the system stop it? No. We ask the credit manager why, and then we look at the setting ourselves. [new] The system only checks new customers, in their first 12 months. [est] Everybody else goes through, and that's [pct] about 94% of this year's sales so far. [mon] The credit manager looks at who's late once a month, and [yrl] resets the limits once a year. So nothing's broken here. [old2] The problem is the design. [wkd] The system does what it was built to do, [bgp] and that leaves out most of the sales. [aye] So at the end of the year, we'll compare every customer's balance with its limit. [wrd] We write that down, and we keep walking.
 
 ## Shipped, and billed (ship)
 
@@ -189,7 +190,7 @@ journal October 8
 text @sda Dated __@sda+0.2* the day it shipped__, so the sale lands in the right month
 ```
 
-[bol] In the warehouse, we ask for the shipping document. [s1] 120 tents went out, [s2] and 190 sleeping bags. [sh2] That's 10 fewer than the order. [s3] They were out of stock, so they'll go later. [bil] So what should the invoice say, 200 bags or 190? [inv] It should say what was shipped. [i1] The tents are $22,200, [i2] 190 bags are $12,160, and [i3] that's $34,360. [frm] The system makes each invoice from the shipping document, not the order. That's a good control, and it worked on our sale. [lat] The other 10 bags shipped on October 20, on an invoice of their own. [ent] And that night, the system makes the entry. [dr] Accounts receivable, [cr] and sales revenue, $34,360. [sda] It's dated the day the order shipped, so the sale lands in the right month.
+[bol] In the warehouse, we ask for the shipping document. [s1] 120 tents went out, [s2] and 190 sleeping bags. [sh2] That's 10 fewer than the order. [s3] They were out of stock, so they'll go later. [bil] So what should the invoice say, what was ordered, or what was shipped? [inv] What was shipped. [i1] The tents are $22,200, [i2] 190 bags are $12,160, and [i3] that's $34,360. [frm] The system makes each invoice from the shipping document, not the order. That's a good control, and it worked on our sale. [lat] The other 10 bags shipped on October 20, on an invoice of their own. [ent] And that night, the system makes the entry. [dr] Accounts receivable, [cr] and sales revenue, $34,360. [sda] It's dated the day the order shipped, so the sale lands in the right month.
 
 ## The question that finds it (report)
 
@@ -217,6 +218,7 @@ timeline 0..112
 - @wht 103 w=300 __@wht+0.4 November 12__ ;; Today
 - @eml span gray 20..103 It still goes to the old supervisor's email
 text @wh2 "__@wh2=line* What report?"__
+text @nou The design is good, and __@nou+1=yellow* nobody is using it__
 --- @run
 # So we run it __@run+0.4 today__
 stack @run2 max=212450 Shipped, and never billed: __@run2+0.5 46 shipments__
@@ -234,18 +236,19 @@ cards h=220
 text @avg It ships about __@avg+0.6* $304,000__ on an average weekday, // so one bad night in December __@bad+0.3=yellow* could matter a lot__
 --- @blt
 # __@blt+1 In Baltimore__, the list had __@tk2=yellow 8,650__ open tickets
-[left 34]
-image water-meter 1:1 w=430
+[left 30]
+image water-meter 1:1 w=400
 [right]
-text @cty A ticket for each account // __@cty+0.8 with a problem__
+text @cty A ticket for each account __@cty+0.8 with a problem__
 stack @tk1 max=11747 __@tk1+0.8 11,747 tickets__ in three years
 - @tk1 gray 3097
 - @tk2 dark 8650 8,650 still open
-text @unw Senior officials were // __@unw+0.6=line* "unaware of the 8,650 open tickets"__
+text @unw Senior officials: // __@unw+0.6=line* "unaware of the 8,650 open tickets"__
+text @lhp A list helps only if __@lhp+0.7* somebody works through it__
 small Baltimore City and Baltimore County Inspectors General, joint report, December 2020
 ```
 
-Now we get to the most useful part of a walkthrough, the questions. The best ones start with [wif] "what if." [p1] What if the papers don't match? [p2] Who does this when you're on vacation? [p3] Can anybody change this after it's approved? [p4] And here's ours. What if something ships, and never gets billed? [rpt] There's a report for that. [evm] Every morning, it lists what shipped and wasn't billed. [spv] The billing supervisor clears every line, and initials it. That's a good design. [see] So could we see the last one? [ini] The last initials are from August 21. That was the old supervisor's last day. [nst] The new one started on September 14, [wht] and today, we ask about the report. [wh2] "What report?" [eml] It's been going to the old supervisor's email the whole time. [run] So we run it now. [run2] There are 46 shipments that nobody billed. [age] Some are a few days old, and some are more than two months old. [sum] Together, that's $212,450. [mis] So sales and receivables are too low, and that's [cmp] completeness. [dow] What do we do about it? [d1] We ask Bear Co. to bill the 46. [d2] We match every shipment this year to an invoice. [d3] And we test more sales that are close to December 31. [avg] Bear Co. ships about $304,000 on an average weekday, so if the billing fails on [bad] one night at the end of December, that could matter a lot. [blt] It happens in real life, too. The city of Baltimore also bills homes in the county around it for water. When the county [cty] saw a problem with one of those accounts, it sent the city a ticket. [tk1] In three years, it sent 11,747 of them. [tk2] In November 2020, 8,650 were still open. [unw] And a report found that senior officials didn't know. A list only helps if somebody works through it.
+Now we get to the most useful part of a walkthrough, the questions. The best ones start with [wif] "what if." [p1] What if the papers don't match? [p2] Who does this when you're on vacation? [p3] Can anybody change this after it's approved? [p4] And here's ours. What if something ships, and never gets billed? [rpt] There's a report for that. [evm] Every morning, it lists what shipped and wasn't billed. [spv] The billing supervisor clears every line, and initials it. That's a good design. [see] So could we see the last one? [ini] The last initials are from August 21. That was the old supervisor's last day. [nst] The new one started on September 14, [wht] and today, we ask about the report. [wh2] "What report?" [eml] It's been going to the old supervisor's email the whole time. So this one isn't like the credit check. [nou] The design is good, and nobody's using it. [run] So we run it now. [run2] There are 46 shipments that nobody billed. [age] Some are a few days old, and some are more than two months old. [sum] Together, that's $212,450. [mis] So sales and receivables are too low, and that's [cmp] completeness. [dow] What do we do about it? [d1] We ask Bear Co. to bill the 46. [d2] We match every shipment this year to an invoice. [d3] And we test more sales that are close to December 31. [avg] Bear Co. ships about $304,000 on an average weekday, so if the billing fails on [bad] one night at the end of December, that could matter a lot. [blt] It happens in real life, too. The city of Baltimore also bills homes in the county around it for water. When the county [cty] saw a problem with one of those accounts, it sent the city a ticket. [tk1] In three years, it sent 11,747 of them. [tk2] In November 2020, 8,650 were still open. [unw] And a report found that senior officials didn't know. [lhp] A list only helps if somebody works through it.
 
 ## Into the financial statements (cash)
 
@@ -254,7 +257,7 @@ Now we get to the most useful part of a walkthrough, the questions. The best one
 table What happens | When | What we look at
 - @py1 Sun Bear Sporting pays $34,360 | November 6 | __@py1+1* The bank's file__
 - @py2 The system finds the invoice | The same day | __@py2+1* The match on the screen__
-- @py3 Balances agree with the ledger | November 7 | __@py3+1.6* The controller's signature__
+- @py3 __@py3+2.6 Balances agree__ with the ledger | November 7 | __@sgn* The controller's signature__
 - @py4 Sales go into the statements | Year-end | __@py4+1* Net sales, and the notes__
 --- @fnd
 # Would that check find __@fnd+0.6 the 46 shipments__?
@@ -273,7 +276,7 @@ svg h=330
 text @cmf Now go back, and __@cmf+0.6* correct your flowchart__
 ```
 
-Let's finish the walk. [py1] Sun Bear pays on November 6, and we see it in the bank's file. [py2] The system finds the invoice, and [mch] it matches. [py3] At the end of the month, somebody checks that all of the customers' balances agree with the ledger, and the controller signs it. [py4] And from the ledger, we follow the sale into net sales, and into the notes. [fnd] Now think about that monthly check. Would it find the 46 shipments? [our] Our sale is on both sides. [mss] But those were never billed, so they're not on the customers' accounts, and they're not in the ledger. [agw] Both sides leave them out, so they still agree. That's why the report matters so much. [all] So here's our sale. [a1] An order, [a2] a shipping document, [a3] an invoice, [a4] a payment, [a5] and the ledger. [cmf] Now go back to your flowchart, and correct it, because it had a step that nobody was doing.
+Let's finish the walk. [py1] Sun Bear pays on November 6, and we see it in the bank's file. [py2] The system finds the invoice, and [mch] it matches. [py3] At the end of the month, somebody checks that all of the customers' balances agree with the ledger, and [sgn] the controller signs it. [py4] And from the ledger, we follow the sale into net sales, and into the notes. [fnd] Now think about that monthly check. Would it find the 46 shipments? [our] Our sale is on both sides. [mss] But those were never billed, so they're not on the customers' accounts, and they're not in the ledger. [agw] Both sides leave them out, so they still agree. That's why the report matters so much. [all] So here's our sale. [a1] An order, [a2] a shipping document, [a3] an invoice, [a4] a payment, [a5] and the ledger. [cmf] Now go back to your flowchart, and correct it, because it had a step that nobody was doing.
 
 ## What one sale can't tell you (proves)
 
