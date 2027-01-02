@@ -583,11 +583,11 @@
   },
   {
     "number": "5.7",
-    "title": "Simulation: make or buy, with NPV, IRR, and payback",
+    "title": "Make or buy, with a machine: NPV, IRR, and payback",
     "folder": "5-7-make-or-buy-with-npv",
-    "type": "simulation",
+    "type": "worked problem",
     "minutes": 11,
-    "visual": "The exam view, exhibits first",
+    "visual": "Two machines side by side, from day one to net present value, payback, and the internal rate of return",
     "simulation": "TBS-BAR-00064",
     "chapter": "Investment Alternatives and Financial Valuation Decision Models",
     "sources": [
@@ -618,7 +618,7 @@
     "folder": "5-9-the-cheapest-mix-of-debt-and-equity",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "Marginal cost of capital step chart at the retained earnings break point, beside a trade-off curve for debt tax shields and distress costs",
+    "visual": "The average cost of four mixes of debt and equity, the curve that it makes, and the break point where new capital costs more",
     "chapter": "Capital Structure",
     "sources": [
       "/textbook/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital",
@@ -975,11 +975,11 @@
   },
   {
     "number": "8.4",
-    "title": "Simulation: the transactions the data flagged",
+    "title": "Five sales that the data flagged",
     "folder": "8-4-transactions-flagged-by-revenue-analytics",
-    "type": "simulation",
-    "minutes": 11,
-    "visual": "The exam view, exhibits first",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Five flagged sales in one table, each checked against its contract, and a corrected total",
     "simulation": "TBS-BAR-00025",
     "chapter": "Revenue Recognition",
     "sources": [
