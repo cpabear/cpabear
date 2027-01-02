@@ -1,254 +1,299 @@
 ---
 number: 2.5
-title: Simulation: // three backup schedules // against the RPO and RTO
-subtitle: Tansyfield Fresh, an online grocer
+title: One flooded server room, // worked from start to finish
+subtitle: What is lost, when it is back, and which limits are kept
 bear: coffee
-strip: Saturday night | Any night | Ransomware
-links: This simulation, more like it, and the chapter
+spoken: shine
+links: Availability: the chapter, its practice questions, and a simulation
 ---
 
-## One a day, or twelve (hook)
+## Thursday, 2:30 p.m. (hook)
 
 ```screen
-# Twelve backups a day instead of one
-svg h=420
-<g data-at="now" data-fx="fade"><text x="0" y="76" font-weight="500">Today</text><circle cx="288" cy="64" r="16" fill="var(--text)" /></g>
-<g data-at="new" data-fx="fade"><text x="0" y="206" font-weight="500">Proposed</text><circle cx="288" cy="194" r="16" fill="var(--text)" /><circle cx="404" cy="194" r="16" fill="var(--text)" /><circle cx="520" cy="194" r="16" fill="var(--text)" /><circle cx="636" cy="194" r="16" fill="var(--text)" /><circle cx="752" cy="194" r="16" fill="var(--text)" /><circle cx="868" cy="194" r="16" fill="var(--text)" /><circle cx="984" cy="194" r="16" fill="var(--text)" /><circle cx="1100" cy="194" r="16" fill="var(--text)" /><circle cx="1216" cy="194" r="16" fill="var(--text)" /><circle cx="1332" cy="194" r="16" fill="var(--text)" /><circle cx="1448" cy="194" r="16" fill="var(--text)" /><circle cx="1564" cy="194" r="16" fill="var(--text)" /></g>
-<path d="M230 310H1622" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M288 298V322" stroke="var(--text)" stroke-width="4" /><text x="288" y="368" text-anchor="middle" class="ax">1 a.m.</text><path d="M636 298V322" stroke="var(--text)" stroke-width="4" /><text x="636" y="368" text-anchor="middle" class="ax">7 a.m.</text><path d="M984 298V322" stroke="var(--text)" stroke-width="4" /><text x="984" y="368" text-anchor="middle" class="ax">1 p.m.</text><path d="M1332 298V322" stroke="var(--text)" stroke-width="4" /><text x="1332" y="368" text-anchor="middle" class="ax">7 p.m.</text>
-```
-
-Tansyfield Fresh sells groceries online, day and night, and every order goes into one database, called OrderHub. [now] Today, it gets one backup a day. [new] The {IT|I T} manager wants twelve. That has to be better, right? The audit committee isn't sure, so it's asked you. You're the {IT|I T} auditor, and there's a third schedule on the table, too. [title] Let's work the whole simulation. We'll lose the database on a Saturday night, see which schedule is safe on any night, and then let ransomware into the server room.
-
-## What is on the screen (view)
-
-```screen
-# Open an exhibit, and keep it beside the task
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1
-- @open (until@cells) box 2010,230,936,1400 ;; 1
-- @cells box 138,1112,1694,392 ;; 2
+# Are a company's backups __@q* good enough__?
+[left 38]
+image restore-test 1:1 w=480
 [right]
-list numbers
-- @exh Exhibits ;; Three, and you need all of them
-- @cells Part 1 ;; Six numbers to type in
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
-```
-
-Here it is in our practice exam view, and the link's below the video. [exh] There are three exhibits. [open] Click one, and it opens beside the task, so you can read and type at the same time. [cells] Part 1 wants six numbers, three for today's schedule and three for the proposed one. Parts 2 and 3 are below that, and you pick those answers from lists.
-
-## What each exhibit is for (plan)
-
-```screen
-# What it can accept, what it has, and how fast it reads
-[left 68]
-table Exhibit | <What to take from it
-- @x1 Recovery Objectives | <RPO 2 hours, RTO 6 hours
-- @x2 Backup Schedules | <Which backups there are when it fails
-- @x3 Restore Test Results | <4 GB a minute, and 10 minutes a set
-note @min In minutes: 120 to lose, 360 to restore ;; @cl Every night at 2 a.m., copies go to the cloud
+big Take __@day one bad day__
+text @num Then work it through, __@num2 with numbers__
+--- @gb
+# Gobi Bed Co. sells beds __@ho to hotels__
+[left 38]
+image hotel-beds 1:1 w=500
 [right]
-image cloud-shared-layers 1:1 w=370
-```
-
-[x1] The first exhibit has the objectives. There are three systems in it, and you only want OrderHub: two hours for the {RPO|R P O}, and six for the {RTO|R T O}. [min] The answers are in minutes, so make that 120, and 360. [x2] The second one has the schedules. [cl] Read the paragraph under the table as well, because it says that the backups are copied to the cloud once a night. You'll want that in part 3. [x3] The third is a restore test, and that's where the speeds are.
-
-## Your turn first (try)
-
-```screen
-# Try it before we work it
-[left 58]
-list numbers
-- @go Open the simulation linked below the video
-- @time Give yourself about 18 minutes
-- @no Finish all three parts before you open **Show Correct Answer**
+text Every order goes into __@one one system__
+text @dn It takes orders __@dn2 day and night__
+--- @th
+# Thursday, __@th2=yellow 2:30 in the afternoon__
+[left 38]
+image night-repair-crew 1:1 w=480
 [right]
-countdown Come back when you're done
-image data-center 1:1 w=280
+big @pipe A pipe breaks __@pipe2 over the server room__
+text @wt The water __@wt2=yellow takes everything in it__
 ```
 
-Now try it yourself. [go] Open it from the link below. [time] Give it about 18 minutes, [no] and finish all three parts before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
+Are a company's backups [q] good enough? You find out by taking [day] one bad day, [num] and working it through [num2] with numbers. So that's what we'll do. [gb] Here's Gobi Bed Co. It sells beds [ho] to hotels. Every order goes into [one] one system, and it takes orders [dn] [dn2] day and night. [th] On a Thursday, at [th2] 2:30 in the afternoon, [pipe] a pipe breaks [pipe2] over the server room, [wt] and the water [wt2] takes everything in it. [title] In this video, we'll work out what's lost, and when the system is back. Then we'll see which limits Gobi kept, and find the cheapest fix that works.
 
-## How many pieces (sets)
+## What the company can live with (limits)
 
 ```screen
-strip 1
-# Each piece is as wide as the data in it
-svg h=500
-<g data-at="now" data-fx="fade"><text x="0" y="30" font-weight="500">Today</text></g>
-<rect data-at="now" data-fx="fade" x="0.0" y="50" width="930.0" height="96" fill="var(--ahead)" />
-<rect data-at="inc+0.00" data-fx="fade" x="940.0" y="50" width="74.4" height="96" fill="var(--ahead)" />
-<rect data-at="inc+0.25" data-fx="fade" x="1024.4" y="50" width="74.4" height="96" fill="var(--ahead)" />
-<rect data-at="inc+0.50" data-fx="fade" x="1108.8" y="50" width="74.4" height="96" fill="var(--ahead)" />
-<rect data-at="inc+0.75" data-fx="fade" x="1193.2" y="50" width="74.4" height="96" fill="var(--ahead)" />
-<rect data-at="inc+1.00" data-fx="fade" x="1277.6" y="50" width="74.4" height="96" fill="var(--ahead)" />
-<rect data-at="inc+1.25" data-fx="fade" x="1362.0" y="50" width="74.4" height="96" fill="var(--ahead)" />
-<g data-at="now" data-fx="fade"><text x="0" y="192" class="ax">Sunday's full backup</text></g><g data-at="inc" data-fx="fade"><text x="940" y="192" class="ax">6 incrementals</text></g>
-<g data-at="seven" data-hide="1" data-fx="fade"><text x="1680" y="30" text-anchor="end" font-weight="500">7 sets</text></g>
-<g data-at="new" data-fx="fade"><text x="0" y="290" font-weight="500">Proposed</text></g>
-<rect data-at="new" data-fx="fade" x="0.0" y="310" width="930.0" height="96" fill="var(--ahead)" />
-<rect data-at="dif" data-fx="fade" x="940.0" y="310" width="446.4" height="96" fill="var(--ahead)" />
-<rect data-at="el+0.00" data-fx="fade" x="1396.4" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+0.15" data-fx="fade" x="1412.6" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+0.30" data-fx="fade" x="1428.8" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+0.45" data-fx="fade" x="1445.0" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+0.60" data-fx="fade" x="1461.2" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+0.75" data-fx="fade" x="1477.4" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+0.90" data-fx="fade" x="1493.6" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+1.05" data-fx="fade" x="1509.8" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+1.20" data-fx="fade" x="1526.0" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+1.35" data-fx="fade" x="1542.2" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<rect data-at="el+1.50" data-fx="fade" x="1558.4" y="310" width="6.2" height="96" fill="var(--ahead)" />
-<g data-at="new" data-fx="fade"><text x="0" y="452" class="ax">Sunday's full backup</text></g><g data-at="dif" data-fx="fade"><text x="940" y="452" class="ax">Saturday's differential</text></g><g data-at="el" data-fx="fade"><text x="1396" y="452" class="ax">11 incrementals</text></g>
-<g data-at="thir" data-hide="1" data-fx="fade"><text x="1680" y="290" text-anchor="end" font-weight="500">13 sets</text></g>
+# Three limits, set __@bef long before the flood__
+table What is limited | The name for it | The limit
+- @l1 __@l1b Lost data__ | @l1n Recovery point objective, __@l1i RPO__ | @l1c __@l1c 4 hours__
+- @l2 __@l2b The wait until it runs__ | @l2n Recovery time objective, __@l2i RTO__ | @l2c __@l2c 12 hours__
+- @l3 __@l3b All of the trouble__ | @l3n Maximum tolerable downtime, __@l3i MTD__ | @l3c __@l3c 24 hours__
+small @bia They come from a __@bia2 business impact analysis__
+--- @pr
+# And one promise, __@pr2 to the hotels__
+[left 38]
+image promise-to-customers 1:1 w=480
+[right]
+big @up The system is up __@up2 99.5%__ of the time
+text @al In a month of __@al1 720 hours__, // that leaves ((@al2+0.2 3.6 hours))
+text @four So there are __@four2 four tests__
 ```
 
-Good, you're back. It's 11:50 on a Saturday night, and OrderHub's gone. How many backup sets do you need? [now] Today, there's a full backup on Sunday, [inc] and an incremental on each of the other six days. An incremental only has what changed since the backup before it, so you need every one. [seven] That's seven. [new] The proposed schedule starts from the same full backup. [dif] Then there's Saturday's differential, and that has everything since Sunday, all in one piece. [el] After that, there's an incremental every two hours, from 3 in the morning until 11 at night, and that's 11 of them. [thir] So it's 13.
+Start with the limits. They were set [bef] long before the flood. [bia] They come from [bia2] a business impact analysis, and there are three. [l1] The first is about [l1b] lost data. [l1n] The recovery point objective, or [l1i] {RPO|R P O}, [l1c] is 4 hours. So Gobi can lose 4 hours of data, and no more. [l2] The second is about [l2b] the wait. [l2n] The recovery time objective, or [l2i] {RTO|R T O}, [l2c] is 12 hours. That's how soon the system has to run again. [l3] And the third is about [l3b] all of the trouble, until everything's right. [l3n] The maximum tolerable downtime, or [l3i] {MTD|M T D}, [l3c] is 24 hours. After that, the damage is severe. [pr] There's one more number, and it's a promise [pr2] to the hotels. [up] Gobi's contract says that the system will be up [up2] 99.5% of the time. [al] In a month of [al1] 720 hours, that leaves [al2] 3.6 hours. [four] So there are [four2] four tests, and we'll take them in order.
 
-## How much is lost (lost)
+## Which copies are left? (copies)
 
 ```screen
-strip 1
-# The last backup decides how much is lost
+# A copy __@ti1 every 3 hours__ looks like plenty
+[left 62]
+table The copy | When it is made
+- @f __@f2 Full__ | @f Sunday, 1 a.m.
+- @d __@d2 Differential__ ;; Everything since Sunday | @d Every other night, 1 a.m.
+- @i __@i2 Incremental__ ;; Only the last 3 hours | @i3 __@i3 Every 3 hours__ in between
+[right]
+image backup-ages-out 4:3 w=480
+--- @wh
+# But where __@wh2=yellow are the copies__?
+buckets h=230
+- @rm ![servers] First, __@rm2=yellow in the server room__
+- @away ![warehouse] Then __@away2 in another building__ ;; The van comes __@once once a day__
+--- @fl
+# On Thursday, __@ti2* only the early copies__ had left
+svg h=470
+<path d="M0 250H1568.8" stroke="var(--text)" stroke-width="4" fill="none" />
+<circle cx="138" cy="250" r="26" fill="var(--text)" /><text x="138" y="326" text-anchor="middle">1 a.m.</text>
+<g data-at="s2" data-hide="1" data-fx="fade"><circle cx="138" cy="250" r="30" fill="var(--green)" /></g><text x="138" y="382" text-anchor="middle" class="ax" data-at="s2!" hl="s2+0.3">Safe</text>
+<circle cx="432" cy="250" r="16" fill="var(--text)" /><text x="432" y="326" text-anchor="middle">4 a.m.</text>
+<g data-at="s3" data-hide="1" data-fx="fade"><circle cx="432" cy="250" r="20" fill="var(--green)" /></g><text x="432" y="382" text-anchor="middle" class="ax" data-at="s3!" hl="s3+0.3">Safe</text>
+<circle cx="726" cy="250" r="16" fill="var(--text)" /><text x="726" y="326" text-anchor="middle">7</text>
+<g data-at="g1" data-hide="1" data-fx="fade"><circle cx="726" cy="250" r="19" fill="#ffffff" /><circle cx="726" cy="250" r="16" fill="var(--ahead)" /></g><text x="726" y="382" text-anchor="middle" class="ax" data-at="und!" hl="und+0.3=yellow">Lost</text>
+<circle cx="1020" cy="250" r="16" fill="var(--text)" /><text x="1020" y="326" text-anchor="middle">10</text>
+<g data-at="g2" data-hide="1" data-fx="fade"><circle cx="1020" cy="250" r="19" fill="#ffffff" /><circle cx="1020" cy="250" r="16" fill="var(--ahead)" /></g><text x="1020" y="382" text-anchor="middle" class="ax" data-at="und!" hl="und+0.3=yellow">Lost</text>
+<circle cx="1314" cy="250" r="16" fill="var(--text)" /><text x="1314" y="326" text-anchor="middle">1 p.m.</text>
+<g data-at="g3" data-hide="1" data-fx="fade"><circle cx="1314" cy="250" r="19" fill="#ffffff" /><circle cx="1314" cy="250" r="16" fill="var(--ahead)" /></g><text x="1314" y="382" text-anchor="middle" class="ax" data-at="und!" hl="und+0.3=yellow">Lost</text>
+<g data-at="van"><picture name="delivery-truck" x="628" y="200" width="190" height="130" /></g><text x="628" y="48" text-anchor="middle" class="ax" data-at="van" hl="van2">6 a.m.: the van</text>
+<path d="M1461 190V300" stroke="var(--text)" stroke-width="5" /><text x="1461" y="110" text-anchor="middle" font-weight="500" hl="fl2=yellow">2:30 p.m.</text><text x="1461" y="160" text-anchor="middle" class="ax">Water</text>
+```
+
+Now look at the backups. [f] On Sunday, at 1 in the morning, Gobi makes [f2] a full backup. [d] Every other night at 1, it makes [d2] a differential, so that has everything since Sunday. [i] And in between, it makes a small [i2] incremental [i3] every 3 hours. That looks like plenty. With a copy [ti1] every 3 hours, it should never lose more than about 3. [wh] But where [wh2] are the copies? [rm] They wait [rm2] in the server room. [away] Then a van takes them [away2] to another building, [once] once a day, at 6 in the morning. [fl] So at [fl2] 2:30 on Thursday, what's safe? Sunday's full backup is, because it left days ago. [s2] So is Thursday's differential, from 1 a.m., [s3] and the small copy from 4. [van] [van2] They left [ti2] with the van. [g1] But the ones from 7, [g2] 10, [g3] and 1 o'clock were still in the room, and they're [und] under water.
+
+## How much is lost? (lost)
+
+```screen
+# The last copy it can use is from __@ti1 4 in the morning__
+timeline 0..16 pad=110
+- @a 4 __@a2 4 a.m.__ ;; The last safe copy
+- @b 14.5 __@b2 2:30 p.m.__ ;; The flood
+- @c span green 4..14.5 __@c2 10.5 hours lost__
+- @lim span gray row=2 4..8 The limit: __@lim2 4 hours__
+text @e The RPO: __@e2=yellow* missed__
+--- @o1
+# What that means __@o1b in orders__
+[left 38]
+image packages 1:1 w=460
+[right]
+list plain
+- @o2 __@o2b 10.5 hours__
+- @o3 × __@o3b 60 orders__ an hour
+- @o4 = ((@o4+0.3 630 orders))
+text @o5 Somebody has to __@o5b enter them all again__
+--- @tr
+# The copy from 1 o'clock __@tr2 ran on time__
+[left 38]
+image checklist 1:1 w=440
+[right]
+big @log The log says __@log2 that it worked__
+text @not A copy that you __@not1=yellow can't reach__ // __@not2=yellow* doesn't count__
+```
+
+So how much is lost? [a] The last copy that Gobi can use is from [a2] [ti1] 4 in the morning. [b] The system stopped at [b2] 2:30 in the afternoon. [c] That's [c2] 10 and a half hours. [lim] The limit was [lim2] 4, [e] so Gobi [e2] missed it. That's the first test. [o1] What does that mean [o1b] in orders? [o2] Ten and a half [o2b] hours, [o3] at [o3b] 60 orders an hour, [o4] is 630 orders. [o5] They're gone, and somebody has to [o5b] enter them all again. [tr] And be careful with the copy from 1 o'clock. It [tr2] ran on time, [log] and the log says [log2] that it worked. [not] But a copy that you [not1] can't reach [not2] doesn't count.
+
+## When is it running again? (back)
+
+```screen
+# Gobi Bed Co. has __@wm a warm site__
+[left 38]
+image twin-data-centers 4:3 w=540
+[right]
+big In another building
+list plain
+- @wm1 It has __@wm1b the servers__
+- @wm2 It doesn't have __@wm2b=yellow the data__
+text @add So add up the hours, __@add2 one step at a time__
+--- @st
+# Every step __@ti1 takes its time__
+svg h=560
+<text x="0" y="92" data-at="t1" hl="t1n=yellow">Reach somebody</text>
+<bar x="480" y="66" width="74" class="dark" data-at="t1b" />
+<text x="0" y="133" class="ax" data-at="t1n!">An old name in the plan</text>
+<text x="580" y="106" font-weight="500" data-at="t1b" ring="t1b+0.3">1 hour</text>
+<text x="0" y="206" data-at="t2" hl="t2n">Start the servers</text>
+<bar x="562" y="166" width="156" class="gray" data-at="t2b" />
+<text x="744" y="206" font-weight="500" data-at="t2b" ring="t2b+0.3">2 hours</text>
+<text x="0" y="292" data-at="t3" hl="t3n">Copy 600 GB back</text>
+<bar x="726" y="266" width="320" class="green" data-at="t3b" />
+<text x="0" y="333" class="ax" data-at="t3s!">500 + 96 + 3, at 150 an hour</text>
+<text x="1072" y="306" font-weight="500" data-at="t3b" ring="t3b+0.3">4 hours</text>
+<text x="0" y="392" data-at="t4" hl="t4n">Load 3 pieces</text>
+<bar x="1054" y="366" width="74" class="dark" data-at="t4b" />
+<text x="0" y="433" class="ax" data-at="t4s!">20 minutes each</text>
+<text x="1154" y="406" font-weight="500" data-at="t4b" ring="t4b+0.3">1 hour</text>
+<text x="0" y="506" data-at="t5" hl="t5n">Check that it works</text>
+<bar x="1136" y="466" width="74" class="gray" data-at="t5b" />
+<text x="1236" y="506" font-weight="500" data-at="t5b" ring="t5b+0.3">1 hour</text>
+<path d="M1464 40V540" stroke="var(--text)" stroke-width="4" stroke-dasharray="12 10" fill="none" /><text x="1464" y="22" text-anchor="middle" class="sm">RTO: 12 hours</text>
+--- @tot
+# The system is back __@at* at 11:30 that night__
+[left 38]
+image longday 1:1 w=460
+[right]
+big @tot It took ((@tot+0.3=black 9 hours))
+text @lm The limit was __@lm2 12 hours__
+text @ok The RTO: __@ok2* kept__
+```
+
+Now the second test. Gobi has [wm] a warm site. That's another building with [wm1] [wm1b] servers in it, [wm2] but without [wm2b] the data. [add] So let's add up the hours, [add2] one step at a time. [st] [t1] The first hour goes by before anything starts. The plan says [t1n] who to call, and that person left the company last spring. [t1b] So that's 1 hour. [t2] Then somebody has to [t2n] start the servers, [t2b] and that takes 2. [t3] Next comes the data. [t3s] The full backup is 500 gigabytes, the differential is 96, and the small copy is 3. That's [t3n] about 600, and at 150 an hour, [t3b] it takes 4 hours. [t4] There are [t4n] three pieces, and each one takes [t4s] 20 minutes to load. [t4b] That's 1 more. [t5] And the last hour is for [t5n] checking [t5b] that it works. [ti1] Now add them. [tot] It took 9 hours, so the system is back [at] at 11:30 that night. [lm] The limit was [lm2] 12, [ok] so Gobi [ok2] kept that one.
+
+## Two more tests (full)
+
+```screen
+# Everything is right again __@ti1 on Friday morning__
 timeline 0..24 pad=130
-- @a0 1 1 a.m. ;; Today's last backup
-- @b0 23 11 p.m. ;; Proposed
-- @a span gray 1..23.83 1,370 minutes lost
-- @b span green row=2 23..23.83
-note @a2 22 hours and 50 minutes: 22 × 60 + 50 = **1,370** ;; @b2 From 11:00 to 11:50: 50 minutes
+- @m0 0 The flood ;; 2:30 p.m.
+- @m1 9 __@m1b It runs__ ;; 11:30 p.m.
+- @m2 16 __@m2b Orders entered__ ;; 6:30 a.m.
+- @m4 24 __@m4b The limit__ ;; 24 hours
+- @m3 span green 0..16 __@m3b 16 hours__ in all
+text @en 630 orders ÷ __@en2 90 an hour__ = __@en3 7 hours__ of typing
+text @m5 The MTD: __@m5b* kept__
+--- @p1
+# The last test is __@p0 the promise__
+table Hours in the month | 
+- @p1 All of them | __@p1b 720__
+- @p2 Down | __@p2b=black (9)__
+- @p3 (total) Up | __@p3b 711__
+eq @p4 711 ÷ 720 | @p4b = ((@p4b+0.3 98.75%))
+text @p5 It promised __@p5b 99.5%__, so it is __@p5c=yellow* missed__
 ```
 
-Now, how many minutes of orders are gone? Go back from 11:50 to the last backup. [a0] Today, that ran at 1 in the morning. [a] So you've lost 22 hours and 50 minutes. [a2] Turn that into minutes, and it's 1,370. [b0] With the proposed schedule, the last one ran at 11, [b] [b2] so it's only 50 minutes. For the data, it isn't even close.
+[m0] The third test is about the whole day. [m1] The system [m1b] runs again at 11:30, but those 630 orders are still missing. [en] People can enter [en2] 90 an hour, so it takes them [en3] 7 hours. [m2] They finish [m2b] at 6:30 [ti1] on Friday morning. [m3] That's [m3b] 16 hours after the flood. [m4] The limit was [m4b] 24, [m5] so Gobi [m5b] kept that one, too. [pause 0.8] [p1] The last test is [p0] the promise to the hotels. Take all [p1b] 720 hours in the month, [p2] and subtract [p2b] the 9 that it was down. [p3] That leaves [p3b] 711. [p4] Divide by 720, [p4b] and it's 98.75%. [p5] The contract said [p5b] 99.5, so Gobi [p5c] missed it.
 
-## How long it takes (time)
+## It could have been worse (worst)
 
 ```screen
-strip 1
-# The data to read is almost the same
-[left 70]
-table Gigabytes | Today | Proposed
-- @f1 Sunday's full backup | 600 | 600
-- @f2 Six days of changes, 48 a day | 288 | 288
-- @f3 11 incrementals, 4 each | - | @f3b 44
-- @f4 (total) Data to read | 888 | @f4b 932
+# Two kept, __@ti1=yellow and two missed__
+table The test | The limit | Thursday | The result
+- @r1 Lost data (RPO) | 4 hours | __@r1b=black 10.5 hours__ | @r1c __@r1c=yellow Missed__
+- @r2 Running again (RTO) | 12 hours | __@r2b=black 9 hours__ | @r2c __@r2c Kept__
+- @r3 All of the trouble (MTD) | 24 hours | __@r3b=black 16 hours__ | @r3c __@r3c Kept__
+- @r4 The promise | 99.5% | __@r4b=black 98.75%__ | @r4c __@r4c=yellow Missed__
+--- @wor
+# Judge the schedule by __@wor2* its worst moment__
+timeline 0..30 pad=150
+- @w2 2 __@w2b Wednesday, 4 a.m.__ ;; The last copy that left
+- @w1 28 __@w1b Thursday, 6 a.m.__ ;; Just before the van
+- @w3 span green 2..28 __@w3b=yellow* Almost 26 hours__ that it could lose
+```
+
+So here's the whole day. [r1] The lost data, [r1b] 10 and a half hours, [r1c] missed. [r2] Running again, [r2b] 9 hours, [r2c] kept. [r3] All of the trouble, [r3b] 16 hours, [r3c] kept. [r4] And the promise, [r4b] 98.75%, [r4c] missed. That's [ti1] two out of four. [pause 0.8] [wor] And it could've been worse. You judge a schedule by [wor2] its worst moment. [w1] Here, that's [w1b] just before 6 in the morning, when the van is on its way. [w2] The last copy that left is from [w2b] 4 a.m. the day before. [w3] So Gobi could lose [w3b] almost 26 hours.
+
+## Which fix is enough? (fix)
+
+```screen
+# What should Gobi Bed Co. __@ti1 change__?
+table The change | Cost a year | The most it can lose
+- @x1 __@x1a More disks__ in the same room | @x1c __@x1c $2,000__ | @x1b __@x1b=yellow Still 26 hours__
+- @x2 __@x2a Send each copy away__ at once | @x2c __@x2c $6,000__ | @x2b __@x2b About 3 hours__
+- @x3 __@x3a A live copy__, somewhere else | @x3c __@x3c $60,000__ | @x3b __@x3b A few seconds__
+--- @x4
+# Take the cheapest one __@ti2 that meets the limit__
+stack max=27 The limit
+- @x4 gray 4 __@x4b 4 hours__
+stack max=27 Send each copy away at once
+- @x5 green 3 __@x5b* About 3 hours__
+text @x6 A live copy costs __@x6b=yellow ten times as much__
+```
+
+What should Gobi [ti1] change? [x1] One idea is [x1a] more disks in the same server room, [x1c] for $2,000 a year. It's cheap. But they'd be under the same water, [x1b] so it could still lose 26 hours. [x2] Another idea is to [x2a] send each copy away over the network, as soon as it's made. [x2c] That's $6,000 a year, [x2b] and then it loses about 3 hours at the most. [x3] The third is [x3a] a live copy in another building, [x3c] for 60,000. [x3b] That would lose only a few seconds. [x4] So which one? The limit is [x4b] 4 hours. [x5] [x5b] The second idea meets it, so it's [ti2] enough. [x6] A live copy costs [x6b] ten times as much, and nobody here needs to get it down to a few seconds.
+
+## Check the other limit, too (again)
+
+```screen
+# A fix for one limit __@ti1=yellow can break another__
+svg h=430
+<text x="0" y="64" font-weight="500" data-at="y1">Thursday <tspan class="ax" font-weight="400">3 pieces</tspan></text>
+<bar x="0" y="86" width="346" class="gray" data-at="y1" />
+<bar x="354" y="86" width="464" class="green" data-at="y1" />
+<bar x="826" y="86" width="110" class="dark" data-at="y1" />
+<bar x="944" y="86" width="110" class="gray" data-at="y1" />
+<text x="0" y="198" font-weight="500" data-at="y1t" hl="y1t+0.3">9 hours</text>
+<text x="0" y="268" font-weight="500" data-at="y2">The worst night, with every copy safe <tspan class="ax" font-weight="400">9 pieces</tspan></text>
+<bar x="0" y="290" width="346" class="gray" data-at="y2" />
+<bar x="354" y="290" width="514.74" class="green" data-at="y3d" />
+<bar x="876.74" y="290" width="346" class="dark" data-at="y3" />
+<bar x="1230.74" y="290" width="110" class="gray" data-at="y4" />
+<text x="0" y="402" font-weight="500" data-at="y4" hl="y4+0.3=yellow*">About 11.5 hours</text>
+<path d="M1416 40V420" stroke="var(--text)" stroke-width="4" stroke-dasharray="12 10" fill="none" /><text x="1416" y="22" text-anchor="middle" class="sm" hl="y5">RTO: 12 hours</text>
+text @y2 __@p1 1 full__ + __@p2 1 differential__ + __@p3 7 small ones__ = __@y3 9 pieces__
+text @hb With the right name in the plan: __@hb2 1 hour less__
+--- @z1
+# No backup schedule __@ti2 keeps the promise__
+[left 38]
+image disaster-hot-site 1:1 w=480
 [right]
-image disaster-hot-site 1:1 w=350
---- @r1
-strip done 1 @tot 322 and 393 minutes
-# More pieces take more time to put back
-[left 70]
-table Minutes | Today | Proposed
-- @r1 Read the data, at 4 GB a minute | @r1a 222 | @r1b 233
-- @r2 Add each set, at 10 minutes | @r2a 70 | @r2b 130
-- @r3 Check it at the end | 30 | 30
-- @tot (total) Minutes to restore | 322 | @totb 393
-[right]
-image servers 1:1 w=350
+text @z1 The contract allows __@z1b 3.6 hours__
+big @z2 So Gobi Bed Co. needs
+list plain
+- @z3 __@z3b A hot site__, already running, or
+- @z4 A contract that __@z4b leaves disasters out__
 ```
 
-The last row is the time to put it all back, and the restore test gives you three pieces for that. Start with the data. [f1] The full backup is 600 gigabytes. [f2] OrderHub changes by 2 an hour, so that's 48 a day, and 288 for the six days, whether it's in six incrementals or in one differential. [f3] The proposed schedule also has 11 small ones, [f3b] with 4 gigabytes in each. [f4] So today, you'd read 888 gigabytes, [f4b] and with the proposed schedule, 932. [r1] At 4 a minute, [r1a] that's 222 minutes, [r1b] or 233. Almost the same. [r2] But every set takes another 10 minutes to load. [r2a] Seven sets take 70. [r2b] Thirteen take 130. [r3] Then there's a half-hour check, [tot] and today's schedule takes 322 minutes, [totb] while the new one takes 393. So the schedule with more backups is the slower one to restore.
+But don't stop there. A fix for one limit [ti1] can break another. [y1] On Thursday, there were three pieces to put back, and it took [y1t] 9 hours. [y2] If every copy is safe, there can be more. On the worst night, late on a Saturday, there are nine: [p1] the full backup, [p2] the differential, and [p3] seven small ones. [y3d] There's a bit more data to copy, [y3] and loading nine pieces takes 3 hours in place of 1. [y4] So it's about 11 and a half hours. [y5] The limit is 12, so it still fits, but only just. [hb] And with the right name in the plan, Gobi gets [hb2] an hour back. [pause 0.8] [z1] What about the promise to the hotels? It allows [z1b] 3.6 hours, and [ti2] no backup schedule is that fast. [z2] So Gobi needs one of two things. [z3] It can pay for [z3b] a hot site, which is already running. [z4] Or it can ask for a contract that [z4b] leaves disasters out.
 
-## The worst night, not this one (any)
+## What the auditor writes down (report)
 
 ```screen
-strip 2
-# On the worst night, each of these misses one objective
-[left 46]
-stack max=400 Today
-- @s1 gray 322 322 minutes to restore
-- (mark) @rto 360 RTO
-stack max=400 Proposed
-- @s2 gray 393 393 minutes to restore
-- (mark) @rto 360 RTO
-[right]
-table  | <Most lost | <Meets
-- @m1 Today | <24 hours | <@m1b RTO only
-- @m2 Proposed | <2 hours | <@m2b RPO only
+# Two findings, and __@ti1 two different kinds__
+buckets h=230
+- @e1 ![servers] The copies wait __@e1b in the same room__ ;; Every one ran as planned. // __@e1c The plan was wrong__
+- @e3 ![diary-with-gaps] The plan had __@e3b an old name__ in it ;; There is a yearly update. // __@e3c Nobody did it__
+--- @e5
+# Each kind has __@ti2 its own fix__
+table The finding | What it is called | What to do
+- @e2 Copies in the same room | @e2 __@e2b* A design deficiency__ | @e6 __@e6b Change the control__
+- @e4 An old name in the plan | @e4 __@e4b* A deviation__ | @e7 __@e7b Make sure that it gets done__
 ```
 
-Part 2 asks a different question. Which objectives does each schedule meet, whenever the failure comes? So don't use the 50 minutes. That was one night. Think of the worst one. [m1] Today, if it fails just before 1 in the morning, almost 24 hours are gone, and the limit's two. [rto] What about the time? The limit is 360 minutes. [s1] The end of the week is the slowest it gets, with 322, so that's inside. [m1b] It meets the {RTO|R T O} only. [m2] Now the proposed one. There's always a backup from the last two hours, so the data's fine. [s2] But late on Saturday, it takes 393 minutes, and that's over. [m2b] So it meets the {RPO|R P O} only. The {IT|I T} manager fixed one problem, and made another.
+If you're the auditor, you write down two things, and they're [ti1] different kinds. [e1] First, the copies wait [e1b] in the same room for up to a day. Every copy ran just as it was planned. [e1c] The plan itself was wrong. [e3] Second, the recovery plan had [e3b] an old name in it. Gobi has a rule to update that plan every year, but last year, [e3c] nobody did it. [e5] So what do you call them? [e2] The first is [e2b] a design deficiency. Even when the control works as planned, it doesn't meet the limit. [e4] The second is [e4b] a deviation. The control is fine, and it didn't operate. [ti2] That matters for the fix. [e6] For the first, you [e6b] change the control. [e7] For the second, you [e7b] make sure that it gets done.
 
-## The third schedule (revised)
-
-```screen
-strip done 2 @both The revised one meets both
-# The revised schedule never needs more than 4 sets
-svg h=330
-<g data-at="d4" data-fx="fade"><text x="0" y="102">Saturday</text><circle cx="288" cy="90" r="26" fill="var(--ahead)" /><circle cx="636" cy="90" r="26" fill="var(--ahead)" /><circle cx="984" cy="90" r="26" fill="var(--ahead)" /><circle cx="1332" cy="90" r="26" fill="var(--ahead)" /></g>
-<g data-at="i8" data-fx="fade"><circle cx="404" cy="90" r="12" fill="var(--ahead)" /><circle cx="520" cy="90" r="12" fill="var(--ahead)" /><circle cx="752" cy="90" r="12" fill="var(--ahead)" /><circle cx="868" cy="90" r="12" fill="var(--ahead)" /><circle cx="1100" cy="90" r="12" fill="var(--ahead)" /><circle cx="1216" cy="90" r="12" fill="var(--ahead)" /><circle cx="1448" cy="90" r="12" fill="var(--ahead)" /><circle cx="1564" cy="90" r="12" fill="var(--ahead)" /></g>
-<g data-at="need" data-hide="1" data-fx="fade"><circle cx="1332" cy="90" r="26" fill="var(--green)" /><circle cx="1448" cy="90" r="12" fill="var(--green)" /><circle cx="1564" cy="90" r="12" fill="var(--green)" /></g>
-<path d="M230 190H1622" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M288 178V202" stroke="var(--text)" stroke-width="4" /><text x="288" y="248" text-anchor="middle" class="ax">1 a.m.</text><path d="M636 178V202" stroke="var(--text)" stroke-width="4" /><text x="636" y="248" text-anchor="middle" class="ax">7 a.m.</text><path d="M984 178V202" stroke="var(--text)" stroke-width="4" /><text x="984" y="248" text-anchor="middle" class="ax">1 p.m.</text><path d="M1332 178V202" stroke="var(--text)" stroke-width="4" /><text x="1332" y="248" text-anchor="middle" class="ax">7 p.m.</text>
-<g data-at="d4" data-fx="fade"><circle cx="252" cy="306" r="20" fill="var(--ahead)" /><text x="290" y="319" class="ax">Differential</text></g><g data-at="i8" data-fx="fade"><circle cx="612" cy="306" r="12" fill="var(--ahead)" /><text x="640" y="319" class="ax">Incremental</text></g><g data-at="need" data-hide="1" data-fx="fade"><circle cx="982" cy="306" r="20" fill="var(--green)" /><text x="1020" y="319" class="ax">Needed at 11:50 p.m.</text></g>
-eq @e1 932 ÷ 4 | @e2 + 40 | @e3 + 30 | @e4 = **303 minutes**
-text @tw 12 backups a day, the same as the proposed one
-```
-
-That leaves the security manager's revision. [d4] It has four differentials a day, [i8] with incrementals between them. There's still a backup every two hours, so the {RPO|R P O}'s fine. And when it fails, what do you need? [need] Sunday's full backup, the last differential, and at most two incrementals after that. Four sets, and never more. [e1] The amount of data's the same as before, 932, so that's 233 minutes. [e2] But now it's four sets, for 40 minutes, [e3] and the check. [e4] That's 303, [both] and it's the only schedule that meets both. [tw] Notice that it doesn't have more backups than the proposed one. It's 12 a day either way. It just has fewer pieces to put together.
-
-## What the attack leaves you (attack)
+## Five questions for any bad day (recap)
 
 ```screen
-strip 3
-# Which backups were somewhere else by then?
-timeline 0..18 pad=130
-- @t1 1 ^ 1 a.m. ;; Differential
-- @t2 2 2 a.m. ;; Cloud copy
-- @t3 span gray 3..15 On the appliance only
-- @t4 16.5 4:30 p.m. ;; Ransomware
-note @ans IT can restore to ==@ans2 Thursday, 1:00 a.m.== ;; @hrs About 15 and a half hours of orders are gone
-```
-
-Part 3 goes back to the proposed schedule, on a Thursday. [t4] At 4:30 in the afternoon, ransomware locks OrderHub, and the backup appliance in the same room, too. So what's left? Only what's in the cloud. [t2] The last copy went there at 2 in the morning, [t1] and it took the 1 o'clock differential with it. Sunday's full backup is up there, too. [t3] Everything from 3 in the morning on was only on the appliance, so it's gone. [ans] That means {IT|I T} can go back to [ans2] Thursday, at 1 in the morning. If you picked 3 in the afternoon, that backup did run, but it's locked, too. [hrs] And with a limit of two hours, they've lost more than 15.
-
-## The change that helps (change)
-
-```screen
-strip done 3 @c4 Copy each one right away
-# Move each copy out of the room sooner
-[left 68]
-table The change | <After the attack
-- @c1 Another disk in the appliance | <Locked with the first
-- @c2 A full backup every night | <Still up to a day behind
-- @c3 Encrypt the backups | <Private, but not a second copy
-- @c4 (hl@c4b) Copy each one to the cloud when it finishes | <About 2 hours behind
-[right]
-image cloud-desk 1:1 w=350
-```
-
-So which change would meet the {RPO|R P O}, even when the appliance is lost? [c1] A second disk in the same appliance gets locked with the first. [c2] A full backup every night still goes to the cloud once a night, so you could be a day behind. [c3] Encryption keeps people from reading a backup. It doesn't give you another one. [c4] But if each backup goes to the cloud as soon as it finishes, [c4b] you're never more than about two hours behind. The revised schedule needs this, too, since it uses the same nightly copy.
-
-## What you would still ask (report)
-
-```screen
-# The restore test only put 2 sets together
-[left 68]
-table tight What the test showed | <What you would ask
-- @p1 It restored 2 sets | <Would 7 go back together?
-- @p2 Its server went to another team | <What will the next test run on?
-- @p3 It ran on March 18 | <When is the next one?
-[right]
-image alarm-watch 1:1 w=350
-```
-
-That's every answer. But there's something in the last exhibit that nobody asked you about. [p1] The test restored two sets, a full backup and Monday's incremental. Today's schedule can need seven, and the test never tried that. [p2] And since then, the test server's gone to another team. So what will the next test run on? [p3] I'd put both of those in the report, and I'd ask for a new test, with the schedule that they choose.
-
-## The habits to keep (recap)
-
-```screen
-# Four habits for any backup question
-[left 66]
+# Ask these five, __@ti1 in this order__
 recap
-- @r1 List the sets first | @r1b 7, 13, and 4
-- @r2 Go back to the last backup | @r2b 1,370 minutes, or 50
-- @r3 Add time for each set | @r3b 322, 393, and 303
-- @r4 Ask where the copies are | @r4b Only the cloud was left
-[right]
-image hourglass 1:1 w=360
+- @k1 :truck: Which copies can you reach? | @k1b __@k1c* Only the early ones__
+- @k2 :history: How old is the newest one? | @k2b __@k2c* 10.5 hours__
+- @k3 :timer: How long is each step? | @k3b __@k3c* 9 hours__ in all
+- @k4 :file-text: What was promised? | @k4b __@k4c* 99.5%__ of 720 hours
+- @k5 :calendar-clock: What is the worst moment? | @k5b __@k5c* Just before the van__
 ```
 
-Here's what to keep for the next one. [r1] List the sets you need before you calculate anything. [r1b] It was seven, 13, and four. [r2] For the lost data, go back to the last backup you can still use, [r2b] and to judge a schedule, take the worst moment. [r3] For the time, add up the data, and then add the minutes for each set, [r3b] because that's what sank the proposed schedule. [r4] And ask where the copies are, [r4b] because a backup next to the server can go down with it.
+So for any bad day, ask five questions, [ti1] in this order. [k1] Which copies can you still reach? [k1b] Here, it was [k1c] only the early ones. [k2] How old is the newest one of those? [k2b] That's the data you lose, [k2c] 10 and a half hours. [k3] How long does each step of the recovery take? [k3b] Here, it came to [k3c] 9. [k4] What was promised, [k4b] and [k4c] over which hours? [k5] And what's the worst moment for it to happen? [k5b] For Gobi, it was [k5c] just before the van.
 
 ## Where to go next (outro)
 
-[links] So 12 backups a day weren't better by themselves. What mattered was how many you need at once, and where they are. [next] In the next video, we'll start on change management, with four kinds of tests, and the bug that each one catches.
+[links] That was a hard day for Gobi, and all you needed was a clock and some adding. [next] In the next video, we'll be the auditor at a company that runs systems for its customers, and we'll test the controls that keep those systems up.

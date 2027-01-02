@@ -218,7 +218,7 @@
     "folder": "2-6-test-availability-controls",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "Capacity headroom bar for Panda Industries under A1.1, five-step BIA trail and broken-row table, alternate-site comparison, four-level recovery testing trail, and quarterly restore test evidence doc",
+    "visual": "Columns of server use, day by day, that fill up before the new servers come, then 40 nights of backups with three failures, and the record of a restore that came back 150 rows short",
     "chapter": "Availability",
     "sources": [
       "/textbook/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement",
