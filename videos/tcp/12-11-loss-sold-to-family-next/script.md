@@ -1,273 +1,346 @@
 ---
 number: 12.11
 title: A loss sold to family, // and what happens next
-subtitle: Three resale zones under Section 267, plus Section 1239
+subtitle: Three resale prices, two traps, and the rule for gains
 bear: books
 voice: Boyd
 spoken: shine
-strip: Loss disallowed | Three resale zones | Two traps | Section 1239
 links: Related Party Transactions: the chapter, practice questions, and a simulation
 ---
 
-## Disallowed loss, and what happens next (hook)
+## When a loss stays in the family (hook)
 
 ```screen
-# Section 267 blocks a related loss, __@ti1 even at fair value__
+# A loss on a sale to family __@h1=yellow does not count__
 [left 38]
-image family-papers 1:1 w=460
+image loss-stays-in-the-family 1:1 w=500
 [right]
-big @open Elena sells land to her brother Marcus
 list plain
-- @b1 Elena's cost basis: __@b1b $100,000__
-- @b2 Sold to Marcus for fair value: __@b2b $70,000__
-- @b3 Elena's $30,000 loss: __@b3b=yellow* disallowed__
---- @shield
-# Marcus gets a __@ti2 gain shield__, not Elena's basis
-[left 38]
-image qsbs-exclusion-shield 2:3 w=330
-[right]
-big @what What happens when Marcus resells?
-list plain
-- @sh1 Marcus's basis is his cost: __@sh1b* $70,000__
-- @sh2 Elena's $30,000 loss can __@sh2b* only reduce a gain__ // on resale to an outsider
-- @sh3 It can __@sh3b=yellow* never create or increase a loss__
+- @h0 You sell to __@h0b somebody related__ to you
+- @h1 You cannot deduct __@h1c the loss__
+big @h2 So where does the loss __@h2b* go next__?
+--- @el
+# Elena sells her land __@e0 to her brother, Marcus__
+svg h=520
+<g style="font-size:44px">
+<g data-at="el+0.2"><picture name="polar-clerk" x="200" y="240" width="240" height="230" /><text x="200" y="306" text-anchor="middle" font-weight="500">Elena</text></g>
+<g data-at="e0"><picture name="polar-portrait" x="1340" y="240" width="240" height="230" /><text x="1340" y="306" text-anchor="middle" font-weight="500">Marcus</text></g>
+<arrow x="380" y="80" width="780" class="green" data-at="e0" text="The land" />
+<g data-at="e1"><text x="200" y="376" text-anchor="middle">She paid <tspan font-weight="500">$160,000</tspan></text></g>
+<g data-at="e2"><text x="1340" y="376" text-anchor="middle">He pays <tspan font-weight="500">$120,000</tspan></text></g>
+<g data-at="e3"><text x="770" y="306" text-anchor="middle" hl="e3b">That is a fair price</text></g>
+<g data-at="e4"><text x="200" y="480" font-weight="500" ring="e4b=black">$40,000 loss</text></g>
+<g data-at="e5"><text x="520" y="480">Section 267:</text><text x="800" y="480" hl="e5b=yellow*">the loss is disallowed</text></g>
+</g>
 ```
 
-When you sell property at a loss to a family member or a controlled company, [ti1] Section 267 disallows the loss completely, even at fair market value. [open] Elena owns investment land [b1] with a [b1b] $100,000 basis. [b2] She sells it to her brother Marcus for its [b2b] $70,000 fair market value. [b3] Siblings are related under Section 267, so Elena's $30,000 loss is [b3b] disallowed, with zero deduction and no carryforward. [shield] What happens next when Marcus resells that property, whether land, a building, or stock? [what] [sh1] Marcus takes his [sh1b] $70,000 cost as his basis, not Elena's $100,000. [sh2] Yet he holds Elena's $30,000 loss like a [ti2] gain shield that can [sh2b] reduce a gain on resale to an outsider. [sh3] It can [sh3b] never create or increase a loss. [title] In this video, we'll trace Marcus's resale across [zones] three price zones and [summary] compare all three side by side, check [traps] holding periods and gifts, contrast [spouses] spouses and controlled groups, then turn to gains under [ordinary] Section 1239 and see [limits] where Section 1239 stops.
+When you sell something at a loss to [h0] [h0b] somebody related to you, [h1] you can't deduct [h1c] the loss. [h2] But what happens to it after that? Sometimes the buyer gets to use it, and sometimes [h2b] nobody ever does. [el] Here's a case. Elena has some land, and she sells it to [e0] her brother, Marcus. [e1] She paid $160,000 for it, years ago. [e2] He pays her $120,000, [e3] and that's [e3b] a fair price today. [e4] So she has a loss of [e4b] $40,000. [e5] But a brother is related, even when the price is fair, so under {Section 267|Section two sixty-seven}, [e5b] the loss is disallowed. She deducts nothing. [title] In this video, we'll follow that $40,000. We'll see what happens if Marcus sells [high] at a high price, [middle] at a middle one, or [low] at a low one. Then we'll look at [clock] two traps, and at [spouse] what changes for a husband or wife, or for [group] two companies. And we'll finish with [building] the rule for gains.
 
-## The three resale price zones (zones)
-
-```screen
-strip done 1 @b100 $30,000 disallowed
-# Mark __@ti1 two price boundaries__: $70,000 and $100,000
-svg h=440
-<line x1="80" y1="240" x2="1500" y2="240" stroke="var(--text)" stroke-width="4" />
-<g data-at="z3"><rect x="80" y="152" width="440" height="72" fill="var(--tint)" /><text x="300" y="198" text-anchor="middle" font-weight="500">Zone 3: below $70,000</text><text class="ax" x="300" y="314" text-anchor="middle">Only Marcus's new loss</text><text class="ax" x="300" y="360" text-anchor="middle">$30,000 vanishes</text></g>
-<g data-at="z2"><rect x="520" y="152" width="460" height="72" fill="var(--line)" /><text x="750" y="198" text-anchor="middle" font-weight="500">Zone 2: dead zone</text><text class="ax" x="750" y="314" text-anchor="middle">$0 gain, $0 loss</text><text class="ax" x="750" y="360" text-anchor="middle">Leftover loss vanishes</text></g>
-<g data-at="z1"><rect x="980" y="152" width="520" height="72" fill="var(--green)" opacity="0.22" /><text x="1240" y="198" text-anchor="middle" font-weight="500">Zone 1: above $100,000</text><text class="ax" x="1240" y="314" text-anchor="middle">Gain minus $30,000</text><text class="ax" x="1240" y="360" text-anchor="middle">Full shield used</text></g>
-<line x1="520" y1="126" x2="520" y2="265" stroke="var(--text)" stroke-width="4" />
-<g data-at="b70"><text x="520" y="66" text-anchor="middle" font-weight="500">$70,000</text><text class="ax" x="520" y="110" text-anchor="middle">Marcus's cost</text></g>
-<line x1="980" y1="126" x2="980" y2="265" stroke="var(--text)" stroke-width="4" />
-<g data-at="b100"><text x="980" y="66" text-anchor="middle" font-weight="500">$100,000</text><text class="ax" x="980" y="110" text-anchor="middle">Elena's cost</text></g>
---- @s1
-strip 2
-# Zone 1: resale __@ti2 above Elena's $100,000 cost__
-[left 38]
-image scale 1:1 w=450
-[right]
-table Marcus sells for $120,000 | Amount
-- @a1 Amount realized | $120,000
-- @a2 Marcus's cost basis | (70,000)
-- @a3 Realized gain | ((@rg50 $50,000))
-- @a4 Less Elena's disallowed loss | ((@dl30 (30,000)))
-- @a5 (total) __@a5b=arrow Recognized gain__ | ((@g20 $20,000))
-text @fam Family paid $100,000, sold for $120,000: __@f20 $20,000 true gain__
---- @s2
-strip 2
-# Zone 2: __@ti3 the dead zone__ between $70,000 and $100,000
-[left 38]
-image wall 1:1 w=450
-[right]
-table Marcus sells for $90,000 | Amount
-- @c1 Amount realized | $90,000
-- @c2 Marcus's cost basis | (70,000)
-- @c3 Realized gain | ((@cg20 $20,000))
-- @c4 Disallowed loss used | ((@cu20 (20,000)))
-- @c5 (total) __@c5b=arrow Recognized gain or loss__ | ((@c0 $0))
-text @van Unused __@van2=yellow* $10,000__ of Elena's loss vanishes forever
---- @s3
-strip done 2 @l10 Three zones
-# Zone 3: resale __@ti4 below Marcus's $70,000 cost__
-[left 38]
-image share-drop 1:1 w=450
-[right]
-table Marcus sells for $60,000 | Amount
-- @e1 Amount realized | $60,000
-- @e2 Marcus's cost basis | (70,000)
-- @e3 (total) __@e3b=arrow Marcus's recognized loss__ | ((@l10 ($10,000)))
-note @e4 Elena's __@e4b=yellow* $30,000__ loss vanishes forever ;; Neither Elena nor Marcus can ever deduct it.
-```
-
-Draw [ti1] two boundaries on a single line. [b70] At $70,000 sits Marcus's purchase price. [b100] At $100,000 sits Elena's original cost. Those divide Marcus's future sale into three zones: [z1] above $100,000, [z2] the dead zone in the middle, [z3] and below $70,000. Test a resale price in each zone. [s1] Zone 1: Marcus sells to an outsider for $120,000, [ti2] above Elena's original cost. [a1] [a2] Subtracting his $70,000 basis leaves [a3] a [rg50] $50,000 realized gain. [a4] Elena's [dl30] $30,000 disallowed loss cuts it down [a5] [a5b] to [g20] $20,000 recognized gain. [fam] Together, the family paid $100,000 and sold for $120,000, so the IRS taxes [f20] $20,000. [s2] Zone 2: [ti3] the dead zone, selling for $90,000. [c1] [c2] [c3] Marcus realizes [cg20] $20,000 of gain, [c4] wiped out by [cu20] $20,000 of Elena's loss, [c5] [c5b] leaving [c0] zero gain and zero loss. [van] The unused [van2] $10,000 vanishes forever. [s3] Zone 3: selling for $60,000, [ti4] below Marcus's cost. [e1] [e2] [e3] [e3b] Marcus deducts only his own [l10] $10,000 loss. [e4] Elena's entire [e4b] $30,000 loss expires worthless.
-
-## Three resale zones, side by side (summary)
+## What Marcus starts with (start)
 
 ```screen
-strip 2
-# Compare __@ti1 all three resale prices__ at once
-table Resale price | $120,000 | $90,000 | $60,000
-- @u1 Marcus's realized gain or (loss) | $50,000 | $20,000 | ($10,000)
-- @u2 Disallowed loss used | (30,000) | (20,000) | 0
-- @u3 (total) __@u3b=arrow Marcus recognizes__ | ((@m20 $20,000)) | ((@m0 $0)) | ((@m10 ($10,000)))
-- @u4 Disallowed loss permanently lost | $0 | ((@v10=black $10,000)) | ((@v30=black $30,000))
-text @any Covers __@any2* any property__: land, stock, equipment, and cryptocurrency
---- @who267
-strip 2
-# Quick check: who is __@ti2 related under Section 267__?
+# His basis is __@b0 what he paid__
 [left 38]
-image shareholders 4:3 w=480
+image polar-portrait 1:1 w=440
+[right]
+table What could his basis be? | Amount
+- @b1 What Marcus paid | ((@b1b $120,000))
+- @b2 What Elena paid | __@b2b=yellow $160,000__
+text @b3 Her loss is __@b3b=yellow not__ added to his basis
+--- @cp
+# Her loss is like __@c0* a coupon__
+[left 38]
+image ticket 1:1 w=440
 [right]
 list plain
-- @f1 __@f1b* Family__: siblings, spouse, ancestors, // and lineal descendants
-- @f2 __@f2b=yellow* Not family__: aunts, uncles, nieces, // nephews, cousins, and in-laws
-- @f3 __@f3b* Entities__: more than 50% ownership, // direct plus constructive
+- @c0b Elena's disallowed loss: __@c0b+0.2 $40,000__
+- @c1 Good only for __@c1b Marcus, on this land__
+- @c2 Good only __@c2b against a gain__
+- @c3 It can __@c3b=yellow never make a loss__, // or make one bigger
+--- @ln
+# Two prices cut the line into __@l3 three parts__
+svg h=420
+<g style="font-size:44px">
+<path d="M40 200H1500" stroke="var(--text)" stroke-width="5" />
+<g data-at="l1"><path d="M520 130V270" stroke="var(--text)" stroke-width="5" /><text x="520" y="104" text-anchor="middle" font-weight="500" ring="l1b=black">$120,000</text><text x="520" y="40" text-anchor="middle">Marcus paid</text></g>
+<g data-at="l2"><path d="M1010 130V270" stroke="var(--text)" stroke-width="5" /><text x="1010" y="104" text-anchor="middle" font-weight="500" ring="l2b=black">$160,000</text><text x="1010" y="40" text-anchor="middle">Elena paid</text></g>
+<g data-at="l3"><text x="280" y="340" text-anchor="middle" hl="l3+0.3">A low price</text></g>
+<g data-at="l3+0.5"><text x="765" y="340" text-anchor="middle" hl="l3+0.8">A middle price</text></g>
+<g data-at="l3+1"><text x="1260" y="340" text-anchor="middle" hl="l3+1.3">A high price</text></g>
+</g>
 ```
 
-Compare [ti1] all three resale prices at once. [u1] Realized gain or loss always starts from Marcus's $70,000 cost basis. [u2] Elena's $30,000 shield offsets gain dollar for dollar down to zero, then stops. [u3] [u3b] At $120,000, Marcus reports [m20] $20,000 of gain. At $90,000, he reports [m0] zero gain and zero loss. At $60,000, he reports only his own [m10] $10,000 loss. [u4] Look at the bottom row: [v10] $10,000 vanishes in the dead zone, and [v30] all $30,000 vanishes below $70,000. [any] Remember Section 267 reaches [any2] any property, including land, equipment, stock, and cryptocurrency. By contrast, the wash sale rule under Section 1091 reaches only stock and securities, not digital assets like bitcoin. Selling bitcoin at a loss on an exchange and buying it back four days later is allowed today, yet selling bitcoin at a loss directly to your brother is still disallowed under Section 267. [who267] Always verify first whether the buyer is actually [ti2] related under Section 267. [f1] [f1b] Family covers brothers and sisters, spouses, parents and grandparents, and children and grandchildren. [f2] The exam loves the ones who are [f2b] not family: aunts, uncles, nieces, nephews, cousins, and in-laws. A loss on a sale to a brother-in-law or an uncle is allowed. [f3] For [f3b] corporations and partnerships, related means owning more than 50% directly and constructively.
+Marcus starts with [b0] what he paid. [b1] That's his basis, his cost for tax, [b1b] $120,000. [b2] It's not [b2b] the $160,000 that Elena paid, [b3] and her loss isn't [b3b] added to it. [cp] But he does get something extra. Think of her [c0b] $40,000 as [c0] a coupon. [c1] It's good only for [c1b] Marcus, and only on this land. [c2] He can use it [c2b] against a gain. [c3] But it can [c3b] never make a loss for him, or make one bigger. [ln] So two prices matter. [l1] One is what Marcus paid, [l1b] $120,000. [l2] The other is what Elena paid, [l2b] $160,000. They cut the line [l3] into three parts, and what the coupon is worth depends on where his own sale lands.
 
-## Two traps: holding period and later gifts (traps)
+## He sells for more than she paid (high)
 
 ```screen
-strip 3
-# Trap 1: Marcus's __@ti1 holding period starts fresh__
+# Marcus sells to a stranger for __@m0 $190,000__
+bridge h=400 $
+- @m1 (start) Price | 190000
+- @m2 His basis | -120000
+- @m3 (total) His gain | 70000
+- @m4 Elena's loss | -40000
+- @m5 (total) He is taxed on | 30000
+--- @chk
+# Look at it as __@k0 one family__
 [left 38]
-image calendar 1:1 w=450
+image family-tree-two-rules 1:1 w=480
 [right]
-big @hp Elena's 6 years do __@hp2=yellow* not carry over__
+eq @k1 $190,000 | @k2 - $160,000 | @k3 = ((@k3b $30,000))
+text @k1 What the land sold for, // less what Elena paid
+big @k4 All $40,000 of the coupon __@k4b* was used__
+```
+
+Say that Marcus sells the land to a stranger, for [m0] [m1] $190,000. [m2] Take off his basis, $120,000, [m3] and his gain is $70,000. [m4] Now he uses the coupon, and all $40,000 of it comes off. [m5] So he's taxed on only $30,000. [chk] Does that make sense? Look at the two of them as [k0] one family. [k1] The land left the family for $190,000. [k2] It came in for $160,000. [k3] So the family as a whole made [k3b] $30,000, and that's what gets taxed. [k4] The whole coupon [k4b] was used.
+
+## He sells for something in between (middle)
+
+```screen
+# Now the price is __@n0 $135,000__
+bridge h=400 $
+- @n1 (start) Price | 135000
+- @n2 His basis | -120000
+- @n3 (total) His gain | 15000
+- @n4 Elena's loss | -15000
+- @n5 (total) He is taxed on | 0
+--- @rest
+# He used $15,000 of it. __@o0 What about the rest__?
+[left 34]
+image ticket 1:1 w=420
+[right]
+stack max=40000 Elena's $40,000 loss
+- @o1 green 15000 __@o1b $15,000__ ;; Used
+- @o2 gray 25000 __@o2b $25,000__ ;; Gone
 list plain
-- @h1 Marcus's basis is his __@h1b cost__, // not Elena's basis
-- @h2 Resold 8 months later for $120,000: // $20,000 is __@h2b=yellow* short-term capital gain__
-- @h3 Unlike a wash sale under Section 1091, // where basis adds and __@h3b holding period tacks__
+- @o3 He cannot __@o3b=yellow save it__ for later
+- @o4 She cannot __@o4b=yellow have it back__
+```
+
+Now say that the price is only [n0] [n1] $135,000. [n2] Take off the same basis, [n3] and his gain is $15,000. [n4] The coupon can only bring a gain down to zero, so he uses just $15,000 of it. [n5] He's taxed on nothing. [rest] So [o0] what about the rest? [o1] He used [o1b] $15,000, [o2] and the other [o2b] $25,000 is gone. [o3] Marcus can't [o3b] save it for another year, [o4] and Elena can't [o4b] have it back.
+
+## He sells for less than he paid (low)
+
+```screen
+# What if he gets only __@p0 $105,000__?
+[left 38]
+image share-drop 1:1 w=460
+[right]
+eq @p1 $105,000 | @p2 - $120,000 | @p3 = ((@p3b ($15,000)))
+list plain
+- @p4 He can deduct __@p4b his own $15,000 loss__
+- @p5 There is no gain, so // the coupon is __@p5b=yellow worth nothing__
+- @p6 All $40,000 of it __@p6b=yellow is gone__
+--- @add
+# Do not __@p7=yellow add the two losses__
+table Marcus's return | Amount
+- @p8 His own loss | ($15,000)
+- @p9 Elena's loss | @p9b __@p9b+0.2=yellow 0__
+- (total) @p10 What he reports | ((@p10b ($15,000)))
+--- @sd
+# One loss, and __@q0 three prices__
+table Marcus sells for | $105,000 | $135,000 | $190,000
+- @q1 Realized gain or loss | ($15,000) | $15,000 | $70,000
+- @q2 Disallowed loss that he uses | 0 | (15,000) | (40,000)
+- (total) @q3 Recognized gain or loss | @q3a ((@q3a+0.2 ($15,000))) | @q3b ((@q3b+0.2 $0)) | @q3c ((@q3c+0.2 $30,000))
+- @q4 Disallowed loss that is gone | @q4a ((@q4a+0.2=black $40,000)) | @q4b ((@q4b+0.2=black $25,000)) | @q4c ((@q4c+0.2=black $0))
+```
+
+What if the land keeps falling, and he gets only [p0] [p1] $105,000? [p2] He paid $120,000, [p3] so he has a loss, [p3b] $15,000. [p4] That one [p4b] is his own, and he sold to a stranger, so he can deduct it, up to the usual limit for capital losses. [p5] But there's no gain, so the coupon is [p5b] worth nothing. [p6] All $40,000 of Elena's loss [p6b] is gone. [add] A common mistake is to [p7] add the two together. [p8] His own loss counts, [p9] but Elena's [p9b] never does, [p10] so he reports [p10b] $15,000, and nothing more. [sd] So here are [q0] all three prices. [q1] Always start with his own gain or loss. That's what the exam calls the realized gain or loss. [q2] Then use the disallowed loss, but never go past zero. [q3] What's left is the recognized gain or loss, which is what he reports. It's [q3a] a loss of $15,000, [q3b] nothing, [q3c] or a gain of $30,000. [q4] And look at what's lost. [q4a] At the low price, it's all $40,000, [q4b] in the middle it's $25,000, [q4c] and at the high price, nothing.
+
+## What Elena could have done (instead)
+
+```screen
+# How could Elena __@w0 keep her loss__?
+buckets h=220
+- @w1 ![note-given-to-daughter] Sell inside the family
+  - @w1b __@w1c=yellow No deduction__ for her
+  - @w1d Marcus may use it, __@w1e or may not__
+- @w2 ![land-deal] Sell to a stranger
+  - @w2b She has her __@w2c* whole $40,000 loss__
+  - @w3 Marcus can buy __@w3b some other land__
+--- @who
+# Not every relative __@wa counts as family__
+[left 32]
+image tempted-to-buy-from-cousin 1:1 w=430
+[right]
+table Related | Not related
+- @wb Brothers and sisters | @wf Cousins
+- @wc A husband or wife | @wg Aunts and uncles
+- @wd Parents, and up | @wh Nieces and nephews
+- @we Children, and down | @wi In-laws
+```
+
+Could Elena [w0] have kept her loss? [w1] When she sells inside the family, [w1b] [w1c] she deducts nothing, [w1d] and Marcus may use it, [w1e] or he may not. [w2] If she sells to a stranger, [w2b] she has [w2c] her whole $40,000 loss. [w3] And if Marcus still wants land, he can buy [w3b] some other land. Give that advice before the sale, because nobody can fix it after. [who] And not every relative [wa] counts as family here. [wb] Brothers and sisters do, [wc] and so does a husband or wife. [wd] So do parents and grandparents, [we] and children and grandchildren. [wf] But cousins don't, [wg] or aunts and uncles, [wh] or nieces and nephews, [wi] or in-laws. So if Elena sold to a cousin at a fair price, she could deduct her loss.
+
+## Two traps for the buyer (clock)
+
+```screen
+# Trap 1: his clock __@r0* starts again__
+[left 38]
+image holding-clock-restarts 1:1 w=460
+[right]
+list plain
+- @r1 Elena owned the land for __@r1b six years__
+- @r2 Marcus starts at __@r2b zero__
+- @r3 He sells it for $190,000, // __@r3b after eight months__
+- @r4 His $30,000 gain is __@r4b=yellow short-term__
 --- @gift
-strip done 3 @g50 Shield stays with Marcus
-# Trap 2: __@ti2 a later gift destroys the shield__
+# Trap 2: he gives the land __@s0 to his daughter__
 [left 38]
-image gift 1:1 w=450
+image gift-with-baggage 1:1 w=460
 [right]
-big @only Only __@on2* the original buyer__ can use Elena's loss
 list plain
-- @g1 Marcus gifts the land to his daughter // instead of selling it
-- @g2 She takes his __@g2b $70,000__ carryover basis
-- @g3 Sold for $120,000: she pays tax // on the full __@g3b=yellow* $50,000__ gain
+- @s1 She takes over __@s1b his $120,000 basis__
+- @s2 The coupon __@s2b=yellow stays behind__
+eq @s3 $190,000 | @s3+0.4 - $120,000 | @s4 = ((@s4b $70,000))
+text @s5 She is taxed on __@s5b=yellow all of it__
+--- @wash
+# A wash sale __@t0 works another way__
+table What happens | A wash sale | A sale to family
+- @t1 Who owns it now | __@t1b You do__ | __@t1c Somebody related__
+- @t2 What it covers | @t2b __@t2b+0.2 Stock and securities__ | @t2c __@t2c+0.2* Any property__
+- @t3 Your loss goes to | @t3b __@t3b+0.2 Your new shares__ | @t3c __@t3c+0.2 The buyer's coupon__
+- @t4 The holding period | @t4b __@t4b+0.2 Carries on__ | @t4c __@t4c+0.2=yellow Starts again__
 ```
 
-Now watch two favorite exam traps after the related sale. [ti1] Trap 1 is the buyer's holding period. [hp] Even though Elena owned the land for six years, her holding period does [hp2] not carry over to Marcus. [h1] Why? Because Marcus took a [h1b] cost basis of $70,000, not a carryover basis, so his holding clock starts fresh on the day he buys from Elena. [h2] If he resells eight months later for $120,000, his $20,000 recognized gain is [h2b] short-term capital gain, taxed at ordinary rates instead of lower long-term rates. [h3] Don't confuse this with a Section 1091 wash sale, where the disallowed loss is added directly into the new shares' basis and [h3b] the old holding period tacks on. [gift] Trap 2 is what happens if Marcus [ti2] gives the land away instead of selling it. [only] The law allows [on2] only the original related buyer to use the seller's disallowed loss, and only in a taxable sale or exchange. [g1] Suppose Marcus gifts the land to his daughter. [g2] Under the gift rules, she takes his [g2b] $70,000 carryover basis, with no gain shield attached. [g3] When she later sells for $120,000, she owes tax on [g50] [g3b] the full $50,000 gain, and Elena's $30,000 loss is gone forever.
+There are two traps for the buyer. The first is his holding period, which is how long he's owned it. [r1] Elena had the land for [r1b] six years. [r0] But the clock starts again, [r2] so Marcus begins [r2b] at zero. [r3] If he sells it for $190,000 [r3b] after only eight months, [r4] his $30,000 gain is [r4b] short-term, and it's taxed at the higher, ordinary rates. [gift] The second trap is a gift. Say that Marcus doesn't sell. He gives the land [s0] to his daughter. [s1] She takes over [s1b] his $120,000 basis. [s2] But the coupon [s2b] stays behind, because only the first buyer can use it. [s3] If she sells for $190,000, [s4] her gain is [s4b] $70,000, [s5] and she's taxed on [s5b] all of it. [wash] Don't mix this up with [t0] a wash sale. [t1] There, [t1b] you buy the same thing back yourself. Here, [t1c] somebody related has it. [t2] A wash sale is [t2b] only about stock and securities. [t2c] This rule covers any property, even bitcoin. [t3] In a wash sale, your loss goes into [t3b] your new shares. [t3c] Here, it turns into a coupon for the buyer. [t4] And the holding period [t4b] carries on in a wash sale, [t4c] but it starts again here.
 
-## Spouses and controlled groups differ (spouses)
+## If the buyer is a husband or wife (spouse)
 
 ```screen
-strip 3
-# Sales between __@ti1 spouses__ follow Section 1041
+# What if she sells it to __@v0 her husband__?
 [left 38]
-image couple 1:1 w=450
+image wedding 1:1 w=460
 [right]
-table Sold at $60,000 | Brother (§267) | Spouse (§1041)
-- @sp1 Elena recognizes | $0 | $0
-- @sp2 Buyer's basis | $70,000 | ((@spb $100,000))
-- @sp3 Holding period | Fresh | __@spt* Tacks Elena's__
-- @sp4 (total) Loss at $60,000 | ((@sl10=black ($10,000))) | ((@sl40 ($40,000)))
---- @cg
-strip 3
-# Two corporations in a __@ti2 controlled group__ defer losses
-[left 38]
-image factory 1:1 w=450
-[right]
-big @def Not permanently disallowed: __@def2* deferred__
-list plain
-- @cg1 Polar Inc. owns 80% of Grizzly Inc. // and sells land at an $80,000 loss
-- @cg2 Polar Inc. deducts the __@cg2b* $80,000 loss__ // when Grizzly Inc. sells to an outsider
-- @cg3 Grizzly Inc. still reports // its own gain or loss
+table Section 1041 | Her husband
+- @v1 Elena's loss | $0
+- @v2 His basis | @v2b ((@v2c $160,000))
+- @v3 His holding period | @v3b __@v3c* Keeps her six years__
+--- @vt
+# Now he sells it __@v4 for $105,000__
+table If Elena's buyer was | Her brother | Her husband
+- @v5 Price from a stranger | $105,000 | $105,000
+- @v6 Basis | (120,000) | __@v6b (160,000)__
+- (total) @v7 His loss | @v7a ((@v7a+0.2=black ($15,000))) | @v7b ((@v7b+0.2 ($55,000)))
+text @v8 A loss between husband and wife __@v8b* moves to the buyer__
+text @v9 A former one counts too, __@v9b for a year after the marriage ends__
 ```
 
-Two close cousins work completely differently from a sibling sale. [ti1] First, sales between spouses, or former spouses within one year after divorce, follow Section 1041 instead of Section 267. Had Elena sold that exact $100,000 land for $70,000 to her husband instead of her brother, [sp1] she still recognizes zero gain or loss. [sp2] Under Section 1041, though, her husband takes her full [spb] $100,000 carryover basis even though value is below basis, [sp3] and his holding period [spt] tacks onto Elena's six years. [sp4] So when he later sells to an outsider for $60,000, he deducts the full [sl40] $40,000 long-term capital loss, compared to Marcus's [sl10] $10,000. Between spouses, nothing vanishes. [cg] Second, losses between two corporations in the same [ti2] controlled group are [def] [def2] deferred, not permanently disallowed. [cg1] If Polar Inc. owns 80% of Grizzly Inc. and sells land to Grizzly at an $80,000 loss, [cg2] Polar keeps that [cg2b] $80,000 loss and deducts it later when Grizzly sells the land outside the group, [cg3] while Grizzly reports its own gain or loss from its purchase price.
+What if the buyer is [v0] her husband, and not her brother? Then another rule takes over, {Section 1041|Section ten forty-one}. [v1] Elena still has no loss. [v2] But her husband takes [v2b] [v2c] her basis, $160,000, even though he paid less. [v3] And he also [v3b] [v3c] keeps her six years. [vt] Now say that he sells it, [v4] [v5] to a stranger, for $105,000. [v6] The price is the same as before, [v6b] but his basis is higher. [v7] Her brother had [v7a] a loss of $15,000. [v7b] Her husband has a loss of $55,000, and it's long-term. [v8] So between a husband and wife, the loss [v8b] moves to the buyer. [v9] The same goes for a former husband or wife, [v9b] for a year after the marriage ends.
 
-## Section 1239: capital gain turned ordinary (ordinary)
+## When two companies are related (group)
 
 ```screen
-strip 4
-# Flip from losses to gains: __@ti1 Section 1239__
+# Here, both of them __@x0 are companies__
 [left 38]
-image tilted-scale 1:1 w=450
+image goods-still-in-the-family 1:1 w=480
 [right]
-big @why Stopping the basis step-up game
 list plain
-- @w1 Without Section 1239: owner pays // __@w1b lower capital gain rates__ on a building
-- @w2 Controlled company depreciates // the __@w2b stepped-up basis__ against ordinary income
-- @w3 Section 1239 blocks it: __@w3b* entire gain is ordinary__
---- @bldg
-strip 4
-# Marcus sells a building to __@ti2 Kodiak Corp.__
+- @x1 Bruin Corp. owns __@x1b 75% of Lodge Corp.__
+- @x2 Year 1: it sells some land to Lodge Corp.
+- @x2c The loss is ((@x2b=black $50,000))
+--- @wait
+# The loss __@x3* waits__ until the land leaves the group
+timeline 0..3 pad=0
+- @x3 year gray 0..2 The $50,000 loss waits
+- @x5 year green 2..3 Year 3
+list plain
+- @x6 Lodge Corp. sells the land __@x6a to a stranger__
+- @x7 Now Bruin Corp. __@x6b* deducts its $50,000__
+```
+
+And what if [x0] both of them are companies? Then they may be a group. That means that [x1] one of them owns [x1b] more than half of the other, and here it's 75%. [x2] In Year 1, Bruin Corp. sells some land to Lodge Corp. [x2c] at a loss of [x2b] $50,000. [wait] That loss isn't gone, and it isn't a coupon, either. [x3] It waits. [x5] In Year 3, [x6] Lodge Corp. sells the land [x6a] to a stranger. Now the land has left the group, [x7] so Bruin Corp. [x6b] deducts its own $50,000.
+
+## When there's a gain instead (building)
+
+```screen
+# Now Marcus sells a building __@y0 to his own company__
 [left 38]
-image warehouse 1:1 w=450
+image commercial-building-sold 1:1 w=480
 [right]
-big @own Marcus owns __@o60* 60%__ of Kodiak Corp.
 list plain
-- @own2 25% directly + 35% through his daughter // exceeds __@o50 50%__ control
-- @m1 Building cost $300,000 - $80,000 // straight-line = __@m1b $220,000__ basis
-- @m2 Sold for $400,000: __@mg* $180,000__ gain
---- @bldg2
-strip 4
-# Section 1239 turns __@ti3 all $180,000 ordinary__
-stack max=180000 Sold to an unrelated buyer
-- @m3 dark 80000 __@m3a $80,000__ ;; Unrecaptured §1250, max 25%
-- @m3b gray 100000 __@m3c $100,000__ ;; Regular capital gain, 0/15/20%
-stack max=180000 Sold to Kodiak Corp. under Section 1239
-- @m4 green 180000 __@mo* $180,000__ ;; __@mob* All ordinary income__
+- @y0b With a gain, the tax is __@y0c never in doubt__
+- @y0d The question is __@y0e* at what rate__
+- @y1 He owns __@y1b 60% of Kodiak Corp.__
+--- @sum
+# How big is __@y1c his gain__?
+[left 38]
+image office 1:1 w=480
+[right]
+eq @y2 $250,000 | @y3 - $70,000 | @y4 = ((@y4b=black $180,000))
+text @y2+0.3 His cost, less depreciation, is his basis
+eq @y5 $420,000 | @y5+0.4 - $180,000 | @y6 = ((@y6b $240,000))
+text @y5 The price, less his basis, is his gain
+--- @cmp
+# The same gain, __@z0 with two buyers__
+stack max=240000 If a stranger buys it
+- @z1 dark 70000 __@z1b $70,000__ ;; Taxed at up to 25%
+- @z2 gray 170000 __@z2b $170,000__ ;; Taxed at up to 20%
+text @z1c The $70,000 is __@z1d unrecaptured Section 1250 gain__
+stack max=240000 If Kodiak Corp. buys it, under Section 1239
+- @z3 green 240000 __@z3b* $240,000__ ;; All ordinary income, up to 37%
+--- @why
+# Why is the rule __@zw0 so hard on him__?
+[left 38]
+image own-mirror 1:1 w=460
+[right]
+list plain
+- @zw1 He would pay __@zw1b a low rate__ on the gain
+- @zw2 His company would depreciate __@zw2b the full $420,000__
+- @zw3 That comes off __@zw3b ordinary income__
+- @zw4 And he is __@zw4b* on both sides__ of the sale
 --- @inst
-strip 4
-# Section 1239 also __@ti4 blocks installment deferral__
+# He can't __@ab0=yellow spread the gain out__, either
 [left 38]
-image contract 1:1 w=450
+image building-and-four-payments 1:1 w=460
 [right]
-big @i1 All __@i1b* $180,000__ taxed in Year 1
 list plain
-- @i2 No installment method on depreciable // sales to a controlled entity
-- @i3 Exception only if __@i3b=yellow tax avoidance__ // was not a principal purpose
+- @ab1 Kodiak Corp. pays him __@ab1b over four years__
+- @ab2 All $240,000 is taxed __@ab2b=yellow in Year 1__
+- @ab3 The only way out is to show that // __@ab3b avoiding tax wasn't a main reason__
+--- @land
+# The land under it is __@ac0 a separate sale__
+[left 38]
+image farmland 1:1 w=460
+[right]
+list plain
+- @ac1 Say that the land has __@ac1b a $60,000 gain__
+- @ac2 Nobody can __@ac2b depreciate land__
+- @ac3 So that gain __@ac3b* keeps its low rate__, // as a Section 1231 gain
 ```
 
-Now flip the coin from losses to gains. [ti1] Section 1239 targets depreciable property sold at a gain to a controlled entity. [why] Think about why Congress wrote this rule. [w1] Without Section 1239, an owner could sell an appreciated building to his own corporation, pay [w1b] lower capital gain rates, [w2] and let the corporation depreciate [w2b] the higher stepped-up basis against ordinary income. [w3] Section 1239 stops that trade: [w3b] the entire gain becomes ordinary income. [bldg] Run the numbers for Marcus selling a commercial building, excluding land, to [ti2] Kodiak Corp., which will depreciate it in its business. [own] [own2] Marcus owns 25% directly and 35% constructively through his daughter, giving him [o60] 60%, well above [o50] 50%. [m1] The building cost $300,000 with $80,000 of straight-line depreciation, leaving a [m1b] $220,000 basis. [m2] Sold for $400,000, his gain is [mg] $180,000. [bldg2] Compare the two buyers side by side. Sold to an unrelated buyer, [m3] [m3a] $80,000 sits at the 25% cap [m3b] and [m3c] $100,000 gets regular 0%, 15%, or 20% capital gain rates. [m4] Sold to Kodiak Corp., Section 1239 turns [ti3] [mo] all $180,000 into [mob] ordinary income. [inst] Worse yet, a companion rule [ti4] blocks the installment method on depreciable sales to a controlled entity. [i1] All [i1b] $180,000 is treated as received in Year 1, [i2] [i3] unless Marcus proves [i3b] tax avoidance was not a principal purpose.
+That was all about losses. Now Marcus has a building, and he sells it at a gain, [y0] to his own company. [y0b] The gain is taxed, [y0c] and nobody doubts that. [y0d] The question is [y0e] at what rate. [y1] The company is Kodiak Corp., and he owns [y1b] 60% of it. [sum] So how big is [y1c] his gain? [y2] The building cost $250,000, [y3] and he's taken $70,000 of straight-line depreciation, [y4] so his basis is [y4b] $180,000. [y5] The price is $420,000, [y6] so his gain is [y6b] $240,000. [cmp] Now compare [z0] two buyers. [z1] If a stranger buys it, [z1b] $70,000 of the gain comes from depreciation, so it's [z1c] [z1d] unrecaptured {Section 1250|Section twelve fifty} gain, taxed at up to 25%. [z2] The other [z2b] $170,000 is taxed at up to 20%. [z3] But if Kodiak Corp. buys it, {Section 1239|Section twelve thirty-nine} makes [z3b] all $240,000 ordinary income. [why] Why is it [zw0] so hard on him? [zw1] Without this rule, he'd pay [zw1b] a low rate on the gain. [zw2] Then his company would depreciate [zw2b] the full $420,000, [zw3] and take that off [zw3b] ordinary income. [zw4] And he's [zw4b] on both sides of the sale, so he could do it whenever he liked. [inst] There's more. He can't [ab0] spread the gain out. [ab1] Say that Kodiak Corp. pays him [ab1b] over four years. With a stranger, he could report the gain as the money comes in. [ab2] Here, all $240,000 is taxed [ab2b] in Year 1. [ab3] The only way out is to show that [ab3b] avoiding tax wasn't a main reason for the sale. [land] The land under the building is [ac0] a separate sale. [ac1] Say that it has [ac1b] a $60,000 gain. [ac2] Nobody can [ac2b] depreciate land, [ac3] so that gain [ac3b] keeps its low rate, as a {Section 1231|Section twelve thirty-one} gain.
 
-## Where Section 1239 stops (limits)
+## The two rules, side by side (both)
 
 ```screen
-strip 4
-# Boundary 1: __@ti1 land is never depreciable__
-[left 38]
-image farmland 1:1 w=450
-[right]
-big @lnd Suppose Marcus sells land with the building
-list plain
-- @l1 Land gain: $50,000 to Kodiak Corp.
-- @l2 Land cannot be depreciated by the buyer
-- @l3 Section 1239 __@l3b=yellow* does not apply__: // stays __@l3c* Section 1231 capital gain__
---- @part
-strip 4
-# Boundary 2: __@ti2 two big attribution differences__
-[left 38]
-image partners 4:3 w=480
-[right]
-list plain
-- @pa1 Direct sales between siblings, parents, // or children: __@pa1b=yellow* no entity, no §1239__
-- @pa2 Partner attribution applies to §267, // __@pa2b=yellow* not to Section 1239__
---- @who1239
-strip done 4 @diff Compare both rules
-# Side by side: __@ti3 Section 267 vs. Section 1239__
-table tight Related-party rule | Section 267 | Section 1239
-- @p1 Sibling to sibling directly | __@p1a Yes__ | __@p1b=yellow* No__
-- @p2 Person and >50% entity | Yes | __@p2b* Yes__
-- @p3 Two >50% entities, same owner | Yes | __@p3b* Yes__
-- @p4 Partner attribution rule | __@p4a Yes__ | __@p4b=yellow* No__
-- @p5 Property covered | Any property | __@p5b* Depreciable by buyer__
+# One rule for losses, __@ad0 and one for gains__
+table The question | Section 267 | Section 1239
+- @ad1 What does it stop? | __@ad1b A loss__ | __@ad1c A low rate on a gain__
+- @ad2 Which property? | __@ad2b Any__ | __@ad2c What the buyer depreciates__
+- @ad3 A sister sells to a brother? | __@ad3b Yes__ | __@ad3c=yellow No__
+- @ad4 An owner sells to their company? | __@ad4b Yes__ | __@ad4c Yes__
+- @ad5 Do a partner's shares count? | __@ad5b Yes__ | __@ad5c=yellow No__
 ```
 
-Section 1239 is harsh, so the exam loves testing where it stops. First, [ti1] land is never depreciable. [lnd] [l1] Suppose Marcus also sells the land under the building to Kodiak Corp. at a $50,000 gain. [l2] Because Kodiak cannot depreciate land, [l3] Section 1239 [l3b] does not apply, and that $50,000 stays [l3c] Section 1231 capital gain. [part] Second, watch [ti2] two big attribution differences between losses and gains. [pa1] Direct sales between siblings, parents, or children have [pa1b] no entity and no Section 1239. [pa2] And while Section 1239 uses family and entity attribution, it drops the partner attribution rule: a business partner's shares can push you past 50% for a Section 267 loss, [pa2b] not for a Section 1239 gain. [who1239] Put [ti3] Section 267 and Section 1239 side by side. [diff] [p1] Sibling to sibling directly: [p1a] yes for losses, [p1b] no for gains. [p2] A person and a more-than-50%-controlled corporation or partnership? [p2b] Yes for both. [p3] Two entities controlled by the same person? [p3b] Yes for both, and trusts or estates with beneficiaries count too. [p4] Partner attribution? [p4a] Yes for Section 267, [p4b] no for Section 1239. [p5] And Section 267 reaches any property, while Section 1239 reaches only property [p5b] depreciable in the buyer's hands.
+So there's one rule for losses, [ad0] and one for gains. [ad1] Section 267 stops [ad1b] a loss. Section 1239 stops [ad1c] a low rate on a gain. [ad2] The first covers [ad2b] any property. The second covers only [ad2c] what the buyer can depreciate. [ad3] If a sister sells to her brother, [ad3b] the first rule applies, [ad3c] but the second doesn't, because there's no company. [ad4] If an owner sells to a company that they control, [ad4b] [ad4c] both can apply. [ad5] And when you count shares, a partner's count [ad5b] for a loss, [ad5c] but not for a gain.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-strip off
-# Related-party sales, __@ti1 in six rules__
+# Follow the loss __@rt to the next sale__
 recap
-- @r1 :ban: Section 267 loss | @r1b Disallowed at fair value; buyer takes __@z1* cost basis__
-- @r2 :layers: Three resale zones | @r2b Above cost __@z2* cuts gain__; middle __@z3* $0__; below __@z4=yellow* vanishes__
-- @r3 :calendar: Holding and gifts | @r3b Buyer's clock __@z5=yellow* starts fresh__; gift kills shield
-- @r4 :users: Spouses under §1041 | @r4b Carryover basis and __@z6* tacked holding period__
-- @r5 :building-2: Section 1239 gain | @r5b Depreciable sale to __@z7* >50% entity__: all ordinary
-- @r6 :scale: §1239 boundaries | @r6b Skips land, direct relatives, and __@z8=yellow* partner rule__
+- @r1z :tag: The buyer's basis | @r1y __@r1x* What the buyer paid__
+- @r2z :ticket: The seller's loss | @r2y Only cuts a gain, __@r2x* down to zero__
+- @r3z :clock: The holding period | @r3y __@r3x* Starts again__, and a gift loses the coupon
+- @r4z :users: A husband or wife | @r4y __@r4x* Takes over__ the basis and the time
+- @r5z :building-2: Two companies | @r5y The loss __@r5x* waits__
+- @r6z :trending-up: A gain | @r6y Ordinary, if the company // __@r6x* can depreciate it__
 ```
 
-Keep all six rules [ti1] on one screen. [r1] Section 267 disallows related losses even at fair value; [r1b] the buyer takes [z1] cost basis. [r2] On resale, [r2b] selling above the seller's cost [z2] cuts gain, the dead zone produces [z3] zero, and selling below cost means the disallowed loss [z4] vanishes forever. [r3] Remember [r3b] the buyer's holding period [z5] starts fresh, and a gift kills the shield. [r4] Spouses follow Section 1041 with carryover basis and [r4b] [z6] tacked holding periods. [r5] Section 1239 turns depreciable gains to [r5b] a [z7] more-than-50%-controlled entity completely ordinary, with no installment deferral. [r6] And Section 1239 skips [r6b] land, direct sales between relatives, and [z8] the partner attribution rule.
+So after a sale to family, [rt] follow the loss to the next sale. [r1z] The buyer's basis is [r1y] [r1x] what the buyer paid. [r2z] The seller's loss [r2y] only cuts a gain, [r2x] down to zero. [r3z] The holding period [r3y] [r3x] starts again, and a gift loses the coupon. [r4z] A husband or wife is different, and [r4y] [r4x] takes over the basis and the time. [r5z] Between two companies, [r5y] the loss [r5x] waits. [r6z] And a gain on a sale to your own company [r6y] is ordinary, if the company [r6x] can depreciate what it bought.
 
-## Where to go next (outro)
+## The end of the series (outro)
 
-[links] Draw the two basis boundaries for every related-party loss, and check whether the buyer is a controlled entity before calling a building's gain capital. [date] Thank you for studying with us, and good luck on TCP.
+[links] So when you see a loss inside a family, write down two prices, what the seller paid and what the buyer paid. Then look at the next sale. And that's the last video in the TCP series. If there's a topic that you're still not sure about, go back to it, and take it one scene at a time. [date] Thank you for studying with us, and good luck on TCP.

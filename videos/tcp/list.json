@@ -1568,7 +1568,7 @@
     "title": "Loans inside a family, and the interest nobody paid",
     "folder": "12-8-family-loans",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "A loop drawn as a dashed line, from lender to borrower as a gift and back again as interest",
     "question": "MCQ-TCP-00818",
     "simulation": "TBS-TCP-00060",
@@ -1615,11 +1615,13 @@
     "title": "A loss sold to family, and what happens next",
     "folder": "12-11-loss-sold-to-family-next",
     "type": "worked problem",
-    "minutes": 11,
-    "visual": "Two basis boundaries dividing a related buyer's resale price into three Section 267 zones, followed by a side-by-side stack showing Section 1239 turning building gain ordinary",
+    "minutes": 10,
+    "visual": "The price line cut into three parts by what the seller paid and what the buyer paid, then the same building gain with two buyers, as bars, where Section 1239 turns all of it ordinary",
     "chapter": "Related Party Transactions",
     "sources": [
       "/textbook/tcp/property-transactions/related-party-transactions#three-possible-outcomes-on-a-later-sale",
+      "/textbook/tcp/property-transactions/related-party-transactions#the-buyers-holding-period-and-later-gifts",
+      "/textbook/tcp/property-transactions/related-party-transactions#sales-between-spouses",
       "/textbook/tcp/property-transactions/related-party-transactions#gain-recharacterization-capital-to-ordinary-irc-1239"
     ]
   }

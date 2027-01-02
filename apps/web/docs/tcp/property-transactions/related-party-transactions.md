@@ -138,7 +138,7 @@ table Employee | Bonus | For
 
 <Picture name="partner-sells-to-own-firm" />
 
-Section 707(b) applies the same idea to partnerships. A loss on a sale between a partnership and a partner who owns **more than 50%** of its capital or profits (directly or constructively) is disallowed, and so is a loss between two partnerships in which the same persons own more than 50%. Gain on a sale between those parties is ordinary income if the property is not a capital asset in the buyer's hands.
+Section 707(b) applies the same idea to partnerships. A loss on a sale between a partnership and a partner who owns **more than 50%** of its capital or profits (directly or constructively) is disallowed, and so is a loss between two partnerships in which the same persons own more than 50%. Gain on a sale between those parties is ordinary income if the property is not a capital asset in the buyer's hands. Exactly 50% is not enough: a partner with half of the capital and half of the profits, and no family interests to count, can deduct a loss on a sale to the partnership at fair market value.
 
 <MultipleChoice id="MCQ-TCP-00781">
 
@@ -372,6 +372,10 @@ When a question gives a chain of ownership percentages, **multiply through** the
 
 :::
 
+What counts is the total at the end of the chain, not whether each step is a majority.
+
+> **Example:** Casey owns 70% of Fox Corp., which owns 60% of Cub Corp., and no one related to Casey owns stock in either. Casey is related to Fox Corp. (70%), and Fox Corp. is related to Cub Corp. (60%). But Casey owns only 70% × 60% = **42%** of Cub Corp., so Casey and Cub Corp. are not related. A loss on a sale from Casey to Fox Corp. is disallowed, and a loss on a sale at fair market value from Casey to Cub Corp. is not. If Casey owned 90% of Fox Corp., the product would be 54%, and both losses would be disallowed.
+
 <MultipleChoice id="MCQ-TCP-00785">
 
 Polar Inc. has 1,000 shares of stock outstanding, owned as follows:
@@ -455,6 +459,14 @@ timeline pad=0 0..2
 ```
 
 </MultipleChoice>
+
+#### Indirect Sales {/* #indirect-sales */}
+
+<Picture name="phonecall" />
+
+Section 267 reaches a loss on a sale made "directly or indirectly" to a related party, so the sale does not have to name the relative as the buyer. In [*McWilliams v. Commissioner*](https://www.law.cornell.edu/supremecourt/text/331/694), a 1947 Supreme Court case, John McWilliams managed both his own investments and his wife's. Several times in 1940 and 1941 he told his broker to sell shares for one of them and to buy the same number of shares of the same stock for the other, at as nearly the same price as possible. Every trade went through the stock exchange, so neither spouse ever knew who was on the other side, and the one who bought got different certificates from the ones sold.
+
+The Court still disallowed the losses. In its words, the statute is "an absolute prohibition" on losses between the members of certain groups, and it covers a sale that only passes through the market on its way from one member to another. Today a direct sale between spouses falls under §1041 (below), but the point holds for everyone on the §267 list: when one related party sells at a loss and another buys the same property back under the same plan, look at who ends up with it.
 
 ### Three Possible Outcomes on a Later Sale {/* #three-possible-outcomes-on-a-later-sale */}
 
@@ -953,6 +965,47 @@ On January 1, 2027, Riley, who owns 60% of the stock of Grizzly Inc., lends Griz
 A demand loan's forgone interest is computed each year at the short-term AFR: \$300,000 × 4% = \$12,000. On a shareholder-to-corporation loan, the shareholder is treated as transferring that amount to the corporation as a contribution to capital, which increases the basis of her stock, and the corporation as paying it back as interest. Riley reports \$12,000 of interest income, and Grizzly deducts \$12,000 of interest expense.
 
 </MultipleChoice>
+
+#### Gift Loans {/* #gift-loans */}
+
+<Picture name="elder-bears" />
+
+The idea that a free loan is a gift came from the courts first. In [*Dickman v. Commissioner*](https://www.law.cornell.edu/supremecourt/text/465/330), decided by the Supreme Court in 1984, Paul and Esther Dickman had lent money to their son, Lyle, and to a family farm corporation from 1971 to 1976. Nearly all of the loans were payable on demand with no interest. The balances rose and fell: Lyle owed his father between about \$145,000 and \$343,000. The family argued that a loan that has to be paid back is not a gift. The Court held that the gift was not the principal but the use of it: the parents had made taxable gifts of "the reasonable value of the use of the money lent". Congress enacted §7872 later that year, and it puts a figure on that value.
+
+When a gift loan is payable on demand, there is a gift for each year that it is outstanding. When it has a fixed term, the whole gift comes on the day the loan is made, while the interest income still comes a year at a time.
+
+> **Example:** On January 1, 2026, Ellis lends his daughter, Quinn, \$240,000 with no interest, all of it due in 5 years. The mid-term AFR is 5% (compounded annually here for simplicity).
+>
+> | Step | Amount |
+> |---|---:|
+> | Amount lent | \$240,000 |
+> | Less: present value of \$240,000 due in 5 years at 5% (\$240,000 ÷ 1.27628) | (188,046) |
+> | **Gift on January 1, 2026** | **\$51,954** |
+> | Less: annual exclusion for 2026 | (19,000) |
+> | **Taxable gift** | **\$32,954** |
+>
+> Ellis files a gift tax return for 2026, although his lifetime exemption probably covers the tax. For income tax, he reports \$240,000 × 5% = \$12,000 of imputed interest for each year that the loan is outstanding. Had the loan been payable on demand, with a short-term AFR of 4%, the gift for 2026 would have been only \$240,000 × 4% = \$9,600, which the annual exclusion covers.
+
+```drawing
+id: FIG-TCP-01195
+# A fixed term puts the whole gift in the first year
+text: Ellis's gifts to Quinn on a $240,000 loan with no interest. If the loan is due on demand, the gift is $9,600 in each year, if the rate stays at 4%. If it is due in five years, the gift is $51,954 in Year 1, at 5%, and nothing in the later years.
+columns h=380 $
+- (legend) gray Due on demand
+- (legend) green Due in five years
+- Year 1 | 9600 | 51954
+- Year 2 | 9600 | 0
+- Year 3 | 9600 | 0
+- Year 4 | 9600 | 0
+- Year 5 | 9600 | 0
+[phone]
+table The gift in | Due on demand | Due in 5 years
+- Year 1 | $9,600 | __$51,954__
+- Year 2 | 9,600 | 0
+- Year 3 | 9,600 | 0
+- Year 4 | 9,600 | 0
+- Year 5 | 9,600 | 0
+```
 
 #### Loans to Employees {/* #loans-to-employees */}
 
