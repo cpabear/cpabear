@@ -2,7 +2,7 @@
 
 The brief for whoever writes a script, and below it the one for whoever checks it. One writer takes a few videos, and somebody else checks them before they are voiced. [README.md](README.md) has the format and the commands.
 
-**Which videos this is for.** The project's owner chose this format in December 2026, after a pilot of three videos: FAR 2.3, AUD 12.3, and REG 5.1. REG, FAR, and AUD are written in it. The older scripts of BAR, ISC, and TCP keep the order that they were written in (a made-up case first), and everything else here holds for them too: the topic is named within the first few sentences, marks and the light follow the voice, and no one is asked to stop the video. A change to the kit is still built, checked, and rendered on the pilots first.
+**Which videos this is for.** The project's owner chose this format in December 2026, after a pilot of three videos: FAR 2.3, AUD 12.3, and REG 5.1. Every script follows it: the topic is named within the first few sentences, marks and the light follow the voice, and no one is asked to stop the video. A change to the kit is still built, checked, and rendered on the pilots first.
 
 # Writing
 
