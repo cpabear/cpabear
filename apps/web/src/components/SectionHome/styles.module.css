@@ -1,64 +1,39 @@
-/* An exam section's own page, laid out like the pages it leads to. */
+/* An exam section's own page: one column in the middle of the window, as wide as
+   its shelf. The title and the room around it are the index pages' own
+   (src/components/SectionIndex/page.module.css). */
 
 .page {
-  --pick-quiet: var(--ifm-color-emphasis-700);
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 72rem;
-  margin: 0 auto;
-  padding: 3rem 2rem 0;
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.9375rem;
-  line-height: 1.45;
+  --page-width: calc(44rem + 2 * var(--page-gutter));
 }
 
-:global([data-theme="dark"]) .page {
-  --pick-quiet: var(--ifm-color-gray-600);
+.page .lead {
+  margin-bottom: 2.5rem;
 }
 
-.title {
-  margin: 0 0 0.5rem;
-  font-size: 2rem;
-  letter-spacing: -0.02em;
-}
-
-/* The section's code in the title, as on the books and the clipboards. */
-.title :global(.cpab-code) {
-  font-weight: 500;
-}
-
-.lead {
-  max-width: 42rem;
-  margin: 0 0 1.75rem;
-  color: var(--pick-quiet);
-  line-height: 1.6;
-}
-
-/* As large as on /textbook and /practice, so that nothing changes size on the
+/* As large as on /textbooks and /practice, so that nothing changes size on the
    way there. */
 .shelf {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 2.5rem;
-  max-width: 44rem;
-  margin: 2.5rem 0 0;
+  margin: 3rem 0 0;
   padding: 0;
   list-style: none;
 }
 
 @media (max-width: 996px) {
-  .page {
-    padding: 2rem 1rem 0;
+  .page .lead {
+    margin-bottom: 1.75rem;
   }
 
   .shelf {
     gap: 2rem;
+    margin-top: 2.25rem;
   }
 }
 
 @media (max-width: 640px) {
   .shelf {
     gap: 0.9rem;
-    margin-top: 2rem;
   }
 }

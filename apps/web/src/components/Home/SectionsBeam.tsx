@@ -9,19 +9,19 @@ import styles from "./styles.module.css";
 // section's own page (src/components/SectionHome), joined to the logo bear by
 // moving beams: the three core sections on the left, the three disciplines on
 // the right. After Dataslope's "Everything runs in your browser" diagram, where
-// the nodes are languages. The bears are 3D renders (static/img/home/sections),
-// each in a pose for its section, and the hub is the logo bear on its
-// broomstick, which bobs gently as it flies. They stand bare, so each beam
+// the nodes are languages. The bears are the flashcards' 3D renders
+// (static/img/flashcards), each in a pose for its section, since the books and
+// the clipboards further down the page have the other two sets. The hub is the
+// logo bear on its broomstick, which bobs gently as it flies. They stand bare, so each beam
 // starts at a small anchor beside its bear and ends beside the hub rather than
 // under them, and a line behind the hub joins the two sides. On phones the six
 // stack in one column, names on the left, with the hub on the right.
 
-// What each section's bear is doing: FAR writes in a ledger, AUD looks
-// through a magnifying glass, REG holds a gavel, BAR points at a rising bar
-// chart, ISC works at a laptop beside a padlock, and TCP holds a calculator
-// beside a stack of forms. The files are 160px squares (the hub's 180px),
+// What each section's bear holds up: FAR a card with a stack of coins, AUD a
+// magnifying glass, REG a balance scale, BAR a bar chart, ISC a fan of cards
+// with a key in front, and TCP a piggy bank. The files are squares, at least
 // twice the size shown.
-const sectionArt = (id: string) => `/img/home/sections/bear-${id}.webp`;
+const sectionArt = (id: string) => `/img/flashcards/bear-${id}.webp`;
 
 /** Whether the window is 640px or wider, where the diagram has two sides. */
 function useTwoSides(): boolean {
@@ -46,8 +46,8 @@ const Node = forwardRef<
         <img
           className={styles.beamBear}
           src={sectionArt(section.id)}
-          width={160}
-          height={160}
+          width={224}
+          height={224}
           alt=""
           decoding="async"
           loading="lazy"
@@ -100,7 +100,7 @@ export default function SectionsBeam() {
         <span className={styles.beamHubLine} aria-hidden="true" />
         <img
           className={styles.beamLogo}
-          src={sectionArt("hub")}
+          src="/img/home/sections/bear-hub.webp"
           width={180}
           height={180}
           alt=""

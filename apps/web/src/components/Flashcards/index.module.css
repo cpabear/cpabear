@@ -1,40 +1,13 @@
 /* /flashcards: six small stacks of cards (cards.module.css), one for each
-   section, three to a row, two, then one. */
-
-.page {
-  --pick-quiet: var(--ifm-color-emphasis-700);
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 72rem;
-  margin: 0 auto;
-  padding: 3rem 2rem 0;
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.9375rem;
-  line-height: 1.45;
-}
-
-:global([data-theme="dark"]) .page {
-  --pick-quiet: var(--ifm-color-gray-600);
-}
-
-.title {
-  margin: 0 0 0.5rem;
-  font-size: 2rem;
-  letter-spacing: -0.02em;
-}
-
-.lead {
-  max-width: 36rem;
-  margin: 0;
-  color: var(--pick-quiet);
-  line-height: 1.6;
-}
+   section, three to a row, two, then one. The title and the room around it are
+   in src/components/SectionIndex/page.module.css. */
 
 .decks {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 3rem 2.5rem;
-  margin: 1.5rem 0 0;
+  /* The bears stand over the cards, in part of the room under the lead. */
+  margin: -1.5rem 0 0;
   padding: 0;
   list-style: none;
 }
@@ -44,10 +17,6 @@
 }
 
 @media (max-width: 996px) {
-  .page {
-    padding: 2rem 1rem 0;
-  }
-
   .decks {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 2.5rem 2rem;
@@ -58,6 +27,6 @@
   .decks {
     grid-template-columns: minmax(0, 1fr);
     max-width: 22rem;
-    margin: 1.5rem auto 0;
+    margin: -0.5rem auto 0;
   }
 }

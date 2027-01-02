@@ -948,48 +948,40 @@
   right: -0.5rem;
 }
 
-/* Quick links: the books, and the clipboards on a shelf under them, six to a
-   shelf, or three to a row on a narrower screen (Shelves.tsx) */
+/* Quick links: the books in one section and the clipboards in the next
+   (Shelves.tsx). They are six to a row where each still has room for its
+   section's name, then three, then two on a phone. */
 
-.shelves {
-  display: grid;
-  gap: 3rem;
-  max-width: 72rem;
-  margin: 3.5rem auto 0;
-  padding-inline: 1rem;
-}
-
-.shelfLabel {
-  margin: 0 0 1.25rem;
-  color: var(--land-ink);
-  font-size: 1.125rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+.shelfSection {
+  padding: 3rem 1rem 5rem;
 }
 
 .shelf {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2rem 0.9rem;
-  margin: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.25rem;
+  margin: 3.5rem auto 0;
   padding: 0;
   list-style: none;
 }
 
 @media (min-width: 640px) {
-  .shelves {
-    padding-inline: 1.5rem;
+  .shelfSection {
+    padding: 3rem 1.5rem 7rem;
   }
 
   .shelf {
-    gap: 2.5rem 2rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem;
+    max-width: 44rem;
   }
 }
 
-@media (min-width: 900px) {
+@media (min-width: 1220px) {
   .shelf {
     grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 2rem;
+    gap: 1.5rem;
+    max-width: 76rem;
   }
 }
 

@@ -1,4 +1,4 @@
-/* The books on /textbook and the other pages with a shelf
+/* The books on /textbooks and the other pages with a shelf
    (src/components/SectionIndex/ShelfItem.tsx), bound in the page's own color
    (--cpab-cover*, in custom.css), so what draws them is the line around the
    cover, the groove along its spine, and the shadow. Sizes are in em, a twelfth
@@ -95,9 +95,9 @@
 }
 
 /* More room under the bear, which gives way when a name takes three lines, so
-   that the bear moves down from it. */
+   that the bear moves down from it, before the bear itself gets smaller. */
 .front::after {
-  flex: 0 1 0.87em;
+  flex: 0 100 0.87em;
   content: "";
 }
 
@@ -150,9 +150,10 @@
 }
 
 .bear {
-  flex: none;
+  flex: 0 1 auto;
   width: 6.1em;
   height: 6.1em;
+  min-height: 0;
   margin: auto auto 0;
   object-fit: contain;
 }
@@ -187,8 +188,17 @@ a:active .leaf:nth-of-type(2) {
   }
 }
 
+/* Six to a row on the home page, or two on a phone: the name has more of the
+   cover's width. */
+@container (max-width: 12rem) {
+  .name {
+    max-width: 74cqw;
+    margin-bottom: 0.6em;
+  }
+}
+
 /* Too small for the name, which goes under the book. */
-@container (max-width: 11rem) {
+@container (max-width: 8.25rem) {
   .name {
     display: none;
   }

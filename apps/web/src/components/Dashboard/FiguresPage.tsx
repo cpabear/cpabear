@@ -66,8 +66,8 @@ export default function FiguresPage({ catalog }: { catalog: FigureChapter[] }): 
     <Shell
       page="figures"
       title="Figures"
-      lead="Every drawing and diagram in the textbook and in the explanations of questions, as a desktop shows it and as a phone does. Copy a figure's ID to name it in a request."
-      description="The textbook's figures, for the book's admins to review."
+      lead="Every drawing and diagram in the textbooks and in the explanations of questions, as a desktop shows it and as a phone does. Copy a figure's ID to name it in a request."
+      description="The textbooks' figures, for the book's admins to review."
       back={{ to: "/admin", label: "Admin" }}
       skeleton={<FiguresBones />}
     >

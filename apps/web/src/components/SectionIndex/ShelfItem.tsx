@@ -11,7 +11,7 @@ export default function ShelfItem({
   picture,
   name,
   named = false,
-  detail,
+  detail = [],
 }: {
   to: string;
   /** As wide as the item. Its sizes are in em, a twelfth of that width. */
@@ -21,18 +21,20 @@ export default function ShelfItem({
    *  where the picture is too small to have the name on it. */
   named?: boolean;
   /** What it holds, a line for each: "39 chapters". */
-  detail: string[];
+  detail?: string[];
 }): React.JSX.Element {
   return (
     <li className={styles.item}>
       <Link to={to} className={styles.link}>
         <span className={styles.picture}>{picture}</span>
         <span className={clsx(styles.caption, named && styles.named)}>{name}</span>
-        <span className={styles.detail}>
-          {detail.map((line) => (
-            <span key={line}>{line} </span>
-          ))}
-        </span>
+        {detail.length ? (
+          <span className={styles.detail}>
+            {detail.map((line) => (
+              <span key={line}>{line} </span>
+            ))}
+          </span>
+        ) : null}
       </Link>
     </li>
   );

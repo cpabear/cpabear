@@ -7,7 +7,7 @@ import { EXAM_SECTIONS } from "@cpabear/core/sections";
 import styles from "./styles.module.css";
 
 export const PLACE_NAMES: Record<SearchPlace, string> = {
-  textbook: "Textbook",
+  textbook: "Textbooks",
   practice: "Practice",
   flashcards: "Flashcards",
 };

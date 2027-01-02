@@ -11,7 +11,7 @@ import { AnimatedShinyText } from "@site/src/components/magicui/animated-shiny-t
 import HeroMarquee from "@site/src/components/Home/HeroMarquee";
 import HeroInteractive from "@site/src/components/Home/HeroInteractive";
 import SectionsBeam from "@site/src/components/Home/SectionsBeam";
-import Shelves from "@site/src/components/Home/Shelves";
+import { Practice, Textbooks } from "@site/src/components/Home/Shelves";
 import StatsBento from "@site/src/components/Home/StatsBento";
 import SimulationPreview from "@site/src/components/Home/SimulationPreview";
 import SqlPreview from "@site/src/components/Home/SqlPreview";
@@ -54,7 +54,7 @@ function Hero() {
     <section className={styles.heroSection}>
       {/* The rows are the visible heading; this is the page's h1. */}
       <h1 className={styles.srOnly}>
-        CPA Bear: free CPA exam prep for all six sections, with a textbook, practice questions,
+        CPA Bear: free CPA exam prep for all six sections, with textbooks, practice questions,
         task-based simulations, and flashcards
       </h1>
       <AnimationPauseGate>
@@ -64,7 +64,7 @@ function Hero() {
         <BlurFade delay={0.12}>
           <p className={styles.heroLine}>
             <AnimatedShinyText className={styles.heroShiny}>
-              A 100% free textbook, practice questions, simulations, and
+              100% free textbooks, practice questions, simulations, and
               flashcards for the USCPA exam, following the 2027 blueprints.{" "}
               <span className={styles.nowrap}>
                 <Highlighter action="underline" color={palette.right} padding={-2} isView>
@@ -115,10 +115,10 @@ export default function Home(): React.JSX.Element {
   const { siteConfig } = useDocusaurusContext();
   const questions = floorTo(counts.multipleChoice, 1000).toLocaleString("en-US");
   const simulations = Object.values(counts.simulations).reduce((sum, count) => sum + count, 0);
-  const description = `100% free CPA exam prep for FAR, AUD, REG, BAR, ISC, and TCP: a textbook, ${questions}+ questions, ${simulations} simulations (TBS), and flashcards. No paywall.`;
+  const description = `100% free CPA exam prep for FAR, AUD, REG, BAR, ISC, and TCP: textbooks, ${questions}+ questions, ${simulations} simulations (TBS), and flashcards. No paywall.`;
   return (
     <Layout
-      title="Free CPA Exam Prep: Textbook, Questions, TBS, Flashcards"
+      title="Free CPA Exam Prep: Textbooks, Questions, TBS, Flashcards"
       description={description}
     >
       <Head>
@@ -129,12 +129,11 @@ export default function Home(): React.JSX.Element {
       <main className={clsx("landing", styles.page)}>
         <Hero />
         <Sections />
-        <section className={styles.section}>
-          <SectionHeading id="shelves" title="Go straight to a section">
-            Open a book to read its chapters, or a clipboard to answer its
-            questions and simulations.
-          </SectionHeading>
-          <Shelves />
+        <section className={styles.shelfSection}>
+          <Textbooks />
+        </section>
+        <section className={styles.shelfSection}>
+          <Practice />
         </section>
         <section className={styles.section}>
           <AnimationPauseGate>

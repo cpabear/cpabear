@@ -1,8 +1,8 @@
-/* What stands on a shelf, on /textbook and /practice, on each section's own
+/* What stands on a shelf, on /textbooks and /practice, on each section's own
    page, and on the home page. The pictures have styles of their own (Bookshelf,
    Practice/clipboard.module.css, and Flashcards/stack.module.css), with sizes
    in em, one em being a twelfth of the item's width, so that they keep their
-   proportions at any size. Under 11rem, a picture is too small to have the
+   proportions at any size. Under 8.25rem, a picture is too small to have the
    section's name on it, and the name goes under it. The pictures go by the same
    width. */
 
@@ -75,7 +75,15 @@
   }
 }
 
-@container (max-width: 11rem) {
+@container (max-width: 12rem) {
+  .detail,
+  .named + .detail {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+  }
+}
+
+@container (max-width: 8.25rem) {
   .caption {
     display: block;
     margin-top: 1rem;

@@ -19,7 +19,7 @@ function useItems(): Item[] {
   return [
     {
       q: "Is it free?",
-      a: "Yes, 100% free, with no paywall: every chapter of the textbook, every practice question, every task-based simulation (TBS), and every flashcard. An account is free too, and lets you ask Ask AI your own questions. We may add paid features later. If we do, you will see the price before you buy, and we will charge you only for what you choose.",
+      a: "Yes, 100% free, with no paywall: every chapter of all six textbooks, every practice question, every task-based simulation (TBS), and every flashcard. An account is free too, and lets you ask Ask AI your own questions. We may add paid features later. If we do, you will see the price before you buy, and we will charge you only for what you choose.",
     },
     {
       q: "Can I pass the exam with CPA Bear alone?",
@@ -27,7 +27,7 @@ function useItems(): Item[] {
     },
     {
       q: "Do I need an account?",
-      a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to its suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters you read and how your practice went for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
+      a: `No. You can read all six textbooks, answer every practice question, and read Ask AI's answers to its suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters you read and how your practice went for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
     },
     {
       q: "What do you do with my study data?",
@@ -63,7 +63,7 @@ function useItems(): Item[] {
     },
     {
       q: "Can I read it on my phone?",
-      a: "Yes. The textbook and the practice questions work on phones and tablets, and the reader settings let you change the text size, switch to dark mode, and hide the multiple-choice questions while you read.",
+      a: "Yes. The textbooks and the practice questions work on phones and tablets, and the reader settings let you change the text size, switch to dark mode, and hide the multiple-choice questions while you read.",
     },
     {
       q: "Is CPA Bear open source?",

@@ -1,0 +1,54 @@
+/* The head and the room around it that the index pages share (/textbooks,
+   /practice, and /flashcards) with each section's own page, so that the title
+   stays where it is from one to the next. A page that is narrower sets
+   --page-width. */
+
+.page {
+  --page-gutter: 2rem;
+  /* For the tabs and the cards' counts, as on the chapter pickers. */
+  --pick-quiet: var(--ifm-color-emphasis-700);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--page-width, 72rem);
+  margin: 0 auto;
+  padding: 5.5rem var(--page-gutter) 5rem;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+:global([data-theme="dark"]) .page {
+  --pick-quiet: var(--ifm-color-gray-600);
+}
+
+.title {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+/* The section's code in the title, as on the books and the clipboards. */
+.title :global(.cpab-code) {
+  font-weight: 500;
+}
+
+/* The lead, and the labels of the shelves, are one size. */
+.lead {
+  max-width: 44rem;
+  margin: 0 0 5rem;
+  color: var(--cpab-faint);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 996px) {
+  .page {
+    --page-gutter: 1rem;
+    padding-block: 3.25rem 3rem;
+  }
+
+  .lead {
+    margin-bottom: 3rem;
+    font-size: 1rem;
+  }
+}

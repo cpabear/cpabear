@@ -2,9 +2,10 @@ import React, { type ReactNode } from "react";
 import Layout from "@theme/Layout";
 import { EXAM_SECTIONS, type ExamSection } from "@cpabear/core/sections";
 import ShelfItem from "./ShelfItem";
+import page from "./page.module.css";
 import styles from "./styles.module.css";
 
-// The layout /textbook and /practice share: the six exam sections on two
+// The layout /textbooks and /practice share: the six exam sections on two
 // shelves, the core sections over the disciplines, each a picture of what the
 // page holds (a book, a clipboard) over what it counts.
 
@@ -43,9 +44,9 @@ export default function SectionIndex({
 }): React.JSX.Element {
   return (
     <Layout title={tabTitle} description={description}>
-      <main className={styles.page}>
-        <h1 className={styles.title}>{title}</h1>
-        <p className={styles.lead}>{lead}</p>
+      <main className={page.page}>
+        <h1 className={page.title}>{title}</h1>
+        <p className={page.lead}>{lead}</p>
         <div className={styles.shelves}>
           {SHELVES.map(({ label, note, exams }) => (
             <section key={label} className={styles.shelf} aria-label={label}>

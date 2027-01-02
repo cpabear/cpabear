@@ -54,7 +54,7 @@ function usePlans(): Plan[] {
   const questions = `${floorTo(counts.multipleChoice, 1000).toLocaleString("en-US")}+`;
   const simulations = Object.values(counts.simulations).reduce((sum, count) => sum + count, 0);
   const shared: Feature[] = [
-    { icon: BookOpen, text: "The textbook for all six sections" },
+    { icon: BookOpen, text: "Textbooks for all six sections" },
     { icon: ListChecks, text: `${questions} practice questions`, note: "An explanation for every choice" },
     { icon: PencilLine, text: "Open-ended problems and review exercises" },
     { icon: ClipboardList, text: `${simulations} task-based simulations`, note: "For every exam section" },
@@ -76,7 +76,7 @@ function usePlans(): Plan[] {
         },
       ],
       cta: "Start reading",
-      href: "/textbook/far",
+      href: "/textbooks/far",
     },
     {
       name: "Free Member",

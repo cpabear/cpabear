@@ -38,7 +38,7 @@ export default function About(): React.JSX.Element {
   return (
     <Layout
       title="About"
-      description="CPA Bear is a 100% free, open-source textbook for the CPA exam, with practice questions, simulations, and flashcards for all six sections and no paywall."
+      description="CPA Bear has 100% free, open-source textbooks for all six sections of the CPA exam, with practice questions, simulations, and flashcards and no paywall."
     >
       <main className={styles.page}>
         <header className={styles.header}>
@@ -61,7 +61,7 @@ export default function About(): React.JSX.Element {
 
         <Section title="What you will find">
           <dl className={styles.items}>
-            <Item to="/textbook" name="Textbook">
+            <Item to="/textbooks" name="Textbooks">
               {chapters} chapters that explain each idea in plain English, then give the rule and a
               short worked example.
             </Item>

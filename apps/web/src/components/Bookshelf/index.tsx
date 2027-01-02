@@ -4,7 +4,7 @@ import { useHomeContent } from "@site/src/components/Home/shared";
 import SectionIndex from "@site/src/components/SectionIndex";
 import Book from "./Book";
 
-// /textbook, the way into all six sections of the book: a shelf of six books,
+// /textbooks, the way into all six sections of the book: a shelf of six books,
 // one for each.
 
 export default function Bookshelf({

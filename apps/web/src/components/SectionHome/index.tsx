@@ -1,4 +1,5 @@
 import React from "react";
+import clsx from "clsx";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 import { number, plural } from "@cpabear/core/picks";
@@ -10,6 +11,7 @@ import { useHomeContent } from "@site/src/components/Home/shared";
 import Clipboard from "@site/src/components/Practice/Clipboard";
 import { withCodes } from "@site/src/components/SectionCode";
 import ShelfItem from "@site/src/components/SectionIndex/ShelfItem";
+import page from "@site/src/components/SectionIndex/page.module.css";
 import styles from "./styles.module.css";
 
 // An exam section's own page, /far to /tcp (plugins/section-pages.ts): what the
@@ -39,9 +41,9 @@ export default function SectionHome({ sectionId }: { sectionId: ExamSectionId })
       title={`Free ${code} CPA Exam Prep: Textbook, Questions, Flashcards`}
       description={`Free ${code} CPA exam prep on ${name}: a textbook of ${chapters}, ${questions}, ${simulations}, and ${number(cards)} flashcards.`}
     >
-      <main className={styles.page} data-pagefind-ignore="all">
-        <h1 className={styles.title}>{withCodes(`${name} (${code})`)}</h1>
-        <p className={styles.lead}>
+      <main className={clsx(page.page, styles.page)} data-pagefind-ignore="all">
+        <h1 className={page.title}>{withCodes(`${name} (${code})`)}</h1>
+        <p className={clsx(page.lead, styles.lead)}>
           {withCodes(
             discipline
               ? `${code} is one of the three disciplines, and you choose one. `

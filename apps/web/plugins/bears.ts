@@ -159,7 +159,8 @@ const SITE_USES: Record<string, (SiteUse & { from?: string; each?: boolean })[]>
   "static/img/home": [{ label: "Home page", to: "/" }],
   "static/img/home/sections": [
     { label: "Home page", to: "/" },
-    { label: "Textbook", to: "/textbook", each: true },
+    { label: "Textbooks", to: "/textbooks", each: true },
+    { label: "The sections' own pages", to: "/far", each: true },
     { label: "Blueprint guide", to: "/blueprint/2027", each: true },
   ],
   "static/img/home/marquee": [
@@ -167,8 +168,16 @@ const SITE_USES: Record<string, (SiteUse & { from?: string; each?: boolean })[]>
     { label: "Brand guidelines", to: "/brand", from: "src/pages/brand/index.tsx" },
     { label: "Page not found", from: "src/theme/NotFound/Content/index.tsx" },
   ],
-  "static/img/practice": [{ label: "Practice", to: "/practice" }],
-  "static/img/flashcards": [{ label: "Flashcards", to: "/flashcards" }],
+  "static/img/practice": [
+    { label: "Practice", to: "/practice" },
+    { label: "Home page", to: "/" },
+    { label: "The sections' own pages", to: "/far" },
+  ],
+  "static/img/flashcards": [
+    { label: "Flashcards", to: "/flashcards" },
+    { label: "Home page", to: "/" },
+    { label: "The sections' own pages", to: "/far" },
+  ],
   "static/img/auth": [{ label: "Sign-in pages", to: "/sign-in", from: "src/components/Auth/AuthGlobe.tsx" }],
   "static/img/ask-ai": [{ label: "Ask AI's panel, before the first question" }],
   "static/img/sql": [{ label: "The chapters' SQL, while SQLite starts" }],

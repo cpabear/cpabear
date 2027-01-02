@@ -12,7 +12,7 @@ import { DRAWINGS } from "./remark-drawings";
 // tabs, how many questions, chapters, flashcards, and journal entries the book
 // has, and the chapters' titles. With them goes the SQL query to try, colored.
 // The home page reads it with usePluginData("home-content"), and so do the
-// sections' own pages and /textbook, for the counts.
+// sections' own pages and /textbooks, for the counts.
 
 /** The questions the hero shows. Multiple choice: five per exam section,
  *  easiest first, picked to be approachable for a visitor who has not

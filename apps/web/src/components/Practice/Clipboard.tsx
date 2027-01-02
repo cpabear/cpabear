@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useId } from "react";
 import clsx from "clsx";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import type { ExamSection, ExamSectionId } from "@cpabear/core/sections";
@@ -32,7 +32,7 @@ function Sheet({ exam }: { exam: ExamSectionId }) {
     <path className={styles.check} d={`M${x - 1.9} ${y + 0.1}l1.3 1.4 2.5-2.9`} />
   );
   return (
-    <svg className={styles.sheet} viewBox="0 0 54 80" aria-hidden>
+    <svg className={styles.sheet} viewBox="0 0 54 80" preserveAspectRatio="xMinYMax meet" aria-hidden>
       {ANSWERS[exam].map((answer, row) => {
         const y = 6 + row * ROW;
         return (
@@ -84,6 +84,48 @@ function Sheet({ exam }: { exam: ExamSectionId }) {
   );
 }
 
+/** The steel clip: a lever, with the hole the board hangs by, behind a bar with
+ *  a rivet at each end and a folded lip that holds the sheets down. */
+function Clip() {
+  const id = useId();
+  const [lever, bar, rivet] = ["lever", "bar", "rivet"].map((part) => `${id}${part}`);
+  return (
+    <svg className={styles.clip} viewBox="0 0 110 46" aria-hidden>
+      <defs>
+        <linearGradient id={lever} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" className={styles.shine} />
+          <stop offset="0.45" className={styles.light} />
+          <stop offset="1" className={styles.dark} />
+        </linearGradient>
+        <linearGradient id={bar} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" className={styles.light} />
+          <stop offset="0.22" className={styles.shine} />
+          <stop offset="0.5" className={styles.light} />
+          <stop offset="0.82" className={styles.mid} />
+          <stop offset="1" className={styles.light} />
+        </linearGradient>
+        <radialGradient id={rivet} cx="0.38" cy="0.32" r="0.75">
+          <stop offset="0" className={styles.shine} />
+          <stop offset="0.55" className={styles.mid} />
+          <stop offset="1" className={styles.dark} />
+        </radialGradient>
+      </defs>
+      <path
+        fill={`url(#${lever})`}
+        fillRule="evenodd"
+        className={styles.edge}
+        d="M27 29c0-7 8-7.5 11.5-14C42.5 7 47 2 55 2s12.5 5 16.5 13C75 21.5 83 22 83 29zM55 8a4.6 4.6 0 1 0 0 9.2A4.6 4.6 0 0 0 55 8z"
+      />
+      <rect x="5" y="25.5" width="100" height="17.5" rx="3.8" fill={`url(#${bar})`} className={styles.edge} />
+      <path className={styles.fold} d="M9 37.2h92" />
+      <path className={styles.glint} d="M9 38.5h92" />
+      {[17, 93].map((x) => (
+        <circle key={x} cx={x} cy="31.3" r="2.9" fill={`url(#${rivet})`} className={styles.edge} />
+      ))}
+    </svg>
+  );
+}
+
 export default function Clipboard({ exam }: { exam: ExamSection }): React.JSX.Element {
   return (
     <span className={styles.board}>
@@ -94,9 +136,7 @@ export default function Clipboard({ exam }: { exam: ExamSection }): React.JSX.El
         <span className={styles.name}>{exam.name}</span>
         <Sheet exam={exam.id} />
       </span>
-      <svg className={styles.clip} viewBox="0 0 48 20" aria-hidden>
-        <path d="M17 8a7 7 0 0 1 14 0h9a4 4 0 0 1 4 4v4a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-4a4 4 0 0 1 4-4zm7-3.6a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2z" />
-      </svg>
+      <Clip />
       <img
         className={styles.bear}
         src={useBaseUrl(`/img/practice/bear-${exam.id}.webp`)}

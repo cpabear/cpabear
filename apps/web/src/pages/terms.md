@@ -12,7 +12,7 @@ These terms are an agreement between you and CPA Bear, the project that runs cpa
 
 ## What CPA Bear is
 
-CPA Bear is a study aid for the CPA exam: a textbook, practice questions and simulations, flashcards, and an AI assistant.
+CPA Bear is a study aid for the CPA exam: textbooks, practice questions and simulations, flashcards, and an AI assistant.
 
 - **It is independent.** CPA Bear is not affiliated with, endorsed by, or approved by the AICPA, NASBA, Prometric, or any state board of accountancy. The exam view resembles the exam's screen so that you can practice, and nothing more.
 - **It is not professional advice.** Nothing here is accounting, tax, legal, or investment advice. Do not rely on it for a client, a tax return, or a business decision.

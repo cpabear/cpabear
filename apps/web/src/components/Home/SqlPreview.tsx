@@ -14,7 +14,7 @@ export default function SqlPreview() {
   return (
     <div className={styles.sql}>
       <SectionHeading id="sql" title="Learn SQL by running it">
-        ISC asks what a query returns, and whether it is the right one. In the
+        ISC asks what a query returns, and whether it is the right one. In its
         textbook&apos;s SQL chapters, you can change a query and run it on the
         page, with nothing to install. Try one here.
       </SectionHeading>
@@ -34,7 +34,7 @@ export default function SqlPreview() {
       </div>
 
       <div className={styles.more}>
-        <Link to="/textbook/isc/data-management/sql-queries" className={styles.moreLink}>
+        <Link to="/textbooks/isc/data-management/sql-queries" className={styles.moreLink}>
           <BookOpen size={18} aria-hidden="true" />
           <span>Read the first SQL chapter</span>
           <ArrowRight size={18} className={styles.moreArrow} aria-hidden="true" />

@@ -73,7 +73,7 @@
   /* A tab's underline (Docusaurus tabs in chapters) */
   --ifm-tabs-color-active-border: var(--cpab-link-accent);
 
-  /* The books' covers (/textbook): the page's own color, so a line along the
+  /* The books' covers (/textbooks): the page's own color, so a line along the
      edge (--cpab-cover-edge) draws the book; then the back cover's shade, the
      lettering, and the paper inside. */
   --cpab-cover: var(--cpab-page-background);
@@ -1167,9 +1167,8 @@ svg.mermaid .node:has(> [fill^="#"]) {
   --land-ink: #1c1e21;
   --land-ink-2: #444950;
   --land-ink-3: #606770;
-  /* Quiet captions, such as the beam diagram's chapter counts: a step paler
-     than --land-ink-3, still 4.5:1 on the page. */
-  --land-ink-4: #6e757e;
+  /* Quiet captions, such as the beam diagram's chapter counts. */
+  --land-ink-4: var(--cpab-faint);
   --land-line: #dadde1;
   --land-art: #bfc4cb;
 
@@ -1191,7 +1190,6 @@ svg.mermaid .node:has(> [fill^="#"]) {
   --land-ink: #f0f0f0;
   --land-ink-2: #b4b9c1;
   --land-ink-3: #8d949e;
-  --land-ink-4: #7d848e;
   --land-line: #3a3c40;
   --land-art: #50555d;
 }
@@ -1200,6 +1198,9 @@ svg.mermaid .node:has(> [fill^="#"]) {
    which Infima leaves transparent in light mode. */
 :root {
   --cpab-page-background: #ffffff;
+  /* The palest gray for text that is read, such as the line under an index
+     page's title and the home page's captions: still 4.5:1 on the page. */
+  --cpab-faint: #6e757e;
   /* The panel's default width. The reader can drag its edge wider or
      narrower, which sets this inline on <html> (AskAI/width.ts). */
   --ask-ai-width: clamp(22rem, 32vw, 28rem);
@@ -1220,6 +1221,7 @@ svg.mermaid .node:has(> [fill^="#"]) {
 
 [data-theme="dark"] {
   --cpab-page-background: var(--ifm-background-color);
+  --cpab-faint: #7d848e;
 }
 
 /* While the reader drags the Ask AI panel's edge (width.ts), the pointer

@@ -92,7 +92,7 @@ a:active .under + .under {
 }
 
 /* Too small for the name, which goes under the stack. */
-@container (max-width: 11rem) {
+@container (max-width: 8.25rem) {
   .name {
     display: none;
   }

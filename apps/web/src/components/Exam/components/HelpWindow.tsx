@@ -572,7 +572,7 @@ const topicsFor = (book: boolean): Topic[] => [
     bookTitle: "About this practice test",
     body: (
       <p>
-        This is an independent study tool, part of the CPA Bear textbook.{" "}
+        This is an independent study tool, part of CPA Bear.{" "}
         {book ? "Its tools follow the exam's so that they are" : "Its layout follows the exam so that the screen is"}{" "}
         familiar on exam day, but it is not affiliated with or endorsed by the AICPA, NASBA or
         Prometric, and its questions are written for practice.

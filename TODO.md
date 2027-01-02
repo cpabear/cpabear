@@ -14,7 +14,7 @@ The site loads all of Archivo (every width and weight, upright and italic) so th
 
    Keep the `%20`: without a space in the font, browsers take the line height from the fallback font, and the text sits 1px lower.
 2. In `AGENTS.md`, under Section codes, take out "once the trial of the whole font ends (see `TODO.md`)", and take the link to `TODO.md` out of Development Status if this was the last item.
-3. Run `npm run build`, and look at the navbar, the footer, `/sign-in`, `/textbook`, and a chapter that names a section code. Nothing should look different. On December 25, 2026, the wordmark at four sizes and the codes at four weights came out pixel for pixel the same with either link.
+3. Run `npm run build`, and look at the navbar, the footer, `/sign-in`, `/textbooks`, and a chapter that names a section code. Nothing should look different. On December 25, 2026, the wordmark at four sizes and the codes at four weights came out pixel for pixel the same with either link.
 
 If Archivo is used for anything else by then, add its letters, widths, and weights to the link first.
 

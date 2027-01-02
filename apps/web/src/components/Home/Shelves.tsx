@@ -4,52 +4,59 @@ import { EXAM_SECTIONS, type ExamSection } from "@cpabear/core/sections";
 import Book from "@site/src/components/Bookshelf/Book";
 import Clipboard from "@site/src/components/Practice/Clipboard";
 import ShelfItem from "@site/src/components/SectionIndex/ShelfItem";
-import { useHomeContent } from "./shared";
+import { SectionHeading, useHomeContent } from "./shared";
 import styles from "./styles.module.css";
 
 // Quick links into every exam section: its textbook, as the book that stands
-// for it on /textbook, and its practice questions, as the clipboard on
-// /practice, six to a shelf.
+// for it on /textbooks, and its practice questions, as the clipboard on
+// /practice. Each has the section's name on it, so nothing but what a
+// clipboard holds goes under them.
 
-export default function Shelves(): React.JSX.Element {
-  const { chapters, questions, simulations } = useHomeContent().counts;
-  const shelves: {
-    label: string;
-    to: (exam: ExamSection) => string;
-    picture: (exam: ExamSection) => ReactNode;
-    detail: (exam: ExamSection) => string[];
-  }[] = [
-    {
-      label: "Textbook",
-      to: (exam) => exam.textbook,
-      picture: (exam) => <Book exam={exam} />,
-      detail: ({ id }) => [plural(chapters[id], "chapter")],
-    },
-    {
-      label: "Practice",
-      to: (exam) => exam.practice,
-      picture: (exam) => <Clipboard exam={exam} />,
-      detail: ({ id }) => [plural(questions[id], "question"), plural(simulations[id], "simulation")],
-    },
-  ];
+function Shelf({ item }: { item: (exam: ExamSection) => ReactNode }): React.JSX.Element {
   return (
-    <div className={styles.shelves}>
-      {shelves.map(({ label, to, picture, detail }) => (
-        <section key={label} aria-label={label}>
-          <h3 className={styles.shelfLabel}>{label}</h3>
-          <ul className={styles.shelf}>
-            {EXAM_SECTIONS.map((exam) => (
-              <ShelfItem
-                key={exam.id}
-                to={to(exam)}
-                picture={picture(exam)}
-                name={exam.name}
-                detail={detail(exam)}
-              />
-            ))}
-          </ul>
-        </section>
+    <ul className={styles.shelf}>
+      {EXAM_SECTIONS.map((exam) => (
+        <React.Fragment key={exam.id}>{item(exam)}</React.Fragment>
       ))}
-    </div>
+    </ul>
+  );
+}
+
+export function Textbooks(): React.JSX.Element {
+  return (
+    <>
+      <SectionHeading id="textbooks" title="Textbooks">
+        One book for each section. Open one to start reading.
+      </SectionHeading>
+      <Shelf
+        item={(exam) => (
+          <ShelfItem to={exam.textbook} picture={<Book exam={exam} />} name={exam.name} />
+        )}
+      />
+    </>
+  );
+}
+
+export function Practice(): React.JSX.Element {
+  const { questions, simulations } = useHomeContent().counts;
+  return (
+    <>
+      <SectionHeading id="practice" title="Practice">
+        Questions and simulations for each section, every answer explained.
+      </SectionHeading>
+      <Shelf
+        item={(exam) => (
+          <ShelfItem
+            to={exam.practice}
+            picture={<Clipboard exam={exam} />}
+            name={exam.name}
+            detail={[
+              plural(questions[exam.id], "question"),
+              plural(simulations[exam.id], "simulation"),
+            ]}
+          />
+        )}
+      />
+    </>
   );
 }

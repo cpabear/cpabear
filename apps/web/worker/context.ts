@@ -62,7 +62,7 @@ export async function bookVersion(env: Env): Promise<string | null> {
   );
 }
 
-/** The uid of the chapter at a URL path, such as /textbook/far/assets/inventory. */
+/** The uid of the chapter at a URL path, such as /textbooks/far/assets/inventory. */
 export async function pageAtPath(
   env: Env,
   path: string,
