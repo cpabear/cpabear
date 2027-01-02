@@ -154,6 +154,8 @@ stack max=330 Everyone the policy covers: 285 of 330, or 86%
 - green 45 45 ;; Did not, with 30 never enrolled
 ```
 
+The two gaps need different fixes. The 15 enrolled people who did not finish were asked to take the course and did not, which is an operating deviation from the policy. The 30 who were never enrolled point to a design deficiency. Polar Inc.'s enrollment process copies the names on HR's roster once a year, in the spring, so it misses anyone hired later in the year, and it never reaches contractors, whom procurement hires. A reminder can fix the first problem but not the second. Enrolling each person on the first day, from both HR's and procurement's records, fixes the design.
+
 <MultipleChoice id="MCQ-ISC-00510">
 
 Kodiak Corp.'s policy requires all employees and contractors to complete annual security training. Its training system reports that 441 of 460 enrolled users, or about 96%, completed it. A CPA finds that HR's roster lists 480 active employees, including all 460 enrolled users, and that vendor management lists 40 contractors, none of them enrolled. How many of the people the policy requires to be trained did not complete the training?
@@ -181,6 +183,40 @@ stack max=79 The 79 who did not complete the training
 
 </MultipleChoice>
 
+### Testing Whether Training Was Completed on Time {/* #testing-whether-training-was-completed-on-time */}
+
+A status of "Completed" shows that a person finished the course, not that the person finished it by the deadline. When the policy sets one, such as 30 days after the first day of work, the CPA compares two dates for each person: the start date in HR's or procurement's records and the completion date in the training system.
+
+Following one new hire through the process shows how it works and that it is in use. To conclude that it worked throughout the year, the CPA tests a sample drawn from everyone who joined during the year.
+
+**Example:** **Polar Inc.** now enrolls everyone on the first day and requires the course within 30 days. At the end of the year, the CPA selects 25 of the people who joined. Three of them are:
+
+| Person | First Day | Completed | Days |
+|---|---|---|---:|
+| Number 1 | March 1 | March 12 | 11 |
+| Number 2 | June 3 | July 1 | 28 |
+| Number 3 | September 6 | October 17 | 41 |
+
+The training system shows all three as completed, but the third finished 11 days late. That is a deviation, even though a completion report alone would show nothing wrong.
+
+### Reading Simulation Results by Group {/* #reading-simulation-results-by-group */}
+
+An overall click rate can fall while one group stays at risk, so the CPA also breaks the results down, by department, by role, and by type of worker.
+
+**Example:** In **Polar Inc.**'s latest phishing simulation, 25 of 330 people clicked, or about 8%, down from 19% in the first quarter. The share who reported the email to IT rose from 12% to 46%. Both trends suggest that the program works. Broken down, though, 16 of the 310 employees clicked, or about 5%, and so did 9 of the 20 contractors, or 45%. The contractors had never been enrolled in the course.
+
+```drawing
+id: FIG-ISC-00808
+# The average hides one group
+text: A table of who clicked in Polar Inc.'s latest phishing simulation. Of 310 employees, 16 clicked, or 5%. Of 20 contractors, who never took the course, 9 clicked, or 45%. Of all 330 people, 25 clicked, or 8%.
+table Latest test | People | Clicked | Share
+- Employees | 310 | 16 | 5%
+- Contractors | 20 | 9 | __45%__
+- (total) Everyone | 330 | 25 | 8%
+```
+
+The results also show who clicks every time. The same course again may not help those people, so an effective program follows up with them one at a time.
+
 ---
 
 ## Security Assessment Reports {/* #security-assessment-reports */}
@@ -194,6 +230,8 @@ A **security assessment report** documents the issues, findings, and recommendat
 | **Findings** | Each issue observed, linked to the control or criterion it relates to |
 | **Risk rating** | The severity of each finding, based on impact and likelihood |
 | **Recommendations** | Suggested actions to fix each issue |
+
+The scope also names what was not tested. If the warehouse system was left out and the report does not say so, a reader may assume that it passed.
 
 Each finding should answer five questions, a structure that will be familiar from internal audit:
 
@@ -244,6 +282,43 @@ table Question | This finding
 ```
 
 </MultipleChoice>
+
+### Telling the Cause from the Effect {/* #telling-the-cause-from-the-effect */}
+
+The five elements fall in an order in time. The **cause** came before the condition and explains it. The **effect** comes after it and says what could happen next. "Former employees could copy the customer list" is an effect, because it describes a consequence. It does not say why their access was still open.
+
+To find the cause, keep asking why until the answer names something that management can change. "People were careless" is a place to ask once more: what part of the process depended on their being careful?
+
+**Example:** In the security training test at **Polar Inc.**, described [above](#testing-completion-against-the-hr-roster), a contractor never took the course. Why? Nobody enrolled her. Why not? The training system copies its names from HR's roster, and she is not on it. Why not? Procurement hires contractors, and it does not tell HR. That answer is the cause, because the company can change it. The finding then reads:
+
+| Element | Polar Inc.'s Finding |
+|---|---|
+| **Condition** | 30 of the 330 people the policy covers were never enrolled, including all 20 contractors |
+| **Criteria** | Polar Inc.'s policy requires every employee and contractor to take the course every year |
+| **Cause** | The training system copies names once a year, from HR alone |
+| **Effect** | Someone who never learned to recognize phishing could give away a password |
+| **Recommendation** | Open an email account only for a person enrolled in the course; owner: the IT manager |
+
+Compare it with a finding that says only "Some people aren't trained." Management could answer that one by training the 30 people and closing it, and a year later a new group would have been missed.
+
+```drawing
+id: FIG-ISC-00809
+# The cause comes before, and the effect after
+text: Three points on a line, in the order they happen. The cause: nobody tells HR about contractors. The condition, which is what the auditor found: 30 people were never enrolled. The effect, which is what could happen next: someone gives away a password.
+svg h=250
+<text x="260" y="40" text-anchor="middle" font-weight="500">Cause</text><text x="260" y="180" text-anchor="middle">Nobody tells HR</text><text x="260" y="228" text-anchor="middle">about contractors</text>
+<text x="840" y="40" text-anchor="middle" font-weight="500">Condition</text><text x="840" y="180" text-anchor="middle">30 people were</text><text x="840" y="228" text-anchor="middle">never enrolled</text>
+<text x="1420" y="40" text-anchor="middle" font-weight="500">Effect</text><text x="1420" y="180" text-anchor="middle">Someone gives</text><text x="1420" y="228" text-anchor="middle">away a password</text>
+<trail y="96" stops="260, 840, 1420" />
+[phone]
+buckets
+- Cause
+  - Nobody tells HR about contractors
+- Condition
+  - 30 people were never enrolled
+- Effect
+  - Someone gives away a password
+```
 
 ### Writing Recommendations {/* #writing-recommendations */}
 
@@ -370,6 +445,8 @@ svg h=810 w=760
 <text x="0" y="746" font-weight="500">Isolated lab server, with test data</text><text class="ax" x="0" y="794">2 × 2 = 4: low</text>
 ```
 
+Another control can move the score. Suppose 9 of Bear Co.'s 20 contractors clicked on the last simulated phishing email, and contractors can open every customer's file. Likelihood 4 times impact 4 is 16: high. If a stolen password is not enough to sign in, because the system also asks for a second factor, likelihood might fall to 2. The files are still just as sensitive, so impact stays at 4, and the product is 8: medium.
+
 <MultipleChoice id="MCQ-ISC-00514">
 
 Grizzly Inc. rates a finding by multiplying its likelihood and impact, each scored from 1 to 5: 1 to 4 is low, 5 to 9 medium, 10 to 16 high, and 20 to 25 critical. For a file server that cannot be reached from the internet and has gone a year without security patches, a CPA scores likelihood at 3 and impact at 4. What rating should the finding carry?
@@ -413,6 +490,8 @@ A finding stays open until there is evidence that it has been fixed. Management'
 The retest looks at what happened after the fix, and at enough instances to show the fixed control operating. Correcting the four former employees' accounts found in the original test shows only that those accounts are gone. Testing departures that occurred after a new workflow from HR to IT went live shows whether the cause has been fixed. A control that operates quarterly cannot be retested until at least one quarter has passed under the new process.
 
 When a retest fails, the finding stays open, with a note that the earlier fix did not work. A finding that turns up again in a later assessment is usually reported as a repeat finding and escalated, because it suggests that management's earlier response did not address the cause.
+
+Management may also decide to accept the risk. Someone with the authority to do so signs the decision, and the report or the risk register records it. The finding's rating stays what it was, because accepting a risk does not make it smaller.
 
 **Example:** **Kingfisher Industries** reports that it fixed a finding about unapproved firewall changes by routing every change through an approval workflow on July 1. Its internal auditors select 15 changes made after July 1, find an approval recorded before each, and close the finding.
 
@@ -767,6 +846,39 @@ Penetration tests are classified by what the testers know at the start. Black-bo
 
 </MultipleChoice>
 
+### What a Penetration Test Adds to a Scan {/* #what-a-penetration-test-adds-to-a-scan */}
+
+A scan and a penetration test of the same systems in the same week can give very different answers, and both can be right. A scan compares each system with a list of known weaknesses and reports what matches, one system at a time. A tester asks what someone could do with what is there, and combines weaknesses that look minor by themselves into a path.
+
+**Example:** On Monday, a vulnerability scan at **Kodiak Corp.** reports nothing serious. On Thursday, the outside firm that Kodiak hired for its annual penetration test delivers a copy of the payroll file. The testers took three steps:
+
+1. They found an old test server that no one used anymore but that was still connected to the network.
+2. On the server they found a file with a password, written down years earlier by someone who had since left.
+3. They tried that password on the payroll system, and it still worked.
+
+```drawing
+id: FIG-ISC-00810
+# Three small weaknesses made one path
+text: The path that the penetration testers took at Kodiak Corp. They started at an old test server that no one used. On it was a password from years ago. That password still opened the payroll system.
+svg h=390
+<picture name="servers" x="220" y="240" width="240" height="240" /><text x="220" y="310" text-anchor="middle" font-weight="500">An old test server</text><text class="ax" x="220" y="362" text-anchor="middle">No one used it</text>
+<road y="135" from="380" to="690" />
+<picture name="green-key" x="840" y="240" width="220" height="220" /><text x="840" y="310" text-anchor="middle" font-weight="500">A password on it</text><text class="ax" x="840" y="362" text-anchor="middle">From years ago</text>
+<road y="135" from="990" to="1300" />
+<picture name="safe" x="1460" y="240" width="240" height="240" /><text x="1460" y="310" text-anchor="middle" font-weight="500">The payroll system</text><text class="ax" x="1460" y="362" text-anchor="middle">It still worked</text>
+[phone]
+cards
+- ![servers] An old test server ;; No one used it
+- ![green-key] A password on it ;; From years ago
+- ![safe] The payroll system ;; __It still worked__
+```
+
+No single step looks critical, and the scanner had no reason to report the last two: a password in a file and the same password in use on another system are not entries on a list of known weaknesses. The fixes follow the path as well. Kodiak retires the server, changes the password, and looks for other credentials left in files.
+
+The reverse is also true. A penetration test does not replace scanning, because it covers a limited set of systems during a limited time, and new vulnerabilities are published throughout the year. So a policy that calls for an annual penetration test and no regular scans leaves the entity without a way to find what appears between tests.
+
+Before any test starts, management authorizes it in writing. The agreement names the systems the testers may attack, the dates, the methods that are off limits (such as anything that could shut down production), and whom to call if something breaks. Without that permission, the same acts could be a crime, and a system that belongs to someone else, such as a cloud provider's, may need its owner's consent or have rules of its own for testing.
+
 ### Testing Remediation Deadlines {/* #testing-remediation-deadlines */}
 
 <Picture name="missed-date" />
@@ -775,7 +887,16 @@ When a policy sets deadlines for fixing scan findings, the CPA tests them from t
 
 Three details decide most cases. First, the evidence of a fix is a rescan that no longer reports the finding, not a ticket marked closed; a finding that still appears in scans after its ticket was closed has not been fixed, and the clock keeps running. Second, a finding still open at the end of the period is a deviation if it is already past its deadline, and not one if its deadline has not yet arrived. Third, a finding whose risk was formally accepted under the policy before its deadline is not a deviation, because the policy allows that outcome, but an acceptance signed after the deadline does not cure the late finding.
 
-**Example:** **Kodiak Corp.**'s policy requires critical findings to be fixed within 15 days. Of its four critical findings for the year, one was confirmed fixed by a rescan after 9 days, one after 22 days, one was still open at year-end 30 days after it was first reported, with no risk acceptance, and one was formally accepted by the CIO on day 10. The CPA reports two deviations: the finding fixed in 22 days and the finding still open past its deadline.
+**Example:** **Kodiak Corp.**'s policy requires critical findings to be fixed, or the risk formally accepted, within 15 days after the scan that first reports them. Kodiak had four critical findings in the year:
+
+| First Reported | What the Records Show | Days | Within 15 Days? |
+|---|---|---:|---|
+| March 3 | Clean rescan on March 12 | 9 | Yes |
+| May 10 | Ticket closed on May 18; the next rescan still reports it; clean rescan on June 1 | 22 | No |
+| August 4 | CIO formally accepts the risk on August 14 | 10 | Yes |
+| December 1 | Still open on December 31, with no risk acceptance | 30 | No |
+
+The CPA reports two deviations: the finding fixed in 22 days and the finding still open past its deadline. The ticket closed on May 18 would have made the second finding look like 8 days, which is why the CPA looks for the rescan. Had the last finding been reported on December 22 instead, it would have been open for only 9 days at year-end, and it would not be a deviation.
 
 ```drawing
 id: FIG-ISC-00111
