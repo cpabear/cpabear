@@ -691,6 +691,29 @@ stairs
 - (end) Expense the // upkeep instead
 ```
 
+To see what the choice does to the numbers, take Sun Bear County. It built \$60,000,000 of roads with an expected life of 40 years, and it has set a condition level of 70 out of 100.
+
+- **With depreciation:** the county would expense \$60,000,000 ÷ 40 = \$1,500,000 a year, besides its repairs. After 10 years, it would report the roads at \$45,000,000.
+- **With the modified approach:** the county expenses only the \$3,000,000 or so a year that it spends to keep the score above 70. After 10 years, it still reports the roads at **\$60,000,000**.
+- **A new lane:** at the end of Year 10, the county adds a lane for \$8,000,000. The roads can carry more cars, so the cost is capitalized, and the roads go up to **\$68,000,000**.
+- **The condition is lost:** in Year 13, after the money for repairs is cut, the score falls well below 70, and engineers expect the roads to last 34 more years. The county starts depreciating \$68,000,000 ÷ 34 = **\$2,000,000 a year**. Years 1 to 12 are not restated, and there is no catch-up entry.
+
+```drawing
+id: FIG-BAR-01525
+# No depreciation until the roads stop being kept up
+text: Two lines for the same $60 million of roads over 46 years. With depreciation, the carrying amount falls by $1.5 million a year and reaches zero in Year 40. Under the modified approach, it stays at $60 million, goes up to $68 million when a lane is added at the end of Year 10, and stays there until Year 13, when depreciation of $2 million a year begins.
+slide: bar/14.5/idea
+chart h=480 x=0..46 y=0..80:20 $ xt="0 New, 10 Year 10, 20 Year 20, 30 Year 30, 40 Year 40"
+- line gray 0,60 40,0 at=7,26 ;; With depreciation
+- line green 0,60 10,60 10,68 12,68 46,0 at=15,74 ;; Modified approach, until Year 13
+small In millions
+[phone]
+chart h=480 x=0..46 y=0..80:20 $ xt="0 New, 20 Year 20, 40 Year 40"
+- line gray 0,60 40,0 at=3,16 ;; Depreciated
+- line green 0,60 10,60 10,68 12,68 46,0 at=23,64 ;; Modified
+small In millions. The modified approach ends in Year 13.
+```
+
 <MultipleChoice id="MCQ-BAR-01114">
 
 Grizzly County uses the modified approach for its road network and has documented that the roads are preserved at the condition level it established. During Year 2, the county spent:

@@ -264,7 +264,7 @@ If a question asks for the entry to "record the final budget," check whether it 
 ```drawing
 id: FIG-BAR-00252
 # The amendment takes $50,000 off the surplus
-text: Bear City's budget after its October 1, 20X5, amendment. The original budget planned a surplus of $200,000. Estimated revenues go up by $150,000 and appropriations by $200,000, so the final budget plans a surplus of $150,000.
+text: Bear City's budget after its midyear amendment. The original budget planned a surplus of $200,000. Estimated revenues go up by $150,000 and appropriations by $200,000, so the final budget plans a surplus of $150,000.
 bridge h=380 max=400000 $
 - (start) Planned surplus | 200000
 - Estimated revenues | +150000
@@ -374,6 +374,21 @@ An **encumbrance** is a commitment, such as a purchase order or a signed contrac
 $$
 \text{Available Appropriation} = \text{Appropriations} - \text{Expenditures} - \text{Outstanding Encumbrances}
 $$
+
+For example, Bear City's parks department has an appropriation of \$100,000 and has spent \$30,000, so it seems to have \$70,000 left. But it has also ordered benches at an estimated \$40,000, and although no bill has come, that money is promised. Its available appropriation is \$100,000 - \$30,000 - \$40,000 = \$30,000. A \$50,000 water slide for the city pool would put the department over its limit, and the encumbrance is what lets the finance office say no before the order goes out.
+
+```drawing
+id: FIG-BAR-01526
+# The order leaves only $30,000 to promise
+text: The parks department's $100,000 appropriation. Before the benches are ordered, $30,000 is spent and $70,000 is available. Once they are ordered, $30,000 is spent, $40,000 is encumbered, and only $30,000 is available.
+stack max=100000 Before the benches are ordered
+- dark 30000 $30,000 ;; Spent
+- green 70000 $70,000 ;; Available
+stack max=100000 After the benches are ordered
+- dark 30000 $30,000 ;; Spent
+- gray 40000 $40,000 ;; Encumbered
+- green 30000 $30,000 ;; Available
+```
 
 An encumbrance is **not** an expenditure and **not** a liability. Nothing has been received, so nothing is owed. It is purely a budgetary control.
 
