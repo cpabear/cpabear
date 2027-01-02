@@ -1815,7 +1815,7 @@
     "title": "Auditing cost of sales and inventory prices",
     "folder": "10-10-auditing-cost-of-sales-and-inventory-prices",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 10,
     "visual": "Price tests, overhead, idle capacity, and write-downs",
     "chapter": "Auditing Inventory and Cost of Sales",
     "sources": [
@@ -2444,7 +2444,7 @@
     "title": "Two years, two auditors, two opinions",
     "folder": "14-5-two-years-two-auditors-two-opinions",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 10,
     "visual": "Naming the other auditor, reissuing, and changing last year's opinion",
     "chapter": "Comparative Statements and Consistency",
     "sources": [

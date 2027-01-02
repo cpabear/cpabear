@@ -123,6 +123,7 @@ image points-at-note 1:1 w=460
 [right]
 note @pt In the paragraph ;; What happened, and __@pt2 where to read about it__
 note @pt3 In Note 15 ;; __@pt4* All of the facts__: the damage, // the cost, and the insurance
+text @pt5 A missing fact __@pt5b=yellow belongs in the note__
 --- @tell
 # Tell the board __@ti3 before we add it__
 [left 42]
@@ -134,7 +135,7 @@ list plain
 - @g2 (x@g2+0.3) We are not asking for __@g2a=yellow their permission__
 ```
 
-Here's what's on our mind. [f1] We audited [f1a] Cub's Year 2 statements. [f2] Then in February of Year 3, Cub's biggest theater [f2a] burned down. That's [tf] after the year that we audited, but [f2s] before we signed the report. [f3] In Note 15, [f4] Cub explains the fire, and [f3a] the note is right. So nothing is [ti1] wrong, and nothing is missing. [mis] But this is its biggest theater, and we [mis2] don't want readers to miss that note. [doc] So we add a paragraph that [ti2] points to it. [hd] It gets a section of its own, and the heading has to say [hd2] emphasis of matter. Then it has three parts. [d1] It says [d1a] what happened: Cub's largest theater was destroyed by fire. It says [d2] where to read about it, in Note 15. And it says that our opinion is [d3] not modified because of it. [pt] So the paragraph [ti4] only points. It says what happened, and [pt2] where to read about it. [pt3] The facts, like the damage, the cost, and the insurance, are [pt4] all in Cub's own note. If one of them wasn't there, our paragraph would be the wrong place for it. [tell] And [ti3] before we add either kind of paragraph, [gv] we tell those charged with governance, often the board. [g1] They hear [g1a] what we plan to say, word for word. [g2] But we aren't asking for [g2a] their permission.
+Here's what's on our mind. [f1] We audited [f1a] Cub's Year 2 statements. [f2] Then in February of Year 3, Cub's biggest theater [f2a] burned down. That's [tf] after the year that we audited, but [f2s] before we signed the report. [f3] In Note 15, [f4] Cub explains the fire, and [f3a] the note is right. So nothing is [ti1] wrong, and nothing is missing. [mis] But this is its biggest theater, and we [mis2] don't want readers to miss that note. [doc] So we add a paragraph that [ti2] points to it. [hd] It gets a section of its own, and the heading has to say [hd2] emphasis of matter. Then it has three parts. [d1] It says [d1a] what happened: Cub's largest theater was destroyed by fire. It says [d2] where to read about it, in Note 15. And it says that our opinion is [d3] not modified because of it. [pt] So the paragraph [ti4] only points. It says what happened, and [pt2] where to read about it. [pt3] The facts, like the damage, the cost, and the insurance, are [pt4] all in Cub's own note. [pt5] If one of them was missing, it would [pt5b] belong in the note, and not in our paragraph. [tell] And [ti3] before we add either kind of paragraph, [gv] we tell those charged with governance, often the board. [g1] They hear [g1a] what we plan to say, word for word. [g2] But we aren't asking for [g2a] their permission.
 
 ## When it is required (must)
 
@@ -167,7 +168,7 @@ timeline 0..24 pad=0
 text @t3 The statements show __@t3a both years__
 text @t4 If the old firm does not issue its report again, __@t4a* we add an other matter__
 --- @lo
-# Look at Wikipedia's __@ti2 one more time__
+# Look at Wikipedia's paragraph __@ti2 again__
 logo wikipedia
 [left 58]
 doc Other Matter ;; The Wikimedia Foundation
@@ -196,7 +197,7 @@ cards h=250
 - @u2 ![pen-change] We __@u2b change our opinion__ on last year ;; The old one's date and type, // and __@u2a* why it changed__
 ```
 
-An other matter is often about [ti1] last year. [t3] Cub's statements show [t3a] both years, next to each other. [t1] Another firm audited Year 1, [t2] and we audited Year 2. [t4] So unless the old firm issues its report again, [t4a] we add an other matter. [lo] Look at Wikipedia's [ti2] one more time. It has its own heading, too, and all three parts. [l1] Other auditors did it, [l2] here's the date of their report, [l3] and here's the type of opinion. [l4] If that opinion had been modified, it would [l4a] give the reasons, too. [lx] And if the old report had an emphasis of matter, or an other matter, it would [lxa] say what that was about. [l5] And it [l5a] doesn't name the old firm. It doesn't have to. [tb] But what if [ti3] nobody audited last year? [r1] If it was reviewed, we say so, with the date, and any problem in that report. And we say that a review is [r1a] much less than an audit. [r2] If it was compiled, it's the same, except that we say there's [r2a] no assurance. [r3] And if nobody did any of that, we say so, and we take [r3a] no responsibility for it, [r4] and Year 1 has to be marked [r4a] unaudited. [mo] Two more are about [ti4] our own report. [u1] If it's only for some people, like one bank, the paragraph says [u1a] who can use it. [u2] And if we audited last year, and [u2b] our opinion on it is different now, the paragraph says so. It gives the old one's date, its type, and [u2a] the reasons for the change.
+An other matter is often about [ti1] last year. [t3] Cub's statements show [t3a] both years, next to each other. [t1] Another firm audited Year 1, [t2] and we audited Year 2. [t4] So unless the old firm issues its report again, [t4a] we add an other matter. [lo] Look at Wikipedia's paragraph [ti2] again. It has its own heading, too, and all three parts. [l1] Other auditors did it, [l2] here's the date of their report, [l3] and here's the type of opinion. [l4] If that opinion had been modified, it would [l4a] give the reasons, too. [lx] And if the old report had an emphasis of matter, or an other matter, it would [lxa] say what that was about. [l5] And it [l5a] doesn't name the old firm. It doesn't have to. [tb] But what if [ti3] nobody audited last year? [r1] If it was reviewed, we say so, with the date, and any problem in that report. And we say that a review is [r1a] much less than an audit. [r2] If it was compiled, it's the same, except that we say there's [r2a] no assurance. [r3] And if nobody did any of that, we say so, and we take [r3a] no responsibility for it, [r4] and Year 1 has to be marked [r4a] unaudited. [mo] Two more are about [ti4] our own report. [u1] If it's only for some people, like one bank, the paragraph says [u1a] who can use it. [u2] And if we audited last year, and [u2b] our opinion on it is different now, the paragraph says so. It gives the old one's date, its type, and [u2a] the reasons for the change.
 
 ## What a paragraph cannot do (cure)
 

@@ -49,7 +49,7 @@ cards h=240
 - @x3 ![bike-shop] A private company ;; It __@x3b* can choose to__, // under AICPA rules
 ```
 
-So [ti1] which controls is the second opinion about? It's [ic] internal control over financial reporting. On the exam, that's [ic2] {ICFR|I C F R}. [ic3] It means the controls that [ic4] keep the statements right. [tab] So who gets one? Section 404 of the Sarbanes-Oxley Act has two parts. Management at every public company [ti2] has to report on its own controls, every year. [b1] At the larger ones, the accelerated filers, [b1b] the auditor reports on them, too. [b2] At a smaller public company, or a new one that's an emerging growth company, management [b2b] still reports, but its auditor [b2c] doesn't have to. [sp] There are [ti3] a few special cases. [x1] At a new public company, management starts with its [x1b] second annual report. [x2] Some banks [x2b] have to get an auditor's opinion, too. [x3] And a private company [x3b] can choose to get one, under the AICPA's rules.
+So [ti1] which controls is the second opinion about? It's [ic] internal control over financial reporting. On the exam, that's [ic2] {ICFR|I C F R}. [ic3] It means the controls that [ic4] keep the statements right. [tab] So who gets one? Section 404 of the Sarbanes-Oxley Act has two parts. Management at every public company [ti2] has to report on its own controls, every year. [b1] At the larger ones, the accelerated filers, [b1b] the auditor reports on them, too. [b2] At a smaller public company, or a new one that's an emerging growth company, management [b2b] still reports, but its auditor [b2c] doesn't have to. [sp] There are [ti3] three special cases. [x1] At a new public company, management starts with its [x1b] second annual report. [x2] Some banks [x2b] have to get an auditor's opinion, too. [x3] And a private company [x3b] can choose to get one, under the AICPA's rules.
 
 ## A whole year, and one day (two)
 
@@ -132,9 +132,14 @@ list numbers
 - @f2 Statements __@f2b* corrected__ for a material mistake
 - @f3 A material mistake that __@f3b* we found__, and the controls would have missed
 - @f4 __@f4b* An audit committee__ that does not oversee the reporting well
+--- @ask
+# Two more things __@ti5 to ask__
+cards h=280
+- @k1 ![dominoes] Several smaller problems ;; Together, they can // __@k1b* add up to one__
+- @k2 ![judge] Would a prudent official // be satisfied? ;; If not, it is // __@k2b* a sign of one, too__
 ```
 
-[d0] Say that some chairs [d1] really [d1b] leave on January 3. [d2] Somebody types December 30, and that's what [d2b] the system says. [d3] Now a sale from Year 3 [ti1] is [d3b] in Year 2. [co] Did anybody really do that? We don't know yet. [c1] For the statements, we do have to find out [c1b] if it happened. [c2] But for internal control, the question is [ti2] if it [c2b] could happen. [dr] Think of a workshop that nobody locks at night. That's [dr2] a weakness, even if nothing is gone. [mw] So when is it [ti3] a material weakness? [m1] There has to be [m1b] a reasonable possibility, and that only means more than remote. [m2] And the mistake that gets through could [m2b] be material. [m3] At Panda, it's yes to both, so this is [m3b] a material weakness. [comp] Could [tc] another control make up for it? [cc1] Say that somebody compared all sales with [cc1b] the shipping papers, every month. That's a compensating control. [cc2] If it's precise enough to catch [cc2b] a material mistake, the problem is less severe. [cc4] But Panda has [cc4b] nothing like it. [four] And there are four [ti4] indicators, which are strong signs of one. [f1] There's [f1b] fraud by senior management, of any size. [f2] The company had to [f2b] correct statements that it already issued, for a material mistake. [f3] In this year's audit, [f3b] we found a material mistake that the controls would have missed. [f4] Or [f4b] the audit committee doesn't do its job.
+[d0] Say that some chairs [d1] really [d1b] leave on January 3. [d2] Somebody types December 30, and that's what [d2b] the system says. [d3] Now a sale from Year 3 [ti1] is [d3b] in Year 2. [co] Did anybody really do that? We don't know yet. [c1] For the statements, we do have to find out [c1b] if it happened. [c2] But for internal control, the question is [ti2] if it [c2b] could happen. [dr] Think of a workshop that nobody locks at night. That's [dr2] a weakness, even if nothing is gone. [mw] So when is it [ti3] a material weakness? [m1] There has to be [m1b] a reasonable possibility, and that only means more than remote. [m2] And the mistake that gets through could [m2b] be material. [m3] At Panda, it's yes to both, so this is [m3b] a material weakness. [comp] Could [tc] another control make up for it? [cc1] Say that somebody compared all sales with [cc1b] the shipping papers, every month. That's a compensating control. [cc2] If it's precise enough to catch [cc2b] a material mistake, the problem is less severe. [cc4] But Panda has [cc4b] nothing like it. [four] And there are four [ti4] indicators, which are strong signs of one. [f1] There's [f1b] fraud by senior management, of any size. [f2] The company had to [f2b] correct statements that it already issued, for a material mistake. [f3] In this year's audit, [f3b] we found a material mistake that the controls would have missed. [f4] Or [f4b] the audit committee doesn't watch the reporting closely enough. [ask] There are two more things [ti5] to ask. [k1] Are there several smaller problems? Together, they can [k1b] add up to a material weakness. [k2] And would a careful, or prudent, official be satisfied with these controls? If not, [k2b] that's a sign of one, too.
 
 ## One weakness is enough (opinions)
 
@@ -284,14 +289,14 @@ So who has to hear about all this? We put it [ti1] in writing. [h1] Material wea
 recap
 - @r1 :file-text: The statements | Are they fair, for __@z1* the whole year__?
 - @r2 :shield-check: Internal control | Was it effective, on __@z2* the last day__?
-- @r3 :circle-alert: A material weakness | What __@z3* could__ get through, not what did
+- @r3 :circle-alert: A material weakness | What __@z3* could__ happen
 - @r4 :scale: One of them is enough | __@z4=yellow* Adverse__, and never "except for"
 - @r5 :search-check: The statements can still be fair | If __@z5* more tests__ show it
 - @r6 :calendar: Fixed after year-end | __@z6=yellow* Still adverse__
 ```
 
-So an integrated audit asks [ti1] two questions. [r1] Are the statements fair, for [z1] the whole year? [r2] And was internal control effective, on [z2] the last day of it? [r3] A material weakness is about what [z3] could get through, not what did. [r4] One of them is enough for [z4] an adverse opinion, and nobody can write "except for." [r5] The statements can still be fair, if [z5] more tests show it. [r6] And a fix that comes after year-end is too late, so the opinion is [z6] still adverse.
+So an integrated audit asks [ti1] two questions. [r1] Are the statements fair, for [z1] the whole year? [r2] And was internal control effective, on [z2] the last day of it? [r3] A material weakness is about what [z3] could happen, not what did. [r4] One of them is enough for [z4] an adverse opinion, and nobody can write "except for." [r5] The statements can still be fair, if [z5] more tests show it. [r6] And a fix that comes after year-end is too late, so the opinion is [z6] still adverse.
 
 ## Where to go next (outro)
 
-[links] So Panda's sales are in the right year, and it still has a control to fix. [next] In the next video, there are two years of statements on the same page. What do we say about last year, and what if another firm audited it?
+[links] So Panda's sales are in the right year, and it still has a control to fix. [next] In the next video, there's one part of a company that the auditor can't check at all. So what does the report say, when nobody knows if the number is right?

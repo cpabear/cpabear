@@ -172,7 +172,7 @@ The report is dated **no earlier than the date on which the auditor has obtained
 id: FIG-AUD-00361
 # Bear Co.'s report has the date of the last evidence
 text: A timeline for Bear Co.'s Year 1 audit. The year ends on December 31, Year 1. The auditor has sufficient appropriate evidence on March 5, Year 2, which is the date of the report. The report is delivered to the board on March 15.
-slide: aud/13.1/date/2
+slide: aud/13.1/date/3
 timeline -2.4..11.6 pad=0
 - year gray -2.4..0 Year 1
 - year gray 0..11.6 Year 2
@@ -275,7 +275,7 @@ For each CAM, the report must:
 - **Describe how** the CAM was addressed in the audit
 - **Refer to** the relevant accounts or disclosures
 
-If the auditor determines there are no CAMs, the report says so. Communicating a CAM is not a substitute for a modified opinion: a matter that requires a qualified or adverse opinion is explained in a separate paragraph right after the opinion. A qualified report still includes the CAM section, but under PCAOB standards the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
+If the auditor determines there are no CAMs, the report says so. Only the audit of the current period has to be searched for CAMs: when the report also covers earlier years, the auditor may include their CAMs, but does not have to. Communicating a CAM is not a substitute for a modified opinion: a matter that requires a qualified or adverse opinion is explained in a separate paragraph right after the opinion. A qualified report still includes the CAM section, but under PCAOB standards the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
 
 **Example.** Polar Inc. has long-term contracts with several performance obligations, and allocating the transaction price required especially subjective auditor judgment and significant effort. The CAM section identifies revenue recognition on these contracts, explains why it was challenging, describes the procedures (such as testing management's estimates of standalone selling prices), and refers to the revenue note.
 
@@ -353,6 +353,12 @@ fork
 Two rules keep CAMs in their place, one in the report and one in the audit file.
 
 In the report, the CAM section opens with standard language. It defines critical audit matters and then states that communicating them does not alter in any way the opinion on the financial statements, taken as a whole, and that the auditor is not, by communicating them, providing separate opinions on the CAMs or on the accounts or disclosures to which they relate. A reader should not take a CAM as a sign that something is wrong, or as a second, narrower opinion.
+
+<RealExample logos="apple" title="$22.5 billion that is not a tax bill">
+
+Apple's report shows why that language is there. For fiscal 2026, [its auditor, EY](https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf), named one CAM: uncertain tax positions, with \$22.5 billion of gross unrecognized tax benefits, and it refers to Note 8. A quick reader could take that for a tax bill, or for a doubt about the statements. It is neither. The amount is tax savings that Apple might not get to keep, and the report says that the CAM "does not alter in any way our opinion on the financial statements, taken as a whole." That opinion is clean.
+
+</RealExample>
 
 <Picture name="filing-cabinet" />
 
@@ -620,6 +626,8 @@ A **qualified opinion** says the statements are fairly presented **except for** 
 
 An **adverse opinion** says the statements are **not** fairly presented. It is reserved for misstatements so material and widespread that the statements as a whole are misleading. If Cub Entertainment fails to consolidate a material subsidiary, omits significant liabilities, and overstates revenue across its segments, an adverse opinion is appropriate.
 
+An adverse opinion does not always mean that something went wrong at the entity. Atlantic City's 2024 statements follow the accounting rules that New Jersey sets for its cities, which differ from U.S. GAAP. So [its auditor's report](https://www.acnj.gov/_Content/pdf/budgets/Audit-2024.pdf) gives two opinions on the same statements. They "do not present fairly, in accordance with accounting principles generally accepted in the United States of America," and they do present fairly under the state's rules. Many towns in New Jersey get the same two opinions (see [Special-Purpose Frameworks](./special-purpose-frameworks.md)).
+
 <MultipleChoice id="MCQ-AUD-00895">
 
 Polar Inc., a nonissuer, refuses to consolidate a material subsidiary, record significant liabilities, or correct revenue overstated in every segment. The auditor has sufficient appropriate evidence that the misstatements affect most major captions in the statements. What type of opinion should the auditor express?
@@ -808,12 +816,20 @@ Even when the auditor expresses an adverse opinion or disclaims an opinion, the 
 id: FIG-AUD-00366
 # Where the $500,000 goes
 text: A bar for the $500,000 by which Grizzly Industries' inventory is too high, in two parts: $125,000 of income tax, at 25%, and $375,000 of net income and equity.
-slide: aud/13.4/asset/2
+slide: aud/13.4/asset/3
 stack max=500 Inventory is too high by $500,000
 - gray 125 $125,000 ;; Income tax expense // is too high, at 25%
 - green 375 $375,000 ;; Net income and equity // are too high
 eq $500,000 | - $125,000 | = $375,000
 ```
+
+**Example over several years.** Panda Lodge Inc., a nonissuer, bought cabins for \$6,000,000, without the land, at the start of Year 1. They should last 30 years, with no salvage value, but its books have no depreciation on them. The auditor reports on Year 3 alone. Depreciation is \$200,000 a year, Panda Lodge deducted it on its tax returns, and the tax rate is 25%.
+
+- **Balance sheet, three years:** The cabins are too high by 3 x \$200,000 = \$600,000. The deferred tax liability is too high by 25% of that, \$150,000, and stockholders' equity by the rest, **\$450,000**.
+- **Income statement, Year 3 only:** Depreciation expense is too low by \$200,000. Income tax expense is too high by \$50,000, and net income by the rest, **\$150,000**.
+- **Check:** Net income was too high by \$150,000 in each of three years, which adds up to the \$450,000 in equity.
+
+The basis section gives all six amounts. The \$400,000 of depreciation that belongs to Year 1 and Year 2 is part of the effect on the cabins and on equity, never of the effect on Year 3 income.
 
 <MultipleChoice id="MCQ-AUD-00899">
 
