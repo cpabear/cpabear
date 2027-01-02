@@ -15,9 +15,10 @@ links: Revenue Recognition: the chapter, practice questions, and simulations
 [left 40]
 image coffee-delivery 1:1 w=500
 [right]
-big @h1 A company sells several things at once
+big @h1 A __@h1b* performance obligation__
 list plain
-- @h2 Each promise has __@h2b its own revenue__
+- @h1c One separate promise to the customer
+- @h2 Each one has __@h2b its own revenue__
 - @h3 And __@h3b* its own date__
 --- @ms
 # Microsoft sells __@ti2 a license, with a plan__
@@ -47,7 +48,7 @@ list plain
 small Microsoft's Form 10-K for fiscal 2026
 ```
 
-When a company sells several things at once, step two asks [ti1] how many promises it made. [h1] Why does that matter? [h2] Because each promise gets [h2b] its own share of the revenue, [h3] and [h3b] its own date for recording it. [ms] Take Microsoft. [ti2] It sells licenses for software [m1] that runs on a customer's [m1b] own computers, [m1c] along with a plan for [m1d] updates and support. It calls the licenses [m2] "distinct performance obligations", [m2c] and records their revenue [m2d] up front. [m3] It also sells Office 365. [m3a] That comes with desktop apps and cloud services, [m3b] and they [m3c] depend on each other. So it calls them [m4] "one performance obligation", [m4c] and the revenue comes in [m4d] over time. It's the same company, with [ti3] a different answer. [title] In this video, we'll [bundle] take a bundle apart, [shipping] see when shipping is a promise, and find out when [combine] two contracts are really one. Then a customer will [change] change an order that's partly delivered, and we'll work out [full] [pool] [lands] the revenue. And at the end, we'll see [kitchen] when you have to go back.
+When a company sells several things at once, step two of the revenue rules asks [ti1] how many promises it made. [h1] The rules have a name for [h1c] each separate promise. They call it [h1b] a performance obligation. Why does the count matter? [h2] Because each one gets [h2b] its own share of the revenue, [h3] and [h3b] its own date for recording it. [ms] Take Microsoft. [ti2] It sells licenses for software [m1] that runs on a customer's [m1b] own computers, [m1c] along with a plan for [m1d] updates and support. It calls the licenses [m2] "distinct performance obligations", [m2c] and records their revenue [m2d] up front. [m3] It also sells Office 365. [m3a] That comes with desktop apps and cloud services, [m3b] and they [m3c] depend on each other. So it calls them [m4] "one performance obligation", [m4c] and the revenue comes in [m4d] over time. It's the same company, with [ti3] a different answer. [title] In this video, we'll [bundle] take a bundle apart, [shipping] see when shipping is a promise, and find out when [combine] two contracts are really one. Then a customer will [change] change an order that's partly delivered, and we'll work out [full] [pool] [lands] the revenue. And at the end, we'll see [kitchen] when you have to go back.
 
 ## Taking a bundle apart (bundle)
 
@@ -80,7 +81,7 @@ table Is it distinct? | Useful on its own | Separate | Promises
 blocks 24 ;; Month 1 | Month 24
 - @se1 green 24
 list plain
-- @se2 The __@se2b same service__, again and again
+- @se2 The __@se2b same service__, given in the same way
 - @se3 The rules call that __@se3b a series__, and it // __@se3c* counts as one promise__
 --- @cus
 # What if the machine __@ti4 has to be rebuilt__?
@@ -95,16 +96,16 @@ list plain
 --- @cn
 # The same invoice, but __@ti6 a different count__
 stack max=3 Routine installation: three obligations
-- @n1 gray 1 Machine
-- @n1 gray 1 Installation
-- @n1 gray 1 Maintenance
+- @n1 gray 1 __@n1b Machine__
+- @n1c gray 1 __@n1c Installation__
+- @n1d gray 1 __@n1d Maintenance__
 stack @n2 max=3 Rebuilt to fit: two obligations
 - @n2 green 2 __@n2b Machine and installation__
 - @n3 gray 1 Maintenance
 text @n4 Look at __@n4b* what the work does__, not at the lines on the invoice
 ```
 
-[k] Kodiak Corp. supplies hotels, and it sells one of them a laundry deal, for [ti1] one price. [a1] There's a big [a1b] washing machine, [a2] the [a2b] installation, [a3] and two years of [a3b] maintenance. How many promises is that? [tst] A promise is distinct if it [ti2] passes two tests. [own] First, the customer can benefit from it [own1] [own2] by itself, or with things that are easy to get. [sep] Second, it's separate from the other promises in the contract. [sep1] It's [sep2] not just an input to something bigger. [rou] Say that [ti3] the installation is routine. [r1] [r1b] The machine passes both tests. [r2] Plenty of companies could install it, and that doesn't change the machine, [r2b] so installation passes, too. [r3] [r3b] And so does the maintenance. [r4] So there are [r4b] three performance obligations. [ser] You might ask why two years of maintenance is one promise, and [ti5] not 24. [se1] Every month brings [se2] [se2b] the same service, again and again. [se3] The rules call that [se3b] a series, and it [se3c] counts as one. [cus] Now change one fact. [c1] The laundry room has a sloping ceiling, so Kodiak [ti4] has to rebuild the machine to fit. [c2] That work [c2b] changes the machine itself. [c3] The hotel is really buying one thing, a machine that fits, so the machine and the installation are [c3b] one promise. [c4] Maintenance is still [c4b] its own promise. [cn] So it's the same invoice, with [ti6] a different count. [n1] Routine installation makes three obligations. [n2] Rebuild the machine to fit, and [n2b] the first two become one, [n3] so there are two. [n4] Look at [n4b] what the work does, and not at how many lines are on the invoice.
+[k] Kodiak Corp. supplies hotels, and it sells one of them a laundry deal, for [ti1] one price. [a1] There's a big [a1b] washing machine, [a2] the [a2b] installation, [a3] and two years of [a3b] maintenance. How many promises is that? [tst] A promise is distinct if it [ti2] passes two tests. [own] First, the customer can benefit from it [own1] [own2] by itself, or with things that are easy to get. [sep] Second, it's separate from the other promises in the contract. [sep1] It's [sep2] not just an input to something bigger. [rou] Say that [ti3] the installation is routine. [r1] [r1b] The machine passes both tests. [r2] Plenty of companies could install it, and that doesn't change the machine, [r2b] so installation passes, too. [r3] [r3b] And so does the maintenance. [r4] So there are [r4b] three performance obligations. [ser] You might ask why two years of maintenance is one promise, and [ti5] not 24. [se1] Each month could stand on its own. But every month brings [se2] [se2b] the same service, and Kodiak gives it in the same way. [se3] The rules call that [se3b] a series, and it [se3c] counts as one. [cus] Now change one fact. [c1] The laundry room has a sloping ceiling, so Kodiak [ti4] has to rebuild the machine to fit. [c2] That work [c2b] changes the machine itself. [c3] The hotel is really buying one thing, a machine that fits, so the machine and the installation are [c3b] one promise. [c4] Maintenance is still [c4b] its own promise. [cn] So it's the same invoice, with [ti6] a different count. [n1] Routine installation makes three obligations: [n1b] the machine, [n1c] the installation, [n1d] and the maintenance. [n2] Rebuild the machine to fit, and [n2b] the first two become one, [n3] so there are two. [n4] Look at [n4b] what the work does, and not at how many lines are on the invoice.
 
 ## Is shipping a promise? (shipping)
 
@@ -138,14 +139,16 @@ big @e1 Shipping after control passes
 list plain
 - @e2 It is __@e2b a promise__, with a share of the price
 - @e3 Or the company can choose to // __@e3b* treat it as a cost__
+- @e4 The cost is then recorded // __@e4b on the day of the sale__
 ```
 
-What about shipping? Ask who controls the machine while it's [s0] on the road. [ti1] FOB destination means that the hotel gets control when the machine arrives [s1] at the hotel. [s2] So the whole way there, Kodiak is moving its own machine. [s3] That's [s3b] just a cost of keeping its promise. [p1] FOB shipping point means that the hotel gets control at [p1b] Kodiak's dock. [p2] Now Kodiak is moving somebody else's machine. [p3] That's [p3b] a service for the customer. [el] [e1] So shipping that comes after control passes [e2] is [e2b] a promise of its own, with its own share of the price. But there's [ti2] a shortcut. [e3] The company can choose to [e3b] treat that shipping as a cost, too. Then there's no extra promise to count.
+What about shipping? Ask who controls the machine while it's [s0] on the road. [ti1] FOB destination means that the hotel gets control when the machine arrives [s1] at the hotel. [s2] So the whole way there, Kodiak is moving its own machine. [s3] That's [s3b] just a cost of keeping its promise. [p1] FOB shipping point means that the hotel gets control at [p1b] Kodiak's dock. [p2] Now Kodiak is moving somebody else's machine. [p3] That's [p3b] a service for the customer. [el] [e1] So shipping that comes after control passes [e2] is [e2b] a promise of its own, with its own share of the price. But there's [ti2] a shortcut. [e3] The company can choose to [e3b] treat that shipping as a cost, too. Then there's no extra promise to count. [e4] But the revenue is all recorded when control passes, so the cost of the shipping is accrued [e4b] on that same day.
 
 ## Two papers, but one deal (combine)
 
 ```screen
 # __@ti0 Step 1__: __@ti1 neither price__ makes sense alone
+text @hm The hotel signs two papers. __@hm2 Is that one contract, or two?__
 [left 46]
 doc Contract 1 ;; Monday
 - @mon A dryer | $2,000
@@ -173,7 +176,7 @@ list numbers
 text @w4 So this is one contract, for __@w4b* $20,000__
 ```
 
-Now go back to [ti0] step one. A deal has to pass the five tests for a contract, but you also have to ask how many contracts there are. [mon] On Monday, Kodiak sells the hotel a dryer for $2,000. [thu] Then on Thursday, it sells the hotel two years of maintenance for $18,000. [ti1] Neither price makes sense alone. [wr] [w5] Here's what the papers say, [w6] and [w7] here's what Kodiak charges when it sells them on their own. [w8] The dryer sells for [w8b] $15,000, [w9] and the maintenance for [w9b] $5,000. So if Kodiak keeps the papers apart, it gets [ti3] too little revenue for the dryer now, and too much for the maintenance later. [cb] So the rule looks at contracts with [w] the same customer, at about the same time. Combine them if [ti2] any one of these is true. [w1] They were [w1b] negotiated as a package, with one goal. [w2] The price of one [w2b] depends on the other. [w3] Or the promises in them are really [w3b] one performance obligation. Here, the dryer is cheap only because the maintenance isn't. [w4] So this is one contract, for [w4b] $20,000, and that price gets split fairly in step four.
+Now go back to [ti0] step one. A deal has to pass the five tests for a contract. [hm] But when a customer signs two papers, you also have to ask whether it's [hm2] one contract, or two. [mon] On Monday, Kodiak sells the hotel a dryer for $2,000. [thu] Then on Thursday, it sells the hotel two years of maintenance for $18,000. [ti1] Neither price makes sense alone. [wr] [w5] Here's what the papers say, [w6] and [w7] here's what Kodiak charges when it sells them on their own. [w8] The dryer sells for [w8b] $15,000, [w9] and the maintenance for [w9b] $5,000. So if Kodiak keeps the papers apart, it gets [ti3] too little revenue for the dryer now, and too much for the maintenance later. [cb] So the rule looks at contracts with [w] the same customer, at about the same time. Combine them if [ti2] any one of these is true. [w1] They were [w1b] negotiated as a package, with one goal. [w2] The price of one [w2b] depends on the other. [w3] Or the promises in them are really [w3b] one performance obligation. Here, the dryer is cheap only because the maintenance isn't. [w4] So this is one contract, for [w4b] $20,000, and that price gets split fairly in step four.
 
 ## The customer changes the order (change)
 
@@ -291,6 +294,7 @@ table The kitchen | Before | After
 [left 40]
 image calendar 1:1 w=420
 [right]
+text @b0 $54,000 - $50,000 = __@b0b $4,000__
 journal At the change
 - @b1 Dr __@b1b Contract asset__ | 4,000
 - @b2 Cr __@b2b* Revenue__ | 4,000
@@ -312,7 +316,7 @@ big @x2 "__@x2a=line accounted for as if they were__ // __@x2b=line part of the 
 small Lockheed Martin's Form 10-K for 2025
 ```
 
-So when do you go back? [j1] Kodiak is also building the hotel a custom kitchen, for $100,000. [j2] Every part goes into [j2b] one kitchen, so it's one performance obligation. [j3] It's half done, so Kodiak has recorded [j3b] $50,000. [j4] Then the hotel asks for [j4b] a bigger kitchen. Is the rest of it distinct from what's already built? No, so Kodiak [ti1] can't start over. [cu] It [ti2] works it all out again. [t1] The price goes up to [t1b] $120,000. [t2] And next to the bigger job, the work so far is only [t2b] 45% done. [t3] So revenue to date should be 45% of $120,000, [t3b] $54,000. [jr] Kodiak has $50,000, and it needs $4,000 more. [b1] Debit [b1b] a contract asset, [b2] and credit [b2b] revenue, and [ti3] all of it counts today. That's the catch-up. [dn] It can go the other way, too. [d1] Say that the price only went up to [d1b] $105,000. [d2] The work is still 45% done, [d3] so revenue to date should be [d3b] $47,250. [d4] Now Kodiak [ti5] takes back [d4b] $2,750. [lm] Lockheed Martin [ti4] does the same. Its contracts with the government change often. [x1] And it says that the changes are generally [x1b] not distinct from the work already promised. [x2] So they're "[x2a] accounted for as if they were [x2b] part of the existing contract and recognized as a [x3] cumulative adjustment to revenue."
+So when do you go back? [j1] Kodiak is also building the hotel a custom kitchen, for $100,000. [j2] Every part goes into [j2b] one kitchen, so it's one performance obligation. [j3] It's half done, so Kodiak has recorded [j3b] $50,000. [j4] Then the hotel asks for [j4b] a bigger kitchen. Is the rest of it distinct from what's already built? No, so Kodiak [ti1] can't start over. [cu] It [ti2] works it all out again. [t1] The price goes up to [t1b] $120,000. [t2] And next to the bigger job, the work so far is only [t2b] 45% done. [t3] So revenue to date should be 45% of $120,000, [t3b] $54,000. [jr] [b0] The books say $50,000 so far, and they should say $54,000. So Kodiak is [b0b] $4,000 short. [b1] Debit [b1b] a contract asset, [b2] and credit [b2b] revenue, and [ti3] all of it counts today. That's the catch-up. [dn] It can go the other way, too. [d1] Say that the price only went up to [d1b] $105,000. [d2] The work is still 45% done, [d3] so revenue to date should be [d3b] $47,250. [d4] Now Kodiak [ti5] takes back [d4b] $2,750. [lm] Lockheed Martin [ti4] does the same. Its contracts with the government change often. [x1] And it says that the changes are generally [x1b] not distinct from the work already promised. [x2] So they're "[x2a] accounted for as if they were [x2b] part of the existing contract and recognized as a [x3] cumulative adjustment to revenue."
 
 ## The whole thing on one screen (recap)
 

@@ -53,7 +53,8 @@ image delivery-truck 1:1 w=480
 big @fd1 While the package is __@fd1b on its way__
 list plain
 - @fd2 Not on __@fd2b=yellow the day it arrives__
-text @fdq "Our customers __@fdl=line receive the benefit__ of our // services as the goods are transported // from one location to another."
+- @fdq "Our customers __@fdl=line receive the benefit__ of our // services as the goods are transported"
+- @fdr If somebody else took over, they would // not have to __@fdr2* start the trip again__
 small FedEx's Form 10-K for fiscal 2026
 --- @kod
 # Test 2: Kodiak Partners builds __@ti3 a clinic__
@@ -72,7 +73,7 @@ table A saw, built in your plant | Could somebody // else use it? | A right to b
 - @s3 A custom one, // paid for the work so far | No | @s3b __@s3c Yes__ | @s3d __@s3d+0.2* Over time__
 ```
 
-How do you tell? There are three tests, and you only have to [ti1] pass one. [t1] First, does the customer [t1b] use up the benefit as you work? Cleaning an office is like that. [t2] Second, are you building on something that the customer already [t2b] controls? [t3] And third, is it something you [t3b] have no other use for, with [t3c] a right to be paid for the work so far? [else] If none of them fits, it's [else2] a point in time. [fed] FedEx passes the first test. [fd1] It records revenue while a package is still [fd1b] on [ti2] its way, [fd2] and not on [fd2b] the day it arrives. [fdq] It says that its customers [fdl] receive the benefit as the goods are transported. [kod] The second test is for builders. Kodiak Partners is building [ti3] a clinic, [kp] for [kp2] $1 million. [kl] It's going up on [klb] the hospital's own land, [kw] so each wall is [kwb] the hospital's on the day it goes up. [thr] The third test [ti4] has two halves. Say that you build saws in your own plant. [s1] A standard saw [s1b] could go to anybody, so it's a point in time, even if this customer paid a deposit. [s2] Nobody else wants a custom saw. [s2b] But if the customer owes you nothing until delivery, you [s2c] still fail. [s3] You also need [s3b] a right to be paid [s3c] for the work so far, even if they cancel. [s3d] With both, it's over time.
+How do you tell? There are three tests, and you only have to [ti1] pass one. [t1] First, does the customer [t1b] use up the benefit as you work? Cleaning an office is like that. [t2] Second, are you building on something that the customer already [t2b] controls? [t3] And third, is it something you [t3b] have no other use for, with [t3c] a right to be paid for the work so far? [else] If none of them fits, it's [else2] a point in time. [fed] FedEx passes the first test. [fd1] It records revenue while a package is still [fd1b] on [ti2] its way, [fd2] and not on [fd2b] the day it arrives. [fdq] It says that its customers [fdl] receive the benefit as the goods are transported. [fdr] And here's a good check. If another company took over halfway, it wouldn't have to [fdr2] start the trip again. [kod] The second test is for builders. Kodiak Partners is building [ti3] a clinic, [kp] for [kp2] $1 million. [kl] It's going up on [klb] the hospital's own land, [kw] so each wall is [kwb] the hospital's on the day it goes up. [thr] The third test [ti4] has two halves. Say that you build saws in your own plant. [s1] A standard saw [s1b] could go to anybody, so it's a point in time, even if this customer paid a deposit. [s2] Nobody else wants a custom saw, so that's the first half. [s2b] But if the customer owes you nothing until delivery, you [s2c] still fail. [s3] You also need [s3b] a right to be paid [s3c] for the work so far, even if they cancel. [s3d] With both, it's over time.
 
 ## How far along is the clinic? (progress)
 
@@ -139,12 +140,14 @@ table Year 2 |
 - @y (double) Revenue for the year | ((@yb $300,000))
 --- @two
 # Twice as much clinic, and __@ti2=yellow no new profit__
-svg h=610
+svg h=640
 <clipPath id="cl1"><path d="M4 78L287.5 10L571 78V361H4Z" /></clipPath><building x="4" y="10" width="567" height="351" /><g data-at="two"><rect clip-path="url(#cl1)" x="4" y="256" width="567" height="105" style="fill:var(--tint)" /></g><path d="M287.5 80V132M261.5 106H313.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
 <clipPath id="cl2"><path d="M990 78L1273.5 10L1557 78V361H990Z" /></clipPath><building x="990" y="10" width="567" height="351" /><g data-at="two+0.6"><rect clip-path="url(#cl2)" x="990" y="150" width="567" height="211" style="fill:var(--tint)" /></g><path d="M1273.5 80V132M1247.5 106H1299.5" fill="none" style="stroke:#ffffff;stroke-width:11;stroke-linecap:round" />
-<g data-at="two"><text x="4" y="430" font-weight="500">Year 1: 30% built</text><text x="4" y="504">Revenue</text><text x="571" y="504" text-anchor="end">$300,000</text><text x="4" y="572">Gross profit</text><text x="571" y="572" text-anchor="end">$60,000</text></g>
-<g data-at="two+0.6"><text x="990" y="430" font-weight="500">Year 2: 60% built</text><text x="990" y="504">Revenue</text><text x="1557" y="504" text-anchor="end">$300,000</text></g>
-<g data-at="zero"><text x="990" y="572">Gross profit</text><text x="1557" y="572" text-anchor="end" hl="zero2=yellow">$0</text></g>
+<g data-at="two"><text x="4" y="428" font-weight="500">Year 1: 30% built</text><text x="4" y="494">Revenue</text><text x="571" y="494" text-anchor="end">$300,000</text><text x="4" y="554">Costs</text><text x="571" y="554" text-anchor="end">$240,000</text><text x="4" y="614">Gross profit</text><text x="571" y="614" text-anchor="end">$60,000</text></g>
+<g data-at="two+0.6"><text x="990" y="428" font-weight="500">Year 2: 60% built</text></g>
+<g data-at="two2"><text x="990" y="494">Revenue</text><text x="1557" y="494" text-anchor="end">$300,000</text></g>
+<g data-at="two3"><text x="990" y="554">Costs</text><text x="1557" y="554" text-anchor="end">$300,000</text></g>
+<g data-at="zero"><text x="990" y="614">Gross profit</text><text x="1557" y="614" text-anchor="end" hl="zero2=yellow">$0</text></g>
 --- @why
 # Kodiak Partners __@ti3 already has its share__
 stack @v1 max=200 Year 1: the job should make $200,000
@@ -158,10 +161,10 @@ note @est A change in estimate: __@e2 a cumulative catch-up__ ;; The whole effec
 # Two ways to get Year 2 __@ti4=yellow wrong__
 table The mistake | The math | Year 2's revenue
 - @m1 Measure __@m1b=yellow Year 2 alone__ | 33.3% of the price | $333,333
-- @m2 Divide by __@m2b=yellow the old estimate__ | 67.5% of the price, // less $300,000 | $375,000
+- @m2 Divide by __@m2b=yellow the old $800,000__ | 67.5% of the price, // less $300,000 | $375,000
 ```
 
-In Year 2, Kodiak [sp] spends another [spb] $300,000. But steel [ti6] costs more now, [sp2] so the rest of the job [sp2b] will, too. [agn] [ti1] Start again from the beginning, with what you know today. A year ago, [old] Kodiak had spent $240,000, and it expected [old2] $560,000 more. [t] Now, [c] costs so far are [cb] $540,000. [d] Then there's [d2] the cost still to come, [db] $360,000. [ex] The exam often gives you [ex2] that number, and not the total. Add the two, and the whole job will cost [tb] $900,000. [p] So the clinic is [pb] 60% done, [r] and revenue so far should be [rb] $600,000. [l] Year 1 already recorded [lb] $300,000 of it, [y] so [ti5] Year 2 gets [yb] the other $300,000. [two] Kodiak built just as much as it did in Year 1. But it cost $300,000 to earn that $300,000, [zero] so Year 2 has [zero2] [ti2] no profit at all. [why] Where did it go? [v1] In Year 1, the whole job was going to make $200,000. [v1a] Kodiak was 30% done, so it recorded [v1b] $60,000. [v2] Now the job will make only $100,000. [v2a] It's 60% done, and that's [v2b] $60,000 again, which it [ti3] already has. [est] This is a change in estimate, and it gets [e2] a cumulative catch-up. The whole effect lands [e3] in the current year, and Year 1 [e4] isn't restated. [wrn] Two [ti4] mistakes to watch for. [m1] One is to measure [m1b] Year 2 on its own. [m2] The other is to divide by [m2b] the old $800,000.
+In Year 2, Kodiak [sp] spends another [spb] $300,000. But steel [ti6] costs more now, [sp2] so the rest of the job [sp2b] will, too. [agn] [ti1] Start again from the beginning, with what you know today. A year ago, [old] Kodiak had spent $240,000, and it expected [old2] $560,000 more. [t] Now, [c] costs so far are [cb] $540,000. [d] Then there's [d2] the cost still to come, [db] $360,000. [ex] The exam often gives you [ex2] that number, and not the total. Add the two, and the whole job will cost [tb] $900,000. [p] So the clinic is [pb] 60% done, [r] and revenue so far should be [rb] $600,000. [l] Year 1 already recorded [lb] $300,000 of it, [y] so [ti5] Year 2 gets [yb] the other $300,000. [two] Kodiak built just as much as it did in Year 1, [two2] and it earned the same $300,000. [two3] But this time, the work cost $300,000, too. [zero] So Year 2 has [zero2] [ti2] no profit at all. [why] Where did it go? [v1] In Year 1, the whole job was going to make $200,000. [v1a] Kodiak was 30% done, so it recorded [v1b] $60,000. [v2] Now the job will make only $100,000. [v2a] It's 60% done, and that's [v2b] $60,000 again, which it [ti3] already has. [est] This is a change in estimate, and it gets [e2] a cumulative catch-up. The whole effect lands [e3] in the current year, and Year 1 [e4] isn't restated. [wrn] Two [ti4] mistakes to watch for. [m1] One is to measure [m1b] Year 2 on its own, as if the clinic had just been started. [m2] The other is to divide by [m2b] the old $800,000, which is out of date.
 
 ## What goes on the balance sheet (balance)
 
@@ -171,7 +174,11 @@ chart h=540 x=0..3 y=0..1000000:500000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year
 - @gapa area gray 0,0 1,300000 1.5,450000 1,200000
 - @gapl area gray 1.5,450000 2,700000 3,1000000 2,600000
 - @rev line green 0,0 1,300000 2,600000 3,1000000 at=0.12,330000 ;; Revenue so far
-- @bill line dark 0,0 1,200000 2,700000 3,1000000 at=1.42,800000 ;; Billed so far
+- @bill line dark 0,0 1,200000 2,700000 3,1000000 at=1.08,800000 ;; Billed so far
+- @y1e dot green 1,300000 at=0.57,440000 ;; $300,000
+- @y1b dot dark 1,200000 at=0.55,45000 ;; $200,000
+- @y2b dot dark 2,700000 at=1.57,930000 ;; $700,000
+- @y2e dot green 2,600000 at=2.06,520000 ;; $600,000
 - @ca (hl@gapa+0.8) vline dark 1 at=1.3,235000 ;; Contract asset // $100,000
 - @cl (hl@gapl+0.8) vline dark 2 at=2.2,300000 ;; Contract liability // $100,000
 --- @rc
@@ -202,7 +209,7 @@ table December 31, Year 1 | Clinic | School | It reports
 - @n3 (total) Contract liability | | $40,000 | ((@n3b $40,000))
 ```
 
-The hospital doesn't pay by the percentage. It pays on [ti1] a schedule in the contract. [rev] So here's what Kodiak has earned, [bill] and here's what it has billed. [ca] At the end of Year 1, it has earned $300,000 and billed only $200,000. [gapa] The $100,000 between them is a contract asset, work that it can't bill for yet. [cl] A year later, it has billed $700,000 and earned $600,000. [gapl] Now the bills are ahead of the work, and that's a contract liability. [rc] And what about the cash? Look at Year 1 again. There are [ti2] two gaps here. [r1] The first one, between revenue and bills, [r1b] is [r1c] the contract asset, [r1d] $100,000. [r2] But the hospital has paid only $150,000 of the bills. [r2b] That gap is [r2c] a receivable, [r2d] $50,000, because the hospital owes it now. [fx] FedEx has [ti3] contract assets, too, [f1] about [f1b] $760 million of them in May 2026. [f2] They're for packages [f2b] still on the road. [f3] FedEx has earned [f3b] part of each trip, [f4] but it [f4b] can't bill for part of a trip. [net] One more trap. [n1] Kodiak is building a school, too, and there, the bills are $40,000 ahead. [ti4] Don't net the two. [n2] Report [n2b] $100,000 as an asset, [n3] and [n3b] $40,000 as a liability.
+The hospital doesn't pay by the percentage. It pays on [ti1] a schedule in the contract. [rev] So here's what Kodiak has earned, [bill] and here's what it has billed. [ca] At the end of Year 1, it has earned [y1e] $300,000 and billed only [y1b] $200,000. [gapa] The $100,000 between them is a contract asset, work that it can't bill for yet. [cl] A year later, it has billed [y2b] $700,000 and earned [y2e] $600,000. [gapl] Now the bills are ahead of the work, and that's a contract liability. [rc] And what about the cash? Look at Year 1 again. There are [ti2] two gaps here. [r1] The first one, between revenue and bills, [r1b] is [r1c] the contract asset, [r1d] $100,000. [r2] But the hospital has paid only $150,000 of the bills. [r2b] That gap is [r2c] a receivable, [r2d] $50,000, because the hospital owes it now. [fx] FedEx has [ti3] contract assets, too, [f1] about [f1b] $760 million of them in May 2026. [f2] They're for packages [f2b] still on the road. [f3] FedEx has earned [f3b] part of each trip, [f4] but it [f4b] can't bill for part of a trip. [net] One more trap. [n1] Kodiak is building a school, too, and there, the bills are $40,000 ahead. [ti4] Don't net the two. [n2] Report [n2b] $100,000 as an asset, [n3] and [n3b] $40,000 as a liability.
 
 ## When the job will lose money (loss)
 
@@ -213,7 +220,7 @@ image worried 1:1 w=460
 [right]
 table Year 2's new estimate |
 - @job The price | $1,000,000
-- @job1 Total expected cost | ((@job2=black (1,100,000)))
+- @job1 Total cost, up from $900,000 | ((@job2=black (1,100,000)))
 - @ls (double) Expected loss | ((@ls2 ($100,000)))
 --- @all
 # __@ti2 A loss__ does not wait
@@ -231,7 +238,7 @@ bridge h=410 $
 note @mis The common mistake ;; To __@mis2=yellow stop at $100,000__, and leave Year 1's profit in the total.
 ```
 
-Now change one number. At the end of Year 2, [job] the price is still $1 million, [job1] but Kodiak expects the job to cost [job2] $1.1 million, and not $900,000. [ls] So [ti1] the whole job will lose [ls2] $100,000. [all] [pf] You record a profit [pf2] a piece at a time, as you earn it. [lo] [ti2] A loss is different. As soon as you expect it, you record [lo2] all of it. [con] That's the rule for [con2] construction and production contracts, whichever way their revenue is recorded. [br] So after two years, the total has to be a $100,000 loss. [l1] But Year 1 already recorded a $60,000 profit. [l2] First, Year 2 [l2b] takes that back. [l3] Then it records [l3b] the whole loss. [l4] Now the total is [l4b] right, and Year 2 reports [ti3] a loss of $160,000. [mis] The common mistake is to [mis2] stop at $100,000.
+Now change one number. At the end of Year 2, [job] the price is still $1 million, [job1] but Kodiak expects the job to cost [job2] $1.1 million, and not the $900,000 that we used before. [ls] So [ti1] the whole job will lose [ls2] $100,000. [all] [pf] You record a profit [pf2] a piece at a time, as you earn it. [lo] [ti2] A loss is different. As soon as you expect it, you record [lo2] all of it. [con] That's the rule for [con2] construction and production contracts, whichever way their revenue is recorded. [br] So after two years, the total has to be a $100,000 loss. [l1] But Year 1 already recorded a $60,000 profit. [l2] First, Year 2 [l2b] takes that back. [l3] Then it records [l3b] the whole loss. [l4] Now the total is [l4b] right, and Year 2 reports [ti3] a loss of $160,000. [mis] The common mistake is to [mis2] stop at $100,000.
 
 ## When you can't measure progress (cannot)
 
@@ -284,7 +291,7 @@ text @bq Its commercial revenue comes // "at the point in time when the aircraft
 small Boeing's Form 10-K for 2025
 ```
 
-What if a promise fails all three tests? Then all the revenue comes on the day that [ti1] control passes, and these are the signs of it. [s1] The seller has [s1b] a right to be paid. [s2] The customer has [s2b] legal title. [s3] The customer has [s3b] possession of the goods, [s4] and [s4b] the risks and rewards of owning them. [s5] And the customer has [s5b] accepted them. They're signs, so you may not see all five. [boq] [ti2] The last one matters to Boeing. [bq] Its commercial revenue comes when the plane is finished, and [bql] accepted by the customer.
+What if a promise fails all three tests? Then all the revenue comes on the day that [ti1] control passes, and these are the signs of it. [s1] The seller has [s1b] a right to be paid. [s2] The customer has [s2b] legal title. [s3] The customer has [s3b] possession of the goods, [s4] and [s4b] the risks and rewards of owning them. [s5] And the customer has [s5b] accepted them. They're signs, so you may not see all five. [boq] [ti2] The last one matters to Boeing. It doesn't record a passenger plane a piece at a time, while it's being built. [bq] The whole price is revenue when the plane is finished, and [bql] accepted by the customer.
 
 ## When nobody has signed yet (accept)
 

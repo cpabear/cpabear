@@ -93,6 +93,7 @@ image scale 1:1 w=440
 [right]
 big @q0 The constraint
 text @q1 Include an estimate only if it is __@q1b* probable__ that // you will not have to __@q1c reverse a significant part__ // of your revenue later
+text @q2 In real doubt? __@q2b=yellow Leave it out for now__
 --- @tst
 # Two pass, and __@ti2=yellow one stays out__
 table | How sure is it? | In the price?
@@ -117,7 +118,7 @@ list plain
 - @a3 It is revenue __@a3b* in that period__
 ```
 
-But an estimate has to pass [ti1] one more test, called [q0] the constraint. [q1] Include an estimate only if it's [q1b] probable that you won't have to [q1c] reverse a significant part of your revenue later. [tst] Try it. [s1] [s1a] The rebate is based on [s1b] hundreds of contracts, so that estimate is solid. [s1c] It counts. [s2] The delivery date is up to Panda, [s2a] and it's [s2b] well ahead of schedule. [s2c] So that bonus counts, too. [s3] Now the second bonus. The chain pays $50,000 more if the blenders sell out by the end of the year. [s3a] That's a brand-new model, and it's [s3b] up to shoppers. If Panda counts that money now, it might have to take it all back. [s3c] So [s3d] not yet. It [ti2] stays out. [s4] So where are we [ti5] so far? [f5] Start with the contract. [f6] Take off [f6b] $10,000 for the rebate, [f7] and add [f7b] $30,000 for the bonus. [s5] That's [s5b] $520,000. [aga] What if the blenders [ti3] do sell out? [a1] Panda takes [a1b] a new look at every reporting date. [a2] Once there's no real danger of losing it, the [a2b] $50,000 goes into the price, [a3] and it's revenue [a3b] in that period.
+But an estimate has to pass [ti1] one more test, called [q0] the constraint. [q1] Include an estimate only if it's [q1b] probable that you won't have to [q1c] reverse a significant part of your revenue later. So [q2] if counting the money now could mean taking a lot of it back, [q2b] leave it out for now. [tst] Try it. [s1] [s1a] The rebate is based on [s1b] hundreds of contracts, so that estimate is solid. [s1c] It counts. [s2] The delivery date is up to Panda, [s2a] and it's [s2b] well ahead of schedule. [s2c] So that bonus counts, too. [s3] Now the second bonus. The chain pays $50,000 more if the blenders sell out by the end of the year. [s3a] That's a brand-new model, and it's [s3b] up to shoppers. If Panda counts that money now, it might have to take it all back. [s3c] So [s3d] not yet. It [ti2] stays out. [s4] So where are we [ti5] so far? [f5] Start with the contract. [f6] Take off [f6b] $10,000 for the rebate, [f7] and add [f7b] $30,000 for the bonus. [s5] That's [s5b] $520,000. [aga] What if the blenders [ti3] do sell out? [a1] Panda takes [a1b] a new look at every reporting date. [a2] Once there's no real danger of losing it, the [a2b] $50,000 goes into the price, [a3] and it's revenue [a3b] in that period.
 
 ## How the rebate is recorded (record)
 
@@ -251,7 +252,7 @@ table | Right | The mistake
 - (total) @o3 Left over | $500,000 | $500,000
 text @o4 Income is right, but __@o4b=yellow revenue is $30,000 too high__
 --- @pg
-# Procter & Gamble __@ti4 pays its stores back__, too
+# Procter & Gamble __@ti4 pays the stores, too__
 logo procter-gamble
 [left 36]
 image supermarket 1:1 w=440
@@ -278,7 +279,8 @@ text @x3 An __@x3b* implicit price concession__
 text @x4 Revenue: __@x4b $400,000__
 --- @cl
 # Then the customer can pay __@ti2=yellow only $300,000__
-journal A credit loss
+text @z1 This shortfall is __@z1+0.9 a credit loss__
+journal When $100,000 is in doubt
 - @z2 Dr __@z2b* Credit loss expense__ | 100,000
 - @z3 Cr __@z3b Allowance for credit losses__ | 100,000
 text @z4 Revenue __@z4b stays at $400,000__
@@ -305,7 +307,7 @@ list plain
 small HCA Healthcare's Form 10-K for 2025
 ```
 
-One more thing can shrink a price, and it [ti5] may not be in the contract at all. Say that Panda signs another contract, in a new region, for [x0] $500,000. [x1] But it expects to accept [x1b] $400,000, just to win the customer. [x2] The other [x2b] $100,000 is [x3] [x3b] an implicit price concession. That's Panda's own choice, so it comes off the price, [x4] and revenue is [x4b] $400,000. [cl] Then things change. The customer runs short of money, and Panda expects to collect [ti2] only $300,000. This time, it isn't Panda's choice. The customer can't pay, so it's a credit loss. [z2] Debit [z2b] credit loss expense, [z3] and credit [z3b] the allowance. [z4] Revenue [z4b] stays at $400,000. [who] So on the exam, ask [ti4] whose choice it was. [v1] If the seller chose to take less, [v1a] to win a customer or to keep one, [v1b] it comes [v1c] off revenue. [v2] [v2a] If the customer just can't pay, [v2b] it's [v2c] an expense. [hc] {HCA|H C A} Healthcare runs hospitals. [i1] [i2] When it treats somebody with [i2b] no insurance, it knows from experience that many of them won't pay the whole bill. [ti3] It never expected to get that money, so that part was never in the price. [i3] At the end of 2025, those estimates came to [i3b] $7.7 billion. [i4] They come [i4b] off revenue, and they aren't a credit loss.
+One more thing can shrink a price, and it [ti5] may not be in the contract at all. Say that Panda signs another contract, in a new region, for [x0] $500,000. [x1] But it expects to accept [x1b] $400,000, just to win the customer. [x2] The other [x2b] $100,000 is [x3] [x3b] an implicit price concession. That's Panda's own choice, so it comes off the price, [x4] and revenue is [x4b] $400,000. [cl] Then things change. The customer runs short of money, and Panda expects to collect [ti2] only $300,000. This time, it isn't Panda's choice. [z1] The customer can't pay, so it's a credit loss. [z2] Debit [z2b] credit loss expense, [z3] and credit [z3b] the allowance. [z4] Revenue [z4b] stays at $400,000. [who] So on the exam, ask [ti4] whose choice it was. [v1] If the seller chose to take less, [v1a] to win a customer or to keep one, [v1b] it comes [v1c] off revenue. [v2] But if the customer just can't pay, [v2a] nothing about the price has changed. [v2b] So the shortfall is [v2c] an expense. [hc] {HCA|H C A} Healthcare runs hospitals. [i1] [i2] When it treats somebody with [i2b] no insurance, it knows from experience that many of them won't pay the whole bill. [ti3] It never expected to get that money, so that part was never in the price. [i3] At the end of 2025, those estimates came to [i3b] $7.7 billion. [i4] They come [i4b] off revenue, and they aren't a credit loss.
 
 ## The whole thing on one screen (recap)
 

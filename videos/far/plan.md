@@ -39,7 +39,7 @@ They cover all three formats and three kinds of visual, so they will show what w
 
 | Video | Why |
 |---|---|
-| 10.1 The five steps, with one contract | A concept that suits one running example |
+| 10.1 The five steps of revenue | A concept that suits one running example |
 | 2.11 Cash flows 2: the indirect method | A core FAR skill that suits a building diagram |
 | 2.16 Simulation: correct a draft statement of cash flows | Follows 2.11 and tests the simulation format |
 | 8.4 Bonds 2: the effective interest method | A table filled in line by line |
@@ -221,7 +221,7 @@ Real case to open 10.11: Starbucks cards: money loaded on a card is a liability 
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 10.1 | The five steps, with one contract | Lesson | 9 | One phone-and-service contract carried through five panels | [FAR-00522](https://cpabear.com/ref/MCQ-FAR-00522) |  | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract) |
+| 10.1 | The five steps of revenue | Lesson | 9 | One phone-and-service contract carried through five panels | [FAR-00522](https://cpabear.com/ref/MCQ-FAR-00522) |  | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract) |
 | 10.2 | Steps 1 and 2: contracts, modifications, and obligations | Lesson | 10 | Bundle taken apart; modification flowchart | [FAR-00508](https://cpabear.com/ref/MCQ-FAR-00508) | TBS-FAR-00057 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract) |
 | 10.3 | Step 3: the transaction price | Worked problem | 10 | Price tag adjusted one feature at a time | [FAR-00510](https://cpabear.com/ref/MCQ-FAR-00510) | TBS-FAR-00058 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-3-determine-the-transaction-price) |
 | 10.4 | Step 4: allocating the price | Worked problem | 8 | One bar split by standalone selling prices | [FAR-00517](https://cpabear.com/ref/MCQ-FAR-00517) | TBS-FAR-00044 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-4-allocate-the-transaction-price) |

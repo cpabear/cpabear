@@ -98,7 +98,7 @@ image safe 1:1 w=460
 [right]
 big @b1 Then there is __@b1b no contract yet__
 list plain
-- @b2 Cash she sends in is __@b2b* a liability__
+- @b2 The $75 she sends in is __@b2b* a liability__
 - @b3 It turns into revenue when the deal // __@b3b passes all five tests__
 - @b4 Or when the work is over, and // __@b4b the cash is nonrefundable__
 ```
@@ -132,10 +132,10 @@ image warranty-fix 1:1 w=480
 big @wa One year, and it comes in the box
 list plain
 - @wb It only says that the phone // __@wbb works as it should__
-- @wc So it is __@wcb* a cost__: accrue it // on the day of the sale
+- @wc So it is __@wcb* a cost__, accrued // on the day of the sale
 ```
 
-Step two. [ti1] How many promises did Polar make? A promise stands on its own when it's [dis] distinct, and that takes two yeses. [d1] First, can the customer use it [d1b] on its own, or with things that are easy to get? [d2] Second, is it separate [d2b] from the other promises, or only a part of something bigger? [tab] Try it. [p1] [p1a] This phone works [p1b] on any network. [p1c] And the service works [p1d] with any phone. [p2] Now, is Polar building the two of them into one new thing? [p2a] No, so they're separate. They both [ti3] pass. [two] That makes two performance obligations, [tw1] the phone and [tw2] the service. [war] Now, what about [wa] the one-year warranty in the box? [wb] It only says that the phone [wbb] works as it should. That's [ti2] not a third promise. [wc] It's [wcb] a cost, and Polar accrues it on the day of the sale.
+Step two. [ti1] How many promises did Polar make? A promise stands on its own when it's [dis] distinct, and that takes two yeses. [d1] First, can the customer use it [d1b] on its own, or with things that are easy to get? [d2] Second, is it separate [d2b] from the other promises, or only a part of something bigger? [tab] Try it. [p1] [p1a] This phone works [p1b] on any network. [p1c] And the service works [p1d] with any phone. [p2] Now, is Polar building the two of them into one new thing? [p2a] No, so they're separate. They both [ti3] pass. [two] That makes two performance obligations, [tw1] the phone and [tw2] the service. [war] Now, what about [wa] the one-year warranty in the box? [wb] It only says that the phone [wbb] works as it should, and that Polar will fix it if it doesn't. That's [ti2] not a third promise. [wc] It's [wcb] a cost. Polar estimates it, and accrues it on the day of the sale.
 
 ## Step 3: what is the price? (third)
 
@@ -209,8 +209,8 @@ strip done 5 @c Day one, then monthly
 # Revenue __@ti2 starts ahead of the cash__
 chart h=540 x=0..24 y=0..1800:600 $ xt="0 Day one, 12 Month 12, 24 Month 24" right=300
 - @g (hl@g2) area gray 0,720 24,1800 24,1800 0,0 at=1.5,560 ;; The gap
-- @j line green 0,0 0,720 24,1800 dur=3 at=3,1500 ;; Revenue
-- @c line dark 0,0 24,1800 dur=3 at=15,680 ;; Cash
+- @j line green 0,0 0,720 24,1800 dur=3 at=3,1560 ;; Revenue: $720, // then $45 a month
+- @c line dark 0,0 24,1800 dur=3 at=16,560 ;; Cash: $75 a month
 - @j! ring 0,720
 - @e! ring 24,1800
 ```
@@ -235,7 +235,7 @@ journal October 1, Year 1
 - @c1 Dr __@c1b Cost of goods sold__ | 500
 - @c2 Cr __@c2b Inventory__ | 500
 --- @why
-# Why is it __@ti2=yellow not a receivable__?
+# Why is the $720 __@ti2=yellow not a receivable__?
 buckets h=230
 - @w1 ![calendar] Receivable
   - @w1 Only __@w1b* time__ has to pass
@@ -260,7 +260,7 @@ tacct Contract asset
 image coin-jar 1:1 w=400
 ```
 
-Now record it. On October 1, Polar [ti1] has earned $720. But it can't collect that yet, because [wt] it gets paid only if it [wtb] goes on to provide the service. [e1] So debit [e1b] a contract asset, [e2] and credit [e2b] equipment revenue. [cg] The phone is gone, too, and it had cost Polar $500. [c1] So debit [c1b] cost of goods sold, [c2] and credit [c2b] inventory. It [ti5] isn't Polar's anymore. [why] Why is the $720 [ti2] not a receivable? [w1] With a receivable, only [w1b] time has to pass, [w1c] and then the customer owes the money. [w2] With a contract asset, [w2b] something else has to happen first. [w2c] Here, Polar still owes Nora [w2d] the service. [mon] So each month, her payment [ti3] does two jobs. [m1] [m1b] $75 of cash comes in. [m2] $45 of it is [m2b] this month's service. [m3] The other $30 [m3b] brings down the contract asset. [run] [k1] It started at [k1b] $720. [k2] And $30 a month, for 24 months, is [k2b] $720. [k3] So it [ti4] runs down to [k3b] zero.
+Now record it. On October 1, Polar [ti1] has earned $720. But it can't collect that yet, because [wt] it gets paid only if it [wtb] goes on to provide the service. [e1] So debit [e1b] a contract asset, [e2] and credit [e2b] equipment revenue. [cg] The phone is gone, too, and it had cost Polar $500. [c1] So debit [c1b] cost of goods sold, [c2] and credit [c2b] inventory. It [ti5] isn't Polar's anymore. [why] Why is the $720 [ti2] not a receivable? [w1] With a receivable, only [w1b] time has to pass, [w1c] and then the customer owes the money. [w2] With a contract asset, [w2b] something else has to happen first. [w2c] Here, Polar still owes Nora [w2d] the service. [mon] So each month, her payment [ti3] does two jobs. [m1] [m1b] $75 of cash comes in. [m2] $45 of it is [m2b] this month's service. [m3] The other $30 [m3b] brings down the contract asset. [run] [k1] It started at [k1b] $720. [k2] And $30 a month, for 24 months, is [k2b] $720. [k3] So it [ti4] runs down to [k3b] zero. By then, Polar has given Nora everything it promised, and she has paid for all of it.
 
 ## Where it lands on the statements (lands)
 

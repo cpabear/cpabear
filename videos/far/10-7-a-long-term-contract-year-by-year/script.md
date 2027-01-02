@@ -39,7 +39,7 @@ cards h=280
 text @t4 The gaps between them go __@t4b* on the balance sheet__
 ```
 
-Some jobs take years, [h1] and somebody has to decide [ti1] how much of the profit belongs to each one. [h2] The price is known [h2b] on the first day. [h3] But the real cost isn't known until [h3b] the last. [h4] So in between, you [h4b] estimate, and every year, you estimate again. [noc] Those new estimates [ti2] move real money. Northrop Grumman builds aircraft on long contracts. [n1] In 2025, better estimates raised its profit by [n1b] almost $1.7 billion. [n2] Worse ones lowered it by [n2b] almost $1.5 billion. [n3] The difference was [n3b] $209 million. [trk] To keep a long contract straight, follow [ti3] three amounts: [t1] what's been [t1b] earned, [t2] what's been [t2b] billed, [t3] and what's been [t3b] collected. [t4] The gaps between them go [t4b] on the balance sheet. [title] In this video, we'll [deal] meet a builder, and fill in one schedule for [one two] three years. We'll find [catch] some revenue that seems to be missing, see [ahead] what happens when the bills run ahead, and [three] watch it all end at zero. Then we'll change the facts: [late] an old estimate, [waste] a wall in the wrong place, [loss] and a job that loses money.
+Some jobs take years, [h1] and somebody has to decide [ti1] how much of the profit belongs to each one. [h2] The price is known [h2b] on the first day. [h3] But the real cost isn't known until [h3b] the last. [h4] So in between, you [h4b] estimate, and every year, you estimate again. [noc] Those new estimates [ti2] move real money. Northrop Grumman builds aircraft on long contracts. [n1] In 2025, better estimates raised its profit by [n1b] almost $1.7 billion. [n2] Worse ones lowered it by [n2b] almost $1.5 billion. [n3] The difference was [n3b] $209 million. [trk] To keep a long contract straight, follow [ti3] three amounts: [t1] what the work has [t1b] earned so far, [t2] what's been [t2b] billed to the customer, [t3] and what the customer [t3b] has paid. [t4] The gaps between them go [t4b] on the balance sheet. [title] In this video, we'll [deal] meet a builder, and fill in one schedule for [one two] three years. We'll find [catch] some revenue that seems to be missing, see [ahead] what happens when the bills run ahead, and [three] watch it all end at zero. Then we'll change the facts: [late] an old estimate, [waste] a wall in the wrong place, [loss] and a job that loses money.
 
 ## A library for $12 million (deal)
 
@@ -86,7 +86,7 @@ image library-start 1:1 w=480
 [right]
 table In millions | Year 1
 - @c1 Costs to date | $2.0
-- @c2 Total expected cost | ((@c2b=black 8.0))
+- @c2 Total cost, with __@c1b $6.0 to come__ | ((@c2b=black 8.0))
 - @c3 (total) Done | ((@c3b 25%))
 - @r1 Revenue, 25% of $12.0 | ((@r1b $3.0))
 - @g1 Costs for the year | (2.0)
@@ -94,19 +94,19 @@ table In millions | Year 1
 --- @ent
 strip 1
 # The work __@ti2 creates an asset__
-[left 66]
+[left 72]
 journal The costs, Year 1
 - @e1 Dr __@e1b Construction expense__ | 2,000,000
-- @e1 Cr Cash, materials, or payables | 2,000,000
+- @e1c Cr Cash, materials, or payables | 2,000,000
 journal The revenue, Year 1
 - @e2 Dr __@e2b* Contract asset__ | 3,000,000
 - @e3 Cr __@e3b Revenue__ | 3,000,000
 [right]
-image excavator 1:1 w=380
+image excavator 1:1 w=340
 --- @bil
 strip 1
 # Then the bills __@ti3 use it up__
-[left 66]
+[left 72]
 journal The bills, Year 1
 - @b1 Dr __@b1b Accounts receivable__ | 2,500,000
 - @b2 Cr __@b2b* Contract asset__ | 2,500,000
@@ -114,7 +114,7 @@ journal The city pays, Year 1
 - @b3 Dr __@b3b Cash__ | 2,200,000
 - @b4 Cr __@b4b Accounts receivable__ | 2,200,000
 [right]
-image cash 1:1 w=380
+image cash 1:1 w=340
 --- @bal
 strip done 1 @y4 $1.0 million profit
 # Where is Year 1's __@ti4 $3.0 million__?
@@ -125,7 +125,7 @@ stack max=3 Revenue to date: $3.0 million
 text @y4 One revenue, in __@y4b three places__ on December 31
 ```
 
-In [ti1] Year 1, [c1] Grizzly spent $2 million, and it expected to spend another 6. [c2] So the whole job should cost [c2b] $8 million, [c3] and it's [c3b] 25% done. [r1] A quarter of the price is [r1b] $3 million of revenue. [g1] Take away the costs, [g2] and gross profit is [g2b] $1 million. [ent] Now the entries. [e1] The costs go to [e1b] construction expense. [e2] The revenue goes to [e2b] a contract asset, [e3] with [e3b] revenue on the other side. That asset is [ti2] work that nobody has been billed for. [bil] So each bill [ti3] uses some of it up. [b1] Debit [b1b] accounts receivable for the $2.5 million that Grizzly billed, [b2] and credit [b2b] the contract asset. [b3] When the city pays, debit [b3b] cash, [b4] and credit [b4b] the receivable. [bal] So where did Year 1's [ti4] $3 million of revenue end up? [y1] [y1b] $2.2 million is cash. [y2] [y2b] $300,000 has been billed, but not paid. [y3] And [y3b] $500,000 can't be billed yet, so it's still a contract asset. [y4] That's one revenue, in [y4b] three places.
+In [ti1] Year 1, [c1] Grizzly spent $2 million, [c2] and it expected to spend [c1b] another $6 million. So the whole job should cost [c2b] $8 million, [c3] and it's [c3b] 25% done. [r1] A quarter of the price is [r1b] $3 million of revenue. [g1] Take away the costs, [g2] and gross profit is [g2b] $1 million. [ent] Now the entries. [e1] The costs go to [e1b] construction expense, [e1c] and the credit is to whatever paid for them. [e2] The revenue goes to [e2b] a contract asset, [e3] with [e3b] revenue on the other side. That asset is [ti2] work that nobody has been billed for. [bil] So each bill [ti3] uses some of it up. [b1] Debit [b1b] accounts receivable for the $2.5 million that Grizzly billed, [b2] and credit [b2b] the contract asset. [b3] When the city pays, debit [b3b] cash, [b4] and credit [b4b] the receivable. [bal] So where did Year 1's [ti4] $3 million of revenue end up? [y1] [y1b] $2.2 million is cash. [y2] [y2b] $300,000 has been billed, but not paid. [y3] And [y3b] $500,000 can't be billed yet, so it's still a contract asset. [y4] That's one revenue, in [y4b] three places.
 
 ## Year 2: a new estimate (two)
 
@@ -201,19 +201,19 @@ But something looks wrong. [h1] In Year 2, Grizzly spent 5 of the $10 million, s
 strip 2
 # Year 2's bills: __@ti1 $6.7 million__
 stack max=6.7 What the bills are for
-- @a2 gray 5.9 __@a2b $5.9 million__ ;; Work already done: $0.5 from Year 1, and $5.4 from Year 2
+- @a2 gray 5.9 __@a2b $5.9 million__ ;; Work already done: $0.5 from Year 1, and __@a2c $5.4 from Year 2__
 - @a3 (hatch) 0.8 __@a3b* $0.8__ ;; Not built
 text @a4 Billed for work it has not done: __@a4b=yellow* Grizzly Inc. owes the city__
 --- @ent
 strip 2
 # One bill, __@ti2 two credits__
-[left 62]
+[left 68]
 journal The bills, Year 2
 - @e1 Dr Accounts receivable | 6,700,000
 - @e2 Cr __@e2b Contract asset__ | 5,900,000
 - @e3 Cr __@e3b* Contract liability__ | 800,000
 [right]
-image waiting-bill 1:1 w=400
+image waiting-bill 1:1 w=360
 --- @tac
 strip 2
 # Think of it as __@ti3 one account__
@@ -231,7 +231,7 @@ list plain
 - @z3 Never __@z3b=yellow* both at once__
 ```
 
-Now the second track. In Year 2, Grizzly sent [ti1] $6.7 million of bills. How much of that had it earned? [a2] $500,000 was left over from Year 1, and Year 2's own revenue was $5.4 million. That's [a2b] $5.9 million. [a3] The last [a3b] $800,000 is for work that it hasn't done yet. [a4] So for that part, [a4b] Grizzly owes the city. [ent] One set of bills, and [ti2] two credits. [e1] Debit accounts receivable for all of it. [e2] Credit [e2b] the contract asset for the 5.9 that was waiting, [e3] and credit [e3b] a contract liability for the rest. [tac] If that feels like a lot, think of the contract as [ti3] one account. [x1] Revenue goes on the left, [x2] and bills go on the right. [x3] After Year 2, [x4] there's more on the right, [x5] by [x5b] $800,000. [z1] When the balance is on the left, call it [z1b] a contract asset. [z2] On the right, call it [z2b] a contract liability. [z3] One contract never has [z3b] both.
+Now the second track. In Year 2, Grizzly sent [ti1] $6.7 million of bills. How much of that had it earned? [a2] There was $500,000 of work left over from Year 1. [a2c] Year 2 added $5.4 million of its own. So that's [a2b] $5.9 million. [a3] The last [a3b] $800,000 is for work that it hasn't done yet. [a4] So for that part, [a4b] Grizzly owes the city. [ent] One set of bills, and [ti2] two credits. [e1] Debit accounts receivable for all of it. [e2] Credit [e2b] the contract asset for the $5.9 million that was waiting, [e3] and credit [e3b] a contract liability for the other $800,000. [tac] If that feels like a lot, think of the contract as [ti3] one account. [x1] Revenue goes on the left, [x2] and bills go on the right. [x3] After Year 2, [x4] there's more on the right, [x5] by [x5b] $800,000. [z1] When the balance is on the left, call it [z1b] a contract asset. [z2] On the right, call it [z2b] a contract liability. [z3] One contract never has [z3b] both.
 
 ## Year 3: back to zero (three)
 
