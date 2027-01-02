@@ -720,6 +720,14 @@ C corporations get no capital gain rate preference, so the 25% rate discussed ne
 >
 > At the lower price, the gain is less than the depreciation, so the 20% applies to the gain.
 
+When a corporation's building also has §1250 recapture, such as the bonus depreciation above straight-line on an improvement, that part comes out first, because it is already ordinary in full. The 20% then applies only to what is left of the depreciation.
+
+> **Example:** Sun Bear Outfitters Inc., a C corporation, sells a store building at a \$350,000 gain. It has claimed \$260,000 of depreciation on the building and its improvements, \$60,000 of it bonus depreciation above straight-line.
+>
+> - §1250 recapture = **\$60,000**, all ordinary income
+> - §291 amount = 20% × (\$260,000 - \$60,000) = **\$40,000** of ordinary income
+> - §1231 gain = \$350,000 - \$60,000 - \$40,000 = **\$250,000**
+
 <MultipleChoice id="MCQ-TCP-00694">
 
 Grizzly Inc., a C corporation, placed a warehouse in service in 2012 at a cost of \$600,000 for the building, excluding land, and has claimed \$200,000 of straight-line depreciation on it. In 2027, Grizzly sells the building to an unrelated buyer for \$700,000. What amount of the gain on the building is Section 1231 gain?
@@ -850,6 +858,36 @@ The ordering for a short-term loss favors the taxpayer, because each dollar of l
 
 > **Example:** Robin sells an office building used in her business at a \$100,000 gain, of which \$70,000 is unrecaptured §1250 gain, and has no other §1231 transactions and no lookback. She also has a \$25,000 short-term capital loss on stock. Her net capital gain is \$75,000. The loss reduces the 25% layer to \$45,000, and the other \$30,000 is taxed at 0%, 15%, or 20%.
 
+If Robin had held the stock for more than one year, her net capital gain would still be \$75,000, but the loss would come out of the other group. The 25% layer would stay at \$70,000, and only \$5,000 would be left for the lower rates. At a 15% rate, the short-term loss saves her 25% of \$25,000, or \$6,250, and the long-term loss saves 15% of it, or \$3,750.
+
+```drawing
+id: FIG-TCP-01193
+# The same loss comes out of a different layer
+text: Robin's $100,000 gain is $70,000 taxed at up to 25% and $30,000 at 0%, 15%, or 20%. A $25,000 short-term loss on stock leaves $45,000 and $30,000. A $25,000 long-term loss leaves $70,000 and $5,000.
+stack max=100000 The building's gain
+- gray 70000 $70,000 ;; At up to 25%
+- dark 30000 $30,000 ;; At lower rates
+stack max=100000 After a short-term loss
+- gray 45000 $45,000 ;; At up to 25%
+- (hatch) 25000 $25,000 ;; __The loss__
+- dark 30000 $30,000 ;; At lower rates
+stack max=100000 After a long-term loss
+- gray 70000 $70,000 ;; At up to 25%
+- (hatch) 25000 $25,000 ;; __The loss__
+- dark 5000 $5,000
+```
+
+So each loss of the year, or of an earlier one, has its own place in a building's gain:
+
+| The loss | Where it comes out first | What becomes of that gain |
+|---|---|---|
+| **§1231 loss on another asset this year** | The gain taxed at 0%, 15%, or 20%; the 25% layer shrinks only once the net §1231 gain is smaller than it | Gone |
+| **Nonrecaptured §1231 losses** of the prior five years (the lookback) | The 25% layer | Turns into ordinary income |
+| **Net short-term capital loss, or a capital loss carryover** | 28% gain, then the 25% layer | Gone |
+| **Long-term loss on stock this year** | The gain taxed at 0%, 15%, or 20% | Gone |
+
+None of them reduces §1250 recapture, which was ordinary income before the netting began.
+
 <MultipleChoice id="MCQ-TCP-00697">
 
 In 2027, Taylor, who is single, sells a warehouse used in his business at a \$90,000 gain, \$60,000 of it unrecaptured Section 1250 gain, and stock held for 6 months at a \$20,000 loss. He has no other Section 1231 transactions, capital gains, or capital losses, and no Section 1231 losses in the prior five years. What amount of Taylor's gain is taxed at a maximum rate of 25%?
@@ -920,6 +958,8 @@ bridge h=420 $
 - Old losses | -20000
 - (total) Capital gain | 175000
 ```
+
+What if Dana had sold the land at a \$100,000 loss? The net §1231 gain would be \$225,000 - \$100,000 = \$125,000, which is less than the building's \$150,000 of unrecaptured §1250 gain. The 25% portion is then limited to \$125,000, and the lookback takes \$20,000 of it, so \$105,000 is taxed at up to 25% and nothing is left for the lower rates. The equipment's \$65,000 of recapture is ordinary income either way, because the land's loss never reaches it.
 
 <MultipleChoice id="MCQ-TCP-00698">
 

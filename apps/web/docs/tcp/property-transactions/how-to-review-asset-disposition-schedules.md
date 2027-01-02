@@ -42,6 +42,7 @@ A disposition schedule is usually built from the book fixed-asset system's dispo
 - **The tax depreciation schedule.** Every asset removed from it during the year, for any reason, belongs on the disposition schedule. Beginning cost plus additions minus disposals should equal ending cost, so the three totals say what the disposals must have cost, and a shortfall on the schedule is a missing asset (see the example below).
 - **Closing statements and Forms 1099-S, 1099-B, and 1099-DA.** Each one must tie to a line. A Form 1099 with no matching line is a missing sale, even if its gain turns out to be deferred or excluded. Form 1099-DA may report proceeds with no basis; the client must supply basis for that wallet or account from its own records.
 - **Insurance settlements and condemnation awards.** A casualty, theft, or condemnation is a disposition. Proceeds above basis are a gain unless the client elects [§1033 deferral](./nontaxable-disposition-of-assets.md#involuntary-conversions-irc-1033) and reinvests.
+- **Forms 1099-A and 1099-C.** They come from a lender that took property back, canceled a debt, or both. Property that a lender takes back is a sale to the lender, covered under [Foreclosures and Repossessions](#foreclosures-and-repossessions) below.
 - **Trade-ins.** Since 2018, [§1031](./nontaxable-disposition-of-assets.md#like-kind-exchanges-irc-1031) covers only real property, so trading in a truck or a machine is a sale. Purchase invoices show the trade-in allowance.
 - **Abandonments and scrapping.** Equipment junked during the year produces an ordinary loss of its remaining basis.
 - **Related-party transfers.** Read minutes, leases, and purchase agreements for sales to owners, family members, and commonly controlled entities. These rarely come with a Form 1099 and often carry the largest adjustments.
@@ -208,6 +209,15 @@ The **amount realized** is cash, the FMV of property received, and any liability
 The **adjusted basis** must come from the tax fixed-asset records, not the books. Book depreciation is usually straight-line over a useful life; tax depreciation includes [bonus depreciation](../../reg/property-transactions/cost-recovery-depreciation-and-amortization.md#bonus-depreciation), §179 expensing, and MACRS. With 100% bonus depreciation for property acquired after January 19, 2025, and for most property placed in service from late 2017 through 2022, tax basis is often zero while book value is most of the cost.
 
 Basis is reduced by depreciation **allowed or allowable**, which is why Form 4797 asks for "depreciation allowed or allowable." If the client failed to claim depreciation it was entitled to, basis still drops by the amount it could have claimed. Missed depreciation can often be recovered: when it was missed on two or more consecutive returns, the client can generally claim it with an automatic accounting method change on Form 3115 filed for the year of sale. Finally, real property sold with its land must be split between building and land, using the contract allocation or an appraisal, because they go in different parts of Form 4797.
+
+> **Example:** Cub Outfitters Inc., a C corporation, placed a storage building in service in January 2021 at a cost of \$546,000, excluding land, and sold it to an unrelated buyer for \$580,000 in January 2026. Nobody ever entered the building in the tax depreciation schedule, so the draft reports a gain of \$580,000 - \$546,000 = \$34,000.
+>
+> - **Depreciation allowable.** \$546,000 ÷ 39 = \$14,000 a year, for 60 months under the mid-month convention: **\$70,000**
+> - **Adjusted basis.** \$546,000 - \$70,000 = **\$476,000**
+> - **Gain.** \$580,000 - \$476,000 = **\$104,000**
+> - **Character.** §291 makes 20% × \$70,000 = **\$14,000** ordinary, and the other **\$90,000** is §1231 gain
+>
+> The missed \$70,000 is not lost. The 2026 return deducts January's part in the usual way and the earlier years' part with Form 3115. So taxable income ends up the same as in the draft, but its makeup is different: the deductions are ordinary, and most of the added gain is §1231 gain.
 
 <MultipleChoice id="MCQ-TCP-00730">
 
@@ -606,6 +616,8 @@ cards h=220
 - ![search] The buyer is related ;; __No message appears__
 ```
 
+An error in character alone is the easiest to miss, because the total gain does not change. Suppose a C corporation sells a building at a \$90,000 gain after \$50,000 of straight-line depreciation. The draft reports the \$10,000 §291 amount as ordinary income and \$80,000 as §1231 gain. But the deed shows that the buyer is a shareholder who owns 75% of the stock, so §1239 makes all \$90,000 ordinary. Both versions add up to \$90,000. The tax can still change: a capital loss carryover of \$80,000 or more would have absorbed the whole \$80,000 of §1231 gain, as long as the lookback does not apply, and it cannot absorb any ordinary income. So compare the draft and the corrected return by kind of income, and not only in total.
+
 <MultipleChoice id="MCQ-TCP-00741">
 
 Tax software raises four messages on the draft 2026 Form 4797 of Polar Inc., a C corporation, and the reviewer traces each one to the source documents. Which of the following messages should the reviewer clear with a workpaper note rather than by changing an input?
@@ -910,6 +922,28 @@ Bear realizes \$900,000 - \$300,000 = \$600,000 of gain. Only real property is l
 A casualty or theft of business property is measured from the insurance file: the adjuster's report, the settlement letter, and any appraisal of the property's value before and after. Two rules set the [loss on business property](../../reg/taxation-of-entities/c-corporation.md#business-casualty-losses). Property that is only damaged has a loss equal to the lesser of its decline in FMV or its adjusted basis. Property that is stolen or completely destroyed has a loss equal to its adjusted basis, less any salvage value, even if its value had fallen below basis. Either way, insurance and other reimbursements reduce the loss, including a claim still pending at year-end if recovery is reasonably expected; any difference when the claim settles goes on the return for the year it settles. A business casualty loss has no \$100 floor and no 10%-of-AGI limit.
 
 When the insurance exceeds the basis, the result is a gain. On depreciable property, recapture comes first, through Form 4797, Part III, and only the gain above recapture joins the casualty netting. The client can defer the gain under [§1033](./nontaxable-disposition-of-assets.md#involuntary-conversions-irc-1033) by buying similar property within two years after the end of the year the gain is realized, and if the replacement is also §1245 property, the deferral covers the recapture too. Check that the election and the replacement's reduced basis both reached the return.
+
+> **Example:** Somebody stole a trailer that Bear Co. had used in its business for four years. It cost \$50,000, and Bear had claimed \$38,000 of depreciation, so its adjusted basis is \$12,000. Bear will not replace it. The trailer left the tax depreciation schedule, but the draft has no line for it, because nobody sold anything.
+>
+> | The insurer pays | Gain | §1245 Ordinary Income | Casualty Gain |
+> |---:|---:|---:|---:|
+> | \$32,000 | \$20,000 | \$20,000 | \$0 |
+> | \$55,000 | \$43,000 | \$38,000 | \$5,000 |
+>
+> In the usual case, the insurance is less than the cost, so the gain is less than the depreciation and all of it is recapture. Only a payment above cost leaves a gain to net with the year's other casualties and thefts.
+
+```drawing
+id: FIG-TCP-01194
+# Insurance for a stolen trailer can leave a gain
+text: Bear's trailer cost $50,000 and has a $12,000 basis. If the insurer pays $32,000, the first $12,000 recovers the basis, and the other $20,000 is recapture, which is ordinary income. If it pays $55,000, $38,000 is recapture, and $5,000 is a casualty gain.
+stack max=55000 The insurer pays $32,000
+- gray 12000 $12,000 ;; Basis
+- green 20000 $20,000 ;; Ordinary income
+stack max=55000 The insurer pays $55,000
+- gray 12000 $12,000 ;; Basis
+- green 38000 $38,000 ;; Ordinary income
+- dark 5000 $5,000 ;; Casualty gain
+```
 
 <MultipleChoice id="MCQ-TCP-00750">
 

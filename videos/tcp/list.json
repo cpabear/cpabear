@@ -1587,8 +1587,8 @@
     "title": "One building, every layer of gain",
     "folder": "12-9-one-building-every-layer-of-gain",
     "type": "worked problem",
-    "minutes": 13,
-    "visual": "One commercial warehouse gain stacked side by side for an individual and a C corporation, from Section 1250 and Section 291 through the 25% layer, Section 1231 netting, and the five-year lookback",
+    "minutes": 10,
+    "visual": "One warehouse gain drawn as a cake of three layers, by tax rate, with each loss biting into the layer it comes out of, for an owner and then for a C corporation",
     "chapter": "Gains and Losses on Asset Disposition",
     "sources": [
       "/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition#putting-it-together-the-order-of-operations",
@@ -1600,12 +1600,14 @@
     "title": "Clear the messages on a disposition schedule",
     "folder": "12-10-clear-disposition-schedule-messages",
     "type": "worked problem",
-    "minutes": 12,
-    "visual": "Panda Industries Inc.'s draft Form 4797 traced message by message through missing casualties, tax basis, mortgage assumptions, Section 291, a silent Section 1239 sale, and a bridge from draft to corrected taxable gain",
+    "minutes": 9,
+    "visual": "Frost Bear Inc.'s draft schedule cleared message by message (a stolen machine, land that a bank took back, a warehouse with no depreciation, a freezer sold for nothing), then a sale to the owner that raises no message, and a bridge from the draft gain to the corrected one",
     "chapter": "Review Exercise: Asset Disposition Schedules",
     "sources": [
       "/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#exercise-2-panda-industries-inc",
-      "/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#validation-checks-and-diagnostics"
+      "/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#validation-checks-and-diagnostics",
+      "/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#foreclosures-and-repossessions",
+      "/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#casualties-and-thefts-on-form-4684"
     ]
   },
   {

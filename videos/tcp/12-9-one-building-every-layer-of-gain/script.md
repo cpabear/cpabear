@@ -1,293 +1,331 @@
 ---
 number: 12.9
 title: One building, // every layer of gain
-subtitle: Individual vs. C corporation, from recapture to lookback
+subtitle: Three layers, and the losses that bite into them
 bear: chart
 voice: Brendon
 spoken: shine
-strip: Excess §1250 | Corp. §291 / 25% | §1231 netting | 5-year lookback
 links: Gains and Losses on Asset Disposition: the chapter, practice questions, and a simulation
 ---
 
-## One building, every layer of gain (hook)
+## A gain with layers (hook)
 
 ```screen
-# A commercial building splits gain into __@ti1 distinct layers__
-[left 38]
-image depreciation-recapture-bars 1:1 w=460
+# A gain on a building __@ti1 comes in layers__
+[left 40]
+image layer-cake 1:1 w=500
 [right]
-big @open Same gain, taxed very differently
 list plain
-- @l1 Ordinary recapture, if any, // comes __@l1b* off the bottom__
-- @l2 Straight-line depreciation triggers // __@l2b* Section 291__ or the __@l2c* 25% layer__
-- @l3 True growth above cost lands at // __@l3b regular capital gain rates__
---- @who
-# The exact same building, __@ti2 two different sellers__
-[left 38]
-image warehouse 1:1 w=460
+- @l1 Top: __@l1b the usual long-term rates__
+- @l2 Middle: __@l2b taxed at 25% or less__
+- @l3 Bottom: __@l3b ordinary income__
+text @l4 It is one sale, // and __@l4b* three different taxes__
+--- @av
+# Then other losses __@ti2 take a bite__
+[left 40]
+image warehouse 1:1 w=500
 [right]
-table Commercial warehouse, no land | Amount
-- @p1 Original cost | $800,000
-- @p2 Straight-line depreciation | (250,000)
-- @p3 Adjusted basis | $550,000
-- @p4 Sold for, held over 1 year | $900,000
-- @p5 (total) __@p5b=arrow Total gain__ | ((@g350 $350,000))
+table In Avery's year | Amount
+- @a1 Gain on a warehouse | ((@a1b=black $300,000))
+- @a2 Loss on a parking lot | ((@a2b=black (40,000)))
+- @a3 Old business losses | ((@a3b=black (50,000)))
+- @a4 Loss on shares | ((@a4b=black (20,000)))
+text @a5 Which layer does __@a5b* each one__ come out of?
 ```
 
-When a business sells a commercial building at a gain, [ti1] the gain splits into distinct layers, [open] and the order of operations depends on who owns the building. [l1] Any ordinary recapture comes [l1b] off the bottom first. [l2] Next, gain from straight-line depreciation hits [l2b] Section 291 for a C corporation, or [l2c] the 25% layer for an individual. [l3] Only true growth above original cost reaches [l3b] regular capital gain rates. [who] We will trace one commercial warehouse for [ti2] two different sellers: Avery, a sole proprietor, and Grizzly Inc., a C corporation. [p1] Excluding land, the warehouse cost $800,000. [p2] Straight-line depreciation was $250,000, [p3] leaving a $550,000 adjusted basis. [p4] Held over one year, it sells for $900,000, [p5] [p5b] producing a [g350] $350,000 gain. [title] In this video, we'll compare [sellers] both sellers, check [excess] excess Section 1250 recapture, split [corp] corporate Section 291 from [indiv] the individual 25% layer, apply [netting] Section 1231 netting and [lookback] the five-year lookback, and review [final] the final scorecard.
+When you sell a building that your business used, the gain [ti1] comes in layers, like a cake. [l1] The top layer gets [l1b] the usual long-term rates, which are the low ones. [l2] The middle layer is taxed at [l2b] 25% or less. [l3] And at the bottom, there may be some [l3b] ordinary income. [l4] So it's one sale, but there can be [l4b] three different taxes on it. [av] Then other losses come along, and each one [ti2] takes a bite. Avery has all of them in the same year. [a1] She has a gain of [a1b] $300,000 on a warehouse. [a2] She loses [a2b] $40,000 on a parking lot. [a3] She has [a3b] $50,000 of old losses, [a4] and she loses [a4b] $20,000 on some shares. [a5] Which layer does [a5b] each of them come out of? It isn't always the same one, and it changes her tax. [title] In this video, we'll [find] find the layers. Then we'll take the bites, one at a time: [land] the parking lot, [past] the old losses, and [stock] the shares. After that, we'll see what's different [company] when a corporation owns the building, [split] or when partners do. And last, we'll [sum] work out the tax.
 
-## Same building, two sellers (sellers)
+## Three layers in one warehouse (find)
 
 ```screen
-# Start with __@ti1 who owns the warehouse__
-cards h=250
-- @av ![owner] __@av2 Avery, individual__ ;; Sole proprietor: gets __@av3* lower capital rates__
-- @gr ![factory] __@gr2 Grizzly Inc., C corporation__ ;; Flat 21% rate: __@gr3 no lower capital rate__
-text @why Because rates differ, the Code applies __@w2 two different rules__ to depreciation
---- @line
-# Draw __@ti2 the gain line__ from basis to sale price
-svg h=540
-<path d="M520 30V515" stroke="var(--text)" stroke-width="4" />
-<g data-at="s1"><path d="M500 55H540" stroke="var(--text)" stroke-width="4" /><text x="470" y="57" text-anchor="end" font-weight="500">$900,000</text><text class="ax" x="470" y="99" text-anchor="end">Sale price</text></g>
-<g data-at="s2"><path d="M500 185H540" stroke="var(--text)" stroke-width="4" /><text x="470" y="187" text-anchor="end" font-weight="500">$800,000</text><text class="ax" x="470" y="229" text-anchor="end">Original cost</text></g>
-<g data-at="s3"><path d="M500 475H540" stroke="var(--text)" stroke-width="4" /><text x="470" y="477" text-anchor="end" font-weight="500">$550,000</text><text class="ax" x="470" y="519" text-anchor="end">Adjusted basis</text></g>
-<column x="565" y="185" width="230" height="290" class="green" data-at="d1" />
-<g data-at="d1+0.4"><text x="830" y="316" font-weight="500">$250,000 depreciation band</text><text class="ax" x="830" y="362">Where Section 291 and the 25% rate live</text></g>
-<column x="565" y="55" width="230" height="124" class="gray" data-at="d2" />
-<g data-at="d2+0.4"><text x="830" y="108" font-weight="500">$100,000 growth above cost</text><text class="ax" x="830" y="154">Section 1231 capital gain for both</text></g>
+# Start with __@ti1 the whole gain__
+[left 40]
+image warehouse 1:1 w=500
+[right]
+table Avery's warehouse | Amount
+- @c Cost, without the land | ((@c1=black $640,000))
+- @d Depreciation | ((@d1=black (200,000)))
+- (total) @b Her basis | ((@b1=black $440,000))
+- @p The price | ((@p1=black $740,000))
+- (total) @g Her gain | ((@g1* $300,000))
+--- @ex
+# Did she deduct __@ti2 faster than straight-line__?
+[left 40]
+image inside-walls 1:1 w=500
+[right]
+list plain
+- @y1 Most buildings __@y1b only get straight-line__
+- @y2 Then there is __@y2b=yellow no bottom layer__
+- @y3 But Avery redid the inside, // and took __@y3b* bonus depreciation__ on it
+--- @xt
+# So she has __@ti4 a bottom layer__
+table Her depreciation | Amount
+- @x1 What she deducted | ((@x1b=black $200,000))
+- @x2 With straight-line alone | ((@x2b=black (170,000)))
+- (total) @x3 The extra | ((@x3b $30,000))
+text @x4 The extra is __@x4b* ordinary income__
+text @x5 The rule is __@x5b Section 1250 recapture__
+--- @cake
+# Now __@ti3 stack the layers__
+svg h=560
+<column x="480" y="453.5" width="230" height="42.5" class="dark" data-at="o0" />
+<text data-at="o0" x="740" y="487.75" font-weight="500">$30,000</text>
+<column x="480" y="190" width="230" height="259.5" class="gray" data-at="m0" />
+<text data-at="m0" x="740" y="332.75" font-weight="500" ring="m1">$170,000</text>
+<column x="480" y="35" width="230" height="151" class="green" data-at="t0" />
+<text data-at="t0" x="740" y="123.5" font-weight="500" ring="t1">$100,000</text>
+<text data-at="o0" x="450" y="488" text-anchor="end" class="ax">Ordinary income</text>
+<text data-at="m2" x="450" y="289" text-anchor="end" class="ax" hl="m2b">25% or less</text>
+<text data-at="m3" x="450" y="333" text-anchor="end" class="ax" hl="m3b">Unrecaptured</text>
+<text data-at="m3" x="450" y="377" text-anchor="end" class="ax" hl="m3b">Section 1250 gain</text>
+<text data-at="t2" x="450" y="102" text-anchor="end" class="ax" hl="t2b">Usual long-term rates</text>
+<text data-at="t3" x="450" y="146" text-anchor="end" class="ax" hl="t3b">0, 15, or 20%</text>
+<text data-at="o0" x="930" y="488" class="ax">The extra depreciation</text>
+<text data-at="m0" x="930" y="311" class="ax">The rest of</text>
+<text data-at="m0" x="930" y="355" class="ax">the depreciation</text>
+<text data-at="t0" x="930" y="124" class="ax">Above what she paid</text>
 ```
 
-First, check [ti1] who owns the warehouse. [av] [av2] Avery is an individual, getting [av3] preferential 0%, 15%, or 20% capital gain rates, plus a 25% cap on real estate depreciation. [gr] [gr2] Grizzly Inc. is a C corporation paying a flat 21% rate, with [gr3] no lower capital gain rate. [why] So the Code applies [w2] two different rules to that $250,000 of depreciation. [line] Picture the $350,000 gain on [ti2] one line. [s3] Basis sits at $550,000. [s2] Original cost sits at $800,000. [s1] Sale price hits $900,000. [d1] The bottom $250,000 band comes from depreciation deductions; that is where Section 291 and the 25% layer live. [d2] The top $100,000 band is true growth above cost, starting as Section 1231 gain for both sellers.
+Start with [ti1] the whole gain. [c] Avery paid [c1] $640,000 for the warehouse, and we'll leave out the land under it. [d] She's deducted [d1] $200,000 of depreciation, [b] so her basis is [b1] $440,000. [p] She sells it for [p1] $740,000, [g] and her gain is [g1] $300,000. [ex] Now we'll cut it into layers, from the bottom up. For the bottom one, ask if she deducted [ti2] faster than straight-line. [y1] Most buildings [y1b] only get straight-line, so nothing was fast about it, [y2] and then there's [y2b] no bottom layer. [y3] But Avery once redid the inside, and she took [y3b] bonus depreciation on that work, so she deducted it right away. [xt] So she does have [ti4] a bottom layer. How big is it? [x1] In all, she's deducted [x1b] $200,000. [x2] With straight-line, it would've been [x2b] $170,000. [x3] The extra is [x3b] $30,000, [x4] and that's [x4b] ordinary income. [x5] It's called [x5b] {Section 1250|Section twelve-fifty} recapture. [cake] So let's [ti3] stack them up. [o0] There's the $30,000. [m0] The middle layer is the rest of the depreciation, [m1] $170,000. [m2] It's taxed at [m2b] 25% or less, [m3] and the forms call it [m3b] unrecaptured {Section 1250|Section twelve-fifty} gain. [t0] The top layer is the part above what she paid. That's [t1] $100,000, [t2] and it gets the [t2b] usual long-term rates. [t3] For her, that's [t3b] 0, 15, or 20%, depending on her income.
 
-## Layer 1: Section 1250 excess recapture (excess)
+## The parking lot (land)
 
 ```screen
-strip 1
-# Section 1250 recaptures only __@ti1 excess depreciation__
-cards h=240
-- @res ![apartments] __@r27 Residential rental__ ;; Straight-line over 27.5 years // after 1986
-- @com ![warehouse] __@c39 Nonresidential building__ ;; Straight-line over 39 years // after 1986
-text @zero Straight-line means __@z0* $0 Section 1250 recapture__
---- @qip
-strip done 1 @q0 $0 on warehouse
-# Two modern cases that __@ti2 still trigger ordinary recapture__
-[left 38]
-image office 1:1 w=450
+# The first bite is __@ti1 a parking lot__
+[left 40]
+image parking-lot 1:1 w=500
+[right]
+table Section 1231, this year | Amount
+- @w __@w2 The middle and top layers__ | ((@w1=black $270,000))
+- @l Parking lot, sold at a loss | ((@l1=black (40,000)))
+- (total) @n Net gain | ((@n1* $230,000))
+text @bo The bottom layer __@bo1 stays as it is__
+--- @lim
+# The middle layer has __@ti4 a limit__
+[left 40]
+image min-max-gate 1:1 w=500
 [right]
 list plain
-- @qb __@qb2* Qualified improvement property (QIP)__ // with bonus: excess over straight-line // is __@qb3 Section 1250 ordinary__
-- @qex $100,000 QIP bonus minus $20,000 // straight-line = __@q80 $80,000 ordinary__
-- @rf __@rf2* Section 179 roof or heating system__: // treated as Section 1245, __@rf3=yellow* 100% recaptured__
+- @m1 It can't be bigger // than the __@m1b* net Section 1231 gain__
+- @m2 The net gain is __@m2b $230,000__
+- @m3 The middle is $170,000, // so __@m3b it still fits__
+--- @cut
+# So the loss comes off __@ti2 the top__
+svg h=560
+<column x="340" y="453.5" width="210" height="42.5" class="dark" />
+<text x="580" y="487.75" font-weight="500">$30,000</text>
+<text class="ax" x="310" y="487.75" text-anchor="end">Ordinary</text>
+<column x="340" y="190" width="210" height="259.5" class="gray" />
+<text x="580" y="332.75" font-weight="500">$170,000</text>
+<text class="ax" x="310" y="332.75" text-anchor="end">25% or less</text>
+<column x="340" y="35" width="210" height="151" class="green" />
+<text x="580" y="123.5" font-weight="500">$100,000</text>
+<text class="ax" x="310" y="123.5" text-anchor="end">Usual rates</text>
+<column x="960" y="453.5" width="210" height="42.5" class="dark" data-at="af" />
+<text data-at="af" x="1200" y="487.75" font-weight="500">$30,000</text>
+<column x="960" y="190" width="210" height="259.5" class="gray" data-at="af" />
+<text data-at="af" x="1200" y="332.75" font-weight="500" ring="a1">$170,000</text>
+<column x="960" y="97" width="210" height="89" class="green" data-at="af" />
+<text data-at="af" x="1200" y="154.5" font-weight="500" ring="a3">$60,000</text>
+<rect data-at="a2!" x="962" y="35" width="206" height="56" fill="var(--line)" opacity="0.55" />
+<text data-at="a2!" x="1200" y="75" class="ax" hl="a2b">$40,000 bitten off</text>
+<text x="445" y="552" text-anchor="middle" class="ax">Before</text>
+<text data-at="af" x="1065" y="552" text-anchor="middle" class="ax">After the lot</text>
+--- @big
+# What if the loss __@ti3 is bigger__?
+table If the lot loses | $40,000 | $130,000
+- @r1 Net Section 1231 gain | @r1a $230,000 | @r1b ((@r1c=black $140,000))
+- @r2 Middle layer: __@r2c no bigger than the net__ | @r2a 170,000 | @r2b ((@r2d 140,000))
+- @r3 Top layer | @r3a 60,000 | @r3b ((@r3c 0))
+text @r4 A loss on business land eats __@r4b* from the top down__
 ```
 
-Step 1 is Section 1250 recapture, which recaptures only [ti1] excess depreciation above straight-line. [res] Post-1986 [r27] residential rentals use 27.5-year straight-line. [com] Post-1986 [c39] commercial buildings use 39-year straight-line. [zero] With zero excess depreciation, both Avery and Grizzly have [z0] $0 of Section 1250 ordinary recapture on this warehouse. [qip] Watch [ti2] two modern exceptions, though. [qb] First, [qb2] qualified improvement property, or QIP, is 15-year interior work eligible for bonus depreciation. Bonus is faster than straight-line, so the excess is [qb3] Section 1250 ordinary income. [qex] On $100,000 of bonus QIP where straight-line would be $20,000, [q80] $80,000 is ordinary recapture and $20,000 moves to the 25% layer. [rf] Second, a commercial roof or heating system expensed under [rf2] Section 179 counts as Section 1245 property, so it is [rf3] 100% recaptured. [q0] On our straight-line warehouse, Layer 1 is zero.
+Here's [ti1] the first bite. That same year, Avery sells a parking lot that her business used, and she loses money on it. [bo] The bottom layer is ordinary income already, so that [bo1] stays as it is. [w] The other two are {Section 1231|Section twelve thirty-one} gain. [w2] That's the name for a gain on business property that you've had for more than a year. That's [w1] $270,000. [l] The lot is a {Section 1231|Section twelve thirty-one} loss of [l1] $40,000. [n] You net the two, and that leaves [n1] $230,000. [lim] So which layer got smaller? The middle layer has [ti4] a limit. [m1] It can't be bigger than [m1b] the net {Section 1231|Section twelve thirty-one} gain. [m2] The net gain is [m2b] $230,000, [m3] and the middle is only $170,000, so [m3b] it still fits. [cut] That means the loss comes off [ti2] the top. [af] The middle is still [a1] $170,000. [a2] The $40,000 is [a2b] bitten off the top layer, and that leaves [a3] $60,000 there. [big] What if the lot had lost [ti3] a lot more? [r1] [r1a] Say that it lost $130,000. [r1b] The net is only [r1c] $140,000 now. [r2] [r2a] The middle [r2c] can't be bigger than that, [r2b] so it shrinks to [r2d] $140,000, too. [r3] [r3a] And the top is [r3b] [r3c] gone. [r4] So a loss on business land eats the cake [r4b] from the top down. Her real loss was $40,000, so we'll go on with that one.
 
-## Layer 2 for a C corporation: Section 291 (corp)
+## The old losses (past)
 
 ```screen
-strip 2
-# Grizzly Inc. adds __@ti1 the Section 291 20% slice__
-[left 38]
-image factory 1:1 w=450
+# The second bite comes from __@ti1 earlier years__
+[left 40]
+image old-years-come-along 1:1 w=500
 [right]
-big @f291 20% of the __@fmin* lesser__ of:
 list plain
-- @n1 Total gain: __@n1b $350,000__
-- @n2 Straight-line depreciation: __@n2b $250,000__
-eq @calc 20% × $250,000 = | @c50 ((@o50 **$50,000**)) ordinary
-text @rem Remaining __@r300 $300,000__ is Section 1231 gain
---- @lowp
-strip 2
-# Exam trap: __@ti2 check a lower sale price__
-table Grizzly Inc.'s warehouse | Sold for $900,000 | Sold for $650,000
-- @t1 Realized gain | $350,000 | ((@g100 $100,000))
-- @t2 Straight-line depreciation | 250,000 | 250,000
-- @t3 Lesser of the two | $250,000 | ((@m100 $100,000))
-- @t4 Section 291 ordinary, 20% | ((@o50b $50,000)) | ((@o20 $20,000))
-- @t5 (total) Section 1231 gain | $300,000 | $80,000
-text @err Never take 20% of __@err2=yellow* the whole $350,000 gain__
---- @why291
-strip 2
-# Why Section 291 matters at a __@ti3 flat 21% rate__
-[left 38]
-image tilted-scale 1:1 w=460
+- @y1 In the last five years, she had // __@y1b $50,000 of net Section 1231 losses__
+- @y2 They came off her __@y2b ordinary income__
+- @y3 So the same amount of this year's gain // __@y3b* becomes ordinary income__
+--- @cut
+# It comes out of __@ti2 the middle__
+svg h=560
+<column x="340" y="453.5" width="210" height="42.5" class="dark" />
+<text x="580" y="487.75" font-weight="500">$30,000</text>
+<text class="ax" x="310" y="487.75" text-anchor="end">Ordinary</text>
+<column x="340" y="190" width="210" height="259.5" class="gray" />
+<text x="580" y="332.75" font-weight="500">$170,000</text>
+<text class="ax" x="310" y="332.75" text-anchor="end">25% or less</text>
+<column x="340" y="97" width="210" height="89" class="green" />
+<text x="580" y="154.5" font-weight="500">$60,000</text>
+<text class="ax" x="310" y="154.5" text-anchor="end">Usual rates</text>
+<column x="960" y="376" width="210" height="120" class="dark" data-at="pa" />
+<text data-at="pa" x="1200" y="449" font-weight="500" ring="b2">$80,000</text>
+<column x="960" y="190" width="210" height="182" class="gray" data-at="pa" />
+<text data-at="pa" x="1200" y="294" font-weight="500" ring="b1">$120,000</text>
+<column x="960" y="97" width="210" height="89" class="green" data-at="pa" />
+<text data-at="pa" x="1200" y="154.5" font-weight="500" ring="b3">$60,000</text>
+<text x="445" y="552" text-anchor="middle" class="ax">Before</text>
+<text data-at="pa" x="1065" y="552" text-anchor="middle" class="ax">After the lookback</text>
+--- @good
+# That is __@ti3 the better place__ for it
+[left 40]
+image marked-return 1:1 w=500
 [right]
-big @cap C corporations deduct capital losses // __@cap2=yellow* only against capital gains__
 list plain
-- @ok Net Section 1231 gain __@ok2 can absorb__ // a capital loss carryover
-- @no Section 291 ordinary income __@no2=yellow cannot__
-- @cost Losing $50,000 of offset costs // __@cost2 $10,500__ more tax at 21%
+- @z1 The 25% layer got smaller, // and __@z1b the cheaper one didn't__
+- @z2 On Form 4797, the $50,000 moves // from Part I to __@z2b* Part II__
 ```
 
-Now the two sellers split. For Grizzly Inc., [ti1] Section 291 adds an ordinary slice. [f291] Take 20% of the [fmin] lesser of [n1] realized gain, [n1b] $350,000, [n2] or straight-line depreciation, [n2b] $250,000. [calc] Here, 20% times $250,000 equals [c50] [o50] $50,000 of ordinary income. [rem] The remaining [r300] $300,000 is Section 1231 gain. [lowp] Watch the exam trap on [ti2] a lower sale price. Sold for $650,000, [t1] gain is only [g100] $100,000 [t2] against $250,000 of depreciation. [t3] The lesser number is [m100] $100,000, [t4] so Section 291 is [o20] $20,000 ordinary [t5] and $80,000 Section 1231. [err] At $900,000, [o50b] $50,000 is right; never take 20% of [err2] the whole $350,000 gain. [why291] Why does that matter at a [ti3] flat 21% rate? [cap] Because corporations deduct capital losses [cap2] only against capital gains. [ok] Net Section 1231 gain [ok2] absorbs a capital loss carryover; [no] Section 291 ordinary income [no2] cannot. [cost] Losing $50,000 of offset costs [cost2] $10,500 in real tax.
+The second bite comes from [ti1] earlier years. [y1] In the last five years, Avery had [y1b] $50,000 of net {Section 1231|Section twelve thirty-one} losses. [y2] Back then, she took them off her [y2b] ordinary income, in full. So before this year's gain gets any low rates, the law wants that back. [y3] $50,000 of the gain [y3b] becomes ordinary income. That's the lookback rule. [cut] And which layer does it come out of? This time, it's [ti2] the middle. [pa] The middle goes down to [b1] $120,000. Nothing disappears here. It just drops to the bottom, and that grows to [b2] $80,000. The top doesn't change. It's still [b3] $60,000. [good] And for Avery, the middle is [ti3] the better place to lose it. [z1] The layer that got smaller was already taxed at 25%, and [z1b] the cheaper one didn't change. [z2] On the form, Form 4797, those $50,000 move from {Part I|Part one} to [z2b] {Part II|Part two}, where the ordinary income goes.
 
-## Layer 2 for an individual: the 25% layer (indiv)
+## The shares (stock)
 
 ```screen
-strip 2
-# Avery keeps all $350,000 in __@ti1 Section 1231__
-[left 38]
-image depreciation-recapture-bars 1:1 w=450
+# The third bite is __@ti4 a loss on shares__
+[left 40]
+image share-drop 1:1 w=500
 [right]
-big @u0 No Section 291 for individuals
 list plain
-- @u1 Depreciation band: __@u1b* unrecaptured Section 1250__ // taxed up to __@u1c 25%__
-- @u2 Growth above cost: taxed at // __@u2b 0%, 15%, or 20%__
-- @still Both layers are __@st2* still Section 1231 gain__
---- @avstack
-strip 2
-# Split Avery's $350,000 at __@ti2 original cost__
-stack max=350000 Avery's $350,000 Section 1231 gain
-- @u25 green 250000 __@u25b* $250,000__ ;; Unrecaptured Section 1250, max 25%
-- @u15 gray 100000 __@u15b $100,000__ ;; Regular capital gain, 0%, 15%, or 20%
-eq @uf Formula: | @uf2 min(Gain, Depreciation) - §1250 recapture = __@uf3 $250,000__
---- @sxs
-strip done 2 @gr291 Split by entity
-# __@ti3 Side by side__, before netting and lookback
-svg h=500
-<g data-at="avh"><text x="240" y="34" text-anchor="middle" font-weight="500">Avery, individual</text></g>
-<g data-at="grh"><text x="1020" y="34" text-anchor="middle" font-weight="500">Grizzly Inc., C corp.</text></g>
-<column x="100" y="70" width="260" height="100" class="gray" data-at="avtop" />
-<text x="390" y="128" data-at="avtop">$100,000 at 0/15/20%</text>
-<column x="100" y="176" width="260" height="250" class="dark" data-at="avmid" />
-<text x="390" y="308" data-at="avmid">$250,000 at max 25%</text>
-<text x="230" y="476" text-anchor="middle" class="ax" data-at="av0">$0 ordinary</text>
-<column x="880" y="70" width="260" height="300" class="gray" data-at="grtop" />
-<text x="1170" y="226" data-at="grtop">$300,000 §1231</text>
-<column x="880" y="376" width="260" height="50" class="green" data-at="gr291" />
-<text x="1170" y="410" data-at="gr291" font-weight="500">$50,000 ordinary</text>
-<text x="1010" y="476" text-anchor="middle" class="ax" data-at="gr291">Section 291</text>
+- @p1 What is left of the gain // is __@p1b long-term capital gain__
+- @p2 So now it meets __@p2b her shares__, // which lost $20,000
+- @p3 It depends on __@p3b* how long she had them__
+--- @how
+# A year or less, or __@ti1 more than a year__?
+svg h=560
+<column x="290" y="248" width="190" height="248" class="gray" />
+<text x="510" y="385" font-weight="500">$120,000</text>
+<text class="ax" x="260" y="385" text-anchor="end">25% or less</text>
+<column x="290" y="122" width="190" height="122" class="green" />
+<text x="510" y="196" font-weight="500">$60,000</text>
+<text class="ax" x="260" y="196" text-anchor="end">Usual rates</text>
+<column x="720" y="290" width="190" height="206" class="gray" data-at="s1" />
+<text data-at="s1" x="940" y="406" font-weight="500" ring="s2b">$100,000</text>
+<column x="720" y="164" width="190" height="122" class="green" data-at="s1" />
+<text data-at="s1" x="940" y="238" font-weight="500">$60,000</text>
+<column x="1150" y="248" width="190" height="248" class="gray" data-at="s3" />
+<text data-at="s3" x="1370" y="385" font-weight="500">$120,000</text>
+<column x="1150" y="164" width="190" height="80" class="green" data-at="s3" />
+<text data-at="s3" x="1370" y="217" font-weight="500" ring="s4b">$40,000</text>
+<text x="385" y="552" text-anchor="middle" class="ax">Before</text>
+<text data-at="s1" x="815" y="552" text-anchor="middle" class="ax" hl="s1b">Short-term loss</text>
+<text data-at="s3" x="1245" y="552" text-anchor="middle" class="ax" hl="s3b">Long-term loss</text>
+--- @save
+# The same $20,000 saves __@ti2 a different amount__
+table A $20,000 loss | Comes out of | Rate | Tax saved
+- @v1 Short-term | @v1a The middle | @v1b 25% | @v1c ((@v1d $5,000))
+- @v2 Long-term | @v2a The top | @v2b 15% | @v2c ((@v2d $3,000))
+text @v3 A loss carried over from an earlier year // comes out of __@v3b* the middle first__, even a long-term one
 ```
 
-Now switch to Avery, our sole proprietor. [u0] Section 291 does not touch individuals, partnerships, or S corporations, [ti1] so Avery's entire $350,000 enters Section 1231. [u1] Inside it, the depreciation band becomes [u1b] unrecaptured Section 1250 gain, taxed up to [u1c] 25%. [u2] Growth above cost gets [u2b] 0%, 15%, or 20% rates. [still] Crucially, both pieces are [st2] still Section 1231 gain, not ordinary income. [avstack] See the split at [ti2] original cost. [uf] The formula takes the [uf2] lesser of gain or total depreciation minus Section 1250 recapture, giving [uf3] $250,000. [u25] That [u25b] $250,000 sits in the 25% layer, [u15] and [u15b] $100,000 sits at regular capital rates. [sxs] Compare both sellers [ti3] side by side before netting. [avh] Avery has [av0] zero ordinary income, [avmid] $250,000 at up to 25%, [avtop] and $100,000 at regular capital rates. [grh] Grizzly has [gr291] $50,000 of Section 291 ordinary income [grtop] and $300,000 of Section 1231 gain.
+The third bite is [ti4] a loss on shares. [p1] What's left of the gain is [p1b] long-term capital gain now, so it moves to Schedule D. [p2] And that's where it meets [p2b] Avery's shares, which lost her $20,000. Which layer do they bite? [p3] That depends on [p3b] how long she had them. [how] Was it a year or less, [ti1] or more than a year? [s1] With a year or less, it's [s1b] a short-term loss, and it comes out of the middle. That leaves [s2b] $100,000 there. [s3] With more than a year, it's [s3b] a long-term loss. It belongs with the gains at the usual rates, so it comes off the top, and that leaves [s4b] $40,000. [save] And it makes [ti2] a difference. [v1] The short-term loss [v1a] comes out of the 25% layer, [v1b] so it can save her [v1c] [v1d] $5,000. [v2] The long-term one [v2a] comes off the top. [v2b] If her rate there is 15%, [v2c] it saves [v2d] $3,000. [v3] And what about a loss that she carried over from an earlier year? That comes out of [v3b] the middle first, too, even if it was a long-term loss.
 
-## Section 1231 netting caps the 25% layer (netting)
+## If a corporation owned it (company)
 
 ```screen
-strip 3
-# What if Avery also sells __@ti1 business land at a loss__?
-table Avery's Section 1231 netting | Case A | Case B
-- @r1 Warehouse gain | $350,000 | $350,000
-- @r2 Business land loss | ((@la=black (60,000))) | ((@lb=black (150,000)))
-- @r3 (total) Net Section 1231 gain | ((@na $290,000)) | ((@nb $200,000))
-- @r4 Max 25% layer | ((@c25a $250,000)) | ((@c25b $200,000))
-- @r5 0%, 15%, or 20% layer | ((@c15a $40,000)) | ((@c15b $0))
---- @caprule
-strip done 3 @net2 Cap at net gain
-# The 25% layer cannot exceed __@ti2 net Section 1231 gain__
-[left 38]
-image farmland 1:1 w=450
+# Now __@ti1 a corporation__ sells the same warehouse
+[left 40]
+image factory 1:1 w=500
 [right]
 list plain
-- @net1 A smaller land loss trims // __@net1b the 0%, 15%, or 20% layer first__
-- @net2 Net gain below $250,000 // __@net2b* caps the 25% layer__
-- @net3 Net Section 1231 loss? __@net3b* All ordinary__, // and no 25% tax applies
+- @g1 __@g1b Grizzly Inc.__ is a C corporation
+- @g2 It pays __@g2b 21% on everything__
+- @g3 So it has __@g3b=yellow* no 25% layer__
+--- @why
+# So why should it __@ti4 care about the layers__?
+[left 40]
+image narrow-loss-pipe 1:1 w=500
+[right]
+list plain
+- @g4 A corporation's capital losses // can only come off __@g4b* capital gains__
+- @g5 So it has to know __@g5b how much is ordinary__
+--- @cut
+# __@ti2 Section 291__ makes the bottom layer bigger
+table Grizzly Inc.'s warehouse | Amount
+- @e1 The extra depreciation | ((@e1b=black $30,000))
+- @e2 Section 291: __@e2b 20%__ of the other $170,000 | ((@e2c 34,000))
+- (total) @e3 Ordinary income | ((@e3b $64,000))
+- @e4 The rest: Section 1231 gain | ((@e4b* $236,000))
+--- @bites
+# Then it takes __@ti3 the same bites__
+bridge h=450 $
+- @h1 (start) Section 1231 // gain | 236000
+- @h2 The lot | -40000
+- @h3 The lookback | -50000
+- @h4 (total) Capital gain | 146000
+text @h5 Old capital losses can come off // __@h5b* this much, and no more__
 ```
 
-Now see what happens in Section 1231 netting if Avery also sells [ti1] business land held more than one year at a loss. [r1] The warehouse brings $350,000 of Section 1231 gain, with $250,000 tagged as unrecaptured Section 1250 gain. [r2] In Case A, a [la] $60,000 land loss leaves [r3] [na] $290,000 of net Section 1231 gain. [r4] Does that $60,000 loss reduce the 25% layer? No! Because $290,000 still exceeds $250,000, Avery keeps [c25a] $250,000 in the 25% layer, [r5] and regular capital gain drops from $100,000 to [c15a] $40,000. Now look at Case B: a [lb] $150,000 land loss cuts net Section 1231 gain to [nb] $200,000, which is below $250,000, so the 25% layer is capped at [c25b] $200,000 and [c15b] zero sits at lower rates. [caprule] Keep that rule clear: [ti2] the 25% layer can never exceed net Section 1231 gain. [net1] A small Section 1231 loss trims [net1b] the lower-rate layer first. [net2] Only when net gain falls below depreciation does it [net2b] cap the 25% layer. [net3] And if business losses beat gains overall, the net Section 1231 loss is [net3b] completely ordinary, wiping out the 25% tax.
+Now let's say that [ti1] a corporation sells the same warehouse. [g1] This one is [g1b] Grizzly, a C corporation. [g2] It pays [g2b] 21% on everything, [g3] so for Grizzly, there's [g3b] no 25% layer. [why] So why should it [ti4] care about the layers at all? [g4] Because a corporation's capital losses can only come off [g4b] capital gains. [g5] It has to know [g5b] how much of this gain is ordinary, and how much isn't. [cut] So we'll cut it up again. [e1] The extra [e1b] $30,000 is ordinary, like before. [e2] Then there's [ti2] Section 291, which is only for corporations. It takes [e2b] 20% of the other $170,000, [e2c] and that's $34,000 more. [e3] So [e3b] $64,000 is ordinary income. [e4] The rest, [e4b] $236,000, is {Section 1231|Section twelve thirty-one} gain. [bites] Say that Grizzly has the same lot and the same old losses. Then it takes [ti3] the same bites. [h1] Start with $236,000. [h2] The lot takes $40,000. [h3] The lookback turns $50,000 into ordinary income. [h4] And that leaves $146,000 of capital gain. [h5] If Grizzly has old capital losses that it's never been able to use, they can come off [h5b] that much, and no more.
 
-## The five-year Section 1231 lookback (lookback)
+## If partners owned it (split)
 
 ```screen
-strip 4
-# Pull the __@ti1 prior five years' returns__
-[left 38]
-image marked-return 1:1 w=460
+# Partners get a share of __@ti1 every layer__
+[left 40]
+image bakery-partners-split 1:1 w=500
 [right]
-big @lb Nonrecaptured net Section 1231 losses
 list plain
-- @y2 Two years ago: __@l40 ($40,000)__ // deducted as an ordinary loss
-- @y0 No net Section 1231 gains since
-- @rule Current net gain turns __@r2* ordinary__ // up to __@r40 $40,000__
---- @avlb
-strip 4
-# For Avery, lookback cuts __@ti2 $40,000 from net gain__
-bridge h=310 max=380000 $
-- @b1 (start) Net Section 1231 gain | ((@v1 350,000))
-- @b2 Lookback, ordinary | ((@v2 -40,000))
-- @b3 (total) Long-term capital gain | ((@v3 310,000))
-text @ord2 Lookback recapture always comes out of __@ord3* the 25% layer first__
---- @av25
-strip 4
-# Avery's __@ti3 25% layer drops__ from $250,000 to $210,000
-[left 38]
-image calendar 1:1 w=450
-[right]
-table Avery's $310,000 capital gain | Amount
-- @t1 Unrecaptured Section 1250 ($250k - $40k) | ((@a210 $210,000))
-- @t2 Regular capital gain, 0%, 15%, or 20% | ((@a100=black $100,000))
-- @t3 (total) Total capital gain | $310,000
---- @grlb
-strip done 4 @g260 $40,000 ordinary
-# For Grizzly Inc., lookback __@ti4 stacks on Section 291__
-table Grizzly Inc.'s $350,000 gain | Ordinary | Section 1231
-- @g1 After Section 291 | $50,000 | $300,000
-- @g2 Five-year lookback recapture | ((@gl +40,000)) | ((@gl2=black (40,000)))
-- @g3 (total) __@g3b=arrow Final character__ | ((@g90 $90,000)) | ((@g260 $260,000))
-text @gone The $40,000 prior loss is now __@gone2 fully recaptured__
+- @k1 The partnership __@k1b works out the layers__
+- @k2 Each partner's share of each one // is on __@k2b Schedule K-1__
+- @k3 The old losses and the shares // are on __@k3b* each partner's own return__
+- @k5 So the same K-1 can mean // __@k5b different tax__
+- @k4 An S corporation __@k4b does the same__
 ```
 
-Return to our clean $350,000 warehouse gain and apply the five-year lookback rule. [ti1] Always pull the prior five years' tax returns before calling any Section 1231 gain capital. [lb] Suppose both sellers deducted a [y2] [l40] $40,000 net Section 1231 loss as an ordinary loss two years ago, [y0] with no Section 1231 gains since. [rule] Under the lookback rule, the first [r40] $40,000 of this year's net Section 1231 gain turns into [r2] ordinary income, paying back that earlier ordinary deduction. [avlb] Watch how that flows for Avery. [b1] Starting at [v1] $350,000, [b2] [ti2] pull [v2] $40,000 as ordinary lookback, [b3] leaving [v3] $310,000 of long-term capital gain. [ord2] Here is the ordering rule the exam tests: lookback recapture always comes out of [ord3] the 25% layer first, not the lower-rate layer. [av25] So Avery's [ti3] 25% layer drops [t1] from $250,000 down to [a210] $210,000, [t2] while the regular capital gain layer stays untouched at [a100] $100,000, [t3] totaling $310,000. [grlb] Now do Grizzly Inc., where lookback [ti4] stacks right on top of Section 291. [g1] Starting with $50,000 ordinary and $300,000 Section 1231, [g2] lookback shifts [gl] $40,000 out of [gl2] Section 1231 into ordinary income. [g3] [g3b] Grizzly finishes with [g90] $90,000 ordinary and [g260] $260,000 long-term capital gain. [gone] For both sellers, the old $40,000 loss is now [gone2] fully recaptured and clears out of future lookbacks.
+And if two partners owned the warehouse, each of them gets a share of [ti1] every layer. [k1] The partnership itself pays no income tax. It [k1b] works out the layers, [k2] and then it reports each partner's share of each one on [k2b] Schedule K-1. [k3] But old losses and losses on shares are [k3b] on each partner's own return. [k5] So two partners can get the same K-1, and pay [k5b] different amounts of tax. [k4] An S corporation [k4b] does the same for its shareholders.
 
-## Final scorecard and stock loss ordering (final)
+## What the layers cost her (sum)
 
 ```screen
-strip off
-# __@ti1 Complete scorecard__: Avery vs. Grizzly Inc.
-table Same $350,000 gain, $40,000 lookback | Avery | Grizzly Inc.
-- @f1 Excess Section 1250 recapture | $0 | $0
-- @f2 Corporate Section 291, 20% | 0 | ((@c50 $50,000))
-- @f3 Five-year Section 1231 lookback | ((@a40 $40,000)) | ((@c40 $40,000))
-- @f4 Unrecaptured Section 1250, max 25% | ((@a210 $210,000)) | 0
-- @f5 Regular Section 1231 capital gain | ((@a100 $100,000)) | ((@c260 $260,000))
-- @f6 (double) __@f6b=arrow Total gain__ | $350,000 | $350,000
---- @k1
-# Partnerships and S corporations pass __@ti4 layers to K-1__
-[left 38]
-image partners 4:3 w=480
+# First, check that __@ti1 nothing got lost__
+table After the lot and the lookback | Avery | Grizzly Inc.
+- @q1 Ordinary income | @q1a ((@q1b=black $80,000)) | @q1c ((@q1d=black $114,000))
+- @q2 Taxed at 25% or less | @q2a ((@q2b=black 120,000)) | @q2c 0
+- @q3 Other capital gain | @q3a ((@q3b=black 60,000)) | @q3c ((@q3d=black 146,000))
+- (total) @q4 Total | @q4a ((@q4b $260,000)) | @q4c ((@q4d $260,000))
+text @q5 __@q5a $300,000 from the warehouse__, less __@q5c $40,000 on the lot__, // __@q5b* is $260,000__
+--- @tax
+# So what's __@ti2 Avery's tax__?
+table Layer | Amount | Rate | Tax
+- @u1 Bottom | @u1a $80,000 | @u1b 35% | @u1c ((@u1d=black $28,000))
+- @u2 Middle | @u2a 120,000 | @u2b 25% | @u2c ((@u2d=black 30,000))
+- @u3 Top | @u3a 60,000 | @u3b 15% | @u3c ((@u3d=black 9,000))
+- (total) @u4 Total | @u4 $260,000 | | @u4c ((@u4d* $67,000))
+--- @low
+# One rate for everything would be __@ti3 far too low__
+[left 40]
+image calculator-tape 1:1 w=500
 [right]
-big @pt Entity stops after recapture
-list plain
-- @pt1 Section 1231 gain and __@pt1b* unrecaptured §1250__ // pass through separately on Schedule K-1
-- @pt2 Each owner nets with __@pt2b* their own sales__ // and their own 5-year lookback history
---- @stock
-# One more Schedule D rule: __@ti2 stock losses__
-[left 38]
-image share-drop 1:1 w=450
-[right]
-big @st If Avery also has a stock loss
-list plain
-- @st1 __@st1b* Short-term loss__ or carryover: // cuts __@st1c the 25% layer first__
-- @st2 __@st2b* Current long-term loss__: // cuts __@st2c=yellow the 0%, 15%, or 20% layer first__
---- @forms
-# Where every layer lands on __@ti3 the tax return__
-[left 38]
-image tax-return 1:1 w=460
-[right]
-list plain
-- @fm1 __@fm1b* Form 4797, Part III__: computes // Section 1250 and Section 291
-- @fm2 __@fm2b* Form 4797, Part I__: nets Section 1231 // and applies the 5-year lookback
-- @fm3 __@fm3b* Schedule D__: receives net capital gain // and reports the 25% layer
+table Avery's tax | Amount
+- @w1 All of it at 15% | ((@w1b=black $39,000))
+- @w2 Layer by layer | ((@w2b $67,000))
+- (total) @w3 Tax that gets missed | ((@w3b* $28,000))
 ```
 
-See [ti1] the complete scorecard side by side. [f1] Neither seller has excess Section 1250 recapture on a post-1986 straight-line building. [f2] Grizzly adds [c50] $50,000 under Section 291. [f3] Both convert [a40] [c40] $40,000 to ordinary income under the lookback. [f4] Avery's 25% layer lands at [a210] $210,000, [f5] with [a100] $100,000 at regular capital rates, while Grizzly holds [c260] $260,000 capital gain. [f6] [f6b] Both columns foot cleanly to $350,000. [k1] What if a partnership or S corporation sold the warehouse instead? [pt] Pass-through entities compute ordinary recapture at the entity level, then pass [ti4] [pt1] Section 1231 gain and [pt1b] unrecaptured Section 1250 gain through separately on Schedule K-1. [pt2] Each owner combines that K-1 gain with [pt2b] their own Section 1231 sales and checks their own five-year lookback history, even if the entity itself never had a loss. [stock] One last Schedule D rule for individuals with [ti2] stock losses: [st] [st1] a [st1b] short-term loss or any capital loss carryover offsets highest-rate gains first, trimming [st1c] the 25% layer before lower-rate gains. [st2] By contrast, a [st2b] current-year long-term stock loss belongs to the lower-rate group, so it cuts [st2c] the 0%, 15%, or 20% layer first. [forms] Finally, map every layer onto [ti3] the return. [fm1] Depreciated buildings sold at a gain start in [fm1b] Form 4797, {Part III|Part three}. [fm2] Remaining gain flows to [fm2b] Part I for netting and lookback. [fm3] Net capital gain lands on [fm3b] Schedule D, where individuals report the 25% layer separately.
+Let's put it all together, without the shares. First, check that [ti1] nothing got lost. [q1] Avery has [q1a] [q1b] $80,000 of ordinary income, [q2] [q2a] [q2b] $120,000 in the 25% layer, [q3] and [q3a] [q3b] $60,000 on top. [q4] [q4a] [q4b] That's $260,000. Grizzly has [q1c] [q1d] $114,000 of ordinary income, [q2c] nothing in the middle, [q3c] and [q3d] $146,000 of capital gain. [q4c] [q4d] That's $260,000, too. [q5] Is that right? They each gained [q5a] $300,000 on the warehouse, and lost [q5c] $40,000 on the lot. So yes, [q5b] $260,000 is all of it. [tax] So what does [ti2] Avery pay? Say that her ordinary rate is 35%, and her usual long-term rate is 15%. [u1] [u1a] [u1b] The bottom layer costs her [u1c] [u1d] $28,000. [u2] [u2a] [u2b] The middle costs [u2c] [u2d] $30,000, [u3] [u3a] [u3b] and the top costs [u3c] [u3d] $9,000. [u4] In all, that's [u4c] [u4d] $67,000. [low] This is why the layers matter. [w1] If somebody just taxed all of it at 15%, they'd get [w1b] $39,000, and that's [ti3] far too low. [w2] Layer by layer, it's [w2b] $67,000, [w3] so they'd miss [w3b] $28,000 of her tax.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-strip off
-# Every layer on a building, __@ti1 in order__
+# Which layer __@ti1 does it bite__?
 recap
-- @r1 :building-2: Excess Section 1250 | @r1b __@z1* $0 after 1986__; watch QIP bonus and §179
-- @r2 :percent: Corporate Section 291 | @r2b __@z2* 20% of lesser__ of gain or straight-line
-- @r3 :layers: Individual 25% layer | @r3b Unrecaptured §1250 is __@z3* still §1231 gain__
-- @r4 :trending-up: Above original cost | @r4b Regular §1231 capital gain at __@z4* 0%, 15%, or 20%__
-- @r5 :history: Five-year lookback | @r5b Cuts __@z5=yellow* the 25% layer first__ for individuals
-- @r6 :table-2: Schedule D stock losses | @r6b Short-term cuts __@z6* 25% first__; long-term lower rates
+- @r1 :layers: Extra depreciation | __@r1b* The bottom__: ordinary income
+- @r2 :square-parking: A loss on business land | __@r2b* The top__ first
+- @r3 :history: Old Section 1231 losses | __@r3b* The middle__ first
+- @r4 :trending-down: A short-term loss, or an old one // carried over | __@r4b* The middle__ first
+- @r5 :calendar: This year's long-term loss | __@r5b* The top__ first
+- @r6 :building-2: A C corporation | __@r6b Section 291__, and no 25% layer
 ```
 
-Here is the full sequence [ti1] in order. [r1] Check excess Section 1250 first: [r1b] [z1] zero on post-1986 straight-line buildings unless QIP bonus or Section 179 applies. [r2] For C corporations, [r2b] Section 291 takes [z2] 20% of the lesser of gain or straight-line depreciation as ordinary. [r3] For individuals, [r3b] unrecaptured Section 1250 gain is taxed up to 25% and is [z3] still Section 1231 gain. [r4] Growth above cost [r4b] gets [z4] 0%, 15%, or 20% rates. [r5] The five-year lookback [r5b] pulls from [z5] the 25% layer first. [r6] And on Schedule D, [r6b] short-term losses and carryovers cut [z6] the 25% layer first.
+So for every loss, ask [ti1] which layer it bites. [r1] The extra depreciation [r1b] is the bottom layer, and that's ordinary income. [r2] A loss on business land comes off [r2b] the top first. [r3] Old {Section 1231|Section twelve thirty-one} losses come out of [r3b] the middle first, and drop to the bottom. [r4] A short-term loss on shares, or an old one that was carried over, comes out of [r4b] the middle first, too. [r5] This year's long-term loss comes off [r5b] the top. [r6] And a C corporation has [r6b] Section 291, and no 25% layer at all.
 
 ## Where to go next (outro)
 
-[links] Check who owns the building, split the gain at original cost, and run the layers in order. [next] Next, we step into the reviewer's seat and clear every diagnostic message on a C corporation's draft disposition schedule. [date] We'll meet you there.
+[links] Now try it with numbers of your own. Draw the cake, and take the bites in this order. [next] In the next video, a corporation has sold several things in one year, and the tax software has questions about them. We'll clear its messages, one at a time.
