@@ -142,6 +142,40 @@ Losses net within their own group first, and only a net loss crosses over. Peyto
 
 </MultipleChoice>
 
+### The Right Day to Sell a Loser {/* #the-right-day-to-sell-a-loser */}
+
+A plan to harvest losses needs a date for each position, because the day of the sale can change what a loss is worth.
+
+The first date to check is the end of the first year. The holding period starts on the day after the purchase, so shares bought on December 16, 2025, are still short-term if sold on December 16, 2026, and long-term from the next day on. With a gain, a client usually waits to cross that line. With a loss, a client who has short-term gains to offset should sell before it, while the loss still saves tax at the ordinary rate.
+
+The second is 30 days from the last purchase, by the client, the client's spouse, or an IRA of either one. A wash sale does not always take away the whole loss: it disallows the loss on only as many shares as were bought inside the window. The disallowed part is added to the basis of the new shares, so it is postponed. If an IRA bought them, it is added to no basis at all and is lost for good. A client who finds a recent purchase can often save the whole loss by waiting until the purchase is more than 30 days old, and then buying no more for 30 days after the sale.
+
+> **Example:** On December 7, 2026, Parker and Quinn, who file jointly, hold two stocks that are down. They pay 38.8% on short-term gains and 18.8% on long-term gains, NIIT included, and have realized plenty of both this year.
+>
+> - **Kodiak Corp.,** bought on December 16, 2025, is down \$10,000. Sold by December 16, the loss is short-term and saves 38.8% × \$10,000 = **\$3,880**. Sold any later, it is long-term and saves only 18.8%, or \$1,880.
+> - **Koala Inc.,** 800 shares bought in 2022, is down \$20 a share, or \$16,000. Quinn bought 200 more shares on November 20. If they sell the 800 shares today, the \$4,000 loss on 200 of them is disallowed and added to the basis of Quinn's new shares, and they deduct \$12,000. If they wait until December 21, the 31st day after the purchase, they deduct all **\$16,000**.
+
+```drawing
+id: FIG-TCP-01152
+# One loser has a last day, and the other a first day
+text: A timeline of December 2026. The Kodiak Corp. loss is short-term through December 16. The Koala Inc. loss counts in full from December 21, when Quinn's purchase on November 20 is more than 30 days old.
+timeline 7..31 pad=70
+- 7 December 7
+- 16 w=340 December 16 ;; Last short-term day
+- 21 w=340 December 21 ;; Day 31
+- 31 December 31
+- span green 7..16 Sell Kodiak Corp.
+- span green 21..31 Sell Koala Inc.
+[phone]
+timeline 7..31
+- 7 December 7
+- span green 7..16 Sell Kodiak Corp.
+- 16 December 16 ;; Last short-term day
+- 21 December 21 ;; Day 31
+- span green 21..31 Sell Koala Inc.
+- 31 December 31
+```
+
 ### Gifts of Appreciated Shares to Family {/* #gifts-of-appreciated-shares-to-family */}
 
 <Picture name="shares-to-grandmother" />
@@ -149,6 +183,8 @@ Losses net within their own group first, and only a net loss crosses over. Peyto
 A client who pays 15% or 20% on long-term gains, plus the NIIT, can sometimes have a gain taxed at 0% instead by giving appreciated shares to an adult child or a parent in a lower bracket, who then sells them. A gift is not a sale, so the donor recognizes nothing. The recipient takes the donor's basis (carryover basis) and adds the donor's holding period, so shares the donor held more than a year produce a long-term gain even if the recipient sells them the next week. If the recipient's taxable income, including the gain, stays within the 0% band (\$49,450 for a single filer in 2026), the gain is tax-free.
 
 Three limits apply. A gift above the annual exclusion (\$19,000 per recipient in 2026, or \$38,000 for a married couple who split gifts) requires a gift tax return and uses part of the donor's lifetime exemption. The kiddie tax taxes a child's unearned income above \$2,700 at the parent's rate, and it reaches children under 18, and children who are 18 or full-time students under 24 if their earned income does not exceed half their support (see [Tax on a Child's Unearned Income (Kiddie Tax)](./individual-compliance-and-tax-planning.md#tax-on-a-childs-unearned-income-kiddie-tax)). And the gift must be real: the shares and the proceeds belong to the recipient.
+
+Shares that are down make a poor gift. The recipient's basis for a loss is the lower value on the day of the gift, so in most cases nobody ever deducts the decline that came before it (see [Giving Property With a Loss](../gift-taxation/gift-taxation.md#giving-property-with-a-loss)). Give the winners, and sell the losers.
 
 > **Example:** Quincy and Reagan pay 15% on long-term gains plus the 3.8% NIIT. They give Grizzly Inc. shares worth \$19,000, with a \$7,000 basis and held for years, to their 30-year-old daughter, who is single and has \$25,000 of taxable income. She sells the shares, and her \$12,000 long-term gain brings her taxable income to \$37,000, inside the 0% band. Had Quincy and Reagan sold the shares themselves, the gain would have cost them 18.8% × \$12,000 = \$2,256.
 
@@ -378,6 +414,28 @@ timeline -1..31
 ```
 
 </MultipleChoice>
+
+### The Order of December's IRA Moves {/* #the-order-of-decembers-ira-moves */}
+
+A client past the RMD age may want to do three things with an IRA in the same December: take the RMD, give to charity, and move some of the account to a Roth IRA, which has no lifetime RMDs. Whether all three work depends on their order, because the first dollars that leave the IRA in a year count toward the RMD, and an RMD cannot be converted.
+
+1. **The gift.** The trustee pays the charity directly, as a [qualified charitable distribution](./year-end-tax-planning.md#qualified-charitable-distributions) (QCD). Made while the RMD is still open, it counts toward the RMD and stays out of income. Made after the RMD has been taken in cash, it still stays out of income, but it lowers nothing that the client had to take.
+2. **The rest of the RMD,** in cash.
+3. **The conversion,** once the RMD is complete. It cannot be undone, so price it first, including what the added income does to phase-outs such as the senior deduction.
+
+All three must be done by December 31. Only a new IRA contribution for the year can wait until the April due date of the return.
+
+> **Example:** Emery, who is 75, has a \$20,000 RMD for 2026 and wants to give \$5,000 to an animal shelter and convert \$25,000. If Emery starts by asking for the conversion, the first \$20,000 is the RMD and has to come out to Emery, so only \$5,000 reaches the Roth IRA. In the right order, the trustee sends \$5,000 to the shelter, pays Emery the other \$15,000, and converts the whole \$25,000. Emery's income from the IRA is \$40,000, because the \$5,000 gift is excluded.
+
+```drawing
+id: FIG-TCP-01153
+# The gift and the cash clear the way for the conversion
+text: Emery's IRA in the right order. First, $5,000 goes straight to the shelter. Second, $15,000 is paid to Emery in cash, which completes the $20,000 required distribution. Third, $25,000 is converted to a Roth IRA.
+stack max=45000 What leaves the IRA: $45,000
+- green 5000 $5,000 ;; 1. The gift
+- gray 15000 $15,000 ;; 2. Cash, which // completes the RMD
+- green 25000 $25,000 ;; 3. To the Roth IRA
+```
 
 ### Converting Nondeductible IRA Contributions {/* #converting-nondeductible-ira-contributions */}
 

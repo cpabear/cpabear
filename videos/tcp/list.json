@@ -187,11 +187,11 @@
   },
   {
     "number": "2.6",
-    "title": "Simulation: which losing positions to sell",
+    "title": "Which losing positions to sell",
     "folder": "2-6-losing-positions-simulation",
-    "type": "simulation",
+    "type": "worked problem",
     "minutes": 11,
-    "visual": "The exam view, exhibits first",
+    "visual": "A December timeline with a date for each of three stocks, and a schedule of the tax that each sale saves",
     "simulation": "TBS-TCP-00071",
     "chapter": "Year-End Planning for Investments and Retirement",
     "sources": [

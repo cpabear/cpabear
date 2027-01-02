@@ -783,6 +783,19 @@ The rules are strict. The owner must be at least 70½ on the date of the distrib
 
 > **Example:** Jody, who is 75 and single, takes the standard deduction and gives \$5,000 a year to a church. Jody's RMD for 2026 is \$20,000. Taken in cash, the whole RMD is taxable, and the \$5,000 gift earns only the \$1,000 non-itemizer deduction. If the trustee instead sends \$5,000 to the church and Jody takes the other \$15,000, AGI falls by \$5,000 and taxable income by \$4,000, and the RMD is still met.
 
+The senior deduction widens the gap, because each spouse's \$6,000 deduction shrinks by 6% of the couple's MAGI above \$150,000.
+
+> **Example:** Avery and Blair, both over 65, file jointly in the 22% bracket, take the standard deduction, and have \$150,000 of income before Avery's \$20,000 RMD. Avery wants to give \$5,000 to an animal shelter. This table shows what the IRA adds to their taxable income:
+>
+> | Avery's RMD | Cash, then a check | \$5,000 by QCD |
+> |---|---:|---:|
+> | Taxable distribution | \$20,000 | \$15,000 |
+> | Non-itemizer deduction for cash gifts | (2,000) | 0 |
+> | Senior deductions lost (6% of the distribution, twice) | 2,400 | 1,800 |
+> | Added taxable income | **\$20,400** | **\$16,800** |
+>
+> The same gift costs \$792 less in tax as a QCD: 22% × (\$20,400 - \$16,800).
+
 <MultipleChoice id="MCQ-TCP-00072">
 
 Each of the following people owns a traditional IRA, and each amount is within the annual limit. Which of the following is a qualified charitable distribution?

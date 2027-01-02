@@ -462,7 +462,7 @@ Each installment is 25% of the required annual payment, due April 15, June 15, S
 >
 > Morgan needs \$14,000 beyond withholding, or \$3,500 per quarter. Paying under the prior-year safe harbor avoids the penalty even though Morgan will still owe \$16,000 with the return.
 
-Two tools help clients with uneven income. Withholding is treated as paid evenly through the year no matter when it was withheld, so increasing withholding in December can cure underpaid earlier installments. And the **annualized income installment method** lets a taxpayer whose income arrives late in the year (for example, a large gain in November) base each installment on the income actually earned through that quarter.
+Two tools help clients with uneven income. Withholding is treated as paid evenly through the year no matter when it was withheld, so increasing withholding in December can cure underpaid earlier installments. The withholding does not have to come from wages: a retired client can ask for tax to be withheld from a pension payment or a year-end IRA distribution. And when the last paycheck is too small to cover the whole shortfall, withholding what fits still reduces it on all four dates. And the **annualized income installment method** lets a taxpayer whose income arrives late in the year (for example, a large gain in November) base each installment on the income actually earned through that quarter.
 
 ```drawing
 id: FIG-TCP-00010
@@ -541,6 +541,8 @@ The four equal installments assume that income arrives evenly. A client whose in
 For each installment, the taxpayer annualizes the income and deductions for the months that end before the due date: 3, 5, 8, and 12 months, using factors of 4, 2.4, 1.5, and 1. (A taxpayer who takes the standard deduction subtracts it in full rather than annualizing it.) The taxpayer figures the tax on the annualized income, including any AMT and self-employment tax, multiplies it by 22.5%, 45%, 67.5%, and 90% for the four installments, and subtracts the installments already required. Each required installment is the lesser of this annualized amount or the regular installment, 25% of the required annual payment. When the annualized amount is lower, the difference is added to the next regular installment, so the method helps only while income lags behind.
 
 > **Example:** Blake's required annual payment for 2027 is \$40,000, so the regular installments are \$10,000 each. Blake itemizes, has \$12,000 of taxable income for January through March, and is taxed at an assumed flat 20%. Annualized taxable income is \$12,000 × 4 = \$48,000, the tax on it is \$9,600, and the first installment is 22.5% × \$9,600 = \$2,160 instead of \$10,000.
+>
+> The \$7,840 that Blake did not pay in April is added to the regular June installment, which becomes \$17,840. But Blake runs the test again. Taxable income through May is \$25,000, so annualized income is \$25,000 × 2.4 = \$60,000, and the tax on it is \$12,000. By June, 45% of that is required, or \$5,400, and \$2,160 of it was the April installment. The second installment is \$5,400 - \$2,160 = \$3,240 instead of \$17,840.
 
 <MultipleChoice id="MCQ-TCP-00040">
 
@@ -575,7 +577,7 @@ When a client wants to give, the choice of what to give can matter as much as ho
 | **Ordinary income property** (inventory, property held 1 year or less) | Basis (or FMV if lower) | 50% |
 | **Tangible personal property** the charity does not use in its exempt purpose | Basis (or FMV if lower) | 50% |
 
-Gifts to private nonoperating foundations face lower limits. Deductions over a limit carry forward 5 years. Starting in 2026, the 0.5% floor applies to the year's total itemized gifts, and the 2/37 limit applies to donors whose taxable income plus itemized deductions reaches the 37% bracket. Gifts of property worth more than \$5,000 generally need a qualified appraisal.
+Gifts to private nonoperating foundations face lower limits. Deductions over a limit carry forward 5 years. Starting in 2026, the 0.5% floor applies to the year's total itemized gifts, and the 2/37 limit applies to donors whose taxable income plus itemized deductions reaches the 37% bracket. A deduction of more than \$5,000 for property, other than publicly traded stock, generally needs a qualified appraisal.
 
 <Picture name="shares-instead-of-cash" />
 
@@ -651,6 +653,31 @@ Long-term capital gain stock is deductible at FMV (\$15,000). Tangible personal 
 
 </MultipleChoice>
 
+### Gifts Over the AGI Limit {/* #gifts-over-the-agi-limit */}
+
+A large gift may not fit under its limit in one year. The part that is over the limit carries forward for up to five years and keeps its own percentage, so an amount that was over the 30% limit this year is tested against 30% of AGI next year too.
+
+The 0.5% floor comes off the gifts that fit. In most years, the amount it takes away is gone for good. But when the year's gifts are over a percentage limit, the floor amount joins the carryforward.
+
+A donor of long-term capital gain property can also elect to deduct only the basis of the year's gifts of that property, and the limit then rises from 30% to 50% of AGI. The appreciation is given up for good, so the election makes sense only when the property has gone up very little, or when the donor could not use a carryforward in the next five years.
+
+> **Example:** In 2026, Nico, who is single and itemizes, has AGI of \$200,000 and gives a library Kodiak Corp. stock worth \$80,000, held for 4 years.
+>
+> - **Limit:** 30% × \$200,000 = \$60,000, so \$60,000 fits and \$20,000 does not.
+> - **Floor:** 0.5% × \$200,000 = \$1,000, so the 2026 deduction is **\$59,000**.
+> - **Carryforward:** \$20,000 + \$1,000 = **\$21,000**, for 2027 through 2031.
+>
+> With the election, the limit would be 50% × \$200,000 = \$100,000, and Nico would deduct the stock's basis, less the floor. If the basis were \$72,000, that would be \$71,000 now instead of \$59,000, with nothing left to carry forward. If it were \$24,000, it would be only \$23,000, and the election would waste \$56,000 of value.
+
+```drawing
+id: FIG-TCP-01151
+# $60,000 of the gift fits this year
+text: Nico's $80,000 gift of stock. $60,000 fits under the limit of 30% of AGI. The other $20,000 is over it and carries forward for five years.
+stack max=80000 A gift of stock worth $80,000
+- green 60000 $60,000 ;; Fits this year: 30% of AGI
+- (hatch) 20000 $20,000 ;; Carries forward
+```
+
 ### Bargain Sales to Charity {/* #bargain-sales-to-charity */}
 
 <Picture name="half-price-for-charity" />
@@ -659,7 +686,7 @@ Sometimes a client wants to give appreciated property to a charity but needs som
 
 The surprise is that a client who sells to a charity at cost, expecting no gain, still has a taxable gain. Debt the charity takes over counts as an amount realized, so a gift of mortgaged property is a bargain sale too.
 
-> **Example:** Taylor sells land held for 6 years, with a \$40,000 basis and a \$100,000 FMV, to a public charity for \$40,000. The gift part is \$60,000, deductible as long-term capital gain property. The basis allocated to the sale is \$40,000 × \$40,000 ÷ \$100,000 = \$16,000, so Taylor recognizes \$24,000 of long-term capital gain, even though the price equals the land's full basis.
+> **Example:** Taylor sells land held for 6 years, with a \$40,000 basis and a \$100,000 FMV, to a public charity for \$40,000. The gift part is \$60,000, deductible as long-term capital gain property. The basis allocated to the sale is \$40,000 × \$40,000 ÷ \$100,000 = \$16,000, so Taylor recognizes \$24,000 of long-term capital gain, even though the price equals the land's full basis. The result is the same if Taylor is paid nothing but the charity takes the land with a \$40,000 mortgage on it.
 
 ```drawing
 id: FIG-TCP-00012
