@@ -19,7 +19,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not
 
 <Picture name="empty-lot" />
 
-A C corporation that elects S status could otherwise sell its appreciated assets after the election and escape the corporate-level tax. The **built-in gains (BIG) tax** of §1374 prevents that. It taxes built-in gain that the corporation recognizes during the **recognition period**, the **5 years** beginning on the first day of its first S year. The total subject to tax is capped at the **net unrealized built-in gain (NUBIG)**: the excess of the FMV of all the corporation's assets over their total basis on that first day. Because NUBIG nets every asset, an asset worth less than its basis on that day reduces it.
+A C corporation that elects S status could otherwise sell its appreciated assets after the election and escape the corporate-level tax. The **built-in gains (BIG) tax** of §1374 prevents that. It taxes built-in gain that the corporation recognizes during the **recognition period**, the **5 years** beginning on the first day of its first S year. The total subject to tax is capped at the **net unrealized built-in gain (NUBIG)**: the excess of the FMV of all the corporation's assets over their total basis on that first day. Because NUBIG nets every asset, an asset worth less than its basis on that day reduces it. A corporation that has been an S corporation since its first day has no C corporation gain to tax, unless it took over assets from a C corporation in a tax-free transaction; those assets have a 5-year period of their own, which starts on the day it received them.
 
 | Element | Rule |
 |---|---|
@@ -51,6 +51,18 @@ stack max=450000 Bear sells its land for $450,000
 - (hatch) 50000 $50,000 ;; Grew later
 ```
 
+So the amount taxed in any year is the smallest of three numbers: the year's net recognized built-in gain, the year's taxable income, and the part of NUBIG that earlier years have not used.
+
+> **Example:** Koala Inc. became an S corporation on January 1, 2027, with NUBIG of \$250,000. That day its land had a basis of \$100,000 and a value of \$340,000. In 2029 it sells the land for \$400,000, a \$300,000 gain, and loses \$150,000 on the rest of its business, so its taxable income figured as if it were a C corporation is \$150,000.
+>
+> | Number to compare | Amount |
+> |---|---:|
+> | Recognized built-in gain on the land | \$240,000 |
+> | Taxable income for 2029 | **\$150,000** |
+> | NUBIG not used yet | \$250,000 |
+>
+> The tax for 2029 is 21% × \$150,000 = **\$31,500**. The other \$90,000 of built-in gain is not forgiven. It counts as recognized built-in gain in 2030, and it keeps moving forward while the recognition period lasts.
+
 <MultipleChoice id="MCQ-TCP-00572">
 
 Bear Co. converted from a C corporation to an S corporation on January 1, 2024, with net unrealized built-in gain of \$200,000, of which it recognized \$50,000 in 2025, and no carryforwards. In 2026, it sells land held at conversion (basis \$200,000, FMV at conversion \$320,000) for \$350,000 and, at a \$20,000 loss, a machine bought in 2025. Its 2026 taxable income, computed as if it were a C corporation, is \$400,000. What is Bear's built-in gains tax for 2026?
@@ -78,7 +90,34 @@ The sale falls within the recognition period (2024 through 2028). The land's rec
 | **Track the NUBIG ceiling** | Once cumulative recognized built-in gain reaches NUBIG, no more BIG tax applies |
 | **Keep records from the conversion date** | An appraisal at conversion supports the claim that later gain is post-conversion appreciation |
 
-Installment sales do not escape the tax. If the sale happens during the recognition period, gain from payments received after the period ends is still built-in gain.
+Waiting saves the corporation's tax, but not the shareholders' own.
+
+> **Example:** Koala Inc.'s land has a \$100,000 basis and \$240,000 of built-in gain from January 1, 2027, its first day as an S corporation. Its sole shareholder, Opal, pays tax on the gain at 20%. Compare a sale for \$400,000 in 2029 with a sale for the same price on January 1, 2032, the day after the recognition period ends. Taxable income is no limit in either year.
+>
+> | | Sold in 2029 | Sold in 2032 |
+> |---|---:|---:|
+> | Koala's tax, at 21% of \$240,000 | \$50,400 | \$0 |
+> | Gain taxed to Opal | \$249,600 | \$300,000 |
+> | Opal's tax, at 20% | \$49,920 | \$60,000 |
+> | **Both taxes** | **\$100,320** | **\$60,000** |
+>
+> Waiting saves **\$40,320**, if the price holds. The saving is less than the \$50,400 because Koala's tax would have reduced the gain that passes through to Opal.
+
+```drawing
+id: FIG-TCP-01182
+# Waiting takes one of the two taxes away
+text: Bars to compare. Sold in 2029, the land costs $50,400 of tax at Koala Inc. and $49,920 of tax for Opal, $100,320 in all. Sold in 2032, it costs only Opal's tax of $60,000.
+slide: tcp/10.5/wait
+stack max=110000 Sold in 2029: $100,320 of tax
+- green 50400 $50,400 ;; Koala Inc.
+- gray 49920 $49,920 ;; Opal
+stack max=110000 Sold in 2032: $60,000 of tax
+- gray 60000 $60,000 ;; Opal
+```
+
+Installment sales do not escape the tax. If the sale happens during the recognition period, gain from payments received after the period ends is still built-in gain. Giving the property to a shareholder does not escape it either, because the corporation recognizes gain on a distribution of appreciated property as if it had sold it.
+
+The value on the first S day decides how much of a gain is built in, and the corporation has to prove it. Without proof, the whole gain is treated as built in. [*Ringgold Telephone Co. v. Commissioner*](https://cetient.com/case/4338108/ringgold-tel-co-v-commr), a 2010 Tax Court case, shows how far apart two values can be. Ringgold, a Georgia telephone company, became an S corporation on January 1, 2000, and that November it sold its quarter of a cellphone partnership for \$5,220,043. Its return put the partnership interest's value on January 1 at \$2,600,000. The IRS said \$5,243,602, close to the sale price. The court settled on \$3,727,142, after weighing two appraisal methods and the later sale equally.
 
 > **Example:** Bear Co. converted with NUBIG of \$500,000 and a \$200,000 NOL carryforward from its C years. In its second S year, it recognizes \$300,000 of built-in gain. The NOL offsets \$200,000, so the BIG tax is 21% × \$100,000 = **\$21,000**. The remaining NUBIG ceiling is \$500,000 - \$300,000 = **\$200,000**.
 
@@ -452,6 +491,14 @@ A contribution of property to an S corporation follows §351, exactly as for a C
 
 The first row is the important difference from a partnership. A partnership allocates built-in gain on contributed property back to the contributing partner under §704(c). An S corporation has no such rule: every item passes through in proportion to stock ownership. If one shareholder contributes appreciated property and the corporation sells it, all shareholders share the gain, so the owners should account for the built-in gain when they set the number of shares issued, or use a sale instead of a contribution.
 
+> **Example:** Riley and Jordan form Koala Corp., an S corporation, and each takes half of the stock. Riley contributes land (FMV \$90,000, basis \$30,000), and Jordan contributes \$90,000 of cash. Koala soon sells the land for \$90,000.
+>
+> - **Koala's gain:** \$90,000 - \$30,000 = **\$60,000**, all of which built up while Riley owned the land
+> - **Jordan's share of it:** **\$30,000**, although the land has not gained a dollar since Jordan became an owner
+> - **In a partnership instead:** the whole \$60,000 would go to Riley
+>
+> If Riley sells the land to Koala instead of contributing it, Riley alone is taxed on the \$60,000, and Koala starts with a \$90,000 basis.
+
 <MultipleChoice id="MCQ-TCP-00582">
 
 Alex and Dana form Polar Inc., which elects S corporation status from its first day. Alex contributes land (FMV \$100,000, adjusted basis \$40,000) for 50 shares, and Dana contributes \$100,000 of cash for 50 shares. Two years later, Polar sells the land to an unrelated buyer for \$120,000. What amount of the gain on the sale does Alex report?
@@ -533,6 +580,16 @@ Section 351 applies to a contribution after formation only if the transferors ow
 <Picture name="truck-key" />
 
 A distribution of property is taxed as if the S corporation sold it. Gain on appreciated property is recognized and passes through to the shareholders. A loss on property worth less than its basis is never recognized, and the shareholder takes an FMV basis, so the loss disappears. [S Corporations](../entity-tax-compliance/s-corporations.md#distributions-of-noncash-property) shows how the gain and the distribution adjust stock basis. Two planning points follow. Sell loss property and distribute the cash, so the shareholders get the deduction. And within the recognition period, distributing an asset that had built-in gain at conversion triggers the BIG tax just as selling it would.
+
+> **Example:** Koala Corp., an S corporation owned entirely by Riley, has an old truck (FMV \$12,000, adjusted basis \$30,000) that Riley would like to get out of the company. Riley's stock basis is \$50,000.
+
+| | Koala distributes the truck | Koala sells the truck and distributes the cash |
+|---|---:|---:|
+| Riley receives | Truck, \$12,000 | Cash, \$12,000 |
+| Loss that passes through | \$0 | \$18,000 |
+| Riley's stock basis afterward | \$38,000 | \$20,000 |
+
+Riley's stock basis falls by \$12,000 either way. Only the sale gives Riley the \$18,000 loss, and the lower stock basis is the price of having used it. The buyer must not be related to Koala or Riley, or the loss may be disallowed.
 
 <MultipleChoice id="MCQ-TCP-00585">
 
@@ -619,6 +676,32 @@ stack max=250000 The election leaves nothing
 - gray 170000 $170,000 ;; Tax-free
 ```
 
+Part of the extra tax is only a matter of timing. The election leaves AAA behind in place of AE&P (\$30,000 of it in Cub's case), and Alex can take that out later with no tax. The rest of the case for the election is what the AE&P would cost if it stayed.
+
+> **Example:** Koala Inc. has been an S corporation since 2027. In 2030 it has AAA of \$160,000 and AE&P of \$90,000, and it distributes \$200,000 to its sole shareholder, Opal, whose dividends are taxed at 20%. Its gross receipts are \$400,000, of which \$140,000 is passive investment income with no expenses, so \$40,000 is over the 25% limit. It expects the same receipts, and no distributions, in 2031 and 2032.
+>
+> | | AAA first | AE&P first |
+> |---|---:|---:|
+> | Opal's tax on the 2030 dividend (\$40,000 or \$90,000) | \$8,000 | \$18,000 |
+> | §1375 tax, 2030 through 2032 (21% × \$40,000 a year) | \$25,200 | \$0 |
+> | **Tax over the three years** | **\$33,200** | **\$18,000** |
+> | AE&P still to be taxed | \$50,000 | \$0 |
+> | Status on January 1, 2033 | C corporation | S corporation |
+>
+> The passive income tax reduces the income that passes through to Opal, which takes back a little of the difference, but the election to distribute AE&P first is clearly the better choice. AE&P is tested at the end of the year, so clearing it out during 2030 stops the tax for 2030 too.
+
+```drawing
+id: FIG-TCP-01183
+# The bigger tax in 2030 is the smaller one by 2032
+text: Bars to compare. If Koala Inc. keeps its old earnings, the tax over three years is $33,200: $8,000 on Opal's dividend and $25,200 of tax on passive income. If it clears them out in 2030, the tax is $18,000, all of it on Opal's dividend.
+slide: tcp/10.6/three/2
+stack max=33200 Keep the old earnings: $33,200
+- gray 8000 $8,000 ;; Dividend
+- green 25200 $25,200 ;; Tax on passive income, three years
+stack max=33200 Clear them out in 2030: $18,000
+- gray 18000 $18,000 ;; Dividend
+```
+
 :::tip[Exam Tip]
 
 When an S corporation with AE&P has passive investment income near or above 25% of gross receipts, compare the tax on the extra dividend with the cost of the §1375 tax and a possible loss of the election. The election is usually worth making in that situation.
@@ -695,6 +778,19 @@ The §1368(e)(3) election purges AE&P only as fast as the corporation pays out c
 Each shareholder reports dividend income for the deemed distribution. The dividend does not reduce stock basis, because it is taxed, but the deemed contribution increases basis, so each shareholder's stock basis rises by the amount of his or her deemed dividend. AAA does not change: a distribution out of AE&P does not reduce it, and contributions do not increase it.
 
 > **Example:** Polar Inc., an S corporation, has \$50,000 of AE&P and no cash to spare. Its two equal shareholders, Alex and Dana, consent to a deemed dividend of the full \$50,000. Each reports a \$25,000 dividend and adds \$25,000 to stock basis. Polar's AE&P is gone, and no cash has left the business.
+
+A corporation can also pay part of the AE&P in cash and the rest on paper. The two parts are both dividends, but only the paper part raises basis.
+
+> **Example:** Koala Inc. has \$90,000 of AE&P and can spare \$30,000 of cash. Its sole shareholder, Opal, has a stock basis of \$300,000. Koala distributes the \$30,000 and makes the deemed dividend election for the rest.
+>
+> | | Dividend | Opal's stock basis |
+> |---|---:|---:|
+> | Before | | \$300,000 |
+> | Cash, from AE&P first | \$30,000 | no change |
+> | Deemed dividend, contributed back | \$60,000 | + \$60,000 |
+> | **After** | **\$90,000** | **\$360,000** |
+>
+> At a 20% rate, Opal owes \$18,000 of tax and has \$30,000 of cash to pay it with. Had the whole \$90,000 been deemed, the tax would have come out of Opal's own pocket, so settle how the shareholders will pay before making the election.
 
 <MultipleChoice id="MCQ-TCP-00589">
 
