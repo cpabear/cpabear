@@ -267,6 +267,17 @@ svg w=760 h=700
 <text x="90" y="643" font-weight="500">The balance sheet</text><text x="90" y="691">An unmodified opinion</text>
 ```
 
+**Example.** Kodiak Outfitters Inc. hires its first auditor in March of Year 1. The auditor counts the ending inventory on December 31, but it cannot get evidence about the opening inventory. Suppose that the opening inventory is \$500,000 too high:
+
+| Year 1 | In the books | It should be |
+|---|---:|---:|
+| Opening inventory | \$11,000,000 | \$10,500,000 |
+| Purchases | 38,000,000 | 38,000,000 |
+| Less: ending inventory | (12,000,000) | (12,000,000) |
+| **Cost of goods sold** | **\$37,000,000** | **\$36,500,000** |
+
+Cost of goods sold is \$500,000 too high, so income before taxes is \$500,000 too low. But retained earnings were \$500,000 too high on January 1, before taxes, and the year's income takes the same amount back out. By December 31, they are right again. That is why a problem in opening inventory can reach the statements that cover the whole year and leave the ending balance sheet alone.
+
 What is not allowed is a **piecemeal opinion**. When the auditor expresses an adverse opinion or disclaims an opinion on the financial statements as a whole, the same report may not include an unmodified opinion on a single statement or on specific elements, accounts, or items of the statements. Such an opinion would contradict, and appear to outweigh, the overall conclusion. The first-year example above is different: there the auditor issues separate opinions on separate statements, and no opinion covers the statements as a whole.
 
 <MultipleChoice id="MCQ-AUD-00872">
@@ -321,6 +332,19 @@ table | Sloth's request | One by one
 ### Reporting on a Single Statement or Element {/* #reporting-on-a-single-statement-or-element */}
 
 Sometimes the engagement itself covers less than a complete set of financial statements. A buyer may want only an audited balance sheet, or a licensor only an audited schedule of the royalties it is owed. AICPA auditing standards (GAAS) also govern audits of a **single financial statement** or of a **specific element, account, or item** of a financial statement. Such an engagement is not a scope limitation. If the auditor's access to the records is not limited and it performs every procedure it considers necessary, reporting on the balance sheet alone is simply a narrower reporting objective, and the opinion on that statement can be unmodified. Materiality is set for the statement or element being reported on, which is usually lower than materiality for the complete set, so an audit of one account often calls for more work on that account than the audit of the complete set did.
+
+**Example.** Kodiak Outfitters Inc. pays rent on one store as a percentage of the store's sales, and the landlord wants those sales audited. For the complete set of statements, the auditor set materiality at \$200,000, which is 5% of income before taxes of \$4,000,000. For the store's sales, it uses 2% of \$1,200,000, or \$24,000. Now suppose that \$40,000 of orders picked up at the store were left out of its sales. In the audit of the complete set, that is not material. In the audit of the store's sales, it is. So the auditor has to look for much smaller misstatements, and it tests many more of the store's sales.
+
+```drawing
+id: FIG-AUD-01738
+# A smaller audit looks for smaller mistakes
+text: Two bars on one scale. Materiality for the complete set of statements is $200,000, which is 5% of income before taxes of $4,000,000. Materiality for the sales of one store is $24,000, which is 2% of its sales of $1,200,000.
+slide: aud/14.6/mat
+stack max=200000 The complete set of statements
+- gray 200000 $200,000 ;; 5% of income before taxes of $4,000,000
+stack max=200000 The sales of one store
+- green 24000 __$24,000__ ;; 2% of its sales of $1,200,000
+```
 
 The harder case is an element of statements that received an adverse opinion or a disclaimer. The piecemeal rule above bars an unmodified opinion on any part of the statements in the same report. In a **separate** report, the auditor may still express an unmodified opinion on a specific element, but only if no law or regulation prohibits it, the report is not published together with the report containing the adverse opinion or disclaimer, and the element is not a major portion of the complete set. A single financial statement is always treated as a major portion, so an unmodified opinion on, say, the balance sheet is not allowed even in a separate report.
 

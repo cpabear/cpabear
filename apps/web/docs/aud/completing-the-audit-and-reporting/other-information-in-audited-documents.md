@@ -81,7 +81,7 @@ Note the contrast with a business. A company's MD&A is other information, but GA
 id: FIG-AUD-00388
 # The same title, MD&A, and a different duty
 text: Two kinds of MD&A. A company's MD&A is other information, and the auditor reads and considers it. A government's MD&A is required by the GASB, so it is required supplementary information, and the auditor applies limited procedures. Neither one gets any assurance.
-slide: aud/14.2/city/3
+slide: aud/14.2/city/4
 buckets h=200
 - ![office] A company's MD&A
   - Other information
@@ -246,6 +246,8 @@ fork
 - Does the company correct the other information? ;; Ask management first, then governance | No > __Describe it in the report__ ;; Or withhold it, or withdraw
 - (end) No misstatement to describe
 ```
+
+**Example.** The CEO's letter in Grizzly Industries' annual report says that sales grew by 15%. The audited income statement shows sales of \$50 million in Year 1 and \$54 million in Year 2, which is growth of 8%. The auditor finds that Grizzly sold 23,000 bikes, up from 20,000, and that is the 15%: the letter has the right number for bikes and calls it sales. So the statements are right, and the opinion on them does not change. The auditor asks management to correct the letter, then turns to those charged with governance if management refuses, and describes the misstatement in the Other Information section if the letter is still wrong when the report is issued.
 
 If the auditor obtains the other information **after** the report date and finds a material misstatement in it, the auditor asks management to correct it. If management does not, the auditor considers its legal rights and obligations and takes appropriate steps to bring the matter to the attention of users, for example by communicating with those charged with governance or seeking legal advice.
 
