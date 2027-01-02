@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00081",
+  "hash": "4a65d7a72742",
+  "answers": [
+    {
+      "id": "TBS-BAR-00081.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Cost behavior describes how a cost's total changes when volume changes, within a normal range of activity.\n\n- **Variable.** The total moves in direct proportion to volume, so the cost per unit stays the same. Twice the units means twice the cost.\n- **Fixed.** The total stays the same, so the cost per unit falls as volume rises.\n- **Mixed.** The total has a fixed part and a variable part. It rises with volume, but by less than in proportion, so the cost per unit falls without the total staying still.\n\nWith two months of data, two quick checks tell them apart. First, compare the totals: if they are equal, the cost is fixed. If they are not, divide each total by its volume. An equal cost per unit means variable, and a falling one means mixed.\n\nIt is easy to call any rising cost variable. Rising is not enough, because a mixed cost rises too. Only a cost that rises in proportion is variable.\n\nThese patterns hold only within the **relevant range**, the band of activity where the company's rent, staff, and prices stay as they are. Beyond it, even rent can change. A step-fixed cost, which jumps at a threshold, could also look different from one month to the next, so an assumption that no cost moves in steps matters.\n\nCompanies sort costs this way because a budget for a new volume depends on it: variable costs are multiplied by the new volume, fixed costs are carried over, and mixed costs are split first. Here, everything turns on the two columns of totals and the two volumes over them. See [Fixed, Variable, and Mixed Costs](/textbooks/bar/business-analysis-historical/managerial-and-cost-accounting#fixed-variable-and-mixed-costs).",
+      "followups": [
+        "How does the high-low method split a mixed cost?",
+        "What is a step-fixed cost?",
+        "How does cost behavior affect breakeven?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-BAR-00081.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "Compare the two totals for each cost in Monthly Costs. If they differ, divide each by its volume, 4,000 stoves in March and 6,000 in April. Assumptions says that both months are in the relevant range and that prices did not change, so volume explains every difference.\n\n1. **Sheet steel (B2): variable.** $48,000 ÷ 4,000 = $12 a stove, and $72,000 ÷ 6,000 = $12 a stove. The cost per stove is the same, so the total moves in proportion to volume.\n2. **Factory rent (B3): fixed.** The total is $20,000 in both months. Making 2,000 more stoves did not change it.\n3. **Electricity (B4): mixed.** The total rises, so it is not fixed. Per stove it is $9,000 ÷ 4,000 = $2.25, then $11,000 ÷ 6,000 = about $1.83, so it is not variable either. The $2,000 rise over 2,000 stoves is $1 a stove, and $9,000 - (4,000 × $1) = $5,000 is fixed.\n4. **Sales commissions (B5): variable.** $16,000 ÷ 4,000 = $4, and $24,000 ÷ 6,000 = $4. This is a selling cost and not a factory cost, but that is a different classification and does not affect its behavior.\n5. **Equipment maintenance (B6): mixed.** Per stove it falls from $7,000 ÷ 4,000 = $1.75 to $8,000 ÷ 6,000 = about $1.33. The $1,000 rise over 2,000 stoves is $0.50 a stove, and $7,000 - (4,000 × $0.50) = $5,000 is fixed.\n6. **Plant manager's salary (B7): fixed.** The total is $8,500 at both volumes.\n\nAs a check, each mixed cost's two parts should give April's total. Electricity is $5,000 + (6,000 × $1) = $11,000, and maintenance is $5,000 + (6,000 × $0.50) = $8,000. Both agree with the exhibit.",
+      "followups": [
+        "What would total cost be at 5,000 stoves?",
+        "Is the plant manager's salary a period cost?",
+        "What if April were outside the relevant range?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-BAR-00081.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Monthly Costs.** Every response comes from this table.\n\n- **The column headings.** The volumes, 4,000 and 6,000 stoves, are in the headings and not in a row. You need them to work out a cost per stove.\n- **The sentence above the table.** It says that these are total costs, not costs per stove, so do not compare the two columns as if they were unit costs.\n- **March and April.** Compare the two totals in each row first. Then, for any row where they differ, divide each by its volume and compare the results. April's volume is one and a half times March's, so you can also ask whether the cost grew by the same proportion.\n- **Description.** The name of a cost suggests how it may behave, but let the amounts decide. Whether it is a factory cost or a selling cost changes no answer.\n\n**Assumptions.** This tells you that the comparison is fair.\n\n- **Relevant range, one pattern, no steps.** You can classify each cost from two months alone, and you do not have to consider a step-fixed cost.\n- **Same prices, wages, and rates.** Any change in a total comes from volume, not from a price increase.\n- **Every stove sold in the month it was made.** The volume in the headings is both the number made and the number sold, so you can use it for factory costs and for costs of selling.",
+      "followups": [
+        "Why does fixed cost per unit change with volume?",
+        "What is the relevant range?",
+        "How would I build a flexible budget from this?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00081.tbs-concept": 1,
+    "TBS-BAR-00081.tbs-steps": 1,
+    "TBS-BAR-00081.tbs-exhibits": 1
+  }
+}

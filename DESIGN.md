@@ -163,7 +163,7 @@ The panda on a bamboo stalk that floats while SQLite starts is the panda logo fr
 
 #### Home page
 
-The home page reads its colors from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, and the link color for links. `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts; it is the site's palest gray for text, `--cpab-faint`, which the line under an index page's title takes too. The page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover.
+The home page reads its colors from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, and the link color for links. `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts; it is the site's palest gray for text, `--cpab-faint`, which the line under an index page's title takes too. The page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover. `--land-ink-5`, paler again, is for one line alone: the note under the simulation that says the site is not affiliated with the AICPA, NASBA, or Prometric.
 
 | Token | Light | Dark |
 |---|---|---|
@@ -173,6 +173,7 @@ The home page reads its colors from `--land-*` tokens in `custom.css`. They foll
 | `--land-ink-2` | `#444950` | `#b4b9c1` |
 | `--land-ink-3` | `#606770` | `#8d949e` |
 | `--land-ink-4` | `#6e757e` | `#7d848e` |
+| `--land-ink-5` | `#8d949e` | `#656c75` |
 | `--land-line` | `#dadde1` | `#3a3c40` |
 | `--land-art` | `#bfc4cb` | `#50555d` |
 
@@ -191,27 +192,13 @@ In dark mode a lemon that dark turns olive, so `meadow` uses a green leaning to 
 
 #### Exam view
 
-The exam view of a practice set or session (`src/components/Exam`) is light in both color modes and has two looks.
-
-The book's look takes the palette's light values and a few grays of its own, at the top of `book.css`, so that the question's card stands out from the page:
-
-| Color | Value | Used for |
-|---|---|---|
-| Ink | `#1f2937` | The current question number, Try again and Accept, and the bar's text and icons |
-| Quiet gray | `#6b7280` | "of 40" and the letters and numbers around a response table |
-| Page | `#f1f3f4` | Behind the question card |
-| Hairline | `#e3e6e8` | Over the card and its foot on phones |
-| Azure | `#009af1` | The bookmark of a question with a reminder: the azure of a note's bar, a step deeper so that it has 3:1 on the card |
-| Small azure | `#0092e4` | The small bookmark on the number of a question with a reminder: a step deeper again, for 3:1 on the page's gray |
-| Pale azure | `#d3ebff` | The square of that number, unless it is the current one, whose square stays ink |
-
-The CPA exam's look, the default, copies that exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`. The calculator's keys keep them in both looks, and so does the spreadsheet, whose others are written out in `spreadsheet/ui/spreadsheet.css`.
+The exam view of a practice set or session (`src/components/Exam`) is light in both color modes. It copies the CPA exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`, the same in its modern and its classic text style, but for the number of an answered question, which the modern style sets in `#566972`. The spreadsheet's other colors are written out in `spreadsheet/ui/spreadsheet.css`.
 
 | Color | Value | Used for |
 |---|---|---|
 | Teal | `#043a4e` | The ribbon, window title bars, icons, and links |
-| Orange | `#d5440b` | Try Again, the current testlet and question number, and the card's left edge |
-| Green | `#008040` | Close Practice Test |
+| Orange | `#d5440b` | Try again, the current question number, and the card's left edge |
+| Green | `#008040` | Close practice test |
 | Red | `#b94a48` | A wrong response in a simulation's answers |
 | Page | `#ececec` | Behind the question card |
 
@@ -229,6 +216,7 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Links on the page | 4.5:1 light, 7:1 dark | 4.51:1 light, 7.3:1 dark |
 | Links on admonition fills and `--land-bg` | 4.5:1 | 5.0:1 or more light, 7.0:1 or more dark |
 | `--cpab-faint` (and `--land-ink-4`) text on the page | 4.5:1 | 4.66:1 light, 4.56:1 dark |
+| `--land-ink-5`, the home page's note on affiliation (kept pale on purpose) | 3:1 | 3.06:1 light, 3.24:1 dark |
 | Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
 | Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 14.4:1 or more dark |
 | Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
@@ -258,7 +246,7 @@ A few rules of use go with the numbers:
 - `apps/mobile/src/theme.ts`: the colors and typefaces of the mobile app, where CSS variables do not reach. Its right and wrong rows are the fills mixed as on the site, worked out ahead of time. The app's splash screen and Android icon repeat the page colors in `apps/mobile/app.json`.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
-The other way around, `custom.css` repeats the page colors of the exam view's two looks, and the teal and orange of the CPA exam's, in the bands it paints before that screen has loaded, and the practice pages' small pictures of the exam view (`src/components/Practice/thumbnails.tsx`) repeat several.
+The other way around, `custom.css` repeats the exam view's page color, teal, and orange in the bands it paints before that screen has loaded, and the practice pages' small pictures of the exam view (`src/components/Practice/thumbnails.tsx`) repeat several.
 
 ## Logo and wordmark
 
@@ -347,8 +335,8 @@ The full-color bears are generated images: on the home page, the hero's two rows
 |---|---|
 | [Inter](https://rsms.me/inter/) | Headings and interface text on the website |
 | [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs and search excerpts |
-| [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | Monospace text (inline code, SQL queries, logs, and code blocks) in chapters, flashcards, Ask AI, drawings, and the book's look of practice |
+| [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | Monospace text (inline code, SQL queries, logs, and code blocks) in chapters, flashcards, Ask AI, drawings, and practice |
 | [Archivo](https://fonts.google.com/specimen/Archivo) | The wordmark, at the normal width, and in Archivo Expanded, the six exam sections' codes (FAR, AUD, REG, BAR, ISC, and TCP), wherever they stand on their own. Nothing else |
-| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: the calculator, the spreadsheet and its cells, and the controls of the CPA exam's look (which keeps Courier New for code and Consolas for spreadsheet formulas) |
+| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: the toolbar, the calculator, the spreadsheet and its cells, and the other controls in the classic text style (which keeps Courier New for code). Spreadsheet formulas are in Consolas |
 
-Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view in the CPA exam's look follows that screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.
+Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view's classic text style follows the CPA exam's screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.

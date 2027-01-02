@@ -9,10 +9,8 @@ import {
   useState,
 } from "react";
 
-import { type ExamTool, useExamLook, useExamTools } from "@site/src/components/Practice/settings";
+import { useExamText } from "@site/src/components/Practice/settings";
 import { noteAnswer, noteSimulation } from "@site/src/components/SiteData/collect";
-import { Bar } from "./components/Bar";
-import { CardFoot, CardHead } from "./components/BookCard";
 import { CalculatorWindow } from "./components/Calculator";
 import { FloatingWindow } from "./components/FloatingWindow";
 import { HeaderRibbon } from "./components/HeaderRibbon";
@@ -21,7 +19,7 @@ import { ItemPager } from "./components/ItemPager";
 import { McqItem } from "./components/McqItem";
 import { Overview } from "./components/Overview";
 import { Settings } from "./components/Settings";
-import { CardTimer, ToolbarTimer } from "./components/Timer";
+import { ToolbarTimer } from "./components/Timer";
 import { Toolbar } from "./components/Toolbar";
 import { TestClock } from "./clock";
 import { ArrowIcon, BookmarkIcon } from "./icons";
@@ -32,12 +30,11 @@ import { scoreSimulation, simulationAttempted } from "@cpabear/core/simulation/r
 import type { ResponseChanges } from "@cpabear/core/simulation/types";
 import type { Exam, Question } from "./types";
 import { attachmentOf, useAskAi, useKeptTest } from "./useAskAi";
-import { useLightMode } from "./useLightMode";
 
 import "./fonts.css";
 import "./reset.css";
 import "./exam.css";
-import "./book.css";
+import "./modern.css";
 
 /** Loaded on first use: most questions are answered without it. */
 const SpreadsheetWindow = lazy(() => import("./spreadsheet/ui/SpreadsheetWindow"));
@@ -77,9 +74,10 @@ interface ExamShellProps {
   /** Leaves the test. */
   onClose?: () => void;
   /** Set where the exam is a sample in a page of its own, as on the home page:
-   *  it fills the box it is put in, and has no Ask AI, settings, or study view.
-   *  The page puts it in the CPA exam's look (ExamLookContext). */
+   *  it fills the box it is put in, and has no Ask AI, settings, or study view. */
   preview?: {
+    /** Where the same questions are in practice, for a link in the ribbon. */
+    href: string;
     /** Runs the clock, while the sample is in view. */
     running: boolean;
     /** The exhibits that are open from the start, where they have room beside the task. */
@@ -95,18 +93,15 @@ const nothing = (): void => {};
  * result, a simulation's answer is one of its exhibits, and there is nothing to
  * submit.
  *
- * It has two looks. The CPA exam's, the default, is laid out like the exam's own
- * screen (exam.css), with its ribbon, its toolbar, and its clock. The book's is
- * simpler, with one bar over the question's card (book.css). The first came from
- * the test bank (github.com/cpabear/testbank, app/exam), and the book's look is
- * set over it: the tools, the simulations, and everything the test keeps are the same,
- * so the reader can go from one look to the other in the middle of a question.
+ * It is laid out like the exam's own screen, with its ribbon, its toolbar, and
+ * its clock (exam.css), and came from the test bank
+ * (github.com/cpabear/testbank, app/exam). Its text has two styles, which the
+ * reader picks in the settings: modern, the default (modern.css), or classic.
  */
 export default function ExamShell(props: ExamShellProps) {
   const { exam, visible, questionOf, onResult, preview } = props;
   const { onQuestionChange = nothing, onSwitchView = nothing, onClose = nothing } = props;
-  const look = useExamLook();
-  const bookLook = look === "book";
+  const text = useExamText();
   const reducer = useMemo(() => sessionReducer(exam), [exam]);
   // Back from signing in to Ask AI, the test goes on where the reader left it.
   const kept = useKeptTest(exam);
@@ -115,20 +110,13 @@ export default function ExamShell(props: ExamShellProps) {
     undefined,
     () => kept?.session ?? initialSession(exam, props.startAt),
   );
-  // A tool that the reader has hidden from the book look's bar has no window
-  // either. One left open comes back, as it was, with its button.
-  const isShown = useExamTools();
-  const hasTool = (tool: ExamTool) => !bookLook || isShown(tool);
-  const [calculator, setCalculatorOpen] = useState(false);
-  const calculatorOpen = calculator && hasTool("calculator");
-  const [help, setHelpOpen] = useState(false);
-  const helpOpen = help && hasTool("help");
+  const [calculatorOpen, setCalculatorOpen] = useState(false);
+  const [helpOpen, setHelpOpen] = useState(false);
   // The spreadsheet stays mounted once opened, so that closing it keeps its contents.
   const [spreadsheet, setSpreadsheet] = useState<"unused" | "open" | "closed">("unused");
   // A phone has no room for it beside a question. A window made that small only
   // hides it, contents and all.
-  const small = useSmallScreen();
-  const hasSpreadsheet = !small && hasTool("spreadsheet");
+  const hasSpreadsheet = !useSmallScreen();
   const spreadsheetOpen = spreadsheet === "open" && hasSpreadsheet;
   // The floating windows, from back to front: the one pressed comes to the
   // front, and the others keep their order.
@@ -145,17 +133,7 @@ export default function ExamShell(props: ExamShellProps) {
   const [overviewOpen, setOverviewOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const gear = useRef<HTMLButtonElement>(null);
-  const settings = {
-    open: settingsOpen,
-    onOpen: () => {
-      setOverviewOpen(false);
-      setSettingsOpen(true);
-    },
-    gear,
-  };
-  // The settings are light in both looks, so that they stay as they are when the
-  // reader goes from one to the other.
-  useLightMode(visible && (bookLook || settingsOpen));
+  const settings = { open: settingsOpen, onOpen: () => setSettingsOpen(true), gear };
   const shell = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLElement>(null);
 
@@ -234,7 +212,7 @@ export default function ExamShell(props: ExamShellProps) {
     const responses = session.responses[questionId];
     // Reading the answer first, with nothing tried, is no result.
     if (responses && question?.kind === "tbs") {
-      // The home page's samples are not part of practice.
+      // Trying one on the home page is not practice.
       if (!preview) {
         const spent = clock.times.questions[questionId] ?? 0;
         noteSimulation(questionId, responses, "exam", spent);
@@ -253,20 +231,15 @@ export default function ExamShell(props: ExamShellProps) {
     return WINDOW_Z + (index < 0 ? shown.length : index);
   };
 
-  // Opening another tool, or going to the study view, closes the Overview in the
-  // book's look, whose bar stays in reach over it.
   const toggleCalculator = () => {
-    setOverviewOpen(false);
     setCalculatorOpen((open) => !open);
     raise(["calculator"]);
   };
   const toggleSpreadsheet = () => {
-    setOverviewOpen(false);
     setSpreadsheet((now) => (now === "open" ? "closed" : "open"));
     raise(["spreadsheet"]);
   };
   const toggleHelp = () => {
-    setOverviewOpen(false);
     setHelpOpen((open) => !open);
     raise(["help"]);
   };
@@ -311,75 +284,45 @@ export default function ExamShell(props: ExamShellProps) {
 
   const retryLabel =
     question?.kind === "tbs"
-      ? "Start Over"
+      ? "Start over"
       : selected === question?.answer
-        ? "Reset Question"
-        : "Try Again";
+        ? "Reset question"
+        : "Try again";
   const retry = answered && (
     <button type="button" className="exam-button exam-card__retry" onClick={tryAgain}>
       {retryLabel}
     </button>
   );
 
-  const top = bookLook ? null : (
-    <>
-      <HeaderRibbon
-        title={exam.title}
-        // As in the exam, Close leaves at once, without asking.
-        actions={preview ? null : { settings, onSwitchView, onClose }}
-      />
-      <Toolbar
-        timer={<ToolbarTimer clock={clock} exam={exam} item={item} />}
-        calculatorOpen={calculatorOpen}
-        spreadsheetOpen={spreadsheetOpen}
-        overviewOpen={overviewOpen}
-        helpOpen={helpOpen}
-        onToggleCalculator={toggleCalculator}
-        onToggleSpreadsheet={toggleSpreadsheet}
-        hasSpreadsheet={hasSpreadsheet}
-        onOpenOverview={() => setOverviewOpen(true)}
-        onToggleHelp={toggleHelp}
-        hasAskAi={!preview}
-      />
-    </>
-  );
-
   // A page has one main part, and a preview is only in it.
   const Main = preview ? "div" : "main";
 
-  // The frame is the room the exam has under the bar and beside the Ask AI
-  // panel (screen.ts).
+  // The frame is the room the exam has beside the Ask AI panel (screen.ts).
   return (
     <div className={`exam-screen${preview ? " exam-screen--preview" : ""}`} hidden={!visible}>
-      {bookLook && (
-        <Bar
-          title={exam.title}
-          tools={{
-            calculator: hasTool("calculator")
-              ? { pressed: calculatorOpen, onClick: toggleCalculator }
-              : null,
-            spreadsheet: hasSpreadsheet
-              ? { pressed: spreadsheetOpen, onClick: toggleSpreadsheet }
-              : null,
-            overview: hasTool("overview")
-              ? { pressed: overviewOpen, onClick: () => setOverviewOpen((open) => !open) }
-              : null,
-            help: hasTool("help") ? { pressed: helpOpen, onClick: toggleHelp } : null,
-          }}
-          settings={settings}
-          onSwitchView={() => {
-            setOverviewOpen(false);
-            onSwitchView();
-          }}
-          onClose={onClose}
-        />
-      )}
       <div ref={examFrame} className="exam-frame">
         <div
           ref={shell}
-          className={`exam${bookLook ? " exam--book" : ""}${calculatorOpen ? " exam--calculator" : ""}`}
+          className={`exam${text === "modern" ? " exam--modern" : ""}${calculatorOpen ? " exam--calculator" : ""}`}
         >
-          {top}
+          <HeaderRibbon
+            title={exam.title}
+            // As in the exam, Close leaves at once, without asking.
+            actions={preview ? { practice: preview.href } : { settings, onClose }}
+          />
+          <Toolbar
+            timer={<ToolbarTimer clock={clock} exam={exam} item={item} />}
+            calculatorOpen={calculatorOpen}
+            spreadsheetOpen={spreadsheetOpen}
+            overviewOpen={overviewOpen}
+            helpOpen={helpOpen}
+            onToggleCalculator={toggleCalculator}
+            onToggleSpreadsheet={toggleSpreadsheet}
+            hasSpreadsheet={hasSpreadsheet}
+            onOpenOverview={() => setOverviewOpen(true)}
+            onToggleHelp={toggleHelp}
+            hasAskAi={!preview}
+          />
 
           <Main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
             <ItemPager
@@ -388,24 +331,13 @@ export default function ExamShell(props: ExamShellProps) {
               isAttempted={isAttempted}
               hasReminder={hasReminder}
               onGoTo={goTo}
-              bookLook={bookLook}
             />
             <section
               ref={card}
               className={`exam-card${item.kind === "tbs" ? " exam-card--tbs" : ""}`}
               aria-label={`Question ${session.itemIndex + 1}`}
             >
-              {bookLook ? (
-                <CardHead
-                  number={session.itemIndex + 1}
-                  total={exam.items.length}
-                  reminder={hasReminder(item.id)}
-                  onToggleReminder={() => dispatch({ type: "toggleReminder", questionId: item.id })}
-                  timer={<CardTimer clock={clock} exam={exam} item={item} />}
-                />
-              ) : (
-                <div className="exam-card__nav">{itemArrows("top")}</div>
-              )}
+              <div className="exam-card__nav">{itemArrows("top")}</div>
               {visited.map((id) => {
                 const task = questionOf(id);
                 return (
@@ -424,12 +356,10 @@ export default function ExamShell(props: ExamShellProps) {
                       onReveal={reveal}
                       preview={preview}
                       footer={
-                        bookLook ? null : (
-                          <>
-                            {itemArrows("bottom")}
-                            {retry}
-                          </>
-                        )
+                        <>
+                          {itemArrows("bottom")}
+                          {retry}
+                        </>
                       }
                     />
                   )
@@ -452,25 +382,11 @@ export default function ExamShell(props: ExamShellProps) {
                       </p>
                     )}
                   </div>
-                  {!bookLook && (
-                    <div className="exam-card__footer">
-                      {itemArrows("bottom")}
-                      {retry}
-                    </div>
-                  )}
+                  <div className="exam-card__footer">
+                    {itemArrows("bottom")}
+                    {retry}
+                  </div>
                 </>
-              )}
-              {bookLook && (
-                <CardFoot
-                  onPrevious={session.itemIndex > 0 ? () => goTo(session.itemIndex - 1) : null}
-                  onNext={session.itemIndex < lastIndex ? () => goTo(session.itemIndex + 1) : null}
-                  // The labels are the CPA exam look's too, which sets them in capitals.
-                  retry={
-                    answered
-                      ? { label: retryLabel[0] + retryLabel.slice(1).toLowerCase(), onClick: tryAgain }
-                      : null
-                  }
-                />
               )}
             </section>
           </Main>
@@ -515,7 +431,6 @@ export default function ExamShell(props: ExamShellProps) {
               hasReminder={hasReminder}
               onGoTo={goTo}
               onClose={() => setOverviewOpen(false)}
-              bookLook={bookLook}
             />
           )}
         </div>
@@ -523,6 +438,10 @@ export default function ExamShell(props: ExamShellProps) {
       <Settings
         open={visible && settingsOpen}
         onClose={() => setSettingsOpen(false)}
+        onSwitchView={() => {
+          setSettingsOpen(false);
+          onSwitchView();
+        }}
         gear={gear}
       />
     </div>

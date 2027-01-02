@@ -13,10 +13,9 @@ import {
 import { number } from "@cpabear/core/picks";
 import InfoTip from "@site/src/components/InfoTip";
 import Switch from "@site/src/components/Switch";
-import PictureChoice, { type Picture } from "./PictureChoice";
+import PictureChoice from "./PictureChoice";
 import { Name, Segments, type Option } from "./Segments";
 import { TimerKind, TimerPace } from "./TimerOptions";
-import { BookThumbnail, ExamThumbnail, TestThumbnail } from "./thumbnails";
 import { checkCount, LENGTHS, type PracticeKind, type PracticeLength } from "@cpabear/core/practice/session";
 import {
   setPracticeKind,
@@ -25,46 +24,15 @@ import {
   setRandomOrder,
   setTextbookQuestions,
   setTypedCount,
-  useExamLook,
   usePracticeKind,
   usePracticeLength,
   usePracticeView,
   useRandomOrder,
   useTextbookQuestions,
   useTypedCount,
-  type ExamLook,
-  type PracticeView,
 } from "./settings";
+import { VIEWS } from "./views";
 import styles from "./pages.module.css";
-
-const STUDY_VIEW: Picture<PracticeView> = {
-  id: "book",
-  name: "Study view",
-  about: "Every question on one page to scroll",
-  Thumbnail: BookThumbnail,
-};
-
-/** The views to pick from. The exam view shows the look the reader has. */
-const VIEWS: Record<ExamLook, Picture<PracticeView>[]> = {
-  book: [
-    {
-      id: "exam",
-      name: "Exam view",
-      about: "One at a time, with the exam's tools",
-      Thumbnail: TestThumbnail,
-    },
-    STUDY_VIEW,
-  ],
-  exam: [
-    {
-      id: "exam",
-      name: "Exam view",
-      about: "Laid out like the CPA exam, with its tools",
-      Thumbnail: ExamThumbnail,
-    },
-    STUDY_VIEW,
-  ],
-};
 
 const KINDS: Option<PracticeKind>[] = [
   { value: "both", label: "Both", icon: Blend },
@@ -91,16 +59,10 @@ export default function PracticeOptions({
   unit: string;
 }): React.JSX.Element {
   const view = usePracticeView();
-  const look = useExamLook();
   const kind = usePracticeKind();
   return (
     <div className={styles.options}>
-      <PictureChoice
-        aria-label="View"
-        options={VIEWS[look]}
-        value={view}
-        onChange={setPracticeView}
-      />
+      <PictureChoice aria-label="View" options={VIEWS} value={view} onChange={setPracticeView} />
       <div className={styles.settings}>
         <Segments
           icon={Shapes}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00081",
+  "hash": "909ee1bbbf5f",
+  "answers": [
+    {
+      "id": "TBS-FAR-00081.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A lessee has a finance lease when the lease, in effect, buys the asset, and an operating lease when it only rents the asset for a while. Five criteria test for that, and meeting any one of them makes the lease a finance lease. If none is met, it is an operating lease.\n\n- **Ownership transfer.** The lessee owns the asset by the end of the term. The Other terms column tells you this.\n- **Purchase option.** An option counts only if the lessee is reasonably certain to use it. An option to buy at fair value gives no special reason to, so look for what the exhibit says about that.\n- **Economic life.** The term covers a major part of the asset's remaining life. Polar's policy sets that at 75% or more, so you compare the Term and Life columns. This test is skipped when a lease starts near the end of the asset's life.\n- **Present value.** The lease payments, with any residual value the lessee guarantees, come to substantially all of the asset's fair value. Polar's policy sets that at 90% or more, so you use the Payments column.\n- **Specialized asset.** The asset would have no other use to the lessor when the lease ends. One sentence in the first exhibit settles this for every lease.\n\nU.S. GAAP says \"major part\" and \"substantially all\". The 75% and 90% are common thresholds that a company may adopt as its policy.\n\nClassification does not decide whether the lease is on the balance sheet, since both kinds put a right-of-use asset and a lease liability there. It decides how the expense is recognized. See [Classification](/textbooks/far/special-topics-and-transactions/lease-accounting#classification-finance-vs-operating-lease-ownes).",
+      "followups": [
+        "How does expense differ between finance and operating leases?",
+        "When is a lessee reasonably certain to use an option?",
+        "What happens with a lease of 12 months or less?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-FAR-00081.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "Test each lease against all five criteria, and stop as soon as one is met, because one is enough. The facts are in Lease Terms, and the two thresholds are in Lease Policy.\n\n1. **Rule out the specialized asset test first.** Lease Terms says that none of the assets is so specialized that it has no other use to the lessor. That criterion is not met for any lease, so four are left.\n2. **Delivery truck (B2): finance lease.** The term is 7 years of an 8-year life: 7 ÷ 8 = 87.5%. Lease Policy treats 75% or more as a major part of the life, so the economic life test is met. The payments, at 70% of fair value, would fail the 90% test, but that no longer matters.\n3. **Office floor (B3): operating lease.** The term is 5 ÷ 40 = 12.5% of the life, and the payments are 22% of fair value. Both are far below the thresholds. There is no transfer of ownership and no purchase option, so no criterion is met.\n4. **Forklift (B4): finance lease.** The term is 3 ÷ 6 = 50% of the life, and the payments are 55% of fair value, so both number tests fail. The Other terms column decides it: ownership transfers to Polar at the end of the term, which is a criterion of its own.\n5. **Packaging line (B5): finance lease.** The term is only 4 ÷ 10 = 40% of the life. The payments are 95% of fair value, though, and the policy's line is 90%, so Polar pays for substantially all of the asset.\n6. **Copier (B6): operating lease.** There is an option to buy, but at fair value, and Polar is not reasonably certain to exercise it, so it does not count. The term is 2 ÷ 5 = 40% of the life, and the payments are 40% of fair value. Nothing is met.",
+      "followups": [
+        "What if Polar were reasonably certain to buy the copier?",
+        "What entry records a finance lease on the first day?",
+        "Would the lessor classify these leases the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-FAR-00081.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Lease Terms.** Every response comes from this exhibit, one row of its table for each lease.\n\n- **The two paragraphs above the table.** The first explains the columns. Life is the life the asset has left, and Payments is already a percentage of fair value, so there is nothing to discount. The second answers one of the five criteria for all of the leases at once.\n- **Term and Life.** Divide the term by the life for each lease. The result goes against the first threshold in Lease Policy.\n- **Payments.** Compare each percentage directly with the second threshold in Lease Policy.\n- **Other terms.** Read this column even for a lease whose numbers look low, because a term here can decide the classification alone. For an option, look for two things: the price, and whether Polar is reasonably certain to use it.\n\n**Lease Policy.** This gives the two thresholds, and you need both.\n\n- **75%** goes with the lease term and the asset's remaining life.\n- **90%** goes with the present value of the payments and the asset's fair value. Keep the two apart, since testing a percentage against the wrong one can change your answer.\n- **\"Or more\".** A lease exactly at a threshold would meet the test.\n\nThe January 1, Year 1, signing date in the task changes no answer. Neither does the kind of asset, beyond the sentence about specialized assets.",
+      "followups": [
+        "What counts as a lease payment in the 90% test?",
+        "What is a guaranteed residual value?",
+        "When is the economic life test skipped?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00081.tbs-concept": 1,
+    "TBS-FAR-00081.tbs-steps": 1,
+    "TBS-FAR-00081.tbs-exhibits": 1
+  }
+}

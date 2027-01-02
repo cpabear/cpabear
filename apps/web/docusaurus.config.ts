@@ -236,8 +236,6 @@ const config: Config = {
         "(((history.state||{}).state||{}).practiceView||" +
         "localStorage.getItem('cpabear-practice-view'))!=='book'){" +
         "document.documentElement.setAttribute('data-practice-view','exam');}" +
-        "if(localStorage.getItem('cpabear-exam-look')!=='book'){" +
-        "document.documentElement.setAttribute('data-exam-look','exam');}" +
         "}catch(e){}})();",
     },
   ],

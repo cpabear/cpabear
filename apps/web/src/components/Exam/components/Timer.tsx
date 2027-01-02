@@ -1,5 +1,4 @@
-import { useSyncExternalStore } from "react";
-import { Timer as TimerIcon } from "lucide-react";
+import { type ReactNode, useSyncExternalStore } from "react";
 
 import { useExamTimer, usePace, useTimerCounts } from "@site/src/components/Practice/settings";
 import {
@@ -15,8 +14,7 @@ import { ClockFace } from "../icons";
 import type { Exam, ExamItem } from "../types";
 
 // The timer the reader chose in the settings: for the whole test or for the
-// question on the screen, the time left or the time spent, or none. Each look
-// draws it its own way.
+// question on the screen, the time left or the time spent, or none.
 
 interface TimerProps {
   clock: TestClock;
@@ -44,14 +42,19 @@ function useReading({ clock, exam, item }: TimerProps): Reading | null {
   return JSON.parse(shown) as Reading | null;
 }
 
-/** The label beside the digits in the CPA exam's look. The first is the exam's own. */
-function labelOf({ of, counts, over, allowed }: Reading): string {
-  if (of === "test") return counts === "left" ? "Exam Time Remaining" : "Exam Time Spent";
-  if (counts === "spent") return `Time Spent of ${minutesAndSeconds(allowed)}`;
-  return over ? "Over Question Time" : "Question Time Remaining";
+/** The label beside the digits. The first is the exam's own. */
+function labelOf({ of, counts, over, allowed }: Reading): ReactNode {
+  if (of === "test") return counts === "left" ? "Exam time remaining" : "Exam time spent";
+  if (counts === "spent")
+    return (
+      <>
+        <span className="exam-timer__line">Time spent</span> of {minutesAndSeconds(allowed)}
+      </>
+    );
+  return over ? "Over question time" : "Question time remaining";
 }
 
-/** At the left end of the CPA exam look's toolbar, where the exam has its clock. */
+/** At the left end of the toolbar, where the exam has its clock. */
 export function ToolbarTimer(props: TimerProps) {
   const reading = useReading(props);
   // Its place stays, so that the tools are where the exam has them.
@@ -75,33 +78,5 @@ export function ToolbarTimer(props: TimerProps) {
         {labelOf(reading)}
       </span>
     </div>
-  );
-}
-
-/** In the book's look, a few quiet words on the question's own line. */
-function wordsOf({ of, counts, seconds, over, allowed }: Reading): string {
-  if (of === "question") {
-    const time = minutesAndSeconds(seconds);
-    if (counts === "spent") return `${time} of ${minutesAndSeconds(allowed)}`;
-    return `${time} ${over ? "over" : "left"}`;
-  }
-  const hours = Math.floor(seconds / 3600);
-  const minutes = `${Math.floor(seconds / 60) % 60} min`;
-  return `${hours ? `${hours} h ${minutes}` : minutes}${counts === "left" ? " left" : ""}`;
-}
-
-export function CardTimer(props: TimerProps) {
-  const reading = useReading(props);
-  if (!reading) return null;
-  return (
-    <span
-      className="exam-time"
-      role="timer"
-      aria-label={spokenReading(reading)}
-      data-over={(reading.over && reading.of === "question") || undefined}
-    >
-      <TimerIcon aria-hidden />
-      <span aria-hidden="true">{wordsOf(reading)}</span>
-    </span>
   );
 }

@@ -175,10 +175,12 @@ const SITE_USES: Record<string, (SiteUse & { from?: string; each?: boolean })[]>
   ],
   "static/img/flashcards": [
     { label: "Flashcards", to: "/flashcards" },
-    { label: "Home page", to: "/" },
     { label: "The sections' own pages", to: "/far" },
   ],
-  "static/img/auth": [{ label: "Sign-in pages", to: "/sign-in", from: "src/components/Auth/AuthGlobe.tsx" }],
+  "static/img/auth": [
+    { label: "Sign-in pages", to: "/sign-in", from: "src/components/Auth/AuthGlobe.tsx" },
+    { label: "Home page", to: "/", from: "src/components/Home/SectionsBeam.tsx" },
+  ],
   "static/img/ask-ai": [{ label: "Ask AI's panel, before the first question" }],
   "static/img/sql": [{ label: "The chapters' SQL, while SQLite starts" }],
   "static/img/about": [{ label: "About", to: "/about" }, { label: "The last slide of every video" }],

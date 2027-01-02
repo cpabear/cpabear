@@ -3,7 +3,6 @@ import ErrorBoundary from "@docusaurus/ErrorBoundary";
 import Link from "@docusaurus/Link";
 import { ArrowRight, ClipboardList } from "lucide-react";
 import { ShimmerBorder } from "@site/src/components/magicui/shimmer-border";
-import { ExamLookContext } from "@site/src/components/Practice/settings";
 import { SectionPicker } from "./HeroInteractive";
 import SectionCode from "@site/src/components/SectionCode";
 import { SESSION_PATH } from "@cpabear/core/practice/session";
@@ -14,15 +13,18 @@ import styles from "./styles.module.css";
 
 // A short task-based simulation to try, in place of Dataslope's "Try the
 // playground": a window on a striped shell, with a light moving around its
-// border, that holds the exam view itself (src/components/Exam) in the CPA
-// exam's look, on a sample for the section picked above it. Its code loads as
-// the reader nears it. Under it, a link opens the section's full simulations
-// (simulations/).
+// border, that holds the exam view itself (src/components/Exam), on a sample for
+// the section picked above it. Its code loads as the reader nears it. A link in
+// the exam's own header opens the same simulation in practice, and one under the
+// window all of the section's simulations (simulations/).
 
 const ExamShell = lazy(() => import("@site/src/components/Exam/ExamShell"));
 
 /** How far off the screen the window may be when its code starts to load. */
 const NEAR = "600px";
+
+/** A practice session of a section's simulations. */
+const practiceUrl = (section: ExamSectionId) => `${SESSION_PATH}?from=${section}&type=tbs`;
 
 /** The sample, as a test of one simulation. */
 function Sample({ section, inView }: { section: ExamSectionId; inView: boolean }) {
@@ -30,19 +32,21 @@ function Sample({ section, inView }: { section: ExamSectionId; inView: boolean }
   const exam = useMemo(
     () => ({
       title: `${section.toUpperCase()}: ${sample.title}`,
-      items: [{ id: sample.id, kind: sample.kind, summary: sample.title }],
+      items: [{ id: sample.id, kind: sample.kind, summary: sample.title! }],
     }),
     [section, sample],
   );
   return (
-    <ExamLookContext.Provider value="exam">
-      <ExamShell
-        exam={exam}
-        questionOf={() => sample}
-        visible
-        preview={{ running: inView, exhibits: [sample.exhibits[0].id] }}
-      />
-    </ExamLookContext.Provider>
+    <ExamShell
+      exam={exam}
+      questionOf={() => sample}
+      visible
+      preview={{
+        href: `${practiceUrl(section)}#${sample.id}`,
+        running: inView,
+        exhibits: [sample.exhibits[0].id],
+      }}
+    />
   );
 }
 
@@ -94,8 +98,8 @@ export default function SimulationPreview() {
       <SectionHeading id="simulations" title="Try a simulation">
         On the exam, a task-based simulation gives you a case with exhibits and
         asks for a response to each part of it. Try a short one for any of the
-        six sections, on a screen laid out like the exam's, then practice with{" "}
-        {total} longer ones.
+        six sections, on a screen laid out like the exam's, then practice with
+        all {total}.
       </SectionHeading>
 
       <div className={styles.simulationPicker}>
@@ -125,7 +129,7 @@ export default function SimulationPreview() {
       </div>
 
       <div className={styles.more}>
-        <Link to={`${SESSION_PATH}?from=${section}&type=tbs`} className={styles.moreLink}>
+        <Link to={practiceUrl(section)} className={styles.moreLink}>
           <ClipboardList size={18} aria-hidden="true" />
           <span>
             Practice {simulations[section]} <SectionCode>{section.toUpperCase()}</SectionCode> simulations

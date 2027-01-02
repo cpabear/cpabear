@@ -24,7 +24,7 @@
 .exam-card.exam-card--tbs {
   width: 992px;
   max-width: none;
-  margin: 0 0 10px 5px;
+  margin: 0 0 0 5px;
 }
 
 .exam-sim {
@@ -247,6 +247,7 @@
   font-size: 13px;
   line-height: 15.5px;
   text-align: center;
+  text-transform: lowercase;
 }
 
 .exam .exam-exhibits__tool:not(:disabled):hover {

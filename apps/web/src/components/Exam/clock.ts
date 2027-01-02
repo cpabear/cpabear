@@ -117,7 +117,7 @@ export function hoursAndMinutes(seconds: number): string {
 
 const plural = (count: number, unit: string): string => `${count} ${unit}${count === 1 ? "" : "s"}`;
 
-/** In words, for a screen reader, and for the whole test in the book's look. */
+/** In words, for a screen reader. */
 export function inWords(seconds: number, of: Reading["of"]): string {
   const minutes = Math.floor(seconds / 60);
   const parts =

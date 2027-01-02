@@ -1,7 +1,6 @@
 import { useEffect, useReducer, useRef, useState } from "react";
 import type { PointerEvent } from "react";
 
-import { useExamLook } from "@site/src/components/Practice/settings";
 import { type Placement, placedStyle } from "../../placement";
 import { boxInExam, examArea } from "../../screen";
 import { newSession } from "../engine/session";
@@ -52,7 +51,6 @@ function releaseOutsideSelection(frame: HTMLElement) {
  */
 export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
   const { open } = props;
-  const bookLook = useExamLook() === "book";
   const [session, update] = useReducer(
     (state: Session, change: (session: Session) => Session) => change(state),
     undefined,
@@ -150,7 +148,7 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
       >
         <span className="exam-window__title">Spreadsheet</span>
         <button type="button" className="exam-window__save" onClick={props.onClose}>
-          {bookLook ? "Save & close" : "Save & Close"}
+          Save &amp; close
         </button>
       </div>
       <Spreadsheet session={session} update={update} active={open} />

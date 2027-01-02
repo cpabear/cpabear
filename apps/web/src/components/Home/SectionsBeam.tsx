@@ -9,19 +9,26 @@ import styles from "./styles.module.css";
 // section's own page (src/components/SectionHome), joined to the logo bear by
 // moving beams: the three core sections on the left, the three disciplines on
 // the right. After Dataslope's "Everything runs in your browser" diagram, where
-// the nodes are languages. The bears are the flashcards' 3D renders
-// (static/img/flashcards), each in a pose for its section, since the books and
-// the clipboards further down the page have the other two sets. The hub is the
+// the nodes are languages. The bears are from the sign-in pages' globe
+// (static/img/auth), each in a pose for its section and of the section's own
+// kind, since the index pages of the textbooks, practice, and the flashcards
+// have a set each. The hub is the
 // logo bear on its broomstick, which bobs gently as it flies. They stand bare, so each beam
 // starts at a small anchor beside its bear and ends beside the hub rather than
 // under them, and a line behind the hub joins the two sides. On phones the six
 // stack in one column, names on the left, with the hub on the right.
 
-// What each section's bear holds up: FAR a card with a stack of coins, AUD a
-// magnifying glass, REG a balance scale, BAR a bar chart, ISC a fan of cards
-// with a key in front, and TCP a piggy bank. The files are squares, at least
-// twice the size shown.
-const sectionArt = (id: string) => `/img/flashcards/bear-${id}.webp`;
+/** What each section's bear has: AUD's weighs the evidence, and TCP's plans
+ *  ahead. The files are 176px on their longer side, more than twice the size
+ *  shown. */
+const SECTION_BEARS: Record<Section["id"], string> = {
+  far: "calculator",
+  aud: "scale",
+  reg: "books",
+  bar: "chart",
+  isc: "laptop",
+  tcp: "hourglass",
+};
 
 /** Whether the window is 640px or wider, where the diagram has two sides. */
 function useTwoSides(): boolean {
@@ -45,9 +52,9 @@ const Node = forwardRef<
       <span className={styles.beamBearWrap}>
         <img
           className={styles.beamBear}
-          src={sectionArt(section.id)}
-          width={224}
-          height={224}
+          src={`/img/auth/bear-${SECTION_BEARS[section.id]}.webp`}
+          width={176}
+          height={176}
           alt=""
           decoding="async"
           loading="lazy"
