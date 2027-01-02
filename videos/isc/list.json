@@ -486,11 +486,11 @@
   },
   {
     "number": "5.5",
-    "title": "Simulation: pick the query that answers the question",
+    "title": "Two queries, one question: pick the right one",
     "folder": "5-5-simulation-pick-the-query",
-    "type": "simulation",
+    "type": "worked problem",
     "minutes": 12,
-    "visual": "The exam view, exhibits first",
+    "visual": "Two queries side by side with the one line that differs marked in each, and the rows that each one brings back from the same eight sales",
     "simulation": "TBS-ISC-00017",
     "chapter": "SQL Joins and Query Review",
     "sources": [

@@ -715,7 +715,13 @@ table Region | Not East? | Listed?
 
 Integration can be done by **ETL** into a central repository (the most common approach), by **data virtualization** (leaving the data in place and presenting a combined view), by **API integration** (systems exchanging data in real time), or by **manual consolidation** in spreadsheets, which carries the highest risk of error. Whatever the method, reconcile the integrated result back to the sources, for example by comparing record counts and control totals.
 
-**Example:** **Panda Industries** wants 2025 gross margin by customer. Its online store system holds \$3,000,000 of 2025 sales and its ERP system holds \$7,000,000 of wholesale sales, for \$10,000,000 in total, which agrees with revenue in the general ledger. The two systems use different customer IDs and date formats, and 40 customers buy through both. The analyst converts the store's dates to the ERP format, builds a mapping table that links each store customer ID to its ERP customer number so that each of the 40 shared customers appears once, and then combines the data with product costs from the ERP system. Before anyone uses the margins, the analyst checks that the combined data set still totals \$10,000,000. If it showed \$9,800,000, the missing \$200,000 (perhaps sales to customers left out of the mapping table and dropped by an inner join) would have to be found first.
+**Example:** **Panda Industries** wants 2025 gross margin by customer. Its online store system holds \$3,000,000 of 2025 sales and its ERP system holds \$7,000,000 of wholesale sales, for \$10,000,000 in total, which agrees with revenue in the general ledger. The store has 640 customers and the ERP system has 360, but 40 of them buy through both, so the 1,000 customer records are only 960 customers. The two systems also use different customer IDs and date formats. The analyst takes these steps:
+
+1. **Match the formats.** Convert the store's dates to the ERP format.
+2. **Match the customers.** Build a mapping table that links each store customer ID to its ERP customer number, so that each of the 40 shared customers appears once.
+3. **Combine the sales.** Stack the two lists with `UNION ALL`. Plain `UNION` would drop one of two sales that look the same (see [Stacking Results with UNION](./sql-joins-and-query-review.md#stacking-results-with-union)).
+4. **Check the total.** The combined data must still come to \$10,000,000. Suppose that it comes to \$9,800,000. The missing \$200,000 has to be found before anyone uses the data.
+5. **Add the costs.** Bring in product costs from the ERP system, and compute each customer's margin.
 
 ```drawing
 id: FIG-ISC-00035
@@ -728,6 +734,25 @@ stack max=10000000 A combined data set that falls short
 - gray 9800000 $9,800,000 ;; Customers matched
 - green 200000 $200,000 ;; Dropped by the join?
 ```
+
+The mapping table is the first place to look. If the sales were matched to it with an inner join, every store customer with no row in it was dropped, with no warning. A [left join](./sql-joins-and-query-review.md#left-joins-and-finding-unmatched-records) with a test for NULL lists those customers and their sales:
+
+```sql
+SELECT s.StoreID, SUM(s.Amount) AS Sales
+FROM StoreSales AS s
+LEFT JOIN CustomerMap AS m ON s.StoreID = m.StoreID
+WHERE m.StoreID IS NULL
+GROUP BY s.StoreID
+```
+
+| StoreID | Sales |
+|---|---:|
+| S-2637 | 72000 |
+| S-2638 | 55000 |
+| S-2639 | 41000 |
+| S-2640 | 32000 |
+
+The four customers' sales come to \$200,000, which is the whole difference. They signed up after the mapping table was built. Once they have rows in it, the combined total agrees with the ledger, and the margins can be used. They show what neither system could show alone. Cedar Cafe bought \$90,000 wholesale and \$60,000 online, so it is one customer with \$150,000 of sales. Those goods cost Panda \$105,000, which leaves a gross margin of \$45,000, or 30%.
 
 <MultipleChoice id="MCQ-ISC-00131">
 

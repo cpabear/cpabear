@@ -687,6 +687,8 @@ A query is written in one order but processed in another. Knowing the processing
 
 When you examine a query for completeness, the rows are lost in steps 1 to 4. Read those clauses most carefully.
 
+The order also explains where an alias works. In standard SQL, a name that `SELECT` gives to a column with `AS` does not exist until step 5, so `WHERE` cannot use it, while `ORDER BY`, in step 7, can.
+
 ```drawing
 id: FIG-ISC-00049
 # `SELECT` is written first but runs fifth

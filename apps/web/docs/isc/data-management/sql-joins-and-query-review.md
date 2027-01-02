@@ -1641,7 +1641,7 @@ A data set is **relevant** if it is the population the procedure needs: the righ
 5. **Check the summaries.** Is each aggregate the right one, at the right `GROUP BY` level, with `HAVING` used for totals and `WHERE` for rows?
 6. **Reconcile the output.** Compare the record count and control total (such as the sum of Amount) to an independent source: the general ledger, a system report, or a count from the source table. This is the step that catches what the reading missed.
 
-The three examples below apply the checklist.
+The examples below apply the checklist.
 
 <MultipleChoice id="MCQ-ISC-00266">
 
@@ -2028,6 +2028,58 @@ Which customers does the result list?
 The query compares each customer's open and disputed total with its credit limit in `HAVING`. Sun Bear Sporting's \$80,000 joins to its customer row, but its limit is NULL, so `SUM(i.Amount) > c.CreditLimit` is unknown and the group is dropped. Polar (\$18,000 open against \$50,000), Panda (\$15,500 against \$30,000), and Kodiak Partners (\$7,000 against \$20,000) are under their limits. The customer with no approved limit and the largest balance is exactly the one the report cannot show; adding `OR c.CreditLimit IS NULL` to `HAVING` brings it in.
 
 </MultipleChoice>
+
+### Example: Two Queries That Look Alike {/* #example-two-queries-that-look-alike */}
+
+Sometimes the work is to choose between two queries that differ in one line. Suppose Bear Co.'s sales manager asks which customers have no paid invoice. This query looks right:
+
+```sql db=bear-sales
+-- Customers with no paid invoice, or so it seems
+SELECT c.CustomerID, c.CustomerName
+FROM Customers AS c
+LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID
+WHERE i.Status = 'Paid' AND i.InvoiceID IS NULL
+```
+
+It returns no rows, and it would return none whatever the tables held. A customer with a paid invoice passes the first test and fails the second. A customer with no invoices passes the second, but its status is NULL too, so the first test is unknown. Moving the condition into the join asks the question that the manager meant:
+
+```sql db=bear-sales
+-- Customers with no paid invoice
+SELECT c.CustomerID, c.CustomerName
+FROM Customers AS c
+LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID AND i.Status = 'Paid'
+WHERE i.InvoiceID IS NULL
+ORDER BY c.CustomerID
+```
+
+| CustomerID | CustomerName |
+|---:|---|
+| 102 | Grizzly Inc. |
+| 103 | Panda Industries |
+| 104 | Kodiak Partners |
+| 105 | Sun Bear Sporting |
+
+```drawing
+id: FIG-ISC-00787
+# No customer can pass both tests
+text: What the first query asks of three customers. Polar Inc. has a paid invoice, so its status is Paid, but its invoice is not NULL. Grizzly Inc. has only open invoices, so it fails both tests. Sun Bear Sporting has no invoices, so its invoice is NULL, but its status is unknown. The query needs yes and yes, and no customer has both.
+table After the join | <Is the status Paid? | <Is the invoice `NULL`?
+- Polar Inc., one paid | <Yes | <__=yellow No__
+- Grizzly Inc., all open | <__=yellow No__ | <__=yellow No__
+- Sun Bear Sporting, no invoices | <__=yellow Unknown__ | <Yes
+```
+
+Other pairs work the same way. Both queries run, and only one of them answers the question:
+
+| The question | Close, but wrong | Right |
+|---|---|---|
+| Which customers were billed more than \$25,000 in all? | `WHERE Amount > 25000` tests one invoice at a time and misses Polar Inc., with \$12,000 and \$18,000 | `GROUP BY` the customer, then `HAVING SUM(Amount) > 25000` |
+| Which invoices have no customer on file? | An inner join drops them before `WHERE` can look for them | A left join from Invoices, with `IS NULL` |
+| Which vendor invoices were entered twice? | Grouping by invoice number alone also returns two vendors that use the same number | Group by the vendor and the invoice number |
+| Which customers have no credit limit? | `CreditLimit = NULL` is never true | `CreditLimit IS NULL` |
+| How many invoices does each customer have, with zeros? | After a left join, `COUNT(*)` shows 1 for a customer with none | `COUNT(i.InvoiceID)`, which skips NULL |
+
+Two habits make the choice easier. First, picture one row of the answer: a customer, an invoice, or one vendor's invoice number. That tells you whether the query has to group, and by what. Second, try the query on a few rows whose answer you can work out by eye, and include the odd ones: a customer with no invoice, an invoice with no customer, a row that repeats, and a blank. A wrong query gives no error, but it will not agree with the answer that you worked out.
 
 ---
 
