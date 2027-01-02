@@ -293,13 +293,14 @@
     "title": "The flexible budget: too few sold, or too much spent?",
     "folder": "3-1-flexible-budget-variances",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Three columns, original budget, budget at actual volume, and actual, with a variance in each gap",
     "question": "MCQ-BAR-00128",
     "chapter": "Variance Analysis",
     "sources": [
       "/textbook/bar/business-analysis-historical/variance-analysis#the-variance-framework",
       "/textbook/bar/business-analysis-historical/variance-analysis#worked-example-polar-inc",
+      "/textbook/bar/business-analysis-historical/variance-analysis#step-costs-in-the-flexible-budget",
       "/textbook/bar/business-analysis-historical/variance-analysis#the-variance-map"
     ]
   },
@@ -333,7 +334,8 @@
       "/textbook/bar/business-analysis-historical/variance-analysis#variable-overhead-variances",
       "/textbook/bar/business-analysis-historical/variance-analysis#fixed-overhead-variances",
       "/textbook/bar/business-analysis-historical/variance-analysis#two-way-three-way-and-four-way-analysis",
-      "/textbook/bar/business-analysis-historical/variance-analysis#reconciling-the-month"
+      "/textbook/bar/business-analysis-historical/variance-analysis#reconciling-the-month",
+      "/textbook/bar/business-analysis-historical/variance-analysis#disposing-of-variances-at-period-end"
     ]
   },
   {
@@ -341,12 +343,14 @@
     "title": "A cheaper recipe: mix, yield, and what a variance hides",
     "folder": "3-4-mix-and-yield-variances",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Two bowls of trail mix, the recipe and what was used, each priced at standard",
     "question": "MCQ-BAR-00177",
     "chapter": "Mix, Yield, and Sales Variances",
     "sources": [
       "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#materials-mix-and-yield-variances",
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#labor-mix-and-yield-variances",
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#when-to-investigate",
       "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#interrelated-variances",
       "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#favorable-variances-that-are-bad-news",
       "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#case-2-a-new-untrained-crew"
@@ -365,7 +369,8 @@
     "sources": [
       "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#sales-variances-price-volume-mix-and-quantity",
       "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#worked-example-bear-co-multi-product-sales",
-      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances"
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances",
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#judging-a-price-cut"
     ]
   },
   {
