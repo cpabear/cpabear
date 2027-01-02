@@ -673,6 +673,88 @@ small How often each NPV comes up, from a loss at the left to a gain at the righ
 
 </MultipleChoice>
 
+### Worked Example: Should Grizzly Air Buy a Plane? {/* #worked-example-should-grizzly-air-buy-a-plane */}
+
+<Picture name="plane" />
+
+One more company, from the first guess to the last, with round numbers that you can follow on a basic calculator. Grizzly Air flies tourists over the mountains. It can buy a second plane for \$400,000 and would fly it for five years. It expects 2,500 passengers a year, who leave a contribution margin of \$70 each, and the pilot and the hangar cost \$50,000 a year. The discount rate is 8%, and the present value factor for five equal yearly amounts is 3.992710. Leave taxes out. Net present values are rounded to the nearest \$1,000.
+
+**1. The plan.** The plane brings in 2,500 × \$70 - \$50,000 = \$125,000 a year. Its NPV is \$125,000 × 3.992710 - \$400,000 = **\$99,000**, so on the plan, Grizzly Air buys it.
+
+**2. Where the decision flips.** Work backward from an NPV of zero. To pay back \$400,000 at 8%, the plane has to bring in \$400,000 ÷ 3.992710 = \$100,183 a year. Add back the \$50,000 of fixed costs, and the passengers together have to leave \$150,183. Divide that by the \$70 margin to get the passengers, or by the 2,500 passengers to get the margin:
+
+| It flips at zero | The plan | Flips at | Room |
+|---|---:|---:|---:|
+| Passengers a year | 2,500 | 2,146 | 14% |
+| Margin on each passenger | \$70 | \$60 | 14% |
+| Price of the plane | \$400,000 | \$499,000 | 25% |
+
+Passengers and margin have the same room, because the two are multiplied together. They do not carry the same risk: Grizzly Air sets its own ticket price, but a rainy summer could easily keep more than 14% of the passengers away.
+
+**3. Three stories.** In a weak economy, fewer people travel, and Grizzly Air cuts its price to fill the seats. In a strong one, both go up:
+
+| | Worst | Base | Best |
+|---|---:|---:|---:|
+| Passengers a year | 1,800 | 2,500 | 2,900 |
+| Margin on each passenger | \$64 | \$70 | \$74 |
+| Cash from the plane each year | \$65,200 | \$125,000 | \$164,600 |
+| NPV | (\$140,000) | \$99,000 | \$257,000 |
+| Probability | 25% | 50% | 25% |
+
+The expected NPV is 0.25 × (-\$140,000) + 0.50 × \$99,000 + 0.25 × \$257,000 = -\$35,000 + \$49,500 + \$64,250 = **\$78,750**.
+
+**4. Is something else less risky?** With the same money, Grizzly Air could open a gift shop instead. Its NPV would be -\$40,000 (20% likely), \$30,000 (50%), or \$80,000 (30%), so its expected NPV is -\$8,000 + \$15,000 + \$24,000 = \$31,000. To measure its spread, take each result's distance from \$31,000, square it, weight it, add, and take the square root:
+
+| In thousands | Distance from \$31 | Squared | Probability | Weighted |
+|---|---:|---:|---:|---:|
+| Worst, (\$40) | (71) | 5,041 | 20% | 1,008.2 |
+| Base, \$30 | (1) | 1 | 50% | 0.5 |
+| Best, \$80 | 49 | 2,401 | 30% | 720.3 |
+| **Variance** | | | | **1,729.0** |
+
+The square root of 1,729 is 41.6, so the standard deviation is about \$42,000. The same steps give about \$142,000 for the plane.
+
+```drawing
+id: FIG-BAR-01502
+# The plane pays more, and can lose more
+text: The three possible net present values of each project, in thousands of dollars. The plane's are a loss of $140, $99, and $257, and its expected value is $78.75. The gift shop's are a loss of $40, $30, and $80, much closer together, and its expected value is $31.
+svg h=440
+<path d="M860 30V186M860 244V370" stroke="var(--line)" stroke-width="3" />
+<text class="ax" x="860" y="424" text-anchor="middle">$0</text>
+<text x="0" y="122" font-weight="500">The plane</text>
+<path d="M440 110H1631" stroke="var(--line)" stroke-width="6" />
+<path d="M1095 66V154" stroke="var(--green)" stroke-width="8" />
+<text class="ax" x="1095" y="42" text-anchor="middle">Expected: $78.75</text>
+<circle cx="440" cy="110" r="17" fill="var(--text)" /><circle cx="1157" cy="110" r="17" fill="var(--text)" /><circle cx="1631" cy="110" r="17" fill="var(--text)" />
+<text x="440" y="186" text-anchor="middle">-$140</text><text x="1157" y="186" text-anchor="middle">$99</text><text x="1631" y="186" text-anchor="middle">$257</text>
+<text x="0" y="292" font-weight="500">The gift shop</text>
+<path d="M740 280H1100" stroke="var(--line)" stroke-width="6" />
+<path d="M953 244V316" stroke="var(--green)" stroke-width="8" />
+<text class="ax" x="953" y="226" text-anchor="middle">Expected: $31</text>
+<circle cx="740" cy="280" r="17" fill="var(--text)" /><circle cx="950" cy="280" r="17" fill="var(--text)" /><circle cx="1100" cy="280" r="17" fill="var(--text)" />
+<text x="740" y="356" text-anchor="middle">-$40</text><text x="950" y="356" text-anchor="middle">$30</text><text x="1100" y="356" text-anchor="middle">$80</text>
+small Net present value, in thousands
+[phone]
+svg h=560 w=760
+<path d="M297 112V250M297 368V480" stroke="var(--line)" stroke-width="3" />
+<text class="ax" x="297" y="526" text-anchor="middle">$0</text>
+<text x="0" y="40" font-weight="500">The plane</text>
+<path d="M40 150H715" stroke="var(--line)" stroke-width="6" />
+<path d="M444 108V192" stroke="var(--green)" stroke-width="8" />
+<text class="ax" x="460" y="90" text-anchor="middle">Expected: $78.75</text>
+<circle cx="40" cy="150" r="16" fill="var(--text)" /><circle cx="479" cy="150" r="16" fill="var(--text)" /><circle cx="715" cy="150" r="16" fill="var(--text)" />
+<text x="50" y="230" text-anchor="middle">-$140</text><text x="479" y="230" text-anchor="middle">$99</text><text x="712" y="230" text-anchor="middle">$257</text>
+<text x="0" y="310" font-weight="500">The gift shop</text>
+<path d="M223 400H444" stroke="var(--line)" stroke-width="6" />
+<path d="M354 366V434" stroke="var(--green)" stroke-width="8" />
+<text class="ax" x="354" y="350" text-anchor="middle">Expected: $31</text>
+<circle cx="223" cy="400" r="16" fill="var(--text)" /><circle cx="352" cy="400" r="16" fill="var(--text)" /><circle cx="444" cy="400" r="16" fill="var(--text)" />
+<text x="216" y="474" text-anchor="middle">-$40</text><text x="352" y="474" text-anchor="middle">$30</text><text x="450" y="474" text-anchor="middle">$80</text>
+small Net present value, in thousands
+```
+
+Divide each standard deviation by its expected NPV. The plane's coefficient of variation is \$142,000 ÷ \$78,750 = 1.80, and the gift shop's is \$42,000 ÷ \$31,000, or 1.34 before rounding. So the gift shop carries less risk for each dollar that Grizzly Air can expect, and the plane is worth more on average. Neither number makes the decision. If losing \$140,000 would sink the company, the plane's higher average does not help it.
+
 ---
 
 ## Predictive Analytics {/* #predictive-analytics */}
@@ -820,6 +902,19 @@ $$
 
 The model supports 9,673 coolers, about 3% below the sales team's 10,000 but above the 8,701-cooler flip point. The same equation predicts a single territory: one with 12 dealers, \$15,000 of advertising, and a rep with 5 years' experience should sell 57.13 + 235.68 + 75.90 - 2.85 = 366 coolers, with a rough 95% range of 327 to 404 (two standard errors either side).
 
+**A second test: the sales team's record.** The regression tests a forecast before the year begins. The team's past misses test the people who made it. Suppose that in 2026, the sales team forecast each quarter's coolers too (an error is actual minus forecast, as in [Measuring Forecast Accuracy](./budgeting-forecasting-and-projection.md#measuring-forecast-accuracy)):
+
+| 2026 quarter | Forecast | Actual | Error | Without the sign | As a percent of actual |
+|---|---:|---:|---:|---:|---:|
+| First | 2,300 | 2,200 | -100 | 100 | 4.5% |
+| Second | 2,900 | 2,750 | -150 | 150 | 5.5% |
+| Third | 2,600 | 2,650 | +50 | 50 | 1.9% |
+| Fourth | 1,955 | 1,755 | -200 | 200 | 11.4% |
+| **Year** | **9,755** | **9,355** | **-400** | **500** | |
+| **Average** | | | **-100** | **125** | **5.8%** |
+
+The MAD is 125 coolers, and the MAPE is 5.8%. The bias is -100: on average, the team forecast 100 coolers a quarter too many, or 400 a year. If it is as hopeful about 2027, its 10,000 is really about 9,600. The regression, which knows nothing about the team's record, says 9,673. When two tests that use different evidence land that close together, the budget should start near their answer and not at 10,000.
+
 <MultipleChoice id="MCQ-BAR-00252">
 
 Polar Inc. fitted the following regression to the unit sales of its territories, which have 5 to 20 dealers and \$10,000 to \$40,000 of advertising each:
@@ -899,7 +994,7 @@ table | Amount
 id: FIG-BAR-00055
 # The data stop at 15 dealers, and the line does not
 text: A line chart of predicted cooler sales for a territory with $15,000 of advertising. Within the data, from 6 to 15 dealers, the model can be trusted: 12 dealers should sell 366 coolers. Past 15 dealers, the line runs on to 621 coolers at 25 dealers, where there are no data behind it.
-slide: bar/4.7/predict/2
+slide: bar/4.7/range
 chart h=480 x=0..25 y=0..750:250 xt="6 6 dealers, 15 15 dealers, 25 25 dealers"
 - area green 6,0 6,750 15,750 15,0 at=8.2,640 ;; Where the data are
 - line dark 6,248 15,425
