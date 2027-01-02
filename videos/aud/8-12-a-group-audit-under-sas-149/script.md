@@ -103,12 +103,12 @@ So where do we work? We ask [ti1] what could go wrong, part by part. [n1] The fa
 ```screen
 # The work comes in __@ti1 three sizes__
 buckets h=180
-- @s1 ![chocolate-line] __@s1b Everything__
+- @s1 ![chocolate-line] __@s1b All of its numbers__
   - @s1c The factory: most of the group
 - @s2 ![ecuador-store] __@s2b A few accounts__
   - @s2c Ecuador: __@s2d the inventory__
   - @s2e Service center: // payables, and payroll
-- @s3 ![warehouse] __@s3b One or two steps__
+- @s3 ![warehouse] __@s3b Specific procedures__
   - @s3c Chocolate stored in // __@s3d a rented warehouse__
 --- @shp
 # 40 shops, and __@ti2 one test__
@@ -129,14 +129,14 @@ bridge h=400 $
 text @k4 We have to be able to __@k4b* explain the difference__
 ```
 
-Next, how much work does each one get? It comes in [ti1] three sizes. [s1] The biggest is [s1b] everything. [s1c] That's the factory. [s2] Then there's [s2b] a few accounts. [s2c] In Ecuador, it's [s2d] the inventory. [s2e] In the service center, it's payables and payroll. [s3] And the smallest is just [s3b] one or two steps. [s3c] Some chocolate is in [s3d] a rented warehouse, so somebody goes and counts it. [shp] And for the shops, [ti2] one test is enough. [h1] Their records are [h1b] in one place, [h2] they have [h2b] the same controls, [h3] and their sales are [h3b] all alike. [h4] So we test them [h4b] as one population. [cub] That leaves Acorn. It has its own auditor, so we read [ti3] its audited statements. [k1] Our 30% of its equity is [k1b] $2.1 million. [k3] But Moon Bear's books say [k3b] $2.4 million. [k4] So we have to [k4b] explain the difference, [k2] and here it's [k2b] $300,000 for land that's worth more than it cost.
+Next, how much work does each one get? It comes in [ti1] three sizes. [s1] The biggest is [s1b] all of its numbers. [s1c] That's for the factory, since it's most of the group. [s2] Then there's [s2b] a few accounts. [s2c] In Ecuador, it's [s2d] the inventory. [s2e] In the service center, it's payables and payroll. [s3] And the smallest is [s3b] specific procedures, which means just one or two steps. [s3c] Some chocolate is in [s3d] a rented warehouse, so somebody goes and counts it. [shp] And for the shops, [ti2] one test is enough. [h1] Their records are [h1b] in one place, [h2] they have [h2b] the same controls, [h3] and their sales are [h3b] all alike. [h4] So we test them [h4b] as one population. [cub] That leaves Acorn. It has its own auditor, so we read [ti3] its audited statements. [k1] Our 30% of its equity is [k1b] $2.1 million. [k3] But Moon Bear's books say [k3b] $2.4 million. [k4] So we have to [k4b] explain the difference, [k2] and here it's [k2b] $300,000 for land that's worth more than it cost.
 
 ## A lower limit for each part (limit)
 
 ```screen
 # Each part gets __@ti1 a lower limit__ than the group
 columns h=390 $
-- @m1 Group materiality // (1% of sales) | ((@m1b=black $800,000))
+- @m1 Group materiality // (1% of $80 million) | ((@m1b=black $800,000))
 - @m2 Group performance // materiality (75%) | ((@m2b=black 600,000))
 - @m3 green The factory's | ((@m3b 450,000))
 - @m4 green Moon Bear // Ecuador's | ((@m4b 250,000))
@@ -153,7 +153,7 @@ table AICPA standards say | They do not say
 - @d1 Each limit is __@d1b lower than the group's__ | @d2 __@d2b=yellow How much__ lower
 - @d3 __@d3b* We set it__, not the other firm | @d4 That every part gets __@d4b the same__
 --- @sm
-# Small mistakes need __@ti4 a cutoff__
+# The very small mistakes: __@ti4 a cutoff__
 [left 38]
 image coin-grate 1:1 w=460
 [right]
@@ -163,7 +163,7 @@ list plain
 - @d7 It can't be more than // __@d7b clearly trivial__ to the group
 ```
 
-Then we set the limits. A mistake of [m1] [m1b] $800,000 would matter to the whole group. [m2] To leave some room for mistakes that nobody finds, we work with [m2b] $600,000. That's group performance materiality. [m3] And each component has to get [ti1] less than that, because small mistakes can add up. The factory gets [m3b] $450,000, since it's most of the group. [m4] Ecuador gets only [m4b] $250,000, because we don't know yet how good its records are. [sl] Now, add them up. [l1] $450,000, [l2] and $250,000. [l3] That's $700,000, [l4] and we only had $600,000 for the group. But [l3b] that's allowed. [ti2] The limits aren't slices of the group's, so together they can be higher. [std] [d1] Each limit has to be [d1b] lower than the group's. [d2] But the standard doesn't say [d2b] how much, and there's [ti3] no formula. [d3] We set it, [d3b] not the other firm. [d4] And the parts don't all need [d4b] the same one. [sm] We also pick [ti4] a cutoff for small mistakes. [d5] Here, it's $40,000. [d6] The other firm has to [d6b] tell us about anything over that. [d7] Everything under it has to be [d7b] clearly trivial.
+Then we set the limits. [m1] The group sells $80 million a year, and we take 1% of that, [m1b] $800,000, as group materiality. [m2] To leave some room for mistakes that nobody finds, we plan our tests with 75% of it, [m2b] $600,000. That's group performance materiality. [m3] And each component has to get [ti1] less than that, because small mistakes can add up. The factory gets [m3b] $450,000, since it's most of the group. [m4] Ecuador gets only [m4b] $250,000, because we don't know yet how good its records are. [sl] Now, add them up. [l1] $450,000, [l2] and $250,000. [l3] That's $700,000, [l4] and we only had $600,000 for the group. But [l3b] that's allowed. [ti2] The limits aren't slices of the group's, so together they can be higher. [std] So what are the rules? [d1] Each limit has to be [d1b] lower than the group's. [d2] But the standard doesn't say [d2b] how much lower, so there's [ti3] no formula. [d3] And we set it, [d3b] not the other firm. [d4] The parts don't all need [d4b] the same one, either. That's up to our judgment. [sm] We also pick [ti4] a cutoff, for mistakes that are too small to report. [d5] Here, it's 5% of $800,000, or $40,000. [d6] The other firm has to [d6b] tell us about anything over that. [d7] Everything under it has to be [d7b] clearly trivial.
 
 ## What the two firms tell each other (letters)
 
@@ -235,7 +235,7 @@ columns h=400
 text @u4 900 sacks × $600 = __@u4b* $540,000__
 ```
 
-No. We [ti1] open their working papers, and look at how they did it. [q0] There's a problem. [q1] Who picked the 40 lots? [q1b] The warehouse manager. [q2] Who filled in the count sheets? [q2b] The manager did that, too. [q3] If sacks were missing, that's exactly who could hide it. So the count [q4] isn't evidence. [opt] [ti2] What can we do now? [o1] We can't use the work, and just [o1b] warn the readers in our report. [o2] We can't say that the other firm [o2b] answers for it, because it hasn't signed a report of its own on Ecuador. [o3] We have to get [o3b] more work done, and we choose who does it. [cnt] So we count again. [a1] We send [a1b] our own people, [a2] and this time, [ti3] we pick the lots. [a3] We count in February, and [a3b] work back to the end of the year. [gap] [u1] The books said [u1b] 4,500 sacks. [u2] There were only [u2b] 3,600. [u4] So 900 are [ti4] missing, and at $600 each, that's [u4b] $540,000.
+No. We [ti1] open their working papers, and look at how they did it. [q0] There's a problem. [q1] Who picked the 40 lots? [q1b] The warehouse manager. [q2] Who filled in the count sheets? [q2b] The manager did that, too. [q3] If sacks were missing, that's exactly who could hide it. So the count [q4] isn't evidence. [opt] [ti2] What can we do now? [o1] We can't use the work, and just [o1b] warn the readers in our report. [o2] We can't say that the other firm [o2b] answers for it, because it hasn't signed a report of its own on Ecuador. [o3] We have to get [o3b] more work done, and we choose who does it. [cnt] So the beans are counted again. [a1] This time, [a1b] our own people go there, [a2] and [ti3] we pick the lots. [a3] By now, it's February. So we take the sacks that came in and went out since then, and [a3b] work back to December 31. [gap] [u1] The books said [u1b] 4,500 sacks. [u2] There were only [u2b] 3,600. [u4] So 900 are [ti4] missing, and at $600 each, that's [u4b] $540,000.
 
 ## It happened in China (china)
 
@@ -250,7 +250,7 @@ list plain
 - @e1 In __@e1b 12 audits__
 - @e2 Nine were __@e2b parts of U.S. audits__
 - @e3 In one of them, __@e3b* at least 21 times__
-small @e1 SEC order, September 29, 2022 // (Release No. 34-95938). Settled // without admitting or denying
+small @e1 SEC order, September 29, 2022 // (Release No. 34-95938). __@e4 Settled // without admitting or denying__
 --- @quo
 # Why is that __@ti2 so bad__?
 logo deloitte
@@ -267,7 +267,7 @@ table Under PCAOB standards |
 - @x3 At the end, it states | It __@x3b* did what we asked__, or why not
 ```
 
-Does that really happen? In 2022, the SEC found that people at [e0] Deloitte's [e0b] firm in China had asked [ti1] clients to pick the samples, and even to fill in the papers. [e1] It found this in [e1b] 12 audits. [e2] Nine of them were [e2b] parts of bigger audits by Deloitte's American firm. [e3] In one of those, it happened [e3b] at least 21 times. The firm settled, without admitting it or denying it. [quo] [ti2] Why is it so bad? [g1] The SEC said that it created a risk, that [g1b] "clients could strategically choose only supported samples." [g2] The firm paid [g2b] $20 million. [g3] The work was done again, with [g3b] no big mistakes. [g4] Still, a sample that the client picks [g4b] proves very little. [pub] Those were public companies, and there, the PCAOB wants more of this [ti3] in writing. [x1] We write down the work, the risks, and [x1b] the limit. [x2] The other firm writes back [x2b] how it plans to do it. [x3] And at the end, it states that it [x3b] did what we asked, or says what it didn't.
+Does that really happen? In 2022, the SEC found that people at [e0] Deloitte's [e0b] firm in China had asked [ti1] clients to pick the samples, and even to fill in the papers. [e1] It found this in [e1b] 12 audits. [e2] Nine of them were [e2b] parts of bigger audits by Deloitte's American firm. [e3] In one of those, it happened [e3b] at least 21 times. [e4] The firm settled, without admitting it or denying it. [quo] [ti2] Why is it so bad? [g1] The SEC said that it created a risk, that [g1b] "clients could strategically choose only supported samples." [g2] The firm paid [g2b] $20 million. [g3] The work was done again, with [g3b] no big mistakes. [g4] Still, a sample that the client picks [g4b] proves very little. [pub] Those were public companies, and there, the PCAOB wants more of this [ti3] in writing. [x1] Before the work starts, we write down what it is, the risks, and [x1b] the limit. [x2] The other firm writes back, and says [x2b] how it plans to do it. [x3] And at the end, it states that it [x3b] did what we asked, or says what it didn't.
 
 ## Adding it all up (add)
 
@@ -336,4 +336,4 @@ So let's put it together. [r1] You decide [k1] what the components are. [r2] You
 
 ## Where to go next (outro)
 
-[links] So the next time a report says that nothing's wrong, ask who picked the sample. [next] In the next video, we'll look at sampling, and at four ways a sample can mislead you. [date] Before you go, say today's main idea out loud.
+[links] So the next time a report says that nothing's wrong, ask who picked the sample. [next] In the next video, we'll go back to testing controls, and see what the results do to the rest of the audit. [date] Before you go, say today's main idea out loud.

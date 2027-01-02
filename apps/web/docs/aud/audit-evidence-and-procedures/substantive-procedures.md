@@ -124,7 +124,9 @@ stack max=60000 Not flagged
 
 An **exception** in a test of details is a difference between what was recorded and what the evidence supports. The auditor determines its **cause** (a one-time error, a systematic problem, or possible fraud), whether it is truly a **misstatement** rather than, say, a timing difference that reverses correctly, and its **amount**. Misstatements found in a sample are **projected** to the population (see [Sampling for Substantive Tests](../audit-sampling/sampling-for-substantive-tests.md)), and every misstatement is accumulated for the evaluation described in [Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md). The auditor also asks what the exception says about the controls and about the original risk assessment.
 
-**Example:** The auditor vouches recorded sales of \$500,000 at Polar Inc., drawn from a population of \$5,000,000, and finds two invoices billed above the contract price, overstating sales by \$4,000. The projected misstatement is \$4,000 ÷ \$500,000 = 0.8%, times \$5,000,000 = \$40,000. Investigating the cause, the auditor learns that a price reduction for one customer was never entered in the price file. Because the error is systematic, the auditor asks Polar to identify every sale to that customer after the price change, so the full amount can be measured rather than estimated, and evaluates the failure to update the price file as a possible control deficiency.
+**Example of a timing difference:** Bear Co.'s books say that a customer owes \$26,000 at December 31. The customer's reply to the confirmation request says \$20,000, because it mailed a \$6,000 check on December 30. Bear's bank deposits show that the check arrived on January 3. At year-end Bear had not been paid, so its receivable is right, and the \$6,000 is a difference in timing rather than a misstatement. It stays out of the projection. Had no check ever reached the bank, the difference would still be open: the customer may be wrong, Bear may have credited another customer's account, or someone may have taken the money.
+
+**Example of a misstatement:** The auditor vouches recorded sales of \$500,000 at Polar Inc., drawn from a population of \$5,000,000, and finds two invoices billed above the contract price, overstating sales by \$4,000. The projected misstatement is \$4,000 ÷ \$500,000 = 0.8%, times \$5,000,000 = \$40,000. Investigating the cause, the auditor learns that a price reduction for one customer was never entered in the price file. Because the error is systematic, the auditor asks Polar to identify every sale to that customer after the price change, so the full amount can be measured rather than estimated, and evaluates the failure to update the price file as a possible control deficiency.
 
 ```drawing
 id: FIG-AUD-00184
@@ -137,6 +139,8 @@ stack max=5000000 Polar's recorded sales
 eq $4,000 ÷ $500,000 | = 0.8%
 eq 0.8% × $5,000,000 | **= $40,000**
 ```
+
+Polar lists 12 sales to that customer since the price fell, \$240,000 in all, each billed at the old price. The new price is 5% lower, so sales to this customer are overstated by \$240,000 × 5% = \$12,000. That amount is known, not estimated, because the auditor has looked at every item in the group. For sales outside the group, the auditor still relies on the sample.
 
 <MultipleChoice id="MCQ-AUD-00511">
 

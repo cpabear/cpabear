@@ -298,6 +298,8 @@ Who receives the request matters as much as what it asks. Responses are more rel
 
 **Example:** In the last week of the year, Grizzly Inc. recorded \$2.5 million of sales to two distributors, double their usual orders. The auditor sends each distributor's purchasing director a request that states the contract terms and asks the director to confirm them and to state whether any other agreement allows returns, price reductions, or delayed payment.
 
+One director agrees with the \$1.2 million that Grizzly's books show, and adds that the goods can go back until March and that payment is due only as the distributor resells them. A request about the balance alone would have come back clean. The terms tell another story: the distributor seems to be holding Grizzly's goods for sale, as in a consignment, so the auditor asks whether Grizzly had any revenue to record before year-end.
+
 <MultipleChoice id="MCQ-AUD-00568">
 
 Kodiak Corp., whose sales director earns a revenue bonus, recorded unusually large year-end sales to a new distributor, which has confirmed the balance it owes. Which of the following procedures would best address the risk that the sales should not have been recognized?
@@ -458,6 +460,19 @@ buckets
   - Tell those charged with governance
   - Usually a scope limitation: __=yellow a qualified opinion or a disclaimer__
 ```
+
+**Example of a reasonable refusal:** Polar Inc. asks the auditor not to write to Summit Retail, which owes it \$350,000, because the two are in court over those bills and counsel wants every letter to go through the lawyers. The auditor reads the court filings and confirms the case with Polar's lawyer, so the reason holds. That settles why the auditor cannot write, not whether the receivable is real. The auditor still inspects the signed contract and the delivery documents for existence. The lawsuit also raises a question about valuation: Summit may owe the money and never pay it, so the auditor looks again at the allowance for credit losses.
+
+So each refusal raises two separate questions:
+
+| The reason | Other evidence | Tell those charged with governance? | Scope limitation? |
+|---|---|---|---|
+| Reasonable | Enough | Not required | No |
+| Reasonable | Not enough | Yes | Yes |
+| Unreasonable | Enough | Yes | No |
+| Unreasonable | Not enough | Yes | Yes |
+
+These steps come from AICPA auditing standards. For an issuer, PCAOB standards add a stricter rule for the opinion: when the client imposes restrictions that significantly limit the scope of the audit, the auditor ordinarily disclaims an opinion.
 
 <MultipleChoice id="MCQ-AUD-00572">
 

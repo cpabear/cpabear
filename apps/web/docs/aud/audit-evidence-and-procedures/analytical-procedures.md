@@ -932,6 +932,8 @@ Near the end of the audit, the auditor steps back and reads the financial statem
 
 If the review reveals a previously unrecognized risk of material misstatement, for example an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report. The auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement **due to fraud**, such as revenue that rose sharply in the last month of the year while cash collections did not.
 
+That is why revenue belongs in this review under both sets of standards, and PCAOB standards ask the auditor to compare it through the end of the period. Management's explanations need support here too. If an explanation is implausible, conflicts with other evidence, or is too vague to check, the auditor performs more procedures instead of accepting it.
+
 <MultipleChoice id="MCQ-AUD-00534">
 
 The auditor's overall review of Grizzly Inc. shows that December revenue was 30% of the year's revenue, compared with about 10% in prior years, and that receivables nearly doubled. None of the audit procedures performed addressed December sales. What should the auditor do?
@@ -948,6 +950,37 @@ The auditor's overall review of Grizzly Inc. shows that December revenue was 30%
 The overall review near the end of the audit asks whether the statements, read as a whole, are consistent with what the auditor learned. If it reveals a previously unrecognized risk of material misstatement, the auditor revises the risk assessment and performs additional procedures before issuing the report. Revenue that spikes in the last month while receivables pile up is a classic sign of improper revenue recognition, so the auditor also considers whether it points to a risk of fraud, for example by testing December sales for cutoff and occurrence.
 
 </MultipleChoice>
+
+### When Two Amounts Do Not Fit Together {/* #when-two-amounts-do-not-fit-together */}
+
+An account can look reasonable next to last year and still conflict with another account. Reading related amounts side by side is what the overall review adds to the tests of each account.
+
+**Example:** The audit of Grizzly Supply Co., a private company that sells tools to builders, is almost done. Its salespeople earn a commission of 5% of sales. The auditor compares the audited amounts of two years:
+
+| | Year 1 | Year 2 |
+|---|---:|---:|
+| Sales, January to November | \$7,200,000 | \$7,000,000 |
+| Sales, December | 800,000 | 3,000,000 |
+| Sales for the year | 8,000,000 | 10,000,000 |
+| Receivables at year-end | 900,000 | 2,800,000 |
+| Sales commissions | 400,000 | 404,000 |
+
+- **Too much change:** December went from 10% of the year's sales to 30%, and receivables tripled. Few of the auditor's tests covered December.
+- **Too little change:** Commissions look fine next to last year, but 5% of \$10,000,000 is \$500,000, so the books are \$96,000 short. Turned around, \$404,000 ÷ 5% = \$8,080,000, so nobody earned a commission on \$1,920,000 of the recorded sales.
+
+```drawing
+id: FIG-AUD-01708
+# Nobody earned a commission on $1,920,000 of sales
+text: Grizzly Supply Co. recorded $10,000,000 of sales. The commissions in the books, $404,000 at 5%, pay for only $8,080,000 of them. Nobody earned a commission on the other $1,920,000.
+slide: aud/8.15/quiet/4
+stack max=10000000 Sales in the books: $10,000,000
+- gray 8080000 $8,080,000 ;; With a commission
+- green 1920000 $1,920,000 ;; With none
+```
+
+Management says that customers ordered early to beat a price increase in January, and that the salespeople gave up their commissions on those orders. The auditor finds no announcement of new prices and no signed agreement, so neither explanation is supported. January's credit memos then show that customers returned \$1,900,000 of the goods shipped in December. Without those sales, sales are \$8,100,000, a 5% commission is \$405,000, and receivables are \$900,000, and the amounts fit together again.
+
+The auditor has found a risk that planning missed, and it may be fraud. Before issuing the report, the auditor revises the risk assessment, inspects orders and shipping records for December's sales, asks customers about any right to return the goods, and takes the matter to those charged with governance if it may involve fraud.
 
 ---
 
