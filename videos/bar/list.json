@@ -1134,6 +1134,7 @@
     "sources": [
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration",
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-panda-industries-with-an-earn-out",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#transactions-separate-from-the-business-combination",
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments",
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-grizzly-inc-patent-appraisal"
     ]
@@ -1143,8 +1144,8 @@
     "title": "An acquisition with everything in it",
     "folder": "9-5-a-full-business-acquisition",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "A complete goodwill bridge with NCI, deferred tax liabilities on fair value step-ups, and a measurement-period adjustment",
+    "minutes": 9,
+    "visual": "Four numbers, one at a time, and a bridge that puts them together into goodwill, with the deferred tax",
     "chapter": "Business Combinations",
     "sources": [
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#comprehensive-example-bear-co-acquires-75-of-polar-inc",
@@ -1665,11 +1666,11 @@
   },
   {
     "number": "13.8",
-    "title": "Simulation: from the change in fund balances to the change in net position",
+    "title": "From the change in fund balances to the change in net position",
     "folder": "13-8-change-in-fund-balances-to-net-position",
-    "type": "simulation",
+    "type": "worked problem",
     "minutes": 11,
-    "visual": "The exam view, exhibits first",
+    "visual": "One county's year, line by line: what the funds did, what government-wide did, and the difference",
     "simulation": "TBS-BAR-00044",
     "chapter": "Deriving Government-Wide Financial Statements and Reconciliation",
     "sources": [
