@@ -247,6 +247,10 @@ Before a change reaches production, it is tested at increasing levels of scope:
 
 **Regression testing** reruns earlier tests after a change to confirm that the change did not break something that used to work.
 
+Because regression tests repeat cases whose right answers are already known, a computer can run them, and many organizations run the whole library automatically after every change.
+
+No level of testing finds what nobody thought to test for. Suppose a developer adds a line that pays one account a little extra. Every test can pass, because no test looks for that line. The control for hidden code is a **code review**: someone other than the author reads the lines that changed and asks what each one is for.
+
 <MultipleChoice id="MCQ-ISC-00089">
 
 Polar Inc. changes the sales tax calculation in its billing system. Before the change is released, the quality assurance team reruns the full set of billing test cases the system passed last quarter, including invoice numbering, discounts, and credit memos, to confirm that features unrelated to the tax change still work. Which type of testing is this?
@@ -310,7 +314,7 @@ tree
 
 Each level of testing has a natural owner. Developers run unit tests on their own code, a quality assurance (QA) or test team runs integration and system testing, and the users or the business owner of the system run acceptance testing, usually called **user acceptance testing (UAT)**. The owner matters most at the last step. Acceptance testing asks whether the change does what the business needs, and only the people who asked for the change can answer that. An IT employee who signs off on acceptance is grading IT's own work.
 
-UAT is measured against **acceptance criteria**: the conditions a change must meet, agreed with the business owner when the change is requested, before anyone builds it. Criteria set in advance keep the test honest, because criteria written afterward tend to describe whatever was built. When the tests pass, the business owner signs off that the criteria were met, and the sign-off and the test results are kept with the change ticket. That record is the evidence an auditor inspects when testing the acceptance criteria policy.
+UAT is measured against **acceptance criteria**: the conditions a change must meet, agreed with the business owner when the change is requested, before anyone builds it. Criteria set in advance keep the test honest, because criteria written afterward tend to describe whatever was built. A good criterion can be answered with a yes or a no. "The order page should be fast" cannot, because nobody has said how fast, while "the order page opens within 2 seconds" can. When the tests pass, the business owner signs off that the criteria were met, and the sign-off and the test results are kept with the change ticket. That record is the evidence an auditor inspects when testing the acceptance criteria policy.
 
 **Example:** Grizzly Inc. asks for a change so that its billing system gives a 2% discount only on invoices paid within 10 days. When the request is approved, the billing manager writes the acceptance criteria in the ticket: an invoice paid on day 10 gets the discount, an invoice paid on day 11 does not, and the discount posts to the sales discounts account. After the QA team's system tests pass, the billing staff run those cases in staging, and the billing manager records the acceptance in the ticket.
 
@@ -456,6 +460,14 @@ svg h=764 w=760
 small Gray is the old system, green is the new one.
 ```
 
+The table does not settle every case. Three points help in choosing:
+
+- **Direct can be the only choice.** Some systems cannot run beside the ones they replace. The protection then has to come before the cutover: testing the new system under the amount of work it will really have, and writing down how the company would go back and who decides.
+- **In a parallel run, a difference is a question.** It says that one of the two systems is wrong, and it may be the old one. Someone has to explain each difference before the old system is retired.
+- **A pilot teaches most in a typical location.** The smallest office is the easiest to start with, but an office that handles a bit of everything meets the problems that the others will have. Even then, a pilot does not show how the system copes with every location at once.
+
+The British bank TSB shows what can go wrong when most of the move happens in one event. In April 2018, it moved its customers to a new platform. The data itself arrived, but the platform had technical failures at once, which disrupted branch, telephone, online, and mobile banking, and the bank did not return to business as usual until December. In 2022, [two regulators fined it £48.65 million](https://www.fca.org.uk/news/press-releases/tsb-fined-48m-operational-resilience-failings). The [regulator's final notice](https://www.fca.org.uk/publication/final-notices/tsb-bank-plc-2022.pdf) says that going back to the old system was essentially impossible, and that a test of the new online and mobile channels had been cut back. The full test would probably have found the problem.
+
 <MultipleChoice id="MCQ-ISC-00092">
 
 Panda Industries installs all the modules of a new inventory system at one of its five plants and shuts the old system down there. Two months later, after fixing the problems found, it rolls the new system out to the other four plants. Which of the following conversion approaches is Panda using?
@@ -486,6 +498,20 @@ Before the move, the old data is cleaned: duplicate and obsolete records are rem
 The work does not end at go-live. A **post-implementation review**, held a few months later, asks whether the new system meets the objectives in its business case, whether its controls work as designed, and what the project can teach the next one.
 
 **Example:** Bear Co. converts 4,800 open receivable invoices totaling \$2,150,000. The new system shows 4,800 invoices totaling \$2,150,000, but the hash total of customer numbers differs. No invoice was lost and no amount changed, but some invoices now carry the wrong customer number, so Bear cannot sign off on the conversion until they are found and corrected.
+
+When only the dollar total differs, the size of the difference can be a clue. A difference that divides evenly by 9 often means that two digits traded places, a **transposition error**: a bill for \$1,240 that arrives as \$2,140 puts the total off by \$900.
+
+Matching totals are strong evidence, but not proof. If two invoices arrive with each other's customer numbers, the count, the dollars, and the hash total all stay the same. So the team also compares the records themselves, one by one, either all of them by computer or a sample.
+
+```drawing
+id: FIG-ISC-00794
+# Every total agrees, and both customer numbers are wrong
+text: Two invoices before and after the move. Invoice 501, for $400, goes from customer 12 to customer 37. Invoice 502, for $650, goes from customer 37 to customer 12. The dollars still add up to $1,050, and the customer numbers still add up to 49.
+table Invoice | Dollars | Before | After
+- 501 | $400 | 12 | __=yellow 37__
+- 502 | $650 | 37 | __=yellow 12__
+- (total) Total | $1,050 | 49 | 49
+```
 
 <MultipleChoice id="MCQ-ISC-00093">
 
@@ -556,6 +582,10 @@ Controls over a new system do not stop at go-live. A post-implementation review,
 
 A critical vulnerability that attackers are already exploiting may justify the emergency change process described next, which shortens testing. Even then, the change should be documented and reviewed after deployment.
 
+Validating is the step that gets skipped. A patching tool reports what it sent, which is not the same as what was installed, so the team compares the computers that have the patch with the inventory of all its computers before it closes the ticket.
+
+**Example:** Moon Bear Clinics sends a patch to all 80 of its computers on a Monday night. On Tuesday morning, 75 have it. Four laptops were switched off, and one old computer, which runs an X-ray machine, cannot take it. If the clinic had closed the ticket on Monday night, four laptops would still have the vulnerability and nobody would know. The X-ray computer needs the treatment described in the next section.
+
 <MultipleChoice id="MCQ-ISC-00095">
 
 Grizzly Inc.'s IT staff watch vendor advisories, rank each patch, test it in staging, deploy it, and close the ticket. Three weeks after a critical patch was deployed to all 40 production servers, a scan shows that it failed to install on 6 of them. Which step is missing from the procedure?
@@ -590,7 +620,7 @@ timeline 0..5
 
 <Picture name="old-computer" />
 
-Sometimes the normal process cannot finish. The vendor may have stopped supporting the software, so no patch will ever come. A patch may break an application the business depends on. Or a medical device or factory controller may be certified by its maker only in its current configuration. Leaving the system exposed and saying nothing is not an acceptable answer.
+Sometimes the normal process cannot finish. The vendor may have stopped supporting the software, so no patch will ever come. A patch may break an application the business depends on. Or a medical device or factory controller may be certified by its maker only in its current configuration. Leaving the system exposed and saying nothing is not an acceptable answer. Neither is a patch from an unofficial source, which could be an attack itself.
 
 The accepted response is a documented **exception**. IT records the vulnerability, why the patch cannot be applied, and the risk that remains, and the system's business owner, or another manager with authority to accept the risk, approves the exception for a limited time. Meanwhile, **compensating controls** reduce the exposure: isolating the system on its own network segment, blocking the ports or services the vulnerability uses, limiting who can reach the system, adding an intrusion prevention rule that blocks known attacks on the flaw (sometimes called a virtual patch), and monitoring the system more closely. The exception carries an expiration date and a plan to patch, upgrade, or replace the system, and it is reviewed again when it expires.
 
@@ -753,6 +783,12 @@ The blueprint asks you to test controls over how these parameters are **selected
 
 **Example:** **Bear Co.**'s ERP system is supposed to block payment of any invoice that differs from its purchase order by more than 2%. The auditor finds the tolerance set at 20%, changed six months ago by an administrator with no change ticket. The control over configuration parameters failed, and every payment since then went through a much weaker match than management intended.
 
+Resetting the tolerance to 2% is only the first step. The control did not work as intended for six months, so Bear also has to look at every invoice paid in that time that was more than 2% off and recover what it overpaid. The auditor does not need to know why the administrator changed the setting to report the deviation.
+
+A percentage alone can also let large differences through: 2% of a \$90,000 invoice is \$1,800. Many companies therefore set two limits, such as 2% or \$500, whichever is less.
+
+Testing an automated control like this one takes few cases, because a computer treats the same case the same way every time. The auditor can enter one invoice within the tolerance, which should be paid, and one outside it, which should stop. That result holds for the whole period only if the setting did not change, so the auditor also inspects the history of changes to it.
+
 ```drawing
 id: FIG-ISC-00026
 # One setting went from 2% to 20% with no ticket
@@ -839,6 +875,8 @@ The blueprint asks you to test the design and implementation of change control p
 | **Segregation of duties** | Is the person who writes a change different from the person who approves and deploys it? |
 | **Access restrictions** | Is the ability to change production limited to authorized people? |
 
+For each sampled change, compare dates and not only signatures. If a change went live on April 8 and was approved on April 13, it ran for five days without authorization. The late approval shows only that the approver knows about the change now, so it is an exception unless the change qualified as an emergency and followed the emergency policy.
+
 <MultipleChoice id="MCQ-ISC-00102">
 
 Bear Co.'s policy requires the application owner to approve each billing system change before deployment. All 25 changes that an auditor samples passed their tests in staging, but 6, none of them logged as an emergency, were approved two to five days after deployment. How should the auditor evaluate the 6 changes?
@@ -871,7 +909,7 @@ timeline 0..7
 
 <Picture name="bread-line-quality-gate" />
 
-Many organizations now use **continuous integration (CI)**, in which developers merge code into a shared repository frequently and each merge triggers automated builds and tests, and **continuous deployment (CD)**, in which code that passes the automated tests is released to production automatically. Changes may go live many times a day with no person pressing a button.
+Many organizations now use **continuous integration (CI)**, in which developers merge code into a shared repository frequently and each merge triggers automated builds and tests, and **continuous deployment (CD)**, in which code that passes the automated tests is released to production automatically. Changes may go live many times a day with no person pressing a button. The letters CD can also stand for **continuous delivery**, in which the tested code is always ready to go live but a person still decides when to release it. Ask which one a company means, because the answer says where to look for the approval.
 
 The control objectives do not change, but the controls move into the pipeline:
 
@@ -920,6 +958,35 @@ svg h=565 w=760
 <text class="ax" x="132" y="551">Deployed when the tests pass</text>
 ```
 
+To test a pipeline's gates, the auditor does four things:
+
+1. **Tries each gate.** A change that fails a test should stop, and so should a change that its own author tries to approve.
+2. **Reads the history of the pipeline's settings for the whole period.** Trying a gate shows only that it works today. A gate that someone turned off for half an hour in June leaves its mark in the history.
+3. **Looks at whether the reviews were real.** An approval of 400 changed lines after six seconds is a click, not a review.
+4. **Looks for a way around.** If anyone can copy code straight to production, the gates do not matter.
+
+Manual releases have risks of their own. In July 2012, the trading firm Knight Capital was putting new code on eight servers, and a technician missed one of them, which still held old code that the firm had stopped using years before. [The SEC found](https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf) that no second technician reviewed the work and that no written procedure required a review. When the market opened on August 1, orders set off the old code. In about 45 minutes, while trying to fill 212 customer orders, the firm sent more than 4 million orders into the market, and it lost more than \$460 million. Knight [agreed to pay \$12 million](https://www.sec.gov/newsroom/press-releases/2013-222) to settle the SEC's charges, without admitting or denying the findings.
+
+```drawing
+id: FIG-ISC-00795
+# One server of eight was missed
+text: Eight servers in a row. Seven have the new code. The eighth still has old code that the firm had stopped using years before.
+slide: isc/3.4/knight/2
+svg h=290
+<many picture="servers" count="8" across="8" x="0" y="0" size="160" step="198" green="1 2 3 4 5 6 7" />
+<path d="M0 200H1346" fill="none" stroke="var(--green)" stroke-width="6" />
+<text x="0" y="262">New code on seven</text>
+<text x="1546" y="262" text-anchor="end">Old code</text>
+[phone]
+# One server of eight was missed
+svg h=470
+<many picture="servers" count="8" across="4" x="0" y="0" size="150" step="200" green="1 2 3 4 5 6 7" />
+<text x="0" y="455">New code on seven</text>
+<text x="750" y="455" text-anchor="end">Old code</text>
+```
+
+An automated pipeline copies the same code to every server and can check that it arrived. Knight's case also shows why every release needs a **back-out plan**, the steps for undoing it, written and tried before the release. While the orders were going out, the firm removed the new code from the seven servers that had it, which made the problem worse.
+
 <MultipleChoice id="MCQ-ISC-00103">
 
 In Kodiak Corp.'s CI/CD pipeline, a developer other than the author must approve each change before it is merged. The pipeline deploys changes that pass automated tests to production many times a day, and all 30 developers can edit its configuration file without review. Which risk does this create most directly?
@@ -955,6 +1022,19 @@ A walkthrough selects one change and follows it through the whole process to see
 Any difference between the observed procedure and the documented policy is a deviation to report.
 
 Know what a walkthrough can and cannot show. Following one change through the process shows that the controls are implemented as documented. It does not show that they operated throughout the period, which takes a sample of changes drawn from across the period, or that no change bypassed the process, which takes a population drawn from the production system's own log of changes (see [Tools and Documentation](#tools-and-documentation)).
+
+**Example:** Brown Bear Foods sells food to restaurants online and charges \$15 for delivery. In March, its sales manager asks for free delivery on orders of \$200 or more. An auditor follows that change and asks for the record at every step:
+
+| Step | The Record | Agrees with the Policy? |
+|---|---|---|
+| Request | A ticket dated March 3, which says that an order of \$200 pays no delivery charge and one of \$199.99 pays \$15 | Yes |
+| Approval | The sales director's approval in the ticket, dated March 5; work began on March 6 | Yes |
+| Testing | Results from the developer, the testers, and the sales team, and the sales manager's sign-off on March 12 | Yes |
+| Regression testing | Nothing in the ticket | **No** |
+| Deployment | The system's log, which names the release manager on March 14, and an access list with no developers on it | Yes |
+| Monitoring | Order reports for a week; ticket closed on March 21 | Yes |
+
+The team says that it ran the regression tests and did not save the results. That may be true, but the policy requires the results to be kept and the auditor cannot check what was not kept, so it is a deviation even if the change works perfectly. The next question is whether it happened once or often, which takes more tickets.
 
 <MultipleChoice id="MCQ-ISC-00104">
 
