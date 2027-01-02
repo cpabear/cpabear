@@ -8,314 +8,276 @@ spoken: shine
 links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and simulations
 ---
 
-## Why inventory errors hit cost of sales (hook)
+## A number you can't go and count (hook)
 
 ```screen
-# One formula links __@ti1 two major accounts__
-[left 38]
-image price-list 1:1 w=480
-[right]
-big @eq0 Cost of sales formula
-eq @eq1 Beg. inventory | @eq2 + Purchases | @eq3 - End. inventory
-text @eq4 Every __@eq4b=yellow* $1 overstated__ in ending inventory // understates cost of sales by __@eq4c=yellow* $1__
---- @pa
-# Meet __@ti2 Panda Components Co.__
+# Where does __@co cost of sales__ come from?
+text Panda Components Co., this year
+bridge h=400 max=4600000 $
+- @b1 (start) Inventory, // January 1 | 600000
+- @b2 What it // made | +3600000
+- @b3 Inventory, // December 31 | -1000000
+- @b4 (total) green Cost of // sales | 3200000
+text @b5 Whatever isn't there anymore __@b5b was sold__
+--- @sw
+# So inventory mistakes __@sw1=yellow go straight to profit__
+table If inventory is $100,000 too high at year-end | Then
+- @s1 Cost of sales | @s1b __@s1b+0.3=yellow $100,000 too low__
+- @s2 Profit | @s2b __@s2b+0.3=yellow* $100,000 too high__
+--- @pc
+# Panda Components Co. __@pc1 makes sensors__
 [left 38]
 image factory 1:1 w=480
 [right]
-big @pa Panda Components Co. ;; Year 2 audit by Bear Partners LLP
+big @pc2 This year
 list plain
-- @p1 Makes and sells __@p1b industrial sensors__, using FIFO
-- @p2 A plant shutdown cut Year 2 output to __@p2b 160,000 units__
-- @p3 December gross margin jumped to __@p3b=yellow 41%__
---- @two
-# Valuation under __@ti3 ASC 330__ has two halves
-buckets h=200
-- @b1 ![invoice] Test cost
-  - @b1a Vouch unit prices to __@b1b invoices__
-  - @b1c Check __@b1d* overhead__ and capacity
-- @b2 ![sale-coat] Test realizable value
-  - @b2a Compare cost with __@b2b later sales__
-  - @b2c Catch obsolete __@b2d* write-downs__
+- @pc3 The workers __@pc3b went on strike__
+- @pc4 Some old sensors __@pc4b stopped selling__
+- @pc5 December looks __@pc5b=yellow too good__
 ```
 
-Inventory and cost of sales are locked together by [ti1] one accounting formula. [eq0] [eq1] Beginning inventory [eq2] plus purchases or manufacturing cost [eq3] minus ending inventory equals cost of sales. [eq4] That means every [eq4b] dollar overstated in ending inventory understates cost of sales and overstates profit by [eq4c] one full dollar. [pa] We'll audit both at [ti2] Panda Components Co. in its Year 2 audit by Bear Partners. [p1] Panda makes [p1b] industrial sensors and uses first-in, first-out, or FIFO. [p2] A Year 2 plant shutdown cut output to [p2b] 160,000 units, [p3] and December gross margin suddenly jumped to [p3b] 41%. [two] Under [ti3] ASC 330, auditing inventory valuation means testing two halves. [b1] First, test cost: [b1a] vouch unit prices to [b1b] vendor invoices [b1c] and check factory [b1d] overhead allocation. [b2] Second, test realizable value: [b2a] compare cost to [b2b] selling prices after year-end [b2c] to catch [b2d] write-downs. [title] In this video, we'll start with [price] price tests and listing checks, then work through [idle] fixed overhead and abnormal idle capacity. Next, we'll calculate [nrv] write-downs, run [ratios] gross margin and turnover analytics, [open] and handle opening inventory and disclosures.
+Cost of sales is a number that you can't go and count. So where does [co] it come from? [b1] Take the inventory that a company starts with. Panda Components had $600,000. [b2] Add what it made or bought this year, $3,600,000. [b3] And take off what's left at the end, $1,000,000. [b5] Whatever isn't there anymore [b5b] was sold. [b4] So cost of sales is $3,200,000. [sw] That's why mistakes in inventory [sw1] go straight to profit. Say that it's $100,000 too high at the end of the year. [s1] Then cost of sales is [s1b] $100,000 too low, [s2] and profit is [s2b] $100,000 too high. [pc] Panda [pc1] makes sensors, like the ones that open a door when you walk up to it. [pc2] This year, [pc3] its workers [pc3b] went on strike, [pc4] some old sensors [pc4b] stopped selling, [pc5] and December looks [pc5b] too good. [title] In this video, we'll test [price] the price of each item, [made] and what it costs to make one. We'll see [idle] what a strike does to that cost, [nrv] and when to write something down. Then we'll use [ratios] two quick numbers to find what we missed, [notes] and read the notes.
 
-## Price tests and listing checks (price)
+## Is the price right? (price)
 
 ```screen
-# Check the __@ti1 final listing__ before pricing
+# First, is it __@li the same list__?
 [left 38]
-image watched-count 1:1 w=460
+image watched-count 1:1 w=480
 [right]
-list numbers
-- @tg1 Account for all __@tg1b* prenumbered tags__ // (used, unused, voided: __@tg1c completeness & existence__)
-- @tg2 Trace your __@tg2b test counts__ to the listing
-- @tg3 Investigate large __@tg3b perpetual adjustments__
---- @pur
-# Testing __@ti2 purchased goods__ on the listing
-[left 38]
-image invoice 1:1 w=480
-[right]
-list numbers
-- @pr1 Vouch unit costs to __@pr1b* vendor invoices__
-- @pr2 Check the __@pr2b costing method__ (FIFO or average)
-- @pr3 Recalculate __@pr3b* quantity × price__ and foot totals
---- @mfg
-# Testing __@ti3 manufactured goods__ takes three inputs
-[left 38]
-image canvas-rolls 1:1 w=460
-[right]
-big @mf0 Cost of each finished sensor
+list
+- (?) @l1 Are all the count tags on it, // __@l1b and nothing else__?
+- (?) @l2 Does it agree with // __@l2b* our own test counts__?
+--- @cm
+# Compare __@in the list with the invoice__
+table What Panda Components Co. bought | On its list | On the invoice
+- @i1 Chips | $4.00 | __@i1b $4.00__
+- @i2 Plastic cases | $10.00 | __@i2b=yellow* $1.00__
+text @i3 4,000 cases, and $9.00 too much on each: __@i3b=yellow* $36,000 too high__
+--- @wh
+# __@wh1 Which invoice__ do you look at?
+timeline 1..12 pad=40
+- @j1 6 June ;; 6,000 chips at $3.50
+- @j2 11 __@j2b* November__ ;; 5,000 chips at $4.00
 list plain
-- @mf1 __@mf1b Direct materials__: vouch to supplier invoices
-- @mf2 __@mf2b Direct labor__: trace to payroll and time logs
-- @mf3 __@mf3b* Production overhead__: test how it is allocated
---- @dir
-# Why auditors test __@ti4 overhead allocation__ closely
-table Risk in overhead | Ending inventory | Net income
-- @dr1 Capitalizing __@dr1b=yellow idle plant costs__ | __@dr1c=yellow Overstated__ | __@dr1d=yellow Overstated__
-- @dr2 Leaving out valid __@dr2b factory overhead__ | Understated | Understated
-text @dr3 The main exam risk runs one way: __@dr3b=yellow* overstating inventory__ in a slow year
+- @j3 Still here: __@j3b 3,000 chips__
+- @j4 FIFO: the oldest are sold first, so these __@j4b* are November's__
+--- @ot
+# __@ot1 Three more things__ to check
+[left 38]
+image price-list 1:1 w=460
+[right]
+list ticks
+- @o1 Quantity × price, __@o1b on each line__
+- @o2 The total __@o2b of the list__
+- @o3 The same method __@o3b* as last year__
 ```
 
-Before testing unit prices, make sure the [ti1] final listing accurately reflects the count. [tg1] Account for every [tg1b] prenumbered count tag, used, unused, and voided, so no tags were lost or added afterward; that supports [tg1c] completeness and existence. [tg2] Trace your [tg2b] test counts to the listing, [tg3] and investigate large [tg3b] perpetual record adjustments. [pur] For [ti2] purchased goods, price testing follows three clear steps. [pr1] Vouch unit costs on the final listing directly to [pr1b] vendor invoices. [pr2] Confirm the [pr2b] costing method, such as FIFO or weighted average, is applied consistently from year to year. [pr3] And recalculate [pr3b] quantity times price and foot the listing totals. [mfg] For [ti3] manufactured goods like Panda's sensors, [mf0] unit cost combines three distinct inputs. [mf1] Vouch [mf1b] direct materials to supplier invoices. [mf2] Trace [mf2b] direct labor to payroll and time records. [mf3] And test how [mf3b] production overhead is accumulated and allocated across units. [dir] Auditors watch [ti4] overhead allocation closely. [dr1] Loading [dr1b] idle plant costs into inventory leaves both [dr1c] ending inventory and [dr1d] net income overstated. [dr2] Leaving out valid [dr2b] factory overhead pushes both down. [dr3] The classic exam risk is [dr3b] overstating inventory during a slow production year.
+After the count, Panda makes a list of everything that it owns, with a price on each line. First, is it [li] the same list that we saw at the count? [l1] Are all the tags on it, [l1b] and nothing else? [l2] And does it agree with [l2b] the test counts that we did ourselves? [cm] Then look at the prices. For things that Panda bought, [in] compare the list with the supplier's invoice. [i1] Chips are on the list at $4.00, and on the invoice at [i1b] $4.00. That's fine. [i2] Plastic cases are on the list at $10.00. But on the invoice, they're [i2b] $1.00. Somebody put the decimal point in the wrong place. [i3] There are 4,000 cases, and that's $9.00 too much on each, so inventory is [i3b] $36,000 too high. Remember that number. [wh] But [wh1] which invoice do you look at? Panda bought chips twice. [j1] In June, it paid $3.50. [j2] In [j2b] November, it paid $4.00. [j3] And at year-end, [j3b] 3,000 are still here. [j4] Panda uses FIFO: first in, first out. The oldest ones are sold first, so the ones that are left [j4b] are November's, at $4.00. [ot] Then there are [ot1] three more things to check. [o1] Multiply the quantity by the price [o1b] on each line. [o2] Add up [o2b] the whole list. [o3] And make sure that Panda uses the same method [o3b] as last year.
 
-## Fixed overhead and abnormal capacity (idle)
+## What does it cost to make one? (made)
 
 ```screen
-# Allocate fixed overhead at __@ti1 normal capacity__
-[left 38]
+# There are __@th three costs__ in a sensor
+cards h=230
+- @m1 ![chip] Materials ;; __@m1b Suppliers' invoices__
+- @m2 ![shifts] Labor ;; __@m2b Time records, // and pay rates__
+- @m3 ![factory] Factory overhead ;; __@m3b=yellow How is it shared out?__
+--- @fo
+# Some overhead __@fo1 never changes__
+[left 40]
+big @f0 Fixed overhead
+list plain
+- @f1 Rent for the factory
+- @f2 Its insurance
+- @f3 Its managers' pay
+[right]
+table tight A normal year | 
+- @f4 Fixed overhead | $2,400,000
+- @f5 ÷ Sensors | 400,000
+- (total) @f6 Each sensor | ((@f6b $6.00))
+```
+
+What about the sensors that Panda makes itself? There are [th] three costs in each one. [m1] For the materials, we look at [m1b] suppliers' invoices. [m2] For the labor, we look at [m2b] time records and pay rates. [m3] The third one is factory overhead, and that's harder, because nobody sends you a bill for one sensor's share. [m3b] So how is it shared out? [fo] Some of that overhead [fo1] never changes. [f0] It's called fixed overhead. [f1] The factory's rent, [f2] its insurance, [f3] and its managers' pay are the same if Panda makes one sensor, or a lot of them. [f4] They come to $2,400,000 a year. [f5] In a normal year, Panda makes 400,000 sensors, [f6] so each one gets [f6b] $6.00.
+
+## What does a strike do? (idle)
+
+```screen
+# This year, __@sk=yellow there was a strike__
+[left 40]
 image strike 1:1 w=480
 [right]
-big @id0 ASC 330 fixed overhead rule
-list plain
-- @id1 Base the unit rate on __@id1b* normal capacity__
-- @id2 Abnormally __@id2b low output__: rate does __@id2c=yellow* not rise__
-- @id3 Unallocated overhead is __@id3b* expensed immediately__
---- @dat
-# Panda Components Co.'s __@ti2 shutdown year__
-[left 54]
-doc Fixed production overhead ;; Year 2
-- @d1 Fixed overhead incurred | $2,000,000
-- @d2 Normal capacity | __@d2b 200,000 units__
-- @d3 Actual Year 2 output | __@d3b=yellow 160,000 units__
-- @d4 Units left in ending inventory | __@d4b 40,000 units__
+columns h=380 max=460000
+- @k1 gray A normal // year | 400,000
+- @k2 green This // year | 300,000
+text @k3 Sensors made
+--- @sp
+# Panda Components Co. __@sp1=yellow shared out all of it__
+eq @p1 $2,400,000 | @p2 ÷ 300,000 | @p3 = ((@p3b=yellow $8.00 each))
+text @p4 Did each sensor get __@p4b=yellow more expensive to make__?
+list
+- (x@p5) @p5 No: it was __@p5b* the strike that cost money__
+--- @ru
+# Keep the normal rate, and __@ru1 expense the rest__
+text @u0 ASC 330: use normal capacity
+stack max=2400000 Fixed overhead, $2,400,000
+- @u1 gray 1800000 $1,800,000 ;; 300,000 sensors, at $6.00
+- @u2 green 600000 __@u2b* $600,000__ ;; An expense this year
+--- @hm
+# So how much is __@hm1 inventory wrong__?
+table The 300,000 sensors | At $8.00 | At $6.00 | Too much, // __@h4 $2.00 each__
+- @h1 250,000 are sold | $2,000,000 | $1,500,000 | __@h1b $500,000__
+- @h2 50,000 are still here | $400,000 | $300,000 | ((@h2b $100,000))
+text @h3 The $500,000 is __@h3b* an expense already__
+--- @en
+# So we __@en1 propose an entry__
+journal December 31
+- @e1 Dr __@e1+0.3 Cost of sales__ | 100,000
+- @e2 Cr __@e2+0.3 Inventory__ | 100,000
+--- @ck
+# So __@ck1 what do we check__?
+[left 38]
+image magnifier 1:1 w=460
 [right]
-note @d5 Normal rate ;; $2,000,000 ÷ 200,000 = __@d5b* $10.00/unit__
---- @cmp
-# A shutdown does not make each unit __@ti3 cost more__
-stack max=2000000 At normal capacity ($10.00 per unit): GAAP
-- @c1 gray 1600000 $1,600,000 ;; To 160,000 units
-- @c2 green 400000 __@c2b* $400,000__ ;; Idle-plant expense
-stack max=2000000 Spread over 160,000 units (__@c3c=yellow $12.50 per unit__): wrong
-- @c3 dark 2000000 __@c3b=yellow $2,000,000__ ;; All loaded into units
---- @trp
-# How much is __@ti4 ending inventory__ overstated?
-table Where the 160,000 units went | Wrong ($12.50) | GAAP ($10.00) | Difference
-- @t1 120,000 units sold | __@t1a=yellow $1,500,000__ | __@t1c $1,200,000__ | __@t1b $300,000__
-- @t2 40,000 in ending inventory | __@t2a=yellow $500,000__ | __@t2c $400,000__ | ((@t2b $100,000))
-- @t3 Idle-capacity expense | $0 | __@t3b* $400,000__ | (400,000)
---- @why
-# Why the answer is __@ti6 $100,000__, not $400,000
-table Exam trap | Why it is wrong
-- @wy1 $400,000 | Total idle cost; __@wy1b=yellow $300,000 already hit__ cost of sales
-- @wy2 $500,000 | Total fixed overhead in inventory; __@wy2b=yellow $400,000 is allowed__
-text @wy3 Only the __@wy3b* 40,000 unsold units__ carry $2.50 too much
---- @adj
-# Propose __@ti5 the inventory adjustment__
-journal December 31, Year 2
-- @a1 Dr __@a1b Cost of sales__ | 100,000
-- @a2 Cr __@a2b Inventory__ | 100,000
-text @a3 Brings total expense up to __@a3b* $1,600,000__ and ending overhead down to __@a3c* $400,000__
+list ticks
+- @ck2 Did it make __@ck2b as many as normally__?
+- @ck3 Do we __@ck3b get the same rate__?
+- @ck4 Are there __@ck4b* only factory costs__ in it?
 --- @hi
-# What if output is __@ti7 abnormally high__?
-columns h=320 $
-- @hi1 gray Normal capacity // (200,000 units) | 10
-- @hi2 green High output // (250,000 units) | ((@hi2b 8))
-text @hi3 Rate __@hi3b* drops to $8.00/unit__ so inventory never exceeds __@hi3c* actual cost__ ($2,000,000)
+# What about __@hi1 a very busy year__?
+table Say it makes 480,000 | Each | In all
+- @y1 At the normal rate | $6.00 | __@y1b=yellow $2,880,000__
+- @y2 What it really spent | @y2a __@y2a+0.3* $5.00__ | $2,400,000
+text @y3 So here, __@y3b* the rate goes down__
 ```
 
-Under ASC 330, you must [ti1] allocate fixed production overhead using [id0] [id1] [id1b] normal capacity: expected output over normal periods. [id2] When production is abnormally [id2b] low from a strike or shutdown, the unit rate does [id2c] not rise. [id3] Leftover overhead is [id3b] expensed immediately. [dat] Work this on Panda's [ti2] shutdown year. [d1] Fixed overhead is $2,000,000, [d2] and normal capacity is [d2b] 200,000 units, [d5] giving a normal rate of [d5b] $10 a unit. [d3] A shutdown cut output to [d3b] 160,000 units, [d4] with [d4b] 40,000 left in ending inventory. [cmp] See why a shutdown never makes each unit [ti3] cost more. [c1] Under GAAP, 160,000 units absorb $1,600,000 at $10 each, [c2] and [c2b] $400,000 is expensed right away. [c3] Panda instead spread [c3b] all $2,000,000 over 160,000 units, inflating the rate to [c3c] $12.50 each. [trp] Now see how much [ti4] ending inventory is overstated. [t1] On 120,000 units sold, [t1a] $1,500,000 versus [t1c] $1,200,000 puts [t1b] $300,000 into cost of sales. [t2] On 40,000 units still in inventory, [t2a] $500,000 versus [t2c] $400,000 leaves a [t2b] $100,000 overstatement. [t3] Under GAAP, [t3b] $400,000 is expensed directly. [why] Notice why the overstatement is [ti6] $100,000 and not $400,000. [wy1] $400,000 is total idle cost, but [wy1b] $300,000 already flowed into cost of sales on sold units. [wy2] And $500,000 is all fixed overhead in inventory, when [wy2b] $400,000 is allowed. [wy3] Only [wy3b] 40,000 unsold units carry $2.50 too much. [adj] So you propose [ti5] the adjustment: [a1] debit [a1b] cost of sales [a2] and credit [a2b] inventory for $100,000, [a3] lifting expense to [a3b] $1,600,000 and cutting ending overhead to [a3c] $400,000. [hi] Remember the flip side: what if output is [ti7] abnormally high? [hi1] Normal capacity gives $10 a unit, [hi2] but making 250,000 units drops the rate to [hi2b] $8. [hi3] The rate [hi3b] falls so inventory never exceeds [hi3c] actual cost.
+But this year, [sk] there was a strike. [k3] How many sensors did Panda make? [k1] Normally, it's 400,000. [k2] This year, it was only 300,000. [sp] So Panda [sp1] shared out all of its overhead over those. [p1] $2,400,000 [p2] over 300,000 sensors [p3] is [p3b] $8.00 each. Is that right? [p4] Did each sensor get [p4b] more expensive to make? [p5] No. It took the same parts, and the same work. It was [p5b] the strike that cost money. [ru] So you keep the normal rate, and [ru1] expense the rest. [u0] That's the rule in ASC 330. [u1] 300,000 sensors, at $6.00 each, take $1,800,000. [u2] And the other [u2b] $600,000 is an expense this year. [hm] So how much is [hm1] inventory wrong? Be careful here, because it isn't the whole $600,000. [h1] 250,000 of those sensors are sold, and they took [h1b] $500,000 too much with them. [h3] But that's in cost of sales, so it's [h3b] an expense already. [h2] Only the 50,000 that are still here are wrong, by [h4] $2.00 each. That's [h2b] $100,000. [en] So we [en1] propose an entry. [e1] Debit cost of sales for $100,000, [e2] and credit inventory. That takes the last of the strike out of it. [ck] So [ck1] what do we check when we test overhead? [ck2] See if the factory made [ck2b] as many as it normally does. [ck3] Work out the rate yourself, and see if you [ck3b] get the same one. [ck4] And make sure that there are [ck4b] only factory costs in it. What it costs to sell a sensor doesn't belong there. [hi] What about [hi1] a very busy year? Say that Panda makes 480,000. [y1] At $6.00 each, it would put [y1b] $2,880,000 into inventory. [y2] But it only spent $2,400,000, [y2a] which is $5.00 each. [y3] So in a year like that, [y3b] the rate goes down. Inventory can't cost more than you spent.
 
-## Write-downs to net realizable value (nrv)
+## Can it still sell them? (nrv)
 
 ```screen
-# Which rule applies under __@ti1 ASC 330__?
-[left 38]
-image sale-coat 1:1 w=460
+# Which number do you __@wn compare the cost with__?
+table How it values inventory | Compare cost with
+- @r1 FIFO, or average cost | __@r1b* Net realizable value__
+- @r2 LIFO, or the retail method | __@r2b Market__
+text @r3 Net realizable value: the selling price, // less __@r3b* what it costs to finish and sell it__
+--- @ol
+# 3,000 old sensors __@ol1=yellow aren't selling__
+[left 40]
+image old-and-new-stock 1:1 w=470
 [right]
-table tight Costing method | Inventory reported at lower of
-- @r1 __@r1b* FIFO__ or weighted average | Cost and __@r1c* net realizable value (NRV)__
-- @r2 __@r2b* LIFO__ or retail method | Cost or __@r2c* market__
-text @r3 NRV = estimated selling price minus // __@r3b* costs to complete and sell__
---- @sen
-# Panda Components Co.'s __@ti2 discontinued sensors__
-[left 56]
-doc 2,000 sensors (FIFO) ;; Dec 31, Year 2
-- @s1 Historical cost | $50
-- @s2 January selling price | __@s2b $48__
-- @s3 Selling commission | __@s3b $3__
-- @s4 Replacement cost | $44
-- @s5 Normal profit margin | $4
-[right]
-image unsold-candles 1:1 w=400
---- @cal
-# Compute __@ti3 the NRV write-down__
-columns h=300 $
-- @k1 gray Cost // per unit | 50
-- @k2 gray January // price | 48
-- @k3 green Net realizable // value (NRV) | 45
-eq @k4 ($50 - $45) × 2,000 | @k5 = ((@k5b $10,000 write-down))
---- @wde
-# Record __@ti6 the write-down__ in Year 2
-journal December 31, Year 2
-- @wd1 Dr __@wd1b Loss on inventory write-down__ | 10,000
-- @wd2 Cr __@wd2b Inventory__ | 10,000
-text @wd3 January sales before the report date are __@wd3b* direct evidence__ of year-end NRV
---- @err
-# Three __@ti4=yellow valuation traps__ to avoid
-table Wrong write-down | What went wrong
-- @e1 $4,000 | Used $48 price; forgot the __@e1b=yellow $3 commission__
-- @e2 $12,000 | Used __@e2b=yellow $44 replacement cost__ (LIFO rule, not FIFO)
-- @e3 $18,000 | Used __@e3b=yellow $41 market floor__ (LIFO rule, not FIFO)
---- @fnd
-# How auditors spot __@ti5 obsolete goods__
+table tight Each one, under FIFO | Amount
+- @a1 Sold in January for | $27
+- @a2 The seller's commission | -2
+- (total) @a3 Net realizable value | __@a3b* $25__
+- @a4 Cost | __@a4b $30__
+eq @a5 $5 × 3,000 | @a6 = ((@a6b a $15,000 write-down))
+--- @mi
+# Two __@mi1=yellow easy mistakes__
+table The write-down | What went wrong
+- @n1 $9,000 | It forgets __@n1b=yellow the commission__
+- @n2 $24,000 | It uses __@n2b=yellow what a new one costs to buy__, $22: // that's for LIFO
+--- @fi
+# How do you __@fi1 find the others__?
 [left 38]
 image lamp-shelf 1:1 w=460
 [right]
-list ticks
-- (v@f1) @f1 Compare cost to __@f1b* January selling prices__
-- (v@f2) @f2 Run __@f2b aging and turnover__ analytics
-- (v@f3) @f3 Note __@f3b damaged or dusty stock__ at the count
-- (v@f4) @f4 __@f4b* Inquire__ of sales and production staff
-```
-
-Now test the second half of valuation. Under [ti1] ASC 330, the costing method sets the rule. [r1] Companies using [r1b] FIFO or weighted average use the lower of cost and [r1c] net realizable value, or NRV. [r2] Companies using [r2b] LIFO or the retail method use the lower of cost or [r2c] market. [r3] NRV equals expected selling price minus [r3b] costs to complete and sell. [sen] Apply this to Panda's [ti2] 2,000 discontinued sensors, carried on FIFO. [s1] Cost is $50 each. [s2] In January, before the report date, Panda sells them for [s2b] $48 [s3] minus a [s3b] $3 selling commission. [s4] Replacement cost is $44, [s5] and normal profit is $4. [cal] Compute [ti3] the NRV write-down. [k1] Cost is $50, [k2] January price is $48, [k3] and subtracting the $3 commission leaves an NRV of $45. [k4] A $5 drop times 2,000 sensors [k5] gives a [k5b] $10,000 write-down. [wde] Record [ti6] the write-down in Year 2: [wd1] debit [wd1b] loss on inventory write-down [wd2] and credit [wd2b] inventory for $10,000. [wd3] January sales before the report date give [wd3b] direct evidence of year-end NRV. [err] Avoid [ti4] three exam traps. [e1] $4,000 ignores the [e1b] $3 commission. [e2] $12,000 uses [e2b] replacement cost, [e3] and $18,000 uses the [e3b] market floor; both apply to LIFO, not FIFO. [fnd] How do you spot [ti5] obsolete stock across the warehouse? [f1] Compare cost to [f1b] January selling prices, [f2] run [f2b] aging and turnover analytics, [f3] follow up [f3b] dusty stock noted at the count, [f4] and [f4b] inquire of sales and production staff.
-
-## Gross margin and turnover analytics (ratios)
-
-```screen
-# Watch December __@ti1=yellow gross margin jump__
-text Panda Components Co. monthly gross margin (periodic system)
-columns h=340
-- @m1 gray Jan to Nov // average | 30%
-- @m2 green December | ((@m2b 41%))
-text @m3 Prices, product mix, and suppliers __@m3b=yellow did not change__
---- @gmw
-# Why __@ti2 overstated inventory__ lifts margin
-table December (sales $400,000) | True | With $44,000 overstatement
-- @g1 Cost of sales | $280,000 | __@g1b=yellow $236,000__
-- @g2 Gross profit | $120,000 | $164,000
-- (total) @g3 Gross margin | ((@g3b=black 30.0%)) | ((@g3c 41.0%))
---- @gmd
-# Know which way __@ti5 each error__ moves margin
-table Error in December (periodic) | Effect on gross margin
-- @md1 __@md1b* Overstated__ ending inventory | __@md1c=yellow Jumps up__
-- @md2 Understated ending inventory | __@md2b Drops down__
-- @md3 Overstated December purchases | __@md3b Drops down__
-- @md4 Understated December sales | __@md4b Drops down__
---- @trn
-# Gather the inputs for __@ti3 inventory turnover__
-[left 38]
-image dashboard-inspector 1:1 w=460
-[right]
-big @tr0 Panda Components Co., Year 2
-table tight | Amount
-- @tr1 Cost of sales | $3,600,000
-- @tr2 Sales (do not use) | $4,800,000
-- @tr3 Inventory: Jan 1 to Dec 31 | $500k to $700k
-- (total) @tr4 Average inventory | __@tr4b $600,000__
---- @trn2
-# Turnover fell from __@ti4=yellow 9.0 to 6.0 times__
-columns h=300
-- @tv0 gray Year 1 // turnover | 9.0
-- @tv1 green Year 2 // turnover | ((@tv1b 6.0))
-eq @tv2 $3,600,000 ÷ $600,000 | @tv3 = ((@tv3b 6.0 times))
-text @tv6 Falling turnover warns of __@tv6b=yellow* slow-moving or obsolete__ goods
---- @trp
-# Avoid __@ti6=yellow two turnover traps__
-table Wrong formula | Wrong result | Mistake
-- @tv4 Sales ÷ average inventory | 8.0 times | Used __@tv4b=yellow sales__ instead of cost of sales
-- @tv5 Cost of sales ÷ Jan 1 inventory | 7.2 times | Used __@tv5b=yellow beginning__ instead of average
-text @tv7 Inventory is carried at cost, so turnover uses __@tv7b* cost of sales__
-```
-
-Now run analytical procedures on cost of sales. Look at Panda's periodic system, where [ti1] December gross margin jumps. [m1] For eleven months, gross margin averages 30%. [m2] Then December leaps to [m2b] 41%, [m3] even though prices, mix, and suppliers [m3b] never changed. [gmw] See why [ti2] overstated ending inventory drives that spike. On $400,000 of December sales, [g1] overstating ending inventory by $44,000 cuts cost of sales from $280,000 to [g1b] $236,000. [g2] Gross profit climbs to $164,000, [g3] pushing margin from [g3b] 30.0% to [g3c] 41.0%. [gmd] Know which way [ti5] each error pushes margin. [md1] [md1b] Overstated ending inventory pushes margin [md1c] up. [md2] Understated ending inventory pushes it [md2b] down. [md3] Overstated purchases push it [md3b] down, [md4] and understated sales push it [md4b] down too. [trn] Next, gather the inputs for [ti3] inventory turnover. [tr0] For Year 2, [tr1] cost of sales is $3,600,000 [tr2] on $4,800,000 of sales. [tr3] Inventory rose from $500,000 to $700,000, [tr4] giving an average of [tr4b] $600,000. [trn2] [tv2] Divide $3,600,000 by $600,000: [tv3] [tv3b] 6.0 times, [tv0] down from 9.0 in Year 1 to [tv1] [ti4] [tv1b] 6.0. [tv6] Slower turnover means stock is piling up, warning of [tv6b] slow-moving or obsolete goods. [trp] Avoid [ti6] two formula traps: [tv4] using [tv4b] sales gives 8.0, [tv5] and using [tv5b] beginning inventory alone gives 7.2. [tv7] Inventory sits at cost, so turnover always uses [tv7b] cost of sales.
-
-## Opening inventory and disclosures (open)
-
-```screen
-# First-year audit: __@ti1 opening inventory__ matters
-[left 38]
-image predecessor-auditor-handover 1:1 w=480
-[right]
-big @op0 Opening inventory flows into __@op0b* cost of sales__
-list numbers
-- @op1 Review the __@op1b* predecessor's workpapers__ // on the prior count
-- @op2 Test prior-year __@op2b count sheets and costing__
-- @op3 Observe a current count and __@op3b reconcile back__
---- @rep
-# A written representation is __@ti6=yellow not enough__
-[left 38]
-image letter 1:1 w=440
-[right]
-list
-- (x@rp1) @rp1 Management's letter __@rp1b=yellow never replaces__ // procedures you can perform
-- (v@rp2) @rp2 Use the __@rp2b* predecessor's workpapers__ // or test prior records first
---- @spl
-# If you __@ti2=yellow cannot get evidence__, split the opinion
-[left 38]
-image two-auditors-two-years 1:1 w=460
-[right]
-timeline 0..12 pad=40
-- @sp1 0 __@sp1b=yellow Jan 1__ ;; Opening not observed
-- @sp2 12 __@sp2b Dec 31__ ;; Count observed
-- @sp3 span gray 0..12 Income and cash flows
-text @sp4 Opening inventory touches __@sp4b the year__, not Dec 31 balances
---- @opn
-# Match the __@ti3 opinion to each statement__
-[left 28]
-image scope-limitation-locked-door 1:1 w=360
-[right]
-table tight Statement | Material, not pervasive | Pervasive
-- @o1 Balance sheet | __@o1b* Unmodified__ | __@o1c* Unmodified__
-- @o2 Income statement & // cash flows | __@o2b=yellow* Qualified__ | __@o2c=yellow* Disclaimer__
---- @dis
-# Check __@ti4 four inventory disclosures__
-[left 36]
-image notes 1:1 w=440
-[right]
 list plain
-- @ds1 __@ds1b Costing method__ (FIFO, LIFO, or average)
-- @ds2 __@ds2b Major categories__: raw materials, // work in process, finished goods
-- @ds3 Significant __@ds3b* write-downs__
-- @ds4 Inventory __@ds4b* pledged as collateral__
---- @plg
-# Pledged goods __@ti5 stay in inventory__
-table Item at Panda Components Co. | Audit rule
-- @pg1 $1.2M finished goods pledged | __@pg1b* Stays in current inventory__
-- @pg2 Omitted from the notes | Ask company to __@pg2b* disclose it__
-- @pg3 Reported on bank confirmation | __@pg3b=yellow Not enough__: users never see confirmations
+- @d1 Look for __@d1b dust__ at the count
+- @d2 List what __@d2b hasn't sold in a year__
+- @d3 Compare prices __@d3b* after year-end__
+- @d4 Ask __@d4b the salespeople__
 ```
 
-Cost of sales depends on two inventory balances, not one. In a first-year audit, you missed January 1, yet [ti1] [op0] opening inventory flows straight into [op0b] Year 2 cost of sales and net income. How do you get evidence? [op1] Review the [op1b] predecessor auditor's workpapers on the prior count, [op2] test prior-year [op2b] count sheets and costing, [op3] or observe a current count and [op3b] reconcile back through reliable perpetual records. [rep] Remember: [ti6] a written representation is not enough. [rp1] Management's letter supports other evidence, but [rp1b] never replaces procedures you can perform; [rp2] always inspect the [rp2b] predecessor's workpapers or prior records first. [spl] What if you still [ti2] cannot get sufficient evidence? Split the opinion. [sp1] January 1 was [sp1b] not observed, [sp3] affecting the year's income and cash flows. [sp2] Yet December 31 [sp2b] was observed, [sp4] so the scope limit touches [sp4b] the year's activity, not the year-end balance sheet. [opn] Match [ti3] the opinion to each statement. [o1] Financial position stays [o1b] [o1c] unmodified because the year-end count supports the balance sheet. [o2] Results of operations and cash flows get a [o2b] qualified opinion when material and not pervasive, or a [o2c] disclaimer when pervasive. [dis] Finally, check [ti4] four required disclosures: [ds1] the [ds1b] costing method, [ds2] [ds2b] major categories of raw materials, work in process, and finished goods, [ds3] significant [ds3b] write-downs, [ds4] and inventory [ds4b] pledged as collateral. [plg] Remember: [ti5] pledged goods stay in inventory. [pg1] $1.2 million of pledged finished goods [pg1b] stays in current inventory because Panda still owns them. [pg2] If omitted from the notes, ask management to [pg2b] disclose the pledge, and consider a modified opinion if they refuse. [pg3] A bank confirmation is [pg3b] never enough, because statement users never see confirmations.
+So the cost is right. But can Panda still sell its sensors for that much? If it can't, it writes them down. [wn] What you compare the cost with depends on the method. [r1] With FIFO or average cost, it's [r1b] net realizable value. [r2] With LIFO, which is last in, first out, or with the retail method, it's [r2b] market. [r3] Net realizable value is the selling price, less [r3b] what it costs to finish it and sell it. [ol] Panda uses FIFO, and it has 3,000 old sensors that [ol1] aren't selling. [a1] In January, it got rid of a few, for $27 each. [a2] The seller got a commission of $2, [a3] so net realizable value is [a3b] $25. [a4] And they cost [a4b] $30. [a5] That's $5 each, for 3,000 of them, [a6] so it's [a6b] a $15,000 write-down. [mi] There are two [mi1] easy mistakes here. [n1] If you get $9,000, you forgot [n1b] the commission. [n2] If you get $24,000, you used $22, which is [n2b] what a new one would cost to buy. That number is for LIFO. [fi] And how do you [fi1] find the others? [d1] At the count, look for [d1b] dust. [d2] Ask for a list of everything that [d2b] hasn't sold in a year. [d3] Compare the cost with prices [d3b] after year-end. [d4] And ask [d4b] the salespeople. They know what nobody wants.
 
-## Everything on one screen (recap)
+## Two quick numbers (ratios)
 
 ```screen
-# Auditing cost of sales and __@ti1 inventory prices__
-recap
-- @r1 :receipt-text: Price tests | Vouch costs to __@r1b* invoices__; check __@r1c* extensions__
-- @r2 :factory: Normal capacity | Expense __@r2b* idle overhead__ immediately (__@r2c* ASC 330__)
-- @r3 :tag: Write-downs | FIFO uses __@r3b* NRV__; LIFO and retail use __@r3c* market__
-- @r4 :trending-up: Gross margin | December spike signals __@r4b=yellow* overstated inventory__
-- @r5 :gauge: Turnover | Divide __@r5b* cost of sales__ by __@r5c* average inventory__
-- @r6 :file-check: Opening stock | Balance sheet __@r6b* clean__; income __@r6c=yellow* qualified or disclaimed__
+# December is __@de=yellow too good__
+[left 50]
+columns h=420 max=46
+- @g1 gray January to // November | 30%
+- @g2 green December | ((@g2b=yellow 39%))
+[right]
+big @g0 Gross margin
+text @gm What's left of each // dollar of sales, // __@gm1 after the cost__
+list
+- (x@g3) @g3 Higher prices?
+- (x@g4) @g4 Cheaper parts?
+--- @wy
+# It is __@wy1=yellow the plastic cases__
+table tight December | It should be | In the books
+- @q1 Sales | $400,000 | $400,000
+- @q2 Cost of sales | (280,000) | __@q2b=yellow (244,000)__
+- (total) @q3 Gross profit | $120,000 | $156,000
+- @q4 Gross margin | 30% | __@q4b=yellow* 39%__
+text @q5 Inventory is $36,000 too high, // so cost of sales is __@q5b=yellow* $36,000 too low__
+--- @di
+# Which way does __@di1 the margin move__?
+table The mistake | Gross margin
+- @v1 Inventory at year-end is too high | __@v1b* Too high__
+- @v2 Inventory at year-end is too low | __@v2b=yellow* Too low__
+- @v3 A purchase is left out | __@v3b* Too high__
+- @v4 A sale is left out | __@v4b=yellow* Too low__
+--- @tu
+# How many times did it __@tu1 sell its inventory__?
+eq @t1 $3,200,000 | @t2 ÷ $800,000 | @t3 = ((@t3b 4 times))
+list
+- (v@t4) @t4 Divide __@t4b cost of sales__, not sales
+- (v@t5) @t5 By __@t5b the average__ of __@t5c $600,000__ and __@t5d $1,000,000__
+--- @sl
+# It sold its inventory __@sl1=yellow fewer times__
+[left 46]
+text Turnover
+columns h=380 max=7
+- @w1 gray Last // year | 6
+- @w2 green This // year | 4
+[right]
+table tight 365 days ÷ turnover | It waits
+- @w3 Last year | 61 days
+- @w4 This year | __@w4b=yellow* 91 days__
+text @w5 Something __@w5b=yellow isn't selling__
 ```
 
-So tie cost of sales and [ti1] inventory prices together. [r1] Vouch unit costs to [r1b] invoices and recalculate [r1c] extensions. [r2] Under [r2c] ASC 330, allocate fixed overhead at normal capacity and expense [r2b] idle overhead immediately. [r3] Write FIFO inventory down to [r3b] NRV, while LIFO and retail use [r3c] market. [r4] Watch a December gross margin spike for [r4b] overstated ending inventory. [r5] Compute turnover as [r5b] cost of sales over [r5c] average inventory. [r6] And in a first-year audit, unsupported opening inventory leaves the balance sheet [r6b] clean while [r6c] modifying income and cash flows.
+We've tested one thing at a time. Now let's step back and look at two quick numbers. The first is [g0] gross margin. [gm] That's what's left of each dollar of sales, [gm1] after the cost. [g1] From January to November, it's 30%. [g2] In December, it's [g2b] 39%. That's [de] too good. [g3] Did Panda raise its prices? No. [g4] Did its parts get cheaper? No. [wy] So what happened? It's [wy1] the plastic cases. [q1] December's sales were $400,000. [q5] When inventory is $36,000 too high, cost of sales is [q5b] $36,000 too low. [q2] So instead of $280,000, it's [q2b] $244,000. [q3] Gross profit goes up, from $120,000 to $156,000, [q4] and the margin goes from 30% [q4b] to 39%. [di] So which way does [di1] the margin move? [v1] When inventory is too high, the margin is [v1b] too high. [v2] When it's too low, the margin is [v2b] too low. [v3] When a purchase is left out, cost of sales is missing something, and the margin is [v3b] too high. [v4] And when a sale is left out, it's [v4b] too low. [tu] The second number tells you how many times Panda [tu1] sold its inventory this year. That's called turnover. [t1] Take cost of sales, $3,200,000, [t2] and divide it by the average inventory, $800,000. [t3] That's [t3b] 4 times. [t4] Be careful to use [t4b] cost of sales, because inventory is at cost, too. [t5] And use [t5b] the average of what it had at the start, [t5c] $600,000, and at the end, [t5d] $1,000,000. [sl] Is 4 good? [w1] Last year, it was 6. [w2] This year, it's 4, so Panda sold its inventory [sl1] fewer times. You can turn that into days. [w3] Last year, a sensor waited about 61 days before it was sold. [w4] This year, it waits [w4b] 91. [w5] So [w5b] something isn't selling, and you go back and look for what to write down.
+
+## What goes in the notes? (notes)
+
+```screen
+# What do __@no the notes__ have to say?
+[left 38]
+image notes 1:1 w=460
+[right]
+list ticks
+- @no1 __@no1b The method__, such as FIFO
+- @no2 __@no2b Raw materials, work in process__, // finished goods
+- @no3 __@no3b Big write-downs__
+- @no4 What is __@no4b* pledged for a loan__
+--- @pl
+# Pledged goods __@pl1 stay in inventory__
+table $300,000 of sensors, pledged to the bank | 
+- @x1 On the balance sheet? | @x1b __@x1b+0.3* Yes, in inventory__
+- @x2 In the notes? | @x2b __@x2b+0.3* Yes__
+- @x3 Is it enough that the bank told us? | @x3b __@x3b+0.3=yellow* No__
+```
+
+Last, we read [no] the notes. [no1] They should name [no1b] the method, such as FIFO. [no2] They should show how much is [no2b] raw materials, work in process, and finished goods. [no3] They should explain [no3b] any big write-downs. [no4] And they should say what's [no4b] pledged for a loan. [pl] Panda pledged $300,000 of its sensors to a bank. [x1] Do they come off the balance sheet? [x1b] No, pledged goods [pl1] stay in inventory, because Panda still owns them. [x2] Do the notes have to say so? [x2b] Yes. [x3] And what if the bank told us about it in its confirmation? [x3b] That's not enough, because the people who read the statements never see that.
+
+## Recap (recap)
+
+```screen
+# A mistake in inventory __@ti is a mistake in profit__
+recap
+- @r1 :receipt-text: Prices | Compare the list __@r1b* with the invoices__
+- @r2 :factory: Overhead | Keep the normal rate, and __@r2b* expense the idle part__
+- @r3 :tag: Write-downs | Selling price, __@r3b* less the cost to sell__
+- @r4 :trending-up: Gross margin | A jump may mean __@r4b* inventory is too high__
+- @r5 :refresh-cw: Turnover | Cost of sales ÷ __@r5b* average inventory__
+```
+
+So a mistake in inventory [ti] is a mistake in profit. [r1] For the prices, compare the list [r1b] with the invoices. [r2] For overhead, keep the normal rate in a slow year, and [r2b] expense the idle part. [r3] For write-downs, take the selling price, [r3b] less the cost to sell. [r4] If gross margin jumps in December, [r4b] inventory may be too high. [r5] And turnover is cost of sales, divided by [r5b] the average inventory. When it falls, something isn't selling.
 
 ## Where to go next (outro)
 
-[links] Every dollar wrong in inventory valuation travels straight into cost of sales and profit, so test both sides of the equation. [next] In the next video, we leave inventory behind and start the search for unrecorded liabilities by checking what the company paid in January.
+[links] One decimal point made December look like Panda's best month of the year. So when a number looks too good, ask why. [next] In the next video, we'll look for bills that nobody recorded, and we'll start with what the company paid in January.

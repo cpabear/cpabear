@@ -124,7 +124,7 @@ First, [consign] goods on consignment. [sh] Cub sent $80,000 of games to a shop,
 [left 38]
 image stores-goods 1:1 w=500
 [right]
-big @pw $250,000 of games
+big @pw $250,000 of games, // in __@pw2 a public warehouse__
 list numbers
 - @wa __@wa+0.7* Confirm__: ask the warehouse
 - @wb Or __@wb+0.3* do other work__ of our own
@@ -136,7 +136,7 @@ cards h=240
 - @wb2 ![watched-count] Look at the goods ;; __@wb2+0.4 Inspect__ them, or __@wb3 watch a count__
 - @wc ![checklist] Look at its controls ;; Read __@wc+1.5 a SOC 1 report__
 - @wd ![contract] Look at the papers ;; __@wd+0.4 Warehouse receipts__
-small @wc SOC stands for system and organization controls
+small @soc SOC stands for system and organization controls
 --- @conf
 # What does __@ti2 the reply__ say?
 [left 58]
@@ -174,7 +174,7 @@ list
 text @lm6 If something looks wrong, __@lm6+0.8* go and check__
 ```
 
-Cub also keeps [pw] $250,000 of games in a public warehouse, which stores goods for many companies. There are two ways to [ti1] get evidence about them. [wa] We can ask the warehouse to confirm how many there are, and what condition they're in. [wb] Or we can do other work of our own. [either] We use one, or both. [more] So what is that [ti5] other work? [wb2] You can go and inspect the games, [wb3] or watch the warehouse count them. [wc] You can read another auditor's report on its controls, such as a SOC 1 report. [wd] And you can look at the warehouse receipts. [conf] Here's [ti2] the reply. [k1] It came straight to us. [k2] They hold 12,500 games, [k3] in good condition. [k4] And look: they're pledged to a bank, as collateral for a loan. [k5] So we may ask the bank about it, too, [k6] and the notes should disclose it. [enough] But [ti3] when is a letter enough? [e1] Is the warehouse independent, with a good name? [e2] Is this a small part of Cub's total assets? [e3] Then a letter may be enough. [e4] But say that Cub's own CEO controlled the warehouse, [e5] or that a third of its assets were in there. Then we'd do more, such as go and look. [lme] Even good papers can be wrong. [lme0] Take the London Metal Exchange, where people trade nickel that sits in warehouses. [lm1] In March 2023, it found nine lots that weren't the metal that the papers promised. [lm2] One thing that gave it away was, quote, [lm2b] "the weight of the bags." [ti4] It was wrong. [lm3] The exchange had every bag of nickel in its warehouses checked, and found no more. So that's nine receipts [lm3b] out of 6,337. [lm4] A warehouse receipt is good evidence. [lm5] But it doesn't prove what's in the bag. [lm6] So if something looks wrong, go and check.
+Cub also keeps [pw] $250,000 of games in [pw2] a public warehouse, which stores goods for many companies. There are two ways to [ti1] get evidence about them. [wa] We can ask the warehouse to confirm how many there are, and what condition they're in. [wb] Or we can do other work of our own. [either] We use one, or both. [more] So what is that [ti5] other work? [wb2] You can go and inspect the games, [wb3] or watch the warehouse count them. [wc] You can read another auditor's report on its controls, such as a SOC 1 report. [soc] The letters stand for system and organization controls. [wd] And you can look at the warehouse receipts, the papers that say what the warehouse took in. [conf] Here's [ti2] the reply. [k1] It came straight to us. [k2] They hold 12,500 games, [k3] in good condition. [k4] And look: they're pledged to a bank, as collateral for a loan. [k5] So we may ask the bank about it, too, [k6] and the notes should disclose it. [enough] But [ti3] when is a letter enough? [e1] Is the warehouse independent, with a good name? [e2] Is this a small part of Cub's total assets? [e3] Then a letter may be enough. [e4] But say that Cub's own CEO controlled the warehouse, [e5] or that a third of its assets were in there. Then we'd do more, such as go and look. [lme] Even good papers can be wrong. [lme0] Take the London Metal Exchange, where people trade nickel that sits in warehouses. [lm1] In March 2023, it found nine lots that weren't the metal that the papers promised. [lm2] One thing that gave it away was, quote, [lm2b] "the weight of the bags." [ti4] It was wrong. [lm3] The exchange had every bag of nickel in its warehouses checked, and found no more. So that's nine receipts [lm3b] out of 6,337. [lm4] A warehouse receipt is good evidence. [lm5] But it doesn't prove what's in the bag. [lm6] So if something looks wrong, go and check.
 
 ## Three trucks on December 31 (roads)
 
@@ -241,7 +241,7 @@ table tight Receiving report | Came | Cub Entertainment recorded it
 --- @terms
 # After the last one, __@ti5* read the terms__
 table Receiving report | It came | So it belongs in
-- @n4 5121, $15,000 | __@n4+1.0 FOB destination__ | @n5 __@n5* January__
+- @n4 5121, __@n4b $15,000__ | __@n4+1.0 FOB destination__ | @n5 __@n5* January__
 - @n8 5122, $45,000 | __@n8b FOB shipping point__ | @n9 __@n9* December__
 text @n9 Both are __@n9+1.0 recorded in the right year__
 --- @part
@@ -266,7 +266,7 @@ table If it is a December sale |
 - @sa3 Receivables | __@sa3+0.3=yellow Too high__
 ```
 
-At the count, we wrote down two numbers, so that we'd know [ti1] where December ends. [lr] The last receiving report was number 5120, [ls] and the last shipping document was 8846. [tab] Now we can check [ti4] each delivery around year-end. [n0] Number 5119 came on December 30, [n1] and 5120, [n1b] the last one, on December 31. Cub recorded both in December. Good. [n2] But 5121 came on January 2, [n3] and Cub recorded it in January. [n6] And 5122 came on January 3, [n7] but Cub put that one in December. Is that a mistake? [terms] After the last number, you have to [ti5] read the terms. [n4] 5121 came FOB destination, so those $15,000 of games weren't Cub's until they got here. [n5] January is right. [n8] 5122 is the truck with $45,000 of games, [n8b] FOB shipping point. They were Cub's as soon as it left the supplier, [n9] so December is right. [part] What if Cub had put 5121 in December? A cutoff mistake [ti2] has a partner. [pa1] The games would be in inventory, [pa2] and their bill would be in payables. [pa3] So both would be $15,000 too high. [sale] What if [ti3] it's a sale? [sale0] Remember the truck that's going out, FOB destination. Say that Cub had already recorded a sale. [sa1] Then inventory would be $30,000 too low, [sa2] and revenue [sa3] and receivables would be too high.
+At the count, we wrote down two numbers, so that we'd know [ti1] where December ends. [lr] The last receiving report was number 5120, [ls] and the last shipping document was 8846. [tab] Now we can check [ti4] each delivery around year-end. [n0] Number 5119 came on December 30, [n1] and 5120, [n1b] the last one, on December 31. Cub recorded both in December. Good. [n2] But 5121 came on January 2, [n3] and Cub recorded it in January. [n6] And 5122 came on January 3, [n7] but Cub put that one in December. Is that a mistake? [terms] After the last number, you have to [ti5] read the terms. [n4] 5121 came FOB destination, so those [n4b] $15,000 of games weren't Cub's until they got here. [n5] January is right. [n8] 5122 is the truck with $45,000 of games, [n8b] FOB shipping point. They were Cub's as soon as it left the supplier, [n9] so December is right. [part] What if Cub had put 5121 in December? A cutoff mistake [ti2] has a partner. [pa1] The games would be in inventory, [pa2] and their bill would be in payables. [pa3] So both would be $15,000 too high. [sale] What if [ti3] it's a sale? [sale0] Remember the truck that's going out, FOB destination. Say that Cub had already recorded a sale. [sa1] Then inventory would be $30,000 too low, [sa2] and revenue [sa3] and receivables would be too high.
 
 ## So does it add up? (total)
 
@@ -350,4 +350,4 @@ So for goods that you can't see, ask who owns them, and [ti1] is it there? [r1] 
 
 ## Send-off (outro)
 
-[links] So $385,000 was missing, and none of it was lost. It just wasn't here. [next] Next time, we'll audit property and equipment, where most of the balance was already there last year. [date] That one's next.
+[links] So $385,000 was missing, and none of it was lost. It just wasn't here. [next] Next time, we'll audit property and equipment, where most of the balance was already there last year. [date] See you there.

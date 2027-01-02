@@ -501,6 +501,12 @@ stack max=900000 Fair value
 eq $900,000 | - $550,000 | = [g:$350,000 loss]
 ```
 
+**When the forecast decides the test.** A hopeful forecast can make a loss disappear in the first step, before anyone looks at fair value. Kodiak Mills' pancake mix line stopped in March, when its biggest customer left. It is on the books at \$2,600,000, and management forecasts undiscounted cash flows of \$2,700,000, so it reports no loss. But the forecast has the line back at full speed next year, while the board's minutes say that the customer is not coming back, and next year's budget has the line at half speed. At half speed, the cash flows are \$2,200,000, which is \$400,000 short. The line fails the first step, and with a fair value of \$1,900,000, the loss is \$2,600,000 - \$1,900,000 = **\$700,000**. The auditor also looks at how last year's forecast turned out: if that one was too high, this one may be, too.
+
+**When fair value comes from an appraiser.** An appraisal is evidence, not proof. The auditor asks whether the appraiser knows assets of this kind, whether the appraiser has any ties to the company, whether the assumptions and the method make sense, and whether the data that the company supplied is complete and accurate.
+
+**When the asset will be sold.** The two steps are for assets that the company goes on using. An asset that meets the criteria for **held for sale** is carried at the lower of its carrying amount and its fair value **less the cost to sell it**, and depreciation stops. If Kodiak Mills held its line for sale, with \$30,000 of costs to sell, the loss would be \$2,600,000 - (\$1,900,000 - \$30,000) = **\$730,000**. So the auditor asks what management plans to do with an idle asset, and looks for the plan in the minutes.
+
 <MultipleChoice id="MCQ-AUD-00725">
 
 Sales of the products made by one of Grizzly Industries' asset groups have fallen sharply, and Grizzly plans to keep using the group. At December 31, Year 2, the auditor gathers the following about the group:

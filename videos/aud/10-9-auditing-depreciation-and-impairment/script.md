@@ -8,332 +8,302 @@ spoken: shine
 links: Auditing Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---
 
-## Why estimates drive both accounts (hook)
+## Two numbers nobody can look up (hook)
 
 ```screen
-# Both turn long-lived assets __@ti1 into expense__
+# Two numbers that nobody can __@lk look up__
+cards h=250
+- @dp ![calendar] Depreciation ;; Spread the cost over // __@dpb the years you use it__
+- @im ![half-used-plant] Impairment ;; Write it down when // __@imb=yellow it's worth less__
+--- @gs
+# So management __@gs1=yellow makes estimates__
 [left 38]
-image wood-carver 1:1 w=480
+image boss 1:1 w=480
 [right]
-big Two estimates on property and equipment
-list numbers
-- @h1 __@h1b* Depreciation__: spreads cost // across useful life
-- @h2 __@h2b* Impairment__: writes an asset down // when value drops
+list
+- (?) @g1 How many years __@g1b will it last__?
+- (?) @g2 What will we get for it __@g2b at the end__?
+- (?) @g3 How much __@g3b cash will it bring in__?
+text @g4 We audit __@g4b* the estimates__, too
 --- @ko
-# Meet __@ti2 Kodiak Mills Corp.__
+# Kodiak Mills Corp. __@ko1 makes flour__
 [left 38]
 image factory 1:1 w=480
 [right]
-big @ko Kodiak Mills Corp. ;; Year 2 audit by Bear Partners LLP
+big @k0 This year
 list plain
-- @k1 Equipment cost, Jan 1: __@k1b $5,400,000__
-- @k2 Delivery trucks sold at __@k2b repeated gains__
-- @k3 One packaging line has __@k3b=yellow falling demand__
---- @why
-# Why auditors look __@ti3 past the math__
-[left 38]
-image tilted-scale 1:1 w=460
-[right]
-big @w0 Both balances rely on __@w0b* management's estimates__
-list plain
-- @w1 Longer lives __@w1b lower__ depreciation expense
-- @w2 Rosy cash flows __@w2b=yellow hide__ impairment losses
-- @w3 You test both __@w3b* arithmetic and assumptions__
+- @k1 It bought __@k1b new machines__
+- @k2 It sold __@k2b 30 old trucks__
+- @k3 One line has __@k3b=yellow stood still__ since March
 ```
 
-Depreciation and impairment do the same basic job: they [ti1] turn long-lived assets into expense. [h1] [h1b] Depreciation spreads cost over an asset's useful life. [h2] [h2b] Impairment writes an asset down when its value drops below carrying amount. [ko] We'll audit both at [ti2] Kodiak Mills Corp. in its Year 2 audit by Bear Partners. [k1] Kodiak starts Year 2 with [k1b] $5,400,000 of equipment, [k2] sells old delivery trucks at [k2b] repeated gains, [k3] and runs one packaging line facing [k3b] falling demand. [why] Notice why auditors look [ti3] past the math. [w0] Both accounts rest on [w0b] management's estimates. [w1] Stretching useful lives [w1b] lowers depreciation, [w2] and optimistic cash flows can [w2b] hide an impairment loss. [w3] So you test both [w3b] arithmetic and assumptions. [title] In this video, we'll [recalc] recalculate depreciation and test the rollforward, then see [lives] what disposal gains reveal about useful lives and prospective changes. Next, we'll spot [signs] impairment indicators, walk through [test] the two-step impairment test, [check] challenge forecasts, and review disclosures.
+Depreciation and impairment are two numbers that nobody can [lk] look up. [dp] Depreciation spreads the cost of something over [dpb] the years that you use it. [im] Impairment writes it down, when [imb] it's worth less than the books say. There's no invoice for either one. [gs] So management has to make [gs1] estimates. [g1] How many years [g1b] will a machine last? [g2] What will we get for it [g2b] at the end? [g3] And until then, how much [g3b] cash will it bring in? [g4] So it's not enough to check the math. We audit [g4b] the estimates, too. [ko] Our client is Kodiak Mills, which [ko1] makes flour. [k0] This year, [k1] it bought [k1b] new machines, [k2] it sold [k2b] 30 old trucks, [k3] and one of its lines has [k3b] stood still since March. All three will matter. [title] In this video, we'll [expect] work out the depreciation ourselves, and see [lives] if the useful lives are right, [change] and what happens when they change. Then we'll look for [signs] assets that may be worth less, [steps] test one in two steps, [cash] question the forecast behind it, [fair] and measure the loss. Last, [notes] we'll check the notes.
 
-## Recalculating depreciation (recalc)
+## Work it out yourself (expect)
 
 ```screen
-# Start with __@ti1 one machine's arithmetic__
+# Start with __@on one machine__
 [left 38]
-image ledger 1:1 w=460
+image factory-machine 1:1 w=460
 [right]
-big @m0 Cutting machine, straight-line
-table tight Asset detail | Amount
+table tight It fills boxes with flour | Amount
 - @m1 Cost | $200,000
-- @m2 Salvage value | 20,000
-- @m3 Useful life | 10 years
-eq @m4 ($200,000 - $20,000) ÷ 10 | @m5 = ((@m5b $18,000))
---- @pol
-# Check __@ti2 three things__ on every sample item
-cards h=190
-- @p1 :calculator: __@p1b* Arithmetic__ ;; Recalculate expense // from cost and life
-- @p2 :repeat: __@p2b* Consistency__ ;; Same method and life // as prior years
-- @p3 :wrench: __@p3b* Actual use__ ;; Useful life still fits // how it operates
---- @cls
-# Now expect __@ti3 a whole equipment class__
-[left 36]
-image machine-tags 1:1 w=440
+- @m2 Salvage value | __@m2b=yellow -20,000__
+- (total) @m3 To spread | $180,000
+eq @m4 $180,000 ÷ 10 years | @m5 = ((@m5b $18,000 a year))
+--- @ck
+# What do we __@ck1 check__?
+[left 38]
+image audit 1:1 w=480
 [right]
-big @c0 Kodiak Mills Corp. equipment, Year 2
-table tight 10-year straight-line, no salvage | Amount
-- @c1 Jan 1 cost | $5,400,000
-- @c2 Fully depreciated, still in use | __@c2b=yellow* (400,000)__
-- (total) @c3 Active beginning base | $5,000,000
-- @c4 Added July 1, Year 2 | __@c4b $1,200,000__
---- @exp
-# Two adjustments make __@ti4 the expectation exact__
-table Kodiak Mills Corp. equipment | Calculation | Expected
-- @e1 Held all year | $5,000,000 ÷ 10 | $500,000
-- @e2 Added July 1 (6 months) | $1,200,000 ÷ 10 × 6/12 | __@e2b 60,000__
-- (total) @e3 Expected Year 2 expense | | ((@e3b $560,000))
---- @imp
-# Check __@ti6 the implied rate__, too
-eq @im1 $560,000 expected | @im2 ÷ $5,600,000 avg. base | @im3 = ((@im3b 10.0%))
-text @im4 Policy rate for a 10-year straight-line life is __@im4b* 10.0%__
-text @im5 Kodiak Mills Corp. recorded $610,000, an implied rate of __@im5b=yellow 10.9%__
---- @gap
-# The books are __@ti5=yellow $50,000 too high__
-stack max=620000 Expected depreciation
-- @g1 green 560000 $560,000 ;; Expected
-stack max=620000 Recorded by Kodiak Mills Corp.
-- @g2 gray 560000 $560,000 ;; Expected
-- @g3 dark 50000 __@g3b=yellow* +$50,000__ ;; Investigate
-text @g4 Common errors: depreciating __@g4b=yellow fully depreciated assets__ // or taking a __@g4c=yellow full year__ on July additions
---- @acc
-# Roll __@ti7 accumulated depreciation__ forward
-bridge h=380 max=1550000 $
-- @ac1 (start) Jan 1 // balance | 1200000
-- @ac2 Year 2 // expense | +300000
-- @ac3 Sold machine // through July 1 | -65000
-- @ac4 (total) green Dec 31 // balance | 1435000
---- @dsp
-# Never skip __@ti8=yellow disposal-year depreciation__
-table Machine sold July 1, Year 2 | Removed
-- @dp1 Accumulated depreciation, Jan 1 | $60,000
-- @dp2 Year 2 depreciation to July 1 | __@dp2b* 5,000__
-- (total) @dp3 Total removed at sale | ((@dp3b $65,000))
-text @dp4 Skipping Year 2 depreciation __@dp4b=yellow misstates both__ book value and gain or loss
+list ticks
+- @c1 The math
+- @c2 The same method __@c2b as last year__
+- @c3 Does a life of 10 years // __@c3b* still fit how it's used__?
+--- @cl
+# Now take __@cl1 a whole class__ of machines
+[left 40]
+image machine-tags 1:1 w=500
+[right]
+big @w0 A life of 10 years, and no salvage value
+table tight Kodiak Mills Corp. | Cost
+- @w1 On January 1 | $5,400,000
+- @w2 Fully depreciated, __@w2c still running__ | __@w2b=yellow* -400,000__
+- (total) @w3 Still depreciating | $5,000,000
+- @w4 Bought on July 1 | __@w4b $1,200,000__
+--- @ex
+# What __@ex1 do we expect__?
+table Machines | The math | This year
+- @e1 The old ones, all year | $5,000,000 ÷ 10 | $500,000
+- @e2 The new ones, from July 1 | @e2a $1,200,000 ÷ 10 = $120,000, __@e2b × 6/12__ | @e2c 60,000
+- (total) @e3 What we expect | | ((@e3b $560,000))
+--- @gp
+# The books have __@gp1=yellow $60,000 more__
+stack max=620000 What we expect
+- @p1 gray 560000 $560,000
+stack max=620000 What the books have: $620,000
+- @p2 gray 560000 $560,000
+- @p3 dark 60000 __@p3b=yellow $60,000__
+text @p4 That is the new machines, __@p4b* from January to June__
+--- @rt
+# A quicker look gives __@rt1 the same warning__
+table Divide by the machines' cost, // __@q0 $5,600,000__ on average | The rate
+- @q1 What a life of 10 years means | __@q1b 10%__
+- @q2 The books, with $620,000 | __@q2b=yellow* 11%__
+--- @fg
+# What if you forget __@fg1=yellow the old ones__?
+table | Taken out | Left in
+- @f1 Still depreciating | $5,000,000 | __@f1b=yellow $5,400,000__
+- @f2 What we expect | $560,000 | $600,000
+- @f3 The books | $620,000 | $620,000
+- (total) @f4 The difference | @f4a __@f4a+0.3* $60,000__ | @f4b __@f4b+0.3=yellow* $20,000__
 ```
 
-Start by testing [ti1] one machine's arithmetic. [m0] Take a cutting machine depreciated straight-line. [m1] It cost $200,000, [m2] has a $20,000 salvage value, [m3] and a 10-year life. [m4] Cost minus salvage divided by 10 [m5] gives [m5b] $18,000 a year. [pol] For each sample asset, check [ti2] three things: [p1] [p1b] arithmetic, [p2] [p2b] consistency from year to year, [p3] and whether the life still fits [p3b] actual use. [cls] Next, build an expectation for [ti3] a whole asset class. [c0] Kodiak depreciates equipment straight-line over 10 years, no salvage, by months in service. [c1] January 1 cost is $5,400,000. [c2] Watch the first adjustment: [c2b] $400,000 is fully depreciated yet still running, so remove it. [c3] That leaves a $5,000,000 active base. [c4] Second, Kodiak placed [c4b] $1,200,000 of new equipment in service on July 1. [exp] Compute [ti4] the exact expectation. [e1] The $5,000,000 base held all year gives $500,000. [e2] The July 1 purchase ran six months, adding [e2b] $60,000. [e3] Together, we expect [e3b] $560,000. [imp] Cross-check with [ti6] the implied rate. [im1] Expected expense of $560,000 [im2] divided by the $5,600,000 average active base [im3] equals [im3b] 10.0%, [im4] matching a [im4b] 10-year straight-line policy. [im5] Kodiak's recorded $610,000 implies [im5b] 10.9%. [gap] [g1] We expected $560,000, [g2] yet Kodiak booked $610,000: [g3] [ti5] [g3b] $50,000 too high. [g4] If that beats our threshold, check whether Kodiak kept depreciating [g4b] fully depreciated assets or took a [g4c] full year on July purchases. [acc] Finally, roll [ti7] accumulated depreciation forward on classes with disposals. [ac1] Start with $1,200,000, [ac2] add $300,000 of Year 2 expense, [ac3] and subtract $65,000 on a machine sold July 1, [ac4] ending at $1,435,000. [dsp] Watch why we removed $65,000: never skip [ti8] disposal-year depreciation. [dp1] Take $60,000 accumulated at January 1 [dp2] plus [dp2b] $5,000 for the first half of Year 2, [dp3] removing [dp3b] $65,000. [dp4] Skipping that $5,000 [dp4b] misstates both carrying amount and gain or loss.
+Start with [on] one machine, which fills boxes with flour. [m1] It cost $200,000. [m2] When Kodiak is done with it, it should bring in [m2b] $20,000, and that's its salvage value. [m3] So there's $180,000 to spread, [m4] and with a life of 10 years, [m5] that's [m5b] $18,000 a year. [ck] What do we [ck1] check? [c1] The math, of course. [c2] Is it the same method [c2b] as last year? [c3] And does a life of 10 years [c3b] still fit how the machine is used? [cl] Now, Kodiak has hundreds of machines, so take [cl1] a whole class at once. [w0] These have a life of 10 years, and no salvage value. [w1] On January 1, they had a cost of $5,400,000. [w2] But [w2b] $400,000 of that is fully depreciated. Those machines [w2c] still run, but they have nothing left to depreciate, so take them out. [w3] That leaves $5,000,000. [w4] And on July 1, Kodiak bought [w4b] $1,200,000 more. [ex] So what [ex1] do we expect? [e1] The old ones run all year, and that's $500,000. [e2] The new ones [e2a] would be $120,000 for a whole year. [e2b] They ran for six months of it, [e2c] so it's $60,000. [e3] Together, we expect [e3b] $560,000. [gp] The books have [gp1] $60,000 more than that. [p1] We expected $560,000, [p2] and Kodiak has $620,000. [p3] Does that [p3b] $60,000 look familiar? [p4] It's the other half of the year on the new machines. Kodiak started to depreciate them [p4b] in January, before it even had them. [rt] There's a quicker look, which gives you [rt1] the same warning. Divide the expense by what the machines cost, which was [q0] $5,600,000 on average this year. [q1] A life of 10 years means [q1b] 10% of the cost each year. [q2] Kodiak's books come to [q2b] 11%, so something is off. [fg] And what if you forget to take out [fg1] the old ones? [f1] You'd start from [f1b] $5,400,000, [f2] so you'd expect $600,000. [f3] The books still have $620,000. [f4] So the difference [f4a] isn't $60,000 anymore. [f4b] It looks like $20,000, and you might let it go.
 
-## Useful lives and prospective changes (lives)
+## Are the useful lives right? (lives)
 
 ```screen
-# What __@ti1 disposal gains__ reveal about lives
-[left 38]
-image three-trucks 1:1 w=480
+# 30 trucks sold, and __@tr 27 gains__
+[left 40]
+image three-trucks 1:1 w=500
 [right]
-big @l0 Kodiak Mills Corp. sold 24 trucks
-list plain
-- @l1 Depreciated over __@l1b 4 years__, zero salvage
-- @l2 Kept __@l2b 5 to 6 years__, sold for 20% of cost
-- @l3 Recorded __@l3b=yellow* gains on 22 of 24__ sales
---- @pat
-# Read __@ti2 the disposal pattern__
-table Pattern over time | Carrying amounts | Useful lives
-- @pt1 Steady __@pt1b* gains__ on sales | Too low | __@pt1c* Too short__ (too fast)
-- @pt2 Many __@pt2b fully depreciated__ assets // still running | Too low | __@pt2c* Too short__
-- @pt3 Steady __@pt3b=yellow* losses__ on sales | Too high | __@pt3c=yellow* Too long__ (too slow)
---- @rev
-# Start from __@ti3 carrying amount__ on the change date
-[left 38]
-image truck-sale 1:1 w=460
+table Kodiak Mills Corp.'s trucks |
+- @t1 Their life in the books | 4 years
+- @t2 It keeps them | __@t2b=yellow* 5 or 6 years__
+- @t3 Then it gets | @t3a About 20% of the cost
+text @t4 The books say $0, // and __@t4b somebody pays for it__
+--- @pt
+# What do gains and losses __@pt1 tell you__?
+table What we see, year after year | So depreciation is | And the lives are
+- @a1 Gains when they're sold | @a1b Too fast | @a1c __@a1c+0.3* Too short__
+- @a2 Nothing left, and still in use | @a2b Too fast | @a2c __@a2c+0.3* Too short__
+- @a3 Losses when they're sold | @a3b Too slow | @a3c __@a3c+0.3=yellow* Too long__
+```
+
+The math can be right when the estimate is wrong. Look at Kodiak's trucks. [t1] It depreciates them over 4 years, down to nothing. [t2] But it keeps them [t2b] 5 or 6 years, [t3] and then it sells them [t3a] for about 20% of what they cost. [t4] So the books say that a truck is worth nothing, and then [t4b] somebody pays for it. That's why Kodiak sold 30 trucks, and had [tr] 27 gains. [pt] So what do gains and losses [pt1] tell you? [a1] If you see gains, year after year, [a1b] you're depreciating too fast. [a1c] The lives are too short, or the salvage values are too low. [a2] It's the same when many assets have nothing left on the books and are still in use. [a2b] That's too fast, [a2c] and too short. [a3] And if you see losses, it's the other way around: [a3b] too slow, [a3c] so the lives are too long.
+
+## What if the life changes? (change)
+
+```screen
+# Kodiak Mills Corp. __@km changes its estimate__
+[left 40]
+image truck-sale 1:1 w=480
 [right]
-big @r0 Truck bought Jan 1, Year 1 for $60,000
-table tight Original 4-year life, zero salvage | Amount
-- @r1 Original cost | $60,000
-- @r2 Years 1 and 2 ($15,000 × 2) | (30,000)
-- (total) @r3 Carrying amount, Jan 1, Year 3 | ((@r3b $30,000))
---- @rev2
-# Spread the rest over __@ti6 remaining life__
-big @rv0 Jan 1, Year 3 revision under ASC 250
-list plain
-- @rv1 New total life: 6 years, so __@rv1b* 4 years remain__
-- @rv2 New salvage value: __@rv2b $12,000__
-eq @rv3 ($30,000 - $12,000) ÷ 4 | @rv4 = ((@rv4b $4,500))
-text @rv5 Year 3 through Year 6 expense: __@rv5b* $4,500 a year__
+table tight One truck | Amount
+- @r1 Cost | $60,000
+- @r2 2 years, $15,000 each | -30,000
+- (total) @r3 On the books now | __@r3b $30,000__
+text @r4 New estimates: a life of __@r4b 6 years__, // and a salvage value of __@r4c $12,000__
+--- @nw
+# Spread only __@nw1 what is left__
+table tight The same truck | Amount
+- @n1 On the books now | $30,000
+- @n2 The new salvage value | -12,000
+- (total) @n3 To spread | $18,000
+eq @n4 $18,000 ÷ 4 years left | @n5 = ((@n5b $4,500 a year))
 --- @ch
-# Depreciation slows down __@ti4 prospectively__
-chart h=500 x=0..6 y=0..60000:15000 $ xt="0 Jan Y1, 2 Jan Y3, 4 End Y4, 6 End Y6"
-- @ch1 line gray 0,60000 4,0 at=2.8,6000 ;; Old plan
-- @ch2 line green 0,60000 2,30000 6,12000 at=4.2,39000 ;; New plan, $4,500/yr
-- @ch3! (ring@ch3+0.3) dot green 2,30000 at=1.1,24000 ;; $30,000
-- @ch4! (ring@ch4+0.3) dot green 6,12000 at=5.0,4500 ;; $12,000
-small @ch2 ASC 250: Years 1 and 2 are never restated
---- @trp
-# Three __@ti5=yellow estimate-change traps__ to avoid
-table Wrong Year 3 expense | What went wrong
-- @tp1 $3,000 | Divided by __@tp1b=yellow 6 total years__ instead of 4 remaining
-- @tp2 $7,500 | Ignored the new __@tp2b=yellow $12,000 salvage value__
-- @tp3 $8,000 | Went back to __@tp3b=yellow original $60,000 cost__
-text @tp4 Change in estimate is __@tp4b* prospective__; never restate prior years
+# The past __@ch0* stays as it is__
+chart h=500 x=0..6 y=0..60000:15000 $ xt="0 Bought, 2 Now, 4 Year 4, 6 Year 6"
+- @h1 line gray 0,60000 4,0 at=1.9,8000 ;; The old plan
+- @h2 line green 0,60000 2,30000 6,12000 at=4.2,30000 ;; The new plan
+- @h3! (ring@h3+0.3) dot green 2,30000 at=2.1,40000 ;; $30,000
+small @h4 ASC 250: __@h4b* a change in estimate__, from now on
+--- @mk
+# Two __@mk1=yellow easy mistakes__
+table Each year | What went wrong
+- @x1 $3,000 | It divides by __@x1b=yellow all 6 years__, not the 4 left
+- @x2 $7,500 | It forgets __@x2b=yellow the salvage value__
+--- @wh
+# Is the new estimate __@wh1 any better__?
+list ticks
+- @y1 How long does it __@y1b really keep__ its trucks?
+- @y2 What does it __@y2b really get__ for them?
+- @y3 Did it explain the change __@y3b* in the notes__?
 ```
 
-Next, question the useful lives themselves. [l0] Look at Kodiak's fleet: it sold 24 delivery trucks. [l1] Kodiak depreciated them over [l1b] 4 years with zero salvage, [l2] yet kept them [l2b] 5 to 6 years and sold them for 20% of cost. [l3] That produced [ti1] [l3b] gains on 22 of 24 sales. [pat] Know how to read [ti2] the disposal pattern. [pt1] Steady [pt1b] gains mean carrying amounts ran below value because useful lives are [pt1c] too short, or salvage values too low. [pt2] Many [pt2b] fully depreciated assets still running point to lives [pt2c] too short, too. [pt3] Steady [pt3b] losses point the other way: lives are [pt3c] too long. [rev] When management revises a useful life, start from [ti3] carrying amount on the change date. [r0] Say Kodiak bought a truck January 1, Year 1 for [r1] $60,000 on a 4-year life, zero salvage. [r2] After two years at $15,000 a year, [r3] the January 1, Year 3 carrying amount is [r3b] $30,000. [rev2] Now [ti6] spread the rest over remaining life. [rv0] Under ASC 250, revising a useful life or salvage value is a change in accounting estimate. [rv1] With a new 6-year total life, [rv1b] 4 years remain. [rv2] New salvage value is [rv2b] $12,000. [rv3] Subtract $12,000 from $30,000 and divide by 4: [rv4] [rv4b] $4,500. [rv5] Expense for Years 3 through 6 becomes [rv5b] $4,500 a year. [ch] On the chart, [ch1] the old plan dropped to zero in Year 4. [ch2] The new plan bends [ti4] prospectively at [ch3] $30,000, stepping down $4,500 a year to [ch4] $12,000 in Year 6. [trp] Avoid [ti5] three exam traps. [tp1] $3,000 divides by [tp1b] 6 total years instead of 4 remaining. [tp2] $7,500 ignores [tp2b] salvage value. [tp3] And $8,000 goes back to [tp3b] original cost. [tp4] Estimate changes are [tp4b] prospective only; prior years are never restated.
+So Kodiak [km] changes its estimate. Take a truck that it bought two years ago. [r1] It cost $60,000, [r2] and it was $15,000 a year, [r3] so there's [r3b] $30,000 left on the books. [r4] Now Kodiak says that a truck lasts [r4b] 6 years in all, and then sells for [r4c] $12,000. [nw] How much is it each year? Don't start over. Spread only [nw1] what's left. [n1] There's $30,000 on the books. [n2] Take off the new salvage value, $12,000, [n3] and you have $18,000. [n4] There are 4 years left, [n5] so it's [n5b] $4,500 a year. [ch] Here's what that looks like. [h1] This was the old plan, down to nothing in 4 years. [h2] And this is the new one. [h3] It bends at $30,000, where we are now. [ch0] The past stays as it is. [h4] Under ASC 250, this is [h4b] a change in estimate, so it counts only from now on. [mk] There are two [mk1] easy mistakes here. [x1] If you get $3,000, you've divided by [x1b] all 6 years, and 2 of them are gone. [x2] If you get $7,500, you forgot [x2b] the salvage value. [wh] And is the new estimate [wh1] any better? Don't just take it. [y1] Look at how long Kodiak [y1b] really keeps its trucks, [y2] and what it [y2b] really gets for them. Here, it fits. [y3] And see that the change is explained [y3b] in the notes.
 
-## Spotting impairment indicators (signs)
+## When could it be worth less? (signs)
 
 ```screen
-# When must you __@ti1 test for impairment__?
-[left 38]
-image shut-cannery 1:1 w=480
+# Test it when __@sg something happens__
+[left 40]
+image half-used-plant 1:1 w=500
 [right]
-big @s0 Look for __@s0b* impairment indicators__
 list plain
-- @s1 An __@s1b idle plant__ or production line
-- @s2 Sharp drop in __@s2b market value__
-- @s3 Ongoing __@s3b operating losses__ on an asset group
-- @s4 Collapse in __@s4b product demand__
---- @not
-# Tell indicators from __@ti2=yellow useful-life clues__
-table Fact at Kodiak Mills Corp. | Impairment indicator?
-- @n1 Production line idle since March // after demand collapsed | __@n1b* Yes__: test for impairment
-- @n2 Fully depreciated equipment // still in regular use | __@n2b=yellow No__: zero book value; // useful-life clue
---- @not2
-# Two more facts that are __@ti4=yellow not indicators__
-table Fact at Kodiak Mills Corp. | Impairment indicator?
-- @n3 Land rising in market value | __@n3b=yellow No__: value rose, not fell
-- @n4 New warehouse finished on budget | __@n4b=yellow No__: vouch addition instead
---- @hfs
-# __@ti3 Held and used__ versus held for sale
-buckets h=200
-- @hf1 ![factory] Held and used
-  - @hf1a __@hf1b* Two-step__ ASC 360 test
-  - @hf1c Write down to __@hf1d* fair value__ alone
-- @hf2 ![truck-sale] Held for sale
-  - @hf2a Compare to fair value // __@hf2b* less costs to sell__
-  - @hf2c Stop depreciation once classified
+- @s1 It __@s1b stands still__
+- @s2 Nobody wants __@s2b what it makes__
+- @s3 It __@s3b loses money__, year after year
+- @s4 Its market price __@s4b falls a lot__
+--- @wn
+# Which of these is __@wn1=yellow a warning__?
+table At Kodiak Mills Corp. | A warning?
+- @u1 The pancake mix line, // which stopped in March | @u1b __@u1b+0.3=yellow* Yes__
+- @u2 Old machines, fully depreciated, // that still run | @u2b No: nothing is left to write down
+- @u3 Land that went up in value | @u3b No
 ```
 
-Companies do not test buildings and machines every year; they [ti1] test when [s0] [s0b] impairment indicators appear. Watch for [s1] an [s1b] idle plant or line, [s2] a sharp drop in [s2b] market value, [s3] recurring [s3b] operating losses on an asset group, [s4] or collapsing [s4b] product demand. [not] On the exam, tell indicators from [ti2] useful-life clues. [n1] A line idle since March after demand collapsed is [n1b] yes, a clear indicator. [n2] Fully depreciated equipment still running is [n2b] no: it has zero book value left and points to short lives instead. [not2] Two more facts are [ti4] not indicators. [n3] Rising land value is [n3b] no, because value rose. [n4] A new warehouse finished on budget is [n4b] no: vouch the addition instead. [hfs] Also separate [ti3] held and used from held for sale. [hf1] Assets [hf1a] held and used follow the [hf1b] two-step ASC 360 test [hf1c] and write down to [hf1d] fair value alone. [hf2] Assets [hf2a] held for sale compare carrying amount to fair value [hf2b] less costs to sell, [hf2c] and stop depreciating.
+Now, impairment. A company doesn't have to test its machines every year. It tests them when [sg] something happens, something that says they may not earn back what's on the books. [s1] A machine [s1b] stands still. [s2] Nobody wants [s2b] what it makes. [s3] It [s3b] loses money, year after year. [s4] Or its market price [s4b] falls a lot. [wn] So which of these is [wn1] a warning? [u1] Kodiak has a line that packs pancake mix. It stopped in March, when its biggest customer left. [u1b] That's a warning. [u2] What about the old machines, which are fully depreciated, and still run? [u2b] They aren't one. There's nothing left to write down. [u3] And land that went up in value [u3b] isn't, either.
 
-## Auditing the two-step impairment test (test)
+## Two steps, and two numbers (steps)
 
 ```screen
-# __@ti1 ASC 360__ runs in two steps
+# First the cash, and then __@st the fair value__
+text @z0 ASC 360, for an asset that the company keeps
 fork
-- @st1 Step 1: are undiscounted cash flows // below carrying amount? | @st1n No > __@st1b* Stop: $0 impairment loss__
-- @st2 Step 2: is fair value below // carrying amount? | @st2n No > __@st2b No loss__
-- @st3 (end) Write down to __@st3b* fair value__ // (Book minus fair value)
---- @dat
-# Kodiak Mills Corp.'s __@ti2 packaging line__
-[left 58]
-doc Packaging line, Dec 31, Year 2 ;; Held and used
-- @d1 Carrying amount | $2,400,000
-- @d2 Undiscounted cash | __@d2b $2,100,000__
-- @d3 Present value | $1,900,000
-- @d4 Appraisal fair value | __@d4b* $1,800,000__
-- @d5 Costs to sell | $40,000
-[right]
-image npv-cash-ladder 1:1 w=380
---- @s1
-# Step 1: test __@ti7 recoverability__ first
-stack max=2500000 Carrying amount
-- @s1a gray 2400000 $2,400,000
-stack max=2500000 Undiscounted future cash flows
-- @s1b green 2100000 __@s1c=yellow* $2,100,000__ ;; Falls $300,000 short
-text @s1d Carrying amount is __@s1e=yellow* not recoverable__, so move to Step 2
---- @col
-# Step 2: write down to __@ti3 fair value__
-columns h=320 $
-- @cl1 gray Carrying // amount | 2400000
-- @cl2 gray Undiscounted // cash flows | 2100000
-- @cl3 green Fair // value | 1800000
-eq @cl4 $2,400,000 - $1,800,000 | @cl5 = ((@cl5b $600,000 loss))
---- @adj
-# Propose __@ti6 the missing adjustment__
-journal December 31, Year 2
-- @aj1 Dr __@aj1b Impairment loss__ | 300,000
-- @aj2 Cr __@aj2b Accumulated impairment / Equipment__ | 300,000
-text @aj3 Kodiak Mills Corp. booked __@aj3b=yellow $300,000__ using undiscounted cash; // auditor proposes __@aj3c* $300,000 more__
---- @err
-# Three __@ti4=yellow measurement traps__ to catch
-table Wrong loss | Why management got it wrong
-- @er1 $300,000 | Stopped at __@er1b=yellow undiscounted cash flows__ ($2.1M)
-- @er2 $500,000 | Used internal __@er2b=yellow present value__ ($1.9M) instead of fair value
-- @er3 $640,000 | Subtracted __@er3b=yellow costs to sell__ ($40k), held-for-sale rule only
---- @flp
-# Change one fact: __@ti5 what if cash flows pass__?
-[left 48]
-stack max=2600000 Carrying amount
-- @f1 gray 2400000 $2,400,000
-stack max=2600000 Undiscounted cash flows
-- @f2 green 2500000 __@f2b $2,500,000__
-[right]
-big @f3 Impairment loss: __@f3b* $0__
-text @f4 Passes Step 1, so __@f4b* stop there__ // even if fair value is $1,800,000
---- @dsc
-# Why Step 1 __@ti8=yellow never discounts__ cash flows
-table Recoverable line ($2.4M book) | Compared to $2.4M | Result
-- @dc1 Undiscounted cash ($2.5M) | Above book | __@dc1b* $0 loss (correct)__
-- @dc2 Discounted cash ($1.9M) | Below book | __@dc2b=yellow* False loss reported__
-text @dc3 Using discounted cash flows in Step 1 fails __@dc3b=yellow assets that are recoverable__
+- @z1 Will it bring in less cash than // the books say, undiscounted? | @z1n No > __@z1b* Stop: no loss__
+- @z2 (end) Write it down // to __@z2b* fair value__
+--- @ks
+# Kodiak Mills Corp. says __@ks1=yellow there's no loss__
+stack max=2800000 On the books
+- @v1 gray 2600000 $2,600,000
+stack max=2800000 Cash, in its forecast
+- @v2 green 2700000 $2,700,000
+text @v3 It passes step one. __@v3b=yellow* Do you believe it?__
 ```
 
-For held-and-used assets, [ti1] ASC 360 runs in two steps. [st1] Step 1 asks whether undiscounted future cash flows are below carrying amount. [st1n] If not, [st1b] stop with zero impairment loss, even if fair value is lower. [st2] If they fall short, Step 2 asks if fair value is below carrying amount; [st2n] if not, [st2b] no loss. [st3] Otherwise, write the asset down to [st3b] fair value. [dat] Apply this to Kodiak's [ti2] packaging line, which stays in use. [d1] Carrying amount is $2,400,000. [d2] Undiscounted future cash flows are [d2b] $2,100,000. [d3] Present value at Kodiak's borrowing rate is $1,900,000. [d4] An independent appraisal sets fair value at [d4b] $1,800,000, [d5] with $40,000 in costs to sell. [s1] Start with Step 1, [ti7] recoverability. [s1a] Carrying amount is $2,400,000, [s1b] while undiscounted cash flows are [s1c] $2,100,000. [s1d] The line is [s1e] not recoverable, so we move to Step 2. [col] Now Step 2 writes the line down to [ti3] fair value, not cash flows. [cl1] Compare $2,400,000 [cl2] past the $2,100,000 cash flows [cl3] all the way to $1,800,000 fair value. [cl4] Subtract $1,800,000 from $2,400,000: [cl5] the loss is [cl5b] $600,000. [adj] Suppose [aj3] Kodiak booked only [aj3b] $300,000 by stopping at undiscounted cash flows. You [ti6] propose [aj3c] $300,000 more: [aj1] debit [aj1b] impairment loss [aj2] and credit [aj2b] the asset account for $300,000. [err] Watch [ti4] three exam traps. [er1] $300,000 stops at [er1b] undiscounted cash flows. [er2] $500,000 uses internal [er2b] present value instead of fair value. [er3] And $640,000 subtracts [er3b] costs to sell, which belong only to held-for-sale assets. [flp] Now flip one fact: [ti5] what if undiscounted cash flows were [f2] [f2b] $2,500,000 [f1] against $2,400,000 book value? [f3] The loss is [f3b] zero. [f4] Step 1 passes, so you [f4b] stop even though fair value is $1,800,000. [dsc] That explains why Step 1 [ti8] never discounts cash flows. [dc1] At $2.5 million undiscounted, the line recovers its cost with [dc1b] zero loss. [dc2] Discounting to $1.9 million triggers a [dc2b] false loss [dc3] on [dc3b] assets that are actually recoverable.
+[z0] Under ASC 360, there are two steps for an asset that a company keeps. [z1] First, how much cash will the asset bring in, over the rest of its life? Just add it up, and don't discount it. [z1n] If that's as much as the books say, or more, [z1b] stop. There's no loss. [z2] But if it's less, write the asset down [z2b] to its fair value. So the cash tells you if there's a loss, and [st] the fair value tells you how big it is. [ks] Here's Kodiak's own test of the pancake mix line. [v1] It's on the books at $2,600,000. [v2] And Kodiak's forecast says that it'll bring in $2,700,000. [v3] So it passes step one, and [ks1] there's no loss. [v3b] Do you believe it?
 
-## Challenging forecasts and disclosures (check)
+## Do you believe the forecast? (cash)
 
 ```screen
-# Test cash flows as __@ti1 an accounting estimate__
+# It all rests on __@rs=yellow one forecast__
 [left 38]
-image board 1:1 w=460
+image plan 1:1 w=460
 [right]
-big @b0 Compare management's forecasts with
-list numbers
-- @b1 __@b1b* Board-approved budgets__
-- @b2 The asset group's __@b2b recent results__
-- @b3 Management's __@b3b* actual operating plans__
---- @crd
-# Spot __@ti5=yellow unrealistic forecasts__
+big @o1 Kodiak Mills Corp.'s forecast
+text @o2 The line runs at __@o2b=yellow* full speed__ // again next year
+--- @ot
+# What do the company's __@ot1 other papers say__?
+table What we read | What it says
+- @i1 The board's minutes | The customer __@i1b=yellow isn't coming back__
+- @i2 Next year's budget | The line runs at __@i2b=yellow* half speed__
+- @i3 Last year's forecast | It was __@i3b=yellow too high__, too
+--- @fl
+# With the budget, __@fl1=yellow it fails__
+stack max=2800000 On the books
+- @j1 gray 2600000 $2,600,000
+stack max=2800000 Cash, at half speed
+- @j2 green 2200000 $2,200,000 ;; Short by __@j2b=yellow* $400,000__
+```
+
+Everything rests on [rs] one forecast, so we test it, like any other estimate. [o1] What does it say? [o2] It has the line running at [o2b] full speed again next year. [ot] Is that what Kodiak really plans? Look at what its [ot1] other papers say. [i1] The board's minutes say that the customer [i1b] isn't coming back. [i2] The budget that the board approved has the line at [i2b] half speed. [i3] And when we look at last year's forecast, [i3b] that was too high, too. [fl] So we work it out again, with the budget. [j1] The line is still on the books at $2,600,000. [j2] At half speed, it brings in $2,200,000. [j2b] That's $400,000 short, so [fl1] it fails step one.
+
+## How big is the loss? (fair)
+
+```screen
+# Write it down to __@wd fair value__
+columns h=390 $
+- @b1 gray On the // books | 2600000
+- @b2 gray Cash, // undiscounted | 2200000
+- @b3 green Fair // value | 1900000
+eq @b4 $2,600,000 - $1,900,000 | @b5 = ((@b5b a loss of $700,000))
+--- @ap
+# Can we rely on __@ap1 the appraiser__?
 [left 38]
-image plan 1:1 w=440
+image magnifier 1:1 w=460
 [right]
 list
-- (x@b4) @b4 Forecast assumes an idle line // restarts at __@b4b=yellow full capacity__
-- (v@b5) @b5 Board minutes show management // voted to __@b5b* close the line__
-text @b6 The forecast is __@b6b=yellow* not credible__
---- @app
-# Evaluate __@ti2 the valuation specialist__
-[left 38]
-image audit 1:1 w=460
-[right]
-big @a0 Fair value often rests on an appraisal
-list ticks
-- (v@a1) @a1 Specialist's __@a1b* competence and objectivity__
-- (v@a2) @a2 Reasonableness of __@a2b methods and assumptions__
-- (v@a3) @a3 Accuracy of __@a3b source data__ used
---- @dis
-# Check __@ti3 five required disclosures__
-[left 34]
-image notes 1:1 w=420
-[right]
-list plain
-- @ds1 __@ds1b Depreciation methods__ and useful lives
-- @ds2 __@ds2b Major asset classes__ and accumulated depreciation
-- @ds3 __@ds3b* Impairment losses__ recognized
-- @ds4 Assets __@ds4b* pledged as collateral__
-- @ds5 Significant __@ds5b purchase commitments__
---- @plg
-# Pledged assets __@ti4 stay on the balance sheet__
-table Item at Kodiak Mills Corp. | How it is reported
-- @pg1 Plant carrying amount ($4.0M) | __@pg1b* Stays in PP&E__ at full $4.0M
-- @pg2 Mortgage loan ($1.5M) | Reported separately as __@pg2b debt__
-- @pg3 Pledge as collateral | __@pg3b* Disclosed in the notes__
-text @pg4 Agree the pledge to the __@pg4b loan agreement__ and __@pg4c bank confirmation__
+- (?) @d1 Do they __@d1b know these machines__?
+- (?) @d2 Do they have any __@d2b ties to the company__?
+- (?) @d3 Do their __@d3b assumptions make sense__?
+- (?) @d4 Did they get __@d4b* the right data__?
+--- @en
+# So we __@en1 propose an entry__
+journal December 31
+- @l1 Dr __@l1+0.3 Impairment loss__ | 700,000
+- @l2 Cr __@l2+0.3 Equipment__ | 700,000
+text @l3 If its value goes up later, __@l3b=yellow* it stays written down__
+--- @sl
+# What if it's going to __@sl1 sell the line__?
+table | It keeps it | It sells it
+- @k4 Write it down to | Fair value | @k4b Fair value, __@k4c=yellow less the cost to sell__
+- @k5 | $1,900,000 | @k5b $1,900,000 - $30,000
+- (total) @k6 The loss | $700,000 | @k6b __@k6b+0.3* $730,000__
+- @k7 Depreciation | Goes on | @k7b __@k7b+0.3* Stops__
 ```
 
-Checking the math is only half the work. You must [ti1] test cash flows as an accounting estimate. [b0] Compare forecasts with [b1] [b1b] board-approved budgets, [b2] [b2b] recent results, [b3] and [b3b] actual operating plans. [crd] Always [ti5] spot unrealistic forecasts. [b4] If a forecast assumes an idle line restarts at [b4b] full capacity, [b5] while board minutes show management voted to [b5b] close it, [b6] the forecast is [b6b] not credible. [app] For fair value, [ti2] evaluate the valuation specialist. [a0] On an appraisal, check [a1] [a1b] competence and objectivity, [a2] [a2b] methods and assumptions, [a3] and [a3b] source data. [dis] Finally, check [ti3] five disclosures: [ds1] [ds1b] depreciation methods and lives, [ds2] [ds2b] major classes and accumulated depreciation, [ds3] [ds3b] impairment losses, [ds4] [ds4b] pledged assets, [ds5] and [ds5b] purchase commitments. [plg] Remember: [ti4] pledged assets stay on the balance sheet. [pg1] A $4 million mortgaged plant [pg1b] stays in PP&E at $4 million, [pg2] the $1.5 million loan stays in [pg2b] debt, [pg3] and the pledge goes [pg3b] in the notes. [pg4] Agree it to the [pg4b] loan agreement and [pg4c] bank confirmation.
+So how big is the loss? Kodiak has the line appraised. [b1] It's on the books at $2,600,000. [b2] Don't stop at the cash, $2,200,000. [b3] The appraiser says that its fair value is $1,900,000, and that's what we [wd] write it down to. [b4] So $2,600,000 minus $1,900,000 [b5] is [b5b] a loss of $700,000. [ap] But can we rely on [ap1] the appraiser? [d1] Do they [d1b] know machines like these? [d2] Do they have [d2b] any ties to Kodiak? [d3] Do their [d3b] assumptions make sense? [d4] And did Kodiak give them [d4b] the right data? [en] If all of that is fine, we [en1] propose an entry. [l1] Debit impairment loss for $700,000, [l2] and credit equipment. [l3] And if the line's value goes up again later, [l3b] it stays written down. [sl] Now, what if Kodiak decides to [sl1] sell the line? If it's held for sale, two things change. [k4] We still use the fair value, [k4b] but we take off [k4c] what it costs to sell it. [k5] Say that's [k5b] $30,000. [k6] Then the loss isn't $700,000. [k6b] It's $730,000. [k7] And depreciation, which would go on if it kept the line, [k7b] stops.
 
-## Everything on one screen (recap)
+## What goes in the notes? (notes)
 
 ```screen
-# Auditing depreciation and __@ti1 impairment__
-recap
-- @r1 :calculator: Expectation | Drop __@r1b* fully depreciated__ cost; prorate __@r1c* midyear moves__
-- @r2 :truck: Useful lives | Steady gains mean __@r2b* too short__; losses mean __@r2c* too long__
-- @r3 :calendar-range: ASC 250 | Adjust life changes __@r3b* prospectively__; __@r3c* never restate__
-- @r4 :triangle-alert: Indicators | Idle plants and __@r4b* falling demand__ trigger tests
-- @r5 :trending-down: ASC 360 | Step 1 __@r5b* undiscounted cash__; Step 2 __@r5c* fair value__
-- @r6 :file-check: Evidence | Check __@r6b* budgets__, appraisals, and __@r6c* pledged notes__
+# What do __@nt the notes__ have to say?
+[left 38]
+image notes 1:1 w=460
+[right]
+list ticks
+- @nt1 __@nt1b Methods, and useful lives__
+- @nt2 __@nt2b Cost, by class__, and depreciation so far
+- @nt3 __@nt3b The impairment loss__, and why
+- @nt4 What is __@nt4b* pledged for a loan__
+--- @pl
+# A mortgage doesn't __@pl1=yellow take it off the books__
+table Kodiak Mills Corp.'s mill | Where it goes
+- @pl2 The mill, $4,000,000 | __@pl2b* It stays in property__
+- @pl3 The loan, $1,500,000 | __@pl3b A liability__
+- @pl4 The pledge to the bank | __@pl4b In the notes__
+text @pl5 We agree it to __@pl5b* the loan agreement__
 ```
 
-So put depreciation and [ti1] impairment together. [r1] Build class expectations after dropping [r1b] fully depreciated assets and prorating [r1c] midyear additions. [r2] Steady disposal gains warn lives are [r2b] too short; steady losses warn they are [r2c] too long. [r3] Under ASC 250, apply life and salvage changes [r3b] prospectively and [r3c] never restate prior years. [r4] Watch for idle plants and [r4b] falling demand as impairment indicators. [r5] Under ASC 360, test recoverability with [r5b] undiscounted cash flows, then write down to [r5c] fair value. [r6] And check forecasts against [r6b] board budgets, evaluate appraisals, and confirm [r6c] pledged asset disclosures.
+Last, what do [nt] the notes have to say? [nt1] They name [nt1b] the methods and the useful lives. [nt2] They show [nt2b] the cost, by class, and the depreciation so far. [nt3] They explain [nt3b] the impairment loss, and what caused it. [nt4] And they say what's [nt4b] pledged for a loan. [pl] That last one is easy to get wrong, because a mortgage doesn't [pl1] take anything off the books. [pl2] Kodiak's mill is $4,000,000, and [pl2b] all of it stays in property. [pl3] The loan, $1,500,000, is [pl3b] a liability. [pl4] And the pledge itself goes [pl4b] in the notes. [pl5] We agree it to [pl5b] the loan agreement.
+
+## Recap (recap)
+
+```screen
+# Check the math, and __@ti the estimates__
+recap
+- @r1 :calculator: Expect it | Take out __@r1b* what's fully depreciated__, count the months
+- @r2 :truck: Useful lives | Gains say __@r2b* too short__, losses say too long
+- @r3 :calendar-range: A new estimate | Spread what's left, __@r3b* from now on__
+- @r4 :banknote: Step one | Will it bring back what's on the books? __@r4b* Don't discount__
+- @r5 :trending-down: Step two | Write it down __@r5b* to fair value__
+- @r6 :file-search: The forecast | Compare it with __@r6b* minutes and budgets__
+```
+
+So check the math, and then check [ti] the estimates. [r1] When you work out depreciation for a class, take out [r1b] what's fully depreciated, and count the months for what's new. [r2] Gains, year after year, say that the lives are [r2b] too short, and losses say too long. [r3] When an estimate changes, spread what's left [r3b] from now on. [r4] For impairment, step one asks if the cash will bring back what's on the books, and you [r4b] don't discount it. [r5] Step two writes the asset down [r5b] to fair value. [r6] And never take a forecast alone. Compare it with [r6b] the minutes and the budget.
 
 ## Where to go next (outro)
 
-[links] Check the math, challenge the estimates behind the numbers, and make sure the notes tell the full story. [next] In the next video, we audit cost of sales and inventory prices, from vendor invoices and idle factories to write-downs. [date] Thanks for listening.
+[links] Kodiak's test was added up perfectly. It just rested on a customer who wasn't coming back. [next] In the next video, we'll audit cost of sales, and the prices that a company puts on its inventory.

@@ -557,6 +557,33 @@ Auditing standards give a trend analysis of revenue and sales returns by month, 
 
 </MultipleChoice>
 
+#### Channel Stuffing, Side Agreements, and Made-Up Sales {/* #channel-stuffing-side-agreements-and-made-up-sales */}
+
+<Picture name="channel-stuffing-crates" />
+
+**Channel stuffing** means pushing customers, usually distributors, to take more goods before year-end than they can soon sell, often for a lower price or more time to pay. If the sale is final and the customer has to pay, it can still be revenue, but it comes out of next year's sales. If the customer may send the goods back, the company records only what it does not expect to get back. A **side agreement** that gives such a right, in an email or a letter that nobody shows to the accountants, therefore changes the accounting, while the order, the shipping documents, and the invoice all agree. So for large sales near year-end, the auditor confirms the **terms** with the customer, and asks about side agreements, rather than confirming the balance alone.
+
+**Example:** Polar Inc., from the example above, makes valves that sell for \$100 each, and customers need about as many in every month. Its revenue was \$3,300,000 a month until December, when it was \$5,700,000. The auditor looks for what is behind the extra \$2,400,000:
+
+- **A stuffed channel.** Ridge Supply Co., a wholesaler, usually buys 2,000 valves a month. In December it took 12,000. An email from Polar's head of sales lets it send back whatever it does not sell, and in January all 10,000 extra valves came back: 10,000 × \$100 = **\$1,000,000** that was not revenue.
+- **Valves that never existed.** Polar had 26,000 valves on January 1 and 20,000 on December 31, and it can make 400,000 a year, so it sold 406,000 at most. Its revenue implies 420,000. The other 14,000 × \$100 = **\$1,400,000** is fictitious, with no orders and no shipping documents behind it.
+- **What is left.** \$42,000,000 - \$1,000,000 - \$1,400,000 = **\$39,600,000**, which is less than last year's \$40,000,000.
+
+```drawing
+id: FIG-AUD-01726
+# What made December so big
+text: Two bars. November's revenue was $3,300,000. December's was $5,700,000: the same $3,300,000, plus $1,000,000 of valves that came back in January, plus $1,400,000 of valves that never existed.
+slide: aud/10.8/capacity
+stack max=5700000 November: $3,300,000
+- gray 3300000 $3,300,000
+stack max=5700000 December: $5,700,000
+- gray 3300000 $3,300,000
+- dark 1000000 $1,000,000 ;; Came back
+- green 1400000 $1,400,000 ;; Never existed
+```
+
+**Gross margin** gives made-up sales away too. Nothing leaves the warehouse for a fictitious sale, so there is often no cost to record: revenue goes up, and cost of goods sold does not. Polar's gross margin is normally 40%. The \$1,400,000 takes its gross profit from \$16,240,000 on revenue of \$40,600,000 to \$17,640,000 on \$42,000,000, and its margin from 40% to 42%. A margin that rises with no change in prices, costs, or the mix of products needs an explanation.
+
 ---
 
 ## Management Override: A Fraud Risk in Every Audit {/* #management-override-a-fraud-risk-in-every-audit */}

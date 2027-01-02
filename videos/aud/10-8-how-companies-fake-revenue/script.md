@@ -8,335 +8,303 @@ spoken: shine
 links: Fraud Risk: the chapter, practice questions, and a simulation
 ---
 
-## Why revenue comes with a warning (hook)
+## A very good December (hook)
 
 ```screen
-# Auditors __@ti1 presume revenue fraud__
+# Why do companies __@fk fake revenue__?
 [left 38]
-image commission-win 1:1 w=480
+image commission-win 1:1 w=490
 [right]
-big Why revenue starts as a __@rv1* fraud risk__
 list plain
-- @r1 Usually the __@r1b largest number__ on the income statement
-- @r2 Timing and measurement need __@r2b judgment__ under ASC 606
-- @r3 Pressure to hit __@r3b* targets and bonuses__
+- @fk1 It is often __@fk1b the biggest number__
+- @fk2 Everybody __@fk2b watches it__
+- @fk3 Bonuses may __@fk3b* depend on it__
 --- @pol
-# Meet __@ti2 Polar Manufacturing Inc.__
+# Polar Manufacturing Inc. __@pol1 makes valves__
 [left 38]
-image channel-stuffing-crates 1:1 w=480
+image factory 1:1 w=490
 [right]
-big @pol Polar Manufacturing Inc. ;; Year 2 audit by Bear Partners LLP
-list plain
-- @p1 Makes __@p1b industrial valves__, steady demand all year
-- @p2 Year 2 revenue: __@p2b $42,000,000__
-- @p3 Year-end receivables jumped to __@p3b=yellow $7,000,000__
---- @reb
-# Can you __@ti3 rebut the presumption__?
-[left 38]
-image apartments 1:1 w=460
-[right]
-big @rb0 Only when the risk __@rb0b clearly does not fit__
-list ticks
-- (v@rb1) @rb1 Example: __@rb1b* simple fixed rent__ // from one type of storage lease
-- (v@rb2) @rb2 You must __@rb2b* document your reasons__ // in the audit file
---- @ovr
-# One fraud risk __@ti4=yellow can never be rebutted__
-table Fraud risk | Presumed? | Can you rebut it?
-- @ov1 Revenue recognition | Yes | __@ov1b* Yes__, with written reasons
-- @ov2 Management override | __@ov2b Always__ | __@ov2c=yellow* Never__
-text @ov3 Override procedures run in __@ov3b* every audit__, whatever you decide on revenue
+table Its revenue |
+- @rv1 Last year | __@rv1b $40,000,000__
+- @rv2 This year, in the books | __@rv2b $42,000,000__
+text @bon The managers get a bonus // at __@bonb=yellow $42,000,000__
+text @rea What did it __@reab* really sell__?
 ```
 
-In every audit, you do not wait for a clue to worry about sales: auditing standards require you to [ti1] presume a [rv1] fraud risk in revenue recognition. Why? [r1] Revenue is usually the [r1b] largest line item. [r2] Under ASC 606, deciding when and how much to record takes [r2b] judgment. [r3] And managers face constant pressure to hit [r3b] targets and bonuses. [pol] We'll follow [ti2] Polar Manufacturing Inc. in its Year 2 audit by Bear Partners. [p1] Polar makes [p1b] industrial valves with steady, non-seasonal demand. [p2] It recorded [p2b] $42,000,000 in revenue, [p3] while receivables jumped to [p3b] $7,000,000. [reb] First, watch a classic exam rule: can you [ti3] rebut the revenue presumption? [rb0] Only when the risk [rb0b] clearly does not fit, [rb1] such as a company earning [rb1b] simple fixed monthly rent from storage units. [rb2] Even then, you must [rb2b] document your reasons. [ovr] Never confuse that with management override, which [ti4] can never be rebutted. [ov1] Revenue is presumed and [ov1b] rebuttable with written reasons. [ov2] Management override is [ov2b] always present and [ov2c] never rebuttable. [ov3] Its procedures run in [ov3b] every single audit. [title] In this video, we'll review [schemes] six ways companies fake revenue, then dig into [stuff] channel stuffing and [side] side agreements. Next, we'll test [dso] receivables, days sales outstanding, and gross margin, check [capacity] factory capacity, [respond] and see how auditors respond under private and public company rules.
+Some companies [fk] fake their revenue. Why revenue? [fk1] It's often [fk1b] the biggest number on the income statement. [fk2] Everybody [fk2b] watches it, [fk3] and the managers' bonuses may [fk3b] depend on it. [pol] Here's a company to look at. Polar Manufacturing [pol1] makes valves, which open and close a pipe. [rv1] Last year, it sold [rv1b] $40,000,000 of them. [rv2] This year, its books say [rv2b] $42,000,000. [bon] And its managers get a bonus if revenue reaches [bonb] $42,000,000. So they just made it. [rea] But what did Polar [reab] really sell? [title] In this video, we'll go through [ways] three kinds of fake sales, and then we'll play detective. We'll look at [months] Polar's sales month by month, [stuff] a customer that bought too much, [side] and an email that the accountants never saw. We'll check [dso] what customers owe, [capacity] and what the factory can make. [respond] And then we'll see what an auditor has to do.
 
-## Six ways companies fake revenue (schemes)
+## Three kinds of fake sales (ways)
 
 ```screen
-# __@ti1 Three ways__ to fake or speed up sales
-table Scheme | What management does
-- @s1 __@s1b Fictitious sales__ | Records sales that never happened
-- @s2 __@s2b Premature recognition__ | Books revenue before satisfying the obligation
-- @s3 __@s3b Improper cutoff__ | Pulls next period's sales into this period
---- @s4b
-# __@ti5 Three more ways__ using hidden terms
-table Scheme | What management does
-- @s4 __@s4c* Channel stuffing__ | Pushes buyers to take extra goods early
-- @s5 __@s5b Bill-and-hold__ | Bills goods held in-house without substance
-- @s6 __@s6b* Side agreements__ | Secretly changes contract terms outside the file
---- @tw
-# __@ti2 Fictitious versus premature__ sales
-buckets h=200
-- @t1 ![books-close] Fictitious sales
-  - @t1a __@t1b No real customer__ or shipment
-  - @t1c Main assertion: __@t1d* occurrence__
-- @t2 ![shipping-log] Premature sales
-  - @t2a Real buyer, __@t2b booked too early__
-  - @t2c Main assertion: __@t2d* cutoff__
---- @bah
-# Watch __@ti3 bill-and-hold__ without substance
+# What can be __@wy=yellow wrong with a sale__?
+table The sale | What is wrong | Assertion
+- @w1 It never happened ;; A fictitious sale | @w1a There is no order, __@w1b or no goods__ | @w1c __@w1c+0.3* Occurrence__
+- @w2 It is too early ;; Premature recognition | @w2a January's sale is __@w2b in December__ | @w2c __@w2c+0.3* Cutoff__
+- @w3 It isn't final ;; A side agreement | @w3a The customer __@w3b can send it back__ | @w3c __@w3c+0.3* Occurrence__
+--- @pre
+# So we __@pre1 presume the risk__
 [left 38]
-image warehouse 1:1 w=460
+image audit-team-brainstorm 1:1 w=490
 [right]
-big @bh0 Goods stay in the seller's warehouse
-list ticks
-- (v@bh1) @bh1 Buyer has a __@bh1b* real business reason__
-- (v@bh2) @bh2 Goods are __@bh2b segregated__ and ready to ship
-- (v@bh3) @bh3 Seller __@bh3b* cannot redirect__ them to another buyer
---- @mis
-# Why __@ti4=yellow invoice vouching__ misses the trap
-[left 38]
-image shipping-log 1:1 w=480
-[right]
-big @ms Stuffed crates still have real paperwork
 list plain
-- @ms1 A signed __@ms1b purchase order__ exists
-- @ms2 A real __@ms2b shipping document__ exists
-- @ms3 The catch sits __@ms3b=yellow outside the accounting file__
+- @pre2 Every audit starts with // __@pre2b* a fraud risk in revenue__
+- @pre3 You may rebut it if it __@pre3b doesn't fit__
+- @pre4 Then you __@pre4b* write down why__
 ```
 
-Here are six ways companies fake revenue. Start with [ti1] three ways to invent or speed up sales. [s1] [s1b] Fictitious sales invent customers or shipments out of thin air. [s2] [s2b] Premature recognition books revenue before the performance obligation is satisfied. [s3] [s3b] Improper cutoff pulls January sales into December. [s4b] Now look at [ti5] three more ways that hide behind terms. [s4] [s4c] Channel stuffing pushes customers to take extra goods before year-end. [s5] [s5b] Bill-and-hold without substance bills goods that never left the warehouse. [s6] And [s6b] side agreements secretly alter contract terms. [tw] Keep the assertions straight for [ti2] fictitious versus premature sales. [t1] [t1a] Fictitious sales have [t1b] no real shipment, [t1c] violating [t1d] occurrence. [t2] [t2a] Premature recognition and improper cutoff [t2b] book real orders too early, [t2c] violating [t2d] cutoff. [bah] Also watch [ti3] bill-and-hold deals where [bh0] goods stay in the seller's warehouse. They fail unless [bh1] the buyer requested the hold for a [bh1b] real reason, [bh2] the goods are [bh2b] segregated and ready to ship, [bh3] and the seller [bh3b] cannot redirect them. [mis] Notice why simple [ti4] invoice vouching misses stuffed shipments and side deals. [ms] Real crates really left the dock. [ms1] A [ms1b] purchase order [ms2] and [ms2b] shipping document exist, [ms3] while the catch sits [ms3b] outside the accounting file.
+So what can be [wy] wrong with a sale? [w1] First, it never happened. [w1a] Nobody ordered anything, [w1b] or no goods ever left. That's a fictitious sale, [w1c] and the assertion is occurrence. [w2] Second, it's too early. [w2a] The sale is real, but it's January's, [w2b] and it's in December's books. [w2c] That's cutoff. [w3] And third, it isn't final. [w3a] It looks like a sale, but somebody promised the customer that [w3b] it can send the goods back. [w3c] That's occurrence again, because it isn't really a sale yet. [pre] Fake revenue is so common in fraud cases that we [pre1] presume the risk. [pre2] Every audit starts with [pre2b] a fraud risk in revenue, before you've seen one number. [pre3] You may rebut it if it [pre3b] doesn't fit, such as for a company with one building and one fixed rent. [pre4] Then you [pre4b] write down why.
 
-## Channel stuffing at year-end (stuff)
+## Look at it month by month (months)
 
 ```screen
-# Pushing crates __@ti1 out the door early__
-[left 40]
+# December is __@mo=yellow not like the others__
+text Polar Manufacturing Inc.'s revenue, by month
+columns h=420 $ max=6200000
+- @m1 gray September | 3300000
+- @m2 gray October | 3300000
+- @m3 gray November | 3300000
+- @m4 green December | 5700000
+text @m5 That is __@m5b=yellow* $2,400,000 more__ than a normal month
+--- @who
+# Would customers __@who1 need more in December__?
+[left 38]
+image magnifier 1:1 w=460
+[right]
+table What you sell | Busy in December?
+- @who2 Toys | __@who2b Yes__
+- @who3 Valves | __@who3b=yellow* No, the same all year__
+text @who4 So __@who4b who bought them__?
+```
+
+Now let's play detective. Start with Polar's revenue, month by month. [m1] In September, it was $3,300,000. [m2] October was the same, [m3] and so was November. It had been like that since January. [m4] Then came December, with $5,700,000. So December is [mo] not like the others. [m5] It has [m5b] $2,400,000 more than a normal month. [who] Is that bad? It depends on what you sell. [who1] Would your customers need more in December? [who2] If you sell toys, [who2b] they would. [who3] But valves go into buildings and factories, and people need them [who3b] all year. [who4] So [who4b] who bought all of those extra valves?
+
+## A customer that bought too much (stuff)
+
+```screen
+# Ridge Supply Co. took __@st1=yellow a lot of valves__
+text Valves that Ridge Supply Co. bought
+columns h=400 max=13500
+- @s1 gray October | 2,000
+- @s2 gray November | 2,000
+- @s3 green December | 12,000
+text @s4 That is 10,000 more, at $100 each: __@s4b* $1,000,000__
+--- @chan
+# This is called __@ch=yellow* channel stuffing__
+cards h=240 
+- @ch1 ![factory] Polar Manufacturing Inc. ;; __@ch1b Makes__ the valves
+- @ch2 ![warehouse] Ridge Supply Co. ;; __@ch2b Sells them on__
+- @ch3 ![builder] A builder ;; __@ch3b Uses__ them
+text @ch4 The channel gets __@ch4b=yellow more than it can sell__
+--- @yes
+# Why would Ridge Supply Co. __@ye1 say yes__?
+[left 38]
 image channel-stuffing-crates 1:1 w=500
 [right]
-big @cs __@csb* Channel stuffing__
 list plain
-- @c1 Pushes distributors to take __@c1b extra goods__ in December
-- @c2 Uses steep __@c2b discounts__ or extended payment dates
-- @c3 Often paired with a __@c3b=yellow quiet right to return__
---- @asc
-# What __@ti2 ASC 606__ asks about stuffed crates
-stairs
-- @a1 Did control transfer // to the buyer? | @a1n No > __@a1b=yellow No revenue__
-- @a2 Are sales final with // no hidden return right? | @a2n No > __@a2b=yellow* Defer or reduce revenue__
-- @a3 (end) Recognize revenue // in Year 2
---- @spk
-# Watch December __@ti3=yellow jump 73%__
-text Polar Manufacturing Inc. monthly sales, in millions
-columns h=360 $
-- @k1 gray Sep | 3.3
-- @k2 gray Oct | 3.3
-- @k3 gray Nov | 3.3
-- @k4 green Dec | ((@k4b 5.7))
-text @k5 Jan to Nov averaged $3.3 million; __@k5b=yellow December surged__ in a non-seasonal plant
---- @brw
-# Stuffing __@ti4 borrows from next year__
-table Period | Normal pace | With channel stuffing
-- @bw1 December, Year 2 | $3.3 million | __@bw1b=yellow $5.7 million__
-- @bw2 Quarter 1, Year 3 | $9.9 million | __@bw2b=yellow* Sharp drop__ as buyers work off stock
-text @bw3 Early shipments leave warehouses full, creating a __@bw3b=yellow Year 3 cliff__
+- @ye2 It may get __@ye2b a lower price__
+- @ye3 Or __@ye3b more time to pay__
+- @ye4 Or a promise that // it can __@ye4b=yellow* send them back__
+--- @next
+# Even a real sale __@nx=yellow comes out of next year__
+[left 38]
+image slow-moving-stock 1:1 w=470
+[right]
+big @nx1 10,000 extra valves ÷ 2,000 a month
+list plain
+- @nx2 That is enough for __@nx2b five months__
+- @nx3 So it won't order again __@nx3b until June__
+text @nx4 Next year __@nx4b=yellow* starts in a hole__
 ```
 
-Look closely at [cs] [csb] channel stuffing: [ti1] pushing crates out the door early to hit December targets. [c1] A company pressures distributors to take [c1b] far more than they need in December, [c2] using steep [c2b] discounts or delayed payment dates. [c3] Sales staff often add a [c3b] quiet right to return anything unsold. [asc] Ask what [ti2] ASC 606 requires. [a1] First, did control truly transfer to the buyer? [a1n] If not, record [a1b] no revenue. [a2] Second, are the sales final with no hidden return right? [a2n] If buyers can send crates back, you must [a2b] defer or reduce revenue. [a3] Only when both answers are yes do you recognize Year 2 revenue. [spk] Look at Polar's monthly sales, where demand is steady all year. [k1] September, [k2] October, [k3] and November each sit at $3.3 million. [k4] Then December jumps to [k4b] $5.7 million, a [ti3] 73% surge. [k5] A [k5b] December spike in a non-seasonal plant is your first red flag. [brw] Channel stuffing also [ti4] borrows from next year. [bw1] Pulling orders into December lifts Year 2 to [bw1b] $5.7 million, [bw2] but leaves distributors packed full, causing a [bw2b] sharp drop in Year 3. [bw3] That [bw3b] Year 3 cliff puts even more pressure on management to stuff again.
+We open the list of December's sales, and one customer stands out. [s1] Ridge Supply usually buys 2,000 valves a month. [s2] It did that in October, and in November. [s3] In December, it took 12,000. [st1] That's a lot of valves. [s4] It's 10,000 more than usual, and at $100 each, they came to [s4b] $1,000,000. [chan] So what happened? [ch1] Polar [ch1b] makes the valves. [ch2] Ridge is a wholesaler, so it [ch2b] sells them on. [ch3] And in the end, a builder [ch3b] uses them. That whole path is the channel. [ch4] When you push [ch4b] more goods into it than it can sell, to make this year look better, that's called [ch] channel stuffing. [yes] Why would Ridge [ye1] say yes? [ye2] It may get [ye2b] a lower price, [ye3] or [ye3b] more time to pay. [ye4] Or somebody may have promised that it can [ye4b] send them back. We'll come to that. [next] Now, if the sale is final, and Ridge has to pay, it's a real sale. But it [nx] comes out of next year. [nx1] Ridge has 10,000 extra valves, and it sells 2,000 a month. [nx2] So it has enough for [nx2b] five months, [nx3] and it won't order again [nx3b] until June. [nx4] Polar's next year [nx4b] starts in a hole, and somebody will be tempted to do it all again.
 
-## Side agreements outside the books (side)
+## The email that nobody saw (side)
 
 ```screen
-# The contract says __@ti1 final sale__
+# On paper, the sale __@pa=line looks fine__
 [left 54]
-doc Sales Contract #812 ;; Polar Manufacturing Inc.
+doc Sales contract, December 28 ;; Polar Manufacturing Inc.
 - @d1 Customer | Ridge Supply Co.
-- @d2 Order | 10,000 valves
-- @d3 Price | ((@d3b $1,000,000))
-- @d4 Terms | __@d4b Net 30, no returns__
-[right]
-note @d5 Looks clean in the file ;; Invoices and shipping logs __@d5b all agree__
---- @hid
-# The sales vice president's __@ti2=yellow side letter__
-[left 56]
-doc Email, December 28 ;; Outside accounting files
-- @h1 From | Sales vice president
-- @h2 Promise | __@h2b=yellow* "Return unsold valves // in January"__
-- @h3 Effect | __@h3b=yellow Precludes Year 2 revenue__
-[right]
-image letter-desk 1:1 w=400
---- @ret
-# In January, the valves __@ti3=yellow come flooding back__
-text Polar Manufacturing Inc. sales returns, by month
-columns h=360 $
-- @r1 gray Oct | 100000
-- @r2 gray Nov | 100000
-- @r3 gray Dec | 110000
-- @r4 green Jan | ((@r4b 550000))
-text @r5 January returns hit __@r5b=yellow* five times__ the normal level
---- @why
-# What a January wave __@ti4 really proves__
-[left 38]
-image phone-return 1:1 w=460
-[right]
-list
-- (v@w1) @w1 __@w1b* Undisclosed side agreements__ // letting buyers return goods
-- (x@w2) @w2 Seasonal demand: __@w2b=yellow the company is not seasonal__
-- (x@w3) @w3 Weak credit controls: causes __@w3b=yellow write-offs__, not returns
-- (x@w4) @w4 December cutoff too late: would __@w4b=yellow lower__ December sales
-```
-
-Now look at how a side agreement hides behind a clean contract. [d1] On paper, Ridge Supply Co. orders [d2] 10,000 valves [d3] for [d3b] $1,000,000. [d4] The contract states [d4b] net 30, no returns, so it reads like a [ti1] final sale. [d5] Everything in the accounting file [d5b] agrees. [hid] Three days before year-end, however, [h1] the sales vice president sends a [ti2] side letter by email, never shared with accounting. [h2] It promises Ridge can [h2b] return unsold valves in January for full credit. [h3] That hidden right [h3b] precludes recognizing revenue in Year 2. [ret] How do you catch an email that is not in the files? Track monthly sales returns around year-end. [r1] October returns are $100,000, [r2] November $100,000, [r3] and December $110,000. [r4] Then in January, returns leap to [r4b] $550,000, [r5] [r5b] five times normal, as December shipments [ti3] come flooding back. [why] Know what this pattern [ti4] really proves on the exam. [w1] It points straight to [w1b] undisclosed side agreements. [w2] It is not seasonal demand because [w2b] the company is not seasonal. [w3] Weak credit controls produce unpaid [w3b] write-offs, not goods shipped back. [w4] And recording December sales too late would [w4b] lower December sales, not spike them.
-
-## When receivables outrun revenue (dso)
-
-```screen
-# Fake sales rarely __@ti1 turn into cash__
-[left 38]
-image dashboard-inspector 1:1 w=480
-[right]
-big @ds1 Why receivables __@ds1b give fraud away__
-list plain
-- @ds2 Fictitious or stuffed sales go __@ds2b on account__
-- @ds3 Customers __@ds3b=yellow never pay__ for goods they never bought
-- @ds4 Receivables climb __@ds4b* much faster__ than revenue
---- @grw
-# Receivables grew __@ti2=yellow 15 times faster__
-columns h=380
-- @g1 gray Revenue growth // ($40M to $42M) | ((@g1b=black 5%))
-- @g2 green Receivables growth // ($4M to $7M) | ((@g2b 75%))
-text @g3 Polar Manufacturing Inc. credit terms and customers __@g3b=yellow did not change__
---- @cal
-# Compute __@ti3 days sales outstanding (DSO)__
-table Polar Manufacturing Inc. | Year 1 | Year 2
-- @c1 Revenue | __@c1b $40,000,000__ | __@c1c $42,000,000__
-- @c2 Ending receivables | __@c2b $4,000,000__ | __@c2c $7,000,000__
-- (total) @c3 DSO (Receivables ÷ Revenue × 365) | ((@c3b=black 36.5 days)) | ((@c3c 60.8 days))
---- @jmp
-# __@ti5 24.3 extra days__ with unchanged terms
-stack max=65 Year 1 DSO
-- @j1 gray 36.5 __@j1b 36.5 days__
-stack max=65 Year 2 DSO
-- @j2 gray 36.5 36.5 days ;; Normal
-- @j3 green 24.3 __@j3b=yellow* +24.3 days__ ;; Unexplained jump
-text @j4 Signals __@j4b* premature or fictitious sales__
---- @gm
-# Watch __@ti4 gross margin__ jump, too
-[left 36]
-image ledger 1:1 w=420
-[right]
-big Polar Manufacturing Inc.
-table tight Year 2 | True | Recorded
-- @gm1 Revenue | $37.0M | __@gm1b=yellow $42.0M__
-- @gm2 Cost of sales | $22.2M | $22.2M
-- (total) @gm3 Gross margin | ((@gm3b=black 40.0%)) | ((@gm3c 47.1%))
-text @gm4 Fake sales add revenue with __@gm4b=yellow* no cost of sales__
-```
-
-Numbers leave another trail, because fake sales rarely [ti1] turn into cash. [ds1] Here is why receivables [ds1b] give fraud away. [ds2] Fictitious or stuffed sales are recorded [ds2b] on account. [ds3] Because customers [ds3b] never pay for fake or returnable shipments, [ds4] receivables climb [ds4b] much faster than revenue. [grw] Look at Polar Manufacturing Inc. [g1] Revenue rose just [g1b] 5%, from $40 million to $42 million. [g2] Yet year-end receivables jumped [g2b] 75%, from $4 million to $7 million, growing [ti2] 15 times faster. [g3] Polar's credit terms and customers [g3b] did not change. [cal] Convert those balances into [ti3] days sales outstanding, or DSO: ending receivables divided by revenue, times 365. [c1] Year 1 revenue of [c1b] $40 million [c2] and receivables of [c2b] $4 million [c3] give [c3b] 36.5 days. In Year 2, [c1c] $42 million of revenue and [c2c] $7 million of receivables push DSO to [c3c] 60.8 days. [jmp] That is [ti5] 24.3 extra days with unchanged terms. [j1] Year 1 sat at [j1b] 36.5 days, [j2] while Year 2 adds [j3] [j3b] 24.3 unexplained days, [j4] a classic sign of [j4b] premature or fictitious sales. [gm] Pair days sales outstanding with [ti4] gross margin. [gm1] Adding $5 million of fake sales raises recorded revenue from $37 million to [gm1b] $42 million, [gm2] while cost of sales stays at $22.2 million. [gm3] Gross margin jumps from [gm3b] 40.0% to [gm3c] 47.1%, [gm4] because fake sales add revenue with [gm4b] no cost of sales.
-
-## Can the factory make that much? (capacity)
-
-```screen
-# A plant has __@ti1 a physical limit__
-[left 38]
-image factory 1:1 w=480
-[right]
-big @cp Polar Manufacturing Inc.'s plant
-table tight Valve production, Year 2 | Valves
-- @p1 Beginning finished goods | 20,000
-- @p2 Maximum annual production | __@p2b 380,000__
-- @p3 Ending finished goods | __@p3b 30,000__
-text @p4 Average selling price: __@p4b $100__ per valve
---- @max
-# Build __@ti2 the most it could sell__
-bridge h=400 max=420000
-- @b1 (start) Beginning // inventory | 20000
-- @b2 Maximum // production | +380000
-- @b3 Ending // inventory | -30000
-- @b4 (total) green Most it // could sell | 370000
-text @b5 At $100 each, maximum revenue is __@b5b* $37,000,000__
---- @gap
-# Compare with __@ti3 what the books claim__
-stack max=420000 Maximum valves Polar Manufacturing Inc. could sell
-- @g1 gray 370000 __@g1b 370,000__ ;; $37,000,000
-stack max=420000 Implied by $42,000,000 recorded revenue
-- @g2 gray 370000 370,000 ;; Possible
-- @g3 green 50000 __@g3b=yellow* 50,000 excess__ ;; $5,000,000 impossible
---- @inv
-# Avoid __@ti4=yellow two inventory traps__
-table Wrong method | Wrong result | Why it misses
-- @tr1 Ignore inventory change | $4,000,000 | Leaves out the __@tr1b=yellow 10,000-unit buildup__
-- @tr2 Flip beginning and ending | $3,000,000 | Adds ending units that __@tr2b=yellow were not sold__
-text @tr3 Units still in ending inventory __@tr3b* could not be sold__
-```
-
-Our third analytical test checks reality itself: [ti1] a factory has a physical limit. A company cannot sell more units than it had or could make. [cp] At Polar's plant, [p1] Year 2 began with 20,000 finished valves. [p2] Running full tilt, the plant can make at most [p2b] 380,000 valves a year. [p3] Year 2 ended with [p3b] 30,000 valves on hand. [p4] The average price is [p4b] $100 per valve. [max] Build [ti2] the most Polar could have sold. [b1] Start with 20,000 beginning valves. [b2] Add maximum production of 380,000. [b3] Subtract 30,000 left in ending inventory. [b4] That leaves 370,000 valves, [b5] or [b5b] $37,000,000 in maximum possible revenue. [gap] Now compare that with [ti3] what the books claim. [g1] Polar could sell at most [g1b] 370,000 valves. [g2] Yet $42,000,000 divided by $100 implies 420,000 valves sold. [g3] That leaves [g3b] 50,000 excess valves, or $5,000,000 of impossible revenue. [inv] Watch [ti4] two exam traps on this math. [tr1] Ignoring inventory changes compares 420,000 only to 380,000 capacity, missing the [tr1b] 10,000-unit buildup. [tr2] Flipping beginning and ending adds units that [tr2b] stayed in stock. [tr3] Remember: units sitting in ending inventory [tr3b] could not also be sold.
-
-## How the auditor responds (respond)
-
-```screen
-# Confirm __@ti1 terms and side deals__, too
-[left 38]
-image five-audit-letters 1:1 w=480
-[right]
-table You ask the customer | What you learn
-- @f1 Balance only | __@f1b=yellow Misses__ hidden return rights
-- @f2 Balance, terms, and // __@f2b* any side agreements__ | __@f2c* Exposes__ the sales email
---- @out
-# Look outside __@ti2 the accounting office__
-cards h=190
-- @o1 :receipt-text: __@o1b Credit memos__ ;; Inspect returns and // credits after year-end
-- @o2 :message-square: __@o2b Sales staff__ ;; Ask salespeople about // unusual year-end terms
-- @o3 :shuffle: __@o3b* Unpredictability__ ;; Test customers and dates // not tested before
---- @sig
-# Fraud risks are __@ti3 significant risks__
-fork
-- @sg1 Evaluate related controls' // design and implementation? | @sg1n No > __@sg1b=yellow Breaks standards__
-- @sg2 Test year-end journal entries // and management override? | @sg2n No > __@sg2b=yellow Required every audit__
-- @sg3 (end) Respond at overall // and __@sg3b* assertion levels__
---- @pco
-# __@ti4 AICPA versus PCAOB__ on fraud responses
-table Rule | AICPA (nonissuers) | PCAOB (issuers)
-- @pc1 Substantive only | Tests of details required | Tests of details required
-- @pc2 Controls also tested | Analytics may suffice // in some cases | __@pc2b=yellow* Tests of details // always required__
-text @pc3 For issuers, analytics alone are __@pc3b=yellow* never sufficient__ for a fraud risk
---- @sox
-# Public companies add __@ti5 SOX Section 302__
-[left 38]
-image boss 1:1 w=460
-[right]
-big @sx0 CEO and CFO must disclose __@sx0b* any fraud__
-list plain
-- @sx1 Applies __@sx1b* whether or not material__
-- @sx2 Covers management or staff with // __@sx2b key control roles__
-- @sx3 Reported to both __@sx3b external auditors__ // and the __@sx3c audit committee__
---- @evl
-# When you find __@ti7 intentional fraud__
-[left 38]
-image board 1:1 w=460
-[right]
-list numbers
-- @ev1 Reassess __@ev1b* management's integrity__ // and written representations
-- @ev2 Report management fraud to // __@ev2b* those charged with governance__
-- @ev3 Size never excuses __@ev3b=yellow* management fraud__
---- @doc
-# Document __@ti6 every fraud decision__
-[left 38]
-image audit-team-brainstorm 1:1 w=480
+- @d2 Order | 10,000 valves, $1,000,000
+- @d3 Terms | Pay in 30 days
+- @d4 Returns | __@d4b* None__
 [right]
 list ticks
-- (v@dc1) @dc1 Team __@dc1b fraud discussion__ and decisions
-- (v@dc2) @dc2 Revenue fraud risks __@dc2b* linked to responses__
-- (v@dc3) @dc3 Specific reasons if revenue // presumption is __@dc3b* rebutted__
+- @d5 The order
+- @d6 The shipping papers
+- @d7 The invoice
+text @d8 Vouch it, and __@d8b=yellow it passes__
+--- @mail
+# But there was also __@em=yellow an email__
+[left 38]
+image typing 1:1 w=480
+[right]
+big @em1 From Polar Manufacturing Inc.'s head of sales
+text @em2 "Send back // __@em2b=yellow* whatever you don't sell__."
+list plain
+- @em3 It is __@em3b a side agreement__
+- @em4 Nobody __@em4b=yellow told the accountants__
+--- @back
+# In January, the valves __@ba=yellow come back__
+text Goods sent back to Polar Manufacturing Inc.
+columns h=400 $ max=1250000
+- @b1 gray October | 100000
+- @b2 gray November | 100000
+- @b3 gray December | 110000
+- @b4 green January | 1100000
+text @b5 Sales jump in December, and goods come back in January: __@b5b* ask about side agreements__
+--- @rule
+# So is it __@ru revenue this year__?
+[left 38]
+image january-returns 1:1 w=480
+[right]
+list plain
+- @ru1 Under ASC 606, record only what // you __@ru1b don't expect back__
+- @ru2 All 10,000 valves __@ru2b=yellow came back__
+text @ru3 So take out __@ru3b* the whole $1,000,000__
 ```
 
-Once analytics flag trouble, respond directly. First, [ti1] confirm terms and side deals, not just balances. [f1] Asking only whether Ridge Supply owes $1,000,000 [f1b] misses the return promise. [f2] Asking about terms, return rights, and [f2b] any side agreements [f2c] exposes the email. [out] Look [ti2] outside accounting, too. [o1] Inspect January [o1b] credit memos and returns. [o2] Ask [o2b] sales staff about unusual year-end deals. [o3] Build [o3b] unpredictability by testing customers and dates not tested before. [sig] Remember that fraud risks are [ti3] significant risks. [sg1] Even under a substantive approach, [sg1n] you must evaluate related controls' design and implementation, or you [sg1b] break the standards. [sg2] And always test year-end journal entries [sg2n] for management override; [sg2b] that runs in every audit. [sg3] Your work responds at overall and [sg3b] assertion levels. [pco] Know the [ti4] AICPA versus PCAOB rule. [pc1] Under both, a substantive-only response needs tests of details. [pc2] If controls are tested, AICPA rules allow analytics in some cases, whereas PCAOB rules say [pc2b] tests of details are always required for a fraud risk. [pc3] For issuers, analytics alone are [pc3b] never sufficient. [sox] Public companies also add [ti5] SOX Section 302. [sx0] The CEO and CFO certify they disclosed [sx0b] any fraud, [sx1] [sx1b] whether or not material, [sx2] involving management or [sx2b] key control staff [sx3] to the [sx3b] auditors and [sx3c] audit committee. [evl] When you uncover [ti7] intentional fraud, [ev1] reassess [ev1b] management's integrity and representations, [ev2] and tell [ev2b] those charged with governance. [ev3] Even a small amount matters when [ev3b] management committed fraud. [doc] Finally, [ti6] document every decision: [dc1] the [dc1b] team discussion, [dc2] revenue risks [dc2b] linked to responses, [dc3] and reasons if the presumption was [dc3b] rebutted.
+Let's look at that sale. [d1] Here's Polar's contract with Ridge Supply, [d2] for 10,000 valves, at $1,000,000. [d3] Ridge has to pay in 30 days, [d4] and there are [d4b] no returns. [d5] There's an order, [d6] there are shipping papers, [d7] and there's an invoice, and they all agree. So on paper, the sale [pa] looks fine. [d8] You could vouch it all day, and [d8b] it would pass. [mail] But there was also [em] an email. [em1] Polar's head of sales wrote to Ridge, [em2] and said to send back [em2b] whatever it doesn't sell. [em3] That's called [em3b] a side agreement. It changes the deal, [em4] and nobody [em4b] told the accountants. So how would an auditor find out? [back] Look at what gets sent back. [b1] In October, it was $100,000. [b2] November was the same, [b3] and December was $110,000. [b4] And in January, it was $1,100,000. That's when the valves [ba] come back. [b5] So remember that pattern. When sales jump in December, and goods come back in January, [b5b] ask about side agreements. [rule] Is any of this [ru] revenue this year? [ru1] Under ASC 606, when customers can return goods, you record only what you [ru1b] don't expect to get back. [ru2] Here, all 10,000 valves [ru2b] came back. [ru3] So we take out [ru3b] the whole $1,000,000.
 
-## Everything on one screen (recap)
+## Who hasn't paid? (dso)
 
 ```screen
-# How revenue fraud __@ti1 shows up__
-recap
-- @r1 :shield-alert: Presumption | __@r1b* Presumed__; rebut only with __@r1c* written reasons__
-- @r2 :package: Stuffing | Early pushes fail __@r2b* ASC 606__ with return rights
-- @r3 :mail: Side deals | Secret return terms hide __@r3b=yellow* outside the file__
-- @r4 :trending-up: Monthly trend | December spike plus __@r4b=yellow* January returns wave__
-- @r5 :gauge: Analytics | Rising __@r5b* DSO__, higher margin, or __@r5c* impossible volume__
-- @r6 :clipboard-check: Responses | Confirm __@r6b* terms__; PCAOB needs __@r6c* tests of details__
+# Receivables __@gr=yellow grew much faster__
+[left 34]
+columns h=430 max=85
+- @g1 gray Revenue | 5%
+- @g2 green Receivables | 75%
+[right]
+table tight | Last year | This year
+- @g1 Revenue | $40,000,000 | $42,000,000
+- @g2 Receivables | $4,000,000 | $7,000,000
+text @g3 Customers don't pay for things // that they __@g3b* never bought__
+--- @days
+# How many days of sales __@da are unpaid__?
+table tight Polar Manufacturing Inc. | Last year | This year
+- @e1 Receivables | $4,000,000 | $7,000,000
+- @e2 ÷ Revenue | $40,000,000 | $42,000,000
+- @e3 × Days in a year | 365 | 365
+- (total) @e4 Days sales outstanding | ((@e4b=black 36.5)) | ((@e4c 60.8))
+--- @ask
+# Could there be __@as an honest reason__?
+[left 36]
+image calendar 1:1 w=440
+[right]
+list
+- (?) @as1 Did Polar Manufacturing Inc. give // customers __@as1b more time to pay__?
+- (?) @as2 Does it have new customers, __@as2b who pay slowly__?
+text @as3 No to both, so this is __@as3b=yellow* a warning sign__
 ```
 
-So watch for how revenue fraud [ti1] shows up. [r1] Revenue fraud is [r1b] presumed in every audit and rebuttable only with [r1c] documented reasons. [r2] Channel stuffing breaks [r2b] ASC 606 when buyers get undisclosed return rights. [r3] Side agreements sit [r3b] outside the accounting file. [r4] Look for a non-seasonal December sales jump followed by a [r4b] January returns wave. [r5] Watch for rising [r5b] DSO, unexplained gross margin jumps, and sales above [r5c] plant capacity. [r6] And respond by confirming [r6b] contract terms, remembering that PCAOB audits always require [r6c] tests of details.
+There's another place to look. When a sale is fake, nobody pays for it. So look at what customers owe. [g1] Revenue grew by 5%. [g2] But receivables grew by 75%, from $4,000,000 to $7,000,000. They [gr] grew much faster. [g3] That makes sense, because customers don't pay for things that they [g3b] never bought. [days] There's a ratio for this. It tells you how many days of sales [da] are still unpaid, and it's called days sales outstanding. [e1] Take the receivables, [e2] divide them by the year's revenue, [e3] and multiply by 365. [e4] Last year, that was [e4b] 36.5 days. This year, it's [e4c] 60.8. [ask] Could there be [as] an honest reason? There could be. [as1] Maybe Polar gave its customers [as1b] more time to pay. [as2] Or maybe it has new ones, [as2b] who pay slowly. [as3] We ask, and it's no to both. So this is [as3b] a warning sign, and we need to look into it.
+
+## Could it have made that many? (capacity)
+
+```screen
+# What about __@lf the rest of December__?
+stack max=5700000 Polar Manufacturing Inc.'s December: $5,700,000
+- @l1 gray 3300000 $3,300,000 ;; A normal month
+- @l2 green 1000000 $1,000,000 ;; Ridge Supply Co.
+- @l3 dark 1400000 __@l3b=yellow* $1,400,000__ ;; What is this?
+--- @plant
+# A factory __@ca can only make so much__
+bridge h=420 max=440000
+- @c1 (start) In stock, // January 1 | 26000
+- @c2 The most // it can make | +400000
+- @c3 Still there, // December 31 | -20000
+- @c4 (total) green The most // it could sell | 406000
+--- @claim
+# The books have __@cl=yellow more valves than that__
+stack max=420000 The most it could sell
+- @k1 gray 406000 406,000 valves
+stack max=420000 In the books: $42,000,000 ÷ $100
+- @k2 gray 406000 420,000 valves
+- @k3 dark 14000 __@k3b=yellow* 14,000__
+text @k4 Those 14,000 valves __@k4b=yellow were never there__
+--- @made
+# So somebody __@md=yellow made them up__
+[left 38]
+image ordered-not-arrived 1:1 w=470
+[right]
+eq @md1 14,000 | @md1+0.4 × $100 | @md2 = ((@md2+0.3 $1,400,000))
+list
+- (x@md3) @md3 No orders
+- (x@md4) @md4 No shipping papers
+text @md5 The test for it: __@md5b* from the sales journal // to the shipping papers__
+--- @gm
+# Made-up sales __@gm0 have no cost__
+table tight Polar Manufacturing Inc. | Before | With them
+- @gm1 Revenue | $40,600,000 | __@gm1b=yellow $42,000,000__
+- @gm2 Cost of goods sold | (24,360,000) | (24,360,000)
+- (total) @gm3 Gross profit | $16,240,000 | $17,640,000
+- @gm4 Gross margin | ((@gm4b=black 40%)) | ((@gm4c 42%))
+--- @real
+# What did it __@re really sell__?
+bridge h=430 max=45000000 $
+- @re1 (start) In the // books | 42000000
+- @re2 The valves // that came back | -1000000
+- @re3 The valves // that never were | -1400000
+- @re4 (total) green Really // sold | 39600000
+text @re5 That is less than last year's $40,000,000, so sales __@re5b=yellow* went down__
+```
+
+What about [lf] the rest of December? [l1] A normal month is $3,300,000. [l2] The valves that Ridge took explain $1,000,000. [l3] But that still leaves [l3b] $1,400,000. [plant] So let's visit the factory, because it [ca] can only make so much. [c1] On January 1, it had 26,000 valves in stock. [c2] If it runs all year, the most that it can make is 400,000. [c3] And on December 31, 20,000 were still there, so those weren't sold. [c4] So the most that it could sell is 406,000. [claim] Now take the books. They have $42,000,000, at $100 a valve, [cl] and that's more valves than that. [k1] It could sell 406,000. [k2] The books have 420,000. [k3] That's [k3b] 14,000 too many. [k4] You can't sell a valve that [k4b] was never there. [made] So somebody [md] made them up. [md1] 14,000 valves at $100 each [md2] is $1,400,000, and that's the rest of December. [md3] There were no orders for them, [md4] and no shipping papers. [md5] So you'd catch these sales by going [md5b] from the sales journal to the shipping papers. [gm] They leave one more clue. A made-up sale [gm0] has no cost, because nothing left the warehouse. [gm1] So revenue goes up, [gm1b] to $42,000,000, [gm2] and cost of goods sold doesn't move. [gm3] All of it goes straight to gross profit. [gm4] Polar's margin is always [gm4b] 40%, and now it's [gm4c] 42%. [real] So what did Polar [re] really sell? [re1] Start with the $42,000,000 in the books. [re2] Take out the $1,000,000 that came back, [re3] and the $1,400,000 that never was. [re4] That leaves $39,600,000. [re5] Last year, it was $40,000,000. So sales [re5b] went down, and nobody earned a bonus.
+
+## What the auditor has to do (respond)
+
+```screen
+# Ask about __@rs the terms__, not only the balance
+table We ask Ridge Supply Co. | It tells us
+- @f1 "Do you owe $1,000,000 for this order?" | __@f1b=yellow Yes__, and nothing more
+- @f2 "What are the terms? // Can you send anything back?" | __@f2b* About the email__
+--- @peo
+# Then __@pe walk around__
+cards h=230
+- @pe1 ![commission-win] The sales team ;; Any __@pe1b odd deals__?
+- @pe2 ![warehouse] The warehouse ;; What __@pe2b came back__?
+- @pe3 ![watched-count] A surprise ;; Count when __@pe3b* nobody expects us__
+--- @sig
+# A fraud risk is __@sg=yellow* a significant risk__
+[left 38]
+image magnifier 1:1 w=460
+[right]
+list plain
+- @sg1 Look at how the controls // over it __@sg1b are designed__
+- @sg2 Test details: __@sg2b* contracts and shipping papers__
+--- @enough
+# Can't we just __@en1=yellow compare numbers__?
+table The client is | The standards | Is that enough?
+- @en2 A private company | AICPA | @en2a Only if we __@en2b test controls, too__
+- @en3 A public company | PCAOB | @en3a Never on its own: // __@en3b* always test details__
+--- @tell
+# And if somebody did it __@tl=yellow on purpose__?
+[left 38]
+image board 1:1 w=500
+[right]
+list numbers
+- @tl1 Tell the people who __@tl1b oversee the managers__
+- @tl2 Look again at what // __@tl2b=yellow they told us__
+text @tl3 Even __@tl3b* a small amount__ matters
+```
+
+So what does an auditor have to do? Write to the customers, and ask about [rs] the terms. [f1] If you ask Ridge whether it owes $1,000,000 for that order, [f1b] it says yes, and that's all you hear. [f2] If you ask what the terms are, and if it can send anything back, [f2b] you hear about the email. [peo] Then [pe] walk around. [pe1] Ask the sales team about [pe1b] odd deals in December. [pe2] Ask the people in the warehouse what [pe2b] came back, and why. [pe3] And do something that they can't get ready for, such as a count on a day [pe3b] when nobody expects us. [sig] There are rules, too. A fraud risk is [sg] a significant risk. [sg1] So we have to look at the controls over it, and see how they [sg1b] are designed, even if we don't plan to rely on them. [sg2] And we test details, [sg2b] such as contracts and shipping papers. [enough] Can't we just [en1] compare numbers, like those margins and ratios? It depends on the client. [en2] At a private company, we follow the AICPA's standards. [en2a] There, it may be enough, but only if we [en2b] test the controls, too. [en3] At a public company, we follow the PCAOB's. [en3a] There, it's never enough on its own. We [en3b] always test details. [tell] And what if somebody did it [tl] on purpose? [tl1] When managers are involved, we tell the people who [tl1b] oversee them, such as the audit committee. [tl2] And we go back over everything that the managers [tl2b] told us, because we can't just take their word now. [tl3] That's true even for [tl3b] a small amount.
+
+## Recap (recap)
+
+```screen
+# The numbers __@ti give it away__
+recap
+- @r1 :calendar-days: Month by month | __@r1b* December jumps__, and nobody knows why
+- @r2 :undo-2: Returns | __@r2b* January's returns__ point to a side agreement
+- @r3 :receipt-text: Receivables | They grow __@r3b* faster than revenue__
+- @r4 :factory: Capacity | More sold __@r4b* than it could make__
+- @r5 :percent: Gross margin | It goes up, because __@r5b* fake sales have no cost__
+- @r6 :mail: Our response | Test details, and __@r6b* confirm the terms__
+```
+
+So when a company fakes its revenue, the numbers can [ti] give it away. [r1] Look month by month, for a [r1b] December that jumps, when nobody can say why. [r2] A lot of [r2b] returns in January point to a side agreement. [r3] Receivables grow [r3b] faster than revenue, because nobody pays for a fake sale. [r4] The company sells [r4b] more than it could make. [r5] And gross margin goes up, because [r5b] a made-up sale has no cost. [r6] When you see those, test the details, and [r6b] confirm the terms with the customers.
 
 ## Where to go next (outro)
 
-[links] Documents inside the accounting file can look spotless while the numbers outside tell a very different story. [next] In the next video, we turn to property and equipment to audit depreciation and test management's impairment cash flows.
+[links] Every paper in that file looked fine. It was an email, and a walk through the factory, that told the real story. [next] In the next video, we'll audit depreciation, and then we'll see what to do when an asset loses its value.
