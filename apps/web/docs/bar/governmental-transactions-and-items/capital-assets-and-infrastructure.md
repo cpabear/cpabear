@@ -451,7 +451,7 @@ tacct Construction in progress
 
 ## Leases (GASB 87) {/* #leases-gasb-87 */}
 
-A government that leases an asset as lessee recognizes a **lease liability** and an intangible right-to-use **lease asset** at the start of the lease. GASB uses the term "lease asset" rather than FASB's "right-of-use asset," and it has a single lessee model: there is no operating and finance lease split. Short-term leases (a maximum possible term of 12 months or less) are exempt.
+A government that leases an asset as lessee recognizes a **lease liability** and an intangible right-to-use **lease asset** at the start of the lease. GASB uses the term "lease asset" rather than FASB's "right-of-use asset," and it has a single lessee model: there is no operating and finance lease split. Short-term leases (a maximum possible term of 12 months or less) are exempt. Count every option to extend, even one that the government does not plan to use: an 8-month lease that could be extended for another 8 months could run for 16 months, so it is not short-term.
 
 - The **lease liability** is the present value of the payments expected during the lease term.
 - The **lease asset** is the lease liability, plus payments made at or before commencement and initial direct costs needed to place the asset into service, less lease incentives received.
@@ -470,6 +470,13 @@ Annual amortization is \$420,000 ÷ 5 = \$84,000:
 Dr. Amortization Expense (General Government)[x] 84,000
 Cr. Accumulated Amortization (Lease Asset)[ca] 84,000
 ```
+
+The lease liability comes down in a different way. Each payment first covers the interest on the balance, and only the rest pays down the liability. Suppose the interest rate is 5% and the first payment, due at the end of Year 1, is \$97,000:
+
+- **Interest:** \$420,000 × 5% = **\$21,000**, which is an expense.
+- **Principal:** \$97,000 - \$21,000 = **\$76,000**, which lowers the liability to \$344,000.
+
+So at the end of Year 1, the lease asset is \$336,000 and the lease liability is \$344,000. The two start out equal and then drift apart. Year 1's total expense is \$84,000 + \$21,000 = \$105,000.
 
 If the lease is paid from a governmental fund, the fund records the lease at commencement as an expenditure (capital outlay) and an other financing source, each equal to the initial lease liability, just as it would for a bond-financed purchase. **Subscription-based IT arrangements** (GASB 96), such as cloud software subscriptions, follow the same pattern with a subscription asset and subscription liability.
 
@@ -557,7 +564,7 @@ Bear City subscribes to a permitting system for five years. The present value of
 id: FIG-BAR-00231
 # Three costs go in the asset, and two are expensed
 text: The $585,000 that Bear City's permitting system costs. The subscription asset gets $550,000: $400,000 for the present value of the payments, $90,000 paid at commencement, and $60,000 for configuring and testing. The other $35,000, for choosing the vendor and training staff, is expensed.
-slide: bar/14.9/sbita/2
+slide: bar/14.9/sbita/3
 stack max=550000 In the subscription asset: $550,000
 - gray 400000 $400,000 ;; Payments to come
 - dark 90000 $90,000 ;; Paid at the start

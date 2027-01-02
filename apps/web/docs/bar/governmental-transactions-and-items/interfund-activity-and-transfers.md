@@ -93,7 +93,7 @@ Dr. Cash[a] 200,000
 Cr. Due to General Fund[l] 200,000
 ```
 
-When the loan is repaid, both entries reverse. A long-term interfund loan is called an **advance** (advance to or from other funds). In the lending governmental fund, the advance is a long-term receivable, so an equal amount of fund balance is nonspendable unless the repayments are already restricted, committed, or assigned.
+When the loan is repaid, both entries reverse. If the utility turns out to be unable to repay \$50,000 of it, that part stops being a loan and becomes a transfer. The General Fund debits a transfer out and credits the receivable for \$50,000, and the utility debits the payable and credits a transfer in. What the paperwork calls the \$50,000 does not matter. A long-term interfund loan is called an **advance** (advance to or from other funds). In the lending governmental fund, the advance is a long-term receivable, so an equal amount of fund balance is nonspendable unless the repayments are already restricted, committed, or assigned.
 
 <MultipleChoice id="MCQ-BAR-01160">
 
