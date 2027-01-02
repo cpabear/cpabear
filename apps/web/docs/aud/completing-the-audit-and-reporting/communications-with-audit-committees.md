@@ -200,7 +200,7 @@ timeline 0..15.4 pad=0
 
 <Picture name="lamp-dispute" />
 
-Not every argument is a disagreement. PCAOB standards leave out a difference of opinion that rested on incomplete facts or preliminary information and was resolved once the auditor obtained more facts, before the report was issued.
+Not every argument is a disagreement. PCAOB standards leave out a difference of opinion that rested on incomplete facts or preliminary information and was resolved once the auditor obtained more facts, before the report was issued. Suppose that the auditor and management argue for two weeks about when to recognize a sale, and then settle it. Both sides knew the facts, so the committee hears about it. If they differed only because the auditor had not yet seen a page of the contract, and they agreed once the auditor read it, there was no disagreement to communicate.
 
 When there is a question about **going concern**, the committee hears which conditions and events raised substantial doubt. If management's plans take the doubt away, it hears the basis for that conclusion, including the parts of the plans that matter most. If the doubt remains, it hears the effects on the statements, the disclosures, and the auditor's report.
 
@@ -603,6 +603,17 @@ The auditor communicates uncorrected misstatements whether or not they are mater
 
 :::
 
+**Example: which findings reach the committee?** Near the end of its audit of Panda Industries, a nonissuer with an audit committee, the auditor has four matters in its notes:
+
+| Matter | Communicate it to the committee? | Why |
+|---|---|---|
+| A dispute with management over the value of old lamps, now settled | Yes | A disagreement is communicated whether or not it was resolved |
+| Two errors that management will not correct: \$5,000 for a bill recorded late and \$4,000 for an invoice with the wrong amount | Yes | Together they are immaterial, but they are more than clearly trivial |
+| A clerk's theft of \$2,000 of lamps | Not required, though management is told | The clerk is not in management, has no significant role in internal control, and the effect is not material |
+| A material weakness that was fixed in November | Yes, in writing | A material weakness that existed during the audit is communicated even when it has been corrected |
+
+For the two errors, the committee hears what each one does, what they do together (\$9,000), and the effect of the \$2,000 error left uncorrected from the prior year. The auditor also asks that they be corrected.
+
 <MultipleChoice id="MCQ-AUD-01027">
 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer. Management corrected some of the misstatements the auditor found during the audit and declined to correct others. Which of the following must the auditor communicate to Polar's audit committee?
@@ -638,7 +649,7 @@ The audit committee also pre-approves the audit and any permitted non-audit serv
 
 <RealExample logos="costco" title="What an audit committee tells the shareholders">
 
-Investors can read that this took place. In Costco's [proxy statement of December 2026](https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000176/cost-20261209.htm), the audit committee reports to the shareholders that it discussed with the auditor what the PCAOB and the SEC require, and that it "received the written disclosures and the letter from the independent auditors required by the PCAOB" about independence. It then recommended that the audited statements go into the Form 10-K. It had approved all of the auditor's services in advance.
+Investors can read that this took place. In Costco's [proxy statement of December 2026](https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000176/cost-20261209.htm), the audit committee reports to the shareholders that it discussed with the auditor what the PCAOB and the SEC require, and that it "received the written disclosures and the letter from the independent auditors required by the PCAOB" about independence. It then recommended that the audited statements go into the Form 10-K. It had approved all of the auditor's services in advance. The fees for fiscal 2026 came to about \$14.6 million: \$12,959,000 for the audit, \$882,000 for audit-related work, and \$806,000 for tax services.
 
 </RealExample>
 
@@ -812,6 +823,12 @@ buckets
 - The whole board, too
   - Serious fraud by a senior executive
 ```
+
+<RealExample logos="supermicro, ey" title="Concerns that went to the audit committee">
+
+In late July 2024, during its first audit of Super Micro Computer, which makes servers, EY [told the company's audit committee](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000036/smci-20241024.htm) that it had concerns about several matters, among them governance, transparency, and whether what the company told EY was complete. Concerns like these are about management itself, so they go to the people who oversee management. The board set up a special committee to look into them. EY resigned in October 2024, before it had finished the audit. Super Micro disagreed with the decision, and the special committee later said that it had found no evidence of fraud or misconduct by management or the board.
+
+</RealExample>
 
 **Example.** Sloth Security's sole shareholder is also its president, and the company has no board. The auditor's significant findings, discussed with her in her role as president, need not be repeated to her as the person charged with governance.
 

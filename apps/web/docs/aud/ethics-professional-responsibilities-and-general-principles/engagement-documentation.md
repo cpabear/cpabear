@@ -97,7 +97,20 @@ Documentation takes many forms: audit programs, planning and conclusion memos, l
 
 The auditor also documents discussions of significant findings or issues with management, those charged with governance, and others, including what was discussed, when, and with whom. If the auditor identifies information that is inconsistent with the auditor's final conclusion on a significant matter, the file must show how the inconsistency was addressed. And if the auditor departs from a presumptively mandatory requirement, the file must give the justification and explain how alternative procedures achieved the requirement's intent.
 
+What identifies an item depends on the test:
+
+| Test | What identifies the items |
+|---|---|
+| Invoices or other documents | Their numbers and dates |
+| Every item over a set amount | The amount and the list it was applied to, such as every sale over \$25,000 in the December sales journal |
+| A systematic sample | The source of the items, the starting point, and the sampling interval |
+| Payroll | The employee's number and the pay date |
+| An inquiry | The names and job titles of the people asked, and the date |
+| An observation | What was watched, who did it, and where and when |
+
 **Example:** For Bear Co.'s accounts receivable, the team confirms 40 customer balances. The file shows how the sample was selected, lists each customer and balance, includes the confirmations sent and received, describes the alternative procedures for nonresponses, and concludes on whether receivables are materially misstated. The staff accountant who did the work and the senior who reviewed it each sign off with the date.
+
+Writing down the details also catches mistakes. Say that a page on Grizzly Inc.'s equipment purchases reads "Looked at the big ones. All good." Rewritten properly, it says that the team compared every purchase over \$50,000, four items that total \$450,000, with the invoice and the delivery receipt, and it lists each invoice number and delivery date. The dates show what "all good" hid: a \$55,000 forklift that arrived on January 8, Year 2, was recorded in Year 1. The page then records the correction and concludes that \$395,000 belongs in Year 1.
 
 ```drawing
 id: FIG-AUD-00044
@@ -144,6 +157,10 @@ AICPA auditing standards require the auditor to record the identifying character
 The most important part of the file is the record of the hard calls. Significant findings and issues include matters involving significant risks, results indicating that the financial statements could be materially misstated or that the risk assessment needs revision, circumstances that caused significant difficulty in applying procedures, and findings that could lead to a modified report. For each, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others.
 
 **Example:** Honey Entertainment's goodwill impairment test uses a revenue growth rate well above industry forecasts. The workpapers document the team's evaluation of the rate, the alternative scenarios it ran, its discussion with the engagement partner and a valuation specialist, and its conclusion that an additional \$2.3 million impairment was needed.
+
+Evidence that disagrees with the conclusion stays in the file, with the reason it did not change the answer. Suppose that Grizzly Inc., which makes canoes, depreciates a mold over 10 years, but the manufacturer's manual gives it a life of 6. The manual assumes 1,000 canoes a year, and Grizzly makes 500, so the mold should last about 12 years. A short memo records the manual's figure, the computation, the discussion with the controller and its date, and the conclusion that 10 years is reasonable. Leaving the manual out would leave the next reader to find it and ask whether the team had noticed.
+
+The file needs the auditor's reasons, not the client's approval. The auditor records when a significant matter was discussed with management, and with whom, but management does not have to agree with the auditor's conclusion, or sign it, for the documentation to be complete.
 
 <MultipleChoice id="MCQ-AUD-00120">
 
@@ -249,7 +266,7 @@ After the auditor's report is released, the team has a limited window to assembl
 
 The PCAOB window used to be 45 days. Updated PCAOB general auditing standards, adopted in 2024, shortened it to 14 days for audits of fiscal years beginning on or after December 15, 2024. Firms that issued audit reports for 100 or fewer issuers in 2024 received one more year, so the 14-day rule applies to them for fiscal years beginning on or after December 15, 2025.
 
-During the assembly period, the team performs administrative work: organizing and cross-referencing the file, signing off on completion checklists, and discarding superseded drafts. Assembly is not a time to perform new procedures or reach new conclusions. Firms may keep files longer than the minimums, and laws or regulators may require them to.
+During the assembly period, the team performs administrative work: organizing and cross-referencing the file, signing off on completion checklists, and discarding superseded drafts. Assembly is not a time to perform new procedures or reach new conclusions. Firms may keep files longer than the minimums, and laws or regulators may require them to. A city is a nonissuer, for example, yet the auditor of El Mirage, Arizona, promises in its 2025 [engagement letter](https://public.destinyhosted.com/elmirdocs/2025/CC/20250617_330/2465_FY25_Audit_Engagement_Letter.pdf) to keep its papers for at least seven years.
 
 Retention means more than storing the file. Whether the file is on paper or electronic, the firm's quality management policies should keep it confidential, protect it from unauthorized changes, and make sure it can still be retrieved and read throughout the retention period. For electronic files, that usually means access controls and an audit trail of who changed what; when paper documents are scanned into an electronic file, the scanned copies should be complete and legible.
 
@@ -344,7 +361,7 @@ Assembly happens after the report is released, but most of the documentation has
 
 <Picture name="refile" />
 
-After the report date, the assembly period is for administrative work. Besides deleting superseded drafts, sorting and cross-referencing, and signing off on completion checklists, the team may document audit evidence that it obtained, discussed, and agreed with the relevant members of the engagement team **before the report date**. It may not perform new procedures or reach new conclusions and file them as if they had supported the report. If the auditor does perform new procedures after the report date, for example because of a subsequently discovered fact, the new documentation is identified as an addition that shows when it was made, by whom, and why.
+After the report date, the assembly period is for administrative work. Besides deleting superseded drafts, sorting and cross-referencing, and signing off on completion checklists, the team may document audit evidence that it obtained, discussed, and agreed with the relevant members of the engagement team **before the report date**. It may not perform new procedures or reach new conclusions and file them as if they had supported the report. If the auditor does perform new procedures after the report date, for example because of a subsequently discovered fact, the new documentation is identified as an addition that shows when it was made, by whom, and why. It also describes the circumstances, the new procedures and their results, and the effect on the auditor's report.
 
 **Example:** Fieldwork on Bear Co.'s audit ends on February 24. The engagement partner finishes reviewing the documentation on February 25, and on February 27 management completes the notes and asserts its responsibility for the statements in its representation letter. The firm dates its report February 27. During assembly in March, the senior writes up a cutoff test that she performed and discussed with the manager on February 24. The write-up is a normal part of assembly, because the evidence was obtained and agreed before the report date.
 
@@ -420,6 +437,10 @@ Once the documentation completion date passes, the file is locked. The auditor *
 Additions typically arise when the auditor learns of a fact that existed at the report date (a subsequently discovered fact), or when an inspection or peer review requires the auditor to explain work that was performed but not clearly documented.
 
 **Example:** Six months after the documentation completion date for Ursa Security's audit, the firm learns that a large receivable it confirmed was fictitious. The auditor adds a dated memorandum describing the discovery, the additional procedures performed, and the effect on the report. The original confirmation workpaper is not removed; it stays in the file alongside the new memo.
+
+**Example:** In July, a PCAOB inspector asks how the team chose the 40 sales it tested at Honey Entertainment, an issuer whose file closed in March. The sales were chosen at random, but the workpaper never said so. The senior does not fill in the blank on the old page. They write a memo dated July 8 that explains how the sales were chosen, names the preparer and the reviewer, and says that the inspector asked. Dating the memo in February, or replacing the old page with a better one, would alter the file.
+
+The same page can be disposable in one file and untouchable in another, because the completion dates differ. Suppose the reports on Cub Co., a nonissuer, and Ursa Corp., an issuer, are both released on April 1, and on May 1 the team finds a superseded draft in each file. Cub's file is open until May 31, so its draft can go. Ursa's closed on April 15, so its draft stays until the retention period ends.
 
 ```drawing
 id: FIG-AUD-00048

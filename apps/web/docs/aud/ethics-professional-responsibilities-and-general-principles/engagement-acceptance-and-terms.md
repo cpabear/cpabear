@@ -29,6 +29,10 @@ Second, **management must acknowledge and understand its responsibilities**:
 
 Management also agrees to provide written representations at the end of the audit confirming these responsibilities. If a precondition is missing, the auditor should not accept the engagement unless law or regulation requires it. Likewise, if management imposes a limitation on the scope of the work so severe that the auditor expects to disclaim an opinion, the auditor should decline, unless law or regulation requires the audit.
 
+Note what the second precondition does not ask for. Internal control does not have to be strong: management has to accept that it is management's own job. Weak controls change how the auditor assesses risk and what the auditor tests, but an owner who says that controls are the auditor's responsibility has the two roles confused, and no amount of extra testing repairs that.
+
+**Example:** The bank of Koala Inc., a private company that makes tents, wants audited statements. On the list of responsibilities, Koala's owner crosses out internal control: "That's what I'm paying you for." A precondition is missing, so the firm explains who does what and declines unless the owner accepts all three. She does. Then she asks the firm to stay away from the inventory count, because the warehouse is a mess. Tents are 60% of Koala's assets, and nothing else could show that they exist, so the firm can already see a disclaimer of opinion coming. It declines on that ground too, until she lets the firm observe the count. If a law or regulation had required the audit, the firm could have accepted it in either case.
+
 ```drawing
 id: FIG-AUD-00037
 # One no is enough to decline, unless the law requires the audit
@@ -129,9 +133,11 @@ Meeting the preconditions is necessary but not enough. The firm also considers:
 
 <Picture name="closed-case" />
 
-Integrity comes first because an audit depends on what management tells the auditor, and the firm asks the same question about a client that it already has. In October 2024, EY resigned in the middle of its first audit of Super Micro Computer, which makes servers. Its letter said that new information "has led us to no longer be able to rely on management's and the Audit Committee's representations" ([Form 8-K, October 30, 2024](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000036/smci-20241024.htm)). Super Micro disagreed with the decision. In December 2024, it said that a special committee of its board had found ["no evidence of fraud or misconduct on the part of management or the Board of Directors"](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000044/pressrelease-specialcommit.htm). An auditor that cannot rely on management does not plan a larger audit. It leaves.
+Integrity comes first because an audit depends on what management tells the auditor, and the firm asks the same question about a client that it already has. In October 2024, EY resigned in the middle of its first audit of Super Micro Computer, which makes servers. Its letter said that new information "has led us to no longer be able to rely on management's and the Audit Committee's representations" ([Form 8-K, October 30, 2024](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000036/smci-20241024.htm)). Super Micro disagreed with the decision and appointed a new auditor in November. In December 2024, it said that a special committee of its board had found ["no evidence of fraud or misconduct on the part of management or the Board of Directors"](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000044/pressrelease-specialcommit.htm). Its annual report for the year ended June 30, 2024, was filed in February 2025, about eight months after the year ended. An auditor that cannot rely on management does not plan a larger audit. It leaves.
 
 </RealExample>
+
+The firm asks the same questions every year before it continues with a client, because the answers can change. Suppose that a client of six years hires a new CFO, who refuses to accept responsibility for internal control. A precondition that was met for six years is now missing, and the firm does not continue unless law or regulation requires the audit. When the team learns something in the middle of an audit that would have changed the firm's answer, the engagement partner tells the firm promptly (see [Information Found After Acceptance](/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#information-found-after-acceptance)).
 
 ### Communicating With the Predecessor Auditor {/* #communicating-with-the-predecessor-auditor */}
 
@@ -297,6 +303,8 @@ Some cities publish these letters. When El Mirage, Arizona, engaged its auditor 
 
 **Example:** Bear Co.'s engagement letter states that the firm will audit the financial statements in accordance with GAAS to express an opinion, that management is responsible for the financial statements and internal control under U.S. GAAP, and that an audit has inherent limitations. It also describes the expected report, sets out the fee schedule and fieldwork dates, and is signed by the engagement partner and Bear Co.'s CFO.
 
+Each phrase in the objective leaves something out. The auditor obtains *reasonable* assurance, not certainty; about the statements *as a whole*, not every line; and about *material* misstatement, not every small mistake. Suppose that in May, two months after the report, Bear catches a cashier who stole \$60,000 during the year that was audited, and its CEO says, "We paid you to catch that." The letter answers both halves of the complaint. It says that even a properly planned and performed audit may not detect some material misstatements, and it says that internal control is management's responsibility: the same person took in the cash and recorded it. What the letter does not do is excuse an audit that was not properly planned and performed.
+
 <MultipleChoice id="MCQ-AUD-00106">
 
 A draft engagement letter for the audit of Polar Inc., a nonissuer, states the audit's objective and scope, the auditor's and management's responsibilities, the financial reporting framework, the fee schedule, and the expected form and content of the report, which may differ. Which of the following must the firm add?
@@ -314,6 +322,27 @@ AICPA auditing standards require the engagement letter to include the objective 
 
 </MultipleChoice>
 
+### Checking a Draft Letter {/* #checking-a-draft-letter */}
+
+A draft can go wrong in two ways: a line says the wrong thing, or a line that has to be there is missing. Read it against the facts of the engagement first, and then against the six required elements.
+
+**Example:** Polar Skis Inc., a private company that follows U.S. GAAP, needs audited statements for a \$2 million bank loan. The firm and the company agreed on a fixed fee of \$60,000 and a report by September 15. A new staff member drafts the letter:
+
+| The draft says | The problem | The letter should say |
+|---|---|---|
+| "We will make sure that your financial statements are correct." | No audit can promise that | Reasonable assurance about whether the statements as a whole are free from material misstatement, whether due to fraud or error |
+| "We will do our audit under U.S. GAAP." | GAAP is for the company's statements | The audit follows GAAS |
+| "We will set up your internal control, and give an opinion on it." | Internal control is management's responsibility, and setting it up would impair independence; no opinion on it was requested | The auditor obtains an understanding of it to design the audit, but not to express an opinion on it |
+| Management's part: the statements and internal control | Access is missing | Add access to all relevant information, to anything more the auditor requests, and to people |
+| "We will give you a clean opinion by September 15." | The date is a plan, but the opinion depends on the evidence | The expected report, with a statement that circumstances may arise in which it differs |
+| "Our fee is \$45,000, plus \$25,000 if the bank makes the loan." | A contingent fee, which an audit client may not pay | \$60,000, whatever the bank decides |
+
+One line should stay as it is, although Polar's CEO would like to remove it because it sounds unsure: the one about the unavoidable risk that some material misstatements may not be detected. It is a required element.
+
+A fee may vary with the work, such as an hourly rate for the extra time when records come late, but not with the result. A cap does not help: 3% of the loan, up to \$60,000, is still contingent.
+
+Another city's published letter shows how to word access. The [letter for Flagstaff, Arizona](https://public.destinyhosted.com/flagsdocs/2026/CCMTG/20260421_4656/9952_3._City_of_Flagstaff_Communication_to_Governance.pdf), dated May 27, 2025, asks management for "unrestricted access to persons within the City from whom we determine it necessary to obtain audit evidence." The auditor determines what is necessary, not the client.
+
 ---
 
 ## Recurring Engagements {/* #recurring-engagements */}
@@ -326,6 +355,8 @@ For a continuing client, the auditor does not have to issue a new engagement let
 - a significant change in ownership, or in the nature or size of the business;
 - a change in legal or regulatory requirements, or in the financial reporting framework; or
 - any sign that management misunderstands the objective or scope of the audit.
+
+Ordinary events do not call for a new letter: a new senior on the audit team, sales that grow by 4%, or a bank loan that is renewed on the same terms.
 
 **Example:** Grizzly Industries has used the same firm for five years. In year six, it acquires a business that doubles its size and adds a new segment. The auditor issues a revised engagement letter that reflects the larger scope.
 
@@ -432,6 +463,20 @@ small Then tell the board, and consider reporting it to others
 <Picture name="edith-phone" />
 
 **Example:** Partway through the audit of Polar Inc., the auditor finds significant problems with revenue recognition. Soon afterward, the CFO asks to convert the audit into a compilation. Because the request appears designed to keep the auditor from investigating further, there is no reasonable justification. The auditor refuses the change, discusses the matter with those charged with governance, and considers withdrawing from the engagement.
+
+A useful test is to ask what the reader of the new report would never learn:
+
+| What management says | What the change would hide | Justified? |
+|---|---|---|
+| "Our bank now accepts reviewed statements." | Nothing: the bank knows what it is giving up | Yes |
+| "We thought we had asked for a review." | Nothing: an honest misunderstanding | Yes |
+| "Your adjustments turn our net income into a net loss." | An unfavorable result | No |
+| "Please don't confirm balances with our largest customers." | A scope limitation | No |
+| "Our inventory records are incomplete." | Evidence that the auditor could not obtain | No |
+
+Suppose that nobody can support \$200,000 of receivables. The audit report would have to say so, with a qualified opinion or a disclaimer of opinion. A review report after the change would not mention it, and the bank would never find out.
+
+The timing of the request matters too. **Example:** Polar Supply Co. asks for a review in February, when 85% of its audit is done. Finishing the audit would cost another \$6,000, while a review, with procedures and a report of its own, would cost \$10,000. The change saves nothing, so the auditor looks for the real reason, such as a misstatement that the audit has just found, and asks to see the bank's decision in writing. In October, with 15% of the audit done, the same request would have been much easier to accept.
 
 <MultipleChoice id="MCQ-AUD-00109">
 

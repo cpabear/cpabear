@@ -127,7 +127,7 @@ timeline 0..24 pad=0
 - @y3 7.06 w=300 August 3 ;; Drying oven
 - @y4 12.23 ^ w=400 __@y4b=yellow* January 8__ ;; Forklift
 [full]
-text @y5 Grizzly Inc. put it in the books __@y5b=yellow in Year 1__
+text @y5 Grizzly Inc. put the forklift in its books __@y5b=yellow in Year 1__
 --- @fk
 # "All good" __@ti2=yellow was wrong__
 [left 38]
@@ -148,8 +148,15 @@ Next, what did we find? Read [ti1] [y1] the delivery dates. The mold came in Mar
 doc Equipment purchases ;; Grizzly Inc., Year 1
 - @p1 Prepared by | T. Cub, __@p1b February 10, Year 2__
 - @p2 Reviewed by | M. Ursa, __@p2b February 17, Year 2__
-- @p3 How much was reviewed | __@p3b All of it__
-- @p4 Conclusion | __@p4b* Fairly stated, once corrected__
+- @p3 How much was reviewed | __@p3b* All of it__
+--- @full
+# Now a stranger __@ti4* can follow it__
+doc Equipment purchases ;; Grizzly Inc., Year 1
+- @z1 Tested | __@z1b Every purchase over $50,000__: $450,000
+- @z2 Compared with | Invoices __@z2b 4471, 4502, 4688, 4713__, and receipts
+- @z3 Found | The forklift came late: __@z3b=yellow $55,000 comes out__
+- @z4 Conclusion | __@z4b $395,000 belongs in Year 1__
+- @z5 Signed, and reviewed | __@z5b T. Cub, and M. Ursa__, with the dates
 --- @tr
 # The date has to be __@ti2 the real one__
 [left 38]
@@ -171,13 +178,13 @@ list plain
 - @v3 The SEC's staff __@v3b* compared the two__
 ```
 
-Now sign it. A page needs two names, and [ti1] two dates. [p1] Who did the work, and [p1b] when they finished. [p2] Who reviewed it, and [p2b] when. [p3] And how much of it they reviewed. Here, it's [p3b] all of it. [p4] Then the page needs a conclusion. Once they're corrected, these purchases are [p4b] fairly stated. [tr] And the date has to be [ti2] the real one. Go back to the AmTrust audit. [r1] The SEC found that two reviewers signed [r1b] more than 2,000 papers [r2] between [r2b] a Friday and the next Monday, including papers that they did [r3] [r3b] not actually review. A signature says that you did the work, on that day. [out] And how did anybody [ti3] find out? [v1] The SEC's staff asked for a copy of the file as it was when [v1b] the report went out. [v2] There was also the final file, with the work that was done [v2b] over the next month. [v3] And they [v3b] compared the two.
+Now sign it. A page needs two names, and [ti1] two dates. [p1] Who did the work, and [p1b] when they finished. [p2] Who reviewed it, and [p2b] when. [p3] And how much of it they reviewed. Here, it's [p3b] all of it. [full] So here's the whole page again. [z1] We tested [z1b] every purchase over $50,000, which came to $450,000. [z2] We compared them with [z2b] four invoices, and with the delivery receipts. [z3] We found a forklift that came late, so [z3b] $55,000 comes out. [z4] And the page ends with a conclusion: [z4b] $395,000 belongs in Year 1. [z5] With [z5b] two names and two dates, [ti4] a stranger can follow it. [tr] And the date has to be [ti2] the real one. Go back to the AmTrust audit. [r1] The SEC found that two reviewers signed [r1b] more than 2,000 papers [r2] between [r2b] a Friday and the next Monday, including papers that they did [r3] [r3b] not actually review. A signature says that you did the work, on that day. [out] And how did anybody [ti3] find out? [v1] The SEC's staff asked for a copy of the file as it was when [v1b] the report went out. [v2] There was also the final file, with the work that was done [v2b] over the next month. [v3] And they [v3b] compared the two.
 
 ## The hard decisions (calls)
 
 ```screen
 # How long will __@ti1 the canoe mold last__?
-[left 40]
+[left 38]
 image canoe-machine 1:1 w=500
 [right]
 columns h=420
@@ -188,8 +195,8 @@ columns h=420
 --- @me
 # So we write __@ti2 a short memo__
 doc Memo: useful life of the canoe mold ;; Grizzly Inc., Year 1
-- @e1 Evidence that disagrees | The manual: __@e1b=yellow 6 years__, at 1,000 canoes a year
-- @e2 What we did about it | Grizzly Inc. makes __@e2b 500 a year__, so about 12 years
+- @e1 Evidence that disagrees | __@e1b=yellow 6 years__, at 1,000 canoes a year
+- @e2 What we did about it | It makes __@e2b 500 a year__, so 12 years
 - @e3 Who we talked to | The controller, __@e3b February 12__
 - @e4 Conclusion | __@e4b* 10 years is reasonable__
 --- @wh
@@ -227,7 +234,7 @@ list
 --- @pe
 # The stranger __@ti2 still has to follow__
 [left 38]
-image team 1:1 w=500
+image file-reader 1:1 w=500
 [right]
 list plain
 - @z1 Another firm may come // for __@z1b a peer review__
@@ -275,6 +282,7 @@ So do you keep [ti1] everything? No. [g1] For the canoe mold, [g1a] the maker's 
 list numbers
 - @x1 Work that is not in the file: // __@x1b=yellow prove it__, with persuasive other evidence
 - @x2 One document that lists __@x2b* every significant finding__, // and points to the pages behind it
+text @x3 You also get __@x3b=yellow less time__ to close the file
 small @x0 Public Company Accounting Oversight Board (PCAOB)
 --- @say
 # "We did it, but we __@ti2=yellow didn't write it down"__
@@ -287,7 +295,7 @@ list
 text @o3 The list of significant findings: // __@o3b* the engagement completion document__
 ```
 
-Everything so far is true for any audit. But for a public company, [ti1] [x0] the PCAOB adds two major things to what goes in the file. It also gives you less time to close it, and that's for the next video. [x1] First, say that a test isn't in the file. Then it's up to you to [x1b] prove that you did it. [x2] Second, one document has to list [x2b] every significant finding, and point to the pages behind it. [say] Take the first one. "We did it, but we [ti2] didn't write it down." [o1] Saying "I remember it" [o1b] isn't enough by itself. [o2] You need [o2b] something else that shows it. [o3] And the list of significant findings has a name that the exam likes: [o3b] the engagement completion document.
+Everything so far is true for any audit. But for a public company, [ti1] [x0] the PCAOB adds two major things to what goes in the file. [x1] First, say that a test isn't in the file. Then it's up to you to [x1b] prove that you did it. [x2] Second, one document has to list [x2b] every significant finding, and point to the pages behind it. [x3] You also get [x3b] less time to close the file, and that's for the next video. [say] Take the first one. "We did it, but we [ti2] didn't write it down." [o1] Saying "I remember it" [o1b] isn't enough by itself. [o2] You need [o2b] something else that shows it. [o3] And the list of significant findings has a name that the exam likes: [o3b] the engagement completion document.
 
 ## Recap (recap)
 

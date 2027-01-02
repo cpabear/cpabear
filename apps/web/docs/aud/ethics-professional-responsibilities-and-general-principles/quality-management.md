@@ -22,7 +22,7 @@ Reasonable assurance is high but not absolute; no system can guarantee that ever
 
 <Picture name="no-meeting" />
 
-When a firm has no working system, the damage is not one bad audit. In May 2024, [the SEC found](https://www.sec.gov/news/press-release/2024-51) that failures at BF Borgers, which audited hundreds of small public companies, had reached more than 1,500 filings from January 2021 through June 2023. The SEC said that the staff copied the prior year's workpapers and changed only the dates, wrote up planning meetings that never took place, and left out required engagement quality reviews. These were audits under the PCAOB's standards, before QC 1000 took effect. The firm paid \$12 million and was permanently barred from auditing public companies. It settled without admitting or denying the findings.
+When a firm has no working system, the damage is not one bad audit. In May 2024, [the SEC found](https://www.sec.gov/news/press-release/2024-51) that failures at BF Borgers, which audited hundreds of small public companies, had reached more than 1,500 filings from January 2021 through June 2023. The SEC said that the staff copied the prior year's workpapers and changed only the dates, wrote up planning meetings that never took place, and left out required engagement quality reviews. At least 75% of the filings of the firm's 369 public clients in that period used audits and reviews that did not follow PCAOB standards. These were audits under the PCAOB's standards, before QC 1000 took effect. The firm paid \$12 million and was permanently barred from auditing public companies. It settled without admitting or denying the findings.
 
 ### Eight Components {/* #eight-components */}
 
@@ -65,6 +65,8 @@ svg w=820 h=1110
 | **Information and communication** | Getting quality-related information to the people who need it, inside and outside the firm |
 | **The monitoring and remediation process** | Checking whether the system works and fixing what does not |
 
+To find the component behind a problem, ask what the firm failed to do. A partner who owned a client's stock points to relevant ethical requirements. A team that was never trained on new forms points to resources. A firm that found a mistake in a finished file and never asked why it happened has a problem in monitoring and remediation.
+
 :::info[Real-world example: a firm that grew faster than its quality system]
 
 When a firm accepts clients faster than its resources can handle, acceptance and continuance breakdowns spread across the rest of the system. Over three years, Marcum LLP more than tripled its public company audit practice, taking on more than 600 new SPAC (special purpose acquisition company) clients, shell companies set up to buy another business, in a single year. In June 2023, [the SEC found](https://www.sec.gov/newsroom/press-releases/2023-114) systemic quality control failures across Marcum's practice, from client acceptance through almost every stage of its audits, with violations in 25% to 50% of the audits reviewed depending on the standard. Marcum's quality control was judged under the PCAOB's older standards before QC 1000 took effect. The firm paid a \$10 million penalty and settled without admitting or denying the findings.
@@ -92,7 +94,7 @@ The AICPA's firm-level quality management standard has eight components. The res
 
 The old quality control standards told firms which policies to have. AICPA quality management standards instead ask each firm to manage the risks it actually faces. Through its risk assessment process, the firm establishes **quality objectives** for each component, identifies and assesses **quality risks** (risks with a reasonable possibility of occurring that could, alone or together, adversely affect achieving an objective), and designs and implements **responses** to those risks. A small firm that only performs compilations will end up with a much simpler system than a large firm that audits banks.
 
-Some responses are required of every firm regardless of its risk assessment. These **specified responses** include policies for identifying engagements that need an engagement quality review, for obtaining confirmations of independence, and for dealing with complaints and allegations.
+Some responses are required of every firm regardless of its risk assessment. These **specified responses** include policies for identifying engagements that need an engagement quality review, for obtaining documented confirmations of independence at least annually, and for dealing with complaints and allegations.
 
 <Picture name="boss" />
 
@@ -256,7 +258,9 @@ Timing is the reviewer's main source of authority. Under AICPA quality managemen
 | **Cooling-off** | No fixed period; firm policies address the threat to objectivity of a former engagement partner | Two years for a former engagement partner |
 | **Completion** | Before the report is released | Concurring approval before the client may use the report |
 
-The SEC's partner rotation rules use the older name **concurring partner** for the engagement quality reviewer on an issuer audit. It is the same role, and it rotates after five years.
+The SEC's partner rotation rules use the older name **concurring partner** for the engagement quality reviewer on an issuer audit. It is the same role, and it rotates after five years, followed by five years off the engagement.
+
+The reviewer leaves a record in the audit file, too. It names the reviewer and anyone who assisted, identifies the workpapers that the reviewer read, and gives the date when the review was completed or, for an issuer, when concurring approval was given. That date is easy to check against the date when the report went out, so a report released too early shows in the file.
 
 **Example:** Grizzly Industries is publicly traded, so its audit requires an engagement quality review under PCAOB standards regardless of risk. The reviewer, a partner from another office who has never worked on the engagement, evaluates the team's conclusions on inventory obsolescence and warranty reserves and gives concurring approval before the firm releases its report. Panda Records, a private company, has never had one, but this year it has significant going concern doubt and is seeking financing from several new investors. The firm's policy treats those facts as quality risks that call for an engagement quality review.
 
@@ -316,6 +320,27 @@ An engagement quality reviewer who disagrees with the team does not take over th
 The PCAOB reaches the same place through concurring approval. Under PCAOB standards, the reviewer may provide concurring approval of issuance only if, after performing the review with due professional care, the reviewer is not aware of a **significant engagement deficiency**: the team failed to obtain sufficient appropriate evidence, the team reached an inappropriate overall conclusion, the report is not appropriate in the circumstances, or the firm is not independent of the client.
 
 **Example:** The reviewer of the audit of Panda Industries, a nonissuer, believes the team accepted management's inventory reserve without challenging its key assumption about future selling prices. She raises the concern with the engagement partner, and the team obtains evidence of recent sales prices. If that evidence satisfies her, she completes the review. If it does not, she tells the people the firm's policies name that the review cannot be completed, and the report waits.
+
+Now put numbers on a question like hers. Panda Toys Inc., an issuer, has 50,000 toy trains left at year-end that cost \$20 each, so they are on the books at \$1,000,000. Management says that they will sell for more than that, and the team's workpaper reads "Sounds reasonable." The reviewer asks how the team knows. She does not look up the prices herself, since that would be a test, and testing is the team's job. The team looks at the sales made in January, and after the costs to sell, a train brings in only \$16. Inventory cannot stay on the books above its net realizable value, so it is overstated by 50,000 × \$4 = **\$200,000** and comes down to \$800,000.
+
+```drawing
+id: FIG-AUD-01711
+# One question takes $200,000 off the inventory
+text: The inventory of 50,000 toy trains is on the books at $1,000,000, or $20 each. After selling costs, each train brings in $4 less than that, so $200,000 comes off, which leaves $800,000.
+slide: aud/3.13/trains/3
+bridge h=360 $
+- (start) On the // books | 1000000
+- 50,000 trains, // $4 each | -200000
+- (total) What they // will bring in | 800000
+```
+
+What has to wait depends on what is unfinished, and the three rules use three different verbs:
+
+| What is not finished | What has to wait |
+|---|---|
+| A difference of opinion in the firm is not resolved | The engagement partner may not **date** the report |
+| The engagement quality review of a nonissuer's audit is not complete | The engagement partner may not **release** the report |
+| The reviewer of an issuer's audit has not given concurring approval | The firm may not let the client **use** the report |
 
 <MultipleChoice id="MCQ-AUD-00161">
 
@@ -494,11 +519,11 @@ A key difference from the AICPA framework is regulatory reporting. Under QC 1000
 
 On **September 9, 2026**, the PCAOB adopted five targeted amendments to QC 1000, and the SEC approved them on **November 2, 2026**. The amendments kept the December 15, 2026 effective date intact while making five notable changes:
 
-1. **External quality control function eliminated:** Firms that audit more than 100 issuers are no longer required to establish an external quality control function (EQCF).
+1. **External quality control function eliminated:** Firms that audit more than 100 issuers are no longer required to establish an external quality control function (EQCF), one or more people from outside the firm who look at its system with independent judgment.
 2. **Firm chooses its annual evaluation date:** Instead of the fixed September 30 evaluation date set in the 2024 standard, each firm selects its own annual evaluation date for Form QC reporting.
 3. **Quality control documentation retention reduced from 7 years to 5 years:** The minimum retention period for firm-level QC 1000 documentation drops from 7 years to **5 years**. Watch the contrast: individual issuer audit engagement workpapers still carry a **7-year** minimum retention period under PCAOB auditing standards.
 4. **Registered firms with no issuer or broker-dealer audit role exempt:** Registered firms that neither lead nor play a substantial role in audits of issuers or broker-dealers are exempt from designing and operating a QC 1000 system (previously, registration alone required designing a system even with no engagements).
-5. **Compensating responses permitted:** Firms may remediate quality deficiencies or rely on **compensating responses** that mitigate the risk when evaluating their system of quality control.
+5. **Compensating responses permitted:** Firms may remediate quality deficiencies or rely on **compensating responses** that mitigate the risk when evaluating their system of quality control. For example, if one policy fails and another response already brings the same risk down, the firm can take the second one into account.
 
 :::note[2027 CPA exam testability split]
 

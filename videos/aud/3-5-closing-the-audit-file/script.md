@@ -100,7 +100,7 @@ note @dcd Documentation completion date ;; The last day to __@fin finish putting
 --- @who2
 # __@ti2 Whose rule__ is it?
 table | Grizzly Inc. | Honey Entertainment
-- @w1 The company is | __@w1a Private__ | @w4 __@w4a Public__
+- @w1 The company is | __@w1a Private__, a nonissuer | @w4 __@w4a Public__, an issuer
 - @w2 The rule comes from | __@w2a The AICPA__ | @w5 __@w5a The PCAOB__
 - @w3 The file closes within | ((@w3a 60 days)) | @w6 ((@w6a 14 days))
 small American Institute of CPAs (AICPA). Public Company Accounting Oversight Board (PCAOB).
@@ -113,7 +113,7 @@ stack max=45
 text @every Every firm is on 14 days for fiscal years that begin // on or after __@dec15 December 15, 2025__
 ```
 
-How long do you have? [ti1] That depends on the client. [hny] For Honey, you have 14 days, so its file has to close by [m24] March 24. [grz] For Grizzly, you have 60 days, so that's [m9] May 9. [dcd] The exam calls this the documentation completion date. It's the last day to [fin] finish putting the file together. [who2] Why are they different? It's a question of [ti2] whose rule it is. [w1] Grizzly is [w1a] private, so [w2] you follow [w2a] the AICPA, [w3] and that gives you [w3a] 60 days. [w4] Honey is [w4a] public, so [w5] you follow [w5a] the PCAOB, [w6] and you get [w6a] 14. [old] And if your notes say [ti3] 45 days for a public company, they're old. The PCAOB used to allow [o45] 45. [new14] Now it's [n14] 14. [every] Small firms got one more year to get used to that, but for any fiscal year that begins on or after [dec15] December 15, 2025, it's 14 for everybody.
+How long do you have? [ti1] That depends on the client. [hny] For Honey, you have 14 days, so its file has to close by [m24] March 24. [grz] For Grizzly, you have 60 days, so that's [m9] May 9. [dcd] The exam calls this the documentation completion date. It's the last day to [fin] finish putting the file together. [who2] Why are they different? It's a question of [ti2] whose rule it is. [w1] Grizzly is [w1a] private. The exam calls that a nonissuer. So [w2] you follow [w2a] the AICPA, [w3] and that gives you [w3a] 60 days. [w4] Honey is [w4a] public, which the exam calls an issuer. So [w5] you follow [w5a] the PCAOB, [w6] and you get [w6a] 14. [old] And if your notes say [ti3] 45 days for a public company, they're old. The PCAOB used to allow [o45] 45. [new14] Now it's [n14] 14. [every] Small firms got one more year to get used to that, but for any fiscal year that begins on or after [dec15] December 15, 2025, it's 14 for everybody.
 
 ## What you can do before it closes (tidy)
 
@@ -140,11 +140,11 @@ image search 1:1 w=460
 big @fact A subsequently discovered fact
 list plain
 - @fact2 It was __@fct already true__ on the report date
-- @do You __@doa do the work__
+- @do You __@doa do the work__, and write down // what it means for __@dob the report__
 - @lab You __@laba* label it as an addition__: // __@lw when__, __@lwh who did and reviewed it__, and __@ly why__
 ```
 
-So what do you do with those days? Mostly, you [ti1] tidy up. [a1] You put the papers [a1a] in order, [a2] and add [a2a] cross-references, so that one page points to another. [a3] You sign off on [a3a] the checklists. [a4] And you throw out [a4a] old drafts that a newer page has replaced. What you can't do is go back to auditing. [m15] Say that it's [ti2] March 15, and both files are still open. [w1] The senior wants to [w1a] write up a test from February 24. The work was done, and the team talked about it and [w1b] agreed on the result, all before the report date. [y1] So that's fine. [w2] Then the senior wants to test [w2a] ten more shipments. [n1] That isn't tidying up. It's new evidence, for a report that's already out. [need] Now, sometimes you really do [ti3] need new work. [fact] You might find out about [fact2] something that was [fct] already true on the report date, and nobody told you. [do] Then you [doa] do the work, [lab] and you [laba] label it as an addition. You write down [lw] when you made it, [lwh] who did and reviewed it, and [ly] why.
+So what do you do with those days? Mostly, you [ti1] tidy up. [a1] You put the papers [a1a] in order, [a2] and add [a2a] cross-references, so that one page points to another. [a3] You sign off on [a3a] the checklists. [a4] And you throw out [a4a] old drafts that a newer page has replaced. What you can't do is go back to auditing. [m15] Say that it's [ti2] March 15, and both files are still open. [w1] The senior wants to [w1a] write up a test from February 24. The work was done, and the team talked about it and [w1b] agreed on the result, all before the report date. [y1] So that's fine. [w2] Then the senior wants to test [w2a] ten more shipments. [n1] That isn't tidying up. It's new evidence, for a report that's already out. [need] Now, sometimes you really do [ti3] need new work. [fact] You might find out about [fact2] something that was [fct] already true on the report date, and nobody told you. [do] Then you [doa] do the work, and you write down what it means for [dob] the report. [lab] and you [laba] label it as an addition. You write down [lw] when you made it, [lwh] who did and reviewed it, and [ly] why.
 
 ## What you can do after it closes (late)
 
@@ -183,7 +183,7 @@ doc Sales testing ;; Honey Entertainment
 doc Memo ;; Added on __@on8 July 8, Year 2__
 - @mw __@mwa Who__ | By the senior, // reviewed by the partner
 - @my __@mya Why__ | The PCAOB's inspectors // asked about this page
-- @mh What | How we chose the 40 sales
+- @mh What | We chose the 40 sales // __@mha at random__
 --- @never
 # __@ti4=yellow Two shortcuts__ that you can never take
 cards h=270
@@ -191,7 +191,7 @@ cards h=270
 - @c2 ![calendar] __@c2a=yellow Date the memo February__ ;; It was written in July
 ```
 
-After the deadline, the rule gets simple. The file [ti1] can grow, and it can't shrink. [del] You can't delete a page, [rpl] and you can't replace one. [add] But you can still add one. [jul] Here's how that works. In July, [ti2] an inspector is reading Honey's file. They stop at the page on sales. It says that we tested [s40] 40 sales, [how] but it never says how we chose them. We did choose them properly. We just didn't write it down. [memo] So the old page stays exactly as it is, and [ti3] we add a memo. It has [on8] the date that we really wrote it, July 8. It says [mw] [mwa] who wrote it, and who reviewed it. And it says [my] [mya] why: the inspectors asked. [mh] Then it answers the question. [never] There are [ti4] two shortcuts here, and you can't take either one. [c1] You can't [c1a] swap in a better page. [c1b] That's what those people at {KPMG|K P M G} did. [c2] And you can't [c2a] put a February date on something that you wrote in July.
+After the deadline, the rule gets simple. The file [ti1] can grow, and it can't shrink. [del] You can't delete a page, [rpl] and you can't replace one. [add] But you can still add one. [jul] Here's how that works. In July, [ti2] an inspector is reading Honey's file. They stop at the page on sales. It says that we tested [s40] 40 sales, [how] but it never says how we chose them. We did choose them properly. We just didn't write it down. [memo] So the old page stays exactly as it is, and [ti3] we add a memo. It has [on8] the date that we really wrote it, July 8. It says [mw] [mwa] who wrote it, and who reviewed it. And it says [my] [mya] why: the inspectors asked. [mh] Then it answers the question: we chose those 40 sales [mha] at random. [never] There are [ti4] two shortcuts here, and you can't take either one. [c1] You can't [c1a] swap in a better page. [c1b] That's what those people at {KPMG|K P M G} did. [c2] And you can't [c2a] put a February date on something that you wrote in July.
 
 ## Why you would add something (reasons)
 
@@ -202,6 +202,7 @@ cards h=270
 - @r2 ![search] __@r2a You learn an old fact__ ;; It was already true on the report date ;; __@r2b You add what you did about it__
 --- @fake
 # One of Grizzly Inc.'s __@ti2 customers was never real__
+text @cf Our file has __@cfa a signed confirmation__ from that customer
 buckets h=190
 - @b1 ![letter] This stays
   - @b1 __@b1a Its signed confirmation__
@@ -211,7 +212,7 @@ buckets h=190
   - @b4 __@b4a What we learned__, and what we did
 ```
 
-You'll usually add something for one of [ti1] two reasons. [r1] The first is that somebody [r1a] checks the file. It might be an inspector, or it might be [prv] another firm, in what's called a peer review. They need [r1b] a better explanation of work that you already did. [r2] The second is that you [r2a] learn an old fact, one that was already true on the report date, and you have to [r2b] add what you did about it. [fake] Say that in August, we find out that one of Grizzly's customers [ti2] was never real. But there's a signed confirmation from that customer in our file. It's embarrassing, and you'd love to take it out. [b1] It [b1a] stays. [b2] So does our old conclusion, [b2a] even though it was wrong. [b3] What goes in is a memo, with [b3a] today's date, [b4] that says [b4a] what we learned, and what we did about it.
+You'll usually add something for one of [ti1] two reasons. [r1] The first is that somebody [r1a] checks the file. It might be an inspector, or it might be [prv] another firm, in what's called a peer review. They need [r1b] a better explanation of work that you already did. [r2] The second is that you [r2a] learn an old fact, one that was already true on the report date, and you have to [r2b] add what you did about it. [fake] Say that in August, we find out that one of Grizzly's customers [ti2] was never real. [cf] But our file has [cfa] a signed confirmation from that customer. It's embarrassing, and you'd love to take it out. [b1] It [b1a] stays. [b2] So does our old conclusion, [b2a] even though it was wrong. [b3] What goes in is a memo, with [b3a] today's date, [b4] that says [b4a] what we learned, and what we did about it.
 
 ## Two files, on May 1 (try)
 
@@ -221,6 +222,7 @@ table | Cub Co. | Ursa Corp.
 - @t1 The company is | __@t1a Private__ | __@t1b Public__
 - @t2 Report date | __@t2a=yellow March 27__ | March 27
 - @t3 Report release date | __@t3a April 1__ | April 1
+- @t5 Time to close the file | @c60! __@c60a 60 days__ | @u14! __@u14a 14 days__
 - @t4 The file closes | @cub! ((@c31 May 31)) | @urs! ((@u15 April 15))
 --- @may
 # On May 1, we find __@ti2 an old draft__ in each file
@@ -237,7 +239,7 @@ list
 - (x@ud) @ud! Ursa Corp.: __@uda=yellow* it stays__
 ```
 
-Let's try it on two more clients. [t1] Cub Co. is [t1a] private, and Ursa Corp. is [t1b] public. [t2] Both reports are dated [t2a] March 27, [t3] and both are released on [t3a] April 1. So [ti1] when does each file close? [t4] First, which date do you start from? Not March 27. You count from April 1. [cub] Cub is private, so it gets 60 days. That's [c31] May 31. [urs] Ursa is public, so it gets 14, and that's [u15] April 15. [may] Now it's May 1, and in each file, you find [ti2] an old draft that nobody needs. Can you throw it out? [cd] Cub's file is still open, so yes, [cda] out it goes. [ud] Ursa's file closed two weeks ago. Useless or not, [uda] that draft stays.
+Let's try it on two more clients. [t1] Cub Co. is [t1a] private, and Ursa Corp. is [t1b] public. [t2] Both reports are dated [t2a] March 27, [t3] and both are released on [t3a] April 1. So [ti1] when does each file close? First, which date do you start from? Not March 27. You count from April 1. [t5] Then, how many days? [c60] Cub is private, so it gets [c60a] 60. [u14] Ursa is public, so it gets [u14a] 14. [t4] Count forward, [cub] and Cub's file closes on [c31] May 31. [urs] Ursa's closes much sooner, on [u15] April 15. [may] Now it's May 1. You look through both files, and in each one, you find [ti2] an old draft that nobody needs. Can you throw it out? [cd] Cub's file is still open, so yes, [cda] out it goes. [ud] Ursa's file closed two weeks ago. Useless or not, [uda] that draft stays.
 
 ## How long you keep it (keep)
 
@@ -273,7 +275,7 @@ table The risk | What a firm does about it
 - @q3 A page did not scan | __@q3a Check every scan__ before the paper goes
 ```
 
-A closed file still has a long life ahead of it. [k0] You count from the same day, the release date. [k5] For a private company like Grizzly, you keep it [ti1] five years, until [k5a] March of Year 7. [k7] For a public one like Honey, it's [ti2] seven, until [k7a] March of Year 9. [min] And those are [mn1] minimums. A firm can keep its papers longer, and some laws say that it has to. [elm] Take El Mirage, a city in Arizona. [elc] A city [el1] isn't a public company, so five years would do. [elq] But its auditor promises to keep the papers for [el2] at least seven. [safe] All that time, the firm has to [ti3] look after it. [p1] It stays [p1a] private. [p2] It stays [p2a] unchanged. [p3] And it stays [p3a] readable, so you can find it and open it years from now. [elec] For [ti4] electronic files, that takes some work. [q1] You need [q1a] access controls, so that only the right people get in. [q2] You need [q2a] an audit trail that records every change. [q3] And if you scan paper, [q3a] check that every page came out before you throw the paper away.
+A closed file still has a long life ahead of it. [k0] You count from the same day, the release date. [k5] For a private company like Grizzly, you keep it [ti1] five years, until [k5a] March of Year 7. [k7] For a public one like Honey, it's [ti2] seven, until [k7a] March of Year 9. [min] And those are [mn1] minimums. A firm can keep its papers longer, and some laws say that it has to. [elm] Take El Mirage, a city in Arizona. [elc] A city [el1] isn't a public company, so five years would do. [elq] But its auditor promises to keep the papers for [el2] at least seven. [safe] All that time, the firm has to [ti3] look after it. [p1] It stays [p1a] private, so only the right people can open it. [p2] It stays [p2a] unchanged, so nobody can quietly edit it. [p3] And it stays [p3a] readable, so you can still find it and open it years from now. [elec] For [ti4] electronic files, that takes some work. [q1] You need [q1a] access controls, so that only the right people get in. [q2] You need [q2a] an audit trail that records every change. [q3] And if you scan paper, [q3a] check that every page came out before you throw the paper away.
 
 ## The firm that shredded its papers (andersen)
 
