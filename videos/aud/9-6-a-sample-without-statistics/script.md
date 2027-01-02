@@ -3,7 +3,7 @@ number: 9.6
 title: A sample without statistics
 subtitle: One nonstatistical sample, from the size to the decision
 bear: pie
-voice: Rob
+voice: Wren
 spoken: shine
 links: Sampling for Substantive Tests: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 15.8
 title: Find what is wrong with // a not-for-profit's draft
 subtitle: Six papers, and six mistakes
 bear: aud
-voice: Rob
+voice: Wren
 spoken: shine
 links: Not-for-Profit Statement of Financial Position: the chapter, practice questions, and simulations
 ---

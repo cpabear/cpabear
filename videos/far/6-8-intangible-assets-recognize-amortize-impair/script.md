@@ -3,7 +3,7 @@ number: 6.8
 title: Intangible assets: // recognize, amortize, impair
 subtitle: Things you own but can't touch
 bear: idea
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Intangible Assets: the chapter, practice questions, and a simulation
 ---

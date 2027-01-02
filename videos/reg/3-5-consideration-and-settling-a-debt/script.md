@@ -3,7 +3,7 @@ number: 3.5
 title: Consideration: // settling a debt for less
 subtitle: What did you give up for that promise?
 bear: coins
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 

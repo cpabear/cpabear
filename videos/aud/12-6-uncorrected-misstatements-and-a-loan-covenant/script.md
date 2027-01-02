@@ -3,7 +3,7 @@ number: 12.6
 title: Simulation: // uncorrected misstatements // and a loan covenant
 subtitle: How big does an error have to be?
 bear: laptop
-voice: Rob
+voice: Wren
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

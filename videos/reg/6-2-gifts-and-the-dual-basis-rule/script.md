@@ -3,7 +3,7 @@ number: 6.2
 title: Gifts and the // dual basis rule
 subtitle: One gift, and two numbers for basis
 bear: birthday-cake
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Determination of Basis: the chapter, practice questions, and a simulation
 ---

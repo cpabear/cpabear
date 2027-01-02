@@ -3,6 +3,7 @@ number: 11.7
 title: Sales-type or direct financing: // profit now, or profit later
 subtitle: One machine, two leases, and the same $28,500
 bear: coins
+voice: Reece
 links: Leases: the chapter, its practice questions, and a simulation
 ---
 

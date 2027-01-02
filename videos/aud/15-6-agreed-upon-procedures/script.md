@@ -3,7 +3,7 @@ number: 15.6
 title: Agreed-upon procedures: // findings, no conclusion
 subtitle: Cross out what you think, and write down what you found
 bear: lantern
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Attestation Engagements: the chapter, practice questions, and simulations
 ---

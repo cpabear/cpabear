@@ -3,6 +3,7 @@ number: 1.2
 title: Restricted stock // and the 83(b) bet
 subtitle: Pay the tax now, or when the shares are yours
 bear: hourglass
+voice: Brendon
 ---
 
 ## Shares she could lose (hook)

@@ -3,7 +3,7 @@ number: 10.9
 title: Business expenses // on Schedule C
 subtitle: Meals, travel, home office, bad debts, and what is never deductible
 bear: laptop
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Sole Proprietorship: the chapter, practice questions, and a simulation
 ---

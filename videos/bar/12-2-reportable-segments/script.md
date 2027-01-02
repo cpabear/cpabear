@@ -3,6 +3,7 @@ number: 12.2
 title: Which segments must be reported?
 subtitle: Five businesses, three tests, and one check at the end
 bear: pie
+voice: Tegan
 ---
 
 ## Five businesses, one statement (hook)

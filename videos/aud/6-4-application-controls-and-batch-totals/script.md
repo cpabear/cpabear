@@ -3,7 +3,7 @@ number: 6.4
 title: Application controls: // catch the bad batch
 subtitle: Three totals, three mistakes, and which total sees each one
 bear: knitting
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Information Technology Controls: the chapter, practice questions, and simulations
 ---

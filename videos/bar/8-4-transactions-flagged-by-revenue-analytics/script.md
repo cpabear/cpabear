@@ -3,6 +3,7 @@ number: 8.4
 title: Simulation: the transactions // the data flagged
 subtitle: Northgate Industrial Supply, five sales in one afternoon
 bear: lantern
+voice: Gillian
 strip: Ardent | Belmont | Coastal | Delancey | Everton
 links: This simulation, more like it, and the chapter
 ---

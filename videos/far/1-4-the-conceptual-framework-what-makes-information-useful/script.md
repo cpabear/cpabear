@@ -3,7 +3,7 @@ number: 1.4
 title: The conceptual framework: // what makes information useful
 subtitle: Relevant, faithful, and never padded
 bear: lantern
-voice: Rob
+voice: Reece
 spoken: shine
 links: Conceptual Framework: the chapter and its practice questions
 ---

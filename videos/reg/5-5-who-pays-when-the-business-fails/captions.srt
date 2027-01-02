@@ -1,0 +1,868 @@
+1
+00:00:05,850 --> 00:00:09,266
+When a business fails, and
+can't pay everything it owes,
+
+2
+00:00:09,266 --> 00:00:10,645
+who pays the rest?
+
+3
+00:00:10,805 --> 00:00:12,985
+It depends on what kind of business it is.
+
+4
+00:00:13,265 --> 00:00:16,045
+Some owners have to pay,
+with their own money.
+
+5
+00:00:16,045 --> 00:00:19,665
+And some are behind a wall, so
+nobody can take their house.
+
+6
+00:00:21,215 --> 00:00:26,035
+In 1990, a big accounting firm
+called Laventhol & Horwath failed.
+
+7
+00:00:26,155 --> 00:00:27,515
+It was a partnership.
+
+8
+00:00:27,655 --> 00:00:31,375
+More than 600 of its partners,
+even some who had left,
+
+9
+00:00:31,375 --> 00:00:35,495
+had to pay in about $47
+million of their own money.
+
+10
+00:00:37,045 --> 00:00:40,325
+Now look at the names of four
+big accounting firms today.
+
+11
+00:00:40,465 --> 00:00:42,805
+Deloitte & Touche LLP.
+
+12
+00:00:42,905 --> 00:00:44,925
+Ernst & Young LLP.
+
+13
+00:00:44,925 --> 00:00:46,965
+KPMG LLP.
+
+14
+00:00:47,225 --> 00:00:49,965
+And PricewaterhouseCoopers LLP.
+
+15
+00:00:50,385 --> 00:00:55,445
+LLP stands for limited liability
+partnership, and it's one kind of wall.
+
+16
+00:00:57,495 --> 00:01:01,135
+In this video, the same
+business fails again and again.
+
+17
+00:01:01,335 --> 00:01:03,535
+First, it has no papers.
+
+18
+00:01:03,535 --> 00:01:09,115
+Then it's a limited partnership,
+an LLC, a corporation, and an LLP.
+
+19
+00:01:09,355 --> 00:01:11,855
+And at the end, we'll
+put them side by side.
+
+20
+00:01:13,465 --> 00:01:18,625
+Nina and Omar open a bowling alley,
+and they each put in $50,000.
+
+21
+00:01:18,745 --> 00:01:21,545
+Nina runs it, and Omar mostly bowls.
+
+22
+00:01:23,615 --> 00:01:25,875
+A few years later, it's closing.
+
+23
+00:01:25,995 --> 00:01:28,495
+It owes $300,000.
+
+24
+00:01:28,655 --> 00:01:32,075
+Everything in the place
+sells for $180,000,
+
+25
+00:01:32,075 --> 00:01:35,455
+so there's still $120,000 to pay.
+
+26
+00:01:37,005 --> 00:01:39,565
+Say that they never filed any papers.
+
+27
+00:01:39,565 --> 00:01:42,745
+Then it's a general partnership,
+and there's no wall.
+
+28
+00:01:42,745 --> 00:01:45,245
+The creditors can ask Nina for all of it.
+
+29
+00:01:45,365 --> 00:01:49,185
+Or they can ask Omar for all of
+it, even if he only came to bowl.
+
+30
+00:01:50,735 --> 00:01:52,555
+So how do you get a wall?
+
+31
+00:01:52,655 --> 00:01:54,895
+You have to file something with the state.
+
+32
+00:01:54,995 --> 00:01:57,558
+For a limited partnership, or LP,
+
+33
+00:01:57,558 --> 00:01:59,975
+it's a certificate of limited partnership.
+
+34
+00:02:00,175 --> 00:02:05,355
+For a limited liability company, or
+LLC, it's articles of organization.
+
+35
+00:02:05,475 --> 00:02:08,775
+For a corporation, it's
+articles of incorporation.
+
+36
+00:02:08,775 --> 00:02:11,155
+And an LLP has to register.
+
+37
+00:02:11,335 --> 00:02:12,995
+Now let's try each one.
+
+38
+00:02:14,585 --> 00:02:16,445
+Make it an LP first.
+
+39
+00:02:16,445 --> 00:02:21,225
+An LP has a general partner, who
+runs the business, and has no wall.
+
+40
+00:02:21,225 --> 00:02:22,345
+That's Nina.
+
+41
+00:02:22,345 --> 00:02:25,325
+And it has a limited
+partner, who only invests.
+
+42
+00:02:25,325 --> 00:02:26,445
+That's Omar.
+
+43
+00:02:26,445 --> 00:02:28,545
+All he can lose is what he put in.
+
+44
+00:02:30,735 --> 00:02:32,575
+So now there's one wall.
+
+45
+00:02:32,575 --> 00:02:35,575
+It's the same $120,000.
+
+46
+00:02:35,575 --> 00:02:37,175
+Nina can owe all of it.
+
+47
+00:02:37,315 --> 00:02:41,495
+Omar loses his $50,000, but
+nobody can take his house.
+
+48
+00:02:43,045 --> 00:02:46,865
+Enterprise Products is a real one,
+and it's a big pipeline business.
+
+49
+00:02:47,025 --> 00:02:49,881
+Anybody can buy its units on
+the New York Stock Exchange,
+
+50
+00:02:49,881 --> 00:02:51,385
+and be a limited partner.
+
+51
+00:02:51,565 --> 00:02:53,145
+One general partner runs it.
+
+52
+00:02:53,345 --> 00:02:54,725
+And look at that name.
+
+53
+00:02:54,725 --> 00:02:57,545
+It's Enterprise Products Holdings LLC.
+
+54
+00:02:57,785 --> 00:03:02,125
+So the general partner is an LLC,
+and its own owners have a wall.
+
+55
+00:03:03,675 --> 00:03:04,975
+What about the profit?
+
+56
+00:03:05,095 --> 00:03:10,935
+Say that Nina put in $20,000, and Omar
+put in 80, and they make $40,000.
+
+57
+00:03:10,935 --> 00:03:13,166
+In a general partnership,
+they'd share it equally,
+
+58
+00:03:13,166 --> 00:03:15,295
+unless they agreed on something else.
+
+59
+00:03:15,295 --> 00:03:17,995
+But an LP goes by what each one put in.
+
+60
+00:03:18,095 --> 00:03:22,355
+So it's $8,000 for Nina,
+and $32,000 for Omar.
+
+61
+00:03:22,355 --> 00:03:24,578
+And if somebody only
+promised to put in more,
+
+62
+00:03:24,578 --> 00:03:26,635
+that doesn't count until it's paid.
+
+63
+00:03:28,808 --> 00:03:31,828
+Omar has a wall because he
+doesn't run the business.
+
+64
+00:03:31,948 --> 00:03:33,748
+But what if he starts to?
+
+65
+00:03:33,988 --> 00:03:36,608
+The exam asks about an older law here,
+
+66
+00:03:36,608 --> 00:03:39,428
+the Revised Uniform
+Limited Partnership Act.
+
+67
+00:03:39,808 --> 00:03:42,190
+Under that one, a limited
+partner who takes
+
+68
+00:03:42,190 --> 00:03:44,528
+part in control can lose his wall.
+
+69
+00:03:46,078 --> 00:03:48,078
+So which of these is control?
+
+70
+00:03:48,438 --> 00:03:50,138
+Omar gives Nina advice.
+
+71
+00:03:50,258 --> 00:03:51,218
+That's fine.
+
+72
+00:03:51,218 --> 00:03:53,158
+He votes to sell the whole business.
+
+73
+00:03:53,278 --> 00:03:54,418
+That's fine, too.
+
+74
+00:03:54,558 --> 00:03:56,638
+An owner can vote on the big things.
+
+75
+00:03:56,798 --> 00:03:58,818
+He works at the desk, for pay.
+
+76
+00:03:58,818 --> 00:04:00,118
+That's just a job.
+
+77
+00:04:00,278 --> 00:04:03,638
+But now he hires the staff,
+and signs the contracts.
+
+78
+00:04:03,858 --> 00:04:05,058
+That's control.
+
+79
+00:04:07,108 --> 00:04:09,548
+And even then, he doesn't owe everybody.
+
+80
+00:04:09,788 --> 00:04:12,428
+First, he has to take part in control.
+
+81
+00:04:12,428 --> 00:04:16,039
+And second, the supplier has to have
+a good reason to think that he's a
+
+82
+00:04:16,039 --> 00:04:17,168
+general partner.
+
+83
+00:04:17,388 --> 00:04:20,188
+If it knew that he wasn't,
+he keeps his wall.
+
+84
+00:04:20,308 --> 00:04:23,588
+If it's yes both times,
+he can owe that supplier.
+
+85
+00:04:25,138 --> 00:04:30,018
+Enterprise Products still warns about
+this, in its annual report for 2025.
+
+86
+00:04:30,258 --> 00:04:33,923
+It says that the people who own its
+units may not have limited liability,
+
+87
+00:04:33,923 --> 00:04:37,418
+if a court finds that what they
+did was control of the business.
+
+88
+00:04:37,698 --> 00:04:39,609
+Some newer laws have dropped this rule,
+
+89
+00:04:39,609 --> 00:04:42,118
+so look at which law
+the question gives you.
+
+90
+00:04:43,726 --> 00:04:45,666
+Now make it an LLC.
+
+91
+00:04:46,046 --> 00:04:49,206
+It still can't pay $120,000.
+
+92
+00:04:49,206 --> 00:04:51,526
+But this time, there are two walls.
+
+93
+00:04:51,526 --> 00:04:56,246
+Nina loses her $50,000, Omar
+loses his, and that's all.
+
+94
+00:04:56,246 --> 00:04:58,006
+The creditors lose the rest.
+
+95
+00:04:59,556 --> 00:05:04,476
+The owners of an LLC are called members,
+and members don't owe its debts.
+
+96
+00:05:04,476 --> 00:05:07,556
+So Nina can run the
+business, and keep her wall.
+
+97
+00:05:07,676 --> 00:05:11,676
+In the LP, she couldn't, because the
+general partner doesn't get one.
+
+98
+00:05:13,226 --> 00:05:15,046
+And who can sign for an LLC?
+
+99
+00:05:15,266 --> 00:05:17,566
+If it's member-managed, every member can.
+
+100
+00:05:17,866 --> 00:05:19,286
+That's the usual rule.
+
+101
+00:05:19,286 --> 00:05:22,786
+But they can also make it
+manager-managed, and pick Nina.
+
+102
+00:05:22,926 --> 00:05:26,046
+Then only Nina can sign, and Omar can't.
+
+103
+00:05:26,046 --> 00:05:30,286
+And whoever manages the LLC has
+to act with care and loyalty.
+
+104
+00:05:32,036 --> 00:05:34,616
+What if Omar sells his
+share to his cousin?
+
+105
+00:05:34,616 --> 00:05:36,616
+Say that their agreement
+doesn't mention it.
+
+106
+00:05:36,616 --> 00:05:39,036
+The cousin gets Omar's
+share of the profit.
+
+107
+00:05:39,036 --> 00:05:42,216
+But there's no vote with it,
+unless the other members agree.
+
+108
+00:05:43,766 --> 00:05:46,626
+And a very big company can be an LLC, too.
+
+109
+00:05:46,626 --> 00:05:47,726
+Look at Google.
+
+110
+00:05:47,726 --> 00:05:51,646
+At the end of 2016, there was
+a Google Inc. A year later,
+
+111
+00:05:51,646 --> 00:05:53,446
+it was Google LLC.
+
+112
+00:05:55,332 --> 00:05:58,032
+A corporation gives both
+of them a wall, too.
+
+113
+00:05:58,212 --> 00:05:59,952
+Its owners are shareholders,
+
+114
+00:05:59,952 --> 00:06:03,012
+and all they can lose is what
+they paid for their shares.
+
+115
+00:06:04,822 --> 00:06:08,682
+Starting one takes one filing,
+the articles of incorporation.
+
+116
+00:06:08,802 --> 00:06:11,902
+They give the name, the number
+of shares that it can issue,
+
+117
+00:06:11,902 --> 00:06:13,842
+the registered office and agent,
+
+118
+00:06:13,842 --> 00:06:17,722
+and the name and address of each
+incorporator, the person who files.
+
+119
+00:06:17,922 --> 00:06:20,462
+Once that's filed, the corporation exists.
+
+120
+00:06:22,212 --> 00:06:24,892
+The exam likes to ask what's not in there.
+
+121
+00:06:25,132 --> 00:06:28,112
+One is the bylaws, the
+rules inside the company.
+
+122
+00:06:28,112 --> 00:06:29,952
+The board adopts those later.
+
+123
+00:06:29,952 --> 00:06:32,134
+And the other is the
+names of the officers,
+
+124
+00:06:32,134 --> 00:06:34,232
+because the board elects them later, too.
+
+125
+00:06:35,782 --> 00:06:39,029
+A corporation is also what
+venture investors usually want,
+
+126
+00:06:39,029 --> 00:06:41,802
+the people who put money
+into new companies.
+
+127
+00:06:42,082 --> 00:06:45,082
+It can take any investor,
+and as many as it likes.
+
+128
+00:06:45,282 --> 00:06:47,142
+It can sell them preferred stock.
+
+129
+00:06:47,242 --> 00:06:50,182
+And it can give stock options
+to the people who work there.
+
+130
+00:06:50,362 --> 00:06:52,142
+That's a C corporation.
+
+131
+00:06:52,282 --> 00:06:55,410
+An S corporation can have
+only one class of stock,
+
+132
+00:06:55,410 --> 00:06:57,502
+so preferred stock is out.
+
+133
+00:06:59,052 --> 00:07:01,851
+But the wall isn't there
+until the corporation is.
+
+134
+00:07:02,111 --> 00:07:05,211
+In May, Nina signs the
+lease on the bowling alley.
+
+135
+00:07:05,371 --> 00:07:08,345
+She signs it for Cub
+Lanes Inc. But in May,
+
+136
+00:07:08,345 --> 00:07:12,131
+there is no Cub Lanes Inc. She
+hasn't filed anything yet.
+
+137
+00:07:13,681 --> 00:07:15,461
+So who owes the rent?
+
+138
+00:07:15,561 --> 00:07:18,381
+When she signs it, Nina does, herself.
+
+139
+00:07:18,561 --> 00:07:20,921
+In June, the articles are filed.
+
+140
+00:07:20,921 --> 00:07:22,161
+Does that let her go?
+
+141
+00:07:22,401 --> 00:07:23,161
+No.
+
+142
+00:07:23,161 --> 00:07:24,991
+That doesn't change who owes the rent,
+
+143
+00:07:24,991 --> 00:07:27,261
+and the corporation doesn't owe it yet.
+
+144
+00:07:27,441 --> 00:07:32,121
+In July, the board adopts the lease,
+and now the corporation owes it, too.
+
+145
+00:07:33,671 --> 00:07:35,911
+So the landlord can ask either of them.
+
+146
+00:07:36,071 --> 00:07:37,991
+The law calls Nina a promoter,
+
+147
+00:07:37,991 --> 00:07:41,051
+because she signed for a
+corporation that didn't exist yet.
+
+148
+00:07:41,151 --> 00:07:43,341
+She's only free if the landlord agrees to
+
+149
+00:07:43,341 --> 00:07:45,431
+take the corporation in her place.
+
+150
+00:07:45,431 --> 00:07:47,331
+And that's called a novation.
+
+151
+00:07:49,585 --> 00:07:51,945
+And the last one is an LLP.
+
+152
+00:07:52,185 --> 00:07:54,845
+That's a general partnership
+that has registered.
+
+153
+00:07:54,845 --> 00:07:57,114
+You'll see it where
+professionals work together,
+
+154
+00:07:57,114 --> 00:07:59,305
+like law firms and accounting firms.
+
+155
+00:08:01,455 --> 00:08:04,032
+So say that Nina and Omar are CPAs now,
+
+156
+00:08:04,032 --> 00:08:06,535
+and their firm has run out of money.
+
+157
+00:08:06,535 --> 00:08:07,975
+It can't pay the rent.
+
+158
+00:08:08,095 --> 00:08:11,895
+Nina's protected, and so is
+Omar, at least in most states.
+
+159
+00:08:12,015 --> 00:08:13,617
+It can't pay a client, either,
+
+160
+00:08:13,617 --> 00:08:16,515
+who won in court over
+Omar's careless audit.
+
+161
+00:08:16,515 --> 00:08:19,575
+Nina had nothing to do with
+it, so she's protected.
+
+162
+00:08:19,575 --> 00:08:21,155
+But Omar owes it.
+
+163
+00:08:21,355 --> 00:08:23,615
+No wall covers your own mistakes.
+
+164
+00:08:25,545 --> 00:08:29,145
+Now change one fact, and say that
+his assistant did the bad work.
+
+165
+00:08:29,145 --> 00:08:31,525
+The assistant was careless, and owes it.
+
+166
+00:08:31,725 --> 00:08:32,945
+What about Omar?
+
+167
+00:08:32,945 --> 00:08:36,125
+He was supposed to check it, and
+he approved it without looking.
+
+168
+00:08:36,125 --> 00:08:38,865
+That's a mistake of his
+own, so he owes it, too.
+
+169
+00:08:39,005 --> 00:08:39,885
+And Nina?
+
+170
+00:08:39,885 --> 00:08:42,925
+She had no part in it, so
+she's still protected.
+
+171
+00:08:45,051 --> 00:08:49,271
+So here's the same $120,000, side by side.
+
+172
+00:08:49,471 --> 00:08:53,891
+In a general partnership, there's no
+wall, so they can both owe all of it.
+
+173
+00:08:54,091 --> 00:08:57,951
+In an LP, there's one wall,
+and only Nina owes it.
+
+174
+00:08:58,091 --> 00:09:01,851
+In an LLP, there are two, unless
+it was their own mistake.
+
+175
+00:09:01,991 --> 00:09:05,517
+And in an LLC, or a
+corporation, there are two,
+
+176
+00:09:05,517 --> 00:09:07,231
+and neither of them owes it.
+
+177
+00:09:09,061 --> 00:09:10,977
+But then look at what each owner did,
+
+178
+00:09:10,977 --> 00:09:13,781
+because there are ways to
+end up without your wall.
+
+179
+00:09:13,781 --> 00:09:15,201
+We saw three of them.
+
+180
+00:09:15,341 --> 00:09:16,734
+You can take part in control,
+
+181
+00:09:16,734 --> 00:09:19,781
+if you're a limited partner
+and the older law applies.
+
+182
+00:09:19,901 --> 00:09:23,001
+You can sign too early,
+before there's a corporation.
+
+183
+00:09:23,201 --> 00:09:26,354
+And in an LLP, you can
+make the mistake yourself,
+
+184
+00:09:26,354 --> 00:09:28,301
+or approve it without looking.
+
+185
+00:09:29,851 --> 00:09:31,102
+Here's the whole thing.
+
+186
+00:09:31,242 --> 00:09:34,822
+In a general partnership,
+there's no wall for anybody.
+
+187
+00:09:34,922 --> 00:09:38,142
+In an LP, there's a wall
+for the limited partner.
+
+188
+00:09:38,302 --> 00:09:42,822
+In an LLC, or a corporation,
+there's a wall for every owner.
+
+189
+00:09:42,942 --> 00:09:46,482
+An LLP has one, but not
+for your own mistakes.
+
+190
+00:09:46,482 --> 00:09:50,282
+And a promoter who signs early is
+liable until there's a novation.
+
+191
+00:09:52,659 --> 00:09:55,671
+So when a business can't
+pay, look for the wall,
+
+192
+00:09:55,671 --> 00:09:58,959
+and then ask which side
+of it each owner is on.
+
+193
+00:09:59,159 --> 00:10:02,380
+In the next video, a director
+cheats his own corporation,
+
+194
+00:10:02,380 --> 00:10:05,779
+and we'll see who can sue
+him, and who gets the money.

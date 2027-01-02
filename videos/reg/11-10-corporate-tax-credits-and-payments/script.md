@@ -3,7 +3,7 @@ number: 11.10
 title: The corporation's tax, // credits, and payments
 subtitle: From taxable income to what is still owed
 bear: calculator
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Tax | Foreign credit | Business credits | Payments
 links: C Corporation: the chapter, its practice questions, and a simulation
@@ -39,7 +39,7 @@ bridge h=370 min=0 $
 small Tax expense on its books, not its tax return. NVIDIA, Form 10-K for fiscal 2026
 ```
 
-You have a corporation's taxable income. This video goes from there [ti1] to the check that it writes, in three steps. [a] First the tax, at one flat rate. [b] Then the credits, which come off the tax. [c] And then the payments, because most of the money was already sent during the year. [n0] Take {NVIDIA|en-VID-ee-uh}, the chip company. [n1] In its fiscal year 2026, [ti2] its income was [n1b] $141.5 billion before tax. [n2] A corporation pays 21%, and 21% of that is [n2b] $29.7 billion. [d0] But the tax expense on its books was less than that. [d1] Tax credits took off [d1b] $1.9 billion. [d2] A lower rate on income from foreign customers took off [d2b] $4.2 billion, and that rule is outside this video. [d3] With some other items, [d4] the tax was [ti3] $21.4 billion. [title] In this video, we'll figure [tax] one company's tax, and take off [foreign] its credit for foreign tax, and [research limit] its credit for research. We'll see [pay] what it pays during the year, [due] and what's still owed. Then come [large] large corporations, [special] and three special taxes.
+You have a corporation's taxable income. This video goes from there [ti1] to the check that it writes, in three steps. [a] First the tax, at one flat rate. [b] Then the credits, which come off the tax. [c] And then the payments, because most of the money was already sent during the year. [n0] Take NVIDIA, the chip company. [n1] In its fiscal year 2026, [ti2] its income was [n1b] $141.5 billion before tax. [n2] A corporation pays 21%, and 21% of that is [n2b] $29.7 billion. [d0] But the tax expense on its books was less than that. [d1] Tax credits took off [d1b] $1.9 billion. [d2] A lower rate on income from foreign customers took off [d2b] $4.2 billion, and that rule is outside this video. [d3] With some other items, [d4] the tax was [ti3] $21.4 billion. [title] In this video, we'll figure [tax] one company's tax, and take off [foreign] its credit for foreign tax, and [research limit] its credit for research. We'll see [pay] what it pays during the year, [due] and what's still owed. Then come [large] large corporations, [special] and three special taxes.
 
 ## One rate, and what a credit does (tax)
 

@@ -3,7 +3,7 @@ number: 14.4
 title: Cash basis, tax basis, and other // special-purpose frameworks
 subtitle: Five sets of rules other than GAAP, and what each one adds to the report
 bear: coins
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Special-Purpose Frameworks: the full chapter, its practice questions, and a simulation
 ---

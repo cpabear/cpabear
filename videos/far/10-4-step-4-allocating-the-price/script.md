@@ -3,7 +3,7 @@ number: 10.4
 title: Step 4: allocating the price
 subtitle: One price, several promises, and a share for each
 bear: pie
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Revenue Recognition: the chapter, practice questions, and simulations
 ---

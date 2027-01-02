@@ -3,7 +3,7 @@ number: 9.8
 title: Four hurdles for a loss
 subtitle: One loss, and where each part of it stops
 bear: trophy
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Basis | At risk | Passive | Too big
 ---

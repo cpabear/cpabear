@@ -3,7 +3,7 @@ number: 6.7
 title: Into and out of the equity method
 subtitle: One stake, followed for six years
 bear: star
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: A small stake | Enough for a say | Down to zero | Out again
 links: Investments: the chapter, practice questions, and simulations

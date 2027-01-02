@@ -3,6 +3,7 @@ number: 4.6
 title: How wrong can the plan be? // Tornado, scenarios, // and expected value
 subtitle: Every number in a plan is a guess
 bear: biplane
+voice: Tegan
 ---
 
 ## Five guesses (hook)

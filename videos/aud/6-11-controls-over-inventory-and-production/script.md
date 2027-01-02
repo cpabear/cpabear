@@ -3,7 +3,7 @@ number: 6.11
 title: Controls over inventory and production
 subtitle: Every move leaves a record
 bear: globe
-voice: Rob
+voice: Wren
 spoken: shine
 links: Controls in Business Processes: the chapter and practice questions
 ---

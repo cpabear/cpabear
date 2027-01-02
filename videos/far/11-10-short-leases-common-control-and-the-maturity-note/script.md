@@ -3,7 +3,7 @@ number: 11.10
 title: Short leases, common control, // and the maturity note
 subtitle: The exceptions, and tying the note to the liability
 bear: laptop
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Short-term | Common control | Written terms | Maturity note
 links: Lease Accounting: the chapter, practice questions, and simulations

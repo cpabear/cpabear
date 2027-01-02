@@ -3,7 +3,7 @@ number: 7.11
 title: Property and debt // into a partnership
 subtitle: Carryover basis, shared debt, and the one case that triggers gain
 bear: journal
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Inside and outside | Excess debt relief | Recourse vs. nonrecourse | Partner loans
 links: Partnerships: the chapter, practice questions, and a simulation

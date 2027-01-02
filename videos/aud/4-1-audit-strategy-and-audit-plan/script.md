@@ -3,7 +3,7 @@ number: 4.1
 title: Audit strategy and audit plan: // fix last year's file
 subtitle: What goes on each paper, and what makes you change it
 bear: books
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Planning the Audit: the chapter, practice questions, and a simulation
 ---

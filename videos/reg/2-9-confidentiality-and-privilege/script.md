@@ -3,7 +3,7 @@ number: 2.9
 title: What a client tells you: confidentiality and privilege
 subtitle: Who can open the file, and who has to stay out
 bear: lantern
-voice: Rob
+voice: Reece
 spoken: shine
 links: Legal Duties and Responsibilities: the chapter, its practice questions, and a simulation
 ---

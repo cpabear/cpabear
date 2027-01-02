@@ -3,7 +3,7 @@ number: 6.12
 title: Capitalize or deduct?
 subtitle: Repairs, improvements, safe harbors, and loan costs
 bear: watering-can
-voice: Rob
+voice: Reece
 spoken: shine
 links: Determination of Basis: the chapter, practice questions, and a simulation
 ---

@@ -3,6 +3,7 @@ number: 8.2
 title: Three clauses // that move revenue
 subtitle: A rebate, an acceptance test, and a bonus
 bear: dancing
+voice: Tegan
 links: Revenue Recognition: the chapter, its practice questions, and a simulation
 ---
 

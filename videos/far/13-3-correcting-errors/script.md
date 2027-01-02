@@ -3,7 +3,7 @@ number: 13.3
 title: Correcting errors
 subtitle: Fix it in the year where it happened
 bear: checklist
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Accounting Changes and Error Corrections: the chapter, practice questions, and simulations
 ---

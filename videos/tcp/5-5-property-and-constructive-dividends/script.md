@@ -3,6 +3,7 @@ number: 5.5
 title: Property to a shareholder, // and the dividend // nobody declared
 subtitle: No check, and still a dividend
 bear: guest
+voice: Tegan
 links: C Corporations: the chapter, its practice questions, and a simulation
 ---
 

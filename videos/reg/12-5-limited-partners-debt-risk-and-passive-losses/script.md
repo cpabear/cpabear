@@ -3,7 +3,7 @@ number: 12.5
 title: Limited partners: // debt, risk, and passive losses
 subtitle: One loss, two loans, and the part that has to wait
 bear: lantern
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Limited Partnership: the chapter, its practice questions, and a simulation
 ---

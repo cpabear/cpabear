@@ -3,7 +3,7 @@ number: 1.9
 title: Who can punish a CPA, // and how
 subtitle: One bad return, and four different bodies that can act
 bear: scale
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Ethics and Licensing: the chapters and their practice questions
 ---

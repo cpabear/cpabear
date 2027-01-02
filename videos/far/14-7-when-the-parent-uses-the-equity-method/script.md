@@ -3,7 +3,7 @@ number: 14.7
 title: When the parent uses // the equity method
 subtitle: Undoing the equity method, consolidated cash flows, and EPS
 bear: globe
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Equity method | Eliminations | Cash flows | Parent EPS
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations

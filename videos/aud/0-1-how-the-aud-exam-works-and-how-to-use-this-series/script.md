@@ -3,7 +3,7 @@ number: 0.1
 title: How the AUD exam works // and how to use this series
 subtitle: What is on it, and how to think about it
 bear: aud
-voice: Rob
+voice: Gillian
 spoken: shine
 links: The free AUD textbook, practice questions, simulations, and flashcards
 ---

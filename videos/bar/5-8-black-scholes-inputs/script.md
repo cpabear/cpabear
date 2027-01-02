@@ -3,6 +3,7 @@ number: 5.8
 title: What moves an option's price: // Black-Scholes without // the formula
 subtitle: Six inputs, moved one at a time
 bear: crystal-ball
+voice: Boyd
 ---
 
 ## The stock didn't move (hook)

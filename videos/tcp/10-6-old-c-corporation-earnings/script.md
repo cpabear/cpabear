@@ -3,6 +3,7 @@ number: 10.6
 title: Old earnings in an S corporation: // two orders for one distribution
 subtitle: Why you might pick the bigger tax bill
 bear: coins
+voice: Boyd
 links: Tax Planning for S Corporations: the chapter, its practice questions, and a simulation
 ---
 

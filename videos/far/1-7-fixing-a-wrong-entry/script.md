@@ -3,7 +3,7 @@ number: 1.7
 title: Fixing a wrong entry
 subtitle: Repairing mistakes and spotting errors that cancel out
 bear: checklist
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Adjust vs. correct | Three-step repair | Counterbalancing | When found
 links: Adjusting Journal Entries: the chapter, practice questions, and a simulation

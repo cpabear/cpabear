@@ -3,6 +3,7 @@ number: 5.5
 title: IRR, payback, and // the profitability index: // when rankings disagree
 subtitle: The higher rate, or the bigger pile of money
 bear: trophy
+voice: Tegan
 ---
 
 ## Two good ideas, one budget (hook)

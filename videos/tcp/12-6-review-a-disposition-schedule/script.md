@@ -3,6 +3,7 @@ number: 12.6
 title: Review a year of sales: // the trade-in nobody entered
 subtitle: Three passes over one draft schedule
 bear: camera
+voice: Wren
 strip: Is it all here? | Is each amount right? | What kind of gain?
 links: Review Exercise: Asset Disposition Schedules: the chapter, its practice questions, and a simulation
 ---

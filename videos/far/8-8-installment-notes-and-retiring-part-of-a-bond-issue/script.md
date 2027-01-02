@@ -3,7 +3,7 @@ number: 8.8
 title: Installment notes, // and retiring part of a bond issue
 subtitle: Equal payments, and a gain or loss between interest dates
 bear: rocket
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Installment split | Classification | Mid-period update | Partial retirement
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations

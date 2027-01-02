@@ -3,7 +3,7 @@ number: 10.3
 title: Step 3: the transaction price
 subtitle: What is on the paper, and what you expect to keep
 bear: coins
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Revenue Recognition: the chapter, practice questions, and simulations
 ---

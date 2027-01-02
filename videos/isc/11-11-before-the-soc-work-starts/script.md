@@ -3,7 +3,7 @@ number: 11.11
 title: Before the SOC work starts
 subtitle: Preconditions, readiness, materiality, and the final letter
 bear: coffee
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Preconditions | Assertion | Readiness | Materiality & reps
 links: Planning and Performing SOC Engagements: the chapter, practice questions, and a simulation

@@ -3,7 +3,7 @@ number: 9.6
 title: The qualified business // income deduction
 subtitle: The same profit, in three zones of income
 bear: pie
-voice: Rob
+voice: Wren
 spoken: shine
 links: Adjustments and Deductions: the chapter, practice questions, and a simulation
 ---

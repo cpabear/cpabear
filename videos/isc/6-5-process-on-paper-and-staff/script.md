@@ -3,7 +3,7 @@ number: 6.5
 title: The process on paper, // and what staff do
 subtitle: Reconciling walkthrough gaps and improving an AIS without breaking controls
 bear: laptop
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Walkthrough | Classify | Limits | Improve
 links: Enterprise and Accounting Information Systems: the chapter, practice questions, and a simulation
@@ -190,7 +190,7 @@ table Grizzly Inc. workflow | 3-yr net (less $25k)
 text @n5 Count every measurable benefit that __@n5b follows from the change__, __@n5c across all options__
 ```
 
-When comparing system improvements, don't stop at clerk wages. Faster workflows capture [ti1] early-payment discounts and eliminate duplicate or late fees. [g5] Grizzly Inc. buys $600,000 a month on [g5b] 2/10, net 30 terms, yet 18-day approvals capture zero discounts. An ERP workflow lets Grizzly pay 75% within 10 days. [g1] On $7.2 million a year, 75% times 2% earns [g1a] $108,000 in discounts. [g2] Add 200 saved clerk hours at $40, or [g2a] $8,000, [g3] less the [g3a] $9,000 annual fee, [g4] for [g4a] $107,000 a year. [net] Over three years, [n1] three times $107,000 minus the $25,000 setup cost nets [n2b] $296,000. [n3] Counted on clerk hours alone, $8,000 minus $9,000 times three minus setup looks like a [ti2] [n4b] $28,000 loss. [n5] Always count every measurable benefit that [n5b] follows from the change [n5c] across all options, and count saved hours as cash only when labor cost truly disappears.
+When comparing system improvements, don't stop at clerk wages. Faster workflows capture [ti1] early-payment discounts and eliminate duplicate or late fees. [g5] Grizzly Inc. buys $600,000 a month on [g5b] {2/10, net 30|two ten, net thirty} terms, yet 18-day approvals capture zero discounts. An ERP workflow lets Grizzly pay 75% within 10 days. [g1] On $7.2 million a year, 75% times 2% earns [g1a] $108,000 in discounts. [g2] Add 200 saved clerk hours at $40, or [g2a] $8,000, [g3] less the [g3a] $9,000 annual fee, [g4] for [g4a] $107,000 a year. [net] Over three years, [n1] three times $107,000 minus the $25,000 setup cost nets [n2b] $296,000. [n3] Counted on clerk hours alone, $8,000 minus $9,000 times three minus setup looks like a [ti2] [n4b] $28,000 loss. [n5] Always count every measurable benefit that [n5b] follows from the change [n5c] across all options, and count saved hours as cash only when labor cost truly disappears.
 
 ## Hard stops, soft stops, and new controls (controls)
 

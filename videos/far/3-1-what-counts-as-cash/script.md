@@ -3,7 +3,7 @@ number: 3.1
 title: What counts as cash
 subtitle: One list, and what has to come off it
 bear: piggy
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Cash and Receivables: the chapter, practice questions, and simulations
 ---

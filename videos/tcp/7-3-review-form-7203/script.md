@@ -3,6 +3,7 @@ number: 7.3
 title: Review a shareholder's // Form 7203
 subtitle: Every number is real, and the answer is wrong
 bear: checklist
+voice: Brendon
 strip: The order | The lot | The fine | The loans
 links: Review Exercise: Basis Schedules, and a simulation like this one
 ---

@@ -3,7 +3,7 @@ number: 12.11
 title: Check a draft tax // provision and its note
 subtitle: Rate reconciliation, taxes paid, and balance sheet netting
 bear: checklist
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Rate table | Taxes paid | Netting | Fixed note
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations

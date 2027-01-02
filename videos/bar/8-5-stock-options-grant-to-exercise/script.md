@@ -3,6 +3,7 @@ number: 8.5
 title: Stock options // from grant to exercise
 subtitle: Twelve thousand options, followed to the end
 bear: rocket
+voice: Boyd
 links: Stock Compensation: the chapter, its practice questions, and a simulation
 ---
 

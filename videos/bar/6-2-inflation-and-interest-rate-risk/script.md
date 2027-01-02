@@ -3,6 +3,7 @@ number: 6.2
 title: What a point // of inflation costs
 subtitle: It depends on which side of the loan you are on
 bear: balloons
+voice: Tegan
 ---
 
 ## Nobody sent a bill (hook)

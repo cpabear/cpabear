@@ -3,6 +3,7 @@ number: 1.3
 title: AMT: what is added back, // and the credit that comes back
 subtitle: A second tax on shares she hasn't sold
 bear: scale
+voice: Gillian
 ---
 
 ## A line on Dana's return (hook)

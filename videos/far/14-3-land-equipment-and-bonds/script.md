@@ -3,7 +3,7 @@ number: 14.3
 title: Consolidation 3: // land, equipment, and bonds
 subtitle: When a gain inside the group takes years to come true
 bear: camera
-voice: Rob
+voice: Wren
 spoken: shine
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations
 ---

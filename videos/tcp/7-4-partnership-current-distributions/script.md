@@ -3,6 +3,7 @@ number: 7.4
 title: Cash and property // out of a partnership
 subtitle: Why there is no tax today, and where it went
 bear: coins
+voice: Gillian
 links: Partnerships: the chapter, a simulation, and practice questions
 ---
 

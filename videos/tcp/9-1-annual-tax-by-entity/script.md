@@ -3,6 +3,7 @@ number: 9.1
 title: C corporation or pass-through: // one year's tax
 subtitle: One profit, and three different tax bills
 bear: pie
+voice: Tegan
 links: Formation and Liquidation of Business Entities: the chapter, its practice questions, and a simulation
 ---
 

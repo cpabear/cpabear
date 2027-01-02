@@ -3,6 +3,7 @@ number: 2.7
 title: A profit made by // building inventory
 subtitle: Nothing sold better, and income still went up
 bear: piggy
+voice: Gillian
 ---
 
 ## Where did it come from? (hook)

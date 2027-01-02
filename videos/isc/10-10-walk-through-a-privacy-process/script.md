@@ -3,7 +3,7 @@ number: 10.10
 title: Walk through // a privacy process
 subtitle: From privacy notice to vendor erasure, one record at a time
 bear: textbook
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Collect & consent | Use & keep | Access & share | Check & fix
 links: Confidentiality and Privacy: the chapter, practice questions, and a simulation

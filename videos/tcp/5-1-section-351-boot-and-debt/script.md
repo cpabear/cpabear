@@ -3,6 +3,7 @@ number: 5.1
 title: Property for stock: // Section 351 with boot and debt
 subtitle: One deed, three things in return, and two bases
 bear: flag
+voice: Boyd
 links: C Corporations: the chapter, its practice questions, and a simulation
 ---
 

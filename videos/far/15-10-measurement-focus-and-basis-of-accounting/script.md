@@ -3,7 +3,7 @@ number: 15.10
 title: Governments 1: measurement focus // and basis of accounting
 subtitle: What a statement measures, and when
 bear: hourglass
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Governmental Accounting: the chapter, practice questions, and simulations
 ---

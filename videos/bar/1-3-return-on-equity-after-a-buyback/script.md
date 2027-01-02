@@ -3,6 +3,7 @@ number: 1.3
 title: Return on equity went up. // Is that good news?
 subtitle: Five numbers multiply into one, so find the one that moved
 bear: trophy
+voice: Brendon
 ---
 
 ## The best year yet (hook)

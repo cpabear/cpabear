@@ -3,7 +3,7 @@ number: 6.14
 title: Build a risk // and control matrix
 subtitle: What could go wrong, and what stops it?
 bear: chart
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Risk and Control Matrices: the chapter, practice questions, and simulations
 ---

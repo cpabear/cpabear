@@ -3,7 +3,7 @@ number: 5.6
 title: The client broke a law. // Now what?
 subtitle: Who do you tell, and when?
 bear: reg
-voice: Rob
+voice: Wren
 spoken: shine
 links: Compliance with Laws and Regulations: the chapter, practice questions, and a simulation
 ---

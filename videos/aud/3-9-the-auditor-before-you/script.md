@@ -3,7 +3,7 @@ number: 3.9
 title: The auditor before you
 subtitle: What to ask, who has to agree, and how to test opening balances
 bear: coins
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Engagement Acceptance and Terms: the chapter, practice questions, and a simulation
 ---

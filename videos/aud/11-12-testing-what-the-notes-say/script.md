@@ -3,7 +3,7 @@ number: 11.12
 title: Testing what // the notes say
 subtitle: Presentation and disclosure, account by account
 bear: books
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Assertions | Receivables | Inventory | Debt
 links: Auditing Receivables and Revenue: the chapter, practice questions, and simulations

@@ -3,7 +3,7 @@ number: 8.9
 title: Internal auditors and // specialists: how much // can you lean on them?
 subtitle: Whose work you can use, and what you still have to do
 bear: scale
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Using the Work of Others: the chapter, practice questions, and simulations
 ---

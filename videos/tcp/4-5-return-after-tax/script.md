@@ -3,6 +3,7 @@ number: 4.5
 title: What an investment // pays after tax
 subtitle: Why 3.6% can beat 5.5%
 bear: trophy
+voice: Gillian
 ---
 
 ## The lower rate (hook)

@@ -3,7 +3,7 @@ number: 2.6
 title: The statement of changes in equity
 subtitle: One grid, filled in a row at a time
 bear: knitting
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Statement of Changes in Stockholders' Equity: the chapter, practice questions, and a simulation
 ---

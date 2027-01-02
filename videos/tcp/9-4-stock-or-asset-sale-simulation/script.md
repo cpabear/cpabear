@@ -3,6 +3,7 @@ number: 9.4
 title: Simulation: sell the stock // or the assets
 subtitle: Two offers for one company, $600,000 apart
 bear: high-five
+voice: Gillian
 strip: Offer 1 | Offer 2 | Compare | Proof
 links: This simulation, more like it, and the chapter
 ---

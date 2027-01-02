@@ -3,7 +3,7 @@ number: 9.10
 title: When losses are // bigger than income
 subtitle: How much counts this year, and what moves on
 bear: shooting-star
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: This year's limit | The NOL | Later years
 ---

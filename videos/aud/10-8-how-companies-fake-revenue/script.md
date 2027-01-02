@@ -3,7 +3,7 @@ number: 10.8
 title: How companies // fake revenue
 subtitle: Channel stuffing, side agreements, and the numbers that give them away
 bear: questions
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Fraud Risk: the chapter, practice questions, and a simulation
 ---

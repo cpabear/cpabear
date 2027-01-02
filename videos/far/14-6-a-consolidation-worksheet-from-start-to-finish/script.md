@@ -3,7 +3,7 @@ number: 14.6
 title: A consolidation worksheet // from start to finish
 subtitle: One group, every elimination, and the finished statements
 bear: high-five
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: CAR IN BIG | Intercompany | NCI split | Statements
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations
@@ -216,7 +216,7 @@ tacct Noncontrolling interest (equity)
 - @nt4 right (total) Ending NCI (Dec 31) | ((@nt4v 174,000))
 ```
 
-Now compute Entry 7 for the noncontrolling interest. [ti1] First find Polar Co.'s adjusted net income. [n1] Polar Co. reported $110,000 on its own books. [n2] Subtract $15,000 for Year 1 step-up expense. [n3] Subtract $5,000 of unrealized upstream inventory profit. [n4] Polar Co.'s adjusted net income is [n4v] $90,000. [ncidir] Remember why sale [ti1b] direction matters here. [nd1] On an [nd1a] upstream sale, [nd2] Polar recorded the profit, [nd3] so eliminating it is shared [nd3a] 80/20 with NCI. [nd4] On a [nd4a] downstream sale, [nd5] Grizzly recorded the profit, [nd6] so NCI sees [nd6a] zero effect. [ncishare] Give outside owners [ti2] 20% of Polar's adjusted income: [nc3] 20% of $90,000 [nc4] equals [nc4v] $18,000. [nc1] Debit [nc1a] net income attributable to NCI [nc2] and credit [nc2a] noncontrolling interest in equity for $18,000. [ncitacct] Track [ti3] ending NCI in a T-account: [nt1] opening fair value of $160,000, [nt2] plus [nt2a] Year 1 income, [nt3] minus [nt3a] dividends paid outside, [nt4] ending at [nt4v] $174,000.
+Now compute Entry 7 for the noncontrolling interest. [ti1] First find Polar Co.'s adjusted net income. [n1] Polar Co. reported $110,000 on its own books. [n2] Subtract $15,000 for Year 1 step-up expense. [n3] Subtract $5,000 of unrealized upstream inventory profit. [n4] Polar Co.'s adjusted net income is [n4v] $90,000. [ncidir] Remember why sale [ti1b] direction matters here. [nd1] On an [nd1a] upstream sale, [nd2] Polar recorded the profit, [nd3] so eliminating it is shared [nd3a] {80/20|eighty twenty} with NCI. [nd4] On a [nd4a] downstream sale, [nd5] Grizzly recorded the profit, [nd6] so NCI sees [nd6a] zero effect. [ncishare] Give outside owners [ti2] 20% of Polar's adjusted income: [nc3] 20% of $90,000 [nc4] equals [nc4v] $18,000. [nc1] Debit [nc1a] net income attributable to NCI [nc2] and credit [nc2a] noncontrolling interest in equity for $18,000. [ncitacct] Track [ti3] ending NCI in a T-account: [nt1] opening fair value of $160,000, [nt2] plus [nt2a] Year 1 income, [nt3] minus [nt3a] dividends paid outside, [nt4] ending at [nt4v] $174,000.
 
 ## The completed four-column worksheet (sheet)
 

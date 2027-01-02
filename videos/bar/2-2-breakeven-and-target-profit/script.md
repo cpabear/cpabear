@@ -3,6 +3,7 @@ number: 2.2
 title: Breakeven and target profit // on one chart
 subtitle: One margin, and everything it has to pay for
 bear: flag
+voice: Boyd
 ---
 
 ## Double the profit (hook)

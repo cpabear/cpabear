@@ -3,7 +3,7 @@ number: 13.1
 title: Build the // auditor's report
 subtitle: One section at a time, with the reason for each
 bear: checklist
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Audit Reports: the chapter, sample reports, and practice questions
 ---

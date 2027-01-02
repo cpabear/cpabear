@@ -3,7 +3,7 @@ number: 10.13
 title: A customer who pays // early, late, or with goods
 subtitle: Financing, noncash payment, and money sent back
 bear: coffee
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Pays late | Pays early | Noncash | Paid back
 links: Revenue Recognition: the chapter, practice questions, and simulations

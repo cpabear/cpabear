@@ -3,7 +3,7 @@ number: 11.12
 title: Form 1120 from // start to finish
 subtitle: From gross sales to the final check, every limit in order
 bear: rocket
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Gross income | Deductions | Special limits | Tax & pay
 links: C Corporation: the chapter, its practice questions, and a simulation

@@ -3,7 +3,7 @@ number: 8.6
 title: Grantor trusts, revocable trusts, // and the last year
 subtitle: When the trust is ignored, when it wakes up, and when it closes
 bear: hourglass
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Grantor strings | Living trust | At death | Last year
 links: Trusts: the chapter, practice questions, and a simulation

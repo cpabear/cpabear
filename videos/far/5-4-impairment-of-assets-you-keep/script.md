@@ -3,7 +3,7 @@ number: 5.4
 title: Impairment of assets you keep
 subtitle: Can you get it back, and if not, how much is lost?
 bear: balloons
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Property, Plant, and Equipment: the chapter and its practice questions
 ---

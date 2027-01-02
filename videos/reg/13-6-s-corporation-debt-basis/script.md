@@ -3,7 +3,7 @@ number: 13.6
 title: Lending to your own // S corporation: debt basis
 subtitle: Who does the company owe?
 bear: piggy
-voice: Rob
+voice: Wren
 spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 11.10
 title: The nine description criteria
 subtitle: DC1 through DC9, mapped across one system
 bear: books
-voice: Rob
+voice: Reece
 spoken: shine
 strip: DC1-DC3 Scope | DC4 Incidents | DC5-DC7 Controls | DC8-DC9 Gaps & changes
 links: The System Description: the chapter, practice questions, and a simulation

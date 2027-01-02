@@ -3,7 +3,7 @@ number: 5.6
 title: Directors' duties, derivative suits, // and piercing the veil
 subtitle: Who answers for a bad deal, and to whom
 bear: reg
-voice: Rob
+voice: Boyd
 spoken: shine
 ---
 

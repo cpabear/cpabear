@@ -3,7 +3,7 @@ number: 4.7
 title: Can you trust // the forecast?
 subtitle: Regression output, relevant range, MAD, and forecast bias
 bear: crystal-ball
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 

@@ -3,7 +3,7 @@ number: 3.3
 title: Simulation: review a draft // engagement letter
 subtitle: Ten passages, and a client with three requests
 bear: checklist
-voice: Rob
+voice: Boyd
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

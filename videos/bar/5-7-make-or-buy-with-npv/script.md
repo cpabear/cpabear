@@ -3,6 +3,7 @@ number: 5.7
 title: Simulation: make or buy, // with NPV, IRR, and payback
 subtitle: Larkhill Outdoor Gear, from the exhibits to a choice
 bear: calculator
+voice: Gillian
 strip: Cash flows | Value | Payback | Price | Choice
 links: This simulation, more like it, and the chapter
 ---

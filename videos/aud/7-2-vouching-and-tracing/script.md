@@ -3,7 +3,7 @@ number: 7.2
 title: Vouching and tracing: // which way are you going?
 subtitle: Where the test starts decides what it can find
 bear: globe
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Audit Evidence: the chapter, practice questions, and simulations
 ---

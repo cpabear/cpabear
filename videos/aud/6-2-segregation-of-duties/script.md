@@ -3,7 +3,7 @@ number: 6.2
 title: Segregation of duties: spot the person with too much power
 subtitle: Four people, eight jobs, and one check for $900
 bear: camera
-voice: Rob
+voice: Brendon
 spoken: shine
 links: COSO Framework: the chapter and practice questions
 ---

@@ -3,6 +3,7 @@ number: 4.4
 title: Traditional or Roth: // two paths to retirement
 subtitle: Pay the tax now, or pay it later
 bear: crystal-ball
+voice: Brendon
 ---
 
 ## Two boxes (hook)

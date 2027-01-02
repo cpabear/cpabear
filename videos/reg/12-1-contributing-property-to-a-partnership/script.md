@@ -3,7 +3,7 @@ number: 12.1
 title: Putting property // into a partnership
 subtitle: No tax today, and two bases to keep
 bear: watering-can
-voice: Rob
+voice: Reece
 spoken: shine
 links: General Partnership: the chapter, its practice questions, and a simulation
 ---

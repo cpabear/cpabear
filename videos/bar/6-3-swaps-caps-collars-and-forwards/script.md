@@ -3,6 +3,7 @@ number: 6.3
 title: Fix it, cap it, // or lock it in
 subtitle: Every hedge has a price, even the free ones
 bear: biplane
+voice: Brendon
 links: Risk Management: the chapter, its practice questions, and a simulation
 ---
 

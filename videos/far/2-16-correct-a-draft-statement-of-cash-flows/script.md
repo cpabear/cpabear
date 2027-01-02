@@ -3,7 +3,7 @@ number: 2.16
 title: Simulation: correct a draft // statement of cash flows
 subtitle: Ollerton Hardware Supply Inc., $156,000 off
 bear: laptop
-voice: Rob
+voice: Tegan
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

@@ -3,6 +3,7 @@ number: 5.1
 title: What capital costs: // the weighted average
 subtitle: The bank is not the only one waiting to be paid
 bear: pie
+voice: Gillian
 ---
 
 ## Borrow at 8%, earn 8.5% (hook)

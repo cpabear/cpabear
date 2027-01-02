@@ -3,7 +3,7 @@ number: 16.4
 title: Converting cash basis // to accrual
 subtitle: One year, two profits
 bear: books
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Modified Cash Basis: the chapter, practice questions, and a simulation
 ---

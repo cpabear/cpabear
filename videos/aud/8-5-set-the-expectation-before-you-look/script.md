@@ -3,7 +3,7 @@ number: 8.5
 title: Set the expectation // before you look
 subtitle: Build it in pieces, and decide what's close enough
 bear: biplane
-voice: Rob
+voice: Reece
 spoken: shine
 links: Analytical Procedures: the chapter, practice questions, and simulations
 ---

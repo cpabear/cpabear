@@ -3,6 +3,7 @@ number: 11.4
 title: Taxable or not: // review four files
 subtitle: Four clients, and the same questions for each one
 bear: textbook
+voice: Tegan
 links: Nontaxable Disposition of Assets, and C Corporations: the chapters, practice questions, and a simulation
 ---
 

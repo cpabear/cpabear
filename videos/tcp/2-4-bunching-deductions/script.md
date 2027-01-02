@@ -3,6 +3,7 @@ number: 2.4
 title: Bunching: // two years of deductions in one
 subtitle: The same gifts, on a different date
 bear: jumping-for-joy
+voice: Boyd
 ---
 
 ## A check every December (hook)

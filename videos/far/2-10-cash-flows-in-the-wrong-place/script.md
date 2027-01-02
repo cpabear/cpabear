@@ -3,7 +3,7 @@ number: 2.10
 title: The cash flows most people // put in the wrong place
 subtitle: The right amount, in the wrong section
 bear: flag
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Interest | Notes | Purchases | Odd ones | The year
 links: Statement of Cash Flows: the chapter, practice questions, and simulations

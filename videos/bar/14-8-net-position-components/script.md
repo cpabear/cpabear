@@ -3,6 +3,7 @@ number: 14.8
 title: Net position in three parts
 subtitle: What moves when a city borrows, builds, and gets a grant
 bear: graduate
+voice: Boyd
 links: Net Position and Components: the chapter, practice questions, and a simulation
 ---
 

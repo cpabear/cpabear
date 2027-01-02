@@ -3,6 +3,7 @@ number: 3.4
 title: A cheaper recipe: mix, yield, // and what a variance hides
 subtitle: Judge the decision, not the label
 bear: birthday-cake
+voice: Reece
 ---
 
 ## The report says $1,400 saved (hook)

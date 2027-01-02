@@ -3,7 +3,7 @@ number: 11.6
 title: A corporation's gifts: // the floor and the cap
 subtitle: Only the part in between comes off this year
 bear: birthday-cake
-voice: Rob
+voice: Wren
 spoken: shine
 ---
 

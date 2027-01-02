@@ -3,6 +3,7 @@ number: 13.5
 title: The rest of the annual report: // MD&A, notes, and RSI
 subtitle: What comes around the statements, and who stands behind it
 bear: textbook
+voice: Boyd
 links: MD&A, notes, and RSI: the three chapters and their practice questions
 ---
 

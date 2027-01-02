@@ -3,7 +3,7 @@ number: 11.8
 title: NOLs, capital losses, // and the order of the limits
 subtitle: The same year can give the wrong tax in the wrong order
 bear: hourglass
-voice: Rob
+voice: Tegan
 spoken: shine
 links: C Corporation: the chapter, its practice questions, and a simulation
 strip: Income | Gift | Dividends | Old loss

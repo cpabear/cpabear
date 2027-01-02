@@ -3,6 +3,7 @@ number: 10.1
 title: The company you control // without owning it
 subtitle: Look past the votes, to the power and the losses
 bear: questions
+voice: Brendon
 links: Consolidated Financial Statements: the chapter, practice questions, and a simulation
 ---
 

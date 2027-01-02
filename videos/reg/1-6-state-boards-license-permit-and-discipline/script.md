@@ -3,7 +3,7 @@ number: 1.6
 title: State boards: the license, // the permit, and discipline
 subtitle: Who gives you a license, and who can take it back
 bear: lantern
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Licensing and Disciplinary Systems: the chapter, practice questions, and a simulation
 ---

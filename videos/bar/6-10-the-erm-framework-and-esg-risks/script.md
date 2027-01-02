@@ -3,7 +3,7 @@ number: 6.10
 title: The ERM framework, // and ESG risks
 subtitle: Five COSO components, prioritizing risks, and climate exposure
 bear: globe
-voice: Rob
+voice: Gillian
 spoken: shine
 ---
 

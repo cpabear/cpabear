@@ -3,7 +3,7 @@ number: 13.8
 title: The accumulated adjustments // account and distributions
 subtitle: Which layer does the cash come from?
 bear: journal
-voice: Rob
+voice: Tegan
 spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 6.11
 title: Crypto assets, franchises, and costs // that never become assets
 subtitle: Fair value through income, a franchise fee, and advertising
 bear: crystal-ball
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Crypto rules | Crypto entries | Franchises | Start-up & R&D | Advertising
 links: Intangible Assets: the chapter, practice questions, and a simulation

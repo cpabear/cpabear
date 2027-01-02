@@ -3,7 +3,7 @@ number: 2.2
 title: Proof and foreign accounts: // records and the FBAR
 subtitle: What to keep for a deduction, and who has to report an account abroad
 bear: globe
-voice: Rob
+voice: Wren
 spoken: shine
 links: Federal Tax Procedures: the chapter, practice questions, and a simulation
 ---

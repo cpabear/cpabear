@@ -3,7 +3,7 @@ number: 2.7
 title: Find what is wrong // with a draft balance sheet
 subtitle: Seven papers, and six lines to correct
 bear: aud
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Cash | Customers | Supplier | The lot | Own shares | Loan
 links: Balance Sheet: the chapter, practice questions, and a simulation

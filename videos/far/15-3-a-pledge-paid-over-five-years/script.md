@@ -3,7 +3,7 @@ number: 15.3
 title: A pledge paid over five years
 subtitle: What a long promise is worth, and when it is revenue
 bear: chart
-voice: Rob
+voice: Reece
 spoken: shine
 strip: What it is worth | The first entry | Each December | The note
 links: Not-for-Profit Accounting: the chapter, practice questions, and simulations

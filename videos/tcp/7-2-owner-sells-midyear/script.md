@@ -3,6 +3,7 @@ number: 7.2
 title: An owner sells midyear: // who is taxed on the year
 subtitle: By the day, or by the books
 bear: balloons
+voice: Tegan
 ---
 
 ## A form in the mail (hook)

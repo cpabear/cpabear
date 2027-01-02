@@ -3,6 +3,7 @@ number: 0.1
 title: How the TCP exam works // and how to use this series
 subtitle: The rules from REG, used before the client signs
 bear: tcp
+voice: Tegan
 links: The free TCP textbook, practice questions, simulations, and flashcards
 ---
 

@@ -3,7 +3,7 @@ number: 3.13
 title: The second partner's // review, and QC 1000
 subtitle: Who may review, what they check, and what changed under QC 1000
 bear: trophy
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Quality Management: the chapter, practice questions, and a simulation
 ---

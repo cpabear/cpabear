@@ -3,7 +3,7 @@ number: 4.1
 title: Co-sureties: // who pays how much
 subtitle: One debt, three signatures, and one phone call
 bear: high-five
-voice: Rob
+voice: Reece
 spoken: shine
 ---
 

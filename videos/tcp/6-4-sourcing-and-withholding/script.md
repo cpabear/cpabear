@@ -3,6 +3,7 @@ number: 6.4
 title: Where income comes from, // and a foreign company // at work here
 subtitle: Two checks to the same company, and only one that the U.S. can tax
 bear: globe
+voice: Brendon
 ---
 
 ## Two checks (hook)

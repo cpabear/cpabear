@@ -3,7 +3,7 @@ number: 9.5
 title: Partnerships 1: // formation and dividing income
 subtitle: Who put in what, and who gets what
 bear: dancing
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Partnership Accounting: the chapter, practice questions, and a simulation
 ---

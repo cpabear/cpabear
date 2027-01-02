@@ -3,6 +3,7 @@ number: 6.1
 title: One risk, from SWOT // to a response
 subtitle: Five answers, and what each one costs
 bear: crystal-ball
+voice: Reece
 links: Risk Management: the chapter, its practice questions, and a simulation
 ---
 

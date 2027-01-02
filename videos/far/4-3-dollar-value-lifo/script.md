@@ -3,7 +3,7 @@ number: 4.3
 title: Dollar-value LIFO
 subtitle: Take the new prices out, then put the right ones back
 bear: birthday-cake
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Inventory: the chapter, practice questions, and simulations
 ---

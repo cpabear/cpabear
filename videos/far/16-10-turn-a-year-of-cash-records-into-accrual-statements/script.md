@@ -3,7 +3,7 @@ number: 16.10
 title: Turn a year of cash records // into accrual statements
 subtitle: Every account in one conversion, and what happens to equity
 bear: scale
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Revenue | Cost of goods | Expenses & van | Income & equity
 links: Modified Cash Basis: the chapter, practice questions, and a simulation

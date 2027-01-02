@@ -3,7 +3,7 @@ number: 2.3
 title: Independence 2: // extra services, fees, // gifts, and lawsuits
 subtitle: Six messages from one client
 bear: birthday-cake
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Code of Professional Conduct: the chapter and its practice questions
 ---

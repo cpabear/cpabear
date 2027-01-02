@@ -3,7 +3,7 @@ number: 3.7
 title: What a public company's // audit committee has to hear
 subtitle: A long list, a letter, and a deadline
 bear: flag
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Communications with Audit Committees: the chapter, practice questions, and a simulation
 ---

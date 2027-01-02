@@ -3,7 +3,7 @@ number: 1.5
 title: Who counts // as a preparer
 subtitle: One return, and everyone who worked on it
 bear: calculator
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Ethics and Responsibilities in Tax Practice: the chapter and its practice questions
 ---

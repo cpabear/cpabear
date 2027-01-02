@@ -3,7 +3,7 @@ number: 10.5
 title: Step 5: over time or at a point in time
 subtitle: How far along are you, and what do you know today?
 bear: hourglass
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Revenue Recognition: the chapter, practice questions, and simulations
 ---

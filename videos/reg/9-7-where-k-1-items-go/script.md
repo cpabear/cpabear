@@ -3,7 +3,7 @@ number: 9.7
 title: A K-1 arrives: // where each item goes
 subtitle: Ten lines, and each one has its own place
 bear: journal
-voice: Rob
+voice: Reece
 spoken: shine
 ---
 

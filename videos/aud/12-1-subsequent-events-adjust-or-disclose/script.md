@@ -3,7 +3,7 @@ number: 12.1
 title: After year-end: // adjust, disclose, or leave it out?
 subtitle: One question that settles it, and how long you have to look
 bear: hourglass
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Subsequent Events: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 4.5
 title: SQL from the beginning: // your first queries
 subtitle: Ask a database a question, one line at a time
 bear: guest
-voice: Rob
+voice: Wren
 spoken: shine
 links: SQL Queries: the chapter, with queries you can run, and practice questions
 ---

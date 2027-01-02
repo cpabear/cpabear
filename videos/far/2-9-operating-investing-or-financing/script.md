@@ -3,7 +3,7 @@ number: 2.9
 title: Cash flows 1: operating, // investing, or financing?
 subtitle: Three buckets, and the items that land in the wrong one
 bear: piggy
-voice: Rob
+voice: Reece
 spoken: shine
 links: Statement of Cash Flows: the chapter, practice questions, and simulations
 ---
@@ -49,7 +49,7 @@ text @v9 It settled in 2002, without admitting or denying it
 small SEC Litigation Release No. 17744 (2002)
 ```
 
-The statement of cash flows shows [st1] where a company's cash came from, and [st2] where it went. It sorts all of it into [ti1] three sections: [s1] [s1b] operating, [s2] [s2b] investing, [s3] and [s3b] financing. [three] Why does the section matter? Here are three movie theaters, and each one has [ti2] $30,000 more than a year ago. [c1] The first one [c1b] sold a lot of tickets. [c2] The second one [c2b] sold its projectors. [c3] And the third one [c3b] borrowed the money. [c4] The cash is the same, but only the first theater can [c4b] count on doing it again. [dyn] Here's a real case. In 2001, an energy company called {Dynegy|dye-nuh-jee} reported $300 million [d1] as [d1b] operating cash. [d2] The Securities and Exchange Commission, the SEC, said it was really [d2b] a loan. [d3] Borrowed money is [d3b] financing, so the SEC found the $300 million [ti3] in the wrong section. [look] What difference did it make? [v6] [v6b] Without the loan, its cash from operations would've been much lower. [v7] With it, the number was [v7b] 37% higher. [v8] The cash was real, but it [v8b] had to be paid back. So the business [ti5] looked better than it was. [v9] The company settled with the SEC in 2002, without admitting or denying it. [title] In this video, we'll start with [cash] what counts as cash, and [buckets] what goes in each section. Then come the hard ones, from [tricky] interest and dividends to [loans] loans and notes. And at the end, we'll read [whole] a theater's whole year.
+The statement of cash flows shows [st1] where a company's cash came from, and [st2] where it went. It sorts all of it into [ti1] three sections: [s1] [s1b] operating, [s2] [s2b] investing, [s3] and [s3b] financing. [three] Why does the section matter? Here are three movie theaters, and each one has [ti2] $30,000 more than a year ago. [c1] The first one [c1b] sold a lot of tickets. [c2] The second one [c2b] sold its projectors. [c3] And the third one [c3b] borrowed the money. [c4] The cash is the same, but only the first theater can [c4b] count on doing it again. [dyn] Here's a real case. In 2001, an energy company called Dynegy reported $300 million [d1] as [d1b] operating cash. [d2] The Securities and Exchange Commission, the SEC, said it was really [d2b] a loan. [d3] Borrowed money is [d3b] financing, so the SEC found the $300 million [ti3] in the wrong section. [look] What difference did it make? [v6] [v6b] Without the loan, its cash from operations would've been much lower. [v7] With it, the number was [v7b] 37% higher. [v8] The cash was real, but it [v8b] had to be paid back. So the business [ti5] looked better than it was. [v9] The company settled with the SEC in 2002, without admitting or denying it. [title] In this video, we'll start with [cash] what counts as cash, and [buckets] what goes in each section. Then come the hard ones, from [tricky] interest and dividends to [loans] loans and notes. And at the end, we'll read [whole] a theater's whole year.
 
 ## What counts as cash (cash)
 

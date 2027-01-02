@@ -3,7 +3,7 @@ number: 2.17
 title: Simulation: // find the errors in a note
 subtitle: Two draft notes, ten passages to check
 bear: chapters
-voice: Rob
+voice: Brendon
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

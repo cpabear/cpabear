@@ -3,7 +3,7 @@ number: 13.10
 title: An adverse opinion // on internal control
 subtitle: Clean statements, bad controls, and one report or two
 bear: textbook
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Inside the report | One weakness | Two opinions | One or two reports
 links: Reporting on Internal Control: the chapter, practice questions, and a simulation

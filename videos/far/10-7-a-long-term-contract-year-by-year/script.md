@@ -3,7 +3,7 @@ number: 10.7
 title: A long-term contract, // year by year
 subtitle: One library, three years, one schedule
 bear: chart
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Year 1 | Year 2 | Year 3
 links: Revenue Recognition: the chapter, practice questions, and simulations

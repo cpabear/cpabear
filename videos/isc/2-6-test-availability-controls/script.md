@@ -3,7 +3,7 @@ number: 2.6
 title: Test the availability controls
 subtitle: A1.1 through A1.3 in a SOC 2 engagement, from capacity to proven restores
 bear: flag
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: A1.1-A1.3 | Capacity & BIA | Sites & power | Proven restores
 links: Availability: the chapter, practice questions, and a simulation

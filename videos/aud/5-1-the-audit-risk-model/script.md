@@ -3,7 +3,7 @@ number: 5.1
 title: The audit risk model, // with numbers
 subtitle: How much can you afford to miss?
 bear: fishing
-voice: Rob
+voice: Reece
 spoken: shine
 links: Risk Assessment Procedures: the chapter, practice questions, and a simulation
 ---

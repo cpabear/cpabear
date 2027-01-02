@@ -3,6 +3,7 @@ number: 2.8
 title: Short on estimated tax // in December
 subtitle: Three dates are gone, and there's still a way back
 bear: idea
+voice: Brendon
 ---
 
 ## Three dates already gone (hook)

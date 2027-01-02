@@ -3,7 +3,7 @@ number: 14.4
 title: Apportionment: // three factors or one
 subtitle: Property, payroll, sales, and how much each one counts
 bear: textbook
-voice: Rob
+voice: Brendon
 spoken: shine
 links: State and Local Taxation: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 7.6
 title: Reading // an audit data analytic
 subtitle: Sixty sales on one chart, and four that stand out
 bear: idea
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Audit Data Analytics: the chapter, practice questions, and simulations
 ---

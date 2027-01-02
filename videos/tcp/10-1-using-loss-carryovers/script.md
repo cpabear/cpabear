@@ -3,6 +3,7 @@ number: 10.1
 title: What a loss carryover is worth, // and when to use it
 subtitle: One loss can wait, and one can't
 bear: hourglass
+voice: Wren
 links: Tax Planning for C Corporations: the chapter, its practice questions, and a simulation
 ---
 

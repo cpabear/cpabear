@@ -3,7 +3,7 @@ number: 5.13
 title: Who has to be told // about an illegal act?
 subtitle: Management, the board, and the SEC, and what it does to the report
 bear: biplane
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Inside | Outside | Section 10A | Report
 links: Compliance with Laws and Regulations: the chapter, practice questions, and simulations

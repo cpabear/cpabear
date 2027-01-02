@@ -3,7 +3,7 @@ number: 7.6
 title: Simulation: // review a depreciation schedule
 subtitle: Calloway Grounds, one asset at a time
 bear: aud
-voice: Rob
+voice: Wren
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

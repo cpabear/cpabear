@@ -3,7 +3,7 @@ number: 14.8
 title: An interim review // that finds a problem
 subtitle: A departure, a review that cannot be finished, and a Form 10-Q
 bear: idea
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Departure | Aggregate | Incomplete | Form 10-Q
 links: Review of Interim Financial Information: the full chapter and its practice questions

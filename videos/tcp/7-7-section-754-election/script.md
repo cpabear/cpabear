@@ -3,6 +3,7 @@ number: 7.7
 title: The buyer's side: // the Section 754 election
 subtitle: Why Cole is taxed on something he already paid for
 bear: scale
+voice: Reece
 links: Partnerships: the chapter, a simulation, and practice questions
 ---
 

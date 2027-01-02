@@ -3,7 +3,7 @@ number: 2.8
 title: Which services can // the auditor also do?
 subtitle: The same requests, from a private client and a public one
 bear: star
-voice: Rob
+voice: Tegan
 spoken: shine
 links: SEC, PCAOB, and Other Independence Rules: the chapter, practice questions, and a simulation
 ---

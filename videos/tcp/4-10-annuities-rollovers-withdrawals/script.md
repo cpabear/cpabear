@@ -3,7 +3,7 @@ number: 4.10
 title: Annuities, rollovers, // and early withdrawals
 subtitle: Getting money out of retirement accounts without extra tax
 bear: piggy
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Annuities | Rollovers | Early penalty | Exceptions
 links: Personal Financial Planning: the chapter, practice questions, and a simulation

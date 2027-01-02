@@ -3,7 +3,7 @@ number: 6.9
 title: From a SWOT table // to a decision
 subtitle: Sorting internal and external factors, then acting with the TOWS matrix
 bear: flag
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 

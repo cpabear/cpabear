@@ -3,7 +3,7 @@ number: 3.8
 title: When a contract is finished: // performance and discharge
 subtitle: When are you done, and when can you stop?
 bear: trophy
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Contracts: the chapter, its practice questions, and a simulation
 ---

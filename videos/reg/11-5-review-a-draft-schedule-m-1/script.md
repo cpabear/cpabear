@@ -3,7 +3,7 @@ number: 11.5
 title: Simulation: // review a draft Schedule M-1
 subtitle: Tamsin Ridge Manufacturing, one line at a time
 bear: laptop
-voice: Rob
+voice: Boyd
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

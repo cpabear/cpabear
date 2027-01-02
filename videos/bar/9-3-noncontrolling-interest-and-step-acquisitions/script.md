@@ -3,6 +3,7 @@ number: 9.3
 title: Buying 80 percent, // and buying in steps
 subtitle: The buyer, the other owners, and a stake from years ago
 bear: high-five
+voice: Wren
 ---
 
 ## A bargain, or not? (hook)

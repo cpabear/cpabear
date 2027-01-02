@@ -3,7 +3,7 @@ number: 12.3
 title: Guaranteed payments // and self-employment income
 subtitle: Paid first, whatever the year looks like
 bear: coffee
-voice: Rob
+voice: Brendon
 spoken: shine
 links: General Partnership: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 6.1
 title: What it cost: cost basis // and adjusted basis
 subtitle: One building, from the day she buys it to the day she sells it
 bear: bicycle
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Determination of Basis: the chapter, practice questions, and a simulation
 ---
@@ -56,7 +56,7 @@ text "each shareholder's __@q1=line total basis__ // and proportionate interest 
 small NVIDIA, IRS Form 8937, June 2024
 ```
 
-[ti1] Your basis in something is what you've put into it, for tax purposes. It decides two things. [own] While you own it, basis decides [dp] how much depreciation you can deduct. [sel] When you sell it, basis decides [gn] how big your gain is. [err] So if you get it wrong, [er] both of those are wrong, too. [nv] And basis follows your money, not the thing itself. Look at {NVIDIA|en-VID-ee-uh}, which makes computer chips. In June 2024, it [ti2] split its stock, [ten] and every share became ten. [same] The company was [same2] still worth the same, [free] and nobody [free2] paid for the new shares. [q0] So say that you had one share, [five] and you'd paid $500 for it. What's your basis now? [aft] It's [ti3] still $500. [t1] It just gets spread over ten shares, [fif] $50 on each. [quo] So each share gets [ti3b] a tenth of the old basis. In a form for the IRS, {NVIDIA|en-VID-ee-uh} said that [q1] the total basis [q2] "remained the same". [title] In this video, we'll follow one building. We'll see [cost] what counts as its cost, [ready] what counts for equipment, and [split] how to divide one price between land and a building. Then we'll sort [sort] repairs from improvements, and use [small] a shortcut for small things. After that, [adjusted] basis goes up and down, and we'll come back to [stock] shares that you get for free.
+[ti1] Your basis in something is what you've put into it, for tax purposes. It decides two things. [own] While you own it, basis decides [dp] how much depreciation you can deduct. [sel] When you sell it, basis decides [gn] how big your gain is. [err] So if you get it wrong, [er] both of those are wrong, too. [nv] And basis follows your money, not the thing itself. Look at NVIDIA, which makes computer chips. In June 2024, it [ti2] split its stock, [ten] and every share became ten. [same] The company was [same2] still worth the same, [free] and nobody [free2] paid for the new shares. [q0] So say that you had one share, [five] and you'd paid $500 for it. What's your basis now? [aft] It's [ti3] still $500. [t1] It just gets spread over ten shares, [fif] $50 on each. [quo] So each share gets [ti3b] a tenth of the old basis. In a form for the IRS, NVIDIA said that [q1] the total basis [q2] "remained the same". [title] In this video, we'll follow one building. We'll see [cost] what counts as its cost, [ready] what counts for equipment, and [split] how to divide one price between land and a building. Then we'll sort [sort] repairs from improvements, and use [small] a shortcut for small things. After that, [adjusted] basis goes up and down, and we'll come back to [stock] shares that you get for free.
 
 ## More than the cash (cost)
 

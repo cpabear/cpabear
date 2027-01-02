@@ -3,6 +3,7 @@ number: 5.2
 title: The 80% test, // and stock for services
 subtitle: Whose shares do you count?
 bear: pie
+voice: Wren
 links: C Corporations: the chapter, its practice questions, and a simulation
 ---
 

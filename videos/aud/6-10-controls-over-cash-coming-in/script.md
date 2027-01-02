@@ -3,7 +3,7 @@ number: 6.10
 title: Controls over cash coming in
 subtitle: Follow one check from the mail room to the bank
 bear: piggy
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Controls in Business Processes: the chapter and practice questions
 ---

@@ -3,7 +3,7 @@ number: 4.4
 title: Sarbanes-Oxley: // who signs, who watches, // who tests
 subtitle: One law for public companies, and the person behind each section
 bear: high-five
-voice: Rob
+voice: Reece
 spoken: shine
 links: Understanding the Entity and Its Environment: the chapter, practice questions, and a simulation
 ---

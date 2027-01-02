@@ -3,7 +3,7 @@ number: 12.7
 title: How bad is // this control problem?
 subtitle: Deficiency, significant deficiency, or material weakness
 bear: watering-can
-voice: Rob
+voice: Reece
 spoken: shine
 links: Misstatements and Internal Control Deficiencies: the chapter, practice questions, and simulations
 ---

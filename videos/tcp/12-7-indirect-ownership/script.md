@@ -3,6 +3,7 @@ number: 12.7
 title: Related or not: the shares // you own without owning them
 subtitle: Who counts, and how to add it up
 bear: knitting
+voice: Reece
 links: Related Party Transactions: the chapter, its practice questions, and a simulation
 ---
 

@@ -3,7 +3,7 @@ number: 2.5
 title: Simulation: // penalties for three clients
 subtitle: Seven numbers, one at a time
 bear: laptop
-voice: Rob
+voice: Brendon
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

@@ -3,6 +3,7 @@ number: 5.6
 title: Loans between // a company and its owner
 subtitle: When is a loan really a loan?
 bear: checklist
+voice: Brendon
 links: C Corporations: the chapter, its practice questions, and a simulation
 ---
 

@@ -223,6 +223,12 @@ export default function VideoReview({
         <span>Made {formatDate(v.copiedAt)}</span>
         <Link to={v.page}>Chapter</Link>
         <Link to={`${SCRIPTS}${v.id}/script.md`}>Script</Link>
+        <a href={`${file}.mp4?download=1`} download={`${v.id.replace("/", "-")}.mp4`}>
+          Download MP4
+        </a>
+        <a href={`${file}.vtt?download=1`} download={`${v.id.replace("/", "-")}.vtt`}>
+          Captions
+        </a>
       </p>
 
       <video

@@ -3,6 +3,7 @@ number: 11.2
 title: Three hedges, // and where the gains go
 subtitle: The reason decides, and it has to be in writing
 bear: globe
+voice: Gillian
 ---
 
 ## One gain, and one missing fact (hook)

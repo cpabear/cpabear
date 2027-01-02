@@ -3,7 +3,7 @@ number: 8.1
 title: Wages and // fringe benefits
 subtitle: Everything that ends up in box 1
 bear: jumping-for-joy
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Gross Income: the chapter, practice questions, and a simulation
 ---

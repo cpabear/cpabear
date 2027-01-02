@@ -3,6 +3,7 @@ number: 4.2
 title: The gift tax: // adding up a lifetime
 subtitle: Why the same gift can be free, or cost $608,000
 bear: bicycle
+voice: Reece
 ---
 
 ## Two gifts, one tax bill (hook)

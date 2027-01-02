@@ -3,7 +3,7 @@ number: 12.9
 title: Which line gets the tax
 subtitle: Tax on continuing and discontinued operations, OCI, and an investee's earnings
 bear: idea
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Continuing first | OCI and equity | Rate change trap | Investee earnings
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations

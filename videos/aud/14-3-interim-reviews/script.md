@@ -3,7 +3,7 @@ number: 14.3
 title: Reviewing a quarter: // interim reviews
 subtitle: Less work than an audit, and a smaller promise
 bear: hourglass
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Review of Interim Financial Information: the full chapter and its practice questions
 ---

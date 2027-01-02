@@ -3,6 +3,7 @@ number: 1.2
 title: A fair comparison: // LIFO and FIFO, // leased and owned
 subtitle: Two companies that only look different
 bear: high-five
+voice: Tegan
 ---
 
 ## Two lumber yards (hook)

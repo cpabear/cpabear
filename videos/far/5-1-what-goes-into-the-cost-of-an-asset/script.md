@@ -3,7 +3,7 @@ number: 5.1
 title: What goes into // the cost of an asset
 subtitle: One test for machines, land, and buildings
 bear: checklist
-voice: Rob
+voice: Reece
 spoken: shine
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---

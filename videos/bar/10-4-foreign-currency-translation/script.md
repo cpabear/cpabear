@@ -3,6 +3,7 @@ number: 10.4
 title: Translating a subsidiary, // line by line
 subtitle: Four kinds of rates, and the number that makes them balance
 bear: journal
+voice: Wren
 links: Foreign Currency Translation: the chapter, practice questions, and a simulation
 ---
 

@@ -3,7 +3,7 @@ number: 16.5
 title: Cash basis and // income tax basis statements
 subtitle: When full GAAP is more than you need
 bear: scale
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Modified Cash Basis: the chapter, practice questions, and a simulation
 ---

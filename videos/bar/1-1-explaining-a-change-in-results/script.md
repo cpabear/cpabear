@@ -3,6 +3,7 @@ number: 1.1
 title: Two years side by side: // what changed, and why
 subtitle: "It went up" is not a reason
 bear: chart
+voice: Reece
 ---
 
 ## Five minutes (hook)

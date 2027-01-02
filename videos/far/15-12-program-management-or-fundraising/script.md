@@ -3,7 +3,7 @@ number: 15.12
 title: Program, management, // or fundraising
 subtitle: Joint costs, a fundraising dinner, and membership dues
 bear: painting
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Functions | Joint costs | Fundraising gala | Membership dues
 links: Not-for-Profit Financial Statements: the chapter, practice questions, and simulations

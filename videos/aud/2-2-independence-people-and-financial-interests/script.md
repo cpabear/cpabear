@@ -3,7 +3,7 @@ number: 2.2
 title: Independence 1: who is covered, // and what they may own
 subtitle: One firm, two offices, and ten shares each
 bear: camera
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Code of Professional Conduct: the chapter, practice questions, and a simulation
 ---

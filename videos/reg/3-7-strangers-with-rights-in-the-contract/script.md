@@ -3,7 +3,7 @@ number: 3.7
 title: Strangers with rights // in the contract
 subtitle: You never signed it. Can you still use it?
 bear: high-five
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Contracts: the chapter, its practice questions, and a simulation
 ---

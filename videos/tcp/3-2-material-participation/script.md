@@ -3,6 +3,7 @@ number: 3.2
 title: Do you materially participate? // Hours, grouping, // and real estate
 subtitle: The same hours, counted two ways
 bear: watering-can
+voice: Reece
 links: At-risk and passive losses: the chapter, practice questions, and simulations
 ---
 

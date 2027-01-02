@@ -3,7 +3,7 @@ number: 9.1
 title: Sampling: four ways // a sample can mislead you
 subtitle: Two of them cost you time, and two can cost you the audit
 bear: fishing
-voice: Rob
+voice: Reece
 spoken: shine
 links: Audit Sampling Concepts: the chapter, practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 16.1
 title: Forms 10-K, 10-Q, // and 8-K
 subtitle: What a public company files, and when
 bear: checklist
-voice: Rob
+voice: Reece
 spoken: shine
 links: Public Company Reporting: the chapter, practice questions, and a simulation
 ---
@@ -174,7 +174,7 @@ cards h=290
 small @c3 Emerging growth companies are exempt from the attestation
 ```
 
-The 10-K covers the year and gives [ti1] the whole picture. [n1] It describes the business and [n1b] its risks, [n2] how the company handles [n2b] cybersecurity risk, [n3] and its [n3b] internal control. [it] For FAR, know three items in [ti2] Part II of the 10-K. [i7] [i7b] Item 7 is Management's Discussion and Analysis of Financial Condition and Results of Operations, or MD&A: the story behind the numbers in management's own words. [i7a] [i7c] Item {7A|7 A} is Quantitative and Qualitative Disclosures About Market Risk, such as interest rates, currencies, or the price of coffee beans for Grizzly. [i8] And [i8b] Item 8 is Financial Statements and Supplementary Data: the audited statements, the notes, and the auditor's report. [so] Let's sort [ti3] three examples. [s1] Why did sales fall? [s1a] Explaining results is [s1b] Item 7. [s2] What would a jump in bean prices cost? [s2a] That's market risk, [s2b] Item {7A|7 A}. [s4] And a trend that could drain cash? [s4a] Liquidity belongs in [s4b] Item 7. [yr] How many [ti4] years does it show? [r1] Balance sheets show [r1b] two. [r2] The other statements generally show [r2b] three, [r3] or only [r3b] two for a smaller reporting company, [r4] which may also [r4b] leave out Item {7A|7 A}. [ic] Two reports cover [ti5] internal control. [c1] Management writes one in [c1b] every 10-K after the company's first. [c2] The auditor's attestation is generally required only for [c2b] accelerated and large accelerated filers, [c3] and emerging growth companies are exempt.
+The 10-K covers the year and gives [ti1] the whole picture. [n1] It describes the business and [n1b] its risks, [n2] how the company handles [n2b] cybersecurity risk, [n3] and its [n3b] internal control. [it] For FAR, know three items in [ti2] {Part II|Part two} of the 10-K. [i7] [i7b] Item 7 is Management's Discussion and Analysis of Financial Condition and Results of Operations, or MD&A: the story behind the numbers in management's own words. [i7a] [i7c] Item {7A|7 A} is Quantitative and Qualitative Disclosures About Market Risk, such as interest rates, currencies, or the price of coffee beans for Grizzly. [i8] And [i8b] Item 8 is Financial Statements and Supplementary Data: the audited statements, the notes, and the auditor's report. [so] Let's sort [ti3] three examples. [s1] Why did sales fall? [s1a] Explaining results is [s1b] Item 7. [s2] What would a jump in bean prices cost? [s2a] That's market risk, [s2b] Item {7A|7 A}. [s4] And a trend that could drain cash? [s4a] Liquidity belongs in [s4b] Item 7. [yr] How many [ti4] years does it show? [r1] Balance sheets show [r1b] two. [r2] The other statements generally show [r2b] three, [r3] or only [r3b] two for a smaller reporting company, [r4] which may also [r4b] leave out Item {7A|7 A}. [ic] Two reports cover [ti5] internal control. [c1] Management writes one in [c1b] every 10-K after the company's first. [c2] The auditor's attestation is generally required only for [c2b] accelerated and large accelerated filers, [c3] and emerging growth companies are exempt.
 
 ## The 10-Q: one quarter (quarterly)
 

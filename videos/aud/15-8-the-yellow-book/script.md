@@ -3,7 +3,7 @@ number: 15.8
 title: The Yellow Book: // what government audits add
 subtitle: When it's public money, the audit says more
 bear: textbook
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Governmental Auditing: the chapter and practice questions
 ---

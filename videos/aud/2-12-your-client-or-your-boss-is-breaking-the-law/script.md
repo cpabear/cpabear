@@ -3,7 +3,7 @@ number: 2.12
 title: Your client or your boss // is breaking the law
 subtitle: The steps for a CPA in practice and one in business
 bear: chart
-voice: Rob
+voice: Wren
 spoken: shine
 links: Compliance with Laws and Regulations: the chapter, practice questions, and a simulation
 ---

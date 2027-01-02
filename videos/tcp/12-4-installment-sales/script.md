@@ -3,6 +3,7 @@ number: 12.4
 title: Installment sales: // how much gain in each year
 subtitle: When the buyer pays over time
 bear: coins
+voice: Gillian
 links: Gains and Losses on Asset Disposition: the chapter, its practice questions, and a simulation
 ---
 

@@ -3,7 +3,7 @@ number: 9.7
 title: What makes a sample bigger?
 subtitle: Every factor, for a control and for a balance
 bear: rocket
-voice: Rob
+voice: Reece
 spoken: shine
 links: Sampling for Tests of Controls: the chapter, practice questions, and a simulation
 ---

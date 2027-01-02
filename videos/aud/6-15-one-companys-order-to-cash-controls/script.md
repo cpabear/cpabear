@@ -3,7 +3,7 @@ number: 6.15
 title: One company's // order-to-cash controls
 subtitle: Which of the seven can we count on?
 bear: camera
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Risk and Control Matrices: the chapter, practice questions, and simulations
 ---

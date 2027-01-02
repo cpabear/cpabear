@@ -3,7 +3,7 @@ number: 11.9
 title: Pay, bad debts, // and the interest limit
 subtitle: Three real expenses that the return can limit
 bear: scale
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Pay | Bad debts | Interest
 ---

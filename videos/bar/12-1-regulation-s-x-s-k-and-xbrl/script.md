@@ -3,6 +3,7 @@ number: 12.1
 title: One number's trip through a 10-K: // S-X, S-K, and XBRL
 subtitle: Two sets of rules, and a tag
 bear: biplane
+voice: Reece
 ---
 
 ## One number, three readers (hook)

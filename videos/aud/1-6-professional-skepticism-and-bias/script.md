@@ -3,7 +3,7 @@ number: 1.6
 title: Skepticism: the shipment // that did not add up
 subtitle: Why the easy answer feels so good
 bear: camera
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Professional Skepticism and Professional Judgment: the chapter, practice questions, and a simulation
 ---

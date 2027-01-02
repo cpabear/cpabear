@@ -3,6 +3,7 @@ number: 12.5
 title: Small business stock // that fails, or soars
 subtitle: Two rules that start on the day you buy
 bear: rocket
+voice: Boyd
 links: Gains and Losses on Asset Disposition: the chapter, its practice questions, and a simulation
 ---
 

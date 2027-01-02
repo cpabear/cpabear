@@ -3,7 +3,7 @@ number: 10.10
 title: Leaving S status
 subtitle: How an S election ends, splitting the year, and pulling cash out tax-free
 bear: coffee
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: How it ends | Split year | PTTP window | 5-year wait
 links: Tax Planning for S Corporations: the chapter, practice questions, and a simulation

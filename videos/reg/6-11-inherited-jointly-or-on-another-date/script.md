@@ -3,7 +3,7 @@ number: 6.11
 title: Inherited jointly, or // on another date
 subtitle: Half a step-up, a full one, the six-month date, and income that gets none
 bear: journal
-voice: Rob
+voice: Wren
 spoken: shine
 links: Determination of Basis: the chapter, practice questions, and a simulation
 ---

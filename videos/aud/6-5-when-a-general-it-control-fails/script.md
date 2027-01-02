@@ -3,7 +3,7 @@ number: 6.5
 title: When a general // IT control fails
 subtitle: One weak control, and everything that stands on it
 bear: lantern
-voice: Rob
+voice: Wren
 spoken: shine
 links: Information Technology Controls: the chapter, practice questions, and simulations
 ---

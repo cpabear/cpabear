@@ -3,7 +3,7 @@ number: 8.10
 title: Whose expert is it?
 subtitle: One field, two appraisers, and how far to trust each one
 bear: guest
-voice: Rob
+voice: Wren
 spoken: shine
 links: Using the Work of Others: the chapter, practice questions, and simulations
 ---

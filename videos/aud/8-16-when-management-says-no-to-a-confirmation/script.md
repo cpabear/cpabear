@@ -3,7 +3,7 @@ number: 8.16
 title: When management says no // to a confirmation
 subtitle: Refusals, side agreements, and electronic confirmations
 bear: scale
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Refusal | Outcomes | Side deals | Electronic
 links: External Confirmations: the chapter, practice questions, and simulations

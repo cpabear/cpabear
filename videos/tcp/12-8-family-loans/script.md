@@ -3,6 +3,7 @@ number: 12.8
 title: Loans inside a family, // and the interest nobody paid
 subtitle: A gift one way, and interest the other
 bear: birthday-cake
+voice: Tegan
 links: Related Party Transactions: the chapter, its practice questions, and a simulation
 ---
 

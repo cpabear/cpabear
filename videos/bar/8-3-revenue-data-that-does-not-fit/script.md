@@ -3,6 +3,7 @@ number: 8.3
 title: Find the error // in the revenue data
 subtitle: What else should have moved?
 bear: camera
+voice: Brendon
 ---
 
 ## Six quarters at Under Armour (hook)

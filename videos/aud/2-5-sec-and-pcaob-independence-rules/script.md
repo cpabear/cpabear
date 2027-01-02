@@ -3,7 +3,7 @@ number: 2.5
 title: What the SEC and PCAOB add // for public companies
 subtitle: What an auditor can sell, and who has to say yes first
 bear: rocket
-voice: Rob
+voice: Boyd
 spoken: shine
 links: SEC, PCAOB, and Other Independence Rules: the chapter, practice questions, and a simulation
 ---

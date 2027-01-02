@@ -3,7 +3,7 @@ number: 3.6
 title: A loss that meets // every limit
 subtitle: One loss, four hurdles, and an NOL carryforward
 bear: chart
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Basis | At-risk | Passive | Excess loss
 links: Passive Activity and At-Risk Loss Limitations: the chapter, practice questions, and a simulation

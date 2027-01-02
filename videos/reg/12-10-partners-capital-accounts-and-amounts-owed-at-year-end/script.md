@@ -3,7 +3,7 @@ number: 12.10
 title: Partners' capital accounts, // and amounts owed at year-end
 subtitle: Tax capital versus outside basis, and the accruals that wait
 bear: idea
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Reviewing Forms 1120-S and 1065: the chapter and its practice questions
 ---

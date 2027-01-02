@@ -3,7 +3,7 @@ number: 14.3
 title: Business or nonbusiness income: // apportion or allocate
 subtitle: What the states share, and what goes to one state
 bear: birthday-cake
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 

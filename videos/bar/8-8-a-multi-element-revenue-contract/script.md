@@ -3,7 +3,7 @@ number: 8.8
 title: A contract with // everything in it
 subtitle: Multi-element allocation, contract modifications, and IP licenses under ASC 606
 bear: checklist
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 
@@ -122,7 +122,7 @@ text @b5 Total Year 2 revenue = $48,000 catch-up + $1,872,000 = __@b5a* $1,920,0
 image calendar 1:1 w=360
 ```
 
-Now watch the third path: cumulative catch-up. Polar Inc. is building a single custom factory for $3,000,000 with estimated costs of $2,000,000. [r1] [r2] [r3] At the end of Year 1, Polar has incurred $800,000 of cost, [r4] [p1] 40% complete, [r5] [r5a] recognizing $1,200,000 of revenue. At the start of Year 2, the customer adds [ti1] a $900,000 wing costing $500,000, part of the same single performance obligation. Price jumps to $3,900,000 and total estimated cost rises to $2,500,000. Divide the same $800,000 spent so far by the new $2,500,000 total: progress drops from 40% to [p2] 32%. Multiply 32% by $3,900,000, and cumulative revenue to date should be [c2] $1,248,000. [bridge] Watch the bridge: [b1] Polar already recorded $1,200,000 in Year 1. [b2] On modification day, Polar books a [ti2] +$48,000 cumulative catch-up adjustment immediately. [b3] By the end of Year 2, Polar reaches $2,000,000 of $2,500,000 total cost, 80% complete, [b4] putting cumulative revenue at $3,120,000. [b5] Subtract Year 1's $1,200,000, and Year 2 recognizes [b5a] $1,920,000 in total.
+Now watch the third path: cumulative catch-up. Polar Inc. is building a single custom factory for $3,000,000 with estimated costs of $2,000,000. [r1] [r2] [r3] At the end of Year 1, Polar has incurred $800,000 of cost, [r4] [p1] 40% complete, [r5] [r5a] recognizing $1,200,000 of revenue. At the start of Year 2, the customer adds [ti1] a $900,000 wing costing $500,000, part of the same single performance obligation. Price jumps to $3,900,000 and total estimated cost rises to $2,500,000. Divide the same $800,000 spent so far by the new $2,500,000 total: progress drops from 40% to [p2] 32%. Multiply 32% by $3,900,000, and cumulative revenue to date should be [c2] $1,248,000. [bridge] Watch the bridge: [b1] Polar already recorded $1,200,000 in Year 1. [b2] On modification day, Polar books a [ti2] {+$48,000|positive forty-eight thousand dollar} cumulative catch-up adjustment immediately. [b3] By the end of Year 2, Polar reaches $2,000,000 of $2,500,000 total cost, 80% complete, [b4] putting cumulative revenue at $3,120,000. [b5] Subtract Year 1's $1,200,000, and Year 2 recognizes [b5a] $1,920,000 in total.
 
 ## Functional vs. symbolic IP (ip)
 

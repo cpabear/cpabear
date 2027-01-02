@@ -3,7 +3,7 @@ number: 4.4
 title: Bankruptcy: // which chapter, what is kept, // what is discharged
 subtitle: What you keep, and what you still owe
 bear: shooting-star
-voice: Rob
+voice: Gillian
 spoken: shine
 ---
 

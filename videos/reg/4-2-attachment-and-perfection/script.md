@@ -3,7 +3,7 @@ number: 4.2
 title: Attachment // and perfection
 subtitle: Two papers, and the one that tells everybody
 bear: checklist
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 

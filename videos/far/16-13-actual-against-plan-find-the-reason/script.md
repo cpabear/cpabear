@@ -3,7 +3,7 @@ number: 16.13
 title: Actual against plan: // find the reason
 subtitle: A budget, a result, and four explanations: which ones do the numbers support?
 bear: trophy
-voice: Rob
+voice: Reece
 spoken: shine
 strip: The variance table | Test 1 & 2 | Test 3 & 4 | Reading with care
 links: Financial Ratio Analysis: the chapter, practice questions, and a simulation

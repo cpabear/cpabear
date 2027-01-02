@@ -3,7 +3,7 @@ number: 10.16
 title: One hard contract, // all five steps
 subtitle: Equipment, license, support, upfront fee, and bonus
 bear: textbook
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Step 1 | Step 2 | Step 3 | Step 4 | Step 5
 links: Revenue Recognition: the chapter, practice questions, and simulations

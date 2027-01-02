@@ -3,7 +3,7 @@ number: 14.1
 title: Which exempt // organization is it
 subtitle: Who it serves, and what a giver can deduct
 bear: jumping-for-joy
-voice: Rob
+voice: Wren
 spoken: shine
 links: Tax-Exempt Organizations: the chapter, its practice questions, and a simulation
 ---

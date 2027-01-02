@@ -3,7 +3,7 @@ number: 4.3
 title: Read a business // and name its risks
 subtitle: From a fact to an account, and to an assertion
 bear: idea
-voice: Rob
+voice: Wren
 spoken: shine
 links: Understanding the Entity and Its Environment: the chapter, practice questions, and simulations
 ---

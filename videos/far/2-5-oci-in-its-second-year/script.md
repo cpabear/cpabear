@@ -3,7 +3,7 @@ number: 2.5
 title: OCI in its second year
 subtitle: The bond is sold, and the old gain has to move
 bear: lantern
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Statement of Comprehensive Income: the chapter, practice questions, and a simulation
 ---

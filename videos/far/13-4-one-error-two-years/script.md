@@ -3,7 +3,7 @@ number: 13.4
 title: One error, two years
 subtitle: Four small mistakes, and which ones fix themselves
 bear: knitting
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Inventory | Wages | Lessons | Machine
 links: Accounting Changes and Error Corrections: the chapter, practice questions, and simulations

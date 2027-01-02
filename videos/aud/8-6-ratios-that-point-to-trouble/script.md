@@ -3,7 +3,7 @@ number: 8.6
 title: Ratios that point to trouble, // at the start and at the end
 subtitle: Three ratios, and the direction that each one moves
 bear: chart
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Analytical Procedures: the chapter, practice questions, and simulations
 ---

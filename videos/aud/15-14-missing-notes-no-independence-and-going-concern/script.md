@@ -3,7 +3,7 @@ number: 15.14
 title: Missing notes, no independence, // and going concern
 subtitle: What each changes in a compilation report and in a review report
 bear: journal
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Sample Accountant's Reports: the chapter and practice questions
 ---

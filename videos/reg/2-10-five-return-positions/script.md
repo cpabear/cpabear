@@ -3,7 +3,7 @@ number: 2.10
 title: Five return positions
 subtitle: Take it, disclose it, or drop it, and who pays a penalty
 bear: checklist
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Federal Tax Procedures: the chapter, practice questions, and a simulation
 ---
@@ -120,7 +120,7 @@ table If the IRS later disallows the $21,000 | Penalty
 text @c4 Grizzly Inc. still owes the $21,000 tax and __@c4b interest__ if it loses
 ```
 
-Position 1: Grizzly spent [ti1] $100,000 patching its warehouse roof and wants to deduct it now. [a1] Repair, or [a1b] capitalize it? [a2] At 21%, deducting it saves [a2b] $21,000 of tax, [a3] over Grizzly's [a3b] $20,000 understatement line. [w1] Substantial authority is an objective test weighing [ti2] primary authorities only. [b1] [b1b] On the scale: [b2] a favorable [b2b] revenue ruling and two court cases against [b3] one unfavorable Tax Court [b3b] memorandum opinion. [b4] [b4b] Left off the scale: [b5] a [b5b] treatise [b6] and an outside lawyer's [b6b] opinion letter, since secondary sources and opinions never count. [bar] Clara pegs the primary law at 45%. Under 50%, that's [ti3] still strong enough. [m1] Substantial authority sits around [m1b] 40%. [m2] At [m2b] 45%, the roof patch clears it [m3] without needing [m3b] 50%: [m4] ordinary items clear the undisclosed bar at [m4b] ~40%. [v1] Verdict 1: [ti4] take it quietly. [c1] [c1b] No Form 8275 is needed. [c2] Even if disallowed, substantial authority wipes out the understatement penalty, leaving Grizzly at [c2b] zero [c3] and Clara at [c3b] zero. [c4] Grizzly only risks the $21,000 tax and [c4b] interest.
+Position 1: Grizzly spent [ti1] $100,000 patching its warehouse roof and wants to deduct it now. [a1] Repair, or [a1b] capitalize it? [a2] At 21%, deducting it saves [a2b] $21,000 of tax, [a3] over Grizzly's [a3b] $20,000 understatement line. [w1] Substantial authority is an objective test weighing [ti2] primary authorities only. [b1] [b1b] On the scale: [b2] a favorable [b2b] revenue ruling and two court cases against [b3] one unfavorable Tax Court [b3b] memorandum opinion. [b4] [b4b] Left off the scale: [b5] a [b5b] treatise [b6] and an outside lawyer's [b6b] opinion letter, since secondary sources and opinions never count. [bar] Clara pegs the primary law at 45%. Under 50%, that's [ti3] still strong enough. [m1] Substantial authority sits around [m1b] 40%. [m2] At [m2b] 45%, the roof patch clears it [m3] without needing [m3b] 50%: [m4] ordinary items clear the undisclosed bar at [m4b] {~40%|about 40%}. [v1] Verdict 1: [ti4] take it quietly. [c1] [c1b] No Form 8275 is needed. [c2] Even if disallowed, substantial authority wipes out the understatement penalty, leaving Grizzly at [c2b] zero [c3] and Clara at [c3b] zero. [c4] Grizzly only risks the $21,000 tax and [c4b] interest.
 
 ## Position 2: fighting a regulation (pos2)
 

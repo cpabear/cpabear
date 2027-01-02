@@ -3,7 +3,7 @@ number: 15.15
 title: Yellow Book findings, // training, and peer review
 subtitle: The parts of a finding, the entity's reply, and what every GAGAS auditor needs
 bear: checklist
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Governmental Auditing: the chapter and practice questions
 ---

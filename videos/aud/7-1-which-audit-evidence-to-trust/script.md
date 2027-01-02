@@ -3,7 +3,7 @@ number: 7.1
 title: Which evidence // would you trust?
 subtitle: Six pieces of evidence for one balance
 bear: scale
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Audit Evidence: the chapter, practice questions, and simulations
 ---

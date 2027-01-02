@@ -3,7 +3,7 @@ number: 2.19
 title: From a trial balance // to an income statement
 subtitle: Sort every line, from net sales to net income
 bear: chart
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Net sales | Cost of goods sold | Operating | Below the line
 links: Income Statement: the chapter, practice questions, and a simulation

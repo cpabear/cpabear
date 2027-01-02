@@ -3,7 +3,7 @@ number: 3.6
 title: What the audit committee // hears, and when
 subtitle: Four chances to talk, and one thing that has to be in writing
 bear: coffee
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Communications with Audit Committees: the chapter, practice questions, and a simulation
 ---

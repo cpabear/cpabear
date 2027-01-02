@@ -3,7 +3,7 @@ number: 6.7
 title: Walk one sale // through the system
 subtitle: From the customer's order to the financial statements
 bear: journal
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Business Processes and Walkthroughs: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 14.5
 title: Two years, two auditors, // two opinions
 subtitle: Predecessor reports, reissuing, and changing last year's opinion
 bear: watering-can
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Not reissued | Reissuing | Changing opinion | Different years
 links: Comparative Statements and Consistency: the chapter, practice questions, and a simulation

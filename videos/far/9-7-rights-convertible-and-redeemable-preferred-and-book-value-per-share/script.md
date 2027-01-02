@@ -3,7 +3,7 @@ number: 9.7
 title: Rights, convertible and redeemable preferred, // and book value per share
 subtitle: Four equity rules that catch candidates off guard
 bear: star
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Stock rights | Convertible | Redeemable | Book value
 links: Stockholders' Equity: the chapter, practice questions, and simulations

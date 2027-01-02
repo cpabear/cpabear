@@ -3,7 +3,7 @@ number: 13.9
 title: Salary, benefits, // or distribution
 subtitle: What an owner takes home, and what it's called
 bear: scale
-voice: Rob
+voice: Brendon
 spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---

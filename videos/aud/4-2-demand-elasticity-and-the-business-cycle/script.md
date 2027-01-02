@@ -3,7 +3,7 @@ number: 4.2
 title: Demand, elasticity, and the // business cycle for auditors
 subtitle: What prices, incomes, and recessions do to a client's numbers
 bear: balloons
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Understanding the Entity and Its Environment: the chapter, practice questions, and simulations
 ---

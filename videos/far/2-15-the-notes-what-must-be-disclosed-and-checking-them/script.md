@@ -3,7 +3,7 @@ number: 2.15
 title: The notes: what must be // disclosed, and checking them
 subtitle: Read each note beside the line it explains
 bear: books
-voice: Rob
+voice: Reece
 spoken: shine
 links: Notes to Financial Statements: the chapter, practice questions, and simulations
 ---

@@ -3,6 +3,7 @@ number: 6.8
 title: Buy the competitor, // or sell the division?
 subtitle: What a business is worth, and what it is worth to you
 bear: high-five
+voice: Tegan
 links: Economic and Market Influences on Business: the chapter, its practice questions, and a simulation
 ---
 

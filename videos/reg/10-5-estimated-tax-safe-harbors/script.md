@@ -3,7 +3,7 @@ number: 10.5
 title: Estimated tax safe harbors
 subtitle: How much to pay during the year, and by which dates
 bear: flag
-voice: Rob
+voice: Wren
 spoken: shine
 links: Other Individual Taxes: the chapter and its practice questions
 ---

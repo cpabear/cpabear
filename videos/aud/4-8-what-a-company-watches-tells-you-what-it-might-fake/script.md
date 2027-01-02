@@ -3,7 +3,7 @@ number: 4.8
 title: What a company watches // tells you what it might fake
 subtitle: Performance measures and accounting choices as signs of risk
 bear: books
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Understanding the Entity and Its Environment: the chapter, practice questions, and simulations
 ---

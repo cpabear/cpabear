@@ -3,7 +3,7 @@ number: 13.8
 title: The two worst reports
 subtitle: An adverse opinion and a disclaimer, line by line
 bear: biplane
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Adverse | Disclaimer | AICPA vs. PCAOB | Exam traps
 links: Sample Audit Reports: the chapter, practice questions, and simulations

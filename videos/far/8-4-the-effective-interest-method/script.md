@@ -3,7 +3,7 @@ number: 8.4
 title: Bonds 2: the effective interest method
 subtitle: Interest expense, line by line
 bear: chart
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
 ---

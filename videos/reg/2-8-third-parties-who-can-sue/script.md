@@ -3,7 +3,7 @@ number: 2.8
 title: Who else can sue the accountant
 subtitle: One careless mistake, and three people who trusted it
 bear: star
-voice: Rob
+voice: Wren
 spoken: shine
 links: Legal Duties and Responsibilities: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 5.4
 title: Partners: authority, liability, // and winding up
 subtitle: What a handshake can cost you
 bear: high-five
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 

@@ -3,6 +3,7 @@ number: 1.5
 title: Simulation: // year-end transactions // and a loan covenant
 subtitle: Both deals help, and only one is enough
 bear: laptop
+voice: Boyd
 strip: Four ratios | Two deals | Three questions
 links: This simulation, more like it, and the chapter
 ---

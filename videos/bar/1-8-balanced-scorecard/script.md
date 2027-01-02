@@ -3,6 +3,7 @@ number: 1.8
 title: The balanced scorecard: // training today, profit next year
 subtitle: Profit is the last number to find out
 bear: watering-can
+voice: Reece
 ---
 
 ## An easy way to save (hook)

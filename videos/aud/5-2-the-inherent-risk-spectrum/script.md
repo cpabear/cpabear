@@ -3,7 +3,7 @@ number: 5.2
 title: Inherent risk: // place it on the spectrum
 subtitle: How easily could this number be wrong?
 bear: painting
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Risk Assessment Procedures: the chapter, practice questions, and a simulation
 ---
@@ -37,7 +37,7 @@ text @siz It is __@siz+0.3 not only about size__
 small NVIDIA's balance sheet, January 25, 2026
 ```
 
-Inherent risk is [ti1] how easily [how] a number in the statements could be [b1] wrong, by enough to matter, [bef] before you think about the company's controls. [scale] You put each number [ti2] on a scale, [lo] from hard to get wrong, [hi] to easy to get wrong. And the higher it sits, [work] the more work it gets. [nv] Here are two numbers from {NVIDIA|en-VID-ee-uh}'s balance sheet, in January 2026. It had [cash] $10.6 billion of cash, [inv] and $21.4 billion of inventory. [ask] Which one is easier to get wrong? [bk] A bank can tell you about the cash. [chip] But what the inventory is worth depends on what people will still want to buy, and nobody can look that up. So [siz] it isn't only about which number is bigger. [title] In this video, we'll see [before] what counts and what doesn't, [factors] the five things that make a number harder to get right, and we'll put [low huge war] five accounts of one company on the scale. [nvidia] You'll place {NVIDIA|en-VID-ee-uh} yourself. Then we'll see [sig work] what happens at the top, and [stand] how to check that you didn't miss one.
+Inherent risk is [ti1] how easily [how] a number in the statements could be [b1] wrong, by enough to matter, [bef] before you think about the company's controls. [scale] You put each number [ti2] on a scale, [lo] from hard to get wrong, [hi] to easy to get wrong. And the higher it sits, [work] the more work it gets. [nv] Here are two numbers from NVIDIA's balance sheet, in January 2026. It had [cash] $10.6 billion of cash, [inv] and $21.4 billion of inventory. [ask] Which one is easier to get wrong? [bk] A bank can tell you about the cash. [chip] But what the inventory is worth depends on what people will still want to buy, and nobody can look that up. So [siz] it isn't only about which number is bigger. [title] In this video, we'll see [before] what counts and what doesn't, [factors] the five things that make a number harder to get right, and we'll put [low huge war] five accounts of one company on the scale. [nvidia] You'll place NVIDIA yourself. Then we'll see [sig work] what happens at the top, and [stand] how to check that you didn't miss one.
 
 ## Before any controls (before)
 
@@ -233,7 +233,7 @@ text @link The report does not say "inherent risk": __@link+0.8 we make that lin
 text @fac The factors that we see: // __@y1* uncertainty__, __@y2* subjectivity__, and __@y3* change__
 ```
 
-Now [ti1] you place one. {NVIDIA|en-VID-ee-uh} had $21.4 billion of inventory. [dem] If demand falls, some of it is worth less than it cost, and {NVIDIA|en-VID-ee-uh} has to write it down. How much? [fut] That depends on the future. [as] Its managers choose the assumptions. [tech] And the technology keeps changing. So where would you put it? [pwc] Here's what [ti2] its auditor, PwC, wrote. [q] Checking those write-downs took, quote, [q1] "significant auditor judgment, [q2] subjectivity, and effort." [link] The report never says "inherent risk," so that link is ours. But you know the factors now, and [fac] these are the ones that we see: [y1] uncertainty, [y2] subjectivity, and [y3] change.
+Now [ti1] you place one. NVIDIA had $21.4 billion of inventory. [dem] If demand falls, some of it is worth less than it cost, and NVIDIA has to write it down. How much? [fut] That depends on the future. [as] Its managers choose the assumptions. [tech] And the technology keeps changing. So where would you put it? [pwc] Here's what [ti2] its auditor, PwC, wrote. [q] Checking those write-downs took, quote, [q1] "significant auditor judgment, [q2] subjectivity, and effort." [link] The report never says "inherent risk," so that link is ours. But you know the factors now, and [fac] these are the ones that we see: [y1] uncertainty, [y2] subjectivity, and [y3] change.
 
 ## What happens at the top (sig)
 

@@ -3,7 +3,7 @@ number: 1.8
 title: Test the controls // over processing
 subtitle: PI1.1 through PI1.5 in a SOC 2 engagement, from input to output
 bear: scale
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: PI1.1-PI1.5 | Input & processing | Output & storage | Evaluate evidence
 links: Enterprise and Accounting Information Systems: the chapter, practice questions, and a simulation

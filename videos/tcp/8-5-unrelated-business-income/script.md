@@ -3,6 +3,7 @@ number: 8.5
 title: When a charity // runs a business
 subtitle: Two buckets, and what gets lifted back out
 bear: painting
+voice: Wren
 links: Tax-Exempt Organizations: the chapter, its practice questions, and a simulation
 ---
 

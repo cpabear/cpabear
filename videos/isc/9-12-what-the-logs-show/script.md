@@ -3,7 +3,7 @@ number: 9.12
 title: What the logs show
 subtitle: From separate alerts to one correlated attack timeline
 bear: isc
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: IDS vs. IPS | Detection | SIEM | Integrity
 links: Security Mitigation: the chapter, practice questions, and a simulation

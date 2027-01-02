@@ -3,7 +3,7 @@ number: 6.12
 title: What you give up: // special orders and suppliers
 subtitle: Opportunity cost at idle vs. full capacity, sourcing, and Five Forces
 bear: idea
-voice: Rob
+voice: Wren
 spoken: shine
 ---
 

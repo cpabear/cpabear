@@ -3,6 +3,7 @@ number: 7.1
 title: Property into and out of // an S corporation
 subtitle: Why the way out is taxed, and the way in is not
 bear: high-five
+voice: Reece
 ---
 
 ## Two trips (hook)

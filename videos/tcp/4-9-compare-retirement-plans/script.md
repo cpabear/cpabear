@@ -3,7 +3,7 @@ number: 4.9
 title: Compare the // retirement plans
 subtitle: Five plans side by side, from an IRA to a pension
 bear: coins
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: IRAs | 401(k) | SEP & SIMPLE | Defined benefit
 links: Personal Financial Planning: the chapter, practice questions, and a simulation

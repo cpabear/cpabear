@@ -3,6 +3,7 @@ number: 9.2
 title: The same land, // two entities
 subtitle: One deed, one mortgage, and one blank to fill in
 bear: bicycle
+voice: Brendon
 links: Formation and Liquidation of Business Entities: the chapter and its practice questions
 ---
 

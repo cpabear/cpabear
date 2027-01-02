@@ -3,6 +3,7 @@ number: 6.6
 title: The foreign tax credit limit
 subtitle: Two baskets of foreign tax, and a lid on each one
 bear: camera
+voice: Boyd
 ---
 
 ## Taxed in both places (hook)

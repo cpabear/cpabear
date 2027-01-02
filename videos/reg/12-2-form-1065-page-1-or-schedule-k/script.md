@@ -3,7 +3,7 @@ number: 12.2
 title: Form 1065: page 1 // or Schedule K
 subtitle: One total, and a list of everything else
 bear: books
-voice: Rob
+voice: Tegan
 spoken: shine
 links: General Partnership: the chapter, its practice questions, and a simulation
 ---

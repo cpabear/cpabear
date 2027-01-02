@@ -3,7 +3,7 @@ number: 3.9
 title: A builder walks away: // breach and damages
 subtitle: What it costs to break a promise
 bear: calculator
-voice: Rob
+voice: Wren
 spoken: shine
 links: Contracts: the chapter, its practice questions, and a simulation
 ---

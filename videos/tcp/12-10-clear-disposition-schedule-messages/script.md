@@ -3,7 +3,7 @@ number: 12.10
 title: Clear the messages // on a disposition schedule
 subtitle: Reviewing Panda Industries Inc., message by message
 bear: checklist
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Completeness | Basis & price | Form 4797 & §291 | Capital loss cap
 links: Review Exercise: Asset Disposition Schedules: the chapter, practice questions, and a simulation

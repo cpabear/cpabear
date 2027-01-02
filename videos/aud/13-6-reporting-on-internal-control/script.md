@@ -3,7 +3,7 @@ number: 13.6
 title: Reporting on internal control: // one weakness is enough
 subtitle: Two opinions on one company, and why they can differ
 bear: isc
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Reporting on Internal Control: the chapter, practice questions, and a simulation
 ---

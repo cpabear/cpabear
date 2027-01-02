@@ -3,7 +3,7 @@ number: 7.1
 title: Accrued liabilities: // wages, vacation, // bonuses, self-insurance
 subtitle: What a company owes before any bill arrives
 bear: tcp
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Wages | Payroll | Bonus | Vacation | Claims | Taxes
 links: Current Liabilities: the chapter, practice questions, and simulations
@@ -154,7 +154,7 @@ timeline 0..12 pad=40
 text @o8 Each state has __@o8b a limit of its own__
 ```
 
-Next, payroll taxes. On the last payday of December, Panda's people earned $100,000, but [ti1] some of that never reaches them. [p1] They got $77,650. [p2] Panda kept back [p2b] $22,350: [p3] their income taxes, [p4] and their {FICA|fie-ka}, which is 7.65%, for Social Security and Medicare. [ow] That isn't Panda's money. It belongs to [ti2] the government, so it's a liability. [o1] But is it a new expense? [o1b] [o1c] No, because it was already part of the $100,000 of wages. [o2] Then the employer pays the same {FICA|fie-ka} again, [o2b] another $7,650, [o3] and that one [o3b] is an extra expense. [o4] So on December 31, Panda still owes [o4b] $30,000. [o9] To keep it simple, we'll leave out the payroll taxes on [o9b] the wages that it hasn't paid yet. [pe] For its own share, it [q1] debits [q1b] payroll tax expense, because that's [ti3] an extra cost, [q2] and credits [q2b] what it owes. [un] What about unemployment taxes? [o5] The federal one covers only the first $7,000 that each employee earns in a year. [o6] Somebody who makes $4,000 a month gets there [o6b] in February. [o7] [o8] And each state has [o8b] a limit of its own. So by December, these taxes [ti4] are usually over, and there's little or nothing left to accrue.
+Next, payroll taxes. On the last payday of December, Panda's people earned $100,000, but [ti1] some of that never reaches them. [p1] They got $77,650. [p2] Panda kept back [p2b] $22,350: [p3] their income taxes, [p4] and their FICA, which is 7.65%, for Social Security and Medicare. [ow] That isn't Panda's money. It belongs to [ti2] the government, so it's a liability. [o1] But is it a new expense? [o1b] [o1c] No, because it was already part of the $100,000 of wages. [o2] Then the employer pays the same FICA again, [o2b] another $7,650, [o3] and that one [o3b] is an extra expense. [o4] So on December 31, Panda still owes [o4b] $30,000. [o9] To keep it simple, we'll leave out the payroll taxes on [o9b] the wages that it hasn't paid yet. [pe] For its own share, it [q1] debits [q1b] payroll tax expense, because that's [ti3] an extra cost, [q2] and credits [q2b] what it owes. [un] What about unemployment taxes? [o5] The federal one covers only the first $7,000 that each employee earns in a year. [o6] Somebody who makes $4,000 a month gets there [o6b] in February. [o7] [o8] And each state has [o8b] a limit of its own. So by December, these taxes [ti4] are usually over, and there's little or nothing left to accrue.
 
 ## The bonus: read the plan (bonus)
 

@@ -12,8 +12,8 @@ credits, is asked for it. A draft can be rendered too, as a video with no voice.
 Its times are guesses, so its captions go beside it in videos/build/ instead.
 
 ISC has a voice of Mistral's, Voxtral's Rob, and needs an API key in
-MISTRAL_API_KEY. MOSS-TTS-2.0-Pro-Preview voices (Brendon, Gillian) need one in
-MOSS_TTS_API_KEY (or MOSS_API_KEY). The other sections have one of ElevenLabs's,
+MISTRAL_API_KEY. MOSS-TTS-2.0-Pro-Preview voices (Brendon, Boyd, Reece, Gillian,
+Wren, Tegan) need one in MOSS_TTS_API_KEY (or MOSS_API_KEY). The other sections have one of ElevenLabs's,
 and need one in ELEVENLABS_API_KEY. See videos/README.md for the script's format
 and for the setup.
 """
@@ -60,7 +60,11 @@ SENT = KEPT.parent / "voxtral-characters.txt"  # how many were in each request
 # MOSS-TTS-2.0-Pro-Preview voices, from MOSS AI
 MOSS_VOICES = {
     "Brendon": "4bcd6ea2-e8b8-479b-ab2d-d982c83fdc74",  # "Brendon - Casual, Professional and Kind", American English
+    "Boyd": "9109618f-904f-446c-abe3-fff73baa4ee1",     # "Boyd - Deep, Friendly and Conversational", American English
+    "Reece": "9fd8f66d-fe5f-464d-97b3-20aef577d312",    # "Reece - Neutral and Calm", American English
     "Gillian": "f7f1fc2e-048b-40cc-8f01-e7d5e33658d2",  # "Gillian - Clear, Confident and Calm", American English
+    "Wren": "82e1702b-3b06-4723-8861-d5765619db17",     # "Wren - Clear, Lively and Conversational", American English
+    "Tegan": "a3df8429-e2d4-4cba-a05b-2d0b27e11927",    # "Tegan - Youthful, Natural and Conversational", American English
 }
 MOSS_MODEL = "moss-tts-2.0-pro-preview-2026-12-15"  # pinned snapshot
 MOSS_SETTINGS = {"language": "English", "text_normalization_mode": "basic"}
@@ -100,6 +104,7 @@ SPOKEN = {
     "NQSO": "N Q S O", "NQSOs": "N Q S O's", "Schedule K-1": "Schedule K one", "K-1": "K one", "K-1s": "K ones", "W-2": "W two", "W-4": "W four",
     # BAR
     "SOFR": "so-fer", "EBIT": "ee-bit", "EBITDAR": "ee-bit-dar", "WACC": "whack", "NOPAT": "no-pat", "CAPM": "cap-em", "IPR&D": "I P R and D", "NPV": "N P V", "CODM": "C O D M",
+    "NICA": "N I C A", "MAPE": "M A P E", "SBITA": "S B I T A", "SBITAs": "S B I T A's",
     # ISC
     "NIST": "nist", "COBIT": "co-bit", "HIPAA": "hippa", "SIEM": "sim", "CISO": "see-so", "NULL": "null", "SQL": "S Q L", "I&T": "I and T", "PHI": "P H I", "DMZ": "D M Z", "DDoS": "dee-doss", "VLAN": "vee-lan", "VLANs": "vee-lans",
 }
@@ -108,7 +113,8 @@ KNOWN = set(
     "IBM GE ABO ACFR AFS AICPA ALS AOCI ARO ASC ASU AVCO CEO CFO CIP COGS COSO CPA DTA DTL EBITDA EPS FICA FIFO FOB FV HTM IFRS IPO IRS LCM LCNRV LIFO LLC LLP MCQ NAV "
     "NCI NFP NOL NRV OCI PBO PCAOB PPS PV ROA ROE ROI ROU RSI SEC TBS TCJA US VIE WIP "
     "AS DOL GAO GDPR IASB OMB QC SOX WMS LP SSTB AOTC QSST ESBT RUPA OPR AFSP QIP AFR FSA RMD CTI CFC QCD PTET DSUE QSBS "
-    "IRR DSO DIO DPO CTA EVA EOQ ERM XBRL ESG SAR CVP SWOT JIT CSF DSS PCI CRM VPN TLS IDS IPS ETL CIO MTBF MFA DLP DFD BPMN RPA RAID CSP HHS EU CIS SP DC PO AIS PIN USB URL PDF CSV".split()
+    "IRR DSO DIO DPO CTA EVA EOQ ERM XBRL ESG SAR CVP SWOT JIT CSF DSS PCI CRM VPN TLS IDS IPS ETL CIO MTBF MFA DLP DFD BPMN RPA RAID CSP HHS EU CIS SP DC PO AIS PIN USB URL PDF CSV "
+    "OFS OFU ISF TFP KPI CPI HTML MAD IP SSP FASAB NVIDIA ASARCO FIRPTA".split()
 )
 # Rob says letters as one word when they are written as one (ERP, not E R P), and these need a spelling of their own.
 ROB_SPOKEN = {
@@ -121,16 +127,28 @@ ROB_SOUNDS = {
     "waff": ["w", "æ", "f"],
     "ay": ["eɪ"],  # what is left of "birthday" in ISC 8.3
 }
+# MOSS-specific plain-ASCII rewrites applied inside moss_says() for align.py, leaving Lauren and Rob hashes untouched.
+MOSS_SPOKEN = {
+    "A pick": "APIC", "gay gas": "gagas", "PV": "P V",
+    "SSAEs": "S S A E's", "SSARSs": "sarses", "CUECs": "C U E C's", "CSOCs": "C S O C's", "ITGCs": "I T G C's",
+}
 # Pronunciations sent to MOSS-TTS-2.0-Pro-Preview as strict Pro IPA (primary stress, syllable dots, ɹ/ɡ, no length marks).
 # Keyed on the ASCII spoken words produced by moss_says() so align.py still aligns plain English letters.
 MOSS_IPA = {
     "gap": "/ˈɡæp/", "Cecil": "/ˈsi.səl/", "makers": "/ˈmeɪ.kəɹz/",
-    "fazbee": "/ˈfæz.bi/", "gazbee": "/ˈɡæz.bi/", "sars": "/ˈsɑɹz/",
-    "awed": "/ˈɔd/", "reg": "/ˈɹɛɡ/",
-    "oh-peb": "/ˈoʊ.pɛb/", "so-fer": "/ˈsoʊ.fəɹ/", "whack": "/ˈwæk/",
+    "fazbee": "/ˈfæz.bi/", "gazbee": "/ˈɡæz.bi/", "sars": "/ˈsɑɹz/", "sarses": "/ˈsɑɹ.zɪz/",
+    "reg": "/ˈɹɛɡ/", "gagas": "/ˈɡæ.ɡəs/",
+    "oh-peb": "/ˈoʊ.pɛb/", "so-fer": "/ˈsoʊ.fəɹ/", "whack": "/ˈwæk/", "ee-bit-dar": "/ˈi.bɪt.dɑɹ/",
     "sim": "/ˈsɪm/", "see-so": "/ˈsi.soʊ/", "co-bit": "/ˈkoʊ.bɪt/", "a-rissa": "/əˈɹɪs.ə/",
     "columnar": "/kəˈlʌm.nəɹ/", "escheat": "/ɪsˈtʃit/", "pro rata": "/ˈpɹoʊ/ /ˈɹeɪ.tə/",
-    "router": "/ˈɹaʊ.təɹ/", "lien": "/ˈlin/",
+    "router": "/ˈɹaʊ.təɹ/", "lien": "/ˈlin/", "scienter": "/saɪˈɛn.təɹ/", "ferp-tuh": "/ˈfɜɹp.tə/", "shah": "/ˈʃɑ/", "nas-ba": "/ˈnæz.bə/",
+}
+# Case-sensitive MOSS overrides for uppercase acronyms and proper names so ordinary English words never collide.
+MOSS_IPA_EXACT = {
+    "LIFO": "lie-foe", "FIFO": "fye-foe", "FICA": "/ˈfaɪ.kə/", "SOX": "/ˈsɑks/", "APIC": "/ˈeɪ.pɪk/",
+    "WAF": "/ˈwæf/", "DAC": "/ˈdæk/", "MAC": "/ˈmæk/", "RBAC": "/ˈɑɹ.bæk/", "NASBA": "/ˈnæz.bə/", "DIF": "/ˈdɪf/",
+    "FIRPTA": "/ˈfɜɹp.tə/", "Jedi": "/ˈdʒɛ.daɪ/", "JEDI": "/ˈdʒɛ.daɪ/", "FASAB": "/ˈfæz.æb/",
+    "LeBoeuf": "/ləˈbʌf/", "ASARCO": "/əˈsɑɹ.koʊ/", "Dynegy": "/ˈdaɪ.nə.dʒi/", "Touche": "/ˈtuʃ/",
 }
 # Short forms that start with A. In any other run of letters, such as "A D M Z" for "a DMZ", the A is a word.
 WITH_A = {"AI", "AP", "AR", "ACL", "AES", "API", "APT", "ATC", "AICPA"}
@@ -245,7 +263,15 @@ def rob_says(text: str, early: bool = False) -> str:
 
 def moss_says(text: str, early: bool = False) -> str:
     """The same, as MOSS should align it: plain ASCII words for align.py, preserving a sentence-ending period after Inc."""
-    return say(re.sub(r"\bInc\.(?=\s*$)", "Ink.", text), early)
+    text = re.sub(r"\bInc\.(?=\s*$)", "Ink.", text)
+    text = re.sub(r"(?<![\w-])SHA-256(?![\w-])", "shah two fifty-six", text)
+    text = say(text, early)
+    for short in sorted(MOSS_SPOKEN, key=len, reverse=True):
+        text = re.sub(rf"(?<![\w.-]){re.escape(short)}(?![\w-])", MOSS_SPOKEN[short], text)
+    # MOSS misreads plural initialisms ending in -As/-Is/-Es (CPAs -> "C-P-as", APIs -> "A-P-is"); add an apostrophe and space letters.
+    text = re.sub(r"\b((?:[A-Z] )+[A-Z])s\b", r"\1's", text)
+    text = re.sub(r"\b([A-Z]{2,}[AEIOU])s\b", lambda m: " ".join(m[1]) + "'s", text)
+    return text
 
 
 def unsure(text: str) -> list[str]:
@@ -490,9 +516,9 @@ class Rob(Voice):
 
 
 class Moss(Voice):
-    """MOSS-TTS-2.0-Pro-Preview voices (Brendon, Gillian). MOSS sends no times with
-    the voice, so align.py finds them against the ASCII spoken text while MOSS gets
-    strict Pro IPA overrides with basic text normalization."""
+    """MOSS-TTS-2.0-Pro-Preview voices (Brendon, Boyd, Reece, Gillian, Wren, Tegan).
+    MOSS sends no times with the voice, so align.py finds them against the ASCII spoken
+    text while MOSS gets strict Pro IPA overrides with basic text normalization."""
 
     pace, say = MOSS_PACE, staticmethod(moss_says)
 
@@ -501,9 +527,11 @@ class Moss(Voice):
         self.name, self.voice_id = name, MOSS_VOICES[name]
 
     def ipa(self, text: str) -> str:
+        for word in sorted(MOSS_IPA_EXACT, key=len, reverse=True):
+            text = re.sub(rf"(?<![\w./-]){re.escape(word)}(?![\w/-])", MOSS_IPA_EXACT[word], text)
         for word in sorted(MOSS_IPA, key=len, reverse=True):
-            text = re.sub(rf"(?<![\w.-]){re.escape(word)}(?![\w-])", MOSS_IPA[word], text, flags=re.I)
-        return text
+            text = re.sub(rf"(?<![\w./-]){re.escape(word)}(?![\w/-])", MOSS_IPA[word], text, flags=re.I)
+        return " " + text if text.startswith("/") else text  # MOSS drops an IPA token at index 0
 
     def file(self, text: str) -> Path:
         key = hashlib.sha256(json.dumps([self.voice_id, MOSS_MODEL, MOSS_SETTINGS, MOSS_FORMAT, self.ipa(text)]).encode()).hexdigest()[:24]
@@ -560,7 +588,7 @@ class Moss(Voice):
 
 
 def voice_of(folder: Path, draft: bool) -> Voice:
-    """The voice of a video: the one its script names (`voice: Rob`, `Lauren`, `Brendon`, or `Gillian`), or its section's."""
+    """The voice of a video: the one its script names (`voice: Rob`, `Lauren`, or a MOSS voice), or its section's."""
     top = (folder / "script.md").read_text(encoding="utf-8").split("\n---", 1)[0]
     named = re.search(r"^voice: *(\w+)", top, re.M)
     name = named[1] if named else "Rob" if folder.resolve().parent.name == "isc" else "Lauren"

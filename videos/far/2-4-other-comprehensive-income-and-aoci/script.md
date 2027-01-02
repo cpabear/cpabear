@@ -3,7 +3,7 @@ number: 2.4
 title: Other comprehensive income // and AOCI
 subtitle: The gains that skip net income, and how they come back
 bear: camera
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Statement of Comprehensive Income: the chapter, practice questions, and a simulation
 ---

@@ -3,6 +3,7 @@ number: 4.1
 title: Which gifts count: the exclusion, // splitting, and tuition
 subtitle: One family's gifts, one at a time
 bear: balloons
+voice: Wren
 ---
 
 ## The money nobody took (hook)

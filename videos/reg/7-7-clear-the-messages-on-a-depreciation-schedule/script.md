@@ -3,7 +3,7 @@ number: 7.7
 title: Clear the messages // on a depreciation schedule
 subtitle: The answer is on a paper, not on the screen
 bear: laptop
-voice: Rob
+voice: Reece
 spoken: shine
 links: Reviewing a depreciation schedule: the chapter, an exercise, and practice questions
 ---

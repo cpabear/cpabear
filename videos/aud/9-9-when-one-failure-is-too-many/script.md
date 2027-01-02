@@ -3,7 +3,7 @@ number: 9.9
 title: When one failure // is too many
 subtitle: Discovery sampling, and what to do when a control does not pass
 bear: pie
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Sampling for Tests of Controls: the chapter, practice questions, and a simulation
 ---

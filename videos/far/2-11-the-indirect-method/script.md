@@ -3,7 +3,7 @@ number: 2.11
 title: Cash flows 2: the indirect method
 subtitle: From net income to cash from operations
 bear: calculator
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Statement of Cash Flows: the chapter, practice questions, and simulations
 ---

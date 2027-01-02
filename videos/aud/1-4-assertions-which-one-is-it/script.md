@@ -3,7 +3,7 @@ number: 1.4
 title: Assertions: // which one is it?
 subtitle: Five questions for when two answers look right
 bear: scale
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Financial Statement Assertions: the chapter and its practice questions
 ---

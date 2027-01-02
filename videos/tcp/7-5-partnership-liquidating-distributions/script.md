@@ -3,6 +3,7 @@ number: 7.5
 title: Cashing a partner out: // liquidating distributions
 subtitle: This time, all of the basis has to go somewhere
 bear: jumping-for-joy
+voice: Boyd
 links: Partnerships: the chapter, a simulation, and practice questions
 ---
 

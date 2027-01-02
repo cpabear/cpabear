@@ -3,7 +3,7 @@ number: 1.3
 title: Assertions: how one number // can be wrong
 subtitle: One balance, four claims, and a test for each
 bear: pie
-voice: Rob
+voice: Reece
 spoken: shine
 links: Financial Statement Assertions: the chapter and its practice questions
 ---

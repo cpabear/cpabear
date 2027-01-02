@@ -3,7 +3,7 @@ number: 6.13
 title: SOC 1 reports: relying on // someone else's controls
 subtitle: How to check on a company that isn't your client
 bear: guest
-voice: Rob
+voice: Tegan
 spoken: shine
 links: SOC Reports: the chapter, practice questions, and a simulation
 ---

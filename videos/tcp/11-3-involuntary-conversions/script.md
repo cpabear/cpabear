@@ -3,6 +3,7 @@ number: 11.3
 title: After a fire // or a condemnation
 subtitle: The insurance check can be a taxable gain
 bear: shooting-star
+voice: Reece
 links: Nontaxable Disposition of Assets: the chapter, practice questions, and a simulation
 ---
 

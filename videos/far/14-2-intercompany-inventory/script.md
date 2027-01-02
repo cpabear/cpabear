@@ -3,7 +3,7 @@ number: 14.2
 title: Consolidation 2: intercompany inventory
 subtitle: When a sale inside the group turns into real profit
 bear: bicycle
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations
 ---

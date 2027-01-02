@@ -3,6 +3,7 @@ number: 4.3
 title: Clean the data, // then read the regression
 subtitle: What a forecast can say, and what it can't
 bear: crystal-ball
+voice: Boyd
 links: Budgeting, Forecasting, and Projection: the chapter and its practice questions
 ---
 

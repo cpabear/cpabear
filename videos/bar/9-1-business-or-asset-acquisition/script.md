@@ -3,6 +3,7 @@ number: 9.1
 title: A business, or just // a group of assets?
 subtitle: The same price on the same street, and two different answers
 bear: scale
+voice: Gillian
 ---
 
 ## Two bakeries (hook)

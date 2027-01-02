@@ -3,7 +3,7 @@ number: 3.5
 title: Notes receivable, // and discounting one at a bank
 subtitle: What a note is worth today, and what a bank will pay for it
 bear: bicycle
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Maturity value | Bank discount | Proceeds | Gain or loss
 links: Cash and Receivables: the chapter and practice questions

@@ -3,7 +3,7 @@ number: 10.9
 title: Auditing depreciation // and impairment
 subtitle: Recalculate, question the useful lives, and test management's cash flows
 bear: coins
-voice: Rob
+voice: Wren
 spoken: shine
 links: Auditing Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---

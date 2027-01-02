@@ -3,7 +3,7 @@ number: 10.6
 title: Inventory you cannot see: // warehouses, consignments, // and goods in transit
 subtitle: Who owns it matters more than where it is
 bear: biplane
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and simulations
 ---

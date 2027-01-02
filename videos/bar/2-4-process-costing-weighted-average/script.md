@@ -3,6 +3,7 @@ number: 2.4
 title: Process costing 1: // equivalent units and // the weighted average
 subtitle: What does a gallon cost when some are half done?
 bear: painting
+voice: Reece
 ---
 
 ## What did a gallon cost? (hook)

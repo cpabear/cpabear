@@ -3,7 +3,7 @@ number: 1.3
 title: How the financial // statements connect
 subtitle: Five statements, one set of numbers
 bear: painting
-voice: Rob
+voice: Wren
 spoken: shine
 links: Financial Reporting Foundations: the chapter and its practice questions
 ---

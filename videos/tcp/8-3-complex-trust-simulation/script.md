@@ -3,6 +3,7 @@ number: 8.3
 title: Simulation: a complex trust's // distribution deduction
 subtitle: Two checks, one limit, and a gain that nobody received
 bear: books
+voice: Gillian
 strip: Accounting income | DNI | The deduction | What they report
 links: This simulation, more like it, and the chapter
 ---

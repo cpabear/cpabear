@@ -3,7 +3,7 @@ number: 13.1
 title: Who can be an S corporation, // and how to elect
 subtitle: Check the owners, then the calendar
 bear: checklist
-voice: Rob
+voice: Reece
 spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---

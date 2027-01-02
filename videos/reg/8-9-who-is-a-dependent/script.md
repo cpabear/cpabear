@@ -3,7 +3,7 @@ number: 8.9
 title: Who is a dependent
 subtitle: A child or a relative, and the tests for each
 bear: pie
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Filing Status and Dependency: the chapter, practice questions, and a simulation
 ---

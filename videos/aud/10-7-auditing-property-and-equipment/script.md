@@ -3,7 +3,7 @@ number: 10.7
 title: Property and equipment: // work the rollforward
 subtitle: Test what moved, and then look for what did not
 bear: bicycle
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Auditing Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 10.3
 title: Investments: // test a price nobody quotes
 subtitle: From a price that you can look up to a price from a model
 bear: crystal-ball
-voice: Rob
+voice: Wren
 spoken: shine
 links: Auditing Cash and Investments: the chapter, practice questions, and simulations
 ---

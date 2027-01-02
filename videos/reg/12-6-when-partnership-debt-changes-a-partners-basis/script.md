@@ -3,7 +3,7 @@ number: 12.6
 title: When partnership debt // changes a partner's basis
 subtitle: One stack of debt, cut again each time something changes
 bear: pie
-voice: Rob
+voice: Wren
 spoken: shine
 links: Limited Partnership: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 11.7
 title: The dividends-received // deduction
 subtitle: One profit should not be taxed three times
 bear: pie
-voice: Rob
+voice: Reece
 spoken: shine
 links: C Corporation: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 1.7
 title: Servers, systems, // and devices
 subtitle: What each piece does, and what breaks when it is misconfigured
 bear: laptop
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Operating systems | Servers & VMs | Network | Devices & BYOD
 links: IT Infrastructure: the chapter, practice questions, and a simulation

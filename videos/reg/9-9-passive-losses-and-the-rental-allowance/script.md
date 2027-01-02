@@ -3,7 +3,7 @@ number: 9.9
 title: Passive losses and // the $25,000 rental allowance
 subtitle: When a rental loss counts now, and when it waits
 bear: sitting-cross-legged
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 

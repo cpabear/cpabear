@@ -3,7 +3,7 @@ number: 13.2
 title: How the S election ends
 subtitle: Three ways out, and each has its own date
 bear: hourglass
-voice: Rob
+voice: Tegan
 spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 3.6
 title: Factoring, assigning, // and pledging receivables
 subtitle: Did the company sell them, or borrow against them?
 bear: laptop
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Cash and Receivables: the chapter, practice questions, and simulations
 ---

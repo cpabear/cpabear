@@ -3,6 +3,7 @@ number: 7.5
 title: Is it research // and development?
 subtitle: The laboratory on one side, the factory on the other
 bear: idea
+voice: Boyd
 ---
 
 ## A boot worth zero (hook)

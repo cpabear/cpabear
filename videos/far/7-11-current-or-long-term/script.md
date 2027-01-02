@@ -3,7 +3,7 @@ number: 7.11
 title: Current or long-term?
 subtitle: Refinancing, covenants, demand notes, and what is due this year
 bear: lantern
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Current portion | Refinancing | Covenants | Demand notes
 links: Current Liabilities: the chapter, practice questions, and simulations

@@ -3,7 +3,7 @@ number: 8.1
 title: Present value for FAR, // in one lesson
 subtitle: What a promise to pay is worth today
 bear: hourglass
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Long-Term Liabilities and Bonds Payable: the chapter and practice questions
 ---

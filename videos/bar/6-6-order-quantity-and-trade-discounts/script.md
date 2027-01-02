@@ -3,6 +3,7 @@ number: 6.6
 title: How much to order, // and when to pay for it
 subtitle: 2,000 tents at a time, and never on day 4
 bear: laptop
+voice: Wren
 links: Managing Receivables, Inventory, and Payables: the chapter, its practice questions, and a simulation
 ---
 

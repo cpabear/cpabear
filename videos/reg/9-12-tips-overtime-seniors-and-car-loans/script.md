@@ -3,7 +3,7 @@ number: 9.12
 title: Tips, overtime, seniors, // and car loans
 subtitle: Four temporary deductions for 2025 to 2028 on Schedule 1-A
 bear: star
-voice: Rob
+voice: Wren
 spoken: shine
 links: Adjustments and Deductions: the chapter, practice questions, and a simulation
 ---

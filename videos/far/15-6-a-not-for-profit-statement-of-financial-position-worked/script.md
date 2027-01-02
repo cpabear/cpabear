@@ -3,7 +3,7 @@ number: 15.6
 title: A not-for-profit statement of // financial position, worked
 subtitle: Eight mistakes, and three questions that find them
 bear: checklist
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Not-for-Profit Statement of Financial Position: the chapter, practice questions, and simulations
 ---

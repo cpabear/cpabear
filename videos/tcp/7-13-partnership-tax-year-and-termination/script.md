@@ -3,7 +3,7 @@ number: 7.13
 title: Choosing a tax year, // and when a partnership ends
 subtitle: Three steps in order, two ways out, and what ends a partnership
 bear: hourglass
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Three-step test | Least deferral | Other years | When it ends
 links: Partnerships: the chapter, practice questions, and a simulation

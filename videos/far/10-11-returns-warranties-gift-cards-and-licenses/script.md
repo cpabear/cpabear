@@ -3,7 +3,7 @@ number: 10.11
 title: Returns, warranties, // gift cards, and licenses
 subtitle: What do you still owe after the sale?
 bear: coffee
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Revenue Recognition: the chapter, practice questions, and simulations
 ---

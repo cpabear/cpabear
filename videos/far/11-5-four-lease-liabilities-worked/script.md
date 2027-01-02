@@ -3,7 +3,7 @@ number: 11.5
 title: Four lease liabilities, // worked
 subtitle: The same three questions, and a catch in each
 bear: chart
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Forklifts | Warehouse | Conveyor | Truck
 links: Lease Accounting: the chapter, practice questions, and simulations

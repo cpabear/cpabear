@@ -3,7 +3,7 @@ number: 8.5
 title: Digital assets
 subtitle: One set of coins, and its basis all the way through
 bear: rocket
-voice: Rob
+voice: Wren
 spoken: shine
 links: Gross Income: the chapter, practice questions, and a simulation
 ---

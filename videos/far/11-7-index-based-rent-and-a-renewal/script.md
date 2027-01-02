@@ -3,7 +3,7 @@ number: 11.7
 title: Simulation: index-based rent // and a renewal
 subtitle: One warehouse, two years, and a change of plans
 bear: globe
-voice: Rob
+voice: Gillian
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

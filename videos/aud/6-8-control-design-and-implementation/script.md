@@ -3,7 +3,7 @@ number: 6.8
 title: Good design, bad design, // or not in use?
 subtitle: Three controls, and two questions for each one
 bear: scale
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Risk and Control Matrices: the chapter, practice questions, and simulations
 ---

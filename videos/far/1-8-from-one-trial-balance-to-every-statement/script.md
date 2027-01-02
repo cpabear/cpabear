@@ -3,7 +3,7 @@ number: 1.8
 title: From one trial balance // to every statement
 subtitle: Adjust the balances, build the set, and make every page tie
 bear: chapters
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Adjustments | Income & OCI | Equity & balance sheet | Cash flows & ties
 links: Sample Financial Statements: the chapter and its practice questions

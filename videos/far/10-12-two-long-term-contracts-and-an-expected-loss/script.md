@@ -3,7 +3,7 @@ number: 10.12
 title: Simulation: // two long-term contracts // and an expected loss
 subtitle: One gets better, and one goes bad
 bear: calculator
-voice: Rob
+voice: Boyd
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

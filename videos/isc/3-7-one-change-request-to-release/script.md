@@ -3,7 +3,7 @@ number: 3.7
 title: Follow one change // from request to release
 subtitle: Every step, every control total, and the audit evidence left behind
 bear: checklist
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Request | Build & test | Release | Convert
 links: Change Management: the chapter, practice questions, and a simulation

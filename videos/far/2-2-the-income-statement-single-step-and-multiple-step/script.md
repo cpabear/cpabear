@@ -3,7 +3,7 @@ number: 2.2
 title: The income statement: // single-step and multiple-step
 subtitle: One trial balance, built two ways
 bear: bicycle
-voice: Rob
+voice: Reece
 spoken: shine
 links: Income Statement: the chapter and its practice questions
 ---

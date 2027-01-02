@@ -3,7 +3,7 @@ number: 8.4
 title: Substantive analytical procedures: // expect a number first
 subtitle: Work out what it should be, and then look
 bear: calculator
-voice: Rob
+voice: Wren
 spoken: shine
 links: Analytical Procedures: the chapter, practice questions, and simulations
 ---

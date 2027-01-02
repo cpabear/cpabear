@@ -3,7 +3,7 @@ number: 5.9
 title: Read a company, // name its risks
 subtitle: From memos, minutes, and numbers to an account and an assertion
 bear: rocket
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Fact | Level | Account | Assertion
 links: Risk Assessment Procedures: the chapter, practice questions, and a simulation

@@ -3,7 +3,7 @@ number: 11.10
 title: Auditing expenses // and vendor statements
 subtitle: Reconcile what vendors say, and test what was charged to expense
 bear: trophy
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Statements | Reconcile | Expenses | Analytics
 links: Auditing Payables and Expenses: the chapter, practice questions, and simulations

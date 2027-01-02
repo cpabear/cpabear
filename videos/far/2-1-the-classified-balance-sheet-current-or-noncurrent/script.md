@@ -3,7 +3,7 @@ number: 2.1
 title: The classified balance sheet: current or noncurrent?
 subtitle: Where the line falls, and what moves across it
 bear: scale
-voice: Rob
+voice: Wren
 spoken: shine
 links: Balance Sheet: the chapter, practice questions, and a simulation
 ---

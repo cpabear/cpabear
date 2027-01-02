@@ -3,7 +3,7 @@ number: 5.2
 title: Counting employees for // the Affordable Care Act
 subtitle: When 42 employees count as 52
 bear: coffee
-voice: Rob
+voice: Reece
 spoken: shine
 ---
 
@@ -110,7 +110,7 @@ eq @e1 24 × 50 | @e2 ÷ ((@e2x=black 120)) | @e3 = ((@e3x 10))
 text @nob __@nb2=yellow No one at Polar Inc.__ is an FTE. // It is only __@way a way to count hours__.
 ```
 
-So Polar has 42 full-time people, and that's under 50. Is it safe? [ti1] Not yet. [cn] The 24 part-timers [cn2] count, too, [one] just [on2] not one for one. [put] You put all of their hours into [pl2] one pool, [each] and ask how many full-time people [ti2] that would make. Each of them worked [h50] 50 hours a month, [tot] and that's [t12] 1,200 hours in the pool. [ten] For this step, the law uses [d120] 120 hours a month for one person. [res] So the pool makes [t10] ten. [fte] Those ten are called [ti3] full-time equivalents, [fte2] or {FTEs|F T Es}. [e1] It's 24 people times 50 hours, [e2] divided by [e2x] 120, [e3] and you get [e3x] ten. [nob] You won't meet [nb2] any of those ten at the cafes. It's only [way] a way to count hours.
+So Polar has 42 full-time people, and that's under 50. Is it safe? [ti1] Not yet. [cn] The 24 part-timers [cn2] count, too, [one] just [on2] not one for one. [put] You put all of their hours into [pl2] one pool, [each] and ask how many full-time people [ti2] that would make. Each of them worked [h50] 50 hours a month, [tot] and that's [t12] 1,200 hours in the pool. [ten] For this step, the law uses [d120] 120 hours a month for one person. [res] So the pool makes [t10] ten. [fte] Those ten are called [ti3] full-time equivalents, [fte2] or {FTEs|F T E's}. [e1] It's 24 people times 50 hours, [e2] divided by [e2x] 120, [e3] and you get [e3x] ten. [nob] You won't meet [nb2] any of those ten at the cafes. It's only [way] a way to count hours.
 
 ## Polar Inc. goes over the line (fifty)
 

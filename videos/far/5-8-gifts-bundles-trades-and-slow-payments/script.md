@@ -3,7 +3,7 @@ number: 5.8
 title: Gifts, bundles, trades, // and slow payments
 subtitle: What a plant asset costs when nobody paid cash for it
 bear: trophy
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Gifts | Bundles | Trades | Slow payments
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations

@@ -3,7 +3,7 @@ number: 10.10
 title: Auditing cost of sales // and inventory prices
 subtitle: Price tests, overhead, idle capacity, and write-downs
 bear: piggy
-voice: Rob
+voice: Reece
 spoken: shine
 links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 10.4
 title: Revenue: // the risk you presume is there
 subtitle: Follow the shipments across the year-end line
 bear: hourglass
-voice: Rob
+voice: Reece
 spoken: shine
 links: Auditing Receivables and Revenue: the chapter, practice questions, and simulations
 ---

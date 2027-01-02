@@ -3,7 +3,7 @@ number: 8.13
 title: From the control's results // to the rest of the audit
 subtitle: Control risk, substantive work, and dual-purpose tests
 bear: journal
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Tests of Controls: the chapter, practice questions, and simulations
 ---

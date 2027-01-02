@@ -3,6 +3,7 @@ number: 13.4
 title: Money the city holds // for someone else
 subtitle: Four purses, and whose they are
 bear: piggy
+voice: Gillian
 ---
 
 ## $60 million, and almost none to spend (hook)

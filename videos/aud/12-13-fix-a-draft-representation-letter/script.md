@@ -3,7 +3,7 @@ number: 12.13
 title: Fix a draft // representation letter
 subtitle: What is missing, who signs, what date, and what a refusal does
 bear: hub
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Date & signers | Core lines | Limits & list | Refusal
 links: Written Representations: the chapter, practice questions, and a simulation

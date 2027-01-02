@@ -3,6 +3,7 @@ number: 3.1
 title: At risk: how much // you could actually lose
 subtitle: Which loans count, and what happens below zero
 bear: fishing
+voice: Wren
 links: At-risk and passive losses: the chapter, practice questions, and simulations
 ---
 

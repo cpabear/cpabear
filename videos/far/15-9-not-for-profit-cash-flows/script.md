@@ -3,7 +3,7 @@ number: 15.9
 title: Not-for-profit cash flows
 subtitle: The same three sections, and one new rule
 bear: coins
-voice: Rob
+voice: Reece
 spoken: shine
 links: Not-for-Profit Accounting: the chapter, practice questions, and simulations
 ---

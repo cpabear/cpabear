@@ -3,7 +3,7 @@ number: 9.1
 title: Adjustments: from // gross income to AGI
 subtitle: What comes off first, even without itemizing
 bear: graduate
-voice: Rob
+voice: Reece
 spoken: shine
 links: Adjustments and Deductions: the chapter, practice questions, and a simulation
 ---

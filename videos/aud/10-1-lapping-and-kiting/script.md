@@ -3,7 +3,7 @@ number: 10.1
 title: Lapping and kiting: // money that is in two places
 subtitle: Two ways to hide what really happened to the cash
 bear: piggy
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Auditing Cash and Investments: the chapter, practice questions, and simulations
 ---

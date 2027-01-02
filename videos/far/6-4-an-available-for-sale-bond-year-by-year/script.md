@@ -3,7 +3,7 @@ number: 6.4
 title: An available-for-sale bond, // year by year
 subtitle: What changes, and where it goes
 bear: bicycle
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Year 1 | Year 2 | Year 3 | The sale
 links: Investments: the chapter, practice questions, and simulations

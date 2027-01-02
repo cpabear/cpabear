@@ -3,6 +3,7 @@ number: 6.4
 title: What one day of // the cash cycle is worth
 subtitle: The $8,000,000 that Panda cannot touch
 bear: hourglass
+voice: Gillian
 links: Working Capital Management: the chapter, its practice questions, and a simulation
 ---
 

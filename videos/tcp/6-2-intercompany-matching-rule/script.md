@@ -3,6 +3,7 @@ number: 6.2
 title: Sales inside the group: // the matching rule
 subtitle: A $60,000 gain that waits for its turn
 bear: hourglass
+voice: Reece
 ---
 
 ## A gain with no tax (hook)

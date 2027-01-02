@@ -3,6 +3,7 @@ number: 11.1
 title: Is it a derivative?
 subtitle: Four contracts, three tests, and one that hides
 bear: camera
+voice: Brendon
 links: Derivatives and Hedge Accounting: the chapter, its practice questions, and a simulation
 ---
 

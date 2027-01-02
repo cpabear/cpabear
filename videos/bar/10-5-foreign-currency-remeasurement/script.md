@@ -3,6 +3,7 @@ number: 10.5
 title: Remeasurement: when the // gain goes to net income
 subtitle: Sort the balance sheet in two, and each half gets its own rate
 bear: idea
+voice: Reece
 links: Foreign Currency Remeasurement // and Consolidation: the chapter, practice questions, and a simulation
 ---
 

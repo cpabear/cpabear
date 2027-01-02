@@ -3,7 +3,7 @@ number: 13.5
 title: Subsequent events
 subtitle: The year is over, but the statements are not out yet
 bear: coffee
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Subsequent Events: the chapter, practice questions, and simulations
 ---

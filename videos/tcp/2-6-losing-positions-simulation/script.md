@@ -3,6 +3,7 @@ number: 2.6
 title: Simulation: which losing // positions to sell
 subtitle: Four sales, a gift, and a purchase that's not on the report
 bear: camera
+voice: Reece
 strip: The losses | The tax | Two questions | Check
 links: This simulation, more like it, and the chapter
 ---

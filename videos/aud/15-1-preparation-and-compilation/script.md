@@ -3,7 +3,7 @@ number: 15.1
 title: Preparation and compilation: // no assurance, // a report or none
 subtitle: How the reader finds out that nobody checked
 bear: journal
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Accounting and Review Services: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 16.3
 title: Diluted earnings per share
 subtitle: How small one slice could get
 bear: idea
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Public Company Reporting: the chapter, practice questions, and a simulation
 ---

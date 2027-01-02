@@ -3,7 +3,7 @@ number: 12.11
 title: Known, judged, // or projected
 subtitle: Put three kinds of misstatement on one schedule, and evaluate last year's too
 bear: lantern
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Three types | Schedule | Prior year | Classification
 links: Misstatements and Internal Control Deficiencies: the chapter, practice questions, and simulations

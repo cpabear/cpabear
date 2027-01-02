@@ -3,7 +3,7 @@ number: 11.7
 title: Related parties: // find the deal behind the deal
 subtitle: Follow a strange sale back to a family name
 bear: aud
-voice: Rob
+voice: Reece
 spoken: shine
 links: Auditing Related Parties: the chapter, practice questions, and simulations
 ---

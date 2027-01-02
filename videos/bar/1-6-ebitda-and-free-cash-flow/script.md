@@ -3,6 +3,7 @@ number: 1.6
 title: From net income // to EBITDA to free cash flow
 subtitle: One year, three numbers, and a very small one at the end
 bear: coins
+voice: Wren
 ---
 
 ## Which one did it make? (hook)

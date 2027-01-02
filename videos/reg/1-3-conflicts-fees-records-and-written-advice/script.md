@@ -3,7 +3,7 @@ number: 1.3
 title: Conflicts, fees, records, // and written advice
 subtitle: One week in a tax office, and four decisions
 bear: scale
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Ethics and Responsibilities in Tax Practice: the chapter and its practice questions
 ---

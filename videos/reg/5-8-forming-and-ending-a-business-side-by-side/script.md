@@ -3,7 +3,7 @@ number: 5.8
 title: Forming and ending a // business, side by side
 subtitle: Papers to file, who runs it, and who gets paid first at the end
 bear: books
-voice: Rob
+voice: Reece
 spoken: shine
 links: Business Structures: the chapter, practice questions, and a simulation
 ---
@@ -324,7 +324,7 @@ table Final shortfall after creditors | Corporation | General partnership
 - @x3 Must owner pay in a deficit? | __@x3a* No (limited)__ | __@x3b=yellow* Yes__
 ```
 
-Compare corporate liquidation with a general partnership winding up. [ti1] Both pay creditors first, including owner loans, then the rules split. [k1] A corporation pays [k1b] creditors, [k1c] preferred, then common, [k1d] and shareholders [k1e] never pay in extra cash. [k2] A general partnership pays [k2b] creditors and partner loans first, [k2c] allocates sale gain or loss in the [k2d] profit-and-loss ratio, then pays final capital balances, [k2e] and a partner in deficit [k2f] must pay cash in. [cl] Watch [ti2] a $70,000 sale loss at Kodiak Partners. [c1] Partner 1 starts with $70,000 of capital, [c2] and Partner 2 starts with $30,000. [c3] Under their equal 50/50 profit-and-loss ratio, each takes [c3b] $35,000 of loss. [df] Now settle the accounts, where [ti4] a deficit partner must pay in. [d1] Partner 1 ends at [d1b] $35,000. [d2] Partner 2 drops to [d2b] -$5,000. [d3] Partner 2 must pay [d3b] $5,000 in cash [d4] so Partner 1 receives the full [d4b] $35,000. [cm] See the [ti3] final contrast: [x1] owner loans rank with creditors in [x1a] corporations and [x1b] partnerships, [x2] partnerships allocate sale losses in the [x2b] profit-and-loss ratio, [x3] and while corporate shareholders owe [x3a] nothing more, general partners [x3b] must cover a deficit.
+Compare corporate liquidation with a general partnership winding up. [ti1] Both pay creditors first, including owner loans, then the rules split. [k1] A corporation pays [k1b] creditors, [k1c] preferred, then common, [k1d] and shareholders [k1e] never pay in extra cash. [k2] A general partnership pays [k2b] creditors and partner loans first, [k2c] allocates sale gain or loss in the [k2d] profit-and-loss ratio, then pays final capital balances, [k2e] and a partner in deficit [k2f] must pay cash in. [cl] Watch [ti2] a $70,000 sale loss at Kodiak Partners. [c1] Partner 1 starts with $70,000 of capital, [c2] and Partner 2 starts with $30,000. [c3] Under their equal {50/50|fifty-fifty} profit-and-loss ratio, each takes [c3b] $35,000 of loss. [df] Now settle the accounts, where [ti4] a deficit partner must pay in. [d1] Partner 1 ends at [d1b] $35,000. [d2] Partner 2 drops to [d2b] -$5,000. [d3] Partner 2 must pay [d3b] $5,000 in cash [d4] so Partner 1 receives the full [d4b] $35,000. [cm] See the [ti3] final contrast: [x1] owner loans rank with creditors in [x1a] corporations and [x1b] partnerships, [x2] partnerships allocate sale losses in the [x2b] profit-and-loss ratio, [x3] and while corporate shareholders owe [x3a] nothing more, general partners [x3b] must cover a deficit.
 
 ## Structures on one screen (recap)
 

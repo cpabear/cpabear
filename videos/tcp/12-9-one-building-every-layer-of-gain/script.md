@@ -3,7 +3,7 @@ number: 12.9
 title: One building, // every layer of gain
 subtitle: Individual vs. C corporation, from recapture to lookback
 bear: chart
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Excess §1250 | Corp. §291 / 25% | §1231 netting | 5-year lookback
 links: Gains and Losses on Asset Disposition: the chapter, practice questions, and a simulation

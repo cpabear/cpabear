@@ -3,7 +3,7 @@ number: 1.2
 title: Adjusting entries: // accruals and deferrals
 subtitle: What to do when the cash and the work fall in different years
 bear: hourglass
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Adjusting Journal Entries: the chapter, practice questions, and a simulation
 ---

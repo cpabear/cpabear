@@ -3,7 +3,7 @@ number: 13.6
 title: Ten events after year-end
 subtitle: Adjust, disclose, or leave it alone?
 bear: lantern
-voice: Rob
+voice: Wren
 spoken: shine
 links: Subsequent Events: the chapter, practice questions, and simulations
 ---

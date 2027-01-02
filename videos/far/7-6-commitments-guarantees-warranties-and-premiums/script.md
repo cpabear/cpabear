@@ -3,7 +3,7 @@ number: 7.6
 title: Commitments, guarantees, // warranties, and premiums
 subtitle: Four promises, and which ones are liabilities
 bear: star
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Commitments and Warranties: the chapter, practice questions, and a simulation
 ---

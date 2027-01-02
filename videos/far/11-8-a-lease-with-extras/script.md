@@ -3,7 +3,7 @@ number: 11.8
 title: A lease with extras
 subtitle: Maintenance, incentives, initial direct costs, and a build-out
 bear: watering-can
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Split or combine | Deal costs | Build-out | Year 1 results
 links: Lease Accounting: the chapter, practice questions, and simulations

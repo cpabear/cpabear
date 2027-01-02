@@ -3,7 +3,7 @@ number: 2.7
 title: When a client sues
 subtitle: A broken promise, a careless mistake, and a lie
 bear: coffee
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Legal Duties and Responsibilities: the chapter, its practice questions, and a simulation
 ---

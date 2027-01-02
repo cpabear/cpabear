@@ -3,7 +3,7 @@ number: 14.6
 title: State tax: one business, // several companies
 subtitle: Combined reporting, gains on business property, and state adjustments
 bear: bicycle
-voice: Rob
+voice: Boyd
 spoken: shine
 links: State and Local Taxation: the chapter, its practice questions, and a simulation
 ---
@@ -40,7 +40,7 @@ list plain
 small Allied-Signal v. Director, Division of Taxation, U.S. Supreme Court, 1992
 ```
 
-Many corporate groups run [ti1] one business through several separate corporations. [h1] One company makes the goods, and a sister sells them, forming [h1b] one integrated business. [h2] Under separate returns, intercompany pricing can park profit in [h2b] a no-tax state. [h3] So many states require [h3b] combined reporting whenever commonly owned companies run as [h3c] a unitary business. [bnd] One Supreme Court case marks the boundary. [b1] Bendix, in Michigan, bought [b1b] 20.6% of [ti2] {ASARCO|uh-SAR-koh}, a [b1c] mining company, in 1977 and 1978, and sold in 1981 for a [b3b] $211.5 million gain. [b2] The two businesses had [b2b] nothing to do with each other. [b3] Still, New Jersey taxed a share of that gain. [sup] In 1992, the Supreme Court ruled [ti3] New Jersey couldn't tax it. [s1] Because mining wasn't part of Bendix's [s1b] unitary business, [s2] the shares were pure investment property, [s2b] not business income, [s3] so New Jersey couldn't [s3b] apportion the gain. [title] In this video, we'll test [unitary] unitary groups, compare [combined] separate and combined reporting, and check [border] online Public Law {86-272|eighty-six, two seventy-two}. Then we'll sort [gains] property gains, walk [compute] five steps to state taxable income, and finish with [ptet] pass-through entity taxes.
+Many corporate groups run [ti1] one business through several separate corporations. [h1] One company makes the goods, and a sister sells them, forming [h1b] one integrated business. [h2] Under separate returns, intercompany pricing can park profit in [h2b] a no-tax state. [h3] So many states require [h3b] combined reporting whenever commonly owned companies run as [h3c] a unitary business. [bnd] One Supreme Court case marks the boundary. [b1] Bendix, in Michigan, bought [b1b] 20.6% of [ti2] ASARCO, a [b1c] mining company, in 1977 and 1978, and sold in 1981 for a [b3b] $211.5 million gain. [b2] The two businesses had [b2b] nothing to do with each other. [b3] Still, New Jersey taxed a share of that gain. [sup] In 1992, the Supreme Court ruled [ti3] New Jersey couldn't tax it. [s1] Because mining wasn't part of Bendix's [s1b] unitary business, [s2] the shares were pure investment property, [s2b] not business income, [s3] so New Jersey couldn't [s3b] apportion the gain. [title] In this video, we'll test [unitary] unitary groups, compare [combined] separate and combined reporting, and check [border] online Public Law {86-272|eighty-six, two seventy-two}. Then we'll sort [gains] property gains, walk [compute] five steps to state taxable income, and finish with [ptet] pass-through entity taxes.
 
 ## What makes a unitary group (unitary)
 

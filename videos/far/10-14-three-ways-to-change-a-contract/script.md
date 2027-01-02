@@ -3,7 +3,7 @@ number: 10.14
 title: Three ways to change // a contract
 subtitle: Separate contract, fresh start, or catch-up
 bear: biplane
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Combine | Separate | Fresh start | Catch-up
 links: Revenue Recognition: the chapter, practice questions, and simulations

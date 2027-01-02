@@ -3,7 +3,7 @@ number: 11.2
 title: Differences that // take a second look
 subtitle: Shares, goodwill, and stock options: does the gap ever close?
 bear: idea
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Fair value | Equity method | Goodwill | Stock options
 ---

@@ -3,7 +3,7 @@ number: 13.9
 title: Extra paragraphs // in an issuer's report
 subtitle: PCAOB explanatory, optional emphasis, and private-company KAMs
 bear: balloons
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: PCAOB explanatory | Optional emphasis | Nonissuer KAMs | Exam traps
 links: Emphasis of Matter and Other Matter Paragraphs: the chapter, practice questions, and a simulation
