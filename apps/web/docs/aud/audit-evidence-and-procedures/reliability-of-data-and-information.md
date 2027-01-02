@@ -570,6 +570,8 @@ list numbers
 - The auditor gets the schedule
 ```
 
+For bias, the direction of the changes matters more than any one of them. Suppose that Panda Industries' CFO changed the term of 12 leases after the tool had read them, and that every change leaves out the option to renew. One such change can be right, if Panda really plans to leave that store. But all 12 make the liability smaller. Each leaves out five more years of rent at \$100,000 a year, after the five years that are left. At 6%, those years are worth about \$3.8 million today for the 12 leases, so the liability is about \$12.8 million rather than the \$9.0 million on the schedule, and Panda's bank allows no more than \$10 million. The CFO had the opportunity, because the file could be changed, and an incentive. That does not prove that anyone did anything wrong, but the auditor cannot rely on the schedule yet. The auditor takes the 12 leases one at a time, asks what shows that Panda will leave, and, where nothing does, asks for a correction.
+
 <Picture name="waiting-contracts" />
 
 If the auditor tests the controls over the tool and finds them effective, the auditor can test fewer contracts directly. If the auditor cannot get comfortable, for example because the tool's output cannot be explained or agreed to the contracts, the auditor does not rely on the schedule and instead obtains the evidence another way, such as testing the leases directly from the contracts.

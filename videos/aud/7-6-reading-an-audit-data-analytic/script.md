@@ -39,7 +39,7 @@ list
 small @as2 Centers for Medicare & Medicaid Services, // final rule, September 27, 2024
 ```
 
-An auditor can now look at [all] [all2] every sale of a year, and not only a sample. A test like that is an audit data analytic, or {ADA|A D A}. It [ti1] can look at all of it, [st] and show you [st2] what stands out. [why] But it can't tell you [why2] why. [med] In 2023, bills to Medicare for one kind of catheter [ti2] went up by [m1] more than 5,000 percent. For a second kind, they went up by [m2] 163 percent, and for a third, by [m3] about 16. [ask] Before it called anything wrong, the agency looked for [as1] an ordinary reason, such as a new product. [as2] For the first two kinds, it couldn't find [as2b] a clear one. [as3] So it [as3b] left those bills out of the figures that it uses to measure other providers. [as4] The third kind, it [as4b] left alone. So when something stands out, you ask why first. [title] In this video, we'll put a year of sales on [steps chart] one chart, and find out [dots] what happened to four dots that don't belong. We'll decide [weigh zero] how bad it is. And then we'll look at [pick] other charts, [model] a regression, [ben] and the first digits of 2,000 payments.
+An auditor can now look at [all] [all2] every sale of a year, and not only a sample. A test like that is an audit data analytic, or {ADA|A D A}. It [ti1] can look at all of it, [st] and show you [st2] what stands out. [why] But it can't tell you [why2] why. [med] In 2023, bills to Medicare for one kind of catheter, a thin medical tube, [ti2] went up by [m1] more than 5,000 percent, in one year. For a second kind, they went up by [m2] 163 percent, and for a third, by [m3] about 16. [ask] Before it called anything wrong, the agency looked for [as1] an ordinary reason, such as a new product. [as2] For the first two kinds, it couldn't find [as2b] a clear one. [as3] So it [as3b] left those bills out of the figures that it uses to measure other providers. [as4] The third kind, it [as4b] left alone. So when something stands out, you ask why first. [title] In this video, we'll put a year of sales on [steps chart] one chart, and find out [dots] what happened to four dots that don't belong. We'll decide [weigh zero] how bad it is. And then we'll look at [pick] other charts, [model] a regression, [ben] and the first digits of 2,000 payments.
 
 ## The five steps (steps)
 
@@ -55,16 +55,16 @@ table A step | <At Polar Inc.
 # You can use one __@ti2 at any point__ in an audit
 cards h=270
 - @u1 ![telescope] __@u1b Find the risks__ ;; Entries at odd hours
-- @u2 ![packages] __@u2b Test a control__ ;; A three-way match ;; for every purchase
+- @u2 ![packages] __@u2b Test a control__ ;; The papers match, ;; for __@u2c every purchase__
 - @u3 ![receipts] __@u3b* Test the numbers__ ;; Every sale against ;; its shipment
 ```
 
-An {ADA|A D A} takes [ti1] five steps. [p1] First, you plan it. What do you want to know? Here, it's whether the sales at Polar are real, [p1b] in the right year, and at the right amount. [p2] Second, you get the data ready, and that means [p2b] cleaning it. [p3] Third, you ask if the data is relevant and reliable. Our shipments come from [p3b] the warehouse, and we've tested them. [p4] Fourth, you run it. We'll put all 60 sales [p4b] on one chart. [p5] And fifth, you evaluate it. You [p5b] look into what stands out, and you reach a conclusion. [use] You can use one [ti2] at any point in an audit. [u1] It can [u1b] find the risks. [u2] It can [u2b] test a control, like the three-way match, on every purchase of the year. [u3] And it can [u3b] test the numbers themselves, which is what we'll do.
+An {ADA|A D A} takes [ti1] five steps. [p1] First, you plan it. What do you want to know? Here, it's whether the sales at Polar are real, [p1b] in the right year, and at the right amount. [p2] Second, you get the data ready, and that means [p2b] cleaning it. [p3] Third, you ask if the data is relevant and reliable. Our shipments come from [p3b] the warehouse, and we've tested them. [p4] Fourth, you run it. We'll put all 60 sales [p4b] on one chart. [p5] And fifth, you evaluate it. You [p5b] look into what stands out, and you reach a conclusion. [use] You can use one [ti2] at any point in an audit. [u1] It can [u1b] find the risks, such as entries that were posted at odd hours. [u2] It can [u2b] test a control. Say that every purchase needs an order, a receiving report, and an invoice that match. You can check [u2c] all of them. [u3] And it can [u3b] test the numbers themselves, every sale against its shipment. That's what we'll do.
 
 ## Sixty sales on one chart (chart)
 
 ```screen
-# Polar Inc. sells coolers, and each dot is __@ti1 one sale__
+# Polar Inc.'s cooler costs __@ti0 $120__, and each dot is __@ti1 one sale__
 svg h=548
 <path class="gr" d="M166 476H905" /><text x="150" y="489" text-anchor="end" class="ax">$0</text>
 <path class="gr" d="M166 330H905" /><text x="150" y="343" text-anchor="end" class="ax">$20,000</text>
@@ -115,20 +115,21 @@ svg h=548
 <path d="M190 476L883 42" stroke="var(--tint)" stroke-width="14" fill="none" />
 <g fill="var(--quiet)"><circle cx="233" cy="450" r="8" /><circle cx="239" cy="445" r="8" /><circle cx="243" cy="443" r="8" /><circle cx="246" cy="443" r="8" /><circle cx="267" cy="428" r="8" /><circle cx="271" cy="425" r="8" /><circle cx="274" cy="423" r="8" /><circle cx="288" cy="418" r="8" /><circle cx="291" cy="413" r="8" /><circle cx="301" cy="407" r="8" /><circle cx="303" cy="408" r="8" /><circle cx="337" cy="380" r="8" /><circle cx="372" cy="365" r="8" /><circle cx="392" cy="354" r="8" /><circle cx="394" cy="349" r="8" /><circle cx="399" cy="349" r="8" /><circle cx="404" cy="346" r="8" /><circle cx="431" cy="329" r="8" /><circle cx="442" cy="318" r="8" /><circle cx="445" cy="317" r="8" /><circle cx="466" cy="303" r="8" /><circle cx="467" cy="309" r="8" /><circle cx="469" cy="310" r="8" /><circle cx="494" cy="291" r="8" /><circle cx="504" cy="280" r="8" /><circle cx="508" cy="273" r="8" /><circle cx="518" cy="280" r="8" /><circle cx="525" cy="275" r="8" /><circle cx="529" cy="256" r="8" /><circle cx="543" cy="254" r="8" /><circle cx="555" cy="247" r="8" /><circle cx="561" cy="245" r="8" /><circle cx="579" cy="232" r="8" /><circle cx="596" cy="222" r="8" /><circle cx="610" cy="213" r="8" /><circle cx="617" cy="209" r="8" /><circle cx="642" cy="188" r="8" /><circle cx="652" cy="191" r="8" /><circle cx="663" cy="183" r="8" /><circle cx="680" cy="181" r="8" /><circle cx="683" cy="168" r="8" /><circle cx="693" cy="168" r="8" /><circle cx="701" cy="154" r="8" /><circle cx="704" cy="146" r="8" /><circle cx="716" cy="147" r="8" /><circle cx="739" cy="136" r="8" /><circle cx="751" cy="125" r="8" /><circle cx="760" cy="119" r="8" /><circle cx="761" cy="119" r="8" /><circle cx="768" cy="116" r="8" /><circle cx="777" cy="103" r="8" /><circle cx="792" cy="99" r="8" /><circle cx="795" cy="98" r="8" /><circle cx="831" cy="77" r="8" /><circle cx="833" cy="80" r="8" /><circle cx="835" cy="72" r="8" /></g>
 <circle cx="246" cy="126" r="9" fill="var(--text)" /><circle cx="190" cy="345" r="9" fill="var(--text)" /><circle cx="750" cy="301" r="9" fill="var(--text)" /><circle cx="190" cy="213" r="9" fill="var(--text)" />
-<circle data-at="f4+0.00" data-fx="fade" data-hide="1" cx="246" cy="126" r="24" fill="none" stroke="var(--green)" stroke-width="5" />
-<text data-at="f4+0.00" data-hide="1" x="284" y="139" font-weight="500">1</text>
-<circle data-at="f4+0.35" data-fx="fade" data-hide="1" cx="190" cy="213" r="24" fill="none" stroke="var(--green)" stroke-width="5" />
-<text data-at="f4+0.35" data-hide="1" x="228" y="226" font-weight="500">4</text>
-<circle data-at="f4+0.70" data-fx="fade" data-hide="1" cx="190" cy="345" r="24" fill="none" stroke="var(--green)" stroke-width="5" />
-<text data-at="f4+0.70" data-hide="1" x="228" y="358" font-weight="500">2</text>
-<circle data-at="f4+1.05" data-fx="fade" data-hide="1" cx="750" cy="301" r="24" fill="none" stroke="var(--green)" stroke-width="5" />
-<text data-at="f4+1.05" data-hide="1" x="788" y="314" font-weight="500">3</text>
-<text data-at="f4" x="975" y="190">Four sales, far away</text>
-<text data-at="f4" x="975" y="242">from all the others</text>
-<text data-at="go" x="975" y="360" hl="go2">Pull the papers</text>
+<circle data-at="f1" data-fx="fade" data-hide="1" cx="246" cy="126" r="24" fill="none" stroke="var(--green)" stroke-width="5" />
+<text data-at="f1" data-hide="1" x="284" y="139" font-weight="500">1</text>
+<circle data-at="f2+0.3" data-fx="fade" data-hide="1" cx="190" cy="213" r="24" fill="none" stroke="var(--green)" stroke-width="5" />
+<text data-at="f2+0.3" data-hide="1" x="228" y="226" font-weight="500">4</text>
+<circle data-at="f2" data-fx="fade" data-hide="1" cx="190" cy="345" r="24" fill="none" stroke="var(--green)" stroke-width="5" />
+<text data-at="f2" data-hide="1" x="228" y="358" font-weight="500">2</text>
+<circle data-at="f3" data-fx="fade" data-hide="1" cx="750" cy="301" r="24" fill="none" stroke="var(--green)" stroke-width="5" />
+<text data-at="f3" data-hide="1" x="788" y="314" font-weight="500">3</text>
+<text data-at="f1" x="975" y="110">1: too many dollars</text>
+<text data-at="f2" x="975" y="180">2 and 4: no coolers</text>
+<text data-at="f3" x="975" y="250">3: too few dollars</text>
+<text data-at="go" x="975" y="380" hl="go2*">Pull the papers</text>
 ```
 
-Polar sells one thing, a cooler, for $120. [sca] Here's its whole year. Each dot is [ti1] one sale. [xa] Along the bottom is how many coolers were shipped. That comes from [xb] the warehouse. [ya] Up the side is how many dollars were recorded. That comes from [yb] accounting. [exp] Now, decide what you expect [ti2] before you look for anything odd. [ex1] If the warehouse shipped 100 coolers, accounting should have [ex2] about $12,000. [ln] So every sale should be [ln2] near this line, give or take a small discount or a delivery charge. [two] And it's a good test, because the two numbers come from two different places. [four] Most of the sales are where they should be. But [f4] four of them [ti3] aren't. [go] The chart can't tell you what they are, so you go and [go2] pull the papers.
+Polar sells one thing, a cooler, for [ti0] $120. [sca] Here's its whole year. Each dot is [ti1] one sale. [xa] Along the bottom is how many coolers were shipped. That comes from [xb] the warehouse. [ya] Up the side is how many dollars were recorded. That comes from [yb] accounting. [exp] Now, decide what you expect [ti2] before you look for anything odd. [ex1] If the warehouse shipped 100 coolers, accounting should have [ex2] about $12,000. [ln] So every sale should be [ln2] near this line, give or take a small discount or a delivery charge. [two] And it's a good test, because the two numbers come from two different places. [four] Most of the sales are where they should be. But four of them [ti3] aren't. [f1] One has far too many dollars for its coolers. [f2] Two have dollars, and no coolers at all. [f3] And one has too few dollars. [go] The chart can't tell you what they are, so you go and [go2] pull the papers.
 
 ## What happened to these four? (dots)
 
@@ -187,14 +188,15 @@ svg h=548
 <text data-at="d4x" data-hide="1" x="228" y="226" font-weight="500">4</text>
 <pointer from="266 213" to="594 213" class="green" data-at="d4d" bend="0.06" />
 <circle data-at="d4d+0.6" data-hide="1" cx="610" cy="213" r="9" fill="var(--green)" />
-<text data-at="d4a" x="975" y="110" class="ax">In the warehouse's records</text>
-<text data-at="d4a" x="975" y="162" hl="d4b">300 coolers, in June</text>
-<text data-at="d4c" x="975" y="270" class="ax">In our file</text>
-<text data-at="d4c" x="975" y="322" hl="d4c+0.2=yellow">Blank</text>
+<text data-at="d4" x="975" y="70" hl="d4+0.6">$36,000, no coolers</text>
+<text data-at="d4a" x="975" y="160" class="ax">In the warehouse's records</text>
+<text data-at="d4a" x="975" y="212" hl="d4b">300 coolers, in June</text>
+<text data-at="d4c" x="975" y="300" class="ax">In our file</text>
+<text data-at="d4c" x="975" y="352" hl="d4c+0.2=yellow">Blank</text>
 <text data-at="d4d" x="975" y="430" hl="d4e*">It moves to the line</text>
 ```
 
-[d1] Dot 1 is 40 coolers for [d1a] $48,000. But at $120 each, that's [d1b] $4,800. The invoice says so, too. So it's [d1c] ten times too much, because somebody typed [d1d] an extra zero. [d2] Dot 2 is $18,000, and the warehouse shipped [ti2] no coolers for it that year. [d2a] It was recorded on [d2b] December 28. [d2c] But the coolers didn't leave until [d2d] January 3. [d2e] So the sale belongs in [d2f] next year. [d3] Dot 3 is at [ti3] half the usual price. [d3a] It's 400 coolers for $24,000, or [d3b] $60 each. [d3c] But it was [d3d] a clearance sale, [d3e] and the sales director approved it [d3f] in writing, before the sale. [d3g] So the amount is [d3h] right. [d4] Dot 4 is $36,000, with no coolers. It looks [d4x] [ti4] just like dot 2. [d4a] But the warehouse did ship it: [d4b] 300 coolers, in June. [d4c] In our file, that field was left blank. [d4d] Fill it in, and dot 4 [d4e] moves to the line.
+[d1] Dot 1 is 40 coolers for [d1a] $48,000. But at $120 each, that's [d1b] $4,800. The invoice says so, too. So it's [d1c] ten times too much, because somebody typed [d1d] an extra zero. [d2] Dot 2 is $18,000, and the warehouse shipped [ti2] no coolers for it that year. [d2a] It was recorded on [d2b] December 28. [d2c] But the coolers didn't leave until [d2d] January 3, and that's when they became the customer's. [d2e] So the sale belongs in [d2f] next year. [d3] Dot 3 is at [ti3] half the usual price. [d3a] It's 400 coolers for $24,000, or [d3b] $60 each. [d3c] But it was [d3d] a clearance sale, [d3e] and the sales director approved it [d3f] in writing, before the sale. [d3g] So the amount is [d3h] right. [d4] Dot 4 is $36,000, with no coolers. It looks [d4x] [ti4] just like dot 2. [d4a] But the warehouse did ship it: [d4b] 300 coolers, in June. [d4c] In our file, that field was left blank. [d4d] Fill it in, and dot 4 [d4e] moves to the line.
 
 ## How bad is it? (weigh)
 
@@ -233,12 +235,12 @@ list
 text @pc PCAOB rules: investigate __@pc1 what was flagged__, // and consider __@pc2 what was not__
 ```
 
-So what stands out is [ti1] one of three things. [s1] It's [s1b] a misstatement, [s1c] like the extra zero, [s1d] and the sale in the wrong year. [s2] It's [s2b] unusual, but right, [s2c] like the clearance sale. [s3] Or it's [s3b] a problem with the data, [s3c] like the blank. [amt] Now add up [ti2] the misstatements. [a1] Dot 1 made sales $43,200 too high, and that's about [a1b] accuracy. [a2] Dot 2 made them $18,000 too high, and that's [a2b] cutoff. [a3] Together, it's [a3b] $61,200. [tol] Is that [ti3] too much? [to1] Our tolerable misstatement for sales is [to2] $50,000. [to3] So these two alone are more than [to4] we can accept, and we ask Polar to correct them. [more] And there could be [ti4] more. [mo1] For the extra zero, you check [mo1b] what else that person entered. [mo2] And if one sale was recorded too early, others could be, too. So you look at [mo2b] every sale in late December. [pc] For a public company, PCAOB rules say to do two things: [pc1] investigate what was flagged, and think about [pc2] what wasn't.
+So what stands out is [ti1] one of three things. [s1] It's [s1b] a misstatement, [s1c] like the extra zero, [s1d] and the sale in the wrong year. [s2] It's [s2b] unusual, but right, [s2c] like the clearance sale. [s3] Or it's [s3b] a problem with the data, [s3c] like the blank. [amt] Now add up [ti2] the misstatements. [a1] Dot 1 made sales $43,200 too high, and that's about [a1b] accuracy. [a2] Dot 2 made them $18,000 too high, and that's [a2b] cutoff. [a3] Together, it's [a3b] $61,200. [tol] Is that [ti3] too much? [to1] Our tolerable misstatement for sales is [to2] $50,000. That's the most that we can let go in this one account. [to3] So these two alone are more than [to4] we can accept, and we ask Polar to correct them. [more] And there could be [ti4] more. [mo1] For the extra zero, you check [mo1b] what else that person entered. [mo2] And if one sale was recorded too early, others could be, too. So you look at [mo2b] every sale in late December. [pc] For a public company, PCAOB rules say to do two things: [pc1] investigate what was flagged, and think about [pc2] what wasn't.
 
 ## What if nothing stands out? (zero)
 
 ```screen
-# If every dot is on the line, __@ti1 are we done__?
+# If all 60 dots are on the line, __@ti1 are we done__?
 svg h=548
 <path class="gr" d="M166 476H905" /><text x="150" y="489" text-anchor="end" class="ax">$0</text>
 <path class="gr" d="M166 330H905" /><text x="150" y="343" text-anchor="end" class="ax">$20,000</text>
@@ -258,12 +260,12 @@ svg h=548
 image fake-receipt 1:1 w=460
 [right]
 list numbers
-- @q1 __@q1b Could it have found__ // what we're worried about?
+- @q1 __@q1b Could it have found__ // what we're worried about? ;; @q1c Ours couldn't: both records were fake
 - @q2 __@q2b Is the data reliable__?
 text @q3 No exceptions is __@q3b=yellow* not proof__ // that nothing is wrong
 ```
 
-Now say that all 60 dots are on the line. [ti1] Are we done? [fk] Somebody could make up a sale of [fk1] 200 coolers at the normal price, and fake the shipping record, too. Where's that dot? It's [fk2] right on the line, with all of the real ones. [q0] So when a test finds nothing, you [ti2] ask two things. [q1] [q1b] Could it have found what you're worried about? [q2] And [q2b] is the data reliable? [q3] Finding no exceptions [q3b] isn't proof that nothing is wrong.
+Now say that all 60 dots are on the line. [ti1] Are we done? [fk] Somebody could make up a sale of [fk1] 200 coolers at the normal price, and fake the shipping record, too. Where's that dot? It's [fk2] right on the line, with all of the real ones. [q0] So when a test finds nothing, you [ti2] ask two things. [q1] [q1b] Could it have found what you're worried about? Ours [q1c] couldn't, because it only compares two records, and both of them were fake. [q2] And [q2b] is the data reliable? [q3] Finding no exceptions [q3b] isn't proof that nothing is wrong.
 
 ## Which chart, and which question? (pick)
 
@@ -283,13 +285,13 @@ svg h=400
 --- @cat
 # Four kinds of analytics, __@ti2 four questions__
 table A kind | <Its question | <At Polar Inc.
-- @w1 __@w1b Descriptive__ | <What happened? | <Total sales for each month
-- @w2 __@w2b Diagnostic__ | <Why did it happen? | <Why June was so high
-- @w3 __@w3b Predictive__ | <What is likely to happen? | <Next year's bad debts
-- @w4 __@w4b* Prescriptive__ | <What should we do? | <Which customers to test
+- @w1 __@w1b Descriptive__ | <What happened? | <__@w1c Sales for each month__
+- @w2 __@w2b Diagnostic__ | <Why did it happen? | <__@w2c Why June was high__
+- @w3 __@w3b Predictive__ | <What is likely? | <__@w3c Next year's bad debts__
+- @w4 __@w4b Prescriptive__ | <What should we do? | <__@w4c Which customers to test__
 ```
 
-We used a scatter plot, because each chart [ti1] is good at one thing. [bar] [barb] A bar chart compares groups. Or it compares this year with the budget, which is called variance analysis. [lin] [linb] A line chart shows change over time, and that's trend analysis. [sct] [sctb] A scatter plot shows how two numbers go together, and what's odd. [his] [hisb] A histogram shows how many are small, and how many are large. [hea] [heab] And a heat map shows where things pile up, like who posts entries, and at what hour. [cat] The exam also sorts analytics by [ti2] the question that they answer. [w1] What happened? That's [w1b] descriptive. [w2] Why did it happen? [w2b] Diagnostic. [w3] What's likely to happen? [w3b] Predictive. [w4] And what should we do about it? [w4b] Prescriptive. Most of what auditors do today is one of the first two.
+We used a scatter plot, because each chart [ti1] is good at one thing. [bar] [barb] A bar chart compares groups. Or it compares this year with the budget, which is called variance analysis. [lin] [linb] A line chart shows change over time, and that's trend analysis. [sct] [sctb] A scatter plot shows how two numbers go together, and what's odd. [his] [hisb] A histogram shows how many are small, and how many are large. [hea] [heab] And a heat map shows where things pile up, like who posts entries, and at what hour. [cat] The exam also sorts analytics by [ti2] the question that they answer. [w1] What happened? That's [w1b] descriptive, like Polar's [w1c] sales for each month. [w2] Why did it happen? That's [w2b] diagnostic, like finding out [w2c] why June was high. [w3] What's likely to happen? That's [w3b] predictive, like [w3c] next year's bad debts. [w4] And what should we do about it? That's [w4b] prescriptive, like a tool that tells us [w4c] which customers to test. Most of what auditors do today is one of the first two.
 
 ## A line from three years of data (model)
 
@@ -342,10 +344,11 @@ stack max=900000 The difference: $900,000
 - @rest green 50000 $50,000
 stack max=900000 We look into a difference of more than
 - @lim gray 150000 ((@lim+0.3=black $150,000))
+text @set We set that __@set2 before we started__
 text @rest3 Small enough __@rest3b* to accept__
 ```
 
-At Polar, the price gave us the line. [cu0] Cub Entertainment sells tickets, [cu1] and its prices [cu1b] change all the time. [cu2] So we use [ti1] a regression. The software finds the line, from [cu2b] 36 months of data. [reg] [re1] Each dot is one month: how many people came, and what the tickets brought in. The line comes as close as it can to [ti2] all of them. [re2] It says [re3] $150,000, plus [re4] $40 for each visitor. [drv] Since the visitors explain the revenue, they're called [drv2] the driver. [thr] But before you trust a line, [ti3] ask three things. [t1] [t1b] Does it fit? R squared is 0.94, so visitors explain [t1c] 94 percent of the ups and downs. [t2] [t2b] Is it independent? The count comes from the turnstiles, and [t2c] not from accounting. If you used receivables, a fake sale would raise both, and nothing would stand out. [t3] And [t3b] is it reliable? We tested the controls over [t3c] the turnstiles. [dec] Now use it for the year that we're auditing. December had 50,000 visitors, [us1] so we expect [us2] $2,150,000. [de1] The books say $3,050,000. [de2] That's [ti4] $900,000 too much. [gc] So we ask why, and look at the papers. Cub sold $850,000 of [gc2] gift cards that month, and called it ticket revenue. Nobody has used them yet, so it isn't revenue. [gc3] It's a liability. [rest] What about [rest2] the other $50,000? Before we started, we decided to look into any difference of more than [lim] $150,000. This one is well under that, [rest3] so it's small enough [rest3b] to accept.
+At Polar, the price gave us the line. [cu0] Cub Entertainment sells tickets, [cu1] and its prices [cu1b] change all the time. [cu2] So we use [ti1] a regression. The software finds the line, from [cu2b] 36 months of data. [reg] [re1] Each dot is one month: how many people came, and what the tickets brought in. The line comes as close as it can to [ti2] all of them. [re2] It says [re3] $150,000, plus [re4] $40 for each visitor. [drv] Since the visitors explain the revenue, they're called [drv2] the driver. [thr] But before you trust a line, [ti3] ask three things. [t1] [t1b] Does it fit? R squared is 0.94, so visitors explain [t1c] 94 percent of the ups and downs. [t2] [t2b] Is it independent? The count comes from the turnstiles, and [t2c] not from accounting. If you used receivables, a fake sale would raise both, and nothing would stand out. [t3] And [t3b] is it reliable? We tested the controls over [t3c] the turnstiles. [dec] Now use it for the year that we're auditing. December had 50,000 visitors, [us1] so we expect [us2] $2,150,000. [de1] The books say $3,050,000. [de2] That's [ti4] $900,000 too much. [gc] So we ask why, and look at the papers. Cub sold $850,000 of [gc2] gift cards that month, and called it ticket revenue. Nobody has used them yet, so it isn't revenue. [gc3] It's a liability. [rest] What about [rest2] the other $50,000? Before we started, we decided to look into any difference of more than [lim] $150,000. You [set] set that [set2] first, so that nobody can move it later to make a problem go away. This one is well under that, [rest3] so it's small enough [rest3b] to accept.
 
 ## Too many eights (ben)
 
@@ -383,7 +386,7 @@ cards h=230
 - @n4 ![three-folders] __@n4b A small file__ ;; Under 1,000
 ```
 
-One more kind of chart. In many sets of amounts, [b1] about 30 percent start with a 1, and the share falls, down to [b2] about 5 percent for a 9. That's [ti1] Benford's law. [bg] At Grizzly, an auditor looks at 2,000 vendor payments, and [b8] almost twice as many as expected start with an 8. [cl] Why so many [ti2] eights? [cl1] At Grizzly, a payment of [cl1b] $10,000 or more needs a manager's approval. [cl2] A clerk had set up [cl2b] a fake vendor, [cl3] and billed [cl3b] $8,000 to $8,999 each time. [nof] But Benford's law [ti3] doesn't fit everything. [n1] Not [n1b] assigned numbers, like the numbers on checks. [n2] Not [n2b] amounts with a limit, like meals with a daily cap. [n3] Not [n3b] set prices from a list. [n4] And not [n4b] a small file, where a few odd amounts can change everything.
+One more kind of chart. In many sets of amounts, [b1] about 30 percent start with a 1, and the share falls, down to [b2] about 5 percent for a 9. That's [ti1] Benford's law. [bg] At Grizzly, an auditor looks at 2,000 vendor payments, and [b8] 10 percent of them start with an 8. That's almost twice what the law expects. [cl] Why so many [ti2] eights? [cl1] At Grizzly, a payment of [cl1b] $10,000 or more needs a manager's approval. [cl2] A clerk had set up [cl2b] a fake vendor, [cl3] and billed [cl3b] $8,000 to $8,999 each time. [nof] But Benford's law [ti3] doesn't fit everything. [n1] Not [n1b] assigned numbers, like the numbers on checks. [n2] Not [n2b] amounts with a limit, like meals with a daily cap. [n3] Not [n3b] set prices from a list. [n4] And not [n4b] a small file, where a few odd amounts can change everything.
 
 ## From the chart to the answer (recap)
 
@@ -402,4 +405,4 @@ So the chart shows you where to look, and [ti1] you find out why. [r1] Know what
 
 ## Where to go next (outro)
 
-[links] So a dot that stands out is only a question, and the papers have the answer. [next] In the next video, we'll put this to work in a simulation, and test a year of journal entries.
+[links] So a dot that stands out is only a question, and the papers have the answer. [next] In the next video, we'll test a whole year of journal entries, and see which ones to pull.

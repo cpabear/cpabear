@@ -27,7 +27,7 @@ image lab 1:1 w=480
 list plain
 - @lab Labs __@lab2 sent files__ every day
 - @load A program put them into __@load2 a spreadsheet__
-- @old An old kind, with room for // __@full=yellow about 1,400 cases__
+- @old One case took several rows, // so it had room for __@full=yellow about 1,400__
 small @load As reported by BBC News
 --- @off
 # When it was full, __@off2=yellow the rest was left off__
@@ -35,12 +35,14 @@ small @load As reported by BBC News
 svg h=520
 <g data-at="off"><path d="M0 30H600M0 70H600M0 110H600M0 150H600M0 190H600M0 230H600" stroke="var(--green)" stroke-width="18" stroke-linecap="round" fill="none" /></g>
 <path data-at="off+0.6" d="M-10 282H610" stroke="var(--text)" stroke-width="4" fill="none" />
-<text data-at="off+0.6" x="0" y="335">Full: about 65,000 rows</text>
+<text data-at="off+0.6" x="0" y="335" hl="off1">Full: about 65,000 rows</text>
 <g data-at="off2"><path d="M0 390H600M0 430H600M0 470H600" stroke="var(--line)" stroke-width="18" stroke-linecap="round" fill="none" /></g>
 [right]
-note @n15 __@n15b 15,841 cases__ ;; Missing from the count // in eight days
-text @tol Everybody tested got __@tol2 their own result__. // The people they had met were __@tol3 told late__.
-small @off Public Health England, statement, October 4, 2020; // BBC News
+note @n15 __@n15b 15,841 cases__ ;; Missing, in eight days
+list plain
+- @tol Everybody tested got __@tol2 their result__
+- @tol1 The people they had met // were __@tol3 told late__
+small @off Public Health England, // October 4, 2020; BBC News
 --- @les
 # The check that finds it __@les1 is simple__
 cards h=300
@@ -48,7 +50,7 @@ cards h=300
 - @les3 ![desk] After the load ;; __@les3b* Count them again__
 ```
 
-An auditor can test [c1] every row of a client's file, and [c1b] not only a sample. But before any test, you [ti1] check the file. [c2] First, you make sure that you [c2b] have all of it. [c3] Then you [c3b] clean it. [eng] Here's why. In the fall of 2020, England was [ti2] counting its new {COVID|Covid} cases every day. [lab] Labs [lab2] sent in files, [load] and the {BBC|B B C} reported that a program put them into [load2] a spreadsheet. [old] It was an old kind, with room for [full] about 1,400 cases. [off] When it was full, the rest was [off2] left off. [n15] In eight days, [n15b] 15,841 cases were missing from the count. [tol] Everybody who was tested did get [tol2] their own result. But the people they'd met were [tol3] told late. [les] The check that finds this is [les1] simple. [les2] Count the rows [les2b] before you load a file, [les3] and [les3b] count them again after. [title] In this video, we'll [ask kinds keys] ask a company for its payroll data, [trip totals] make sure that all of it arrived, [date blank hash] clean it one row at a time, and find [real] the one row that we shouldn't clean.
+An auditor can test [c1] every row of a client's file, and [c1b] not only a sample. But before any test, you [ti1] check the file. [c2] First, you make sure that you [c2b] have all of it. [c3] Then you [c3b] clean it. [eng] Here's why. In the fall of 2020, England was [ti2] counting its new {COVID|Covid} cases every day. [lab] Labs [lab2] sent in files, [load] and the {BBC|B B C} reported that a program put them into [load2] a spreadsheet. [old] It was an old kind, and each case took several rows, so it only had room for [full] about 1,400 cases. [off] When it was full, at [off1] about 65,000 rows, the rest was [off2] left off. [n15] In eight days, [n15b] 15,841 cases were missing from the count. [tol] Everybody who was tested did get [tol2] their own result. [tol1] But the people they'd met were [tol3] told late. [les] The check that finds this is [les1] simple. [les2] Count the rows [les2b] before you load a file, [les3] and [les3b] count them again after. If the two numbers don't match, some rows were lost. [title] In this video, we'll [ask kinds keys] ask a company for its payroll data, [trip totals] make sure that all of it arrived, [date blank hash] clean it one row at a time, and find [real] the one row that we shouldn't clean.
 
 ## What do you ask for? (ask)
 
@@ -71,7 +73,7 @@ doc Data request ;; Koala Inc., payroll
 - @d5 __@d5b A data dictionary__ | What each field means
 ```
 
-Koala sells tents and hiking boots, and we're auditing its [ti1] payroll. [k0] We have two questions. [t1] Was everybody [t1b] on staff on the day that they were paid? [t2] And was anybody [t2b] paid twice? [req] So we ask for the data, and we say [ti2] exactly what we need. [d1] The period: [d1b] the whole year. [d2] The system it comes from, and [d2b] which tables. [d3] The fields: [d3b] check number, employee number, date, and amount. [d4] Then the [d4b] control totals: how many rows there are, and how many dollars. [d5] And a [d5b] data dictionary, which says what each field means, and what kind of data it is.
+Koala sells tents and hiking boots, and we're auditing its [ti1] payroll. [k0] We have two questions. [t1] Was everybody [t1b] on staff on the day that they were paid? [t2] And was anybody [t2b] paid twice? [req] So we ask for the data, and we say [ti2] exactly what we need. [d1] The period: [d1b] the whole year. [d2] The system it comes from, and [d2b] which tables. [d3] The fields: [d3b] check number, employee number, date, and amount. [d4] Then the [d4b] control totals: how many rows there are, and how many dollars, so that we can check what we get. [d5] And a [d5b] data dictionary, which says what each field means, and what kind of data it is.
 
 ## Numbers you can't add (kinds)
 
@@ -122,14 +124,13 @@ text @nor This is called __@nor2* normalization__
 [left 48]
 table Employees | <Name | <Hired
 - @pk ((@pk1 212)) | <Ada | <March 1
-- @pk 213 | <Kit | <October 1
 - @pk 215 | <Sam | <June 15
-note @pk2 __@pk3* Primary key__ ;; No other row in this table has it
+note @pk2 __@pk3* Primary key__ ;; No other row has it
 [right]
 table Payments | <Employee | <Paid
 - @fk 702 | <((@fk1 212)) | <12/05
 - @fk 705 | <215 | <12/05
-note @fk2 __@fk3* Foreign key__ ;; It points to a row in the other table
+note @fk2 __@fk3* Foreign key__ ;; It points to the other table
 --- @join
 # So was Ada __@ti3 on staff__ that day?
 timeline 0..12 pad=0
@@ -140,7 +141,7 @@ timeline 0..12 pad=0
 text @yes __@yes1* Yes__
 ```
 
-Payroll isn't one table. [pay] One has [pay2] the payments, [emp] and another has [emp2] the employees. That way, each fact is kept [ti1] in one place, and there's only one copy to fix. [nor] It's called [nor2] normalization. [two] The employee number [ti2] joins them. [pk] In the employees' table, Ada is [pk1] 212, [pk2] and no other row has that number. That's a [pk3] primary key. [fk] In the payments' table, check 702 went to [fk1] 212. [fk2] Here, the number points to a row in the other table, so it's a [fk3] foreign key. [join] Now we can ask if Ada was [ti3] on staff that day. [hr1] Ada was hired on [hr2] March 1, [hr3] and paid on [hr4] December 5. [yes] So [yes1] yes. A computer can do that for every check of the year.
+Payroll isn't one table. [pay] One has [pay2] the payments, [emp] and another has [emp2] the employees. That way, each fact is kept [ti1] in one place, and there's only one copy to fix. [nor] It's called [nor2] normalization. [two] The employee number [ti2] joins them. [pk] In the employees' table, Ada is [pk1] 212, [pk2] and no other row has that number. That's a [pk3] primary key. [fk] In the payments' table, check 702 went to [fk1] 212. Ada gets paid many times a year, so 212 can show up here again and again. [fk2] It only points to a row in the other table, so here it's a [fk3] foreign key. [join] Now we can ask if Ada was [ti3] on staff that day. [hr1] Ada was hired on [hr2] March 1, [hr3] and paid on [hr4] December 5. That's after the first day of work, [yes] so [yes1] yes. A computer can do that for every check of the year.
 
 ## Three steps where data gets lost (trip)
 
@@ -160,7 +161,7 @@ svg h=400
 <text data-at="wh2" x="770" y="330" text-anchor="middle" class="ax">It had no room for all of them</text>
 ```
 
-Next, the data has to get to us. That takes [ti1] three steps, called {ETL|E T L} for short. [e1] [e1b] Extract: you pull it out of the client's system. The risk is that [e2] rows, or whole months, [e2b] are missing. [tr1] [tr1b] Transform: you clean it, and put it all in one format. The risk is that [tr2] you [tr2b] add a mistake of your own. [l1] And [l1b] load: you put it into your own software. The risk is that [l2] rows [l2b] are cut off. [which] So which step [ti2] went wrong in England? The labs had sent their files. It was [wh1] the load. [wh2] The spreadsheet didn't have room for all of them.
+Next, the data has to get to us. That takes [ti1] three steps, called {ETL|E T L} for short. [e1] [e1b] Extract: you pull it out of the client's system. The risk is that [e2] rows, or whole months, [e2b] are missing. [tr1] [tr1b] Transform: you clean it, and put it all in one format. The risk is that [tr2] you [tr2b] add a mistake of your own. [l1] And [l1b] load: you put it into your own software. The risk is that [l2] rows [l2b] are cut off. [which] So which step [ti2] went wrong in England? The labs had sent their files, and the files were fine. It was [wh1] the load. [wh2] The spreadsheet didn't have room for all of them, so the last rows were cut off.
 
 ## Compare the totals first (totals)
 
@@ -204,12 +205,12 @@ svg h=430
 <text data-at="g2b" x="1220" y="345" hl="g2b">All 12 months</text>
 ```
 
-[f0] Here's one payday from Koala's file, so that we can see [ti1] every row. A few already look odd: [o1] a check that's in there twice, [o2] a date in May, [o3] and a blank. [cmp] But before we clean anything, we compare the file with [ti2] the control totals. [c1] Koala's system has [c1b] 7 rows. [c2] Our file has [c2b] 8. [c3] Koala's system has [c3b] $20,400. [c4] We have [c4b] $23,000. [c5] So we have [c5b] 1 row too many, [c6] and [c6b] $2,600 too much. [c7] You look into [c7b] any difference, however small. [dup] And here it is. Check 704 is in the file [ti3] twice. [d1] It's the [d1b] same check, [d1c] the same employee, and the same amount. [d2] Koala's system has it [d2b] once, [d3] so the second row is only a copy, and it goes. [d4] Now [d4b] both totals agree. [d5] But what if Koala's system had it twice, too? Then somebody may really have been [d6] paid twice, and you'd keep both rows. [gap] Next, do two [ti4] more quick checks. [g1] The check numbers run from 701 to 707, with [g1b] no gaps. [g2] And in the full file, the dates should cover [g2b] all 12 months.
+[f0] Here's one payday from Koala's file, so that we can see [ti1] every row. Each row is one check, with its number, the employee, the date, and the amount. A few of them already look odd: [o1] a check that's in there twice, [o2] a date in May, [o3] and a blank. We'll get to all of them. [cmp] But before we clean anything, we compare the file with [ti2] the control totals. [c1] Koala's system has [c1b] 7 rows. [c2] Our file has [c2b] 8. [c3] Koala's system has [c3b] $20,400. [c4] We have [c4b] $23,000. [c5] So we have [c5b] 1 row too many, [c6] and [c6b] $2,600 too much. [c7] You look into [c7b] any difference, however small. [dup] And here it is. Check 704 is in the file [ti3] twice. [d1] It's the [d1b] same check, [d1c] the same employee, and the same amount. [d2] Koala's system has it [d2b] once, [d3] so the second row is only a copy, and it goes. [d4] Now [d4b] both totals agree. [d5] But what if Koala's system had it twice, too? Then somebody may really have been [d6] paid twice, and you'd keep both rows. [gap] Next, do two [ti4] more quick checks. [g1] The check numbers run from 701 to 707, with [g1b] no gaps. A gap could be a check that got lost, or one that somebody doesn't want us to see. [g2] And in the full file, the dates should cover [g2b] all 12 months. If the first one is in February, then a month is missing.
 
 ## Paid before the first day? (date)
 
 ```screen
-# Check 703: was Kit paid __@ti1=yellow too early__?
+# Was Kit paid __@ti1=yellow too early__?
 table Check | <Employee | <Date | Amount
 - @t3 703 | <213, Kit | <__@t3b=yellow 05/12__ | $2,800
 timeline 0..12 pad=0
@@ -233,7 +234,7 @@ table Check | <In the file | <Kind of field | <Clean
 text @fx2 Text becomes __@fx2b* a real date__, in one format
 ```
 
-[t3] Now check 703. Its date is [t3b] {05/12|zero five slash twelve}, so it looks as if Kit was paid on [may] [may2] May 12. But Kit was [hir] hired on [hir2] October 1. Was somebody paid almost five months [ti1] too early? [syd] Before you worry, ask [ti2] who typed the date. [sy1] Kit works in [sy1b] Sydney. [sy0] In the United States, the month comes first. [sy2] In Australia, the day does. So this is [sy3] December 5, the same payday as the rest. [fix] And if one date from Sydney is like that, you check [ti3] every date from that office. [fx0] In the file, every date is only text. [fx1] We turn each one [fx1b] [fx2] into [fx2b] a real date, in one format.
+[t3] Now check 703. Its date is [t3b] {05/12|zero five slash twelve}, so it looks as if Kit was paid on [may] [may2] May 12. But Kit was [hir] hired on [hir2] October 1. Was somebody paid almost five months [ti1] too early? [syd] Before you worry, ask [ti2] who typed the date. [sy1] Kit works in [sy1b] Sydney. [sy0] In the United States, the month comes first. [sy2] In Australia, the day does. So this is [sy3] December 5, the same payday as the rest. [fix] And if one date from Sydney is like that, you check [ti3] every date from that office. [fx0] In the file, every date is only text, and a computer can't tell which text comes first in time. [fx1] We turn each one [fx1b] [fx2] into [fx2b] a real date, in one format.
 
 ## The blank on check 706 (blank)
 
@@ -244,7 +245,7 @@ image one-gap 1:1 w=460
 [right]
 table Check | <Employee | <Date | Amount
 - @b1 705 | <215 | <12/05 | $3,300
-- @b1 706 | <__@b2=yellow Blank__ | <12/05 | $2,700
+- @b1 706 | <__@b2=yellow Blank__ | <12/05 | __@b3 $2,700__
 - @b1 707 | <219 | <12/05 | $3,500
 --- @del
 # Delete the row, and __@ti2=yellow the totals are wrong__
@@ -268,7 +269,7 @@ image old-cards 1:1 w=470
 [right]
 note @ss1 __@ss1b 6.5 million__ ;; Aged 112 or older, // with no date of death
 note @ss2 __@ss2b 35__ ;; People that old known // to be living in the world
-small @ssa Social Security Administration, // Office of the Inspector General, A-06-14-34030, March 2015
+small @ssa Social Security Administration, // Office of the Inspector General, March 2015
 --- @who
 # Were they __@ti5 being paid__?
 svg h=480
@@ -280,7 +281,7 @@ text @ss6 A blank is __@ss6b* a question about the data first__
 small @who The same audit, March 2015
 ```
 
-[b1] On check 706, the employee number [ti1] is missing. The field is [b2] blank. [del] You could just delete the row. [de0] But then you'd have 6 checks [de1] and [de1b] $17,700, and [ti2] your totals would be wrong. [de2] $2,700 that Koala really paid would be gone. [de3] A row that's hard to use is [de3b] still a row. [src] So don't delete it, and [ti3] don't guess. [as0] Go back to Koala's system. [as1] There, check 706 went to [as2] employee 216. [as3] You look it up [as3b] in the source. [ssa] Blanks are easy to misread. In 2015, auditors at [ti4] Social Security found [ss1] about [ss1b] 6.5 million people in its files who were 112 or older, with no date of death. [ss2] In the whole world, only [ss2b] 35 people that old were known to be living. [who] Were all of those people [ti5] being paid? No. [ss3] [ss3b] Almost none were. Payments went to 266 of the numbers. [ss4] 13 of those were probably right, [ss5] and [ss5b] 253 were mistakes in the records. [ss6] So a blank is [ss6b] a question about the data first.
+[b1] On check 706, the employee number [ti1] is missing. The field is [b2] blank, so we don't know who got that [b3] $2,700. [del] You could just delete the row. [de0] But then you'd have 6 checks [de1] and [de1b] $17,700, and [ti2] your totals would be wrong. [de2] $2,700 that Koala really paid would be gone. [de3] A row that's hard to use is [de3b] still a row. [src] So don't delete it, and [ti3] don't guess. [as0] Go back to Koala's system. [as1] There, check 706 went to [as2] employee 216. [as3] You look it up [as3b] in the source. [ssa] Blanks are easy to misread. In 2015, auditors at [ti4] Social Security found [ss1] about [ss1b] 6.5 million people in its files who were 112 or older, with no date of death. [ss2] In the whole world, only [ss2b] 35 people that old were known to be living. [who] Were all of those people [ti5] being paid? No. [ss3] [ss3b] Almost none were. Payments went to 266 of the numbers. [ss4] 13 of those were probably right, [ss5] and [ss5b] 253 were mistakes in the records. [ss6] So a blank is [ss6b] a question about the data first.
 
 ## What the totals can't see (hash)
 
@@ -312,14 +313,10 @@ So now the totals agree. Is every row right? Not always. [h1] Say that check 702
 
 ```screen
 # The file is clean, so __@ti1 run the tests__
-table tight Check | <Employee | <Paid twice? | <On staff on December 5?
-- @r0 701 | <211 | <@r1 No | <@r2 Yes
-- @r0 702 | <212 | <@r1 No | <@r2 Yes
-- @r0 703 | <213 | <@r1 No | <@r2 Yes
-- @r0 704 | <214 | <@r1 No | <@r2 Yes
-- @r0 705 | <215 | <@r1 No | <@r2 Yes
-- @r0 706 | <216 | <@r1 No | <@r2 Yes
+table tight Check | <Employee | <Paid twice? | <On staff that day?
+- @r0 701 to 706 | <211 to 216 | <@r1 No | <@r2 Yes
 - @r0 707 | <219 | <@r1 No | <@r3 __@r3b=yellow* Not in the employees' table__
+text @r4 Koala Inc.'s system has __@r4b the same number__
 --- @inv
 # $3,500 went to __@ti2=yellow a number with no name__
 [left 38]
@@ -333,13 +330,13 @@ text @i4 A new employee, or __@i5=yellow somebody who doesn't exist__
 --- @log
 # Write down __@ti3 everything that you changed__
 doc Changes to the payroll file ;; Koala Inc., one payday
-- @lo1 Check 704 | __@lo1b The copy removed__: the system has it once
-- @lo2 Check 703 | __@lo2b December 5__: the day comes first in Sydney
-- @lo3 Check 706 | __@lo3b Employee 216__: from the payroll system
+- @lo1 Check 704 | __@lo1b One copy removed__
+- @lo2 Check 703 | __@lo2b Date: December 5__
+- @lo3 Check 706 | __@lo3b Employee: 216__
 - @lo4 (total) 7 rows, $20,400 | __@lo4b* Agrees with the system__
 ```
 
-[r0] The file is clean, so we can [ti1] run our tests. [r1] Was anybody paid twice? No. [r2] Was everybody on staff that day? For six of the checks, yes. [r3] But check 707 went to employee 219, who is [r3b] not in the employees' table. And that isn't a mistake in our file. Koala's system has the same number. [inv] So [ti2] $3,500 went to a number with no name. This is the row that you don't clean. [i1] You [i1b] ask who employee 219 is. [i2] You find out [i2b] who approved the check, [i3] and [i3b] whose bank account got the money. [i4] It could be a new employee who isn't in the table yet. Or it could be [i5] somebody who doesn't exist. [log] Last, you write down [ti3] everything that you changed. [lo1] [lo1b] One copy removed, [lo2] [lo2b] one date fixed, [lo3] and [lo3b] one blank filled in, each with its reason. [lo4] And the clean file still [lo4b] agrees with the system.
+[r0] The file is clean, so we can [ti1] run our tests. [r1] Was anybody paid twice? No, each check is there once, for a different employee. [r2] Was everybody on staff that day? For six of the checks, yes. [r3] But check 707 went to employee 219, who is [r3b] not in the employees' table. And that isn't a mistake in our file. [r4] Koala's system has [r4b] the same number. [inv] So [ti2] $3,500 went to a number with no name. This is the row that you don't clean. [i1] You [i1b] ask who employee 219 is. [i2] You find out [i2b] who approved the check, [i3] and [i3b] whose bank account got the money. [i4] It could be a new employee who isn't in the table yet. Or it could be [i5] somebody who doesn't exist. [log] Last, you write down [ti3] everything that you changed. Each change needs its reason. [lo1] On check 704, [lo1b] one copy was removed, because the system has it once. [lo2] On check 703, the date is now [lo2b] December 5, because Sydney puts the day first. [lo3] And check 706 now says [lo3b] employee 216, because that's what the system says. [lo4] And the clean file still [lo4b] agrees with the system.
 
 ## Before you trust a file (recap)
 

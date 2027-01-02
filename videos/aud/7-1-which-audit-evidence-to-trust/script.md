@@ -29,9 +29,9 @@ svg h=160
 <picture name="bank" x="931" y="156" width="160" height="152" />
 <picture name="bank" x="1213" y="156" width="160" height="152" />
 <picture name="bank" x="1495" y="156" width="160" height="152" />
-stack max=1000 What the company, a technology firm in India, said it had at six banks
+stack max=1000 What it said it had, at six banks
 - @bil gray 1000 __@bil2 More than $1 billion__
-stack max=1000 What was really there, as its chairman admitted in January 2009
+stack max=1000 What its chairman admitted, in January 2009
 - @adm green 70 __@adm2 About $70 million__
 --- @two
 # Two replies __@ti3 about one bank__, in 2008
@@ -58,7 +58,7 @@ small @quo PCAOB, April 5, 2011
 text @pth It matters __@pth2* how the evidence reached you__
 ```
 
-Audit evidence is [ev] everything that an auditor uses to decide if [ev3] the numbers are right. Our opinion rests on it, so it has to be [ti1] two things. [suf] Sufficient, which means that there's [suf2] enough of it. [app] And appropriate, which means that it's [app2] good. Some of it is a lot better than the rest, and here's a case that shows why. [sat] Satyam was a large technology company in India. It said that it had [ti2] a lot of cash: [bil] more than [bil2] $1 billion, at six banks. [adm] It really had about [adm2] $70 million. [two] The PCAOB said that Satyam's auditor had a warning in 2008: [ti3] two replies about the same bank. [co] One had come through the company, and it showed about [c1] $176 million in deposits. [di] The other had come straight from the bank, and it showed [c0] none. None at all. [quo] So the two replies [ti4] didn't agree. And the auditor, it said, [nos] took no steps to look into this, quote, "potentially [inv] conflicting audit evidence." [pth] So it matters what a piece of paper says, and it matters [pth2] how it reached you. [title] In this video, we'll take six pieces of evidence, and [order] put them in order, from the weakest to the strongest. We'll see what makes a good one [drop] lose its value, and what [relevant] even the best one can't tell you. Then we'll look at [entity] a report that the company made, [enough] how much evidence is enough, and [old] what to do when you can't get it.
+Audit evidence is [ev] everything that an auditor uses to decide if [ev3] the numbers are right. The audit opinion rests on it, so it has to be [ti1] two things. [suf] Sufficient, which means that there's [suf2] enough of it. [app] And appropriate, which means that it's [app2] good. Some of it is a lot better than the rest, and here's a case that shows why. [sat] Satyam was a large technology company in India. It said that it had [ti2] a lot of cash: [bil] more than [bil2] $1 billion, at six banks. In January 2009, its chairman admitted that [adm] it really had about [adm2] $70 million. [two] The PCAOB said that Satyam's auditor had a warning in 2008: [ti3] two replies about the same bank. [co] One had come through the company, and it showed about [c1] $176 million in deposits. [di] The other had come straight from the bank, and it showed [c0] none. None at all. [quo] So the two replies [ti4] didn't agree. And the auditor, it said, [nos] took no steps to look into this, quote, "potentially [inv] conflicting audit evidence." [pth] So it matters what a piece of paper says, and it matters [pth2] how it reached you. [title] In this video, we'll take six pieces of evidence, and [order] put them in order, from the weakest to the strongest. We'll see what makes a good one [drop] lose its value, and what [relevant] even the best one can't tell you. Then we'll look at [entity] a report that the company made, [enough] how much evidence is enough, and [old] what to do when you can't get it.
 
 ## One number to check (six)
 
@@ -80,10 +80,11 @@ cards h=250
 - @p4 ![big-copier] __@m4 A scan__ of a letter // that it signed
 - @p5 ![letter] __@m5 The original__ // of that letter
 - @p6 ![mailbox] __@m6 A reply__ that it sent // straight to us
+text @al All six say __@al2* $240,000__
 text @rel Reliable: __@rel2* how much can you believe it__?
 ```
 
-Here's the number that we'll check. [bc] Bear Co. makes [bc2] garden chairs. [pi] Panda Industries runs [pi2] hotels, and it bought a lot of those chairs, and [ti1] hasn't paid yet. [rec] So Bear's balance sheet says that Panda owes it [amt] $240,000. [pcs] We're the auditors, and we have six pieces of evidence for that number. Three are [ti2] from Bear. [p1] [m1] The controller told us about it. [p2] There's [m2] a spreadsheet, [p3] and there's Bear's [m3] ledger. [cus] And three are [ti3] from Panda. [p4] Bear's office gave us [m4] a scan of a letter that Panda signed, [p5] and [m5] the original of that letter. [p6] And Panda sent [m6] a reply straight to us. All six say $240,000. But we shouldn't trust them all the same. [rel] The word for that is reliable: [rel2] how much can you believe it?
+Here's the number that we'll check. [bc] Bear Co. makes [bc2] garden chairs. [pi] Panda Industries runs [pi2] hotels, and it bought a lot of those chairs, and [ti1] hasn't paid yet. [rec] So Bear's balance sheet says that Panda owes it [amt] $240,000. [pcs] We're the auditors, and we have six pieces of evidence for that number. Three are [ti2] from Bear. [p1] [m1] The controller told us about it. [p2] There's [m2] a spreadsheet, [p3] and there's Bear's [m3] ledger. [cus] And three are [ti3] from Panda. [p4] Bear's office gave us [m4] a scan of a letter that Panda signed, [p5] and [m5] the original of that letter. [p6] And Panda sent [m6] a reply straight to us. [al] All six say [al2] $240,000. But we shouldn't trust them all the same. [rel] The word for that is reliable: [rel2] how much can you believe it?
 
 ## Put them in order (order)
 
@@ -102,6 +103,8 @@ svg h=640
 <picture name="ledger" x="652" y="320" width="150" height="150" data-at="s3" />
 <text class="sm" x="652" y="528" text-anchor="middle" data-at="s3">Bear Co.'s<tspan x="652" dy="42">ledger</tspan></text>
 <text class="sm" x="652" y="628" text-anchor="middle" data-at="s3" hl="w3*">Good controls</text>
+<text x="830" y="110" data-at="o1">The standards do not rank these six</text>
+<text x="830" y="170" data-at="o2" hl="o3*">They give us five general rules</text>
 <text class="ax" x="928" y="528" text-anchor="middle">?</text>
 <text class="ax" x="1204" y="528" text-anchor="middle">?</text>
 <text class="ax" x="1480" y="528" text-anchor="middle">?</text>
@@ -145,7 +148,7 @@ table More reliable | Less reliable
 text @exc Every one of them __@exc2=yellow has exceptions__
 ```
 
-How do you put them in order? The standards don't rank all six for us, but they give us five general rules. We'll start at the bottom, [ti1] inside the company. [s1] The weakest is what the controller told us. It's only talk, so if it's wrong, we have [w1] nothing to go back to. [s2] Next is the controller's spreadsheet. It's the same person, but now it's [w2] in writing, and that beats talk. Still, anybody can type a number into a cell. [s3] Then comes Bear's ledger. That's from inside the company, too, but we've tested the controls over it, and [w3] they work. [out] Now we [ti2] leave the company. [s4] The scan is a letter that Panda signed, and somebody [w4] outside of Bear is more independent than Bear is. [s5] [w5] The original is better still, because a scan is easier to change. [s6] And at the top is the reply that came [w6] straight to us. Nobody at Bear ever touched it. [gr] So here are those [ti3] five rules, and the exam asks about them all the time. [g1] [h1] Outside the company beats inside. [g2] If it's from inside, [h2] good controls make it better. [g3] Getting it [h3] ourselves beats getting it from somebody else. [g4] [h4] Written beats spoken. [g5] And [h5] an original beats a copy. [exc] But they're only general rules. Every one of them [exc2] has exceptions.
+How do you put them in order? [o1] The standards don't rank all six for us, [o2] but they give us [o3] five general rules. We'll start at the bottom, [ti1] inside the company. [s1] The weakest is what the controller told us. It's only talk, so if it's wrong, we have [w1] nothing to go back to. [s2] Next is the controller's spreadsheet. It's the same person, but now it's [w2] in writing, and that beats talk. Still, anybody can type a number into a cell. [s3] Then comes Bear's ledger. That's from inside the company, too, but we've tested the controls over it, and [w3] they work. [out] Now we [ti2] leave the company. [s4] The scan is a letter that Panda signed, and somebody [w4] outside of Bear is more independent than Bear is. [s5] [w5] The original is better still, because a scan is easier to change. [s6] And at the top is the reply that came [w6] straight to us. Nobody at Bear ever touched it. [gr] So here are those [ti3] five rules, and the exam asks about them all the time. [g1] [h1] Outside the company beats inside. [g2] If it's from inside, [h2] good controls make it better. [g3] Getting it [h3] ourselves beats getting it from somebody else. [g4] [h4] Written beats spoken. [g5] And [h5] an original beats a copy. [exc] But they're only general rules. Every one of them [exc2] has exceptions.
 
 ## When a good one turns bad (drop)
 
@@ -203,10 +206,10 @@ Here's one kind of exception. [fr] Panda's reply is [fr2] from outside the compa
 # Does the reply tell us __@ti1 everything__?
 [left 52]
 doc Reply to the auditor ;; Panda Industries
-- @let At December 31, Year 1,
-- @let we owed Bear Co. __@let2* $240,000__.
+- @let0 At December 31, Year 1,
+- @let0 we owed Bear Co. __@let2* $240,000__.
 [right]
-note @clean Nothing is wrong with it ;; It is written, original, // and it came straight to us
+note @clean Nothing is wrong with it ;; It is __@cl2 written__, it is __@cl3 original__, // and it came __@cl4 straight to us__
 --- @ask3
 # Three questions, and __@ti3 one answer__
 table What we want to know | The assertion | The reply
@@ -221,22 +224,33 @@ image unpaid-chairs 1:1 w=500
 [right]
 list numbers
 - @v1 Did the customer __@v1b pay in January__?
-- @v2 Is the allowance for // credit losses __@v2b big enough__?
+- @v2 Is the allowance for // credit losses __@v2b big enough__? ;; What Bear Co. __@v2c does not expect to collect__
 text @nev Strong evidence for one assertion // __@nev2=yellow* never replaces__ evidence for another
 ```
 
-Now say that [clean] nothing's wrong with Panda's reply. It says, "At December 31, [let] we owed Bear [let2] $240,000." Does that tell us [ti1] everything that we want to know? [ask3] Let's ask it three questions. [q1] First, [q1b] is the debt real? That's existence, and the answer is [a1] yes. That's [ti3] the one that it answers. [q2] [q2b] Will Panda pay it? That's valuation, and [a2] [a2b] we can't tell. You can admit that you owe $240,000, and not have a dollar in the bank. [q3] And [q3b] did Bear leave out some other customer? [a3] A letter to this one [a3b] can't tell us that, either. [rv] So reliable is only half of appropriate. The other half is relevant: does it [rv2] answer the question that we're asking? [val] For valuation, we look [ti2] somewhere else. [v1] Did Panda [v1b] pay in January? [v2] And is Bear's allowance for credit losses [v2b] big enough? [nev] The exam loves this one. Strong evidence for one assertion [nev2] never replaces evidence for another.
+Now say that [clean] nothing's wrong with Panda's reply. It's [cl2] written, it's [cl3] an original, and it came [cl4] straight to us. [let0] It says, "At December 31, we owed Bear [let2] $240,000." Does that tell us [ti1] everything that we want to know? [ask3] Let's ask it three questions. [q1] First, [q1b] is the debt real? That's existence, and the answer is [a1] yes. That's [ti3] the one that it answers. [q2] [q2b] Will Panda pay it? That's valuation, and [a2] [a2b] we can't tell. You can admit that you owe the money, and not have a dollar in the bank. [q3] And [q3b] did Bear leave out some other customer? [a3] A letter to this one [a3b] can't tell us that, either. [rv] So reliable is only half of appropriate. The other half is relevant: does it [rv2] answer the question that we're asking? [val] For valuation, we look [ti2] somewhere else. [v1] Did Panda [v1b] pay in January? [v2] And is Bear's allowance for credit losses [v2b] big enough? That's Bear's estimate of what [v2c] it won't collect. [nev] And here's the rule to remember: strong evidence for one assertion [nev2] never replaces evidence for another.
 
 ## A report that Bear made (entity)
 
 ```screen
+# A lot of evidence __@ti0 comes from the company__
+[left 38]
+image monitor 1:1 w=440
+[right]
+big Reports from its own computer
+list plain
+- @ip1 What __@ip1b customers owe__ it
+- @ip2 What __@ip2b equipment__ it owns
+- @ip3 What it __@ip3b sold__ this year
+text @ip4 __@ip4b* Information produced by the entity__
+--- @ag0
 # __@ti1 Test the report__ before you use it
 [left 52]
 doc What customers owe Bear Co. ;; December 31, Year 1
 - @ag Not due yet | $610,000
-- 1 to 30 days late | $190,000
-- Over 30 days late | $100,000
-- (total) Total | $900,000
+- @ag1 1 to 30 days late | $190,000
+- @ag2 Over 30 days late | $100,000
+- (total) @ag3 Total | __@ag4 $900,000__
 [right]
 list numbers
 - @e1 __@e1b* Is it complete__? ;; Agree the total to __@e1c the ledger__
@@ -246,22 +260,21 @@ list numbers
 stack max=100000 What the report says
 - @e3c gray 100000 $100,000 ;; __@e3d=yellow Over 30 days late__
 stack max=100000 What we need to know
-- @e4 gray 62000 $62,000 ;; 31 to 90 days
-- @e4+0.5 gray 26000 $26,000 ;; 91 days to a year
+- @e4 gray 62000 $62,000 ;; Up to 90 days
+- @e4b gray 26000 $26,000 ;; Up to a year
 - @e5 green 12000 $12,000 ;; __@e5b Over a year__
 text @e6 Then __@e6b* ask for a better report__
 --- @att
-# Four things to ask about __@ti2 any data__
+# The AICPA's four questions about __@ti2 any data__
 cards h=180
 - @at1 ![three-folders] __@y1* Completeness__ ;; Is anything missing?
 - @at2 ![calculator-tape] __@y2* Accuracy__ ;; Is anything wrong?
 - @at3 ![stamp] __@y3* Authenticity__ ;; Is it what it says it is?
-- @at4 ![covered-eyes] __@y4* Susceptibility to // management bias__ ;; Did they shape it?
-text @ais These apply to __@ais2* system reports, outside data, and AI-generated schedules__
-small @att AICPA auditing standards
+- @at4 ![covered-eyes] __@y4* Susceptibility to // management bias__ ;; Could management // have shaped it?
+text @ais Ask about __@ais2* any source__, even an AI tool
 ```
 
-A lot of our evidence is a report from the company's own computer. [ag] Here's what every customer owes Bear, sorted by how late it is. We'd like to use it to check that allowance. We can, but [ti1] we have to test it first. [e1] Is it [e1b] complete? We can agree the total to [e1c] the ledger. [e2] Is it [e2b] accurate? We pick some customers, and check the dates against [e2c] the bills. [e3] And is it [e3b] detailed enough for what we need? [e3c] This one puts everybody who's [e3d] over 30 days late on one line. [e4] We need to see how late they really are, [e5] because [e5b] $12,000 of that is over a year late, and may never be paid. [e6] So we [e6b] ask for a better report. [att] For [ti2] any kind of data, the {AICPA's|A I C P A's} standards name four things to look at. [at1] [y1] Completeness: is anything missing? [at2] [y2] Accuracy: is anything wrong? [at3] [y3] Authenticity: is it really what it says it is? [at4] And [y4] susceptibility to management bias, which asks if management could have shaped it. [ais] Those same four checks apply whether the evidence comes from [ais2] the company's system, an outside source, or an {AI|A I} tool.
+A lot of our evidence [ti0] comes from the company itself, in reports from its own computer. [ip1] There's a list of what [ip1b] customers owe it, [ip2] what [ip2b] equipment it owns, [ip3] and what it [ip3b] sold. [ip4] The standards call this [ip4b] information produced by the entity, and the entity just means the company. [ag0] Here's what every customer owes Bear, sorted by how late it is. [ag] Some of it isn't due yet, [ag1] some is a little late, [ag2] and some is very late. [ag3] In all, it's [ag4] $900,000. We'd like to use this to check the allowance. We can, but [ti1] we have to test it first. [e1] Is it [e1b] complete? We can agree the total to [e1c] the ledger. [e2] Is it [e2b] accurate? We pick some customers, and check the dates against [e2c] the bills. [e3] And is it [e3b] detailed enough for what we need? [e3c] This one puts everybody who's [e3d] over 30 days late on one line. We need to see how late they really are. [e4] Some are up to 90 days late, [e4b] some are up to a year late, [e5] and [e5b] $12,000 is over a year late. That part may never be paid. [e6] So we [e6b] ask for a better report. [att] For [ti2] any kind of data, the {AICPA's|A I C P A's} standards name four things to look at. [at1] [y1] Completeness: is anything missing? [at2] [y2] Accuracy: is anything wrong? [at3] [y3] Authenticity: is it really what it says it is? [at4] And [y4] susceptibility to management bias: could management have shaped it, to get the answer that it wants? [ais] Ask those four about [ais2] any source: the company's system, somebody outside, or even an {AI|A I} tool.
 
 ## How much is enough? (enough)
 
@@ -300,7 +313,7 @@ big @ras So an audit gives // __@ras2* reasonable assurance__
 text @gua It is __@gua2=yellow not a guarantee__
 ```
 
-Now for the other word, sufficient. When do we need [ti1] more evidence? [n1] When [n1b] the risk is higher. [n2] And when [n2b] the evidence is weaker. But more of what? Say that the controller [pr] [pr2] prints us 10 more pages of that spreadsheet. [pile] That doesn't help, because a tall pile of weak evidence [pile2] is still weak. And what about the cost? [two] Say that two tests would give us [ti3] equally good evidence about a loan's interest. [tw1] We can work it out [tw1b] from the balance and the rate, [tw2] or we can check [tw2b] all 12 payments, one at a time. [tw3] Then it's fine to [tw3b] pick the cheaper one. [cst] But say that a builder has $2 million of machines at a site that's [ti2] far away. [c1] A trip to see them would cost [c1b] $12,000, [c2] and nothing else can show that [c2b] they're really there. [c3] Then [c3b] we go. [c4] Cost alone is [c4b] never a reason to skip a test that nothing can replace. [per] And don't wait for proof. Most evidence [per2] persuades. It rarely [prv] proves. [ras] That's why an audit gives [ras2] reasonable assurance, [gua] and [gua2] not a guarantee.
+Now for the other word, sufficient. When do we need [ti1] more evidence? [n1] When [n1b] the risk of a misstatement is higher. [n2] And when [n2b] the evidence is weaker. But more of what? Say that the controller [pr] [pr2] prints us 10 more pages of that spreadsheet. [pile] That doesn't help, because a tall pile of weak evidence [pile2] is still weak. And what about the cost? [two] Say that two tests would give us [ti3] equally good evidence about a loan's interest. [tw1] We can work it out [tw1b] from the balance and the rate, [tw2] or we can check [tw2b] all 12 payments, one at a time. [tw3] Then it's fine to [tw3b] pick the cheaper one. [cst] But say that a builder has $2 million of machines at a site that's [ti2] far away. [c1] A trip to see them would cost [c1b] $12,000, [c2] and nothing else can show that [c2b] they're really there. [c3] Then [c3b] we go. [c4] Cost alone is [c4b] never a reason to skip a test that nothing can replace. [per] And don't wait for proof. Most evidence [per2] persuades. It rarely [prv] proves. [ras] That's why an audit gives [ras2] reasonable assurance, [gua] and [gua2] not a guarantee.
 
 ## Old evidence, and missing evidence (old)
 
@@ -308,12 +321,12 @@ Now for the other word, sufficient. When do we need [ti1] more evidence? [n1] Wh
 # Can we use __@ti1 last year's evidence__?
 buckets h=190
 - @ly ![dusty-files] A balance
-  - @l1 Last year, a customer confirmed // that it owed Bear Co. __@l1b $90,000__
-  - @l2 It has paid. Now it owes // __@l2b=yellow something new__
+  - @l1 Last year, a customer // confirmed __@l1b $90,000__
+  - @l2 Now it owes // __@l2b=yellow something new__
 - @lw ![lawyer] A lawyer's opinion
-  - @lw It is about a contract // that __@lw2 has not changed__
+  - @lw The contract // __@lw2 has not changed__
   - @lw3 So it __@lw3b may still help__
-text @chk Either way, check that it is __@chk2* still relevant, and still reliable__
+text @chk Is it __@chk2* still relevant, and still reliable__?
 --- @mis
 # What if we __@ti2=yellow can't get enough__?
 [left 38]
@@ -322,7 +335,7 @@ image lost-records 1:1 w=480
 big @scp __@scp2* A scope limitation__
 list plain
 - @ql __@ql2 A qualified opinion__
-- @ds Or __@ds2 a disclaimer__, if it could reach // through most of the statements
+- @ds Or __@ds2 a disclaimer__, if the effect // could be __@ds3 pervasive__
 --- @dis
 # What if two pieces __@ti3=yellow disagree__?
 [left 38]
@@ -334,7 +347,7 @@ list
 - (v@els) @els Ask __@els2* what else__ it changes
 ```
 
-Can we use [ti1] last year's evidence? [ly] For a balance, almost never. [l1] Say that a customer confirmed last year that it owed Bear [l1b] $90,000. [l2] It's paid that since, and now it owes [l2b] something new. [lw] But a lawyer's opinion on a contract that [lw2] hasn't changed [lw3] [lw3b] may still help. [chk] Either way, we check that it's [chk2] still relevant, and still reliable. [mis] And what if we just [ti2] can't get enough evidence? Say that the records are lost, and nothing else can take their place. [scp] That's called [scp2] a scope limitation. [ql] It leads to [ql2] a qualified opinion, [ds] or to [ds2] a disclaimer, if it could reach through most of the statements. [dis] And what if two pieces of evidence [ti3] disagree, like those two replies? [pk] We don't get to pick [pk2] the one that we like. [wk] We do more work until we know [wk2] why, [els] and we ask [els2] what else it changes.
+Can we use [ti1] last year's evidence? [ly] For a balance, almost never. [l1] Say that a customer confirmed last year that it owed Bear [l1b] $90,000. [l2] It's paid that since, and now it owes [l2b] something new. [lw] But a lawyer's opinion on a contract that [lw2] hasn't changed [lw3] [lw3b] may still help. [chk] Either way, we check that it's [chk2] still relevant, and still reliable. [mis] And what if we just [ti2] can't get enough evidence? Say that the records are lost, and nothing else can take their place. [scp] That's called [scp2] a scope limitation. [ql] It leads to [ql2] a qualified opinion, [ds] or to [ds2] a disclaimer, if the effect could be [ds3] pervasive. That means that it could reach all through the statements. [dis] And what if two pieces of evidence [ti3] disagree, like those two replies? [pk] We don't get to pick [pk2] the one that we like. [wk] We do more work until we know [wk2] why, [els] and we ask [els2] what else it changes.
 
 ## Questions for any piece of evidence (recap)
 

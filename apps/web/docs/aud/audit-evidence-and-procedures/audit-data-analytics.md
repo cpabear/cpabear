@@ -483,6 +483,8 @@ table Cash |
 - (total) Not explained | __=yellow $60,000__
 ```
 
+Do not judge a difference by its size. It is only what is left after the missing debits and credits offset each other. A difference of \$6,000 in accrued expenses could be \$96,000 of missing credits, for December's bills, and a missing debit of \$90,000 that someone has to explain. One common cause is a file that stops on December 31. Some of the year's entries are made in January, so the auditor asks for every entry that affects the year, whatever day it was made.
+
 **Second, use both dates.** Each entry carries an **effective date**, the period it affects, and a **posting date**, the day it was entered, often with the user and time. Entries posted after the books were closed but dated back into the year under audit change that year's results after the fact, and post-closing entries are among the fraud characteristics the auditor looks for. A filter on either date alone cannot find them; the auditor selects entries whose posting date falls after the close and whose effective date falls in the year under audit.
 
 Say that a company closes its Year 2 books on January 14, Year 3. Of the three entries below, only the sale was posted after the close and dated back into Year 2:
@@ -491,7 +493,7 @@ Say that a company closes its Year 2 books on January 14, Year 3. Of the three e
 id: FIG-AUD-00201
 # Only one entry changes Year 2 after the close
 text: Three entries, with the books closed on January 14, Year 3. A sale dated December 31 was posted on January 22, after the close, so it changes Year 2, and the auditor selects it. January's rent, dated January 6 and posted on January 20, belongs to Year 3. Depreciation dated December 31 was posted that same day, before the close. The filter leaves both of them out.
-slide: aud/7.7/dates/3
+slide: aud/7.7/dates/2
 svg h=580
 <text x="480" y="32" text-anchor="middle" class="ax">December 31</text><text x="816" y="32" text-anchor="middle" class="ax">Books closed</text>
 <text x="0" y="133" font-weight="500">A sale</text>
@@ -590,6 +592,21 @@ table Effective in | By January 10 | After it
 ```
 
 </MultipleChoice>
+
+#### Following Up the Entries That Stand Out {/* #following-up-the-entries-that-stand-out */}
+
+An entry that stands out is a question, not a misstatement. For each one, the auditor asks what should be behind it, such as a bill, a contract, or a shipping document, and looks at that. The auditor also asks the people who make entries about any request that seemed inappropriate or unusual, because a manager may have someone else make the entry.
+
+**Example:** Panda Tents Inc.'s file holds 24,060 entries for Year 2, and its books closed on January 12, Year 3. The auditor tests four entries that stand out:
+
+| Entry | Why it stands out | What is behind it |
+|---|---|---|
+| \$40,000 of advertising | A round amount, with no description | A contract for exactly \$40,000, for ads that ran in December. It is right. |
+| A \$120,000 sale | Posted January 18, dated December 31 | The tents shipped on December 29, and only the invoice was late. It is right. |
+| \$60,000 moved from repairs expense to equipment | Made by the controller, on a Sunday night | Bills for ordinary repairs of old machines. Income is \$60,000 too high. |
+| \$90,000 taken out of shipping expense | Posted January 20, dated December 31 | Only a phone call from the controller, and then a \$90,000 bill for December's shipping. Income is \$90,000 too high. |
+
+Both misstatements raise income, and both lead back to the controller. Corrected, income before tax falls from \$1,050,000 to \$900,000, and Panda Tents' bank requires at least \$1,000,000. None of that proves intent, but the auditor has to consider whether the misstatements are fraud. So the work grows. The auditor tells managers above the controller and those charged with governance, asks the company to correct both entries, looks for more like them in the rest of the year, and thinks again about whatever else the controller has said during the audit.
 
 ---
 

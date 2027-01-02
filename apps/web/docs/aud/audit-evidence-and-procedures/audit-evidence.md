@@ -106,6 +106,8 @@ Audit evidence comes from several sources, and each raises its own reliability q
 
 Information produced by the entity deserves special attention because so much evidence starts there. Before using an entity-prepared report, the auditor obtains evidence about its **accuracy and completeness** (for example, by testing the report's logic or agreeing its totals to the general ledger) and evaluates whether it is **precise and detailed enough** for the procedure. PCAOB standards contain the same requirement for issuer audits and also specify procedures for external information that the company receives and keeps in its own systems. The [Reliability of Data and Information](./reliability-of-data-and-information.md) chapter covers these procedures in depth.
 
+**Example:** Bear Co.'s aged listing has one line for everything more than 30 days late, \$100,000. The listing agrees to the ledger, and its dates agree to the bills, so it is complete and accurate. It is still not detailed enough to test the allowance for credit losses. A more detailed version splits that line into \$62,000 up to 90 days late, \$26,000 up to a year late, and \$12,000 more than a year late, and the last amount is the one that may never be paid.
+
 <MultipleChoice id="MCQ-AUD-00447">
 
 Grizzly Inc.'s ERP system produces an aged receivables listing that the auditor plans to use for two procedures: selecting customer balances to confirm and evaluating the allowance for credit losses. Grizzly's controller prepared the report request, and the listing's total is \$4,800,000. Before using the listing, what must the auditor do?
@@ -341,6 +343,12 @@ svg h=600
 <text x="380" y="524" text-anchor="middle">Straight from the bank</text>
 <text x="380" y="572" text-anchor="middle" font-weight="500">None</text>
 ```
+
+That is why the general guidance has exceptions. One new fact can make a strong piece of evidence weak, even though the amount on the paper never changes:
+
+- **The reply went to the controller first.** It came from outside Bear, but someone at Bear could have changed it on the way.
+- **The controls over the ledger do not work.** Anyone could have changed an entry.
+- **Bear's CEO owns Panda.** The company that answered is not independent of Bear.
 
 The auditor is not expected to be an expert in authenticating documents and is not required to authenticate them. But if conditions suggest a document may not be authentic, or that its terms were modified without disclosure, the auditor must investigate further.
 
@@ -599,6 +607,10 @@ list numbers
 
 Asking a good question is only half of the work. Each year from 2007 to 2010, after its books were closed, the oil services company Weatherford made one more entry that cut its income taxes by \$100 million to \$154 million. Someone reviewing the first of those audits wrote, "I do not mean to sound like a broken record, but I am not following this." The auditors asked the company. In a [2016 order](https://www.sec.gov/litigation/admin/2016/34-79109.pdf), settled without admitting or denying the findings, the SEC found that they accepted what they were told "without any corroborating documents," and that nothing supported the entries.
 
+Two more habits help. First, ask questions that need more than one word. "Are all sales final?" gives the person the answer, and "How does a big sale happen?" brings out names and dates that the auditor can check. Second, when one answer turns out to be wrong, go back to the others. If the contracts show that Grizzly's controller was wrong about returns, the auditor also checks whatever else the controller said, such as "every December shipment was billed."
+
+For a test of controls, the rule is stricter. Inquiry alone is **rarely** enough to support an amount, but it is **never** enough to show that a control operated effectively. Suppose that Grizzly stops any order that would put a customer over its credit limit. A clerk who says "we always check the limit" may believe it and be wrong, and a second clerk who says the same is still only inquiry. The auditor also observes the check, inspects its records, or reperforms it, for example by picking orders over the limit and seeing whether they were stopped.
+
 <MultipleChoice id="MCQ-AUD-00456">
 
 During the audit of Kodiak Corp., the CFO tells the auditor that Kodiak's customers have no right to return goods, so no allowance for returns is needed. Return rights would affect how much revenue Kodiak may recognize. Which of the following would best help the auditor evaluate the CFO's answer?
@@ -833,6 +845,16 @@ svg h=560
 <text x="380" y="454" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Tracing finds it</text>
 <text x="0" y="530">Sloth</text><text x="330" y="530" text-anchor="end" class="ax">Dec. 31</text><text x="430" y="530">Sloth</text><text x="760" y="530" text-anchor="end">2,700</text>
 ```
+
+The same two directions work for other accounts, once it is clear which record is the books:
+
+| Account | From the books: is it real? | To the books: was it recorded? |
+|---|---|---|
+| **Purchases** | From the purchases journal to the receiving report | From the receiving report to the purchases journal |
+| **Inventory** | From a line on the count sheet to the shelf | From a box on the shelf to the count sheet |
+| **Payroll** | From the payroll register to the time card | From the time card to the payroll register |
+
+For purchases, the usual worry is what is missing, because leaving out a bill makes a company look as if it owes less.
 
 :::danger[Common Exam Trap]
 
