@@ -107,35 +107,36 @@ text @j3 Both have one rate, and __@j3b* one accumulated depreciation account__
 --- @sch
 # First, __@ti2 a year of depreciation__ for each kind
 table The fleet | Cost | Less salvage | Years | A year
-- @k1 Trucks | __@k1a $200,000__ | __@k1b $180,000__ | __@k1c 5__ | __@k1d $36,000__
-- @k2 Loaders | 160,000 | 144,000 | 8 | __@k2b 18,000__
-- @k3 Trailers | 40,000 | 36,000 | 6 | __@k3b 6,000__
-- @k4 (total) The fleet | ((@k4b=black $400,000)) | ((@k4c=black $360,000)) | | ((@k4d $60,000))
+- @k1 Trucks | __@k1a $300,000__ | __@k1b $270,000__ | __@k1c 6__ | __@k1d $45,000__
+- @k2 Loaders | 180,000 | 144,000 | 8 | __@k2b 18,000__
+- @k3 Trailers | 120,000 | 90,000 | 10 | __@k3b 9,000__
+- @k4 (total) The fleet | ((@k4b=black $600,000)) | ((@k4c=black $504,000)) | | ((@k4d $72,000))
 --- @rate
 # The rate is a share of __@ti3 the whole cost__
-eq @l1 $60,000 ÷ $400,000 of cost | @l2 = ((@l2b 15%)) a year
+eq @l1 $72,000 ÷ $600,000 of cost | @l2 = ((@l2b 12%)) a year
 list plain
-- @l3 Don't divide by __@l3b=yellow the $360,000__
-- @l4 The salvage value is __@l4b* already out__ of the $60,000
+- @l3 Don't divide by __@l3b=yellow the $504,000__
+- @l4 The salvage value is __@l4b* already out__ of the $72,000
 --- @life
 # And its life comes from __@ti4 what is depreciated__
-eq @m1 $360,000 ÷ $60,000 a year | @m2 = ((@m2b 6 years))
-stack max=360000 The fleet's $360,000, six years of $60,000
-- @m3 green 60000 Year 1
-- @m3+0.3 green 60000 Year 2
-- @m3+0.6 green 60000 Year 3
-- @m3+0.9 green 60000 Year 4
-- @m3+1.2 green 60000 Year 5
-- @m3+1.5 green 60000 Year 6
+eq @m1 $504,000 ÷ $72,000 a year | @m2 = ((@m2b 7 years))
+stack max=504000 The fleet's $504,000, seven years of $72,000
+- @m3 green 72000 Year 1
+- @m3+0.3 green 72000 Year 2
+- @m3+0.6 green 72000 Year 3
+- @m3+0.9 green 72000 Year 4
+- @m3+1.2 green 72000 Year 5
+- @m3+1.5 green 72000 Year 6
+- @m3+1.8 green 72000 Year 7
 --- @ent
 # One entry for __@ti5 the whole fleet__
 journal December 31, Year 1
-- @n1 Dr __@n1b Depreciation expense__ | 60,000
-- @n2 Cr __@n2b Accumulated depreciation: fleet__ | 60,000
-eq @n3 15% × $400,000 = __@n3b $60,000__
+- @n1 Dr __@n1b Depreciation expense__ | 72,000
+- @n2 Cr __@n2b Accumulated depreciation: fleet__ | 72,000
+eq @n3 12% × $600,000 = __@n3b $72,000__
 ```
 
-Next, Kodiak's fleet. It has trucks, loaders, and trailers, and nobody wants to follow them [ti1] one by one. [j1] If they were [j1b] all [j1c] of the same kind, you'd call it group depreciation. [j2] With [j2b] [j2c] different kinds together, it's composite. The work is the same. [j3] There's one rate, and [j3b] one accumulated depreciation account for all of them. [sch] To get the rate, start with [ti2] a year of depreciation for each kind. [k1] The trucks cost [k1a] $200,000. Less their salvage value, that's [k1b] $180,000. Over [k1c] five years, it's [k1d] $36,000 a year. [k2] The loaders come to [k2b] $18,000, [k3] and the trailers to [k3b] $6,000. [k4] So the fleet cost [k4b] $400,000. Kodiak will depreciate [k4c] $360,000 of that, at [k4d] $60,000 a year. [rate] [l1] Now divide the $60,000 by [ti3] the whole cost, [l2] and the rate is [l2b] 15%. [l3] It's easy to divide by [l3b] the $360,000 instead. [l4] But the salvage value is [l4b] already out of the $60,000, so you'd take it out twice. [life] The fleet has a life, too, and that one does come from [ti4] the $360,000. [m1] At $60,000 a year, [m2] it lasts [m2b] six years. [m3] So after six years like this, the whole $360,000 is used up. [ent] So every December, there's one entry for [ti5] the whole fleet. [n1] Debit [n1b] depreciation expense, [n2] and credit [n2b] the fleet's accumulated depreciation. [n3] It's 15% of the cost, or [n3b] $60,000.
+Next, Kodiak's fleet. It has trucks, loaders, and trailers, and nobody wants to follow them [ti1] one by one. [j1] If they were [j1b] all [j1c] of the same kind, you'd call it group depreciation. [j2] With [j2b] [j2c] different kinds together, it's composite. The work is the same. [j3] There's one rate, and [j3b] one accumulated depreciation account for all of them. [sch] To get the rate, start with [ti2] a year of depreciation for each kind. [k1] The trucks cost [k1a] $300,000. Less their salvage value, that's [k1b] $270,000. Over [k1c] six years, it's [k1d] $45,000 a year. [k2] The loaders come to [k2b] $18,000, [k3] and the trailers to [k3b] $9,000. [k4] So the fleet cost [k4b] $600,000. Kodiak will depreciate [k4c] $504,000 of that, at [k4d] $72,000 a year. [rate] [l1] Now divide the $72,000 by [ti3] the whole cost, [l2] and the rate is [l2b] 12%. [l3] It's easy to divide by [l3b] the $504,000 instead. [l4] But the salvage value is [l4b] already out of the $72,000, so you'd take it out twice. [life] The fleet has a life, too, and that one does come from [ti4] the $504,000. [m1] At $72,000 a year, [m2] it lasts [m2b] seven years. [m3] So after seven years like this, the whole $504,000 is used up. [ent] So every December, there's one entry for [ti5] the whole fleet. [n1] Debit [n1b] depreciation expense, [n2] and credit [n2b] the fleet's accumulated depreciation. [n3] It's 12% of the cost, or [n3b] $72,000.
 
 ## One truck leaves (retire)
 
@@ -146,16 +147,16 @@ strip 2
 image truck-sale 1:1 w=480
 [right]
 table January 1, Year 3 | Amount
-- @o1 What the truck cost | __@o1b=black $40,000__
-- @o2 What it sells for | __@o2b $12,000__
+- @o1 What the truck cost | __@o1b=black $50,000__
+- @o2 What it sells for | __@o2b $18,000__
 big @o3 Is that __@o3b=yellow a loss__?
 text @o4 Nobody followed __@o4b one truck's depreciation__
 --- @non
 # There is __@ti2 no gain and no loss__
 journal January 1, Year 3
-- @p1 Dr __@p1b Cash__ | 12,000
-- @p2 Dr __@p2b* Accumulated depreciation: fleet__ | 28,000
-- @p3 Cr __@p3b Fleet__ | 40,000
+- @p1 Dr __@p1b Cash__ | 18,000
+- @p2 Dr __@p2b* Accumulated depreciation: fleet__ | 32,000
+- @p3 Cr __@p3b Fleet__ | 50,000
 --- @avg
 # A fleet's rate __@ti3 expects this__
 buckets h=170
@@ -167,19 +168,19 @@ text @q3 Over the whole fleet, __@q3b* it evens out__
 --- @acct
 # What is left in __@ti4 the account__?
 tacct Accumulated depreciation: fleet
-- @r1 right Year 1 | 60,000
-- @r2 right Year 2 | 60,000
-- @r3 left The truck | 28,000
-- @r4 right (total) Left | ((@r4b $92,000))
+- @r1 right Year 1 | 72,000
+- @r2 right Year 2 | 72,000
+- @r3 left The truck | 32,000
+- @r4 right (total) Left | ((@r4b $112,000))
 --- @nxt
-strip done 2 @s3 $54,000 in Year 3
+strip done 2 @s3 $66,000 in Year 3
 # The rate stays, and __@ti5 the cost goes down__
-eq @s1 $400,000 - $40,000 = __@s1b $360,000__ of cost left
-eq @s2 15% × $360,000 | @s3 = ((@s3b $54,000)) in Year 3
-text @s4 Not __@s4b=yellow $60,000__: that truck is gone
+eq @s1 $600,000 - $50,000 = __@s1b $550,000__ of cost left
+eq @s2 12% × $550,000 | @s3 = ((@s3b $66,000)) in Year 3
+text @s4 Not __@s4b=yellow $72,000__: that truck is gone
 ```
 
-Two years later, Kodiak [ti1] sells one truck. [o1] It had cost [o1b] $40,000, [o2] and it sells for [o2b] $12,000. [o3] Is that [o3b] a loss? You can't say, [o4] because nobody followed [o4b] that one truck's depreciation. It's all in the fleet's account. [non] So there's [ti2] no gain and no loss. [p1] Debit [p1b] cash for the $12,000. [p3] Credit [p3b] the fleet for the truck's full cost. [p2] And the other $28,000 comes out of [p2b] accumulated depreciation. [avg] Why is that fair? Because the rate is an average, and it [ti3] expects this. [q1] Some trucks leave early, [q1b] and take [q1c] more out of the account than they put in. [q2] Others last longer than planned, [q2b] [q2c] and take less. [q3] Over the whole fleet, [q3b] it evens out. [acct] So what's left in [ti4] the account? [r1] $60,000 went in for Year 1, [r2] and another $60,000 for Year 2. [r3] The truck took out $28,000, [r4] so there's [r4b] $92,000. [nxt] In Year 3, [ti5] the rate stays at 15%, but the fleet is smaller. [s1] Its cost is now [s1b] $360,000, [s2] [s3] so depreciation is [s3b] $54,000. [s4] It isn't [s4b] $60,000 any more, because that truck is gone.
+Two years later, Kodiak [ti1] sells one truck. [o1] It had cost [o1b] $50,000, [o2] and it sells for [o2b] $18,000. [o3] Is that [o3b] a loss? You can't say, [o4] because nobody followed [o4b] that one truck's depreciation. It's all in the fleet's account. [non] So there's [ti2] no gain and no loss. [p1] Debit [p1b] cash for the $18,000. [p3] Credit [p3b] the fleet for the truck's full cost. [p2] And the other $32,000 comes out of [p2b] accumulated depreciation. [avg] Why is that fair? Because the rate is an average, and it [ti3] expects this. [q1] Some trucks leave early, [q1b] and take [q1c] more out of the account than they put in. [q2] Others last longer than planned, [q2b] [q2c] and take less. [q3] Over the whole fleet, [q3b] it evens out. [acct] So what's left in [ti4] the account? [r1] $72,000 went in for Year 1, [r2] and another $72,000 for Year 2. [r3] The truck took out $32,000, [r4] so there's [r4b] $112,000. [nxt] In Year 3, [ti5] the rate stays at 12%, but the fleet is smaller. [s1] Its cost is now [s1b] $550,000, [s2] [s3] so depreciation is [s3b] $66,000. [s4] It isn't [s4b] $72,000 any more, because that truck is gone.
 
 ## What a mine costs (mine)
 
@@ -195,51 +196,51 @@ list plain
 - @t3 The cost is spread over __@t3b the tons__
 --- @law
 # The law says: __@ti2 clean it up__ at the end
-stack max=900000 Cleaning up will cost $900,000, years from now
-- @u1 green 400000 __@u1b $400,000__ ;; What that is worth today
-- @u2 (hatch) 500000 __@u2b=yellow $500,000__ ;; An expense of later years
+stack max=1300000 Cleaning up will cost $1,300,000, years from now
+- @u1 green 700000 __@u1b $700,000__ ;; What that is worth today
+- @u2 (hatch) 600000 __@u2b=yellow $600,000__ ;; An expense of later years
 text @u3 Only __@u3b* what it's worth today__ goes into the mine
 --- @add
 # So what is there __@ti3 to spread__?
 bridge h=400 $
-- @v1 (start) The right // to dig | ((@v1b=black 4,800,000))
-- @v2 Opening // the mine | ((@v2b +600,000))
-- @v3 Cleaning // it up | ((@v3b +400,000))
-- @v4 The land, // afterward | ((@v4b -300,000))
-- @v5 (total) To spread | ((@v5b 5,500,000))
+- @v1 (start) The right // to dig | ((@v1b=black 7,300,000))
+- @v2 Opening // the mine | ((@v2b +800,000))
+- @v3 Cleaning // it up | ((@v3b +700,000))
+- @v4 The land, // afterward | ((@v4b -400,000))
+- @v5 (total) To spread | ((@v5b 8,400,000))
 --- @ton
-# One ton costs __@ti4 $2.20__
-eq @w1 $5,500,000 ÷ __@w1b 2,500,000 tons__ | @w2 = ((@w2b $2.20 a ton))
+# One ton costs __@ti4 $2.40__
+eq @w1 $8,400,000 ÷ __@w1b 3,500,000 tons__ | @w2 = ((@w2b $2.40 a ton))
 text @w3 Nobody can count them yet, so it is __@w3b* an estimate__
 ```
 
-Last, the mine. A mine doesn't get old, it gets [ti1] used up. [t1] The name for that is [t1b] depletion. [t2] You use it for mines, for oil and gas, and for [t2b] timber. [t3] And you spread the cost over [t3b] the tons, not the years. So what does a mine cost? One part is easy to get wrong. [law] The law makes Kodiak [ti2] clean up the land when it's done, and that will take $900,000. But it's years from now, [u1] so today it's worth only [u1b] $400,000. [u3] That's [u3b] the part that goes into the mine. [u2] The other [u2b] $500,000 comes in later, a little each year, as an expense. [add] Now add it all up. [v1] Kodiak pays [v1b] $4.8 million for the right to dig. [v2] It spends [v2b] $600,000 on roads and tunnels to open the mine. [v3] Cleaning up adds [v3b] the $400,000. [v4] When it's all over, the land can be sold for [v4b] $300,000, so take that off, like a salvage value. [v5] That leaves [v5b] $5,500,000 [ti3] to spread. [ton] [w1] Kodiak expects to get [w1b] 2,500,000 tons out of the ground. [w2] So every ton costs [ti4] [w2b] $2.20. [w3] But nobody can count what's still under the ground, so that's only [w3b] an estimate.
+Last, the mine. A mine doesn't get old, it gets [ti1] used up. [t1] The name for that is [t1b] depletion. [t2] You use it for mines, for oil and gas, and for [t2b] timber. [t3] And you spread the cost over [t3b] the tons, not the years. So what does a mine cost? One part is easy to get wrong. [law] The law makes Kodiak [ti2] clean up the land when it's done, and that will take $1.3 million. But it's years from now, [u1] so today it's worth only [u1b] $700,000. [u3] That's [u3b] the part that goes into the mine. [u2] The other [u2b] $600,000 comes in later, a little each year, as an expense. [add] Now add it all up. [v1] Kodiak pays [v1b] $7.3 million for the right to dig. [v2] It spends [v2b] $800,000 on roads and tunnels to open the mine. [v3] Cleaning up adds [v3b] the $700,000. [v4] When it's all over, the land can be sold for [v4b] $400,000, so take that off, like a salvage value. [v5] That leaves [v5b] $8,400,000 [ti3] to spread. [ton] [w1] Kodiak expects to get [w1b] 3,500,000 tons out of the ground. [w2] So every ton costs [ti4] [w2b] $2.40. [w3] But nobody can count what's still under the ground, so that's only [w3b] an estimate.
 
 ## From the mine to the customer (ore)
 
 ```screen
 strip 3
 # First, the cost goes into __@ti1 inventory__
-eq @x1 __@x1b 300,000 tons__ dug up × $2.20 | @x2 = ((@x2b $660,000))
+eq @x1 __@x1b 400,000 tons__ dug up × $2.40 | @x2 = ((@x2b $960,000))
 journal Year 1
-- @x3 Dr __@x3b* Inventory: ore__ | 660,000
-- @x4 Cr __@x4b Accumulated depletion__ | 660,000
+- @x3 Dr __@x3b* Inventory: ore__ | 960,000
+- @x4 Cr __@x4b Accumulated depletion__ | 960,000
 --- @sold
 # It is an expense __@ti2 when the ore is sold__
-stack max=660000 The ore from Year 1: 300,000 tons
-- @y1 green 528000 __@y1b $528,000__ ;; Sold, 240,000 tons: cost of goods sold
-- @y2 gray 132000 __@y2b $132,000__ ;; In the yard, 60,000 tons
+stack max=960000 The ore from Year 1: 400,000 tons
+- @y1 green 840000 __@y1b $840,000__ ;; Sold, 350,000 tons: cost of goods sold
+- @y2 gray 120000 __@y2b $120,000__ ;; In the yard, 50,000 tons
 --- @bs
 # The mine and the ore have __@ti3 a line each__
 statement Kodiak Mining Co. ;; Balance Sheet, December 31, Year 1 | Amount
-- @z1 Inventory: ore | __@z1b $132,000__
-- @z2 Copper mine | __@z2b 5,800,000__
-- @z3 Accumulated depletion | __@z3b (660,000)__
-- @z4 (total) Copper mine, net | ((@z4b $5,140,000))
-text @z5 The land's $300,000 is __@z5b=yellow* still in the cost__
+- @z1 Inventory: ore | __@z1b $120,000__
+- @z2 Copper mine | __@z2b 8,800,000__
+- @z3 Accumulated depletion | __@z3b (960,000)__
+- @z4 (total) Copper mine, net | ((@z4b $7,840,000))
+text @z5 The land's $400,000 is __@z5b=yellow* still in the cost__
 ```
 
-In Year 1, [x1] Kodiak digs up [x1b] 300,000 tons. [x2] At $2.20 each, that's [x2b] $660,000. Is that an expense? Not yet. [x3] The ore is something to sell, so the cost goes into [x3b] [ti1] inventory. The miners' pay goes there, too. [x4] And the credit goes to [x4b] accumulated depletion. [sold] It becomes an expense [ti2] when the ore is sold. [y1] Kodiak sells 240,000 tons, so [y1b] $528,000 moves to cost of goods sold. [y2] The other 60,000 tons are still in the yard, and [y2b] $132,000 stays with them. [bs] On the balance sheet, [ti3] each has a line. [z1] The ore is in inventory, at [z1b] $132,000. [z2] The mine is there at [z2b] $5.8 million, [z3] less [z3b] $660,000 of depletion. [z4] So it's [z4b] $5,140,000, net. [z5] Why $5.8 million, and not 5.5? Because what the land will bring in [z5b] only limits how much you deplete. It isn't taken out of the cost.
+In Year 1, [x1] Kodiak digs up [x1b] 400,000 tons. [x2] At $2.40 each, that's [x2b] $960,000. Is that an expense? Not yet. [x3] The ore is something to sell, so the cost goes into [x3b] [ti1] inventory. The miners' pay goes there, too. [x4] And the credit goes to [x4b] accumulated depletion. [sold] It becomes an expense [ti2] when the ore is sold. [y1] Kodiak sells 350,000 tons, so [y1b] $840,000 moves to cost of goods sold. [y2] The other 50,000 tons are still in the yard, and [y2b] $120,000 stays with them. [bs] On the balance sheet, [ti3] each has a line. [z1] The ore is in inventory, at [z1b] $120,000. [z2] The mine is there at [z2b] $8.8 million, [z3] less [z3b] $960,000 of depletion. [z4] So it's [z4b] $7,840,000, net. [z5] Why $8.8 million, and not 8.4? Because what the land will bring in [z5b] only limits how much you deplete. It isn't taken out of the cost.
 
 ## There is more ore (revise)
 
@@ -250,22 +251,22 @@ strip 3
 image survey-truck 1:1 w=480
 [right]
 table Tons still in the ground | Tons
-- @aa1 As planned | __@aa1b=black 2,200,000__
-- @aa2 The new count | __@aa2b 2,420,000__
+- @aa1 As planned | __@aa1b=black 3,100,000__
+- @aa2 The new count | __@aa2b 3,720,000__
 text @aa3 Year 1 __@aa3b* stays as it was__
 text @aa4 The old count was __@aa4b the best estimate__ at the time
 --- @nr
 strip done 3 @bb5 $2.00 a ton
 # Spread __@ti2 what is left__ over __@ti3 what is left__
 table The mine | Amount
-- @bb1 To spread, at the start | $5,500,000
-- @bb2 Used up in Year 1 | (660,000)
-- @bb3 (total) Left to spread | ((@bb3b=black $4,840,000))
-eq @bb4 $4,840,000 ÷ 2,420,000 tons | @bb5 = ((@bb5b $2.00 a ton))
-eq @bb6 Year 2: 250,000 tons × $2.00 | @bb7 = __@bb7b $500,000__
+- @bb1 To spread, at the start | $8,400,000
+- @bb2 Used up in Year 1 | (960,000)
+- @bb3 (total) Left to spread | ((@bb3b=black $7,440,000))
+eq @bb4 $7,440,000 ÷ 3,720,000 tons | @bb5 = ((@bb5b $2.00 a ton))
+eq @bb6 Year 2: 450,000 tons × $2.00 | @bb7 = __@bb7b $900,000__
 ```
 
-In Year 2, a survey of the mine finds [ti1] more copper. [aa1] After Year 1, there should've been [aa1b] 2.2 million tons left. [aa2] The new count is [aa2b] 2,420,000. What do you do with Year 1? [aa3] Nothing. It [aa3b] stays as it was, [aa4] because the old count was [aa4b] the best estimate at the time. You do the same when a machine turns out to last longer. [nr] You spread [ti2] the cost that's left over [ti3] the tons that are left. [bb1] Start with the $5.5 million, [bb2] and take off the $660,000 from Year 1. [bb3] There's [bb3b] $4,840,000 left to spread. [bb4] Divide by the new count, [bb5] and from now on, a ton costs [bb5b] $2.00. [bb6] If Kodiak digs up 250,000 tons in Year 2, [bb7] that's [bb7b] $500,000 into inventory.
+In Year 2, a survey of the mine finds [ti1] more copper. [aa1] After Year 1, there should've been [aa1b] 3.1 million tons left. [aa2] The new count is [aa2b] 3,720,000. What do you do with Year 1? [aa3] Nothing. It [aa3b] stays as it was, [aa4] because the old count was [aa4b] the best estimate at the time. You do the same when a machine turns out to last longer. [nr] You spread [ti2] the cost that's left over [ti3] the tons that are left. [bb1] Start with the $8.4 million, [bb2] and take off the $960,000 from Year 1. [bb3] There's [bb3b] $7,440,000 left to spread. [bb4] Divide by the new count, [bb5] and from now on, a ton costs [bb5b] $2.00. [bb6] If Kodiak digs up 450,000 tons in Year 2, [bb7] that's [bb7b] $900,000 into inventory.
 
 ## On one screen (recap)
 

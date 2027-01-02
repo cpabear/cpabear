@@ -26,10 +26,10 @@ text @a5 This is called __@a5b* a contract modification__
 [left 38]
 image robot 1:1 w=440
 [right]
-big @b1 An order for 200 more toy robots
+big @b1 An order for 250 more toy robots
 table They pay | Revenue, Year 1
-- @b2 $85 each | __@b2b $90,000__
-- @b3 $60 each | __@b3b $85,000__
+- @b2 $54 each | __@b2b $42,000__
+- @b3 $30 each | __@b3b $38,000__
 text @b4 The same robots go out __@b4b=yellow both times__
 --- @th
 # There are __@th0 three ways__ to record it
@@ -42,7 +42,7 @@ list numbers
 - @c3 A __@c3b* catch-up__
 ```
 
-A contract can change [a0] after the work begins, and this video is about what that does to the revenue. [a1] Say that the customer calls. It may want [a2] [a2b] more of the same, [a3] or [a3b] a lower price, [a4] or [a4b] something different. [a5] The exam calls it [a5b] a contract modification. [yr] And it matters for [yr0] this year's revenue. [b1] Say that a customer adds 200 toy robots to its order. [b2] If it pays $85 for each of those, this year's revenue is [b2b] $90,000. [b3] If it pays $60, it's [b3b] $85,000. [b4] And this year, the same number of robots goes out [b4b] both times. [th] The reason is that there are [th0] three ways to record a change. [c1] The new part can be [c1b] a separate contract. [c2] Or everything that's left gets [c2b] a fresh start. [c3] Or you stay in the old contract, with [c3b] a catch-up. [title] In this video, we'll see [when] when a change counts, and ask [ask] the two questions that decide. Then a toy store adds to its order, [full] at the full price, [low] and at a low one. We'll see [year] the revenue and the entries, [less] and a change that adds nothing. Then we'll [line] change a half-built machine, [pair] and find two contracts that are really one.
+A contract can change [a0] after the work begins, and this video is about what that does to the revenue. [a1] Say that the customer calls. It may want [a2] [a2b] more of the same, [a3] or [a3b] a lower price, [a4] or [a4b] something different. [a5] The exam calls it [a5b] a contract modification. [yr] And it matters for [yr0] this year's revenue. [b1] Say that a customer adds 250 toy robots to its order. [b2] If it pays $54 for each of those, this year's revenue is [b2b] $42,000. [b3] If it pays $30, it's [b3b] $38,000. [b4] And this year, the same number of robots goes out [b4b] both times. [th] The reason is that there are [th0] three ways to record a change. [c1] The new part can be [c1b] a separate contract. [c2] Or everything that's left gets [c2b] a fresh start. [c3] Or you stay in the old contract, with [c3b] a catch-up. [title] In this video, we'll see [when] when a change counts, and ask [ask] the two questions that decide. Then a toy store adds to its order, [full] at the full price, [low] and at a low one. We'll see [year] the revenue and the entries, [less] and a change that adds nothing. Then we'll [line] change a half-built machine, [pair] and find two contracts that are really one.
 
 ## When does a change count? (when)
 
@@ -91,101 +91,101 @@ When a change counts, [e0] two questions decide how you record it. Ask them in o
 ## The store pays the full price (full)
 
 ```screen
-# A store orders __@g0 1,000 toy robots__
+# A store orders __@g0 800 toy robots__
 timeline pad=0 0..24
 - year gray 0..12 Year 1
 - year gray 12..24 Year 2
-- @g1 span green 0..6 400 robots
-- @g2 6 ^ __@g2b July 1__ ;; 200 more
-- @g3 span gray 6..12 500 robots
-- @g4 span gray 12..18 300 robots
-text @g1 From Grizzly Robotics Inc., at __@g1b $100__ each
-eq @g1c 400 × $100 | @g1d = ((@g1d+0.3 $40,000)) | @g1e of revenue so far
+- @g1 span green 0..6 300 robots
+- @g2 6 ^ __@g2b July 1__ ;; 250 more
+- @g3 span gray 6..12 400 robots
+- @g4 span gray 12..18 350 robots
+text @g1 From Grizzly Robotics Inc., at __@g1b $60__ each
+eq @g1c 300 × $60 | @g1d = ((@g1d+0.3 $18,000)) | @g1e of revenue so far
 --- @fu
-# At $85, the 200 are __@fu0* a separate contract__
+# At $54, the 250 are __@fu0* a separate contract__
 [left 38]
 image contract 1:1 w=460
 [right]
-big @h1 Anybody can buy one for $85 now
+big @h1 Anybody can buy one for $54 now
 list plain
 - @h2 So the store pays // __@h2b the standalone price__
-- @h3 The old order: still __@h3b $100__ each
-- @h4 The new order: __@h4b $85__ each
+- @h3 The old order: still __@h3b $60__ each
+- @h4 The new order: __@h4b $54__ each
 --- @fy
 # So nothing __@fy0 gets mixed__
 table Delivered | Year 1 | Year 2
-- @i1 Before July 1: 400 at $100 | $40,000 | -
-- @i2 Old order: 500, then 100, at $100 | @i2b 50,000 | @i2c $10,000
-- @i3 New order: 200 at $85 | - | @i3b 17,000
-- @i4 (double) Revenue | ((@i4b $90,000)) | ((@i4c $27,000))
+- @i1 Before July 1: 300 at $60 | $18,000 | -
+- @i2 Old order: 400, then 100, at $60 | @i2b 24,000 | @i2c $6,000
+- @i3 New order: 250 at $54 | - | @i3b 13,500
+- @i4 (double) Revenue | ((@i4b $42,000)) | ((@i4c $19,500))
 ```
 
-Here's the order. [g1] Grizzly Robotics sells a toy store [g0] 1,000 robots, at [g1b] $100 each. In the first half of Year 1, it delivers 400 of them. [g1c] At $100 each, [g1d] that's $40,000 [g1e] of revenue so far. [g2] Then on [g2b] July 1, the store asks for 200 more. [g3] In the second half of the year, Grizzly delivers 500, [g4] and the last 300 go out in Year 2. [fu] Now, what will the store pay for the new ones? [h1] These robots cost less to make now, so Grizzly sells them to anybody for $85. [h2] Say that the store pays that. They're distinct, and they're at [h2b] their standalone price. So the 200 are [fu0] a separate contract. [h3] The old order stays at [h3b] $100, [h4] and the new one is at [h4b] $85. [fy] So nothing [fy0] gets mixed. [i1] The first 400 brought in $40,000. [i2] The next 500 all come from the old order, [i2b] $50,000. [i4] So Year 1's revenue is [i4b] $90,000. In Year 2, [i2c] the last 100 old ones are $10,000. [i3] The 200 new ones, [i3b] at $85, are $17,000. [i4c] That's $27,000.
+Here's the order. [g1] Grizzly Robotics sells a toy store [g0] 800 robots, at [g1b] $60 each. In the first half of Year 1, it delivers 300 of them. [g1c] At $60 each, [g1d] that's $18,000 [g1e] of revenue so far. [g2] Then on [g2b] July 1, the store asks for 250 more. [g3] In the second half of the year, Grizzly delivers 400, [g4] and the last 350 go out in Year 2. [fu] Now, what will the store pay for the new ones? [h1] These robots cost less to make now, so Grizzly sells them to anybody for $54. [h2] Say that the store pays that. They're distinct, and they're at [h2b] their standalone price. So the 250 are [fu0] a separate contract. [h3] The old order stays at [h3b] $60, [h4] and the new one is at [h4b] $54. [fy] So nothing [fy0] gets mixed. [i1] The first 300 brought in $18,000. [i2] The next 400 all come from the old order, [i2b] $24,000. [i4] So Year 1's revenue is [i4b] $42,000. In Year 2, [i2c] the last 100 old ones are $6,000. [i3] The 250 new ones, [i3b] at $54, are $13,500. [i4c] That's $19,500.
 
 ## The store gets a low price (low)
 
 ```screen
-# At $60, __@j0=yellow the first answer is no__
+# At $30, __@j0=yellow the first answer is no__
 [left 38]
 image price-list 1:1 w=440
 [right]
 list plain
-- @j1 They sell for $85, so $60 is // __@j1b=yellow not the standalone price__
+- @j1 They sell for $54, so $30 is // __@j1b=yellow not the standalone price__
 - @j2 But each robot that is left // __@j2b is distinct__ from the ones delivered
 - @j3 So everything left gets // __@j3b* a fresh start__
 --- @po
 # Pool __@po0 everything that is left__
 table Still to deliver | Robots | Price | Total
-- @k1 The old order | 600 | $100 | @k1b $60,000
-- @k2 The new ones | 200 | 60 | @k2b 12,000
-- @k3 (total) The pool | @k3b 800 | | @k3c __@k3c+0.3 $72,000__
+- @k1 The old order | 500 | $60 | @k1b $30,000
+- @k2 The new ones | 250 | 30 | @k2b 7,500
+- @k3 (total) The pool | @k3b 750 | | @k3c __@k3c+0.3 $37,500__
 --- @sh
-# Then share it __@sh0 over 800 robots__
+# Then share it __@sh0 over 750 robots__
 [left 38]
 image calculator-tape 1:1 w=460
 [right]
-eq @k4 $72,000 | @k5 ÷ 800 | @k6 = ((@k6+0.3 $90 each))
+eq @k4 $37,500 | @k5 ÷ 750 | @k6 = ((@k6+0.3 $50 each))
 list plain
 - @k7 You only __@k7c look ahead__
-- @k8 The first 400 __@k8b stay at $100__
+- @k8 The first 300 __@k8b stay at $60__
 - @k9 The exam's name for it: // __@k9b* the prospective method__
 ```
 
-Now change the price. Say that Grizzly gives the store a deal, $60 each. [j1] The new ones are still distinct. But they sell for $85, so $60 [j1b] isn't the standalone price, and [j0] the first answer is no. [j2] Go to the second question. Each robot that's left [j2b] is distinct from the ones already delivered. [j3] So everything left gets [j3b] a fresh start. It's as if the old contract ended, and a new one began. [po] Pool [po0] everything that's left. [k1] The old order has 600 to go, at $100. [k1b] That's $60,000. [k2] The 200 new ones, at $60, [k2b] are $12,000. [k3] Together, [k3b] that's 800 robots, [k3c] for $72,000. [sh] Then share it [sh0] over all 800. [k4] $72,000, [k5] divided by 800, [k6] is $90 each. [k7] So you only [k7c] look ahead. [k8] The first 400 [k8b] stay at $100. [k9] And that's why the exam calls it [k9b] the prospective method.
+Now change the price. Say that Grizzly gives the store a deal, $30 each. [j1] The new ones are still distinct. But they sell for $54, so $30 [j1b] isn't the standalone price, and [j0] the first answer is no. [j2] Go to the second question. Each robot that's left [j2b] is distinct from the ones already delivered. [j3] So everything left gets [j3b] a fresh start. It's as if the old contract ended, and a new one began. [po] Pool [po0] everything that's left. [k1] The old order has 500 to go, at $60. [k1b] That's $30,000. [k2] The 250 new ones, at $30, [k2b] are $7,500. [k3] Together, [k3b] that's 750 robots, [k3c] for $37,500. [sh] Then share it [sh0] over all 750. [k4] $37,500, [k5] divided by 750, [k6] is $50 each. [k7] So you only [k7c] look ahead. [k8] The first 300 [k8b] stay at $60. [k9] And that's why the exam calls it [k9b] the prospective method.
 
 ## The revenue, and the bills (year)
 
 ```screen
-# Every robot that is left __@l0 brings in $90__
+# Every robot that is left __@l0 brings in $50__
 table Delivered | Year 1 | Year 2
-- @l1 Before July 1: 400 at $100 | $40,000 | -
-- @l2 After July 1: 500, then 300, at $90 | @l2b 45,000 | @l2c $27,000
-- @l3 (double) Revenue | ((@l3b $85,000)) | ((@l3c $27,000))
+- @l1 Before July 1: 300 at $60 | $18,000 | -
+- @l2 After July 1: 400, then 350, at $50 | @l2b 20,000 | @l2c $17,500
+- @l3 (double) Revenue | ((@l3b $38,000)) | ((@l3c $17,500))
 --- @bi
 # The bills __@bi0=yellow don't match__ the revenue
 [left 38]
 image receipts 1:1 w=480
 [right]
 journal July to December, Year 1
-- @m1 Dr Accounts receivable | __@m1b 50,000__
-- @m2 Cr Revenue | __@m2b 45,000__
-- @m3 Cr Contract liability | __@m3b* 5,000__
-text @m4 The store pays for 500 old ones, // at $100 each
+- @m1 Dr Accounts receivable | __@m1b 24,000__
+- @m2 Cr Revenue | __@m2b 20,000__
+- @m3 Cr Contract liability | __@m3b* 4,000__
+text @m4 The store pays for 400 old ones, // at $60 each
 --- @nx
 # In Year 2, it __@nx0 evens out__
 journal Year 2
-- @n1 Dr Accounts receivable | 22,000
-- @n2 Dr Contract liability | 5,000
-- @n3 Cr Revenue | __@n3b* 27,000__
-text @n4 The bills: 100 at $100, and 200 at $60
+- @n1 Dr Accounts receivable | 13,500
+- @n2 Dr Contract liability | 4,000
+- @n3 Cr Revenue | __@n3b* 17,500__
+text @n4 The bills: 100 at $60, and 250 at $30
 --- @mi
 # Two __@mi0=yellow easy mistakes__
 table The mistake | What is wrong with it
-- @o1 Use up the $100 robots first | @o1b Year 1 is __@o1c=yellow $5,000 too high__
-- @o2 Change the first 400 to $90 | @o2b They are delivered, so __@o2c=yellow they stay__
+- @o1 Use up the $60 robots first | @o1b Year 1 is __@o1c=yellow $4,000 too high__
+- @o2 Change the first 300 to $50 | @o2b They are delivered, so __@o2c=yellow they stay__
 ```
 
-So look at the revenue now. [l1] The first 400 are still $40,000. [l2] The next 500 [l0] bring in $90 each, [l2b] and that's $45,000. [l3] Year 1's revenue is [l3b] $85,000. [l2c] In Year 2, the last 300 robots, at $90, [l3c] bring in $27,000. [bi] But the store's bills [bi0] don't match that. [m4] Grizzly ships the old order first, and the store pays $100 for each of those 500. [m1] So debit accounts receivable for [m1b] $50,000. [m2] The revenue is only [m2b] $45,000. [m3] And the extra $5,000 is [m3b] a contract liability. It's for robots that Grizzly still owes. [nx] In Year 2, [nx0] it evens out. [n4] The last 100 old ones and the 200 new ones [n1] are billed at $22,000. [n2] The contract liability gives back its $5,000, [n3] and together, that's [n3b] $27,000 of revenue. [mi] There are [mi0] two easy mistakes here. [o1] One is to use up the $100 robots first. [o1b] Then Year 1 is [o1c] $5,000 too high. [o2] The other is to go back, and change the first 400. [o2b] They're already delivered, so [o2c] they stay as they are.
+So look at the revenue now. [l1] The first 300 are still $18,000. [l2] The next 400 [l0] bring in $50 each, [l2b] and that's $20,000. [l3] Year 1's revenue is [l3b] $38,000. [l2c] In Year 2, the last 350 robots, at $50, [l3c] bring in $17,500. [bi] But the store's bills [bi0] don't match that. [m4] Grizzly ships the old order first, and the store pays $60 for each of those 400. [m1] So debit accounts receivable for [m1b] $24,000. [m2] The revenue is only [m2b] $20,000. [m3] And the extra $4,000 is [m3b] a contract liability. It's for robots that Grizzly still owes. [nx] In Year 2, [nx0] it evens out. [n4] The last 100 old ones and the 250 new ones [n1] are billed at $13,500. [n2] The contract liability gives back its $4,000, [n3] and together, that's [n3b] $17,500 of revenue. [mi] There are [mi0] two easy mistakes here. [o1] One is to use up the $60 robots first. [o1b] Then Year 1 is [o1c] $4,000 too high. [o2] The other is to go back, and change the first 300. [o2b] They're already delivered, so [o2c] they stay as they are.
 
 ## When nothing is added (less)
 
@@ -194,15 +194,15 @@ So look at the revenue now. [l1] The first 400 are still $40,000. [l2] The next 
 [left 38]
 image price-tag 1:1 w=440
 [right]
-big @p1 $95 for the 600 that are left
+big @p1 $55 for the 500 that are left
 list plain
 - @p2 Is anything added? __@p2b=yellow No__
 - @p3 Is what is left distinct? __@p3b Yes__
-- @p4 So it is a fresh start: // __@p4b* 600 robots, at $95 each__
-- @p5 The first 400 __@p5b stay at $100__
+- @p4 So it is a fresh start: // __@p4b* 500 robots, at $55 each__
+- @p5 The first 300 __@p5b stay at $60__
 ```
 
-What if the store doesn't add anything? Say that it only wants [p0] a lower price, [p1] $95 for the 600 robots that are left, and Grizzly agrees. [p2] Nothing is added, [p2b] so it can't be a separate contract. [p3] But what's left [p3b] is distinct. [p4] So it's a fresh start, [p4b] and the 600 bring in $95 each. [p5] And once more, the first 400 [p5b] stay as they were.
+What if the store doesn't add anything? Say that it only wants [p0] a lower price, [p1] $55 for the 500 robots that are left, and Grizzly agrees. [p2] Nothing is added, [p2b] so it can't be a separate contract. [p3] But what's left [p3b] is distinct. [p4] So it's a fresh start, [p4b] and the 500 bring in $55 each. [p5] And once more, the first 300 [p5b] stay as they were.
 
 ## Changing a half-built machine (line)
 
@@ -211,38 +211,38 @@ What if the store doesn't add anything? Say that it only wants [p0] a lower pric
 [left 38]
 image worker-and-machine 1:1 w=520
 [right]
-big @q1 Built in the customer's plant, // for __@q1b $1,000,000__
+big @q1 Built in the customer's plant, // for __@q1b $700,000__
 list plain
 - @q1c Every part goes into __@q1d one line__
 - @q1e The revenue comes __@q1f over time__
 --- @hd
-# So far, it is __@hd0 half done__
-stack max=800000 The cost of the whole job: $800,000
-- @q2 green 400000 __@q2b $400,000__ ;; Spent so far
-- @q3 (hatch) 400000 $400,000 ;; Still to come
-eq @q4 50% | @q4b × $1,000,000 | @q4c = ((@q4c+0.3 $500,000)) | @q4d of revenue so far
+# So far, it is __@hd0 60% done__
+stack max=500000 The cost of the whole job: $500,000
+- @q2 green 300000 __@q2b $300,000__ ;; Spent so far
+- @q3 (hatch) 200000 $200,000 ;; Still to come
+eq @q4 60% | @q4b × $700,000 | @q4c = ((@q4c+0.3 $420,000)) | @q4d of revenue so far
 --- @fa
 # Then the customer wants it __@fa0 to run faster__
 table The bottling line | Before | After
-- @r1 Price | $1,000,000 | @r1b __@r1b+0.3 $1,200,000__
-- @r2 Total cost | 800,000 | @r2b __@r2b+0.3 1,000,000__
-- @r3 Cost so far | 400,000 | @r3b 400,000
-- @r4 (total) Progress | 50% | ((@r4b 40%))
+- @r1 Price | $700,000 | @r1b __@r1b+0.3 $810,000__
+- @r2 Total cost | 500,000 | @r2b __@r2b+0.3 600,000__
+- @r3 Cost so far | 300,000 | @r3b 300,000
+- @r4 (total) Progress | 60% | ((@r4b 50%))
 --- @cu
 # So correct the revenue __@cu0* to date__
-eq @s1 40% | @s2 × $1,200,000 | @s3 = ((@s3+0.3 $480,000))
+eq @s1 50% | @s2 × $810,000 | @s3 = ((@s3+0.3 $405,000))
 journal The day of the change
-- @s4 Dr Revenue | __@s4b 20,000__
-- @s5 Cr Contract asset | 20,000
-text @s3b The books said __@s3c=yellow $500,000__. This is __@s6b* a cumulative catch-up__
+- @s4 Dr Revenue | __@s4b 15,000__
+- @s5 Cr Contract asset | 15,000
+text @s3b The books said __@s3c=yellow $420,000__. This is __@s6b* a cumulative catch-up__
 --- @up
 # It can go __@up0 the other way__
 [left 38]
 image coins 1:1 w=460
 [right]
-big @t1 What if the customer // pays $350,000 more?
-eq @t2 40% | @t3 × $1,350,000 | @t4 = ((@t4+0.3 $540,000))
-text @t5 Now Grizzly Robotics Inc. // __@t5b adds $40,000__ of revenue
+big @t1 What if the customer // pays $200,000 more?
+eq @t2 50% | @t3 × $900,000 | @t4 = ((@t4+0.3 $450,000))
+text @t5 Now Grizzly Robotics Inc. // __@t5b adds $30,000__ of revenue
 --- @on
 # Only the catch-up __@on0 changes the past__
 table The way | Revenue so far | Revenue from now on
@@ -251,7 +251,7 @@ table The way | Revenue so far | Revenue from now on
 - @x3 Catch-up | @x3b __@x3b+0.3=yellow Corrected today__ | @x3c The new total, as the work goes on
 ```
 
-Now the third way. Grizzly is building a bottling line for a water company. [q1] It's going up in the customer's plant, for [q1b] $1 million. [q1c] Every part goes into [q1d] one line, so it's all [q0] one big promise, [q1e] and the revenue comes [q1f] over time. [hd] The whole job should cost $800,000. [q2] So far, Grizzly has spent [q2b] $400,000, [q3] and the other half is still to come. [q4] So the job is [hd0] 50% done. [q4b] Of a price of $1 million, [q4c] that's $500,000 [q4d] of revenue so far. [fa] Then the customer wants it [fa0] to run faster. Is that distinct? No. It's the same line, so you can't start over. [r1] The price goes up [r1b] to $1.2 million. [r2] The total cost goes up, too, [r2b] to $1 million. [r3] The cost so far [r3b] hasn't changed. [r4] But next to the bigger job, it's only [r4b] 40%. [cu] So correct the revenue [cu0] to date. [s1] Take 40% [s2] of the new price, [s3] and that's $480,000. [s3b] But the books say [s3c] $500,000. [s4] So debit revenue [s4b] for $20,000, [s5] and credit the contract asset. That's [s6b] a cumulative catch-up, and it all counts on the day of the change. [up] It can go [up0] the other way, too. [t1] What if the customer pays $350,000 more? [t2] Then it's 40% [t3] of $1.35 million, [t4] or $540,000. [t5] Now Grizzly [t5b] adds $40,000 of revenue. [on] So put the three ways side by side. [x1] With a separate contract, the revenue so far [x1b] stays as it is, [x1c] and then you have two prices. [x2] With a fresh start, it [x2b] stays, too, [x2c] and what's left gets one new price. [x3] Only a catch-up [on0] changes the past. [x3b] You correct it today, [x3c] and go on with the new total.
+Now the third way. Grizzly is building a bottling line for a water company. [q1] It's going up in the customer's plant, for [q1b] $700,000. [q1c] Every part goes into [q1d] one line, so it's all [q0] one big promise, [q1e] and the revenue comes [q1f] over time. [hd] The whole job should cost $500,000. [q2] So far, Grizzly has spent [q2b] $300,000, [q3] and the other $200,000 is still to come. [q4] So the job is [hd0] 60% done. [q4b] Of a price of $700,000, [q4c] that's $420,000 [q4d] of revenue so far. [fa] Then the customer wants it [fa0] to run faster. Is that distinct? No. It's the same line, so you can't start over. [r1] The price goes up [r1b] to $810,000. [r2] The total cost goes up, too, [r2b] to $600,000. [r3] The cost so far [r3b] hasn't changed. [r4] But next to the bigger job, it's only [r4b] 50%. [cu] So correct the revenue [cu0] to date. [s1] Take 50% [s2] of the new price, [s3] and that's $405,000. [s3b] But the books say [s3c] $420,000. [s4] So debit revenue [s4b] for $15,000, [s5] and credit the contract asset. That's [s6b] a cumulative catch-up, and it all counts on the day of the change. [up] It can go [up0] the other way, too. [t1] What if the customer pays $200,000 more? [t2] Then it's 50% [t3] of $900,000, [t4] or $450,000. [t5] Now Grizzly [t5b] adds $30,000 of revenue. [on] So put the three ways side by side. [x1] With a separate contract, the revenue so far [x1b] stays as it is, [x1c] and then you have two prices. [x2] With a fresh start, it [x2b] stays, too, [x2c] and what's left gets one new price. [x3] Only a catch-up [on0] changes the past. [x3b] You correct it today, [x3c] and go on with the new total.
 
 ## Two papers, one contract (pair)
 

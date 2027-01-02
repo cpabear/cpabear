@@ -148,20 +148,20 @@ strip 3
 [left 38]
 image builder 1:1 w=470
 [right]
-big @b1 Pinecrest Builders owes __@b1b $40,000__, // __@b1c more than 90 days late__
+big @b1 Pinecrest Builders owes __@b1b $30,000__, // __@b1c more than 90 days late__
 list plain
 - @b0 All customers owe __@b0b $540,000__
 - @b2 The others are __@b2b a pool__: they are alike
 - @b3 This one __@b3b is not like them__ now
 - @b4 Estimate its loss __@b4b* by itself__
 --- @pi
-# How much of its $40,000 __@ti2 will be lost__?
-stack max=40000 Pinecrest Builders
-- @p1 gray 10000 __@p1b $10,000__ ;; Should come in: 25%
-- @p2 green 30000 __@p2b $30,000__ ;; Expected loss: 75%
-text @p3 The allowance needs __@p3b* the 75%__, not the 25%
+# How much of its $30,000 __@ti2 will be lost__?
+stack max=30000 Pinecrest Builders
+- @p1 gray 9000 __@p1b $9,000__ ;; Should come in: 30%
+- @p2 green 21000 __@p2b $21,000__ ;; Expected loss: 70%
+text @p3 The allowance needs __@p3b* the 70%__, not the 30%
 --- @ag
-# The other $500,000: __@ag0 how late__ is each bill?
+# The other $510,000: __@ag0 how late__ is each bill?
 [left 44]
 image allowance-aging-buckets 4:3 w=580
 [right]
@@ -171,29 +171,29 @@ list plain
 - @ag3 Over 90 days late: __@ag3b=yellow many won't__
 - @ag4 So the loss rate __@ag4b goes up__
 --- @po
-# The pool is expected to lose __@g5b $20,000__
+# The pool is expected to lose __@g5b $29,000__
 table tight December 31, Year 2 | Owed | Loss rate | Expected loss
-- @g1 __@g1+0.3 Not due yet__ | $300,000 | 1% | @g1b ((@g1b+0.2=black $3,000))
-- @g2 __@g2+0.3 1 to 30 days late__ | 120,000 | 5% | @g2b ((@g2b+0.2=black 6,000))
-- @g3 __@g3+0.3 31 to 90 days late__ | 50,000 | 10% | @g3b ((@g3b+0.2=black 5,000))
-- @g4 __@g4+0.3 Over 90 days late__ | 30,000 | 20% | @g4b ((@g4b+0.2=black 6,000))
-- @g5 (total) The pool | $500,000 | | @g5b ((@g5b+0.2 $20,000))
+- @g1 __@g1+0.3 Not due yet__ | $250,000 | 2% | @g1b ((@g1b+0.2=black $5,000))
+- @g2 __@g2+0.3 1 to 30 days late__ | 160,000 | 5% | @g2b ((@g2b+0.2=black 8,000))
+- @g3 __@g3+0.3 31 to 90 days late__ | 60,000 | 10% | @g3b ((@g3b+0.2=black 6,000))
+- @g4 __@g4+0.3 Over 90 days late__ | 40,000 | 25% | @g4b ((@g4b+0.2=black 10,000))
+- @g5 (total) The pool | $510,000 | | @g5b ((@g5b+0.2 $29,000))
 --- @to
 strip done 3 @st3 $50,000
 # The allowance needs __@ti4* $50,000__
 stack max=50000 On December 31, Year 2
-- @st1 gray 20000 __@st1b $20,000__ ;; The pool
-- @st2 green 30000 __@st2b $30,000__ ;; Pinecrest Builders
+- @st1 gray 29000 __@st1b $29,000__ ;; The pool
+- @st2 green 21000 __@st2b $21,000__ ;; Pinecrest Builders
 text @st4 This is a balance. It is __@st4b=yellow* not the expense__.
 --- @tr
 # Two ways to get that __@ti5=yellow wrong__
 table The mistake | You get
-- @t1 Leave Pinecrest Builders __@t1b=yellow in the pool, too__ ;; @t1d 20% of $40,000 is $8,000, counted twice | @t1c ((@t1c+0.2=black $58,000))
-- @t2 Use __@t2b=yellow the 25%__ that should come in | @t2c ((@t2c+0.2=black $30,000))
-- @t3 (total) __@t3+0.3=arrow Once, by itself, at 75%__ | ((@t3b $50,000))
+- @t1 Leave Pinecrest Builders __@t1b=yellow in the pool, too__ ;; @t1d 25% of $30,000 is $7,500, counted twice | @t1c ((@t1c+0.2=black $57,500))
+- @t2 Use __@t2b=yellow the 30%__ that should come in | @t2c ((@t2c+0.2=black $38,000))
+- @t3 (total) __@t3+0.3=arrow Once, by itself, at 70%__ | ((@t3b $50,000))
 ```
 
-Now it's December 31. [b0] Kodiak's customers owe it [b0b] $540,000. But one of them, [b1] Pinecrest Builders, owes [b1b] $40,000. It's [b1c] more than 90 days late, and now it's [ti1] bankrupt. [b2] Kodiak estimates the loss on the others together, as [b2b] a pool, because they're alike. [b3] Pinecrest [b3b] isn't like them anymore. [b4] So take it out, and estimate its loss [b4b] by itself. [pi] How much [ti2] will be lost? [p1] Kodiak's lawyer thinks that 25% will come in, [p1b] $10,000. [p2] So it expects to lose the other 75%, [p2b] $30,000. [p3] Read that part twice. You may be told what should come in, and the allowance needs [p3b] what won't. [ag] That leaves the other $500,000. Here, Kodiak asks [ag0] how late each bill is, and sorts them by that. [ag1] The result is called [ag1b] an aging schedule. [ag2] If a bill isn't due yet, [ag2b] it'll probably be paid. [ag3] If it's over 90 days late, [ag3b] it may never be. [ag4] So the loss rate [ag4b] goes up with age. [po] [g1] $300,000 isn't due yet. At 1%, that's [g1b] $3,000. [g2] One to 30 days late, 5% is [g2b] $6,000. [g3] 31 to 90 days late, 10% is [g3b] $5,000. [g4] And over 90 days, 20% is [g4b] $6,000. [g5] That's [g5b] $20,000 for the pool. [to] Put the two together. [st1] [st1b] $20,000 for the pool, [st2] and [st2b] $30,000 for Pinecrest. [st3] The allowance needs [ti4] $50,000. [st4] That's a balance, and it's [st4b] not the expense. [tr] Two mistakes [ti5] are easy to make here. [t1] If you leave Pinecrest [t1b] in the pool, too, [t1d] you count another 20% of its $40,000. That's $8,000 twice, [t1c] so you get $58,000. [t2] If you use [t2b] the 25% as its loss, [t2c] you get $30,000. [t3] Count it once, by itself, and it's [t3b] $50,000.
+Now it's December 31. [b0] Kodiak's customers owe it [b0b] $540,000. But one of them, [b1] Pinecrest Builders, owes [b1b] $30,000. It's [b1c] more than 90 days late, and now it's [ti1] bankrupt. [b2] Kodiak estimates the loss on the others together, as [b2b] a pool, because they're alike. [b3] Pinecrest [b3b] isn't like them anymore. [b4] So take it out, and estimate its loss [b4b] by itself. [pi] How much [ti2] will be lost? [p1] Kodiak's lawyer thinks that 30% will come in, [p1b] $9,000. [p2] So it expects to lose the other 70%, [p2b] $21,000. [p3] Read that part twice. You may be told what should come in, and the allowance needs [p3b] what won't. [ag] That leaves the other $510,000. Here, Kodiak asks [ag0] how late each bill is, and sorts them by that. [ag1] The result is called [ag1b] an aging schedule. [ag2] If a bill isn't due yet, [ag2b] it'll probably be paid. [ag3] If it's over 90 days late, [ag3b] it may never be. [ag4] So the loss rate [ag4b] goes up with age. [po] [g1] $250,000 isn't due yet. At 2%, that's [g1b] $5,000. [g2] One to 30 days late, 5% is [g2b] $8,000. [g3] 31 to 90 days late, 10% is [g3b] $6,000. [g4] And over 90 days, 25% is [g4b] $10,000. [g5] That's [g5b] $29,000 for the pool. [to] Put the two together. [st1] [st1b] $29,000 for the pool, [st2] and [st2b] $21,000 for Pinecrest. [st3] The allowance needs [ti4] $50,000. [st4] That's a balance, and it's [st4b] not the expense. [tr] Two mistakes [ti5] are easy to make here. [t1] If you leave Pinecrest [t1b] in the pool, too, [t1d] you count another 25% of its $30,000. That's $7,500 twice, [t1c] so you get $57,500. [t2] If you use [t2b] the 30% as its loss, [t2c] you get $38,000. [t3] Count it once, by itself, and it's [t3b] $50,000.
 
 ## The expense for the year (adjust)
 

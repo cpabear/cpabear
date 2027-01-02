@@ -130,7 +130,7 @@ image bond 1:1 w=480
 [right]
 big @b1 They are __@b1b* available for sale__
 list plain
-- @b2 In Year 1, their value __@b2b rises by $60,000__
+- @b2 In Year 1, their value __@b2b rises by $90,000__
 - @b3 It has __@b3b not sold them__
 - @b4 So the gain goes __@b4b* in OCI__
 --- @dt
@@ -138,26 +138,26 @@ list plain
 [left 38]
 image calendar 1:1 w=460
 [right]
-eq @u1 $60,000 | @u2 × 21% | @u3 = ((@u3+0.3 $12,600))
+eq @u1 $90,000 | @u2 × 21% | @u3 = ((@u3+0.3 $18,900))
 list plain
 - @u4 There is __@u4b nothing to pay this year__
 - @u5 It is a __@u5b* deferred tax liability__
 --- @en
 # The gain and its tax __@en1 go in together__
 journal December 31, Year 1
-- @j1 Dr __@j1b Fair value adjustment__ | 60,000
-- @j2 Cr __@j2b* Deferred tax liability__ | 12,600
-- @j3 Cr __@j3b Unrealized gain on bonds (OCI)__ | 47,400
+- @j1 Dr __@j1b Fair value adjustment__ | 90,000
+- @j2 Cr __@j2b* Deferred tax liability__ | 18,900
+- @j3 Cr __@j3b Unrealized gain on bonds (OCI)__ | 71,100
 text @j4 Income tax expense __@j4b=yellow is not in this entry__
 --- @ci
 # The statement goes on, __@ci1 below net income__
 statement Panda Manufacturing Corp. ;; Statement of Comprehensive Income, Year 1 | Amount
 - @v1 Net income | $521,900
-- @v2 Unrealized gain on bonds, __@v2b* net of tax__ | ((@v2c=black 47,400))
-- @v3 (double) __@v3b=arrow Comprehensive income__ | ((@v3c $569,300))
+- @v2 Unrealized gain on bonds, __@v2b* net of tax__ | ((@v2c=black 71,100))
+- @v3 (double) __@v3b=arrow Comprehensive income__ | ((@v3c $593,000))
 ```
 
-The third place is OCI. [b0] Panda also owns some bonds. [b1] It may sell them before they're due, so they're called [b1b] available for sale. [b2] In Year 1, their value [b2b] rises by $60,000. [b3] Panda [b3b] hasn't sold them, [b4] so the gain skips net income, and goes [b4b] in OCI. [dt] Does that gain have any tax? It does, [dt1] but only when Panda sells the bonds. [u1] The gain is $60,000. [u2] At 21%, [u3] the tax will be $12,600. [u4] There's [u4b] nothing to pay this year, [u5] so it's [u5b] a deferred tax liability. [en] In the entry, [en1] the gain and its tax go in together. [j1] Debit [j1b] the fair value adjustment for $60,000, because the bonds are worth more. [j2] Credit [j2b] the deferred tax liability for $12,600. [j3] And credit [j3b] the gain in OCI for what's left, $47,400. [j4] Income tax expense [j4b] isn't in this entry at all, because the tax went where the gain went. [ci] The statement goes on [ci1] below net income. [v1] You have the $521,900. [v2] Add the gain, [v2b] net of tax, [v2c] $47,400. [v3] And you get [v3b] comprehensive income, [v3c] $569,300.
+The third place is OCI. [b0] Panda also owns some bonds. [b1] It may sell them before they're due, so they're called [b1b] available for sale. [b2] In Year 1, their value [b2b] rises by $90,000. [b3] Panda [b3b] hasn't sold them, [b4] so the gain skips net income, and goes [b4b] in OCI. [dt] Does that gain have any tax? It does, [dt1] but only when Panda sells the bonds. [u1] The gain is $90,000. [u2] At 21%, [u3] the tax will be $18,900. [u4] There's [u4b] nothing to pay this year, [u5] so it's [u5b] a deferred tax liability. [en] In the entry, [en1] the gain and its tax go in together. [j1] Debit [j1b] the fair value adjustment for $90,000, because the bonds are worth more. [j2] Credit [j2b] the deferred tax liability for $18,900. [j3] And credit [j3b] the gain in OCI for what's left, $71,100. [j4] Income tax expense [j4b] isn't in this entry at all, because the tax went where the gain went. [ci] The statement goes on [ci1] below net income. [v1] You have the $521,900. [v2] Add the gain, [v2b] net of tax, [v2c] $71,100. [v3] And you get [v3b] comprehensive income, [v3c] $593,000.
 
 ## An old mistake (equity)
 
@@ -183,7 +183,7 @@ tacct Retained earnings
 table What caused it | Tax | Where it goes
 - @q1 The skis | $159,600 | __@q1b Continuing operations__
 - @q2 The snowmobiles | (31,500) | __@q2b Discontinued operations__
-- @q3 The bonds | 12,600 | __@q3b OCI__
+- @q3 The bonds | 18,900 | __@q3b OCI__
 - @q4 The old mistake | (4,200) | __@q4b Retained earnings__
 ```
 
@@ -200,37 +200,37 @@ timeline 0..2 pad=0
 - @n1 year gray 0..1 Year 1: 21%
 - @n2 year green 1..2 Year 2: 25%
 list plain
-- @n3 The bonds still have __@n3b the same $60,000 gain__
+- @n3 The bonds still have __@n3b the same $90,000 gain__
 - @n4 But its tax __@n4b will now be 25%__
 --- @co
 # The liability __@co1 has to grow__
 [left 50]
-columns h=360 max=16000 $
-- @m1 At 21% | ((@m1b=black 12600))
-- @m2 green At 25% | ((@m2b=black 15000))
+columns h=360 max=24000 $
+- @m1 At 21% | ((@m1b=black 18900))
+- @m2 green At 25% | ((@m2b=black 22500))
 [right]
-eq @m3 $15,000 - $12,600 | @m4 = ((@m4+0.3 $2,400))
+eq @m3 $22,500 - $18,900 | @m4 = ((@m4+0.3 $3,600))
 text @m5 That is __@m5b more tax, on the same gain__
 --- @wh
-# Who gets __@wh1 the extra $2,400__?
+# Who gets __@wh1 the extra $3,600__?
 buckets h=220
 - @w1 ![bond] OCI
-  - @w2 It took __@w2b the first $12,600__
+  - @w2 It took __@w2b the first $18,900__
   - @w3 __@w3b=yellow But it gets none of this__
 - @w4 ![ski-maker] Continuing operations
-  - @w5 Takes __@w5b* all $2,400__
+  - @w5 Takes __@w5b* all $3,600__
   - @w6 __@w6b* The new law__ caused it, not the bonds
 --- @je
 # The rule is called __@je1* no backward tracing__
 journal Year 2, when the law is signed
-- @y1 Dr __@y1b* Income tax expense__ | 2,400
-- @y2 Cr __@y2b Deferred tax liability__ | 2,400
+- @y1 Dr __@y1b* Income tax expense__ | 3,600
+- @y2 Cr __@y2b Deferred tax liability__ | 3,600
 list plain
 - @y3 You don't follow the tax __@y3b back to where it started__
 - @y4 A new gain in Year 2 still takes __@y4b its tax to OCI__
 ```
 
-Now it's Year 2, and [n0] a new law raises the tax rate. [n1] It was 21%, [n2] and now it's 25%. [n3] The bonds still have [n3b] the same $60,000 gain. [n4] But when Panda sells them, its tax [n4b] will be 25%. [co] So the liability [co1] has to grow. [m1] It was [m1b] $12,600. [m2] At 25%, it's [m2b] $15,000. [m3] Take one from the other, [m4] and that's $2,400 [m5] [m5b] more tax, on the same gain. [wh] So who gets [wh1] the extra $2,400? [w1] You might say OCI, [w2] because it took [w2b] the first $12,600. [w3] But [w3b] it gets none of this. [w4] Continuing operations [w5] [w5b] takes all of it. [w6] Think about what caused it. [w6b] The bonds didn't do anything new. The law did. [je] This rule is called [je1] no backward tracing. [y1] You debit [y1b] income tax expense for $2,400, [y2] and credit [y2b] the deferred tax liability. [y3] You don't follow the tax [y3b] back to where it started. [y4] But if the bonds gain more in Year 2, that new gain still takes [y4b] its own tax to OCI.
+Now it's Year 2, and [n0] a new law raises the tax rate. [n1] It was 21%, [n2] and now it's 25%. [n3] The bonds still have [n3b] the same $90,000 gain. [n4] But when Panda sells them, its tax [n4b] will be 25%. [co] So the liability [co1] has to grow. [m1] It was [m1b] $18,900. [m2] At 25%, it's [m2b] $22,500. [m3] Take one from the other, [m4] and that's $3,600 [m5] [m5b] more tax, on the same gain. [wh] So who gets [wh1] the extra $3,600? [w1] You might say OCI, [w2] because it took [w2b] the first $18,900. [w3] But [w3b] it gets none of this. [w4] Continuing operations [w5] [w5b] takes all of it. [w6] Think about what caused it. [w6b] The bonds didn't do anything new. The law did. [je] This rule is called [je1] no backward tracing. [y1] You debit [y1b] income tax expense for $3,600, [y2] and credit [y2b] the deferred tax liability. [y3] You don't follow the tax [y3b] back to where it started. [y4] But if the bonds gain more in Year 2, that new gain still takes [y4b] its own tax to OCI.
 
 ## Profit that hasn't been paid out (investee)
 
