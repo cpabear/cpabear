@@ -41,7 +41,7 @@ list plain
 - @why Its statements show __@why+0.3* how__
 ```
 
-A company's statements show you [ti1] how it makes its money, once you know where to look. [lk] Anyone can read the real ones for free, [two] so let's open two of them, [ap2] Apple's and [cs2] Costco's. [ex] It's good practice, because on the exam, a set of statements can tell you [ex1] what kind of company you're looking at. [a] Start with this. Out of every $100 of sales, Apple [ti2] has about [a28] $28 left at the end. [c] Costco has about [c3] three. [bad] So is Costco a bad business? [not] Not at all. [n9] It earned about $9 billion in the year, [why] and its statements show how. [title] In this video, we'll [head] read the heading, [scale bars] put both companies on one scale, and find [apple costco] the lines that are special to each. Then we'll see [turn] how Costco lives on $3, [trap] where a comparison can go wrong, [balance] what the balance sheets add, and [kinds] how a bank and a power company look different.
+A company's statements show you [ti1] how it makes its money, once you know where to look. [lk] Anyone can read the real ones for free, [two] so let's open two of them, [ap2] Apple's and [cs2] Costco's. [ex] It's good practice, because on the exam, a set of statements can tell you [ex1] what kind of company you're looking at. [a] Start with $100 of sales at Apple. After all of its costs and its tax, [ti2] what's left is about [a28] $28. That's its net income. [c] Now take $100 of revenue at Costco. What's left there is about [c3] $3. [bad] So is Costco a bad business? [not] Not at all. [n9] It earned about $9 billion in the year, [why] and its statements show how. You only have to know which lines to look at. [title] In this video, we'll [head] read the heading, [scale bars] put both companies on one scale, and find [apple costco] the lines that are special to each. Then we'll see [turn] how Costco lives on $3, [trap] where a comparison can go wrong, [balance] what the balance sheets add, and [kinds] how a bank and a power company look different.
 
 ## Read the top first (head)
 
@@ -67,11 +67,18 @@ doc Apple Inc. ;; Statement of operations
 [right]
 list plain
 - @h1 Apple, and __@h1b every company // that it controls__
-- @h2 A year of 52 weeks. // It need not __@h2c end in December__
+- @h2 A year of 52 or 53 weeks. // It need not __@h2c end in December__
 - @h4 So this is __@h4b $479 billion__
+--- @yr
+# The year before is __@ti3 in the next column__
+table Sales, in billions | The year before | Fiscal 2026 | Change
+- @y1 Apple | @y1 $416 | @y1b $479 | ((@y1c +15%))
+- @y2 Costco | @y2 $275 | @y2b $303 | ((@y2c=black +10%))
+text @y3 Two columns show __@y3+0.4* what changed__
+small Rounded, from Apple's and Costco's Forms 10-K for fiscal 2026
 ```
 
-First, where do these come from? [k] Every year, a company like this files a report called [k1] Form {10-K|ten K}. [k2] Its audited statements are inside. [k3] Every U.S. public company has to publish one, [k4] and they're [ti1] all free to read on the SEC's website. [doc] When you open one, read the heading [ti2] before any number. [h1] Consolidated means that it covers Apple [h1b] and every company that Apple controls. [h2] Then the date. A company's year doesn't have to [h2c] end in December. Apple's ends in late [h2b] September, and Costco's near the end of August. Both run for 52 weeks, or now and then 53. [h3] And then the units, in millions. [h4] So when Apple's sales say 478,834, that's about [h4b] $479 billion.
+First, where do these come from? [k] Every year, a company like this files a report called [k1] Form {10-K|ten K}. [k2] Its audited statements are inside. [k3] Every U.S. public company has to publish one, [k4] and they're [ti1] all free to read on the SEC's website. [doc] When you open one, read the heading [ti2] before any number. [h1] Consolidated means that it covers Apple [h1b] and every company that Apple controls. [h2] Then the date. A company's year doesn't have to [h2c] end in December. Apple's ends in late [h2b] September, and Costco's near the end of August. Both run for 52 weeks, or now and then 53. [h3] And then the units, in millions. [h4] So when Apple's sales say 478,834, that's about [h4b] $479 billion. [yr] And each statement shows more than one year. The year before is [ti3] in the next column. [y1] Apple's sales were $416 billion, [y1b] and then $479 billion. [y1c] That's up 15%. [y2] Costco's went from $275 billion [y2b] to $303 billion, [y2c] and that's up 10%. [y3] So with two columns, you can see what changed.
 
 ## Put both on one scale (scale)
 
@@ -81,10 +88,11 @@ table | {apple} | {costco}
 - @s Sales | ((@s1 $479 billion)) | ((@s2=black $303 billion))
 - @n Net income | ((@n1 $132 billion)) | ((@n2=black $9 billion))
 - (total) @p __@p+0.6=arrow Net income ÷ sales__ | @p1! ((@p1+0.4 28%)) | @p2! ((@p2+0.4=black 3%))
+text @csz Every line as a share of sales: __@csz+1.6* a common-size statement__
 small @src Costco's sales include __@src+0.4 its membership fees__. // Rounded, from Apple's and Costco's Forms 10-K for fiscal 2026
 ```
 
-Here's the top and the bottom of each statement. [s] In its 2026 fiscal year, Apple sold [s1] $479 billion. Costco took in [s2] $303 billion, [src] and that counts its membership fees. [n] At the bottom, Apple earned [n1] $132 billion, and Costco earned [n2] nine. It's hard to learn anything from that, because one company is so much bigger. [p] So divide each one by its own sales. [p1] For Apple, that's 28%. [p2] For Costco, it's 3%. Now [ti1] size doesn't matter, and you can do the same to every line in between.
+Here's the top and the bottom of each statement. [s] In its 2026 fiscal year, Apple sold [s1] $479 billion. Costco took in [s2] $303 billion, [src] and that counts its membership fees. [n] At the bottom, Apple earned [n1] $132 billion, and Costco earned [n2] $9 billion. It's hard to learn anything from that, because one company is so much bigger. [p] So divide each one by its own sales. [p1] For Apple, that's 28%. [p2] For Costco, it's 3%. Now [ti1] size doesn't matter, and you can do the same to every line in between. [csz] When every line is a percentage of sales, it's called a common-size statement.
 
 ## Where each hundred goes (bars)
 
@@ -102,7 +110,7 @@ svg h=650
 <g data-at="cs"><column x="820" y="516.3" width="200" height="46.2" class="gray" /><text x="1046" y="541" ring="cs+1.2">$9</text><text x="1142" y="541">Selling and admin</text></g>
 <g data-at="co"><column x="820" y="566.5" width="200" height="20.5" class="green" /><text x="1046" y="593" font-weight="500">$4</text><text x="1142" y="593" font-weight="500" hl="co+0.6">Operating income</text></g>
 <text x="0" y="644" class="ax" data-at="nt">After interest and tax: $28</text>
-<text x="820" y="644" class="ax" data-at="nt+0.8">After interest and tax: $3</text>
+<text x="820" y="644" class="ax" data-at="nt2">After interest and tax: $3</text>
 --- @say
 # Two very different __@ti2 prices__
 cards h=290
@@ -110,7 +118,7 @@ cards h=290
 - @say2 ![bulk-cart] {costco} ;; It sells for __@say2b* a little more__ // than it costs
 ```
 
-Let's do that. Follow [ti1] $100 of sales down the page. [ac] At Apple, $51 is the cost of what it sold. [ar] Ten goes to research and development, [as] and six to selling and running the company. [ao] That leaves $33 of operating income. Now Costco. [cc] The goods on its shelves take $87. [cs] Selling and running the company takes nine, [co] and that leaves four. [nt] Interest and tax come after that, and take you down to the 28 and the three. [say] So you already know a lot about their [ti2] prices. [say1] Apple sells things for [say1b] about twice what they cost. [say2] Costco sells them for only [say2b] a little more than it paid.
+Let's do that. Follow [ti1] $100 of sales down the page. [ac] At Apple, $51 is the cost of what it sold. [ar] $10 goes to research and development, [as] and $6 to selling and running the company. [ao] That leaves $33 of operating income. Now Costco. [cc] The goods on its shelves take $87. [cs] Selling and running the company takes $9, [co] and that leaves $4. Interest and tax come after that. [nt] They take Apple down to $28, [nt2] and Costco down to $3. [say] So you already know a lot about their [ti2] prices. [say1] Apple sells things for [say1b] about twice what they cost. [say2] Costco sells them for only [say2b] a little more than it paid.
 
 ## Apple has two businesses (apple)
 
@@ -141,7 +149,7 @@ stack max=100 Gross margin
 text @hid The total alone __@hid+0.4* would hide this__
 ```
 
-Next, look for the line that other companies don't have. Apple shows [ti1] two kinds of sales. [pr] There are products, such as iPhones and Macs, [sv] and services, such as the App Store and iCloud. Each has its own cost. [sec] Apple can't leave that out. The SEC wants a separate line for each kind of revenue that's [sec1] more than 10% of the total. [m] And look at what it shows. [m1] From $100 of products, Apple keeps about $39 after their cost. [m2] From $100 of services, it [ti2] keeps about 76. [share] So services are [q1] about a quarter of what Apple sells, [q2] but they bring in [ti3] 40% of its gross margin. [hid] You'd never see that from the total.
+Next, look for the line that other companies don't have. Apple shows [ti1] two kinds of sales. [pr] There are products, such as iPhones and Macs, [sv] and services, such as the App Store and iCloud. Each has its own cost. [sec] Apple can't leave that out. The SEC wants a separate line for each kind of revenue that's [sec1] more than 10% of the total. [m] And look at what it shows. [m1] From $100 of products, Apple keeps about $39 after their cost. That's its gross margin. [m2] From $100 of services, it [ti2] keeps about $76. [share] So look at what services do for the whole company. They're [q1] 26% of what Apple sells, about a quarter, [q2] but they bring in [ti3] 40% of its gross margin. [hid] If Apple showed only the total, you'd never see that.
 
 ## Costco charges you to come in (costco)
 
@@ -188,7 +196,7 @@ table Costco, fiscal 2026 |
 text @cur The $3.0 billion is __@cur+0.4* a current liability__
 ```
 
-Costco has a special line, too. You have to [ti1] pay to shop there. [fee] That's its membership fees, [up] and members pay for a whole year up front. [two2] They're only [two2b] 2% of its revenue, [half] but they're equal to [half2] about half of its operating income. [oi] Operating income was $11.7 billion, [fe] and the fees were 5.9. [low] The goods themselves earn very little, so [ti2] the fees make a big difference. [j] So how do you record a fee like that? Say that a store charges $120. On the day you join, [j1] debit cash, because the store has your money. [j2] But [ti3] it hasn't earned any of it, so credit deferred membership fees. [j3] That's a liability, since the store still owes you a year of shopping. [m4] After four months, [ti4] a third of the year has gone by. [e1] So it debits the liability, for $40, [e2] and credits revenue. [owe] The other 80 is still owed. [where] In Costco's own numbers, [w1] the fees that it earned are on the income statement, [w1b] $5.9 billion. [w2] And what members paid for [ti5] but haven't used yet is on the balance sheet, [w2b] $3 billion, [cur] with the current liabilities.
+Costco has a special line, too. You have to [ti1] pay to shop there. [fee] That's its membership fees, [up] and members pay for a whole year up front. [two2] They're only [two2b] 2% of its revenue, [half] but they're equal to [half2] about half of its operating income. [oi] In fiscal 2026, Costco's operating income was $11.7 billion. [fe] The fees that it earned came to $5.9 billion. [low] The goods themselves earn very little, so [ti2] the fees make a big difference. [j] So how do you record a fee like that? Say that a store charges $120. On the day you join, [j1] debit cash, because the store has your money. [j2] But [ti3] it hasn't earned any of it, so credit deferred membership fees. [j3] That's a liability, since the store still owes you a year of shopping. [m4] After four months, [ti4] a third of the year has gone by, so the store has earned a third of the $120. [e1] It debits the liability for $40, because it owes you that much less. [e2] And it credits membership fee revenue for the same $40. [owe] The other $80 is still a liability. [where] In Costco's own numbers, [w1] the fees that it earned are on the income statement, [w1b] $5.9 billion. [w2] And what members paid for [ti5] but haven't used yet is on the balance sheet, [w2b] $3 billion, [cur] with the current liabilities.
 
 ## A small profit, many times over (turn)
 
@@ -213,7 +221,7 @@ columns h=380 $
 text @both Earn more on each sale, or __@both+0.5* sell more for each dollar of assets__
 ```
 
-So how does Costco live on [ti1] $3 in every hundred? [again] It earns a little, again and again. [put] To see that, put its sales next to a number from the balance sheet, total assets. [see] Do those assets work hard? [t] Apple has about [t1] $405 billion of assets, and it sold [t2] 479. That's a little more than a dollar of sales for each dollar of assets. [cw] Costco has only [cw1] 89 billion of assets, and it took in [cw2] 303. That's [ti2] more than three dollars for each one. [both] So there are two ways to do well. You can earn more on each sale, or sell more with what you have.
+So how does Costco live on [ti1] $3 in every hundred? [again] It earns a little, again and again. [put] To see that, put its sales next to a number from the balance sheet, total assets. [see] Do those assets work hard? [t] Apple has about [t1] $405 billion of assets, and it sold [t2] $479 billion. That's a little more than a dollar of sales for each dollar of assets. [cw] Costco has only [cw1] $89 billion of assets, and it took in [cw2] $303 billion. That's [ti2] more than three dollars for each one. [both] So there are two ways to do well. You can earn more on each sale, or sell more with what you have.
 
 ## Same words, different contents (trap)
 
@@ -228,7 +236,12 @@ buckets
   - @ob1 __@ob1+0.3=yellow* The cost of the goods__
   - @ob2 __@ob2+0.2 Selling__ and administrative
   - @ob3 In all, __@ob3+0.3=yellow 96% of its revenue__
-text @fair Compare like with like: __@fair+0.6* selling and administrative__, 6% and 9%
+--- @fair
+# Compare lines that __@fair+1* hold the same thing__
+table As a share of sales | {apple} | {costco}
+- @op __@op+0.4 Operating expenses__ | @op1 16% | @op2 96%
+- @fair1 __@fair1+0.4 Selling and administrative__ | ((@f6 6%)) | ((@f9 9%))
+text @dif The first line __@dif+0.4=yellow does not compare__. The second one does.
 --- @gm
 # Costco shows __@ti2 no gross profit__
 logo costco
@@ -240,7 +253,7 @@ eq @g4 $33 billion ÷ $297 billion = ((@g4b 11%))
 text @g5 Apple prints that line, and calls it __@g5+0.5* gross margin__
 ```
 
-Now, a trap. Both statements have a heading that says operating expenses. [oa] Under Apple's, you'll find [oa1] research and development, [oa2] and selling and administrative costs. The cost of what it sold is higher up. [oa3] So the total is 16% of sales. [ob] Now look under Costco's. [ob1] The first thing there is the cost of the goods, [ob2] and then selling and administrative costs. [ob3] That total is 96%. If you compared the two, you'd be comparing [ti1] different things. So find the lines that hold the same thing. [fair] Selling and administrative costs are 6% of Apple's sales, and 9% of Costco's. [gm] It also means that Costco has [ti2] no line for gross profit. You can work it out. [g1] Take net sales, without the fees, [g2] and subtract the merchandise costs. [g3] That leaves [g3b] $33 billion, [g4] or about [g4b] 11% of net sales. [g5] Apple does print that line, but it calls it gross margin.
+Now, a trap. Both statements have a heading that says operating expenses. [oa] Under Apple's, you'll find [oa1] research and development, [oa2] and selling and administrative costs. The cost of what it sold is higher up. [oa3] So the total is 16% of sales. [ob] Now look under Costco's. [ob1] The first thing there is the cost of the goods, [ob2] and then selling and administrative costs. [ob3] That total is 96%. If you compared the two, you'd be comparing [ti1] different things. [fair] So find the lines that hold the same thing. [op] Operating expenses don't, [op1] at 16% [op2] and 96%. [fair1] Selling and administrative costs do. They're [f6] 6% of Apple's sales, [f9] and 9% of Costco's. [dif] That's a comparison that means something. [gm] It also means that Costco has [ti2] no line for gross profit. You can work it out. [g1] Take net sales, without the fees, [g2] and subtract the merchandise costs. [g3] That leaves [g3b] $33 billion, [g4] or about [g4b] 11% of net sales. [g5] Apple does print that line, but it calls it gross margin.
 
 ## What the balance sheets add (balance)
 
@@ -259,7 +272,7 @@ big @sh1 It __@sh1+0.5* retires__ the shares // that it buys back
 list plain
 - @sh2 In fiscal 2026: __@sh2+0.4 $86 billion__
 - @sh3 It comes out of __@sh3+0.4* retained earnings__
-- @sh4 The year before: __@sh4+0.4=yellow a deficit__
+- @sh4 End of fiscal 2025: __@sh4+0.8=yellow a deficit__
 - @sh5 It had bought back // __@sh5+0.4 more than it had earned__
 --- @d
 # The current part grew as __@ti3 time passed__
@@ -272,7 +285,7 @@ columns h=370 $ stacked
 text @d3 Notes that were noncurrent __@d3+0.6* came due within a year__
 ```
 
-The balance sheets tell you more. Look at [ti1] the largest asset of each. [b1] At Apple, it's [b1c] securities, mostly debt that it invests in. [b2] At Costco, it's [b2c] its warehouses and equipment. [sh] And here's something that Apple doesn't have: [ti2] treasury stock. [sh1] When it buys back its own shares, it doesn't hold on to them. It retires them. [sh2] In that one year, it bought back about $86 billion of them, [sh3] and the cost comes out of retained earnings. [sh4] After years of that, it had an accumulated deficit at the end of fiscal 2025. It wasn't losing money. [sh5] It had bought back more than it had earned. [d] One more, from Costco. The current part of its debt went from [d1] almost nothing [d2] to $2.2 billion in a year. [d3] Did it borrow all that? Mostly not. Some older notes were now [ti3] due within a year, so they moved up.
+The balance sheets tell you more. Look at [ti1] the largest asset of each. [b1] At Apple, it's [b1c] $101 billion of securities, mostly debt that it invests in. [b2] At Costco, it's [b2c] $36 billion of property and equipment, such as its warehouses. [sh] And here's something that Apple doesn't have: [ti2] treasury stock. [sh1] When it buys back its own shares, it doesn't hold on to them. It retires them. [sh2] In that one year, it bought back about $86 billion of them, [sh3] and the cost comes out of retained earnings. [sh4] After years of that, it had an accumulated deficit at the end of fiscal 2025. It wasn't losing money. [sh5] It had bought back more than it had earned. [d] One more, from Costco. The part of a debt that's due within a year is a current liability. At Costco, that part went from [d1] almost nothing [d2] to $2.2 billion in a year. [d3] Did it borrow all that? Mostly not. Some older notes were now [ti3] due within a year, so they moved up.
 
 ## A bank, and a power company (kinds)
 
@@ -308,13 +321,13 @@ list plain
 # Plant and equipment, as a share of __@ti4 total assets__
 columns h=430 % max=80
 - @x3 JPMorgan Chase | ((@x3+0.6 0.8%))
-- @x1 Apple | 13%
+- @x1 Apple | ((@x1+0.4 13%))
 - @x2 Costco | ((@x2+0.4 40%))
 - @x4 Con Edison | ((@x4+0.6 74%))
 small Rounded, from their Forms 10-K
 ```
 
-Apple and Costco both sell goods. Other businesses look different. Take JPMorgan Chase. [ti1] A bank doesn't sell goods, so there's no cost of goods sold. [i1] It earns interest on what it lends, [i2] and pays interest on what it borrows. [i3] The difference is called net interest income, [i3b] $95 billion in 2025. [u] Its balance sheet has [ti2] no current section. [u1] Loans are the largest asset, [u2] and the largest liability is its customers' deposits. [u3] It lists everything roughly [u3b] in order of liquidity, starting with cash. [w] And then there's a utility. Con Edison delivers [ti3] electricity, gas, and steam in and around New York City. [w1] About three quarters of its assets is plant, [w2] and regulators set its prices. [w3] They've allowed it to collect some costs from customers in later years. [w4] So those costs wait on the balance sheet, as regulatory assets. [x] Now look at one number, plant and equipment as a share of [ti4] total assets. [x3] The bank has almost none. [x1] Apple has a little, [x2] Costco has a lot, [x4] and the power company is mostly plant. The shape tells you who you're looking at.
+Apple and Costco both sell goods. Other businesses look different. Take JPMorgan Chase. [ti1] A bank doesn't sell goods, so there's no cost of goods sold. [i1] It earns interest on what it lends, [i2] and pays interest on what it borrows. [i3] The difference is called net interest income, [i3b] $95 billion in 2025. [u] Its balance sheet has [ti2] no current section. [u1] Loans are the largest asset, [u2] and the largest liability is its customers' deposits. [u3] It lists everything roughly [u3b] in order of liquidity, starting with cash. [w] And then there's a utility. Con Edison delivers [ti3] electricity, gas, and steam in and around New York City. [w1] About three quarters of its assets is plant, [w2] and regulators set its prices. [w3] They've allowed it to collect some costs from customers in later years. [w4] So those costs wait on the balance sheet, as regulatory assets. [x] Now look at one number, plant and equipment as a share of [ti4] total assets. [x3] The bank has almost none. [x1] At Apple it's 13%, [x2] at Costco it's 40%, [x4] and at the power company it's 74%. The shape tells you who you're looking at.
 
 ## How to read any of them (recap)
 
@@ -333,4 +346,4 @@ You can do this with any company's statements. [r1] Read the heading. [r2] Divid
 
 ## Where to go next (outro)
 
-[links] So pick a company that you like, and open its Form {10-K|ten K} tonight. You'll be surprised how much you can read. [next] In the next video, we'll take the balance sheet on its own, and see what makes something current. [date] Let's keep going.
+[links] So pick a company that you like, and open its Form {10-K|ten K} tonight. You'll be surprised how much you can read. [next] In the next video, we'll close a company's books at the end of its year, and see how its income gets into retained earnings. [date] Let's keep going.

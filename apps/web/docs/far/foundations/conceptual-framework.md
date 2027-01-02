@@ -200,6 +200,19 @@ An SEC case shows why "complete" is on the list. In 2021, the [SEC found](https:
 
 </RealExample>
 
+Information needs both fundamental qualities, and either one alone is not enough. Bear Co. could report exactly what it spent on paper clips, which would be faithful, but no lender would decide anything by it. An estimate of its credit losses that management has tilted is about something that matters, but a lender cannot rely on it. Its unbiased best estimate of those losses is both relevant and faithful, so it is useful, even though nobody knows the exact amount.
+
+```drawing
+id: FIG-FAR-01688
+# Why it takes both qualities
+text: Three pieces of information about Bear Co. The cost of its paper clips is faithful but not relevant. A tilted estimate of its credit losses is relevant but not faithful. Its best estimate of those losses is both, so it is useful.
+slide: far/1.4/must/4
+cards h=240
+- ![paper-clips] Its cost // of paper clips ;; Not relevant
+- ![tilted-scale] A tilted estimate // of its losses ;; Not faithful
+- ![scale] Its best estimate // of its losses ;; __Useful__
+```
+
 "Faithful representation" replaced the older term "reliability" when the FASB updated the Conceptual Framework. Expect the newer term on the exam.
 
 <MultipleChoice id="MCQ-FAR-00017">

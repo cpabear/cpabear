@@ -358,7 +358,34 @@ Revenue, expense, gain, and loss accounts measure one year's performance, so eac
 
 Balance sheet accounts, including contra accounts such as accumulated depreciation and treasury stock, are **permanent** (or real) accounts. Their balances carry into the next year.
 
-Polar Co. ends the year with revenues of \$300,000, expenses of \$240,000, a \$10,000 loss, and dividends of \$25,000. Closing moves \$50,000 of net income into retained earnings and \$25,000 of dividends out of it, so retained earnings that began the year at \$120,000 end it at \$145,000.
+Polar Co. ends the year with revenues of \$300,000, expenses of \$240,000, a \$10,000 loss, and dividends of \$25,000. Closing moves \$50,000 of net income into retained earnings and \$25,000 of dividends out of it, so retained earnings that began the year at \$120,000 end it at \$145,000. It takes four entries:
+
+```journal
+(1) Close the revenues
+Dr. Revenues[r] 300,000
+    Cr. Income Summary[clr] 300,000
+```
+
+```journal
+(2) Close the expenses and the loss
+Dr. Income Summary[clr] 250,000
+    Cr. Expenses[x] 240,000
+    Cr. Loss[lo] 10,000
+```
+
+```journal
+(3) Close Income Summary, which now holds net income
+Dr. Income Summary[clr] 50,000
+    Cr. Retained Earnings[e] 50,000
+```
+
+```journal
+(4) Close the dividends
+Dr. Retained Earnings[e] 25,000
+    Cr. Dividends[ce] 25,000
+```
+
+After a year with a net loss, Income Summary has a debit balance instead, so the third entry runs the other way: debit retained earnings and credit Income Summary.
 
 ```drawing
 id: FIG-FAR-00013
@@ -371,6 +398,34 @@ tacct Polar Co.'s retained earnings
 - right Net income | 50,000
 - right (total) Ending | 145,000
 ```
+
+The entries explain a difference that confuses many people at first: revenues start over every January, and retained earnings never do. Say that Polar's revenues were \$280,000 the year before, when closing took its retained earnings from \$100,000 to \$120,000. Over the two years, the accounts look like this:
+
+```drawing
+id: FIG-FAR-01686
+# Revenues start over, and retained earnings do not
+text: A chart of two of Polar Co.'s accounts over two years. Revenues climb from zero to $280,000 in Year 1, drop to zero when the books are closed, and climb to $300,000 in Year 2 before they drop to zero again. Retained earnings stay at $100,000 through Year 1, step up to $120,000 at the closing, stay there through Year 2, and step up to $145,000 at the next closing.
+slide: far/1.6/hook/2
+chart h=430 x=0..2.6 y=0..350000:100000 $ xt="0.5 Year 1, 1.5 Year 2"
+- line gray 0,0 1,280000 at=0.35,215000 ;; Revenues
+- line gray 1,280000 1,0
+- line gray 1,0 2,300000
+- line gray 2,300000 2,0
+- line green 0,100000 1,100000 1,120000 2,120000 2,145000 2.15,145000 ;; Retained // earnings
+[phone]
+table | Year 1 | Year 2
+- Revenues | $280,000 | $300,000
+- After closing | __$0__ | __$0__
+- Retained earnings, // after closing | $120,000 | $145,000
+```
+
+Three accounts are easy to get wrong at closing:
+
+- **Dividends payable** stays open. The dividends are closed, but the amount still owed to shareholders is a liability, and it is owed until it is paid.
+- **Treasury stock** stays open. It reduces total equity as a contra-equity account, and it has nothing to do with the year's income.
+- **Other comprehensive income** is closed, but to accumulated other comprehensive income, not to retained earnings, and it never passes through Income Summary.
+
+What is left is the **post-closing trial balance**, which lists only permanent accounts. Its debits still equal its credits, but the total is not total assets, because contra accounts sit on the opposite side from the accounts they reduce. Accumulated depreciation, for example, adds to the credit column rather than reducing the debit column. Compare it with the adjusted trial balance, which comes before closing: there, retained earnings still show the balance from January 1, so you add net income and subtract dividends to get the amount for the balance sheet.
 
 <MultipleChoice id="MCQ-FAR-00886">
 

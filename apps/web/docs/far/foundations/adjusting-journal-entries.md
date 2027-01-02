@@ -359,6 +359,34 @@ stack max=92000 Year 2, with the error
 
 A missed deferral works the same way. If Bear Co. never moves the expired \$12,000 out of prepaid insurance at the end of Year 1, that cost reaches expense when the policy runs out in Year 2, overstating Year 1 income and understating Year 2 income by the same amount. Not every error counterbalances, though. A missed depreciation entry leaves accumulated depreciation understated and retained earnings overstated until it is corrected or the asset is retired, because nothing in the next year's routine entries brings it back.
 
+Say that Bear buys trucks at the start of Year 1 and forgets the year's \$5,000 of depreciation, and then records \$5,000 in Year 2 and in Year 3, as it should. Accumulated depreciation stays \$5,000 behind at every year-end, and retained earnings stay \$5,000 too high:
+
+```drawing
+id: FIG-FAR-01687
+# Accumulated depreciation is $5,000 behind, every year
+text: Pairs of columns for Bear Co.'s accumulated depreciation, what it should be beside what the books show. End of Year 1, $5,000 and zero. End of Year 2, $10,000 and $5,000. End of Year 3, $15,000 and $10,000.
+slide: far/1.7/noncb/2
+columns h=260 $
+- (legend) gray As it should be
+- (legend) green On the books
+- End of Year 1 | 5,000 | 0
+- End of Year 2 | 10,000 | 5,000
+- End of Year 3 | 15,000 | 10,000
+[phone]
+table Year-end | Right | Booked
+- Year 1 | $5,000 | $0
+- Year 2 | 10,000 | 5,000
+- Year 3 | 15,000 | 10,000
+```
+
+What the entry is depends on when the error is found. For Panda's \$12,000 of wages, before income taxes:
+
+- **Before the Year 1 books are closed,** it is an ordinary accrual: debit wages expense and credit wages payable.
+- **During Year 2, after the wages are paid,** Year 1's expense has already been closed into retained earnings, so the entry goes there: debit retained earnings and credit wages expense, which takes the \$12,000 out of Year 2.
+- **After the Year 2 books are closed,** there is no entry to make, because retained earnings are already right. If the two years' income statements are presented again, though, both are corrected.
+
+[The Entry Depends on When the Error Is Found](../special-topics-and-transactions/accounting-changes-and-error-corrections.md#the-entry-depends-on-when-the-error-is-found) works through more errors this way, including ones that do not counterbalance.
+
 <MultipleChoice id="MCQ-FAR-00896">
 
 At December 31, Year 1, Grizzly Inc. failed to accrue \$9,000 of loan interest, which it expensed when paid in January. The error was never discovered, and interest was accrued correctly at December 31, Year 2. Ignore income taxes. What is the effect on Grizzly's Year 2 net income and year-end Year 2 retained earnings, respectively?
@@ -414,6 +442,41 @@ Before issuing its Year 1 financial statements, Bear Co.'s accountant prepared t
 Ask what the entry is for. An adjusting entry updates timing at period-end, so that revenues and expenses fall in the period they belong to; it touches one income statement account and one balance sheet account and never involves cash. A correcting entry fixes an error, such as a missed or misposted transaction, and it may involve cash or two accounts of the same kind. Only the interest accrual is a timing adjustment.
 
 </MultipleChoice>
+
+### Three Steps to a Correcting Entry {/* #three-steps-to-a-correcting-entry */}
+
+Any wrong entry can be fixed in the same three steps: write down the entry that was posted, write the entry that should have been posted, and record the difference between them. (Reversing the whole wrong entry and then posting the right one gives the same balances.)
+
+**A payment recorded as a sale.** A customer sends Kodiak Supply Corp. a \$4,500 check for an invoice from two months ago. The clerk debits cash and credits sales revenue. The debit is right. The credit should have gone to accounts receivable, because the sale was already recorded when it was made. So only the credit side needs fixing:
+
+```journal
+Dr. Sales Revenue[r] 4,500
+    Cr. Accounts Receivable[a] 4,500
+```
+
+**The wrong account and the wrong amount.** Kodiak pays \$3,200 in cash for supplies that it will use next year. The clerk posts the purchase to utilities expense and swaps two digits, so the entry says \$2,300. Cash went down by \$900 too little, so this correction has to include cash:
+
+```journal
+Dr. Supplies[a] 3,200
+    Cr. Utilities Expense[x] 2,300
+    Cr. Cash[a] 900
+```
+
+**An asset recorded as an expense.** Kodiak buys a \$24,000 machine that starts work on July 1, Year 1. It should last four years and then be worth \$4,000, but the clerk charges the whole cost to repairs expense. Moving the cost to an asset account is only half of the correction. An asset also needs depreciation, and none was recorded: (\$24,000 - \$4,000) ÷ 4 years is \$5,000 a year, so \$2,500 for the six months of Year 1.
+
+```journal
+Dr. Machinery[a] 24,000
+    Cr. Repairs Expense[x] 24,000
+```
+
+```journal
+Dr. Depreciation Expense[x] 2,500
+    Cr. Accumulated Depreciation[ca] 2,500
+```
+
+Together, the two entries raise Year 1 income before tax by **\$21,500** (\$24,000 - \$2,500).
+
+A trial balance would not have shown any of these mistakes. Each wrong entry had equal debits and credits, so the two columns still agreed. All three were also found before the Year 1 books were closed. Once a year has been closed, its income statement accounts are back at zero, and the correction goes through retained earnings, as [Correcting Entries](../special-topics-and-transactions/accounting-changes-and-error-corrections.md#correcting-entries) explains.
 
 ## Review Questions {/* #review-questions */}
 

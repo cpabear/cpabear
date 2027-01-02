@@ -40,11 +40,12 @@ image half-story 1:1 w=490
 text "Under Armour's __@dis=line failure to disclose__ // to investors the impact of its pull forward // practices was __@mis=line misleading__."
 list plain
 - @nine It paid __@nine+0.5 $9 million__
+- @nof No finding that __@nof+0.6 the revenue__ was wrong
 - @num The number was there. // __@num1* What explained it__ was not.
 small SEC, In the Matter of Under Armour, Inc., // Release No. 33-10940 (2021)
 ```
 
-The conceptual framework is the set of ideas [ti1] behind the accounting rules. [con] You could call it the constitution of financial reporting. [fasb] The FASB uses it to write the rules, [q] and at its center is one question: [q1] what makes information useful? [ua] Here's why that matters. [ti2] Under Armour sells sports clothes. [ask] It asked customers to [ask1] take some orders early, ones that they'd wanted in the next quarter. [six] It did that for six quarters in a row, [m408] with about $408 million of orders. It kept telling investors why sales were growing, [un] but it didn't tell them about this. [sec] In 2021, the SEC looked at what the company [dis] had left out, and found that [mis] misleading. [nine] The company paid $9 million, without admitting or denying it. The SEC made no finding that the revenue was recorded wrongly. [num] The number was there, but [num1] the reason behind it was missing. [title] In this video, we'll see [what] what the framework is, and [who] who it's for. Then [must] the two qualities that information must have, [padding] what happens when somebody pads a number, and [better] four more qualities that help. After that, we'll put it to work: [elements] what's a liability, [record] what gets recorded, and [assume] what every statement assumes.
+The conceptual framework is the set of ideas [ti1] behind the accounting rules. [con] You could call it the constitution of financial reporting. [fasb] The FASB uses it to write the rules, [q] and at its center is one question: [q1] what makes information useful? [ua] Here's why that matters. [ti2] Under Armour sells sports clothes. [ask] It asked customers to [ask1] take some orders early, ones that they'd wanted in the next quarter. [six] It did that for six quarters in a row, [m408] with about $408 million of orders. It kept telling investors why sales were growing, [un] but it didn't tell them about this. [sec] In 2021, the SEC looked at what the company [dis] had left out, and found that [mis] misleading. [nine] The company paid $9 million, without admitting or denying it. [nof] The SEC made no finding that the revenue was recorded wrongly. [num] The number was there, but [num1] the reason behind it was missing. [title] In this video, we'll see [what] what the framework is, and [who] who it's for. Then [must] the two qualities that information must have, [padding] what happens when somebody pads a number, and [better] four more qualities that help. After that, we'll put it to work: [elements] what's a liability, [record] what gets recorded, and [assume] what every statement assumes.
 
 ## Ideas, not rules (what)
 
@@ -90,13 +91,13 @@ list plain
 # Worth more than the books say, and __@ti3 no error__
 stack max=5 Equity on Bear Co.'s balance sheet
 - @eq gray 2 __@eq+0.7 $2 million__
-stack max=5 What investors would pay for all of its shares
+stack max=5 Investors would pay __@five $5 million__ for all of its shares
 - @mk gray 2 $2 million
 - @mk2 green 3 __@gp $3 million__ ;; The gap
 text @cst Many assets are shown __@cst+0.4* at cost__, and a good name __@nam=yellow is not there at all__
 ```
 
-Useful to whom? To the people who [ti1] provide the money, or might: [in1] investors, [in2] lenders, [in3] and other creditors. They're the ones deciding whether to put resources into a company. [out] Other people read the statements too, but [trap] managers, regulators, and the public turn up on the exam as wrong answers. [value] And there's something that the statements don't try to say: what a company [ti2] is worth. [bear] Take Bear Co., which makes kayaks, [est1] and sells them to shops. [est2] Its statements help you estimate what it's worth. They don't report it. [eq] Say its balance sheet shows equity of $2 million, [mk] while investors [mk2] would pay $5 million for all of its shares. [gp] Is that gap [ti3] an error? No. [cst] Many assets are shown at what they cost, and a good name that took years to build [nam] isn't there at all.
+Useful to whom? To the people who [ti1] provide the money, or might: [in1] investors, [in2] lenders, [in3] and other creditors. They're the ones deciding whether to put resources into a company. [out] Other people read the statements too, but [trap] managers, regulators, and the public turn up on the exam as wrong answers. [value] And there's something that the statements don't try to say: what a company [ti2] is worth. [bear] Take Bear Co., which makes kayaks, [est1] and sells them to shops. [est2] Its statements help you estimate what it's worth. They don't report it. [eq] Say its balance sheet shows equity of $2 million, [mk] while investors [mk2] would pay [five] $5 million for all of its shares. [gp] Is that gap [ti3] an error? No. [cst] Many assets are shown at what they cost, and a good name that took years to build [nam] isn't there at all.
 
 ## Relevant and faithful (must)
 
@@ -154,11 +155,12 @@ statement Bear Co. ;; Year 1 | Best estimate | Padded
 - @t5 (total) > Income before tax | ((@t5+0.3=black $100,000)) | ((@t5b $80,000))
 --- @y1
 # Padding __@ti3 moves income__ to a later year
-columns h=360 $ max=140000
+columns h=330 $ max=140000
 - (legend) gray Best estimate
 - (legend) green Padded
 - @y1 Year 1 income | 100000 | ((@y1+0.5 80000))
 - @y2 Year 2 income | ((@same=black 100000)) | ((@y2b 120000))
+text @los The loss in Year 2: __@los+0.6 $40,000__, as expected
 text @gr It looks __@gr+0.3=yellow* 50% better__, and nothing changed
 --- @bias
 # A tilt toward bad news __@ti4 is still a tilt__
@@ -182,7 +184,7 @@ buckets h=200
 text @e3 The FASB chose these one at a time. It is __@perm* not a general permission__.
 ```
 
-Now a mistake that looks like a virtue. [shops] Some of the shops won't pay Bear, [best] and its best estimate is that it'll lose $40,000. [ct] But the controller wants [ti1] to be careful, [sf] just to be safe, [pad] and records $60,000. [t1] Here's where the extra $20,000 goes. It lands [ti2] on two statements. [t2] On the balance sheet, the allowance is too big, [t3] so receivables come out too low. [t4] On the income statement, the expense is too big, [t5] so income drops from $100,000 [t5b] to $80,000. But that isn't the end of it. [y1] Year 1 is too low. [y2] Then the loss comes to $40,000, just as Bear expected, and the extra isn't needed. So it [ti3] comes back as income, [y2b] and Year 2 shows $120,000. Bear really earned [same] $100,000 in both years. [gr] But to a reader, it looks as if it's doing 50% better. [bias] The old name for this habit is [cons] conservatism: [low] when in doubt, pick [low1] the lower number. [nin] It isn't in the framework. [ti4] A tilt toward bad news is still a tilt, [neu] so it isn't neutral. [some] A few single rules do lean that way. [e1] Inventory gets written down [e1a] below its cost, [e1b] but never written up above it. [e2] And a loss that's probable [e2a] gets recorded, if you can estimate it, [e2b] while a gain usually has to wait. [e3] But the FASB chose those one at a time. They [perm] don't give anyone permission to lean everywhere else.
+Now a mistake that looks like a virtue. [shops] Some of the shops won't pay Bear, [best] and its best estimate is that it'll lose $40,000. [ct] But the controller wants [ti1] to be careful, [sf] just to be safe, [pad] and records $60,000. [t1] Here's where the extra $20,000 goes. It lands [ti2] on two statements. [t2] On the balance sheet, the allowance is too big, [t3] so receivables come out too low. [t4] On the income statement, the expense is too big, [t5] so income drops from $100,000 [t5b] to $80,000. But that isn't the end of it. [y1] Year 1 is too low. [y2] Then [los] the loss comes to $40,000, just as Bear expected, and the extra isn't needed. So it [ti3] comes back as income, [y2b] and Year 2 shows $120,000. Bear really earned [same] $100,000 in both years. [gr] But to a reader, it looks as if it's doing 50% better. [bias] The old name for this habit is [cons] conservatism: [low] when in doubt, pick [low1] the lower number. [nin] It isn't in the framework. [ti4] A tilt toward bad news is still a tilt, [neu] so it isn't neutral. [some] A few single rules do lean that way. [e1] Inventory gets written down [e1a] below its cost, [e1b] but never written up above it. [e2] And a loss that's probable [e2a] gets recorded, if you can estimate it, [e2b] while a gain usually has to wait. [e3] But the FASB chose those one at a time. They [perm] don't give anyone permission to lean everywhere else.
 
 ## Four more that help (better)
 
@@ -210,6 +212,7 @@ small Hershey's and Mondelez International's // Forms 10-K for 2025
 buckets h=210
 - @cs ![three-folders] Consistent
   - @cs __@ck* The same method__, // year after year
+  - @cn It helps, but it is // __@cn+0.9=yellow not one of the four__
 - @cp ![two-forms] Comparable
   - @cp Two companies you can set __@ch* side by side__
   - @nt The notes __@nt1 name the method__, // so a reader can allow for it
@@ -222,7 +225,7 @@ big @ben The benefit has to // __@ben+0.5* be worth the cost__
 text @nq It is a limit, and __@nq+0.4=yellow not one of the qualities__
 ```
 
-Four more qualities are [ti1] enhancing. They make useful information better. [c1] Comparable: you can set it beside another company, or another year. [c2] Verifiable: experts who don't know each other could look at it, and mostly agree. [c3] Timely: it comes while it can still change the decision. [c4] And understandable: it's clear, and it doesn't waste words. [only] But none of them can rescue a number that isn't relevant and faithful. [choc] One of these gets mixed up with another word, so look at [ti2] two chocolate makers. [hs] Hershey treats most of its inventory as if [hs1] the newest costs are sold first. [mz] Mondelez, which makes Oreo cookies, uses [mz1] the average cost. [ok] GAAP allows both. [cs] If a company keeps the same method every year, it's [ck] consistent. [cp] But put these two [ch] side by side, and they're harder to [ti3] compare. [nt] That's why each one [nt1] names its method in the notes. [cost] And over everything sits one limit, [ti4] cost. [ben] What the information is worth to its readers has to justify what it takes to provide and use it. [nq] That's a limit, and not one of the qualities.
+Four more qualities are [ti1] enhancing. They make useful information better. [c1] Comparable: you can set it beside another company, or another year. [c2] Verifiable: experts who don't know each other could look at it, and mostly agree. [c3] Timely: it comes while it can still change the decision. [c4] And understandable: it's clear, and it doesn't waste words. [only] But none of them can rescue a number that isn't relevant and faithful. [choc] One of these gets mixed up with another word, so look at [ti2] two chocolate makers. [hs] Hershey treats most of its inventory as if [hs1] the newest costs are sold first. [mz] Mondelez, which makes Oreo cookies, uses [mz1] the average cost. [ok] GAAP allows both. [cs] If a company keeps the same method every year, it's [ck] consistent, and you can compare one year with the next. [cn] That helps, but it isn't one of the four qualities. [cp] When you put these two companies [ch] side by side, they're still harder to [ti3] compare. [nt] That's why each one [nt1] names its method in the notes. [cost] And over everything sits one limit, [ti4] cost. [ben] What the information is worth to its readers has to justify what it takes to provide and use it. [nq] That's a limit, and not one of the qualities.
 
 ## Is it a liability? (elements)
 
@@ -273,11 +276,11 @@ cards h=270
 --- @ms
 # Then it needs __@ti3 a number__
 cards h=270
-- @m1 ![factory-machine] A machine that Bear Co. uses ;; __@m1a* What it paid__, // spread over the years
-- @m2 ![share-price] Shares that it could sell ;; __@m2a* What it would get__ // for them today
+- @m1 ![factory-machine] A machine that Bear Co. uses ;; __@m1a* What it paid__, // spread over the years // (__@m1b+0.4 an entry price__)
+- @m2 ![share-price] Shares that it could sell ;; __@m2a* What it would get__ // for them today // (__@m2b+0.3 an exit price__)
 ```
 
-Once you know what something is, does it go in the statements? Three questions decide it. [q1] Is it one of the elements? [q2] Can you measure it? [q3] And can you show it faithfully? [fn] With three yeses, it's [ti1] recognized, so it's part of the totals. [nt] Putting it in a note [ti2] isn't a substitute. [ex] So think about the sales that Bear hopes to get from a new ad. Are they an asset? [ex1] No. Hoping isn't a present right, so they fail the first question. [de] It works in reverse, too. When a shop pays, the receivable isn't an asset anymore, [de1] so it comes off. That's called derecognition. [ms] What's left is [ti3] the number. [m1] For a machine that Bear uses, it's [m1a] what it paid, spread over the years. [m2] For shares that it could sell to anyone, it's [m2a] what it would get for them today.
+Once you know what something is, does it go in the statements? Three questions decide it. [q1] Is it one of the elements? [q2] Can you measure it? [q3] And can you show it faithfully? [fn] With three yeses, it's [ti1] recognized, so it's part of the totals. [nt] Putting it in a note [ti2] isn't a substitute. [ex] So think about the sales that Bear hopes to get from a new ad. Are they an asset? [ex1] No. Hoping isn't a present right, so they fail the first question. [de] It works in reverse, too. When a shop pays, the receivable isn't an asset anymore, [de1] so it comes off. That's called derecognition. [ms] What's left is [ti3] the number, and there are two ways to get one. [m1] For a machine that Bear uses, it's [m1a] what it paid, spread over the years. [m1b] That starts from an entry price, the price to buy it. [m2] For shares that it could sell to anyone, it's [m2a] what it would get for them today. [m2b] That's an exit price, the price to sell them.
 
 ## What every statement assumes (assume)
 
@@ -319,10 +322,10 @@ recap
 - @r3 :scale: Faithful | @r3 Complete, __@r3n* neutral__, free from error
 - @r4 :sparkles: Better still | @r4 __@r4+0.9* Comparable, verifiable, // timely, understandable__
 - @r5 :circle-dollar-sign: The limit | @r5 It is __@r5+0.4* worth its cost__
-- @r6 :list-checks: Recorded | @r6 __@r6+0.4* An element__, measurable, // and shown faithfully
+- @r6 :list-checks: Recorded | @r6 __@r6e An element__, __@r6m measurable__, // and __@r6f* shown faithfully__
 ```
 
-Here's the framework on one screen. [r1] It's for the people who provide the money. [r2] The information has to be relevant, [r3] and it has to be faithful: complete, [r3n] neutral, and free from error. [r4] Four more qualities make it better, [r5] and all of it has to be worth its cost. [r6] And before something is recorded, it has to be an element that you can measure, and show faithfully.
+Here's the framework on one screen. [r1] It's for the people who provide the money. [r2] The information has to be relevant, [r3] and it has to be faithful: complete, [r3n] neutral, and free from error. [r4] Four more qualities make it better, [r5] and all of it has to be worth its cost. [r6] And before something is recorded, it has to be [r6e] an element [r6m] that you can measure, [r6f] and show faithfully.
 
 ## Where to go next (outro)
 

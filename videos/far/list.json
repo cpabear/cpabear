@@ -16,7 +16,7 @@
     "title": "Accounts, debits, and credits in one picture",
     "folder": "1-1-accounts-debits-and-credits-in-one-picture",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 11,
     "visual": "Accounting equation that grows a T-account for each type",
     "question": "MCQ-FAR-00882",
     "chapter": "Types of Accounts",
@@ -43,7 +43,7 @@
     "title": "How the financial statements connect",
     "folder": "1-3-how-the-financial-statements-connect",
     "type": "lesson",
-    "minutes": 8,
+    "minutes": 11,
     "visual": "Five statements on one screen, linked numbers lit in turn",
     "question": "MCQ-FAR-00004",
     "chapter": "Financial Reporting Foundations",
@@ -57,7 +57,7 @@
     "title": "The conceptual framework: what makes information useful",
     "folder": "1-4-the-conceptual-framework-what-makes-information-useful",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Decision tree from relevance and faithful representation down",
     "question": "MCQ-FAR-00017",
     "chapter": "Conceptual Framework for Financial Reporting",
@@ -70,7 +70,7 @@
     "title": "Reading real statements: Apple and Costco",
     "folder": "1-5-reading-real-statements-apple-and-costco",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 11,
     "visual": "The two income statements side by side, scaled to 100%",
     "question": "MCQ-FAR-00988",
     "chapter": "Sample Financial Statements",
@@ -83,7 +83,7 @@
     "title": "Closing the books",
     "folder": "1-6-closing-the-books",
     "type": "worked",
-    "minutes": 10,
+    "minutes": 11,
     "visual": "Closing temporary accounts into retained earnings and contra accounts",
     "chapter": "Types of Accounts",
     "sources": [
@@ -109,7 +109,7 @@
     "title": "From one trial balance to every statement",
     "folder": "1-8-from-one-trial-balance-to-every-statement",
     "type": "worked",
-    "minutes": 10,
+    "minutes": 12,
     "visual": "Adjusting a trial balance and tying every financial statement together",
     "chapter": "Financial Statements",
     "sources": [
@@ -632,7 +632,8 @@
     "chapter": "Inventory",
     "sources": [
       "/textbook/far/assets/inventory#firm-purchase-commitments",
-      "/textbook/far/assets/inventory#purchase-discounts-gross-and-net-methods"
+      "/textbook/far/assets/inventory#purchase-discounts-gross-and-net-methods",
+      "/textbook/far/assets/inventory#repurchase-agreements-and-bill-and-hold-sales"
     ]
   },
   {
