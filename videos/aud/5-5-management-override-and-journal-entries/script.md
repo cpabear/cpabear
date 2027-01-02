@@ -79,8 +79,8 @@ small @cfo CFO: chief financial officer
 --- @int
 # What did the CFO __@ti2 do next__?
 table | __@inn* Intervention__ | __@ov2=yellow* Override__
-- @wr The reason | __@wr+0.2 Written down__ | @ov __@ov+0.8=yellow Kept off the books__
-- @tl The audit committee | __@tl+0.3 Told about it__ | @nb __@nb+0.1=yellow Told nothing__
+- @wr The records | The reason is __@wr+0.5 written down__ | @ov The payment is __@ov+1.2=yellow left out__
+- @tl The audit committee | __@tl+0.3 Is told__ | @nb __@nb+0.1=yellow Is not told__
 - @pu What it was for | A court order | @pu2 __@pu2+0.2=yellow Better-looking numbers__
 ```
 
@@ -123,7 +123,8 @@ bridge h=430 $
 - @e1 (start) January 1 | 4200000
 - @e2 Entries on the list | +1900000
 - @e3 (total) December 31 | 6100000
-text @gd It agrees with the ledger, so __@gd+0.6 nothing seems to be missing__
+text @gd It agrees with the ledger, so __@gd2 nothing seems to be missing__
+text @rf This is called __@rf+0.2* a roll-forward__
 --- @led
 # Some changes are __@ti3=yellow not in the ledger__
 [left 38]
@@ -135,6 +136,13 @@ list plain
 - @snr By __@snr+0.1 senior people__
 - @few And __@few+0.1 hardly anybody checks them__
 small @tst On the exam: top-side entries, eliminations, and reclassifications
+--- @c6
+# Which ones do we test? __@ti5 The end of the year__
+timeline 0..13 pad=130
+- @c6 0 January 1
+- @c6 12 December 31
+- @ti5 span green 11..13 __@ti5+0.4 Always here__
+- @c7 span gray 0..11 And __@c7+0.6 think about the rest__
 --- @chart
 # The big ones, __@ti4 around year-end__
 chart h=560 x=0..18 y=0..2400000:800000 $ xt="0 December 25, 6 December 31, 11 January 5, 18 January 12" right=150
@@ -163,7 +171,7 @@ chart h=560 x=0..18 y=0..2400000:800000 $ xt="0 December 25, 6 December 31, 11 J
 - @hit ring 15,1652400
 ```
 
-We're auditing Cub Entertainment, which runs movie theaters. It made [n40] about 40,000 journal entries this year, and one of them [ti1] is fake. [allm] Before we pick any, we have to know that we've got them all. [mis] A fake entry could be the one that isn't on the list. [e1] So we take an account's balance at the start of the year, [e2] add the entries on the list, [e3] and see if we get to the balance at the end. [gd] If we do, that's good evidence that [ti2] the list is complete. [led] But some changes [ti3] never go through the ledger. [sp] They're made in a spreadsheet, while the statements are being put together. [lt] They're made late, [snr] by senior people, [few] and hardly anybody checks them. [tst] So we test those, too. [chart] Now, have a computer look through the list. These are the bigger entries [ti4] around year-end. [close] The books closed on January 5. [hit] So what's this one doing here, four days later?
+We're auditing Cub Entertainment, which runs movie theaters. It made [n40] about 40,000 journal entries this year, and one of them [ti1] is fake. [allm] Before we pick any, we have to know that we've got them all. [mis] A fake entry could be the one that isn't on the list. So we test the list. [e1] Here's one account, at $4.2 million on January 1. [e2] The entries on the list add $1.9 million. [e3] That gets us to $6.1 million, [gd] and the ledger says the same thing at the end of the year. So the list [ti2] explains the whole change, and [gd2] nothing seems to be missing. [rf] This is called a roll-forward. [led] But some changes [ti3] never go through the ledger. [sp] They're made in a spreadsheet, while the statements are being put together. [lt] They're made late, [snr] by senior people, [few] and hardly anybody checks them. [tst] The exam calls them top-side entries, eliminations, and reclassifications. We test those, too. [c6] So which ones do we test? Always the ones at [ti5] the end of the year, because that's where this often happens. [c7] Then we think about whether we need to test the rest of the year, too. [chart] Now, a computer can look through the whole list. These are the bigger entries [ti4] around year-end. [close] The books closed on January 5. [hit] So what's this one doing here, four days later?
 
 ## Test one: pick the odd one (clues)
 
@@ -185,13 +193,14 @@ table tight Ask | What would be odd
 - @c4 Who? | __@c4b Never posts__
 - @c5 How much? | __@c5b Round number__
 --- @inn
-# Start with __@ti2 the end of the year__
-timeline 0..13 pad=130
-- @c6 0 January 1
-- @c6 12 __@c6+0.3 December 31__
-- @c6 span green 11..13 __@c6+1.2 Test here__
-- @c7 span gray 0..11 And __@c7+0.4 decide about the rest__
-text @inn One clue can be __@inn+0.4 innocent__. Several on one entry are __@sev=yellow* a reason to stop__
+# Several clues are __@sev2* a reason to ask__
+[left 38]
+image statement-detective 1:1 w=480
+[right]
+list plain
+- @inn One clue can be __@inn+0.9 innocent__
+- @inn2 Accountants do __@inn2+0.5 post things after closing__
+- @sev But __@sev+0.5=yellow several on one entry__?
 --- @bh
 # There is __@bh+0.4=yellow nothing behind it__
 [left 38]
@@ -201,10 +210,10 @@ list
 - (x@q1) @q1 __@q1+0.2 A contract__? No
 - (x@q2) @q2 __@q2+0.2 An invoice__? No
 - (x@q3) @q3 __@q3+0.4 Any cash__? No
-text @seen So we __@seen+0.3* ask the people // who keep the books__
+text @seen We ask __@seen+0.3 the people who // keep the books__, __@pt* in every audit__
 text @qt "The vice president of sales // __@qt+1.2=line told me to__."
 --- @why
-# So who __@ti2b wanted this entry__?
+# Why would somebody __@ti2b want this entry__?
 stack max=6000000 Cub Entertainment's profit
 - @p1 gray 3400000 __@p1+0.9 $3,400,000__ ;; Without the entry
 - @p2 green 1652400 $1,652,400 ;; __@p2+0.4 The entry__
@@ -212,7 +221,7 @@ stack max=6000000 Cub Entertainment's profit
 text @p3 At __@bt* $5,000,000__, the managers get __@bn a bonus__
 ```
 
-[c0] Let's look at it. [c1] When was it posted? It's dated [dt] December 31, but somebody posted it [c1b] on January 9, at 11:42 at night. That's after closing. [c2] Where did it go? To an account called [c2b] other revenue, and nothing else went there all year. [c3] And why was it made? That box is [c3b] blank. [c4] Now, who posted it? An accountant, who does this every day, so that's normal. If it were [c4b] somebody who never makes entries, that would be a clue. [c5] And how much is it? It isn't [c5b] a round number, which would be a clue, too. So this one has [ti1] three. [inn] Any one of these can be innocent. Accountants do post things after closing. But when there are [sev] several on one entry, you stop. [c6] And [ti2] start with the end of the year, because that's where this often happens. [c7] Then think about whether you need to test the rest of the year, too. [bh] Now we ask for what's behind the entry. [q1] Is there a contract? No. [q2] An invoice? No. [q3] Has anybody paid? No. [seen] We also ask the people who keep the books if they've seen anything odd, because that's part of this test. And the accountant tells us, [qt] "The vice president of sales told me to." [why] So why would somebody [ti2b] want that? [p1] Without the entry, Cub made $3,400,000. [p2] With it, it made a little over $5 million. [p3] And at exactly [bt] $5 million, the managers get [bn] a bonus. So now we can see what the entry may be for.
+[c0] Let's look at it. [c1] When was it posted? It's dated [dt] December 31, but somebody posted it [c1b] on January 9, at 11:42 at night. That's after closing. [c2] Where did it go? To an account called [c2b] other revenue, and nothing else went there all year. [c3] And why was it made? That box is [c3b] blank. [c4] Now, who posted it? An accountant, who does this every day, so that's normal. If it were [c4b] somebody who never makes entries, that would be a clue. [c5] And how much is it? It isn't [c5b] a round number, which would be a clue, too. So this one has [ti1] three. [inn] Any one of these can be innocent. [inn2] Accountants do post things after closing. [sev] But when there are several on one entry, [sev2] you stop and ask. [bh] Now we ask for what's behind the entry. [q1] Is there a contract? No. [q2] An invoice? No. [q3] Has anybody paid? No. [seen] We also ask the people who keep the books if they've seen anything odd. We do that [pt] in every audit, because it's part of this test. And the accountant tells us, [qt] "The vice president of sales told me to." [why] So why would somebody [ti2b] want this entry? [p1] Without the entry, Cub made $3,400,000. [p2] With it, it made a little over $5 million. [p3] And at exactly [bt] $5 million, the managers get [bn] a bonus. So now we can see what the entry may be for.
 
 ## Don't let them guess your test (guess)
 
@@ -292,10 +301,10 @@ The second test is estimates. [t2] Cub has to estimate what it'll pay back on ca
 [left 38]
 image theater 1:1 w=460
 [right]
-stack max=9000000 Sold for __@pr9 $9,000,000__ on December 28
+big @sut __@sut+0.5* A significant unusual transaction__
+stack max=9000000 Sold for __@pr9 $9,000,000__ on __@dec December 28__
 - @d1 gray 5000000 $5,000,000 ;; __@d1+0.8 On the books__
 - @gn green 4000000 __@gn+0.3* $4,000,000__ ;; Gain
-small @d1 On the exam: a significant unusual transaction
 --- @o1
 # And the buyer __@o1d=yellow hardly paid anything__
 columns h=450 $
@@ -319,7 +328,7 @@ list plain
 - @rel Watch for __@rel+0.3 related parties__
 ```
 
-The third test is for big deals that aren't part of the normal business. On December 28, Cub sold an old theater. [d1] It was on the books at $5 million, and it sold for [pr9] $9 million. [gn] So there's a $4 million gain, just [ti1] three days before the end of the year. [o1] And the buyer [o1d] hardly paid anything. It gave Cub [o1c] $300,000 in cash, [o1b] and it owes [o1e] the other $8.7 million, over ten years. [o2] What [ti2] bothers you about that? The buyer is a company that was [nov] formed in November. [a2] So we find out who's behind it. [a1] It owes almost all of the price, [a1b] so we ask if it can really pay. [o3] And Cub's board [nev] never approved the sale. [a3] We know, because we read the board's minutes, and the contract. [mn] All of that leads to one question: [ti3] what's this deal for? [br] Is there a business reason, apart from what it does to the numbers? [nor] If there isn't, somebody may have done it to [fl] fool the people who read the statements. [rel] And be extra careful when the buyer is a relative of the CEO.
+The third test is for [sut] significant unusual transactions. Those are big deals that aren't part of the normal business. On [dec] December 28, Cub sold an old theater. [d1] It was on the books at $5 million, and it sold for [pr9] $9 million. [gn] So there's a $4 million gain, just [ti1] three days before the end of the year. [o1] And the buyer [o1d] hardly paid anything. It gave Cub [o1c] $300,000 in cash, [o1b] and it owes [o1e] the other $8.7 million, over ten years. [o2] What [ti2] bothers you about that? The buyer is a company that was [nov] formed in November. [a2] So we find out who's behind it. [a1] It owes almost all of the price, [a1b] so we ask if it can really pay. [o3] And Cub's board [nev] never approved the sale. [a3] We know, because we read the board's minutes, and the contract. [mn] All of that leads to one question: [ti3] what's this deal for? [br] Is there a business reason, apart from what it does to the numbers? [nor] If there isn't, somebody may have done it to [fl] fool the people who read the statements. [rel] And watch for related parties, like a buyer who's a relative of the CEO.
 
 ## When three tests aren't enough (more)
 
@@ -341,10 +350,10 @@ list plain
 - @sls And __@sls+0.2 the sales staff__
 --- @hi
 # The three tests are __@ti3* the least we do__
-table When the risk is higher | For example
-- @hi1 __@hi1+0.1* Nature__: better evidence | More from __@hi1+1.0 outside the company__
-- @hi2 __@hi2+0.1* Timing__: closer to year-end | Less in __@hi2+1.2 the middle of the year__
-- @hi3 __@hi3+0.1* Extent__: more of it | __@hi3+0.7 More entries__, and bigger samples
+table When the risk is higher | We do more
+- @hi1 Nature | More evidence from __@hi1+1.0* outside the company__
+- @hi2 Timing | More of the work __@hi2+0.9* close to year-end__
+- @hi3 Extent | __@hi3+0.6* More entries__ tested
 ```
 
 Those are the three common ways, but there are [ti1] others. [m1] Management can keep the books open after year-end, so that January's sales land in December. [m1b] So we check the shipping dates. [m2] It can hold a December bill until January, [m2b] so we look at what gets paid after year-end. [m3] And it can make a side agreement, so [m3b] we ask the customer. [sd] That's a promise that [ti2] isn't in the contract, or in the books. [rt] For example, "You can send it all back if you don't sell it." The company's own records won't show it. [rec] So we ask the customer, [sls] and the sales staff, too. [hi] So the three tests are [ti3] the least that we do. Say there's a new CEO, with a tough target, and a board that doesn't ask questions. Then we do more. [hi1] We get more evidence from outside the company. [hi2] We do more of the work close to year-end. [hi3] And we test more entries.

@@ -5,321 +5,300 @@ subtitle: Inquiry, analytics, observation, and the team's brainstorm
 bear: lantern
 voice: Tegan
 spoken: shine
-strip: Inquiry | Analytics | Observe | Discuss
 links: Risk Assessment Procedures: the chapter, practice questions, and a simulation
 ---
 
-## How an audit finds where to look (hook)
+## Nobody can check everything (hook)
 
 ```screen
-# An audit starts by __@ti1 finding the risks__
+# Nobody can __@h1b check everything__
 [left 38]
 image magnifier 1:1 w=480
 [right]
-big A __@mod* risk-based audit__
+big @h3 __@h3b* Risk assessment procedures__
 list plain
-- @equ Never test every account // __@equ2 the same way__
-- @con Put the most work where // a mistake is __@b2* most likely__
---- @goal
-# Understand the business to __@ti4 spot RMM__
-cards h=190
-- @u1 ![office] __@u1b The entity__ ;; Operations // and environment
-- @u2 ![notes] __@u2b The framework__ ;; How GAAP // applies here
-- @u3 ![checklist] __@u3b Internal control__ ;; How numbers // are checked
-text @rmm Goal: identify each __@rmm2* risk of material misstatement (RMM)__
---- @four
-# __@ti2 Four ways__ an auditor finds them
-cards h=175
-- @f1 ![boss] __@f1b* Inquiry__ ;; Ask inside // the company
-- @f2 ![ai-schedule-magnifier] __@f2b* Analytics__ ;; Scan high-level // data
-- @f3 ![warehouse] __@f3b* Observe // and inspect__ ;; Watch floors, // read papers
-- @f4 ![audit-team-brainstorm] __@f4b* Team // discussion__ ;; Pool what // we know
---- @lim
-# Required in every audit, __@ti3=yellow never enough alone__
-[left 38]
-image checklist 1:1 w=460
-[right]
-list
-- (v@req) @req Required under both __@ai AICPA__ // and __@pc PCAOB__ standards
-- (v@whr) @whr They tell you __@whr2* where to look__
-- (x@suf) @suf They __@suf2=yellow* never provide enough evidence__ // for the opinion by themselves
+- @h1 Thousands of __@h1+1.3 transactions a year__
+- @h2 So first, we find __@h2b* where a big // mistake is likely__
+--- @un
+# Learn about __@ti1 three things__
+cards h=230
+- @u1 ![office] __@u1b The entity__ ;; The company, and // the world it works in
+- @u2 ![law-books] __@u2b The framework__ ;; Its accounting rules, // such as GAAP
+- @u3 ![checklist] __@u3b Its internal control__ ;; How it catches // its own mistakes
+text @rm We are looking for __@rmb* risks of material misstatement__
+--- @wy
+# __@ti2 Four ways__ to find a risk
+cards h=210
+- @w1 ![phonecall] __@w1b* Inquiry__ ;; We ask
+- @w2 ![ai-schedule-magnifier] __@w2b* Analytical // procedures__ ;; We compare
+- @w3 ![warehouse] __@w3b* Observation // and inspection__ ;; We look, // and we read
+- @w4 ![audit-team-brainstorm] __@w4b* Team // discussion__ ;; We put it // together
 ```
 
-Before an auditor confirms a balance or counts a warehouse, the auditor has to [ti1] find the risks. [mod] A modern audit is risk-based. [equ] You don't test every account [equ2] the same way. [con] Instead, you put the most work where a material mistake is [b2] most likely. [goal] Risk assessment procedures give you the foundation to [ti4] spot RMM. You learn [u1] [u1b] the entity and its environment, [u2] [u2b] the financial reporting framework, and [u3] [u3b] its internal control, [rmm] so you can identify each [rmm2] risk of material misstatement, or RMM. [four] You use [ti2] four tools to find those risks. [f1] [f1b] Inquiry asks people across the company. [f2] [f2b] Analytical procedures scan high-level numbers for odd patterns. [f3] [f3b] Observation and inspection tour facilities and read real papers. [f4] And the [f4b] engagement team discussion pools what the auditors know. [lim] [req] Every audit under [ai] AICPA or [pc] PCAOB rules requires these steps. [whr] They tell you [whr2] where to look. [suf] But [ti3] they're never enough alone: they do [suf2] not give sufficient appropriate evidence for an opinion. [title] In this video, we'll [meet] meet one client, [ask] ask people beyond management, [analytics] scan a full year of daily sales, [look] walk the warehouse and read board minutes, [discuss] sit in on the team's brainstorm, and [contrast] tell risk assessment apart from further audit tests.
+[h1] A company can have thousands of transactions in a year, and [h1b] no auditor can check them all. [h2] So before we test anything, we find out [h2b] where a big mistake is likely. [h3] We call these [h3b] risk assessment procedures, and we do them in every audit. [un] To find those places, we have to learn about [ti1] three things. [u1] The first is [u1b] the entity. That's the company, and the world that it works in. [u2] The second is [u2b] the framework. That's its accounting rules, like GAAP. [u3] And the third is [u3b] its internal control, which is how it catches its own mistakes. [rm] Then we can say where the statements could be wrong by enough to matter. Those are the [rmb] risks of material misstatement. [wy] So how do we find them? There are [ti2] four ways. [w1] We ask people. That's [w1b] inquiry. [w2] We compare numbers, with [w2b] analytical procedures. [w3] We go and look, and we read. That's [w3b] observation and inspection. [w4] And then the team sits down for [w4b] a discussion. [title] In this video, we'll use all four on one company. We'll [ask] ask more people than the boss, [scan] scan a year of sales, and [look] go to the warehouse. Then we'll [team] put the clues together, and see [line] why finding a risk isn't the same as testing it.
 
-## Meet Grizzly Electronics Inc. (meet)
+## Ask more people than the boss (ask)
 
 ```screen
-# One company, __@ti1 one Year 2 audit__
+# Meet __@ti1 Grizzly Electronics Inc.__
 [left 38]
-image office 1:1 w=480
+image headphones 1:1 w=480
 [right]
-big Grizzly Electronics Inc.
+big It makes __@ti1+2.6 headphones__
 list plain
-- @biz Sells __@biz2 home audio gear__ to // distributors and online
-- @non A private nonissuer under // __@gaas* AICPA GAAS__
-- @rev Year 2 revenue: __@rev2 $25 million__ // Materiality: __@mat $500,000__
---- @why
-strip 1
-# Why asking management __@ti2=yellow is not enough__
+- @g1 It sells them to __@g1+0.4 stores__
+- @g2 It is __@g2+0.2 private__, so we follow // the AICPA's standards
+- @g3 It is January, and we are // auditing __@g3+1.6 Year 2__
+--- @tw
+# Two people, __@ti2=yellow* two stories__
+buckets h=210
+- @cf ![boss] The CFO
+  - @cf1 "Our sales terms // __@cf1b did not change__"
+- @sd ![salesperson] The sales director
+  - @sd1 "Stores can __@sd1b=yellow send back__ // what they don't sell"
+  - @sd2 Until the __@sd2+0.3 end of February__
+--- @rt
+# Is it __@ti3* really a sale__?
+timeline 10..15 pad=0
+- @rt year gray 10..12 Year 2
+- @rt year green 12..15 Year 3
+- @de 12 w=340 __@de+0.6 December 31__ ;; The sale is in Year 2
+- @fe 14 w=340 __@fe+0.6=yellow February 28__ ;; Last day to send it back
+- @sp span green 12..14 Headphones can __@sp+0.6 come back__
+text @ex Count only __@ex+0.8* what it expects to keep__
+--- @wh
+# Why isn't __@wh0=yellow the boss__ enough?
 [left 38]
 image boss 1:1 w=480
 [right]
 big Management prepares the statements
 list plain
-- @ind Its answers are __@ind2=yellow* not independent__ // of the numbers we audit
-- @own Management may overlook or // __@own2 downplay__ its own errors
---- @oth
-# Other people know what __@ti3 management skips__
+- @m1 So its answers are __@m1+0.8=yellow* not independent__
+- @m2 And other people know things // that it __@m2+1.0* does not mention__
+--- @s1
+# Who else __@ti4 should we ask__?
+table Ask | They may know
+- @a1 Those charged with governance | __@a1b How the statements get made__
+- @a2 Internal audit | __@a2b Weak controls__, and if they were __@a2c fixed__
+- @a3 People who record unusual deals | __@a3b If the accounting fits__
+small @a0 Six groups, in AICPA standards
+--- @s2
+# And people __@ti5 outside accounting__
+cards h=230
+- @a4 ![lawyer] Legal counsel ;; Lawsuits, laws, // __@a4b and contracts__
+- @a5 ![salesperson] Sales and marketing ;; Trends, and // __@a5b customers' deals__
+- @a6 ![servers] The IT staff ;; What changed, // __@a6b or what failed__
+--- @hr
+# Each answer __@ti6* points to an account__
+table We asked | We heard | What could be wrong
+- @n1 Sales director | Stores can send it back | __@n1b Sales__
+- @n2 IT director | Prices are in a new system | __@n2b The bills__
+- @n3 Legal counsel | The warranty is now longer | __@n3b The warranty estimate__
+```
+
+Here's our company. [ti1] Grizzly Electronics makes headphones, and [g1] it sells them to stores. [g2] It's private, so we follow the AICPA's standards. [g3] It's January, and we're starting to audit Year 2. [tw] First, we ask. [cf] The chief financial officer, or CFO, says, [cf1] "Our sales terms [cf1b] didn't change." [sd] Then we ask the sales director, who says, [sd1] "We let some stores [sd1b] send back whatever they don't sell. [sd2] They have until the end of February." So now we have [ti2] two stories. [rt] And it matters. [de] On December 31, Grizzly has the sale in its books. [fe] But until February 28, [sp] the headphones can come back. So [ti3] is it really a sale? [ex] Under GAAP, Grizzly can count only the part that it expects to keep. [wh] Maybe the CFO didn't know. But here's why we never stop at [wh0] the boss. Management prepares the statements, [m1] so its answers aren't independent of what we're auditing. [m2] And other people often know things that it doesn't mention. [s1] So who else [ti4] should we ask? [a0] AICPA standards describe six groups. [a1] Those charged with governance, like the board, know [a1b] how the statements get made. [a2] Internal audit knows [a2b] which controls are weak, and if anybody [a2c] fixed them. [a3] The people who record unusual deals can tell us [a3b] if the accounting fits. [s2] The other three are [ti5] outside accounting. [a4] The company's own lawyers, its legal counsel, know about lawsuits, and [a4b] what a contract really means. [a5] Sales and marketing know the trends, and [a5b] the deals with customers. [a6] And the IT staff know which systems changed, [a6b] and which ones failed. [hr] At Grizzly, [ti6] every answer points to an account. [n1] If goods can come back, [n1b] sales could be wrong. [n2] The IT director says that all the prices moved to a new system, so [n2b] the bills could be wrong. [n3] And the lawyer says that the warranty is longer now, so we worry about [n3b] the warranty estimate.
+
+## Scan a year of sales (scan)
+
+```screen
+# Which number __@ti1=yellow looks odd__?
 [left 38]
-image salesperson 1:1 w=480
+image ai-schedule-magnifier 4:3 w=500
+[right]
+big __@an* Analytical procedures__
+list plain
+- @c1 Compare numbers that should // __@c1b move together__
+- @c2 Use __@c2b high-level__ numbers, // such as a year's sales
+--- @qu
+# By quarter, it is __@ti2 a good fall__
+cap Sales of Grizzly Electronics Inc., in millions
+columns h=420 max=8 $ lines=1
+- @q1 Q1 | 5.4
+- @q2 Q2 | 5.5
+- @q3 Q3 | 5.5
+- @q4 Q4 | ((@q4b 6.8))
+--- @dy
+# By day, it is __@ti3=yellow one strange week__
+chart h=560 x=1..13 y=0..280000:70000 $ xt="1 January, 4 April, 7 July, 10 October, 13 December"
+- @ln line dark 1,60000 3,58000 5,61000 7,59000 9,62000 11,60000 12.7,60000 dur=2.2
+- @sk line green 12.7,60000 12.8,240000 13,240000 dur=0.8
+- @nm! note 4.5,100000 ;; About $60,000 a day
+- @pk! (ring@pk2) dot green 12.9,240000 at=9.2,240000 ;; $240,000 a day
+--- @ad
+# A computer can __@ti4* read every sale__
+[left 38]
+image servers 1:1 w=480
+[right]
+big __@ad1* Audit data analytics__
+list plain
+- @ad2 It reads __@ad2+0.3 all of them__, not a sample
+- @ad3 And it draws a picture, so that // the odd ones __@ad3+1.6 stand out__
+--- @rl
+# Two numbers that __@ti5=yellow do not match__
+table Grizzly Electronics Inc., in millions | Year 1 | Year 2 | Change
+- @r1 Sales | $21.8 | $23.2 | ((@r1b=black 6%))
+- @r2 Receivables (what customers owe) | $1.8 | $3.1 | ((@r2b 72%))
+text @r3 They bought a lot, and __@r3+0.9=yellow have not paid__
+--- @pv
+# A clue is __@ti6* not an answer__
+[left 38]
+image map-and-footprints 1:1 w=480
 [right]
 list plain
-- @hid Staff in sales, IT, and legal // see __@hid2 day-to-day reality__
-- @so Standards direct inquiry // __@so2* across the whole entity__
+- @v1 It could be __@v1+0.3 a good week__
+- @v2 It could be __@v2+0.3 a mistake__
+- @v3 It could be __@v3+0.3 fraud__
+text @v4 It tells us __@v4b* where to look__, // and it proves nothing yet
 ```
 
-We'll follow [ti1] one Year 2 audit from planning to the team meeting. Grizzly Electronics Inc. [biz] sells [biz2] home audio gear to distributors and online shoppers. [non] It's a private company, so our firm, Bear and Partners, follows [gaas] AICPA Generally Accepted Auditing Standards, or GAAS. [rev] Year 2 revenue is [rev2] $25 million, and overall materiality is [mat] $500,000. [why] Step one is inquiry. We always ask the CFO how the year went, but stopping with management [ti2] is not enough. [ind] Management prepares the financial statements, so its answers are [ind2] not independent of the numbers we're testing. [own] Even honest officers can overlook or [own2] downplay their own mistakes. [oth] Meanwhile, other people inside the company know what [ti3] management skips. [hid] Staff in sales, IT, and legal see [hid2] day-to-day reality up close. [so] So auditing standards direct us to ask others [so2] across the whole entity whenever they can help us spot a risk.
+Next, we look at the numbers. [an] Analytical procedures sound hard, but the idea is simple. [c1] You compare numbers that should [c1b] move together, and you ask [ti1] which one looks odd. [c2] At this stage, we use [c2b] high-level numbers, like sales for the whole year. [qu] Here are Grizzly's sales by quarter. [q1] $5.4 million, [q2] then $5.5 million, [q3] and $5.5 million again. [q4] And the last quarter is [q4b] $6.8 million. That just looks like [ti2] a good fall. [dy] But look at the same sales by day. [ln] From January on, it's about [nm] $60,000 a day. [sk] Then, in the last week of December, [pk] it's [pk2] $240,000 a day. That's four times as much, and it's [ti3] one strange week. [ad] How did we see that? We had a computer [ti4] read every sale. That's called [ad1] audit data analytics. [ad2] It goes through all of them, not just a sample. [ad3] And it draws a picture, so that the odd ones stand out. [rl] Now compare two numbers. [r1] Sales went up by [r1b] 6%. So receivables, which is what customers owe, should go up by about 6%, too. [r2] But it went up by [r2b] 72%. These two [ti5] don't match. [r3] Somebody bought a lot at the very end, and hasn't paid yet. [pv] So did we find a fraud? No. [ti6] A clue isn't an answer. [v1] Maybe it was just a good week. [v2] Maybe it's a mistake, [v3] and maybe it's fraud. [v4] Analytics tell us [v4b] where to look, but they don't prove anything yet.
 
-## Ask beyond management (ask)
-
-```screen
-# Two people, __@ti1 two different stories__
-buckets h=200
-- @cfo ![boss] The CFO
-  - @c1 "Sales terms __@c1b did not change__ // in Year 2"
-- @sal ![salesperson] The sales director
-  - @s1 Distributors got a __@s1b* right of return__ // through March of Year 3
---- @ret
-# Why one side answer creates a __@ti5 revenue RMM__
-timeline 9..16 pad=0
-- @y2 year gray 9..12 Year 2
-- @y3 year green 12..16 Year 3
-- @dec 12 w=300 December 31 ;; Year 2 sales recorded
-- @mar 15 w=300 __@mar2 March 31__ ;; Return right ends
-- @win span green 12..15 __@win2* Unsold speakers can come back__
-text @rmr Right of return changes how much revenue // Grizzly Electronics Inc. can __@rmr2* recognize in Year 2__
---- @six1
-# AICPA rules: ask __@ti2 governance and accounting__
-table tight Who you ask | What they can tell you
-- @g1 __@g1b* Those charged // with governance__ | The environment where the // statements are prepared
-- @g2 __@g2b* Internal audit__ | Control work, and whether // management __@g2c fixed findings__
-- @g3 __@g3b* Complex-transaction // staff__ | Whether accounting policies fit // __@g3c unusual deals__
---- @six2
-# And three groups __@ti3 outside accounting__
-cards h=190
-- @p1 ![lawyer] __@p1b* Legal counsel__ ;; Lawsuits, permits, // joint ventures, // __@p1c contract terms__
-- @p2 ![salesperson] __@p2b* Sales and // marketing__ ;; Strategies, trends, // __@p2c customer deals__
-- @p3 ![system-setup] __@p3b* IT staff__ ;; System changes, // failures, and // __@p3c* IT risks__
---- @itf
-# Look what __@ti4 three quick calls__ uncovered
-doc Planning inquiry notes ;; Grizzly Electronics Inc., Year 2
-- @n1 Sales director | Right of return through March of Year 3
-- @n2 __@n2b IT director__ | New billing system __@n2c=yellow went live November 1__
-- @n3 __@n3b In-house counsel__ | Warranty dispute and __@n3c joint venture terms__
---- @lgl
-# Exam trap: __@ti6 who knows legal terms__?
-[left 38]
-image lawyer 1:1 w=480
-[right]
-big Lawsuits, permits, and joint ventures
-list
-- (v@l1) @l1 __@l1b* In-house legal counsel__
-- (x@l2) @l2 Not internal audit __@l2b (controls only)__
-- (x@l3) @l3 Not sales staff __@l3b (customer deals only)__
-```
-
-Watch what happens when we ask outside the CFO's office. [cfo] Grizzly's CFO tells us that [c1] customer sales terms [c1b] didn't change in Year 2. [sal] Then we talk with the sales director. [s1] She mentions that to hit a sales target, the team gave large distributors a [s1b] right of return through March of Year 3. That's [ti1] two people, two different stories. [ret] Follow why that one comment creates a [ti5] revenue RMM. [y2] [dec] Sales are booked by December 31 of Year 2, [y3] [mar] but distributors can return unsold speakers until [mar2] March 31 of Year 3. [win] Because [win2] those goods can come back, [rmr] rights of return directly affect how much revenue Grizzly can [rmr2] recognize in Year 2. [six1] AICPA standards lay out six groups beyond management, starting with [ti2] governance and accounting. [g1] [g1b] Those charged with governance describe the environment where the statements are prepared. [g2] [g2b] Internal audit covers its control work and whether management [g2c] fixed its findings. [g3] And [g3b] staff who record complex transactions know if accounting policies fit [g3c] unusual deals. [six2] Next are three groups [ti3] outside accounting. [p1] [p1b] In-house legal counsel knows lawsuits, legal compliance, suspected fraud, warranties, joint ventures, and [p1c] contract terms. [p2] [p2b] Sales and marketing staff know strategies, trends, and [p2c] customer deals. [p3] And [p3b] IT staff know system changes, control failures, and [p3c] IT risks. [itf] At Grizzly, [ti4] three calls pay off fast. [n1] Sales flagged return rights. [n2] The [n2b] IT director tells us a new billing system [n2c] went live November 1. [n3] And [n3b] in-house counsel explains a warranty dispute and [n3c] joint venture terms. [lgl] Watch the classic exam trap on [ti6] who knows legal terms. [l1] Pending lawsuits, environmental permits, and joint venture agreements go to [l1b] in-house legal counsel. [l2] Internal audit covers [l2b] controls, [l3] and sales covers [l3b] customer deals.
-
-## Scan the whole year with analytics (analytics)
+## Go and see for yourself (look)
 
 ```screen
-strip 2
-strip done 1 @an0 Return rights + new billing
-# __@ti1 Analytical procedures__ scan high-level data
+# In January, boxes are __@ti1=yellow coming back__
 [left 38]
-image ai-schedule-magnifier 4:3 w=480
+image january-returns 1:1 w=500
 [right]
-big Planning analytics
+big __@ob* Observation__
 list plain
-- @hi Compare high-level amounts to // spot __@hi2* unusual relationships__
-- @vis Flag accounts where a mistake // is __@vis2 more likely__
---- @ada
-# Today, __@ti5 audit data analytics__ scan it all
-stack max=100 Traditional sample
-- @trd gray 10 10% ;; A slice of the year
-stack max=100 Audit data analytics
-- @pop green 100 __@pop2* 100% of daily sales__ ;; Whole population
-text @flx Charts point straight to __@flx2 higher-risk transactions__
---- @day
-# Daily sales __@ti2=yellow triple in the last week__
-chart h=580 x=1..12 y=0..240000:60000 $ xt="1 Jan, 4 Apr, 7 Jul, 10 Oct, 12 Dec"
-- @ln line dark 1,68000 3,66000 6,65000 9,68000 11,72000 11.7,78000 dur=2.2
-- @sp line green 11.7,78000 12,210000 dur=1.0
-- @norm! note 4.5,108000 ;; Normal: ~$68,000 a day
-- @pk! (ring@pk2) dot green 12,210000 at=8.7,210000 ;; $210,000 a day
-- @wk! arrow 8.7,156000 11.85,145000 ;; Last week of December
---- @qtr
-# Quarter four jumps __@ti3 $2.4 million__
-columns h=420 max=10 $ lines=1
-- (legend) gray Year 1 sales, in millions
-- (legend) green Year 2 sales, in millions
-- @q1 Q1 | 5.4 | 5.6
-- @q2 Q2 | 5.5 | 5.5
-- @q3 Q3 | 5.6 | 5.7
-- @q4 Q4 | 5.8 | ((@q4b 8.2))
---- @what
-# What the spike __@ti4 does and does not prove__
-fork
-- @k1 Does the spike point to __@k1b* higher RMM__? ;; Late-December revenue cutoff and returns | @k1+0.8 No > No risk found
-- @k2 (no) Does it __@k2b=yellow prove fraud__ or support // the opinion by itself? | @k3 No > __@k3b=yellow* Must test further__
-- (end) Opinion supported
-```
-
-Step two is [ti1] analytical procedures. [an0] Inquiry gave us return rights and a November billing switch. [hi] Now we scan high-level numbers to catch [hi2] unusual relationships and [vis] flag accounts where mistakes are [vis2] more likely. [ada] More and more, auditors run [ti5] audit data analytics. [trd] Instead of checking only a small slice, [pop] they scan [pop2] whole populations of transactions, [flx] and visualizations point straight to [flx2] higher-risk transactions. [day] Here's Grizzly's daily sales chart across Year 2. [ln] From January through November, sales stay steady [norm] near $68,000 a day. [sp] Then in the [wk] last week of December, [pk] sales [ti2] triple to [pk2] $210,000 a day. [qtr] Compare the four quarters with Year 1. [q1] Quarter one is $5.6 million. [q2] Quarter two is $5.5 million. [q3] Quarter three is $5.7 million. [q4] Then quarter four leaps from $5.8 million to [q4b] $8.2 million, a [ti3] $2.4 million jump, taking Year 2 to $25 million. [what] Watch what that spike [ti4] does and doesn't prove. [k1] Does it flag [k1b] higher RMM in late-December cutoff and returns? Yes. [k2] Does it [k2b] prove fraud or support an opinion by itself? [k3] No. Planning analytics show where to look, so we still [k3b] must perform further audit procedures.
-
-## Watch the floor, read the papers (look)
-
-```screen
-strip 3
-strip done 2 @ob0 Late-December spike
-# __@ti1 Observation__: tour the facility yourself
+- @o1 We walk through __@o1+0.4 the warehouse__
+- @o2 The boxes are going __@o2+0.5=yellow in, not out__
+- @o3 The slips say that __@o3+0.8=yellow stores sent them__
+--- @in
+# What did __@ti2 the board decide__?
 [left 38]
-image warehouse 1:1 w=480
+image board 1:1 w=500
 [right]
-big Grizzly Electronics Inc. warehouse
+big __@ins* Inspection__
 list plain
-- @w1 We tour the __@w1b shipping floor__ // on December 31
-- @w2 __@w2b $900,000__ of distributor pallets // still sit by the dock
-- @w3 Almost __@w3b=yellow* twice materiality__ // ($500,000)
---- @ins
-# __@ti2 Inspection__: start with the board minutes
-[left 57]
-doc Board minutes ;; Grizzly Electronics Inc., October of Year 2
-- @m1 Agenda item 4 | Year 2 __@m1b* sales volume bonus__ approved
-- @m1c Bonus trigger | Hit __@m1d $25 million__ in Year 2 sales
-[right]
-note @m1e Why it matters ;; Gives managers __@m1f=yellow strong pressure__ // to push December sales
---- @man
-# Read __@ti4 business plans and manuals__, too
-[left 36]
-image notes 1:1 w=440
-[right]
-table tight What else we read | What we found
-- @m2 __@m2b Business plans__ | Push into new distributors
-- @m3 __@m3b Policy manuals__ | Still describe old billing
---- @link
-# Three clues, __@ti3 one clear picture__
-svg h=380
-<trail y="150" stops="t1 190, t2 610, t3 1020, t4 1430" />
-<g data-at="t1"><icon name="message-circle" x="190" y="34" size="76" /><text x="190" y="232" text-anchor="middle" font-weight="500" hl="t1b">Inquiry</text><text class="ax" x="190" y="288" text-anchor="middle">Return rights</text><text class="ax" x="190" y="336" text-anchor="middle">and new billing</text></g>
-<g data-at="t2"><icon name="chart-line" x="610" y="34" size="76" /><text x="610" y="232" text-anchor="middle" font-weight="500" hl="t2b">Analytics</text><text class="ax" x="610" y="288" text-anchor="middle">Last-week</text><text class="ax" x="610" y="336" text-anchor="middle">sales spike</text></g>
-<g data-at="t3"><icon name="eye" x="1020" y="34" size="76" /><text x="1020" y="232" text-anchor="middle" font-weight="500" hl="t3b">Observe</text><text class="ax" x="1020" y="288" text-anchor="middle">Pallets still</text><text class="ax" x="1020" y="336" text-anchor="middle">on the dock</text></g>
-<g data-at="t4"><icon name="target" x="1430" y="34" size="76" /><text x="1430" y="232" text-anchor="middle" font-weight="500" hl="t4b*">The RMM</text><text class="ax" x="1430" y="288" text-anchor="middle">Revenue cutoff</text><text class="ax" x="1430" y="336" text-anchor="middle">and returns</text></g>
+- @i1 We read __@i1+0.3 the board's minutes__
+- @i2 Managers get __@i2+0.3=yellow a bonus__...
+- @i3 ...if sales reach __@i3+0.6=yellow* $23 million__
+--- @bo
+# Without that week, __@ti3=yellow no bonus__
+svg h=440
+<path d="M80 260H1560" stroke="var(--line)" stroke-width="5" />
+<g data-at="bo"><path d="M1130 130V300" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 12" /><text x="1130" y="52" text-anchor="middle">$23 million</text><text class="ax" x="1130" y="100" text-anchor="middle">The bonus starts</text></g>
+<g data-at="b1"><circle cx="1290" cy="260" r="15" fill="var(--text)" /><text x="1290" y="348" text-anchor="middle" hl="b1+0.8">$23.2 million</text><text class="ax" x="1290" y="398" text-anchor="middle">In the books</text></g>
+<g data-at="b2"><circle cx="330" cy="260" r="15" fill="var(--text)" /><text x="330" y="348" text-anchor="middle" hl="b2+2.4">$21.9 million</text><text class="ax" x="330" y="398" text-anchor="middle">Without the extra sales</text></g>
+<g data-at="b3"><path d="M352 226H1246" stroke="var(--green)" stroke-width="6" /><path d="M1228 208L1250 226L1228 244" fill="none" stroke="var(--green)" stroke-width="6" /><text x="720" y="196" text-anchor="middle">$1.3 million in one week</text></g>
+--- @ma
+# The manual says __@ti4=yellow something else__
+doc Sales policy manual ;; Grizzly Electronics Inc.
+- @p1 Returns | __@p2=line "All sales to stores are final."__
+text @p3 So accounting __@p3+1.0=yellow may not know__ about the returns
+--- @fo
+# Four clues, and __@ti5* one risk__
+svg h=440
+<trail y="280" stops="t1 150, t2 560, t3 970, t4 1380" />
+<g data-at="t1"><picture name="phonecall" x="150" y="190" width="200" height="200" /><text x="150" y="350" text-anchor="middle">We asked</text><text class="ax" x="150" y="400" text-anchor="middle">It can come back</text></g>
+<g data-at="t2"><picture name="bar-chart" x="560" y="190" width="200" height="200" /><text x="560" y="350" text-anchor="middle">We compared</text><text class="ax" x="560" y="400" text-anchor="middle">One strange week</text></g>
+<g data-at="t3"><picture name="january-returns" x="970" y="190" width="200" height="200" /><text x="970" y="350" text-anchor="middle">We looked</text><text class="ax" x="970" y="400" text-anchor="middle">It is coming back</text></g>
+<g data-at="t4"><picture name="board" x="1380" y="190" width="220" height="200" /><text x="1380" y="350" text-anchor="middle">We read</text><text class="ax" x="1380" y="400" text-anchor="middle">A bonus for more sales</text></g>
+text @rk The risk: __@rkb* sales are too high__
 ```
 
-Step three is [ti1] observation and inspection. [ob0] Analytics flagged that late-December spike. [w1] So we walk Grizzly's [w1b] shipping floor on December 31. [w2] Beside the loading dock sit [w2b] $900,000 of distributor speaker pallets still waiting for trucks. [w3] That's almost [w3b] twice our $500,000 materiality. [ins] Next comes [ti2] inspection: reading real company papers. [m1] The October board minutes approve a [m1b] sales volume bonus [m1c] that kicks in at [m1d] $25 million, [m1e] creating [m1f] strong pressure to book late December sales. [man] We also read [ti4] business plans and policy manuals. [m2] The [m2b] business plan pushes into new distributors, [m3] and the [m3b] policy manuals still describe the old billing software from before November 1. [link] Look how [ti3] three clues lock into one picture. [t1] [t1b] Inquiry gave us return rights and a billing switch. [t2] [t2b] Analytics exposed a last-week sales surge. [t3] [t3b] Observation and inspection turned up unshipped pallets and a volume bonus. [t4] Together, they pin down [t4b] our RMM: revenue cutoff and sales returns.
+So let's go to the warehouse. [ob] This is observation. [o1] We walk through the place, and we watch what people do. [o2] It's January, and the boxes are going in, not out. [o3] The slips on them say that stores sent them. So the headphones really are [ti1] coming back. [in] After that, we read. [ins] That's inspection. [i1] We start with the board's minutes, and see [ti2] what the board decided. [i2] In October, it approved a bonus for the managers, [i3] if sales reach $23 million. [bo] [b1] Sales were $23.2 million, so they got it. [b2] But without the extra sales in that last week, they'd have $21.9 million. [b3] The extra is $1.3 million, and that's what carried them over the line. So without that week, there's [ti3] no bonus. [ma] We also read the business plan, and the company's manuals. [p1] And the sales manual [ti4] says something else. [p2] It says, "All sales to stores are final." [p3] So the accounting department may not know about the returns at all. [fo] Now look at what we have. [t1] We asked, and heard that the goods can come back. [t2] We compared, and found one strange week. [t3] We looked, and saw the boxes. [t4] And we read about the bonus. That's four clues, and they all point to [ti5] one risk. [rk] It's that [rkb] sales are too high.
 
-## The engagement team's brainstorm (discuss)
+## Put the clues together (team)
 
 ```screen
-strip 4
-strip done 3 @ds0 Pallets + bonus plan
-# The one procedure __@ti1 among the team itself__
+# Now the __@ti1 audit team__ talks
 [left 42]
 image audit-team-brainstorm 5:4 w=520
 [right]
-big Engagement team discussion
+big __@td* Engagement team discussion__
 list plain
-- @one Performed __@one2* among team members__ // themselves
-- @who Led by the __@who2* engagement partner__ // with key members
-- @iss Required under __@ai2 AICPA__, and // similarly under __@pc2 PCAOB__
---- @two
-# __@ti2 Two topics__ AICPA rules require
-buckets h=200
-- @tp1 ![notes] __@tp1b* The framework__
-  - @tp1c How U.S. GAAP applies // to Grizzly Electronics Inc.
-- @tp2 ![audit-team-brainstorm] __@tp2b* Susceptibility to RMM__
-  - @tp2c Material misstatement from // __@tp2d* error OR fraud__
---- @err
-# Never __@ti6=yellow fraud only__
-table tight What belongs in the discussion? | Required?
-- @er1 How U.S. GAAP applies to return rights | ((@er1b Yes))
-- @er2 How __@er2b* honest errors__ could misstate revenue | ((@er2c Yes))
-- @er3 How __@er3b* fraud__ could misstate revenue | ((@er3c Yes))
-- @er4 Wait until risks are already assessed | __@er4b=yellow* No__: it comes early
---- @pool
-# Pool what __@ti3 each person knows__
-table tight Team member | What they add to the room
-- @r1 Engagement partner | Prior-year history and __@r1b pressure points__
-- @r2 __@r2b* IT specialist__ | November 1 billing switch // needs __@r2c conversion testing__
-- @r3 Audit senior | Plans cutoff around __@r3b Nov 1 and Dec 31__
-- @r4 Audit manager | Links pallets to __@r4b return reserves__
---- @att
-# Does __@ti4 everyone__ have to attend?
-stairs
-- @q1 Did the partner and key // members hold the discussion? | @q1+1.0 No > Required early
-- @q2 Did two staff join later // for cash and payables? | @q2+1.0 No > Everyone attended
-- @q3 (end) __@q3b* Partner decides__ what // to communicate to them
---- @when
-# Early to start, __@ti5 ongoing all audit__
+- @d1 __@d1b The partner__ and the key members
+- @d2 Only us, __@d2+0.5=yellow not the client__
+- @d3 Required by the __@d3b AICPA__, and // the __@d3c PCAOB__ has a similar rule
+--- @ow
+# We bring __@ow1* what we already know__
+[left 38]
+image notes 1:1 w=480
+[right]
+list plain
+- @k4 From __@k4+0.4 last year's audit__
+- @k5 From when we __@k5+0.8 took the client__
+- @k6 But first: is it __@k6+1.2=yellow still true__?
+--- @to
+# The team has to cover __@ti2 two topics__
+buckets h=210
+- @t1 ![law-books] __@t1b* The framework__
+  - @t1c How does GAAP treat // goods that __@t1c+1.1 come back__?
+- @t2 ![magnifier] __@t2b* Where it could go wrong__
+  - @t2c Could it be __@t2d an error__?
+  - @t2e Could it be __@t2f fraud__?
+--- @er
+# Always both: __@ti3* error and fraud__
+table Sales are too high | How it could happen
+- @e1 By error | The accountant __@e1b did not know__ about the returns
+- @e2 By fraud | A manager wanted __@e2b=yellow the bonus__
+--- @on
+# One clue, __@ti4* three accounts__
+cards h=230
+- @k1 ![daily-sales-till] Sales ;; __@k1b=yellow Too high__, if // goods come back
+- @k2 ![invoice] Receivables ;; __@k2b=yellow Too high__, if // stores won't pay
+- @k3 ![packages] Inventory ;; __@k3b=yellow Too low__, if nobody // records the returns
+--- @ab
+# What if somebody __@ti5 can't be there__?
+[left 38]
+image desk 1:1 w=480
+[right]
+big Not everybody has to come
+list plain
+- @ab1 __@ab1b* The partner decides__ // what to tell them
+--- @wn
+# It starts early, and it __@ti6* keeps going__
 timeline 0..12
-- @e1 1.5 w=320 __@e1b* Planning__ ;; Meet early to // identify risks
-- @e2 5.5 w=320 Interim ;; Share new // __@e2b system findings__
-- @e3 9.5 w=320 Year-end ;; Update on // __@e3b dock pallets__
-- @e4 span green 1.5..11.5 __@e4b* Keep sharing risk findings__ as the audit unfolds
+- @x1 1.5 w=340 Planning ;; The team meets
+- @x2 10.5 w=340 The report ;; The audit ends
+- @x3 span green 1.5..10.5 __@x3+0.6* Tell each other__ what you find
 ```
 
-Step four is the engagement team discussion. [ds0] We bring our notes, our spike, and our pallets to the table. [one] This is the one risk assessment procedure the audit team performs [ti1] [one2] among its own members. [who] The [who2] engagement partner and other key team members sit down together. [iss] [ai2] AICPA standards require it for nonissuers, and [pc2] PCAOB standards require a similar discussion for issuers. [two] Under AICPA rules, the team must discuss [ti2] two things. [tp1] First, [tp1b] how the financial reporting framework applies [tp1c] to Grizzly's facts and contract terms. [tp2] Second, [tp2b] how susceptible the statements are to [tp2c] material misstatement, whether from [tp2d] error or fraud. [err] Watch two exam traps here: the discussion is [ti6] never fraud only. [er1] You cover how GAAP applies to return rights, [er1b] yes, [er2] [er2b] honest errors [er2c] that could hit revenue, [er3] and [er3b] fraud risks [er3c] right beside them. [er4] And you don't wait until risks are documented; [er4b] it comes early because it helps you find them. [pool] The point is to pool what [ti3] each person knows so one person's clue helps another. [r1] The partner shares prior-year history and [r1b] pressure points. [r2] The firm's [r2b] IT specialist flags the November 1 billing launch and [r2c] conversion risks. [r3] Hearing that, the revenue senior plans cutoff around [r3b] November 1 and December 31. [r4] And the manager links those dock pallets to [r4b] return reserves. [att] Next question: does [ti4] everyone have to attend? [q1] No. Once the partner and key members hold the discussion, [q2] suppose two staff auditors join Bear and Partners next week to audit cash and payables. They don't need a separate brainstorm. [q3] The [q3b] engagement partner decides which matters to communicate to them. [when] Finally, remember it's [ti5] ongoing. [e1] The team meets [e1b] early in planning, [e2] shares [e2b] interim system discoveries, [e3] updates for [e3b] year-end dock pallets, [e4] and [e4b] keeps sharing risk findings throughout the audit.
+Each of us knows a piece of this. So now [ti1] the audit team talks, and we call it [td] the engagement team discussion. [d1] The [d1b] engagement partner is there, with the key members of the team. [d2] It's only us, not the client. [d3] The [d3b] AICPA requires it, and the [d3c] PCAOB has a similar rule for public companies. [ow] And we don't start from zero. We also bring [ow1] what we already know. [k4] Some of it is from last year's audit, [k5] and some is from when we agreed to take this client. [k6] But first, we make sure that it's still true. [to] We have to cover [ti2] two topics. [t1] One is [t1b] the framework. [t1c] So, how does GAAP treat goods that come back? [t2] The other is [t2b] where the statements could go wrong. [t2c] That could be by [t2d] error, [t2e] or by [t2f] fraud. [er] And it's [ti3] always both. [e1] Maybe the accountant [e1b] didn't know about the returns. Nobody meant to do anything wrong, so that's an error. [e2] Or maybe a manager pushed extra sales into December on purpose, to get [e2b] the bonus. That could be fraud. [on] Why do we need a meeting for this? Because one clue can touch [ti4] three accounts, and three of us may be working on them. [k1] If the headphones come back, sales are [k1b] too high. [k2] Receivables are [k2b] too high, because those stores won't pay. [k3] And inventory is [k3b] too low, if nobody records the boxes. [ab] Now, what if somebody on the team [ti5] can't be there? Maybe they're at another client that day. That's all right. [ab1] The [ab1b] partner decides what to tell them. [wn] And don't think of it as one meeting. [x1] It starts early, while we're planning, because it helps us find the risks. [x2] But until the report's done, [x3] we [ti6] keep telling each other what we find.
 
-## Risk assessment or further test? (contrast)
+## Finding a risk is not testing it (line)
 
 ```screen
-strip done 4 @cn0 Pooled risk plan
-# __@ti1 Two jobs__, two kinds of procedures
-buckets h=180
-- @ra ![ai-schedule-magnifier] __@ra2* Risk assessment__
-  - @ra3 Find __@ra3b where__ a mistake is likely
-  - @ra4 Ask, analyze, observe, discuss
-- @fp ![postbox] __@fp2* Further audit procedures__
-  - @fp3 __@fp3b Respond__ and gather evidence
-  - @fp4 Control tests, substantive tests
---- @sort1
-# Sort __@ti2 the first two__ procedures
-table tight Procedure | Which kind is it?
-- @s1 Charting daily sales for the year | __@s1b* Risk assessment__ (analytics)
-- @s2 Confirming year-end receivables | __@s2b* Further__: substantive test of details
---- @sort2
-# Now sort __@ti4 the next two__
-table tight Procedure | Which kind is it?
-- @s3 Recalculating fixed-asset depreciation | __@s3b* Further__: substantive test of details
-- @s4 Reperforming monthly bank reconciliations | __@s4b* Further__: test of controls
---- @why2
-# Why the line __@ti3 matters so much__
+# __@ti1 Two jobs__, one after the other
+buckets h=210
+- @j1 ![magnifier] __@j1b* Risk assessment__
+  - @j1c Where is a mistake __@j1d likely__?
+- @j2 ![audit] __@j2b* Further audit procedures__
+  - @j2c Is there __@j2d really one__?
+--- @sa
+# The same tool can __@ti2* do either job__
+table What we do | Why | Which job
+- @y1 Read the minutes | To learn what's new | __@y1b* Risk assessment__
+- @y2 Read a shipping paper | To check one sale | __@y2b* Further__ (a test of details)
+- @y3 Read who approved a price | To see if a control works | __@y3b* Further__ (a test of controls)
+--- @op
+# An opinion __@ti3 needs both__
 list numbers
-- @w1 __@w1b Risk assessment__ ;; Points to Grizzly Electronics Inc.'s // revenue cutoff and returns
-- @w2 __@w2b Further procedures__ ;; Confirm distributor terms and // vouch December shipments
-- @w3 __@w3b* Audit opinion__ ;; Needs __@w3c* further procedures__, // never risk assessment alone
+- @z1 Risk assessment ;; Sales in that last week __@z1b may be too high__
+- @z2 Further procedures ;; __@z2b Ask the stores__ to confirm their terms, // and __@z2c count what came back__
+- @z3 The opinion ;; Risk assessment is __@z3b=yellow* never enough__ on its own
 ```
 
-The exam loves asking you to separate [ti1] risk assessment from further audit procedures. [cn0] Once our team finishes pooling its risk plan, we cross that line. [ra] [ra2] Risk assessment procedures [ra3] find [ra3b] where a mistake is likely: [ra4] inquiry, analytics, observation, inspection, and the team discussion. [fp] [fp2] Further audit procedures [fp3] [fp3b] respond to those risks and build evidence: [fp4] tests of controls and substantive procedures. [sort1] Let's sort [ti2] the first two procedures. [s1] Charting daily sales across the year to spot spikes? That's [s1b] risk assessment, a high-level analytical procedure. [s2] Confirming year-end receivables with customers? That's a [s2b] further audit procedure, a substantive test of details. [sort2] Now [ti4] the next two. [s3] Recalculating depreciation for a sample of fixed assets? Again, a [s3b] substantive test of details. [s4] Reperforming monthly bank reconciliations to see if the control worked? That's a [s4b] test of controls, also a further audit procedure. [why2] Keep [ti3] that boundary sharp. [w1] [w1b] Risk assessment points Bear and Partners straight to Grizzly's late-December revenue and return rights. [w2] [w2b] Further procedures test those numbers directly. [w3] And an [w3b] audit opinion always rests on [w3c] further procedures, never risk assessment alone.
+There's one more thing to keep straight. An audit has [ti1] two jobs. [j1] The first is [j1b] risk assessment. [j1c] It asks where a mistake is [j1d] likely. [j2] The second is called [j2b] further audit procedures. [j2c] They find out if there [j2d] really is one. [sa] You can't tell them apart by the tool, because the same tool can [ti2] do either job. Ask why we're doing it. [y1] We read the minutes to learn what's new at the company. That's [y1b] risk assessment. [y2] We read a shipping paper to check one sale. That's [y2b] a further procedure, and it's a test of details. [y3] We read who approved a price, to see if a control works. That's [y3b] a further procedure, too: a test of controls. [op] And an opinion [ti3] needs both. [z1] At Grizzly, risk assessment told us that sales in the last week [z1b] may be too high. [z2] So next, we [z2b] ask those stores to confirm their terms, and we [z2c] count what came back. [z3] That's evidence. Risk assessment is required in every audit, but it's [z3b] never enough on its own.
 
-## Four ways to find the risks (recap)
+## Six things to take with you (recap)
 
 ```screen
-strip off
 # How an auditor finds the risks
 recap
-- @r1 :message-circle-question: Inquiry | Ask __@z1* beyond management__: legal, sales, IT
-- @r2 :chart-line: Analytics | Scan __@z2* whole populations__ for odd spikes
-- @r3 :eye: Observe and inspect | Tour facilities; read __@z3* minutes and plans__
-- @r4 :users: Team discussion | Cover __@z4* GAAP, error, and fraud__ early
-- @r5 :user-check: Absent staff | The __@z5* partner decides__ what to share
-- @r6 :shield-alert: Not enough alone | __@z6* Further procedures__ support the opinion
+- @r1 :message-circle-question: Inquiry | Ask __@c1* more people__ than management
+- @r2 :chart-line: Analytical procedures | Look for __@c2* the odd number__
+- @r3 :eye: Observation, inspection | __@c3* Go and see__, and read the minutes
+- @r4 :users: Team discussion | GAAP, and __@c4* both error and fraud__
+- @r5 :user-check: Somebody missing | __@c5* The partner decides__ what to tell them
+- @r6 :shield-alert: The limit | It is __@c6* never enough__ for an opinion
 ```
 
-So here's how an auditor finds the risks before testing a single balance. [r1] Start with inquiry, and ask [z1] beyond management: legal counsel, sales, IT, internal audit, and governance. [r2] Run planning analytics, or audit data analytics across [z2] whole populations, to catch unusual spikes. [r3] Observe the floor and inspect [z3] minutes, plans, and manuals to verify what you heard. [r4] Hold the team discussion early to cover [z4] GAAP, error, and fraud, and keep sharing all audit long. [r5] Not everyone has to attend: the [z5] partner decides what to pass along to absent staff. [r6] And remember, risk assessment says where to look, while [z6] further procedures support your opinion.
+So, [r1] ask [c1] more people than management. They may tell you something that it didn't. [r2] Compare the numbers, and look for [c2] the odd one. [r3] Then [c3] go and see for yourself, and read the minutes. [r4] When the team talks, cover GAAP, and [c4] both error and fraud. [r5] If somebody can't be there, [c5] the partner decides what to tell them. [r6] And remember that all of this shows you where to look. It's [c6] never enough for an opinion.
 
 ## Where to go next (outro)
 
-[links] Finding the clues is half the battle; turning each clue into the right risk comes next. [next] In the next video, we open a company's memos, board minutes, and trial balance numbers, and turn every clue into the right level, account, and assertion.
+[links] So the next time a boss tells you that nothing changed, go and ask somebody else. [next] In the next video, we read about another company, and turn what we learn into risks: which account is it, and which assertion?

@@ -20,7 +20,7 @@ Every entity operates under laws: tax codes, pension rules, environmental and wo
 
 **Example:** Bear Co. is a government contractor. The federal cost accounting rules in its contracts determine how it allocates costs and recognizes revenue, so they have a **direct effect**. Bear Co. is also subject to OSHA workplace safety rules. Violating them could lead to fines or lawsuits, but the rules do not determine any amount in the statements, so they are **other laws**.
 
-A practical test: if a law tells you **how much** to record or **what** to disclose, it has a direct effect. If it governs **how the business operates**, it belongs to the other category.
+A practical test: if a law tells you **how much** to record or **what** to disclose, it has a direct effect. If it governs **how the business operates**, it belongs to the other category. The size of the penalty does not matter to this test. A \$50,000 fine for pollution and a \$5 million fine for pollution both come from a law that says nothing about what to record, so both are other laws, even though the second may well be material.
 
 ```drawing
 id: FIG-AUD-00096
@@ -233,9 +233,20 @@ When the auditor becomes aware of possible noncompliance, it obtains an understa
 
 ### The AICPA Code's NOCLAR Requirements {/* #the-aicpa-codes-noclar-requirements */}
 
-Since June 30, 2023, the AICPA Code of Professional Conduct has included interpretations on **Responding to Noncompliance With Laws and Regulations (NOCLAR)**, under the Integrity and Objectivity Rule, for members in public practice and members in business. A member who encounters NOCLAR during an audit must obtain an understanding of the matter, discuss it with the appropriate level of management and, where appropriate, those charged with governance, and then consider whether further action is needed. Further action can include withdrawing from the engagement.
+Since June 30, 2023, the AICPA Code of Professional Conduct has included interpretations on **Responding to Noncompliance With Laws and Regulations (NOCLAR)**, under the Integrity and Objectivity Rule, for members in public practice and members in business. They reach acts and omissions, intentional or not, that break a law or regulation and are committed by the client or by people who run it or work for it. They leave out matters that are clearly inconsequential, personal misconduct that has nothing to do with the client's business, and engagements whose purpose is to look into such a matter, such as an investigation.
+
+A member who encounters NOCLAR during an audit works through it in order:
+
+1. **Understand it.** Learn what the act was and how it happened. The member does not have to know the law as a lawyer would, since only a court finally decides whether an act was illegal.
+2. **Raise it high enough.** Discuss it with the appropriate level of management, generally **at least one level above** the people who were or may have been involved. If management itself is involved, go to those charged with governance.
+3. **Advise action.** Advise them to fix the consequences, to stop an act that has not happened yet, and to disclose the matter to an authority where the law requires it or it is otherwise necessary.
+4. **Judge the response.** Was it timely? Was the matter investigated, fixed, and kept from happening again? In light of the answers, decide whether withdrawing from the engagement is necessary, where the law allows it.
+
+**Example:** The plant manager of Kodiak Chemical Inc., a nonissuer, has been dumping old solvent behind the factory instead of paying to have it taken away. The auditor first finds out what was dumped, when, and how much. The plant manager reports to the vice president of operations, so the auditor takes the matter to that vice president or someone higher, not to the plant manager alone. If the vice president knew, the auditor goes to the board of directors. The auditor does not call the state's environmental agency without Kodiak's consent, unless a law or another exception to the confidentiality rule permits it.
 
 A critical exam distinction separates U.S. ethics rules from international rules on **external disclosure**. Unlike international ethics standards (the IESBA Code), which permit a member to disclose severe noncompliance to an outside authority in the public interest, the **AICPA Code does not override client confidentiality**. A CPA may **not** disclose client noncompliance to regulators or other outside parties without the client's consent unless disclosure is required by law, regulation, or a specific legal exception, such as **Exchange Act Section 10A** for issuers, **GAGAS or Single Audit** reporting requirements, or a validly issued **subpoena**.
+
+The interpretation for members in business works the same way inside a company, and it asks more of directors, officers, and other senior accountants than of their staff (see [Members in Business: Disagreeing With a Supervisor](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#members-in-business-disagreeing-with-a-supervisor)).
 
 NOCLAR also affects new engagements. Under AICPA auditing standards, before accepting an engagement the successor auditor must ask the predecessor auditor about any identified or suspected fraud and noncompliance with laws and regulations, and must document those inquiries.
 
@@ -259,6 +270,10 @@ fork
 - Are managers and the board clear of it? | No > Go to the next higher level
 - (end) Tell those charged with governance
 ```
+
+In an issuer audit, PCAOB standards are stricter about **when**. The auditor makes sure that the audit committee is adequately informed about every illegal act that comes to its attention, unless the act is clearly inconsequential, as soon as practicable and **before the auditor's report is issued**. Under AICPA standards, that speed is required for noncompliance that the auditor believes is intentional and material.
+
+An act can matter even when the payment is small. The auditor adds the possible fines, penalties, and damages to the amount of the act itself when judging whether it is material. Suppose that Grizzly Logistics Inc. paid an agent \$180,000, which is under materiality of \$200,000, and its lawyers expect a fine of \$500,000 to \$1,500,000. The matter is material because of the fine.
 
 <MultipleChoice id="MCQ-AUD-00282">
 
@@ -315,6 +330,8 @@ Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illeg
 4. If the auditor does not receive that copy within one business day, the auditor must furnish its report to the SEC itself (and may resign).
 
 **Example:** In the audit of Grizzly Inc., an SEC registrant, the auditor finds that management paid bribes to foreign officials in violation of the FCPA. The auditor informs management and the audit committee. The amounts are material, and the board takes no remedial action. The auditor reports its conclusions to the board, which then has one business day to notify the SEC. When the auditor receives no copy of a notice, the auditor sends its report to the SEC the next business day.
+
+Resigning does not end this duty. An auditor that resigns instead of waiting still has to send its report to the SEC within one business day after the board failed to give notice.
 
 Suppose that the auditor gives its report to Grizzly's board on a Monday:
 

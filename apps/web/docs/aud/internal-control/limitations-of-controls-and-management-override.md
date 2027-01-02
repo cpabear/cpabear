@@ -481,6 +481,10 @@ The auditor looks for characteristics associated with fraudulent entries: entrie
 
 One entry can trip every filter at once. Suppose that on Sunday, December 28, Year 2, Bear's CFO posts an entry for \$250,000 that debits accounts receivable and credits revenue, and leaves the explanation blank. An entry like that is the first one to ask about.
 
+Any one clue can be innocent. Accountants often post entries after closing, and some honest entries are round. Several clues on one entry are the reason to stop, ask for what is behind it, and then ask who gained from it.
+
+**Example:** Cub Entertainment, which runs movie theaters, closed its books on January 5, Year 2. Its auditor finds an entry dated December 31, Year 1, that was posted on January 9 at 11:42 p.m. It credits \$1,652,400 to other revenue, an account with no other activity all year, and its explanation is blank. The accountant who posted it makes entries every day, and the amount is not round, so those two filters alone would have missed it. Cub has no contract, no invoice, and no cash receipt for the entry, and the accountant says that the vice president of sales asked for it. Without the entry, Cub earned \$3,400,000. With it, profit is \$5,052,400, just past the \$5,000,000 at which the managers earn a bonus. The entry is unsupported, and the auditor now has a likely reason for it.
+
 ```drawing
 id: FIG-AUD-00112
 # This entry trips all four of the auditor's filters
@@ -606,6 +610,8 @@ timeline 0..3 pad=40
 The auditor evaluates whether the judgments and decisions management made in developing significant estimates indicate possible bias, even if each estimate is individually reasonable. If they do, the auditor reevaluates the estimates taken as a whole. The auditor also performs a **retrospective review**, comparing the judgments and assumptions behind significant estimates in the prior year's financial statements with how things actually turned out.
 
 The retrospective review is not a second look at last year's audit. An estimate made with the information available at the time can turn out differently without having been wrong, so a single difference does not mean the prior-year statements were misstated. What the review looks for is a pattern, such as estimates that consistently turn out too low, that suggests management is shading its current estimates as well.
+
+The direction is what matters. An estimate of refunds, returns, or warranty claims that is too low makes profit look better, and so does an allowance for credit losses that is too low. No fake entry is needed, which is why testing journal entries does not take the place of this review.
 
 **Example:** Grizzly Industries' auditor reviews the warranty liability for the past four years. Actual warranty costs exceeded management's estimate every year, by an average of 18%. The consistent shortfall suggests a bias toward understating the liability and overstating income, so the auditor raises the assessed risk for the valuation of the warranty liability and expands substantive testing.
 

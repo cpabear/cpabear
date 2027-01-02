@@ -19,7 +19,7 @@ big @nc __@nc+0.2* Noncompliance__
 list plain
 - @wh By __@wh+0.3 the boss__, // or by __@wh2 an employee__
 - @mis Even __@mis+0.8=yellow by mistake__
-small @nc For a public company, PCAOB standards say "illegal acts"
+small @ia Public companies (PCAOB standards): __@ia+1.0 illegal acts__
 --- @wm
 # A bribery law __@ti1 reached the financial statements__
 logo walmart
@@ -39,7 +39,7 @@ cards h=280
 - @q2 ![megaphone] __@q2+0.3* The people__ ;; Who has to know?
 ```
 
-When a company breaks a law, auditors call it [nc] noncompliance. It doesn't matter if [wh] the boss did it, or [wh2] an employee. [mis] And it counts even if nobody meant to do it. [wm] Here's a real one. For years, Walmart was [inv] under investigation for payments abroad, [br] under a U.S. law against bribing foreign officials. [rec] In 2017, it recorded a liability of [r283] $283 million. So a law against bribery [ti1] ended up in the financial statements. [job] Now, you're an auditor. You're [ti2] not the police. So you have two questions. [q1] What does this do to the numbers? [q2] And who has to know? [title] In this video, we'll see [kinds] what kind of law it is, and [signs] how you'd notice that somebody broke one. Then we'll take one company from [letter] a letter that it didn't mention to [fine] the fine, and to [inside] everybody who has to hear about it.
+When a company breaks a law, auditors call it [nc] noncompliance. It doesn't matter if [wh] the boss did it, or [wh2] an employee. [mis] And it counts even if nobody meant to do it. [ia] At a public company, the standards say illegal acts. [wm] Here's a real one. For years, Walmart was [inv] under investigation for payments abroad, [br] under a U.S. law against bribing foreign officials. [rec] In 2017, it recorded a liability of [r283] $283 million. So a law against bribery [ti1] ended up in the financial statements. [job] Now, you're an auditor. You're [ti2] not the police. So you have two questions. [q1] What does this do to the numbers? [q2] And who has to know? [title] In this video, we'll see [kinds] what kind of law it is, and [signs] how you'd notice that somebody broke one. Then we'll take one company from [letter] a letter that it didn't mention to [fine] the fine, and to [inside] everybody who has to hear about it.
 
 ## Two kinds of laws (kinds)
 
@@ -50,7 +50,7 @@ buckets h=190
   - @i1 Income tax
   - @i2 Pension rules
   - @i3 Government contracts
-- @b2 ![dirty-water] No: __@ol other laws__
+- @b2 ![dirty-water] No: __@ol other laws__ // (an __@ind indirect effect__)
   - @j1 Pollution
   - @j2 Safety at work
   - @j3 Licenses, and bribery
@@ -70,7 +70,7 @@ stack max=5000000 A huge fine for pollution
 text @sm Neither law says how much to record, // so both are __@bo* other laws__
 ```
 
-Here's the first thing to ask about any law. [ti1] Does it tell the company how much to record? [b1] Some do. [i1] Tax law does. [i2] So do pension rules, [i3] and the terms of a government contract. [de] We say that those have a direct effect on the statements. [b2] Other laws tell a company how to run its business. [j1] Don't pour that into the river. [j2] Keep your workers safe. [j3] Don't open without a license. The standards just call them [ol] other laws. [job2] And [ti2] your job is different for each kind. [t1] If the law sets the number, you test it [t1b] like any other number. [t2] For the other laws, you [t2b] ask management and the board if they're following them, [t3] and you [t3b] read the letters that come from the regulators. [t4] And you stay alert the whole time. [sz] Now, here's a trap. [s1] One company pays a $50,000 fine for pollution. [s2] Another one pays $5 million. Does that second law have a direct effect, because the fine's so big? [ti3] No. [sm] It still doesn't tell anybody how much to record. So they're [bo] both other laws.
+Here's the first thing to ask about any law. [ti1] Does it tell the company how much to record? [b1] Some do. [i1] Tax law does. [i2] So do pension rules, [i3] and the terms of a government contract. [de] We say that those have a direct effect on the statements. [b2] Other laws tell a company how to run its business. [j1] Don't pour that into the river. [j2] Keep your workers safe. [j3] Don't open without a license. The standards just call them [ol] other laws. Some people say that they have [ind] an indirect effect. [job2] And [ti2] your job is different for each kind. [t1] If the law sets the number, you test it [t1b] like any other number. [t2] For the other laws, you [t2b] ask management and the board if they're following them, [t3] and you [t3b] read the letters that come from the regulators. [t4] And you stay alert the whole time. [sz] Now, here's a trap. [s1] One company pays a $50,000 fine for pollution. [s2] Another one pays $5 million. Does that second law have a direct effect, because the fine's so big? [ti3] No. [sm] It still doesn't tell anybody how much to record. So they're [bo] both other laws.
 
 ## How you'd notice (signs)
 
@@ -87,7 +87,7 @@ text @inv The invoice does not say __@inv+0.6=yellow what it is for__
 --- @oth
 # Other things that should __@ti2 make you look twice__
 cards h=230
-- @c1 ![cash] __@c1+0.2 Unusual cash__ ;; They never use it
+- @c1 ![cash] __@c1+0.2 Cash__ ;; They never use it
 - @c2 ![beach-hotel] __@c2+0.4 A tax haven__ ;; Who is that company?
 - @c3 ![fine-notice] __@c3+0.2 A fine__ ;; Or an investigation
 text @pr None of these __@pr+0.2=yellow prove anything__. // They tell you to __@fo find out more__
@@ -122,7 +122,7 @@ svg h=440
 <g data-at="s3"><picture name="phonecall" x="790" y="246" width="220" height="210" /><text x="790" y="376" text-anchor="middle" hl="s3+0.3">Talk to them</text></g>
 <g data-at="s4"><picture name="checklist" x="1110" y="246" width="220" height="210" /><text x="1110" y="376" text-anchor="middle" hl="s4+0.3">Our audit</text></g>
 <g data-at="s5"><picture name="notes" x="1430" y="246" width="220" height="210" /><text x="1430" y="376" text-anchor="middle" hl="s5+0.3">Write it down</text></g>
-small @noc The AICPA's ethics code asks for much of this, too. // It calls it NOCLAR: noncompliance with laws and regulations.
+small @noc The AICPA's ethics code asks for much of this, too. // It calls it __@nok NOCLAR__: noncompliance with laws and regulations.
 --- @why
 # They __@ti3=yellow had the letter__, and said nothing
 [left 38]
@@ -130,16 +130,23 @@ image hides-letter 1:1 w=500
 [right]
 list plain
 - @h1 What else __@h1+0.3 did they not tell us__?
-- @h2 They will __@h2+0.4 sign that they told us everything__
+- @h2 They will sign a letter: // __@h2c* we told you everything__
 - @h2b Can we __@h2b+0.3=yellow believe that__?
 - @h3 If they are part of it, // we may have to __@h3b=yellow* leave__
 ```
 
-Let's take one client all the way through. Polar cans fish. And in one of its folders, we find [d1] a letter from the state water board. It's about [d1b] waste water, [d2] in a river, [d3] all summer. [d4] And there'll be [d4b] a penalty. [nm] Nobody at Polar told us about it. It's a pollution law, so it's one of the other laws. [st] Now we have [ti2] five steps. [s1] First, we find out what happened. [s2] Then we work out what it could cost. [s3] We talk about it with management, and maybe the board, and we can suggest that they call a lawyer. [s4] We think again about the rest of our audit. [s5] And we write it all down. [noc] The AICPA's own ethics rules ask us for much of this, too. [why] It's easy to skip step four. But Polar [ti3] had this letter, and said nothing. [h1] So what else didn't they tell us? [h2] At the end of the audit, management signs a letter, and it says that they told us about every case like this. [h2b] Can we believe it now? [h3] And if management was part of it, we may have to [h3b] leave.
+Let's take one client all the way through. Polar cans fish. And in one of its folders, we find [d1] a letter from the state water board. It's about [d1b] waste water, [d2] in a river, [d3] all summer. [d4] And there'll be [d4b] a penalty. [nm] Nobody at Polar told us about it. It's a pollution law, so it's one of the other laws. [st] Now we have [ti2] five steps. [s1] First, we find out what happened. [s2] Then we work out what it could cost. [s3] We talk about it with management, and maybe the board, and we can suggest that they call a lawyer. [s4] We think again about the rest of our audit. [s5] And we write it all down. [noc] The AICPA's ethics code asks us for much of this, too. It calls a case like this [nok] NOCLAR. [why] It's easy to skip step four. But Polar [ti3] had this letter, and said nothing. [h1] So what else didn't they tell us? [h2] At the end of the audit, management signs a representation letter. It says that [h2c] they told us about every case like this. [h2b] Can we believe it now? [h3] And if management was part of it, we may have to [h3b] leave.
 
 ## What it could cost (fine)
 
 ```screen
+# A small payment __@ti0* can still be material__
+stack max=2000000 The bribe
+- @v1 gray 20000 __@v1+0.6 $20,000__
+stack max=2000000 The fine it could bring
+- @v2 green 2000000 __@v2+0.6* $2,000,000__
+text @v3 So add up __@v3+0.3 everything it could cost__
+--- @lk
 # __@ti1 How likely__ is the fine?
 table How likely is it? | What the company does
 - @pb __@pb+0.2 Probable__, and it can be estimated | __@pb2* Record it__
@@ -148,7 +155,7 @@ table How likely is it? | What the company does
 - @rm __@rm+0.2 Remote__ | __@rm2 Nothing__
 --- @pol
 # Record __@ti2 the lowest number__ in the range
-stack max=500000 Polar Inc.'s fine: probable, with no best guess
+stack max=500000 __@prb Probable__: __@rg $200,000 to $500,000__, with __@nbg no best guess__
 - @lo green 200000 __@rl* $200,000__ ;; Record it now
 - @hi (hatch) 300000 __@rn* $300,000 more__ ;; Say so in the notes
 table What Polar Inc. has done |
@@ -172,12 +179,12 @@ logo walmart
 stack max=300 What it recorded in 2017
 - @w19 green 283 $283 million
 stack max=300 What it settled for in 2019
-- @w19a gray 145 __@w19a+0.2 $145 million__ ;; To the SEC
-- @w19b gray 138 __@w19b+0.4 $138 million__ ;; To the Justice Department
+- @w19a gray 145 __@w19c $145 million__ ;; To the SEC
+- @w19b gray 138 __@w19d $138 million__ ;; To the Justice Department
 small SEC release 2019-102. Both parts are rounded.
 ```
 
-So, step two. What could it cost? Nobody has set a fine yet, so [ti1] it depends on how likely it is. [pb] If a loss is probable, and you can estimate it, [pb2] you record it. [pn] If it's probable, and you can't, [pn2] you put it in the notes. [rp] If it's only reasonably possible, [rp2] it goes in the notes, too. [rm] And if it's remote, [rm2] you do nothing. [pol] Polar's lawyers say that a fine is probable. It'll be somewhere [lo] from $200,000 [hi] to $500,000, and no number in between is a better guess. So Polar records [ti2] the lowest one, [rl] $200,000. [rn] And its notes say that it could be $300,000 more. [z0] But Polar has recorded nothing. [z1] So its liabilities are too low, by [z1b] $200,000. [wm2] Now go back to Walmart. It used [ti3] the same rule. It told investors that it could, quote, [wq] "reasonably estimate a probable loss." [wq2] So a loss was probable, and it had an estimate, [w17] and it recorded $283 million. [w19] In 2019, it settled with [w19a] the SEC [w19b] and the Justice Department. And its estimate [cl] was very close.
+So, step two. What could it cost? Don't just look at the payment. [v1] Say that a company pays a $20,000 bribe. That looks small. [v2] But the fine could be $2 million. So a small payment [ti0] can still be material. [v3] Add up everything that it could cost. [lk] Back to Polar. Nobody has set its fine yet, so what it does depends on [ti1] how likely the fine is. [pb] If a loss is probable, and you can estimate it, [pb2] you record it. [pn] If it's probable, and you can't, [pn2] you put it in the notes. [rp] If it's only reasonably possible, [rp2] it goes in the notes, too. [rm] And if it's remote, [rm2] you do nothing. [pol] Polar's lawyers say that a fine is [prb] probable. It'll be somewhere from [rg] $200,000 to $500,000, and no number in there is [nbg] a better guess than another. So Polar should record [ti2] the lowest one, [lo] [rl] $200,000. [hi] And its notes should say that it could be [rn] $300,000 more. [z0] But Polar has recorded nothing. [z1] So its liabilities are too low, by [z1b] $200,000. [wm2] Now go back to Walmart. It used [ti3] the same rule. It told investors that it could, quote, [wq] "reasonably estimate a probable loss." [wq2] So a loss was probable, and it had an estimate, [w17] and it recorded $283 million. [w19] Now here's what it paid. In 2019, it settled with the SEC [w19a] for about [w19c] $145 million, and with the Justice Department [w19b] for about [w19d] $138 million. So its estimate [cl] was very close.
 
 ## What your report says (report)
 
@@ -217,9 +224,10 @@ list plain
 - @hg2 Such as __@hg2+0.3 the audit committee__
 - @hl Nobody higher? // Think about __@hl+1.3 getting our own lawyer__
 - @soon On purpose, and material? // Tell them __@soon2* as soon as we can__
+- @iss A public company? Tell the audit // committee __@iss2* before we issue our report__
 ```
 
-Now, who has to know? We start [ti1] inside the company. [f1] Does it matter at all? The standards say, [f1b] is it more than clearly inconsequential? [f1n] If it isn't, we don't have to report it. [f2] If it is, we ask if the people at the top are [f2b] clear of it. If they are, [f2e] we tell the board, or whoever oversees management. [f2n] But if we think that they took part, [f2c] we go one level higher. [hg] We have to get [ti2] above the people who did it. [hg2] That could be the audit committee. [hl] If there's nobody higher, we think about getting a lawyer of our own. [soon] And if it looks like somebody did it on purpose, and it's material, we tell them [soon2] as soon as we can.
+Now, who has to know? We start [ti1] inside the company. [f1] Does it matter at all? The standards say, [f1b] is it more than clearly inconsequential? [f1n] If it isn't, we don't have to report it. [f2] If it is, we ask if the people at the top are [f2b] clear of it. If they are, [f2e] we tell the board, or whoever oversees management. [f2n] But if we think that they took part, [f2c] we go one level higher. [hg] We have to get [ti2] above the people who did it. [hg2] That could be the audit committee. [hl] If there's nobody higher, we think about getting a lawyer of our own. [soon] And if it looks like somebody did it on purpose, and it's material, we tell them [soon2] as soon as we can. [iss] At a public company, the audit committee has to know [iss2] before we issue our report.
 
 ## Who hears about it outside (outside)
 
@@ -247,7 +255,7 @@ table The exception | What we do
 - @x4 __@x4+0.6* Section 10A__, for a public company | @x5 __@x5+0.2 Let's draw this one__
 ```
 
-What about people outside? Do we [ti1] call the state about that river? [so] Usually, no. [cf] What we learn in an audit is confidential. [np] We don't tell a reporter, [nb] and we don't tell the neighbors. [ex] But there are exceptions. Say that Polar hires a new auditor. That auditor [ti2] has to ask us [x1] about fraud, and about laws that were broken. [x1b] We answer, if the client lets us. [more] And there are [ti5] three more. [x2] A court can send us a subpoena, [x2b] and then we may have to answer. [x3] If we're auditing under government rules, [x3b] those can make us report it, for example to the agency that paid for a grant. [x4] And for public companies, there's Section 10A. [x5] Let's draw that one.
+What about people outside? Do we [ti1] call the state about that river? [so] Usually, no. [cf] What we learn in an audit is confidential. [np] We don't tell a reporter, [nb] and we don't tell the neighbors. [ex] But there are exceptions. Say that Polar wants a new auditor. Before taking the job, that auditor [ti2] has to ask us [x1] about fraud, and about laws that were broken. [x1b] We answer, if the client lets us. [more] And there are [ti5] three more. [x2] A court can send us a subpoena, [x2b] and then we may have to answer. [x3] If we're auditing under government rules, [x3b] those can make us report it, for example to the agency that paid for a grant. [x4] And for public companies, there's Section 10A. [x5] Let's draw that one.
 
 ## If Polar were public (clock)
 
@@ -298,7 +306,7 @@ list plain
 - @rs3 But if no copy came, // we __@rs3+1.0* still send our report__
 ```
 
-Say that Polar were a public company. Now a law tells us what to do, and it's called [ti1] Section 10A. [tm] We've already told management and the audit committee. [c1] What they did is material. [c2] But the people at the top don't fix it in time. [c3] So we expect to [c3b] change our report, or to resign. [go] Here's what happens. [a1] On Monday, we go past management, and give our report to the whole board. These are the people who can still fix this. [ti2] Now the board has one business day. [a2] By the end of Tuesday, it has to tell the SEC about our report, [a3] and send us a copy of that notice. [nc2] And if we don't get that copy? [a4] Then by the end of Wednesday, we send our report to the SEC ourselves. [lan] This is rare, but it happens. In 2004, {KPMG|K P M G} [ti3] sent a letter like this to a small public company. [l1] It said that it had seen likely illegal acts, [l2] and that the company hadn't fixed things in time. [vw] The company didn't see it that way. It said that its accounting was appropriate. [lq] It reminded the company about the one business day. [l3] And in the same letter, it resigned. [rs] So can we just resign, and be done with it? [ti4] No. [rs2] We can leave the client. [rs3] But if that copy never came, we still have to send our report.
+Say that Polar were a public company. Now a law tells us what to do, and it's called [ti1] Section 10A. [tm] We've already told management and the audit committee. [c1] What happened is material. [c2] But the people at the top don't fix it in time. [c3] So we expect to [c3b] change our report, or to resign. [go] Here's what happens. [a1] On Monday, we go past management, and give our report to the whole board. These are the people who can still fix this. [ti2] Now the board has one business day. [a2] By the end of Tuesday, it has to tell the SEC about our report, [a3] and send us a copy of that notice. [nc2] And if we don't get that copy? [a4] Then by the end of Wednesday, we send our report to the SEC ourselves. [lan] This is rare, but it happens. In 2004, {KPMG|K P M G} [ti3] sent a letter like this to a small public company. [l1] It said that it had seen likely illegal acts, [l2] and that the company hadn't fixed things in time. [vw] The company didn't see it that way. It said that its accounting was appropriate. [lq] It reminded the company about the one business day. [l3] And in the same letter, it resigned. [rs] So can we just resign, and be done with it? [ti4] No. [rs2] We can leave the client. [rs3] But if that copy never came, we still have to send our report.
 
 ## From the letter to the last call (recap)
 
@@ -317,4 +325,4 @@ So, [r1] ask what kind of law it is. Does it [z1] set a number? [r2] If a fine i
 
 ## Where to go next (outro)
 
-[links] So you don't have to be the police. But once you've read that letter, you can't put it back in the folder. [next] That's the end of this unit. Next, we'll look at what's supposed to stop all of this, which is internal control. We'll take it apart, piece by piece, in one small company. [date] Take a break first, if you need one.
+[links] So you don't have to be the police. But once you've read that letter, you can't put it back in the folder. [next] Next, we'll go to the last days of a company's year, when it closes its books. A few people can change any number there, so we'll see what the auditor watches for.

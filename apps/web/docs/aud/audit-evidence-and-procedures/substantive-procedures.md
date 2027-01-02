@@ -358,6 +358,38 @@ buckets h=230
 | **Internal controls** | Effective over the remaining period | Weak or untested |
 | **Nature of the account** | Predictable, stable balances | Volatile or judgmental balances |
 
+Tests of controls alone are never enough for the remaining period. They can share the work with substantive procedures, but they cannot replace them.
+
+**Example:** Panda Manufacturing Co. makes kitchen mixers. The auditor counts the inventory at October 31 and agrees it to the records at \$5,200,000. To reach December 31, the auditor **rolls the count forward**: it adds the \$1,600,000 of mixers made in the two months, subtracts the \$800,000 sold, and expects \$6,000,000 at year-end. The result is only as good as the two amounts in the middle, so the auditor tests what was made and what was sold.
+
+```drawing
+id: FIG-AUD-01718
+# From an October count to a December balance
+text: A running total of Panda Manufacturing Co.'s inventory. It was counted at $5,200,000 at October 31. Mixers made in November and December add $1,600,000, and mixers sold take off $800,000, so the auditor expects $6,000,000 at December 31.
+slide: aud/5.11/timing/2
+bridge h=360 $
+- (start) October // count | 5200000
+- Made | +1600000
+- Sold | -800000
+- (total) Expected at // year-end | 6000000
+[phone]
+table Panda's inventory | Amount
+- October 31, counted | $5,200,000
+- Made in two months | 1,600,000
+- Sold in two months | (800,000)
+- (total) Expected, December 31 | $6,000,000
+```
+
+Now suppose that tests of controls show that Panda's workers often skipped their weekly shelf counts. Control risk rises, so the auditor changes the plan in all three ways:
+
+| | The plan | After the control failed |
+|---|---|---|
+| **Nature** | Watch Panda's workers count | Watch, and perform test counts too |
+| **Timing** | October 31 | December 31 |
+| **Extent** | 40 kinds of mixers | 100 kinds of mixers |
+
+Moving the count to September would be the wrong direction, because it makes the uncovered period longer. And all of these changes serve one worry, that the mixers are not there. If the worry were that old models will not sell for what they cost, no count would answer it, however large. The auditor would look at what they sold for after year-end.
+
 <MultipleChoice id="MCQ-AUD-00516">
 
 The auditor of Polar Inc., a nonissuer with a December 31 year-end, confirms accounts receivable as of October 31, Year 2, because the assessed risk of material misstatement for receivables is low. The confirmations reveal no exceptions. What must the auditor do to extend this work to the December 31, Year 2, balance?

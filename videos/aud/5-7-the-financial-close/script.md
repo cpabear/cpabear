@@ -8,322 +8,278 @@ spoken: shine
 links: Business Processes and Walkthroughs: the chapter, practice questions, and simulations
 ---
 
-## Where every number lands (hook)
+## When a company closes its books (hook)
 
 ```screen
-# Every daily process stops __@ti1 at the subledger__
+# Thousands of records, __@cl2* one set of statements__
 [left 38]
-image books-close 1:1 w=480
+image books-close 1:1 w=500
 [right]
-big Financial close and reporting
+big @fc The __@fc+0.2* financial close__
 list plain
-- @cl1 Moves subledger totals into // __@cl1b* the general ledger__
-- @cl2 Posts __@cl2b* adjusting and consolidating__ entries
-- @cl3 Builds the statements and __@cl3b disclosures__
---- @why
-# Why fraud loves __@ti2 the financial close__
-cards h=200
-- @c1 ![ledger] __@c1b* Manual entries__ ;; Outside daily flow
-- @c2 ![exhibits] __@c2b* Topside entries__ ;; Late spreadsheets
-- @c3 ![warehouse] __@c3b* One-time deals__ ;; Daily controls skip them
---- @ev
-# Significant in __@ti3 every single audit__
-[left 38]
-image top-down-control-funnel 1:1 w=480
-[right]
-list plain
-- @ev1 Every account and footnote // __@ev1b passes through it__
-- @ev2 Evaluate journal entry controls // even in a __@ev2b* substantive audit__
-- @ev3 Management override usually // enters __@ev3b=yellow* right here__
-```
-
-Daily processes like sales, purchasing, and payroll all stop [ti1] at the subledger. Then comes the financial close. [cl1] It pulls subledger totals into [cl1b] the general ledger, [cl2] posts [cl2b] adjusting and consolidating entries, [cl3] and builds the financial statements and [cl3b] footnote disclosures. [why] It's also why fraud loves [ti2] the financial close. [c1] [c1b] Manual entries run outside the daily flow. [c2] [c2b] Topside entries happen late in spreadsheets, in senior hands. [c3] And [c3b] one-time deals bypass routine controls completely. [ev] That's why the financial close is significant in [ti3] every single audit. [ev1] Every balance and footnote [ev1b] passes through it. [ev2] Even on a 100% [ev2b] substantive audit, you still evaluate journal entry controls, [ev3] because management override usually enters [ev3b] right here. [title] In this video, we'll trace [polar] Polar Holdings Inc.'s close from subledgers to statements, [tiers] separate standard, manual, and topside entries, and [stds] compare private and public rules. Then we'll [walk] catch a close design flaw, [elim] eliminate an intercompany sale, and [nonr] audit two nonroutine deals daily controls never touch.
-
-## Polar Holdings Inc.'s close flow (polar)
-
-```screen
-# Meet __@ti1 Polar Holdings Inc.__
-[left 38]
-image shops 1:1 w=480
-[right]
-big Polar Holdings Inc.
-list plain
-- @sub Public parent with __@subb 3 food subsidiaries__
-- @pca Integrated audit: __@pcab* PCAOB standards__
-- @bp Audited by __@bpb Bear Partners LLP__
-small @ai0 We compare __@ai0b AICPA rules__ for private companies alongside each step
---- @flow
-# Four stages from __@ti2 subledgers to statements__
-svg h=370
-<trail y="152" stops="f1 190, f2 610, f3 1020, f4 1430" />
-<g data-at="f1"><icon name="database" x="190" y="30" size="80" /><text x="190" y="236" text-anchor="middle" font-weight="500">3 subledgers</text><text class="ax" x="190" y="296" text-anchor="middle">ERP sales,</text><text class="ax" x="190" y="346" text-anchor="middle">bills, payroll</text></g>
-<g data-at="f2"><icon name="book-open" x="610" y="30" size="80" /><text x="610" y="236" text-anchor="middle" font-weight="500" hl="f2b">General ledger</text><text class="ax" x="610" y="296" text-anchor="middle">Manual year-end</text><text class="ax" x="610" y="346" text-anchor="middle">adjustments</text></g>
-<g data-at="f3"><icon name="table-2" x="1020" y="30" size="80" /><text x="1020" y="236" text-anchor="middle" font-weight="500" hl="f3b">Consolidation</text><text class="ax" x="1020" y="296" text-anchor="middle">Eliminations and</text><text class="ax" x="1020" y="346" text-anchor="middle">topside entries</text></g>
-<g data-at="f4"><icon name="file-text" x="1430" y="30" size="80" /><text x="1430" y="236" text-anchor="middle" font-weight="500" hl="f4b">Statements</text><text class="ax" x="1430" y="296" text-anchor="middle">Balances and</text><text class="ax" x="1430" y="346" text-anchor="middle">disclosures</text></g>
-small ERP: enterprise resource planning
---- @hand
-# Watch every __@ti3 manual hand-off__
-[left 38]
-image servers 1:1 w=480
-[right]
-list plain
-- @hd1 Inside the ERP, daily totals // __@hd1b post automatically__
-- @hd2 At close, trial balances export // to __@hd2b=yellow* a spreadsheet__
-- @hd3 Hand-offs are where numbers // __@hd3b=yellow drop, double, or change__
---- @ind
-# Both direct and __@ti4 indirect data__ feed the close
-buckets h=200
-- @in1 ![ledger] Direct flows
-  - @in1b Subledger postings and // __@in1c* journal entries__
-  - @in1d Become amounts on the face
-- @in2 ![notes] Indirect flows
-  - @in2b Aging schedules and // __@in2c* disclosure tables__
-  - @in2d Drive estimates and footnotes
-```
-
-Meet [ti1] Polar Holdings Inc. [sub] It's a public parent company with [subb] three food and cold-storage subsidiaries: North, South, and Cold Storage. [pca] Because it's an issuer, [pcab] PCAOB standards govern its integrated audit, [bp] performed by [bpb] Bear Partners LLP. [ai0] We'll compare [ai0b] AICPA rules for private companies at every step. [flow] Trace Polar's close across [ti2] four stages. [f1] Daily sales, bills, and payroll run inside the ERP, or enterprise resource planning system, across three subledgers. [f2] Those feed [f2b] the general ledger, where accountants add manual year-end adjustments. [f3] Next, trial balances move into [f3b] consolidation spreadsheets for eliminations and topside entries. [f4] Finally, those produce [f4b] the financial statements and disclosures. [hand] Look closely at [ti3] every manual hand-off. [hd1] Inside the ERP, routine entries [hd1b] post automatically with a clean audit trail. [hd2] At close, exporting trial balances into [hd2b] a spreadsheet creates a manual hand-off [hd3] where numbers easily [hd3b] drop, double, or change. [ind] Map both direct and [ti4] indirect data. [in1] Direct flows are postings and [in1b] [in1c] journal entries that [in1d] become line items. [in2] Indirect flows are aging reports and [in2b] [in2c] disclosure tables that [in2d] drive estimates and footnotes.
-
-## Three tiers of journal entries (tiers)
-
-```screen
-# Not all entries carry __@ti1 the same risk__
-cards h=200
-- @t1 ![servers] __@t1b* Standard__ ;; Automated subledgers
-- @t2 ![ledger] __@t2b* Nonstandard__ ;; Manual accruals and fixes
-- @t3 ![exhibits] __@t3b* Topside__ ;; Outside the ledger
---- @std
-# Tier one: __@ti2 standard automated entries__
-[left 38]
-image servers 1:1 w=480
-[right]
-list plain
-- @st1 High volume: daily sales, // purchases, and __@st1b payroll__
-- @st2 Posted __@st2b automatically__ from subledgers
-- @st3 Guarded by automated edits // and __@st3b* IT general controls__
---- @non
-# Tier two: __@ti3 nonstandard manual entries__
-[left 38]
-image ledger 1:1 w=480
-[right]
-list plain
-- @no1 Accruals, estimates, error fixes, // and __@no1b one-time deals__
-- @no2 Keyed by hand near __@no2b* period-end__
-- @no3 Higher risk of error or // __@no3b=yellow* management override__
---- @top
-# Tier three: __@ti4=yellow topside spreadsheet entries__
-[left 38]
-image exhibits 1:1 w=480
-[right]
-list plain
-- @tp1 Entered straight into __@tp1b=yellow consolidation spreadsheets__
-- @tp2 Never pass through the // __@tp2b* ERP general ledger__
-- @tp3 Late, senior-level, and rarely // checked by __@tp3b automated controls__
-```
-
-Every journal entry sits in one of three tiers, and they never carry [ti1] the same risk. [t1] [t1b] Standard entries run through subledgers. [t2] [t2b] Nonstandard entries are keyed manually. [t3] [t3b] Topside entries sit outside the ledger altogether. [std] Tier one covers [ti2] standard automated entries. [st1] Thousands of daily sales, purchases, and [st1b] payroll runs [st2] post [st2b] automatically from subledgers, [st3] guarded by application edits and [st3b] IT general controls. [non] Risk climbs sharply at tier two: [ti3] nonstandard manual entries. [no1] Accruals, reserves, error fixes, and [no1b] one-time deals [no2] get keyed by hand near [no2b] period-end, [no3] opening the door to error or [no3b] management override. [top] Risk peaks at tier three: [ti4] topside spreadsheet entries. [tp1] Senior staff enter these straight into [tp1b] consolidation spreadsheets. [tp2] They never touch the [tp2b] ERP general ledger, [tp3] happen late, and skip [tp3b] automated controls altogether.
-
-## AICPA versus PCAOB close rules (stds)
-
-```screen
-# Nonissuers under __@ti1 AICPA standards__
-[left 38]
-image audit 1:1 w=480
-[right]
-big Always evaluate journal entry controls
-list plain
-- @ai1 Identify controls over __@ai1b* journal entries__, // including nonstandard entries
-- @ai2 Evaluate __@ai2b* design__ and verify __@ai2c* implementation__
-- @ai3 Required even in a __@ai3b* substantive audit__
---- @inq
-# Inquiry alone __@ti2=yellow never proves implementation__
-cards h=200
-- @iq1 ![review-talk] __@iq1b* Inquiry__ ;; Ask how it works
-- @iq2 ![audit] __@iq2b* Inspection__ ;; Check signed approvals
-- @iq3 ![workpaper-review-notes] __@iq3b* Observation__ ;; Watch or redo the step
-text @iq4 Always pair inquiry with __@iq4b* at least one other procedure__
---- @pc1
-# Issuers: PCAOB period-end review, __@ti3 part one__
-doc Period-end financial reporting ;; Polar Holdings Inc.
-- @p1 __@p1b* Inputs and outputs__ | Subledgers, ledger, statements, notes
-- @p2 __@p2b* IT involvement__ | Where ERP stops and spreadsheets start
-- @p3 __@p3b* Participants__ | Controller, CFO, and subsidiary heads
---- @pc2
-# Issuers: PCAOB period-end review, __@ti4 part two__
-doc Period-end financial reporting ;; Polar Holdings Inc.
-- @p4 __@p4b* Locations involved__ | North, South, and Cold Storage
-- @p5 __@p5b* Adjusting entries__ | Recurring, nonrecurring, topside, eliminations
-- @p6 __@p6b* Oversight__ | Management, board, and audit committee
---- @cmp
-# One close, __@ti5 two rulebooks__
-table Requirement | Nonissuers (AICPA) | Issuers (PCAOB)
-- @cm1 Close controls | Always evaluate __@cm1b* journal controls__ | Evaluate full __@cm1c* period-end process__
-- @cm2 Substantive audit? | Still check __@cm2b design and use__ | Integrated audit also tests controls
-- @cm3 Inquiry alone? | __@cm3b=yellow Never enough__ | __@cm3c=yellow Never enough__
-```
-
-Now compare what the two rulebooks require. [ai1] For a private nonissuer under [ti1] AICPA standards, the auditor must always identify controls over [ai1b] journal entries, including nonstandard entries for unusual events. [ai2] You evaluate [ai2b] design and verify [ai2c] implementation, [ai3] even when planning a 100% [ai3b] substantive audit with zero reliance on controls. [inq] Remember the golden rule of walkthroughs: inquiry alone [ti2] never proves implementation. [iq1] [iq1b] Inquiry asks how the control works, [iq2] [iq2b] inspection checks records like signed approvals, [iq3] and [iq3b] observation or reperformance watches or redoes the step. [iq4] Always pair inquiry with [iq4b] at least one other procedure. [pc1] For Polar Holdings, an issuer in an integrated audit, PCAOB standards require evaluating the entire period-end financial reporting process. [ti3] Part one covers [p1] [p1b] inputs, procedures, and outputs, [p2] the extent of [p2b] IT involvement, [p3] and who from management [p3b] participates. [pc2] [ti4] Part two covers [p4] the [p4b] locations involved, [p5] all types of [p5b] adjusting and consolidating entries, [p6] and [p6b] oversight by management, the board, and the audit committee. [cmp] Side by side, [ti5] both rulebooks lock down the close: [cm1] AICPA targets [cm1b] journal controls while PCAOB covers the full [cm1c] period-end process; [cm2] design and implementation apply even in [cm2b] a substantive audit; [cm3] and inquiry alone is [cm3b] [cm3c] never enough under either standard.
-
-## Catching a close design flaw (walk)
-
-```screen
-# What good close controls __@ti1 look like__
-doc Well-designed journal entry controls ;; Bear Partners LLP benchmark
-- @gd1 Support | Underlying memo or contract attached
-- @gd2 Segregation | __@gd2b* ERP blocks__ preparer from posting own entry
-- @gd3 Approval | Independent reviewer checks support first
-- @gd4 Tie-out | __@gd4b* Spreadsheet reconciled__ back to ledger
---- @flw
-# What our walkthrough caught __@ti2=yellow at Cold Storage__
-[left 38]
-image no-review 1:1 w=480
-[right]
-big Design flaws found
-list plain
-- @fl1 Subsidiary controller can both // __@fl1b=yellow draft and post__ entries
-- @fl2 Topside entries under $250,000 // need __@fl2b=yellow* no CFO review__
-- @fl3 No tie-out checks spreadsheet // edits against __@fl3b the ledger__
---- @spl
-# Split entries slide __@ti3=yellow under the $250,000 line__
-stack max=600000
-- @sp1 gray 200000 $200,000 ;; Entry 1
-- @sp2 gray 200000 $200,000 ;; Entry 2
-- @sp3 green 200000 $200,000 ;; __@sp3b=yellow Entry 3__
-- (mark) @sp4 250000 Review threshold: $250,000
-text @sp5 __@sp5b=yellow* $600,000__ posted with zero independent review
---- @chk
-# Is Cold Storage's close control __@ti4=yellow effectively designed__?
-fork
-- @fk1 Are topside entries logged // in the __@fk1b close spreadsheet__? ;; All three entries appear on file | No > Missing audit trail
-- @fk2 (no) Does a second person review // __@fk2b every manual entry__? ;; Same controller drafts and posts; under $250,000 skips CFO | @fk3 No > __@fk3b=yellow* Design fails: expand testing__
-- (end) Control is effectively designed
---- @rel
-# Broken close controls weaken __@ti5 data reliability__
-[left 38]
-image board 1:1 w=480
-[right]
-list plain
-- @rl1 Close schedules are __@rl1b* client-produced data__
-- @rl2 Weak close controls mean we // __@rl2b=yellow cannot rely on them__
-- @rl3 Tell the audit committee and // __@rl3b* expand entry testing__
-```
-
-Walk a manual entry through Polar's close. [gd1] Good design [ti1] requires support attached to every entry, [gd2] an [gd2b] ERP block stopping preparers from posting their own work, [gd3] independent review before posting, [gd4] and a [gd4b] tie-out reconciling every spreadsheet back to the ledger. [flw] Now see what our walkthrough caught [ti2] at the Cold Storage subsidiary. [fl1] The subsidiary controller can both [fl1b] draft and post entries. [fl2] Topside adjustments under $250,000 need [fl2b] no CFO review. [fl3] And nobody ties spreadsheet edits back to [fl3b] the ledger. [spl] Look how easily someone beats that rule: [ti3] split the adjustment. [sp1] Post $200,000 once, [sp2] $200,000 twice, [sp3] and [sp3b] $200,000 a third time, every piece sitting below [sp4] the $250,000 line. [sp5] That pushes [sp5b] $600,000 straight into the statements with zero review. [chk] Walk down the fork: is Cold Storage's close control [ti4] effectively designed? [fk1] Are the entries logged in the [fk1b] close spreadsheet? Yes. [fk2] Does an independent second person review [fk2b] every manual entry? [fk3] No, [fk3b] design fails, and we must expand testing. [rel] That flaw damages [ti5] data reliability. [rl1] Consolidation schedules and disclosure tables are [rl1b] information produced by the entity. [rl2] Because close controls broke down, we [rl2b] cannot rely on them, [rl3] so we tell the audit committee and [rl3b] expand substantive journal entry testing.
-
-## Eliminating an intercompany sale (elim)
-
-```screen
-# One sale __@ti1 inside Polar Holdings Inc.__
-[left 38]
-image handover 1:1 w=480
-[right]
-table North sells frozen goods to South | Amount
-- @el1 Intercompany sale price | ((@el1b=black $1,200,000))
-- @el2 North's cost | $900,000
-- (total) @el3 Intercompany markup | ((@el3b $300,000))
-text @el4 Half sits __@el4b* unsold in South's freezer__ on December 31
---- @je
-# The consolidating entry __@ti2 removes both__
-journal December 31, Year 2 (Consolidation)
-- @j1 Dr Sales revenue | 1,200,000
-- @j2 Cr Cost of goods sold | 1,050,000
-- @j3 Cr Inventory (unrealized profit) | 150,000
-text @j4 Half of the $300,000 markup equals __@j4b* $150,000 unrealized profit__
---- @rev
-# If a spreadsheet link __@ti3=yellow drops the elimination__
-bridge h=420 $
-- @rv1 (start) Combined // revenue | ((@rv1b=black 28200000))
-- @rv2 Eliminate // inside sale | -1200000
-- @rv3 (total) Consolidated // revenue | ((@rv3b 27000000))
-text @rv4 Skipping this entry overstates revenue by __@rv4b=yellow* $1,200,000__
---- @inc
-# Consolidated profit drops __@ti4 to real earnings__
-columns h=410 $ lines=1
-- (legend) green Polar Holdings Inc. pretax income
-- @ic1 gray Before elimination | ((@ic1b=black 3150000))
-- @ic2 green After elimination | ((@ic2b 3000000))
-text @ic3 Missing that $150,000 elimination inflates both __@ic3b* inventory and profit__
-```
-
-Consolidation spreadsheets also carry intercompany eliminations. Look at one sale [ti1] inside Polar Holdings. [el1] Subsidiary North sold [el1b] $1,200,000 of frozen food to Subsidiary South. [el2] North's original cost was $900,000, [el3] leaving a [el3b] $300,000 internal markup. [el4] On December 31, half of those goods still sit [el4b] unsold in South's freezer. [je] A consolidated group cannot earn profit by selling to itself, so the consolidating entry [ti2] removes both the sale and the unrealized profit. [j1] Debit sales revenue $1,200,000. [j2] Credit cost of goods sold $1,050,000. [j3] And credit inventory $150,000, [j4] because half of the $300,000 markup is [j4b] $150,000 of unrealized profit. [rev] See what happens if a broken spreadsheet link [ti3] drops that elimination. [rv1] Combined revenue starts at [rv1b] $28,200,000. [rv2] Eliminating the $1,200,000 internal sale brings [rv3] consolidated revenue down to [rv3b] $27,000,000. [rv4] Skipping it inflates revenue by [rv4b] $1,200,000. [inc] Profit takes a hit too. [ic1] Combined pretax income starts at [ic1b] $3,150,000, [ic2] then drops [ti4] to real earnings of [ic2b] $3,000,000. [ic3] Leave out that topside entry, and both [ic3b] ending inventory and profit stay overstated by $150,000.
-
-## Nonroutine transactions bypass daily controls (nonr)
-
-```screen
-# Routine versus __@ti1 nonroutine transactions__
-table Feature | Routine transactions | Nonroutine transactions
-- @rt1 Frequency | Daily, high volume | __@rt1b* Rare__: unusual size or nature
-- @rt2 Processing | Automated ERP cycles | __@rt2b* Manual journal entry__
-- @rt3 Controls | Order-to-cash, three-way match | __@rt3b* Financial close review__
+- @cl1 A company __@cl1+0.4 closes its books__
+- @cl2 Sales, bills, and paychecks // become the __@cl3 statements__
 --- @two
-# Two deals Polar Holdings Inc. __@ti2 rarely makes__
-buckets h=200
-- @nr1 ![warehouse] Warehouse sale
-  - @nr1b First property sale in 10 years
-  - @nr1c Recorded by __@nr1d* manual entry__
-- @nr2 ![gavel] Patent settlement
-  - @nr2b Paid __@nr2c $800,000__ to end lawsuit
-  - @nr2d Outside every daily system
---- @wh
-# One property sale adds __@ti3 $1,300,000 of gain__
+# In the last days, __@last* people do it by hand__
+buckets h=210
+- @all ![servers] All year
+  - @all1 The computer __@all1+0.3 records it__
+  - @all2 The __@all2+0.1 same way__ every time
+- @last ![typing] The last few days
+  - @last1 People __@last1+0.2=yellow type it in__
+  - @last2 They are __@last2+0.2=yellow in a hurry__
+  - @last3 Some of them // are __@last3+0.5=yellow the boss__
+--- @ev
+# So it matters __@ti3* in every audit__
 [left 38]
-image warehouse 1:1 w=480
+image closing-books-funnel 4:3 w=560
 [right]
-stack max=4500000 Warehouse sold for $4,500,000
-- @wh1 gray 3200000 $3,200,000 ;; Carrying value
-- @wh2 green 1300000 __@wh2b* $1,300,000__ ;; Recorded gain
-text @wh3 Unusual in __@wh3b* size or nature__, so it occurs rarely
---- @why
-# Why nonroutine deals carry __@ti4 higher error risk__
-cards h=200
-- @wy1 ![boss] __@wy1b* Management choice__ ;; Picks the accounting
-- @wy2 ![ledger] __@wy2b* Manual handling__ ;; Keyed by hand
-- @wy3 ![law-books] __@wy3b* Complex rules__ ;; Tricky GAAP math
-text @wy4 Hard to build __@wy4b routine controls__ over rare events
---- @skip
-# Routine controls __@ti5=yellow never touch__ a warehouse sale
-table Polar Holdings Inc. control | Catches warehouse gain error?
-- @sk1 ERP three-way match | @sk1b __@sk1c=yellow No__: vendor bills only
-- @sk2 ERP customer credit check | @sk2b __@sk2c=yellow No__: sales orders only
-- @sk3 Monthly AR subledger tie-out | @sk3b __@sk3c=yellow No__: trade receivables only
-- @sk4 CFO review of contract and entry | @sk4b __@sk4c* Yes__: close control
-small AR: accounts receivable
---- @four
-# Four questions for every __@ti6 nonroutine deal__
-doc Auditing nonroutine transactions ;; Bear Partners LLP
-- @fr1 __@fr1b* Identified__ | How does accounting learn it happened?
-- @fr2 __@fr2b* Accounting__ | Who chooses the GAAP treatment?
-- @fr3 __@fr3b* Prepared__ | How is the manual entry drafted?
-- @fr4 __@fr4b* Reviewed__ | Who checks contract and entry first?
---- @ctl
-# The control that protects __@ti7 a one-time deal__
-[left 38]
-image signing 1:1 w=480
-[right]
-big Independent pre-posting review
 list plain
-- @ct1 Controller drafts entry from // __@ct1b signed sale contract__
-- @ct2 Qualified independent reviewer // checks __@ct2b* contract and entry__
-- @ct3 Review happens __@ct3b* before posting__
-- @ct4 Auditor inspects contract and // __@ct4b proof of review__
+- @ev1 __@ev1+0.2 Every number__ passes through it
+- @ev2 And management can __@ev2+1.2=yellow* change one__
 ```
 
-Now contrast routine transactions with [ti1] nonroutine transactions. [rt1] Routine sales and bills happen daily, while nonroutine deals are [rt1b] rare and unusual in size or nature. [rt2] Routine deals run inside the ERP, while nonroutine deals enter by [rt2b] manual journal entry. [rt3] And routine controls give way to [rt3b] financial close reviews. [two] Look at two deals Polar Holdings [ti2] rarely makes. [nr1] It sold a cold-storage warehouse, [nr1b] its first property sale in ten years, [nr1c] booked by [nr1d] manual entry. [nr2] It also paid [nr2b] [nr2c] $800,000 to settle a patent lawsuit, [nr2d] outside every daily system. [wh] Check the warehouse math: sold for $4,500,000 [wh1] against a $3,200,000 carrying value, [wh2] booking a [ti3] [wh2b] $1,300,000 gain. [wh3] Because it's unusual in [wh3b] size or nature, daily controls never see it. [why] Four traits give nonroutine deals [ti4] higher risk: [wy1] more [wy1b] management intervention in choosing the accounting, [wy2] more [wy2b] manual handling, [wy3] more [wy3b] complex calculations, [wy4] and difficulty building [wy4b] routine controls for rare events. [skip] Watch this classic exam trap: daily controls [ti5] never touch that warehouse sale. [sk1] The ERP three-way match? [sk1b] [sk1c] No, vendor bills only. [sk2] The customer credit check? [sk2b] [sk2c] No, sales orders only. [sk3] Monthly accounts receivable tie-outs? [sk3b] [sk3c] No, trade receivables only. [sk4] Only the CFO's review of the contract and entry [sk4b] [sk4c] directly addresses it. [four] For every [ti6] nonroutine deal, ask four questions: [fr1] how is it [fr1b] identified, [fr2] who picks the [fr2b] accounting, [fr3] how is the entry [fr3b] prepared, [fr4] and who [fr4b] reviews it? [ctl] The close control that protects [ti7] a one-time deal is clear: [ct1] draft the entry from the [ct1b] signed contract, [ct2] have an independent qualified reviewer inspect both [ct2b] contract and entry [ct3] [ct3b] before posting, [ct4] and as auditor, inspect both the contract and [ct4b] proof of review.
+[cl1] At the end of every year, a company closes its books. We call that [fc] the financial close. [cl2] Thousands of sales, bills, and paychecks have to become one set of [cl3] financial statements, and there are only a few days to do it. [two] [all] All year long, the computer does most of the work. [all1] A sale comes in, and it gets recorded, [all2] the same way every time. [last] But in those last days, people do a lot of it by hand. [last1] They type numbers in. [last2] They're in a hurry. [last3] And some of them are the boss. [ev] So we look at the close [ti3] in every audit. [ev1] Every number in the statements passes through it. [ev2] And it's a place where management can step in and change one. [title] In this video, we'll follow [path] one company's numbers all the way to the statements. We'll meet [kinds] three kinds of entries, and see [rules] what the standards make us check. Then we'll [flaw] find a control that doesn't work, [inside] take out a sale that a company made to itself, and [rare] look at a deal that almost never happens.
 
-## The financial close on one screen (recap)
+## From a sale to the statements (path)
 
 ```screen
-# Auditing the financial close
-recap
-- @r1 :layers: Always significant | Every account passes through __@z1* the close__
-- @r2 :file-pen: Entry tiers | Risk jumps to __@z2* manual and topside__ entries
-- @r3 :shield-check: Two rulebooks | AICPA __@z3* journal controls__; PCAOB period-end
-- @r4 :eye: Beyond inquiry | Pair inquiry with __@z4* inspection or observation__
-- @r5 :git-merge: Consolidations | Check sheets for __@z5* missing eliminations__
-- @r6 :file-check: Nonroutine deals | Daily controls skip them: __@z6* review contract first__
+# Polar Holdings Inc. is __@ti1* three companies__
+[left 38]
+image frozen-desserts 1:1 w=480
+[right]
+big It sells __@fz+0.2 frozen food__
+list plain
+- @p1 North __@p1+0.3 makes it__
+- @p2 South __@p2+0.3 sells it to stores__
+- @p3 Cold Storage __@p3+0.5 keeps it frozen__
+small @p4 A public company, so PCAOB standards apply
+--- @tr
+# The path that __@ti2 a number takes__
+svg h=440
+<trail y="306" stops="s1 190, s2 600, s3 1010, s4 1420" />
+<g data-at="s1"><picture name="daily-sales-till" x="190" y="240" width="250" height="220" /><text x="190" y="376" text-anchor="middle" hl="s1b">Subledgers</text><text class="ax" x="190" y="424" text-anchor="middle">Every sale and bill</text></g>
+<g data-at="s2"><picture name="ledger" x="600" y="240" width="250" height="200" /><text x="600" y="376" text-anchor="middle" hl="s2b">General ledger</text><text class="ax" x="600" y="424" text-anchor="middle">Account totals</text></g>
+<g data-at="s3"><picture name="spreadsheet" x="1010" y="240" width="250" height="220" /><text x="1010" y="376" text-anchor="middle" hl="s3b">Consolidation</text><text class="ax" x="1010" y="424" text-anchor="middle">All three, added up</text></g>
+<g data-at="s4"><picture name="notes" x="1420" y="240" width="250" height="220" /><text x="1420" y="376" text-anchor="middle" hl="s4b">Statements</text><text class="ax" x="1420" y="424" text-anchor="middle">And the notes</text></g>
+--- @ho
+# Watch __@ti3* every hand-off__
+[left 38]
+image invoice-keying-clerk 1:1 w=500
+[right]
+table North's sales |
+- @h1 In its ledger | __@h1+1.2 $12,400,000__
+- @h2 In the spreadsheet | __@h2+1.6=yellow $14,200,000__
+- (total) @h3 Too high by | ((@h3b $1,800,000))
+text @to So compare the two: __@tie* a tie-out__
+--- @di
+# Some data __@ti4 never becomes an entry__
+buckets h=200
+- @di1 ![invoice] __@di2* A direct flow__
+  - @di1 An invoice
+  - @di1+1.0 It becomes revenue
+- @in ![receipts] __@in3* An indirect flow__
+  - @in1 A list of who pays late
+  - @in2 It sets __@in2+0.6 the estimate__ // for bad debts
 ```
 
-Keep these six close rules sharp for exam day. [r1] Every account and disclosure passes through [z1] the financial close, making it significant in every audit. [r2] Risk climbs sharply from automated subledgers to [z2] manual and topside spreadsheet entries. [r3] Under AICPA rules evaluate [z3] journal entry controls even on a substantive audit, and under PCAOB rules evaluate the full period-end process. [r4] Never stop at inquiry: pair it with [z4] inspection or observation. [r5] Watch consolidation hand-offs for [z5] missing eliminations that inflate revenue and profit. [r6] And because daily controls skip nonroutine deals, test close controls that [z6] review both contract and entry before posting.
+We're auditing Polar Holdings. It sells [fz] frozen food, and it's really [ti1] three companies. [p1] North makes the food, [p2] South sells it to stores, and [p3] Cold Storage keeps it frozen. [p4] And Polar's a public company, so we follow PCAOB standards. [tr] Here's [ti2] the path that a number takes. [s1] Every sale and every bill starts in a detailed list, called [s1b] a subledger. [s2] The totals go into [s2b] the general ledger, and each of the three companies has its own. [s3] Then somebody adds up all three in a spreadsheet. That's called [s3b] consolidation. [s4] And that turns into [s4b] the statements, and the notes. [ho] Now, watch every place where a number moves from one system to another. That's [ti3] a hand-off. [h1] North's ledger says that its sales were $12.4 million. [h2] But somebody typed $14.2 million into the spreadsheet. Two digits traded places. [h3] So sales are too high, by [h3b] $1.8 million. [to] How would Polar catch that? Somebody compares the spreadsheet with the ledger, and they have to agree. It's called [tie] a tie-out. [di] One more thing about the path. [di1] An invoice becomes revenue. We call that [di2] a direct flow. [in] But some data [ti4] never becomes an entry. [in1] Take a list of customers who are paying late. [in2] Polar uses it to estimate its bad debts, so if the list is wrong, the estimate's wrong. That's [in3] an indirect flow, and we follow those, too.
+
+## Three kinds of entries (kinds)
+
+```screen
+# __@ti1 Who made__ the entry?
+cards h=230
+- @k1 ![servers] __@k1b* Standard__ ;; The computer // posts it
+- @k2 ![ledger] __@k2b* Nonstandard__ ;; A person types it // into the ledger
+- @k3 ![spreadsheet] __@k3b* Top-side__ ;; A person types it // into the spreadsheet
+--- @wc
+# The risk __@ti2=yellow goes up__ as you go down
+table Entry | What stops a bad one
+- @w1 Standard | __@w1+0.3 The system__, every time
+- @w2 Nonstandard | __@w2+1.0 A second person__, if somebody looks
+- @w3 Top-side | The same, and __@w3b=yellow* no ledger will show it__
+--- @sp
+# Nobody's ledger has __@ti3=yellow* this number__
+cap Polar Holdings Inc.'s spreadsheet, in millions
+table tight | North | South | Cold Storage | Top-side | Total
+- Sales | @v1 $12.4 | @v2 $9.6 | @v3 $6.2 | @v4 ((@v4b=black -$1.2)) | @v5 __@v5+0.6 $27.0__
+text @any Somebody could type __@any+0.6=yellow any number__ in that column
+```
+
+Some journal entries are a lot riskier than others. So always ask, [ti1] who made this one? [k1] A sale happens every day, and the computer posts it. That's [k1b] a standard entry. [k2] An estimate, a correction, or a one-time deal is different. A person has to type it into the ledger, and we call that [k2b] a nonstandard entry. [k3] And some entries never go into a ledger at all. Somebody types them straight into the spreadsheet. Those are [k3b] top-side entries. [wc] So what would stop a bad one? [w1] With a standard entry, the system checks it, every time. [w2] With a nonstandard one, you need a second person to look at it. [w3] It's the same with a top-side entry, and [w3b] no ledger will ever show it. So [ti2] the risk goes up. [sp] Here's Polar's spreadsheet. [v1] Sales were $12.4 million at North, [v2] $9.6 million at South, [v3] and $6.2 million at Cold Storage. [v4] But then there's one more column, and it takes away [v4b] $1.2 million. [v5] So the total is $27 million. [ti3] That number isn't in any ledger. We'll see soon why this one's fine. [any] But somebody could type any number in there.
+
+## What we have to check (rules)
+
+```screen
+# A private company: __@ti1* journal entries__
+[left 38]
+image workpaper-review-notes 1:1 w=500
+[right]
+big Always look at the __@a1* controls over them__
+list plain
+- @a2 Is the control __@a2+0.3* designed well__?
+- @a3 Is it __@a3+0.6* in use__? (implemented)
+- @a4 Even if we __@a4+1.0 only test the numbers__
+small @a0 AICPA standards, for nonissuers
+--- @iq
+# Asking is __@ti2=yellow* never enough__
+[left 38]
+image review-talk 1:1 w=500
+[right]
+big @iq1 We ask (__@iq1+0.2 inquiry__), and then:
+list plain
+- @q1 We __@q1+0.1* watch__ them do it
+- @q2 Or we __@q2+0.1* read__ what they signed
+- @q3 Or we __@q3+0.1* do it again__ ourselves
+--- @pc
+# A public company: __@ti3* the whole close__
+table We ask | At Polar Holdings Inc.
+- @b1 What goes in, and what comes out? | Ledgers in, statements out
+- @b2 Where does the computer stop? | @b2+1.6 At the spreadsheet
+- @b3 Who takes part? | @b3+1.2 The controller and the CFO
+- @b4 Where? | @b4+0.8 All three companies
+- @b5 What kinds of entries? | @b5+0.8 Adjusting and consolidating
+- @b6 Who is watching? | @b6+0.5 Management, the board, // and the audit committee
+small @pc PCAOB standards, for an audit of internal control, too
+```
+
+So what do the standards make us check? [a0] With a private company, AICPA standards apply. [a1] And in every audit, we look at the controls over [ti1] journal entries. [a2] Is the control designed well? [a3] And is the company really using it? The word for that is implemented. [a4] We do this even when we don't plan to rely on any controls, and we'll only test the numbers. [iq] [iq1] Now, say that somebody tells us, "A manager looks at every entry." That's good to know, but asking is [ti2] never enough. So we do one more thing. [q1] We watch the manager do it, [q2] or we read an entry that the manager signed, [q3] or we do the check again ourselves. [pc] Polar is a public company, and we're auditing its internal control, too. So under PCAOB standards, we look at [ti3] the whole close. [b1] What goes in, and what comes out? [b2] Where does the computer stop? Here, it's at the spreadsheet. [b3] Who takes part? It's the controller and the CFO, the chief financial officer. [b4] Where does it happen? At all three companies. [b5] What kinds of entries do they make? [b6] And who's watching? That means management, the board, and the audit committee.
+
+## A control that doesn't work (flaw)
+
+```screen
+# What __@ti1 good__ looks like
+[left 38]
+image checklist 1:1 w=480
+[right]
+list ticks
+- (v@g1) @g1 __@g1+0.3 A contract or a memo__ behind it
+- (v@g2) @g2 __@g2+0.1 A second person__ checks it
+- (v@g3) @g3 They check it __@g3+0.5 before it is posted__
+- (v@g4) @g4 The spreadsheet __@g4+1.0 ties to the ledger__
+--- @cs
+# What we find __@ti2=yellow at Cold Storage__
+[left 38]
+image no-review 1:1 w=500
+[right]
+list
+- (x@f1) @f1 The controller makes an entry // and posts it, __@f1b=yellow alone__
+- (x@f2) @f2 A top-side entry __@f2b=yellow under $250,000__ // needs no review
+- (x@f3) @f3 __@f3+0.2=yellow Nobody ties__ the spreadsheet // to the ledger
+--- @sp
+# Three small entries, and __@ti3=yellow nobody looks__
+svg h=520
+<path d="M0 90H1180" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 12" data-at="sp" />
+<text x="1210" y="78" data-at="sp" hl="lim">$250,000</text><text class="ax" x="1210" y="126" data-at="sp">Somebody reviews it</text>
+<g data-at="e1"><column x="80" y="162" width="250" height="288" class="green" /><text x="205" y="150" text-anchor="middle">$200,000</text><text class="ax" x="205" y="500" text-anchor="middle">First</text></g>
+<g data-at="e2"><column x="460" y="162" width="250" height="288" class="green" /><text x="585" y="150" text-anchor="middle">$200,000</text><text class="ax" x="585" y="500" text-anchor="middle">Second</text></g>
+<g data-at="e3"><column x="840" y="162" width="250" height="288" class="green" /><text x="965" y="150" text-anchor="middle">$200,000</text><text class="ax" x="965" y="500" text-anchor="middle">Third</text></g>
+<text x="1210" y="330" data-at="e4" ring="e4+0.4">$600,000</text><text class="ax" x="1210" y="396" data-at="e4">In the statements</text>
+--- @wh
+# Nobody __@ti4=yellow broke the rule__
+[left 38]
+image open-gate 1:1 w=480
+[right]
+big @d1 The control is __@d1+0.9=yellow* not designed well__
+list plain
+- @d2 Test __@d2+0.2 more journal entries__
+- @d3 Test the spreadsheet // __@d3+0.9 before we rely on it__
+- @d4 Serious? Tell management and // the audit committee, __@d4+2.6* in writing__
+```
+
+Now let's walk one entry through the close, from the person who makes it to the statements. What does [ti1] good look like? [g1] There's a contract or a memo behind it. [g2] A second person checks it, [g3] and they check it before it's posted, not after. [g4] And somebody ties the spreadsheet back to the ledger. [cs] Then we go to [ti2] Cold Storage. [f1] The controller there can make an entry and post it, [f1b] alone. [f2] Somebody does review the top-side entries, but not the ones [f2b] under $250,000. [f3] And nobody ties the spreadsheet to the ledger. [sp] So say that the controller wants to put in $600,000, and doesn't want anybody to ask. [e1] The first entry is for $200,000. [e2] So is the second one, [e3] and so is the third. [lim] Every one of them is under $250,000, so [ti3] nobody looks. [e4] And $600,000 goes into the statements. [wh] Here's the part to notice. [ti4] Nobody broke the rule. The rule is the problem. [d1] So we say that this control isn't designed well. It wouldn't work even if everybody followed it. [d2] So we test more journal entries. [d3] We don't rely on that spreadsheet until we've tested it. [d4] And if the problem is serious, we tell management and the audit committee in writing.
+
+## A sale inside the group (inside)
+
+```screen
+# North __@ti1* sold food to South__
+[left 38]
+image packages 1:1 w=460
+[right]
+stack max=1200000 South paid __@n1 $1,200,000__
+- @n2 gray 900000 __@n2+0.5 $900,000__ ;; What it cost North
+- @n3 green 300000 __@n3+0.7* $300,000__ ;; North's profit
+text @n4 But Polar Holdings Inc. // sold it __@n5=yellow* to itself__
+--- @hf
+# Half of it is __@ti2* still in the freezer__
+stack max=300000 North's profit on that food
+- @hf green 150000 __@hf1 $150,000__ ;; South sold it to stores
+- @hs (hatch) 150000 __@hs1=yellow $150,000__ ;; Still in South's freezer
+text @rl Profit is real __@rl+0.5* when an outsider buys__
+--- @je
+# The entry that takes it out: __@ti3* an elimination__
+journal December 31, Year 2
+- @j1 Dr Sales | __@j1+0.8 1,200,000__
+- @j2 Cr Inventory | __@j2+0.6 150,000__
+- @j3 Cr Cost of goods sold | __@j3+0.8 1,050,000__
+--- @mi
+# What if __@ti4=yellow nobody makes it__?
+table On Polar Holdings Inc.'s statements | Too high by
+- @m1 Sales | ((@m1b $1,200,000))
+- @m2 Inventory | ((@m2b $150,000))
+- @m3 Profit | ((@m3b $150,000))
+text @m4 So ask how it __@m4+0.6* finds every sale__ between its companies
+```
+
+Remember the column that took away $1.2 million? Here's why. During the year, North [ti1] sold food to South, and South paid [n1] $1.2 million for it. [n2] It had cost North $900,000, [n3] so North has a profit of $300,000. [n4] But North and South are both Polar. So Polar sold something [n5] to itself, and you can't make a profit that way. [hf] By year-end, South has sold half of that food to stores. So half of the profit is real, and that's [hf1] $150,000. [hs] But the other half of the food is [ti2] still in South's freezer. So the other [hs1] $150,000 isn't real yet. [rl] It's real when somebody outside the group buys the food. [je] So at year-end, somebody at Polar makes an entry that takes it out. It's called [ti3] an elimination. [j1] Debit sales for the whole $1.2 million. [j2] Credit inventory for $150,000, the profit that isn't real yet. [j3] And credit cost of goods sold for the rest, $1,050,000. [mi] That's a top-side entry, so it's easy to forget. What if [ti4] nobody makes it? [m1] Then sales are too high by [m1b] $1.2 million. [m2] Inventory is too high by [m2b] $150,000, [m3] and so is [m3b] profit. [m4] So we ask how Polar makes sure that it finds every sale between its own companies.
+
+## A deal that almost never happens (rare)
+
+```screen
+# Polar Holdings Inc. __@ti1 sold a brand__
+[left 38]
+image cart 1:1 w=460
+[right]
+big @nt __@nt+0.3* A nonroutine transaction__
+stack max=4500000 Sold for __@w1 $4,500,000__
+- @w2 gray 3200000 __@w2+0.8 $3,200,000__ ;; On the books
+- @w3 green 1300000 __@w3+0.4* $1,300,000__ ;; Gain
+text @nt2 Unusual __@nt2+0.1 in size__, or __@nt2+0.8 in kind__
+--- @mk
+# Somebody new __@mk0=yellow could get this wrong__
+table The brand | Sales | Gain
+- @mk1 What they might record | ((@mk1b=black $4,500,000)) | $0
+- @mk2 What is right | $0 | ((@mk2b $1,300,000))
+--- @ea
+# Why is it __@ti2=yellow* easier to get wrong__?
+cards h=230
+- @y1 ![boss] __@y1+0.3 Management__ ;; It has more say
+- @y2 ![typing] __@y2+0.5 By hand__ ;; No system does it
+- @y3 ![law-books] __@y3+0.2 Harder rules__ ;; And more math
+--- @sk
+# The everyday checks __@ti3=yellow never see it__
+table The check | What it looks at | Sees it?
+- @c1 The price check | Orders for frozen food | @c1b __@c1b+0.1=yellow No__
+- @c2 The shipping check | Boxes that leave the freezer | @c2b __@c2b+0.1=yellow No__
+- @c3 The CFO's review | The contract and the entry | @c3b __@c3b+0.1* Yes__
+--- @fq
+# __@ti4* Four questions__ for a one-time deal
+list numbers
+- @q1 How does accounting __@q1+0.6 find out about it__?
+- @q2 Who __@q2+0.3 picks the accounting__?
+- @q3 Who __@q3+0.2 prepares the entry__?
+- @q4 Who __@q4+0.3* reviews it, before it is posted__?
+text @fq2 Then read __@fq2+0.3 the contract__, and look for __@fq3 signs of the review__
+```
+
+This year, Polar also [ti1] sold a brand. It was an ice cream that Polar had bought years ago, and it had never sold a brand before. [w1] It got $4.5 million. [w2] The brand was on the books at $3.2 million, [w3] so there's a gain of $1.3 million. [nt] We call this a nonroutine transaction. [nt2] It's unusual in size, or in kind, so it doesn't happen often. [mk] Say that the accountant has never recorded one. They [mk0] could get it wrong, [mk1] and put the whole [mk1b] $4.5 million into sales. [mk2] The right answer is a gain of [mk2b] $1.3 million, and no sales at all. [ea] So why is a deal like this [ti2] easier to get wrong? [y1] Management has more say in how it's recorded. [y2] The entry is typed in by hand. [y3] And the rules are often harder. [sk] Worse, [ti3] the everyday checks never see it. [c1] One control checks the prices on orders for food, [c1b] so no. [c2] Another one checks the boxes that leave the freezer, [c2b] so no. [c3] But in the close, the CFO reads the contract, and then checks the entry. [c3b] That's the control that would catch a mistake. [fq] So for any one-time deal, ask [ti4] four questions. [q1] How does the accounting department find out about it? [q2] Who picks the accounting? [q3] Who prepares the entry? [q4] And who reviews it before it's posted? That has to be somebody who knows enough to disagree. [fq2] Then we read the contract ourselves, and look for [fq3] signs that the review really happened.
+
+## Six things to take with you (recap)
+
+```screen
+# The financial close
+recap
+- @r1 :calendar-check: The close | We look at it __@z1* in every audit__
+- @r2 :arrow-left-right: Hand-offs | The spreadsheet has to __@z2* tie to the ledger__
+- @r3 :file-pen: Entries | Watch the ones that __@z3* people type in__
+- @r4 :search: Controls | Asking is __@z4* never enough__
+- @r5 :building-2: Inside the group | __@z5* Take out__ sales to yourself
+- @r6 :handshake: One-time deals | Review __@z6* the contract and the entry__
+```
+
+So, [r1] we look at the financial close [z1] in every audit. [r2] At every hand-off, the spreadsheet has to [z2] tie to the ledger. [r3] Watch the entries that [z3] people type in, and most of all the ones that never reach a ledger. [r4] When you check a control, asking is [z4] never enough. [r5] When a group adds up its companies, it has to [z5] take out the sales that it made to itself. [r6] And for a one-time deal, somebody has to review [z6] the contract and the entry before it's posted.
 
 ## Where to go next (outro)
 
-[links] Strong daily controls cannot protect financial statements that break during the final week of closing. [next] In the next video, we step back and see how an auditor finds the risks in the first place, from inquiry and analytics to observation and the team brainstorm. [date] Join us for that one.
+[links] So when you see a total that isn't in any ledger, ask who typed it. [next] In the next video, we go back to the start of an audit, and see how an auditor finds the risks in the first place.

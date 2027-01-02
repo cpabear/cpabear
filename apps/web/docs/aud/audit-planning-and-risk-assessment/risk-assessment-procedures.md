@@ -21,6 +21,16 @@ The modern audit is **risk-based**. Instead of testing everything equally, the a
 
 The engagement team also **discusses** how the entity's financial statements could be materially misstated, including through fraud. Risk assessment procedures tell the auditor where to look. They do not, on their own, provide sufficient appropriate evidence for the opinion.
 
+The auditor does not start from nothing. What the firm learned when it accepted or continued the client, and what it learned in earlier audits, can point to risks too, as long as the auditor first checks that the information is still relevant and reliable.
+
+A risk assessment procedure and a **further audit procedure** can look the same from the outside, because both may inspect a document or analyze numbers. The purpose tells them apart:
+
+| What the auditor does | Why | What it is |
+|---|---|---|
+| Reads the board's minutes | To learn what is new and where a misstatement is likely | Risk assessment procedure |
+| Compares an invoice with its shipping document | To find out whether a recorded sale took place | Further audit procedure: test of details |
+| Inspects price changes for a manager's approval | To find out whether a control worked all year | Further audit procedure: test of controls |
+
 <MultipleChoice id="MCQ-AUD-00236">
 
 While planning the audit of Sloth Security, the auditor performs several procedures. Which of the following is a risk assessment procedure rather than a further audit procedure?
@@ -125,6 +135,49 @@ cards h=210
 
 </MultipleChoice>
 
+### From Clues to a Risk {/* #from-clues-to-a-risk */}
+
+<Picture name="headphones" />
+
+One procedure rarely settles anything. Each one turns up a clue, and the clues mean more together. Grizzly Electronics Inc., a nonissuer, makes headphones and sells them to stores. Its auditor begins the Year 2 audit in January of Year 3.
+
+- **Inquiry:** The CFO says that the sales terms did not change. The sales director says that some stores may send back whatever they have not sold by February 28.
+- **Analytical procedures:** Sales are about \$60,000 a day until the last week of December, when they are \$240,000 a day. Sales for the year rose 6%, from \$21.8 million to \$23.2 million, but receivables rose 72%, from \$1.8 million to \$3.1 million. Two amounts that should move together did not.
+- **Observation:** In the warehouse in January, boxes are coming in, not going out, with return slips from stores.
+- **Inspection:** The board's minutes approve a bonus for managers if Year 2 sales reach \$23 million. The sales manual says that all sales to stores are final, so the accounting department may not know about the returns.
+
+```drawing
+id: FIG-AUD-01716
+# One week in December stands out
+text: Daily sales of Grizzly Electronics Inc. in Year 2 are about $60,000 from January until the last week of December, when they jump to $240,000 a day.
+slide: aud/5.8/scan/3
+chart h=560 x=1..13 y=0..280000:70000 $ xt="1 January, 4 April, 7 July, 10 October, 13 December"
+- line dark 1,60000 3,58000 5,61000 7,59000 9,62000 11,60000 12.7,60000
+- line green 12.7,60000 12.8,240000 13,240000
+- note 4.5,100000 ;; About $60,000 a day
+- dot green 12.9,240000 at=9.2,240000 ;; $240,000 a day
+[phone]
+chart h=480 x=1..13 y=0..280000:140000 $ xt="2 January, 12 December" right=40
+- line dark 1,60000 3,58000 5,61000 7,59000 9,62000 11,60000 12.7,60000
+- line green 12.7,60000 12.8,240000 13,240000
+- note 2.4,110000 ;; About $60,000 a day
+- dot green 12.9,240000 at=6.2,240000 ;; $240,000 a day
+```
+
+By quarter, the same sales look harmless: \$5.4 million, \$5.5 million, \$5.5 million, and \$6.8 million, as if Grizzly had a good fall. Only the analysis of every sale by day shows that one week made the difference. That week brought in about \$1.3 million more than usual (7 days × \$180,000). Without it, sales would be \$21.9 million, and nobody would earn the bonus.
+
+None of this proves a misstatement. It could have been a good week, an error, or fraud. But together the clues point to one risk: that Year 2 revenue is overstated because Grizzly has not allowed for goods that stores can, and do, send back.
+
+In the **engagement team discussion**, the team takes up the two required topics. The first is how the framework applies: under U.S. GAAP, Grizzly recognizes revenue only for what it expects to keep. The second is how the statements could be misstated. By error, the accountant did not know about the returns. By fraud, a manager pushed extra sales into December to earn the bonus. One clue also reaches the work of several people on the team:
+
+| Account | If the returns are not recorded |
+|---|---|
+| Revenue | Too high |
+| Receivables | Too high, because stores will not pay for what they return |
+| Inventory | Too low, because the returned headphones are Grizzly's again |
+
+Only then does the auditor design further audit procedures, such as confirming the terms of sale with the stores and inspecting the January and February returns. Those procedures, and not the clues, are the evidence for the opinion.
+
 ---
 
 ## The Audit Risk Model {/* #the-audit-risk-model */}
@@ -158,6 +211,17 @@ stack max=100 Detection risk: the auditor misses 25% of the 20
 - gray 15 15 found
 - green 5 5 missed
 ```
+
+In practice, the model runs backward. The auditor decides how much audit risk to accept, assesses the RMM, and then solves for the detection risk that is left:
+
+$$\text{Detection Risk} = \frac{\text{Audit Risk}}{\text{RMM}}$$
+
+**Example:** For Polar Inc.'s inventory of desk lamps, the auditor accepts an audit risk of 4% and assesses inherent risk at 80% and control risk at 50%.
+
+- **RMM:** 80% × 50% = 40%
+- **Detection risk:** 4% ÷ 40% = **10%**
+
+The usual mistakes are to multiply all three percentages, or to divide by inherent risk or control risk alone. Find the RMM first, and then divide. A low result does not mean less work, either. A detection risk of 10% says that the auditor's own procedures may miss only 10% of the material misstatements that reach them, so the lower the number, the more those procedures have to find.
 
 <MultipleChoice id="MCQ-AUD-00239">
 
@@ -241,6 +305,10 @@ svg h=960
 <picture name="insurance" x="210" y="890" width="190" height="175" /><text x="340" y="820">Insurance</text>
 ```
 
+The larger balance is not always the riskier one. Koala Inc., which sells electric bikes, spends \$14 million a year on payroll. The same employees earn the same pay every quarter, and a mistake is probably in one paycheck, so the inherent risk is near the lower end. Its warranty liability for a new battery is only \$2 million, but the battery has been on sale for four months and the warranty runs for five years. Nobody knows how many will fail (uncertainty), the battery is new (change), engineers have to use judgment (subjectivity), and managers' bonuses depend on profit (bias). Four factors push the same way, so the smaller number sits close to the upper end.
+
+Leave the controls out of this assessment. If Koala's CFO says that three people review the warranty estimate every month, that review is a control. It can lower control risk, if the auditor tests it and it works, but it does nothing to inherent risk.
+
 <RealExample logos="nvidia" title="Cash in the bank, and chips that have to sell">
 
 NVIDIA's balance sheet at January 25, 2026, has two numbers to place on that scale. It had \$10.6 billion of cash and cash equivalents, and a bank can tell the auditor whether that is there. It also had \$21.4 billion of inventory, and what that is worth depends on how many of its chips people will still want. NVIDIA's auditor made the estimate the only critical audit matter in its report, because of the "significant auditor judgment, subjectivity, and effort" that it took ([Form 10-K for fiscal 2026](https://investor.nvidia.com/files/doc_financials/2026/q4/10K-NVDA.pdf)). The report does not use the words inherent risk, but uncertainty, subjectivity, and change are all there.
@@ -317,6 +385,19 @@ stairs
 - (end) Below // the maximum
 ```
 
+A walkthrough does not settle the question. It shows that a control is designed well and has been put in place, not that it worked all year, and only a test of controls shows that.
+
+**Example:** For Polar Inc.'s receivables, the auditor accepts an audit risk of 3% and assesses inherent risk at 60%. The controls over sales look good in a walkthrough. What the auditor may miss in its other work still depends on whether it tests them:
+
+| | Controls not tested | Controls tested, and they support 50% |
+|---|---:|---:|
+| Inherent risk | 60% | 60% |
+| Control risk | 100% | 50% |
+| RMM | 60% | 30% |
+| Detection risk (3% ÷ RMM) | 5% | 10% |
+
+The controls are the same in both columns. The difference is the evidence that they work, which lets the auditor do less substantive work.
+
 <MultipleChoice id="MCQ-AUD-00242">
 
 A walkthrough at Sloth Security, a nonissuer, shows that payroll controls are suitably designed and implemented. For efficiency, the auditor will not test their operating effectiveness. Inherent risk is moderate. How should the auditor assess control risk for the payroll assertions?
@@ -348,6 +429,19 @@ The auditor identifies and assesses risks at two levels:
 The auditor's view of the **control environment** shapes the overall response. When the control environment is weak, the auditor cannot place much confidence in the entity's own controls, so it typically performs more procedures at year-end rather than at an interim date, obtains more evidence from substantive procedures, and extends the work to more locations.
 
 A risk of material misstatement is **identified** when there is a reasonable possibility that a misstatement will occur and, if it does, a reasonable possibility that it will be material. An assertion with an identified risk of material misstatement is a **relevant assertion**, and an account, class of transactions, or disclosure with at least one relevant assertion is **significant**.
+
+**Worked example:** The auditor of Kodiak Retail Co., a furniture chain with overall materiality of \$400,000, turns what it has learned into risks. For each clue it asks four things: does it reach one account or many, which account, which assertion, and is the amount more likely to be too high or too low?
+
+| What the auditor learned | Level | Account and assertion | Likely direction |
+|---|---|---|---|
+| A hotel that owes \$750,000 is bankrupt, and the whole allowance is \$120,000 | Assertion | Receivables, valuation | Too high |
+| Inventory doubled from \$1,800,000 to \$3,600,000, while sales stayed flat | Assertion | Inventory, valuation | Too high |
+| The December minutes approve a \$600,000 truck loan that the ledger does not show | Assertion | Notes payable, completeness | Too low |
+| The CEO skips the approval steps, and nobody objects | Financial statement | Many accounts at once | Either way |
+
+The first three each lead to tests of one account. The last one leads to overall responses, because a CEO who can skip one approval can skip any of them.
+
+Two shortcuts give wrong answers here. An account that is **hard to audit** is not pervasive for that reason: shares in a private company may take a complex model to value, but the risk still sits in one account and one assertion. And an account that is **large** is not significant for that reason. Kodiak's \$2,000,000 warehouse is five times materiality, but if nothing was bought, sold, or damaged during the year, a material misstatement in it may not be reasonably possible.
 
 <MultipleChoice id="MCQ-AUD-00243">
 
@@ -438,6 +532,20 @@ Significant risks carry extra requirements:
 - The auditor performs substantive procedures that respond **specifically** to each one. If the response is substantive procedures only, it must include **tests of details**. In an issuer audit, PCAOB standards require tests of details for every significant risk, even when the auditor also tests controls.
 - If the auditor relies on controls over a significant risk, those controls must be tested in the **current period**.
 
+The auditor also tells those charged with governance **which risks are significant** when it communicates the planned scope and timing of the audit, without giving away the exact procedures.
+
+The requirements for controls are easy to mix up. The first two below apply to every significant risk. The third applies only when the auditor plans to rely on the control, or when substantive procedures alone cannot give enough evidence, as with sales that a system processes with no paper behind them.
+
+| Question about the control | When the auditor answers it |
+|---|---|
+| **Design:** would it prevent or catch a material misstatement? | Always |
+| **Implementation:** is it in use? | Always |
+| **Operating effectiveness:** did it work all year? | When the auditor relies on it, and then in the current period |
+
+**Worked example:** Polar Software Corp. has overall materiality of \$500,000. Its largest expense is salaries of \$9,000,000, which follow the same steps every two weeks. It also owns 100,000 shares of a private robot maker, carried at \$1,500,000, or \$15 a share. The shares have no market price, management chose the model, and a high value helps its bonus. The shares are the significant risk, although the salaries are six times as large, because the assessment rests on the inherent risk factors and not on size alone.
+
+Suppose that Polar has a strong control: a second manager compares the value with two outside prices every quarter. That may lower **control risk**. It does not lower **inherent risk**, which is assessed before any controls, so the risk stays significant. The substantive procedure then has to fit that risk. In November, an outside investor bought shares of the robot maker at \$8, which would make Polar's worth \$800,000. The auditor's own look at the price finds that the shares may be overstated by \$700,000. A general check that the balance agrees with last year's would have missed it.
+
 <MultipleChoice id="MCQ-AUD-00246">
 
 The auditor of Panda Industries, a nonissuer, identifies a significant risk in the valuation of Panda's Level 3 investments. The auditor plans to respond with substantive procedures only and will not rely on controls over the valuation. Which of the following must the auditor's response include?
@@ -527,6 +635,22 @@ The auditor lowers detection risk by changing the **nature**, **timing**, and **
 The procedure also has to fit what could go wrong. Disney turns much of the cost of its shows and movies into expense as people watch them, so it has to project how much each group of titles will be watched, and when. In fiscal 2026, that expense was about \$6.6 billion for content that it produced and that mostly earns money as a group. Its auditor compared the pattern of the expense with how people had watched similar titles, recalculated a sample, tested Disney's controls over the projections, and tested that the viewing data was complete and accurate ([Form 10-K for fiscal 2026](https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-10k.pdf)).
 
 </RealExample>
+
+So work in order: say what could be wrong, name the assertion, and then ask where the misstatement would show.
+
+**Example:** Panda Industries' list of accounts payable totals \$1,800,000, and the auditor is worried that some bills were left off. That is a worry about completeness. The auditor could check every line of the list and find each one correct, because a bill that was left off is not on the list. It shows up when Panda pays it, so the auditor looks at payments after year-end. On January 20, Panda paid \$300,000 for lumber that arrived on December 12. Panda owed that amount at December 31, and it is missing from the list. This test is the search for unrecorded liabilities.
+
+Panda's other risks each lead to a different test in the same way:
+
+| What could be wrong | Assertion | A test that would find it |
+|---|---|---|
+| Some customers do not exist | Existence | Confirm balances with the customers |
+| Customers exist, but some will not pay | Valuation | Age the balances, and look at cash received after year-end |
+| Furniture on the books is not in the warehouse | Existence | Observe the count, and test some of it |
+| Bills are missing from payables | Completeness | Look at payments after year-end |
+| The payroll total is wrong, and the risk is low | Accuracy | Estimate it from the number of employees and their pay |
+
+Checking the supplier's invoices for the lumber in a chair is a real test too, but it shows what the chair cost, not that the chair is there.
 
 Detection risk can never be zero, because it has two components that cannot be eliminated completely. **Sampling risk** is the risk that the auditor's conclusion based on a sample differs from the conclusion that would be reached if the entire population were tested the same way; the auditor reduces it by increasing sample size and using appropriate sample selection methods. **Nonsampling risk** is the risk of reaching an erroneous conclusion for any reason unrelated to sampling, such as selecting an inappropriate audit procedure, misinterpreting evidence, or failing to recognize a misstatement; the auditor controls it through proper planning, training, supervision, and quality review.
 
