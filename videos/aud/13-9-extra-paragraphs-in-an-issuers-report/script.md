@@ -224,7 +224,7 @@ image cabin 1:1 w=460
 big @q1 Its bank wants __@q1b more than an opinion__
 list plain
 - @q2 It can hire us to report // __@q2b* key audit matters__ (KAMs)
-- @q3 They are __@q3b optional__, // unless a law requires them
+- @q3 If it does not ask, // there are __@q3b none__
 --- @pi
 # We pick what __@r0 mattered most__
 svg h=520
@@ -253,11 +253,11 @@ buckets h=200
 # Key and critical audit matters are __@u0 cousins__
 table | Key audit matters (KAMs) | Critical audit matters (CAMs)
 - @u1 Whose report? | __@u1b A nonissuer's__ | __@u1c An issuer's__
-- @u2 Are they required? | __@u2b* Only if we are hired to, // or a law says so__ | __@u2c* Yes, at most issuers__
+- @u2 Are they required? | __@u2b* Only if we are hired to__ | __@u2c* Yes, at most issuers__
 - @u3 Which matters? | __@u3b The most significant__ | __@u3c Especially hard ones__
 ```
 
-There's one more thing that only a private company's report can have. Cub Cabins Corp. rents out cabins, and [q0] it's a nonissuer. [q1] Its bank wants to know [q1b] more than if the opinion is clean. [q2] So Cub can hire us to report [q2b] key audit matters, too. [q3] They're [q3b] optional, unless a law requires them. [pi] How do we choose? [r1] Start with everything in this year's audit. [r2] Then look at what we told the people in charge, like the board. [r3] From those, we pick [r0] what [r3b] mattered most. [fe] Here's one. [s1] Cub bought [s1a] a ferry company, and it paid [s1b] $3,000,000 more than the boats and the dock were worth. That [s5b] extra is called goodwill. It's only worth something if people keep riding the ferry. So our report says [s0] three things. [s2] [s2b] Why it mattered: because it rests on a forecast. [s3] [s3b] How we checked it: we put Cub's old forecasts next to what really happened. [s4] And [s4b] where to read about it: in Note 6. [no] Two rules [t0] for that section. [t1] If we're hired to report them, and there are none, [t2] the report [t2b] says so. [t3] And some matters have a section of their own, [t4] like going concern, or the reason for a qualified opinion. [t5] Then we just [t5b] point to it. [kc] So key audit matters and critical audit matters are [u0] cousins. [u1] One is in [u1b] a nonissuer's report, and the other in [u1c] an issuer's. [u2] The first is there [u2b] only if we're hired to, or a law says so. [u2c] The second is required at most issuers. [u3] One asks what was [u3b] most significant, and the other, what was [u3c] especially hard.
+There's one more thing that only a private company's report can have. Cub Cabins Corp. rents out cabins, and [q0] it's a nonissuer. [q1] Its bank wants to know [q1b] more than if the opinion is clean. [q2] So Cub can hire us to report [q2b] key audit matters, too. [q3] They're optional, so if Cub doesn't ask, there are [q3b] none in our report. [pi] How do we choose? [r1] Start with everything in this year's audit. [r2] Then look at what we told the people in charge, like the board. [r3] From those, we pick [r0] what [r3b] mattered most. [fe] Here's one. [s1] Cub bought [s1a] a ferry company, and it paid [s1b] $3,000,000 more than the boats and the dock were worth. That [s5b] extra is called goodwill. It's only worth something if people keep riding the ferry. So our report says [s0] three things. [s2] [s2b] Why it mattered: because it rests on a forecast. [s3] [s3b] How we checked it: we put Cub's old forecasts next to what really happened. [s4] And [s4b] where to read about it: in Note 6. [no] Two rules [t0] for that section. [t1] If we're hired to report them, and there are none, [t2] the report [t2b] says so. [t3] And some matters have a section of their own, [t4] like going concern, or the reason for a qualified opinion. [t5] Then we just [t5b] point to it. [kc] So key audit matters and critical audit matters are [u0] cousins. [u1] One is in [u1b] a nonissuer's report, and the other in [u1c] an issuer's. [u2] The first is there [u2b] only if we're hired to report them. [u2c] The second is required at most issuers. [u3] One asks what was [u3b] most significant, and the other, what was [u3c] especially hard.
 
 ## The extra paragraphs on one screen (recap)
 

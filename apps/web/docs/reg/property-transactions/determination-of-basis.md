@@ -132,7 +132,7 @@ How basis and holding period are determined for digital assets acquired without 
 - **Payment for services, mining rewards, staking rewards, and hard-fork airdrops:** Treated as **ordinary income** equal to the asset's fair market value on the date the taxpayer receives dominion and control (the ability to transfer, sell, or otherwise dispose of the units). That fair market value included in income becomes the initial cost basis.
 - **Gifted digital assets:** Follow the same carryover basis and **dual-basis rule** as gifted stock. If FMV on the date of the gift equals or exceeds the donor's adjusted basis, the recipient takes the donor's basis (plus any gift tax attributable to appreciation). If FMV is below the donor's basis, the gain basis is the donor's basis, the loss basis is FMV on the gift date, and a sale between those two amounts produces no gain or loss.
 - **Inherited digital assets:** Follow the same **FMV at date of death** rule as inherited stock, so basis steps up (or steps down) to fair market value at death (or the alternate valuation date, if validly elected).
-- **Holding period:** For purchased units, the holding period begins the day after purchase; for mined, staked, airdropped, or earned units, it begins the day after dominion and control begins. For gifted digital assets, the donor's holding period tacks on when carryover basis applies, while a loss computed with gift-date FMV starts on the date of the gift. Inherited digital assets are automatically **long-term**, regardless of how long the decedent or heir held them.
+- **Holding period:** For purchased units, the holding period begins the day after purchase; for mined, staked, airdropped, or earned units, it begins the day after dominion and control begins. For gifted digital assets, the donor's holding period tacks on when carryover basis applies, while for a loss computed with the gift-date FMV it starts the day after the gift. Inherited digital assets are automatically **long-term**, regardless of how long the decedent or heir held them.
 
 > **Example:** Priya buys 2 units of a cryptocurrency in her exchange account for \$30,000, paying a \$150 fee. Her basis is \$30,150, or \$15,075 per unit. If she later receives a third unit as a staking reward or hard-fork airdrop when it is worth \$16,000, she includes \$16,000 in ordinary income, takes a \$16,000 basis in that unit, and begins its holding period the next day.
 
@@ -415,7 +415,7 @@ svg w=820 h=460
 <g><text x="820" y="440" text-anchor="end" font-weight="500">$2,000 gain</text></g>
 ```
 
-The holding period follows the basis used. When the donor's basis is used, the donor's holding period tacks on. When the FMV at the gift date is used to compute a loss, the holding period starts on the date of the gift.
+The holding period follows the basis used. When the donor's basis is used, the donor's holding period tacks on. When the FMV at the gift date is used to compute a loss, the holding period starts the day after the gift.
 
 Tacking does not make every gain long-term. If the donor held the stock for 5 months and the donee for 4, the two add up to 9 months, and the gain is short-term.
 
@@ -440,7 +440,7 @@ Marcus received shares of Polar Co. stock as a gift from his father. His father'
 - \$11,000
   > This uses the donor's \$25,000 basis. For a loss on gifted property worth less than the donor's basis at the gift date, the basis is that lower fair market value.
 
-When gifted property is worth less than the donor's basis at the date of the gift, the donee's basis depends on the sale price. A sale below the fair market value at the gift date uses that value as basis, so Marcus recognizes a loss of \$18,000 - \$14,000 = \$4,000. Because the loss is computed with the gift-date value, his holding period starts on the date of the gift; he held the shares two years, so the loss is long-term.
+When gifted property is worth less than the donor's basis at the date of the gift, the donee's basis depends on the sale price. A sale below the fair market value at the gift date uses that value as basis, so Marcus recognizes a loss of \$18,000 - \$14,000 = \$4,000. Because the loss is computed with the gift-date value, his holding period starts the day after the gift; he held the shares two years, so the loss is long-term.
 
 ```drawing
 id: FIG-REG-00286

@@ -303,13 +303,13 @@ Which of the following sales of stock that Jamie holds as an investment produces
 - Shares she bought on March 1, 2026, and sold at a gain on March 1, 2027
   > Her holding period began on March 2, 2026, so on March 1, 2027, she had held the shares exactly one year. Long-term requires more than one year.
 - Gifted shares worth less than the donor's basis, held 3 years by the donor and 8 months by Jamie, sold below their value at the gift date
-  > The loss is computed from the value at the gift date, so Jamie's holding period starts on the date of the gift and does not include the donor's 3 years. Eight months is short-term.
+  > The loss is computed from the value at the gift date, so Jamie's holding period starts the day after the gift and does not include the donor's 3 years. Eight months is short-term.
 - Gifted shares worth less than the donor's basis, held 5 months by the donor and 4 months by Jamie, sold above the donor's basis
   > Because the gain is computed with the donor's basis, the donor's holding period tacks on, but 5 + 4 = 9 months is still one year or less.
 - [o] Gifted shares worth more than the donor's basis, held 10 months by the donor and 4 months by Jamie, sold at a gain
   > Jamie uses the donor's basis, so the donor's 10 months tack on to her 4, a holding period of 14 months, more than one year.
 
-A holding period begins the day after the property is acquired and includes the day of sale, and a gain or loss is long-term only if the property was held more than one year. For gifted property, the donor's holding period tacks on whenever the donee uses the donor's basis. When the value at the gift date is used to compute a loss, the holding period starts on the date of the gift. Only the gift with 10 months of donor holding and 4 months of Jamie's own reaches more than a year.
+A holding period begins the day after the property is acquired and includes the day of sale, and a gain or loss is long-term only if the property was held more than one year. For gifted property, the donor's holding period tacks on whenever the donee uses the donor's basis. When the value at the gift date is used to compute a loss, the holding period starts the day after the gift. Only the gift with 10 months of donor holding and 4 months of Jamie's own reaches more than a year.
 
 ```drawing
 id: FIG-REG-00311

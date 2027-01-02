@@ -238,7 +238,7 @@ buckets h=190
 - @y1 No restriction
   - @y1 Cash basis
   - @y1+0.5 Tax basis
-  - @y1+1.0 Other basis
+  - @y1c Other basis ;; __@y1d Usually__
 - @y2 Restriction on Use
   - @y2 Contractual basis
   - @y3 Regulatory basis ;; Unless it is for general use
@@ -249,7 +249,7 @@ table The heading | The kind | It is about
 - @j2 Restriction on Use | __@j2a* Other-matter__ | The report itself
 ```
 
-Sometimes that isn't enough. Polar Inc. has a bank loan, [l1] and the agreement has [l1a] its own accounting rules. [l2] For one thing, it leaves out [l2a] some gains that aren't cash. Polar knows that, and so does its bank. So those rules are known to [ti1] only two readers. [l3] Anybody else could [l3a] read it wrong. [re] So we add an other-matter paragraph that [ti2] says who the report is for. [r1] It's [r1a] "intended solely" for the people it names, which here are Polar's board and management, and First National Bank. And it [r1b] "should not be used by anyone other than these specified parties." [r3] The report also describes [r3a] what these statements are for. [r2] And if somebody passes the report on, that isn't ours to control. [wh] Which of the five [ti3] need that? [y1] The cash basis, the tax basis, and the other basis don't. [y2] A contractual basis does. [y3] And a regulatory basis does, too, unless the statements are for general use. [kd] The exam may ask [ti4] what kind of paragraph these are. [j1] Basis of Accounting points to a note in the statements, so it's an [j1a] emphasis of matter. [j2] The restriction isn't about the statements. It's about our report, so it's an [j2a] other matter.
+Sometimes that isn't enough. Polar Inc. has a bank loan, [l1] and the agreement has [l1a] its own accounting rules. [l2] For one thing, it leaves out [l2a] some gains that aren't cash. Polar knows that, and so does its bank. So those rules are known to [ti1] only two readers. [l3] Anybody else could [l3a] read it wrong. [re] So we add an other-matter paragraph that [ti2] says who the report is for. [r1] It's [r1a] "intended solely" for the people it names, which here are Polar's board and management, and First National Bank. And it [r1b] "should not be used by anyone other than these specified parties." [r3] The report also describes [r3a] what these statements are for. [r2] And if somebody passes the report on, that isn't ours to control. [wh] Which of the five [ti3] need that? [y1] The cash basis and the tax basis don't. [y1c] The other basis [y1d] usually doesn't, unless its rules only make sense to a few readers. [y2] A contractual basis does. [y3] And a regulatory basis does, too, unless the statements are for general use. [kd] The exam may ask [ti4] what kind of paragraph these are. [j1] Basis of Accounting points to a note in the statements, so it's an [j1a] emphasis of matter. [j2] The restriction isn't about the statements. It's about our report, so it's an [j2a] other matter.
 
 ## When everybody will read it (public)
 

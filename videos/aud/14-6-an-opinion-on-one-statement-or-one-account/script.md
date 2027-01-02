@@ -225,9 +225,9 @@ list
 --- @thr
 # For a separate report, ask __@ti1 three questions__
 fork
-- @h1 Does __@h1a a law or regulation__ forbid it? | @h1n Yes > Not allowed
-- @h2 Will it be __@h2a published together__ with the adverse report? | @h2n Yes > Not allowed
-- @h3 Is it __@h3a a major portion__ of the full set? | @h3n Yes > Not allowed
+- @h1 Will it be __@h1a published together__ with the adverse report? | @h1n Yes > Not allowed
+- @h2 Is it __@h2a a major portion__ of the full set? | @h2n Yes > Not allowed
+- @h3 Is it based on __@h3a net income or equity__? | @h3n Yes > Not allowed
 - (end) @h4 __@h4a* A clean opinion is allowed__
 --- @big
 # What is __@ti2 a major portion__?
@@ -249,7 +249,7 @@ table After the adverse opinion | In a report of its own
 - @x3 The landlord's report, bound with the adverse one | __@x3a=yellow* We cannot__
 ```
 
-It's still Year 2, and the landlord wants [ti5] its audit again. We checked the store's sales, and they're right. But our opinion on the whole set is adverse. [u1] So we can't say it in [u1a] that report. [u2] Could we say it in [u2a] a report of its own? Maybe. [thr] For that, ask [ti1] three questions. [h1] Does [h1a] a law or a regulation forbid it? Here, no. [h1n] If it's yes, we can't do it. [h2] Will it be [h2a] published together with the adverse report? No, it goes only to the landlord. [h2n] If it's yes, we can't do it. [h3] And is this piece [h3a] a major portion of the full set? [h3n] If it's yes, it's the same answer. [h4] With three noes, [h4a] a clean opinion is allowed. [big] So what's [ti2] a major portion? It's a big part of the full set. [z1] Take the inventory. That's [z1a] $12,000,000, [z2] and everything else is $8,000,000. [z3] So it's [z3a] 60% of the assets, and that's major. [siz] Now try each piece. [b1] The store's sales are [b1a] 2% of all sales, so [b1b] they aren't major, [ti6] and they can have a report of their own. [b2] The inventory is [b2a] 60% of the assets, [b2b] so it can't. [b3] And the balance sheet is [b3a] a whole statement. That's [b3b] always major. [lst] So what can we tell [ti3] each of them? [x1] The landlord can have [x1a] a clean opinion on the store's sales, in a report of its own. [x2] The bank [x2a] can't have one on the balance sheet, not even in a separate report. [x3] And if Kodiak binds the landlord's report together with the adverse one, then [x3a] we can't give that one either.
+It's still Year 2, and the landlord wants [ti5] its audit again. We checked the store's sales, and they're right. But our opinion on the whole set is adverse. [u1] So we can't say it in [u1a] that report. [u2] Could we say it in [u2a] a report of its own? Maybe. [thr] For that, ask [ti1] three questions. [h1] Will it be [h1a] published together with the adverse report? No, it goes only to the landlord. [h1n] If it's yes, we can't do it. [h2] Is this piece [h2a] a major portion of the full set? [h2n] If it's yes, we can't do it. [h3] And is it based on [h3a] net income, or on equity? That would be something like a manager's bonus, figured on the profit. [h3n] If it's yes, it's the same answer, because nearly everything in the statements goes into that number. Ours is only sales. [h4] With three noes, [h4a] a clean opinion is allowed. [big] So what's [ti2] a major portion? It's a big part of the full set. [z1] Take the inventory. That's [z1a] $12,000,000, [z2] and everything else is $8,000,000. [z3] So it's [z3a] 60% of the assets, and that's major. [siz] Now try each piece. [b1] The store's sales are [b1a] 2% of all sales, so [b1b] they aren't major, [ti6] and they can have a report of their own. [b2] The inventory is [b2a] 60% of the assets, [b2b] so it can't. [b3] And the balance sheet is [b3a] a whole statement. That's [b3b] always major. [lst] So what can we tell [ti3] each of them? [x1] The landlord can have [x1a] a clean opinion on the store's sales, in a report of its own. [x2] The bank [x2a] can't have one on the balance sheet, not even in a separate report. [x3] And if Kodiak binds the landlord's report together with the adverse one, then [x3a] we can't give that one either.
 
 ## One piece, and the whole set (recap)
 
@@ -260,11 +260,11 @@ recap
 - @r2 :scale: Materiality | For that piece, and __@v2* usually lower__
 - @r3 :warehouse: No evidence for opening inventory | __@v3* Only the balance sheet__ is clean
 - @r4 :ban: A bad opinion on the whole | __@v4=yellow* No clean piece__ in that report
-- @r5 :files: A report of its own | Maybe, if it is __@v5* not a major portion__
+- @r5 :files: A report of its own | Maybe, with __@v5* three noes__
 - @r6 :table: A whole statement | __@v6=yellow* Always major__
 ```
 
-Let's put it together. [r1] If we're asked for only one piece, that's [v1] not a scope limitation, so the opinion can be clean. [r2] We set materiality for that piece, and it's [v2] usually lower, so we do more work on it. [r3] In a first audit, if there's no evidence for the opening inventory, [v3] only the balance sheet can be clean. [r4] If the opinion on the whole is adverse, or a disclaimer, there's [v4] no clean piece in that report. [r5] In a report of its own, maybe, if no law forbids it, it's published separately, and it's [v5] not a major portion. [r6] And a whole statement is [v6] always major.
+Let's put it together. [r1] If we're asked for only one piece, that's [v1] not a scope limitation, so the opinion can be clean. [r2] We set materiality for that piece, and it's [v2] usually lower, so we do more work on it. [r3] In a first audit, if there's no evidence for the opening inventory, [v3] only the balance sheet can be clean. [r4] If the opinion on the whole is adverse, or a disclaimer, there's [v4] no clean piece in that report. [r5] In a report of its own, maybe, if the answer to those [v5] three questions is no. [r6] And a whole statement is [v6] always major.
 
 ## Where to go next (outro)
 

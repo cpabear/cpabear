@@ -895,7 +895,7 @@ Because the IRS treats digital assets as property, each transaction is tested se
 
 Gains from selling stocks, bonds, digital assets, and other investments are included in gross income. Each gain is classified as **long-term** if the asset was held more than one year and **short-term** otherwise, and the classification drives the netting process and the tax rate. How the taxpayer acquired the asset can change both basis and holding period:
 
-- **Gift:** the recipient generally takes the donor's basis, and the donor's holding period tacks on. If the property was worth less than the donor's basis at the time of the gift, a sale at a loss uses that lower fair market value instead, and the holding period then starts on the date of the gift.
+- **Gift:** the recipient generally takes the donor's basis, and the donor's holding period tacks on. If the property was worth less than the donor's basis at the time of the gift, a sale at a loss uses that lower fair market value instead, and the holding period then starts the day after the gift.
 - **Inheritance:** basis is generally the fair market value at the date of death, and the holding period is automatically long-term.
 
 > **Example:** Lena receives stock as a gift. The donor's basis was \$4,000, the donor held it for three years, and it was worth \$9,000 on the date of the gift. Two months later Lena sells it for \$10,000, a long-term gain of \$6,000. Lena also inherits stock worth \$20,000 at the owner's death (the decedent's basis was \$5,000) and sells it a month later for \$21,000, a long-term gain of \$1,000.
@@ -907,15 +907,15 @@ See [Determination of Basis](../property-transactions/determination-of-basis.md)
 On November 1, 2025, Theo's uncle gave him stock that the uncle had bought in 2018 for \$12,000. The stock was worth \$9,000 on the date of the gift, and no gift tax was paid. On May 20, 2026, Theo sold the stock for \$7,000. What is Theo's loss on the sale, and what is its holding period, respectively?
 
 - [o] \$2,000; short-term
-  > Because the stock was worth less than the donor's basis when given, Theo's basis for the loss is its \$9,000 value, and his holding period starts on the date of the gift.
+  > Because the stock was worth less than the donor's basis when given, Theo's basis for the loss is its \$9,000 value, and his holding period starts the day after the gift.
 - \$2,000; long-term
-  > This uses the right basis but adds the uncle's holding period. When the lower fair market value is used for a loss, the holding period starts on the date of the gift.
+  > This uses the right basis but adds the uncle's holding period. When the lower fair market value is used for a loss, the holding period starts the day after the gift.
 - \$5,000; long-term
   > This uses the uncle's \$12,000 basis and holding period, the general rule for gifts. A sale at a loss uses the lower \$9,000 value at the date of the gift.
 - \$5,000; short-term
   > This uses the uncle's \$12,000 basis. When property is worth less than the donor's basis at the time of the gift, a sale at a loss uses that lower value.
 
-A gift recipient generally takes the donor's basis and holding period. The exception applies here: the stock was worth \$9,000 at the date of the gift, less than the uncle's \$12,000 basis, and Theo sold it at a loss, so his basis for the loss is \$9,000 and his loss is \$9,000 - \$7,000 = \$2,000. Using the lower value also starts the holding period on November 1, 2025, so the loss is short-term. Had Theo sold for more than \$12,000, he would have used the uncle's basis and holding period and reported a long-term gain.
+A gift recipient generally takes the donor's basis and holding period. The exception applies here: the stock was worth \$9,000 at the date of the gift, less than the uncle's \$12,000 basis, and Theo sold it at a loss, so his basis for the loss is \$9,000 and his loss is \$9,000 - \$7,000 = \$2,000. Using the lower value also starts the holding period the day after the gift, so the loss is short-term. Had Theo sold for more than \$12,000, he would have used the uncle's basis and holding period and reported a long-term gain.
 
 ```drawing
 id: FIG-REG-01267

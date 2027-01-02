@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02175",
+  "hash": "284517b7d499",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02175.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to leave the Other Information section out, since some of the information is still to come. Under AU-C 720, a nonissuer's report has the section when the auditor has obtained **all** of the other information by the report date. On March 8, Honeycomb has only half of it.\n\n**Omit the section, since some is still to come.** This is the answer. Bear's annual report has two pieces of other information: the letter to shareholders, which Honeycomb has read, and the selected financial data, which will not be ready until April. Because one is missing, the report says nothing about either one. Honeycomb may still date and issue its report. Missing other information does not hold up the opinion on the financial statements.\n\n**Include a section identifying the letter only.** This is the tempting choice, because Honeycomb did read the letter. But a section on part of the annual report could leave readers unsure about the rest, so AICPA standards do not call for one. The international standards do call for it once the auditor has some of the information, which is why the two are easy to mix up.\n\n**Include a section identifying both documents.** The section tells readers what the auditor has obtained and read. Honeycomb cannot say that about data that do not exist yet.\n\n**Dual-date the report.** Dual dating gives a second date to one change in the financial statements, such as a new note about a subsequent event. Reading other information in April changes nothing in the statements, so the report keeps its single date.\n\nHoneycomb's work on the data is not over. Management represents in writing that it will provide them when they are ready. In April, Honeycomb reads them, and if they are materially misstated and management will not correct them, it takes steps such as telling those charged with governance.",
+      "followups": [
+        "What if the selected financial data had arrived on March 7?",
+        "What does Honeycomb do if the April data are misstated?",
+        "Would the answer change if Bear were an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "MCQ-AUD-02175.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a nonissuer's report includes an Other Information section.\n\nOther information is everything in the annual report besides the financial statements and the auditor's report, such as a letter to shareholders. The auditor reads it and compares it with the statements, but does not audit it. The section tells readers so, and says that the auditor gives no assurance on it.\n\nThe rule under AU-C 720 depends on what the auditor has on the report date:\n\n| On the report date, the auditor has | Section in the report? | What is left to do |\n|---|---|---|\n| All of the other information | Yes | Nothing more to read |\n| Only some of it | No | Read the rest when it arrives |\n| None of it | No | Read it all when it arrives |\n\nThe middle row is the one to remember. A section that covered only some of the pages could confuse readers about the others, so AICPA standards wait until the auditor has everything. The international standards call for a section once the auditor has some of it.\n\nTwo more points go with the rule. Missing information does not stop the auditor from dating and issuing the report, because it is not evidence for the opinion. And the duty to read does not end with the report: management represents in writing that it will provide the late documents, and the auditor reads them when they come.\n\nApplied to Bear: on March 8, Honeycomb has the letter but not the selected financial data. That is only some of the other information, so the report has no section, and Honeycomb reads the data in April. See [Nonissuers](/textbooks/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#nonissuers).",
+      "followups": [
+        "What does the section say when the auditor has everything?",
+        "Why does late information not move the report date?",
+        "What does an issuer's auditor do about other information?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02175.mcq-explain-choices": 1,
+    "MCQ-AUD-02175.mcq-concept": 1
+  }
+}

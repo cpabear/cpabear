@@ -1301,7 +1301,7 @@ export const simulations: TbsQuestion[] = [
           pick(
             ["Short-term capital gain", "Short-term capital loss", "Long-term capital gain", "Long-term capital loss"],
             "Short-term capital loss",
-            "When the value at the gift is the basis, Corinne's holding period starts on the date of the gift rather than including Wendell's. January 20 to September 14, 2026, is not more than a year, so the loss is short-term.",
+            "When the value at the gift is the basis, Corinne's holding period starts the day after the gift rather than including Wendell's. January 20 to September 14, 2026, is not more than a year, so the loss is short-term.",
           ),
         ],
         [

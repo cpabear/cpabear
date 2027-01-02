@@ -720,7 +720,7 @@ A response that confirms only part of the information, such as some invoices but
 | **Accounts receivable** | Confirm or use direct access; if neither is feasible, other substantive procedures that obtain external evidence indirectly | Presumed to be confirmed unless immaterial, ineffective, or low risk with other procedures addressing it |
 | **Cash held by third parties** | Confirm or use direct access | No explicit requirement (though standard practice) |
 | **Negative confirmations** | Only together with other substantive procedures | May be the sole procedure if all four conditions are met |
-| **Direct access to an external source** | Recognized as an alternative to confirmation | Not explicitly addressed in the confirmation standard |
+| **Direct access to an external source** | Recognized as an alternative to confirmation | Can count as an external confirmation when the third party gives the auditor the access, but not when management supplies the codes |
 | **Control of the process** | Auditor controls selection, sending, and receipt | Auditor maintains control |
 | **Management refusal** | Evaluate reasons; consider fraud risk and scope limitation | Same |
 

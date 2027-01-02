@@ -482,7 +482,7 @@ The management representation letter states that management has disclosed all kn
 
 | Situation | Effect on the report |
 |---|---|
-| Management **refuses to send** the inquiry letter, or will not let the auditor communicate with the lawyer | A scope limitation imposed by management: when alternative procedures cannot provide sufficient appropriate evidence, a **qualified opinion** (if material, not pervasive) or a **disclaimer of opinion** (or withdrawal, when practicable, if material and pervasive) |
+| Management **refuses to send** the inquiry letter, or will not let the auditor communicate with the lawyer | A scope limitation imposed by management. AICPA standards call for a modified opinion when management will not let the auditor communicate with the lawyer: a **qualified opinion** (if material, not pervasive) or a **disclaimer of opinion** (or withdrawal, when practicable, if material and pervasive) |
 | The lawyer **refuses to furnish** the requested information, in writing or orally | A scope limitation sufficient to preclude an unmodified opinion (when alternative procedures cannot provide the evidence): a **qualified opinion** (if material, not pervasive) or a **disclaimer of opinion** (if material and pervasive) |
 | The lawyer limits the response to an **agreed materiality threshold** | Not a scope limitation |
 | The lawyer **cannot evaluate** the outcome because of inherent uncertainty | Not a scope limitation; the auditor evaluates the disclosure |
@@ -519,7 +519,7 @@ Management of Cub Entertainment, a nonissuer, gives a written representation abo
 - [o] A disclaimer of opinion because of the scope limitation
   > Management's refusal is a scope limitation it imposed, and the possible effects are material and pervasive. An auditor that does not withdraw disclaims an opinion.
 
-The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, and management's written representations cannot take its place. When management will not let the auditor communicate with its lawyer, the limitation is imposed by management, and AICPA auditing standards (GAAS) require the auditor to modify the opinion if alternative procedures cannot supply the evidence. With possible effects that are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws. If the possible effects were material but not pervasive, the opinion would be qualified.
+The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, and management's written representations cannot take its place. When management will not let the auditor communicate with its lawyer, the limitation is imposed by management, and AICPA auditing standards (GAAS) require the auditor to modify the opinion. With possible effects that are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws. If the possible effects were material but not pervasive, the opinion would be qualified.
 
 ```drawing
 id: FIG-AUD-01248

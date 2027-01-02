@@ -9,7 +9,7 @@ description: "The auditor's duties for other information in an annual report, an
 
 Audited financial statements rarely travel alone. They usually sit in an annual report next to a letter from the CEO, management's discussion and analysis, operating highlights, and charts. Readers do not always notice where the audited part ends, so if the surrounding material contradicts the financial statements, it undermines them. The auditor does not audit this **other information**, but it does have to read it. This chapter covers what counts as other information, the auditor's responsibilities under AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers, how the auditor responds to problems, and how the auditor's report describes the work.
 
-For nonissuers, current AICPA auditing standards set the auditor's responsibilities for other information and require an "Other Information" section in the auditor's report when the auditor obtains some or all of that information by the report date.
+For nonissuers, current AICPA auditing standards set the auditor's responsibilities for other information and require an "Other Information" section in the auditor's report when the auditor obtains all of that information by the report date.
 
 ---
 
@@ -309,10 +309,10 @@ table Wrong one | MD&A | Income statement
 
 <Picture name="report" />
 
-When the auditor has obtained some or all of the other information by the report date, the auditor's report includes a separate section titled **"Other Information"** (commonly "Other Information Included in the Annual Report"). It:
+When the auditor has obtained **all** of the other information by the report date, the auditor's report includes a separate section titled **"Other Information"** (commonly "Other Information Included in the Annual Report"). It:
 
 - States that **management is responsible** for the other information
-- **Identifies** the other information obtained before the report date
+- **Identifies** the other information
 - States that the auditor's opinion **does not cover** the other information and that the auditor **does not express an opinion or any form of assurance** on it
 - Describes the auditor's **responsibility** to read the other information and consider whether it is materially inconsistent with the financial statements or otherwise appears to be materially misstated
 - States that if the auditor concludes an **uncorrected material misstatement** of the other information exists, the auditor is required to describe it in the report, and then **describes it** if one exists
@@ -321,18 +321,16 @@ When the auditor has obtained some or all of the other information by the report
 
 > *Management is responsible for the other information included in the annual report. The other information comprises the letter to shareholders and the selected financial data but does not include the financial statements and our auditor's report thereon. Our opinion on the financial statements does not cover the other information, and we do not express an opinion or any form of assurance thereon. In connection with our audit of the financial statements, our responsibility is to read the other information and consider whether a material inconsistency exists between the other information and the financial statements, or the other information otherwise appears to be materially misstated. If, based on the work performed, we conclude that an uncorrected material misstatement of the other information exists, we are required to describe it in our report.*
 
-If the auditor has obtained none of the other information by the report date, the section is not included.
+If any of the other information is still to come on the report date, the report has no Other Information section, not even for the part that the auditor has read. The auditor may still date and issue the report, and reads the rest when it arrives. The international standards differ: they call for the section once the auditor has some of the information.
 
 ```drawing
 id: FIG-AUD-00391
-# The report date decides what the section covers
-text: A timeline for a nonissuer. Other information that arrives between year-end and the report date is named in the Other Information section. Other information that arrives after the report date is still read, but the section does not cover it.
-slide: aud/14.2/wrong/4
-timeline 0..10
-- 1 Year-end
-- 5.5 w=360 The report date
-- span green 1..5.5 Obtained: in the section
-- span gray 5.5..10 Later: still read
+# All of it by the report date, or no section
+text: A table for a nonissuer's report. When all of the other information has arrived by the report date, the report has an Other Information section. When only some has arrived, or none, the report has no section, and the auditor reads the rest when it arrives.
+table On the report date | In the report | Later
+- All of it has arrived | __A section on it__ | Nothing more to read
+- Only some has arrived | __=yellow No section__ | Read the rest
+- None has arrived | No section | Read it all
 ```
 
 <MultipleChoice id="MCQ-AUD-01083">
@@ -348,7 +346,7 @@ Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer,
 - [o] That management is responsible for the other information
   > The section states that management is responsible for the other information, identifies the other information obtained, and describes the auditor's limited responsibility to read and consider it.
 
-When the auditor obtains some or all of the other information by the report date, a nonissuer's report includes an Other Information section. It states that management is responsible for the other information; identifies the other information obtained before the report date; states that the opinion does not cover it and that the auditor does not express an opinion or any form of assurance on it; describes the auditor's responsibility to read it and consider whether it is materially inconsistent with the statements or otherwise appears to be materially misstated; and says the auditor must describe any uncorrected material misstatement of it.
+When the auditor obtains all of the other information by the report date, a nonissuer's report includes an Other Information section. It states that management is responsible for the other information; identifies the other information; states that the opinion does not cover it and that the auditor does not express an opinion or any form of assurance on it; describes the auditor's responsibility to read it and consider whether it is materially inconsistent with the statements or otherwise appears to be materially misstated; and says the auditor must describe any uncorrected material misstatement of it.
 
 ```drawing
 id: FIG-AUD-01360
@@ -367,7 +365,7 @@ doc Other Information
 Bear Co., a nonissuer, represents in writing that it will provide all the other information in its annual report, a letter to shareholders and operating highlights, two weeks after the date of the auditor's report. How should the auditor's report deal with the other information?
 
 - Include an Other Information section stating that none was read
-  > The Other Information section is required only when the auditor has obtained some or all of the other information by the report date. With none obtained, there is nothing for the section to identify.
+  > The Other Information section is required only when the auditor has obtained all of the other information by the report date. With none obtained, there is nothing for the section to identify.
 - [o] Omit the Other Information section from the report
   > Because the auditor obtained none of the other information by the report date, the report has no Other Information section. The auditor still reads the documents when they arrive and responds if they contain a material misstatement.
 - Add an other-matter paragraph saying the information was unavailable
@@ -375,7 +373,7 @@ Bear Co., a nonissuer, represents in writing that it will provide all the other 
 - Delay dating the report until the auditor has read the information
   > The report date depends on when the auditor obtains sufficient appropriate evidence for the opinion on the financial statements. The other information is not evidence for that opinion, so its timing does not move the report date.
 
-Under AICPA auditing standards, the auditor's report includes an Other Information section when the auditor has obtained some or all of the other information by the report date. If none has been obtained by then, the section is left out, and the auditor relies on management's written representation that the documents will be provided. When they arrive, the auditor reads them and, if it finds a material misstatement that management will not correct, takes appropriate steps, such as communicating with those charged with governance. For an issuer, PCAOB standards never call for a separate section in the report.
+Under AICPA auditing standards, the auditor's report includes an Other Information section when the auditor has obtained all of the other information by the report date. If some or all of it is still to come, the section is left out, and the auditor relies on management's written representation that the documents will be provided. When they arrive, the auditor reads them and, if it finds a material misstatement that management will not correct, takes appropriate steps, such as communicating with those charged with governance. For an issuer, PCAOB standards never call for a separate section in the report.
 
 </MultipleChoice>
 
@@ -451,7 +449,7 @@ The PCAOB's standard on other information applies to other information in annual
 | **Auditor's duty & assurance** | Read and consider for material inconsistencies with the statements or the auditor's knowledge, and remain alert for material misstatements; provides **no assurance** |
 | **If statements are wrong** | Treat as a financial statement misstatement; modify the opinion if material and uncorrected |
 | **If other information is wrong** | Ask management (and then governance) to correct it; if uncorrected before issuance, describe it in the Other Information section (nonissuers) or consider an explanatory paragraph (issuers), or withhold/withdraw |
-| **Reporting (nonissuers)** | Separate "Other Information" section required whenever some or all other information is obtained by the report date; omitted if none is obtained by then (still read when received) |
+| **Reporting (nonissuers)** | Separate "Other Information" section required when all of the other information is obtained by the report date; omitted if any is still to come (still read when received) |
 | **Reporting (issuers)** | No separate section required; covers Form 10-K and annual reports, while 1933 Act registration statements follow separate securities-filings standards |
 
 ---

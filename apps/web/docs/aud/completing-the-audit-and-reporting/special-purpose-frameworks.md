@@ -152,7 +152,7 @@ stack max=500000 GAAP: three of twelve months expensed in Year 1
 
 "Special-purpose" does not mean "anything other than U.S. GAAP." A **general-purpose framework** is designed to meet the common needs of a wide range of users, and the frameworks set by the bodies the AICPA's Council designates are general-purpose: U.S. GAAP as set by the FASB (including the private company alternatives it offers), the GASB's standards for state and local governments, and **International Financial Reporting Standards (IFRS)** as issued by the International Accounting Standards Board (IASB). Statements prepared under them are audited and reported on under standard GAAS reporting rules for general-purpose financial statements, not the special-purpose framework standard. The opinion names the framework, for example "in accordance with International Financial Reporting Standards as issued by the International Accounting Standards Board," and the report needs no Basis of Accounting paragraph and no restricted-use alert.
 
-Going the other way, a framework written by a respected body can still be special-purpose. The AICPA's **Financial Reporting Framework for Small- and Medium-Sized Entities (FRF for SMEs)** is a set of simplified accrual-basis principles, a blend of traditional accounting methods and accrual income tax methods, that a privately held company may choose instead of GAAP. It is not GAAP, and the AICPA places it in the other-basis category, so its statements are audited under the special-purpose framework standard, and the report includes a Basis of Accounting paragraph but no alert, like any other-basis report.
+Going the other way, a framework written by a respected body can still be special-purpose. The AICPA's **Financial Reporting Framework for Small- and Medium-Sized Entities (FRF for SMEs)** is a set of simplified accrual-basis principles, a blend of traditional accounting methods and accrual income tax methods, that a privately held company may choose instead of GAAP. It is not GAAP, and the AICPA places it in the other-basis category, so its statements are audited under the special-purpose framework standard, and the report includes a Basis of Accounting paragraph but no restricted-use alert, since the framework is published for anyone to read.
 
 **Example:** Grizzly Inc. prepares IFRS statements for its foreign lenders, and Cub Entertainment prepares FRF for SMEs statements. Honeycomb & Hollow LLP reports on Grizzly's as general-purpose financial statements, with an opinion that refers to IFRS as issued by the IASB and no Basis of Accounting paragraph. It reports on Cub Entertainment's as special-purpose financial statements, with an opinion that refers to FRF for SMEs and a Basis of Accounting paragraph.
 
@@ -216,7 +216,7 @@ Polar Inc., a nonissuer owned by a European group, prepares its financial statem
 - [o] An opinion on IFRS, with no Basis of Accounting paragraph
   > IFRS as issued by the IASB is a general-purpose framework. The report follows standard general-purpose GAAS reporting, with an opinion that names IFRS, and needs no paragraph saying the framework is not U.S. GAAP.
 - An opinion on IFRS, with an alert restricting the report's use
-  > A restricted-use alert is required only for contractual-basis statements and for regulatory-basis statements not intended for general use. IFRS statements are general-purpose.
+  > A restricted-use alert is for special-purpose statements that suit only certain users, such as contractual-basis statements. IFRS statements are general-purpose.
 - An opinion on IFRS, plus a Basis of Accounting paragraph stating it is not GAAP
   > The Basis of Accounting paragraph is required for the special-purpose frameworks under GAAS. IFRS as issued by the IASB is not one of them.
 - An adverse opinion on U.S. GAAP, with a separate opinion on IFRS
@@ -355,13 +355,13 @@ Ursa could have used GAAP, so management had a choice of frameworks. In that cas
 
 ### When the Report Restricts Its Use {/* #when-the-report-restricts-its-use */}
 
-For two of the frameworks, the auditor's report must also include an **alert that restricts the use** of the report: statements prepared on a **contractual basis**, and statements prepared on a **regulatory basis** (unless they are intended for general use, discussed below). The alert goes in an other-matter paragraph, usually headed "Restriction on Use," and states that the report is intended solely for the information and use of the specified parties, such as the parties to the contract or the regulator and the entity's management, and is not intended to be and should not be used by anyone else. No alert is required for the cash basis, the tax basis, or the other basis.
+For two of the frameworks, the auditor's report must also include an **alert that restricts the use** of the report: statements prepared on a **contractual basis**, and statements prepared on a **regulatory basis** (unless they are intended for general use, discussed below). The alert goes in an other-matter paragraph, usually headed "Restriction on Use," and states that the report is intended solely for the information and use of the specified parties, such as the parties to the contract or the regulator and the entity's management, and is not intended to be and should not be used by anyone else. No alert is required for the cash basis or the tax basis. A report on an **other basis** usually has none either, but it needs one when the criteria suit only a few users who understand them, or are available only to certain parties.
 
 | Framework | Restricted-use alert? |
 |---|---|
 | **Cash basis** | No |
 | **Tax basis** | No |
-| **Other basis** | No |
+| **Other basis** | Usually no; yes if the criteria suit, or are available to, only certain users |
 | **Regulatory basis** | Yes, unless the statements are intended for general use |
 | **Contractual basis** | Yes |
 
@@ -560,7 +560,7 @@ table Left out | Cash basis | GAAP
 | **Fair presentation** | Suitable titles, an adequate description of the framework and how it differs from GAAP, and informative disclosures for GAAP-like items |
 | **Opinion** | In accordance with the special-purpose framework; on GAAP as well only for regulatory-basis statements intended for general use |
 | **Basis of Accounting paragraph** | Required emphasis-of-matter paragraph, except for regulatory-basis statements intended for general use |
-| **Restricted-use alert** | Contractual basis and regulatory basis (unless intended for general use) |
+| **Restricted-use alert** | Contractual basis, regulatory basis (unless intended for general use), and an other basis whose criteria suit, or are available to, only certain users |
 | **General-use regulatory statements** | Opinion on GAAP (usually adverse) plus an opinion on the regulatory basis; no Basis of Accounting paragraph and no alert |
 
 ## Review Questions {/* #review-questions */}
@@ -702,7 +702,7 @@ Honeycomb & Hollow LLP audits four sets of financial statements, each fairly pre
 - [o] Panda Industries' statements under the accounting provisions of its franchise agreement
   > Accounting provisions in an agreement with a third party other than a regulator form a contractual basis, and a report on contractual-basis statements must include an alert restricting its use.
 
-A restricted-use alert is required for statements on a contractual basis and for regulatory-basis statements not intended for general use. Panda's statements follow the accounting provisions of an agreement with a party other than a regulator, so they are on a contractual basis, and the report must restrict its use to the specified parties, such as Panda's management and the franchisor. Kodiak's tax basis and Sloth Bear's cash basis need no alert. Grizzly Mutual's statutory statements are intended for general use, so the report gives an opinion on GAAP (usually adverse) and an opinion on the statutory basis, and an alert would not be appropriate.
+Contractual-basis statements, and regulatory-basis statements not intended for general use, need a restricted-use alert. Panda's statements follow the accounting provisions of an agreement with a party other than a regulator, so they are on a contractual basis, and the report must restrict its use to the specified parties, such as Panda's management and the franchisor. Kodiak's tax basis and Sloth Bear's cash basis need no alert. Grizzly Mutual's statutory statements are intended for general use, so the report gives an opinion on GAAP (usually adverse) and an opinion on the statutory basis, and an alert would not be appropriate.
 
 ```drawing
 id: FIG-AUD-01447

@@ -193,11 +193,11 @@ note @wh Page 3 is still wrong? ;; We say so __@wh2* here__
 # Does every report have __@ti2 this section__?
 table  | Nonissuer (AICPA) | Issuer (PCAOB)
 - @q1 We read the other pages | Yes | Yes
-- @q2 Our report has a section on them | __@non2* Yes__ ;; If we had any by the report date | __@iss2=yellow* Not required__
+- @q2 Our report has a section on them | __@non2* Yes__ ;; If we had all of them by the report date | __@iss2=yellow* Not required__
 - @q3 An error is still there | Describe it in that section | Consider adding a paragraph
 ```
 
-So what does our report say about page 3? Grizzly isn't a public company, so the report has [ti1] a section for it. [d1] It says that [d1a] management is responsible for the other information, and it lists what we read. [d3] Then it says that our opinion, quote, [d3a] "does not cover the other information, and we [d3b] do not express an opinion or any form [d3c] of assurance thereon." [wh] And if page 3 is still wrong, [wh2] this is where we say so. [non] Does every report have [ti2] this section? [q1] The duty to read is the same under both sets of rules. [q2] For a company that isn't public, the section is there [non2] whenever we had some of the other information by the report date. For a public company, it [iss2] isn't required. [q3] There, if an error isn't fixed, the auditor thinks about adding a paragraph that describes it.
+So what does our report say about page 3? Grizzly isn't a public company, so the report has [ti1] a section for it. [d1] It says that [d1a] management is responsible for the other information, and it lists what we read. [d3] Then it says that our opinion, quote, [d3a] "does not cover the other information, and we [d3b] do not express an opinion or any form [d3c] of assurance thereon." [wh] And if page 3 is still wrong, [wh2] this is where we say so. [non] Does every report have [ti2] this section? [q1] The duty to read is the same under both sets of rules. [q2] For a company that isn't public, the section is there [non2] if we had all of the other information by the report date. For a public company, it [iss2] isn't required. [q3] There, if an error isn't fixed, the auditor thinks about adding a paragraph that describes it.
 
 ## The schedule that the bank wants (supp)
 

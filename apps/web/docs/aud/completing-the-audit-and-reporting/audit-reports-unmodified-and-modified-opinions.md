@@ -59,7 +59,7 @@ Bear Co., a nonissuer, receives an unmodified opinion. In which of the following
 - Opinion
   > The Opinion section identifies the entity, the statements, and the periods, and states the opinion under the named framework. It does not describe the audit work.
 - Basis for Opinion
-  > This section states that the audit followed GAAS, that the auditor is independent, and that the evidence is sufficient and appropriate. It refers to the auditor's responsibilities section for the description of the audit.
+  > This section states that the audit followed GAAS, that the auditor is required to be independent, and that the evidence is sufficient and appropriate. It refers to the auditor's responsibilities section for the description of the audit.
 - Responsibilities of Management
   > This section describes management's responsibility for designing, implementing, and maintaining internal control relevant to the statements. The auditor's own consideration of internal control is described elsewhere.
 - [o] Auditor's Responsibilities
@@ -418,14 +418,14 @@ For each matter that was communicated or required to be communicated to the audi
 
 <Picture name="magnifier" />
 
-**Key audit matters (KAMs)**, governed by AICPA auditing standards (GAAS), are the nonissuer counterpart of CAMs. They are the matters that, in the auditor's professional judgment, were of **most significance** in the audit of the current period, selected from the matters communicated with those charged with governance. Unlike CAMs, KAMs are **optional**: the auditor reports them only when engaged to do so, or when law or regulation requires it.
+**Key audit matters (KAMs)**, governed by AICPA auditing standards (GAAS), are the nonissuer counterpart of CAMs. They are the matters that, in the auditor's professional judgment, were of **most significance** in the audit of the current period, selected from the matters communicated with those charged with governance. Unlike CAMs, KAMs are **optional**: the auditor reports them only when engaged to do so.
 
 For each KAM, the auditor describes why it was considered one of the most significant matters, how it was addressed in the audit, and where it is disclosed in the financial statements, if applicable. If the auditor is engaged to report KAMs and concludes there are none, the report says so. Two kinds of matters are KAMs by their nature but are not described in the KAM section: a matter that causes a qualified opinion, and substantial doubt about going concern. Each is reported in its own section (Basis for Qualified Opinion, or the going concern section), and the KAM section refers to it. The auditor does **not** report KAMs when expressing an adverse opinion or disclaiming an opinion, unless law or regulation requires them. With a disclaimer in particular, describing individual matters could suggest the auditor obtained more evidence than it did.
 
 | | KAMs | CAMs |
 |---|---|---|
 | **Whose report** | A nonissuer's | An issuer's |
-| **Required?** | Only when the auditor is engaged to report them, or a law requires them | Yes, at most issuers |
+| **Required?** | Only when the auditor is engaged to report them | Yes, at most issuers |
 | **Chosen from** | Matters communicated with those charged with governance | Matters communicated, or required to be, to the audit committee |
 | **Which matters** | Those of most significance in the audit | Those that involved especially challenging, subjective, or complex judgment |
 
@@ -953,7 +953,7 @@ fork
 |---|---|
 | **Nonissuer vs. issuer report** | Both put Opinion first, then Basis for Opinion. Nonissuer reports (GAAS) have separate sections for Management's Responsibilities and Auditor's Responsibilities; issuer reports (PCAOB) fold responsibilities into Basis for Opinion and add PCAOB registration, **CAMs**, and **auditor tenure** |
 | **Report date** | No earlier than the date the auditor obtains sufficient appropriate evidence (including documentation review, complete statements with notes, and management taking responsibility); marks the end of the search for subsequent events |
-| **CAMs (issuers) and KAMs (nonissuers)** | **CAMs** (required for most issuers, except EGCs, broker-dealers, etc.) relate to material accounts/disclosures communicated to the audit committee involving especially challenging, subjective, or complex judgment; **KAMs** are optional unless engaged or required. Neither is reported with an adverse opinion or disclaimer |
+| **CAMs (issuers) and KAMs (nonissuers)** | **CAMs** (required for most issuers, except EGCs, broker-dealers, etc.) relate to material accounts/disclosures communicated to the audit committee involving especially challenging, subjective, or complex judgment; **KAMs** are reported only when the auditor is engaged to report them. Neither is reported with an adverse opinion or disclaimer |
 | **Modified opinions matrix** | Material misstatement: **qualified** (material, not pervasive) or **adverse** (material and pervasive). Scope limitation: **qualified** (material, not pervasive) or **disclaimer** (material and pervasive) |
 | **Pre-acceptance scope limitation** | If management imposes a limitation before acceptance expected to force a disclaimer, decline the audit unless law or regulation requires it |
 | **Disclaimer report changes** | States the auditor was "engaged to audit," omits the sufficient-appropriate-evidence statement, revises auditor responsibilities, and omits CAMs/KAMs |
@@ -985,18 +985,18 @@ Both report models put the opinion first and follow it with the basis for the op
 
 <MultipleChoice id="MCQ-AUD-00904">
 
-Grizzly Industries is an emerging growth company that files with the SEC. Kodiak Partners is a nonissuer whose auditor is neither engaged nor legally required to report key audit matters. Which of the two auditors' reports must include a section on critical or key audit matters?
+Grizzly Industries is an emerging growth company that files with the SEC. Kodiak Partners is a nonissuer whose auditor is not engaged to report key audit matters. Which of the two auditors' reports must include a section on critical or key audit matters?
 
 - [o] Neither report
-  > Audits of emerging growth companies are exempt from the CAM requirements, and key audit matters are reported only when the auditor is engaged to report them or law or regulation requires them.
+  > Audits of emerging growth companies are exempt from the CAM requirements, and key audit matters are reported only when the auditor is engaged to report them.
 - Grizzly's report only
   > Grizzly is an issuer, but audits of emerging growth companies are exempt from the CAM requirements. The auditor may include CAMs voluntarily but need not.
 - Kodiak's report only
-  > Key audit matters are optional for nonissuers: the auditor reports them only when engaged to, or when law or regulation requires it.
+  > Key audit matters are optional for nonissuers: the auditor reports them only when engaged to.
 - Both reports
   > Neither requirement applies: Grizzly's audit is exempt from CAMs, and Kodiak has not engaged its auditor to report key audit matters.
 
-CAMs are required in issuer audit reports except for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and certain employee benefit plans. Key audit matters, the nonissuer counterpart, are reported only when the auditor is engaged to report them or law or regulation requires it. So neither report needs the section, although Grizzly's auditor could include CAMs voluntarily and Kodiak could engage its auditor to report key audit matters.
+CAMs are required in issuer audit reports except for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and certain employee benefit plans. Key audit matters, the nonissuer counterpart, are reported only when the auditor is engaged to report them. So neither report needs the section, although Grizzly's auditor could include CAMs voluntarily and Kodiak could engage its auditor to report key audit matters.
 
 </MultipleChoice>
 

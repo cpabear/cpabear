@@ -64,9 +64,9 @@ Clean opinion on an element after a disclaimer: three conditions
 
 ???
 
-1. No law or regulation prohibits it.
-2. The report is **not published together** with the report containing the disclaimer.
-3. The element is **not a major portion** of the complete set.
+1. The report is **not published together** with the report containing the disclaimer.
+2. The element is **not a major portion** of the complete set.
+3. It is not, and is not based on, **equity or net income**.
 
 The same conditions apply after an adverse opinion.
 

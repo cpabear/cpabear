@@ -19,7 +19,7 @@
       "preset": "mcq-concept",
       "text": "The question tests the holding period, which decides whether a capital gain is short-term or long-term. The idea is that the Code gives better rates to investments held more than a year, and a few rules let property carry over time from earlier shares or ignore the actual time held.\n\nThe rule: property held one year or less is short-term, and property held more than one year is long-term. The holding period begins the day after the property is acquired and includes the day it is sold. Some property takes its holding period from elsewhere:\n\n- Inherited property is always long-term.\n- In a wash sale, the holding period of the shares sold tacks on to the replacement shares.\n- For a gift, the donor's holding period tacks on when the donee uses the donor's basis.\n\nFor Jordan, the Polar shares are inherited, so their $6,000 gain is long-term even though they were held only a few months in all. The new Kodiak shares pick up the 3 years Jordan held the shares sold in the wash sale, so their $5,000 gain is long-term too. The Grizzly shares' holding period started April 11, 2025, so the April 10, 2026, sale came after exactly one year, which is short-term. Long-term gain is $6,000 + $5,000 = $11,000.\n\nSee [Holding Period](/textbooks/reg/property-transactions/gains-and-losses#holding-period).",
       "followups": [
-        "When does a gift's holding period start on the gift date?",
+        "When does a gift's own holding period start?",
         "What sale date would make the Grizzly gain long-term?",
         "Why do wash sale replacement shares get the old holding period?"
       ],

@@ -23,7 +23,7 @@ Emphasis-of-matter paragraph: three features
 
 ???
 
-1. A **separate section** with a heading that includes "Emphasis of Matter."
+1. A **separate section**, usually headed "Emphasis of Matter."
 2. A clear **reference to the matter** and to the note that discloses it.
 3. A statement that the **opinion is not modified** with respect to the matter.
 

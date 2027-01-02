@@ -493,10 +493,10 @@ A **guaranteed payment** is a payment to a partner for services or for the use o
 |--------|-----------|
 | To the **partnership** | Deductible as an ordinary business expense (reduces ordinary income) |
 | To the **receiving partner** | **Ordinary income**, whether or not the partnership has income |
-| Self-employment tax | Payments for **services** are **subject to SE tax** (for both general and limited partners); payments for the **use of capital** are ordinary income, **not** SE income |
+| Self-employment tax | Payments for **services** are **subject to SE tax** for every partner; payments for the **use of capital** are too for a **general partner**, but not for a limited partner |
 | Timing | Included in the partner's tax year in which the partnership's tax year ends |
 
-Schedule K separates guaranteed payments for **services** (line 4a) from guaranteed payments for the **use of capital** (line 4b) because their self-employment tax treatment differs. A guaranteed payment for services is subject to SE tax whether received by a general partner or a limited partner. A guaranteed payment for the use of capital (such as a fixed annual return on a partner's capital balance, owed regardless of partnership profit) is deductible by the partnership and ordinary income to the partner, but it is **not** self-employment income.
+Schedule K separates guaranteed payments for **services** (line 4a) from guaranteed payments for the **use of capital** (line 4b) because the difference matters for a limited partner's self-employment tax. A guaranteed payment for the use of capital is, for example, a fixed annual return on what a partner put in, owed whatever the profit. Both kinds are deductible by the partnership and ordinary income to the partner. In a partnership that carries on a business, both are also self-employment income to a **general partner**. A **limited partner** owes self-employment tax only on the payments for services.
 
 > **Example:** Jamie receives the \$60,000 guaranteed payment from Grizzly Partners for management services. Grizzly Partners deducts the \$60,000. Jamie reports \$60,000 of ordinary income, and it is self-employment income to her, even if Grizzly Partners has a loss for the year.
 
@@ -945,7 +945,7 @@ Judy cannot choose the order. If the 2027 loss went first, she would deduct \$55
 
 ## Self-employment tax {/* #self-employment-tax */}
 
-A general partner's distributive share of ordinary business income is **self-employment income**, and so is any guaranteed payment for **services**. A guaranteed payment for the **use of capital** is ordinary income to the partner, **not** self-employment income. A **limited partner's** distributive share is generally not self-employment income, although guaranteed payments for services still are.
+A general partner's distributive share of ordinary business income is **self-employment income**, and so are the partner's guaranteed payments, whether for **services** or for the **use of capital**. A **limited partner's** distributive share is generally not self-employment income, and neither is a guaranteed payment to a limited partner for the use of capital. Guaranteed payments to a limited partner for services still are.
 
 In the Grizzly Partners example, Jamie's self-employment income is her \$100,000 share of ordinary business income plus her \$60,000 guaranteed payment, or \$160,000, and Sarah's is her \$100,000 share. Their shares of the capital gain are not self-employment income.
 
@@ -1227,13 +1227,13 @@ A general partnership combines pass-through taxation with management flexibility
 | Formation and basis | No gain or loss on property contributed for a partnership interest; carryover inside and outside basis; services for a capital interest are ordinary income at FMV |
 | Ordinary vs. separately stated | Page 1 nets trade or business items; capital gains/losses, Section 1231, dividends/interest, charitable gifts, and Section 179 flow separately on Schedule K |
 | Nondeductible items | Penalties, entertainment, 50% of client meals, and (from 2026) 100% of employer-convenience on-premises meals reduce outside basis without a deduction |
-| Guaranteed payments | Deductible on Form 1065 page 1, ordinary income to partner; **services** are subject to SE tax (line 4a), **use of capital** is not SE income (line 4b); excluded from QBI |
+| Guaranteed payments | Deductible on Form 1065 page 1, ordinary income to partner; subject to SE tax for a general partner; for a limited partner, only payments for **services** (line 4a), not those for the **use of capital** (line 4b); excluded from QBI |
 | Partner health insurance | Deducted as a guaranteed payment by the partnership; included in partner income; eligible for above-the-line self-employed health insurance deduction |
 | Org / start-up / syndication | Up to \$5,000 each for organizational and start-up costs (phased out dollar for dollar above \$50,000), remainder amortized over 180 months; syndication costs never deductible |
 | QBI (Section 199A) | Up to 20% deduction claimed by partners (made permanent by OBBBA); guaranteed payments are excluded from QBI |
 | Outside basis (BASE) | Beginning + contributions + income + debt share increases - distributions - debt share decreases - nondeductible expenses - losses (never below \$0) |
 | Loss limits (in order) | (1) Outside basis, (2) At-risk, (3) Passive activity, (4) Excess business loss (\$256,000/\$512,000 for 2026; \$264,000/\$528,000 for 2027) |
-| Self-employment tax | General partners pay SE tax on ordinary business income and guaranteed payments for services; excludes rentals, interest, dividends, capital/Section 1231 gains, and guaranteed payments for capital |
+| Self-employment tax | General partners pay SE tax on ordinary business income and guaranteed payments; limited partners, only on guaranteed payments for services; excludes rentals, interest, dividends, and capital/Section 1231 gains |
 | Distributions | Current: generally tax free, property takes carryover basis capped at outside basis, no loss recognized. Liquidating: outside basis shifts to distributed property; loss only if cash, unrealized receivables, and inventory are received |
 
 ## Review Questions {/* #review-questions */}

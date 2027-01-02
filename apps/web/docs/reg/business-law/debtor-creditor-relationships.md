@@ -852,7 +852,7 @@ Bankruptcy distributes assets like a waterfall, filling each class in full befor
 | 3 | **G** | **Gap claims** in an involuntary case (ordinary-course debts arising between the filing and the order for relief) |
 | 4 | **W** | **Wages, salaries, and commissions** earned within 180 days before filing (or before business cessation, if earlier), up to **\$17,150** per person |
 | 5 | **E** | **Contributions to employee benefit plans** for services within 180 days before filing, up to **\$17,150 per covered employee minus priority wages already paid** to those employees |
-| 6 | **G** | **Grain producers and U.S. fishermen** claims against grain storage or fish processing facilities, up to **\$8,425** per person |
+| 6 | **G** | **Grain producers and U.S. fishermen** claims against grain storage or fish processing facilities, up to **\$8,450** per person |
 | 7 | **C** | **Consumer deposits** paid by individuals for personal, family, or household goods or services never provided, up to **\$3,800** per individual (business deposits do not qualify) |
 | 8 | **T** | **Certain taxes** owed to governmental units (such as recent income taxes and trust-fund payroll taxes) |
 | 9 | **I** | **Personal injury or death claims** caused by unlawful operation of a motor vehicle, vessel, or aircraft while intoxicated (DUI) |
@@ -860,7 +860,7 @@ Bankruptcy distributes assets like a waterfall, filling each class in full befor
 
 <Picture name="three-workers" />
 
-Bankruptcy dollar caps are adjusted every three years for inflation; the amounts above (\$17,150 for wages and employee benefit plans, \$8,425 for grain producers and fishermen, and \$3,800 for consumer deposits) apply to cases filed on or after April 1, 2025. Watch two frequent exam traps: first, the **employee benefit-plan cap is offset** by priority wage claims already paid to the covered employees (so total wage plus benefit priority cannot exceed \$17,150 per covered employee); second, the **consumer deposit priority covers only individuals** buying for personal, family, or household use, so a business customer's deposit drops straight to general unsecured claims. Any amount above a cap, or earned outside the 180-day window, becomes a general unsecured claim.
+Bankruptcy dollar caps are adjusted every three years for inflation; the amounts above (\$17,150 for wages and employee benefit plans, \$8,450 for grain producers and fishermen, and \$3,800 for consumer deposits) apply to cases filed on or after April 1, 2025. Watch two frequent exam traps: first, the **employee benefit-plan cap is offset** by priority wage claims already paid to the covered employees (so total wage plus benefit priority cannot exceed \$17,150 per covered employee); second, the **consumer deposit priority covers only individuals** buying for personal, family, or household use, so a business customer's deposit drops straight to general unsecured claims. Any amount above a cap, or earned outside the 180-day window, becomes a general unsecured claim.
 
 When the money runs out inside a class, the creditors in that class share what is left in proportion to their claims. That is how the general creditors are usually paid, and it can happen in a priority class too.
 
@@ -1142,7 +1142,7 @@ fork
 | Chapter 7 | Liquidation; exemptions (federal or state opt-out); means test for above-median individual consumer debtors; discharge for individuals only |
 | Chapter 11 | Reorganization; debtor in possession; Subchapter V debt cap \$3,424,000 (eff. April 1, 2025) |
 | Chapter 13 | Individuals with regular income; 3- to 5-year plan; debt limits \$526,700 unsecured / \$1,580,125 secured (eff. April 1, 2025) |
-| Priority waterfall | Secured collateral first, then SAGWEGCTI (wages/benefits \$17,150 with offset, grain/fishermen \$8,425, consumer deposits \$3,800), then general unsecured pro rata |
+| Priority waterfall | Secured collateral first, then SAGWEGCTI (wages/benefits \$17,150 with offset, grain/fishermen \$8,450, consumer deposits \$3,800), then general unsecured pro rata |
 | Nondischargeable debts | WAFTED: willful injury and DUI, alimony/support, fraud/embezzlement/fiduciary defalcation (plus \$900/90-day luxury goods and \$1,250/70-day cash advances), recent taxes, student loans, unlisted debts and fines |
 | Preferences | 90 days (1 year for insiders); exceptions for contemporaneous exchange, ordinary course, subsequent new value, and 30-day PMSI |
 | Fraudulent transfers | 2 years before filing |

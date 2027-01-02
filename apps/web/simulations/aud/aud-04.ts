@@ -1849,13 +1849,13 @@ const reportParagraphs: TbsQuestion = {
         " ",
         segment(
           "placement",
-          "Each emphasis-of-matter paragraph will appear in its own section of the report, with a heading that includes \"Emphasis of Matter.\"",
+          "Each emphasis-of-matter paragraph will appear in its own section of the report, with a heading such as \"Emphasis of Matter.\"",
           [
             "Each emphasis-of-matter paragraph will appear within the Opinion section, directly after the opinion paragraph.",
             "Each emphasis-of-matter paragraph will appear within the Basis for Opinion section, with no heading of its own.",
           ],
           "original",
-          "AU-C 706 places an emphasis-of-matter paragraph in a separate section of the report, with an appropriate heading that includes the term \"Emphasis of Matter.\" Placing it inside the Opinion or Basis for Opinion section could make it look like part of the opinion.",
+          "AU-C 706 places an emphasis-of-matter paragraph in a separate section of the report, with an appropriate heading, which must include the term \"Emphasis of Matter\" when the report also has key audit matters. Placing it inside the Opinion or Basis for Opinion section could make it look like part of the opinion.",
         ),
       ),
       rp(

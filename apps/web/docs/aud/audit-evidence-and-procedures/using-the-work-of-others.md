@@ -575,13 +575,13 @@ The rules differ by the kind of client. For an issuer, PCAOB standards do not fo
 ```drawing
 id: FIG-AUD-01072
 # The kind of client decides where a mention may go
-text: A table. Mention the appraiser?, Nonissuer: By law, or in a key audit matter; Issuer: No rule against it. Share responsibility?, Nonissuer: Never; Issuer: Never.
+text: A table. Mention the appraiser?, Nonissuer: Only in a key audit matter; Issuer: No rule against it. Share responsibility?, Nonissuer: Never; Issuer: Never.
 table Opinion not modified | Nonissuer | Issuer
-- Mention the appraiser? | By law, or in a key audit matter | __No rule against it__
+- Mention the appraiser? | Only in a key audit matter | __No rule against it__
 - Share responsibility? | Never | Never
 [phone]
 table | Nonissuer | Issuer
-- Mention? | In two cases | __Allowed__
+- Mention? | In one case | __Allowed__
 - Share responsibility? | Never | Never
 ```
 

@@ -106,8 +106,9 @@ Special-purpose bases needing a restricted-use alert
 
 - **Contractual** basis: always.
 - **Regulatory** basis: unless the statements are intended for general use.
+- **Other** basis: only if its criteria suit, or are available to, certain users.
 
-The cash, tax, and other bases need no alert. The alert goes in an **other-matter paragraph**, usually headed "Restriction on Use."
+The cash and tax bases need none. The alert goes in an **other-matter paragraph**, usually headed "Restriction on Use."
 
 ## regulatory-general-use-opinions
 title: Regulatory basis for general use
