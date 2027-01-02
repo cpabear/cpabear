@@ -422,6 +422,15 @@ For each matter that was communicated or required to be communicated to the audi
 
 For each KAM, the auditor describes why it was considered one of the most significant matters, how it was addressed in the audit, and where it is disclosed in the financial statements, if applicable. If the auditor is engaged to report KAMs and concludes there are none, the report says so. Two kinds of matters are KAMs by their nature but are not described in the KAM section: a matter that causes a qualified opinion, and substantial doubt about going concern. Each is reported in its own section (Basis for Qualified Opinion, or the going concern section), and the KAM section refers to it. The auditor does **not** report KAMs when expressing an adverse opinion or disclaiming an opinion, unless law or regulation requires them. With a disclaimer in particular, describing individual matters could suggest the auditor obtained more evidence than it did.
 
+| | KAMs | CAMs |
+|---|---|---|
+| **Whose report** | A nonissuer's | An issuer's |
+| **Required?** | Only when the auditor is engaged to report them, or a law requires them | Yes, at most issuers |
+| **Chosen from** | Matters communicated with those charged with governance | Matters communicated, or required to be, to the audit committee |
+| **Which matters** | Those of most significance in the audit | Those that involved especially challenging, subjective, or complex judgment |
+
+**Example.** Cub Cabins Corp., a nonissuer, rents out cabins. Its bank wants more than an opinion, so Cub Cabins engages its auditor to report KAMs. During the year, Cub Cabins bought a ferry company and recorded \$3,000,000 of goodwill. Of everything the auditor discussed with the board, this mattered most. The KAM section says why (the value of the goodwill rests on a forecast of how many people will ride the ferry), how the audit addressed it (the auditor compared management's past forecasts with what really happened and tested the assumptions in the new one), and where to read more (Note 6).
+
 <MultipleChoice id="MCQ-AUD-00893">
 
 The auditor of Kodiak Partners, a nonissuer, is engaged to communicate key audit matters. Substantial doubt about going concern exists, Kodiak's disclosure of it is adequate, and the opinion is unmodified. How should the report present the going concern matter?

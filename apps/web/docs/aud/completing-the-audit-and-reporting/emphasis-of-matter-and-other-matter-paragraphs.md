@@ -381,9 +381,13 @@ PCAOB standards do not use the terms "emphasis of matter" or "other matter." Ins
 
 - There is **substantial doubt** about the company's ability to continue as a going concern
 - A **change in accounting principle** or the **correction of a material misstatement** materially affects comparability
+- The **reporting entity** changes, unless the change comes from a transaction or event, such as buying or selling a subsidiary
 - The auditor **divides responsibility** with a referred-to auditor
+- The auditor issues **separate reports** on the financial statements and on internal control, so that each refers to the other
+- Management must report on internal control, but the auditor was not engaged to audit it
+- Required supplementary information is missing or departs materially from its guidelines, or other information is materially inconsistent with the statements
 
-The auditor may also add an **emphasis paragraph** to draw attention to a matter such as significant related party transactions, an unusually important subsequent event, or an uncertainty, provided the matter is disclosed in the financial statements. As with the AICPA paragraphs, none of these changes the opinion.
+The auditor may also add an **emphasis paragraph** to draw attention to a matter such as significant related party transactions, an unusually important subsequent event, an uncertainty about a major lawsuit, or the fact that the company is part of a larger group, provided the matter is disclosed in the financial statements. It has an appropriate title, and it is never required. As with the AICPA paragraphs, none of these changes the opinion.
 
 | Scenario | Nonissuer report | Issuer report |
 |---|---|---|
@@ -414,6 +418,27 @@ PCAOB standards separate required explanatory language from optional emphasis. E
 
 </MultipleChoice>
 
+### Writing the Paragraphs in an Issuer's Report {/* #writing-the-paragraphs-in-an-issuers-report */}
+
+Polar Energy Inc., an issuer, builds wind farms. Its Year 2 statements are fairly presented, so the opinion is unqualified. Three things happened during the year, though, and each leads to a different answer.
+
+- **A loan that it may not be able to repay.** Polar Energy has \$8,000,000 of cash and a \$60,000,000 loan due in April, Year 3, and no bank has promised it a new one. Note 2 describes the problem and management's plans, and substantial doubt remains. The report must have an explanatory paragraph, right after the opinion, under a title of its own. It refers to Note 2 and uses the terms "substantial doubt" and "going concern." It has no conditional wording, such as "there may be substantial doubt if no bank lends the company money."
+- **Another firm's work.** Cedar & Pine LLP audited a subsidiary with 20% of the group's assets, and Polar Energy's auditor divides responsibility with it. The report must name the other firm and say how large its part is, in dollars or percentages. Because both firms' opinions are unqualified, the opinion on the group stays unqualified. (A nonissuer's report names the other auditor only if that auditor agrees and its report is presented too.)
+- **A purchase from a director.** Polar Energy paid \$14,000,000 for blades to a company that belongs to a member of its board, and Note 8 discloses it. A related party transaction is not on the PCAOB's list, so the auditor may add an emphasis paragraph or leave the matter to the note.
+
+```drawing
+id: FIG-AUD-01729
+# Does the report need a paragraph?
+text: Three questions about a matter. If a required note leaves it out, the opinion is qualified or adverse. If it is on the PCAOB's list, the report must have an explanatory paragraph. If not, and the auditor wants readers to notice it, the auditor may add an emphasis paragraph.
+fork
+- Is a required note missing? | Yes > Qualified or adverse opinion
+- Is the matter on the PCAOB's list? | Yes > Explanatory paragraph, required
+- Should readers notice it? | No > No paragraph
+- (end) Emphasis paragraph, by choice
+```
+
+An emphasis paragraph has three limits. It cannot fill in for a missing note: if Note 8 left the purchase out, the statements would depart from GAAP, and the opinion would be qualified or adverse. It cannot replace a critical audit matter: if the purchase were one, it would have to be described in that section. And the opinion itself never mentions it. A phrase such as "with the foregoing explanation" in the opinion paragraph would read like an exception, and there is none.
+
 ---
 
 ## Summary {/* #summary */}
@@ -425,7 +450,7 @@ PCAOB standards separate required explanatory language from optional emphasis. E
 | **Other-matter (nonissuers)** | Covers matters outside the statements relevant to the audit, responsibilities, or report; required for a non-reissued predecessor report, reviewed/compiled/unaudited prior periods, an updated opinion that differs, and restricted-use alerts |
 | **Accompanying information** | RSI, supplementary information reported on in relation to the statements, and other information each get their own separate report section under GAAS, not an other-matter paragraph |
 | **Advance communication** | When expecting to include an emphasis-of-matter or other-matter paragraph, the auditor communicates the expectation and proposed wording to those charged with governance |
-| **Issuers (PCAOB)** | Uses required explanatory paragraphs (going concern, consistency, divided responsibility) and optional emphasis paragraphs rather than emphasis-of-matter and other-matter headings |
+| **Issuers (PCAOB)** | Uses required explanatory paragraphs (such as going concern, consistency, and divided responsibility, which names the other firm and the size of its part) and optional emphasis paragraphs rather than emphasis-of-matter and other-matter headings |
 
 ---
 

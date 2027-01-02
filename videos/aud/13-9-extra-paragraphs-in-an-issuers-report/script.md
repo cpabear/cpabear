@@ -1,319 +1,279 @@
 ---
 number: 13.9
 title: Extra paragraphs // in an issuer's report
-subtitle: PCAOB explanatory, optional emphasis, and private-company KAMs
+subtitle: Explanatory paragraphs, emphasis paragraphs, and key audit matters
 bear: balloons
 voice: Boyd
 spoken: shine
-strip: PCAOB explanatory | Optional emphasis | Nonissuer KAMs | Exam traps
-links: Emphasis of Matter and Other Matter Paragraphs: the chapter, practice questions, and a simulation
+links: Emphasis of Matter and Other Matter Paragraphs: the chapter and its practice questions
 ---
 
-## Different labels, same clean opinion (hook)
+## A clean report with more to say (hook)
 
 ```screen
-# Public reports use __@ti1 different labels__
+# Sometimes, a clean report __@a0 has more to say__
 [left 38]
-image shareholders 1:1 w=460
+image megaphone 1:1 w=440
 [right]
-big @iss Issuer reports (PCAOB)
+big @a1 The opinion is __@a1b* clean__
+text @a2 But there is __@a2b one more paragraph__
+text @a3 It says: __@a3b "You should know this"__
+--- @tw
+# There are __@b0 two kinds__
+buckets h=210
+- @b1 ![signs-report] An explanatory paragraph
+  - @b2 The auditor __@b2b* has to__ add it
+- @b3 ![signpost] An emphasis paragraph
+  - @b4 The auditor __@b4b* can choose__ to add it
+text @b5 __@b5b* Neither one__ changes the opinion
+```
+
+A public company can get a clean opinion, and its audit report can still [a0] have more to say. [a1] The opinion says that the statements [a1b] are fair. [a2] But then, there's [a2b] one more paragraph. [a3] It says, [a3b] you should know this. [tw] There are [b0] two kinds. [b1] One is an explanatory paragraph, [b2] and the auditor [b2b] has to add it. [b3] The other is an emphasis paragraph. [b4] There, the auditor [b4b] can choose. [b5] And [b5b] neither one changes the opinion. [title] In this video, we'll follow [polar] one public company. We'll see [must] what has to be in its report, [write] and how to write it. We'll see [may] what the auditor can add, [cant] and what no paragraph can ever do. Then we'll compare [names] the names at a private company, [kam] and see what its report can add: key audit matters.
+
+## One company, three things to know (polar)
+
+```screen
+# Polar Energy Inc. __@c0 builds wind farms__
+[left 38]
+image windmills 1:1 w=480
+[right]
+big @c1 It is __@c1b* an issuer__
 list plain
-- @no No "emphasis of matter" or // "__@no2=yellow* other matter__" headings
-- @ex Required __@ex2* explanatory paragraphs__
-- @em Optional __@em2* emphasis paragraphs__
---- @same
-# Neither kind __@ti2=yellow modifies the opinion__
+- @c2 Anybody can buy __@c2b its stock__
+- @c3 So its audit follows __@c3b the PCAOB__
+- @c4 The opinion is __@c4b* unqualified__, // the PCAOB's word for clean
+--- @th
+# But __@d0 three things__ happened this year
 cards h=230
-- @c1 ![report] Unqualified opinion ;; Statements still // __@c1b* present fairly__
-- @c2 ![notes] Extra paragraph ;; Adds context, never // __@c2b=yellow* fixes a mistake__
-text @rule Clean plus an extra paragraph is still __@rule2* a clean opinion__
---- @two
-# Two reporting tools __@ti3 the exam loves to pair__
-buckets h=200
-- @b1 ![pcaob-board] Public company (PCAOB)
-  - @b1a Required __@b1b* explanatory__ // vs. optional __@b1c* emphasis__
-- @b2 ![magnifier] Private company (AICPA)
-  - @b2a __@b2b* Key audit matters (KAMs)__: // optional, only if engaged
+- @d1 ![loan] A big loan ;; __@d1b Cash is short__
+- @d2 ![company-behind-company] Another auditor ;; It audited __@d2b one part__
+- @d3 ![company-and-owner-table] A deal ;; With __@d3b a director__
+text @d4 The loan and the deal are __@d4b* in the notes__
 ```
 
-Private-company reports use emphasis-of-matter and other-matter headings, [iss] while public-company reports under the Public Company Accounting Oversight Board, or PCAOB, use [ti1] different labels. [no] PCAOB standards don't use emphasis-of-matter or [no2] other-matter headings at all. [ex] Instead, they require [ex2] explanatory paragraphs in specific situations, [em] and allow optional [em2] emphasis paragraphs at the auditor's choice. [same] Remember rule one: neither kind [ti2] modifies the opinion. [c1] The statements still [c1b] present fairly. [c2] An extra paragraph adds context, and never [c2b] fixes a GAAP departure or a missing note. [rule] Clean plus an extra paragraph is still [rule2] a clean opinion. [two] This lesson pairs [ti3] two tools candidates often mix up. [b1] First, for a public company under PCAOB rules, [b1a] required [b1b] explanatory paragraphs versus optional [b1c] emphasis paragraphs. [b2] Second, for a private company under AICPA rules, [b2a] [b2b] key audit matters, or KAMs, which are optional and reported only if engaged. [title] In this video, we'll walk through [explanatory] required PCAOB explanatory paragraphs, then [emphasis] optional emphasis paragraphs, compare [compare] PCAOB and AICPA rules, unpack [kams] key audit matters for a private company, and clear [traps] four classic exam traps.
+Our client is Polar Energy Inc., which [c0] builds wind farms. [c1] It's [c1b] an issuer. In plain words, [c2] it's a public company, and anybody can buy [c2b] its stock. [c3] So its audit follows [c3b] the PCAOB, the Public Company Accounting Oversight Board. [c4] Its statements are fair, and the opinion is [c4b] unqualified, which is the PCAOB's word for clean. [th] But [d0] three things happened this year. [d1] A big loan is due soon, and [d1b] there isn't enough cash to pay it. [d2] Another firm audited [d2b] a company that Polar owns. [d3] And Polar bought its new blades from a company that [d3b] belongs to one of its directors, a member of its own board. [d4] The loan and the deal are both [d4b] in the notes to the statements, so nothing is hidden. But which ones have to be in our report, too?
 
-## Required explanatory paragraphs (explanatory)
+## What has to be there (must)
 
 ```screen
-strip 1
-# Meet __@ti1 Polar Energy Inc.__
+# The PCAOB has __@e0 a list__
 [left 38]
-image windmills 1:1 w=440
+image pcaob-board 1:1 w=440
 [right]
-big @co Polar Energy Inc.
-list plain
-- @pub Public wind-power company: // __@pcaob PCAOB__ standards apply
-- @cln Auditor Clover LLP expresses // an __@unq unqualified opinion__
-- @req Three situations __@req2* require__ // an explanatory paragraph
---- @gc
-# Trigger 1: __@ti2 substantial doubt__ about going concern
-[left 38]
-image going-concern-lifeline 1:1 w=440
-[right]
-note @g1 Properly disclosed in Note 2 ;; Polar Energy Inc. faces a // __@g1b debt maturity crunch__
-note @g2 Issuer report (PCAOB) ;; Required __@g2b* explanatory paragraph__ // right after the opinion
-text @g3 Nonissuer (AICPA) uses a __@g3b* separate going concern section__
---- @con
-# Trigger 2: __@ti3 consistency matters__
-cards h=220
-- @k1 ![two-books] Accounting principle change ;; New credit loss standard // or __@k1b* voluntary switch__
-- @k2 ![pen-change] Error restatement ;; Correcting a material error // in __@k2b* prior statements__
-text @k3 Material effect on comparability: __@k3b* required explanatory paragraph__
---- @condoc
-# How the __@ti3b consistency paragraph__ reads
-[left 58]
-doc Explanatory Paragraph
-- @cd1 As discussed in __@cd1b=line Note 4__ to the
-- @cd1 financial statements, Polar Energy Inc.
-- @cd2 __@cd2b=line changed its method__ of accounting
-- @cd3 for credit losses in Year 2.
-[right]
-note @cd1 Points to the note ;; Clearly identifies // __@cd1c* what changed__
-note @cd3 Clean opinion ;; Never states a // __@cd3b=yellow* qualification__
---- @div
-# Trigger 3: __@ti4 dividing responsibility__
-[left 58]
-doc Opinion on the Financial Statements
-- @d1 We did not audit __@d1b=line North Wind Sub__,
-- @d2 audited by __@d2b=line Cedar & Pine LLP__...
-- @d3 representing __@d3b=line 18% of assets__ and
-- @d3 __@d3c=line 22% of revenues__.
-[right]
-note @d4 Lead auditor (PCAOB) ;; Must __@d4b* name__ the other firm // and state the __@d4c* magnitude__
-note @d5 Still unqualified ;; Never a __@d5b=yellow* qualification__
---- @div2
-# Naming a referred-to firm: __@ti4b PCAOB rules__
-[left 38]
-image audit 1:1 w=440
-[right]
+big @e1 Three to know best
 list numbers
-- @v1 __@v1b* Name__ the referred-to firm // (with its permission)
-- @v2 State the __@v2b* share__ of assets // and revenues it audited
-- @v3 Keep the opinion __@v3b* unqualified__ // if both reports are clean
---- @pred
-# What about a __@ti5 predecessor auditor__?
-strip done 1 @p3 Required triggers
+- @e2 __@e2b* Going concern__: can it stay in business?
+- @e3 __@e3b* Comparing years__: a new accounting // principle, or a big mistake corrected
+- @e4 __@e4b* Dividing responsibility__: another // auditor answers for a part of the audit
+--- @cy
+# Two things make __@ea0 years hard to compare__
+buckets h=210
+- @ea1 ![two-books] A new accounting principle
+  - @ea2 Last year's numbers // __@ea2b used another one__
+- @ea3 ![pen-change] A mistake, corrected
+  - @ea4 Last year's numbers // __@ea4b were wrong__
+text @ea5 Only if the difference is __@ea5b* material__
+--- @ot
+# There are __@eb0 more on the list__
 [left 38]
-image predecessor-auditor-handover 1:1 w=440
+image two-reports-two-readers 1:1 w=440
 [right]
-note @p1 Nonissuer (AICPA / GAAS) ;; If old report is not reissued, // add an __@p1b* other-matter paragraph__
-note @p2 Issuer (PCAOB / SEC filing) ;; Predecessor's report is generally // __@p2b* reissued and included__
-text @p3 Each firm's report covers __@p3b* the years it audited__
+big @eb1 For example: __@eb1b* two separate reports__
+text @eb2 One on the statements, // and one on internal control
+text @eb3 Then each one says that __@eb3b the other exists__
+--- @po
+# So two of the three __@f0 have to be there__
+table Polar Energy Inc. | Does our report have to say it?
+- @f1 A loan that it may not be able to pay | __@f1b* Yes__: going concern
+- @f2 Another firm audited a part | __@f2b* Yes__: dividing responsibility
+- @f3 Blades from a director's company | __@f3b=yellow* No__: our choice
 ```
 
-Let's start with a public company. [co] [ti1] Polar Energy Inc. operates wind farms. [pub] It's an issuer, so our firm, Clover, follows [pcaob] PCAOB standards. [cln] The statements are fair, so the opinion is [unq] unqualified. [req] Yet PCAOB standards [req2] require an explanatory paragraph in three major exam situations. [gc] Trigger one is [ti2] substantial doubt about going concern. [g1] Polar faces a [g1b] debt crunch that Note 2 discloses properly. [g2] Under PCAOB rules, we add a required [g2b] explanatory paragraph right after the opinion. [g3] Contrast that with AICPA rules, which use a [g3b] separate going concern section. [con] Trigger two is [ti3] consistency. [k1] Polar adopts a new credit loss standard or makes a [k1b] voluntary switch in principle. [k2] Or it restates [k2b] prior statements to correct a material error. [k3] Either requires an [k3b] explanatory paragraph. [condoc] Look at [ti3b] how that paragraph reads. [cd1] It points to [cd1b] Note 4, explains [cd1c] [cd2] [cd2b] what changed [cd3] in Year 2, and leaves the opinion clean with no [cd3b] qualification. [div] Trigger three is [ti4] dividing responsibility. [d1] [d1b] North Wind Sub was audited by [d2] [d2b] Cedar & Pine, [d3] making up [d3b] 18% of assets and [d3c] 22% of revenues. [d4] PCAOB requires us to [d4b] name the firm and state the [d4c] magnitude it audited. [d5] Dividing responsibility is [d5b] never a qualification. [div2] Lock in [ti4b] those three rules: [v1] [v1b] name the referred-to firm, [v2] give its [v2b] share of assets and revenues, [v3] and keep the opinion [v3b] unqualified. [pred] What if a [ti5] predecessor audited last year? [p1] For a nonissuer under AICPA rules, GAAS uses an [p1b] other-matter paragraph if the prior report isn't reissued. [p2] For an issuer filing with the SEC, the predecessor's report is generally [p2b] reissued and included, [p3] so each firm covers [p3b] the years it audited.
+The PCAOB has [e0] a list of times when the report needs an explanatory paragraph. [e1] These three matter most. [e2] The first is [e2b] going concern. That's when there's substantial doubt that the company can stay in business. [e3] The second is about [e3b] comparing years. [e4] And the third is [e4b] dividing responsibility. That's when another auditor answers for a part of the audit. [cy] Let's look at the second one again. Two things can make [ea0] years hard to compare. [ea1] Maybe the company has a new accounting principle, [ea2] and last year's numbers [ea2b] used another one. [ea3] Or it found an old mistake and corrected it, [ea4] so last year's numbers [ea4b] were wrong. [ea5] If the difference is [ea5b] material, the reader has to know. [ot] And there are [eb0] more on the list. Here's one that you'll see again soon. [eb1] Sometimes, the auditor writes [eb1b] two separate reports, [eb2] one on the statements, and one on internal control. [eb3] Then each one has to say that [eb3b] the other exists. [po] So look at Polar. [f1] The loan that it may not be able to pay is about going concern, so [f1b] yes, it has to be there. [f2] The other firm? [f2b] Yes, that's on the list, too. So two of the three [f0] have to be in our report. [f3] But the blades [f3b] aren't on the list. That one is our choice.
 
-## Optional emphasis paragraphs (emphasis)
+## How to write it (write)
 
 ```screen
-strip 2
-# When an issuer paragraph is __@ti1 the auditor's choice__
-[left 38]
-image related-party-hidden-string 1:1 w=440
+# Start with __@g0 the loan__
+columns h=430 $
+- @g1 gray Cash | 8000000
+- @g2 green Due in April | 60000000
+text @g3 The plan: a new loan, which __@g3b=yellow no bank has promised__
+--- @pa
+# The paragraph comes __@h0 right after the opinion__
+[left 64]
+doc Ability to Continue as a Going Concern
+- @h1 As discussed in __@h1b=line Note 2__, the Company
+- @h1 does not have enough cash to repay
+- @h1 its loan. This raises __@h2b=line substantial doubt__
+- @h2 about its ability to continue as
+- @h3 __@h3b=line a going concern__.
 [right]
-big @ch Optional emphasis paragraph
+note @h4 Two terms ;; __@h4b* They have to be there__
+--- @if
+# And it can't have __@i0=yellow an "if" in it__
+[left 38]
+image strike-line 1:1 w=440
+[right]
+list
+- (x@i1) @i1 "There may be doubt // __@i1b=yellow if__ no bank lends it money"
+- (v@i2) @i2 "This __@i2b* raises__ substantial doubt"
+--- @an
+# Then, __@j0 the other auditor__
+stack max=100 Polar Energy Inc.'s total assets
+- @j1 gray 80 __@j1b 80%__ ;; __@j6 We audited this__
+- @j2 green 20 __@j2b 20%__ ;; Cedar & Pine LLP audited this
+list numbers
+- @j3 Say __@j3b* who it was__
+- @j4 Say __@j4b* how big its part is__
+- @j5 The opinion is __@j5b still unqualified__: both parts are clean
+```
+
+Let's write the first one. [g0] Here's the loan. [g1] Polar has $8,000,000 of cash. [g2] And in April, it has to pay back $60,000,000. [g3] It plans to get a new loan, but [g3b] no bank has promised one. So there's real doubt. [pa] The paragraph comes [h0] right after the opinion, with a title of its own. [h1] It points to [h1b] Note 2, and it says what the problem is, in a sentence or two. [h2] Then it says that this raises [h2b] substantial doubt about Polar's ability to continue as [h3] [h3b] a going concern. [h4] Those two terms [h4b] have to be there, in those words. [if] And it can't have [i0] an "if" in it. [i1] You can't write that there may be substantial doubt [i1b] if no bank lends it money. [i2] Say it plainly: this [i2b] raises substantial doubt. [an] Now [j0] the other auditor. [j1] We audited [j1b] 80% of Polar's assets. [j2] Another firm, Cedar and Pine, audited [j2b] the other 20%, and its report is clean. [j6] We want to answer only for our own part. So we divide the responsibility, and our report has to tell the reader. [j3] It says [j3b] who the other firm was, [j4] and [j4b] how big its part is. [j5] The opinion is [j5b] still unqualified, because both parts are clean.
+
+## What the auditor can add (may)
+
+```screen
+# The seller is __@ka0 a related party__
+[left 38]
+image related-party-hidden-string 1:1 w=460
+[right]
+big @ka1 New blades: ((@ka1b=black $14,000,000))
 list plain
-- @c1 Always __@c1b* discretionary__ under PCAOB
-- @c2 Matter must be __@c2b* properly disclosed__ // in the financial statements
-- @c3 Never modifies the __@c3b unqualified opinion__
---- @examp
-# Three classic __@ti2 optional emphasis__ subjects
-cards h=210
-- @e1 ![handshake] Related parties ;; Material deals with // __@e1b* CEO-controlled firms__
-- @e2 ![burned] Subsequent event ;; Storm destroys turbines // __@e2b* after year-end__
-- @e3 ![gavel] Pending lawsuit ;; Major litigation with // __@e3b* uncertain outcome__
---- @lit
-# Why a __@ti2b major lawsuit__ is optional
+- @ka2 The seller belongs to __@ka2b a member of its board__
+- @ka3 Would a stranger // __@ka3b=yellow pay the same price?__
+--- @em
+# So we can add __@k0 an emphasis paragraph__
 [left 38]
-image lawyer-reply-scales 1:1 w=440
+image sticky-notes 1:1 w=460
 [right]
-note @lt1 Disclosed in Note 11 ;; Polar Energy Inc. discloses a // __@lt1b big patent lawsuit__
-note @lt2 Required under PCAOB? ;; __@lt2b=yellow* No__: auditor's choice only
-text @lt3 Among uncertainties, only __@lt3b* going concern__ requires a paragraph
---- @unc
-# Trace the __@ti3=yellow uncertainty__ decision fork
-fork
-- @u1 Is the uncertainty __@u1b properly disclosed__? ;; In the financial statement notes | @u2 No > __@u2b=yellow* Modify opinion__ (GAAP departure)
-- @u3 Does it raise __@u3b substantial doubt__ about going concern? ;; Ability to survive a year | @u4 No > __@u4b* Optional emphasis__ paragraph
-- @u5 (end) __@u5b* Required explanatory__ paragraph
---- @nocure
-# What an emphasis paragraph __@ti4=yellow can never do__
-strip done 2 @n3 Always optional
-[left 38]
-image tilted-scale 1:1 w=440
-[right]
-note @n1 Suppose Polar Energy Inc. refuses ;; Leaves out __@n1b=yellow related party purchases__ // from its footnotes
-note @n2 Can an emphasis paragraph replace Note 8? ;; __@n2b=yellow* Never__: cannot cure a missing note
-text @n3 Omitting a required note means // __@n3b* qualified or adverse opinion__
-```
-
-Now look at PCAOB's second tool: [ti1] optional emphasis paragraphs. [ch] Under PCAOB rules, [c1] an emphasis paragraph is always [c1b] discretionary, never required. [c2] The matter must be [c2b] properly disclosed in the notes, [c3] and adding it leaves the [c3b] unqualified opinion untouched. [examp] Look at three classic [ti2] optional emphasis subjects. [e1] Significant related party deals, like Polar buying turbines from a [e1b] firm its CEO controls. [e2] An unusually important subsequent event, like a storm hitting turbines [e2b] after year-end. [e3] Or a major pending lawsuit with an [e3b] uncertain outcome. [lit] Pause on [ti2b] that major lawsuit. [lt1] Polar discloses a [lt1b] big patent lawsuit properly in Note 11. [lt2] Does PCAOB require an explanatory paragraph? [lt2b] No, it's optional. [lt3] Among uncertainties, only [lt3b] going concern requires one. [unc] Follow [ti3] the uncertainty fork. [u1] First, is it [u1b] properly disclosed? [u2] If not, [u2b] modify the opinion for a GAAP departure. [u3] Next, does it raise [u3b] substantial doubt about going concern? [u4] If no, it's an [u4b] optional emphasis paragraph. [u5] If yes, it's a [u5b] required explanatory paragraph. [nocure] And never forget what an emphasis paragraph [ti4] can never do. [n1] Suppose Polar omits [n1b] related party purchases from Note 8. [n2] Can we skip the note and explain them in an emphasis paragraph? [n2b] Never. [n3] An omitted disclosure breaks GAAP and brings a [n3b] qualified or adverse opinion.
-
-## AICPA vs. PCAOB side by side (compare)
-
-```screen
-# Translate the same facts __@ti1 across both rulebooks__
-table tight Properly disclosed scenario | Nonissuer (AICPA) | Issuer (PCAOB)
-- @t1 Going concern doubt | __@t1a* Going concern section__ | __@t1b* Required explanatory__
-- @t2 Principle change or error fix | __@t2a* Required emphasis__ | __@t2b* Required explanatory__
-- @t3 Lawsuit, fire, related parties | Optional emphasis | __@t3b* Optional emphasis__
-- @t4 Predecessor not reissued | __@t4a* Other-matter__ | Usually __@t4b* reissued__
---- @own
-# What gets __@ti1b its own section__ under GAAS
-cards h=170
-- @ow1 ![statehouse] Required supplementary (RSI) ;; Gets its __@ow1b* own section__
-- @ow2 ![filing-cabinet] Supplementary info ;; Gets its __@ow2b* own section__
-- @ow3 ![newspaper] Other information ;; __@ow3b* Own section__ (annual letter)
-text @ow4 None of these three goes in an __@ow4b=yellow* other-matter paragraph__
---- @gov
-# Advance communication under __@ti2 GAAS__
-[left 38]
-image board 1:1 w=440
-[right]
-note @gv1 Under AICPA rules (GAAS) ;; Expecting an emphasis-of-matter // or other-matter paragraph?
+big @k1 It is __@k1b* never required__
 list plain
-- @gv2 Tell __@gv2b* those charged with governance__ // what to expect
-- @gv3 Share the __@gv3b* proposed wording__
-- @gv4 __@gv4b=yellow* Permission is not required__: // the report stays the auditor's call
+- @k2 It is already __@k2b in the notes__
+- @k3 We want every reader __@k3b to see it__
+- @k4 It gets __@k4b its own title__
+--- @mo
+# These can get one, __@l0 if we choose__
+cards h=200
+- @l1 ![handshake] Related party ;; __@l1b A big deal__
+- @l2 ![burned] After year-end ;; __@l2b A fire__
+- @l3 ![lawsuit-comes-along] Lawsuit ;; __@l3b Nobody knows // the end__
+- @l4 ![parent-child] Group ;; __@l4b It is a part // of one__
+--- @fo
+# Keep it __@m0 away from the opinion__
+[left 38]
+image signing-no 1:1 w=440
+[right]
+list
+- (x@m1) @m1 "__@m1b=yellow With this explanation__, // the statements present fairly"
+text @m2 It sounds like __@m2b=yellow* an exception__, // and there isn't one
 ```
 
-Let's translate the exact same facts [ti1] across both rulebooks. [t1] Going concern doubt gets a separate [t1a] going concern section under AICPA rules, and a [t1b] required explanatory paragraph under PCAOB rules. [t2] A principle change or restatement gets a [t2a] required emphasis-of-matter paragraph under AICPA rules, and a [t2b] required explanatory paragraph under PCAOB rules. [t3] Lawsuits, fires, or related parties are optional emphasis, and PCAOB makes every emphasis paragraph [t3b] strictly optional. [t4] When a predecessor won't reissue, AICPA uses an [t4a] other-matter paragraph, while issuer filings usually include the [t4b] reissued report. [own] Also remember what gets [ti1b] its own section under GAAS. [ow1] Required supplementary information, or RSI, like a city's management discussion, gets its [ow1b] own section. [ow2] Supplementary information reported on gets its [ow2b] own section. [ow3] Annual report letters get [ow3b] Other Information. [ow4] None of them belongs in an [ow4b] other-matter paragraph. [gov] Finally, advance communication under [ti2] GAAS: [gv1] before adding an emphasis-of-matter or other-matter paragraph, [gv2] tell [gv2b] those charged with governance [gv3] and share the [gv3b] proposed wording. [gv4] [gv4b] Permission isn't required; the report stays the auditor's call.
+So what about the blades? [ka1] Polar paid [ka1b] $14,000,000 for them. [ka2] The seller belongs to [ka2b] a member of Polar's own board, so it's [ka0] a related party. That means somebody who's close to the company. [ka3] And would a stranger [ka3b] pay the same price? A reader may want to know. [em] So we can add [k0] an emphasis paragraph. [k1] It's [k1b] never required, whatever the matter is. [k2] The deal is already [k2b] in the notes. [k3] We just want every reader [k3b] to see it. [k4] So we give the paragraph [k4b] its own title, and point to the note. [mo] What else can get one, [l0] if we choose? [l1] [l1b] A big deal with a related party, like this one. [l2] Something very important after the end of the year, [l2b] like a fire. [l3] A big lawsuit, when [l3b] nobody knows how it'll end. [l4] Or that the company belongs to a bigger group, and it's only [l4b] a part of it. [fo] And keep it [m0] away from the opinion. [m1] Don't write that, [m1b] with this explanation, the statements present fairly. [m2] That sounds like [m2b] an exception, and there isn't one.
 
-## Key audit matters for a private company (kams)
+## What no paragraph can do (cant)
 
 ```screen
-strip 3
-# Switch to a private client: __@ti1 Kodiak Bio Corp.__
+# It can't __@n0=yellow fill in for a missing note__
+[left 38]
+image torn-out-page 1:1 w=460
+[right]
+big @n1 What if the blades // __@n1b were not in the notes__?
+list
+- (x@n2) @n2 We explain it __@n2b in our paragraph__
+- (v@n3) @n3 The notes are wrong: __@n3b* qualified or adverse__
+--- @ca
+# And it can't __@o0=yellow replace a critical audit matter__
 [left 38]
 image magnifier 1:1 w=440
 [right]
-big @kb Kodiak Bio Corp.
-list plain
-- @pr Private biotech company: // __@gaas GAAS__ (AICPA standards)
-- @kam __@kam2* Key audit matters (KAMs)__: // nonissuer counterpart of __@cam CAMs__
-- @opt __@opt2* Optional__: only if engaged, // or if law or regulation requires
---- @kdef
-# How the auditor __@ti2 picks a KAM__
-svg h=380
-<trail y="135" stops="s1 200, s2 760, s3 1320" />
-<g data-at="s1"><icon name="users" x="200" y="50" size="56" /><text x="200" y="210" text-anchor="middle" font-weight="500" hl="s1b">Governance list</text><text x="200" y="264" text-anchor="middle" class="ax">Matters communicated<tspan x="200" dy="44">to the board</tspan></text></g>
-<g data-at="s2"><icon name="star" x="760" y="50" size="56" /><text x="760" y="210" text-anchor="middle" font-weight="500" hl="s2b*">Most significance</text><text x="760" y="264" text-anchor="middle" class="ax">Auditor's judgment<tspan x="760" dy="44">for current period</tspan></text></g>
-<g data-at="s3"><icon name="file-text" x="1320" y="50" size="56" /><text x="1320" y="210" text-anchor="middle" font-weight="500" hl="s3b*">KAM section</text><text x="1320" y="264" text-anchor="middle" class="ax">Reported if engaged<tspan x="1320" dy="44">(or say none exist)</tspan></text></g>
---- @kcam
-# Compare __@ti3 KAMs and CAMs__ side by side
-table tight Feature | Nonissuer KAMs (AICPA) | Issuer CAMs (PCAOB)
-- @m1 Required? | __@m1a=yellow* Optional__ (if engaged) | __@m1b* Required__ (most issuers)
-- @m2 Source pool | Governance items | Audit committee items
-- @m3 Core filter | __@m3a* Most significance__ | Material + __@m3b* hard judgment__
-- @m4 If none exist? | __@m4a* Report says so__ | __@m4b* Report says so__
---- @kthree
-# Three things each __@ti4 KAM__ must say
-[left 58]
-doc Key Audit Matters
-- @w1 __@w1a=line Why__ it was of most significance
-- @w2 __@w2a=line How__ the audit addressed the matter
-- @w3 __@w3a=line Where__ disclosed (for example, Note 7)
-[right]
-note @w4 Example at Kodiak Bio Corp. ;; Valuing an acquired // __@w4b drug patent__ in Note 7
-note @w5 What a KAM never means ;; Not a separate opinion, // __@w5b=yellow* does not alter opinion__
---- @knone
-# Engaged for KAMs, and __@ti4b none qualify__?
-[left 38]
-image checklist 1:1 w=440
-[right]
-note @kn1 Do we drop the KAM section? ;; __@kn1b=yellow* No__: keep the section
-note @kn2 What must the report say? ;; Explicitly state __@kn2b* there are no KAMs__ // to communicate
-text @kn3 Same rule applies to issuer __@kn3b* CAMs__ when none exist
---- @kex
-# Two matters that __@ti5 stay in their own sections__
-cards h=220
-- @kx1 ![torn-report] Qualified opinion // matter ;; Described in __@kx1b* Basis for // Qualified Opinion__
-- @kx2 ![telescope] Going concern // substantial doubt ;; Described in the __@kx2b* Going // Concern section__
-text @kx3 Both are KAMs by nature, yet the KAM section __@kx3b* refers to them__ instead
---- @kref
-# How the __@ti5b KAM section refers__ to going concern
-strip done 3 @kr3 Only if engaged
-[left 58]
-doc Key Audit Matters
-- @kr1 Except for the matter described in
-- @kr2 the __@kr2b=line Going Concern section__, there
-- @kr3 are __@kr3b=line no other key audit matters__
-- @kr3 to communicate in our report.
-[right]
-note @kr2 No duplicate text ;; Going concern stays // __@kr2c* in its own section__
-note @kr3 Still clean opinion ;; Going concern + KAMs // __@kr3c* do not modify__
+big @o1 Critical audit matter (CAM): __@o1b* an especially // hard part of the audit__
+text @o2 If the blades were one, they go __@o2b* in that section__
 ```
 
-Now switch to a private client: [kb] [ti1] Kodiak Bio Corp., a biotech firm. [pr] As a nonissuer, Kodiak follows [gaas] GAAS under AICPA standards. [kam] Its counterpart to issuer [cam] CAMs, or critical audit matters, is [kam2] key audit matters, or KAMs. [opt] Remember the big distinction: KAMs are [opt2] optional under GAAS, reported only when engaged, or when law or regulation requires it. [kdef] Suppose Kodiak's lender asks for KAMs. How do we [ti2] pick a KAM? [s1] Start with [s1b] matters communicated to governance. [s2] Pick the matters of [s2b] most significance in the current audit. [s3] Put them in the [s3b] KAM section. [kcam] Place [ti3] KAMs and CAMs side by side. [m1] KAMs are [m1a] optional, only if engaged; CAMs are [m1b] required for most issuers. [m2] Both draw from governance communications. [m3] KAMs test for [m3a] most significance; CAMs test for material accounts plus especially challenging, subjective, or complex [m3b] auditor judgment. [m4] And if none exist, [m4a] the report [m4b] says so. [kthree] For each [ti4] KAM, state three things: [w1] [w1a] why it was most significant, [w2] [w2a] how our audit addressed it, [w3] and [w3a] where it's disclosed. [w4] At Kodiak, valuing an acquired [w4b] drug patent in Note 7 fits cleanly. [w5] Remember, communicating a KAM isn't a separate opinion and [w5b] doesn't alter our overall opinion. [knone] What if we're engaged for KAMs and [ti4b] none qualify? [kn1] Don't drop the section: [kn1b] keep it, [kn2] and explicitly state [kn2b] there are no KAMs to communicate, [kn3] the same rule that applies to issuer [kn3b] CAMs. [kex] Watch [ti5] two special matters that stay in their own sections. [kx1] A qualification matter goes in [kx1b] Basis for Qualified Opinion. [kx2] Substantial doubt about going concern goes in the [kx2b] Going Concern section. [kx3] Both are KAMs by nature, so the KAM section [kx3b] refers to them instead. [kref] See [ti5b] how that reads. [kr1] The KAM section points to the [kr2] [kr2b] Going Concern section [kr2c] without repeating it, [kr3] then notes [kr3b] no other KAMs, [kr3c] while the opinion stays clean.
+There are two things that a paragraph like this can't do. First, it can't [n0] fill in for a missing note. [n1] Say that Polar [n1b] leaves the blades out of its notes. [n2] You can't fix that by explaining it [n2b] in your paragraph. [n3] The note has to be there, so the statements are wrong without it, and the opinion is [n3b] qualified or adverse. [ca] Second, it can't [o0] replace a critical audit matter. [o1] At most public companies, the report has to describe [o1b] the especially hard parts of the audit. [o2] If the blades were one of those, they go [o2b] in that section. An emphasis paragraph isn't enough.
 
-## Four traps on the exam (traps)
+## The same facts, two sets of names (names)
 
 ```screen
-strip 4
-# Trap 1: __@ti1 KAM vs. emphasis of matter__
-[left 38]
-image notes-check 1:1 w=440
+# A private company is __@pa0* a nonissuer__
+[left 42]
+image two-clients 1:1 w=500
 [right]
-note @tr1 Suppose we report KAMs ;; Kodiak Bio Corp.'s patent valuation // is already a __@tr1b key audit matter__
-note @tr2 Add an emphasis-of-matter paragraph too? ;; __@tr2b=yellow* No__: describe it in the // __@tr2c* KAM section instead__
-text @tr3 Never repeat the same matter in both sections
---- @trb
-# Trap 2: __@ti2=yellow no KAMs__ on adverse or disclaimer
-cards h=220
-- @tb1 ![torn-report] Adverse opinion ;; __@tb1b=yellow* No KAMs__ (unless law requires)
-- @tb2 ![scope-limitation-locked-door] Disclaimer of opinion ;; __@tb2b=yellow* No KAMs__: implies // more evidence than obtained
-text @tb3 Under GAAS, qualified opinions __@tb3b* still keep__ KAMs (if engaged)
---- @trc
-# Trap 3: __@ti3=yellow exempt issuers__ and CAMs
-[left 38]
-image three-gates 1:1 w=440
-[right]
-big @tc1 PCAOB CAM exemptions
-list plain
-- @tc2 __@tc2b* Emerging growth companies__
-- @tc3 __@tc3b Brokers and dealers__
-- @tc4 Certain __@tc4b investment companies__ // and employee benefit plans
-text @tc5 Auditors of exempt issuers __@tc5b* may report CAMs voluntarily__
---- @trd
-# Trap 4: __@ti4=yellow modified opinion__ plus an extra paragraph
-cards h=220
-- @td1 ![warehouse] Unrecorded inventory loss ;; __@td1b* Basis for Qualified Opinion__
-- @td2 ![burned] Fire disclosed in Note 15 ;; __@td2b* Emphasis of Matter__ (or emphasis)
-text @td3 Allowed when they are __@td3b* two separate matters__
---- @sort
-# Quick drill: __@ti5 sort four issuer matters__
-strip done 4 @so4 Cleared
-table tight Properly disclosed at Polar Energy Inc. | PCAOB report treatment
-- @so1 Substantial doubt about going concern | __@so1b* Required explanatory__
-- @so2 Significant related party purchases | __@so2b* Optional emphasis__
-- @so3 Subsidiary audited by another firm | __@so3b* Required explanatory__
-- @so4 Pending patent lawsuit | __@so4b* Optional emphasis__
+big @pa1 Its audit follows __@pa1b the AICPA__
+text @pa2 The American Institute of CPAs
+text @pa3 The facts can be the same, // but __@pa3b the names are not__
+--- @nt
+# Here are __@p0 both sets of names__
+table What happened | Nonissuer (AICPA) | Issuer (PCAOB)
+- @p1 Going concern doubt | __@p1b A section of its own__ | __@p1c Explanatory paragraph__
+- @p2 New accounting principle | __@p2b Emphasis of matter__ | __@p2c Explanatory paragraph__
+- @p3 A big lawsuit | __@p3b Emphasis of matter, // if we choose__ | __@p3c Emphasis paragraph, // if we choose__
+- @p4 Another firm audited last year | __@p4b Other matter__ | __@p4c Its old report, again__
 ```
 
-Clear four exam traps before we wrap up. [tr1] Trap one: [ti1] KAM versus emphasis of matter. Kodiak's patent valuation is a [tr1b] key audit matter. [tr2] Should we also add an emphasis-of-matter paragraph? [tr2b] No. Describe it in the [tr2c] KAM section instead. [tr3] Never duplicate it. [trb] Trap two: [ti2] no KAMs on an adverse opinion or disclaimer. [tb1] Even if engaged, GAAS forbids KAMs on adverse [tb1b] unless law requires them. [tb2] On a disclaimer, KAMs are [tb2b] forbidden too, because listing matters implies more evidence than obtained. [tb3] Qualified reports, however, [tb3b] still keep KAMs if engaged. [trc] Trap three: [ti3] exempt issuers for CAMs. [tc1] PCAOB exempts four groups: [tc2] [tc2b] emerging growth companies, [tc3] [tc3b] brokers and dealers, [tc4] and certain [tc4b] investment companies and benefit plans. [tc5] Their auditors still [tc5b] may report CAMs voluntarily. [trd] Trap four: [ti4] modified opinion plus an extra paragraph. [td1] An unrecorded inventory loss goes in [td1b] Basis for Qualified Opinion. [td2] A properly disclosed fire in Note 15 can still get an [td2b] emphasis paragraph. [td3] Both work together for [td3b] two separate matters. [sort] Finish with a [ti5] quick drill at Polar. [so1] Going concern doubt: [so1b] required explanatory. [so2] Related party purchases: [so2b] optional emphasis. [so3] Divided responsibility for a subsidiary: [so3b] required explanatory. [so4] Pending lawsuit: [so4b] optional emphasis.
+What about a private company? Auditors call it [pa0] a nonissuer. [pa1] Its audit follows [pa1b] the AICPA, [pa2] the American Institute of CPAs. [pa3] The facts can be the same as at Polar, but [pa3b] the names in the report are different. [nt] Here are [p0] both sets. [p1] Going concern gets [p1b] a section of its own. For an issuer, it's [p1c] an explanatory paragraph. [p2] A new accounting principle goes in [p2b] an emphasis-of-matter paragraph. For an issuer, it's [p2c] explanatory again. [p3] A big lawsuit is [p3b] our choice [p3c] in both. [p4] And if another firm audited last year, a nonissuer's report says so in [p4b] an other-matter paragraph. For an issuer, [p4c] the old report is usually printed again, in the same filing.
 
-## Issuer paragraphs and KAMs on one screen (recap)
+## What a private company can add (kam)
 
 ```screen
-strip off
-# __@ti1 Extra paragraphs and KAMs__, six rules
+# Cub Cabins Corp. __@q0 is a nonissuer__
+[left 38]
+image cabin 1:1 w=460
+[right]
+big @q1 Its bank wants __@q1b more than an opinion__
+list plain
+- @q2 It can hire us to report // __@q2b* key audit matters__ (KAMs)
+- @q3 They are __@q3b optional__, // unless a law requires them
+--- @pi
+# We pick what __@r0 mattered most__
+svg h=520
+<bar x="0" y="10" width="1400" class="gray" data-at="r1" /><text x="0" y="134" data-at="r1">Everything in this year's audit</text>
+<bar x="0" y="186" width="820" class="gray" data-at="r2" /><text x="0" y="310" data-at="r2">What we told the board</text>
+<bar x="0" y="362" width="260" class="green" data-at="r3" /><text x="0" y="486" data-at="r3" hl="r3b">What mattered most: the key audit matters</text>
+--- @fe
+# Then we say __@s0 three things__ about it
+[left 38]
+image ferry 1:1 w=460
+[right]
+big @s1 It bought __@s1a a ferry company__, // and paid ((@s1b=black $3,000,000)) __@s5b extra__
+list numbers
+- @s2 __@s2b* Why__ it mattered: it rests on a forecast
+- @s3 __@s3b* How__ we checked it: old forecasts, // next to what really happened
+- @s4 __@s4b* Where__ to read about it: Note 6
+--- @no
+# Two rules __@t0 for that section__
+buckets h=200
+- @t1 ![empty-page] There are none
+  - @t2 The report __@t2b* says so__
+- @t3 ![three-folders] It has its own section
+  - @t4 Going concern doubt, or // the reason for a qualified opinion
+  - @t5 So just __@t5b* point to it__
+--- @kc
+# Key and critical audit matters are __@u0 cousins__
+table | Key audit matters (KAMs) | Critical audit matters (CAMs)
+- @u1 Whose report? | __@u1b A nonissuer's__ | __@u1c An issuer's__
+- @u2 Are they required? | __@u2b* Only if we are hired to, // or a law says so__ | __@u2c* Yes, at most issuers__
+- @u3 Which matters? | __@u3b The most significant__ | __@u3c Especially hard ones__
+```
+
+There's one more thing that only a private company's report can have. Cub Cabins Corp. rents out cabins, and [q0] it's a nonissuer. [q1] Its bank wants to know [q1b] more than if the opinion is clean. [q2] So Cub can hire us to report [q2b] key audit matters, too. [q3] They're [q3b] optional, unless a law requires them. [pi] How do we choose? [r1] Start with everything in this year's audit. [r2] Then look at what we told the people in charge, like the board. [r3] From those, we pick [r0] what [r3b] mattered most. [fe] Here's one. [s1] Cub bought [s1a] a ferry company, and it paid [s1b] $3,000,000 more than the boats and the dock were worth. That [s5b] extra is called goodwill. It's only worth something if people keep riding the ferry. So our report says [s0] three things. [s2] [s2b] Why it mattered: because it rests on a forecast. [s3] [s3b] How we checked it: we put Cub's old forecasts next to what really happened. [s4] And [s4b] where to read about it: in Note 6. [no] Two rules [t0] for that section. [t1] If we're hired to report them, and there are none, [t2] the report [t2b] says so. [t3] And some matters have a section of their own, [t4] like going concern, or the reason for a qualified opinion. [t5] Then we just [t5b] point to it. [kc] So key audit matters and critical audit matters are [u0] cousins. [u1] One is in [u1b] a nonissuer's report, and the other in [u1c] an issuer's. [u2] The first is there [u2b] only if we're hired to, or a law says so. [u2c] The second is required at most issuers. [u3] One asks what was [u3b] most significant, and the other, what was [u3c] especially hard.
+
+## The extra paragraphs on one screen (recap)
+
+```screen
+# A clean report with __@ti1 more to say__
 recap
-- @r1 :file-check: Opinion effect | Never modifies the opinion; __@z1=yellow* never cures__ an error
-- @r2 :landmark: PCAOB required | __@z2* Explanatory__: going concern, consistency, divided duty
-- @r3 :sparkles: PCAOB optional | __@z3* Emphasis__: related parties, events, lawsuits
-- @r4 :search: Nonissuer KAMs | __@z4* Optional under GAAS__ (only if engaged)
-- @r5 :git-branch: Qualified or doubt | Kept in __@z5* own section__, cited in KAM section
-- @r6 :ban: Adverse or disclaimer | __@z6=yellow* No KAMs__ and no CAMs reported
+- @w1 :file-check: The opinion | @w1b __@w1c* Does not change__
+- @w2 :pin: Explanatory paragraph | @w2b __@w2c* Required__, like going concern
+- @w3 :message-circle: Emphasis paragraph | @w3b __@w3c* Our choice__, like a big lawsuit
+- @w4 :users: Dividing responsibility | @w4b __@w4c* Who__ it was, and __@w4d* how big__ its part is
+- @w5 :file-x: A missing note | @w5b __@w5c=yellow* No paragraph__ can fix it
+- @w6 :search: Key audit matters | @w6b Nonissuers, __@w6c* if we are hired to__
 ```
 
-Put [ti1] extra paragraphs and KAMs on one screen. [r1] Extra paragraphs never modify the opinion and [z1] never cure a GAAP error or omitted note. [r2] Under PCAOB rules, required [z2] explanatory paragraphs cover going concern doubt, consistency matters, and divided responsibility. [r3] PCAOB [z3] emphasis paragraphs are always optional, for disclosed related parties, events, or lawsuits. [r4] For private companies, key audit matters are [z4] optional under GAAS, reported only when engaged. [r5] A qualification matter or going concern doubt stays in its [z5] own section and is cited in the KAM section. [r6] And [z6] no KAMs or CAMs appear with an adverse opinion or disclaimer.
+So that's a clean report with [ti1] more to say. [w1] The opinion [w1b] [w1c] doesn't change. [w2] An explanatory paragraph [w2b] is [w2c] required, like the one about going concern. [w3] An emphasis paragraph [w3b] is [w3c] our choice, like one about a big lawsuit. [w4] If you divide the responsibility with another auditor, [w4b] say [w4c] who it was, and [w4d] how big the part is. [w5] If a note is missing, [w5b] [w5c] no paragraph can fix it. [w6] And key audit matters are [w6b] for nonissuers, [w6c] if we're hired to report them.
 
 ## Where to go next (outro)
 
-[links] Separating PCAOB's explanatory and emphasis labels from GAAS's optional key audit matters keeps every extra-paragraph question straight. [next] Next, we'll look at what happens when a public company gets an adverse opinion on internal control while its financial statements stay clean. [date] Talk to you soon.
+[links] When you see an extra paragraph, ask if it had to be there, or if the auditor chose it. [next] In the next video, a public company gets two opinions from the same auditor. One is clean, and the other is adverse.

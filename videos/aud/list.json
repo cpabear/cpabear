@@ -2201,7 +2201,7 @@
     "title": "Fix a draft representation letter",
     "folder": "12-13-fix-a-draft-representation-letter",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "What is missing, who signs, what date, and what a refusal does",
     "chapter": "Written Representations",
     "sources": [
@@ -2324,7 +2324,7 @@
     "title": "What changes when the auditor could not look",
     "folder": "13-7-what-changes-when-the-auditor-could-not-look",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 10,
     "visual": "A scope limitation, line by line",
     "chapter": "Sample Audit Reports",
     "sources": [
@@ -2337,7 +2337,7 @@
     "title": "The two worst reports",
     "folder": "13-8-the-two-worst-reports",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "An adverse opinion and a disclaimer, side by side",
     "chapter": "Sample Audit Reports",
     "sources": [
@@ -2350,7 +2350,7 @@
     "title": "Extra paragraphs in an issuer's report",
     "folder": "13-9-extra-paragraphs-in-an-issuers-report",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "Explanatory paragraphs, and key audit matters for a private company",
     "chapter": "Emphasis of Matter and Other Matter Paragraphs",
     "sources": [
@@ -2363,7 +2363,7 @@
     "title": "An adverse opinion on internal control",
     "folder": "13-10-an-adverse-opinion-on-internal-control",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "Clean statements, bad controls, and one report or two",
     "chapter": "Reporting on Internal Control",
     "sources": [

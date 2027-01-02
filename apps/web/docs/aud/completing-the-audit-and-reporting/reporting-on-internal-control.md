@@ -389,6 +389,31 @@ PCAOB standards require the auditor to evaluate the effect of compensating contr
 
 </MultipleChoice>
 
+### Testing a Compensating Control {/* #testing-a-compensating-control */}
+
+When a control fails, management often answers that another control would have caught the mistake. The auditor asks three questions before giving that second control any credit:
+
+1. **Does it address the same risk?** It has to catch the kind of misstatement that the broken control was there to stop, for the same assertion.
+2. **Does it really work?** The auditor tests it, as it would test any control it relies on. Asking the person who performs it is not enough, and neither is a test that finds months when nobody did it.
+3. **Is it precise enough?** It has to catch a misstatement that could be material. The reviewer's title and how often the review is done do not change its precision. A lower threshold does.
+
+<Picture name="wrong-net-for-fish" />
+
+If all three answers are yes, the deficiency is less severe, and a material weakness may become a significant deficiency. It does not go away: the first control is still broken, so the auditor still classifies it and communicates it. A single no means that the second control changes nothing.
+
+**Example.** Polar Kayak Co. is an issuer, and materiality is \$400,000. Its auditor finds four deficiencies:
+
+| What failed | The second control | Classification |
+|---|---|---|
+| In December, nobody checked that every bill was recorded | The CFO reviews costs each month and asks about differences over \$1,500,000: not precise enough | Material weakness |
+| Nobody checks the unit costs in the inventory system | Every kayak is counted at year-end: a different assertion | Material weakness |
+| Many of the year's \$5,000,000 of purchase orders lack a second signature | The controller checks every order each month against the budget and the supplier list, and the auditor's tests find no exceptions: passes all three | Significant deficiency |
+| Nobody approves one shop's fuel card, which spends \$15,000 a year | None, and none is needed, because the amount cannot be material | Deficiency |
+
+The second row is the easiest to miss. Suppose the system says that 2,500 kayaks cost \$500 each when they really cost \$300. The count gets the number of kayaks exactly right, which supports **existence**, and inventory is still overstated by \$200 × 2,500 = \$500,000, an error in **valuation**.
+
+The last row has an exception. If a senior manager had used the fuel card to steal, the amount would not matter: fraud by senior management, of any size, is an indicator of a material weakness.
+
 ---
 
 ## Communicating Deficiencies {/* #communicating-deficiencies */}
@@ -524,6 +549,18 @@ timeline 0..10 pad=40
 
 </MultipleChoice>
 
+### Writing the Adverse Report {/* #writing-the-adverse-report */}
+
+Black Bear Bikes Corp. is a large public company. One person in its office can add a new supplier, approve its bill, and send the payment, and nobody reviews any of it. At December 31, Year 2, that is a material weakness. Its auditor changes the report in three places:
+
+1. **The opinion.** A clean report says that the company "maintained, in all material respects, effective internal control over financial reporting." This one says that, because of the effect of the material weakness, Black Bear Bikes Corp. "has not maintained" it as of December 31, Year 2. It never says "except for."
+2. **The weakness.** A paragraph defines a material weakness, says that one has been identified, and identifies it as the one that management's assessment describes. The definition is "a deficiency, or a combination of deficiencies," that leaves "a reasonable possibility" of a material misstatement not being prevented or detected "on a timely basis."
+3. **The other opinion.** The report says whether the weakness affected the opinion on the financial statements. It includes this whatever the answer is.
+
+If management's assessment leaves the weakness out, the auditor's report says so. It then describes the weakness itself: what it is, and its actual and potential effect on the financial statements. The auditor also tells the audit committee in writing that management did not identify or disclose it. If management mentions the weakness but does not describe it fairly, the auditor's report says that and adds what a fair description needs.
+
+Two of the other modifications have details to remember. When management's report lacks a required element, such as the framework it used, the auditor adds an explanatory paragraph that gives the reasons. And when a scope restriction leads to a disclaimer after the auditor has already found a material weakness, the report still defines the term and describes the weakness.
+
 ### Management's Report on ICFR {/* #managements-report-on-icfr */}
 
 <Picture name="boss" />
@@ -610,6 +647,24 @@ The two opinions answer different questions. The financial statement opinion ask
 
 </MultipleChoice>
 
+### When the Auditor Finds an Error {/* #when-the-auditor-finds-an-error */}
+
+Black Bear Bikes Corp.'s weakness, one person who handles suppliers, bills, and payments alone, leads the auditor to test 300 payments rather than the 50 it had planned. Suppose the tests show that one bill for \$6,000,000, a material amount, was recorded twice.
+
+```drawing
+id: FIG-AUD-01730
+# The same bill, in the books twice
+text: Black Bear Bikes Corp. owes $6,000,000 for one bill. Its books say $12,000,000, because the bill was recorded twice.
+slide: aud/13.10/wrong
+stack max=12 What Black Bear Bikes Corp. owes
+- green 6 $6,000,000 ;; The bill
+stack max=12 What its books say
+- green 6 $6,000,000 ;; The bill
+- gray 6 $6,000,000 ;; The same bill, again
+```
+
+If management corrects the error, the financial statements are right, and the opinion on them is unqualified. The opinion on ICFR is still adverse, because a corrected number does not fix a control. The finding makes the case stronger, in fact: a material misstatement that the auditor found and the controls missed is an indicator of a material weakness. If management refuses to correct it, the opinion on the statements is qualified, or adverse if the effect is pervasive, and the opinion on ICFR is adverse as well.
+
 ---
 
 ## Combined or Separate Reports {/* #combined-or-separate-reports */}
@@ -618,7 +673,7 @@ The two opinions answer different questions. The financial statement opinion ask
 
 The auditor may issue a **combined report** containing both opinions or **separate reports**. Either way, the reports must be **dated the same date**, because the two audits are performed together and end together.
 
-When the reports are separate, each refers to the other. The report on the financial statements includes a paragraph referring to the report on ICFR, and the report on ICFR refers to the report on the financial statements. When the ICFR opinion is adverse, the separate ICFR report also states whether the material weakness affected the auditor's opinion on the financial statements. Typically it says the weakness was considered in determining the nature, timing, and extent of the tests applied in the financial statement audit and does not affect the report on the financial statements.
+When the reports are separate, each refers to the other, because a reader may see only one of them. Right after its opinion, each has a paragraph that says the auditor also performed the other audit, gives the date of that report, and says what opinion it expresses. When the ICFR opinion is adverse, the separate ICFR report also states whether the material weakness affected the auditor's opinion on the financial statements. Typically it says the weakness was considered in determining the nature, timing, and extent of the tests applied in the financial statement audit and does not affect the report on the financial statements.
 
 **Example:** Kodiak Partners, a public company, has a material weakness in its controls over inventory valuation. After expanding substantive testing of inventory, the auditor concludes that the financial statements are fairly presented. The auditor issues a combined report, dated the same day for both opinions, with an unqualified opinion on the financial statements and an adverse opinion on ICFR that describes the inventory valuation weakness.
 
