@@ -427,7 +427,7 @@ A **debit** balance means overhead was **underapplied**: jobs were charged \$20,
 Two separate things are at work there. More activity than planned pushes the balance toward overapplied, because every extra hour applies more overhead. More spending than planned pushes it toward underapplied. The balance at year-end is the net of the two.
 
 ```drawing
-id: FIG-BAR-01482
+id: FIG-BAR-01536
 # Spending passed the plan by more than the hours did
 text: Bear Co. planned $600,000 of overhead. Applied overhead went $15,000 over the plan, because of 1,000 extra labor hours at $15. Actual overhead went $35,000 over the plan. The $20,000 between them is underapplied.
 stack max=35000 Applied overhead, over the plan

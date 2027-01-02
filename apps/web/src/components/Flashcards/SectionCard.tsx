@@ -36,19 +36,3 @@ export function SectionCard({
     </div>
   );
 }
-
-/** The chapters ticked, as a hand of cards: one for each, up to five. */
-export function Hand({ cards }: { cards: number }): React.JSX.Element {
-  const shown = Math.min(cards, 5);
-  return (
-    <span
-      className={styles.hand}
-      style={{ "--cards": shown } as React.CSSProperties}
-      aria-hidden
-    >
-      {Array.from({ length: shown }, (_, i) => (
-        <span key={i} style={{ "--at": i - (shown - 1) / 2 } as React.CSSProperties} />
-      ))}
-    </span>
-  );
-}

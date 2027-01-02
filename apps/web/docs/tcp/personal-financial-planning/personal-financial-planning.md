@@ -1314,7 +1314,7 @@ Disability benefits are tax-free only to the extent they come from premiums the 
 
 <Picture name="two-names-on-the-door" />
 
-How an asset is titled decides three things at death: who receives it, whether it goes through probate, and how much of it is included in the gross estate (and therefore gets a new basis). For 2026, the basic exclusion amount is \$15,000,000 per person, fixed by OBBBA for 2026 and indexed after that (\$15,480,000 for 2027), and portability lets a surviving spouse use the deceased spouse's unused exclusion. With exclusions that large, most clients owe no estate tax, so ownership planning usually turns on income tax basis, probate, and making sure assets reach the intended people. The estate and gift tax system itself is covered in [Gift Taxation](/textbook/tcp/gift-taxation).
+How an asset is titled decides three things at death: who receives it, whether it goes through probate, and how much of it is included in the gross estate (and therefore gets a new basis). For 2026, the basic exclusion amount is \$15,000,000 per person, fixed by OBBBA for 2026 and indexed after that (\$15,480,000 for 2027), and portability lets a surviving spouse use the deceased spouse's unused exclusion. With exclusions that large, most clients owe no estate tax, so ownership planning usually turns on income tax basis, probate, and making sure assets reach the intended people. The estate and gift tax system itself is covered in [Gift Taxation](/textbooks/tcp/gift-taxation).
 
 ### Forms of Ownership {/* #forms-of-ownership */}
 

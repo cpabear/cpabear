@@ -25,6 +25,7 @@ import {
   type AskAiContext,
 } from "./ask-ai-context";
 import { DRAWINGS } from "./remark-drawings";
+import { simulationFiles } from "./simulation-drawings";
 import type {
   AskAiQuestion,
   AskAiSection,
@@ -460,6 +461,10 @@ export function collectRefs(
       ),
       sections: askSections,
     });
+  }
+
+  for (const file of simulationFiles(siteDir)) {
+    checkFigures(readFileSync(file, "utf8").split("\n"), path.relative(siteDir, file));
   }
 
   // The practice sets, after the book, whose chapters and sections they

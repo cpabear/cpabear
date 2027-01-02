@@ -1,4 +1,4 @@
-import { createContext, useContext, useMemo } from "react";
+import { useMemo } from "react";
 
 import { createChoice, createSetting } from "@site/src/components/setting";
 import {
@@ -15,14 +15,9 @@ import {
 // - the view: the exam view, a full screen that shows one question at a time
 //   (src/components/Exam), which is the default, or the study view, a page in
 //   the book's own design;
-// - the exam view's look: the CPA exam's own screen, which is the default, or
-//   the book's, which is simpler;
-// - the exam view's timer: none, one for the whole test, or one for each
-//   question, whether it shows the time left or the time spent, and how long to
-//   allow for a question of each kind. Until the reader picks one, the CPA
-//   exam's look has the exam's own clock, and the book's has none;
-// - which tools the exam view's bar shows, in the book's look: all of them,
-//   less the ones the reader hides in the exam view's settings;
+// - the exam view's timer: one for each question, one for the whole test, or
+//   none, whether it shows the time spent or the time left, and how long to
+//   allow for a question of each kind;
 // - the kind of question: multiple-choice questions, simulations, or both;
 // - whether to bring in the textbook's own multiple-choice questions beside the
 //   practice sets', which it does unless the reader turns it off;
@@ -38,16 +33,11 @@ import {
 // custom.css hides the site under it. A script in docusaurus.config.ts sets it
 // before the page paints, so the page does not flash first: keep the key and
 // the value in sync with it, and with where a step in the browser's history
-// keeps its view (examScreen.ts). In the CPA exam's look, which has other bands
-// at its top, <html> carries data-exam-look="exam" too, from the same script,
-// which has the default too.
+// keeps its view (examScreen.ts).
 
 export type PracticeView = "exam" | "book";
-export type ExamLook = "exam" | "book";
-
-const TIMERS = ["off", "test", "question"] as const;
-export type ExamTimer = (typeof TIMERS)[number];
-export type TimerCounts = "left" | "spent";
+export type ExamTimer = "question" | "test" | "off";
+export type TimerCounts = "spent" | "left";
 
 /** The seconds to choose from for a question of each kind. The first is the one
  *  we recommend, about what the exam's own timing leaves for one. */
@@ -58,29 +48,15 @@ export const PACES = {
 /** Seconds allowed for a question of each kind. */
 export type Pace = Record<keyof typeof PACES, number>;
 
-const EXAM_TOOLS = ["calculator", "spreadsheet", "overview", "help"] as const;
-export type ExamTool = (typeof EXAM_TOOLS)[number];
-
 const VIEW_ATTRIBUTE = "data-practice-view";
-const LOOK_ATTRIBUTE = "data-exam-look";
 
 const view = createChoice<PracticeView>("cpabear-practice-view", ["exam", "book"]);
-const look = createChoice<ExamLook>("cpabear-exam-look", ["exam", "book"]);
-/** Empty until the reader picks one. */
-const timer = createSetting<ExamTimer | "">(
-  "cpabear-exam-timer",
-  "",
-  (saved) => TIMERS.find((value) => value === saved) ?? null,
-);
-const timerCounts = createChoice<TimerCounts>("cpabear-exam-timer-counts", ["left", "spent"]);
+const timer = createChoice<ExamTimer>("cpabear-exam-timer", ["question", "test", "off"]);
+const timerCounts = createChoice<TimerCounts>("cpabear-exam-timer-counts", ["spent", "left"]);
 const pace = {
   mcq: createChoice("cpabear-exam-time-mcq", PACES.mcq),
   tbs: createChoice("cpabear-exam-time-tbs", PACES.tbs),
 };
-/** The tools the reader has hidden, so that a new one shows at first. */
-const hiddenTools = createSetting<string>("cpabear-exam-hidden-tools", "", (saved) =>
-  EXAM_TOOLS.filter((tool) => saved.split(",").includes(tool)).join(),
-);
 const textbook = createChoice("cpabear-practice-textbook", ["on", "off"]);
 const kind = createChoice<PracticeKind>("cpabear-practice-kind", PRACTICE_KINDS);
 const order = createChoice("cpabear-practice-order", ["random", "book"]);
@@ -94,27 +70,10 @@ export const getPracticeView = view.get;
 export const usePracticeView = view.use;
 export const setPracticeView = view.set;
 
-/** How the exam view looks: "exam" for the CPA exam's layout, or "book". */
-/** Sets one look for the exam under it, whatever the reader has chosen: the home
- *  page's preview is always in the CPA exam's. */
-export const ExamLookContext = createContext<ExamLook | null>(null);
-export function useExamLook(): ExamLook {
-  const chosen = look.use();
-  return useContext(ExamLookContext) ?? chosen;
-}
-export function setExamLook(value: ExamLook): void {
-  if (value === "exam") document.documentElement.setAttribute(LOOK_ATTRIBUTE, "exam");
-  else document.documentElement.removeAttribute(LOOK_ATTRIBUTE);
-  look.set(value);
-}
-
-/** The exam view's timer, in either look. */
-export function useExamTimer(): ExamTimer {
-  const look = useExamLook();
-  return timer.use() || (look === "exam" ? "test" : "off");
-}
+/** What the exam view's timer times. */
+export const useExamTimer = timer.use;
 export const setExamTimer = timer.set;
-/** Whether the timer shows the time left or the time spent. */
+/** Whether the timer shows the time spent or the time left. */
 export const useTimerCounts = timerCounts.use;
 export const setTimerCounts = timerCounts.set;
 
@@ -128,18 +87,6 @@ export const setPace = (kind: keyof Pace, seconds: string): void => {
   const value = PACES[kind].find((choice) => choice === seconds);
   if (value) (pace[kind].set as (value: string) => void)(value);
 };
-
-/** Whether the bar of the book's look shows a tool. */
-export function useExamTools(): (tool: ExamTool) => boolean {
-  const hidden = hiddenTools.use().split(",");
-  return (tool) => !hidden.includes(tool);
-}
-export function showExamTool(tool: ExamTool, shown: boolean): void {
-  const hidden = hiddenTools.get().split(",");
-  hiddenTools.set(
-    EXAM_TOOLS.filter((other) => (other === tool ? !shown : hidden.includes(other))).join(),
-  );
-}
 
 /** Whether the textbook's own questions are included. */
 export const useTextbookQuestions = (): boolean => textbook.use() === "on";

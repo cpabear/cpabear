@@ -57,7 +57,7 @@ Every party to a sales contract, merchant or not, must act in **good faith**, wh
 
 ### The Same Deal Under Each Set of Rules {/* #the-same-deal-under-each-set-of-rules */}
 
-Which law governs matters because the same facts can have opposite results. Say that Bear Co. opens a store and makes two contracts for \$20,000 each. Grizzly Inc. will paint the store, which is a service, so common law governs. Kodiak Inc., a merchant, will sell it 1,000 storage bins at \$20 each, which are goods, so Article 2 does. The rest of this chapter explains the right-hand column, and [Contracts](/textbook/reg/business-law/contracts) explains the other one.
+Which law governs matters because the same facts can have opposite results. Say that Bear Co. opens a store and makes two contracts for \$20,000 each. Grizzly Inc. will paint the store, which is a service, so common law governs. Kodiak Inc., a merchant, will sell it 1,000 storage bins at \$20 each, which are goods, so Article 2 does. The rest of this chapter explains the right-hand column, and [Contracts](/textbooks/reg/business-law/contracts) explains the other one.
 
 | What happens | The painting (common law) | The bins (Article 2) |
 |---|---|---|

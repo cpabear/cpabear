@@ -137,7 +137,7 @@ Integrity comes first because an audit depends on what management tells the audi
 
 </RealExample>
 
-The firm asks the same questions every year before it continues with a client, because the answers can change. Suppose that a client of six years hires a new CFO, who refuses to accept responsibility for internal control. A precondition that was met for six years is now missing, and the firm does not continue unless law or regulation requires the audit. When the team learns something in the middle of an audit that would have changed the firm's answer, the engagement partner tells the firm promptly (see [Information Found After Acceptance](/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#information-found-after-acceptance)).
+The firm asks the same questions every year before it continues with a client, because the answers can change. Suppose that a client of six years hires a new CFO, who refuses to accept responsibility for internal control. A precondition that was met for six years is now missing, and the firm does not continue unless law or regulation requires the audit. When the team learns something in the middle of an audit that would have changed the firm's answer, the engagement partner tells the firm promptly (see [Information Found After Acceptance](/textbooks/aud/ethics-professional-responsibilities-and-general-principles/quality-management#information-found-after-acceptance)).
 
 ### Communicating With the Predecessor Auditor {/* #communicating-with-the-predecessor-auditor */}
 

@@ -38,7 +38,7 @@ export default function About(): React.JSX.Element {
   return (
     <Layout
       title="About"
-      description="CPA Bear is a 100% free, open-source textbook for the CPA exam, with practice questions, simulations, and flashcards for all six sections and no paywall."
+      description="CPA Bear has 100% free, open-source textbooks for all six sections of the CPA exam, with practice questions, simulations, and flashcards and no paywall."
     >
       <main className={styles.page}>
         <header className={styles.header}>
@@ -61,7 +61,7 @@ export default function About(): React.JSX.Element {
 
         <Section title="What you will find">
           <dl className={styles.items}>
-            <Item to="/textbook" name="Textbook">
+            <Item to="/textbooks" name="Textbooks">
               {chapters} chapters that explain each idea in plain English, then give the rule and a
               short worked example.
             </Item>
@@ -87,10 +87,10 @@ export default function About(): React.JSX.Element {
             commit to a prep package, or beside the one you already have.
           </p>
           <p>
-            The <Link to="/changelog">changelog</Link> lists what is new and which rules have been
-            corrected. If you find a mistake, please{" "}
-            <Link href={`${REPOSITORY}/issues`}>report it on GitHub</Link>. For a
-            question, please include its ID, such as MCQ-FAR-00001.
+            Every change to the site and the book is in the{" "}
+            <Link href={`${REPOSITORY}/commits/main`}>project&apos;s history on GitHub</Link>. If
+            you find a mistake, please <Link href={`${REPOSITORY}/issues`}>report it there</Link>.
+            For a question, please include its ID, such as MCQ-FAR-00001.
           </p>
         </Section>
 

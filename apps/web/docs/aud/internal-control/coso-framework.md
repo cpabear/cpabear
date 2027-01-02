@@ -48,7 +48,7 @@ COSO groups an entity's objectives into three categories: operations (effective 
 
 <Picture name="careless" />
 
-No system of internal control can provide absolute assurance. People make mistakes and use poor judgment, two or more people can collude to get around a control, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth. These **inherent limitations**, and the risk of management override in particular, are the subject of the next chapter, [Limitations of Controls and Management Override](/textbook/aud/internal-control/limitations-of-controls-and-management-override).
+No system of internal control can provide absolute assurance. People make mistakes and use poor judgment, two or more people can collude to get around a control, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth. These **inherent limitations**, and the risk of management override in particular, are the subject of the next chapter, [Limitations of Controls and Management Override](/textbooks/aud/internal-control/limitations-of-controls-and-management-override).
 
 ### Who Is Responsible for Internal Control {/* #who-is-responsible-for-internal-control */}
 
@@ -456,7 +456,7 @@ Control activities can be **preventive** (stopping an error before it is recorde
 
 <Picture name="safe" />
 
-**Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/textbook/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
+**Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/textbooks/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
 
 <MultipleChoice id="MCQ-AUD-00302">
 
@@ -714,7 +714,7 @@ Understanding a control is different from testing whether it worked all year:
 
 **Example:** Bear Co.'s auditor walks through the revenue cycle, inspects the credit policy, and observes the order entry process. The walkthrough shows that credit memos are issued without anyone's approval. Rather than rely on controls that do not exist, the auditor treats credit memos as a higher-risk area and performs extensive substantive testing of credit memos issued near year-end.
 
-For issuers subject to SOX Section 404(b) (accelerated and large accelerated filers), the auditor goes further and tests the operating effectiveness of controls over all relevant assertions in order to give an opinion on internal control over financial reporting. See [Reporting on Internal Control](/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
+For issuers subject to SOX Section 404(b) (accelerated and large accelerated filers), the auditor goes further and tests the operating effectiveness of controls over all relevant assertions in order to give an opinion on internal control over financial reporting. See [Reporting on Internal Control](/textbooks/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
 
 <MultipleChoice id="MCQ-AUD-00309">
 

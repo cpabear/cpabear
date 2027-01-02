@@ -14,6 +14,10 @@
 //
 // It is also the figure's anchor on the page (#FIG-AUD-00123).
 //
+// A simulation's explanation may have a drawing too, as the text of a call in
+// its TypeScript, drawing(`...`), whose first line is the ID as well
+// (simulation-drawings.ts).
+//
 // `npm run write-figure-ids` gives every figure without one a new ID
 // (scripts/write-figure-ids.mjs), plugins/book-refs.ts fails the build when a
 // figure has none or repeats one, and /admin/figures shows them all
@@ -42,6 +46,9 @@ export type FoundFigure = {
 };
 
 const FENCE = /^\s{0,3}(`{3,}|~{3,})\s*(\w*)/;
+/** What opens and closes a drawing in a simulation. */
+const CALL = /\bdrawing\(`$/;
+const CALL_END = /^\s*`\)/;
 const KINDS: Record<string, FigureKind | undefined> = { drawing: "drawing", mermaid: "diagram" };
 const DRAWING_ID = /^id:\s*(\S*)\s*$/;
 const DIAGRAM_ID = /^%%\s*(FIG\S*)\s*$/i;
@@ -50,14 +57,21 @@ const DIAGRAM_ID = /^%%\s*(FIG\S*)\s*$/i;
 export const diagramId = (value: string): string | null =>
   DIAGRAM_ID.exec(value.trimStart().split("\n", 1)[0])?.[1] ?? null;
 
-/** Every figure in a chapter's lines, in order. */
+/** Every figure in the lines of a chapter or of a file of simulations, in order. */
 export function findFigures(lines: string[]): FoundFigure[] {
   const found: FoundFigure[] = [];
   let fence: string | null = null;
   let figure: FoundFigure | null = null;
   lines.forEach((text, line) => {
     const mark = FENCE.exec(text);
-    if (fence === null) {
+    if (fence === null && CALL.test(text)) {
+      fence = "drawing(";
+      figure = { kind: "drawing", id: null, title: null, line };
+      found.push(figure);
+    } else if (fence === "drawing(" && CALL_END.test(text)) {
+      fence = null;
+      figure = null;
+    } else if (fence === null) {
       if (!mark) return;
       fence = mark[1];
       const kind = KINDS[mark[2]];

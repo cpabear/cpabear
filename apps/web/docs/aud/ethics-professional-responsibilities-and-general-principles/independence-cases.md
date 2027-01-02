@@ -7,7 +7,7 @@ description: "Independence cases answered side by side under AICPA, SEC, PCAOB, 
 
 <Picture name="our-team" />
 
-On the exam, independence rarely comes as a definition. It comes as a short story: a tax partner, a cousin, a car loan, a client's unpaid bill. You decide whether the firm is still independent, and often the answer depends on one word in the facts. Two earlier chapters teach the rules: the [Code of Professional Conduct](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#independence) for the AICPA's, and [SEC, PCAOB, and Other Independence Rules](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules) for the regulators'. This chapter puts them to work on 19 cases. It opens with a way to take a case apart, then groups the cases by the kind of tie between the auditor and the client: shares, loans and business deals, family and jobs, fees and gifts, services, and lawsuits.
+On the exam, independence rarely comes as a definition. It comes as a short story: a tax partner, a cousin, a car loan, a client's unpaid bill. You decide whether the firm is still independent, and often the answer depends on one word in the facts. Two earlier chapters teach the rules: the [Code of Professional Conduct](/textbooks/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#independence) for the AICPA's, and [SEC, PCAOB, and Other Independence Rules](/textbooks/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules) for the regulators'. This chapter puts them to work on 19 cases. It opens with a way to take a case apart, then groups the cases by the kind of tie between the auditor and the client: shares, loans and business deals, family and jobs, fees and gifts, services, and lawsuits.
 
 In every case, the firm is Honeycomb & Hollow LLP, and the client is one whose financial statements it audits. Most cases are answered twice, as if the client were a **private company**, under the AICPA Code alone, and as if it were an **issuer**, under the SEC's and the PCAOB's rules on top of the Code. Two of them are about a retirement plan and a county, which bring in the Department of Labor (DOL) and the Government Accountability Office (GAO).
 
@@ -658,7 +658,7 @@ The AICPA Code looks at gifts in both directions. A gift to the audit team from 
 
 ## Services {/* #services */}
 
-Most questions about services are about bookkeeping, payroll, systems, and valuations, which the two earlier chapters set side by side for [a private and a public client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-same-service-for-a-private-and-a-public-client). These three turn on something else: who gets the service, and whose rules come on top of the Code.
+Most questions about services are about bookkeeping, payroll, systems, and valuations, which the two earlier chapters set side by side for [a private and a public client](/textbooks/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-same-service-for-a-private-and-a-public-client). These three turn on something else: who gets the service, and whose rules come on top of the Code.
 
 ### The CFO's Own Tax Return {/* #the-cfos-own-tax-return */}
 

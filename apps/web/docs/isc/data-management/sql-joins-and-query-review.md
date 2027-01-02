@@ -2060,7 +2060,7 @@ ORDER BY c.CustomerID
 | 105 | Sun Bear Sporting |
 
 ```drawing
-id: FIG-ISC-00787
+id: FIG-ISC-00819
 # No customer can pass both tests
 text: What the first query asks of three customers. Polar Inc. has a paid invoice, so its status is Paid, but its invoice is not NULL. Grizzly Inc. has only open invoices, so it fails both tests. Sun Bear Sporting has no invoices, so its invoice is NULL, but its status is unknown. The query needs yes and yes, and no customer has both.
 table After the join | <Is the status Paid? | <Is the invoice `NULL`?

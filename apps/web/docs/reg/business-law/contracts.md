@@ -1079,7 +1079,7 @@ Under common law, a party who has **substantially performed** in good faith has 
 > **Example:** Honey Entertainment hires Nick to repair an old carousel for \$30,000 and pays him \$20,000 along the way. He finishes on time, but by an honest mistake he uses another gold paint than the one in the contract, which costs \$1,200 to fix. He has substantially performed, so Honey still owes him \$30,000 - \$20,000 - \$1,200 = **\$8,800**. Had he left out half of the horses, that would have been a material breach, and Honey could have stopped paying and sued him.
 
 ```drawing
-id: FIG-REG-01391
+id: FIG-REG-01420
 # He still gets the price, less the harm
 text: A bridge from the $30,000 price, less the $20,000 that Honey Entertainment has already paid and $1,200 for the wrong paint, to the $8,800 that it still owes Nick.
 slide: reg/3.8/nearly/2

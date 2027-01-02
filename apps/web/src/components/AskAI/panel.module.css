@@ -35,24 +35,14 @@
   display: none;
 }
 
-/* Beside the exam in the CPA exam's look, which is light in both modes, the
-   panel keeps the reader's mode. (The other look makes it light too:
-   Exam/useLightMode.ts.) */
+/* Beside the exam, which is light in both modes, the panel keeps the reader's
+   mode. */
 .aside[data-exam] {
   color-scheme: light;
 }
 
 [data-theme="dark"] .aside[data-exam] {
   color-scheme: dark;
-}
-
-/* In the exam view's own look, the panel starts under the bar, which spans the
-   window, and fills the rest of its side. Both are white, so the bar casts a
-   faint shadow on the panel's top edge, which sets the two apart. The negative
-   spread keeps it off the other edges. */
-html:not([data-exam-look="exam"]) .aside[data-exam] {
-  top: var(--exam-bar);
-  box-shadow: inset 0 5px 6px -5px rgb(17 24 39 / 0.14);
 }
 
 /* The handle along the panel's inner edge that drags it wider or narrower

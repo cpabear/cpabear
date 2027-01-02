@@ -1,7 +1,6 @@
 import React from "react";
 import { AppWindow, BookOpen } from "lucide-react";
 import { useSwitchView } from "./examScreen";
-import type { PracticeView } from "./settings";
 import styles from "./styles.module.css";
 
 const VIEWS = [
@@ -9,38 +8,26 @@ const VIEWS = [
   { id: "book", name: "Study", Icon: BookOpen },
 ] as const;
 
-/** The two views side by side, with the one the reader is in raised. */
-export default function ViewSwitch({
-  view,
-  onSwitch,
-}: {
-  view: PracticeView;
-  onSwitch: (view: PracticeView) => void;
-}): React.JSX.Element {
-  return (
-    <span className={styles.views} role="group" aria-label="View">
-      {VIEWS.map(({ id, name, Icon }) => (
-        <button
-          key={id}
-          type="button"
-          aria-label={`${name} view`}
-          aria-pressed={view === id}
-          onClick={() => view !== id && onSwitch(id)}
-        >
-          <Icon aria-hidden />
-          {name}
-        </button>
-      ))}
-    </span>
-  );
-}
-
-/** The switch in the study view, under the page's title. */
+/** The two views side by side, under the title of the study view, which is the
+ *  one raised. The exam view has the same choice in its settings. */
 export function StudyViewSwitch({ testOpened }: { testOpened: boolean }): React.JSX.Element {
   const switchView = useSwitchView();
   return (
     <div className={styles.viewSwitch} data-pagefind-ignore="all">
-      <ViewSwitch view="book" onSwitch={switchView} />
+      <span className={styles.views} role="group" aria-label="View">
+        {VIEWS.map(({ id, name, Icon }) => (
+          <button
+            key={id}
+            type="button"
+            aria-label={`${name} view`}
+            aria-pressed={id === "book"}
+            onClick={() => id === "exam" && switchView("exam")}
+          >
+            <Icon aria-hidden />
+            {name}
+          </button>
+        ))}
+      </span>
       {testOpened ? <span>Your test is as you left it</span> : null}
     </div>
   );

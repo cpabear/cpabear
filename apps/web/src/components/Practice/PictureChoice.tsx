@@ -9,8 +9,8 @@ export type Picture<T extends string> = {
   Thumbnail: () => ReactNode;
 };
 
-/** A choice between two screens, each a small picture with its name: the views
- *  on the practice pages, and the layouts in the exam view's settings. */
+/** A choice between two screens, each a small picture with its name: the two
+ *  views (views.tsx), on the practice pages and in the exam view's settings. */
 export default function PictureChoice<T extends string>({
   options,
   value,

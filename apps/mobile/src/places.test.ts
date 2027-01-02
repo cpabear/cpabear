@@ -22,8 +22,8 @@ const catalog: AppCatalog = {
         {
           label: "Assets",
           chapters: [
-            chapter("far-inventory", "/textbook/far/assets/inventory"),
-            chapter("far-investments", "/textbook/far/assets/investments"),
+            chapter("far-inventory", "/textbooks/far/assets/inventory"),
+            chapter("far-investments", "/textbooks/far/assets/investments"),
           ],
         },
       ],
@@ -32,7 +32,7 @@ const catalog: AppCatalog = {
     },
     {
       id: "aud",
-      parts: [{ label: "Evidence", chapters: [chapter("aud-sampling", "/textbook/aud/evidence/sampling")] }],
+      parts: [{ label: "Evidence", chapters: [chapter("aud-sampling", "/textbooks/aud/evidence/sampling")] }],
       newest: { mcq: 1700, tbs: 80 },
       files,
     },
@@ -43,11 +43,11 @@ const place = (address: string) => placeOf(catalog, address, SITE);
 
 describe("placeOf", () => {
   it("opens a chapter, at its heading, from this site or the live one", () => {
-    const href = "/textbook/far/assets/inventory#lifo";
-    expect(place(`${SITE}/textbook/far/assets/inventory#lifo`)).toEqual({ href });
-    expect(place("https://cpabear.com/textbook/far/assets/inventory/#lifo")).toEqual({ href });
-    expect(place("/textbook/far/assets/inventory#lifo")).toEqual({ href });
-    expect(place(`${SITE}/textbook/far`)).toEqual({ href: "/textbook/far" });
+    const href = "/textbooks/far/assets/inventory#lifo";
+    expect(place(`${SITE}/textbooks/far/assets/inventory#lifo`)).toEqual({ href });
+    expect(place("https://cpabear.com/textbooks/far/assets/inventory/#lifo")).toEqual({ href });
+    expect(place("/textbooks/far/assets/inventory#lifo")).toEqual({ href });
+    expect(place(`${SITE}/textbooks/far`)).toEqual({ href: "/textbooks/far" });
   });
 
   it("opens a session and a deck as they are", () => {
@@ -72,12 +72,12 @@ describe("placeOf", () => {
 
   it("leaves everything else to the browser", () => {
     for (const address of [
-      "https://www.sec.gov/textbook/far/assets/inventory",
-      "https://cpabear.com.example.org/textbook/far/assets/inventory",
+      "https://www.sec.gov/textbooks/far/assets/inventory",
+      "https://cpabear.com.example.org/textbooks/far/assets/inventory",
       `${SITE}/terms`,
       `${SITE}/account`,
       `${SITE}/blueprint/2027`,
-      `${SITE}/textbook/far/assets/no-such-chapter`,
+      `${SITE}/textbooks/far/assets/no-such-chapter`,
       "mailto:info@cpabear.com",
       "javascript:alert(1)",
       "https://",

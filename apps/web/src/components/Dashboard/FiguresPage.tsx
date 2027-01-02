@@ -16,6 +16,8 @@ import MDXContent from "@theme/MDXContent";
 import loaders from "@generated/cpabear-figures/default/loaders.js";
 import SectionCode, { withCodes } from "@site/src/components/SectionCode";
 import { loader } from "@site/src/components/loader";
+import Drawing from "@site/src/components/Drawing";
+import type { DrawnFigure } from "@cpabear/core/figure";
 import { EXAM_SECTIONS } from "@cpabear/core/sections";
 import { diagramId, isFigureRef } from "@site/plugins/figure-ids";
 import type { Figure, FigureChapter } from "@site/plugins/figures";
@@ -41,7 +43,7 @@ import css from "./figures.module.css";
 //
 // plugins/figures.ts writes the list. The figures themselves come from the
 // chapters' and the practice sets' own compiled pages, which are read for them
-// and never shown.
+// and never shown, and from the simulations.
 
 const FIGURES_ON_PAGE = 20;
 
@@ -66,8 +68,8 @@ export default function FiguresPage({ catalog }: { catalog: FigureChapter[] }): 
     <Shell
       page="figures"
       title="Figures"
-      lead="Every drawing and diagram in the textbook and in the explanations of questions, as a desktop shows it and as a phone does. Copy a figure's ID to name it in a request."
-      description="The textbook's figures, for the book's admins to review."
+      lead="Every drawing and diagram in the textbooks and in the explanations of questions, as a desktop shows it and as a phone does. Copy a figure's ID to name it in a request."
+      description="The textbooks' figures, for the book's admins to review."
       back={{ to: "/admin", label: "Admin" }}
       skeleton={<FiguresBones />}
     >
@@ -169,7 +171,8 @@ function Figures({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
   );
 }
 
-/** A chapter's compiled page: a function that returns its elements. */
+/** A chapter's compiled page, a function that returns its elements, or a
+ *  chapter's simulations. */
 type PageContent = (typeof loaders)[string] extends () => Promise<{ default: infer P }> ? P : never;
 
 const pages = loader<PageContent>((uid) => loaders[uid]());
@@ -220,10 +223,11 @@ function FigureList({ shown }: { shown: Shown[] }): React.JSX.Element {
 /** Takes the figures out of a chapter's page. The page gets its components from
  *  the MDX context through a hook, so it is called here, in a render. */
 function Reader({ uid, page, onRead }: { uid: string; page: PageContent; onRead: () => void }): null {
-  const content = page({});
+  const content = Array.isArray(page) ? null : page({});
   useEffect(() => {
     const figures = new Map<string, ReactElement>();
-    collect(content, figures);
+    if (Array.isArray(page)) collectDrawn(page, figures);
+    else collect(content, figures);
     read.set(uid, figures);
     onRead();
   }, []);
@@ -242,6 +246,14 @@ function collect(node: ReactNode, into: Map<string, ReactElement>): void {
     else if (typeof id === "string" && isFigureRef(id)) into.set(id, cloneElement(child, { id: undefined }));
     else collect(children, into);
   });
+}
+
+/** Finds every drawing in the simulations' explanations. */
+function collectDrawn(value: unknown, into: Map<string, ReactElement>): void {
+  if (typeof value !== "object" || value === null) return;
+  const { kind, drawn } = value as { kind?: unknown; drawn?: DrawnFigure };
+  if (kind === "drawing" && drawn?.id) into.set(drawn.id, <Drawing {...drawn} id={undefined} size="question" />);
+  else for (const inside of Object.values(value)) collectDrawn(inside, into);
 }
 
 function Row({

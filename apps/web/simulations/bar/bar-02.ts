@@ -28,7 +28,7 @@ import {
  * relevant costs, option valuation inputs, financial risk, working capital
  * and economics. Written for this project.
  */
-const pro = "/textbook/bar/business-analysis-prospective";
+const pro = "/textbooks/bar/business-analysis-prospective";
 
 const RATE = decimals(2);
 

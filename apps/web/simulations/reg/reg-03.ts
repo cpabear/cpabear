@@ -93,7 +93,7 @@ export const simulations: TbsQuestion[] = [
     title: "Wash sales: recognized loss, basis and holding period of replacement stock",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/reg/property-transactions/determination-of-basis",
+    reference: "/textbooks/reg/property-transactions/determination-of-basis",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -241,7 +241,7 @@ export const simulations: TbsQuestion[] = [
     title: "Section 197 amortization and depreciation of real property",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization",
+    reference: "/textbooks/reg/property-transactions/cost-recovery-depreciation-and-amortization",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -366,7 +366,7 @@ export const simulations: TbsQuestion[] = [
     title: "Gross income: inclusions and exclusions",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/gross-income",
+    reference: "/textbooks/reg/taxation-of-individuals/gross-income",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -521,7 +521,7 @@ export const simulations: TbsQuestion[] = [
     title: "Capital gains and losses: netting, collectibles and digital assets",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/reg/property-transactions/gains-and-losses",
+    reference: "/textbooks/reg/property-transactions/gains-and-losses",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -670,7 +670,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reporting Schedule K-1 items from an S corporation on Form 1040",
     blueprint: "IV-B",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/pass-through-entity-reporting",
+    reference: "/textbooks/reg/taxation-of-individuals/pass-through-entity-reporting",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -809,7 +809,7 @@ export const simulations: TbsQuestion[] = [
     title: "Adjustments to income: educator expenses, HSA, self-employment tax and student loan interest",
     blueprint: "IV-C",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/adjustments-and-deductions",
+    reference: "/textbooks/reg/taxation-of-individuals/adjustments-and-deductions",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -967,7 +967,7 @@ export const simulations: TbsQuestion[] = [
     title: "Itemized deductions: reviewing a draft Schedule A memo",
     blueprint: "IV-C",
     skill: "Analysis",
-    reference: "/textbook/reg/taxation-of-individuals/adjustments-and-deductions",
+    reference: "/textbooks/reg/taxation-of-individuals/adjustments-and-deductions",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1188,7 +1188,7 @@ export const simulations: TbsQuestion[] = [
     title: "Qualified business income deduction inside the phase-in range",
     blueprint: "IV-C",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/adjustments-and-deductions",
+    reference: "/textbooks/reg/taxation-of-individuals/adjustments-and-deductions",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1342,7 +1342,7 @@ export const simulations: TbsQuestion[] = [
     title: "Loss limitations: basis, at-risk and passive activity rules in order",
     blueprint: "IV-D",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/loss-limitations",
+    reference: "/textbooks/reg/taxation-of-individuals/loss-limitations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1492,7 +1492,7 @@ export const simulations: TbsQuestion[] = [
     title: "Filing status and dependents",
     blueprint: "IV-E",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/filing-status",
+    reference: "/textbooks/reg/taxation-of-individuals/filing-status",
     directions: SCROLL,
     exhibits: [
       exhibit(

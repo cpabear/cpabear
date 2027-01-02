@@ -9,7 +9,7 @@ description: "Communicating the audit's scope, timing, and control deficiencies 
 
 An audit is not performed in isolation. The auditor needs information from the client, and the client's board and audit committee need information from the auditor to do their oversight job. The standards make this a **two-way** relationship and specify what must be communicated, to whom, in what form, and by when. The blueprint focuses on two groups of matters: the **planned scope and timing** of the engagement, and **internal control deficiencies**, including significant deficiencies and material weaknesses. This chapter covers both, then summarizes timing and the differences between AICPA and PCAOB requirements.
 
-AICPA auditing standards (GAAS) govern communications with those charged with governance and communications about internal control matters for nonissuers, while PCAOB auditing standards govern audit committee and internal control communications for issuers. Other required communications at the end of the audit, such as significant findings and uncorrected misstatements, are covered in [Communications With Audit Committees](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees).
+AICPA auditing standards (GAAS) govern communications with those charged with governance and communications about internal control matters for nonissuers, while PCAOB auditing standards govern audit committee and internal control communications for issuers. Other required communications at the end of the audit, such as significant findings and uncorrected misstatements, are covered in [Communications With Audit Committees](/textbooks/aud/completing-the-audit-and-reporting/communications-with-audit-committees).
 
 **Those charged with governance** are the people responsible for overseeing the entity's strategic direction and accountability, including the financial reporting process. In a public company that is usually the audit committee. In a small private company it may be the full board, or the owner-manager.
 
@@ -515,7 +515,7 @@ doc Much better ;; Finding 2
 - It might not be found in time.
 ```
 
-How much detail to give is a matter of judgment. A complex entity, or a board whose members have little experience in the industry, may need more. Related findings may be grouped together. The auditor may also add its suggestions for a fix, what management plans to do (such as hiring a second person to approve vendors), and whether the auditor has checked that management did it. None of these is required. A whole letter, from the definitions to the restriction on its use, is in [Sample Audit Letters](/textbook/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).
+How much detail to give is a matter of judgment. A complex entity, or a board whose members have little experience in the industry, may need more. Related findings may be grouped together. The auditor may also add its suggestions for a fix, what management plans to do (such as hiring a second person to approve vendors), and whether the auditor has checked that management did it. None of these is required. A whole letter, from the definitions to the restriction on its use, is in [Sample Audit Letters](/textbooks/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).
 
 **Example.** Grizzly Inc., a nonissuer, sells mountain bikes. Materiality is \$200,000. The audit turns up four problems, and each has its own way of being told.
 
@@ -830,9 +830,9 @@ For planning and internal control communications, three key differences separate
 | **Written deficiency communication** | No later than 60 days after the report release date | Before the auditor's report is issued |
 | **Integrated audit** | Optional engagement under AICPA standards | Required for accelerated and large accelerated filers; material weaknesses appear in the public report on internal control |
 
-PCAOB standards also add broader issuer-only audit committee communications, including an annual engagement letter with the audit committee, critical accounting policies and estimates, written independence communications, and a draft of the auditor's report with a discussion of critical audit matters (for most issuers other than emerging growth companies). Those end-of-audit issuer requirements are covered in full in [Communications With Audit Committees](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#additional-communications-for-issuers).
+PCAOB standards also add broader issuer-only audit committee communications, including an annual engagement letter with the audit committee, critical accounting policies and estimates, written independence communications, and a draft of the auditor's report with a discussion of critical audit matters (for most issuers other than emerging growth companies). Those end-of-audit issuer requirements are covered in full in [Communications With Audit Committees](/textbooks/aud/completing-the-audit-and-reporting/communications-with-audit-committees#additional-communications-for-issuers).
 
-In an integrated audit of an issuer, a material weakness is not only communicated privately to the audit committee; it leads to an adverse opinion on internal control in the auditor's public report. See [Reporting on Internal Control](/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
+In an integrated audit of an issuer, a material weakness is not only communicated privately to the audit committee; it leads to an adverse opinion on internal control in the auditor's public report. See [Reporting on Internal Control](/textbooks/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
 
 <MultipleChoice id="MCQ-AUD-00147">
 

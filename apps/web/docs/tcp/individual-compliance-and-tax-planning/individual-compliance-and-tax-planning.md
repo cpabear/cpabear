@@ -719,7 +719,7 @@ These layers also cap what a gift can save. Once the child's unearned income pas
 
 The child normally reports the kiddie tax on the child's own return (Form 8615). If the child's only income is interest and dividends below an indexed ceiling, the parent can instead elect to include it on the parent's return (Form 8814), which avoids a separate return but can raise the parent's AGI and shrink the parent's AGI-based benefits.
 
-Because the kiddie tax reaches only current income, gifts to children work better when the property produces little current income: growth stock that will not be sold until the child is older, or tax-exempt bonds. With stock, the date of the sale decides the result. A long-term gain at 16 goes through the same three layers, with the top one at the parent's capital gain rate, often 15%. At 24, the kiddie tax no longer applies, and with a low income the rate can be 0%. Accounts that defer income, such as a 529 plan or a Trump account (see [Personal Financial Planning](/textbook/tcp/personal-financial-planning)), avoid the kiddie tax while the money stays in the account.
+Because the kiddie tax reaches only current income, gifts to children work better when the property produces little current income: growth stock that will not be sold until the child is older, or tax-exempt bonds. With stock, the date of the sale decides the result. A long-term gain at 16 goes through the same three layers, with the top one at the parent's capital gain rate, often 15%. At 24, the kiddie tax no longer applies, and with a low income the rate can be 0%. Accounts that defer income, such as a 529 plan or a Trump account (see [Personal Financial Planning](/textbooks/tcp/personal-financial-planning)), avoid the kiddie tax while the money stays in the account.
 
 <MultipleChoice id="MCQ-TCP-00017">
 
@@ -818,7 +818,7 @@ When a lender charges less than market interest, the borrower receives something
 
 > **Example:** Grizzly Inc. lends its employee Quinn \$100,000 interest-free, payable on demand, when the AFR is 4%. For the year, Grizzly Inc. is treated as paying Quinn \$4,000 of compensation (which it deducts) and receiving \$4,000 of interest income. Quinn reports \$4,000 of compensation income and is treated as paying \$4,000 of interest, which is nondeductible personal interest unless the loan qualifies as investment or home mortgage debt.
 
-Small loans are exempt, and gift loans of \$100,000 or less get relief tied to the borrower's investment income. Those exceptions, term loans, and seller-financed sales are covered in [Related Party Transactions](/textbook/tcp/property-transactions/related-party-transactions).
+Small loans are exempt, and gift loans of \$100,000 or less get relief tied to the borrower's investment income. Those exceptions, term loans, and seller-financed sales are covered in [Related Party Transactions](/textbooks/tcp/property-transactions/related-party-transactions).
 
 <MultipleChoice id="MCQ-TCP-00020">
 

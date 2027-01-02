@@ -9,7 +9,7 @@ import { placeOf } from "@/places";
 import { changeSettings } from "@/settings";
 import { useTheme } from "@/theme";
 import { Message } from "./controls";
-import ToTextbook from "./ToTextbook";
+import ToTextbooks from "./ToTextbooks";
 import WebPage from "./WebPage";
 
 // A chapter, or a section's first page. It is the site's own page in a web view
@@ -27,7 +27,7 @@ export default function ChapterPage({ path, heading }: { path: string; heading?:
   const [attempt, setAttempt] = useState(0);
   const loadedAt = useRef(0);
   const exam = EXAM_SECTIONS.find(({ textbook }) => path === textbook || path.startsWith(`${textbook}/`));
-  if (!exam || !/^(\/[a-z0-9-]+)+$/.test(path)) return <ToTextbook />;
+  if (!exam || !/^(\/[a-z0-9-]+)+$/.test(path)) return <ToTextbooks />;
   const chapter = catalog?.sections.flatMap(chaptersOf).find(({ url }) => url === path);
 
   const open = (address: string) => {

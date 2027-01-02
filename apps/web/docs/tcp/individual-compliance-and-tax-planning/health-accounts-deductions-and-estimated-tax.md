@@ -711,7 +711,7 @@ A donor of long-term capital gain property can also elect to deduct only the bas
 > With the election, the limit would be 50% × \$200,000 = \$100,000, and Nico would deduct the stock's basis, less the floor. If the basis were \$72,000, that would be \$71,000 now instead of \$59,000, with nothing left to carry forward. If it were \$24,000, it would be only \$23,000, and the election would waste \$56,000 of value.
 
 ```drawing
-id: FIG-TCP-01151
+id: FIG-TCP-01196
 # $60,000 of the gift fits this year
 text: Nico's $80,000 gift of stock. $60,000 fits under the limit of 30% of AGI. The other $20,000 is over it and carries forward for five years.
 stack max=80000 A gift of stock worth $80,000

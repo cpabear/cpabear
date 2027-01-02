@@ -33,7 +33,7 @@ beforeEach(async () => {
   doc = Object.assign(new EventTarget(), { hidden: false, documentElement: root });
   const win = Object.assign(new EventTarget(), {
     innerWidth: 1437,
-    location: { pathname: "/textbook/far/assets/inventory/" },
+    location: { pathname: "/textbooks/far/assets/inventory/" },
     localStorage: { getItem: () => null },
     matchMedia: () => ({ matches: false }),
     setInterval: () => 1,
@@ -47,7 +47,7 @@ beforeEach(async () => {
   });
   vi.resetModules();
   collect = await import("./collect");
-  collect.enterPage("/textbook/far/assets/inventory/");
+  collect.enterPage("/textbooks/far/assets/inventory/");
 });
 
 describe("collecting data about how people use the site", () => {
@@ -111,7 +111,7 @@ describe("collecting data about how people use the site", () => {
         subject: "MCQ-FAR-00001",
         data: { choice: 0, attempt: 2, place: "textbook", view: "study" },
       },
-      { kind: "page", subject: "/textbook/far/assets/inventory", data: { seconds: 3 } },
+      { kind: "page", subject: "/textbooks/far/assets/inventory", data: { seconds: 3 } },
       {
         kind: "settings",
         subject: null,
@@ -124,7 +124,7 @@ describe("collecting data about how people use the site", () => {
           windowWidth: 1400,
         },
       },
-      { kind: "page", subject: "/textbook/far/assets/inventory", data: { seconds: 3, again: true } },
+      { kind: "page", subject: "/textbooks/far/assets/inventory", data: { seconds: 3, again: true } },
     ]);
   });
 
@@ -137,7 +137,7 @@ describe("collecting data about how people use the site", () => {
     leaveAndReturn();
     expect(events().filter((event) => event.kind === "ask")).toEqual([
       { kind: "ask", subject: "TBS-FAR-00001", data: { how: "saved", preset: "tbs-steps" } },
-      { kind: "ask", subject: "/textbook/far/assets/inventory", data: { how: "typed" } },
+      { kind: "ask", subject: "/textbooks/far/assets/inventory", data: { how: "typed" } },
     ]);
   });
 

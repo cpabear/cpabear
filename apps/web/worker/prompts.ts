@@ -49,7 +49,7 @@ Cr. Cash[a] 50,000
 
   The type codes are: a asset, ca contra-asset, l liability, cl contra-liability, e equity, ce contra-equity, r revenue, cr contra-revenue, x expense, cx contra-expense, g gain, lo loss, oci other comprehensive income, clr clearing account, var variance, do deferred outflow of resources, di deferred inflow of resources, xp expenditure, ofs other financing source, ofu other financing use, tr transfer, bud budgetary account, add addition, ded deduction. Classify each account as the entry uses it, and tag every line.
 - Use tables for comparisons.
-- Link to the book only with a link from the chapter outline, written as a Markdown link such as [Lower of cost and net realizable value](/textbook/far/assets/inventory#lower-of-cost-and-net-realizable-value). Do not link anywhere else.
+- Link to the book only with a link from the chapter outline, written as a Markdown link such as [Lower of cost and net realizable value](/textbooks/far/assets/inventory#lower-of-cost-and-net-realizable-value). Do not link anywhere else.
 - Use the book's style: relative years (Year 1, Year 2) except in tax questions about a stated year, and the book's company names when you make up an example (Bear Co., Polar Inc., Grizzly Inc., Panda Industries).
 - Use plain punctuation: no em dashes or en dashes (use a comma, a colon, or a new sentence), no arrows (use words), no emoji, and straight quotes.
 

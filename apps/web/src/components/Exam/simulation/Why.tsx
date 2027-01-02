@@ -1,5 +1,6 @@
 import type { Why, WhyBlock } from "@cpabear/core/simulation/types";
 import { whyBlocks } from "@cpabear/core/simulation/why";
+import Drawing from "@site/src/components/Drawing";
 import SyntaxBreakdown from "@site/src/components/SyntaxBreakdown";
 import { Rich } from "./RichText";
 
@@ -29,5 +30,7 @@ function Block({ block }: { block: WhyBlock }) {
   switch (block.kind) {
     case "breakdown":
       return <SyntaxBreakdown code={block.code} />;
+    case "drawing":
+      return block.drawn ? <Drawing {...block.drawn} size="question" /> : null;
   }
 }

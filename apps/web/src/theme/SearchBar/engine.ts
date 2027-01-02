@@ -70,7 +70,7 @@ export function loadIndex(place: SearchPlace): Promise<Pagefind | null> {
   })());
 }
 
-/** /textbook/far/assets/inventory, rather than the file Pagefind read. */
+/** /textbooks/far/assets/inventory, rather than the file Pagefind read. */
 const pageUrl = (file: string): string =>
   file.replace(/(?:\/index)?\.html(?=$|[?#])/, "") || "/";
 

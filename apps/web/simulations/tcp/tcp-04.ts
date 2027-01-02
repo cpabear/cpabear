@@ -115,7 +115,7 @@ export const simulations: TbsQuestion[] = [
     title: "Partnership compliance: Form 1065 items and partner capital accounts",
     blueprint: "II-C-3",
     skill: "Application",
-    reference: "/textbook/tcp/entity-tax-compliance/partnerships",
+    reference: "/textbooks/tcp/entity-tax-compliance/partnerships",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -283,7 +283,7 @@ export const simulations: TbsQuestion[] = [
     title: "S corporation compliance: reviewing a draft Form 1120-S",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/textbook/tcp/entity-tax-compliance/s-corporations",
+    reference: "/textbooks/tcp/entity-tax-compliance/s-corporations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -467,7 +467,7 @@ export const simulations: TbsQuestion[] = [
     title: "Trusts: reviewing a Form 1041 memo on classification, income and deductions",
     blueprint: "II-D-2",
     skill: "Application",
-    reference: "/textbook/tcp/entity-tax-compliance/trusts",
+    reference: "/textbooks/tcp/entity-tax-compliance/trusts",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -673,7 +673,7 @@ export const simulations: TbsQuestion[] = [
     title: "Individual planning: education credits and the student loan interest deduction",
     blueprint: "I-A",
     skill: "Application",
-    reference: "/textbook/tcp/personal-financial-planning",
+    reference: "/textbooks/tcp/personal-financial-planning",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -851,7 +851,7 @@ export const simulations: TbsQuestion[] = [
     title: "Consolidated return: a member acquired midyear, intercompany items and the CNOL deduction",
     blueprint: "II-A-3",
     skill: "Application",
-    reference: "/textbook/tcp/entity-tax-compliance/consolidated-returns",
+    reference: "/textbooks/tcp/entity-tax-compliance/consolidated-returns",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1017,7 +1017,7 @@ export const simulations: TbsQuestion[] = [
     title: "Retirement planning: required minimum distributions and early withdrawals",
     blueprint: "I-D",
     skill: "Application",
-    reference: "/textbook/tcp/personal-financial-planning",
+    reference: "/textbooks/tcp/personal-financial-planning",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1167,7 +1167,7 @@ export const simulations: TbsQuestion[] = [
     title: "Entity planning: choosing among a C corporation, an S corporation, and a partnership",
     blueprint: "III-A",
     skill: "Analysis",
-    reference: "/textbook/tcp/entity-tax-planning/formation-and-liquidation",
+    reference: "/textbooks/tcp/entity-tax-planning/formation-and-liquidation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1300,7 +1300,7 @@ export const simulations: TbsQuestion[] = [
     title: "Entity planning: reviewing a memo on converting an LLC to an S corporation",
     blueprint: "III-C",
     skill: "Analysis",
-    reference: "/textbook/tcp/entity-tax-planning/formation-and-liquidation",
+    reference: "/textbooks/tcp/entity-tax-planning/formation-and-liquidation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1498,7 +1498,7 @@ export const simulations: TbsQuestion[] = [
     title: "Entity planning: compensation and distributions for owner-employees",
     blueprint: "III-C",
     skill: "Analysis",
-    reference: "/textbook/tcp/entity-tax-planning/tax-planning-for-s-corporations",
+    reference: "/textbooks/tcp/entity-tax-planning/tax-planning-for-s-corporations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1620,7 +1620,7 @@ export const simulations: TbsQuestion[] = [
     title: "Entity planning: a subsidiary liquidation and forming a new entity",
     blueprint: "III-A",
     skill: "Analysis",
-    reference: "/textbook/tcp/entity-tax-planning/formation-and-liquidation",
+    reference: "/textbooks/tcp/entity-tax-planning/formation-and-liquidation",
     directions: SCROLL,
     exhibits: [
       exhibit(

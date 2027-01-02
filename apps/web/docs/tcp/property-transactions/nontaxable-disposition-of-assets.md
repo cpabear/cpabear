@@ -317,7 +317,7 @@ stack max=260000 They swap, and Harper sells it
 - green 15000 __$15,000__ ;; Gain
 ```
 
-The [Related Party Transactions](/textbook/tcp/property-transactions/related-party-transactions) chapter explains who is related and how constructive ownership is counted.
+The [Related Party Transactions](/textbooks/tcp/property-transactions/related-party-transactions) chapter explains who is related and how constructive ownership is counted.
 
 <MultipleChoice id="MCQ-TCP-00642">
 

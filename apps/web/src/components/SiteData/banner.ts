@@ -14,6 +14,20 @@ import { CHOICE_DAYS, CHOICE_REVISION } from "@cpabear/core/site-data/protocol";
 // In a new tab, so that it does not end a practice session under way.
 const POLICY = '<a href="/privacy" target="_blank">Privacy Policy</a>';
 
+/** One of lucide's icons, as HTML: the library takes its labels as HTML, and
+ *  draws outside React. */
+const icon = (...paths: string[]): string =>
+  '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+  paths.map((d) => `<path d="${d}"/>`).join("") +
+  "</svg>";
+const CHECK = icon("M20 6 9 17l-5-5");
+const X = icon("M18 6 6 18", "m6 6 12 12");
+const SAVE = icon(
+  "M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z",
+  "M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7",
+  "M7 3v4a1 1 0 0 0 1 1h7",
+);
+
 let started = false;
 
 /** `ask` is whether the reader has to be asked first: the switches in the
@@ -73,9 +87,9 @@ function start(ask: boolean): void {
           },
           preferencesModal: {
             title: "Privacy choices",
-            acceptAllBtn: "Allow both",
-            acceptNecessaryBtn: "Decline both",
-            savePreferencesBtn: "Save these choices",
+            acceptAllBtn: `${CHECK}Allow both`,
+            acceptNecessaryBtn: `${X}Decline both`,
+            savePreferencesBtn: `${SAVE}Save these choices`,
             closeIconLabel: "Close",
             // Each description is a section of its own: the library folds one
             // that has a switch.

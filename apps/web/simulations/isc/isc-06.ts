@@ -221,7 +221,7 @@ export const simulations: TbsQuestion[] = [
     title: "Procure-to-pay database: keys, relationships, query results and exception queries",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/textbook/isc/data-management/sql-joins-and-query-review",
+    reference: "/textbooks/isc/data-management/sql-joins-and-query-review",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -528,7 +528,7 @@ export const simulations: TbsQuestion[] = [
     title: "Application controls in order to cash: edit checks and input, processing and output controls",
     blueprint: "I-A-2",
     skill: "Application",
-    reference: "/textbook/isc/information-systems/enterprise-and-accounting-information-systems",
+    reference: "/textbooks/isc/information-systems/enterprise-and-accounting-information-systems",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -700,7 +700,7 @@ export const simulations: TbsQuestion[] = [
     title: "Availability: SLA downtime, service credits, MTBF and MTTR from an outage log",
     blueprint: "I-A-3",
     skill: "Analysis",
-    reference: "/textbook/isc/information-systems/availability",
+    reference: "/textbooks/isc/information-systems/availability",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -895,7 +895,7 @@ export const simulations: TbsQuestion[] = [
     title: "Data governance: owner, steward and custodian roles, master data, the data dictionary and data quality",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/textbook/isc/data-management",
+    reference: "/textbooks/isc/data-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1141,7 +1141,7 @@ export const simulations: TbsQuestion[] = [
     title: "Firewall rule review: testing a rule base against the network security standard",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/textbook/isc/security/mitigation",
+    reference: "/textbooks/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1320,7 +1320,7 @@ export const simulations: TbsQuestion[] = [
     title: "Segregation of duties in ERP roles: conflict matrix, role design and compensating controls",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/textbook/isc/security/mitigation",
+    reference: "/textbooks/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1535,7 +1535,7 @@ export const simulations: TbsQuestion[] = [
     title: "Penetration testing: test types, rules of engagement and vulnerability scanning",
     blueprint: "II-B-3",
     skill: "Application",
-    reference: "/textbook/isc/security/security-testing",
+    reference: "/textbooks/isc/security/security-testing",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1760,7 +1760,7 @@ export const simulations: TbsQuestion[] = [
     title: "Cryptography in practice: which key, hashing, certificates and key management",
     blueprint: "II-C",
     skill: "Application",
-    reference: "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy",
+    reference: "/textbooks/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1951,7 +1951,7 @@ export const simulations: TbsQuestion[] = [
     title: "Incident response metrics and plan requirements: response times, escalation, evidence and notification",
     blueprint: "II-D",
     skill: "Application",
-    reference: "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response",
+    reference: "/textbooks/isc/confidentiality-privacy-and-incident-response/incident-response",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -2155,7 +2155,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reporting on a SOC 2 examination: changes, subsequent events and written representations",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements",
+    reference: "/textbooks/isc/soc-engagements/planning-and-performing-soc-engagements",
     directions: SCROLL,
     exhibits: [
       exhibit(

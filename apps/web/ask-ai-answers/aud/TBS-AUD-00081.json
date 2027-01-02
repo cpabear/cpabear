@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00081",
+  "hash": "17e8b478e7de",
+  "answers": [
+    {
+      "id": "TBS-AUD-00081.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The opinion depends on two questions: what kind of problem the auditor has, and how far its effects spread.\n\n**What kind of problem is it?** Either the financial statements are materially misstated, or the auditor could not obtain sufficient appropriate evidence to know. In the first case the auditor knows that something is wrong. In the second, something may be wrong, and the auditor cannot tell.\n\n**How far does it spread?** An effect is pervasive in any of three cases: it is not confined to specific accounts, it is confined but represents a substantial portion of the statements, or it is a disclosure that is fundamental to understanding them.\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| **Misstatement** | Qualified | Adverse |\n| **Not enough evidence** | Qualified | Disclaimer |\n\nThe reasoning is about what readers can still rely on. With a qualified opinion, they can rely on everything except one matter. With an adverse opinion, the auditor says that the statements as a whole are not fairly presented. With a disclaimer, the auditor gives no opinion at all, because there is too little to base one on.\n\nA third group of matters leaves the opinion unmodified. When the statements follow the framework and disclose a matter adequately, nothing is misstated and no evidence is missing. The report may still say more, such as in a section on going concern.\n\nIn each finding here, look for words about correction or evidence, which settle the first question, and words such as \"confined to\" or \"most\", which settle the second. See [Modified Opinions](/textbooks/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions).",
+      "followups": [
+        "How does a qualified opinion change the report's wording?",
+        "What if the client caused the scope limitation?",
+        "What if going concern doubt is not disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-AUD-00081.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "Ask the same two questions of each finding: is this a misstatement or a lack of evidence, and is the effect pervasive? The task says that every matter is material, so you never have to decide that. All the facts come from Findings, and Engagements confirms that nothing else is wrong.\n\n1. **Inventory overstated (B2): qualified opinion.** The auditor knows that inventory is wrong and management will not correct it, so this is a misstatement. It is confined to inventory and cost of sales, so it is not pervasive. A material misstatement that is not pervasive leads to a qualified opinion.\n2. **Research costs capitalized (B3): adverse opinion.** U.S. GAAP generally expenses research costs, so this is a misstatement too, and management refuses to correct it. It affects most of the financial statements, which makes it pervasive. Qualifying one area would not be enough, so the auditor says that the statements are not fairly presented.\n3. **One warehouse not observed (B4): qualified opinion.** Nothing is known to be misstated. The auditor is missing evidence, and found no other way to get it. The possible effects are confined to inventory, so the auditor can still give an opinion on everything else.\n4. **Records destroyed (B5): disclaimer of opinion.** Evidence is missing here as well, but for most accounts, so the possible effects are pervasive. An adverse opinion would be wrong, because it says that the statements are misstated, and the auditor does not know that.\n5. **Going concern doubt, disclosed (B6): unmodified opinion.** The notes disclose the doubt adequately, so there is no misstatement, and the auditor has the evidence needed. The opinion stays unmodified, and the report adds a separate section on going concern.",
+      "followups": [
+        "What if the client corrected the inventory misstatement?",
+        "What goes in the basis for opinion section?",
+        "How would these reports differ for an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-AUD-00081.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Findings.** Each numbered finding is one response, and each is a different client, so never combine them. Two kinds of words matter.\n\n- **Words about the problem.** \"Overstated\", \"misstates\", and \"will not correct\" point to a known misstatement. \"Could not observe\" and \"cannot obtain\" point to missing evidence. Sort each finding into one of the two, or neither.\n- **Words about the spread.** Compare \"confined to\" with \"most of\" and \"most accounts\". These tell you whether the effect is pervasive.\n- **Finding 3.** Note that the auditor looked for another way to test the inventory. If one had worked, there would be no lack of evidence.\n- **Finding 5.** The last sentence is the one to use. Ask whether anything is misstated or missing once you have read it.\n- **Causes.** That a fire destroyed the records, or that the costs built up over several years, does not decide anything. What the auditor knows or cannot find out does.\n\n**Engagements.** This clears away other issues.\n\n- **Nonissuers and generally accepted auditing standards (GAAS).** These tell you which auditing standards apply. The four kinds of opinion are the same for an issuer.\n- **U.S. GAAP.** This is the framework that the accounting in Findings is measured against.\n- **No other findings.** Each opinion rests on its one finding alone.\n\nThe task itself adds a fact that is easy to pass over: every matter is material. So an unmodified opinion cannot be explained by the matter's being too small.",
+      "followups": [
+        "What makes a matter pervasive?",
+        "When is a scope limitation a reason to withdraw?",
+        "What is an emphasis-of-matter paragraph?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00081.tbs-concept": 1,
+    "TBS-AUD-00081.tbs-steps": 1,
+    "TBS-AUD-00081.tbs-exhibits": 1
+  }
+}

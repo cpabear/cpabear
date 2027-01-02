@@ -188,7 +188,7 @@ The more-than-50% tests count shares a taxpayer owns **directly** and shares the
 
 <Picture name="family-tree-two-rules" />
 
-The stock redemption rules use a different set of attribution rules, §318, covered in [Tax Planning for C Corporations](/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations). Its family group (spouse, children, grandchildren, and parents) leaves out siblings and grandparents, and it adds attribution from owners to entities. Use §267(c) for related party sales and §318 for redemptions.
+The stock redemption rules use a different set of attribution rules, §318, covered in [Tax Planning for C Corporations](/textbooks/tcp/entity-tax-planning/tax-planning-for-c-corporations). Its family group (spouse, children, grandchildren, and parents) leaves out siblings and grandparents, and it adds attribution from owners to entities. Use §267(c) for related party sales and §318 for redemptions.
 
 <MultipleChoice id="MCQ-TCP-00782">
 
@@ -1309,8 +1309,8 @@ A seller-financed sale with too little interest is recast whatever the price. Wh
 
 Two more related party rules appear in the property transactions chapters:
 
-- **Installment sales:** if a related buyer resells within 2 years, the seller's deferred gain is accelerated, and depreciable property sold to a controlled entity cannot use the installment method. See [Gains and Losses on Asset Disposition](/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition).
-- **Like-kind exchanges:** related parties must each hold the exchanged property for 2 years. See [Nontaxable Disposition of Assets](/textbook/tcp/property-transactions/nontaxable-disposition-of-assets).
+- **Installment sales:** if a related buyer resells within 2 years, the seller's deferred gain is accelerated, and depreciable property sold to a controlled entity cannot use the installment method. See [Gains and Losses on Asset Disposition](/textbooks/tcp/property-transactions/gains-and-losses-on-asset-disposition).
+- **Like-kind exchanges:** related parties must each hold the exchanged property for 2 years. See [Nontaxable Disposition of Assets](/textbooks/tcp/property-transactions/nontaxable-disposition-of-assets).
 
 ---
 

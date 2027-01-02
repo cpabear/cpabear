@@ -295,7 +295,7 @@ Tax compliance is not a prohibited service, and Bear's audit committee preapprov
 
 An audit firm often gets the same request from two kinds of client, and it answers them with two different questions. Suppose that one firm audits Sun Bear Foods, a private company that makes jam, and Grizzly Inc., an issuer that makes ice cream.
 
-- **For Sun Bear,** the AICPA Code asks **who decides**. If Sun Bear keeps the management responsibilities, names someone capable to oversee the work, and takes responsibility for the result, most services are allowed (see [Nonattest Services](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services)). A few are not, because the general requirements cannot cure the threat.
+- **For Sun Bear,** the AICPA Code asks **who decides**. If Sun Bear keeps the management responsibilities, names someone capable to oversee the work, and takes responsibility for the result, most services are allowed (see [Nonattest Services](/textbooks/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services)). A few are not, because the general requirements cannot cure the threat.
 - **For Grizzly,** the SEC's rules ask first **whether the service is on the list**. If it is, Grizzly's oversight does not help. If it is not, the audit committee still has to preapprove it.
 
 | The client asks its auditor to | Sun Bear Foods (AICPA) | Grizzly Inc. (SEC and PCAOB) |
@@ -1063,7 +1063,7 @@ Work that can be done with the right oversight turns into an impairment when the
 
 **Example:** Polar County asks its auditor to prepare its financial statements. The county's accountant, who knows the accounts well, will approve every entry and review the result. The auditor documents the accountant's qualifications and the significant self-review threat, has someone outside the engagement team review the statements, and may go ahead. If the accountant leaves and the only person left to oversee the work cannot read the statements, the auditor has to decline, and the extra review does not help.
 
-The current edition of GAGAS is the 2024 revision, effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025. Its main changes were to quality management; the independence framework described here carries forward. The [Governmental Auditing](/textbook/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
+The current edition of GAGAS is the 2024 revision, effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025. Its main changes were to quality management; the independence framework described here carries forward. The [Governmental Auditing](/textbooks/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
 
 <MultipleChoice id="MCQ-AUD-00067">
 

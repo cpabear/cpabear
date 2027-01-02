@@ -29,10 +29,10 @@ import {
  * project, under the law in force for 2026 (the Code as amended by H.R. 1,
  * P.L. 119-21).
  */
-const individual = "/textbook/tcp/individual-compliance-and-tax-planning";
-const compliance = "/textbook/tcp/entity-tax-compliance";
-const planning = "/textbook/tcp/entity-tax-planning";
-const property = "/textbook/tcp/property-transactions";
+const individual = "/textbooks/tcp/individual-compliance-and-tax-planning";
+const compliance = "/textbooks/tcp/entity-tax-compliance";
+const planning = "/textbooks/tcp/entity-tax-planning";
+const property = "/textbooks/tcp/property-transactions";
 
 const MONEY2: ("left" | "right")[] = ["left", "right"];
 const MONEY3: ("left" | "right")[] = ["left", "right", "right"];
@@ -449,7 +449,7 @@ const giftReview: TbsQuestion = {
   title: "Gift tax: correcting a draft Form 709 and computing the tax when the unified credit runs out",
   blueprint: "I-C",
   skill: "Application",
-  reference: "/textbook/tcp/gift-taxation",
+  reference: "/textbooks/tcp/gift-taxation",
   directions: SCROLL,
   exhibits: [
     exhibit(

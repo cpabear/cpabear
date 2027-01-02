@@ -133,7 +133,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP statement of activities: contributions, investment return, and releases by net asset class",
     blueprint: "I-B-2",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/not-for-profit-financial-statements",
+    reference: "/textbooks/far/specialized-reporting/not-for-profit-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -329,7 +329,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP contributions: promises to give, conditional grants, agency transfers, and contributed services",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/not-for-profit-contributions",
+    reference: "/textbooks/far/specialized-reporting/not-for-profit-contributions",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -516,7 +516,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP expenses by nature and function: joint costs of activities with a fundraising appeal",
     blueprint: "I-B-2",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/not-for-profit-financial-statements",
+    reference: "/textbooks/far/specialized-reporting/not-for-profit-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -661,7 +661,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP statement of cash flows and cash in the statement of financial position",
     blueprint: "I-B-3",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/not-for-profit-financial-statements",
+    reference: "/textbooks/far/specialized-reporting/not-for-profit-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -822,7 +822,7 @@ export const simulations: TbsQuestion[] = [
     title: "Governmental funds: measurement focus and basis of accounting by fund type",
     blueprint: "I-C-2",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/governmental-accounting",
+    reference: "/textbooks/far/specialized-reporting/governmental-accounting",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -945,7 +945,7 @@ export const simulations: TbsQuestion[] = [
     title: "Purpose of funds: selecting the fund that reports each activity",
     blueprint: "I-C-2",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/governmental-accounting",
+    reference: "/textbooks/far/specialized-reporting/governmental-accounting",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1057,7 +1057,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP notes: liquidity and availability of financial assets within one year",
     blueprint: "I-B-4",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/nfp-statement-of-financial-position",
+    reference: "/textbooks/far/specialized-reporting/nfp-statement-of-financial-position",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1203,7 +1203,7 @@ export const simulations: TbsQuestion[] = [
     title: "Special purpose frameworks: converting cash basis records to the accrual basis",
     blueprint: "I-E",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/modified-cash-basis",
+    reference: "/textbooks/far/specialized-reporting/modified-cash-basis",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1333,7 +1333,7 @@ export const simulations: TbsQuestion[] = [
     title: "Income tax basis statements: statement titles and differences from GAAP",
     blueprint: "I-E",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/modified-cash-basis",
+    reference: "/textbooks/far/specialized-reporting/modified-cash-basis",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1533,7 +1533,7 @@ export const simulations: TbsQuestion[] = [
     title: "Financial statement ratios and budget-to-actual variances",
     blueprint: "I-F",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/financial-ratio-analysis",
+    reference: "/textbooks/far/specialized-reporting/financial-ratio-analysis",
     directions: SCROLL,
     exhibits: [
       exhibit(

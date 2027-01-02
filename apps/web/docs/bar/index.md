@@ -138,7 +138,7 @@ columns h=250 $
 - Current liabilities | 200,000 | 400,000
 ```
 
-If the ratio had started below 1, the same loan would have raised it. That is why the reason matters as much as the formula. [Financial Statement Analysis](/textbook/bar/business-analysis-historical/financial-statement-analysis) works through more ratios this way.
+If the ratio had started below 1, the same loan would have raised it. That is why the reason matters as much as the formula. [Financial Statement Analysis](/textbooks/bar/business-analysis-historical/financial-statement-analysis) works through more ratios this way.
 
 ---
 
@@ -178,4 +178,4 @@ Many candidates treat BAR as "more FAR." It is not. Memorizing rules is not enou
 
 ## Let's Get Started {/* #lets-get-started */}
 
-Pick a topic from the sidebar, or begin with the first chapter, **[Financial Statement Analysis](/textbook/bar/business-analysis-historical/financial-statement-analysis)**.
+Pick a topic from the sidebar, or begin with the first chapter, **[Financial Statement Analysis](/textbooks/bar/business-analysis-historical/financial-statement-analysis)**.

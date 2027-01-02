@@ -152,4 +152,4 @@ As you read, focus on the reason behind each requirement. AUD questions often pr
 
 Practice with a clock. At 90 seconds a question and 18 minutes a simulation, the pace of this site's practice clock, the 78 questions take 117 minutes and the 7 simulations take 126. That is 243 minutes, and you have 240. At 80 seconds a question, the questions take 104 minutes, which leaves you 10 to spare.
 
-Ready to begin? Start with the **[Code of Professional Conduct](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct)**, or jump to any topic in the sidebar.
+Ready to begin? Start with the **[Code of Professional Conduct](/textbooks/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct)**, or jump to any topic in the sidebar.

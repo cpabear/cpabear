@@ -5,7 +5,7 @@ import { useDoc } from "@docusaurus/plugin-content-docs/client";
 import { placeOf } from "@site/src/components/seo";
 
 // Swizzled (ejected). The path a search result shows above a page: the
-// textbook, its exam section, then the chapter ("Textbook > FAR > Inventory"),
+// textbooks, its exam section, then the chapter ("Textbooks > FAR > Inventory"),
 // or the same through the practice pages. Docusaurus would list the parts of
 // the sidebar that have a page, which here is the chapter alone.
 export default function DocBreadcrumbsStructuredData(): React.JSX.Element {
@@ -18,7 +18,7 @@ export default function DocBreadcrumbsStructuredData(): React.JSX.Element {
         [exam.code, exam.practice],
       ]
     : [
-        ["Textbook", "/textbook"],
+        ["Textbooks", "/textbooks"],
         [exam.code, exam.textbook],
       ];
   if (permalink !== exam.textbook) steps.push([title, permalink]);

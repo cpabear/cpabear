@@ -28,8 +28,8 @@ import {
  * for this project, under the law in force for 2026 (the Code as amended by
  * H.R. 1, P.L. 119-21).
  */
-const individual = "/textbook/tcp/individual-compliance-and-tax-planning";
-const planning = "/textbook/tcp/entity-tax-planning";
+const individual = "/textbooks/tcp/individual-compliance-and-tax-planning";
+const planning = "/textbooks/tcp/entity-tax-planning";
 
 const MONEY2: ("left" | "right")[] = ["left", "right"];
 const MONEY3: ("left" | "right")[] = ["left", "right", "right"];
@@ -414,7 +414,7 @@ const giftReturn: TbsQuestion = {
   title: "Gift tax: a spouse who is not a citizen, gift splitting, a 529 election and the exclusions for tuition and medical care",
   blueprint: "I-C",
   skill: "Application",
-  reference: "/textbook/tcp/gift-taxation",
+  reference: "/textbooks/tcp/gift-taxation",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -586,7 +586,7 @@ const retirementLimits: TbsQuestion = {
   title: "Personal financial planning: 2026 deferral and catch-up limits, the Roth catch-up rule, HSAs and IRAs",
   blueprint: "I-D",
   skill: "Application",
-  reference: "/textbook/tcp/personal-financial-planning",
+  reference: "/textbooks/tcp/personal-financial-planning",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -752,7 +752,7 @@ const lossCarryovers: TbsQuestion = {
   title: "C corporation losses: the 80% limit on an NOL and a capital loss carried back and forward",
   blueprint: "II-A-1",
   skill: "Application",
-  reference: "/textbook/tcp/entity-tax-compliance/c-corporations",
+  reference: "/textbooks/tcp/entity-tax-compliance/c-corporations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -902,7 +902,7 @@ const interestSale: TbsQuestion = {
   title: "Sale of an LLC interest: §751 ordinary income and a mandatory §743(b) adjustment for a substantial built-in loss",
   blueprint: "II-C-4",
   skill: "Application",
-  reference: "/textbook/tcp/entity-tax-compliance/partnerships",
+  reference: "/textbooks/tcp/entity-tax-compliance/partnerships",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1068,7 +1068,7 @@ const rentalTrust: TbsQuestion = {
   title: "Trust income and deductions: depreciation apportioned to a beneficiary, DNI and a distribution of stock",
   blueprint: "II-D-2",
   skill: "Application",
-  reference: "/textbook/tcp/entity-tax-compliance/trusts",
+  reference: "/textbooks/tcp/entity-tax-compliance/trusts",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1546,7 +1546,7 @@ const propertyMemo: TbsQuestion = {
   title: "Review of a draft memo: a like-kind exchange with boot and mortgages, an involuntary conversion and a home with nonqualified use",
   blueprint: "IV-A",
   skill: "Analysis",
-  reference: "/textbook/tcp/property-transactions/nontaxable-disposition-of-assets",
+  reference: "/textbooks/tcp/property-transactions/nontaxable-disposition-of-assets",
   directions: SCROLL,
   exhibits: [
     exhibit(

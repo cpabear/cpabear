@@ -28,8 +28,8 @@ import {
  * business, and capital gains and losses). Written for this project, under
  * the law in force for 2026.
  */
-const planning = "/textbook/tcp/entity-tax-planning";
-const property = "/textbook/tcp/property-transactions";
+const planning = "/textbooks/tcp/entity-tax-planning";
+const property = "/textbooks/tcp/property-transactions";
 
 const MONEY2: ("left" | "right")[] = ["left", "right"];
 const MONEY3: ("left" | "right")[] = ["left", "right", "right"];

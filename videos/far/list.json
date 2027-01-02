@@ -8,7 +8,7 @@
     "visual": "Blueprint wheel: three areas and their weights",
     "chapter": "Financial Accounting and Reporting",
     "sources": [
-      "/textbook/far#what-the-2027-blueprint-covers"
+      "/textbooks/far#what-the-2027-blueprint-covers"
     ]
   },
   {
@@ -21,7 +21,7 @@
     "question": "MCQ-FAR-00882",
     "chapter": "Types of Accounts",
     "sources": [
-      "/textbook/far/foundations/types-of-accounts#balance-sheet-accounts"
+      "/textbooks/far/foundations/types-of-accounts#balance-sheet-accounts"
     ]
   },
   {
@@ -35,7 +35,7 @@
     "simulation": "TBS-FAR-00072",
     "chapter": "Adjusting Journal Entries",
     "sources": [
-      "/textbook/far/foundations/adjusting-journal-entries#the-four-types-of-adjustment"
+      "/textbooks/far/foundations/adjusting-journal-entries#the-four-types-of-adjustment"
     ]
   },
   {
@@ -48,8 +48,8 @@
     "question": "MCQ-FAR-00004",
     "chapter": "Financial Reporting Foundations",
     "sources": [
-      "/textbook/far/foundations/introduction#a-complete-set-of-financial-statements",
-      "/textbook/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
+      "/textbooks/far/foundations/introduction#a-complete-set-of-financial-statements",
+      "/textbooks/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
     ]
   },
   {
@@ -62,7 +62,7 @@
     "question": "MCQ-FAR-00017",
     "chapter": "Conceptual Framework for Financial Reporting",
     "sources": [
-      "/textbook/far/foundations/conceptual-framework#qualitative-characteristics-of-useful-information"
+      "/textbooks/far/foundations/conceptual-framework#qualitative-characteristics-of-useful-information"
     ]
   },
   {
@@ -75,7 +75,7 @@
     "question": "MCQ-FAR-00988",
     "chapter": "Sample Financial Statements",
     "sources": [
-      "/textbook/far/financial-statement-presentation/sample-financial-statements#real-companies-statements"
+      "/textbooks/far/financial-statement-presentation/sample-financial-statements#real-companies-statements"
     ]
   },
   {
@@ -87,8 +87,8 @@
     "visual": "Closing temporary accounts into retained earnings and contra accounts",
     "chapter": "Types of Accounts",
     "sources": [
-      "/textbook/far/foundations/types-of-accounts#closing-entries",
-      "/textbook/far/foundations/types-of-accounts#normal-balances-at-a-glance"
+      "/textbooks/far/foundations/types-of-accounts#closing-entries",
+      "/textbooks/far/foundations/types-of-accounts#normal-balances-at-a-glance"
     ]
   },
   {
@@ -100,8 +100,8 @@
     "visual": "Correcting entries and counterbalancing vs. non-counterbalancing errors",
     "chapter": "Adjusting Journal Entries",
     "sources": [
-      "/textbook/far/foundations/adjusting-journal-entries#correcting-entries-are-different",
-      "/textbook/far/foundations/adjusting-journal-entries#counterbalancing-errors"
+      "/textbooks/far/foundations/adjusting-journal-entries#correcting-entries-are-different",
+      "/textbooks/far/foundations/adjusting-journal-entries#counterbalancing-errors"
     ]
   },
   {
@@ -113,8 +113,8 @@
     "visual": "Adjusting a trial balance and tying every financial statement together",
     "chapter": "Financial Statements",
     "sources": [
-      "/textbook/far/financial-statement-presentation/sample-financial-statements#bear-cos-financial-statements",
-      "/textbook/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
+      "/textbooks/far/financial-statement-presentation/sample-financial-statements#bear-cos-financial-statements",
+      "/textbooks/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
     ]
   },
   {
@@ -128,8 +128,8 @@
     "simulation": "TBS-FAR-00005",
     "chapter": "Balance Sheet",
     "sources": [
-      "/textbook/far/financial-statement-presentation/balance-sheet#classified-and-unclassified-balance-sheets",
-      "/textbook/far/liabilities/current-liabilities#current-vs-non-current-classification"
+      "/textbooks/far/financial-statement-presentation/balance-sheet#classified-and-unclassified-balance-sheets",
+      "/textbooks/far/liabilities/current-liabilities#current-vs-non-current-classification"
     ]
   },
   {
@@ -142,7 +142,7 @@
     "question": "MCQ-FAR-00047",
     "chapter": "Income Statement",
     "sources": [
-      "/textbook/far/financial-statement-presentation/income-statement#elements-of-the-income-statement"
+      "/textbooks/far/financial-statement-presentation/income-statement#elements-of-the-income-statement"
     ]
   },
   {
@@ -156,7 +156,7 @@
     "simulation": "TBS-FAR-00003",
     "chapter": "Income Statement",
     "sources": [
-      "/textbook/far/financial-statement-presentation/income-statement#discontinued-operations"
+      "/textbooks/far/financial-statement-presentation/income-statement#discontinued-operations"
     ]
   },
   {
@@ -170,7 +170,7 @@
     "simulation": "TBS-FAR-00004",
     "chapter": "Statement of Comprehensive Income",
     "sources": [
-      "/textbook/far/financial-statement-presentation/comprehensive-income#what-goes-in-oci"
+      "/textbooks/far/financial-statement-presentation/comprehensive-income#what-goes-in-oci"
     ]
   },
   {
@@ -183,8 +183,8 @@
     "question": "MCQ-FAR-01552",
     "chapter": "Statement of Comprehensive Income",
     "sources": [
-      "/textbook/far/financial-statement-presentation/comprehensive-income#reclassification-adjustments",
-      "/textbook/far/financial-statement-presentation/comprehensive-income#an-equity-method-investees-oci"
+      "/textbooks/far/financial-statement-presentation/comprehensive-income#reclassification-adjustments",
+      "/textbooks/far/financial-statement-presentation/comprehensive-income#an-equity-method-investees-oci"
     ]
   },
   {
@@ -198,7 +198,7 @@
     "simulation": "TBS-FAR-00009",
     "chapter": "Statement of Changes in Stockholders' Equity",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-the-statement-must-show"
+      "/textbooks/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-the-statement-must-show"
     ]
   },
   {
@@ -212,8 +212,8 @@
     "simulation": "TBS-FAR-00051",
     "chapter": "Balance Sheet",
     "sources": [
-      "/textbook/far/financial-statement-presentation/balance-sheet#offsetting-assets-and-liabilities",
-      "/textbook/far/financial-statement-presentation/balance-sheet#noncurrent-assets"
+      "/textbooks/far/financial-statement-presentation/balance-sheet#offsetting-assets-and-liabilities",
+      "/textbooks/far/financial-statement-presentation/balance-sheet#noncurrent-assets"
     ]
   },
   {
@@ -226,8 +226,8 @@
     "question": "MCQ-FAR-01568",
     "chapter": "Income Statement",
     "sources": [
-      "/textbook/far/financial-statement-presentation/income-statement#income-from-continuing-operations",
-      "/textbook/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results"
+      "/textbooks/far/financial-statement-presentation/income-statement#income-from-continuing-operations",
+      "/textbooks/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results"
     ]
   },
   {
@@ -240,7 +240,7 @@
     "question": "MCQ-FAR-01054",
     "chapter": "Statement of Cash Flows",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#what-the-statement-explains"
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#what-the-statement-explains"
     ]
   },
   {
@@ -253,8 +253,8 @@
     "question": "MCQ-FAR-01529",
     "chapter": "Statement of Cash Flows",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong",
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#payables-for-equipment"
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong",
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#payables-for-equipment"
     ]
   },
   {
@@ -268,7 +268,7 @@
     "simulation": "TBS-FAR-00001",
     "chapter": "Statement of Cash Flows",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method"
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method"
     ]
   },
   {
@@ -282,7 +282,7 @@
     "simulation": "TBS-FAR-00002",
     "chapter": "Statement of Cash Flows",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement"
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement"
     ]
   },
   {
@@ -295,8 +295,8 @@
     "question": "MCQ-FAR-01531",
     "chapter": "Statement of Cash Flows",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method",
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#computing-income-taxes-paid"
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method",
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#computing-income-taxes-paid"
     ]
   },
   {
@@ -310,7 +310,7 @@
     "simulation": "TBS-FAR-00071",
     "chapter": "Statement of Cash Flows",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method"
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method"
     ]
   },
   {
@@ -323,7 +323,7 @@
     "question": "MCQ-FAR-00166",
     "chapter": "Notes to Financial Statements",
     "sources": [
-      "/textbook/far/financial-statement-presentation/notes-to-financial-statements#how-the-notes-are-organized"
+      "/textbooks/far/financial-statement-presentation/notes-to-financial-statements#how-the-notes-are-organized"
     ]
   },
   {
@@ -336,7 +336,7 @@
     "simulation": "TBS-FAR-00061",
     "chapter": "Statement of Cash Flows",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method"
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method"
     ]
   },
   {
@@ -349,7 +349,7 @@
     "simulation": "TBS-FAR-00008",
     "chapter": "Notes to Financial Statements",
     "sources": [
-      "/textbook/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements"
+      "/textbooks/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements"
     ]
   },
   {
@@ -361,8 +361,8 @@
     "visual": "A trial balance sorted step by step: which accounts belong, what sits beside what, what is due within a year, and a check",
     "chapter": "Balance Sheet",
     "sources": [
-      "/textbook/far/financial-statement-presentation/balance-sheet#practice-problem",
-      "/textbook/far/financial-statement-presentation/balance-sheet#current-liabilities"
+      "/textbooks/far/financial-statement-presentation/balance-sheet#practice-problem",
+      "/textbooks/far/financial-statement-presentation/balance-sheet#current-liabilities"
     ]
   },
   {
@@ -374,8 +374,8 @@
     "visual": "One company's accounts, line by line, from net sales down to net income, with a discontinued operation at the end",
     "chapter": "Income Statement",
     "sources": [
-      "/textbook/far/financial-statement-presentation/income-statement#practice-problem",
-      "/textbook/far/financial-statement-presentation/income-statement#net-sales-and-cost-of-goods-sold"
+      "/textbooks/far/financial-statement-presentation/income-statement#practice-problem",
+      "/textbooks/far/financial-statement-presentation/income-statement#net-sales-and-cost-of-goods-sold"
     ]
   },
   {
@@ -387,8 +387,8 @@
     "visual": "One year of stock sales, a stock dividend, treasury shares, and two swaps, a row and a column at a time",
     "chapter": "Statement of Changes in Stockholders' Equity",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#conversions-and-retirements",
-      "/textbook/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#reconciling-shares-outstanding"
+      "/textbooks/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#conversions-and-retirements",
+      "/textbooks/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#reconciling-shares-outstanding"
     ]
   },
   {
@@ -400,8 +400,8 @@
     "visual": "Five gaps between a company's notes and its statements, each one settled: a wrong note, a wrong statement, or both right",
     "chapter": "Notes to Financial Statements",
     "sources": [
-      "/textbook/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements",
-      "/textbook/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
+      "/textbooks/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements",
+      "/textbooks/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
     ]
   },
   {
@@ -413,8 +413,8 @@
     "visual": "Six transactions of one company, each followed from its entry through net income, the adjustment, and the three sections",
     "chapter": "Statement of Cash Flows",
     "sources": [
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-three-sections",
-      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#when-cash-flows-may-be-reported-net"
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#the-three-sections",
+      "/textbooks/far/financial-statement-presentation/statement-of-cash-flows#when-cash-flows-may-be-reported-net"
     ]
   },
   {
@@ -428,7 +428,7 @@
     "simulation": "TBS-FAR-00074",
     "chapter": "Cash and Receivables",
     "sources": [
-      "/textbook/far/assets/cash-and-receivables#cash-and-cash-equivalents"
+      "/textbooks/far/assets/cash-and-receivables#cash-and-cash-equivalents"
     ]
   },
   {
@@ -442,8 +442,8 @@
     "simulation": "TBS-FAR-00021",
     "chapter": "Cash and Receivables",
     "sources": [
-      "/textbook/far/assets/cash-and-receivables#bank-reconciliations",
-      "/textbook/far/reconciliations/reconciliations-and-rollforwards#exercise-1-bear-co-bank-reconciliation"
+      "/textbooks/far/assets/cash-and-receivables#bank-reconciliations",
+      "/textbooks/far/reconciliations/reconciliations-and-rollforwards#exercise-1-bear-co-bank-reconciliation"
     ]
   },
   {
@@ -456,8 +456,8 @@
     "question": "MCQ-FAR-01584",
     "chapter": "Reconciliations and Rollforwards",
     "sources": [
-      "/textbook/far/reconciliations/reconciliations-and-rollforwards#proof-of-cash",
-      "/textbook/far/reconciliations/reconciliations-and-rollforwards#transfers-between-bank-accounts"
+      "/textbooks/far/reconciliations/reconciliations-and-rollforwards#proof-of-cash",
+      "/textbooks/far/reconciliations/reconciliations-and-rollforwards#transfers-between-bank-accounts"
     ]
   },
   {
@@ -471,7 +471,7 @@
     "simulation": "TBS-FAR-00022",
     "chapter": "Cash and Receivables",
     "sources": [
-      "/textbook/far/assets/cash-and-receivables#trade-receivables"
+      "/textbooks/far/assets/cash-and-receivables#trade-receivables"
     ]
   },
   {
@@ -484,7 +484,7 @@
     "question": "MCQ-FAR-01108",
     "chapter": "Cash and Receivables",
     "sources": [
-      "/textbook/far/assets/cash-and-receivables#notes-receivable"
+      "/textbooks/far/assets/cash-and-receivables#notes-receivable"
     ]
   },
   {
@@ -498,7 +498,7 @@
     "simulation": "TBS-FAR-00023",
     "chapter": "Cash and Receivables",
     "sources": [
-      "/textbook/far/assets/cash-and-receivables#transfers-of-receivables"
+      "/textbooks/far/assets/cash-and-receivables#transfers-of-receivables"
     ]
   },
   {
@@ -511,7 +511,7 @@
     "question": "MCQ-FAR-00930",
     "chapter": "Reconciliations and Rollforwards",
     "sources": [
-      "/textbook/far/reconciliations/reconciliations-and-rollforwards#how-reconciliations-and-rollforwards-work"
+      "/textbooks/far/reconciliations/reconciliations-and-rollforwards#how-reconciliations-and-rollforwards-work"
     ]
   },
   {
@@ -523,8 +523,8 @@
     "visual": "CECL aging schedule, write-offs, recoveries, and year-end credit loss entry",
     "chapter": "Cash and Receivables",
     "sources": [
-      "/textbook/far/assets/cash-and-receivables#estimating-the-allowance",
-      "/textbook/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries"
+      "/textbooks/far/assets/cash-and-receivables#estimating-the-allowance",
+      "/textbooks/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries"
     ]
   },
   {
@@ -536,8 +536,8 @@
     "visual": "Zero-interest and below-market notes receivable and nontrade receivables",
     "chapter": "Cash and Receivables",
     "sources": [
-      "/textbook/far/assets/cash-and-receivables#using-the-cash-price-to-value-a-note",
-      "/textbook/far/assets/cash-and-receivables#credit-balances-and-nontrade-receivables"
+      "/textbooks/far/assets/cash-and-receivables#using-the-cash-price-to-value-a-note",
+      "/textbooks/far/assets/cash-and-receivables#credit-balances-and-nontrade-receivables"
     ]
   },
   {
@@ -551,7 +551,7 @@
     "simulation": "TBS-FAR-00054",
     "chapter": "Inventory",
     "sources": [
-      "/textbook/far/assets/inventory#what-counts-as-inventory"
+      "/textbooks/far/assets/inventory#what-counts-as-inventory"
     ]
   },
   {
@@ -565,7 +565,7 @@
     "simulation": "TBS-FAR-00024",
     "chapter": "Inventory",
     "sources": [
-      "/textbook/far/assets/inventory#cost-flow-assumptions"
+      "/textbooks/far/assets/inventory#cost-flow-assumptions"
     ]
   },
   {
@@ -578,7 +578,7 @@
     "question": "MCQ-FAR-00213",
     "chapter": "Inventory",
     "sources": [
-      "/textbook/far/assets/inventory#lifo-layers-and-dollar-value-lifo"
+      "/textbooks/far/assets/inventory#lifo-layers-and-dollar-value-lifo"
     ]
   },
   {
@@ -592,7 +592,7 @@
     "simulation": "TBS-FAR-00025",
     "chapter": "Inventory",
     "sources": [
-      "/textbook/far/assets/inventory#subsequent-measurement"
+      "/textbooks/far/assets/inventory#subsequent-measurement"
     ]
   },
   {
@@ -605,7 +605,7 @@
     "question": "MCQ-FAR-01122",
     "chapter": "Inventory",
     "sources": [
-      "/textbook/far/assets/inventory#estimating-ending-inventory"
+      "/textbooks/far/assets/inventory#estimating-ending-inventory"
     ]
   },
   {
@@ -618,8 +618,8 @@
     "question": "MCQ-FAR-00935",
     "chapter": "Reconciling Inventory, PP&E, and Payables",
     "sources": [
-      "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-3-kodiak-partners-inventory",
-      "/textbook/far/assets/inventory#rollforwards-and-count-reconciliations"
+      "/textbooks/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-3-kodiak-partners-inventory",
+      "/textbooks/far/assets/inventory#rollforwards-and-count-reconciliations"
     ]
   },
   {
@@ -631,9 +631,9 @@
     "visual": "Gross vs. net purchase discounts, loss on purchase commitments, and product financing",
     "chapter": "Inventory",
     "sources": [
-      "/textbook/far/assets/inventory#firm-purchase-commitments",
-      "/textbook/far/assets/inventory#purchase-discounts-gross-and-net-methods",
-      "/textbook/far/assets/inventory#repurchase-agreements-and-bill-and-hold-sales"
+      "/textbooks/far/assets/inventory#firm-purchase-commitments",
+      "/textbooks/far/assets/inventory#purchase-discounts-gross-and-net-methods",
+      "/textbooks/far/assets/inventory#repurchase-agreements-and-bill-and-hold-sales"
     ]
   },
   {
@@ -646,7 +646,7 @@
     "question": "MCQ-FAR-01483",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
-      "/textbook/far/assets/property-plant-and-equipment#what-qualifies-as-ppe"
+      "/textbooks/far/assets/property-plant-and-equipment#what-qualifies-as-ppe"
     ]
   },
   {
@@ -660,7 +660,7 @@
     "simulation": "TBS-FAR-00027",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
-      "/textbook/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest"
+      "/textbooks/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest"
     ]
   },
   {
@@ -674,7 +674,7 @@
     "simulation": "TBS-FAR-00028",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
-      "/textbook/far/assets/property-plant-and-equipment#depreciation"
+      "/textbooks/far/assets/property-plant-and-equipment#depreciation"
     ]
   },
   {
@@ -687,7 +687,7 @@
     "question": "MCQ-FAR-00246",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
-      "/textbook/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use"
+      "/textbooks/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use"
     ]
   },
   {
@@ -701,7 +701,7 @@
     "simulation": "TBS-FAR-00029",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
-      "/textbook/far/assets/property-plant-and-equipment#assets-held-for-sale"
+      "/textbooks/far/assets/property-plant-and-equipment#assets-held-for-sale"
     ]
   },
   {
@@ -714,8 +714,8 @@
     "question": "MCQ-FAR-01592",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
-      "/textbook/far/assets/property-plant-and-equipment#allocating-an-impairment-loss-to-an-asset-group",
-      "/textbook/far/assets/property-plant-and-equipment#changes-to-a-plan-of-sale"
+      "/textbooks/far/assets/property-plant-and-equipment#allocating-an-impairment-loss-to-an-asset-group",
+      "/textbooks/far/assets/property-plant-and-equipment#changes-to-a-plan-of-sale"
     ]
   },
   {
@@ -728,7 +728,7 @@
     "simulation": "TBS-FAR-00075",
     "chapter": "Reconciling Inventory, PP&E, and Payables",
     "sources": [
-      "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-4-grizzly-inc-property-plant-and-equipment"
+      "/textbooks/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-4-grizzly-inc-property-plant-and-equipment"
     ]
   },
   {
@@ -740,10 +740,10 @@
     "visual": "Initial cost of donated assets, basket purchases, exchanges, and deferred payment notes",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
-      "/textbook/far/assets/property-plant-and-equipment#donated-assets",
-      "/textbook/far/assets/property-plant-and-equipment#basket-lump-sum-purchases",
-      "/textbook/far/assets/property-plant-and-equipment#nonmonetary-exchanges",
-      "/textbook/far/assets/property-plant-and-equipment#assets-bought-on-deferred-payment-terms"
+      "/textbooks/far/assets/property-plant-and-equipment#donated-assets",
+      "/textbooks/far/assets/property-plant-and-equipment#basket-lump-sum-purchases",
+      "/textbooks/far/assets/property-plant-and-equipment#nonmonetary-exchanges",
+      "/textbooks/far/assets/property-plant-and-equipment#assets-bought-on-deferred-payment-terms"
     ]
   },
   {
@@ -755,8 +755,8 @@
     "visual": "Component replacement, group/composite depreciation, and natural resource depletion",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
-      "/textbook/far/assets/property-plant-and-equipment#component-and-composite-depreciation",
-      "/textbook/far/assets/property-plant-and-equipment#depletion-of-natural-resources"
+      "/textbooks/far/assets/property-plant-and-equipment#component-and-composite-depreciation",
+      "/textbooks/far/assets/property-plant-and-equipment#depletion-of-natural-resources"
     ]
   },
   {
@@ -769,7 +769,7 @@
     "question": "MCQ-FAR-00281",
     "chapter": "Investments",
     "sources": [
-      "/textbook/far/assets/investments#financial-instruments"
+      "/textbooks/far/assets/investments#financial-instruments"
     ]
   },
   {
@@ -783,7 +783,7 @@
     "simulation": "TBS-FAR-00055",
     "chapter": "Investments",
     "sources": [
-      "/textbook/far/assets/investments#trading-securities"
+      "/textbooks/far/assets/investments#trading-securities"
     ]
   },
   {
@@ -797,7 +797,7 @@
     "simulation": "TBS-FAR-00033",
     "chapter": "Investments",
     "sources": [
-      "/textbook/far/assets/investments#held-to-maturity-securities"
+      "/textbooks/far/assets/investments#held-to-maturity-securities"
     ]
   },
   {
@@ -811,8 +811,8 @@
     "simulation": "TBS-FAR-00030",
     "chapter": "Investments",
     "sources": [
-      "/textbook/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium",
-      "/textbook/far/assets/investments#available-for-sale-securities"
+      "/textbooks/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium",
+      "/textbooks/far/assets/investments#available-for-sale-securities"
     ]
   },
   {
@@ -826,7 +826,7 @@
     "simulation": "TBS-FAR-00031",
     "chapter": "Investments",
     "sources": [
-      "/textbook/far/assets/investments#equity-securities"
+      "/textbooks/far/assets/investments#equity-securities"
     ]
   },
   {
@@ -840,7 +840,7 @@
     "simulation": "TBS-FAR-00032",
     "chapter": "Investments",
     "sources": [
-      "/textbook/far/assets/investments#equity-method-investments"
+      "/textbooks/far/assets/investments#equity-method-investments"
     ]
   },
   {
@@ -853,8 +853,8 @@
     "question": "MCQ-FAR-01618",
     "chapter": "Investments",
     "sources": [
-      "/textbook/far/assets/investments#moving-to-the-equity-method",
-      "/textbook/far/assets/investments#excess-of-cost-over-book-value"
+      "/textbooks/far/assets/investments#moving-to-the-equity-method",
+      "/textbooks/far/assets/investments#excess-of-cost-over-book-value"
     ]
   },
   {
@@ -868,7 +868,7 @@
     "simulation": "TBS-FAR-00063",
     "chapter": "Intangible Assets",
     "sources": [
-      "/textbook/far/assets/intangible-assets#recognizing-intangible-assets"
+      "/textbooks/far/assets/intangible-assets#recognizing-intangible-assets"
     ]
   },
   {
@@ -882,7 +882,7 @@
     "simulation": "TBS-FAR-00034",
     "chapter": "Intangible Assets",
     "sources": [
-      "/textbook/far/assets/intangible-assets#purchased-software"
+      "/textbooks/far/assets/intangible-assets#purchased-software"
     ]
   },
   {
@@ -894,8 +894,8 @@
     "visual": "The same purchase as trading, available for sale, held to maturity, or equity method, and transfers between them",
     "chapter": "Investments",
     "sources": [
-      "/textbook/far/assets/investments#comparing-fair-value-and-the-equity-method",
-      "/textbook/far/assets/investments#transfers-between-categories"
+      "/textbooks/far/assets/investments#comparing-fair-value-and-the-equity-method",
+      "/textbooks/far/assets/investments#transfers-between-categories"
     ]
   },
   {
@@ -907,8 +907,8 @@
     "visual": "Fair value through income, a franchise fee, start-up costs, and advertising",
     "chapter": "Intangible Assets",
     "sources": [
-      "/textbook/far/assets/intangible-assets#crypto-assets",
-      "/textbook/far/assets/intangible-assets#costs-that-are-always-expensed"
+      "/textbooks/far/assets/intangible-assets#crypto-assets",
+      "/textbooks/far/assets/intangible-assets#costs-that-are-always-expensed"
     ]
   },
   {
@@ -922,7 +922,7 @@
     "simulation": "TBS-FAR-00036",
     "chapter": "Current Liabilities",
     "sources": [
-      "/textbook/far/liabilities/current-liabilities#trade-accounts-payable"
+      "/textbooks/far/liabilities/current-liabilities#trade-accounts-payable"
     ]
   },
   {
@@ -936,7 +936,7 @@
     "simulation": "TBS-FAR-00065",
     "chapter": "Current Liabilities",
     "sources": [
-      "/textbook/far/liabilities/current-liabilities#exit-or-disposal-activities-asc-420"
+      "/textbooks/far/liabilities/current-liabilities#exit-or-disposal-activities-asc-420"
     ]
   },
   {
@@ -950,7 +950,7 @@
     "simulation": "TBS-FAR-00035",
     "chapter": "Current Liabilities",
     "sources": [
-      "/textbook/far/liabilities/current-liabilities#asset-retirement-obligations-asc-410-20"
+      "/textbooks/far/liabilities/current-liabilities#asset-retirement-obligations-asc-410-20"
     ]
   },
   {
@@ -964,7 +964,7 @@
     "simulation": "TBS-FAR-00043",
     "chapter": "Contingencies",
     "sources": [
-      "/textbook/far/liabilities/contingencies#three-likelihood-categories"
+      "/textbooks/far/liabilities/contingencies#three-likelihood-categories"
     ]
   },
   {
@@ -977,8 +977,8 @@
     "question": "MCQ-FAR-01580",
     "chapter": "Contingencies",
     "sources": [
-      "/textbook/far/liabilities/contingencies#environmental-remediation-liabilities",
-      "/textbook/far/liabilities/contingencies#insurance-and-other-recoveries"
+      "/textbooks/far/liabilities/contingencies#environmental-remediation-liabilities",
+      "/textbooks/far/liabilities/contingencies#insurance-and-other-recoveries"
     ]
   },
   {
@@ -992,8 +992,8 @@
     "simulation": "TBS-FAR-00048",
     "chapter": "Commitments and Warranties",
     "sources": [
-      "/textbook/far/liabilities/commitments-and-warranties#commitments",
-      "/textbook/far/liabilities/contingencies#guarantees"
+      "/textbooks/far/liabilities/commitments-and-warranties#commitments",
+      "/textbooks/far/liabilities/contingencies#guarantees"
     ]
   },
   {
@@ -1006,8 +1006,8 @@
     "question": "MCQ-FAR-01571",
     "chapter": "Commitments and Warranties",
     "sources": [
-      "/textbook/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation",
-      "/textbook/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations"
+      "/textbooks/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation",
+      "/textbooks/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations"
     ]
   },
   {
@@ -1020,7 +1020,7 @@
     "question": "MCQ-FAR-00965",
     "chapter": "Reconciling Inventory, PP&E, and Payables",
     "sources": [
-      "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-5-grizzly-inc-payables-and-accrued-liabilities"
+      "/textbooks/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-5-grizzly-inc-payables-and-accrued-liabilities"
     ]
   },
   {
@@ -1033,7 +1033,7 @@
     "simulation": "TBS-FAR-00067",
     "chapter": "Contingencies",
     "sources": [
-      "/textbook/far/liabilities/contingencies#decision-framework-for-loss-contingencies"
+      "/textbooks/far/liabilities/contingencies#decision-framework-for-loss-contingencies"
     ]
   },
   {
@@ -1045,8 +1045,8 @@
     "visual": "A paycheck split between the workers and the government, sales tax inside the receipts, and two tax bills in one year",
     "chapter": "Current Liabilities",
     "sources": [
-      "/textbook/far/liabilities/current-liabilities#payroll-taxes-and-deductions",
-      "/textbook/far/liabilities/current-liabilities#taxes-payable"
+      "/textbooks/far/liabilities/current-liabilities#payroll-taxes-and-deductions",
+      "/textbooks/far/liabilities/current-liabilities#taxes-payable"
     ]
   },
   {
@@ -1058,8 +1058,8 @@
     "visual": "A hotel company's five debts, each split into a current and a long-term part",
     "chapter": "Current Liabilities",
     "sources": [
-      "/textbook/far/liabilities/current-liabilities#current-portion-of-long-term-debt",
-      "/textbook/far/liabilities/current-liabilities#current-vs-non-current-classification"
+      "/textbooks/far/liabilities/current-liabilities#current-portion-of-long-term-debt",
+      "/textbooks/far/liabilities/current-liabilities#current-vs-non-current-classification"
     ]
   },
   {
@@ -1072,7 +1072,7 @@
     "question": "MCQ-FAR-01217",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#time-value-of-money-review"
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#time-value-of-money-review"
     ]
   },
   {
@@ -1086,7 +1086,7 @@
     "simulation": "TBS-FAR-00076",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#notes-payable-at-present-value"
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#notes-payable-at-present-value"
     ]
   },
   {
@@ -1099,7 +1099,7 @@
     "question": "MCQ-FAR-01219",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#bonds-payable"
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#bonds-payable"
     ]
   },
   {
@@ -1113,7 +1113,7 @@
     "simulation": "TBS-FAR-00037",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium"
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium"
     ]
   },
   {
@@ -1126,7 +1126,7 @@
     "question": "MCQ-FAR-00427",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#bonds-issued-between-interest-dates"
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#bonds-issued-between-interest-dates"
     ]
   },
   {
@@ -1140,7 +1140,7 @@
     "simulation": "TBS-FAR-00038",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#changing-the-terms-of-debt"
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#changing-the-terms-of-debt"
     ]
   },
   {
@@ -1154,7 +1154,7 @@
     "simulation": "TBS-FAR-00039",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#debt-covenants"
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#debt-covenants"
     ]
   },
   {
@@ -1166,8 +1166,8 @@
     "visual": "Amortizing level-payment installment notes and partial mid-period bond retirement",
     "chapter": "Long-Term Liabilities and Bonds",
     "sources": [
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#installment-notes",
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#retirements-between-interest-dates-and-partial-retirements"
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#installment-notes",
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#retirements-between-interest-dates-and-partial-retirements"
     ]
   },
   {
@@ -1179,8 +1179,8 @@
     "visual": "Troubled debt restructuring by asset transfer vs. modified terms and the 10% extinguishment test",
     "chapter": "Long-Term Liabilities and Bonds",
     "sources": [
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#troubled-debt-restructuring",
-      "/textbook/far/liabilities/long-term-liabilities-and-bonds#modification-or-extinguishment"
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#troubled-debt-restructuring",
+      "/textbooks/far/liabilities/long-term-liabilities-and-bonds#modification-or-extinguishment"
     ]
   },
   {
@@ -1193,7 +1193,7 @@
     "question": "MCQ-FAR-00452",
     "chapter": "Stockholders' Equity",
     "sources": [
-      "/textbook/far/equity/stockholders-equity#components-of-equity"
+      "/textbooks/far/equity/stockholders-equity#components-of-equity"
     ]
   },
   {
@@ -1206,7 +1206,7 @@
     "question": "MCQ-FAR-00458",
     "chapter": "Stockholders' Equity",
     "sources": [
-      "/textbook/far/equity/stockholders-equity#allocating-dividends-between-preferred-and-common"
+      "/textbooks/far/equity/stockholders-equity#allocating-dividends-between-preferred-and-common"
     ]
   },
   {
@@ -1220,7 +1220,7 @@
     "simulation": "TBS-FAR-00040",
     "chapter": "Stockholders' Equity",
     "sources": [
-      "/textbook/far/equity/stockholders-equity#treasury-stock"
+      "/textbooks/far/equity/stockholders-equity#treasury-stock"
     ]
   },
   {
@@ -1234,7 +1234,7 @@
     "simulation": "TBS-FAR-00077",
     "chapter": "Stockholders' Equity",
     "sources": [
-      "/textbook/far/equity/stockholders-equity#distributions-to-shareholders"
+      "/textbooks/far/equity/stockholders-equity#distributions-to-shareholders"
     ]
   },
   {
@@ -1247,7 +1247,7 @@
     "question": "MCQ-FAR-00485",
     "chapter": "Partnerships, LLCs, and S Corporations",
     "sources": [
-      "/textbook/far/equity/partnerships#capital-accounts-and-taxation"
+      "/textbooks/far/equity/partnerships#capital-accounts-and-taxation"
     ]
   },
   {
@@ -1261,7 +1261,7 @@
     "simulation": "TBS-FAR-00056",
     "chapter": "Partnerships, LLCs, and S Corporations",
     "sources": [
-      "/textbook/far/equity/partnerships#admitting-a-new-partner"
+      "/textbooks/far/equity/partnerships#admitting-a-new-partner"
     ]
   },
   {
@@ -1273,8 +1273,8 @@
     "visual": "Stock rights, convertible and mandatorily redeemable preferred stock, and book value per share",
     "chapter": "Stockholders' Equity",
     "sources": [
-      "/textbook/far/equity/stockholders-equity#converting-preferred-to-common",
-      "/textbook/far/equity/stockholders-equity#book-value-per-share"
+      "/textbooks/far/equity/stockholders-equity#converting-preferred-to-common",
+      "/textbooks/far/equity/stockholders-equity#book-value-per-share"
     ]
   },
   {
@@ -1287,7 +1287,7 @@
     "question": "MCQ-FAR-00507",
     "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract"
     ]
   },
   {
@@ -1301,7 +1301,7 @@
     "simulation": "TBS-FAR-00057",
     "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract"
     ]
   },
   {
@@ -1315,7 +1315,7 @@
     "simulation": "TBS-FAR-00058",
     "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#step-3-determine-the-transaction-price"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#step-3-determine-the-transaction-price"
     ]
   },
   {
@@ -1329,7 +1329,7 @@
     "simulation": "TBS-FAR-00044",
     "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#step-4-allocate-the-transaction-price"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#step-4-allocate-the-transaction-price"
     ]
   },
   {
@@ -1342,7 +1342,7 @@
     "question": "MCQ-FAR-00519",
     "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue"
     ]
   },
   {
@@ -1355,8 +1355,8 @@
     "question": "MCQ-FAR-01596",
     "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#changes-in-the-transaction-price",
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#allocating-variable-consideration"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#changes-in-the-transaction-price",
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#allocating-variable-consideration"
     ]
   },
   {
@@ -1369,8 +1369,8 @@
     "question": "MCQ-FAR-01604",
     "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time",
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-long-term-contracts"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time",
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-long-term-contracts"
     ]
   },
   {
@@ -1383,8 +1383,8 @@
     "question": "MCQ-FAR-01602",
     "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-assets-and-contract-liabilities",
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#presentation-and-disclosure"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#contract-assets-and-contract-liabilities",
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#presentation-and-disclosure"
     ]
   },
   {
@@ -1398,7 +1398,7 @@
     "simulation": "TBS-FAR-00026",
     "chapter": "Revenue Recognition: Contract Costs and Special Arrangements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#costs-to-obtain-and-fulfill-a-contract"
+      "/textbooks/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#costs-to-obtain-and-fulfill-a-contract"
     ]
   },
   {
@@ -1412,7 +1412,7 @@
     "simulation": "TBS-FAR-00049",
     "chapter": "Revenue Recognition: Contract Costs and Special Arrangements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#principal-vs-agent"
+      "/textbooks/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#principal-vs-agent"
     ]
   },
   {
@@ -1425,7 +1425,7 @@
     "question": "MCQ-FAR-00545",
     "chapter": "Revenue Recognition: Contract Costs and Special Arrangements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#warranties"
+      "/textbooks/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#warranties"
     ]
   },
   {
@@ -1438,7 +1438,7 @@
     "simulation": "TBS-FAR-00078",
     "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue"
     ]
   },
   {
@@ -1450,8 +1450,8 @@
     "visual": "A customer who pays two years late, one who pays two years early, one who pays in shares, and money sent back to a customer",
     "chapter": "Revenue Recognition",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#significant-financing-component",
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#noncash-consideration"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#significant-financing-component",
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#noncash-consideration"
     ]
   },
   {
@@ -1463,8 +1463,8 @@
     "visual": "One order for toy robots changed at two prices, a half-built bottling line, and two contracts that are really one",
     "chapter": "Revenue Recognition",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-modifications",
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-combination"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#contract-modifications",
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#contract-combination"
     ]
   },
   {
@@ -1476,8 +1476,8 @@
     "visual": "Bikes that may come back as a lease, a loan, or a sale, then a voucher, points, and gift cards for two years",
     "chapter": "Revenue: Contract Costs and Special Arrangements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#repurchase-agreements",
-      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#customer-options-and-gift-cards"
+      "/textbooks/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#repurchase-agreements",
+      "/textbooks/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#customer-options-and-gift-cards"
     ]
   },
   {
@@ -1489,8 +1489,8 @@
     "visual": "One bakery's contract through all five steps, from the price to the bonus and the revenue of three years",
     "chapter": "Revenue Recognition",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#step-4-allocate-the-transaction-price",
-      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#nonrefundable-upfront-fees"
+      "/textbooks/far/special-topics-and-transactions/revenue-recognition#step-4-allocate-the-transaction-price",
+      "/textbooks/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#nonrefundable-upfront-fees"
     ]
   },
   {
@@ -1503,7 +1503,7 @@
     "question": "MCQ-FAR-00548",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#what-is-a-lease"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#what-is-a-lease"
     ]
   },
   {
@@ -1517,7 +1517,7 @@
     "simulation": "TBS-FAR-00080",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#measuring-the-lease-liability-and-rou-asset"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#measuring-the-lease-liability-and-rou-asset"
     ]
   },
   {
@@ -1530,7 +1530,7 @@
     "question": "MCQ-FAR-00566",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#lessee-operating-lease-accounting"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#lessee-operating-lease-accounting"
     ]
   },
   {
@@ -1544,7 +1544,7 @@
     "simulation": "TBS-FAR-00045",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#lessee-finance-lease-accounting"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#lessee-finance-lease-accounting"
     ]
   },
   {
@@ -1557,8 +1557,8 @@
     "question": "MCQ-FAR-00560",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#initial-measurement",
-      "/textbook/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#initial-measurement",
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception"
     ]
   },
   {
@@ -1571,9 +1571,9 @@
     "question": "MCQ-FAR-01287",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#current-and-noncurrent-portions",
-      "/textbook/far/special-topics-and-transactions/lease-accounting#uneven-payments-and-the-rou-asset",
-      "/textbook/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#current-and-noncurrent-portions",
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#uneven-payments-and-the-rou-asset",
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases"
     ]
   },
   {
@@ -1586,9 +1586,9 @@
     "simulation": "TBS-FAR-00060",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#lease-payments",
-      "/textbook/far/special-topics-and-transactions/lease-accounting#lease-term",
-      "/textbook/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#lease-payments",
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#lease-term",
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception"
     ]
   },
   {
@@ -1600,8 +1600,8 @@
     "visual": "Lease vs. non-lease components, initial direct costs, incentives, and tenant improvement allowances",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#lease-and-non-lease-components",
-      "/textbook/far/special-topics-and-transactions/lease-accounting#tenant-improvement-allowances"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#lease-and-non-lease-components",
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#tenant-improvement-allowances"
     ]
   },
   {
@@ -1613,8 +1613,8 @@
     "visual": "Operating lease straight-line expense with escalating rent and post-impairment ROU amortization",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#uneven-payments-and-the-rou-asset",
-      "/textbook/far/special-topics-and-transactions/lease-accounting#impairment-of-the-rou-asset"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#uneven-payments-and-the-rou-asset",
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#impairment-of-the-rou-asset"
     ]
   },
   {
@@ -1626,8 +1626,8 @@
     "visual": "Short-term lease election, common-control leasehold improvements, and tying the maturity note to lease liabilities",
     "chapter": "Lease Accounting",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception",
-      "/textbook/far/special-topics-and-transactions/lease-accounting#the-maturity-analysis"
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception",
+      "/textbooks/far/special-topics-and-transactions/lease-accounting#the-maturity-analysis"
     ]
   },
   {
@@ -1640,7 +1640,7 @@
     "question": "MCQ-FAR-00571",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#why-book-income-and-taxable-income-differ"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#why-book-income-and-taxable-income-differ"
     ]
   },
   {
@@ -1653,7 +1653,7 @@
     "question": "MCQ-FAR-00591",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#dtl-and-dta-calculations"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#dtl-and-dta-calculations"
     ]
   },
   {
@@ -1667,7 +1667,7 @@
     "simulation": "TBS-FAR-00079",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense"
     ]
   },
   {
@@ -1681,7 +1681,7 @@
     "simulation": "TBS-FAR-00046",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance"
     ]
   },
   {
@@ -1695,7 +1695,7 @@
     "simulation": "TBS-FAR-00059",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#uncertain-tax-positions"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#uncertain-tax-positions"
     ]
   },
   {
@@ -1708,10 +1708,10 @@
     "question": "MCQ-FAR-00590",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#deferred-tax-asset",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#comprehensive-example",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#deferred-tax-asset",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#comprehensive-example",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings"
     ]
   },
   {
@@ -1724,11 +1724,11 @@
     "question": "MCQ-FAR-00596",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#net-operating-losses",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#later-changes-in-uncertain-tax-positions",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#balance-sheet-presentation"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#net-operating-losses",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#later-changes-in-uncertain-tax-positions",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#balance-sheet-presentation"
     ]
   },
   {
@@ -1741,8 +1741,8 @@
     "simulation": "TBS-FAR-00046",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes"
     ]
   },
   {
@@ -1754,8 +1754,8 @@
     "visual": "Intraperiod tax allocation across continuing ops, discontinued ops, OCI, and investee earnings",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#intraperiod-tax-allocation",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#intraperiod-tax-allocation",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings"
     ]
   },
   {
@@ -1767,8 +1767,8 @@
     "visual": "Scheduling temporary reversals across enacted future tax rates over three years",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#reversals-at-different-enacted-rates",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#comprehensive-example"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#reversals-at-different-enacted-rates",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#comprehensive-example"
     ]
   },
   {
@@ -1780,8 +1780,8 @@
     "visual": "Effective tax rate reconciliation, income taxes paid disclosure, and balance sheet DTA/DTL netting",
     "chapter": "Accounting for Income Taxes",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#income-tax-disclosures-asu-2023-09",
-      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#balance-sheet-presentation"
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#income-tax-disclosures-asu-2023-09",
+      "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes#balance-sheet-presentation"
     ]
   },
   {
@@ -1795,7 +1795,7 @@
     "simulation": "TBS-FAR-00041",
     "chapter": "Accounting Changes and Error Corrections",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-four-types-at-a-glance"
+      "/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-four-types-at-a-glance"
     ]
   },
   {
@@ -1809,8 +1809,8 @@
     "simulation": "TBS-FAR-00066",
     "chapter": "Accounting Changes and Error Corrections",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle",
-      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#disclosures"
+      "/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle",
+      "/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections#disclosures"
     ]
   },
   {
@@ -1824,8 +1824,8 @@
     "simulation": "TBS-FAR-00042",
     "chapter": "Accounting Changes and Error Corrections",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections",
-      "/textbook/far/foundations/adjusting-journal-entries#correcting-entries-are-different"
+      "/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections",
+      "/textbooks/far/foundations/adjusting-journal-entries#correcting-entries-are-different"
     ]
   },
   {
@@ -1838,8 +1838,8 @@
     "question": "MCQ-FAR-01539",
     "chapter": "Accounting Changes and Error Corrections",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors",
-      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#correcting-an-asset-charged-to-expense"
+      "/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors",
+      "/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections#correcting-an-asset-charged-to-expense"
     ]
   },
   {
@@ -1853,7 +1853,7 @@
     "simulation": "TBS-FAR-00050",
     "chapter": "Subsequent Events",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/subsequent-events#the-evaluation-period"
+      "/textbooks/far/special-topics-and-transactions/subsequent-events#the-evaluation-period"
     ]
   },
   {
@@ -1867,8 +1867,8 @@
     "simulation": "TBS-FAR-00070",
     "chapter": "Subsequent Events",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice",
-      "/textbook/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements"
+      "/textbooks/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice",
+      "/textbooks/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements"
     ]
   },
   {
@@ -1882,7 +1882,7 @@
     "simulation": "TBS-FAR-00047",
     "chapter": "Fair Value Measurement",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/fair-value-measurement#what-fair-value-means"
+      "/textbooks/far/special-topics-and-transactions/fair-value-measurement#what-fair-value-means"
     ]
   },
   {
@@ -1896,8 +1896,8 @@
     "simulation": "TBS-FAR-00069",
     "chapter": "Fair Value Measurement",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market",
-      "/textbook/far/special-topics-and-transactions/fair-value-measurement#highest-and-best-use"
+      "/textbooks/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market",
+      "/textbooks/far/special-topics-and-transactions/fair-value-measurement#highest-and-best-use"
     ]
   },
   {
@@ -1910,8 +1910,8 @@
     "question": "MCQ-FAR-01504",
     "chapter": "Fair Value Measurement",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/fair-value-measurement#fair-value-option",
-      "/textbook/far/special-topics-and-transactions/fair-value-measurement#scope-exceptions-and-the-nav-practical-expedient"
+      "/textbooks/far/special-topics-and-transactions/fair-value-measurement#fair-value-option",
+      "/textbooks/far/special-topics-and-transactions/fair-value-measurement#scope-exceptions-and-the-nav-practical-expedient"
     ]
   },
   {
@@ -1925,8 +1925,8 @@
     "simulation": "TBS-FAR-00006",
     "chapter": "Consolidated Financial Statements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#when-consolidation-is-required",
-      "/textbook/far/special-topics-and-transactions/business-combinations#the-acquisition-method"
+      "/textbooks/far/special-topics-and-transactions/consolidated-financial-statements#when-consolidation-is-required",
+      "/textbooks/far/special-topics-and-transactions/business-combinations#the-acquisition-method"
     ]
   },
   {
@@ -1940,7 +1940,7 @@
     "simulation": "TBS-FAR-00007",
     "chapter": "Consolidated Financial Statements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-balances-and-transactions"
+      "/textbooks/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-balances-and-transactions"
     ]
   },
   {
@@ -1953,7 +1953,7 @@
     "question": "MCQ-FAR-00642",
     "chapter": "Consolidated Financial Statements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-land-and-depreciable-assets"
+      "/textbooks/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-land-and-depreciable-assets"
     ]
   },
   {
@@ -1966,7 +1966,7 @@
     "question": "MCQ-FAR-01324",
     "chapter": "Consolidated Financial Statements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#noncontrolling-interest-in-net-income"
+      "/textbooks/far/special-topics-and-transactions/consolidated-financial-statements#noncontrolling-interest-in-net-income"
     ]
   },
   {
@@ -1980,8 +1980,8 @@
     "simulation": "TBS-FAR-00073",
     "chapter": "Foreign Currency Issues",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/foreign-currency-issues#what-counts-as-a-foreign-currency-transaction",
-      "/textbook/far/financial-statement-presentation/income-statement#foreign-currency-transactions"
+      "/textbooks/far/special-topics-and-transactions/foreign-currency-issues#what-counts-as-a-foreign-currency-transaction",
+      "/textbooks/far/financial-statement-presentation/income-statement#foreign-currency-transactions"
     ]
   },
   {
@@ -1993,8 +1993,8 @@
     "visual": "One group, every elimination, and the finished statements",
     "chapter": "Consolidated Financial Statements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#the-consolidation-worksheet",
-      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#presenting-the-consolidated-statements"
+      "/textbooks/far/special-topics-and-transactions/consolidated-financial-statements#the-consolidation-worksheet",
+      "/textbooks/far/special-topics-and-transactions/consolidated-financial-statements#presenting-the-consolidated-statements"
     ]
   },
   {
@@ -2006,8 +2006,8 @@
     "visual": "Undoing the equity method, and a group's cash flows and earnings per share",
     "chapter": "Consolidated Financial Statements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#when-the-parent-uses-the-equity-method",
-      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#cash-flows-and-the-noncontrolling-interest"
+      "/textbooks/far/special-topics-and-transactions/consolidated-financial-statements#when-the-parent-uses-the-equity-method",
+      "/textbooks/far/special-topics-and-transactions/consolidated-financial-statements#cash-flows-and-the-noncontrolling-interest"
     ]
   },
   {
@@ -2021,7 +2021,7 @@
     "simulation": "TBS-FAR-00053",
     "chapter": "Not-for-Profit Financial Statements",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#financial-statements-overview"
+      "/textbooks/far/specialized-reporting/not-for-profit-financial-statements#financial-statements-overview"
     ]
   },
   {
@@ -2035,7 +2035,7 @@
     "simulation": "TBS-FAR-00012",
     "chapter": "Not-for-Profit Contributions",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-contributions#contributions-general-rules"
+      "/textbooks/far/specialized-reporting/not-for-profit-contributions#contributions-general-rules"
     ]
   },
   {
@@ -2048,8 +2048,8 @@
     "question": "MCQ-FAR-01516",
     "chapter": "Not-for-Profit Contributions",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-contributions#unconditional-promises-to-give-pledges",
-      "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#1-discount-and-allowance-on-the-multi-year-pledge"
+      "/textbooks/far/specialized-reporting/not-for-profit-contributions#unconditional-promises-to-give-pledges",
+      "/textbooks/far/specialized-reporting/nfp-statement-of-financial-position#1-discount-and-allowance-on-the-multi-year-pledge"
     ]
   },
   {
@@ -2063,7 +2063,7 @@
     "simulation": "TBS-FAR-00068",
     "chapter": "Not-for-Profit Contributions",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-contributions#contributed-services"
+      "/textbooks/far/specialized-reporting/not-for-profit-contributions#contributed-services"
     ]
   },
   {
@@ -2077,7 +2077,7 @@
     "simulation": "TBS-FAR-00013",
     "chapter": "Not-for-Profit Financial Statements",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#statement-of-activities"
+      "/textbooks/far/specialized-reporting/not-for-profit-financial-statements#statement-of-activities"
     ]
   },
   {
@@ -2091,7 +2091,7 @@
     "simulation": "TBS-FAR-00017",
     "chapter": "Worked Example: NFP Statement of Financial Position",
     "sources": [
-      "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#the-facts"
+      "/textbooks/far/specialized-reporting/nfp-statement-of-financial-position#the-facts"
     ]
   },
   {
@@ -2105,8 +2105,8 @@
     "simulation": "TBS-FAR-00011",
     "chapter": "Not-for-Profit Financial Statements",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#investments",
-      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#underwater-endowments"
+      "/textbooks/far/specialized-reporting/not-for-profit-financial-statements#investments",
+      "/textbooks/far/specialized-reporting/not-for-profit-financial-statements#underwater-endowments"
     ]
   },
   {
@@ -2119,8 +2119,8 @@
     "question": "MCQ-FAR-01514",
     "chapter": "Worked Example: NFP Statement of Financial Position",
     "sources": [
-      "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps",
-      "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#adjusting-entries"
+      "/textbooks/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps",
+      "/textbooks/far/specialized-reporting/nfp-statement-of-financial-position#adjusting-entries"
     ]
   },
   {
@@ -2134,7 +2134,7 @@
     "simulation": "TBS-FAR-00014",
     "chapter": "Not-for-Profit Financial Statements",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#statement-of-cash-flows"
+      "/textbooks/far/specialized-reporting/not-for-profit-financial-statements#statement-of-cash-flows"
     ]
   },
   {
@@ -2148,7 +2148,7 @@
     "simulation": "TBS-FAR-00015",
     "chapter": "Governmental Accounting",
     "sources": [
-      "/textbook/far/specialized-reporting/governmental-accounting#fund-accounting"
+      "/textbooks/far/specialized-reporting/governmental-accounting#fund-accounting"
     ]
   },
   {
@@ -2162,7 +2162,7 @@
     "simulation": "TBS-FAR-00062",
     "chapter": "Governmental Accounting",
     "sources": [
-      "/textbook/far/specialized-reporting/governmental-accounting#the-three-fund-categories"
+      "/textbooks/far/specialized-reporting/governmental-accounting#the-three-fund-categories"
     ]
   },
   {
@@ -2174,8 +2174,8 @@
     "visual": "Functional expenses, joint cost allocation tests, special fundraising dinners, and membership dues",
     "chapter": "Not-for-Profit Financial Statements",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#joint-cost-allocation",
-      "/textbook/far/specialized-reporting/not-for-profit-contributions#fundraising-events"
+      "/textbooks/far/specialized-reporting/not-for-profit-financial-statements#joint-cost-allocation",
+      "/textbooks/far/specialized-reporting/not-for-profit-contributions#fundraising-events"
     ]
   },
   {
@@ -2187,8 +2187,8 @@
     "visual": "Liquidity and availability footnote, board-designated reserves, and college/hospital reporting",
     "chapter": "NFP Statement of Financial Position",
     "sources": [
-      "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note",
-      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#industry-notes-colleges-and-health-care"
+      "/textbooks/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note",
+      "/textbooks/far/specialized-reporting/not-for-profit-financial-statements#industry-notes-colleges-and-health-care"
     ]
   },
   {
@@ -2200,8 +2200,8 @@
     "visual": "Sorting twelve state and local government transactions into the right fund and measurement focus",
     "chapter": "Governmental Accounting",
     "sources": [
-      "/textbook/far/specialized-reporting/governmental-accounting#special-assessment-projects",
-      "/textbook/far/specialized-reporting/governmental-accounting#modified-accrual-in-practice"
+      "/textbooks/far/specialized-reporting/governmental-accounting#special-assessment-projects",
+      "/textbooks/far/specialized-reporting/governmental-accounting#modified-accrual-in-practice"
     ]
   },
   {
@@ -2215,7 +2215,7 @@
     "simulation": "TBS-FAR-00052",
     "chapter": "Public Company Reporting",
     "sources": [
-      "/textbook/far/specialized-reporting/public-company-reporting#the-secs-role"
+      "/textbooks/far/specialized-reporting/public-company-reporting#the-secs-role"
     ]
   },
   {
@@ -2228,7 +2228,7 @@
     "question": "MCQ-FAR-00831",
     "chapter": "Public Company Reporting",
     "sources": [
-      "/textbook/far/specialized-reporting/public-company-reporting#earnings-per-share-eps"
+      "/textbooks/far/specialized-reporting/public-company-reporting#earnings-per-share-eps"
     ]
   },
   {
@@ -2242,7 +2242,7 @@
     "simulation": "TBS-FAR-00010",
     "chapter": "Public Company Reporting",
     "sources": [
-      "/textbook/far/specialized-reporting/public-company-reporting#diluted-eps"
+      "/textbooks/far/specialized-reporting/public-company-reporting#diluted-eps"
     ]
   },
   {
@@ -2256,7 +2256,7 @@
     "simulation": "TBS-FAR-00018",
     "chapter": "Modified Cash Basis and Other Special Purpose Frameworks",
     "sources": [
-      "/textbook/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis"
+      "/textbooks/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis"
     ]
   },
   {
@@ -2270,7 +2270,7 @@
     "simulation": "TBS-FAR-00019",
     "chapter": "Modified Cash Basis and Other Special Purpose Frameworks",
     "sources": [
-      "/textbook/far/specialized-reporting/modified-cash-basis#presentation-rules-and-statement-titles"
+      "/textbooks/far/specialized-reporting/modified-cash-basis#presentation-rules-and-statement-titles"
     ]
   },
   {
@@ -2283,7 +2283,7 @@
     "question": "MCQ-FAR-00851",
     "chapter": "Financial Ratio Analysis",
     "sources": [
-      "/textbook/far/specialized-reporting/financial-ratio-analysis#liquidity-ratios"
+      "/textbooks/far/specialized-reporting/financial-ratio-analysis#liquidity-ratios"
     ]
   },
   {
@@ -2296,7 +2296,7 @@
     "question": "MCQ-FAR-00861",
     "chapter": "Financial Ratio Analysis",
     "sources": [
-      "/textbook/far/specialized-reporting/financial-ratio-analysis#solvency-leverage-ratios"
+      "/textbooks/far/specialized-reporting/financial-ratio-analysis#solvency-leverage-ratios"
     ]
   },
   {
@@ -2310,7 +2310,7 @@
     "simulation": "TBS-FAR-00020",
     "chapter": "Financial Ratio Analysis",
     "sources": [
-      "/textbook/far/specialized-reporting/financial-ratio-analysis#variance-analysis-actual-vs-plan"
+      "/textbooks/far/specialized-reporting/financial-ratio-analysis#variance-analysis-actual-vs-plan"
     ]
   },
   {
@@ -2322,8 +2322,8 @@
     "visual": "Options, bonds, and preferred stock in one company, in the right order, and a year with a loss",
     "chapter": "Public Company Reporting",
     "sources": [
-      "/textbook/far/specialized-reporting/public-company-reporting#comprehensive-example",
-      "/textbook/far/specialized-reporting/public-company-reporting#securities-converted-or-exercised-during-the-year"
+      "/textbooks/far/specialized-reporting/public-company-reporting#comprehensive-example",
+      "/textbooks/far/specialized-reporting/public-company-reporting#securities-converted-or-exercised-during-the-year"
     ]
   },
   {
@@ -2335,8 +2335,8 @@
     "visual": "One plumber's year: each cash amount, then the balance that changes it, up to an accrual income statement",
     "chapter": "Modified Cash Basis and Tax Basis",
     "sources": [
-      "/textbook/far/specialized-reporting/modified-cash-basis#converting-net-income-and-equity",
-      "/textbook/far/specialized-reporting/modified-cash-basis#cost-of-goods-sold-from-cash-payments"
+      "/textbooks/far/specialized-reporting/modified-cash-basis#converting-net-income-and-equity",
+      "/textbooks/far/specialized-reporting/modified-cash-basis#cost-of-goods-sold-from-cash-payments"
     ]
   },
   {
@@ -2348,8 +2348,8 @@
     "visual": "A dental company's first year, item by item: GAAP beside the tax return, up to both finished statements",
     "chapter": "Modified Cash Basis and Tax Basis",
     "sources": [
-      "/textbook/far/specialized-reporting/modified-cash-basis#income-tax-basis",
-      "/textbook/far/specialized-reporting/modified-cash-basis#advance-rent-and-lawsuit-losses"
+      "/textbooks/far/specialized-reporting/modified-cash-basis#income-tax-basis",
+      "/textbooks/far/specialized-reporting/modified-cash-basis#advance-rent-and-lawsuit-losses"
     ]
   },
   {
@@ -2361,9 +2361,9 @@
     "visual": "One shop with round numbers, and each ratio before and after a bill, a buyback, LIFO, and a lease",
     "chapter": "Financial Ratio Analysis",
     "sources": [
-      "/textbook/far/specialized-reporting/financial-ratio-analysis#what-one-transaction-does-to-the-ratios",
-      "/textbook/far/specialized-reporting/financial-ratio-analysis#inventory-methods-and-the-ratios",
-      "/textbook/far/specialized-reporting/financial-ratio-analysis#leases-and-the-ratios"
+      "/textbooks/far/specialized-reporting/financial-ratio-analysis#what-one-transaction-does-to-the-ratios",
+      "/textbooks/far/specialized-reporting/financial-ratio-analysis#inventory-methods-and-the-ratios",
+      "/textbooks/far/specialized-reporting/financial-ratio-analysis#leases-and-the-ratios"
     ]
   },
   {
@@ -2375,9 +2375,9 @@
     "visual": "A coffee roaster misses its budget, and four managers' reasons are checked against the numbers",
     "chapter": "Financial Ratio Analysis",
     "sources": [
-      "/textbook/far/specialized-reporting/financial-ratio-analysis#testing-a-reason-against-the-numbers",
-      "/textbook/far/specialized-reporting/financial-ratio-analysis#example-budget-variance-analysis",
-      "/textbook/far/specialized-reporting/financial-ratio-analysis#reading-variances-with-care"
+      "/textbooks/far/specialized-reporting/financial-ratio-analysis#testing-a-reason-against-the-numbers",
+      "/textbooks/far/specialized-reporting/financial-ratio-analysis#example-budget-variance-analysis",
+      "/textbooks/far/specialized-reporting/financial-ratio-analysis#reading-variances-with-care"
     ]
   }
 ]

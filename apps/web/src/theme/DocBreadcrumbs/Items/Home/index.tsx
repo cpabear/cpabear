@@ -13,7 +13,7 @@ import styles from "./styles.module.css";
 
 // Swizzled (ejected) home breadcrumb. It shows lucide's library-big icon (a
 // shelf of books) instead of the default house, which leads to the six sections
-// of the textbook (/textbook), or on a practice set to those of the practice
+// of the textbook (/textbooks), or on a practice set to those of the practice
 // pages (/practice), rather than to the home page. It also adds the exam section
 // (FAR, AUD, REG, BAR, ISC, TCP) as a second crumb, so a chapter reads
 // "FAR > Special Topics and Transactions > Revenue Recognition (ASC 606)".
@@ -41,13 +41,13 @@ function useSectionCrumb(): { label: string; href: string } | null {
 
 export default function HomeBreadcrumbItem(): React.JSX.Element {
   const { practice } = placeOf(useDoc().metadata.permalink);
-  const indexHref = useBaseUrl(practice ? "/practice" : "/textbook");
+  const indexHref = useBaseUrl(practice ? "/practice" : "/textbooks");
   const section = useSectionCrumb();
   return (
     <>
       <li className="breadcrumbs__item">
         <Link
-          aria-label={practice ? "Practice" : "Textbook"}
+          aria-label={practice ? "Practice" : "Textbooks"}
           className="breadcrumbs__link"
           href={indexHref}
         >

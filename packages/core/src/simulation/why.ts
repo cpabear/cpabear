@@ -1,4 +1,5 @@
 import { breakdownText, readBreakdown } from "../breakdown";
+import { figureText } from "../figure";
 import { plainText } from "./markup";
 import type { Why, WhyBlock } from "./types";
 
@@ -15,6 +16,8 @@ function blockText(block: WhyBlock): string {
   switch (block.kind) {
     case "breakdown":
       return breakdownText(readBreakdown(block.code));
+    case "drawing":
+      return figureText(block.source);
   }
 }
 

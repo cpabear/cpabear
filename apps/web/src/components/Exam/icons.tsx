@@ -85,48 +85,11 @@ export function HelpIcon(props: IconProps) {
   );
 }
 
-export function PinIcon(props: IconProps) {
-  return (
-    <svg viewBox="0 0 16 22" width="16" height="22" {...base} {...props}>
-      <path
-        d="M8 0a8 8 0 0 0-8 8c0 5.500 6.300 12.300 8 14 1.700-1.700 8-8.500 8-14a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"
-        fill="currentColor"
-      />
-    </svg>
-  );
-}
-
 /** The reminder flag: 10 by 15, with a notch that leaves two square feet. */
 export function BookmarkIcon(props: IconProps) {
   return (
     <svg viewBox="0 0 10 15" width="10" height="15" {...base} {...props}>
       <path d="M0 0h10v15H8v-1L5 11l-3 3v1H0z" fill="currentColor" />
-    </svg>
-  );
-}
-
-/** The book look's reminder: a slim ribbon with a deep notch, drawn as an outline that can be filled. */
-export function RibbonIcon(props: IconProps) {
-  return (
-    <svg viewBox="0 0 10 14" width="10" height="14" fill="none" {...base} {...props}>
-      <path
-        d="M2.6.9h4.8a1.2 1.2 0 0 1 1.2 1.2v10.7L5 10l-3.6 2.8V2.1A1.2 1.2 0 0 1 2.6.9z"
-        stroke="currentColor"
-        strokeWidth="1.3"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
-/** The same ribbon, solid and small, for the corner of a question's number. */
-export function SmallRibbonIcon(props: IconProps) {
-  return (
-    <svg viewBox="0 0 6 9" width="7" height="10" {...base} {...props}>
-      <path
-        d="M0 1.1A1.1 1.1 0 0 1 1.1 0h3.8A1.1 1.1 0 0 1 6 1.1V9L3 6.7 0 9z"
-        fill="currentColor"
-      />
     </svg>
   );
 }

@@ -1,20 +1,19 @@
 /*
- * The exam interface in the CPA exam's look, the default. book.css sets the
- * book's look over it. Dimensions are in px on purpose: the screen this follows
+ * The exam interface. Dimensions are in px on purpose: the screen this follows
  * is a fixed desktop layout, and every number here was measured against it at
- * 1920x1080. It keeps that layout on tablets, and the end of the file
- * rearranges it for phones, which the exam itself does not run on.
+ * 1920x1080. It keeps that layout on tablets, and the end of the file rearranges
+ * it for phones, which the exam itself does not run on.
  *
  * It has a look of its own, the exam's, and stays light: none of the book's
- * colors, typefaces, dark mode, or text size reach it (reset.css), except in
- * what follows an answer, which the exam does not have and which looks as it
- * does in the book. Its capitals are the exam's too. The class names are
+ * colors, typefaces, or dark mode reach it (reset.css), except in what follows
+ * an answer, which the exam does not have and which looks as it does in the
+ * book. What a question says is easier to read than on the exam, in Roboto with
+ * its own letter spacing and more room between lines. The class names are
  * global, not a CSS module's, so that the file stays close to the test bank's
  * (github.com/cpabear/testbank).
  */
 
-/* The window, in place of the site: the bar of the book's look, if it has that,
-   over the exam's room. */
+/* The window, in place of the site. */
 .exam-screen {
   display: flex;
   flex-direction: column;
@@ -31,8 +30,8 @@
 }
 
 /*
- * The room the exam has: the window, less the bar over it and the Ask AI panel
- * beside it (custom.css). The floating windows are placed in it, and the container
+ * The room the exam has: the window, less the Ask AI panel beside it
+ * (custom.css). The floating windows are placed in it, and the container
  * queries and the cqw and cqh units below measure it, as screen.ts does.
  */
 .exam-frame {
@@ -58,7 +57,6 @@
   --exam-rust: #a72f00;
   --exam-page: #ececec;
   --exam-muted: #a4aeb3;
-  --exam-green: #008040;
   --exam-red: #b94a48;
   --exam-condensed: "Roboto Condensed", "Arial Narrow", sans-serif;
 
@@ -103,7 +101,7 @@
   white-space: nowrap;
 }
 
-/* A solid orange action: Try Again. */
+/* A solid orange action: Try again. */
 .exam .exam-button {
   padding: 10px 20px 7px;
   background: var(--exam-orange);
@@ -122,12 +120,13 @@
 /* ---- Header ribbon ---------------------------------------------------- */
 
 .exam-ribbon {
-  position: relative;
+  --exam-focus: 1px dotted #fff;
+
   display: flex;
   flex: none;
+  align-items: center;
   height: 38px;
-  /* Room for the buttons at the right: a long title gives way to them. */
-  padding-right: 346px;
+  padding: 0 5px;
   background: var(--exam-teal);
   color: var(--exam-muted);
   font-family: var(--exam-condensed);
@@ -135,10 +134,10 @@
   white-space: nowrap;
 }
 
+/* A long title gives way to the buttons at the right. */
 .exam-ribbon__title {
-  min-width: 145px;
-  max-width: 520px;
-  padding: 6px 0 0 5px;
+  flex: 1;
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   color: #fff;
@@ -146,105 +145,53 @@
   line-height: 26px;
 }
 
-.exam-ribbon__testlets {
-  display: flex;
-  flex: none;
-  margin: 0 0 0 43px;
-  padding: 0;
-  list-style: none;
-}
-
-.exam-ribbon__testlet {
-  display: flex;
-  align-items: center;
-  margin-right: 30px;
-  font-size: 14px;
-}
-
-.exam-ribbon__icon {
-  display: flex;
-  flex: none;
-  align-items: center;
-  justify-content: center;
-  width: 25px;
-  margin-right: 4px;
-  color: #9ab0b8;
-}
-
-.exam-ribbon__testlet--active {
-  padding-right: 15px;
-  border-left: 3px solid var(--exam-orange);
-  background: #fff;
-  color: var(--exam-orange);
-  font-size: 18px;
-}
-
-.exam-ribbon__testlet--active .exam-ribbon__icon {
-  margin-right: 4px;
-  color: var(--exam-orange);
+.exam-ribbon__button + .exam-ribbon__title {
+  padding-left: 6px;
 }
 
 .exam-ribbon__actions {
-  position: absolute;
-  top: 6px;
-  right: 5px;
   display: flex;
-  gap: 14px;
+  flex: none;
+  gap: 6px;
+  margin-left: 14px;
 }
 
-/* The settings, where the reader picks this look or the book's. */
-.exam .exam-ribbon__settings {
+/* The ribbon's buttons are text or an icon alone on it, in the middle of its
+   height, with no fill until they are pointed at. */
+.exam .exam-ribbon__button {
   display: flex;
+  flex: none;
+  gap: 7px;
   align-items: center;
   justify-content: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 2px;
+  height: 28px;
+  padding: 0 7px;
+  border-radius: 3px;
   color: #fff;
+  font: 400 15px/1 var(--exam-condensed);
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
-.exam-ribbon__settings svg {
-  width: 18px;
-  height: 18px;
+.exam .exam-ribbon__button--icon {
+  width: 28px;
+  padding: 0;
+}
+
+.exam .exam-ribbon__button:hover {
+  background: rgb(255 255 255 / 16%);
+}
+
+.exam-ribbon__button svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
   stroke-width: 1.75;
 }
 
-.exam .exam-ribbon__settings:hover {
-  background: #fff;
-  color: var(--exam-teal);
-}
-
-/* The way to the book's own design. Quieter than the button beside it, which the exam has too. */
-.exam .exam-ribbon__view {
-  height: 22px;
-  padding: 0 10px;
-  border: 1px solid var(--exam-muted);
-  border-radius: 2px;
-  color: #fff;
-  font: 400 15px/20px var(--exam-condensed);
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-.exam .exam-ribbon__view:hover {
-  background: #fff;
-  color: var(--exam-teal);
-}
-
-.exam .exam-ribbon__close {
-  height: 22px;
-  padding: 2px 9px 0 10px;
-  border-radius: 2px;
-  background: var(--exam-green);
-  color: #fff;
-  font: 700 15px/20px var(--exam-condensed);
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  box-shadow: 0 1px 4px 2px #222;
-}
-
-.exam .exam-ribbon__close:hover {
-  background: #226c08;
+.exam-ribbon__button--icon svg {
+  width: 18px;
+  height: 18px;
 }
 
 /* ---- Timer, tools ------------------------------------------------------ */
@@ -308,6 +255,17 @@
   font-weight: 700;
   line-height: 16.5px;
   text-transform: uppercase;
+}
+
+/* These words stay on one line, a little smaller, since they are wider than the
+   exam's own. */
+.exam-timer__label:where(:has(.exam-timer__line)) {
+  margin-left: 3.5px;
+  font-size: 14px;
+}
+
+.exam-timer__line {
+  white-space: nowrap;
 }
 
 /*
@@ -387,6 +345,13 @@
 
 .exam-tool--help .exam-tool__label {
   margin-top: -3px;
+}
+
+/* Where the tools would stand right against the timer's label. */
+@container exam (max-width: 1060px) {
+  .exam-toolbar {
+    grid-template-columns: 331px 1fr minmax(0, 339px);
+  }
 }
 
 /* Beside Ask AI in a small window: the clock's face gives up room for it. */
@@ -536,6 +501,7 @@
 
 /* ---- The question card ------------------------------------------------ */
 
+/* Down to the bottom of the screen, where the exam leaves a few pixels. */
 .exam-card {
   position: relative;
   display: flex;
@@ -544,7 +510,6 @@
   width: 1056px;
   max-width: calc(100% - 24px);
   min-height: 0;
-  margin-bottom: 7px;
   border-left: 5px solid var(--exam-orange);
   background: #fff;
   box-shadow: 1px 2px 3px #999;
@@ -649,17 +614,14 @@
 
 /*
  * What a question says follows the reader's text size, here and in the
- * simulations: its sizes are the exam's times --cpab-text-scale (custom.css),
- * and a radio's margin keeps it on the first line of its choice. The bar, the
- * tools, their windows, and the column the text runs in keep their sizes.
+ * simulations: its sizes are multiplied by --cpab-text-scale (custom.css), and a
+ * radio's margin keeps it on the first line of its choice. The bar, the tools,
+ * their windows, and the column the text runs in keep their sizes.
  */
 
 .exam-mcq {
-  font-family: Arial, Helvetica, sans-serif;
   font-size: calc(16px * var(--cpab-text-scale));
-  line-height: calc(18.67px * var(--cpab-text-scale));
-  letter-spacing: -0.26px;
-  word-spacing: 0.25px;
+  line-height: 1.6;
 }
 
 .exam-mcq__stem {
@@ -774,7 +736,7 @@
   flex: none;
   width: 13px;
   height: 13px;
-  margin: calc(9.5px * var(--cpab-text-scale) - 6.5px) 25.5px 0 0;
+  margin: calc(12.8px * var(--cpab-text-scale) - 6.5px) 25.5px 0 0;
 }
 
 .exam-mcq__radio input {
@@ -1007,9 +969,12 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   font-size: calc(13px * var(--cpab-text-scale));
 }
 
-/* The book's own components go by the book's link color. */
-:is(.exam-note, .exam-explanation, .exam-key) {
+/* The book's own components go by the book's link color. A simulation's answers
+   are here too (simulation/simulation.css). */
+:is(.exam-note, .exam-explanation, .exam-answers) {
   --ifm-color-primary: var(--exam-book-link);
+
+  -webkit-font-smoothing: antialiased;
 }
 
 :is(.exam-note, .exam-explanation) :is(b, strong, th) {
@@ -1444,7 +1409,6 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   display: flex;
   flex: 1;
   min-height: 0;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 .exam-help__topics {
@@ -1499,7 +1463,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   padding: 8px 15px 24px;
   overflow-y: auto;
   font-size: 14.667px;
-  line-height: normal;
+  line-height: 1.5;
 }
 
 .exam-help__topic h2 {
@@ -1870,44 +1834,30 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
 /* Repeated in screen.ts, and in custom.css. */
 @container exam (max-width: 700px) {
   .exam-ribbon {
-    align-items: center;
     height: 40px;
-    padding-right: 0;
+    padding: 0 6px;
   }
 
   .exam-ribbon__title {
-    flex: 1;
-    min-width: 0;
-    max-width: none;
-    padding: 0 8px 0 12px;
     font-size: 17px;
   }
 
-  .exam-ribbon__testlets,
+  /* With nothing before it, it lines up with the task under it. */
+  .exam-ribbon__title:first-child {
+    padding-left: 6px;
+  }
+
   .exam-ribbon__more {
     display: none;
   }
 
   .exam-ribbon__actions {
-    position: static;
-    flex: none;
-    gap: 8px;
-    margin-right: 8px;
+    margin-left: 8px;
   }
 
-  .exam .exam-ribbon__settings {
-    width: 28px;
-    height: 28px;
-  }
-
-  .exam .exam-ribbon__view,
-  .exam .exam-ribbon__close {
-    height: 28px;
-    padding: 0 9px;
+  .exam .exam-ribbon__button {
     font-size: 14px;
-    line-height: 1;
     letter-spacing: 0.5px;
-    box-shadow: none;
   }
 
   /* The clock over its label, and the tools beside it. */
@@ -2003,7 +1953,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
     overscroll-behavior: contain;
   }
 
-  /* The arrows at the two ends, with Try Again between them. */
+  /* The arrows at the two ends, with Try again between them. */
   .exam-card__footer {
     justify-content: space-between;
     height: 54px;
@@ -2018,12 +1968,6 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   .exam-card__retry {
     position: static;
     order: 1;
-  }
-
-  .exam-mcq {
-    line-height: calc(21px * var(--cpab-text-scale));
-    letter-spacing: normal;
-    word-spacing: normal;
   }
 
   .exam-mcq__stem,
@@ -2051,7 +1995,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   .exam-mcq__radio {
     width: 18px;
     height: 18px;
-    margin: calc(10px * var(--cpab-text-scale) + 1px) 10px 0 0;
+    margin: calc(12.8px * var(--cpab-text-scale) + 1px) 10px 0 0;
   }
 
   .exam-mcq__option label {

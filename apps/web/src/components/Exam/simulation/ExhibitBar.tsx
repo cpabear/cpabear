@@ -1,4 +1,3 @@
-import { useExamLook } from "@site/src/components/Practice/settings";
 import { CascadeIcon, ExhibitIcon, TileIcon } from "./icons";
 
 interface ExhibitBarProps {
@@ -21,7 +20,6 @@ export function ExhibitBar({
   onTile,
   onCloseAll,
 }: ExhibitBarProps) {
-  const bookLook = useExamLook() === "book";
   return (
     <section className="exam-exhibits" aria-label="Exhibits">
       <h2 className="exam-exhibits__title">Exhibits</h2>
@@ -52,7 +50,7 @@ export function ExhibitBar({
           disabled={open.length === 0}
           onClick={onCloseAll}
         >
-          {bookLook ? "Close all" : "close all exhibits"}
+          Close all exhibits
         </button>
       </div>
       <ul className="exam-exhibits__links">

@@ -229,16 +229,6 @@
   scrollbar-width: thin;
 }
 
-.flash {
-  animation: flash 0.5s ease-out;
-}
-
-@keyframes flash {
-  from {
-    background: color-mix(in srgb, var(--accent) 12%, transparent);
-  }
-}
-
 .scroll .grid {
   display: table;
   overflow: visible;
@@ -317,6 +307,31 @@
 /* A row that the run added or changed */
 .scroll .grid tr[data-fresh] td {
   background: color-mix(in srgb, var(--accent) 11%, transparent);
+}
+
+/* A result that has just come in. Its first rows drop into place one after
+   another, and the rest together after them (ROWS_IN_TURN in index.tsx), each
+   in a tint that fades. They come from above, so that the last one does not
+   stick out and bring up a scrollbar. */
+.arriving tr {
+  animation: row-in 0.45s calc(var(--turn) * 90ms) cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+.scroll .arriving td {
+  animation: row-tint 0.9s calc(var(--turn) * 90ms) ease-out backwards;
+}
+
+@keyframes row-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.6em);
+  }
+}
+
+@keyframes row-tint {
+  from {
+    background: color-mix(in srgb, var(--accent) 16%, transparent);
+  }
 }
 
 .foot {
@@ -739,7 +754,8 @@ html:not([data-theme="dark"]) .dark,
   .spin,
   .dot,
   .resultTab,
-  .flash {
+  .arriving tr,
+  .arriving td {
     animation: none !important;
   }
 }

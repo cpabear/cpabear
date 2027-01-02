@@ -488,7 +488,7 @@ Several bodies can sanction a CPA for the same misconduct, but each controls onl
 | **PCAOB** | Firms registered to audit public companies | Auditing standards for public company audits, inspections, sanctions |
 | **IRS Office of Professional Responsibility** | Anyone who practices before the IRS | Circular 230 sanctions, from censure to disbarment |
 
-So one act can be punished more than once, and one punishment often leads to the next. Discipline by the IRS is a ground for the state board to act, and a suspended or revoked license is, in turn, a reason for the IRS to end a CPA's practice before it. Only a **federal court** can go further: it can forbid someone to prepare returns at all, which takes no license, or send them to prison (see [Injunctions and Criminal Prosecution](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#injunctions-and-criminal-prosecution)).
+So one act can be punished more than once, and one punishment often leads to the next. Discipline by the IRS is a ground for the state board to act, and a suspended or revoked license is, in turn, a reason for the IRS to end a CPA's practice before it. Only a **federal court** can go further: it can forbid someone to prepare returns at all, which takes no license, or send them to prison (see [Injunctions and Criminal Prosecution](/textbooks/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#injunctions-and-criminal-prosecution)).
 
 <RealExample logos="kpmg" title="First the SEC, then California's board">
 

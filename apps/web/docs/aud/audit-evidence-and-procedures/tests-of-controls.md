@@ -1281,7 +1281,7 @@ Because the sample has to be large enough for both objectives, its size is the *
 The plan called for checking the amounts on only 40, but the auditor checked them on all 60, and all 60 count.
 
 ```drawing
-id: FIG-AUD-01707
+id: FIG-AUD-01746
 # The invoices already checked still count
 text: With control risk at the maximum, the test of the amounts needs 90 invoices. The auditor has checked 60 already, so 30 more are needed.
 bridge h=340

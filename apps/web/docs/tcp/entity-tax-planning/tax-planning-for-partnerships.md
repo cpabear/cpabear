@@ -822,7 +822,7 @@ stack max=50000 $20,000 at closing, with only $1,900 left
 - gray 1900
 ```
 
-The buyer in the same sale pays \$200,000 for a share of assets whose basis is \$120,000. Without a §754 election, the buyer is taxed on \$40,000 of ordinary income when the receivables are collected, although the price already paid for them in full. With the election, the buyer gets the \$80,000 difference as basis: \$40,000 in the receivables, \$10,000 in the equipment, and \$30,000 in the land. Only the partnership can make the election, and it covers every later transfer and distribution too, including ones that lower basis. So the buyer should have the partnership's promise to elect in writing before closing. See [Basis Adjustment for the Buyer](/textbook/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b) for how the adjustment is computed.
+The buyer in the same sale pays \$200,000 for a share of assets whose basis is \$120,000. Without a §754 election, the buyer is taxed on \$40,000 of ordinary income when the receivables are collected, although the price already paid for them in full. With the election, the buyer gets the \$80,000 difference as basis: \$40,000 in the receivables, \$10,000 in the equipment, and \$30,000 in the land. Only the partnership can make the election, and it covers every later transfer and distribution too, including ones that lower basis. So the buyer should have the partnership's promise to elect in writing before closing. See [Basis Adjustment for the Buyer](/textbooks/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b) for how the adjustment is computed.
 
 <MultipleChoice id="MCQ-TCP-00621">
 

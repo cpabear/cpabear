@@ -8,7 +8,6 @@ import {
   useState,
 } from "react";
 
-import { useExamLook } from "@site/src/components/Practice/settings";
 import { type Area, examArea, useWidePreview } from "../screen";
 import { AnswerKey } from "./AnswerKey";
 import { DocBlocks } from "./DocBlocks";
@@ -22,7 +21,6 @@ import { ResponseGrid } from "./ResponseGrid";
 import { type Control, SimulationContext, type SimulationContextValue } from "./context";
 import type { Span } from "./highlight";
 import {
-  BOOK_PANE,
   EXAM_PANE,
   PREVIEW_PANE,
   PREVIEW_WIDTH,
@@ -77,8 +75,7 @@ interface SimulationItemProps {
   onRaiseExhibits: (exhibitIds: string[]) => void;
   /** The reader has opened the correct answer. */
   onReveal: (questionId: string) => void;
-  /** Set under the task, at the end of what scrolls. Null in the book's look,
-   *  whose card has it at its foot. */
+  /** Set under the task, at the end of what scrolls. */
   footer: ReactNode;
   /** In a preview, the exhibits that are open from the start. */
   preview?: { exhibits: string[] };
@@ -93,9 +90,8 @@ export function SimulationItem(props: SimulationItemProps) {
   const { question, active, onRaiseExhibits } = props;
   const responses = props.responses ?? NO_RESPONSES;
   const { onRespond } = props;
-  const bookLook = useExamLook() === "book";
   const wide = useWidePreview() && props.preview !== undefined;
-  const pane = bookLook ? BOOK_PANE : wide ? PREVIEW_PANE : EXAM_PANE;
+  const pane = wide ? PREVIEW_PANE : EXAM_PANE;
   const respond = useCallback(
     (changes: ResponseChanges) => onRespond(question.id, changes),
     [onRespond, question.id],
@@ -241,7 +237,7 @@ export function SimulationItem(props: SimulationItemProps) {
               return <JournalEntry key={i} journal={section} number={journals} />;
             })}
           </div>
-          {active && props.footer && <div className="exam-sim__footer">{props.footer}</div>}
+          {active && <div className="exam-sim__footer">{props.footer}</div>}
         </div>
 
         {control?.kind === "options" && (
@@ -279,7 +275,6 @@ export function SimulationItem(props: SimulationItemProps) {
               title={exhibit ? exhibit.title : "Correct Answer"}
               rect={windows[depth].rect}
               room={windows[depth].room}
-              pane={pane}
               zIndex={props.exhibitZ(link.id)}
               quiet={windows[depth].quiet}
               onChange={(rect) =>
