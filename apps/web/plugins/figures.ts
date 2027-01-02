@@ -5,16 +5,17 @@ import type { LoadContext, Plugin } from "@docusaurus/types";
 import { plainText } from "./book-refs";
 import { findFigures, type FigureKind } from "./figure-ids";
 import { findQuestions } from "./question-ids";
+import { figuresByChapter, simulationsUrl } from "./simulation-drawings";
 
 // /admin/figures: every drawing and diagram in the chapters and in the
-// explanations of their questions and the practice sets', each beside its layout
-// for a phone, with its ID and a link to it on its page
+// explanations of their questions, the practice sets', and the simulations',
+// each beside its layout for a phone, with its ID and a link to it on its page
 // (src/components/Dashboard/FiguresPage.tsx).
 //
 // This plugin writes the list of them, in the book's order, and a function that
-// loads each chapter's or set's page (loaders.js). The admin page takes the
-// figures from there, already drawn, so it shows what the pages show, and
-// nothing is drawn or kept twice.
+// loads each chapter's or set's page, or a chapter's simulations (loaders.js).
+// The admin page takes the figures from there, already drawn, so it shows what
+// the pages show, and nothing is drawn or kept twice.
 
 /** A figure, as the admin page lists it. */
 export type Figure = {
@@ -24,10 +25,11 @@ export type Figure = {
   title: string | null;
   /** The heading the figure sits under, if any. */
   heading: string | null;
-  /** The question whose explanation it is in, if any. */
+  /** The question or the simulation whose explanation it is in, if any. */
   question: string | null;
 };
-/** A chapter or a practice set with its figures, in order. */
+/** A chapter, its practice set, or its simulations, with their figures, in
+ *  order. */
 export type FigureChapter = {
   uid: string;
   title: string;
@@ -85,24 +87,42 @@ export default function figures(context: LoadContext): Plugin {
       );
       if (!book) return;
       const docs = [book, sets].map((version) => new Map(version?.docs.map((doc) => [doc.id, doc])));
+      const simulated = figuresByChapter(context.siteDir);
       const loaders: string[] = [];
       const catalog: FigureChapter[] = [];
       for (const [sidebar, items] of Object.entries(book.sidebars)) {
-        // Each chapter, then its practice set
-        for (const doc of docIds(items).flatMap((id) => docs.map((byId) => byId.get(id)))) {
-          if (!doc) continue;
-          const file = path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
-          const own = figuresOf(readFileSync(file, "utf8"));
-          if (own.length === 0) continue;
-          const uid = String(doc.frontMatter.uid);
-          catalog.push({
-            uid,
-            title: doc.title,
-            url: doc.permalink.replace(/\/$/, ""),
-            section: sidebar.replace(/Sidebar$/, ""),
-            figures: own,
-          });
-          loaders.push(`  ${JSON.stringify(uid)}: () => import(${JSON.stringify(doc.source)}),`);
+        const section = sidebar.replace(/Sidebar$/, "");
+        const add = (chapter: Omit<FigureChapter, "section">, from: string) => {
+          if (chapter.figures.length === 0) return;
+          catalog.push({ ...chapter, section });
+          loaders.push(`  ${JSON.stringify(chapter.uid)}: () => import(${JSON.stringify(from)}),`);
+        };
+        // Each chapter, then its practice set, then its simulations
+        for (const id of docIds(items)) {
+          for (const doc of docs.map((byId) => byId.get(id))) {
+            if (!doc) continue;
+            const file = path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
+            const figures = figuresOf(readFileSync(file, "utf8"));
+            const url = doc.permalink.replace(/\/$/, "");
+            add({ uid: String(doc.frontMatter.uid), title: doc.title, url, figures }, doc.source);
+          }
+          const chapter = docs[0].get(id);
+          const own = simulated.get(chapter?.permalink.replace(/\/$/, "") ?? "");
+          if (!chapter || !own) continue;
+          const uid = String(chapter.frontMatter.uid);
+          add(
+            {
+              uid: `${uid}-simulations`,
+              title: `${chapter.title} Simulations`,
+              url: simulationsUrl(uid),
+              figures: own.flatMap(({ id: figure, kind, title, task }) =>
+                figure
+                  ? [{ id: figure, kind, title: title?.replaceAll("`", "") ?? null, heading: null, question: task }]
+                  : [],
+              ),
+            },
+            `@generated/practice-pages/default/simulations/${uid}.json`,
+          );
         }
       }
       await actions.createData("loaders.js", `export default {\n${loaders.join("\n")}\n};\n`);

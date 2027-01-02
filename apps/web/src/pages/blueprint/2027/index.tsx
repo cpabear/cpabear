@@ -265,7 +265,7 @@ function Sections({ label, kind }: { label: string; kind: Section["kind"] }) {
       <ul className={styles.sections}>
         {SECTIONS.filter((section) => section.kind === kind).map(({ id, code, name }) => (
           <li key={id}>
-            <Link to={`/textbook/${id}`} className={styles.section}>
+            <Link to={`/textbooks/${id}`} className={styles.section}>
               <Bear id={id} size={48} />
               <span>
                 <strong>
@@ -321,7 +321,7 @@ function SectionPanel({ section }: { section: Section }) {
           <h3 className={styles.panelTitle}>
             {section.name} (<SectionCode>{section.code}</SectionCode>)
           </h3>
-          <Link to={`/textbook/${section.id}`} className={styles.study}>
+          <Link to={`/textbooks/${section.id}`} className={styles.study}>
             <span>
               Read the <SectionCode>{section.code}</SectionCode> textbook
             </span>

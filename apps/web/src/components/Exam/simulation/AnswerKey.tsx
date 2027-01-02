@@ -26,7 +26,7 @@ export function AnswerKey({ question, responses }: { question: TbsQuestion; resp
   const all = marks.flat();
   const mark = (section: number, row: number) => (responded ? marks[section][row] : undefined);
   return (
-    <>
+    <div className="exam-answers">
       {responded && (
         <p className="exam-key__score">
           {all.filter(Boolean).length} of {all.length} responses are right.
@@ -105,6 +105,6 @@ export function AnswerKey({ question, responses }: { question: TbsQuestion; resp
           </section>
         );
       })}
-    </>
+    </div>
   );
 }

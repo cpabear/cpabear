@@ -95,6 +95,21 @@ export const breakdown = (...lines: string[]): WhyBlock => ({
   code: lines.join("\n"),
 });
 
+/**
+ * A drawing in an explanation, in the same lines as a `drawing` fence in the
+ * chapters (see "Drawings" in AGENTS.md), each from the start of its line:
+ *
+ *   drawing(`
+ *   # The title
+ *   text: What it shows, in words.
+ *   fork
+ *   - Is it ...
+ *   `)
+ *
+ * `npm run write-figure-ids` gives it its ID.
+ */
+export const drawing = (source: string): WhyBlock => ({ kind: "drawing", source: source.trim() });
+
 /** An option list, keyed by the text of the right option. */
 export function pick(options: string[], answer: string, why: Why): GridCell {
   const index = options.indexOf(answer);

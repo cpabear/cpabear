@@ -113,7 +113,7 @@ export const simulations: TbsQuestion[] = [
     title: "Nonissuer auditor's report with substantial doubt about going concern",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/aud/completing-the-audit-and-reporting/going-concern",
+    reference: "/textbooks/aud/completing-the-audit-and-reporting/going-concern",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -314,7 +314,7 @@ export const simulations: TbsQuestion[] = [
     title: "Issuer auditor's report: critical audit matters and auditor tenure",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions",
+    reference: "/textbooks/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -521,7 +521,7 @@ export const simulations: TbsQuestion[] = [
     title: "Qualified opinion for capitalized research and development costs",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions",
+    reference: "/textbooks/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -701,7 +701,7 @@ export const simulations: TbsQuestion[] = [
     title: "Review report under SSARS: revising a draft",
     blueprint: "IV-C-3",
     skill: "Application",
-    reference: "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services",
+    reference: "/textbooks/aud/attestation-and-review-engagements/accounting-and-review-services",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -855,7 +855,7 @@ export const simulations: TbsQuestion[] = [
     title: "Preparation and compilation engagements: requirements and reporting",
     blueprint: "IV-C-2",
     skill: "Application",
-    reference: "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services",
+    reference: "/textbooks/aud/attestation-and-review-engagements/accounting-and-review-services",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1035,7 +1035,7 @@ export const simulations: TbsQuestion[] = [
     title: "Other information and supplementary information in a city's annual report",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/aud/completing-the-audit-and-reporting/other-information-in-audited-documents",
+    reference: "/textbooks/aud/completing-the-audit-and-reporting/other-information-in-audited-documents",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1187,7 +1187,7 @@ export const simulations: TbsQuestion[] = [
     title: "Comparative financial statements: reporting on the prior period",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency",
+    reference: "/textbooks/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1356,7 +1356,7 @@ export const simulations: TbsQuestion[] = [
     title: "Special-purpose frameworks: report elements and opinions",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/aud/completing-the-audit-and-reporting/special-purpose-frameworks",
+    reference: "/textbooks/aud/completing-the-audit-and-reporting/special-purpose-frameworks",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1519,7 +1519,7 @@ export const simulations: TbsQuestion[] = [
     title: "Attestation engagements: choosing the engagement and the examination report",
     blueprint: "IV-B-1",
     skill: "Application",
-    reference: "/textbook/aud/attestation-and-review-engagements/attestation-engagements",
+    reference: "/textbooks/aud/attestation-and-review-engagements/attestation-engagements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1676,7 +1676,7 @@ export const simulations: TbsQuestion[] = [
     title: "Communicating significant deficiencies and material weaknesses",
     blueprint: "I-F-2",
     skill: "Application",
-    reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance",
+    reference: "/textbooks/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance",
     directions: SCROLL,
     exhibits: [
       exhibit(

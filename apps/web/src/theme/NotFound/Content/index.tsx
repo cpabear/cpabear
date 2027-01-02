@@ -27,7 +27,7 @@ export default function NotFoundContent({
       </p>
       <p>
         Search from the top of the page, or start from the{" "}
-        <Link to="/textbook">textbook</Link>, the{" "}
+        <Link to="/textbooks">textbooks</Link>, the{" "}
         <Link to="/practice">practice questions</Link>, or the{" "}
         <Link to="/flashcards">flashcards</Link>. If you have a question's ID,
         you can <Link to="/question">look it up</Link>.

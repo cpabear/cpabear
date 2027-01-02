@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00081",
+  "hash": "0a216d845603",
+  "answers": [
+    {
+      "id": "TBS-TCP-00081.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A taxable gift is what remains of a gift after the exclusions and deductions, so you ask three things in order: is it a gift at all, does the annual exclusion apply, and how much is left?\n\n**Is it a gift?** Tuition paid directly to a school, and medical care paid directly to the provider, are not gifts. There is no limit on the amount, and the person helped need not be a relative. The direct payment is essential. Money given to the student or patient is an ordinary gift, even if it pays or repays the same bill. The tuition rule also covers only tuition, not books, room, or board.\n\n**Does the annual exclusion apply?** For 2026, a donor can give each donee $19,000 without a taxable gift, to any number of donees. It covers only a **present interest**, meaning that the donee can use or enjoy the property now. A **future interest**, which the donee must wait for, gets no exclusion, whatever its size. The idea is to spare ordinary gifts such as birthday money, and not transfers that tie property up for later.\n\n**What is left?** Subtract the exclusion from the gift. Any amount above it is a taxable gift. The marital and charitable deductions would come off here too, but they need a spouse or a charity.\n\nA taxable gift does not mean that tax is due. The unified credit usually covers it, and the gift uses up part of the donor's lifetime exclusion. This task stops before that step.\n\nFor Rowan, look at who received each payment, when they can use it, and how it compares with $19,000. See [Exclusions](/textbooks/tcp/gift-taxation#exclusions).",
+      "followups": [
+        "When does a donor have to file Form 709?",
+        "How does gift splitting work for married couples?",
+        "How can a gift in trust be a present interest?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-TCP-00081.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "For each transfer, ask whether it is a gift, whether it is a present interest, and how much is above $19,000. The transfers are in Transfers in 2026, and the exclusion is in Background, which also says that Rowan made no other transfers to these people.\n\n1. **Cash to a nephew (B2): not taxable.** Cash in hand is a present interest. The gift is $19,000, exactly the annual exclusion, so $19,000 - $19,000 = $0 is left.\n2. **Niece's tuition (B3): not taxable.** Rowan paid the university directly. That is not a gift, so the $30,000 never reaches the annual exclusion, and the amount does not matter.\n3. **Cash to a friend (B4): partly taxable.** This is an ordinary gift of a present interest. The annual exclusion covers $19,000, and $25,000 - $19,000 = $6,000 is taxable.\n4. **Neighbor's surgery (B5): not taxable.** Rowan paid the hospital directly, and medical care paid directly to the provider is not a gift. The rule does not ask for a family relationship.\n5. **Cousin paid back for tuition (B6): partly taxable.** The cousin had already paid the school, so Rowan's money went to the cousin. Without a direct payment to the school, this is an ordinary gift of cash. After the exclusion, $24,000 - $19,000 = $5,000 is taxable.\n6. **Trust for a sister (B7): fully taxable.** The sister has no right to any of the money until 2036, so she has a future interest. A future interest gets no annual exclusion, so all $15,000 is taxable, even though it is less than $19,000.\n\nRowan would report $6,000 + $5,000 + $15,000 = $26,000 of taxable gifts. The unified credit would probably cover the tax, but it does not change these answers.",
+      "followups": [
+        "What if the sister could withdraw the money each year?",
+        "What if Rowan were married and split the gifts?",
+        "Does Rowan owe any gift tax for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-TCP-00081.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Transfers in 2026.** Each row is one response. Read the description before the amount.\n\n- **Who received the money.** For each row, ask whether it went to the person or straight to a school or hospital. Compare items 2 and 5, which both concern tuition.\n- **When the person can use it.** Most rows are plain cash or a bill paid. Item 6 is different: look at the date in it, and decide what kind of interest the sister has.\n- **Amount.** Once you know that a transfer is a gift and can use the annual exclusion, compare its amount with the exclusion in Background. Do not start with the amount, because in some rows it does not matter at all.\n- **Relationships.** Whether the person is a nephew, a friend, or a neighbor changes no answer. Neither does the sister's age.\n\n**Background.** You need both sentences.\n\n- **The annual exclusion.** $19,000 is for each donee, so each person's gift gets a full one of its own. Do not add the transfers together.\n- **No other transfers to these people.** Nothing else has used any of the exclusion, so all of it is there for each person.\n- **Unmarried.** There is no spouse to split gifts with, and no marital deduction.\n- **U.S. citizen.** This confirms that the ordinary rules apply, and changes nothing else.\n\nThe task says \"before any unified credit\". Stop at the taxable gift, and do not think about whether tax would be paid.",
+      "followups": [
+        "What is the difference between a present and a future interest?",
+        "Does paying for books count as tuition?",
+        "What is the unified credit?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00081.tbs-concept": 1,
+    "TBS-TCP-00081.tbs-steps": 1,
+    "TBS-TCP-00081.tbs-exhibits": 1
+  }
+}

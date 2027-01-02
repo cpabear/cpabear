@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00081",
+  "hash": "d9478667632b",
+  "answers": [
+    {
+      "id": "TBS-ISC-00081.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Controls can be classified by when they act on a security event: before it, while or after it happens, or once the damage is done.\n\n- **Preventive** controls keep the event from happening. Examples are access controls, encryption, system hardening, and training. They come first because stopping an event costs less than recovering from it.\n- **Detective** controls discover that an event is happening or has happened. Examples are log analysis, security monitoring, and reviews of records. They matter because no preventive control stops everything. They tell someone, and do not fix anything by themselves.\n- **Corrective** controls limit the damage and bring operations back to normal. Examples are quarantining infected files, restoring from backups, and incident response.\n\nThe technology's name is not enough to classify it. An intrusion detection system and an intrusion prevention system both look for attack patterns. The first only alerts people, so it is detective. The second blocks the traffic, so it is preventive. Ask what the control itself does.\n\nSome tools play more than one role. Anti-malware software can block a file, find one already there, and quarantine it. When a question wants one type, take the control's main purpose, or the part of it that the question describes.\n\nIt is also easy to classify a control by what people do next. A report may lead to a correction, but the report only found the problem. Panda's stated basis rules that out: each control goes by what it does itself. So for each control here, look at the verb: does it keep something out, find something, or repair something? See [Preventive, Detective, and Corrective Controls](/textbooks/isc/security/mitigation#preventive-detective-and-corrective-controls).",
+      "followups": [
+        "How do an IDS and an IPS differ?",
+        "Can one control be both preventive and detective?",
+        "What is a compensating control?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-ISC-00081.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "For each control in Security Controls, find what it does and when it acts. Basis for Classification tells you to go by the control itself and not by what someone may do afterward.\n\n1. **Password and phone code (B2): preventive.** This is multi-factor authentication. Someone who stole the password still cannot sign in without the phone, so it stops the event before it happens.\n2. **Alerts on attack patterns (B3): detective.** The system compares traffic with known attacks and alerts the team, and the exhibit says that it blocks nothing. That describes an intrusion detection system. If it dropped the traffic, it would be an intrusion prevention system, and preventive.\n3. **Restore from backup (B4): corrective.** The ransomware has already encrypted the server. Wiping it and restoring the files brings operations back to normal. Making the backup happened earlier, but the control described here is the restoration.\n4. **Firewall rules (B5): preventive.** The firewall drops any connection that is not on the approved list, so the traffic never reaches the network.\n5. **Monthly account review (B6): detective.** The analyst compares accounts with employees and reports the ones that do not match. Those accounts were open already, so the review finds a problem and does not prevent it. Closing them would be corrective, but that is a later step, which the basis tells you to leave out.\n6. **Infected laptop isolated (B7): corrective.** The malware is already on the laptop. Taking the laptop off the network keeps the damage from spreading, and removing the malware repairs it. Finding the malware would have been detective, but the control starts after that.",
+      "followups": [
+        "What if the system in control 2 blocked the traffic?",
+        "Is making backups preventive or corrective?",
+        "How would an automatic account shutoff be classified?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-ISC-00081.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Security Controls.** Each numbered control is one response. For each, find the verb and the moment when it acts.\n\n- **Control 1.** Two things are asked of the employee. Think about what the second one adds if the first is stolen.\n- **Control 2.** Read to the end: \"It blocks nothing\" is there for a reason. Decide what is left for the system to do.\n- **Control 3.** Note the order of events. Something has already happened before the control starts.\n- **Control 4.** Look at what \"drops\" does to the traffic, and when.\n- **Control 5.** The analyst \"compares\" and \"reports\". Ask whether the review changes anything by itself.\n- **Control 6.** As in control 3, ask what has already happened when the team acts, and what its two actions are for.\n- **Details that change nothing.** Whether a person or a machine does the work does not decide the type. Neither does how often it happens, such as each month.\n\n**Basis for Classification.** This one sentence is the rule to apply when a control could seem to fit two types.\n\n- **\"What the control itself does\".** Use only the actions in the control's own description.\n- **\"Not by what someone may do later\".** Test it on any control that ends with people being told about something. What they do with the news is not part of the control.\n\nThe task adds nothing beyond the company's name, so you can go straight to the exhibits.",
+      "followups": [
+        "What are examples of detective controls?",
+        "Where does employee training fit?",
+        "How do preventive and detective controls work together?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00081.tbs-concept": 1,
+    "TBS-ISC-00081.tbs-steps": 1,
+    "TBS-ISC-00081.tbs-exhibits": 1
+  }
+}

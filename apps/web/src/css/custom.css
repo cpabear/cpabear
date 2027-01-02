@@ -73,7 +73,7 @@
   /* A tab's underline (Docusaurus tabs in chapters) */
   --ifm-tabs-color-active-border: var(--cpab-link-accent);
 
-  /* The books' covers (/textbook): the page's own color, so a line along the
+  /* The books' covers (/textbooks): the page's own color, so a line along the
      edge (--cpab-cover-edge) draws the book; then the back cover's shade, the
      lettering, and the paper inside. */
   --cpab-cover: var(--cpab-page-background);
@@ -108,8 +108,8 @@
   /* Body text in chapters. Headings and interface text stay in Inter. */
   --cpab-font-body: "Source Serif 4", Georgia, Cambria, "Times New Roman",
     Times, serif;
-  /* Monospace text across the textbook, flashcards, Ask AI, drawings, and the
-     book's look of practice. The CPA exam's look keeps Courier New on purpose. */
+  /* Monospace text across the textbook, flashcards, Ask AI, drawings, and
+     practice. The exam view's questions keep Courier New on purpose. */
   --ifm-font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular,
     Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --ifm-letter-spacing-base: -0.01em; /* for body text: slightly tight, less than headings */
@@ -333,9 +333,8 @@ kbd {
 }
 
 /* Links in chapter text, and on the pages written in Markdown (the license,
-   changelog, terms, and privacy pages), are underlined, so they never depend on color
-   alone (green is also the hue of a right answer). The
-   underline rests in the link accent (half the link color in dark mode)
+   terms, and privacy pages), are underlined, so they never depend on color
+   alone (green is also the hue of a right answer). The underline rests in the link accent (half the link color in dark mode)
    and takes the link's own color on hover. Heading anchors (#) are left
    alone. */
 .markdown a:not(.hash-link),
@@ -1168,9 +1167,11 @@ svg.mermaid .node:has(> [fill^="#"]) {
   --land-ink: #1c1e21;
   --land-ink-2: #444950;
   --land-ink-3: #606770;
-  /* Quiet captions, such as the beam diagram's chapter counts: a step paler
-     than --land-ink-3, still 4.5:1 on the page. */
-  --land-ink-4: #6e757e;
+  /* Quiet captions, such as the beam diagram's chapter counts. */
+  --land-ink-4: var(--cpab-faint);
+  /* The note on affiliation under the simulation: paler on purpose, so it stays
+     in the background (3:1 on the page). */
+  --land-ink-5: #8d949e;
   --land-line: #dadde1;
   --land-art: #bfc4cb;
 
@@ -1192,7 +1193,7 @@ svg.mermaid .node:has(> [fill^="#"]) {
   --land-ink: #f0f0f0;
   --land-ink-2: #b4b9c1;
   --land-ink-3: #8d949e;
-  --land-ink-4: #7d848e;
+  --land-ink-5: #656c75;
   --land-line: #3a3c40;
   --land-art: #50555d;
 }
@@ -1201,6 +1202,9 @@ svg.mermaid .node:has(> [fill^="#"]) {
    which Infima leaves transparent in light mode. */
 :root {
   --cpab-page-background: #ffffff;
+  /* The palest gray for text that is read, such as the line under an index
+     page's title and the home page's captions: still 4.5:1 on the page. */
+  --cpab-faint: #6e757e;
   /* The panel's default width. The reader can drag its edge wider or
      narrower, which sets this inline on <html> (AskAI/width.ts). */
   --ask-ai-width: clamp(22rem, 32vw, 28rem);
@@ -1221,6 +1225,7 @@ svg.mermaid .node:has(> [fill^="#"]) {
 
 [data-theme="dark"] {
   --cpab-page-background: var(--ifm-background-color);
+  --cpab-faint: #7d848e;
 }
 
 /* While the reader drags the Ask AI panel's edge (width.ts), the pointer
@@ -1352,29 +1357,14 @@ button[data-privacy-choices] {
 }
 
 /* The exam view of a practice set (src/components/Practice/settings.ts) fills the
-   window in place of the site. Until its code has loaded, the page shows the
-   bar at its top and the gray behind the question. The
-   colors are the exam view's (src/components/Exam). */
+   window in place of the site. Until its code has loaded, the page shows its
+   bands: the ribbon, the toolbar over its rule, and the gray behind the
+   question. The colors are the exam view's (src/components/Exam/exam.css). */
 html[data-practice-view="exam"] {
   color-scheme: light;
-  /* The bar's height (Exam/components/Bar.tsx), which is lower on a phone on
-     its side. The exam has the room under it. */
-  --exam-bar: 56px;
-}
-
-@media (max-height: 544px) {
-  html[data-practice-view="exam"] {
-    --exam-bar: 44px;
-  }
 }
 
 html[data-practice-view="exam"] body {
-  background: linear-gradient(#ffffff var(--exam-bar), #f1f3f4 var(--exam-bar)) no-repeat #f1f3f4;
-}
-
-/* In the CPA exam's look: the ribbon, the toolbar over its rule, and a gray of
-   its own. */
-html[data-exam-look="exam"][data-practice-view="exam"] body {
   background: linear-gradient(
       #043a4e 38px,
       #ffffff 38px 114px,
@@ -1386,7 +1376,7 @@ html[data-exam-look="exam"][data-practice-view="exam"] body {
 
 /* On a phone the two bands are other heights (exam.css). */
 @media (max-width: 700px) {
-  html[data-exam-look="exam"][data-practice-view="exam"] body {
+  html[data-practice-view="exam"] body {
     background-image: linear-gradient(
       #043a4e 40px,
       #ffffff 40px 97px,

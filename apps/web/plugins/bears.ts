@@ -17,6 +17,7 @@ import { plainText } from "./book-refs";
 import { picturesOf } from "./drawings";
 import { PICTURES_URL, VIDEOS } from "./remark-drawings";
 import { placeOf } from "./remark-pictures";
+import { figuresByChapter, simulationsUrl } from "./simulation-drawings";
 
 // /admin/bears: every bear illustration, with its ID, the image model that made
 // it, and where it is used: in the chapters, in the videos, and on the site's
@@ -54,7 +55,13 @@ export type BearCatalog = {
   videos: { id: string; section: string; number: string; title: string; chapter: string }[];
 };
 
-type Doc = { id: string; title: string; source: string; permalink: string };
+type Doc = {
+  id: string;
+  title: string;
+  source: string;
+  permalink: string;
+  frontMatter: Record<string, unknown>;
+};
 type SidebarItem = { type: string; id?: string; items?: SidebarItem[] };
 type DocsContent = {
   loadedVersions: { docs: Doc[]; sidebars: Record<string, SidebarItem[]> }[];
@@ -159,7 +166,8 @@ const SITE_USES: Record<string, (SiteUse & { from?: string; each?: boolean })[]>
   "static/img/home": [{ label: "Home page", to: "/" }],
   "static/img/home/sections": [
     { label: "Home page", to: "/" },
-    { label: "Textbook", to: "/textbook", each: true },
+    { label: "Textbooks", to: "/textbooks", each: true },
+    { label: "The sections' own pages", to: "/far", each: true },
     { label: "Blueprint guide", to: "/blueprint/2027", each: true },
   ],
   "static/img/home/marquee": [
@@ -167,9 +175,19 @@ const SITE_USES: Record<string, (SiteUse & { from?: string; each?: boolean })[]>
     { label: "Brand guidelines", to: "/brand", from: "src/pages/brand/index.tsx" },
     { label: "Page not found", from: "src/theme/NotFound/Content/index.tsx" },
   ],
-  "static/img/practice": [{ label: "Practice", to: "/practice" }],
-  "static/img/flashcards": [{ label: "Flashcards", to: "/flashcards" }],
-  "static/img/auth": [{ label: "Sign-in pages", to: "/sign-in", from: "src/components/Auth/AuthGlobe.tsx" }],
+  "static/img/practice": [
+    { label: "Practice", to: "/practice" },
+    { label: "Home page", to: "/" },
+    { label: "The sections' own pages", to: "/far" },
+  ],
+  "static/img/flashcards": [
+    { label: "Flashcards", to: "/flashcards" },
+    { label: "The sections' own pages", to: "/far" },
+  ],
+  "static/img/auth": [
+    { label: "Sign-in pages", to: "/sign-in", from: "src/components/Auth/AuthGlobe.tsx" },
+    { label: "Home page", to: "/", from: "src/components/Home/SectionsBeam.tsx" },
+  ],
   "static/img/ask-ai": [{ label: "Ask AI's panel, before the first question" }],
   "static/img/sql": [{ label: "The chapters' SQL, while SQLite starts" }],
   "static/img/about": [{ label: "About", to: "/about" }, { label: "The last slide of every video" }],
@@ -254,19 +272,25 @@ export default function bears(context: LoadContext): Plugin {
         (id) => (plugins?.[id] as DocsContent | undefined)?.loadedVersions[0],
       );
       const docs = [book, sets].map((version) => new Map(version?.docs.map((doc) => [doc.id, doc])));
+      const simulated = figuresByChapter(siteDir);
       for (const [sidebar, items] of Object.entries(book?.sidebars ?? {})) {
+        const section = sidebar.replace(/Sidebar$/, "");
+        const add = (title: string, url: string, uses: ReturnType<typeof inChapter>) => {
+          const used = uses.filter(({ file }) => byFile.has(file));
+          if (!used.length) return;
+          const chapter = catalog.chapters.length;
+          catalog.chapters.push({ title, url, section });
+          for (const { file, heading, anchor } of used) byFile.get(file)!.chapters.push({ chapter, heading, anchor });
+        };
         for (const doc of docIds(items).flatMap((id) => docs.map((byId) => byId.get(id)))) {
           if (!doc) continue;
           const source = readFileSync(path.join(siteDir, doc.source.replace(/^@site\//, "")), "utf8");
-          const used = inChapter(source).filter(({ file }) => byFile.has(file));
-          if (!used.length) continue;
-          const chapter = catalog.chapters.length;
-          catalog.chapters.push({
-            title: doc.title,
-            url: doc.permalink.replace(/\/$/, ""),
-            section: sidebar.replace(/Sidebar$/, ""),
-          });
-          for (const { file, heading, anchor } of used) byFile.get(file)!.chapters.push({ chapter, heading, anchor });
+          const url = doc.permalink.replace(/\/$/, "");
+          add(doc.title, url, inChapter(source));
+          const uses = (simulated.get(url) ?? []).flatMap(({ source, task }) =>
+            [...new Set(picturesOf(source))].map((at) => ({ file: `videos/${at}`, heading: null, anchor: task })),
+          );
+          add(`${doc.title} Simulations`, simulationsUrl(String(doc.frontMatter.uid)), uses);
         }
       }
 

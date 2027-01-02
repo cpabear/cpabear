@@ -1,3 +1,5 @@
+import type { DrawnFigure } from "../figure";
+
 /**
  * What a task-based simulation is made of. Like the multiple-choice types,
  * everything is structured data: nothing here reaches the page as raw HTML.
@@ -24,7 +26,10 @@ export type Why = RichText | WhyBlock[];
 export type WhyBlock =
   | RichText
   /** A line of code taken apart, as in a `breakdown` fence (../breakdown.ts). */
-  | { kind: "breakdown"; code: string };
+  | { kind: "breakdown"; code: string }
+  /** A drawing, as the lines of a `drawing` fence, and drawn, which the site's
+   *  build does for the pages (../figure.ts). */
+  | { kind: "drawing"; source: string; drawn?: DrawnFigure };
 
 export type Align = "left" | "center" | "right";
 
@@ -134,7 +139,7 @@ export interface TbsQuestion {
   blueprint?: string;
   /** Simulations test the higher skill levels: Application, Analysis or Evaluation. */
   skill?: "Application" | "Analysis" | "Evaluation";
-  /** The page of the companion textbook that teaches the topic: its path, such as /textbook/far/assets/inventory. */
+  /** The page of the companion textbook that teaches the topic: its path, such as /textbooks/far/assets/inventory. */
   reference?: string;
   exhibits: Exhibit[];
   /** Guidance set in bold above the task, such as that it runs past the screen. */

@@ -10,7 +10,7 @@ import { dayLabel, formatTime, plural, styles, Tabs } from "./shared";
 
 const FILTERS: { value: HistoryKind | null; label: string }[] = [
   { value: null, label: "All" },
-  { value: "chapter", label: "Textbook" },
+  { value: "chapter", label: "Textbooks" },
   { value: "practice", label: "Practice" },
 ];
 

@@ -54,7 +54,7 @@ const ratioCovenants: TbsQuestion = {
   title: "Ratio analysis: liquidity, activity and leverage ratios and the effect of proposed year-end transactions on a covenant",
   blueprint: "I-A-1",
   skill: "Analysis",
-  reference: "/textbook/bar/business-analysis-historical/financial-statement-analysis",
+  reference: "/textbooks/bar/business-analysis-historical/financial-statement-analysis",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -270,7 +270,7 @@ const nonGaapRelease: TbsQuestion = {
   title: "Non-GAAP measures: an earnings release with EBITDA, free cash flow and retention metrics",
   blueprint: "I-A-2",
   skill: "Analysis",
-  reference: "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures",
+  reference: "/textbooks/bar/business-analysis-historical/non-financial-and-non-gaap-measures",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -527,7 +527,7 @@ const recapitalization: TbsQuestion = {
   title: "Capital structure: WACC, covenants and EPS under debt and equity financing of an acquisition",
   blueprint: "I-B-2",
   skill: "Analysis",
-  reference: "/textbook/bar/business-analysis-prospective/capital-structure",
+  reference: "/textbooks/bar/business-analysis-prospective/capital-structure",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -714,7 +714,7 @@ const makeOrBuy: TbsQuestion = {
   title: "Make or buy: NPV, IRR and payback of two equipment alternatives against a supplier's price",
   blueprint: "I-B-3",
   skill: "Analysis",
-  reference: "/textbook/bar/business-analysis-prospective/investment-alternatives",
+  reference: "/textbooks/bar/business-analysis-prospective/investment-alternatives",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -901,7 +901,7 @@ const goodwillUnits: TbsQuestion = {
   title: "Goodwill impairment: three reporting units and an indefinite-lived trade name tested first",
   blueprint: "II-A",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets",
+  reference: "/textbooks/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1060,7 +1060,7 @@ const softwareCosts: TbsQuestion = {
   title: "Software costs: amortization and net realizable value of a product for sale, and a two-module internal-use system",
   blueprint: "II-B",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software",
+  reference: "/textbooks/bar/technical-accounting-assets-and-revenue/internally-developed-software",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1243,7 +1243,7 @@ const sarsAndRsus: TbsQuestion = {
   title: "Stock compensation: cash-settled SARs with estimated forfeitures and RSUs that vest in shares",
   blueprint: "II-D",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation",
+  reference: "/textbooks/bar/technical-accounting-assets-and-revenue/stock-compensation",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1418,7 +1418,7 @@ const researchCosts: TbsQuestion = {
   title: "Research and development: equipment, contract research, an asset acquisition with IPR&D, and related-party funding",
   blueprint: "II-E",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs",
+  reference: "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1575,7 +1575,7 @@ const stepAcquisition: TbsQuestion = {
   title: "Business combinations: a step acquisition with contingent consideration, NCI and measurement period adjustments",
   blueprint: "II-F",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations",
+  reference: "/textbooks/bar/technical-accounting-combinations-and-reporting/business-combinations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1739,7 +1739,7 @@ const netPosition: TbsQuestion = {
   title: "Government-wide statements: preparing governmental activities net position from the governmental funds",
   blueprint: "III-B",
   skill: "Application",
-  reference: "/textbook/bar/governmental-financial-statements/government-wide-financial-statements",
+  reference: "/textbooks/bar/governmental-financial-statements/government-wide-financial-statements",
   directions: SCROLL,
   exhibits: [
     exhibit(

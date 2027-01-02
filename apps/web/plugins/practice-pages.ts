@@ -1,4 +1,4 @@
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
 import { loadFreshModule } from "@docusaurus/utils";
@@ -14,6 +14,7 @@ import type {
 import { ASK_AI_DIR, logSavedAnswers, writeSavedAnswers } from "./ask-ai-context";
 import { hash, plainText } from "./book-refs";
 import { findQuestions } from "./question-ids";
+import { drawTask, simulationFiles } from "./simulation-drawings";
 
 // The pages to practice on:
 //
@@ -35,7 +36,7 @@ import { findQuestions } from "./question-ids";
 //
 //   catalog.json              every chapter, with how many questions it has
 //   index/<section>.json      the ID and the first words of each question
-//   simulations/<uid>.json    a chapter's simulations
+//   simulations/<uid>.json    a chapter's simulations, with their drawings drawn
 //   loaders.js                functions that load a chapter's page and its set's
 //
 // The build also gets a copy of the catalog, for the Worker, which checks a
@@ -84,10 +85,12 @@ function summaryOf(markdown: string): string {
 }
 
 /** What a simulation says, which decides whether its saved answers still fit it.
- *  Something a component draws in an explanation, such as a syntax breakdown,
- *  shows again what the words beside it say, so it does not count. */
-function wordsOf(task: TbsQuestion): string {
+ *  Something a component draws in an explanation, such as a drawing, shows again
+ *  what the words beside it say, so it does not count, and neither does the
+ *  address of the chapter that teaches it, which may move. */
+export function wordsOf(task: TbsQuestion): string {
   return JSON.stringify(task, function (this: { kind?: string }, key, value: unknown) {
+    if (key === "reference") return undefined;
     if (key !== "why" || !Array.isArray(value)) return value;
     const words = value.filter((block) => typeof block === "string");
     // A journal entry's explanation is a list, however long it is.
@@ -122,13 +125,7 @@ function readQuestions(file: string): Map<string, SourceQuestion[]> {
 /** Every simulation, in the order of its files. They are loaded afresh each
  *  time, so the dev server picks up an edit. */
 async function loadSimulations(siteDir: string): Promise<TbsQuestion[]> {
-  const files = SECTIONS.flatMap((section) => {
-    const dir = path.join(siteDir, SIMULATIONS_DIR, section);
-    return readdirSync(dir)
-      .filter((name) => name.endsWith(".ts"))
-      .sort()
-      .map((name) => path.join(dir, name));
-  });
+  const files = simulationFiles(siteDir);
   const modules = await Promise.all(
     files.map(async (file) => (await loadFreshModule(file)) as { simulations?: TbsQuestion[] }),
   );
@@ -210,7 +207,7 @@ export default function practicePages(context: LoadContext): Plugin {
         }
         const tbs: ChapterIndex["tbs"] = ownTasks.map((task) => [task.id, summaryOf(firstText(task))]);
         (indexes[section] ??= {})[uid] = { mcq, tbs };
-        work.push(actions.createData(`simulations/${uid}.json`, JSON.stringify(ownTasks)));
+        work.push(actions.createData(`simulations/${uid}.json`, JSON.stringify(ownTasks.map(drawTask))));
         loaders.push(
           `  ${JSON.stringify(uid)}: {\n` +
             `    set: () => import(${JSON.stringify(set.source)}),\n` +

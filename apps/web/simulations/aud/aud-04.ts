@@ -40,7 +40,7 @@ const subsequentEvents: TbsQuestion = {
   title: "Subsequent events: recognized and nonrecognized events and dating the report",
   blueprint: "III-H",
   skill: "Application",
-  reference: "/textbook/aud/completing-the-audit-and-reporting/subsequent-events",
+  reference: "/textbooks/aud/completing-the-audit-and-reporting/subsequent-events",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -242,7 +242,7 @@ const goingConcern: TbsQuestion = {
   title: "Going concern: evaluating management's plans and the effect on the report",
   blueprint: "III-E-5",
   skill: "Evaluation",
-  reference: "/textbook/aud/completing-the-audit-and-reporting/going-concern",
+  reference: "/textbooks/aud/completing-the-audit-and-reporting/going-concern",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -457,7 +457,7 @@ const representationLetter: TbsQuestion = {
   title: "Written representations: problems with the letter and their effect on the auditor's report",
   blueprint: "IV-A",
   skill: "Application",
-  reference: "/textbook/aud/completing-the-audit-and-reporting/written-representations",
+  reference: "/textbooks/aud/completing-the-audit-and-reporting/written-representations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -711,7 +711,7 @@ const uncorrectedMisstatements: TbsQuestion = {
   title: "Evaluating misstatements: summary of uncorrected misstatements and a loan covenant",
   blueprint: "III-F",
   skill: "Evaluation",
-  reference: "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies",
+  reference: "/textbooks/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -907,7 +907,7 @@ const litigation: TbsQuestion = {
   title: "Litigation, claims and assessments: evaluating a lawyer's response",
   blueprint: "III-E-4",
   skill: "Application",
-  reference: "/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments",
+  reference: "/textbooks/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1113,7 +1113,7 @@ const singleAudit: TbsQuestion = {
   title: "Single audits: Type A and Type B programs and major program determination",
   blueprint: "II-G-4",
   skill: "Application",
-  reference: "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits",
+  reference: "/textbooks/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1289,7 +1289,7 @@ const creditLossEstimate: TbsQuestion = {
   title: "Accounting estimates: testing the allowance for credit losses with an auditor's range",
   blueprint: "III-E-1",
   skill: "Analysis",
-  reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates",
+  reference: "/textbooks/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1453,7 +1453,7 @@ const inventorySample: TbsQuestion = {
   title: "Audit sampling for a test of details: sizing and evaluating a nonstatistical sample",
   blueprint: "III-C",
   skill: "Application",
-  reference: "/textbook/aud/audit-sampling/sampling-for-substantive-tests",
+  reference: "/textbooks/aud/audit-sampling/sampling-for-substantive-tests",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1639,7 +1639,7 @@ const opinionTypes: TbsQuestion = {
   title: "Forming an opinion: matching each client's situation to the opinion",
   blueprint: "IV-A",
   skill: "Application",
-  reference: "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions",
+  reference: "/textbooks/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1780,7 +1780,7 @@ const reportParagraphs: TbsQuestion = {
   title: "Emphasis-of-matter and other-matter paragraphs: reviewing a report planning memo",
   blueprint: "IV-A",
   skill: "Application",
-  reference: "/textbook/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs",
+  reference: "/textbooks/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs",
   directions: SCROLL,
   exhibits: [
     exhibit(

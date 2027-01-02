@@ -22,26 +22,19 @@ export interface Viewport {
   height: number;
 }
 
-/** The task's place in the exam's room, which depends on the look. */
+/** The task's place in the exam's room. */
 export interface Pane {
   /** Its column ends here. */
   right: number;
   /** The workspace beside it starts here. */
   top: number;
-  /** Kept between tiled windows. */
-  gap: number;
-  /** Kept clear under a window that lies over the task. */
-  foot: number;
 }
 
-/** Kept clear under a window beside the task, as under the task itself. */
-const BOTTOM_MARGIN = 10;
+/** Kept clear under the exhibits' windows, as under the task itself. */
+export const BOTTOM_MARGIN = 10;
 
-/** In the CPA exam's look, under the header ribbon and the toolbar. */
-export const EXAM_PANE: Pane = { right: 997, top: 115, gap: 0, foot: BOTTOM_MARGIN };
-/** In the book's look, whose bar is outside the exam's room, and whose card has
- *  Previous, Next, and Start over at its foot (book.css). */
-export const BOOK_PANE: Pane = { right: 1004, top: 12, gap: 8, foot: 66 };
+/** Under the header ribbon and the toolbar. */
+export const EXAM_PANE: Pane = { right: 997, top: 115 };
 /** In the home page's preview, which has a narrower column for the task so that
  *  an exhibit has room beside it, from this width of the preview on
  *  (simulation.css). */
@@ -65,10 +58,6 @@ function besideWidth(viewport: Viewport, pane: Pane): number | null {
   return width >= MIN_WINDOW_WIDTH * 1.5 ? width : null;
 }
 
-/** The room kept clear under the exhibits' windows. */
-export const bottomMargin = (viewport: Viewport, pane = EXAM_PANE): number =>
-  besideWidth(viewport, pane) === null ? pane.foot : BOTTOM_MARGIN;
-
 /**
  * The part of the screen exhibits open in and tile into: what lies beside the
  * task. On a screen with too little there, it is the lower right of the screen
@@ -77,7 +66,7 @@ export const bottomMargin = (viewport: Viewport, pane = EXAM_PANE): number =>
 export function workspace(viewport: Viewport, pane = EXAM_PANE): Box {
   const width = besideWidth(viewport, pane);
   const top = width === null ? pane.top + EXHIBITS_BAR : pane.top;
-  const height = Math.max(viewport.height - top - bottomMargin(viewport, pane), MIN_WINDOW_HEIGHT);
+  const height = Math.max(viewport.height - top - BOTTOM_MARGIN, MIN_WINDOW_HEIGHT);
   if (width !== null) return { left: pane.right + GAP, top, width, height };
   const over = Math.max(Math.min(WINDOW_WIDTH, viewport.width - GAP - EDGE), MIN_WINDOW_WIDTH);
   return { left: Math.max(viewport.width - EDGE - over, GAP), top, width: over, height };
@@ -119,15 +108,14 @@ export function tileRects(count: number, viewport: Viewport, pane = EXAM_PANE): 
   const area = workspace(viewport, pane);
   const columns = Math.ceil(Math.sqrt(count));
   const rows = Math.ceil(count / columns);
-  const { gap } = pane;
-  const width = (area.width - gap * (columns - 1)) / columns;
-  const height = Math.round((area.height - gap * (rows - 1)) / rows);
+  const width = area.width / columns;
+  const height = Math.round(area.height / rows);
   return Array.from({ length: count }, (_, i) => {
     const row = Math.floor(i / columns);
-    const top = area.top + row * (height + gap);
+    const top = area.top + row * height;
     const below = i + columns < count;
     return {
-      left: area.left + (i % columns) * (width + gap),
+      left: area.left + (i % columns) * width,
       top,
       width,
       height: below || row === rows - 1 ? height : area.top + area.height - top,

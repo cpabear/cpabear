@@ -114,7 +114,7 @@ export const simulations: TbsQuestion[] = [
     title: "Accounting changes: classifying changes and measuring their effects",
     blueprint: "III-A",
     skill: "Analysis",
-    reference: "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections",
+    reference: "/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -279,7 +279,7 @@ export const simulations: TbsQuestion[] = [
     title: "Error corrections: correcting entries and restated retained earnings",
     blueprint: "III-A",
     skill: "Analysis",
-    reference: "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections",
+    reference: "/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -460,7 +460,7 @@ export const simulations: TbsQuestion[] = [
     title: "Contingencies and commitments: review of a draft note",
     blueprint: "III-B",
     skill: "Analysis",
-    reference: "/textbook/far/liabilities/contingencies",
+    reference: "/textbooks/far/liabilities/contingencies",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -650,7 +650,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue recognition: performance obligations, variable consideration and allocation",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/textbook/far/special-topics-and-transactions/revenue-recognition",
+    reference: "/textbooks/far/special-topics-and-transactions/revenue-recognition",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -805,7 +805,7 @@ export const simulations: TbsQuestion[] = [
     title: "Lessee accounting: finance and operating leases in the first year",
     blueprint: "III-F",
     skill: "Application",
-    reference: "/textbook/far/special-topics-and-transactions/lease-accounting",
+    reference: "/textbooks/far/special-topics-and-transactions/lease-accounting",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -947,7 +947,7 @@ export const simulations: TbsQuestion[] = [
     title: "Income taxes: current and deferred tax with an enacted rate change",
     blueprint: "III-D",
     skill: "Application",
-    reference: "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes",
+    reference: "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1090,7 +1090,7 @@ export const simulations: TbsQuestion[] = [
     title: "Fair value measurement: approaches, hierarchy levels and highest and best use",
     blueprint: "III-E",
     skill: "Application",
-    reference: "/textbook/far/special-topics-and-transactions/fair-value-measurement",
+    reference: "/textbooks/far/special-topics-and-transactions/fair-value-measurement",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1249,7 +1249,7 @@ export const simulations: TbsQuestion[] = [
     title: "Commitments and contingencies: ranges, recoveries, guarantees and purchase obligations",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/textbook/far/liabilities/commitments-and-warranties",
+    reference: "/textbooks/far/liabilities/commitments-and-warranties",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1393,7 +1393,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue recognition: principal or agent, consignment, bill-and-hold and returns",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements",
+    reference: "/textbooks/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1536,7 +1536,7 @@ export const simulations: TbsQuestion[] = [
     title: "Subsequent events: recognized and nonrecognized events and the evaluation date",
     blueprint: "III-G",
     skill: "Analysis",
-    reference: "/textbook/far/special-topics-and-transactions/subsequent-events",
+    reference: "/textbooks/far/special-topics-and-transactions/subsequent-events",
     directions: SCROLL,
     exhibits: [
       exhibit(

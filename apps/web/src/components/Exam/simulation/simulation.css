@@ -24,7 +24,7 @@
 .exam-card.exam-card--tbs {
   width: 992px;
   max-width: none;
-  margin: 0 0 10px 5px;
+  margin: 0 0 0 5px;
 }
 
 .exam-sim {
@@ -33,7 +33,7 @@
   flex-direction: column;
   min-height: 0;
   margin: 0 22px 1px 9px;
-  line-height: 21px;
+  line-height: 1.5;
 }
 
 .exam-sim[hidden] {
@@ -74,7 +74,7 @@
   width: 946px;
   padding-top: 8px;
   font-size: calc(16px * var(--cpab-text-scale));
-  line-height: calc(21px * var(--cpab-text-scale));
+  line-height: 1.5;
 }
 
 .exam-sim__prose {
@@ -192,7 +192,7 @@
 
 .exam-doc__table th {
   font-weight: 700;
-  line-height: calc(18px * var(--cpab-text-scale));
+  line-height: 1.3;
   text-align: center;
   vertical-align: middle;
 }
@@ -247,6 +247,7 @@
   font-size: 13px;
   line-height: 15.5px;
   text-align: center;
+  text-transform: lowercase;
 }
 
 .exam .exam-exhibits__tool:not(:disabled):hover {
@@ -347,7 +348,7 @@
   padding: 19px 19px 4px;
   overflow: auto;
   font-size: calc(16px * var(--cpab-text-scale));
-  line-height: calc(21.6px * var(--cpab-text-scale));
+  line-height: 1.5;
 }
 
 .exam-exhibit__body:focus-visible {
@@ -441,7 +442,7 @@
   margin: 0 auto 15px;
   border-collapse: collapse;
   table-layout: fixed;
-  line-height: calc(19px * var(--cpab-text-scale));
+  line-height: 1.3;
 }
 
 .exam-grid th,
@@ -464,6 +465,7 @@
   padding: 0;
   color: #636363;
   font-style: italic;
+  font-weight: 300;
   text-align: center;
 }
 
@@ -523,7 +525,7 @@
 
 .exam-cell__text {
   display: block;
-  min-height: calc(19px * var(--cpab-text-scale));
+  min-height: 1.3em;
 }
 
 .exam-cell--number .exam-cell__text {
@@ -551,6 +553,7 @@
   color: var(--exam-teal);
   font-style: italic;
   font-size: 16px;
+  font-weight: 300;
   white-space: nowrap;
 }
 
@@ -733,7 +736,7 @@
   background: #fff;
   box-shadow: 0 0 8px 2px #666;
   font-size: calc(16px * var(--cpab-text-scale));
-  line-height: calc(20px * var(--cpab-text-scale));
+  line-height: 1.4;
   transform: translateY(-50%);
 }
 
@@ -782,7 +785,7 @@
   flex: none;
   width: 13px;
   height: 13px;
-  margin: calc(10.5px * var(--cpab-text-scale) - 6.5px) 6px 0 0;
+  margin: calc(11.2px * var(--cpab-text-scale) - 6.5px) 6px 0 0;
   cursor: pointer;
 }
 
@@ -967,6 +970,7 @@
   background: var(--exam-teal);
   color: #fff;
   font-style: italic;
+  font-weight: 300;
   outline-offset: -3px;
 }
 
@@ -992,7 +996,7 @@
   flex: none;
   width: 13px;
   height: 13px;
-  margin: calc(10.5px * var(--cpab-text-scale) - 6.5px) 7px 0 0;
+  margin: calc(12px * var(--cpab-text-scale) - 6.5px) 7px 0 0;
   cursor: pointer;
 }
 
@@ -1025,7 +1029,7 @@
   margin-left: 8px;
   border-collapse: collapse;
   table-layout: fixed;
-  line-height: calc(19px * var(--cpab-text-scale));
+  line-height: 1.3;
 }
 
 .exam-journal__table th,
@@ -1094,6 +1098,19 @@
 
 /* ---- Answer key ------------------------------------------------------- */
 
+/* The answers and the reasons for them are in the book's typeface, as what
+   follows an answer to a multiple-choice question is (exam.css). */
+.exam-answers {
+  --ifm-font-family-base: var(--exam-book-font);
+
+  font: calc(15.2px * var(--cpab-text-scale)) / 1.6 var(--exam-book-font);
+}
+
+.exam-answers :is(b, strong),
+.exam-answers .exam-doc__table th {
+  font-weight: 600;
+}
+
 .exam-key__cell {
   width: 62px;
 }
@@ -1108,7 +1125,7 @@
 
 /* Not in the exam or the test bank: how the reader did, over the answers. */
 .exam-doc .exam-key__score {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .exam-key__mark {
@@ -1145,7 +1162,7 @@
 }
 
 .exam-doc .exam-key__answer {
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .exam-doc__table.exam-key td .exam-key__answer {
@@ -1154,8 +1171,7 @@
 
 .exam-key__journal h3 {
   margin: 0 0 8px;
-  font-size: calc(16px * var(--cpab-text-scale));
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .exam-key__journal + .exam-key__journal {

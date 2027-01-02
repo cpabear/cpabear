@@ -1,7 +1,8 @@
 /* The index of the book on the flashcards and practice pages: the parts of
-   the book down the left, and each part's chapters in two columns beside its
-   name, after a short wave rather than a rule across the page. Everything is
-   one size, 0.9375rem, told apart by weight and color. */
+   the book, each after a short wave rather than a rule across the page, with
+   its chapters in two columns under its name, and beside them all, the panel
+   that starts them (start.module.css). Everything is one size, 0.9375rem, told
+   apart by weight and color. */
 
 .page {
   --pick-quiet: var(--ifm-color-emphasis-700);
@@ -9,6 +10,7 @@
   /* Text under the mouse: between the link color and the text color. */
   --pick-hover: color-mix(in srgb, var(--ifm-link-color) 65%, var(--ifm-font-color-base));
   --pick-shadow: rgb(17 24 39 / 0.06);
+  --pick-line: color-mix(in srgb, var(--ifm-font-color-base) 14%, transparent);
   box-sizing: border-box;
   width: 100%;
   max-width: 72rem;
@@ -48,20 +50,6 @@
   margin: 0;
   color: var(--pick-quiet);
   line-height: 1.6;
-}
-
-/* Quick start, and what it opens, which goes under it where there is no room
-   beside it. */
-.quick {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 0.9rem;
-  align-items: center;
-  margin-top: 1.25rem;
-}
-
-.quickDetail {
-  color: var(--pick-quiet);
 }
 
 /* The exam section's bear, from the page's own set. */
@@ -126,6 +114,19 @@
   background: var(--cpab-link-accent);
 }
 
+/* The options and the index, and the panel that starts them beside both. What
+   is in the first column goes by its width rather than the window's. */
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 17rem;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.main {
+  container-type: inline-size;
+}
+
 /* A row: a checkbox and its name, and what it holds at the end, which gives
    way to the link that starts it while the row is hovered or focused. */
 .row {
@@ -145,20 +146,21 @@
 }
 
 .part {
-  display: grid;
-  grid-template-columns: 15rem minmax(0, 1fr);
-  column-gap: 3rem;
   padding-bottom: 1.25rem;
 }
 
 .part::before {
-  grid-column: 1 / -1;
+  display: block;
   width: var(--cpab-wave-width);
   height: 0.5rem;
   margin: 0.35rem 0 1.5rem;
   background: var(--cpab-wave-color);
   mask: var(--cpab-wave) center / contain no-repeat;
   content: "";
+}
+
+.partHead {
+  margin-bottom: 0.25rem;
 }
 
 .chapters {
@@ -324,161 +326,10 @@
   }
 }
 
-/* Touch screens tick a chapter and start it from the dock. */
+/* Touch screens tick a chapter and start it from the panel. */
 @media (hover: none) {
   .go {
     display: none;
-  }
-}
-
-/* What is ticked, and the buttons that start it. */
-.dock {
-  position: sticky;
-  bottom: 0;
-  display: flex;
-  gap: 0.25rem;
-  align-items: center;
-  margin-top: 2rem;
-  padding: 0.75rem 0 calc(0.75rem + env(safe-area-inset-bottom, 0px));
-  background: var(--cpab-page-background);
-  opacity: 0;
-  transform: translateY(1rem);
-  visibility: hidden;
-  transition:
-    opacity 200ms,
-    transform 250ms cubic-bezier(0.2, 0.7, 0.2, 1),
-    visibility 0s 250ms;
-}
-
-/* A faint shadow along the dock's top edge, over the chapters that scroll
-   under it. It spans the window, not only the page's column: a border image
-   can paint past its box without making the page scroll sideways. */
-.dock::before {
-  position: absolute;
-  right: 0;
-  bottom: 100%;
-  left: 0;
-  height: 0.5rem;
-  border-image: linear-gradient(to top, var(--pick-shadow), transparent) fill 0 / 0 / 0 100vmax;
-  content: "";
-  pointer-events: none;
-}
-
-.dock[data-open] {
-  opacity: 1;
-  transform: none;
-  visibility: visible;
-  transition-delay: 0s;
-}
-
-.dockText {
-  flex: 1;
-  min-width: 0;
-  margin: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.dockName {
-  font-weight: 600;
-}
-
-.dockCount {
-  margin-left: 0.4rem;
-  color: var(--pick-quiet);
-}
-
-.button {
-  display: inline-flex;
-  gap: 0.45rem;
-  align-items: center;
-  justify-content: center;
-  min-height: 2.75rem;
-  padding: 0 1.1rem;
-  border: 0;
-  border-radius: 1.375rem;
-  background: none;
-  color: var(--ifm-font-color-base);
-  font: inherit;
-  font-weight: 500;
-  white-space: nowrap;
-  cursor: pointer;
-  transition: background 120ms;
-}
-
-@media (hover: hover) {
-  .button:hover {
-    background: var(--pick-wash);
-    color: var(--ifm-font-color-base);
-    text-decoration: none;
-  }
-}
-
-.clear {
-  color: var(--pick-quiet);
-}
-
-/* A setting beside the buttons, such as Shuffle. */
-.option {
-  display: inline-flex;
-  flex: none;
-  gap: 0.45rem;
-  align-items: center;
-  min-height: 2.75rem;
-  margin: 0 0.75rem 0 0.5rem;
-  font-weight: 500;
-  white-space: nowrap;
-  cursor: pointer;
-}
-
-.option > :last-child {
-  margin-left: 0.2rem;
-}
-
-.button[aria-disabled="true"] {
-  opacity: 0.5;
-  pointer-events: none;
-}
-
-/* The light around its edge is a square larger than the edge it shows: clipped,
-   it does not make a phone's page scroll sideways as it passes the corner. */
-.start {
-  position: relative;
-  min-width: 7rem;
-  overflow: clip;
-  margin-left: 0.25rem;
-  background: var(--cpab-link-accent);
-  color: var(--cpab-on-green);
-}
-
-@media (hover: hover) {
-  .start:hover {
-    background: color-mix(in srgb, var(--cpab-link-accent) 88%, #000000);
-    color: var(--cpab-on-green);
-  }
-}
-
-/* Quick start, under the title: the dock's button, without the space before
-   it. */
-.button.quickButton {
-  flex: none;
-  min-width: 7rem;
-  margin-left: 0;
-  transition:
-    background 200ms,
-    color 200ms;
-}
-
-/* Once something is ticked, the dock's button is the one to press, so this one
-   is a quiet gray, in the same place and at the same size. */
-.quiet {
-  background: var(--pick-wash);
-}
-
-@media (hover: hover) {
-  .quiet:hover {
-    background: color-mix(in srgb, var(--ifm-font-color-base) 10%, transparent);
   }
 }
 
@@ -487,13 +338,8 @@
     padding: 2rem 1rem 0;
   }
 
-  /* The name of what is ticked needs the room, and has the count after it. */
-  .startCount {
-    display: none;
-  }
-
-  .part {
-    grid-template-columns: minmax(0, 1fr);
+  .columns {
+    display: block;
   }
 }
 
@@ -528,34 +374,6 @@
   .stack {
     margin-top: 0.6rem;
   }
-
-  /* What is ticked and Clear, over the button that starts it, with a setting
-     before it. */
-  .dock {
-    flex-wrap: wrap;
-    padding: 0.5rem 0 calc(0.625rem + env(safe-area-inset-bottom, 0px));
-  }
-
-  .dockText {
-    flex-basis: 60%;
-  }
-
-  .clear {
-    min-height: 2.25rem;
-    margin-right: -1rem;
-  }
-
-  .start {
-    flex: 1;
-  }
-
-  .option {
-    margin-left: 0;
-  }
-
-  .start:nth-child(3) {
-    margin-left: 0;
-  }
 }
 
 @media (max-width: 360px) {
@@ -564,27 +382,10 @@
   }
 }
 
-/* Keep Clear on the first row, beside what is ticked. */
-@media (max-width: 400px) {
-  .dockText {
-    flex-basis: 40%;
-  }
-
-  .clear {
-    padding-left: 0.2rem;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .bear,
-  .dock,
-  .button.quickButton,
   .go svg {
     transition: none;
     animation: none;
-  }
-
-  .beam {
-    display: none;
   }
 }

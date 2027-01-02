@@ -20,14 +20,14 @@ import styles from "./pages.module.css";
 // which are the same choices.
 
 const TIMERS: Option<ExamTimer>[] = [
-  { value: "off", label: "Off", name: "No timer" },
-  { value: "test", label: "Test", name: "One timer for the whole test" },
   { value: "question", label: "Question", name: "A timer for each question" },
+  { value: "test", label: "Test", name: "One timer for the whole test" },
+  { value: "off", label: "Off", name: "No timer" },
 ];
 
 const COUNTS: Option<TimerCounts>[] = [
-  { value: "left", label: "Time left" },
   { value: "spent", label: "Time spent" },
+  { value: "left", label: "Time left" },
 ];
 
 /** The times to pick from, the shortest first. */
@@ -56,7 +56,7 @@ export function TimerKind({ disabled = false }: { disabled?: boolean }): React.J
       <Segments
         icon={Timer}
         label="Timer"
-        info="Time yourself on the whole test, as the CPA exam does, or on each question. The timer stops while a question's result shows, and you can go on when the time is up."
+        info="Time yourself on each question, or on the whole test, as the CPA exam does. The timer stops while a question's result shows, and you can go on when the time is up."
         options={TIMERS}
         value={timer}
         onChange={setExamTimer}

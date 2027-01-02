@@ -52,7 +52,7 @@ const directMethod: TbsQuestion = {
   title: "Statement of cash flows: operating activities by the direct method",
   blueprint: "I-A-5",
   skill: "Analysis",
-  reference: "/textbook/far/financial-statement-presentation/statement-of-cash-flows",
+  reference: "/textbooks/far/financial-statement-presentation/statement-of-cash-flows",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -272,7 +272,7 @@ const adjustingEntries: TbsQuestion = {
   title: "Income statement: year-end adjusting entries and the corrected multiple-step statement",
   blueprint: "I-A-2",
   skill: "Analysis",
-  reference: "/textbook/far/foundations/adjusting-journal-entries",
+  reference: "/textbooks/far/foundations/adjusting-journal-entries",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -476,7 +476,7 @@ const foreignCurrency: TbsQuestion = {
   title: "Foreign currency transactions: a purchase in yen, a sale in pounds and a loan in euros",
   blueprint: "I-A-2",
   skill: "Application",
-  reference: "/textbook/far/special-topics-and-transactions/foreign-currency-issues",
+  reference: "/textbooks/far/special-topics-and-transactions/foreign-currency-issues",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -610,7 +610,7 @@ const cashBalances: TbsQuestion = {
   title: "Cash and cash equivalents: the balance to report, and a review of the draft note",
   blueprint: "II-A",
   skill: "Application",
-  reference: "/textbook/far/assets/cash-and-receivables",
+  reference: "/textbooks/far/assets/cash-and-receivables",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -829,7 +829,7 @@ const fixedAssetRegister: TbsQuestion = {
   title: "Property, plant and equipment: reconciling the fixed asset register to the general ledger",
   blueprint: "II-D",
   skill: "Analysis",
-  reference: "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables",
+  reference: "/textbooks/far/reconciliations/reconciling-inventory-ppe-and-payables",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1035,7 +1035,7 @@ const notesPayable: TbsQuestion = {
   title: "Notes payable: imputed interest, an installment loan, and current and noncurrent portions",
   blueprint: "II-H-1",
   skill: "Application",
-  reference: "/textbook/far/liabilities/long-term-liabilities-and-bonds",
+  reference: "/textbooks/far/liabilities/long-term-liabilities-and-bonds",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1193,7 +1193,7 @@ const equityYear: TbsQuestion = {
   title: "Stockholders' equity: a stock issue for a patent, a retirement, three dividends, and book value",
   blueprint: "II-I",
   skill: "Application",
-  reference: "/textbook/far/equity/stockholders-equity",
+  reference: "/textbooks/far/equity/stockholders-equity",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1363,7 +1363,7 @@ const contractRevenue: TbsQuestion = {
   title: "Revenue recognized over time: two long-term contracts, a bonus, and an expected loss",
   blueprint: "III-C",
   skill: "Application",
-  reference: "/textbook/far/special-topics-and-transactions/revenue-recognition",
+  reference: "/textbooks/far/special-topics-and-transactions/revenue-recognition",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1564,7 +1564,7 @@ const lossCarryforward: TbsQuestion = {
   title: "Income taxes: book-tax differences, a loss carryforward, and the year's entry",
   blueprint: "III-D",
   skill: "Application",
-  reference: "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes",
+  reference: "/textbooks/far/special-topics-and-transactions/accounting-for-income-taxes",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1747,7 +1747,7 @@ const lesseeMemo: TbsQuestion = {
   title: "Lessee accounting: a review of the draft memo on three new leases, and their opening balances",
   blueprint: "III-F",
   skill: "Application",
-  reference: "/textbook/far/special-topics-and-transactions/lease-accounting",
+  reference: "/textbooks/far/special-topics-and-transactions/lease-accounting",
   directions: SCROLL,
   exhibits: [
     exhibit(

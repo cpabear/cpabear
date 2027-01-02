@@ -1,0 +1,39 @@
+/* An exam section's own page: one column in the middle of the window, as wide as
+   its shelf. The title and the room around it are the index pages' own
+   (src/components/SectionIndex/page.module.css). */
+
+.page {
+  --page-width: calc(44rem + 2 * var(--page-gutter));
+}
+
+.page .lead {
+  margin-bottom: 2.5rem;
+}
+
+/* As large as on /textbooks and /practice, so that nothing changes size on the
+   way there. */
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem;
+  margin: 3rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 996px) {
+  .page .lead {
+    margin-bottom: 1.75rem;
+  }
+
+  .shelf {
+    gap: 2rem;
+    margin-top: 2.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .shelf {
+    gap: 0.9rem;
+  }
+}

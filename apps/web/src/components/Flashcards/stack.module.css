@@ -1,0 +1,105 @@
+/* A section's flashcards on a shelf: the stack of cards on /flashcards
+   (cards.module.css), in the proportions and the neutral colors of the books
+   and the clipboards that it stands beside. Sizes are in em, a twelfth of its
+   width. */
+
+.stack {
+  --stack-shadow: rgb(0 0 0 / 0.3);
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 4;
+}
+
+:global([data-theme="dark"]) .stack {
+  --stack-shadow: rgb(0 0 0 / 0.8);
+}
+
+/* It looks out from behind the cards. */
+.bear {
+  position: absolute;
+  top: 0;
+  right: 1.1em;
+  width: 5.75em;
+  height: 5.75em;
+  object-fit: contain;
+}
+
+/* The rest of the stack, and the card on top. */
+.under,
+.card {
+  position: absolute;
+  inset: 4.3em 0.3em 0.25em;
+  box-sizing: border-box;
+  border-radius: 0.7em;
+  background: var(--cpab-cover);
+  box-shadow: inset 0 0 0 1px var(--cpab-cover-edge);
+}
+
+.under {
+  transform: rotate(4deg);
+  transition: transform 350ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.under + .under {
+  transform: rotate(-2.5deg);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1em;
+  box-shadow:
+    inset 0 0 0 1px var(--cpab-cover-edge),
+    0 1px 2px rgb(0 0 0 / 0.1),
+    0 0.8em 1.6em -0.7em var(--stack-shadow);
+  color: var(--cpab-cover-ink);
+  font-family: var(--cpab-font-body);
+  text-align: center;
+}
+
+.code {
+  font-size: 1.74em;
+  font-weight: 500;
+}
+
+.name {
+  margin-top: 0.2em;
+  font-size: max(0.78em, 0.75rem);
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+a:focus-visible .under,
+a:active .under {
+  transform: rotate(7deg);
+}
+
+a:focus-visible .under + .under,
+a:active .under + .under {
+  transform: rotate(-5.5deg);
+}
+
+@media (hover: hover) {
+  a:hover .under {
+    transform: rotate(7deg);
+  }
+
+  a:hover .under + .under {
+    transform: rotate(-5.5deg);
+  }
+}
+
+/* Too small for the name, which goes under the stack. */
+@container (max-width: 8.25rem) {
+  .name {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .under {
+    transition: none;
+  }
+}

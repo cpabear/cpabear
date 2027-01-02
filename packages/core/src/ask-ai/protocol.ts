@@ -114,7 +114,7 @@ export type ReaderView = {
 export const VIEW_LIMITS = { sections: 8, questions: 4 } as const;
 
 export type ChatContext = {
-  /** The page's path, such as /textbook/far/assets/inventory. */
+  /** The page's path, such as /textbooks/far/assets/inventory. */
   path?: string | null;
   /** The ID of the heading the reader is reading under. */
   section?: string | null;

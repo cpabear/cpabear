@@ -35,7 +35,7 @@ export default function TabsLayout(): React.JSX.Element {
       }}
     >
       <Tabs.Screen name="index" options={{ href: null }} />
-      <Tabs.Screen name="textbook" options={{ title: "Textbook", tabBarIcon: icons.textbook }} />
+      <Tabs.Screen name="textbooks" options={{ title: "Textbooks", tabBarIcon: icons.textbook }} />
       <Tabs.Screen name="practice" options={{ title: "Practice", tabBarIcon: icons.practice }} />
       <Tabs.Screen name="flashcards" options={{ title: "Flashcards", tabBarIcon: icons.flashcards }} />
     </Tabs>

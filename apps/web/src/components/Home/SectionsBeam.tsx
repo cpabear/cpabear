@@ -1,26 +1,34 @@
 import React, { forwardRef, useEffect, useRef, useState } from "react";
 import Link from "@docusaurus/Link";
 import { AnimatedBeam } from "@site/src/components/magicui/animated-beam";
+import { examSection } from "@cpabear/core/sections";
 import { type Section, SECTIONS, useHomeContent, usePalette } from "./shared";
 import styles from "./styles.module.css";
 
-// The six exam sections, each a bear with the section's name, joined to the
-// logo bear by moving beams: the three core sections on the left, the three
-// disciplines on the right. After Dataslope's "Everything runs in your
-// browser" diagram, where the nodes are languages. The bears are 3D renders
-// (static/img/home/sections), each in a pose for its section, and the hub is
-// the logo bear on its broomstick, which bobs gently as it flies. They stand
-// bare, so each beam starts at a small anchor beside its bear and ends beside
-// the hub rather than under them, and a line behind the hub joins the two
-// sides. On phones the six stack in one column, names on the left, with the
-// hub on the right.
+// The six exam sections, each a bear with the section's name that leads to the
+// section's own page (src/components/SectionHome), joined to the logo bear by
+// moving beams: the three core sections on the left, the three disciplines on
+// the right. After Dataslope's "Everything runs in your browser" diagram, where
+// the nodes are languages. The bears are from the sign-in pages' globe
+// (static/img/auth), each in a pose for its section and of the section's own
+// kind, since the index pages of the textbooks, practice, and the flashcards
+// have a set each. The hub is the
+// logo bear on its broomstick, which bobs gently as it flies. They stand bare, so each beam
+// starts at a small anchor beside its bear and ends beside the hub rather than
+// under them, and a line behind the hub joins the two sides. On phones the six
+// stack in one column, names on the left, with the hub on the right.
 
-// What each section's bear is doing: FAR writes in a ledger, AUD looks
-// through a magnifying glass, REG holds a gavel, BAR points at a rising bar
-// chart, ISC works at a laptop beside a padlock, and TCP holds a calculator
-// beside a stack of forms. The files are 160px squares (the hub's 180px),
-// twice the size shown.
-const sectionArt = (id: string) => `/img/home/sections/bear-${id}.webp`;
+/** What each section's bear has: AUD's weighs the evidence, and TCP's plans
+ *  ahead. The files are 176px on their longer side, more than twice the size
+ *  shown. */
+const SECTION_BEARS: Record<Section["id"], string> = {
+  far: "calculator",
+  aud: "scale",
+  reg: "books",
+  bar: "chart",
+  isc: "laptop",
+  tcp: "hourglass",
+};
 
 /** Whether the window is 640px or wider, where the diagram has two sides. */
 function useTwoSides(): boolean {
@@ -40,13 +48,13 @@ const Node = forwardRef<
   { section: Section; chapters?: number; side: "left" | "right" }
 >(({ section, chapters, side }, ref) => {
   return (
-    <Link to={`/textbook/${section.id}`} className={styles.beamNode} data-side={side}>
+    <Link to={examSection(section.id).home} className={styles.beamNode} data-side={side}>
       <span className={styles.beamBearWrap}>
         <img
           className={styles.beamBear}
-          src={sectionArt(section.id)}
-          width={160}
-          height={160}
+          src={`/img/auth/bear-${SECTION_BEARS[section.id]}.webp`}
+          width={176}
+          height={176}
           alt=""
           decoding="async"
           loading="lazy"
@@ -99,7 +107,7 @@ export default function SectionsBeam() {
         <span className={styles.beamHubLine} aria-hidden="true" />
         <img
           className={styles.beamLogo}
-          src={sectionArt("hub")}
+          src="/img/home/sections/bear-hub.webp"
           width={180}
           height={180}
           alt=""

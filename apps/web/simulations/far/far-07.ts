@@ -47,7 +47,7 @@ const cashFlowDraft: TbsQuestion = {
   title: "Statement of cash flows: correcting a draft prepared by the indirect method",
   blueprint: "I-A-5",
   skill: "Analysis",
-  reference: "/textbook/far/financial-statement-presentation/statement-of-cash-flows",
+  reference: "/textbooks/far/financial-statement-presentation/statement-of-cash-flows",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -324,7 +324,7 @@ const fundSelection: TbsQuestion = {
   title: "Purpose of funds: county activities, their funds, and each fund's measurement focus and basis",
   blueprint: "I-C-2",
   skill: "Application",
-  reference: "/textbook/far/specialized-reporting/governmental-accounting",
+  reference: "/textbooks/far/specialized-reporting/governmental-accounting",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -480,7 +480,7 @@ const intangibles: TbsQuestion = {
   title: "Intangible assets: hosting implementation costs with a renewal, a bundled software license and a customer list impairment",
   blueprint: "II-F",
   skill: "Application",
-  reference: "/textbook/far/assets/intangible-assets",
+  reference: "/textbooks/far/assets/intangible-assets",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -686,7 +686,7 @@ const bondsAndModification: TbsQuestion = {
   title: "Bonds at a premium: effective interest, a partial call, and a loan amendment tested under the 10% rule",
   blueprint: "II-H-1",
   skill: "Application",
-  reference: "/textbook/far/liabilities/long-term-liabilities-and-bonds",
+  reference: "/textbooks/far/liabilities/long-term-liabilities-and-bonds",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -892,7 +892,7 @@ const accruedLiabilities: TbsQuestion = {
   title: "Accrued liabilities: vesting sick pay, a bonus after taxes, workers' compensation claims and a plant closure",
   blueprint: "II-G",
   skill: "Application",
-  reference: "/textbook/far/liabilities/current-liabilities",
+  reference: "/textbooks/far/liabilities/current-liabilities",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1069,7 +1069,7 @@ const accountingChanges: TbsQuestion = {
   title: "Accounting changes: classifying changes, restating for FIFO and a land error, and a new depreciation method",
   blueprint: "III-A",
   skill: "Analysis",
-  reference: "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections",
+  reference: "/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1266,7 +1266,7 @@ const contingenciesNote: TbsQuestion = {
   title: "Contingencies: review of a draft note with a range, an inestimable fine, a jury award and a common-control guarantee",
   blueprint: "III-B",
   skill: "Analysis",
-  reference: "/textbook/far/liabilities/contingencies",
+  reference: "/textbooks/far/liabilities/contingencies",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1490,7 +1490,7 @@ const nfpContributions: TbsQuestion = {
   title: "NFP contributions: matching grants, pledge discounts, variance power, contributed services and gifts in kind",
   blueprint: "III-C",
   skill: "Application",
-  reference: "/textbook/far/specialized-reporting/not-for-profit-contributions",
+  reference: "/textbooks/far/specialized-reporting/not-for-profit-contributions",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1694,7 +1694,7 @@ const fairValue: TbsQuestion = {
   title: "Fair value: principal and most advantageous markets, highest and best use, and the fair value hierarchy",
   blueprint: "III-E",
   skill: "Application",
-  reference: "/textbook/far/special-topics-and-transactions/fair-value-measurement",
+  reference: "/textbooks/far/special-topics-and-transactions/fair-value-measurement",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1902,7 +1902,7 @@ const subsequentEvents: TbsQuestion = {
   title: "Subsequent events: an SEC filer's evaluation period, recognized and nonrecognized events, and reissued statements",
   blueprint: "III-G",
   skill: "Application",
-  reference: "/textbook/far/special-topics-and-transactions/subsequent-events",
+  reference: "/textbooks/far/special-topics-and-transactions/subsequent-events",
   directions: SCROLL,
   exhibits: [
     exhibit(

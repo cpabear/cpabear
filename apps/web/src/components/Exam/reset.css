@@ -18,7 +18,7 @@
 
   /* The book's components in a question, such as a journal entry, read these.
      They keep light values in dark mode. */
-  --ifm-font-family-base: Arial, Helvetica, sans-serif;
+  --ifm-font-family-base: Roboto, Arial, sans-serif;
   --ifm-font-color-base: #000;
   --ifm-background-color: #fff;
   --ifm-background-surface-color: #fff;

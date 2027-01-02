@@ -8,6 +8,7 @@ import bears from "./plugins/bears";
 import bookRefs from "./plugins/book-refs";
 import homeContent from "./plugins/home-content";
 import practicePages from "./plugins/practice-pages";
+import sectionPages from "./plugins/section-pages";
 import flashcards from "./plugins/flashcards";
 import drawings from "./plugins/drawings";
 import figures from "./plugins/figures";
@@ -110,7 +111,7 @@ const config: Config = {
       "classic",
       {
         docs: {
-          routeBasePath: "textbook", // /textbook/far/..., under the page with the six books (src/pages/textbook.tsx)
+          routeBasePath: "textbooks", // /textbooks/far/..., under the page with the six books (src/pages/textbooks.tsx)
           sidebarPath: "./sidebars.ts",
           // Show the whole table of contents: every part stays open, and its
           // label is a heading rather than a toggle (styled in custom.css).
@@ -235,8 +236,6 @@ const config: Config = {
         "(((history.state||{}).state||{}).practiceView||" +
         "localStorage.getItem('cpabear-practice-view'))!=='book'){" +
         "document.documentElement.setAttribute('data-practice-view','exam');}" +
-        "if(localStorage.getItem('cpabear-exam-look')!=='book'){" +
-        "document.documentElement.setAttribute('data-exam-look','exam');}" +
         "}catch(e){}})();",
     },
   ],
@@ -259,6 +258,8 @@ const config: Config = {
     bookRefs,
     // Real questions and counts from the chapters, for the home page.
     homeContent,
+    // /far to /tcp, each exam section's own page.
+    sectionPages,
     // /practice and /practice/<section>, which the Practice menu opens.
     practicePages,
     // /flashcards, /flashcards/<section>, and /flashcards/study (see
@@ -380,10 +381,10 @@ const config: Config = {
         // Each opens the page that leads to all six exam sections, and is
         // marked while the reader is anywhere in its part of the site.
         {
-          label: "Textbook",
-          to: "/textbook",
+          label: "Textbooks",
+          to: "/textbooks",
           position: "left",
-          activeBaseRegex: "^/textbook(/|$)",
+          activeBaseRegex: "^/textbooks(/|$)",
         },
         {
           label: "Practice",
@@ -430,8 +431,9 @@ const config: Config = {
       ],
       hideOnScroll: true,
     },
-    // Three columns (src/theme/Footer/Layout): the 3D logo bear and the
-    // wordmark, then these two link columns.
+    // Three columns (src/theme/Footer/Layout): the 3D logo bear, the wordmark,
+    // and icons for the project's pages elsewhere, such as GitHub, which are
+    // listed there, then these two link columns.
     footer: {
       style: "light",
       logo: {
@@ -445,7 +447,7 @@ const config: Config = {
         {
           title: "Study",
           items: [
-            { label: "Textbook", to: "/textbook" },
+            { label: "Textbooks", to: "/textbooks" },
             { label: "Practice", to: "/practice" },
             { label: "Flashcards", to: "/flashcards" },
             { label: "CPA Exam Blueprints 2027", to: "/blueprint/2027" },
@@ -456,7 +458,6 @@ const config: Config = {
           title: "Project",
           items: [
             { label: "About", to: "/about" },
-            { label: "Changelog", to: "/changelog" },
             { label: "License", to: "/license" },
             { label: "Terms of Service", to: "/terms" },
             { label: "Privacy Policy", to: "/privacy" },
@@ -465,7 +466,6 @@ const config: Config = {
               html: '<button type="button" class="footer__link-item" data-privacy-choices>Privacy choices</button>',
             },
             { label: "Brand guidelines", to: "/brand" },
-            { label: "GitHub", href: repository },
           ],
         },
       ],

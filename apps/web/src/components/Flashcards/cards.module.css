@@ -1,16 +1,13 @@
 /* What makes /flashcards look like flashcards: a small stack of cards for each
-   section, with the section's bear behind it, and the chapters ticked as a hand
-   of cards in the dock. The cards of the study view itself have no box
-   (study.module.css). */
+   section, with the section's bear behind it. The cards of the study view
+   itself have no box (study.module.css). */
 
-.deck,
-.hand {
+.deck {
   --card-face: var(--cpab-page-background);
   --card-line: color-mix(in srgb, var(--ifm-font-color-base) 14%, transparent);
 }
 
-:global([data-theme="dark"]) .deck,
-:global([data-theme="dark"]) .hand {
+:global([data-theme="dark"]) .deck {
   --card-line: color-mix(in srgb, var(--ifm-font-color-base) 18%, transparent);
 }
 
@@ -116,39 +113,6 @@
   }
 }
 
-/* One small card for each chapter ticked, fanned from below. They stand about
-   as tall as the words beside them, and take only the width they fan out to. */
-.hand {
-  display: grid;
-  flex: none;
-  width: calc(0.41rem + var(--cards) * 0.27rem);
-  height: 1.1rem;
-  margin-right: 0.45rem;
-  place-items: center;
-  transition: width 250ms cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.hand span {
-  grid-area: 1 / 1;
-  box-sizing: border-box;
-  width: 0.68rem;
-  height: 0.95rem;
-  border: 1px solid var(--cpab-link-accent);
-  border-radius: 0.125rem;
-  background: var(--card-face);
-  transform: rotate(calc(var(--at) * 13deg));
-  transform-origin: 50% 130%;
-  transition: transform 250ms cubic-bezier(0.2, 0.7, 0.2, 1);
-  animation: draw 250ms cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-@keyframes draw {
-  from {
-    opacity: 0;
-    transform: translateY(0.75rem);
-  }
-}
-
 @media (max-width: 640px) {
   .deck {
     min-height: 14rem;
@@ -161,14 +125,11 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .deck,
-  .hand span {
+  .deck {
     animation: none;
   }
 
-  .under,
-  .hand,
-  .hand span {
+  .under {
     transition: none;
   }
 }

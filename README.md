@@ -62,7 +62,7 @@ The site's folder, `apps/web/`. Other paths in this file start there too:
 | `practice/` | Practice sets: multiple-choice questions kept apart from the book, one file per chapter |
 | `simulations/` | Task-based simulations, 80 per exam section (see [its README](apps/web/simulations/README.md)) |
 | `flashcards/` | Flashcard decks, one per chapter |
-| `src/pages/` | The home page, the textbook's index (`/textbook`), the about page, the changelog (`/changelog`), the account and admin pages, and the 2027 blueprint guide (`/blueprint/2027`) |
+| `src/pages/` | The home page, the textbooks' index (`/textbooks`), the about page, the account and admin pages, and the 2027 blueprint guide (`/blueprint/2027`) |
 | `src/theme/` | Swizzled theme components: `CodeBlock` (journal entries), `Mermaid` (diagram rendering and click-to-enlarge), `SearchBar` (Pagefind), and `MDXComponents` (makes `<MultipleChoice>` available on every page) |
 | `plugins/` | Local Docusaurus plugins: stable reference checks and `refs.json` (`book-refs.ts`), the book version (`book-version.ts`), and practice question checks (`remark-multiple-choice.ts`) |
 | `static/` | Images, the favicon, `_redirects` for pages that have moved, and `_headers` |

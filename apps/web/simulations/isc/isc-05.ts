@@ -174,7 +174,7 @@ export const simulations: TbsQuestion[] = [
     title: "Trust Services Criteria: mapping controls to criteria",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements",
+    reference: "/textbooks/isc/soc-engagements/planning-and-performing-soc-engagements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -353,7 +353,7 @@ export const simulations: TbsQuestion[] = [
     title: "SOC 1, SOC 2, SOC 3, and SOC for Cybersecurity: choosing the report",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements",
+    reference: "/textbooks/isc/soc-engagements/planning-and-performing-soc-engagements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -513,7 +513,7 @@ export const simulations: TbsQuestion[] = [
     title: "Subservice organizations: inclusive and carve-out methods and CSOCs",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements",
+    reference: "/textbooks/isc/soc-engagements/planning-and-performing-soc-engagements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -677,7 +677,7 @@ export const simulations: TbsQuestion[] = [
     title: "Complementary user entity controls: identifying them in a description",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/the-system-description",
+    reference: "/textbooks/isc/soc-engagements/the-system-description",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -844,7 +844,7 @@ export const simulations: TbsQuestion[] = [
     title: "Type 1 and Type 2 reports: periods, tests, and coverage",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements",
+    reference: "/textbooks/isc/soc-engagements/planning-and-performing-soc-engagements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -966,7 +966,7 @@ export const simulations: TbsQuestion[] = [
     title: "Testing controls in a SOC 2 engagement: sample sizes and deviations",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/evaluating-soc-2-controls",
+    reference: "/textbooks/isc/soc-engagements/evaluating-soc-2-controls",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1161,7 +1161,7 @@ export const simulations: TbsQuestion[] = [
     title: "Evaluating deviations and their effect on the service auditor's opinion",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/soc-2-control-cases",
+    reference: "/textbooks/isc/soc-engagements/soc-2-control-cases",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1287,7 +1287,7 @@ export const simulations: TbsQuestion[] = [
     title: "SOC 2 report: reviewing a draft report with a qualified opinion",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/reporting-on-soc-engagements",
+    reference: "/textbooks/isc/soc-engagements/reporting-on-soc-engagements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1507,7 +1507,7 @@ export const simulations: TbsQuestion[] = [
     title: "Management's description of the system: reviewing a draft against the description criteria",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/evaluating-the-system-description",
+    reference: "/textbooks/isc/soc-engagements/evaluating-the-system-description",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1703,7 +1703,7 @@ export const simulations: TbsQuestion[] = [
     title: "Planning a SOC 2 engagement: acceptance, materiality, risk, and scope",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements",
+    reference: "/textbooks/isc/soc-engagements/planning-and-performing-soc-engagements",
     directions: SCROLL,
     exhibits: [
       exhibit(

@@ -202,7 +202,7 @@ async function main() {
     const added = await Promise.all(
       pages.map((file) => {
         const html = readFileSync(path.join(BUILD, file), "utf8");
-        const section = /^textbook\/([a-z]+)[/.]/.exec(file)?.[1];
+        const section = /^textbooks\/([a-z]+)[/.]/.exec(file)?.[1];
         const content =
           section && codes.has(section)
             ? html.replace("<html", `<html data-pagefind-filter="section:${section}"`)

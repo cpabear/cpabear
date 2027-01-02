@@ -182,14 +182,14 @@ export const SITE_DATA_LIMITS = {
  *  other pages, such as the account and admin pages, is never collected. */
 const STUDY_PAGES = new Set([
   "/",
-  "/textbook",
+  "/textbooks",
   "/practice",
   "/practice/session",
   "/flashcards",
   "/flashcards/study",
 ]);
 const SECTION_PAGE = /^\/(?:practice|flashcards)\/(?:far|aud|reg|bar|isc|tcp)$/;
-const CHAPTER_OR_SET = /^\/(?:textbook|practice)\/(?:far|aud|reg|bar|isc|tcp)(?:\/[a-z0-9-]+)*$/;
+const CHAPTER_OR_SET = /^\/(?:textbooks|practice)\/(?:far|aud|reg|bar|isc|tcp)(?:\/[a-z0-9-]+)*$/;
 
 /** A path without a slash at its end. */
 export function pagePath(pathname: string): string {

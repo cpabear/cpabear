@@ -15,7 +15,7 @@ import { DASHBOARD_API, type HistoryRecordRequest } from "@cpabear/core/account/
 /** How long the reader stays on a page before it counts. */
 const DWELL_MS = 4000;
 
-const CHAPTER = /^\/textbook\/(?:far|aud|reg|bar|isc|tcp)(?:\/|$)/;
+const CHAPTER = /^\/textbooks\/(?:far|aud|reg|bar|isc|tcp)(?:\/|$)/;
 
 let timer: number | undefined;
 

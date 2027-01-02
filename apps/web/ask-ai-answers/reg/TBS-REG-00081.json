@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00081",
+  "hash": "4e287b49e5c0",
+  "answers": [
+    {
+      "id": "TBS-REG-00081.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Gross income includes everything a taxpayer receives unless the tax law specifically excludes it. So for each item, the question is not \"is this taxable?\" but \"is there an exclusion for this?\" If you cannot name one, include it.\n\nThat starting point is why small or unusual receipts count. An amount does not have to be wages, regular, or earned. Payments for a public duty, benefits from a government, and luck in a game are all income unless a rule says otherwise. Who pays does not matter by itself either: one payment from a state can be excluded and another included.\n\nThe exclusions this simulation uses each have limits:\n\n- **State and local bond interest.** Interest on bonds of a state or its political subdivisions is excluded. Interest on U.S. Treasury bonds and corporate bonds is not. Interest on private activity bonds may also count for the alternative minimum tax.\n- **Life insurance paid because of death.** The proceeds are excluded, whatever the amount. If they are paid in installments, the part that is interest is taxable. If the policy had been sold for value, the buyer's exclusion is limited.\n- **Child support.** It is not income to the parent who receives it, and not deductible by the parent who pays it. It is support for the child, unlike alimony, which has rules of its own that depend on the date of the divorce agreement.\n\nFor Ivy, look at what each payment is for and, for the insurance, how it was paid. See [Major Exclusions](/textbooks/reg/taxation-of-individuals/gross-income#major-exclusions) and [Other Common Inclusions](/textbooks/reg/taxation-of-individuals/gross-income#other-common-inclusions).",
+      "followups": [
+        "How is alimony taxed under newer divorce agreements?",
+        "Are gifts and inheritances included in gross income?",
+        "What if the insurance were paid in installments?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-REG-00081.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "Start from the rule that everything is included, then look for an exclusion for each item. The items are in Items Received, and Background confirms the facts about Ivy.\n\n1. **State bond interest (B2): excluded.** The bonds are general obligations of her state. Interest on state and local government bonds is excluded from federal gross income, so the $800 stays out. She still reports it on her return as tax-exempt interest.\n2. **Jury duty pay (B3): included.** No exclusion covers it, so the $300 is income. If she had to hand it to her employer because the employer kept paying her salary, she would still include it and then deduct it for adjusted gross income. The exhibits mention nothing like that.\n3. **Life insurance proceeds (B4): excluded.** The insurer paid because her father died, and proceeds paid on the insured's death are excluded. They came in one sum, so none of the $100,000 is interest for waiting.\n4. **Unemployment compensation (B5): included.** It replaces wages, which would have been taxed, and there is no exclusion for it. The full $4,200 is income even though a state paid it.\n5. **Child support (B6): excluded.** Background says that the decree requires it for their daughter. Child support is not income to the parent who receives it, so the $6,000 stays out.\n6. **Lottery winnings (B7): included.** Gambling and lottery winnings are income, and a state lottery is no exception. She includes the full $5,000. Any gambling losses would be a separate itemized deduction, with limits, and would not reduce this amount.",
+      "followups": [
+        "What total does Ivy include in gross income?",
+        "Are her gambling losses deductible?",
+        "What if the bonds were issued by another state?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "TBS-REG-00081.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Items Received.** This gives one item for each response.\n\n- **Description.** All of the answers turn on this column. For each item, ask what the payment is for, then whether you know an exclusion for it.\n- **Item 1.** Who issued the bonds matters more than the fact that it is interest.\n- **Item 3.** Two details go with the rule: why the insurer paid, and that it paid in one sum.\n- **Items 4 and 6.** Each involves a state, as item 1 does. Do not let that decide them. Test each payment on its own.\n- **Item 5.** The name of the payment is what counts here, so do not confuse it with alimony.\n- **Amount.** The task asks only whether each item is included, so no amount changes an answer. A large amount is not more likely to be taxable, and a small one is not too small to count.\n\n**Background.** This is mostly confirmation.\n\n- **Citizen, not a dependent, files her own return.** These rule out special cases. No response depends on them.\n- **The divorce decree.** Use this with item 5. It tells you that the payment is required and that it is for the child.\n- **The daughter lives with Ivy.** This could matter for filing status or for credits, which the task does not ask about.\n\nThe task calls Ivy a single taxpayer. Filing status decides rates and deductions, not whether an item is gross income, so you can leave it out.",
+      "followups": [
+        "What is the difference between excluded and deductible?",
+        "Which fringe benefits are excluded from gross income?",
+        "Could Ivy file as head of household?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00081.tbs-concept": 1,
+    "TBS-REG-00081.tbs-steps": 1,
+    "TBS-REG-00081.tbs-exhibits": 1
+  }
+}

@@ -205,7 +205,7 @@ export const simulations: TbsQuestion[] = [
     title: "AICPA independence: threats and what the Code requires",
     blueprint: "I-A-1",
     skill: "Application",
-    reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct",
+    reference: "/textbooks/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -336,7 +336,7 @@ export const simulations: TbsQuestion[] = [
     title: "SEC and PCAOB independence: services and partner rotation for an issuer",
     blueprint: "I-A-2",
     skill: "Application",
-    reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules",
+    reference: "/textbooks/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -483,7 +483,7 @@ export const simulations: TbsQuestion[] = [
     title: "Engagement letter for a nonissuer audit: review of a draft",
     blueprint: "I-D-2",
     skill: "Application",
-    reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms",
+    reference: "/textbooks/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -701,7 +701,7 @@ export const simulations: TbsQuestion[] = [
     title: "Terms of the audit engagement: a new client's letter, a recurring audit and a request to change",
     blueprint: "I-D-2",
     skill: "Application",
-    reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms",
+    reference: "/textbooks/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -903,7 +903,7 @@ export const simulations: TbsQuestion[] = [
     title: "Communicating with those charged with governance: required matters",
     blueprint: "I-F-2",
     skill: "Application",
-    reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance",
+    reference: "/textbooks/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1054,7 +1054,7 @@ export const simulations: TbsQuestion[] = [
     title: "Audit documentation: assembly, retention, and changes to the file",
     blueprint: "I-E",
     skill: "Application",
-    reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation",
+    reference: "/textbooks/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1240,7 +1240,7 @@ export const simulations: TbsQuestion[] = [
     title: "Planning the audit: overall audit strategy and audit plan",
     blueprint: "II-A-2",
     skill: "Application",
-    reference: "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit",
+    reference: "/textbooks/aud/audit-planning-and-risk-assessment/planning-the-audit",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1373,7 +1373,7 @@ export const simulations: TbsQuestion[] = [
     title: "Entity-level controls and general IT controls: evaluating design and implementation",
     blueprint: "II-C-2",
     skill: "Application",
-    reference: "/textbook/aud/internal-control/coso-framework",
+    reference: "/textbooks/aud/internal-control/coso-framework",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1565,7 +1565,7 @@ export const simulations: TbsQuestion[] = [
     title: "General IT controls: classifying controls and evaluating test results",
     blueprint: "III-D-1",
     skill: "Analysis",
-    reference: "/textbook/aud/internal-control/information-technology-controls",
+    reference: "/textbooks/aud/internal-control/information-technology-controls",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1703,7 +1703,7 @@ export const simulations: TbsQuestion[] = [
     title: "Preliminary analytical procedures: computing ratios and responding to risk indicators",
     blueprint: "II-E",
     skill: "Analysis",
-    reference: "/textbook/aud/audit-evidence-and-procedures/analytical-procedures",
+    reference: "/textbooks/aud/audit-evidence-and-procedures/analytical-procedures",
     directions: SCROLL,
     exhibits: [
       exhibit(

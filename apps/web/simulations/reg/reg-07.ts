@@ -130,7 +130,7 @@ export const simulations: TbsQuestion[] = [
     title: "Circular 230: reviewing a firm's draft memo on tax practice procedures",
     blueprint: "I-A-1",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -316,7 +316,7 @@ export const simulations: TbsQuestion[] = [
     title: "Taxpayer penalties: combined late-filing and late-payment rates, the substantial understatement test and estimated tax exceptions",
     blueprint: "I-C-3",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -503,7 +503,7 @@ export const simulations: TbsQuestion[] = [
     title: "Secured transactions: attachment, perfection and priority contests over a boat dealer's collateral",
     blueprint: "II-C",
     skill: "Application",
-    reference: "/textbook/reg/business-law/debtor-creditor-relationships",
+    reference: "/textbooks/reg/business-law/debtor-creditor-relationships",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -658,7 +658,7 @@ export const simulations: TbsQuestion[] = [
     title: "Basis of gifted and inherited property: reviewing a draft Form 8949",
     blueprint: "IV-A",
     skill: "Analysis",
-    reference: "/textbook/reg/property-transactions/determination-of-basis",
+    reference: "/textbooks/reg/property-transactions/determination-of-basis",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -835,7 +835,7 @@ export const simulations: TbsQuestion[] = [
     title: "Itemized deductions: medical expenses, investment interest, a casualty loss outside a declared disaster and charitable limits with the 0.5% floor",
     blueprint: "IV-C",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/adjustments-and-deductions",
+    reference: "/textbooks/reg/taxation-of-individuals/adjustments-and-deductions",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -967,7 +967,7 @@ export const simulations: TbsQuestion[] = [
     title: "Filing status, the tie-breaker for a qualifying child, and the child tax credit with its SSN rules and phase-out",
     blueprint: "IV-F",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/filing-status",
+    reference: "/textbooks/reg/taxation-of-individuals/filing-status",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1100,7 +1100,7 @@ export const simulations: TbsQuestion[] = [
     title: "Additional Medicare Tax, the net investment income tax and the 110% estimated tax safe harbor",
     blueprint: "IV-F",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/other-individual-taxes",
+    reference: "/textbooks/reg/taxation-of-individuals/other-individual-taxes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1239,7 +1239,7 @@ export const simulations: TbsQuestion[] = [
     title: "Book to tax reconciliation: Schedule M-1 adjustments and the corporate charitable deduction with the 1% floor",
     blueprint: "V-A",
     skill: "Analysis",
-    reference: "/textbook/reg/taxation-of-entities/book-tax-differences",
+    reference: "/textbooks/reg/taxation-of-entities/book-tax-differences",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1371,7 +1371,7 @@ export const simulations: TbsQuestion[] = [
     title: "S corporation: classifying items, per-share-per-day allocation after a mid-year sale, and the accumulated adjustments account",
     blueprint: "V-C-2",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-entities/s-corporation",
+    reference: "/textbooks/reg/taxation-of-entities/s-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1504,7 +1504,7 @@ export const simulations: TbsQuestion[] = [
     title: "Partnership: reviewing a draft Form 1065 for guaranteed payments, separately stated items and self-employment earnings",
     blueprint: "V-D-1",
     skill: "Analysis",
-    reference: "/textbook/reg/taxation-of-entities/general-partnership",
+    reference: "/textbooks/reg/taxation-of-entities/general-partnership",
     directions: SCROLL,
     exhibits: [
       exhibit(

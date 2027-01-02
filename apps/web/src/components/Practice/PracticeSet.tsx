@@ -61,7 +61,7 @@ export default function PracticeSet({ children, loadChapter }: PracticeSetProps)
   const { hash } = useLocation();
 
   // /practice/far/assets/inventory practices
-  // /textbook/far/assets/inventory.
+  // /textbooks/far/assets/inventory.
   const { permalink, title } = metadata;
   const section = examSection(permalink.split("/")[2]);
   const name = String(metadata.frontMatter.sidebar_label ?? title);

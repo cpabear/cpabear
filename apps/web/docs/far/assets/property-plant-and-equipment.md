@@ -737,7 +737,7 @@ Under **sum-of-the-years'-digits (SYD)**, partial-year depreciation splits each 
 
 This pattern continues through the first six months of Calendar Year 6 (\$6,000 × 6/12 = \$3,000), so total depreciation still equals \$90,000.
 
-**Changes in depreciation method, useful life, or salvage value.** Revising an asset's useful life or salvage value is a change in accounting estimate, and switching depreciation methods (such as moving from DDB to straight-line) is treated under U.S. GAAP as a **change in accounting estimate effected by a change in accounting principle**. All three are applied **prospectively**, spreading the current carrying amount (less any revised salvage value) over the remaining useful life with no prior-period restatement (see [Changes in Accounting Estimate](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-estimate)).
+**Changes in depreciation method, useful life, or salvage value.** Revising an asset's useful life or salvage value is a change in accounting estimate, and switching depreciation methods (such as moving from DDB to straight-line) is treated under U.S. GAAP as a **change in accounting estimate effected by a change in accounting principle**. All three are applied **prospectively**, spreading the current carrying amount (less any revised salvage value) over the remaining useful life with no prior-period restatement (see [Changes in Accounting Estimate](/textbooks/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-estimate)).
 
 <MultipleChoice id="MCQ-FAR-00243">
 

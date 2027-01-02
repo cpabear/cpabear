@@ -84,7 +84,7 @@ export function SectionHeading({
   title: string;
   children?: React.ReactNode;
 }) {
-  // So that the build knows a link here, as from the changelog, is not broken.
+  // So that the build knows that a link here is not broken.
   useBrokenLinks().collectAnchor(id);
   return (
     <div className={styles.sectionHeading}>

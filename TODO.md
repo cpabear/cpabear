@@ -14,7 +14,7 @@ The site loads all of Archivo (every width and weight, upright and italic) so th
 
    Keep the `%20`: without a space in the font, browsers take the line height from the fallback font, and the text sits 1px lower.
 2. In `AGENTS.md`, under Section codes, take out "once the trial of the whole font ends (see `TODO.md`)", and take the link to `TODO.md` out of Development Status if this was the last item.
-3. Run `npm run build`, and look at the navbar, the footer, `/sign-in`, `/textbook`, and a chapter that names a section code. Nothing should look different. On December 25, 2026, the wordmark at four sizes and the codes at four weights came out pixel for pixel the same with either link.
+3. Run `npm run build`, and look at the navbar, the footer, `/sign-in`, `/textbooks`, and a chapter that names a section code. Nothing should look different. On December 25, 2026, the wordmark at four sizes and the codes at four weights came out pixel for pixel the same with either link.
 
 If Archivo is used for anything else by then, add its letters, widths, and weights to the link first.
 
@@ -26,7 +26,7 @@ The code is in place (`worker/apple.ts`), but the Apple button shows only once p
 2. Under Services, Sign in with Apple for Email Communication, register `cpabear.com` and `cf-bounce.cpabear.com`, or emails to readers who hide their address will not arrive.
 3. Set the secrets in production, and again with `npx wrangler preview base-config secret put` for previews: `npx wrangler secret put APPLE_CLIENT_ID` (the Services ID), `APPLE_TEAM_ID`, `APPLE_KEY_ID`, and `npx wrangler secret put APPLE_PRIVATE_KEY < AuthKey_XXXXXXXXXX.p8`. Set them in production first: a preview's Apple sign-in finishes there.
 4. On cpabear.com, sign in with Apple twice (the second time, Apple sends no name), once with the email hidden, and connect and disconnect Apple on the account page. None of this can be tried on `localhost`.
-5. Change "With Google, GitHub, or an email address" to "With Google, Apple, GitHub, or an email address" in `src/components/Home/Pricing.tsx` and `src/components/Home/Faq.tsx`, and add an entry to the changelog. The privacy policy already covers it.
+5. Change "With Google, GitHub, or an email address" to "With Google, Apple, GitHub, or an email address" in `src/components/Home/Pricing.tsx` and `src/components/Home/Faq.tsx`. The privacy policy already covers it.
 
 ## Finish the mobile app for a first release
 

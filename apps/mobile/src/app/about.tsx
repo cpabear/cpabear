@@ -10,7 +10,6 @@ import { GUTTER, TAP, useTheme } from "@/theme";
 
 const LINKS = [
   ["About CPA Bear", "/about"],
-  ["What changed in the book", "/changelog"],
   ["License", "/license"],
   ["Terms of Service", "/terms"],
   ["Privacy Policy", "/privacy"],
@@ -44,7 +43,7 @@ export default function About(): React.JSX.Element {
         </Text>
       </View>
       <Text style={{ lineHeight: 23 }}>
-        A textbook, practice questions, and flashcards for all six sections of the CPA exam, following
+        Textbooks, practice questions, and flashcards for all six sections of the CPA exam, following
         the 2027 CPA Exam Blueprints.
       </Text>
       <Text style={{ lineHeight: 23, marginTop: 14, marginBottom: 14 }}>

@@ -108,7 +108,7 @@ The six exam sections have no colors of their own. A section goes by its code, i
 
 #### Book covers
 
-The six books on `/textbook` (`src/components/Bookshelf`) are bound in the page's own color, white in light mode and near-black in dark mode, so a book is drawn by a 1px line around its cover, the groove along its spine, and its shadow. The bear moves down when a name takes three lines, so it always has room above it. Each cover has a pattern of its own (`CoverPattern.tsx`), quiet geometric tiles like the pattern bands', in the ink color: quarter discs for FAR, rings for AUD, half discs for REG, triangles for BAR, arcs for ISC, and leaves for TCP. The pattern also tells the core sections from the disciplines: a core section's shapes are filled, at 5.5% opacity, and a discipline's are 1px outlines, at 13%.
+The six books on `/textbooks`, the home page, and the sections' own pages (`src/components/Bookshelf`) are bound in the page's own color, white in light mode and near-black in dark mode, so a book is drawn by a 1px line around its cover, the groove along its spine, and its shadow. The bear moves down, and then gets smaller, when a name takes three lines, so it always has room above it. Each cover has a pattern of its own (`CoverPattern.tsx`), quiet geometric tiles like the pattern bands', in the ink color: quarter discs for FAR, rings for AUD, half discs for REG, triangles for BAR, arcs for ISC, and leaves for TCP. The pattern also tells the core sections from the disciplines: a core section's shapes are filled, at 5.5% opacity, and a discipline's are 1px outlines, at 13%.
 
 | | Light | Dark | Variable |
 |---|---|---|---|
@@ -117,7 +117,7 @@ The six books on `/textbook` (`src/components/Bookshelf`) are bound in the page'
 | Shade (the back cover) | `#e9ebee` | `#2b2c2f` | `--cpab-cover-shade` |
 | Ink | `#1c1e21` | `#f7f7f5` | `--cpab-cover-ink` |
 
-The clipboards on `/practice` (`src/components/Practice/Clipboard.tsx`) share these colors: the sheet takes the cover color inside its edge line, and the lettering the ink. The rest is quieter, so that the lettering and the bear stand out: the board is the shade at 65% over the cover color, the clip a gray of its own (`#d3d7dc`, or `#4b4e53` in dark mode), empty bubbles the ink at 15% (20% in dark mode), filled ones the ink at 20% (28%), and the row numbers the ink at 38% (45%). Marked answers take the right accent with a white check.
+The clipboards on `/practice` and in the same other places (`src/components/Practice/Clipboard.tsx`) share these colors: the sheet takes the cover color inside its edge line, and the lettering the ink. The rest is quieter, so that the lettering and the bear stand out: the board is the shade at 65% over the cover color, empty bubbles the ink at 15% (20% in dark mode), filled ones the ink at 20% (28%), and the row numbers the ink at 38% (45%). Marked answers take the right accent with a white check. The clip is steel, drawn in gradients of four grays of its own, from its shine to its shadow: `#f6f7f9`, `#dde1e6`, `#bdc3cb`, and `#9aa1ab`, or `#a3a8b0`, `#7d828a`, `#5d6168`, and `#43464c` in dark mode (`--clip-*` in `clipboard.module.css`).
 
 #### Diagram fills
 
@@ -163,7 +163,7 @@ The panda on a bamboo stalk that floats while SQLite starts is the panda logo fr
 
 #### Home page
 
-The home page reads its colors from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, and the link color for links. `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts. The page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover.
+The home page reads its colors from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, and the link color for links. `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts; it is the site's palest gray for text, `--cpab-faint`, which the line under an index page's title takes too. The page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover. `--land-ink-5`, paler again, is for one line alone: the note under the simulation that says the site is not affiliated with the AICPA, NASBA, or Prometric.
 
 | Token | Light | Dark |
 |---|---|---|
@@ -173,6 +173,7 @@ The home page reads its colors from `--land-*` tokens in `custom.css`. They foll
 | `--land-ink-2` | `#444950` | `#b4b9c1` |
 | `--land-ink-3` | `#606770` | `#8d949e` |
 | `--land-ink-4` | `#6e757e` | `#7d848e` |
+| `--land-ink-5` | `#8d949e` | `#656c75` |
 | `--land-line` | `#dadde1` | `#3a3c40` |
 | `--land-art` | `#bfc4cb` | `#50555d` |
 
@@ -191,27 +192,12 @@ In dark mode a lemon that dark turns olive, so `meadow` uses a green leaning to 
 
 #### Exam view
 
-The exam view of a practice set or session (`src/components/Exam`) is light in both color modes and has two looks.
-
-The book's look takes the palette's light values and a few grays of its own, at the top of `book.css`, so that the question's card stands out from the page:
-
-| Color | Value | Used for |
-|---|---|---|
-| Ink | `#1f2937` | The current question number, Try again and Accept, and the bar's text and icons |
-| Quiet gray | `#6b7280` | "of 40" and the letters and numbers around a response table |
-| Page | `#f1f3f4` | Behind the question card |
-| Hairline | `#e3e6e8` | Over the card and its foot on phones |
-| Azure | `#009af1` | The bookmark of a question with a reminder: the azure of a note's bar, a step deeper so that it has 3:1 on the card |
-| Small azure | `#0092e4` | The small bookmark on the number of a question with a reminder: a step deeper again, for 3:1 on the page's gray |
-| Pale azure | `#d3ebff` | The square of that number, unless it is the current one, whose square stays ink |
-
-The CPA exam's look, the default, copies that exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`. The calculator's keys keep them in both looks, and so does the spreadsheet, whose others are written out in `spreadsheet/ui/spreadsheet.css`.
+The exam view of a practice set or session (`src/components/Exam`) is light in both color modes. It copies the CPA exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`, and the spreadsheet's other colors are written out in `spreadsheet/ui/spreadsheet.css`.
 
 | Color | Value | Used for |
 |---|---|---|
 | Teal | `#043a4e` | The ribbon, window title bars, icons, and links |
-| Orange | `#d5440b` | Try Again, the current testlet and question number, and the card's left edge |
-| Green | `#008040` | Close Practice Test |
+| Orange | `#d5440b` | Try again, the current question number, and the card's left edge |
 | Red | `#b94a48` | A wrong response in a simulation's answers |
 | Page | `#ececec` | Behind the question card |
 
@@ -228,7 +214,8 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Question IDs on the page (kept pale on purpose) | None | 2.0:1 light, 2.4:1 dark |
 | Links on the page | 4.5:1 light, 7:1 dark | 4.51:1 light, 7.3:1 dark |
 | Links on admonition fills and `--land-bg` | 4.5:1 | 5.0:1 or more light, 7.0:1 or more dark |
-| `--land-ink-4` captions on the page | 4.5:1 | 4.66:1 light, 4.56:1 dark |
+| `--cpab-faint` (and `--land-ink-4`) text on the page | 4.5:1 | 4.66:1 light, 4.56:1 dark |
+| `--land-ink-5`, the home page's note on affiliation (kept pale on purpose) | 3:1 | 3.06:1 light, 3.24:1 dark |
 | Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
 | Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 14.4:1 or more dark |
 | Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
@@ -258,7 +245,7 @@ A few rules of use go with the numbers:
 - `apps/mobile/src/theme.ts`: the colors and typefaces of the mobile app, where CSS variables do not reach. Its right and wrong rows are the fills mixed as on the site, worked out ahead of time. The app's splash screen and Android icon repeat the page colors in `apps/mobile/app.json`.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
-The other way around, `custom.css` repeats the page colors of the exam view's two looks, and the teal and orange of the CPA exam's, in the bands it paints before that screen has loaded, and the practice pages' small pictures of the exam view (`src/components/Practice/thumbnails.tsx`) repeat several.
+The other way around, `custom.css` repeats the exam view's page color, teal, and orange in the bands it paints before that screen has loaded, and the practice pages' small pictures of the exam view (`src/components/Practice/thumbnails.tsx`) repeat several.
 
 ## Logo and wordmark
 
@@ -323,16 +310,16 @@ The site's card says what the site is for, for a reader who sees a link to it: t
 
 ## 3D bears
 
-The full-color bears are generated images: on the home page, the hero's two rows (`static/img/home/marquee`), the six sections and the logo bear in the beam diagram (`static/img/home/sections`), with two more sets of the six sections for the practice pages (`static/img/practice`) and the flashcards (`static/img/flashcards`), and the bento grid, the pricing table, and the frequently asked questions (`static/img/home`); the 3D logo in the navbar (`static/img/cpabear-logo-3d.webp`, with its dark-mode copy); the bears on the sign-in pages' globe (`static/img/auth`); the three building a book on the About page (`static/img/about`); the three drafting a plan on the blueprint guide (`static/img/blueprint`); and Ask AI's polar bear with a crystal ball, in the empty panel (`static/img/ask-ai`). They share one look, and new ones should match it. The rules for generating them (Antigravity's built-in Nano Banana model with a transparent background when running in Antigravity with Gemini, or GPT Image 2.6 at low quality on a transparent background through the Batch API otherwise) are under Generated images in AGENTS.md.
+The full-color bears are generated images: on the home page, the hero's two rows (`static/img/home/marquee`), the six sections on the book covers and the logo bear in the beam diagram (`static/img/home/sections`), with two more sets of the six sections, for the practice pages (`static/img/practice`) and for the flashcards and the beam diagram (`static/img/flashcards`), and the bento grid, the pricing table, and the frequently asked questions (`static/img/home`); the 3D logo in the navbar (`static/img/cpabear-logo-3d.webp`, with its dark-mode copy); the bears on the sign-in pages' globe (`static/img/auth`); the three building a book on the About page (`static/img/about`); the three drafting a plan on the blueprint guide (`static/img/blueprint`); and Ask AI's polar bear with a crystal ball, in the empty panel (`static/img/ask-ai`). They share one look, and new ones should match it. The rules for generating them (Antigravity's built-in Nano Banana model with a transparent background when running in Antigravity with Gemini, or GPT Image 2.6 at low quality on a transparent background through the Batch API otherwise) are under Generated images in AGENTS.md.
 
 - **Style.** A stylized 3D render, like a polished isometric game asset: smooth rounded forms, soft studio lighting, clean matte surfaces, and short fur suggested by shading rather than drawn strand by strand, seen from a little above and to one side.
 - **Bears.** Brown bears (a tan muzzle and a dark nose), polar bears (creamy white with a black nose), and giant pandas, mixed so that bears side by side differ, except where the same bear is the point, as in the pricing table. A section's bear is always the same kind: brown for FAR and BAR, polar for AUD and ISC, and a panda for REG and TCP. The logo's variations add a black bear (charcoal with gray shading and a tan muzzle). They are grown bears, not cubs or teddy bears: small dark eyes, small rounded ears, a calm or quietly happy closed-mouth expression, and no blush or pink on the face.
 - **Props.** Each prop is one solid piece in one bright color: blue `#2b8cff`, cyan `#00c8f0`, green `#2fbf6e`, lemon `#fef925`, or red `#ff5b4d`, the values the prompts give, with no blend between two colors. Pick objects with few parts: many small ones, such as an abacus's beads, come out wrong. No text, confetti, sparkles, motion lines, or steam.
 - **Ground.** The bento grid's bears stand on a small isometric tile or slab, and the three over the frequently asked questions sit at a desk on one. The hero's bears stand on nothing, so they sit in the line of text.
 - **The hero's bears** are the outline bears of `brand/bears` in the same poses, each with its prop: the bear on a bicycle, the bear taking a photo, and so on.
-- **The beam diagram's bears** each show what their section is about: FAR writes in a ledger, AUD looks through a magnifying glass, REG holds a gavel, BAR points at a rising bar chart, ISC works at a laptop beside a padlock, and TCP holds a calculator beside a stack of forms. The same six are on the book covers and the blueprint guide. In the middle, the logo bear rides its broomstick in a witch's hat. Each image is padded to a square, so the beams' anchors stay at the edges of its box.
+- **The book covers' bears** each show what their section is about: FAR writes in a ledger, AUD looks through a magnifying glass, REG holds a gavel, BAR points at a rising bar chart, ISC works at a laptop beside a padlock, and TCP holds a calculator beside a stack of forms. The same six are on the blueprint guide.
 - **The practice pages' bears** are the same six bears at work: FAR hugs a lemon pencil as tall as it is, AUD presses a red rubber stamp on a sheet of paper, REG carries three law books, BAR fits the last slice into a pie chart, ISC holds a blue shield with a white check, and TCP drops a coin into a cyan piggy bank.
-- **The flashcards' bears** each hold up thick picture cards: FAR a blue one with a stack of coins, AUD a green one with a magnifying glass, REG a red one with a balance scale, over its head, BAR a lemon one with three bars, ISC a fan of three with a key in front, and TCP a green one with a piggy bank and a plain cyan one. On the index they look out from behind the cards, so keep the cards in the top three quarters of the picture.
+- **The flashcards' bears** each hold up thick picture cards: FAR a blue one with a stack of coins, AUD a green one with a magnifying glass, REG a red one with a balance scale, over its head, BAR a lemon one with three bars, ISC a fan of three with a key in front, and TCP a green one with a piggy bank and a plain cyan one. On the index they look out from behind the cards, so keep the cards in the top three quarters of the picture. In the home page's beam diagram they stand around the logo bear, which rides its broomstick in a witch's hat. Each image is padded to a square, so the beams' anchors stay at the edges of its box.
 - **The pricing table's bears** are one brown bear twice, so that each column shows what it includes: the guest reads a blue book, and the member has the same book in its lap, plus the witch's hat and the crystal ball of Ask AI's art.
 - **The sign-in globe's bears** are stickers after Dataslope's, nineteen bears with what a candidate studies with or wins: a textbook, a calculator, a bar chart on an easel, a pie chart, coins, a piggy bank, a light bulb, a graduation cap and diploma, a star, an hourglass, a laptop, a clipboard, a flag on a hill, a coffee mug, a balance scale, a stack of books, a desk globe, a rocket, and a trophy. About half stand on a small isometric tile of grass and soil with a pine tree or a rock at its corner, as Dataslope's marmots do.
 - **The About page's bears** put together a giant book with a blue cover, since the book is still being written: a brown bear on a lemon stepladder smooths down a page, a giant panda sits with a green pencil, and a polar bear brings a loose page.
@@ -347,8 +334,8 @@ The full-color bears are generated images: on the home page, the hero's two rows
 |---|---|
 | [Inter](https://rsms.me/inter/) | Headings and interface text on the website |
 | [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs and search excerpts |
-| [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | Monospace text (inline code, SQL queries, logs, and code blocks) in chapters, flashcards, Ask AI, drawings, and the book's look of practice |
+| [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | Monospace text (inline code, SQL queries, logs, and code blocks) in chapters, flashcards, Ask AI, drawings, and practice |
 | [Archivo](https://fonts.google.com/specimen/Archivo) | The wordmark, at the normal width, and in Archivo Expanded, the six exam sections' codes (FAR, AUD, REG, BAR, ISC, and TCP), wherever they stand on their own. Nothing else |
-| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: the calculator, the spreadsheet and its cells, and the controls of the CPA exam's look (which keeps Courier New for code and Consolas for spreadsheet formulas) |
+| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: its controls and its questions in Roboto, and the spreadsheet's cells in Carlito. Code in a question is in Courier New, and spreadsheet formulas are in Consolas. Its explanations and Ask AI are in Inter |
 
-Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view in the CPA exam's look follows that screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.
+Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view follows the CPA exam's screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.

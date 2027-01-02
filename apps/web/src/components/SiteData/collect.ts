@@ -182,7 +182,7 @@ function attempt(questionId: string, view: View, spent?: number): Attempt {
   const count = (tries.get(questionId) ?? 0) + 1;
   tries.set(questionId, count);
   const { pathname } = window.location;
-  const place: Place = pathname.startsWith("/textbook")
+  const place: Place = pathname.startsWith("/textbooks")
     ? "textbook"
     : pathname.startsWith("/practice/session")
       ? "session"
@@ -251,11 +251,7 @@ function noteSettings(): void {
     askSide: chosenAskSide(),
     askWidth: savedAskWidth(),
     textSize: Math.round(scale * 100),
-    // The exam view is light for everyone (Exam/useLightMode.ts).
-    colorMode:
-      (root.getAttribute("data-reader-theme") ?? root.getAttribute("data-theme")) === "dark"
-        ? "dark"
-        : "light",
+    colorMode: root.getAttribute("data-theme") === "dark" ? "dark" : "light",
     windowWidth: Math.round(window.innerWidth / 100) * 100,
   };
   const now = JSON.stringify(data);
