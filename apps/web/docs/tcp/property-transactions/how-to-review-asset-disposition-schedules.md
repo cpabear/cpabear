@@ -39,12 +39,30 @@ cards h=190
 
 A disposition schedule is usually built from the book fixed-asset system's disposal report, and assets leave a business in ways that never reach that report. So test completeness from the other side: start with every document that could show a disposition and find each one on the schedule.
 
-- **The tax depreciation schedule.** Every asset removed from it during the year, for any reason, belongs on the disposition schedule. Beginning cost plus additions minus disposals should equal ending cost.
+- **The tax depreciation schedule.** Every asset removed from it during the year, for any reason, belongs on the disposition schedule. Beginning cost plus additions minus disposals should equal ending cost, so the three totals say what the disposals must have cost, and a shortfall on the schedule is a missing asset (see the example below).
 - **Closing statements and Forms 1099-S, 1099-B, and 1099-DA.** Each one must tie to a line. A Form 1099 with no matching line is a missing sale, even if its gain turns out to be deferred or excluded. Form 1099-DA may report proceeds with no basis; the client must supply basis for that wallet or account from its own records.
 - **Insurance settlements and condemnation awards.** A casualty, theft, or condemnation is a disposition. Proceeds above basis are a gain unless the client elects [§1033 deferral](./nontaxable-disposition-of-assets.md#involuntary-conversions-irc-1033) and reinvests.
 - **Trade-ins.** Since 2018, [§1031](./nontaxable-disposition-of-assets.md#like-kind-exchanges-irc-1031) covers only real property, so trading in a truck or a machine is a sale. Purchase invoices show the trade-in allowance.
 - **Abandonments and scrapping.** Equipment junked during the year produces an ordinary loss of its remaining basis.
 - **Related-party transfers.** Read minutes, leases, and purchase agreements for sales to owners, family members, and commonly controlled entities. These rarely come with a Form 1099 and often carry the largest adjustments.
+
+> **Example:** Grizzly Inc.'s tax depreciation schedule shows a beginning cost of \$640,000, additions of \$85,000, and an ending cost of \$560,000. The draft disposition schedule lists a van that cost \$45,000 and a press that cost \$70,000.
+>
+> - Cost that left during the year = \$640,000 + \$85,000 - \$560,000 = **\$165,000**
+> - Cost on the draft = \$45,000 + \$70,000 = **\$115,000**
+> - Cost of something missing = **\$50,000**
+>
+> The reviewer looks for an asset that cost \$50,000 and finds it on the invoice for one of the additions, a new forklift: the dealer took the old forklift in trade. The draft needs a line for the old one, sold for its trade-in allowance. The reviewer also checks that the new forklift went into the additions at its full price, not at the cash paid after the allowance.
+
+```drawing
+id: FIG-TCP-01192
+# The totals say that $50,000 is missing
+text: The $165,000 of cost that left Grizzly Inc.'s depreciation schedule during the year: a van of $45,000 and a press of $70,000 are on the draft disposition schedule, and $50,000 is missing from it.
+stack max=165000 Cost that left during the year: $165,000
+- gray 45000 $45,000 ;; The van
+- gray 70000 $70,000 ;; The press
+- green 50000 __$50,000__ ;; Not on the draft
+```
 
 <MultipleChoice id="MCQ-TCP-00726">
 
@@ -265,7 +283,7 @@ An asset sold during the year still gets depreciation for the part of the year t
 
 The convention that applied when the asset was placed in service also sets the amount for the year of sale. Under the half-year convention, an asset gets half of a full year's depreciation in the year of disposition, whatever the month. Under the mid-quarter convention, it gets depreciation to the middle of the quarter of disposition: 12.5%, 37.5%, 62.5%, or 87.5% of a full year for a sale in the first, second, third, or fourth quarter. Buildings use the mid-month convention: the months before the month of sale, plus half of that month. These rules apply to property placed in service in an earlier year; property placed in service and disposed of in the same year gets no depreciation at all.
 
-For example, a machine under the half-year convention whose full-year depreciation for 2026 would be \$8,000 gets \$4,000 for 2026, whether it is sold in February or November. A building with \$12,000 of annual depreciation sold in May gets 4.5 months, or \$4,500, and Logan's building in [Review Exercise: Asset Disposition Schedules](./reviewing-asset-disposition-schedules.md#exercise-1-logan), sold in July at \$15,000 a year, gets 6.5 months, or \$8,125.
+For example, a machine under the half-year convention whose full-year depreciation for 2026 would be \$8,000 gets \$4,000 for 2026, whether it is sold in February or November. Under the mid-quarter convention, the month matters: the same machine gets \$1,000 if it is sold in February and \$7,000 if it is sold in November. A building with \$12,000 of annual depreciation sold in May gets 4.5 months, or \$4,500, and Logan's building in [Review Exercise: Asset Disposition Schedules](./reviewing-asset-disposition-schedules.md#exercise-1-logan), sold in July at \$15,000 a year, gets 6.5 months, or \$8,125.
 
 <MultipleChoice id="MCQ-TCP-00732">
 

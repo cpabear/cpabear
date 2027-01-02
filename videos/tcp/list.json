@@ -1525,7 +1525,7 @@
     "title": "Review a year of sales: the trade-in nobody entered",
     "folder": "12-6-review-a-disposition-schedule",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "Invoices and closing statements checked one by one against a draft schedule, until one has no line",
     "question": "MCQ-TCP-01178",
     "simulation": "TBS-TCP-00080",
