@@ -1045,7 +1045,7 @@
     "folder": "8-8-a-multi-element-revenue-contract",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "A multi-element allocation stack, a three-way contract modification fork, and a functional versus symbolic license split",
+    "visual": "One contract for an ice cream shop taken apart promise by promise, and two questions that sort every contract change",
     "chapter": "Revenue Recognition",
     "sources": [
       "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract",
@@ -1058,8 +1058,8 @@
     "title": "Vesting in steps, and options priced again",
     "folder": "8-9-graded-vesting-and-option-modifications",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "Graded vesting tranches stacked by year next to straight-line expense, and an option repricing bridge",
+    "minutes": 9,
+    "visual": "Stock units that vest in steps against a straight line with a floor, and an option repricing stacked on the old cost",
     "chapter": "Stock Compensation (Share-Based Payments)",
     "sources": [
       "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting",

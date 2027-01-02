@@ -580,6 +580,12 @@ graph LR
 
 In practice, many companies reach technological feasibility only at the working-model stage, very close to release, so little is capitalized. On the exam, your job is to place each cost on the correct side of the two milestones.
 
+<RealExample logos="microsoft" title="Windows Vista, proven just before its release">
+
+Microsoft's annual report for fiscal year 2007 says that technological feasibility "is reached after all high-risk development issues have been resolved through coding and testing" and that this is "generally shortly before the products are released to manufacturing" ([Form 10-K](https://www.sec.gov/Archives/edgar/data/789019/000119312507170817/d10k.htm)). Windows Vista and the 2007 Microsoft Office system got there in the second quarter of that year, and Microsoft capitalized about \$120 million of software development costs. Whatever a company spends before that point, while the product might still fail, is charged to expense.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-BAR-00488">
 
 Grizzly Inc. is developing an accounting application to sell to small businesses. It uses a detailed program design, which it completed on May 31, Year 1, with all high-risk development issues resolved. It completed a working model on September 30, Year 1, and the product was available for general release on December 1, Year 1. Grizzly's Year 1 costs were:

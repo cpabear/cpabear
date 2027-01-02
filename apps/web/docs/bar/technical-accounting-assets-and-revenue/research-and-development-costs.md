@@ -625,7 +625,7 @@ Polar Inc. acquires 100% of Kodiak Biotech in a business combination for \$8,000
 | IPR&D (a drug in Phase II clinical trials) | \$1,200,000 |
 | **Total identifiable net assets** | **\$6,500,000** |
 
-Goodwill is \$8,000,000 - \$6,500,000 = \$1,500,000.
+Goodwill is \$8,000,000 - \$6,500,000 = \$1,500,000. If the drug project were left out, its \$1,200,000 would not disappear: it would end up in goodwill, which is whatever the price leaves over. Recognizing it apart shows what Polar Inc. bought.
 
 ```journal
 Dr. Tangible Net Assets[a] 4,500,000
