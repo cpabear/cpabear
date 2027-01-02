@@ -30,6 +30,8 @@ Adjustments are available whether or not the taxpayer itemizes. Because they red
 | Self-employed health insurance | Net SE income from the business |
 | Self-employed retirement plans | Plan limits |
 
+Some of these are far more common than others. For 2023, about [35.8 million returns](https://www.irs.gov/pub/irs-pdf/p4801.pdf) claimed at least one adjustment. About 21.9 million deducted half of their self-employment tax, 6.8 million deducted student loan interest, and 3.8 million claimed the educator deduction. Only about 279,000 still deducted alimony, since it takes an agreement from before 2019.
+
 <MultipleChoice id="MCQ-REG-00448">
 
 Which of the following is deductible in arriving at adjusted gross income for 2026?
@@ -120,7 +122,7 @@ The deduction for interest on qualified education loans is limited to \$2,500 an
 
 ## Health Savings Accounts (HSAs) {/* #health-savings-accounts-hsas */}
 
-A taxpayer covered by a **high-deductible health plan (HDHP)**, and by no other health coverage that is not an HDHP (apart from dental, vision, and a few other permitted kinds), may contribute to a health savings account (HSA) and deduct the contribution as an adjustment. Contributions made by an employer are excluded from the employee's income instead, so they are not deducted a second time. The annual limits are indexed (\$4,400 for self-only coverage and \$8,750 for family coverage in 2026; \$4,500 and \$9,000 for 2027). A taxpayer age 55 or older may add a \$1,000 catch-up contribution, an amount fixed by statute.
+A taxpayer covered by a **high-deductible health plan (HDHP)**, and by no other health coverage that is not an HDHP (apart from dental, vision, and a few other permitted kinds), may contribute to a health savings account (HSA) and deduct the contribution as an adjustment. Someone who is enrolled in Medicare, or who can be claimed as another taxpayer's dependent, may not contribute. Contributions made by an employer are excluded from the employee's income instead, so they are not deducted a second time. The annual limits are indexed (\$4,400 for self-only coverage and \$8,750 for family coverage in 2026; \$4,500 and \$9,000 for 2027). A taxpayer age 55 or older may add a \$1,000 catch-up contribution, an amount fixed by statute.
 
 Distributions used for qualified medical expenses are tax free. A distribution used for anything else is included in gross income and, before age 65, also carries a 20% additional tax.
 
@@ -129,6 +131,8 @@ Distributions used for qualified medical expenses are tax free. A distribution u
 OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care (DPC) arrangement no longer disqualifies a taxpayer as long as its periodic fees do not exceed **\$150 a month** for an individual or **\$300 a month** for more than one person (indexed after 2026); those fees also count as qualified medical expenses. OBBBA also made permanent the rule letting an HDHP cover telehealth before the deductible, for plan years beginning after 2024.
 
 > **Example:** Jamie (age 42, self-only HDHP coverage) contributes \$4,400 to an HSA in 2026 and deducts the full amount. A \$1,200 withdrawal to pay for a dental procedure is tax free. If Jamie instead withdrew \$800 for a vacation, the \$800 would be taxable income plus a \$160 additional tax (20%).
+
+Most HSA money arrives through work. Of about 16.9 million HSA forms for 2023, about [13.2 million](https://www.irs.gov/pub/irs-pdf/p4801.pdf) showed contributions made through an employer, which are left out of wages. They include what employees put in from their own pay through a cafeteria plan. About 2.1 million showed contributions that people made directly, and only those are deducted.
 
 <RealExample logos="microsoft" title="Employer money uses up part of the same limit">
 
@@ -382,6 +386,10 @@ A traditional IRA contribution is fully deductible unless the taxpayer (or spous
 
 > **Example:** Priya (age 35) earns \$70,000 and participates in her employer's 401(k). She contributes \$7,500 to a traditional IRA for 2026. Because she is an active participant, her deduction depends on where her MAGI falls in the phase-out range. If her MAGI is below the range, the full \$7,500 is deductible.
 
+For 2026, the range is [\$81,000 to \$91,000](https://www.irs.gov/pub/irs-drop/n-25-67.pdf) for a single active participant. On a joint return, it is \$129,000 to \$149,000 for a spouse who is an active participant, and \$242,000 to \$252,000 for one who is not but whose spouse is. A question gives the range. Inside it, the taxpayer may deduct the same share of the limit as the share of the range that is still ahead.
+
+> **Example:** Lars, who is 40 and single and has a 401(k) plan at work, contributes \$5,000 to a traditional IRA for 2026. His MAGI is \$87,000, which is \$6,000 into a range that is \$10,000 wide, so 40% of it is still ahead. The most he may deduct is 40% × \$7,500 = **\$3,000**. The other \$2,000 is not an excess contribution, because it is within the \$7,500 limit. It is a nondeductible contribution, and it gives him \$2,000 of basis in the IRA.
+
 OBBBA also created **Trump accounts**, a type of traditional IRA for a child under 18. Contributions began July 4, 2026, are limited to \$5,000 a year, and are **not deductible**. An employer may contribute up to \$2,500 a year per employee without the contribution being taxable to the employee (see [Gross Income](./gross-income.md)), and Treasury deposits \$1,000 for each eligible U.S.-citizen child born in 2025 through 2028. No distributions are allowed before the year the child turns 18.
 
 <MultipleChoice id="MCQ-REG-00458">
@@ -422,6 +430,8 @@ An IRA contribution for a year does not have to be made during that year. A taxp
 A contribution above the taxpayer's limit (more than the annual limit, or more than the taxpayer's compensation) is an **excess contribution**. It is not deductible, and it carries a **6% excise tax** for each year it remains in the IRA at year-end. The taxpayer avoids the tax by withdrawing the excess, with any earnings on it, by the due date of the return, including extensions; the earnings withdrawn are taxable income.
 
 > **Example:** Carlos (age 30) earns \$50,000, is not an active participant in an employer plan, and contributes \$8,500 to a traditional IRA for 2026. He deducts \$7,500. If he leaves the \$1,000 excess in the account, he owes a 6% excise tax of \$60 for 2026, and again for each later year the excess remains.
+
+The same 6% tax applies to an excess in an HSA, with the same way out, and that is where it comes up most. For 2023, about [515,000 returns](https://www.irs.gov/pub/irs-pdf/p4801.pdf) reported an excess in an HSA, about 139,000 in a Roth IRA, and about 62,000 in a traditional IRA.
 
 ```drawing
 id: FIG-REG-00146
@@ -524,6 +534,30 @@ stack max=80000 Felix's net profit: $80,000
 
 </MultipleChoice>
 
+### All the Adjustments on One Return {/* #all-the-adjustments-on-one-return */}
+
+<Picture name="gwen-camera" />
+
+Gwen, who files single, teaches science to 12-year-olds, and photographs weddings on weekends. In 2026, her salary, her \$20,000 profit from the photos, and \$1,000 of interest from a certificate of deposit make \$81,000 of gross income. She also has these costs:
+
+- **Classroom supplies, \$500.** The cap is \$350. The other \$150 helps only if she itemizes, and she does not.
+- **Student loan interest, \$2,900.** The cap is \$2,500, and her MAGI is below the phase-out.
+- **Payments to her former husband, \$900 a month,** under a 2016 decree. The payment drops to \$600 when their child turns 18, so \$300 of it is child support. Alimony is \$600 × 12 = \$7,200.
+- **Early withdrawal penalty, \$137.** All \$1,000 of the interest is income, and the penalty is an adjustment of its own.
+- **Self-employment tax, \$2,826.** Half of it, \$1,413, is an adjustment.
+
+| Gwen in 2026 | Amount |
+|---|---:|
+| Gross income | \$81,000 |
+| Alimony | (7,200) |
+| Student loan interest | (2,500) |
+| Half of SE tax | (1,413) |
+| Classroom supplies | (350) |
+| Early withdrawal penalty | (137) |
+| **AGI** | **\$69,400** |
+
+None of this costs her the standard deduction. She still takes the whole \$16,100 after AGI.
+
 ---
 
 ## Standard Deduction {/* #standard-deduction */}
@@ -612,6 +646,8 @@ A taxpayer may deduct unreimbursed medical and dental expenses paid for the taxp
 Qualifying expenses include payments to physicians, dentists, and other practitioners; hospital and nursing home fees; prescription drugs and insulin; health insurance premiums paid with after-tax dollars; transportation for medical care; and long-term care costs (premiums for long-term care insurance are subject to age-based limits). Cosmetic surgery (unless it corrects a deformity from disease, accident, or a congenital condition), over-the-counter medicines other than insulin, gym memberships, and funeral costs do not qualify.
 
 > **Example:** Grace has AGI of \$80,000 and pays \$9,500 of unreimbursed medical expenses. The floor is \$80,000 × 7.5% = \$6,000, so she deducts \$9,500 - \$6,000 = **\$3,500** on Schedule A.
+
+Few people get past the floor and itemize too. For 2023, only about [3.8 million returns](https://www.irs.gov/pub/irs-pdf/p4801.pdf) deducted medical costs. They listed about \$118 billion, and the floor took about \$29 billion of it.
 
 <MultipleChoice id="MCQ-REG-00464">
 
@@ -772,6 +808,8 @@ Ivy deducts state income tax or general sales tax, not both, so she takes the la
 ### The SALT Cap {/* #the-salt-cap */}
 
 The combined deduction for state and local income (or sales), real property, and personal property taxes is capped. OBBBA raised the cap from \$10,000 to **\$40,000 for 2025**, **\$40,400 for 2026**, and **\$40,804 for 2027** (\$20,000, \$20,200, and \$20,402 for MFS). It grows 1% a year through 2029 and drops back to \$10,000 in 2030. These amounts are written into the statute rather than indexed, so they are fair game on the exam.
+
+A floor, such as the one for medical costs, cuts off the bottom of a deduction, and a cap cuts off the top. The old \$10,000 cap cut off most of it: on returns for 2023, people who itemized listed about \$332 billion of state and local taxes and [could deduct about \$121 billion](https://www.irs.gov/pub/irs-pdf/p4801.pdf).
 
 <Picture name="statehouse" />
 
@@ -946,6 +984,8 @@ Every gift needs records. A gift of \$250 or more requires a written acknowledgm
 
 A missing record can cost the whole deduction. A couple gave very valuable real estate to a charitable trust, and the donor, who was also the trustee, valued it himself instead of hiring an independent appraiser. The IRS agreed that he had not overstated the value. In 2012, the [Tax Court](https://www.irs.gov/pub/irs-counsel/20200114-partial-charitable-contribution-case-summaries.pdf) still allowed no deduction at all. "We recognize that this result is harsh," it said.
 
+Such rules matter because property is nearly as large a part of giving as money. For 2023, itemizers deducted about \$145 billion of cash gifts and about [\$116 billion](https://www.irs.gov/pub/irs-pdf/p4801.pdf) of everything else, such as stock, real estate, and clothing.
+
 > **Example (cash):** In 2026, Nora has AGI of \$80,000 and gives \$6,000 of cash to her church. The 60% limit (\$48,000) does not bind. The 0.5% floor is \$400, so if Nora itemizes she deducts **\$5,600**. If she takes the standard deduction instead, she can still deduct **\$1,000** as a non-itemizer.
 
 > **Example (property):** In 2026, Hank has AGI of \$100,000. He gives a public charity inventory from his sole proprietorship with a basis of \$10,000 and an FMV of \$14,000, plus stock held for three years with an FMV of \$30,000. The inventory is ordinary income property, so it counts at its \$10,000 basis (limit \$50,000). The stock counts at its \$30,000 FMV (limit \$30,000). The \$40,000 total is within the limits, and after the \$500 floor (0.5% × \$100,000) Hank deducts **\$39,500**.
@@ -1008,7 +1048,7 @@ fork
 
 <Picture name="charity-dinner" />
 
-A charitable deduction is for what the donor gives up. When a donor receives something in return, such as a dinner at a fundraising gala, only the part of the payment that exceeds the **value of the benefit** is a contribution. A charity that receives a payment of more than \$75 of this kind must tell the donor in writing how much of it is deductible.
+A charitable deduction is for what the donor gives up. When a donor receives something in return, such as a dinner at a fundraising gala, only the part of the payment that exceeds the **value of the benefit** is a contribution. A charity that receives a payment of more than \$75 of this kind must tell the donor in writing how much of it is deductible, with a good-faith estimate of the value of what the donor got.
 
 Time is not property, so the **value of services** donated to a charity is never deductible, however much the volunteer could have earned in that time. The unreimbursed costs of volunteering are deductible, though: supplies bought for the charity's work, uniforms the charity requires that are not suitable for everyday wear, and travel. For driving a personal car, the deduction is either the actual cost of gas and oil or a fixed **14 cents a mile**, plus parking and tolls.
 
@@ -1062,7 +1102,7 @@ The value of Felipe's 100 hours is not deductible, but his unreimbursed costs of
 
 ## Interest Expense {/* #interest-expense */}
 
-Whether an individual can deduct interest depends on what the borrowed money was used for. The categories most often tested are qualified residence interest and personal interest.
+Whether an individual can deduct interest depends on what the borrowed money was used for. The categories most often tested are qualified residence interest and personal interest. A third kind, investment interest, is far less common than home interest: for 2023, about [11.7 million returns](https://www.irs.gov/pub/irs-pdf/p4801.pdf) deducted home mortgage interest, about \$172 billion of it, while about 845,000 deducted investment interest, about \$36 billion.
 
 ### Qualified Residence Interest {/* #qualified-residence-interest */}
 
@@ -1072,7 +1112,7 @@ Interest on debt secured by a **qualified residence** (the main home and one oth
 
 - Interest is deductible on up to **\$750,000** of acquisition debt (\$375,000 MFS). Debt incurred on or before December 15, 2017 keeps the older \$1,000,000 limit (\$500,000 MFS).
 - A home equity loan or line of credit is deductible only if its proceeds are used to buy, build, or substantially improve the home that secures it. Proceeds used to pay off credit cards, take a vacation, or buy a car produce nondeductible interest.
-- Starting in 2026, **mortgage insurance premiums** are again treated as qualified residence interest. The deduction is reduced by 10% for each \$1,000 of AGI over \$100,000, or part of \$1,000 (\$500 and \$50,000 for MFS).
+- Starting in 2026, **mortgage insurance premiums** are again treated as qualified residence interest. The deduction is reduced by 10% for each \$1,000 of AGI over \$100,000, or part of \$1,000 (\$500 and \$50,000 for MFS). At AGI of \$103,200, for example, that is four steps, so 40% is lost, and \$1,500 of premiums brings a \$900 deduction.
 
 > **Example:** David and Elena bought their home with a \$400,000 mortgage. In Year 4 they borrow \$45,000 on a home equity line of credit and use all of it to remodel the kitchen and replace the HVAC system. They also take out an \$8,000 unsecured personal loan to buy computer parts for a hobby. In Year 4 they pay \$22,000 of mortgage interest, \$3,100 of HELOC interest, and \$650 of personal loan interest.
 >
@@ -1111,6 +1151,10 @@ stack max=54000 Their interest: $54,000
 - green 45000 $45,000 ;; Deducted
 - (hatch) 9000 $9,000 ;; Not deducted
 ```
+
+The limit covers all of the loans together, so add them up before you cut. Say that the same couple also borrows \$100,000 against the home, builds a sunroom with it, and pays \$8,000 of interest on that loan. They now owe \$1,000,000 and pay \$62,000, so they deduct \$62,000 × (\$750,000 ÷ \$1,000,000) = \$46,500. Cutting the first loan alone and then adding all \$8,000 would give \$53,000, which is too much.
+
+The date of a loan matters too. A neighbor who owes the same \$900,000 on a mortgage signed in May 2017 deducts all \$54,000, because the older \$1,000,000 limit covers that loan.
 
 <MultipleChoice id="MCQ-REG-00476">
 
@@ -1176,6 +1220,8 @@ Interest on money borrowed to buy taxable investments is deductible only up to *
 Net investment income is investment income, such as taxable interest, nonqualified dividends, and short-term capital gains on investments, less any deductible investment expenses. **Qualified dividends and net long-term capital gains are left out** unless the taxpayer elects to have them taxed at ordinary rates instead of the lower capital gain rates. The election can cover just the amount needed, and it gives up the lower rate on that income in exchange for a larger interest deduction now. Investment interest is an itemized deduction.
 
 Say that Nate borrows to buy corporate bonds and pays \$11,000 of interest on the loan. His net investment income for the year is \$7,000, so that is all he may deduct, and the other \$4,000 waits.
+
+With the election, he would not have to wait. Say that Nate also has a long-term capital gain taxed at 15%, and that his other income is taxed at 24%. If he elects to treat \$4,000 of the gain as investment income, the tax on that \$4,000 rises from \$600 to \$960, but the extra \$4,000 of interest he can now deduct saves him \$960. The \$600 of tax is gone for this year. What he gives up is the \$4,000 carryforward, which could have saved him tax later.
 
 <RealExample logos="charles-schwab" title="Margin loans that grow with the market">
 
@@ -1398,7 +1444,7 @@ A few deductions are subtracted from AGI in addition to the standard or itemized
 
 <Picture name="qbi-wage-guardrail" />
 
-Section 199A lets owners of sole proprietorships, partnerships, S corporations, and certain trusts deduct up to **20%** of their qualified business income. OBBBA made the deduction permanent at 20%.
+Section 199A lets owners of sole proprietorships, partnerships, S corporations, and certain trusts deduct up to **20%** of their qualified business income. OBBBA made the deduction permanent at 20%. It is not only for large businesses: for 2023, about [26.6 million returns](https://www.irs.gov/pub/irs-pdf/p4801.pdf), or one in six, claimed it.
 
 **What counts as QBI.** QBI is the net ordinary income from a qualified trade or business conducted in the United States. It does not include investment items (capital gains, dividends, and interest not allocable to the business), wages earned as an employee, reasonable compensation paid to an S corporation shareholder-employee, guaranteed payments to a partner, or qualified tips deducted under the tips deduction. A net QBI loss carries forward and reduces next year's QBI.
 
@@ -1413,7 +1459,9 @@ Section 199A lets owners of sole proprietorships, partnerships, S corporations, 
 
 **Inside the phase-in range**, both limits apply only partly, in proportion to how far taxable income has moved into the range. For a business that is not an SSTB, start with 20% of QBI and subtract the shortfall (20% of QBI minus the W-2 wage and property limit) times that fraction. For an SSTB, first count only the remaining fraction of its QBI, W-2 wages, and UBIA, then apply the same steps. Example 4 below works through both.
 
-**Minimum deduction.** Starting in 2026, a taxpayer with at least \$1,000 of QBI from businesses in which the taxpayer materially participates gets a deduction of at least **\$400**. Both amounts are indexed after 2026 (\$1,030 of QBI and a \$415 minimum for 2027).
+**What counts as wages and property.** W-2 wages are what the business pays its employees, so an owner's own profit or guaranteed payment is not in them. UBIA is generally what the property cost, and depreciation does not lower it. The property has to be depreciable, so land does not count, and the business must still hold it at the end of the year. It counts for [10 years, or for its whole recovery period if that is longer](https://www.irs.gov/instructions/i8995a), so an eight-year-old machine still counts at its full cost, even if it has been fully depreciated. A business with no employees and no property has a limit of zero. A partner or an S corporation shareholder uses his or her share of the entity's wages and UBIA, and an owner of several businesses generally figures the limit for each one separately.
+
+**Minimum deduction.** Starting in 2026, a taxpayer with at least \$1,000 of QBI from businesses in which the taxpayer materially participates gets a deduction of at least **\$400**. Both amounts are indexed after 2026 (\$1,030 of QBI and a \$415 minimum for 2027). An owner with \$1,500 of QBI, for example, gets \$400, not 20% × \$1,500 = \$300.
 
 > **Example 1 (below the threshold):** Elise, who files single, is allocated \$100,000 of QBI from Grizzly Partners' landscaping business. Her taxable income before the QBI deduction is \$150,000. Her deduction is the lesser of 20% × \$100,000 = \$20,000 or 20% × \$150,000 = \$30,000, so **\$20,000**. At her income, the SSTB and wage limits do not apply.
 
@@ -1530,6 +1578,42 @@ columns h=360 $
 
 </MultipleChoice>
 
+#### From the Profit to the Deduction {/* #from-the-profit-to-the-deduction */}
+
+<Picture name="umbrella-bench" />
+
+A question may give the whole return and leave every number for the formula to you. Milo makes umbrellas as a sole proprietor, and files jointly with Tessa, an employee elsewhere. In 2026, his business earns \$340,000, pays \$80,000 of W-2 wages, and has property that cost \$400,000.
+
+| Milo and Tessa, 2026 | Amount |
+|---|---:|
+| Net profit on Schedule C | \$340,000 |
+| Half of his SE tax, rounded | (16,000) |
+| His health insurance | (12,000) |
+| His retirement plan | (12,000) |
+| **QBI** | **\$300,000** |
+| Tessa's wages | 95,700 |
+| Long-term capital gain | 100,000 |
+| **AGI** | **\$495,700** |
+| Standard deduction | (32,200) |
+| **Taxable income before the QBI deduction** | **\$463,500** |
+
+Now the steps, as in Example 4:
+
+1. **Tentative deduction:** 20% × \$300,000 = \$60,000
+2. **Wage and property limit:** the greater of 50% × \$80,000 = \$40,000 or 25% × \$80,000 + 2.5% × \$400,000 = \$30,000, so \$40,000, a shortfall of \$20,000
+3. **How far into the range:** (\$463,500 - \$403,500) ÷ \$150,000 = 40%
+4. **Deduction:** \$60,000 - 40% × \$20,000 = **\$52,000**
+5. **Overall limit:** 20% × (\$463,500 - \$100,000) = \$72,700, which does not bind
+
+So 20% of the profit, \$68,000, would be \$16,000 too much, for two reasons of \$8,000 each: the \$340,000 profit is not yet QBI, and the limit applies, in part, as soon as their income is over \$403,500. The deduction lowers taxable income to \$411,500. It lowers neither AGI nor self-employment tax.
+
+Change one fact at a time, and keep their taxable income the same:
+
+- **More employees.** With \$150,000 of wages, the limit is \$75,000, above the tentative \$60,000, so nothing is lost: **\$60,000**.
+- **More property.** With property that cost \$1,400,000, the limit is \$20,000 + \$35,000 = \$55,000, a shortfall of \$5,000: **\$58,000**.
+- **No employees and no property.** The limit is zero, so the whole \$60,000 is the shortfall, and 40% of it is lost: **\$36,000**.
+- **An accounting practice.** An SSTB counts only the remaining 60% of its QBI, wages, and UBIA: \$180,000, \$48,000, and \$240,000. The tentative deduction is \$36,000, the limit is \$24,000, and 40% of the \$12,000 shortfall is \$4,800: **\$31,200**.
+
 #### Qualified REIT Dividends {/* #qualified-reit-dividends */}
 
 <Picture name="apartments" />
@@ -1537,6 +1621,8 @@ columns h=360 $
 Section 199A has a second, simpler part for investors: a taxpayer may also deduct **20% of qualified REIT dividends**. A qualified REIT dividend is an ordinary dividend from a real estate investment trust; capital gain dividends and dividends taxed as qualified dividends are left out.
 
 This part is not QBI and is figured separately. The SSTB rules and the W-2 wage and property limit never apply to it, so it is available at any income. It does count toward the overall limit, though: the QBI part and the REIT part together cannot exceed 20% of taxable income before the QBI deduction, minus net capital gain.
+
+A REIT tells its owners which of its dividends count. Public Storage, which rents out storage space, [said in January 2026](https://s1.q4cdn.com/588671402/files/doc_news/2026/01/20260114-PSA-Announces-Tax-Treatment-of-2025-Dividends.pdf) that all of the ordinary dividends it paid in 2025 were qualified REIT dividends. A person who owns its shares needs no business, no employees, and no property to deduct 20% of them.
 
 > **Example:** Suppose Elise, from Example 1, also receives \$5,000 of qualified REIT dividends, so her taxable income before the QBI deduction is \$155,000. Her deduction is 20% × \$100,000 + 20% × \$5,000 = \$21,000, under the overall limit of 20% × \$155,000 = \$31,000.
 
@@ -1564,6 +1650,8 @@ Quinn's QBI is the \$50,000 from the landscaping partnership; his wages and bank
 For 2025 through 2028, each taxpayer who is 65 or older by year-end may deduct an extra **\$6,000**, on top of the additional standard deduction for age. On a joint return, each qualifying spouse gets one. Each \$6,000 is reduced by 6% of MAGI over \$75,000 (\$150,000 MFJ), so it disappears at MAGI of \$175,000 for a single filer and \$250,000 on a joint return. The qualifying person's SSN must be on the return, and married taxpayers must file jointly. The deduction does not change how Social Security benefits are taxed.
 
 > **Example:** Ruth, who is single and 70, has MAGI of \$95,000. Her senior deduction is \$6,000 - 6% × (\$95,000 - \$75,000) = \$6,000 - \$1,200 = **\$4,800**.
+
+On a joint return, each spouse's \$6,000 shrinks on its own. Say that a couple who are both over 65 have MAGI of \$190,000, or \$40,000 over the joint threshold. Each of them loses 6% × \$40,000 = \$2,400 and keeps \$3,600, so together they deduct **\$7,200**, not \$12,000 - \$2,400 = \$9,600.
 
 <MultipleChoice id="MCQ-REG-00486">
 
@@ -1611,17 +1699,19 @@ These two deductions take part of a worker's pay out of taxable income. The pay 
 
 **Qualified tips.** A worker may deduct up to **\$25,000** per return of qualified tips: voluntary cash or charged tips, including tip-pool shares, received in an occupation that Treasury lists as customarily receiving tips. The tips must be reported on a Form W-2, a Form 1099, or Form 4137, and they cannot be received in an SSTB. A mandatory service charge is not a tip. A self-employed worker's deduction cannot exceed the net income of the business, and tips deducted this way are not QBI.
 
+The [final regulations](https://www.govinfo.gov/content/pkg/FR-2026-04-13/html/2026-07104.htm) of April 2026 list 71 occupations. Waiters, bartenders, and barbers are there, as you would expect, and so are golf caddies and plumbers who work in people's homes. What makes a payment a tip is that the customer is free to decide on it. If a restaurant adds 18% to the bill of every large party, with no option to change it or take it off, that charge is wages for the waiters who get it.
+
 **Qualified overtime.** An employee may deduct up to **\$12,500 (\$25,000 MFJ)** of qualified overtime compensation. Only the premium required by the Fair Labor Standards Act (FLSA) counts: the "half" in time-and-a-half. The regular rate paid for overtime hours does not count, and neither does overtime paid only because of state law, a union contract, or employer policy, or any premium above the FLSA half-time amount. An employee who is exempt from the FLSA overtime rules gets no deduction.
 
 <Picture name="overtime" />
 
-**Shared rules.** Each deduction is reduced by \$100 for every \$1,000 of MAGI over \$150,000 (\$300,000 MFJ). The worker's SSN must be on the return, and married taxpayers must file jointly.
+**Shared rules.** Each deduction is reduced by \$100 for every \$1,000 of MAGI over \$150,000 (\$300,000 MFJ). Only full thousands count here: [Schedule 1-A](https://www.irs.gov/pub/irs-pdf/f1040s1a.pdf) rounds the number of thousands down. The worker's SSN must be on the return, and married taxpayers must file jointly.
 
 **How the exam treats wages.** The REG blueprint tells candidates to assume that references to an individual's wages or compensation do **not** include tips or overtime unless the question says otherwise. A stated salary is just salary, so apply these deductions only when a question gives tip or overtime amounts separately.
 
-> **Example (tips):** Kai, a single restaurant server, has \$18,000 of qualified tips and MAGI of \$60,000. He deducts **\$18,000**.
+> **Example (tips):** Kai, a single restaurant server, has \$18,000 of qualified tips and MAGI of \$60,000. He deducts **\$18,000**. If his MAGI were \$165,000, the deduction would be reduced by 15 × \$100 = \$1,500, to \$16,500.
 
-> **Example (overtime):** Mia, a single warehouse employee with a regular rate of \$30 an hour, works 200 overtime hours at \$45 an hour, for \$9,000 of overtime pay. Her qualified overtime is only the premium: 200 × \$15 = **\$3,000** (one third of the \$9,000). If her MAGI were \$170,000, the deduction would be reduced by 20 × \$100 = \$2,000, to \$1,000.
+> **Example (overtime):** Mia, a single warehouse employee with a regular rate of \$30 an hour, works 200 overtime hours at \$45 an hour, for \$9,000 of overtime pay. Her qualified overtime is only the premium: 200 × \$15 = **\$3,000** (one third of the \$9,000). If her MAGI were \$170,000, the deduction would be reduced by 20 × \$100 = \$2,000, to \$1,000. Double time would not help her: of \$60 an hour, \$30 is the regular rate, \$15 is the premium that the FLSA requires, and the other \$15 is more than it requires, so only the same \$15 an hour counts.
 
 ```drawing
 id: FIG-REG-00152
@@ -1683,7 +1773,7 @@ stack max=20000 Kai's tips and service charges: $20,000
 
 For 2025 through 2028, an individual may deduct up to **\$10,000** a year of interest on a loan used to buy a new vehicle for personal use. The loan must be incurred after 2024 and secured by a first lien on the vehicle. The vehicle must be a car, minivan, van, SUV, pickup, or motorcycle under 14,000 pounds, its final assembly must have occurred in the United States, and its original use must begin with the taxpayer. Leases, used vehicles, and commercial vehicles do not qualify, and the vehicle identification number (VIN) must be on the return. The deduction is reduced by \$200 for each \$1,000 (or part of \$1,000) of MAGI over \$100,000 (\$200,000 MFJ). Unlike the senior, tips, and overtime deductions, **married taxpayers filing separately are eligible** for the car loan interest deduction, using the \$100,000 MAGI threshold.
 
-> **Example:** In 2026, Omar, who files single, pays \$4,000 of interest on a loan for a new U.S.-assembled pickup that he uses personally. His MAGI is \$110,000, so the deduction is reduced by 10 × \$200 = \$2,000, leaving **\$2,000**.
+> **Example:** In 2026, Omar, who files single, pays \$4,000 of interest on a loan for a new U.S.-assembled pickup that he uses personally. His MAGI is \$110,000, so the deduction is reduced by 10 × \$200 = \$2,000, leaving **\$2,000**. At \$110,200, the last \$200 would count as a whole \$1,000, and 11 × \$200 = \$2,200 would leave \$1,800.
 
 <RealExample logos="volkswagen" title="One brand, two assembly lines">
 
@@ -1718,6 +1808,21 @@ stack max=3000 Interest on the used pickup: $700
 ```
 
 </MultipleChoice>
+
+### Comparing the Four Temporary Deductions {/* #comparing-the-four-temporary-deductions */}
+
+The four are easy to mix up, because each has its own limit, its own starting point, and its own rate:
+
+| Deduction | Most | Shrinks Above (Joint) | By |
+|---|---|---|---|
+| Tips | \$25,000 a return | \$150,000 (\$300,000) | \$100 for each full \$1,000 |
+| Overtime | \$12,500 (\$25,000 joint) | \$150,000 (\$300,000) | \$100 for each full \$1,000 |
+| Senior | \$6,000 a person | \$75,000 (\$150,000) | 6% of the excess |
+| Car loan interest | \$10,000 a return | \$100,000 (\$200,000) | \$200 for each \$1,000 or part |
+
+Married taxpayers who file separately get only the last one. All four go on Schedule 1-A, after AGI, so none of them is an adjustment. The difference matters: putting \$600 of car loan interest above the line by mistake would lower AGI by \$600, and move every floor and limit that is a percentage of AGI.
+
+> **Example:** Kai and Mia, from the examples above, marry in December 2026 and file jointly, with AGI of \$130,000. Kai has \$18,000 of qualified tips, Mia has \$3,000 of qualified overtime, and they pay \$2,400 of interest on a loan for a new car that qualifies. Nothing shrinks at their income, so Schedule 1-A comes to \$18,000 + \$3,000 + \$2,400 = \$23,400. Their taxable income is \$130,000 - \$32,200 - \$23,400 = **\$74,400**.
 
 ---
 

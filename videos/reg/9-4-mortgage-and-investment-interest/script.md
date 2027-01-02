@@ -67,13 +67,13 @@ cards h=230
 --- @chg
 # What if the loan is __@ti5 not on this house__?
 table The money builds the sunroom, and the loan is | Home interest?
-- @g0 Secured by the house | Yes
+- @g0 Secured by the house | __@g0c Yes__
 - @g1 Secured by nothing | __@g1c=yellow No__
 - @g2 Secured by the cabin | __@g2c=yellow No__
-text @g3 The loan has to improve __@g3b* the same home that secures it__
+text @g3 The money has to improve __@g3b* the same home that secures it__
 ```
 
-This is [cl] Clara, and this is [bo] Boris. [bt] In 2022, they [ti1] bought a house, and most of the money came from a bank. [bk] If they don't pay, the bank [bk2] can take the house. [sc] That's what it means when a loan is [sc2] secured by the home. [stp] For its interest to count, a home loan has to pass [ti2] two tests. [q1] Is it [q1b] secured by the home? [q1n] If not, it's out. [q2] And did the money [q2b] buy, build, or substantially improve that home? [q2n] If not, it's out, too. [q3] A loan that passes both is called [q3b] acquisition debt. [hm] It can be [ti3] two homes. [h1] That's your [h1b] main home, [h2] and [h2b] one other, such as a cabin. [h3] A third one [h3b] doesn't count. [use] Now say that they borrow another $100,000 against the house. The bank calls that [ti4] a home equity loan. [u1] If it builds a sunroom, it's [u1b] home interest. [u2] If it pays off credit cards, it's [u2b] personal. [u3] And if it buys a car, it's [u3b] personal, too. [chg] What if they build the sunroom, but the loan is [ti5] not on this house? [g0] [g1] A loan that's secured by nothing [g1c] fails the first test. [g2] A loan on their cabin [g2c] fails, too. [g3] It has to improve [g3b] the same home that secures it.
+This is [cl] Clara, and this is [bo] Boris. [bt] In 2022, they [ti1] bought a house, and most of the money came from a bank. [bk] If they don't pay, the bank [bk2] can take the house. [sc] That's what it means when a loan is [sc2] secured by the home. [stp] For its interest to count, a home loan has to pass [ti2] two tests. [q1] Is it [q1b] secured by the home? [q1n] If not, it's out. [q2] And did the money [q2b] buy, build, or substantially improve that home? [q2n] If not, it's out, too. [q3] A loan that passes both is called [q3b] acquisition debt. [hm] It can be [ti3] two homes. [h1] That's your [h1b] main home, [h2] and [h2b] one other that you pick, such as a cabin by a lake. [h3] If you have a third one, its loan [h3b] doesn't count. [use] Now say that they borrow another $100,000 against the house. The bank calls that [ti4] a home equity loan. [u1] If it builds a sunroom, it's [u1b] home interest. [u2] If it pays off credit cards, it's [u2b] personal. [u3] And if it buys a car, it's [u3b] personal, too. [chg] What if they build the sunroom, but the loan is [ti5] not on this house? [g0] If it is on the house, the interest [g0c] counts. [g1] But if the loan is secured by nothing, [g1c] it fails the first test. [g2] A loan on their cabin [g2c] fails, too. [g3] The money has to improve [g3b] the same home that secures it.
 
 ## A loan over the limit (over)
 
@@ -310,8 +310,8 @@ If Nate doesn't want to wait, he has [ti1] a choice, which the exam calls an ele
 cards h=220
 - @r1 ![card] Credit cards
 - @r2 ![cash] A personal loan
-- @r3 ![too-late] Charges for // paying late
-- @r4 ![commuter] A car loan ;; __@r4b* A separate rule__, // for some new cars
+- @r3 ![too-late] Late charges
+- @r4 ![commuter] A car loan ;; __@r4b* Its own rule__
 --- @fi
 # The whole year, __@ti2 for both houses__
 table Interest for 2026 | Paid | Deducted
@@ -323,7 +323,7 @@ table Interest for 2026 | Paid | Deducted
 - @f4 A margin loan | 11,000 | ((@f4b 7,000))
 ```
 
-That leaves [ti1] personal interest, and you can't deduct it. [r1] That's credit cards, [r2] a personal loan, [r3] and what you're charged for paying late. [r4] A car loan is personal, too, but through 2028, there's [r4b] a separate deduction for some new cars, which is in the video on adjustments. [fi] So here's the whole year [ti2] for both houses. [f1] On their two home loans, Clara and Boris deduct [f1b] $46,500 out of $62,000. [f2] For their credit cards, [f2b] nothing. [f3] Nate deducts [f3b] all of his home interest, because his loan is from 2017. [f4] And for his margin loan, it's [f4b] $7,000, unless he makes that choice.
+That leaves [ti1] personal interest, and you can't deduct it. [r1] That's credit cards, [r2] a personal loan, [r3] and what you're charged for paying late. [r4] A car loan is personal, too, but through 2028, there's [r4b] a separate deduction for some new cars. That one gets a video of its own, a little later. [fi] So here's the whole year [ti2] for both houses. [f1] On their two home loans, Clara and Boris deduct [f1b] $46,500 out of $62,000. [f2] For their credit cards, [f2b] nothing. [f3] Nate deducts [f3b] all of his home interest, because his loan is from 2017. [f4] And for his margin loan, it's [f4b] $7,000, unless he makes that choice.
 
 ## Six questions for a loan (recap)
 

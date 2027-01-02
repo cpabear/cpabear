@@ -47,14 +47,17 @@ image lars 1:1 w=520 | @la+0.3 Lars
 [right]
 list plain
 - @la1 He has wages: __@la1b an IRA is fine__
-- @la2 For an HSA, he has to pass // __@la2b three questions__
+- @la2 For an HSA, he has to pass // __@la2b four questions__
 --- @q0
 # May he put money in __@ti3 an HSA__?
-stairs
-- @q1 A __@q1b* high-deductible // health plan__ (HDHP)? | @q1+1.5 No > No HSA money
-- @q2 Is it his __@q2b* only // health plan__? | @q2+1.5 No > No HSA money
-- @q3 Is he still __@q3b* outside // Medicare__? | @q3+1.5 No > No HSA money
-- @q4 (end) He may // put money in
+[left 38]
+image shield 1:1 w=440
+[right]
+list
+- (v@v1) @q1 A __@q1b* high-deductible // health plan__ (HDHP) ;; He pays a lot before it starts
+- (v@v2) @q2 His __@q2b* only health plan__ ;; Dental and vision are fine
+- (v@v3) @q3 Still __@q3b* outside Medicare__
+- (v@v5) @q5 __@q5b* Nobody's dependent__
 --- @new
 # Newer rules let __@ti4 more people pass__
 cards h=210
@@ -63,7 +66,7 @@ cards h=210
 - @n3 ![video-visit] A visit __@n3b* by video__ ;; Paid before the deductible
 ```
 
-First, who may put money in? The two accounts look at [ti1] different things. [w1] For an IRA, you need [w1b] earned income, such as wages, or profit from your own business. [w1c] [w1d] Interest and dividends don't count. [w2] For an HSA, it isn't your job that matters. It's your [w2b] health plan. [la] Lars is 40, he's single, and he checks tickets on a train. He'd like to have [ti2] both. [la1] He has wages, so [la1b] an IRA is fine. [la2] For the HSA, he has to pass [la2b] three questions. [q0] [q1] Does he have a [q1b] high-deductible health plan? That's one where you pay a lot yourself before the insurance starts. He does. [q2] Is it his [q2b] only health plan? Dental and vision are fine. But a regular plan would stop him, even one from a spouse's job. [q3] And is he still [q3b] outside Medicare? He is. [q4] So he may put money in [ti3] an HSA. [new] Newer rules make it [ti4] easier to pass. [n1] Since 2026, [n1b] a bronze or catastrophic plan from an exchange counts as a high-deductible plan. [n2] You can also pay a primary care doctor [n2b] a monthly fee, within a limit. [n3] And the plan can pay for a visit [n3b] by video before the deductible. That rule is now permanent.
+First, who may put money in? The two accounts look at [ti1] different things. [w1] For an IRA, you need [w1b] earned income, such as wages, or profit from your own business. [w1c] [w1d] Interest and dividends don't count. [w2] For an HSA, it isn't your job that matters. It's your [w2b] health plan. [la] Lars is 40, he's single, and he checks tickets on a train. He'd like to have [ti2] both. [la1] He has wages, so [la1b] an IRA is fine. [la2] For the HSA, he has to pass [la2b] four questions. [q0] [q1] Does he have a [q1b] high-deductible health plan? That's one where you pay a lot yourself before the insurance starts. [v1] He does. [q2] Is it his [q2b] only health plan? Dental and vision are fine. But a regular plan would stop him, even one from a spouse's job. [v2] This is all he has. [q3] Is he still [q3b] outside Medicare? [v3] He is. [q5] And is he [q5b] nobody's dependent? [v5] That's right, too. So he may put money in [ti3] an HSA. [new] Newer rules make it [ti4] easier to pass. [n1] Since 2026, [n1b] a bronze or catastrophic plan from an exchange counts as a high-deductible plan. [n2] You can also pay a primary care doctor [n2b] a monthly fee, within a limit. [n3] And the plan can pay for a visit [n3b] by video before the deductible. That rule is now permanent.
 
 ## How much fits in an HSA? (fill)
 
@@ -288,7 +291,7 @@ text @g4 Three years: __@g4b=yellow* $252__
 timeline 0..12 pad=140
 - @t0 year gray 0..12 2027
 - @t1 3.5 ^ w=380 __@t1b April 15__ ;; Last day to put money in
-- @t2 9.5 ^ w=380 __@t2b October 15__ ;; Last day to take it out
+- @t2 9.5 ^ w=380 __@t2b October 15__ ;; Last day to take it out, if extended
 --- @ext
 # Does __@ti5 an extension__ help?
 [left 40]

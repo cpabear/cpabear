@@ -86,6 +86,10 @@ An owner can owe tax without getting any cash. Enterprise Products Partners runs
 
 </RealExample>
 
+Cedar Fair, which ran amusement parks such as Cedar Point, was another partnership whose units traded on the New York Stock Exchange, until July 2024. In 2023, it [paid \$1.20 a unit](https://www.sec.gov/Archives/edgar/data/811532/000081153224000035/fun-20231231.htm) in cash. Its [tax booklet for that year](https://s204.q4cdn.com/155295784/files/doc_downloads/2023-cedar-fair-l-p-k-1-instruction-booklet-gg-irs.pdf) told the owners that each would get a K-1, and that the cash distributions "are not treated as dividends."
+
+> **Example:** Ingrid is a partner in a business that pays her \$54,000 of cash in 2026: \$24,000 for her work and \$30,000 of distributions. Her K-1 shows \$40,000 of ordinary business income, \$24,000 of guaranteed payments, \$2,000 of interest and dividends, \$6,000 of capital gains, and a \$5,000 Section 179 deduction. Those add \$40,000 + \$24,000 + \$2,000 + \$6,000 - \$5,000 = **\$67,000** to her AGI, before she deducts half of her self-employment tax. The \$30,000 of distributions is not in the sum. It lowers her basis instead.
+
 <MultipleChoice id="MCQ-REG-00502">
 
 Kodiak Inc., a calendar-year S corporation, has \$365,000 of ordinary business income for 2026, including \$100,000 earned from January 1 through May 26. On May 26, after receiving a \$30,000 distribution, Lee sells all of his 40% of the stock to Mia and is treated as having held it for 146 days. No election is made to close the books. What amount of Kodiak's ordinary business income should Lee report for 2026?

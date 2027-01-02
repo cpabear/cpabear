@@ -40,7 +40,7 @@ table Itemized gifts for 2023 | Returns | Deducted
 small IRS, Publication 4801, tax year 2023, estimates
 ```
 
-You may get a tax deduction [a] when you give something to charity, [b] and also when a disaster takes something from you. Both are usually [ti1] itemized deductions, and the hard part is how much counts. A gift counts [a1] up to a limit. A loss counts only [b1] above a floor. [cp] And the rules are strict. [cp1] A couple once gave [cp1b] very valuable real estate to a charitable trust. [cp2] The donor [cp2b] valued it himself, and the IRS agreed that he hadn't claimed too much. [cp3] But in 2012, the Tax Court still allowed [ti2] no deduction at all. [cp4] The court even said that the result was [cp4b] harsh. [ap] [ap1] The problem was [ti3] who did the valuing. For property over $5,000, [ap1b] the donor's own word isn't enough. [ap2] It usually takes [ap2b] a qualified, independent appraiser. [ap3] Shares that trade publicly [ap3b] don't need one. [num] And [ti4] property is a big part of what people give. [n1] For 2023, they deducted about [n1b] $145 billion of cash, [n2] and about [n2b] $116 billion of everything else. [title] In this video, we'll see [gift] what a gift is worth, [back] and what you get back for it. Then come [limits] the limits, [lyle] and people who don't itemize. After that, it's [fires] damage from a disaster, [storm] one loss in four steps, [early] and the choice to take it a year early.
+You may get a tax deduction [a] when you give something to charity, [b] and also when a disaster takes something from you. Both are usually [ti1] itemized deductions, and the hard part is how much counts. A gift counts [a1] up to a limit. A loss counts only [b1] above a floor. [cp] And the rules are strict. [cp1] A couple once gave [cp1b] very valuable real estate to a charitable trust. [cp2] The donor [cp2b] valued it himself, and the IRS agreed that he hadn't claimed too much. [cp3] But in 2012, the Tax Court still allowed [ti2] no deduction at all. [cp4] The court even said that the result was [cp4b] harsh. [ap] [ap1] The problem was [ti3] who did the valuing. For property over $5,000, [ap1b] the donor's own word isn't enough. [ap2] It usually takes [ap2b] a qualified, independent appraiser. [ap3] But shares that trade publicly [ap3b] don't need one, because anybody can look up the price. [num] And [ti4] property is a big part of what people give. [n1] For 2023, they deducted about [n1b] $145 billion of cash, [n2] and about [n2b] $116 billion of everything else. [title] In this video, we'll see [gift] what a gift is worth, [back] and what you get back for it. Then come [limits] the limits, [lyle] and people who don't itemize. After that, it's [fires] damage from a disaster, [storm] one loss in four steps, [early] and the choice to take it a year early.
 
 ## What is a gift worth? (gift)
 
@@ -160,22 +160,22 @@ list plain
 --- @yr
 # So what does Hazel __@ti5 deduct for 2026__?
 table Hazel's AGI is $90,000 | Counts
-- @y1 Cash | $5,000
-- @y2 The dinner, and her costs | __@y2b 300__
+- @y1 Cash, dinner, and her costs | __@y2b $5,300__
 - @y3 The trees, __@y3b at cost__ | 2,000
 - @y4 The shares, __@y4b at value__ | 12,000
 - (total) @y5 All her gifts | __@y5b=black $19,300__
 - @y6 Less the floor | __@y6b=yellow (450)__
 - (total) @y7 Her deduction | ((@y7b $18,850))
 --- @cap35
-# In the 37% bracket, the benefit __@ti7 caps at 35%__
-eq @cp1 37% - 35% | @cp2 = ((@cp2b=yellow 2/37)) reduction
-list plain
-- @cp3 Starting in 2026, applies to __@cp3b all itemized deductions__
-- @cp4 Each dollar saves __@cp4b 35 cents__ instead of 37
+# In the top bracket, __@ti7 2/37__ of the list is lost
+stack @cx1 max=37000 Itemized deductions: $37,000, all in the 37% bracket
+- @cx3 green 35000 __@cx3b $35,000__ ;; Still deducted
+- @cx2 (hatch) 2000 __@cx2b=yellow $2,000__ ;; Lost
+eq @cx4 $35,000 × 37% | @cx5 = $12,950
+text @cx6 So each dollar saves __@cx6b* 35 cents__, and not 37
 ```
 
-Now, how much can count in one year? That depends on [ti1] who gets the gift. [p1] A public charity is [p1b] a church, a school, or a hospital. [p2] A private foundation usually gets its money from [p2b] one family or one company. [lim] And each kind of gift has [ti2] its own limit, as a share of AGI. [l1] To a public charity, it's [l1b] 60% for cash, [l2] [l2b] 50% for ordinary income property, [l3] and [l3b] 30% for long-term property. For a foundation, it's 30%, 30%, and [l3c] 20%. [fd] There's one more difference. [l4] If Hazel gave the fossil to a foundation, [ti6] it would count at only [l4b] what she paid. [l5] But shares that trade publicly [l5b] still count at today's value. [ov] What if Hazel's shares were worth [ti3] $40,000? [v0] Her AGI is $90,000, and 30% of that is [v1] [v1b] $27,000. [v2] The other [v2b] $13,000 isn't lost. [v3] She can carry it forward [v3b] for up to five years. [fl] Starting in 2026, there's a floor, too. If you itemize, [ti4] the first half of one percent of your AGI doesn't count. [f1] For Hazel, [f2] that's [f2b] $450, [f3] and she deducts only what's [f3b] above it. [f4] If a gift is also over its limit, that part [f4b] is carried forward with the rest. [yr] So what can she [ti5] deduct for 2026? [y1] She gave $5,000 of cash. [y2] The dinner and her costs add [y2b] $300. [y3] The trees count [y3b] at cost, [y4] and the shares [y4b] at today's value. [y5] That's [y5b] $19,300, and it's inside all of the limits. [y6] Take off [y6b] the floor, [y7] and she deducts [y7b] $18,850. [cap35] One more 2026 rule if you're in the top 37% bracket: the tax benefit of itemized deductions [ti7] caps at 35%. [cp1] That's a [cp2] [cp2b] two thirty-sevenths reduction [cp3] across [cp3b] all itemized deductions, [cp4] so each dollar saves [cp4b] 35 cents instead of 37.
+Now, how much can count in one year? That depends on [ti1] who gets the gift. [p1] A public charity is [p1b] a church, a school, or a hospital. [p2] A private foundation usually gets its money from [p2b] one family or one company. [lim] And each kind of gift has [ti2] its own limit, as a share of AGI. [l1] To a public charity, it's [l1b] 60% for cash, [l2] [l2b] 50% for ordinary income property, [l3] and [l3b] 30% for long-term property. For a foundation, it's 30%, 30%, and [l3c] 20%. [fd] There's one more difference. [l4] If Hazel gave the fossil to a foundation, [ti6] it would count at only [l4b] what she paid. [l5] But shares that trade publicly [l5b] still count at today's value. [ov] What if Hazel's shares were worth [ti3] $40,000? [v0] Her AGI is $90,000, and 30% of that is [v1] [v1b] $27,000. [v2] The other [v2b] $13,000 isn't lost. [v3] She can carry it forward [v3b] for up to five years. [fl] Starting in 2026, there's a floor, too. If you itemize, [ti4] the first half of one percent of your AGI doesn't count. [f1] For Hazel, [f2] that's [f2b] $450, [f3] and she deducts only what's [f3b] above it. [f4] If a gift is also over its limit, that part [f4b] is carried forward with the rest. [yr] So what can she [ti5] deduct for 2026? [y1] She gave $5,000 of cash, and with the dinner and her costs, that's [y2b] $5,300. [y3] The trees count [y3b] at cost, [y4] and the shares [y4b] at today's value. [y5] That's [y5b] $19,300, and it's inside all of the limits. [y6] Take off [y6b] the floor, [y7] and she deducts [y7b] $18,850. [cap35] There's one more rule from 2026, and it's for people in the top bracket, which is 37%. They lose [ti7] two thirty-sevenths of everything they itemize. [cx1] Say somebody's list is $37,000, and all of it would come off income in that bracket. [cx2] They lose [cx2b] $2,000, [cx3] and they still deduct [cx3b] $35,000. [cx4] At 37%, [cx5] that saves them $12,950. [cx6] So each dollar on the list saves [cx6b] 35 cents, and not 37.
 
 ## What if you don't itemize? (lyle)
 
@@ -297,14 +297,14 @@ list plain
 - @j5 The exam may ask // __@j5b from April 1, 2027__
 --- @if
 # What if Greg's flood were __@ti5 one of those__?
-table Greg's flood | In 2027 | In late 2026
+table Greg's flood | In 2027 | __@j0 In late 2026__
 - @j1 Off for each event | $100 | __@j1b $500__
 - @j2 10% of AGI | $11,000 | __@j2b None__
 - @j3 Does he have to itemize? | Yes | __@j3b No__
 - (total) @j4 Deducted | $8,900 | ((@j4b $19,500))
 ```
 
-Greg has the same choice as the people in Los Angeles. [r0] He can take the loss on [ti1] the return for the year before. [r1] The flood was in [r1b] April 2027, [r3] so he can put it on [r3b] his 2026 return, and get his money sooner. [r2] He has until [r2b] October 2028 to choose, six months after his 2027 return is first due. [r4] This works only for [r4b] a disaster that the federal government declared. [cmp] It can change the amount, too, because the 10% now uses [ti2] that year's AGI. [x1] After insurance and the $100, he has $19,900. [x2] His AGI is [x2b] $110,000 for 2027, but it was only [x2c] $70,000 for 2026. [x3] So less comes off, [x4] and he deducts [x4b] $12,900. [nw] There's also a newer law, for [ti3] some earlier disasters. [j6] It has to be [j6b] a major disaster, [j7] and it has to have begun [j7b] between late 2019 and the end of 2026. [j5] The exam may ask about it [j5b] from April 1, 2027. [if] What if Greg's flood were [ti5] one of those? [j1] He'd take off [j1b] $500 for the event, [j2] but [j2b] nothing for his income. [j3] He wouldn't even [j3b] have to itemize. [j4] And he'd deduct [j4b] $19,500.
+Greg has the same choice as the people in Los Angeles. [r0] He can take the loss on [ti1] the return for the year before. [r1] The flood was in [r1b] April 2027, [r3] so he can put it on [r3b] his 2026 return, and get his money sooner. [r2] He has until [r2b] October 2028 to choose, six months after his 2027 return is first due. [r4] This works only for [r4b] a disaster that the federal government declared. [cmp] It can change the amount, too, because the 10% now uses [ti2] that year's AGI. [x1] After insurance and the $100, he has $19,900. [x2] His AGI is [x2b] $110,000 for 2027, but it was only [x2c] $70,000 for 2026. [x3] So less comes off, [x4] and he deducts [x4b] $12,900. [nw] There's also a newer law, for [ti3] some earlier disasters. [j6] It has to be [j6b] a major disaster, [j7] and it has to have begun [j7b] between late 2019 and the end of 2026. [j5] The exam may ask about it [j5b] from April 1, 2027. [if] What if Greg's flood were [ti5] one of those? Say it came a few months earlier, [j0] in late 2026. [j1] He'd take off [j1b] $500 for the event, [j2] but [j2b] nothing for his income. [j3] He wouldn't even [j3b] have to itemize. [j4] And he'd deduct [j4b] $19,500.
 
 ## Gifts, then damage (recap)
 

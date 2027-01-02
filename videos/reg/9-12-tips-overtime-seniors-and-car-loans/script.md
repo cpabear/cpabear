@@ -1,347 +1,304 @@
 ---
 number: 9.12
 title: Tips, overtime, seniors, // and car loans
-subtitle: Four temporary deductions for 2025 to 2028 on Schedule 1-A
+subtitle: Four deductions that run out after 2028
 bear: star
 voice: Wren
 spoken: shine
 links: Adjustments and Deductions: the chapter, practice questions, and a simulation
 ---
 
-## Four temporary deductions (hook)
+## Four deductions for four years (hook)
 
 ```screen
-# Four new deductions run __@ti1 from 2025 through 2028__
-[left 48]
-image schedule-1a-deductions 3:2 w=580
-[right]
-big @a1 Available __@a1b* with or without itemizing__
-list plain
-- @a2 Qualified __@a2b tips__ and __@a2c overtime__
-- @a3 The __@a3b senior__ deduction (age 65+)
-- @a4 Personal __@a4b car loan interest__
---- @s1
-# All four live on __@ti2* Schedule 1-A__, after AGI
+# Four deductions for __@ti1* 2025 through 2028__
+cards h=340
+- @a1 ![waiter] __@a1b Tips__
+- @a2 ![overtime] __@a2b Overtime__
+- @a3 ![retired] __@a3b 65 or older__
+- @a4 ![new-suv] __@a4b Car loan interest__
+--- @b0
+# "No Tax on Tips" is __@ti2=yellow not quite right__
 [left 38]
 image tax-return 1:1 w=460
 [right]
+big @b1 That is what the IRS's own form // __@b1b calls the first one__
 list plain
-- @b1 They lower __@b1b taxable income__
-- @b2 They do __@b2b=yellow* not lower AGI__
-- @b3 Dollar limits are __@b3b fixed by statute__, // not indexed for inflation
+- @b2 It __@b2b has a limit__
+- @b3 It __@b3b shrinks__ when your income is high
+- @b4 And tips still have // __@b4b* Social Security and Medicare tax__
+small IRS, Schedule 1-A (Form 1040) for 2026
 ```
 
-For tax years [ti1] 2025 through 2028, four temporary deductions lower taxable income [a1] [a1b] whether you take the standard deduction or itemize. [a2] They cover qualified [a2b] tips, qualified [a2c] overtime, [a3] a [a3b] senior deduction at age 65, [a4] and personal [a4b] car loan interest. [s1] All four belong on [ti2] {Schedule 1-A|Schedule one A}, after AGI. [b1] They cut [b1b] taxable income, [b2] never [b2b] AGI. [b3] Their caps and phase-outs are [b3b] fixed by statute, not indexed for inflation. [title] In this video, we'll place [where] {Schedule 1-A|Schedule one A} on {Form 1040|Form ten forty}, cover [tips] tips, [overtime] overtime, [senior] the senior deduction, and [car] car loans, and put [compare] all four on a joint return.
+There are four new deductions that an individual can take for only a few years. [a1] One is for [a1b] tips. [a2] One is for [a2b] overtime. [a3] One is for people who are [a3b] 65 or older. [a4] And one is for the [a4b] interest on a car loan. They started in 2025, and they [ti1] run out at the end of 2028. [b0] You may have heard the first one called "No Tax on Tips." [b1] Even the IRS's own form [b1b] has that name on it. But it's [ti2] not quite right. [b2] The deduction [b2b] has a limit. [b3] It [b3b] shrinks when your income is high. [b4] And it's only for income tax, so you still pay [b4b] Social Security and Medicare tax on your tips. [title] In this video, we'll see [where] where these deductions go on the return. Then we'll take them one at a time, with [tips] a waiter, [overtime] a warehouse worker, [senior] a retired person, and [car] somebody with a new car. And at the end, [compare] we'll put all four side by side.
 
-## Where Schedule 1-A sits (where)
+## Where they go on the return (where)
 
 ```screen
-# Follow the __@ti1 Form 1040 ladder__
-svg h=480
-<icon name="coins" x="80" y="76" size="52" data-at="p1" />
-<arrow x="150" y="48" width="1360" size="34" class="gray" data-at="p1" text="Gross income minus Schedule 1 ;; Reaches AGI" />
-<icon name="layers" x="80" y="216" size="52" data-at="p2" />
-<arrow x="150" y="188" width="1360" size="34" class="gray" data-at="p2" text="Minus standard or itemized ;; Whichever is larger" />
-<icon name="sparkles" x="80" y="356" size="52" class="green" data-at="p3" />
-<arrow x="150" y="328" width="1360" size="34" class="green" data-at="p3" text="Minus Schedule 1-A and QBI ;; Reaches taxable income" />
---- @ag
-# Never put them on __@ti2=yellow Schedule 1__
-[left 38]
-image form 1:1 w=440
+# Meet __@ti1 a waiter__ with a lot of tips
+[left 42]
+image waiter 1:1 w=520 | @c0 Kai
 [right]
-big @g1 Putting them above AGI breaks // __@g1b later limits__
 list plain
-- @g2 Understates the __@g2b 7.5% medical floor__
-- @g3 Understates the __@g3b 0.5% charitable floor__
-- @g4 Distorts the __@g4b SALT phase-down__ and // Social Security taxation
---- @sh
-# Shared rules across __@ti3 all four__
-table Rule | Tips, overtime, senior | Car loan interest
-- @h1 Years available | 2025 to 2028 | 2025 to 2028
-- @h2 Married filing separately? | __@h2b=yellow* Barred (joint only)__ | __@h2c* Eligible__
-- @h3 Required ID on return | Taxpayer's __@h3b SSN__ | Vehicle's __@h3c VIN__
-small @h3 SSN: Social Security number. VIN: vehicle identification number.
---- @mg
-# All four phase out by __@ti3b MAGI__
-eq @g5 MAGI = AGI | @g5+0.6 + ((@g5b excluded foreign income))
-text @g6 For most domestic taxpayers, __@g6b* MAGI equals AGI__
-text @g7 Phase-outs cut each deduction __@g7b dollar by dollar__ above the threshold
+- @c1 Kai is __@c1b single__
+- @c2 In 2026, he earns __@c2b $60,000__
+- @c3 __@c3b* $18,000__ of that is tips
+--- @d0
+# The tips come off __@ti2 after AGI__
+table Kai in 2026 | Amount
+- (total) @d1 AGI, with his tips in it | ((@d1b $60,000))
+- @d2 Standard deduction | ((@d2b (16,100)))
+- @d3 Deduction for tips, from Schedule 1-A | ((@d3b (18,000)))
+- (total) @d4 Taxable income | ((@d4b* $25,900))
+--- @e0
+# So __@ti3 AGI stays the same__
+[left 38]
+image form 1:1 w=460
+[right]
+big @e1 All four go on __@e1b Schedule 1-A__
+list plain
+- @e2 With the standard deduction, // or __@e2b* if you itemize__
+- @e3 They __@e3b=yellow do not lower AGI__
+- @e4 So what goes by AGI __@e4b does not change__
 ```
 
-See where {Schedule 1-A|Schedule one A} fits on [ti1] {Form 1040|Form ten forty}. [p1] Gross income minus Schedule 1 adjustments gives AGI. [p2] Next comes the standard or itemized deduction, whichever is larger. [p3] Then {Schedule 1-A|Schedule one A} comes off alongside the QBI deduction to reach taxable income. [ag] Never misplace these on [ti2] Schedule 1. [g1] Putting them above AGI breaks [g1b] later limits: [g2] it understates the [g2b] 7.5% medical floor, [g3] understates the [g3b] 0.5% charitable floor, [g4] and distorts the [g4b] SALT phase-down and Social Security taxation. [sh] Check the shared rules across [ti3] all four. [h1] Every one runs for four years, 2025 through 2028. [h2] Married couples must file jointly for tips, overtime, and the senior deduction, so filing separately is [h2b] barred, while car loan interest is [h2c] eligible. [h3] Returns also need the taxpayer's [h3b] Social Security number for the first three, or the car's [h3c] vehicle identification number. [mg] All four phase out by modified AGI, or [ti3b] MAGI: [g5] AGI plus [g5b] excluded foreign income. [g6] For most domestic filers, [g6b] MAGI equals AGI, [g7] trimming each deduction [g7b] above its statutory threshold.
+This is [c0] Kai. He's [ti1] a waiter, and he's [c1] [c1b] single. [c2] In 2026, he earns [c2b] $60,000, [c3] and [c3b] $18,000 of it is tips. [d0] So where do the tips come off? [d1] His whole $60,000 is income, so it's all [d1b] in his AGI. [d2] Then he takes the standard deduction, [d2b] $16,100. [d3] And after that, he takes off [ti2] his tips, [d3b] $18,000. [d4] So his taxable income is [d4b] $25,900. [e0] [e1] All four of these deductions go on a form called [e1b] {Schedule 1-A|Schedule one A}. [e2] You can take them with the standard deduction, or [e2b] if you itemize. [e3] But they [e3b] don't lower AGI. [e4] So anything that goes by AGI [ti3] stays [e4b] the same, like the floor under medical costs, or how much of somebody's Social Security is taxed.
 
-## Qualified tips (tips)
+## A waiter's tips (tips)
 
 ```screen
-# Qualified tips cap at __@ti1 $25,000 per return__
+# A tip is money that the customer __@ti1 chooses to pay__
+buckets h=200
+- @f1 ![coin-jar] A tip
+  - @f1 The customer __@f1b* chooses the amount__
+  - @f2 Or a share of __@f2b the tip pool__
+- @f3 ![guest-check] Not a tip
+  - @f3 18% that is __@f3b=yellow added to the bill__ // of every big party
+  - @f4 That is part of __@f4b your wages__
+--- @g0
+# So Kai has __@ti2 $18,000__ to deduct
+stack @g0 max=21000 What customers paid for his service: $21,000
+- @g1 green 18000 __@g1b $18,000__ ;; Tips
+- @g2 (hatch) 3000 __@g2b $3,000__ ;; 18% charges
+text @g3 There is Social Security and Medicare tax // on __@g3b* all $21,000__
+--- @h0
+# The job has to be __@ti3 on a list__
 [left 38]
-image waiter 1:1 w=460 | @ka Kai
+image checklist 1:1 w=440
 [right]
-big @t1 __@t1b Voluntary__ cash or charged tips
+big @h1 The Treasury's list has __@h1b* 71 jobs__
 list plain
-- @t2 Includes __@t2b tip-pool shares__ in a // Treasury-listed tipped occupation
-- @t3 Reported on __@t3b Form W-2, 1099, or 4137__
-- @t4 Cap is __@t4b* $25,000__ (single or joint)
---- @no
-# Mandatory charges __@ti2=yellow are wages__
-[left 38]
-image guest-check 1:1 w=440
-[right]
-big @n1 Only __@n1b* voluntary tips__ qualify
-list plain
-- @n2 Automatic __@n2b=yellow 18% banquet fee__ is wages
-- @n3 Customer must be free to __@n3b choose the amount__
---- @sb
-# SSTBs and __@ti2b self-employed__ caps
-[left 38]
-image banker 1:1 w=440
-[right]
-list plain
-- @n4 Tips in an __@n4b=yellow* SSTB__ do not qualify
-- @n5 Self-employed: capped at __@n5b net business income__
-- @n6 Deducted tips are __@n6b=yellow not QBI__
---- @st
-# Kai's tips and banquet fees __@ti3 split in two__
-stack @s0 max=21000 Kai, single bartender (MAGI: $165,000)
-- @s1 green 18000 __@s1b $18,000__ ;; Voluntary tips: qualifies
-- @s2 (hatch) 3000 __@s2b=yellow $3,000__ ;; Mandatory banquet fee: wages
-text @s3 All $21,000 stays in __@s3b* gross income__ and bears FICA tax
---- @ph
-# Above $150,000 MAGI, the deduction __@ti4 shrinks__
-[left 38]
-image coin-jar 1:1 w=440
-[right]
-table Phase-out: $100 per $1,000 over $150k | Amount
-- @p1 Qualifying voluntary tips | $18,000
-- @p2 Excess MAGI ($165,000 - $150,000) | $15,000
-- @p3 Reduction: 15 × $100 | ((@p3b=black (1,500)))
-- (total) @p4 Tips deduction on Schedule 1-A | ((@p4b $16,500))
-small @p2 Joint phase-out starts at $300,000 MAGI.
+- @h2 Waiters, __@h2b bartenders, and barbers__
+- @h3 And __@h3b golf caddies__, too
+- @h4 And plumbers who work __@h4b in homes__
+small Treasury and IRS, final regulations on tips, April 2026
+--- @i0
+# Three __@ti4 more limits__
+list numbers
+- @i1 The most is __@i1b* $25,000 a return__ ;; @i2 A joint return does not get twice as much
+- @i3 The tips can't come from __@i3b=yellow a specified service business__ ;; @i4 Such as a law firm, or a doctor's office
+- @i5 For the self-employed, it stops at __@i5b their net income__ ;; @i6 From the business that earned the tips
+--- @j0
+# What if his income __@ti5 were higher__?
+table Kai, if he also sells some land | Amount
+- @j1 Modified AGI | ((@j1b $165,000))
+- @j2 Over $150,000 by | ((@j2b 15,000))
+- @j3 $100 for each $1,000 of that | ((@j3b=black 1,500))
+- (total) @j4 His deduction: $18,000 - $1,500 | ((@j4b $16,500))
+text @j1c Modified AGI is AGI, plus __@j1d some foreign income__ that was left out
 ```
 
-Start with [ka] Kai, a single bartender. Qualified tips cap at [ti1] $25,000 per return. [t1] They must be [t1b] voluntary cash or charged tips, [t2] including [t2b] tip-pool shares in a Treasury-listed customarily tipped occupation, [t3] reported on [t3b] Form W-2, {Form 1099|Form ten ninety-nine}, or Form 4137. [t4] The cap is [t4b] $25,000 per return, single or joint, so filing jointly does not double it. [no] Mandatory service charges [ti2] are wages, never tips. [n1] Only [n1b] voluntary tips qualify. [n2] An automatic [n2b] 18% banquet fee counts as regular wages, [n3] because the guest wasn't free to [n3b] choose the amount or leave nothing. [sb] Watch [ti2b] SSTBs and self-employed caps as well. [n4] Tips earned in a specified service trade or business, or [n4b] SSTB, never qualify. [n5] For a self-employed worker, the deduction stops at [n5b] net business income, [n6] and deducted tips are [n6b] excluded from QBI so they aren't deducted twice. [st] Watch Kai's numbers at $165,000 MAGI. [s0] [s1] [s1b] $18,000 is voluntary tips, [s2] while [s2b] $3,000 is a mandatory charge, so they [ti3] split cleanly. [s3] Every dollar stays in [s3b] gross income and bears FICA payroll tax. [ph] Above $150,000 MAGI single, or $300,000 joint, tips [ti4] shrink by $100 per thousand. [p1] Starting from $18,000, [p2] $15,000 over [p3] cuts [p3b] $1,500, [p4] leaving [p4b] $16,500.
+So what counts as a tip? It's money that the customer [ti1] chooses to pay. [f1] They decide on [f1b] the amount, and they could leave nothing. [f2] A share of [f2b] the tip pool counts, too. [f3] But say that a restaurant [f3b] adds 18% to the bill of every big party. The customer has no choice. [f4] So it's part of [f4b] your wages, even when the waiters get all of it. [g0] Kai got $21,000 from his customers in all. [g1] [g1b] $18,000 of it was tips, [g2] and [g2b] $3,000 came from those 18% charges. So he deducts [ti2] $18,000. [g3] But the other taxes, Social Security and Medicare, are on [g3b] all $21,000. [h0] The job also has to be [ti3] on a list. [h1] The Treasury Department wrote down [h1b] 71 jobs where people often got tips before 2025. [h2] You'd expect waiters, [h2b] bartenders, and barbers. [h3] But it also has [h3b] golf caddies, [h4] and plumbers who work [h4b] in people's homes. [i0] There are three [ti4] more limits. [i1] The most is [i1b] $25,000 a return, [i2] and a married couple doesn't get twice as much. [i3] The tips can't come from [i3b] a specified service business, [i4] which is one like a law firm, or a doctor's office. [i5] And if you work for yourself, you can't deduct more than [i5b] the net income [i6] of that business. [j0] Now, what if Kai's income [ti5] were higher? [j1] Say that he also sells some land, and his modified AGI is [j1b] $165,000. [j1c] That's AGI, plus [j1d] some foreign income that was left out. For most people, the two are the same. [j2] He's [j2b] $15,000 over $150,000. [j3] For each full $1,000 over, he loses $100, so that's [j3b] $1,500. [j4] And he deducts [j4b] $16,500.
 
-## Qualified overtime (overtime)
+## A warehouse worker's overtime (overtime)
 
 ```screen
-# Only the __@ti1* "half" in time and a half__ counts
-[left 38]
-image overtime 1:1 w=460
-[right]
-big @o1 Required by the __@o1b* Fair Labor Standards Act__ (FLSA)
-list plain
-- @o2 Cap: __@o2b* $12,500__ single // (__@o2c* $25,000__ joint)
-- @o3 Phase-out: __@o3b $100 per $1,000__ MAGI // over __@o3c $150,000 ($300,000 joint)__
---- @sp
-# Mia works __@ti2 240 overtime hours__ at $45
-stack @m0 max=10800 Regular rate $30 + $15 FLSA premium = $45 an hour
-- @m1 gray 7200 __@m1b=black $7,200__ ;; Regular rate (240 × $30): not deducted
-- @m2 green 3600 __@m2b* $3,600__ ;; FLSA premium (240 × $15): deducted
-text @m3 Always __@m3b* one third__ of time-and-a-half pay; all $10,800 bears FICA
---- @dt
-# Double-time pay still counts __@ti2b only half-time__
-stack @d0 max=60 Double-time hour on a $30 regular rate ($60 paid)
-- @d1 gray 30 __@d1b=black $30__ ;; Regular
-- @d2 green 15 __@d2b* $15__ ;; FLSA half
-- @d3 (hatch) 15 __@d3b=yellow $15__ ;; Excluded
-text @d4 Only the __@d4b* required FLSA premium__ qualifies
---- @ex
-# Extra pay beyond FLSA __@ti3=yellow fails__
-[left 38]
-image shifts 1:1 w=440
+# Meet a warehouse worker with __@ti1 200 hours of overtime__
+[left 42]
+image forklift 1:1 w=480
 [right]
 list plain
-- @x1 Overtime paid only by __@x1b state law__, // union contract, or employer policy
-- @x2 Any premium above __@x2b=yellow the FLSA half-time__
-- @x3 Must be __@x3b required by federal law__
---- @xm
-# Exempt workers and __@ti3b the exam rule__
+- @k1 __@k1b Mia__ earns $30 an hour
+- @k2 For overtime, she gets __@k2b $45__ // That is called time and a half
+- @k3 In 2026: 200 hours at $45 is __@k3b* $9,000__
+--- @l0
+# Only __@ti2 the half__ counts
+stack max=9000 Mia's overtime pay: $9,000
+- @l1 gray 6000 __@l1b $6,000__ ;; $30 an hour, her regular pay
+- @l2 green 3000 __@l2b $3,000__ ;; $15 an hour, the premium
+text @l3 So with time and a half, it is __@l3b* a third__ of the overtime pay
+--- @m0
+# One __@ti3 federal law__ decides what counts
 [left 38]
-image pay-stubs 1:1 w=440
+image gavel 1:1 w=440
 [right]
+big @m1 The __@m1b* Fair Labor Standards Act__
 list plain
-- @x4 __@x4b=yellow* FLSA-exempt__ salaried workers get $0
-- @x5 Exam rule: stated salary includes __@x5b* no tips // or overtime__ unless stated separately
---- @hi
-# Raise Mia's MAGI to __@ti4 $170,000__
+- @m2 It counts only the half that __@m2b this law requires__
+- @m3 Not overtime that only __@m3b=yellow a state law, a union // contract, or the employer__ asks for
+--- @n0
+# What if she gets __@ti4 double time__?
+stack max=60 One hour at $60
+- @n1 gray 30 __@n1b $30__ ;; Regular pay
+- @n2 green 15 __@n2b $15__ ;; The half in the law
+- @n3 (hatch) 15 __@n3b $15__ ;; Extra: __@n3c=yellow does not count__
+text @n4 A salaried worker who is exempt from this law // __@n4b=yellow has nothing to deduct__
+--- @o0
+# It has __@ti5 a limit__, and it shrinks, too
+table Mia, if her income were higher | Amount
+- @o0m Modified AGI | __@o0n $170,000__
+- @o1 The half of her overtime | ((@o1b $3,000))
+- @o2 $20,000 over, so 20 times $100 | ((@o2b (2,000)))
+- (total) @o3 Her deduction | ((@o3b* $1,000))
+text @o4 The most is __@o4b $12,500__, or __@o4c $25,000__ on a joint return
+--- @p0
+# On the exam, __@ti6 wages are only wages__
 [left 38]
 image w2 1:1 w=440
 [right]
-table Phase-out ($100 per $1,000 over $150k) | Amount
-- @h1 Qualified FLSA overtime premium | $3,600
-- @h2 Excess MAGI ($170,000 - $150,000) | $20,000
-- @h3 Reduction: 20 × $100 | ((@h3b=black (2,000)))
-- (total) @h4 Overtime deduction | ((@h4b $1,600))
+big @p1 Do not look for __@p1b=yellow tips or overtime__ in them
+text @p2 Unless the facts __@p2b* name them separately__
 ```
 
-Next is qualified overtime. [o1] Only the overtime premium required by the [o1b] Fair Labor Standards Act, or {FLSA|F L S A}, counts: [ti1] the "half" in time and a half. [o2] The annual cap is [o2b] $12,500 single or [o2c] $25,000 on a joint return, [o3] phasing out [o3b] $100 per thousand [o3c] above the same single and joint thresholds. [sp] Mia earns $30 regular and works [ti2] 240 federal overtime hours at $45, totaling $10,800. [m0] [m1] Her base regular pay is [m1b] $7,200, which isn't deducted. [m2] Only the extra $15 premium qualifies: [m2b] $3,600. [m3] For standard time-and-a-half pay, that premium is always [m3b] one third, and the full payout still bears FICA. [dt] Even double-time pay counts [ti2b] only half-time. [d0] On a $60 double-time hour, [d1] [d1b] $30 is base pay, [d2] [d2b] $15 is {FLSA|F L S A} half-time, [d3] and the extra [d3b] $15 above federal law is excluded. [d4] Only the [d4b] required {FLSA|F L S A} premium qualifies. [ex] Know what extra pay [ti3] fails the test. [x1] Overtime required only by [x1b] state law, a union contract, or company policy fails, [x2] just like any premium above [x2b] {FLSA|F L S A} half-time, [x3] because it isn't [x3b] required by federal law. [xm] Check [ti3b] exempt workers and the exam rule too. [x4] [x4b] {FLSA|F L S A}-exempt salaried employees get zero. [x5] And on the exam, assume stated salary has [x5b] no tips or overtime unless the facts state them separately. [hi] Raise Mia's MAGI to [ti4] $170,000: [h1] from $3,600, [h2] $20,000 over [h3] cuts [h3b] $2,000, [h4] leaving [h4b] $1,600.
+Next is overtime. [k1] [k1b] Mia works in a warehouse, and she's single. Her regular pay is $30 an hour. [k2] For overtime, she gets [k2b] $45. That's time and a half: the $30, and half of it again. [k3] In 2026, she works [ti1] 200 hours of overtime, and that's [k3b] $9,000. [l0] But only [ti2] the half counts. [l1] The first $30 of each hour is her regular pay, [l1b] $6,000 in all. [l2] The half is called the premium. It's $15 an hour, and that's [l2b] $3,000. [l3] So when you see time and a half, take [l3b] a third of the overtime pay. [m0] And it isn't just any overtime. One [ti3] federal law decides, [m1] the [m1b] Fair Labor Standards Act. [m2] You count only the half that [m2b] this law requires. [m3] If overtime is paid only because of [m3b] a state law, a union contract, or the employer's own rules, it doesn't count. [n0] So what if Mia gets [ti4] double time, $60 for an hour? [n1] [n1b] $30 is regular pay. [n2] [n2b] $15 is the half that the law requires. [n3] And the other [n3b] $15 is more than the law asks for, so it [n3c] doesn't count. [n4] Many people with a salary are exempt from this law, so they [n4b] have nothing to deduct. [o0] This deduction has [ti5] a limit, and it shrinks just like the one for tips. [o0m] Say that Mia's modified AGI is [o0n] $170,000. [o1] She starts with [o1b] $3,000. [o2] She's $20,000 over, so she loses [o2b] $2,000, [o3] and [o3b] $1,000 is left. [o4] And the most that anybody can deduct is [o4b] $12,500, or [o4c] $25,000 on a joint return. [p0] One thing about the exam. When it gives you somebody's wages, [ti6] take them as wages. [p1] Don't assume that there are [p1b] tips or overtime in there, [p2] unless the facts [p2b] name them.
 
-## The senior deduction (senior)
+## 65 or older (senior)
 
 ```screen
-# Age 65 adds __@ti1* $6,000 per person__
-[left 38]
-image retired 1:1 w=460 | @ru Ruth
+# Ruth is 68, so she gets __@ti1 $6,000__
+[left 42]
+image retired 1:1 w=500 | @q0 Ruth
 [right]
-big @r1 On top of the __@r1b additional standard deduction__
 list plain
-- @r2 Must be __@r2b 65 or older__ by December 31
-- @r3 Joint return: __@r3b* $6,000 each__ ($12,000 if both)
-- @r4 After AGI: does __@r4b=yellow* not change__ Social Security
---- @ch
-# Each $6,000 shrinks by __@ti2 6% of excess MAGI__
-chart h=500 x=50..200 y=0..7000:2000 $ xt="50 $50k, 75 $75k, 105 $105k, 175 $175k"
-- @c1 line green 50,6000 75,6000 dur=1.2
-- @c2 line green 75,6000 175,0 dur=1.8
-- @c3 line gray 175,0 200,0 dur=0.5
-- @c4 (ring@c4b) dot green 105,4200 at=120,5100 ;; Ruth: $4,200
-- @c5! arrow 165,3000 175,0 ;; Gone at $175k
-small Single filer shown. Joint phase-out runs from $150,000 to $250,000.
---- @rt
-# Ruth's 2026 __@ti3 taxable income__ (age 68, single)
-table Ruth takes the standard deduction | Amount
-- @t1 AGI and MAGI | $105,000
-- @t2 Basic standard deduction (2026) | (16,100)
-- @t3 Additional standard deduction (age 65+) | ((@t3b=black (2,050)))
-- @t4 Senior deduction: $6,000 - 6% × $30,000 | ((@t4b (4,200)))
-- (total) @t5 Taxable income | ((@t5b $82,650))
---- @it
-# Itemizers get the __@ti3b senior deduction__ too
-buckets h=200
-- @i1 ![tax-return] Standard deduction (age 68)
-  - @i2 Basic ($16,100) + __@i2b age ($2,050)__
-  - @i3 Plus __@i3b* Schedule 1-A senior deduction__
-- @i4 ![receipts] Itemizing on Schedule A
-  - @i5 Total itemized deductions (no $2,050 age add-on)
-  - @i6 Still adds __@i6b* Schedule 1-A senior deduction__
---- @cp
-# What if __@ti5 both spouses__ are 65 or older?
-[left 38]
-image grandparent 1:1 w=460
-[right]
-big @g1 Joint MAGI: __@g1b $190,000__
-list plain
-- @g2 Excess over $150,000: __@g2b $40,000__
-- @g3 __@g3b* Each $6,000__ drops by 6% of $40,000
---- @mj
-# Both spouses phase out __@ti4 together__
-table Joint MAGI: $190,000 ($40,000 over $150k) | Each | Together
-- @j1 Starting senior deduction | $6,000 | $12,000
-- @j2 Phase-out: 6% × $40,000 (each) | (2,400) | (4,800)
-- (total) @j3 Senior deduction allowed | ((@j3b=black $3,600)) | ((@j3c $7,200))
-text @j4 Disappears completely at __@j4b* $250,000__ joint MAGI
+- @q1 She was 65 __@q1b by the end of the year__
+- @q2 She does __@q2b* not have to itemize__, // and she may
+- @q3 It is on top of __@q3b the additional // standard deduction__ for age
+--- @r0
+# It shrinks by __@ti2 6%__ of the income over $75,000
+table Ruth in 2026, and she is single | Amount
+- @r1 Modified AGI | ((@r1b $105,000))
+- @r2 Over $75,000 by | ((@r2b 30,000))
+- @r3 6% of that | ((@r3b=black 1,800))
+- (total) @r4 Her deduction: $6,000 - $1,800 | ((@r4b $4,200))
+text @r5 For one person, it is __@r5b* gone at $175,000__
+--- @t0
+# So Ruth has __@ti3 two deductions for her age__
+table Ruth in 2026 | Amount
+- (total) @t1 AGI | ((@t1b $105,000))
+- @t2 Standard deduction | ((@t2b (16,100)))
+- @t3 Additional standard deduction for age | ((@t3b (2,050)))
+- @t4 Senior deduction, on Schedule 1-A | ((@t4b (4,200)))
+- (total) @t5 Taxable income | ((@t5b* $82,650))
+--- @u0
+# In a couple, __@ti4 each $6,000 shrinks__
+table Both are over 65, on a joint return | Each | Both
+- @u1 The deduction | $6,000 | ((@u1b $12,000))
+- @u2 6% of the $40,000 over $150,000 | ((@u2b (2,400))) | (4,800)
+- (total) @u3 What is left | ((@u3b $3,600)) | ((@u3c* $7,200))
+text @u1c A joint return starts to shrink at $150,000. // __@u1d They are at $190,000__
 ```
 
-Third is the senior deduction. [ru] Ruth, age 68 and single, gets an extra [ti1] $6,000 deduction. [r1] It stacks on top of the [r1b] additional standard deduction for age. [r2] A taxpayer must be [r2b] 65 or older by December 31. [r3] On a joint return, each qualifying spouse gets [r3b] $6,000, up to $12,000. [r4] Because it comes after AGI, it does [r4b] not change Social Security taxation. [ch] Each $6,000 shrinks by [ti2] 6% of MAGI over $75,000 single or $150,000 joint. [c1] Up to $75,000, it stays full, [c2] then drops straight [c3] [c5] to zero at $175,000. [c4] At $105,000, Ruth is $30,000 over, loses $1,800, and keeps [c4b] $4,200. [rt] Find Ruth's [ti3] taxable income. [t1] Start at $105,000. [t2] Subtract $16,100 basic, [t3] [t3b] $2,050 for age, [t4] and her [t4b] $4,200 senior deduction. [t5] Taxable income lands at [t5b] $82,650. [it] Itemizers get the [ti3b] senior deduction too. [i1] With the standard deduction, Ruth stacks [i2] [i2b] $2,050 for age [i3] plus [i3b] her senior deduction. [i4] If she itemizes on Schedule A, [i5] she drops the age add-on, [i6] yet still claims [i6b] the senior deduction. [cp] When [ti5] both spouses are 65 [g1] at [g1b] $190,000 MAGI, [g2] excess is [g2b] $40,000, [g3] and [g3b] each $6,000 drops 6%. [mj] Both phase out [ti4] together: [j1] each starts at $6,000, [j2] loses $2,400, [j3] keeping [j3b] $3,600, or [j3c] $7,200 total, [j4] vanishing completely at [j4b] $250,000.
+Third, people who are 65 or older have the senior deduction. This is [q0] Ruth. She's 68, so she gets [ti1] $6,000. [q1] You only have to be 65 [q1b] by the last day of the year. [q2] She can have it [q2b] whether she itemizes or not. [q3] And it's on top of [q3b] the additional standard deduction that people her age already had. [r0] This one shrinks, too, by [ti2] 6% of the income over $75,000. [r1] Ruth's modified AGI is [r1b] $105,000. [r2] So she's over by [r2b] $30,000, [r3] and 6% of that is [r3b] $1,800. [r4] Take it from $6,000, and she keeps [r4b] $4,200. [r5] If she had more income, it would keep going down, and it's [r5b] gone at $175,000. [t0] Now her whole return, with [ti3] both deductions for age. [t1] Her AGI is [t1b] $105,000. [t2] The standard deduction is [t2b] $16,100, [t3] and the additional one for her age is [t3b] $2,050. [t4] Then comes the senior deduction, [t4b] $4,200. [t5] So her taxable income is [t5b] $82,650. [u0] What if a couple are both over 65? [u1] On a joint return, they start with $6,000 each, or [u1b] $12,000. [u1c] It starts to shrink at $150,000. Say that they're [u1d] at $190,000, so they're $40,000 over. [u2] 6% of that is [u2b] $2,400, and [ti4] each of the two deductions loses that much. [u3] So each has [u3b] $3,600 left, and together that's [u3c] $7,200.
 
-## Car loan interest (car)
+## Interest on a car loan (car)
 
 ```screen
-# Car loan interest must pass __@ti1 three gates__
-stairs
-- @s1 Loan after 2024, // __@s1b first lien__? | @s1+1.5 No > Nondeductible
-- @s2 __@s2b New__ personal vehicle // under 14,000 lbs? | @s2+1.6 No > Nondeductible
-- @s3 Final assembly in // __@s3b the United States__? | @s3+1.5 No > Nondeductible
-- @s4 (end) Up to __@s4b* $10,000__ // (list VIN on return)
---- @fl
-# What __@ti2=yellow fails__ the car loan rules
-buckets h=200
-- @f1 ![old-car] Wrong vehicle or deal
-  - @f2 __@f2b=yellow* Used__ vehicles (original use must start with buyer)
-  - @f3 __@f3b=yellow* Leases__ and commercial vehicles
-- @f4 ![new-sedan] Wrong assembly plant
-  - @f5 Foreign final assembly fails, // whatever the brand badge says
-  - @f6 Check the __@f6b* VIN__ and list it on the return
---- @om
-# Omar buys a __@ti3 new U.S.-assembled SUV__
-[left 38]
-image new-suv 1:1 w=460
+# Omar borrows to buy __@ti1 a new SUV__
+[left 42]
+image new-suv 1:1 w=520
 [right]
-table Omar, single, 2026 | Interest | Qualifies?
-- @m1 New U.S.-assembled SUV (first lien) | $4,200 | __@m1b* Yes__
-- @m2 Used pickup truck (personal) | 800 | __@m2b=yellow No__
-text @m3 Cut: __@m3b* $200 per $1,000__ (or part of $1,000) // over __@m3c $100,000 MAGI ($200,000 joint)__
---- @cl
-# Watch the __@ti4=yellow "or part of $1,000"__ jump
-columns h=370 $ bare lines=2
-- @k1 gray MAGI $100,000 // __@k1b=black $4,200__ | 4200
-- @k2 green MAGI $106,000 // __@k2b $3,000__ | 3000
-- @k3 dark MAGI $106,200 // __@k3b=yellow $2,800__ | 2800
-text @k4 $6,200 over $100k counts as __@k4b=yellow* 7 chunks__ (7 × $200 = $1,400 off)
---- @mf
-# One big exception for __@ti5 filing separately__
-[left 38]
-image commuter 1:1 w=440
-[right]
-table Married filing separately | Eligible?
-- @u1 Tips, overtime, and senior | __@u1b=yellow* No__
-- @u2 Car loan interest ($100,000 MAGI) | __@u2b* Yes__
-text @u3 Car loan interest is the __@u3b* only one of the four__ open to separate filers
+list plain
+- @v1 __@v1b Omar__ is single
+- @v2 In 2026, he pays __@v2b* $4,200__ of interest // on the loan
+- @v3 The most that anybody can deduct // is __@v3b $10,000__ a return
+--- @w0
+# The loan and the car have to pass __@ti2 four tests__
+list ticks
+- (v@w1b) @w1 The loan was taken out __@w1c after 2024__
+- (v@w2b) @w2 The car __@w2c secures the loan__, as a first lien
+- (v@w3b) @w3 The car is __@w3c new__, and for personal use
+- (v@w4b) @w4 Its final assembly was __@w4c in the United States__
+text @w5 The car's __@w5b identification number__, or VIN, goes on the return
+--- @x0
+# These __@ti3=yellow do not pass__
+cards h=340
+- @x1 ![smallcar] A used car ;; __@x1b Omar is not its first user__
+- @x2 ![keys] A lease ;; __@x2b There is no loan to buy it__
+- @x3 ![car-ship] Built abroad ;; __@x3b Whatever the brand is__
+--- @y0
+# It shrinks __@ti4 the fastest__ of the four
+text @y0b Over $100,000, it loses __@y0c $200__ for each $1,000
+columns h=270 $
+- (legend) green Omar's deduction, at each modified AGI
+- @y1 $100,000 | ((@y1b 4200))
+- @y2 $106,000 // 6 times $200 comes off | ((@y2b 3000))
+- @y3 $106,200 // 7 times $200 comes off | ((@y3b=black 2800))
+text @y4 Here, __@y4b=yellow part of $1,000__ counts as a whole $1,000
 ```
 
-Fourth is personal car loan interest, which must clear [ti1] three gates. [s1] The loan must be incurred after 2024 and secured by a [s1b] first lien. [s2] It must buy a [s2b] new personal car, van, sport-utility vehicle, pickup, or motorcycle under 14,000 pounds. [s3] Final assembly must occur in [s3b] the United States. [s4] List the {VIN|V I N} on the return and deduct up to [s4b] $10,000 a year. [fl] Know what [ti2] fails the rules. [f1] [f2] [f2b] Used vehicles fail, since original use must begin with the buyer, [f3] along with [f3b] leases and commercial vehicles. [f4] [f5] Foreign final assembly fails regardless of the brand badge on the hood. [f6] Always check and report the [f6b] {VIN|V I N}. [om] Omar, single in 2026, finances a [ti3] new U.S.-assembled {SUV|S U V}. [m1] His $4,200 interest [m1b] qualifies, [m2] while $800 on a used pickup [m2b] fails. [m3] Phase-out cuts [m3b] $200 per thousand, or part, [m3c] above $100,000 single or $200,000 joint. [cl] Watch [ti4] that jump. [k1] At $100,000, Omar keeps [k1b] $4,200. [k2] At $106,000, 6 chunks cut $1,200, leaving [k2b] $3,000. [k3] At $106,200, he drops to [k3b] $2,800, [k4] because $6,200 counts as [k4b] 7 chunks, taking $1,400 off. [mf] Remember [ti5] filing separately: [u1] tips, overtime, and senior say [u1b] no, [u2] while car loans say [u2b] yes at the single threshold, [u3] the [u3b] only one open to separate filers.
+Last, the car loan. [v1] [v1b] Omar is single, and he borrows money to buy [ti1] a new {SUV|S U V}. [v2] In 2026, he pays [v2b] $4,200 of interest on that loan. [v3] The most that anybody can deduct is [v3b] $10,000 a return, so he's fine there. [w0] But there are [ti2] four tests. [w1] [w1b] He took out the loan [w1c] after 2024. [w2] [w2b] The car [w2c] secures the loan, as a first lien. So if he stops paying, that lender is first in line for the car. [w3] [w3b] The car is [w3c] new, and he bought it for personal use. [w4] [w4b] And the final assembly was [w4c] in the United States. [w5] He also has to put the car's [w5b] identification number, the {VIN|vin}, on his return. [x0] So some cars [ti3] don't pass. [x1] A used car doesn't, because [x1b] he isn't the first one to use it. [x2] A lease doesn't, because [x2b] he isn't paying off a loan. [x3] And neither does a car that was built abroad, [x3b] even by an American brand. [y0] This deduction shrinks [ti4] the fastest. [y0b] For one person, it starts at $100,000, and you lose [y0c] $200 for each $1,000 over that. [y1] At $100,000, Omar has the whole [y1b] $4,200. [y2] At $106,000, he loses 6 times $200, so he has [y2b] $3,000. [y3] And what about only $200 more? [y4] Here, [y4b] a part of $1,000 counts as a whole one. So he loses 7 times $200, and he has [y3b] $2,800.
 
 ## All four side by side (compare)
 
 ```screen
-# Caps and MAGI __@ti1 starting points__
-table Deduction (2025-2028) | Maximum cap | MAGI start
-- @c1 Qualified tips | __@c1a $25,000__ per return | __@c1b $150k / $300k__
-- @c2 Qualified overtime | __@c2a $12.5k / $25k__ | __@c2b $150k / $300k__
-- @c3 Senior (age 65+) | __@c3a $6,000__ each | __@c3b $75k / $150k__
-- @c4 Car loan interest | __@c4a $10,000__ per return | __@c4b $100k / $200k__
-small @c1 Caps and MAGI thresholds shown as single / married filing jointly.
---- @po
-# Phase-out rates and __@ti1b filing separately__
-table Deduction (2025-2028) | Phase-out rate | MFS?
-- @d1 Qualified tips | __@d1a $100 per $1,000__ | __@d1b=yellow No__
-- @d2 Qualified overtime | __@d2a $100 per $1,000__ | __@d2b=yellow No__
-- @d3 Senior (age 65+) | __@d3a 6% of excess MAGI__ | __@d3b=yellow No__
-- @d4 Car loan interest | __@d4a $200 per $1,000*__ | __@d4b* Yes__
-small @d4 *Or part of $1,000. MFS: married filing separately.
---- @km
-# Kai and Mia's __@ti4 Schedule 1-A__ (joint, 2026)
-[left 38]
-image couple 1:1 w=440 | @km1 Kai | @km1+0.3 Mia
+# What if a couple __@ti1 files separately__?
+table Married, on a separate return | Can you take it?
+- @z1 Tips | ((@z1b=black No))
+- @z2 Overtime | ((@z2b=black No))
+- @z3 65 or older | ((@z3b=black No))
+- @z4 Car loan interest | ((@z4b* Yes))
+text @z5 The first three also need __@z5b a Social Security number__ on the return
+--- @za
+# Where each one __@ti2 starts to shrink__
+table Modified AGI over | The most | One person | Joint return
+- @zb Tips | __@zb1 $25,000__ | __@zb2 $150,000__ | $300,000
+- @zc Overtime | __@zc1 $12,500__ | __@zc2 $150,000__ | $300,000
+- @zd 65 or older | __@zd1 $6,000__ each | __@zd2 $75,000__ | $150,000
+- @ze Car loan interest | __@ze1 $10,000__ | __@ze2 $100,000__ | $200,000
+small @zc1 Overtime: the most on a joint return is $25,000.
+--- @zf
+# And __@ti3 how fast__
+table Over that amount | It goes down by
+- @zg Tips, and overtime | __@zg1 $100__ for each full $1,000
+- @zh 65 or older | __@zh1 6%__ of it, for each person
+- @zi Car loan interest | __@zi1 $200__ for each $1,000, __@zi2* or part of it__
+--- @zj
+# Kai and Mia __@ti4 get married__
+[left 40]
+image couple 1:1 w=480
 [right]
-table Both under 65 (AGI: $180,000) | Amount
-- @j1 Voluntary tips (Kai) | $14,000
-- @j2 FLSA overtime premium (Mia) | 3,600
-- @j3 New U.S. car loan interest | 2,400
-- (total) @j4 Total Schedule 1-A | ((@j4b $20,000))
---- @jt
-# From AGI to __@ti2 taxable income__
-bridge h=440 min=100000 max=190000 $
-- @b1 (start) AGI | ((@b1b=black 180000))
-- @b2 Standard // deduction | -32200
-- @b3 Schedule // 1-A | ((@b3b -20000))
-- @b4 (total) Taxable // income | ((@b4b 127800))
-text @b5 AGI stays __@b5b* $180,000__ (below both joint thresholds)
---- @tr
-# Three exam traps to __@ti3=yellow spot fast__
-table The trap | The rule
-- @t1 Putting Schedule 1-A above AGI | Goes __@t1b* below AGI__; AGI stays untouched
-- @t2 Deducting full overtime pay // or mandatory service charges | Only __@t2b=yellow* FLSA half-time__ and // __@t2c* voluntary__ tips count
-- @t3 Barring separate filers // from car loan interest | Car loan interest __@t3b* allows__ // married filing separately
+table Their joint return for 2026 | Amount
+- @zk Kai's tips | ((@zk1 $18,000))
+- @zl The half of Mia's overtime | ((@zl1 3,000))
+- @zm Interest on their car loan | ((@zm1 2,400))
+- (total) @zn Schedule 1-A | ((@zn1* $23,400))
+--- @zo
+# From __@ti5 AGI__ to taxable income
+bridge h=400 min=40000 max=140000 $
+- @zp (start) AGI | ((@zp1=black 130000))
+- @zq Standard // deduction | ((@zq1 -32200))
+- @zr Schedule // 1-A | ((@zr1 -23400))
+- @zs (total) Taxable // income | ((@zs1 74400))
+text @zt Nothing shrinks, because their AGI is __@zt1 far below all of the limits__
 ```
 
-Compare caps and MAGI [ti1] starting points. [c1] Tips cap at [c1a] $25,000 per return, [c1b] starting highest on the table. [c2] Overtime caps at [c2a] half that single or full on joint returns, [c2b] using the same thresholds. [c3] Senior adds [c3a] $6,000 per qualifying spouse, [c3b] starting lowest of all four. [c4] Car loans cap at [c4a] $10,000, [c4b] sitting right in the middle. [po] Next compare phase-out rates and [ti1b] filing separately. [d1] Tips drop [d1a] $100 per thousand, [d1b] barred on separate returns. [d2] Overtime matches at [d2a] that rate, also [d2b] barred. [d3] Senior drops [d3a] 6% of excess MAGI, also [d3b] barred. [d4] Car loans drop [d4a] $200 per thousand or part, and say [d4b] yes. [km] Now total [km1] Kai and Mia's [ti4] {Schedule 1-A|Schedule one A} on a joint return, both under 65 with $180,000 AGI. [j1] Kai has $14,000 voluntary tips, [j2] Mia has $3,600 {FLSA|F L S A} overtime, [j3] plus $2,400 car loan interest, [j4] totaling [j4b] $20,000. [jt] Move [ti2] from AGI to taxable income. [b1] Start at [b1b] $180,000, safely below joint thresholds. [b2] Subtract the $32,200 standard deduction, [b3] then [b3b] $20,000 from {Schedule 1-A|Schedule one A}. [b4] Taxable income is [b4b] $127,800, [b5] while AGI stays untouched at [b5b] $180,000. [tr] Keep three traps ready to [ti3] spot fast. [t1] Keep {Schedule 1-A|Schedule one A} [t1b] below AGI. [t2] Take only [t2b] {FLSA|F L S A} half-time and [t2c] voluntary tips. [t3] And car loan interest [t3b] allows married filing separately.
+Now put them side by side. What if a married couple [ti1] files separate returns? [z1] Then there's [z1b] no deduction for tips, [z2] [z2b] none for overtime, [z3] and [z3b] none for being 65. [z4] But they can [z4b] still deduct the interest on a car loan. [z5] Those first three also need [z5b] a Social Security number on the return. [za] Next, here's where each one [ti2] starts to shrink. [zb] For tips, the most is [zb1] $25,000, and it starts at [zb2] $150,000 for one person. [zc] For overtime, the most is [zc1] $12,500, and it starts at [zc2] the same place. [zd] For people who are 65, it's [zd1] $6,000 each, and it starts the lowest, at [zd2] $75,000. [ze] And for a car loan, it's [ze1] $10,000, from [ze2] $100,000. On a joint return, every starting point doubles. [zf] And [ti3] how fast do they go down? [zg] Tips and overtime lose [zg1] $100 for each full $1,000. [zh] The one for age loses [zh1] 6%. [zi] And car loan interest loses [zi1] $200 for each $1,000, [zi2] or part of it. [zj] Let's finish with one whole return. In December of 2026, Kai and Mia [ti4] get married, so they can file a joint return for the year. [zk] He has [zk1] $18,000 of tips. [zl] The half of her overtime is [zl1] $3,000. [zm] And they pay [zm1] $2,400 of interest on a new car. [zn] That's [zn1] $23,400 on {Schedule 1-A|Schedule one A}. [zo] Their [ti5] AGI is [zp] [zp1] $130,000. [zt] That's far below [zt1] all of the limits, so nothing shrinks. [zq] Take off the standard deduction, [zq1] $32,200, [zr] and then [zr1] the $23,400. [zs] And their taxable income is [zs1] $74,400.
 
-## Six things to keep (recap)
+## Four deductions on one screen (recap)
 
 ```screen
-# Schedule 1-A deductions, __@ti1 at a glance__
+# Four deductions, __@ti1 for 2025 through 2028__
 recap
-- @r1 :file-spreadsheet: Schedule 1-A | 2025-2028, __@k1* below AGI__, with or without itemizing
-- @r2 :coins: Qualified tips | Voluntary only: __@k2* $25,000 cap__, no SSTB or fees
-- @r3 :clock: Qualified overtime | __@k3* FLSA half-time__: $12.5k single, $25k joint
-- @r4 :user-round-check: Senior deduction | __@k4* $6,000 each__ at 65+, on top of age standard
-- @r5 :car: Car loan interest | __@k5* $10,000 cap__, new U.S.-assembled, first lien, VIN
-- @r6 :split: Filing separately | Barred on first three; __@k6=yellow* allowed on car loans__
+- @ra :file-text: Where they go | On Schedule 1-A, __@ra1* after AGI__
+- @rb :coins: Tips | Only what the customer __@rb1* chooses to pay__
+- @rc :clock: Overtime | Only __@rc1* the half__ that federal law requires
+- @rd :user-round: 65 or older | __@rd1* $6,000 each__, less 6% of the income over
+- @re :car: Car loan interest | A new car, put together __@re1* in the United States__
+- @rf :split: Separate returns | __@rf1=yellow Only the car loan__ works there
 ```
 
-Here's {Schedule 1-A|Schedule one A} [ti1] at a glance. [r1] All four run 2025 through 2028 and sit [k1] below AGI, whether you itemize or not. [r2] Qualified tips cap at [k2] $25,000 voluntary only, with no service fees or SSTBs. [r3] Qualified overtime counts only [k3] {FLSA|F L S A} half-time, up to $12,500 single or $25,000 joint. [r4] Senior adds [k4] $6,000 per spouse at age 65, over the age standard deduction. [r5] Car loan interest caps at [k5] $10,000 on a new U.S.-assembled personal vehicle with a first lien and {VIN|V I N}. [r6] And married filing separately is barred on the first three, yet [k6] allowed on car loans.
+Here's the whole thing. You can take these four deductions [ti1] for 2025 through 2028. [ra] They come off [ra1] after AGI, whether you itemize or not. [rb] A tip is only what the customer [rb1] chooses to pay. [rc] For overtime, count only [rc1] the half, and only when federal law requires it. [rd] Each person who's 65 or older has [rd1] $6,000, less 6% of the income over the starting point. [re] For a car loan, the car has to be new, and put together [re1] in the United States. [rf] And if a married couple files separately, [rf1] only the car loan is left.
 
 ## Where to go next (outro)
 
-[links] Check what qualifies, apply the exact MAGI phase-out, and keep all four below AGI on {Schedule 1-A|Schedule one A}. [next] In the next video, we'll look at the QBI deduction above the income limits, working through the W-2 wage and property guardrails and SSTB phase-ins.
+[links] So when a question gives you tips, overtime, or a car loan, first ask which part of it counts. Only then look at the income, and see how much is left. [next] In the next video, we'll go back to the deduction for business owners, and see what happens when their income is above the limits. [date] Great work today.
