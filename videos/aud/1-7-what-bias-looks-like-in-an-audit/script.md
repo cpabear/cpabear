@@ -1,344 +1,325 @@
 ---
 number: 1.7
 title: What bias looks like // in an audit
-subtitle: Five hidden traps, tight budgets, and how a team pushes back
+subtitle: One careful auditor, five biases, and what helps
 bear: journal
 voice: Boyd
 spoken: shine
 links: Professional Skepticism and Professional Judgment: the chapter, practice questions, and a simulation
 ---
 
-## Bias hides inside normal work (hook)
+## A mistake that you don't notice (hook)
 
 ```screen
-# Unconscious bias sounds like __@ti1 good sense__
-[left 40]
-image cognitive-bias-anchor 1:1 w=500
-[right]
-big __@bi* Unconscious bias__
-list plain
-- @b1 A systematic error // __@b1b in how you think__
-- @b2 Rarely noticed // __@b2b=yellow while it happens__
-- @b3 Bends judgment // __@b3b without anyone trying__
---- @who
-# Meet the audit of __@ti2 Grizzly Manufacturing Inc.__
+# Bias is a mistake __@ti1 that you don't notice__
 [left 38]
-image factory 1:1 w=480
+image covered-eyes 1:1 w=480
 [right]
-big @gr Grizzly Manufacturing Inc.
 list plain
-- @g1 Makes __@g1b industrial pumps__
-- @g2 Private company, audited under __@g2b* GAAS__ // (generally accepted auditing standards)
-- @g3 Audited by __@g3b Bear Partners LLP__ // for five years
---- @why
-# Why smart auditors __@ti3=yellow still miss things__
-cards h=200
-- @w1 ![cognitive-bias-anchor] __@w1b Anchoring__ ;; Sticking too close // to last year
-- @w2 ![aging-piles] __@w2b Confirmation__ ;; Explaining away // what disagrees
-- @w3 ![overtime] __@w3b Pressure__ ;; Tight hours // and deadlines
+- @a1 It is a mistake in __@a2 how you think__
+- @a3 It feels like __@a4=yellow good sense__
+- @a5 Careful auditors __@a6* have it, too__
+--- @ex
+# How much of the United Nations __@ti2 is in Africa__?
+[left 50]
+columns h=430
+- @w1 The wheel // showed 10 | ((@w2=black 25%))
+- @w3 green The wheel // showed 65 | ((@w4 45%))
+[right]
+big @g1 First, a __@g2 wheel of numbers__
+text @g1 They spun it, // and people saw where it stopped
+big @g3 Then, the question
+text @g3 This is the guess __@g4 in the middle__
+small @g3 Amos Tversky and Daniel Kahneman, // Science, September 27, 1974
+--- @no
+# A number can __@ti3=yellow pull you__, even a silly one
+[left 38]
+image lottery-balls 1:1 w=450
+[right]
+list
+- (x@n1) @n1 Some were paid for good guesses: // __@n2=yellow it didn't help__
+- (v@n3) @n3 Auditors have a number, too: // __@n4* last year's__
 ```
 
-Unconscious bias is one of the easiest ways to fail an audit without skipping a checklist. [bi] It is [b1] a systematic error [b1b] in how you think, [b2] and you rarely notice [b2b] while it happens. On an audit, bias usually sounds like [ti1] good sense, [b3] bending judgment [b3b] without anyone trying. [who] We will follow one Year 2 audit for [ti2] [gr] Grizzly Manufacturing. [g1] It makes [g1b] industrial pumps. [g2] It is private, so its audit follows generally accepted auditing standards, or [g2b] GAAS. [g3] Our firm, [g3b] Bear Partners, has audited it for five years. [why] We will see why smart auditors [ti3] still miss big misstatements, from [w1] [w1b] sticking too close to last year, to [w2] [w2b] explaining away contrary clues, to [w3] [w3b] rushing under pressure. [title] In this video, we will watch [anchor] anchoring on an estimate, [confirm] confirmation bias on customer replies, and [three] three more biases on the same audit. Then we cover [unbiased] unbiased risk assessment, [pressure] threats and deadlines, [firm] what the firm must fix, and [structure] the safeguards that work.
+Bias is a mistake [ti1] that you don't notice. [a1] It's a mistake in [a2] how you think, [a3] and while you're making it, it feels like [a4] good sense. [a5] Even careful auditors [a6] have it. [ex] Here's a famous test. Two psychologists asked people what percentage of the countries in the United Nations [ti2] is in Africa. [g1] But first, they spun [g2] a wheel of numbers. [g3] Then people made their guess. [w1] For those who saw the wheel stop at 10, the guess [g4] in the middle was [w2] 25%. [w3] And for those who saw 65, it was [w4] 45%. [no] The wheel knew nothing about Africa, and [ti3] it still pulled their answers. [n1] Some of them were paid for good guesses, and [n2] it didn't help. [n3] Now, auditors nearly always have a number in front of them. It's [n4] last year's. [title] In this video, we'll follow [team] one careful auditor through a whole audit. She'll hold on to [anchor] last year's number, [confirm] explain away three letters, and [three] make three more mistakes. Then we'll see [unbiased] how to plan without a bias, [pressure] who's pushing her, [firm] what her firm has to fix, [structure] and what her team can do.
 
-## Anchoring on last year's number (anchor)
+## Nora is good at her job (team)
 
 ```screen
-# Anchoring ties you to __@ti1 the starting point__
+# Grizzly Manufacturing Inc. __@ti1 makes pumps__
+[left 38]
+image well-pump 1:1 w=470
+[right]
+list plain
+- @t1 It is private, so its audit follows __@t2* GAAS__
+- @t3 We have been its auditors // for __@t4 five years__
+- @t5 Nora __@t6 runs the tests__
+small @t2 GAAS: generally accepted auditing standards
+```
+
+Grizzly Manufacturing [ti1] makes pumps. [t1] It's a private company, so its audit follows [t2] GAAS, which means generally accepted auditing standards. [t3] We've been its auditors for [t4] five years. [t5] And Nora, on our team, [t6] runs the tests. She's honest, and she works hard. Watch what happens to her anyway.
+
+## She holds on to last year's number (anchor)
+
+```screen
+# How much will customers __@ti1=yellow never pay__?
+table Grizzly Manufacturing Inc. | Year 1 | Year 2
+- @r1 Customers owe | $5,000,000 | __@r2 $5,000,000__
+- @r4 The allowance | @r5 __@r5b $100,000__ | @r6 __@r6b* $110,000__
+text @r7 The allowance is what the company // __@r8 doesn't expect to collect__
+--- @nl
+# Nora starts from __@ti2 last year's number__
 [left 40]
 image cognitive-bias-anchor 1:1 w=500
 [right]
-big __@an* Anchoring bias__
+big @q1 "Up 10%. __@q2=yellow That looks fine__."
 list plain
-- @a1 Start from __@a1b an early number__
-- @a2 Adjust __@a2b=yellow too little__ // when facts change
---- @all
-# Look at the __@ti2 allowance for credit losses__
-table Grizzly Manufacturing Inc. | Year 1 | Year 2 (client)
-- @r1 Accounts receivable | $5,000,000 | $5,000,000
-- @r2 Allowance for credit losses | ((@y1=black $100,000)) | ((@y2 $110,000))
-- @r3 Share of receivables | 2% | 2.2%
-text @n1 Nora thinks: __@n1b=yellow "Up 10% from last year, looks safe"__
---- @age
-# Look at __@ti3 what changed__ in Year 2
-[left 38]
-image aging-piles 1:1 w=480
+- @q3 This is __@q3b* anchoring bias__
+- @q4 You start from one number, and // __@q5=yellow you don't move far enough__ from it
+--- @ag
+# But what __@ti3 happened this year__?
+[left 40]
+image aging-piles 3:2 w=560
 [right]
-big @ag1 Year 2 receivables aging
 list plain
-- @ag2 Current accounts: __@ag2b $4,500,000__
-- @ag3 Two troubled buyers // over 90 days: __@ag3b=yellow $500,000__
-- @ag4 Expected loss on troubled buyers: __@ag4b 40%__
---- @reb
-# Rebuild the estimate from __@ti4 Year 2 facts__
-table Year 2 aging | Balance | Loss rate | Allowance
-- @g1 Current | $4,500,000 | 2% | $90,000
-- @g2 Over 90 days | $500,000 | 40% | __@g2b $200,000__
-- (total) @g3 Fresh estimate | $5,000,000 | | ((@g3b $290,000))
---- @gap
-# Anchoring hid a __@ti5=yellow $180,000 gap__
+- @h1 Most customers pay on time, // and they owe __@h2 $4,500,000__
+- @h3 Two are over 90 days late, // and they owe __@h4=yellow $500,000__
+--- @cl
+# So start from __@ti4 this year's facts__
+table Who owes it | Amount | We expect to lose | Allowance
+- @c1 Customers on time | $4,500,000 | @c2 __@c2b 2%__ | @c3 __@c3b $90,000__
+- @c4 The two late ones | $500,000 | @c5 __@c5b 40%__ | @c6 __@c6b $200,000__
+- (total) @c7 Together | $5,000,000 | | ((@c8 $290,000))
+--- @gp
+# The allowance is __@ti5=yellow $180,000 too low__
 columns h=440 $
-- @c1 Year 1 // allowance | 100,000
-- @c2 Year 2 // client book | 110,000
-- @c3 green Year 2 // fresh estimate | ((@c3b 290,000))
-text @c4 Management's allowance is __@c4b=yellow* $180,000 too low__
+- @d1 Last year | 100000
+- @d2 This year, // on the books | ((@d2b=black 110000))
+- @d3 green This year's // facts | ((@d3b 290000))
+text @d4 Look at this year first, __@d5* and at last year second__
 ```
 
-Start with [an] anchoring bias. [a1] You latch onto [a1b] a starting number, like last year's balance or management's estimate, [a2] and adjust [a2b] too little when conditions shift. Your workpaper stays chained to [ti1] that starting point. [all] Watch it on Grizzly's [ti2] allowance for credit losses. [r1] Receivables are $5,000,000 in both years. [r2] Last year's allowance was [y1] $100,000, [r3] or 2%. This year, management booked [y2] $110,000, or 2.2%. [n1] Nora, our senior, checks last year and thinks, [n1b] "Up 10%, looks safe." [age] Now throw out last year and check [ti3] [ag1] what changed in Year 2. [ag2] Current receivables are [ag2b] $4,500,000. [ag3] But two big distributors fell over 90 days past due, owing [ag3b] $500,000. [ag4] Their expected loss rate is [ag4b] 40%. [reb] Rebuild from [ti4] Year 2 facts. [g1] $4,500,000 at 2% gives $90,000. [g2] $500,000 at 40% adds [g2b] $200,000. [g3] Together, the fresh estimate is [g3b] $290,000. [gap] Compare the three bars. [c1] Year 1 was $100,000. [c2] The client booked $110,000. [c3] Current credit facts call for [c3b] $290,000. [c4] Anchoring hid a [ti5] [c4b] $180,000 gap.
+Start with what customers owe. [r1] Grizzly's customers owe it $5 million, [r2] the same as last year. Some of that will [ti1] never come in. [r4] So there's an allowance, [r7] which is the part that Grizzly [r8] doesn't expect to collect. [r5] Last year, it was [r5b] $100,000. [r6] This year, Grizzly says [r6b] $110,000. [nl] Is that enough? Nora opens [ti2] last year's file, and thinks, [q1] it's up 10%, so [q2] that looks fine. [q3] This is [q3b] anchoring bias. [q4] You start from one number, and [q5] you don't move far enough away from it. You're like a boat on its anchor. [ag] What she didn't ask is what [ti3] happened this year. [h1] Most customers pay on time, and they owe [h2] $4,500,000. [h3] But two big ones are more than 90 days late, and they owe [h4] $500,000. [cl] So let's work it out from [ti4] this year's facts. [c1] For the customers who pay on time, [c2] we expect to lose [c2b] 2%. [c3] That's [c3b] $90,000. [c4] For the two late ones, [c5] we expect to lose [c5b] 40%. [c6] That's [c6b] $200,000. [c7] Together, it's [c8] $290,000. [gp] [d1] Last year's number was $100,000, [d2] and Grizzly's new one is [d2b] right next to it. [d3] But the facts say [d3b] $290,000. [ti5] So the allowance is $180,000 too low. [d4] Look at this year first, [d5] and at last year second.
 
-## Seeing only what agrees (confirm)
+## Three letters that don't fit (confirm)
 
 ```screen
-# Confirmation bias favors __@ti1 what you expect__
-stack max=40 40 customer confirmations sent
-- @s1 gray 37 ((@s1b=black 37 agreed)) ;; Matches client books
-- @s2 green 3 ((@s2b 3 lower)) ;; $85,000 less than recorded
-list plain
-- @s3 Nora expected __@s3b healthy sales growth__
-- @s4 She blames __@s4b=yellow "timing"__ and stops looking
---- @cf
-# Look at what __@ti2 those three replies__ mean
-table | What Nora praised | What she dismissed
-- @f1 Evidence | 37 clean replies | __@f1b=yellow 3 lower balances__
-- @f2 Meaning | Supports her view | __@f2b* Possible fake // or early sales__
-text @f4 __@f4b* Confirmation bias__: favoring friendly clues // and explaining away the rest
---- @rec
-# What a skeptical auditor __@ti3 does next__
+# Nora writes to __@ti1 40 customers__
 [left 38]
-image magnifier 1:1 w=460
+image letter-desk 1:1 w=480
 [right]
-list ticks
-- @rc1 Reconcile __@rc1b* every exception__
-- @rc2 Check __@rc2b shipping records__ // and delivery dates
-- @rc3 Trace __@rc3b cash receipts__ // and credit memos
+big @s0 "How much do you owe?"
+blocks pace=0.03 40
+- @s1 gray 37
+- @s2 green 3
+list plain
+- @s1b 37 say that the books are right
+- @s2b* 3 say __@s2b* less__
+- @s3 Those 3 owe __@s4=yellow $85,000 less__ in all
+--- @wy
+# She expects __@ti2 a good year__
+[left 38]
+image salesperson 1:1 w=480
+[right]
+list
+- (v@x1) @x1 37 say yes: "__@x2 Just as I thought__"
+- (x@x3) @x3 3 say no: "__@x4=yellow Oh, that's just the mail__"
+text @x5 This is __@x6* confirmation bias__: // you like what agrees with you, // and __@x7=yellow explain away__ what doesn't
+--- @wh
+# Why would a customer __@ti3 owe less__?
+cards h=200
+- @y1 ![postbox] They just paid ;; The check is // __@y1b in the mail__
+- @y2 ![january-returns] They sent some back ;; And it is // __@y2b=yellow not in the books__
+- @y3 ![empty-lot] They never bought it ;; The sale // __@y3b=yellow isn't real__
+--- @vt
+# It is __@ti4=yellow not a vote__
+[left 38]
+image shipping-log 1:1 w=460
+[right]
+big @z0 Check __@z0b* all three__ letters
+list plain
+- @z1 Did the money come __@z1b in January__?
+- @z2 Did the pumps __@z2b go out__?
+- @z3 Did any __@z3b come back__?
 ```
 
-Next, watch Nora test sales. [s3] In planning, she decided a new distributor explained [s3b] strong Year 2 sales growth. [s1] The team sends 40 customer confirmations, and [s1b] 37 match Grizzly's books. [s2] Three come back [s2b] $85,000 lower in total. [s4] Nora blames [s4b] "timing" and moves on, highlighting the 37 matches. [cf] That is [f4] [f4b] confirmation bias: [ti1] favoring evidence that fits what you expect, and explaining away what disagrees. [f1] She focused on 37 clean replies and brushed aside [ti2] [f1b] three lower balances. [f2] Yet lower balances from customers are the exact warning sign of [f2b] fictitious or overstated sales. [rec] So what should Nora [ti3] do next? [rc1] Never vote 37 to 3; reconcile [rc1b] every exception. [rc2] Pull independent [rc2b] shipping records and delivery dates, [rc3] and trace [rc3b] cash receipts and credit memos after year-end.
+Next, sales. Nora wants to know if they're real, so she writes to [ti1] 40 customers, [s0] and asks what they owe. [s1] [s1b] 37 of them say that the books are right. [s2] [s2b] Three say that they owe less. [s3] Together, that's [s4] $85,000 less. [wy] Now, the sales manager told Nora that it was [ti2] a good year, and she believes it. [x1] So she sees 37 that say yes, and thinks, [x2] just as I thought. [x3] And the three that say no? [x4] Oh, that's just the mail. [x5] This is [x6] confirmation bias. You like what agrees with you, and you [x7] explain away what doesn't. [wh] So why would a customer [ti3] owe less than the books say? [y1] Maybe they just paid, and the check is [y1b] in the mail. That's fine. [y2] Maybe they sent some pumps back, and nobody [y2b] put that in the books. [y3] Or maybe they never bought them, and [y3b] the sale isn't real. Nora picked the only one that does no harm, and she didn't check. [vt] 37 to 3 [ti4] is not a vote. [z0] You check [z0b] all three letters. [z1] Did the money come in [z1b] in January? [z2] Did the pumps really [z2b] go out? [z3] And did any of them [z3b] come back?
 
-## Three more traps on the same audit (three)
+## Three more, on the same job (three)
 
 ```screen
-# Availability bias chases __@ti1 vivid stories__
+# She has just read __@ti1 a scary story__
 [left 38]
 image newspaper 1:1 w=480
 [right]
-big __@av* Availability bias__
 list plain
-- @av1 Overweighting what is // __@av1b recent or vivid__
-- @av2 Just read about // __@av2b hospital payroll fraud__
-- @av3 Over-audits Grizzly Manufacturing Inc.'s // __@av3b=yellow quiet payroll__
+- @v1 Payroll fraud, __@v2 at a hospital__
+- @v3 So she spends __@v4=yellow two extra days // on the payroll__ of Grizzly Manufacturing Inc.
+- @v5 Nothing there __@v6 has changed__
+text @v7 This is __@v8* availability bias__
 --- @ov
-# Overconfidence skips __@ti2 planned steps__
+# "I know __@ti2=yellow this client__"
 [left 38]
-image careless 1:1 w=480
+image follow-one-case 1:1 w=500
 [right]
-big __@ov1* Overconfidence bias__
 list plain
-- @ov2 Overrating __@ov2b your own knowledge__
-- @ov3 Five years on this client, // assumes __@ov3b nothing changed__
-- @ov4 Skips a walkthrough, // __@ov4b=yellow misses a new ERP__
-small @ov4 ERP: enterprise resource planning system
+- @o1 A walkthrough __@o2 follows one sale__ // from start to end
+- @o3 After five years, __@o4=yellow she skips it__
+- @o5 But it got __@o6 new software__ in May
+text @o7 This is __@o8* overconfidence bias__
 --- @au
-# Automation bias trusts __@ti3 the clean printout__
-[left 42]
-image ai-schedule-magnifier 4:3 w=510
+# The tool matched 100%. __@ti3=yellow Of what__?
+[left 32]
+image ai-schedule-magnifier 1:1 w=420
 [right]
-big __@au1* Automation bias__
-list plain
-- @au2 Over-relying on __@au2b systems, // analytics, or AI tools__
-- @au3 AI matches __@au3b 100% of inventory__
-- @au4 Trap: left out // __@au4b=yellow* the second warehouse__
-small @au2 AI: artificial intelligence
---- @ask
-# Ask one question of __@ti4 every system report__
+stack max=3200 $3,200,000 of pumps, in two warehouses
+- @m1 green 2400 __@m1b $2,400,000__ ;; The tool saw this, // and matched all of it
+- (hatch) @m2 800 __@m2b=yellow $800,000__ ;; The second warehouse // was not in its file
+text @m3 This is __@m4* automation bias__: // you trust it because a computer said it
+--- @ck
+# So ask __@ti4 two questions__
+table Of any report from a system | How to check
+- @k1 Is it __@k1b complete__? | @k2 __@k2b* Compare its total__ with the books
+- @k3 Is it __@k3b accurate__? | @k4 __@k4b* Work out some of it__ yourself
+text @k5 In this one, the total was __@k6=yellow $800,000 short__
+```
+
+There are three more, all in the same week. On Monday, Nora read [ti1] a story in the news. [v1] Somebody stole the payroll money [v2] at a hospital. [v3] So she spends [v4] two extra days on Grizzly's payroll, [v5] where nothing [v6] has changed. So there's less time for what customers owe. [v7] This is [v8] availability bias. Whatever you heard about last feels like the biggest risk. [ov] On Tuesday, there's a walkthrough to do. [o1] That's when you [o2] follow one sale through the company, from start to end. [o3] But after five years, Nora thinks, [ti2] I know this client, [o4] and she skips it. [o5] So she doesn't find out that Grizzly got [o6] new software in May. [o7] This is [o8] overconfidence bias. [au] And on Wednesday, an AI tool checks Grizzly's list of pumps, and says that it matched 100%. But 100% [ti3] of what? [m1] The tool saw [m1b] $2,400,000 of pumps. [m2] There's another [m2b] $800,000 in a second warehouse, and it wasn't in the file that the tool got. [m3] This is [m4] automation bias. You trust it because a computer said it. [ck] So for a report from any system, ask [ti4] two questions. [k1] Is it [k1b] complete? [k2] [k2b] Compare its total with the books. [k3] And is it [k3b] accurate? [k4] [k4b] Work out some of it yourself. [k5] Here, the total was [k6] $800,000 short, and she never looked.
+
+## Ask more than one person (unbiased)
+
+```screen
+# Did the new competitor __@ti1 hurt sales__?
 [left 38]
-image desk 1:1 w=470
+image review-talk 1:1 w=500
 [right]
-big @q1 How do I know this is // __@q1b* complete and accurate__?
+big @e0 The CFO says, // "__@e1=yellow No, not at all__"
+list plain
+- @e2 If you ask only the CFO, // that is __@e3 all you will hear__
+- @e4 In writing, it is still // __@e5=yellow the same person__
+small @e0 CFO: chief financial officer
+--- @ot
+# So ask people __@ti2 who would know__
+table Who we ask | What they say
+- @p1 The CFO | No change
+- @p2 The sales managers | @p3 __@p3b=yellow* We cut our prices__
+- @p4 A trade magazine | @p5 __@p5b=yellow* Pump prices are falling__
+text @p6 So the risk is that the pumps are on the books // for __@p7 more than they will sell for__
+--- @ru
+# GAAS says to look for __@ti3 both kinds__
+buckets h=190
+- @u1 ![checklist] __@u1b Corroborative__
+  - @u2 It agrees with // what you were told
+  - @u3 __@u3b=yellow Don't look only__ for this
+- @u4 ![megaphone] __@u4b* Contradictory__
+  - @u5 It doesn't agree
+  - @u6 __@u6b=yellow Don't leave it out__
+```
+
+Bias can get into the plan, too, before you test anything. Say that Grizzly has a new competitor. Did it [ti1] hurt sales? [e0] The chief financial officer, or CFO, says, [e1] no, not at all. [e2] And if you ask only the CFO, [e3] that's all you'll hear. [e4] You could get it in writing, but it's still [e5] the same person. [ot] So ask other people [ti2] who would know. [p1] The CFO said no change. [p2] You ask the sales managers, [p3] and they say, [p3b] we cut our prices. [p4] You read a magazine about the industry, [p5] and it says that [p5b] pump prices are falling. [p6] Now you've found a risk. Grizzly's pumps may be on the books for [p7] more than they'll sell for. [ru] GAAS has a rule about this. When you look for risks, you have to be open to [ti3] both kinds of evidence. [u1] One is called [u1b] corroborative. [u2] It agrees with what you were told, [u3] and you [u3b] can't look only for that. [u4] The other is called [u4b] contradictory. [u5] It doesn't agree, [u6] and you [u6b] can't leave it out.
+
+## Somebody is pushing (pressure)
+
+```screen
+# Each push __@ti1 has a name__
+table What is going on | The threat
+- @f1 It pays a big part of __@f1a our fees__ | @f2 __@f2b* Self-interest__
+- @f3 The CFO is __@f3a an old friend__ | @f4 __@f4b* Familiarity__
+- @f5 "We could __@f5a find a new auditor__" | @f6 __@f6b* Undue influence__
+- @f7 We check __@f7a our own firm's work__ | @f8 __@f8b* Self-review__
+--- @hr
+# And then there is __@ti2 the budget__, in hours
+columns h=430
+- @i1 Last year // took | 400
+- @i2 This year's // budget | ((@i2b=black 380))
+- @i3 green This year's // work needs | ((@i3b 460))
+text @i4 The team is __@i5=yellow 80 hours short__
+--- @xc
+# None of this is __@ti3=yellow an excuse__
+[left 38]
+image sticky-notes 1:1 w=480
+[right]
+list plain
+- @l1 The __@l1b money__ is tight
+- @l2 The report __@l2b is due__
+- @l3 We want to __@l3b keep the client__
+text @l4 You still need __@l4b* enough good evidence__
+```
+
+Nora's mistakes didn't come only from Nora. Some things push her to stop asking, and [ti1] each one has a name. [f1] If Grizzly pays a big part of [f1a] our fees, [f2] that's [f2b] self-interest. [f3] If its CFO is [f3a] an old friend, [f4] that's [f4b] familiarity. [f5] If somebody says, [f5a] "We could find a new auditor," [f6] that's [f6b] undue influence. [f7] And if we have to check [f7a] work that our own firm did, [f8] that's [f8b] self-review. Nobody likes to find their own mistakes. [hr] And then there's [ti2] the budget. This one comes from her own firm. [i1] Last year's audit took 400 hours. [i2] This year, our firm cut every budget by 5%, so Nora got [i2b] 380. [i3] But with the new software, and the late customers, the work needs [i3b] 460. [i4] So she's [i5] 80 hours short, and that's when people start to skip things. [xc] The rules are strict here. [l1] The [l1b] money may be tight, [l2] the report [l2b] may be due, [l3] and we all want to [l3b] keep the client. [ti3] None of that is an excuse. [l4] You still need [l4b] enough good evidence.
+
+## What the firm has to fix (firm)
+
+```screen
+# Nora can't fix the budget. __@ti1 The firm can__
+table If the firm audits | The rules for the firm
+- @b1 Private companies | @b2 __@b2b* SQMS 1__, from the AICPA
+- @b3 Public companies | @b4 __@b4b* QC 1000__, from the PCAOB
+text @b5 Both start with __@b6 the firm's leaders__
+small @b2 Statement on Quality Management Standards 1, from the American Institute of CPAs // QC 1000, from the Public Company Accounting Oversight Board
+--- @wk
+# __@ti2* Two things__ work
+buckets h=190
+- @j1 ![calendar] Hours
+  - @j2 More of them __@j2b* where the risk is__
+  - @j3 Not last year's, __@j3b=yellow less 5%__
+- @j4 ![coins] Pay, and promotions
+  - @j5 They reward __@j5b* good audits__
+  - @j6 Not __@j6b=yellow only the fees__
+--- @nw
+# And these __@ti3=yellow don't__
 list
-- (v@q2) @q2 Agree the total to // __@q2b the general ledger__
-- (v@q3) @q3 Test the logic on // __@q3b a sample of items__
-- (x@q4) @q4 Never trust output just // because __@q4b=yellow software built it__
+- (x@g1) @g1 A memo that says, __@g1b=yellow "Quality comes first"__
+- (x@g2) @g2 The same __@g2b=yellow 5% more hours__ for every client
+- (x@g3) @g3 More hours only if __@g3b=yellow the client pays__
+- (x@g4) @g4 A bonus for __@g4b=yellow finishing early__
 ```
 
-Three more unconscious biases show up on the same audit. [av] First is [ti1] availability bias: [av1] overweighting information that is [av1b] recent or vivid. [av2] Nora just read a vivid story about [av2b] hospital payroll fraud. [av3] Even though Grizzly is an unrelated pump maker with flat payroll, she pours extra hours into [av3b] quiet payroll instead of receivables. [ov] Second is [ov1] overconfidence bias: [ov2] overestimating [ov2b] your own knowledge or accuracy. [ov3] After five years on Grizzly, Nora assumes [ov3b] nothing changed [ov4] and [ti2] skips a planned walkthrough, missing a brand-new enterprise resource planning system, or [ov4b] ERP. [au] Third is [au1] automation bias: [au2] over-relying on [au2b] systems, analytics, or artificial intelligence, or AI. [au3] An AI tool reconciles [au3b] 100% of Grizzly's inventory aging sheet. [ti3] The printout looks crisp, [au4] until you realize it skipped [au4b] the second warehouse. [ask] For [ti4] every system or AI report, ask one neutral question: [q1] how do I know this is [q1b] complete and accurate? [q2] Agree totals to [q2b] the general ledger, [q3] and test the logic on [q3b] a sample. [q4] Never accept numbers just because [q4b] software built them.
+Nora can't change her own budget. [ti1] Her firm can, and it has to. There are rules for how a firm is run. [b1] For audits of private companies, [b2] they're called [b2b] SQMS 1, and they come from the American Institute of CPAs, or AICPA. [b3] For public companies, [b4] they're [b4b] QC 1000, from the Public Company Accounting Oversight Board, or PCAOB. [b5] Both of them start with [b6] the firm's leaders. [wk] So what works? [ti2] Two things. [j1] The first is hours. [j2] The firm puts more of them [j2b] where the risk is. [j3] It doesn't just take last year's and [j3b] cut 5%. [j4] The second is pay, and who gets promoted. [j5] That has to reward [j5b] good audits, [j6] and not [j6b] only the fees that a partner brings in. [nw] Here's what [ti3] doesn't work. [g1] A memo that says [g1b] "quality comes first," if nothing else changes. [g2] [g2b] 5% more hours for every client, when only some of them got riskier. [g3] More hours, but only if [g3b] the client agrees to pay for them. [g4] And a bonus for [g4b] finishing early, which pays people to skip things.
 
-## Gather risk evidence without bias (unbiased)
-
-```screen
-# Risk assessment cannot lean __@ti1 toward agreement__
-[left 38]
-image review-talk 1:1 w=480
-[right]
-big @u1 GAAS rule for risk assessment
-list plain
-- @u2 Not biased toward // __@u2b* corroborative evidence__
-- @u3 Not biased toward excluding // __@u3b* contradictory evidence__
-- @u4 Only interviewing the CFO // __@u4b=yellow leans one way__
---- @src
-# Pull from __@ti2 inside and outside__ accounting
-buckets h=190
-- @in ![factory] Inside the company
-  - @in1 Sales managers
-  - @in2 In-house legal counsel
-  - @in3 Internal auditors
-- @ex ![newspaper] Outside the company
-  - @ex1 Trade publications
-  - @ex2 Industry data and news
-  - @ex3 Regulators and analysts
---- @fnd
-# What those extra sources __@ti3 uncovered__
-[left 60]
-doc Risk note ;; Grizzly Manufacturing Inc.
-- @fd1 CFO | New rival had __@fd1b=yellow no effect__
-- @fd2 Sales staff | __@fd2b Deep price cuts__
-- @fd3 Trade press | Pump prices __@fd3b falling fast__
-- (total) @fd4 Audit risk | __@fd4b* Inventory over NRV__
-[right]
-text @fd5 Contrary clues are // __@fd5b the first sign of risk__
-small @fd4 NRV: net realizable value
-```
-
-Skepticism is not just a mindset. [u1] GAAS builds it into how you gather risk information. [u2] Risk assessment procedures cannot be biased toward [u2b] corroborative evidence, [u3] or toward excluding [u3b] contradictory evidence. Planning cannot [ti1] lean toward agreement. [u4] If Grizzly's CFO says a new rival had no effect, interviewing only the CFO and controller [u4b] hears one side, and getting it in writing just repeats the same source. [src] Instead, draw from sources [ti2] inside and outside accounting. [in] Inside Grizzly, talk to [in1] sales managers, [in2] in-house legal counsel, and [in3] internal auditors. [ex] Outside, read [ex1] trade publications, [ex2] industry data and news, [ex3] plus regulator and analyst reports. [fnd] Look what those sources [ti3] uncovered. [fd1] The CFO said the rival had [fd1b] no effect. [fd2] Yet sales managers reported [fd2b] deep price cuts, [fd3] and trade journals showed prices [fd3b] falling fast. [fd4] Now the team spots a real risk that inventory sits [fd4b] above net realizable value, or NRV. [fd5] Contrary evidence is not a nuisance; it is [fd5b] the first sign of risk.
-
-## Threats and deadlines push too (pressure)
+## What the team can do (structure)
 
 ```screen
-# Two relationship threats erode __@ti1 skepticism__
-buckets h=190
-- @t1 ![coins] __@t1b* Self-interest__
-  - @t1c Huge share of firm fees
-  - @t1d Reluctant to raise // __@t1e hard issues__
-- @t2 ![review-talk] __@t2b* Familiarity__
-  - @t2c Long friendship with CFO
-  - @t2d Accepts answers // __@t2e=yellow too easily__
---- @th2
-# Two more threats push teams __@ti2 to back down__
-buckets h=190
-- @t3 ![fires-auditor] __@t3b* Undue influence__
-  - @t3c CEO hints at // replacing the firm
-  - @t3d Pressures team // __@t3e=yellow to give in__
-- @t4 ![own-mirror] __@t4b* Self-review__
-  - @t4c Auditing the firm's // own inventory model
-  - @t4d Rarely looks hard for // __@t4e=yellow own mistakes__
---- @pr
-# Three __@ti3 engagement pressures__ hit the team
-[left 38]
-image overtime 1:1 w=480
-[right]
-list plain
-- @p1 __@p1b Fee pressure__ and tight budgets
-- @p2 __@p2b Deadline pressure__ to finish fast
-- @p3 Desire to keep __@p3b a profitable client__
-text @p4 None of these is __@p4b=yellow* an excuse__ // to skip required evidence
---- @cut
-# What a __@ti4 rigid budget cut__ looks like
-svg h=390
-<text x="0" y="42" data-at="h1">Year 1 actual</text><bar x="380" y="4" width="840" class="gray" data-at="h1" /><text x="1250" y="42" data-at="h1" ring="h1b=black">400 hrs</text>
-<text x="0" y="176" data-at="h2">Year 2 budget (-5%)</text><bar x="380" y="138" width="798" class="dark" data-at="h2" /><text x="1208" y="176" data-at="h2" ring="h2b=black">380 hrs</text>
-<text x="0" y="310" data-at="h3">Year 2 risk needs</text><bar x="380" y="272" width="966" class="green" data-at="h3" /><text x="1376" y="310" data-at="h3" ring="h3b">460 hrs</text>
-text @h4 Cutting hours by 5% leaves an __@h4b=yellow 80-hour gap__ // right where Year 2 risk grew
-```
-
-Ethical threats erode [ti1] skepticism right alongside independence. [t1] Heavy fee dependence on Grizzly creates [t1b] a self-interest threat: [t1c] when one client pays a big slice of firm revenue, [t1d] teams hesitate to raise [t1e] hard issues. [t2] A long friendship with the CFO creates [t2b] familiarity: [t2c] you like the person, [t2d] so explanations go down [t2e] too easily. [th2] Two more threats push teams [ti2] to back down. [t3] A CEO hinting the firm may be replaced creates [t3b] undue influence, [t3c] also called intimidation, [t3d] pressuring the auditor [t3e] to give in. [t4] And auditing an inventory model your own firm built creates [t4b] self-review: [t4c] people rarely look hard [t4d] for [t4e] their own mistakes. [pr] Add three everyday [ti3] engagement pressures: [p1] [p1b] fee pressure and tight budgets, [p2] [p2b] tight deadlines, [p3] and wanting to keep [p3b] a profitable client. [p4] None of them is ever [p4b] an excuse to skip sufficient appropriate evidence. [cut] See what [ti4] a rigid budget does. [h1] Year 1 took [h1b] 400 hours. [h2] For Year 2, Bear Partners cuts every budget 5%, to [h2b] 380 hours. [h3] Yet Grizzly's new software and overdue customers need [h3b] 460 hours. [h4] That [h4b] 80-hour squeeze pushes staff straight toward shortcuts.
-
-## What the firm has to change (firm)
-
-```screen
-# One auditor cannot fix __@ti1 firm-wide incentives__
-[left 38]
-image budget-blueprint-desk 1:1 w=480
-[right]
-big @q1 Quality management standards
-list plain
-- @q2 Nonissuers: __@q2b* AICPA SQMS 1__ // (Statement on Quality Management // Standards 1)
-- @q3 Issuers: __@q3b* PCAOB QC 1000__ // (Public Company Accounting // Oversight Board)
-text @q4 Both put responsibility on // __@q4b firm leadership and culture__
---- @lv1
-# Firm lever 1: tie __@ti2 resources to risk__
-[left 38]
-image calendar 1:1 w=460
-[right]
-big __@l1* Priorities and resources__
-list plain
-- @l1a Quality guides __@l1b financial // and operational priorities__
-- @l1c Plan hours and staffing from // __@l1d* each audit's risks__
-- @l1e Never last year's hours // __@l1f=yellow minus a flat cut__
---- @lv2
-# Firm lever 2: tie __@ti3 pay to quality__
-[left 38]
-image coins 1:1 w=460
-[right]
-big __@l2* Evaluations and incentives__
-list plain
-- @l2a Recognize quality in // __@l2b reviews, pay, and promotions__
-- @l2c Count __@l2d inspection results__ // and hard judgments
-- @l2e Never reward __@l2f=yellow billings // and retention alone__
---- @bad
-# Spot the __@ti4=yellow wrong fixes__ on the exam
-list
-- (x@x1) @x1 Send a memo saying __@x1b=yellow "quality comes first"__
-- (x@x2) @x2 Raise every budget 5% __@x2b=yellow the same way__
-- (x@x3) @x3 Exceed budget only with __@x3b=yellow client fee approval__
-- (x@x4) @x4 Pay bonuses for __@x4b=yellow finishing under budget__
-- (v@x5) @x5 Tie hours to risk, and __@x5b* tie pay to quality__
-```
-
-An individual auditor cannot fix [ti1] firm-wide incentives alone. [q1] So quality management standards put the duty on the firm. [q2] For nonissuers, the American Institute of CPAs, or AICPA, issues Statement on Quality Management Standards 1, or [q2b] SQMS 1. [q3] For issuers, the Public Company Accounting Oversight Board sets parallel expectations under [q3b] PCAOB QC 1000. [q4] Both require [q4b] firm leadership and culture to put quality ahead of commercial pressure. [lv1] First, tie [ti2] [l1] resources to risk. [l1a] Quality must guide the firm's [l1b] financial and operational priorities. [l1c] Hours and staffing must reflect [l1d] each engagement's assessed risks, [l1e] not last year's hours [l1f] minus a flat cut. [lv2] Second, tie [ti3] [l2] pay to quality. [l2a] Hold personnel accountable through timely [l2b] evaluations, pay, and promotions, [l2c] rewarding strong [l2d] inspection results and tough calls, [l2e] not [l2f] billings and client retention alone. [bad] Spot [ti4] the wrong fixes on the exam. [x1] A memo saying [x1b] "quality comes first" changes nothing. [x2] Raising every budget 5% [x2b] the same way still ignores risk. [x3] Waiting for [x3b] client fee approval puts fees first. [x4] Bonuses for [x4b] finishing under budget reward cutting corners. [x5] Only risk-based hours and [x5b] quality-based pay fix the incentive.
-
-## Structure beats good intentions (structure)
-
-```screen
-# Telling people "be less biased" __@ti1=yellow fails__
+# "Try to be less biased" __@ti1=yellow doesn't work__
 cards h=200
-- @st1 ![audit-team-brainstorm] __@st1b* Brainstorm__ ;; Invite competing // explanations
-- @st2 ![plan] __@st2b* Opposite view__ ;; Assign a challenger, // set criteria first
-- @st3 ![second-partner-review] __@st3b* Outside eyes__ ;; Consult specialists, // use quality review
---- @op
-# How the opposite view breaks __@ti2 anchoring__
-stairs
-- @fk1 Argue the allowance // is too small? | @fk1b No > __@fk1c=yellow Stay at $100,000__
-- @fk2 Rebuild from Year 2 // aging facts? | @fk2b No > __@fk2c=yellow Miss $180,000__
-- @fk3 (end) __@fk3b* $290,000 allowance__
-- @fk4 (note) Grounded in Year 2 facts
---- @doc
-# Document what __@ti3 pointed the other way__
-[left 60]
-doc Workpaper memo ;; Inventory, Year 2
-- @d1 Initial view | Fairly stated
-- @d2 Contrary clue | __@d2b=yellow Obsolete pumps email__
-- @d3 Follow-up | Written off Dec. 31
-- (total) @d4 File rule | __@d4b* Keep and document__
+- @st1 ![audit-team-brainstorm] __@st1b* Talk first__ ;; What else could // explain it?
+- @st2 ![captain-and-crew] __@st2b* Take the other side__ ;; "Say that it's // __@st2c too low__"
+- @st3 ![second-partner-review] __@st3b* Ask an outsider__ ;; Somebody who is // not on the team
+--- @em
+# One more thing __@ti2 doesn't fit__
+[left 62]
+doc Pumps ;; Grizzly Manufacturing Inc.
+- @m1 What we think | The number is right
+- @m2 An email | __@m2b=yellow "Nobody wants them"__
+- @m3 We checked | They were __@m3b* written off__
+- (total) @m4 So the number | Is still right
 [right]
-image workpaper-review-notes 1:1 w=360
-text @d5 Even when the answer // __@d5b stands unchanged__
---- @sh
-# Why shortcuts fail __@ti4 the file test__
-[left 38]
-image filing-cabinet 1:1 w=460
-[right]
+image workpaper-review-notes 1:1 w=340
+--- @fl
+# Does the email __@ti3 stay in the file__?
 list
-- (x@sh1) @sh1 Do not __@sh1b=yellow remove__ a resolved // contrary email
-- (x@sh2) @sh2 Do not __@sh2b=yellow roll forward__ // last year's workpapers
-- (v@sh3) @sh3 Show __@sh3b* how the team addressed__ // every significant inconsistency
+- (x@n1) @n1 "It is settled, so __@n1b=yellow take it out__"
+- (v@n2) @n2 Keep it, and show // __@n2b* how you settled it__
+text @n3 For anything important // that __@n4 doesn't fit__
 ```
 
-Because biases are unconscious, telling auditors to be less biased [ti1] fails. Structure works. [st1] Hold team [st1b] brainstorming sessions that invite competing explanations. [st2] Set explicit decision criteria up front, and assign someone to argue [st2b] the opposite view. [st3] Consult on tough matters, and bring in [st3b] outside eyes, like an engagement quality reviewer. [op] Watch that structure break [ti2] anchoring on Grizzly's allowance. [fk1] Assign a challenger to argue the allowance is too small; otherwise [fk1b] the team [fk1c] stays anchored to $100,000. [fk2] That forces a rebuild from Year 2 credit facts, instead of [fk2b] [fk2c] missing the $180,000 gap. [fk3] The result is [fk3b] $290,000, [fk4] grounded in current evidence. [doc] One last rule pushes back against shortcuts: when information is inconsistent with your final conclusion on a significant matter, document [ti3] how you addressed it. [d1] Say Nora concludes inventory is fairly stated, [d2] then finds [d2b] an email about obsolete pumps. [d3] She verifies Grizzly already wrote them off before year-end. [d5] The conclusion [d5b] stands unchanged. [d4] Still, you [d4b] document the resolution in the file. [sh] That is [ti4] the file test. [sh1] Never [sh1b] pull a resolved email out of the workpapers, [sh2] and never blindly [sh2b] roll forward last year's file. [sh3] Show [sh3b] how the team resolved every significant inconsistency.
+And the team can help, too. If you tell Nora to [ti1] try to be less biased, it won't work, because she doesn't know when she's doing it. So change how the team works. [st1] [st1b] Talk before you test. What else could explain this number? [st2] Ask somebody to [st2b] take the other side. Their job is to argue that the allowance is [st2c] too low, so now they have to look at who's late. [st3] And for the hard ones, [st3b] ask somebody who isn't on the team. [em] Then there's the file. [m1] Nora thinks that the number for pumps is right. [m2] But she finds an email that [ti2] doesn't fit. [m2b] It says that nobody wants the old ones. [m3] So she checks, and Grizzly already [m3b] wrote them off in December. [m4] The number is still right. [fl] So can she [ti3] take the email out of the file? [n1] No, [n1b] even though it's settled. [n2] She keeps it, and shows [n2b] how she settled it. [n3] And you do that for anything important that [n4] doesn't fit what you decided.
 
-## Five traps, and how to beat them (recap)
+## What to do about each one (recap)
 
 ```screen
-# How to spot and counter __@ti1 audit bias__
+# Each bias has __@ti1 something that helps__
 recap
-- @r1 :anchor: Anchoring | Rebuild from __@r1b* current facts__, not last year
-- @r2 :check-check: Confirmation | Investigate __@r2b* every exception__
-- @r3 :cpu: Three more traps | __@r3b* Availability, overconfidence, automation__
-- @r4 :compass: Risk assessment | Gather __@r4b* inside and outside__ evidence
-- @r5 :briefcase: Firm incentives | __@r5b* SQMS 1 and QC 1000__: risk hours, quality pay
-- @r6 :file-text: Safeguards | Use __@r6b* structure__, and document contrary clues
+- @r1 :anchor: Anchoring | Start from __@r1b* this year's facts__
+- @r2 :mail: Confirmation | Check __@r2b* what doesn't agree__
+- @r3 :newspaper: Availability | Go __@r3b* where the risk is__
+- @r4 :footprints: Overconfidence | Do __@r4b* the planned step__ anyway
+- @r5 :cpu: Automation | Ask if it is __@r5b* complete and accurate__
+- @r6 :clock: Pressure | The firm fixes __@r6b* the hours, and the pay__
 ```
 
-Here is the whole playbook for [ti1] audit bias. [r1] For anchoring, rebuild estimates from [r1b] current facts instead of last year's number. [r2] For confirmation bias, investigate [r2b] every exception instead of cheering matches. [r3] Watch for [r3b] availability, overconfidence, and automation bias, and always test system reports for completeness and accuracy. [r4] Build risk assessment from [r4b] inside and outside sources so contrary clues surface. [r5] Under [r5b] SQMS 1 and QC 1000, firms tie hours to risk and pay to quality. [r6] And counter unconscious bias with [r6b] structure, while documenting how every significant contrary clue was resolved.
+So each bias has [ti1] something that helps. [r1] For anchoring, start from [r1b] this year's facts. [r2] For confirmation, check [r2b] what doesn't agree with you. [r3] For availability, go [r3b] where the risk is, and not where the news is. [r4] For overconfidence, do [r4b] the planned step anyway. [r5] For automation, ask if the report is [r5b] complete and accurate. [r6] And for pressure, the firm has to fix [r6b] the hours, and the pay.
 
 ## Where to go next (outro)
 
-[links] Good auditors do not assume they are immune to bias; they build teams and habits that catch it early. [next] Next time, we see who sets the auditing rulebooks, AICPA, PCAOB, and GAO, and what every audit under GAAS must do. [date] Watch this one again first, if any of it was shaky.
+[links] So the next time that a number looks fine, ask yourself what you're comparing it with. [next] In the next video, we'll ask who writes the rules for all of this. Four clients will walk in, and each one needs a different set.

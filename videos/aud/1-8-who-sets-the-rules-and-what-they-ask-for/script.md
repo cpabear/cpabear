@@ -1,331 +1,315 @@
 ---
 number: 1.8
 title: Who sets the rules, // and what they ask for
-subtitle: AICPA, PCAOB, GAO, and the five duties of every GAAS audit
+subtitle: Four clients, three groups, and the right book for each job
 bear: checklist
 voice: Wren
 spoken: shine
 links: Nature and Scope of Engagements: the chapter and practice questions
 ---
 
-## Four clients, four rulebooks (hook)
+## Whose rules do you follow? (hook)
 
 ```screen
-# Two questions pick __@ti1 the right rulebook__
+# First, know __@ti1 whose rules you follow__
 [left 38]
 image law-books 1:1 w=480
 [right]
-big @q0 Before work begins
-list numbers
-- @q1 What kind of __@q1b* entity__ // is the client?
-- @q2 What kind of __@q2b* engagement__ // does it want?
---- @four
-# Four requests on __@ti2 one CPA's desk__
-cards h=190
-- @c1 ![store] Kodiak Retail Co. ;; Private audit
-- @c2 ![pcaob-board] Grizzly Inc. ;; Public audit
-- @c3 ![city-bond] Kodiak County ;; Federal grant
-- @c4 ![attestation-three-lenses] Polar Systems Corp. ;; Review only
---- @mix
-# Pick the wrong standard, and __@ti3=yellow the job fails__
+list plain
+- @q0 There isn't one book of rules
+- @q1 There are __@q1b several__
+- @q2 The client tells you __@q3* which one you need__
+--- @ny
+# New York City __@ti2 sells bonds__
 [left 38]
-image checklist 1:1 w=460
+image bond 1:1 w=470
 [right]
 list plain
-- @m1 Each rulebook sets __@m1b its own scope__
-- @m2 Its own __@m2b required procedures__
-- @m3 And the words in // __@m3b* the auditor's report__
-```
-
-Before an auditor opens a file, two questions decide which rulebook governs the job. [q0] Ask two things: [q1] what kind of [q1b] entity is the client, [q2] and what kind of [q2b] engagement does it want? Those answers [ti1] pick the right rulebook. [four] Picture four requests on [ti2] one desk at Bear Partners. [c1] Kodiak Retail is a private store chain asking for an audit. [c2] Grizzly is publicly traded and wants an audit. [c3] Kodiak County is a local government with a federal grant. [c4] Polar Systems is a private company asking only for a review. [mix] Pick the wrong rulebook, and [ti3] the job fails, [m1] because each one sets [m1b] its own scope, [m2] its own [m2b] required procedures, [m3] and the exact words in [m3b] the report. [title] In this video, we map [boards] the three boards that write the rules, catch [traps] four classic exam traps, and climb [tiers] the three tiers of authority. Then we cover [five] the five duties of every audit, [words] must versus should, and [unmet] what happens when an objective cannot be met.
-
-## Three boards that write the rules (boards)
-
-```screen
-# Three main bodies __@ti1 set auditing standards__
-cards h=200
-- @b1 ![law-books] __@b1b* AICPA__ ;; American Institute // of CPAs
-- @b2 ![pcaob-board] __@b2b* PCAOB__ ;; Public Company Accounting // Oversight Board
-- @b3 ![yellow-book-four-pillars] __@b3b* GAO__ ;; U.S. Government // Accountability Office
---- @aud
-# Who sets the rules for __@ti2 audits__?
-table Audit of | Standard-setter | Standards
-- @t1 Nonissuers | __@t1a AICPA__ board | __@t1b* GAAS__ (__@t1c SAS__)
-- @t2 Issuers, broker-dealers | __@t2b* PCAOB__ | __@t2c PCAOB standards__
-- @t3 Governments, awards | __@t3b* GAO__ | __@t3c* GAGAS__ (__@t3d Yellow Book__)
-small @t1 GAAS: generally accepted auditing standards. SAS: Statements on Auditing Standards. GAGAS: Government Auditing Standards.
---- @oth
-# Who sets rules for __@ti3 non-audit engagements__?
-table Engagement | AICPA body | Standards
-- @o1 Attestation // engagements | __@o1a Auditing__ // Standards Board | __@o1b* SSAE__
-- @o2 Nonissuer prep, // compilation, review | __@o2a Accounting and__ // Review Committee | __@o2b* SSARS__
-small @o1 SSAE: Attestation Engagements. SSARS: Accounting and Review Services.
---- @non
-# Keep __@ti4 issuers and nonissuers__ apart
-buckets h=190
-- @is ![pcaob-board] __@isb* Issuers__ (PCAOB)
-  - @is1 Securities registered // with the SEC
-  - @is2 Files reports with the SEC
-  - @is3 Plus __@is3b* SEC broker-dealers__
-- @no ![store] __@nob* Nonissuers__ (GAAS)
-  - @no1 Private companies
-  - @no2 Most not-for-profits
-  - @no3 __@no3b* Governments__ // (plus GAGAS)
-```
-
-Three main bodies [ti1] set the standards tested on the exam. [b1] First is the American Institute of CPAs, or [b1b] AICPA. [b2] Second is the Public Company Accounting Oversight Board, or [b2b] PCAOB. [b3] Third is the U.S. Government Accountability Office, or [b3b] GAO. [aud] Start with [ti2] audits. [t1] For nonissuers, the [t1a] AICPA's Auditing Standards Board issues Statements on Auditing Standards, or [t1c] SAS, which form generally accepted auditing standards, or [t1b] GAAS. [t2] For public issuers and SEC-registered broker-dealers, the [t2b] PCAOB writes [t2c] PCAOB auditing standards. [t3] For governments and federal awards when required, the [t3b] GAO writes Government Auditing Standards, or [t3c] GAGAS, [t3d] the Yellow Book, building on GAAS. [oth] Next come [ti3] non-audit engagements. [o1] For attestation engagements beyond historical financial statements, the [o1a] Auditing Standards Board issues Statements on Standards for Attestation Engagements, or [o1b] SSAE. [o2] For preparation, compilation, and review of nonissuer statements, the [o2a] Accounting and Review Services Committee issues Statements on Standards for Accounting and Review Services, or [o2b] SSARS. [non] Keep [ti4] issuers and nonissuers apart. [is] An [isb] issuer [is1] registers securities with the SEC [is2] or files SEC reports, [is3] and PCAOB rules also cover [is3b] SEC-registered broker-dealers. [no] Everyone else is a [nob] nonissuer: [no1] private companies, [no2] most not-for-profits, [no3] and [no3b] governments.
-
-## Four traps in picking the standard (traps)
-
-```screen
-# Trap 1: public bonds __@ti1=yellow do not make an issuer__
-[left 38]
-image city-bond 1:1 w=480
-[right]
-big @cb Kodiak County
-list plain
-- @cb1 General obligation bonds // are __@cb1b held by the public__
-- @cb2 Federal grant requires // a __@cb2b* Yellow Book__ audit
-- @cb3 Still a nonissuer: __@cb3b=yellow not PCAOB__
-- @cb4 Follows __@cb4b* GAGAS__, // built on GAAS
-small @cb4 GAGAS: Government Auditing Standards
---- @int
-# Trap 2: who reviews __@ti2 a nonissuer's quarter__?
-fork
-- @fk1 Is the client an issuer? | @fk1b Yes > __@fk1c PCAOB standards__
-- @fk2 Does this firm audit // its annual statements? | @fk2b No > __@fk2c* SSARS__
-- @fk3 (end) __@fk3b* GAAS__ (same framework)
---- @two
-# Compare __@ti3 Kodiak Retail Co. and Polar Systems Corp.__
-buckets h=190
-- @k1 ![store] Kodiak Retail Co.
-  - @k2 Bear Partners LLP audits // the annual statements
-  - @k3 Also reviews Q1 // under U.S. GAAP
-  - @k4 Follows __@k4b* GAAS__
-- @p1 ![attestation-three-lenses] Polar Systems Corp.
-  - @p2 Bear Partners LLP // does __@p2b=yellow not__ audit it
-  - @p3 Hired only for // a quarterly review
-  - @p4 Follows __@p4b* SSARS__
---- @ga
-# Trap 3: what the __@ti4 Yellow Book__ covers
-[left 42]
-image yellow-book-four-pillars 4:3 w=500
-[right]
-big @yg GAGAS (GAO)
-list numbers
-- @y1 __@y1b Financial audits__ ;; Built on GAAS
-- @y2 __@y2b Attestation and reviews__ ;; Built on SSAE and SSARS
-- @y3 __@y3b Performance audits__ ;; How well a program works
---- @at
-# Trap 4: __@ti5 attestation__ is not historical statements
-[left 42]
-image attestation-three-lenses 4:3 w=500
-[right]
-big __@at1* SSAE__ (attestation)
-list
-- (v@at2) @at2 Subject matter beyond // __@at2b historical statements__
-- (v@at3) @at3 Example: __@at3b compliance // with a contract__
-- (x@at4) @at4 Never a review of // __@at4b=yellow quarterly statements__
-```
-
-Now catch four favorite exam traps. [cb] Trap one is Kodiak County. [cb1] Its bonds are [cb1b] held by the public, [cb2] and a grant requires a [cb2b] Yellow Book audit. Candidates see "publicly held" and pick PCAOB. [cb3] Wrong: a government is always a nonissuer, [ti1] so [cb3b] PCAOB never applies. [cb4] The audit follows [cb4b] GAGAS, building on GAAS. [int] Trap two is [ti2] reviewing a nonissuer's quarterly statements. [fk1] For an issuer, [fk1b] an interim review uses [fk1c] PCAOB standards. [fk2] For a nonissuer, ask if the same firm audits the annual statements. If not, [fk2b] use [fk2c] SSARS. [fk3] If it does audit the annual statements under the same framework, use [fk3b] GAAS, not SSARS. [two] Compare our two [ti3] private clients. [k1] For Kodiak Retail, [k2] Bear Partners audits the full year [k3] and reviews quarter one under GAAP, [k4] so [k4b] GAAS applies. [p1] For Polar Systems, [p2] the firm does [p2b] not audit it, [p3] so a quarterly review alone [p4] follows [p4b] SSARS. [ga] Trap three: [ti4] [yg] the Yellow Book covers more than financial audits. GAGAS covers [y1] [y1b] financial audits, [y2] [y2b] attestation engagements and reviews, [y3] and [y3b] performance audits of how well a program works. [at] And trap four: [at1] SSAE [ti5] attestation reviews cover [at2] subject matter other than [at2b] historical financial statements, [at3] like [at3b] contract compliance, [at4] never [at4b] quarterly financial statements.
-
-## Three tiers of GAAS authority (tiers)
-
-```screen
-# Not every audit book carries __@ti1 the same weight__
-[left 38]
-image two-books 1:1 w=480
-[right]
-list numbers
-- @a1 __@a1b* Auditing standards__ (GAAS) ;; Must follow when relevant
-- @a2 __@a2b* Interpretive publications__ ;; Should consider
-- @a3 __@a3b* Other auditing publications__ ;; No authority
---- @pyr
-# Three tiers of __@ti2 GAAS authority__
-svg h=450
-<text x="0" y="52" data-at="p1" font-weight="500">1. GAAS (SAS)</text><bar x="410" y="10" width="980" class="green" data-at="p1" /><text x="410" y="124" class="sm ax" data-at="p1" hl="p1b">Authoritative: must comply</text>
-<text x="0" y="212" data-at="p2" font-weight="500">2. Interpretive</text><bar x="410" y="170" width="660" class="dark" data-at="p2" /><text x="410" y="284" class="sm ax" data-at="p2" hl="p2b">Consider, or document how GAAS was met</text>
-<text x="0" y="372" data-at="p3" font-weight="500">3. Other</text><bar x="410" y="330" width="340" class="gray" data-at="p3" /><text x="410" y="438" class="sm ax" data-at="p3" hl="p3b">No authority: judge if relevant</text>
---- @in1
-# Tier 2: __@ti3 interpretive publications__
-[left 38]
-image law-books 1:1 w=460
-[right]
-big @i1 Issued under Auditing Standards Board
-list plain
-- @i1a Interpretations and exhibits to GAAS
-- @i1b __@i1c* AICPA Audit and Accounting Guides__
-- @i1d AICPA auditing Statements of Position
-- @i1e Skip one? __@i1f* Document how GAAS was met__
---- @in2
-# Tier 3: __@ti4 other auditing publications__
-[left 38]
-image audit 1:1 w=460
-[right]
-big @i2 No authoritative status
-list plain
-- @i2a Audit Risk Alerts and __@i2b journal articles__
-- @i2c Textbooks, checklists, and CPE courses
-- @i2d Judge if __@i2e* relevant and appropriate__
-- @i2f AICPA staff-reviewed items are // __@i2g presumed appropriate__
---- @ex1
-# Panda Corp. skips an __@ti5 AICPA Audit Guide__
-[left 38]
-image two-books 1:1 w=460
-[right]
-list plain
-- @e1 Guide procedure does not fit // Panda Corp.
-- @e2 Team skips it and __@e2b* documents // how GAAS was met__
-- @e3 Never mention skipped guides // in __@e3b=yellow the auditor's report__
---- @ex2
-# Panda Corp. tries a __@ti6 journal article__
-[left 38]
-image audit 1:1 w=460
-[right]
-list plain
-- @e4 Senior finds a payroll analytic // in a __@e4b journal article__
-- @e5 Allowed if judged __@e5b* relevant // and appropriate__
-- @e6 Audit must still meet every // __@e6b GAAS requirement__
-```
-
-When auditing a nonissuer, GAAS is not the only guidance you read. [ti1] GAAS sorts publications into three tiers. [a1] Tier one is [a1b] the auditing standards themselves, GAAS. [a2] Tier two is [a2b] interpretive publications. [a3] Tier three is [a3b] other auditing publications. [pyr] Look at [ti2] the three levels of weight. [p1] GAAS standards are [p1b] authoritative: you must comply. [p2] Interpretive publications are recommendations you [p2b] consider, or document how GAAS was met. [p3] Other publications have [p3b] no authority, so you judge if they fit. [in1] Know what sits in [ti3] tier two. [i1] Issued under the Auditing Standards Board, interpretive publications include [i1a] interpretations and exhibits, [i1b] auditing guidance in [i1c] AICPA Audit and Accounting Guides, [i1d] and AICPA auditing Statements of Position. [i1e] Because they are not standards, you may skip one and [i1f] document how you still met GAAS. [in2] Now [ti4] tier three. [i2] Other publications have no authority, [i2a] including Audit Risk Alerts, [i2b] professional journal articles, [i2c] textbooks, checklists, and continuing education. [i2d] Judge whether they are [i2e] relevant and appropriate; [i2f] AICPA staff-reviewed items are [i2g] presumed appropriate. [ex1] Apply tier two to Panda Corp. [e1] If an [ti5] AICPA Audit Guide test does not fit Panda, [e2] Bear Partners may skip it and [e2b] document how GAAS was met, [e3] without mentioning it in [e3b] the report. [ex2] Apply tier three: [e4] a senior finds a payroll test in [ti6] [e4b] a journal article. [e5] The firm may use it if judged [e5b] relevant and appropriate, [e6] while still meeting every [e6b] GAAS rule.
-
-## Five duties of every GAAS audit (five)
-
-```screen
-# Every GAAS audit requires __@ti1 five things__
-[left 38]
-image checklist 1:1 w=480
-[right]
-list numbers
-- @f1 Follow __@f1b* ethical rules__, including independence
-- @f2 Use __@f2b* professional skepticism__
-- @f3 Exercise __@f3b* professional judgment__
-- @f4 Get __@f4b* sufficient appropriate evidence__
-- @f5 Comply with every __@f5b* relevant section__ of GAAS
---- @rel
-# What makes a GAAS section __@ti2 relevant__?
-[left 38]
-image report 1:1 w=470
-[right]
-big @r0 Panda Corp. has no internal audit team
-list
-- (v@r1) @r1 Relevant only if in effect // and __@r1b* circumstances exist__
-- (x@r2) @r2 Internal audit section __@r2b=yellow does not apply__
---- @clm
-# Claiming __@ti3 full GAAS compliance__
+- @n1 A bond is a loan __@n2 to the city__
+- @n3 People all over can buy one
+- @n4 June 30, 2026: it owed __@n5* $52.7 billion__
+small @n4 On its general obligation bonds. The City of New York, annual report for fiscal 2026
+--- @rep
+# So is it like __@ti3 a public company__?
 [left 38]
 image signs-report 1:1 w=470
 [right]
-list
-- (v@r3) @r3 Meet every relevant section: // report claims __@r3b* GAAS compliance__
-- (x@r4) @r4 Never list omitted sections // or call it __@r4b=yellow a departure__
+big @r1 The auditor's report says
+text @r2 "...in accordance with // auditing standards generally accepted in // __@r3=line the United States of America__..."
+small @r2 Grant Thornton LLP, October 29, 2026
+text @r4 These are __@r5=yellow not__ the rules // for a public company
 ```
 
-Now turn to what GAAS demands in every nonissuer audit. [ti1] Five general requirements apply throughout. [f1] First, comply with [f1b] relevant ethical requirements, including independence. [f2] Second, plan and perform with [f2b] professional skepticism. [f3] Third, exercise [f3b] professional judgment. [f4] Fourth, obtain [f4b] sufficient appropriate evidence to lower audit risk to an acceptably low level. [f5] Fifth, comply with every [f5b] relevant section of GAAS. You cannot claim GAAS compliance without meeting every relevant rule. [rel] That word [ti2] "relevant" is a common trap. [r0] Suppose Panda Corp. has no internal audit function. [r1] A GAAS section is relevant only if it is in effect and [r1b] its circumstances exist. [r2] So the internal audit section [r2b] does not apply. [clm] That leads to [ti3] claiming compliance. [r3] Once Bear Partners meets every section that does apply, its report may state [r3b] full GAAS compliance, [r4] without listing omitted sections or treating it as [r4b] a departure.
+Before you audit anybody, you need to know [ti1] whose rules you follow. [q0] There isn't one book of rules for auditors. [q1] There are [q1b] several, [q2] and the client tells you [q3] which one you need. [ny] Here's a real one. New York City [ti2] sells bonds. [n1] A bond is a loan, and this one goes [n2] to the city. [n3] People all over can buy one. [n4] By June 2026, the city owed [n5] $52.7 billion on them. So for the audit, [rep] is it like [ti3] a public company? [r1] Look at the auditor's report. [r2] It says, quote, "in accordance with auditing standards generally accepted in [r3] the United States of America." [r4] And those are [r5] not the rules for a public company. Why not? [title] In this video, we'll meet [boards] the three groups that write the rules, and [traps] find the right book for four clients. We'll see [quarter] one job with two answers, and [tiers] which books count the most. Then we'll look at [five] five things that every audit needs, [words] two words to read slowly, and [unmet] what to do after a flood.
 
-## Must, should, and rare departures (words)
+## Three groups write the rules (boards)
 
 ```screen
-# GAAS uses __@ti1 two levels of obligation__
+# __@ti1 Three groups__ write the rules
+cards h=200
+- @b1 ![law-books] __@b1b* AICPA__ ;; American Institute // of CPAs
+- @b2 ![pcaob-board] __@b2b* PCAOB__ ;; Public Company Accounting // Oversight Board
+- @b3 ![government] __@b3b* GAO__ ;; Government // Accountability Office
+text @b2c Congress created the PCAOB __@b2d in 2002__, after some very big frauds
+--- @bk
+# Each one has __@ti2 its own book__
+table For the audit of | Who wrote it | The book
+- @t1 A private company | AICPA | @t1a __@t1b* GAAS__
+- @t2 A public company | PCAOB | @t2a __@t2b* PCAOB standards__
+- @t3 Government money | GAO | @t3a __@t3b* GAGAS__, or the Yellow Book
+small @t1a GAAS: generally accepted auditing standards, in parts called SASs
+--- @is
+# What makes a company __@ti3 an issuer__?
 buckets h=190
-- @mu ![law-books] __@mub* Unconditional__ ("must")
-  - @m1 Follow whenever relevant
-  - @m2 __@m2b=yellow* No departure__ allowed
-- @sh ![scale] __@shb* Presumptively mandatory__ ("should")
-  - @s1 Must follow, too
-  - @s2 Rare exception: meet // intent __@s2b another way__
-  - @s3 Must __@s3b* document why__
---- @dep
-# Four steps for a rare __@ti2 "should" departure__
-svg h=320
-<trail y="150" stops="d1 170, d2 580, d3 1000, d4 1410" />
-<g data-at="d1"><icon name="alert-circle" x="170" y="62" size="50" /><text x="170" y="222" text-anchor="middle" hl="d1b">Rare case</text><text class="ax" x="170" y="272" text-anchor="middle">Usual test</text><text class="ax" x="170" y="314" text-anchor="middle">will not work</text></g>
-<g data-at="d2"><icon name="git-branch" x="580" y="62" size="50" /><text x="580" y="222" text-anchor="middle" hl="d2b*">Alternative</text><text class="ax" x="580" y="272" text-anchor="middle">Tests achieve</text><text class="ax" x="580" y="314" text-anchor="middle">the same intent</text></g>
-<g data-at="d3"><icon name="file-pen" x="1000" y="62" size="50" /><text x="1000" y="222" text-anchor="middle" hl="d3b*">Document</text><text class="ax" x="1000" y="272" text-anchor="middle">Justification</text><text class="ax" x="1000" y="314" text-anchor="middle">in workpapers</text></g>
-<g data-at="d4"><icon name="file-check" x="1410" y="62" size="50" class="green" /><text x="1410" y="222" text-anchor="middle" hl="d4b">Clean report</text><text class="ax" x="1410" y="272" text-anchor="middle">Not a scope</text><text class="ax" x="1410" y="314" text-anchor="middle">limitation</text></g>
---- @memo
-# A justified departure stays in __@ti3 the audit file__
-[left 60]
-doc Departure memo ;; Panda Corp., Year 2
-- @w1 Rule | "Should" (presumptively mandatory)
-- @w2 Reason | Unusual facts block usual test
-- @w3 Alternate | Other tests met full intent
-- (total) @w4 Report | __@w4b* Unchanged, no mention__
-[right]
-text @w5 "Should" is __@w5b=yellow* never optional__
-text @w6 __@w6b Not a scope limitation__
+- @i1 ![stock-exchange-bell] __@i1b* An issuer__
+  - @i2 Its stock or bonds are // __@i2b registered with the SEC__
+  - @i3 __@i3b PCAOB standards__
+- @i4 ![store] __@i4b* A nonissuer__
+  - @i5 Everybody else
+  - @i6 __@i6b GAAS__
+small @i2 SEC: Securities and Exchange Commission
+small @i7 Brokers and dealers who register with the SEC: __@i7b PCAOB standards__, too
 ```
 
-Inside GAAS, two words set [ti1] two strict levels of obligation. [mu] An [mub] unconditional requirement uses "must." [m1] Follow it whenever relevant, [m2] with [m2b] no departure allowed. [sh] A [shb] presumptively mandatory requirement uses "should." [s1] Do not treat "should" as optional. You must follow it too, [s2] except in rare circumstances where alternative procedures achieve its intent [s2b] another way, [s3] and you [s3b] document why. [dep] Follow the four steps for a rare [ti2] "should" departure. [d1] First, [d1b] rare circumstances make the usual test ineffective. [d2] Second, run [d2b] alternative procedures achieving the full intent. [d3] Third, [d3b] document your justification in the file. [d4] Fourth, issue [d4b] a clean report. [memo] Look at our Panda Corp. memo: a justified departure stays in [ti3] the audit file. [w1] Name the "should" rule, [w2] state the unusual reason, [w3] and prove the alternatives met the intent. [w5] Remember, "should" is [w5b] never optional, [w6] yet a justified departure is [w6b] not a scope limitation. [w4] The audit report stays [w4b] completely unchanged.
+[ti1] Three groups write these rules. [b1] One is [b1b] the American Institute of CPAs, or AICPA, which is a group of CPAs. [b2] Another is [b2b] the Public Company Accounting Oversight Board, or PCAOB. [b2c] Congress created it [b2d] in 2002, after some very big frauds. [b3] And the third is [b3b] the Government Accountability Office, or GAO, which checks how the government spends its money. [bk] [ti2] Each one has its own book. [t1] For a private company, the AICPA has [t1a] generally accepted auditing standards, or [t1b] GAAS. It comes out in parts, and each part is a statement on auditing standards, or SAS. [t2] For a public company, the PCAOB has [t2a] its own [t2b] standards. [t3] And where there's government money, the GAO has [t3a] Government Auditing Standards. Everybody calls them [t3b] the Yellow Book. [is] But what does public mean here? The real word is [ti3] issuer. [i1] A company is [i1b] an issuer when [i2] its stock or bonds are [i2b] registered with the Securities and Exchange Commission, or SEC. [i3] Then you need the [i3b] PCAOB's book. [i7] Brokers and dealers who register with the SEC [i7b] need it, too. [i4] And a [i4b] nonissuer is [i5] everybody else. [i6] There, you start with [i6b] GAAS.
 
-## When an objective cannot be met (unmet)
+## Four clients walk in (traps)
 
 ```screen
-# Every GAAS section has __@ti1 an objective__
+# Ask each client __@ti1 two questions__
 [left 38]
-image plan 1:1 w=460
+image handshake 1:1 w=480
 [right]
-list plain
-- @o1 Objectives act as // __@o1b* a final check__
-- @o2 Doing listed steps // __@o2b=yellow is not enough__ alone
-- @o3 Ask whether __@o3a more tests__ // are needed to meet it
---- @blk
-# What if an objective __@ti5 cannot be met__?
-[left 42]
-image scope-limitation-locked-door 4:3 w=500
-[right]
-list plain
-- @o4 Do not __@o4a=yellow quit automatically__
-- @o5 Evaluate whether it blocks // __@o5b* overall audit objectives__
-- @o6 Always document it as // __@o6b* a significant finding__
-small @o5 Overall GAAS objectives: reasonable assurance and reporting
---- @flo
-# A flood destroys __@ti2 Panda Corp.'s records__
-columns h=430 $
-- @p1 Receivables lost // (15% of assets) | 300,000
-- @p2 green Most accounts lost // (75% of assets) | ((@p2b 1,500,000))
-text @p3 Panda Corp. has $2,000,000 in total assets, and no backup records exist.
---- @con
-# Case A: confined to __@ti3 15% of assets__
-[left 42]
-image scope-limitation-locked-door 4:3 w=490
-[right]
-big @q1 Receivables records lost
-list plain
-- @q2 Possible effect is __@q2b material, // not pervasive__
-- @q3 Issue a __@q3b* qualified opinion__
-- @q4 Document the unmet goal // as a __@q4b significant finding__
---- @per
-# Case B: pervasive across __@ti4 75% of assets__
+list numbers
+- @q1 __@q1b Who__ are you?
+- @q2 __@q2b What__ do you want from us?
+--- @gr
+# Grizzly Inc. is __@ti2 on the stock exchange__
 [left 38]
-image adverse-vs-disclaimer-twin 1:1 w=470
+image stock-exchange-bell 1:1 w=480
 [right]
-big @d1 Most accounting records lost
+list plain
+- @g1 Who? __@g1b An issuer__
+- @g2 What? __@g2b An audit__
+big @g3 So we use __@g3b* PCAOB standards__
+--- @ko
+# Kodiak Retail Co. belongs to __@ti3 two sisters__
+[left 38]
+image store 1:1 w=480
+[right]
+list plain
+- @k1 Who? __@k1b A nonissuer__
+- @k2 What? __@k2b An audit__
+big @k3 So we use __@k3b* GAAS__
+--- @co
+# Kodiak County __@ti4=yellow sold bonds, too__
+[left 38]
+image city-bond 1:1 w=480
+[right]
 list
-- (x@d2) @d2 Qualified opinion is // __@d2b=yellow not enough__
-- (v@d3) @d3 GAAS requires: // __@d3b* disclaim or withdraw__
-- (x@d4) @d4 __@d4b=yellow* Never adverse__ // (missing evidence, not known error)
+- (x@c1) @c1 "The public owns its bonds, // __@c1b=yellow so it is an issuer__"
+- (v@c2) @c2 A government doesn't register // __@c2b its bonds with the SEC__
+- (v@c3) @c3 So it is __@c3b* a nonissuer__
+--- @yb
+# The county's grant asks for __@ti5 more__
+svg h=400
+<bar x="0" y="40" width="760" height="110" class="green" data-at="y1" /><text x="820" y="86" font-weight="500" data-at="y1">The Yellow Book</text><text class="ax" x="820" y="140" data-at="y1" hl="y1b">A few more rules</text>
+<bar x="0" y="180" width="760" height="180" class="gray" data-at="y2" /><text x="820" y="258" font-weight="500" data-at="y2">GAAS</text><text class="ax" x="820" y="312" data-at="y2" hl="y2b*">All of it still counts</text>
+--- @po
+# Polar Systems Corp. wants only __@ti6 a review__
+[left 38]
+image interview-the-teams 1:1 w=480
+[right]
+list plain
+- @p1 Who? __@p1b A nonissuer__
+- @p2 What? __@p2b A review__: mostly questions, // and comparing numbers
+big @p3 So we use __@p3b* SSARS__
+small @p3 The AICPA's Statements on Standards for Accounting and Review Services
+--- @ot
+# Some jobs aren't about __@ti7 financial statements__
+[left 38]
+image contract 1:1 w=480
+[right]
+big @o1 "Is Kodiak Retail Co. keeping // its loan contract?"
+list plain
+- @o2 This is __@o2b* attestation__
+- @o3 The book for it is __@o3b* the SSAEs__
+small @o3 The AICPA's Statements on Standards for Attestation Engagements
+--- @yk
+# The Yellow Book covers __@ti8 three kinds of work__
+cards h=200
+- @z1 ![signs-report] __@z1b* Financial audits__ ;; On top of GAAS
+- @z2 ![attestation-three-lenses] __@z2b* Attestation__ ;; And reviews
+- @z3 ![buses] __@z3b* Performance audits__ ;; "Do our buses // run well?"
 ```
 
-Each GAAS section states [ti1] an objective summarizing what you must achieve there. [o1] Objectives serve as [o1b] a final check. [o2] Completing every listed step [o2b] is not enough if the goal is still unmet; [o3] ask whether [o3a] more tests are needed. [blk] When an objective truly [ti5] cannot be met, [o4] do not [o4a] withdraw automatically. [o5] Evaluate whether it blocks [o5b] the overall audit objectives: reasonable assurance and reporting under GAAS. [o6] Either way, document the failure as [o6b] a significant finding or issue. [flo] Suppose a flood destroys [ti2] Panda Corp.'s records, with no backups. [p3] Total assets are $2,000,000. [p1] If only receivables are lost, $300,000, that is 15% of assets. [p2] If most records are lost, [p2b] $1,500,000, that is 75%. [con] In Case A, [q1] lost receivables are confined to [ti3] 15% of assets. [q2] The possible effect is [q2b] material, not pervasive, [q3] so [q3b] a qualified opinion works, [q4] plus documenting the [q4b] significant finding. [per] In Case B, [d1] most records are gone across [ti4] 75% of assets. [d2] A qualified opinion is [d2b] not enough to inform users. [d3] GAAS requires you to [d3b] disclaim an opinion, or withdraw if law allows. [d4] Never pick [d4b] adverse: adverse is for known pervasive misstatements, not missing evidence.
+Four clients walk in to our firm, Bear Partners. We ask each of them [ti1] two questions. [q1] [q1b] Who are you? [q2] And [q2b] what do you want from us? [gr] First, Grizzly. Its stock is [ti2] on the stock exchange, [g1] so it's [g1b] an issuer. [g2] It wants [g2b] an audit. [g3] So we use [g3b] PCAOB standards. [ko] Kodiak Retail belongs to [ti3] two sisters. [k1] It's [k1b] a nonissuer, [k2] and it wants [k2b] an audit. [k3] So we use [k3b] GAAS. [co] Kodiak County is the tricky one, because [ti4] it sold bonds, just like New York City. [c1] So you might think that [c1b] it's an issuer. [c2] But a government doesn't have to [c2b] register its bonds with the SEC. [c3] So it's [c3b] a nonissuer, and that's why New York's report named the other rules. [yb] The county also got a federal grant, which is money from Washington, and the grant asks for [ti5] more. [y1] It wants the Yellow Book, which adds [y1b] a few more rules. [y2] They go on top of GAAS, and [y2b] all of GAAS still counts. [po] Last, Polar Systems. [p1] It's [p1b] a nonissuer, [p2] and its bank wants only [ti6] [p2b] a review. That's a smaller job, where you mostly ask questions, and compare numbers. [p3] The AICPA has another book for that, called [p3b] SSARS. [ot] And some jobs aren't about [ti7] financial statements at all. [o1] Say that a lender asks if Kodiak Retail is keeping its loan contract. [o2] That's [o2b] an attestation job, [o3] and the AICPA has [o3b] a book for those, too. [yk] And the Yellow Book covers [ti8] three kinds of work. [z1] There are [z1b] financial audits, [z2] and there are [z2b] attestation jobs and reviews. [z3] And there are [z3b] performance audits. That's when the county asks, do our buses run well?
 
-## From rulebook to report (recap)
+## One job with two answers (quarter)
 
 ```screen
-# Who sets the rules, and __@ti1 what GAAS asks__
-recap
-- @r1 :landmark: Three boards | __@r1b* AICPA__, __@r1c* PCAOB__, and __@r1d* GAO__
-- @r2 :git-fork: Two traps | Public bonds stay __@r2b* nonissuer__; interim uses __@r2c* GAAS__
-- @r3 :layers: Three tiers | __@r3b* GAAS__, __@r3c* interpretive__ (consider), __@r3d* other__
-- @r4 :list-checks: Five duties | Ethics, __@r4b* skepticism, judgment, evidence__, rules
-- @r5 :scale: Must vs. should | Only __@r5b* "should"__ allows rare file departures
-- @r6 :shield-alert: Unmet goal | Document; __@r6b* qualify__ or __@r6c* disclaim and withdraw__
+# Both want __@ti1 one quarter__ reviewed
+buckets h=190
+- @a1 ![store] Kodiak Retail Co.
+  - @a2 We __@a2b audit its year__
+  - @a3 So we use __@a3b* GAAS__
+- @b1 ![interview-the-teams] Polar Systems Corp.
+  - @b2 We __@b2b=yellow don't audit it__
+  - @b3 So we use __@b3b* SSARS__
+text @a4 The GAAS rules for a quarter build on // __@a4b what you learned from the year__
+--- @wy
+# __@ti2 Two questions__ pick the book
+fork
+- @f1 Is it a nonissuer? | @f1b No > __@f1c PCAOB standards__
+- @f2 Do we audit its year? | @f2b No > __@f2c SSARS__
+- @f4 (end) __@f4b* GAAS__
+text @f3 The quarter has to follow // __@f3b the same accounting rules__ as the year
 ```
 
-Here is the map of [ti1] who sets the rules and what GAAS asks. [r1] Match the board: [r1b] AICPA for nonissuers, [r1c] PCAOB for issuers and SEC broker-dealers, and [r1d] GAO for governments and federal awards. [r2] Catch two traps: public municipal bonds stay [r2b] nonissuer audits, and an auditor's interim review uses [r2c] GAAS, not review standards. [r3] Know the three tiers: [r3b] GAAS is required, [r3c] interpretive publications must be considered or documented if skipped, and [r3d] other publications have no authority. [r4] Every GAAS audit requires ethics, [r4b] skepticism, judgment, sufficient appropriate evidence, and every relevant section. [r5] "Must" allows no departure, while [r5b] "should" allows rare documented alternatives in the file. [r6] And if an objective cannot be met, document the finding, then [r6b] qualify if confined, or [r6c] disclaim or withdraw if pervasive.
+Here's one that fools a lot of people. In May, both of our private companies want us to review [ti1] one quarter. It's the same job. [a1] For Kodiak Retail, [a2] we [a2b] audit its year, [a3] so we use [a3b] GAAS. [b1] For Polar Systems, [b2] we [b2b] don't audit it, [b3] so we use [b3b] SSARS. Here's how to remember it. If you audit the year, you already know the company, [a4] and the GAAS rules for a quarter build on [a4b] what you learned. [wy] So [ti2] two questions pick the book. [f1] Is it a nonissuer? [f1b] If not, it's [f1c] PCAOB standards. [f2] Do we audit its year? [f2b] If not, it's [f2c] SSARS. [f4] And with two yeses, it's [f4b] GAAS. [f3] There's one condition. The quarter has to follow [f3b] the same accounting rules as the year.
+
+## Which books count the most (tiers)
+
+```screen
+# Not every book __@ti1 counts the same__
+table What you read | What it is called | So you
+- @t1 GAAS itself | Auditing standards | @t1a __@t1b* Follow it__
+- @t2 The AICPA's guides | Interpretive publications | @t2a __@t2b* Consider them__
+- @t3 Everything else | Other auditing publications | @t3a __@t3b* Judge them__
+--- @gu
+# The AICPA's guide __@ti2=yellow doesn't fit__ Panda Corp.
+[left 38]
+image builder 1:1 w=480
+[right]
+list
+- (v@g1) @g1 We can do something else
+- (v@g2) @g2 In our file, we write // __@g2b* how we met GAAS anyway__
+- (x@g3) @g3 The report __@g3b=yellow doesn't mention it__
+--- @mg
+# And a magazine has __@ti3 a clever test__
+[left 38]
+image newspaper 1:1 w=480
+[right]
+list plain
+- @m1 It has __@m1b=yellow no authority__
+- @m2 Is it __@m2b* relevant__?
+- @m3 Is it __@m3b* appropriate__?
+- @m4 Then use it, and still do // everything that __@m4b GAAS asks__
+text @m5 Reviewed by the AICPA's own staff? // __@m5b Presumed appropriate__
+```
+
+Say that you're auditing a private company. You'll read a lot, and not all of it [ti1] counts the same. [t1] First, there's GAAS. [t1a] You have to [t1b] follow it. [t2] Then there are guides to using GAAS, like the AICPA's guides for one industry. They're called interpretive publications. [t2a] You have to [t2b] consider them. [t3] And then there's everything else, like textbooks, articles, and checklists. [t3a] You [t3b] judge those for yourself. [gu] So say that Panda builds houses. The AICPA's guide for builders has a test, and it [ti2] doesn't fit Panda. [g1] We can do something else, [g2] and in our file, we write [g2b] how we met GAAS anyway. [g3] The report [g3b] doesn't mention it. [mg] Then somebody finds [ti3] a clever test in a magazine. [m1] A magazine has [m1b] no authority. [m2] So we ask if it's [m2b] relevant to Panda, [m3] and if it's [m3b] appropriate. [m4] If it is, we can use it, as long as we still do everything that [m4b] GAAS asks. [m5] And if the AICPA's own staff reviewed it, like an Audit Risk Alert, you can [m5b] presume that it's appropriate.
+
+## Five things that every audit needs (five)
+
+```screen
+# __@ti1 Five things__ in every GAAS audit
+list numbers
+- @f1 Follow the __@f1b* ethics rules__, and be independent
+- @f2 Use __@f2b* professional skepticism__
+- @f3 Use __@f3b* professional judgment__
+- @f4 Get __@f4b* sufficient appropriate evidence__
+- @f5 Follow every __@f5b* relevant__ section of GAAS
+--- @rel
+# What does __@ti2 relevant__ mean?
+[left 38]
+image audit 1:1 w=470
+[right]
+list plain
+- @r1 GAAS has a section on // the client's __@r1b internal auditors__
+- @r2 Panda Corp. __@r2b=yellow has none__
+- @r3 So that section __@r3b isn't relevant__
+text @r4 The report can still say __@r4b* GAAS__, // with no list of what we left out
+```
+
+Now open GAAS itself. [ti1] Five things are in every audit. [f1] One, follow the [f1b] ethics rules, and be independent, so that nothing pulls on your answer. [f2] Two, use [f2b] professional skepticism. Keep asking, and look for what doesn't fit. [f3] Three, use [f3b] professional judgment, which is your training and your experience. [f4] Four, get [f4b] sufficient appropriate evidence. Sufficient means enough of it, and appropriate means that it's good. [f5] And five, follow every section of GAAS that's [f5b] relevant. [rel] So what does [ti2] relevant mean? [r1] GAAS has a section on the client's [r1b] internal auditors. [r2] Panda [r2b] has none. [r3] So that section [r3b] isn't relevant, and we skip it. [r4] Our report can still say that we followed [r4b] GAAS, and it doesn't list what we left out.
+
+## Two words to read slowly (words)
+
+```screen
+# GAAS chooses __@ti1 two words__ with care
+buckets h=190
+- @m1 ![padlock] __@m1b* Must__
+  - @m2 If it is relevant, you do it
+  - @m3 __@m3b=yellow No way around it__
+  - @m4 Unconditional
+- @s1 ![open-gate] __@s1b* Should__
+  - @s2 You have to do this, __@s2b=yellow too__
+  - @s3 Except in __@s3b a rare case__
+  - @s4 Presumptively mandatory
+--- @dp
+# When can you __@ti2 leave a "should"__?
+list numbers
+- @d1 The test __@d1b won't work__ here
+- @d2 You do another one that // __@d2b* gets to the same place__
+- @d3 You write down __@d3b* why__, in the file
+- @d4 The report __@d4b stays the same__
+```
+
+GAAS chooses [ti1] two words with care. [m1] The first is [m1b] must. [m2] If it's relevant, you do it, and there's [m3] [m3b] no way around it. [m4] The exam calls that an unconditional requirement. [s1] The second is [s1b] should. At home, if I say that you should call your mother, you can forget. [s2] In GAAS, you have to do this one, [s2b] too, [s3] except in [s3b] a rare case. [s4] So it's called a presumptively mandatory requirement. [dp] And when can you [ti2] leave a should? [d1] When the test that it asks for [d1b] won't work here. [d2] Then you do another one that [d2b] gets to the same place, [d3] and you write down [d3b] why, in your file. [d4] You did get there, so the report [d4b] stays the same.
+
+## After a flood (unmet)
+
+```screen
+# Every section has __@ti1 a goal__
+[left 38]
+image target 1:1 w=470
+[right]
+list plain
+- @o1 GAAS calls it __@o1b* an objective__
+- @o2 You can do every step, // __@o2b=yellow and still miss it__
+- @o3 Then you need __@o3b to do more__
+--- @fl
+# A flood took __@ti2=yellow the records__ of Panda Corp.
+[left 38]
+image lost-records 1:1 w=480
+[right]
+list plain
+- @l1 There are __@l1b=yellow no copies__
+- @l2 More work __@l2b=yellow won't help__
+- @l3 So how much __@l3b can't we check__?
+--- @hm
+# It depends on __@ti3 how much is gone__
+stack max=2000000 $2,000,000 of assets, and only the customer records are gone
+- @h1 gray 300000 ((@h1b=black $300,000)) ;; __@h1c 15%__
+- (hatch) @h1 1700000 The rest
+stack max=2000000 $2,000,000 of assets, and most of the records are gone
+- @h2 green 1500000 ((@h2b $1,500,000)) ;; __@h2c 75%__
+- (hatch) @h2 500000 The rest
+--- @op
+# So what does __@ti4 the report say__?
+buckets h=190
+- @p1 ![report] 15%: big, and in one place
+  - @p2 __@p2b* A qualified opinion__
+  - @p3 "Everything is right, // except maybe this"
+- @p4 ![closed-case] 75%: it is everywhere
+  - @p5 __@p5b* Disclaim__: "We can't say"
+  - @p6 Or __@p6b* withdraw__, // if the law allows it
+--- @ad
+# Two things __@ti5 to remember__
+list
+- (x@w1) @w1 An adverse opinion says, // __@w1b=yellow "These statements are wrong"__
+- (v@w2) @w2 We don't know that. // __@w2b* We just can't check__
+- (v@w3) @w3 A goal that we missed goes in the file, // as __@w3b* a significant finding__
+```
+
+The last idea is that every section of GAAS has [ti1] a goal. [o1] GAAS calls it [o1b] an objective. [o2] You can do every step, [o2b] and still miss it. [o3] Then you need [o3b] to do more. [fl] But sometimes you can't. Say that a flood took [ti2] Panda's records. [l1] There are [l1b] no copies, [l2] so more work [l2b] won't help. [l3] Now we have to ask how much [l3b] we can't check. [hm] Panda has $2 million of assets, and it all depends on [ti3] how much is gone. [h1] If it's only the customer records, we can't check [h1b] $300,000, and we can check the rest. That's [h1c] 15%. [h2] If it's most of the records, we can't check [h2b] $1,500,000, and that's [h2c] 75%. [op] So what does [ti4] the report say? [p1] 15% is big, but it's all in one place. [p2] So we give [p2b] a qualified opinion. [p3] It says that everything is right, except maybe this. [p4] But 75% is everywhere. [p5] So we [p5b] disclaim an opinion, which means, we can't say. [p6] Or we [p6b] withdraw from the job, if the law allows it. [ad] There are [ti5] two things to remember. [w1] An adverse opinion would be wrong here, because it says, [w1b] these statements are wrong. [w2] We don't know that. [w2b] We just can't check. [w3] And any goal that we missed goes in the file, as [w3b] a significant finding.
+
+## Which book, and how strict? (recap)
+
+```screen
+# Who is it, and __@ti1 what do they want__?
+recap
+- @r1 :landmark: An issuer's audit | __@r1b* PCAOB standards__
+- @r2 :store: A nonissuer's audit | __@r2b* GAAS__, and a city is a nonissuer
+- @r3 :book-open: A Yellow Book audit | __@r3b* GAAS, and more__
+- @r4 :search: A nonissuer's review | __@r4b* SSARS__, or GAAS if we audit its year
+- @r5 :scale: Must, and should | You do __@r5b* both__. Only "should" has a way out
+- @r6 :shield-alert: A goal we can't reach | __@r6b* Qualify__, or __@r6c* disclaim or withdraw__
+```
+
+So ask who it is, and [ti1] what they want. [r1] For an issuer's audit, use [r1b] PCAOB standards. [r2] For a nonissuer's audit, use [r2b] GAAS, and a city is a nonissuer. [r3] If the Yellow Book comes in, it's [r3b] GAAS, and more. [r4] For a nonissuer's review, use [r4b] SSARS, or GAAS for a quarter, if you audit its year. [r5] You do [r5b] both the must and the should, and only should has a way out. [r6] And when you can't reach a goal, [r6b] qualify if it's in one place, and [r6c] disclaim or withdraw if it's everywhere.
 
 ## Where to go next (outro)
 
-[links] Picking the right rulebook keeps every procedure and every line of your report on solid ground. [next] Next time, we step into ethics and independence to name the seven threats that pull on an auditor and see what to do about each one. [date] Let's keep going.
+[links] So when a new client walks in, you know the two questions to ask. [next] In the next video, an auditor's brother-in-law takes a big job at her client. We'll learn the seven threats to her independence, and what she can do about each one.

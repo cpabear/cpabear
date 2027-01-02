@@ -107,7 +107,7 @@ list plain
 svg h=560
 <g><icon name="clipboard-list" x="200" y="236" size="84" /><text x="200" y="358" text-anchor="middle" font-weight="500">The list</text></g>
 <picture name="canoe-rack" x="1390" y="300" width="240" height="190" /><text x="1390" y="358" text-anchor="middle" font-weight="500">The warehouse</text>
-<arrow x="150" y="0" width="1290" class="green" data-at="sv" text="Start with the list: is it there?" />
+<arrow x="150" y="0" width="1290" class="green" data-at="sv1" text="Start with the list: is it there?" />
 <text x="795" y="172" text-anchor="middle" font-weight="500" data-at="sv2" hl="sv2*">Existence</text>
 <arrow x="150" y="436" width="1290" class="gray" way="back" data-at="s2" text="Start with a canoe: is it on the list?" />
 <text x="795" y="384" text-anchor="middle" font-weight="500" data-at="s3" hl="s3*">Completeness</text>
@@ -124,7 +124,7 @@ buckets h=200
   - @q4 __@q4b* Completeness__
 ```
 
-We go into Kodiak's warehouse with its inventory list. There are [ti1] two ways to use it. [f1] You can pick a canoe from the list, and go and [f1b] find it. [g1] Or you can pick a canoe in the warehouse, and look for it [g1b] on the list. It's the same work, on the same day. [sv] But it tests [ti2] two different claims. If a canoe is on the list, and it isn't there, the list has something that isn't real. So that way tests [sv2] existence. [s2] If a canoe is there, and it isn't on the list, the list has something missing. So that way tests [s3] completeness. [pa] And it's the same with papers. So when a question tells you what the auditor did, find [ti3] where the test starts. [p1] Say that it starts in the books. [p2] The auditor picks a recorded sale, and looks for its shipping paper. That's called [p5] vouching. [p3] That asks if the sale is [p3b] real. [p4] So it's [p4b] existence, or occurrence. [q1] Now say that it starts outside the books. [q2] The auditor picks a shipping paper, and looks for the sale. That's called [q5] tracing. [q3] That asks if anything is [q3b] missing. [q4] So it's [q4b] completeness.
+We go into Kodiak's warehouse with its inventory list. There are [ti1] two ways to use it. [f1] You can pick a canoe from the list, and go and [f1b] find it. [g1] Or you can pick a canoe in the warehouse, and look for it [g1b] on the list. It's the same work, on the same day. [sv] But it tests [ti2] two different claims. [sv1] Say that a canoe is on the list, and it isn't there. Then the list has something that isn't real. So that way tests [sv2] existence. [s2] Now say that a canoe is there, and it isn't on the list. Then the list has something missing. So that way tests [s3] completeness. [pa] And it's the same with papers. So when you hear what an auditor did, find [ti3] where the test starts. [p1] Say that it starts in the books. [p2] The auditor picks a recorded sale, and looks for its shipping paper. That's called [p5] vouching. [p3] That asks if the sale is [p3b] real. [p4] So it's [p4b] existence, or occurrence. [q1] Now say that it starts outside the books. [q2] The auditor picks a shipping paper, and looks for the sale. That's called [q5] tracing. [q3] That asks if anything is [q3b] missing. [q4] So it's [q4b] completeness.
 
 ## What does a letter prove? (letter)
 
@@ -140,7 +140,7 @@ doc Blue Lake Rentals ;; Sent straight to the auditor
 # What did that letter __@ti2 prove__?
 table The question | The letter says
 - @a1 Is the debt real? | __@a1b* Yes__
-- @a2 Is it Kodiak's to keep? | __@a2b Partly__: won't show // if pledged or sold
+- @a2 Does Kodiak Corp. own it? | __@a2b Partly__: it may have // __@a2c=yellow sold it to a bank__
 - @a3 Will Blue Lake Rentals pay? | __@a3b=yellow Nothing__
 - @a4 Is any customer missing? | __@a4b=yellow Nothing__
 --- @py
@@ -162,7 +162,7 @@ list plain
 - @h2 Evidence for one claim // __@h2b* can't replace evidence for another__
 ```
 
-Blue Lake Rentals bought some canoes, and it hasn't paid for them yet. We write to it, and [ti1] it writes back, straight to us. [b1] It says that it owes Kodiak [b2] $36,000, [b3] at December 31. [wp] So what did that letter [ti2] prove? [a1] Is the debt real? [a1b] Yes. [a2] Is it Kodiak's to keep? [a2b] Only partly. The customer knows whom it bought from, not whether Kodiak has pledged or sold the receivable to a bank. For rights, you still check loan and factoring agreements. [a3] Will Blue Lake pay? [a3b] The letter doesn't say. [a4] And is there a customer who's missing from Kodiak's list? [a4b] It can't tell you that, either. So a letter is strong for existence, and weak for the rest. [py] Then how do you test if they'll pay? [y0] At year-end, Blue Lake owes the money. [y1] And on [y1b] February 3, it pays all of it. [ti3] Cash is the best proof that you can get. [y2] So you look at [y2b] how late each customer is, [y3] and at [y3b] who has paid since year-end. [y4] That's how you test [y4b] valuation. [th] Now say that we send 300 letters, and all 300 come back with a yes. Is any customer missing? [ti4] You still don't know, [h1] because you only wrote to customers [h1b] who were on the list. [h2] Strong evidence for one claim [h2b] can't replace evidence for another.
+Blue Lake Rentals bought some canoes, and it hasn't paid for them yet. We write to it, and [ti1] it writes back, straight to us. [b1] It says that it owes Kodiak [b2] $36,000, [b3] at December 31. [wp] So what did that letter [ti2] prove? [a1] Is the debt real? [a1b] Yes. [a2] Does Kodiak own it? [a2b] Only partly. Blue Lake knows that it bought from Kodiak. But Kodiak may have [a2c] sold that debt to a bank, and its customers might not know. So for rights, you still read the agreements. [a3] Will Blue Lake pay? [a3b] The letter doesn't say. [a4] And is there a customer who's missing from Kodiak's list? [a4b] It can't tell you that, either. So a letter is strong for existence, and weak for the rest. [py] Then how do you test if they'll pay? [y0] At year-end, Blue Lake owes the money. [y1] And on [y1b] February 3, it pays all of it. [ti3] Cash is the best proof that you can get. [y2] So you look at [y2b] how late each customer is, [y3] and at [y3b] who has paid since year-end. [y4] That's how you test [y4b] valuation. [th] Now say that we send 300 letters, and all 300 come back with a yes. Is any customer missing? [ti4] You still don't know, [h1] because you only wrote to customers [h1b] who were on the list. [h2] Strong evidence for one claim [h2b] can't replace evidence for another.
 
 ## How do you find what isn't there? (miss)
 

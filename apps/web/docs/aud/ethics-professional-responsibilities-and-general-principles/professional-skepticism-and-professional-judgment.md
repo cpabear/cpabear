@@ -283,6 +283,32 @@ svg h=960
 <g><picture name="exhibits" x="100" y="938" width="180" height="165" /><text x="226" y="856" font-weight="500">Automation</text><text class="ax" x="226" y="904">"The software matched it"</text></g>
 ```
 
+Anchoring is easy to demonstrate. In an experiment that Amos Tversky and Daniel Kahneman described in [*Science* in 1974](https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf), people were asked what percentage of the countries in the United Nations were African. First, they watched a wheel of numbers stop. The number had nothing to do with the question, and it moved their answers anyway. Paying them for accuracy did not help:
+
+```drawing
+id: FIG-AUD-01709
+# A wheel of numbers moved the guesses
+text: Two groups guessed what percentage of the countries in the United Nations were African. The group that saw the wheel stop at 10 had a median guess of 25%. The group that saw it stop at 65 had a median guess of 45%.
+slide: aud/1.7/hook/2
+columns h=380
+- The wheel // showed 10 | 25%
+- green The wheel // showed 65 | ((45%))
+```
+
+An auditor's wheel is last year's file. **Example:** customers owe Grizzly Manufacturing Inc. \$5,000,000, the same as a year ago. Its allowance for credit losses was \$100,000 then and is \$110,000 now. Starting from last year's number, a 10% increase looks careful. Starting from who owes the money this year, it does not:
+
+| Customers | Balance | Expected loss | Allowance |
+|---|---:|---:|---:|
+| Paying on time | \$4,500,000 | 2% | \$90,000 |
+| Two that are more than 90 days late | 500,000 | 40% | 200,000 |
+| **Total** | **\$5,000,000** | | **\$290,000** |
+
+The allowance is \$180,000 too low. The auditor looks at this year first, and at last year second.
+
+Confirmation bias works on evidence that has already come in. **Example:** the auditor expects Grizzly's inventory to sell for more than it cost, and reads 60 recent invoices to check. On 55 of them, the pumps sold above cost. On the other 5, all for one model, they sold for less. An auditor who expects good news is tempted to call the 5 a clearance sale and move on. But evidence is not a vote, and the 55 say nothing about that model. If its price has fallen for good, the ones still on the shelf have to be written down, so the 5 need an answer of their own.
+
+Automation bias hides in a perfect score. **Example:** an AI tool reports that it matched 100% of Grizzly's inventory. It had received a file of \$2,400,000, while the books show \$3,200,000, because the second warehouse was not in the file. Comparing the tool's total with the ledger shows that the report is not complete, and working out some of its lines again tests whether it is accurate.
+
 <Picture name="cognitive-bias-anchor" />
 
 Because these biases are unconscious, telling auditors to "be less biased" does not work. Structure does: brainstorming sessions that invite alternative explanations, assigning someone to argue the opposite view, explicit criteria for decisions, consultation on difficult matters, and review by someone outside the team, such as an engagement quality reviewer.
@@ -369,6 +395,8 @@ A self-review threat arises when the auditor evaluates its own earlier work, suc
 
 Some impediments come from the way audits are run. **Fee pressure** and tight budgets can encourage cutting procedures. **Deadline pressure** can lead to hurried conclusions. The desire to **keep a profitable client** can discourage taking a hard position. None of these is an excuse; the standards require sufficient appropriate evidence regardless of budget.
 
+**Example:** Last year's audit of Grizzly Manufacturing Inc. took 400 hours. This year, the firm cut every budget by 5%, so the team has 380. But Grizzly changed its accounting software in May, and two large customers are months late, so the team estimates that the work needs 460. It is 80 hours short before it starts. The answer is more hours or more people, never fewer tests until the work fits the budget.
+
 #### How the Firm Addresses Incentives {/* #how-the-firm-addresses-incentives */}
 
 <Picture name="overtime" />
@@ -436,6 +464,8 @@ stack max=4800 The trucking company's bill: January 4
 ```
 
 So none of the \$84,000 belongs in Year 2. The workpapers show the trucker's bill and how the team resolved it, not only the conclusion.
+
+The rule holds even when the odd piece of evidence turns out to be harmless. Suppose that a team has concluded that Grizzly Manufacturing's inventory is fairly stated, and then finds an email that says nobody wants its old pumps. The team checks, and the old pumps were written off in December. The conclusion stands, but the email stays in the workpapers, with what the team did about it.
 
 <MultipleChoice id="MCQ-AUD-00047">
 

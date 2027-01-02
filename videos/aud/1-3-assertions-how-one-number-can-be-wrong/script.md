@@ -37,12 +37,12 @@ image hot-coffee 1:1 w=470
 [right]
 list plain
 - @lk1 The SEC said that Luckin Coffee // __@lk2 made up sales__
-- @lk3 More than __@lk4 $300 million__, from April 2019 // to January 2020
+- @lk3 More than __@lk4 $300 million__ of them // was __@lk7 in its books__
 - @lk5 It agreed to pay __@lk6 $180 million__
 small @lk1 SEC, press release on Luckin Coffee, // December 16, 2020
 ```
 
-An assertion is [ti1] a claim that's inside a number. Say that a friend tells you, [say] "My truck is worth $20,000." That's really three claims. [a] [a2] There is a truck. [b] It's [b2] theirs. [c] And somebody would [c2] pay that much for it. Any one of them could be false, and the truck would still look great. [mg] Financial statements are [ti2] full of claims like that. [mg1] [mg2] Management gives you a number. [mg3] It doesn't [mg4] say the claims out loud, but they're in there. [mg5] And the auditor has to [mg6] check each one. [lk] So what does a false one look like? Luckin Coffee is a big chain of coffee shops from China. [lk1] In 2020, the SEC said that it had [lk2] made up sales, [lk3] more than [lk4] $300 million of them. The number was there, in the books. But according to the SEC, the claim behind it was false: [ti3] those sales never happened. [lk5] The company agreed to pay [lk6] $180 million, without admitting or denying it. [title] In this video, we'll take one number from [who] a small company, and find four things wrong with it. [exist] Part of it isn't real, [rights] part of it belongs to somebody else, [comp] part of it is missing, [val] and part of it will never be paid. Then we'll look at [sales] a whole year of sales, [pres] and at the notes. And we'll see [test] which test finds which mistake.
+An assertion is [ti1] a claim that's inside a number. Say that a friend tells you, [say] "My truck is worth $20,000." That's really three claims. [a] [a2] There is a truck. [b] It's [b2] theirs. [c] And somebody would [c2] pay that much for it. Any one of them could be false, and the truck would still look great. [mg] Financial statements are [ti2] full of claims like that. [mg1] [mg2] Management gives you a number. [mg3] It doesn't [mg4] say the claims out loud, but they're in there. [mg5] And the auditor has to [mg6] check each one. [lk] So what does a false one look like? Luckin Coffee is a big chain of coffee shops from China. [lk1] In 2020, the SEC said that it had [lk2] made up sales, [lk3] more than [lk4] $300 million of them. The number was there, [lk7] in the books. But according to the SEC, the claim behind it was false: [ti3] those sales never happened. [lk5] The company agreed to pay [lk6] $180 million, without admitting or denying it. [title] In this video, we'll take one number from [who] a small company, and find four things wrong with it. [exist] Part of it isn't real, [rights] part of it belongs to somebody else, [comp] part of it is missing, [val] and part of it will never be paid. Then we'll look at [sales] a whole year of sales, [pres] and at the notes. And we'll see [test] which test finds which mistake.
 
 ## One number, four claims (who)
 
@@ -82,11 +82,11 @@ Sloth Security [ti1] puts in alarms. [w1] On December 31st, its customers owe it
 # Existence: do these customers __@ti1 owe the money__?
 [left 58]
 doc Who owes Sloth Security
-- @l1 Honey Entertainment | $80,000
-- @l1+0.3 Moonlight Motel | 30,000
-- @l1+0.6 Billed for Kodiak Alarms | 40,000
-- @l1+0.9 Everybody else | 250,000
-- (total) @l1+1.2 Total | __@l2 $400,000__
+- @l1 Honey Entertainment | __@l1b $80,000__
+- @l3 Moonlight Motel | __@l3b 30,000__
+- @l4 Billed for Kodiak Alarms | 40,000
+- @l5 Everybody else | 250,000
+- (total) @l2 Total | __@l2b $400,000__
 [right]
 big The claim
 text @cl "Recorded assets, // liabilities, and equity // interests __@cl2=line exist__"
@@ -101,7 +101,7 @@ list plain
 - @m3 So $30,000 __@m3b=yellow* does not exist__
 ```
 
-Let's start with [ti1] existence. The claim is simple. [cl] Whatever is recorded [cl2] exists. [l1] Here's the list of customers behind that $400,000. [l2] How do you check that they're real? [mo] [m1] You [m1b] write to them, and ask what they owe. Most of them write back, and say yes. But one letter [ti2] comes back unopened. It was for a customer called Moonlight Motel. [m2] And there's no motel [m2b] at that address. There never was. Somebody at Sloth made up a customer. [m3] So that $30,000 [m3b] doesn't exist. You worry about this claim when something on the books might not be real.
+Let's start with [ti1] existence. The claim is simple. [cl] Whatever is recorded [cl2] exists. Here's the list of customers. [l1] Honey Entertainment owes [l1b] $80,000, [l3] the Moonlight Motel owes [l3b] $30,000, [l4] [l5] and so on, [l2] down to [l2b] $400,000. How do you check that they're real? [mo] [m1] You [m1b] write to them, and ask what they owe. Most of them write back, and say yes. But one letter [ti2] comes back unopened. It was for a customer called Moonlight Motel. [m2] And there's no motel [m2b] at that address. There never was. Somebody at Sloth made up a customer. [m3] So that $30,000 [m3b] doesn't exist. You worry about this claim when something on the books might not be real.
 
 ## Is it theirs? (rights)
 
@@ -109,7 +109,7 @@ Let's start with [ti1] existence. The claim is simple. [cl] Whatever is recorded
 # Rights: whose money is it?
 svg h=400
 <trail y="150" stops="s1 190, s2 790, s3 1390" />
-<g data-at="s1"><icon name="users" x="190" y="66" size="46" /><text x="190" y="226" text-anchor="middle" font-weight="500" hl="s1b">Customers</text><text class="ax" x="190" y="278" text-anchor="middle">Owe $40,000</text></g>
+<g data-at="s1"><icon name="users" x="190" y="66" size="46" /><text x="190" y="226" text-anchor="middle" font-weight="500" hl="s1b">Customers</text><text class="ax" x="190" y="278" text-anchor="middle" hl="s1c">Owe $40,000</text></g>
 <g data-at="s2"><icon name="mail" x="790" y="66" size="46" /><text x="790" y="226" text-anchor="middle" font-weight="500" hl="s2b">Sloth Security</text><text class="ax" x="790" y="278" text-anchor="middle">Sends the bills,</text><text class="ax" x="790" y="326" text-anchor="middle">and collects the money</text></g>
 <g data-at="s3"><icon name="wallet" x="1390" y="66" size="46" /><text x="1390" y="226" text-anchor="middle" font-weight="500" hl="s3b*">Kodiak Alarms</text><text class="ax" x="1390" y="278" text-anchor="middle">Owns the money</text></g>
 --- @ask
@@ -128,9 +128,10 @@ buckets h=190
   - @as2 It "holds __@as3=line the rights__ to its assets"
 - @li ![bills] What a company owes
   - @li2 "Its liabilities are __@li3=line its obligations__"
+  - @li4 Not __@li5=yellow the owner's car loan__
 ```
 
-Next, [s1] there's a line for $40,000 that says "billed for Kodiak Alarms." [s1b] We write to those customers, and they're real. They say, yes, we owe this. So are we done? No. We read the contract. [s2] [s2b] Sloth only sends out the bills, and collects the money. [s3] The money belongs to another company, [s3b] Kodiak Alarms. It's as if your friend's truck were real, and parked right there, but rented. [ask] Now look at what our letters told us. [q1] Do the customers [q1b] owe this money? Yes. [q2] But do they owe it [q2b] to Sloth? No. We got a true answer to [ti2] the wrong question. [q3] The right one was [q3b] in the contract. [rd] And this claim goes [ti3] both ways. [as] [as2] A company [as3] has the rights to its assets. [li] [li2] And its debts are [li3] really its own, not the owner's car loan, for example.
+Next, [s1] there's a line for $40,000 that says "billed for Kodiak Alarms." [s1b] We write to those customers, and they're real. They say, yes, [s1c] we owe this. So are we done? No. We read the contract. [s2] [s2b] Sloth only sends out the bills, and collects the money. [s3] The money belongs to another company, [s3b] Kodiak Alarms. It's as if your friend's truck were real, and parked right there, but rented. [ask] Now look at what our letters told us. [q1] Do the customers [q1b] owe this money? Yes. [q2] But do they owe it [q2b] to Sloth? No. We got a true answer to [ti2] the wrong question. [q3] The right one was [q3b] in the contract. [rd] And this claim goes [ti3] both ways. [as] [as2] A company [as3] has the rights to its assets. [li] [li2] And its debts are [li3] really its own. [li4] Say that the owner buys a family car. If [li5] that loan is on the company's books, the claim is false.
 
 ## Is it all here? (comp)
 
@@ -230,7 +231,7 @@ small @oc1 SEC, press release of December 16, 2020
 [left 50]
 doc The bill to a customer
 - Alarm, and one day of work
-- (total) @ac1 Total | $2,500
+- (total) @ac1 Total | ((@ac4=black $2,500))
 [right]
 doc In the books
 - @ac2 The same sale
@@ -242,6 +243,7 @@ timeline 0..10 pad=170
 - @cu+0.3 5 December 31 ;; Year-end
 - @cu2 7 __@cu3 January 3__ ;; Alarm put in
 text @cu4 "Transactions are recorded in __@cu5=line the correct period__"
+text @cu6 This year's sales are __@cu7 too high__, and next year's will be __@cu8 too low__
 --- @cs
 # Classification: in __@ti5=yellow the wrong account__
 [left 34]
@@ -253,7 +255,7 @@ table Cash comes in: $20,000 | The other side
 text @cs6 "Recorded in the __@cs7=line proper accounts__"
 ```
 
-That was a balance, on one day. Now take [ti1] a whole year of sales. A sale isn't a thing that you have. It's something that happened, so some of the names change. [n1] [n1b] Existence [n1c] becomes [n1d] occurrence. Did this sale really happen? [n2] [n2b] [n2c] Completeness keeps its name. [n3] [n3b] Valuation [n3c] becomes just [n3d] accuracy. [n4] And there's no separate [n4b] rights claim for a sale. [n4c] It's part of [n4d] occurrence: the sale happened, and it was ours. [oc] That's the claim in the Luckin case. The SEC said that many of its sales [ti2] never happened, [oc1] so the total was too high by about [oc2] 28% in one period, [oc3] and by about [oc4] 45% in the next. [oc5] The claim is that what you recorded [oc6] actually happened. But even a real sale can be wrong. [ac] [ac1] Say that the bill was for $2,500, [ac2] and somebody typed [ac3] $5,200. That's [ti3] accuracy. [cu] Or say that a sale is in the books for [cu1] December, [cu2] and the alarm went in on [cu3] January 3rd. That's [ti4] cutoff. [cu4] It has to be in [cu5] the correct period. [cs] And say that the owner lends the company $20,000. The cash is real. [cs2] But somebody records it as [cs3] sales. [cs4] It should have been [cs5] a loan. That's [ti5] classification. [cs6] Things have to be in [cs7] the proper accounts, and that goes for a balance, too.
+That was a balance, on one day. Now take [ti1] a whole year of sales. A sale isn't a thing that you have. It's something that happened, so some of the names change. [n1] [n1b] Existence [n1c] becomes [n1d] occurrence. Did this sale really happen? [n2] [n2b] [n2c] Completeness keeps its name. [n3] [n3b] Valuation [n3c] becomes just [n3d] accuracy. [n4] And there's no separate [n4b] rights claim for a sale. [n4c] It's part of [n4d] occurrence: the sale happened, and it was ours. [oc] That's the claim in the Luckin case. The SEC said that many of its sales [ti2] never happened, [oc1] so the total was too high by about [oc2] 28% in one period, [oc3] and by about [oc4] 45% in the next. [oc5] The claim is that what you recorded [oc6] actually happened. But even a real sale can be wrong. [ac] [ac1] Say that the bill was for [ac4] $2,500, [ac2] and somebody typed [ac3] $5,200. The customer is real, and so is the sale. Only the amount is wrong, and that's [ti3] accuracy. [cu] Or say that a sale is in the books for [cu1] December, [cu2] and the alarm went in on [cu3] January 3rd. That's [ti4] cutoff. [cu4] It has to be in [cu5] the correct period. [cu6] Here, this year's sales are [cu7] too high, and next year's will be [cu8] too low. [cs] And say that the owner lends the company $20,000. The cash is real. [cs2] But somebody records it as [cs3] sales. [cs4] It should have been [cs5] a loan. That's [ti5] classification. [cs6] Things have to be in [cs7] the proper accounts, and that goes for a balance, too.
 
 ## The notes make claims, too (pres)
 
@@ -279,16 +281,16 @@ text @y5 Sales and balances have to be // __@y6* grouped and described__ clearly
 --- @two
 # The AICPA has __@ti3 two lists__
 table __@l1* Transactions and events__ in the year | __@l2* Account balances__ at its end
-- @l3 Occurrence | Existence
-- @l3 Completeness | Completeness
-- @l3 Accuracy | Accuracy, valuation, and allocation
-- @l3 Cutoff | Rights and obligations
-- @l3 Classification | Classification
-- @l3 Presentation | Presentation
+- @a1 Occurrence | @b1 Existence
+- @a2 Completeness | @b2 Completeness
+- @a3 Accuracy | @b3 Accuracy, valuation, and allocation
+- @a4 Cutoff | @b4 Rights and obligations
+- @a5 Classification | @b5 Classification
+- @a6 Presentation | @b6 Presentation
 text @l4 Each list covers __@l4+0.6* its notes__, too
 ```
 
-Financial statements also have notes, which explain the numbers. And notes [ti1] make claims, too. [o1] Say that a table of loan payments [o1b] doesn't add up. That's accuracy again. [o2] Or a big contract should be in there, and it's [o2b] not. That's completeness. [o3] Or it's all there, and it's true, and [o3b] nobody can understand it. That one is called [o3c] presentation. [prs] Here's the same fact, [ti2] written twice. [y1] The first one is full of [y1b] legal words, and most readers would give up. [y2] [y2b] The second one just says it. The company has to [y3] keep $1 million in cash, or the bank can [y4] ask for its loan back. [y5] And it's the same for sales and balances. They have to be [y6] grouped, and described, so that a reader can use them. [two] So here are [ti3] the AICPA's two lists. [l1] One is for transactions and events, which is what happened during the year. [l2] And one is for account balances, at the end of it. [l3] Each list has six claims, and [l4] each one covers its notes, too.
+Financial statements also have notes, which explain the numbers. And notes [ti1] make claims, too. [o1] Say that a table of loan payments [o1b] doesn't add up. That's accuracy again. [o2] Or a big contract should be in there, and it's [o2b] not. That's completeness. [o3] Or it's all there, and it's true, and [o3b] nobody can understand it. That one is called [o3c] presentation. [prs] Here's the same fact, [ti2] written twice. [y1] The first one is full of [y1b] legal words, and most readers would give up. [y2] [y2b] The second one just says it. The company has to [y3] keep $1 million in cash, or the bank can [y4] ask for its loan back. [y5] And it's the same for sales and balances. They have to be [y6] grouped, and described, so that a reader can use them. [two] So here are [ti3] the AICPA's two lists. [l1] One is for transactions and events, which is what happened during the year. It has six. [a1] Occurrence, [a2] completeness, [a3] accuracy, [a4] cutoff, [a5] classification, [a6] and presentation. [l2] The other is for account balances, at the end of the year, and it has six, too. [b1] Existence, [b2] completeness, [b3] valuation, [b4] rights, [b5] classification, [b6] and presentation. [l4] And each list covers its notes.
 
 ## Pick the test that fits (test)
 

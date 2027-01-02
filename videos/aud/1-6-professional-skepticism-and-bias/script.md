@@ -28,7 +28,8 @@ image lost-records 1:1 w=470
 list plain
 - @bd1 General Employment Enterprises // said that it had __@bd2 $2.3 million__ in a CD, // or certificate of deposit
 - @bd3 That was __@bd4 nearly all of its cash__
-- @bd5 A bank employee said that there was // "__@bd6=line no record of a CD__"
+- @bd7 In __@bd8 October 2009__, the bank // __@bd9=yellow didn't pay it back__
+- @bd5 A bank employee: "__@bd6=line no record of a CD__"
 small @bd1 SEC, order against BDO USA, September 9, 2015
 --- @wh
 # So BDO __@ti3 asked questions__
@@ -54,7 +55,7 @@ big @en7 What the SEC found
 text @en7 BDO "never received // __@en8=line rational explanations__ // as to why the $2.3 million // went missing"
 ```
 
-Professional skepticism is [ti1] a way of thinking. [a] As an auditor, you [a2] ask questions. [b] You look for [b2] what doesn't fit. [c] And you don't believe a paper [c2] just because it looks right. [bd] Here's a real one. [bd1] General Employment Enterprises, a company that finds workers for other businesses, said that it had [bd2] $2.3 million in a {CD|C D}. That's money that you leave with a bank for a fixed time. [bd3] It was [bd4] nearly all of the company's cash. But in 2009, the money didn't come back when it should have. [bd5] And somebody at the bank said that they had [bd6] [ti2] no record of it. [wh] So the auditor, {BDO|B D O}, [ti3] asked questions. [wh1] The explanations that it heard [wh2] didn't agree. [wh3] But it also had a letter that said [wh4] the money was there, [wh5] and that letter was signed by [wh6] the bank's own president. [en] And then {BDO|B D O} [ti4] stopped asking, [en1] and it signed [en2] a clean report. [en3] The deposit had [en4] never existed. [en5] {BDO|B D O} gave up about [en6] $600,000 of fees and interest, [en9] and paid a penalty of [en10] $1.5 million. It admitted the facts, and that it broke the law. [en7] The SEC said that {BDO|B D O} never got [en8] a good explanation of where the money went. [title] In this video, we'll look at a smaller story: [papers] three papers for one sale. We'll see [mid] what skepticism is, and what it isn't, [say] what to do with an easy explanation, [bias] and why it feels so good to believe it. Then, [help] what really helps, [press] how pressure makes it harder, [judge] and how you decide, [file] and what to write down.
+Professional skepticism is [ti1] a way of thinking. [a] As an auditor, you [a2] ask questions. [b] You look for [b2] what doesn't fit. [c] And you don't believe a paper [c2] just because it looks right. [bd] Here's a real one. [bd1] General Employment Enterprises, a company that finds workers for other businesses, said that it had [bd2] $2.3 million in a {CD|C D}. That's money that you leave with a bank for a fixed time. [bd3] It was [bd4] nearly all of the company's cash. [bd7] But in [bd8] October 2009, when it was time, the bank [bd9] didn't pay it back. [bd5] And somebody who worked there said that it had [bd6] [ti2] no record of it. [wh] So the auditor, {BDO|B D O}, [ti3] asked questions. [wh1] The explanations that it heard [wh2] didn't agree. [wh3] But it also had a letter that said [wh4] the money was there, [wh5] and that letter was signed by [wh6] the bank's own president. [en] And then {BDO|B D O} [ti4] stopped asking, [en1] and it signed [en2] a clean report. [en3] The deposit had [en4] never existed. [en5] {BDO|B D O} gave up about [en6] $600,000 of fees and interest, [en9] and paid a penalty of [en10] $1.5 million. It admitted the facts, and that it broke the law. [en7] The SEC said that {BDO|B D O} never got [en8] a good explanation of where the money went. [title] In this video, we'll look at a smaller story: [papers] three papers for one sale. We'll see [mid] what skepticism is, and what it isn't, [say] what to do with an easy explanation, [bias] and why it feels so good to believe it. Then, [help] what really helps, [press] how pressure makes it harder, [judge] and how you decide, [file] and what to write down.
 
 ## Three papers for one sale (papers)
 
@@ -158,12 +159,13 @@ columns h=430 $
 - @f2 Year 2, // really | ((@f2b 0))
 - @f3 green Year 3, // really | 28,000
 [right]
+text @f9 40 heaters × __@f10 $700__ = $28,000
 big @f4 Was it on purpose?
 text @f4 __@f5 We do not know yet__
 text @f6 It is a misstatement // __@f7=yellow either way__
 ```
 
-So we ask. The sales manager smiles, [ti1] and has an easy answer. [say] "Oh, that trucker always gets it wrong." [s1] And it [s1b] could be true. [s2] But so far, [s2b] it's only words. You need something that backs it up, [ot] from a place where Polar [ti2] can't write. [o1] The driver has a slip from the pickup. [o1b] It says [o1c] 40 heaters, on January 4th. [o2] The buyer keeps a record of what comes in. [o2b] It got [o2c] 40 heaters, on January 6th. [o3] And our own notes say that on December 31st, [o3b] all 120 heaters were [o3c] still in the warehouse. [cn] We saw them [ti3] ourselves, [cn1] when we went to watch Polar [cn2] count its inventory. [cn3] The heaters stood by the door, each with a tag [cn4] that said "sold." So the trucker had it right. [fx] There was [ti4] no sale in Year 2. [f1] Polar recorded $84,000, [f2] and it should have been [f2b] zero. [f3] In Year 3, it sold 40 heaters at $700 each, which is $28,000. [f4] Was it on purpose, or did a clerk just type in the whole order too early? [f5] We don't know yet. [f6] But it's a misstatement [f7] either way, and there could be more like it.
+So we ask. The sales manager smiles, [ti1] and has an easy answer. [say] "Oh, that trucker always gets it wrong." [s1] And it [s1b] could be true. [s2] But so far, [s2b] it's only words. You need something that backs it up, [ot] from a place where Polar [ti2] can't write. [o1] The driver has a slip from the pickup. [o1b] It says [o1c] 40 heaters, on January 4th. [o2] The buyer keeps a record of what comes in. [o2b] It got [o2c] 40 heaters, on January 6th. [o3] And our own notes say that on December 31st, [o3b] all 120 heaters were [o3c] still in the warehouse. [cn] We saw them [ti3] ourselves, [cn1] when we went to watch Polar [cn2] count its inventory. [cn3] The heaters stood by the door, each with a tag [cn4] that said "sold." So the trucker had it right. [fx] There was [ti4] no sale in Year 2. [f1] Polar recorded $84,000, [f2] and it should have been [f2b] zero. [f3] In Year 3, it sold 40 heaters. [f9] At [f10] $700 each, that's $28,000. [f4] Was it on purpose, or did a clerk just type in the whole order too early? [f5] We don't know yet. [f6] But it's a misstatement [f7] either way, and there could be more like it.
 
 ## Why the easy answer feels so good (bias)
 
@@ -223,10 +225,10 @@ image other-side 1:1 w=500
 list plain
 - @sd1 "Say that this sale __@sd1b=yellow isn't real"__
 - @sd2 "What __@sd2b would we see__, then?"
-- @sd3 A trucker's bill // __@sd3b* with the wrong date on it__
+- @sd3 A trucker's bill // __@sd3b* with a date in January__
 ```
 
-You can't fix a bias by trying harder, because you don't notice it when it happens. You have to change [ti1] how you work. [h1] So [h1b] talk it over as a team, and somebody else may see what you missed. [h2] [h2b] Decide what would change your mind before you look. [h3] And when it's a hard one, [h3b] ask somebody outside the team, who has nothing to defend. [sd] Or ask one person to [ti2] argue the other side. [sd1] Say that this sale [sd1b] isn't real. [sd2] What [sd2b] would we see, then? [sd3] Probably a trucker's bill [sd3b] with the wrong date on it. And that's exactly what we have.
+You can't fix a bias by trying harder, because you don't notice it when it happens. You have to change [ti1] how you work. [h1] So [h1b] talk it over as a team, and somebody else may see what you missed. [h2] [h2b] Decide what would change your mind before you look. [h3] And when it's a hard one, [h3b] ask somebody outside the team, who has nothing to defend. [sd] Or ask one person to [ti2] argue the other side. [sd1] Say that this sale [sd1b] isn't real. [sd2] What [sd2b] would we see, then? [sd3] Probably a trucker's bill [sd3b] with a date in January. And that's exactly what we have.
 
 ## Pressure makes it harder (press)
 
@@ -333,4 +335,4 @@ So here's what to do when [ti1] something doesn't fit. [r1] Before you start, do
 
 ## Where to go next (outro)
 
-[links] So the next time that two out of three agree, go and look at the third one. [next] In the next video, we'll look at what can pull an auditor to the client's side. There are seven threats to independence, and we'll see what to do about each one.
+[links] So the next time that two out of three agree, go and look at the third one. [next] In the next video, we'll spend a whole audit with one team, and watch these biases go to work on good people who are trying hard.
