@@ -496,6 +496,12 @@ table Kermode Corp. | Earned | Reported
 
 A pattern can also run through the quarters. The [SEC's complaint](https://sec.gov/litigation/complaints/2014/comp-pr2014-4-diamond.pdf) of January 2014 said that in February 2010, while Diamond Foods was closing a quarter, it cut its estimate of what its walnuts would cost from 82 to 72 cents a pound, when other buyers were paying about 87 cents. It reported earnings of \$0.48 a share, and analysts had expected \$0.47. The next year, it met or beat the analysts' number every quarter. The SEC called it fraud, and the company paid \$5 million to settle, without admitting or denying the allegations.
 
+<RealExample logos="microsoft" title="Reserves that nothing backed up">
+
+A reserve can also be too large. In June 2002, the [SEC found](https://www.sec.gov/litigation/admin/34-46017) that at the end of the periods from fiscal 1995 to fiscal 1998, Microsoft had kept between about \$200 million and \$900 million in reserves without proper support, and had not disclosed them. They "were not determined from factually based formulas, analysis or statistics." Adding to a reserve is an expense, so reserves like these make profit look lower than it is. The SEC did not say that Microsoft used them to smooth its earnings, but an auditor sees the danger: an amount that nobody needs can be let out in a later year that does. Microsoft settled without admitting or denying the findings.
+
+</RealExample>
+
 Indicators of possible bias do not, by themselves, make an estimate misstated. They do affect the auditor's risk assessment and the evaluation of whether the financial statements as a whole are free of material misstatement. If the bias appears intentional, the auditor considers whether it amounts to fraud.
 
 Suppose that Polar Inc.'s auditor has a range for each of four estimates and that overall materiality is \$100,000. Polar records \$200,000 for credit losses (auditor's range \$200,000 to \$260,000), \$310,000 for warranties (range \$300,000 to \$380,000), \$145,000 for slow-moving inventory (range \$140,000 to \$200,000), and \$790,000 for an investment (range \$700,000 to \$800,000). Every one of management's amounts is inside its range, so none is a misstatement. But all four sit near the end that raises profit: the low end for the three reserves, since a smaller reserve means a smaller expense, and the high end for the investment, since a higher value means a gain. Together, they are \$125,000 away from the middles of the ranges, which is more than materiality:

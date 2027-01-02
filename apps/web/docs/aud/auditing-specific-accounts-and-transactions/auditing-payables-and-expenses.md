@@ -225,6 +225,20 @@ small Bear paid for all three in January.
 
 </MultipleChoice>
 
+### What a Missing Bill Does to the Statements {/* #what-a-missing-bill-does-to-the-statements */}
+
+A liability that was left out does not always change income. It depends on where the other side of the entry belongs. Suppose that Polar Inc.'s year-end records are missing a bill of \$100,000:
+
+| The missing bill is for | Income before tax | Assets | Liabilities |
+|---|---|---|---|
+| December's security guards | \$100,000 too high | Correct | \$100,000 too low |
+| Goods on the way to Polar, FOB shipping point, that nobody counted | Correct | \$100,000 too low | \$100,000 too low |
+| Goods in Polar's warehouse that were counted in inventory | \$100,000 too high | Correct | \$100,000 too low |
+
+In the last row, the goods are in ending inventory but not in purchases. So cost of goods sold, which is beginning inventory plus purchases less ending inventory, comes out \$100,000 too low.
+
+The second row is not harmless, even though income is right. Say that Polar reports current assets of \$800,000 and current liabilities of \$400,000, a current ratio of 2.0. With the goods and the bill, the amounts are \$900,000 and \$500,000, and the ratio is 1.8. A lender whose loan agreement asks for at least 1.9 would want to know.
+
 ---
 
 ## Confirming Accounts Payable {/* #confirming-accounts-payable */}
@@ -298,9 +312,16 @@ svg h=540 w=760
 
 <Picture name="delivery-truck" />
 
-Most differences between a vendor statement and the client's records are timing differences: a payment the client mailed in late December that the vendor recorded in January, or an invoice for goods that were still in transit at year-end. The auditor sorts out each difference by asking which side has it right at year-end. A payment in transit needs no entry, because the client has already recorded it. An invoice the client should have recorded, because it already owned the goods or had received the service, is a misstatement.
+Most differences between a vendor statement and the client's records are timing differences: a payment the client mailed in late December that the vendor recorded in January, or an invoice for goods that were still in transit at year-end. The auditor sorts out each difference by asking which side has it right at year-end. A payment in transit needs no entry, because the client has already recorded it. An invoice the client should have recorded, because it already owned the goods or had received the service, is a misstatement. So is a **credit memo**, the vendor's notice that the client owes less because it returned goods or was overcharged, that the client never recorded.
 
-**Example.** Panda Industries' records show \$48,000 owed to a supplier at December 31. The supplier's statement shows \$70,000. The difference consists of a \$12,000 check that Panda mailed on December 30 and the supplier recorded on January 4, and a \$10,000 invoice for goods shipped FOB shipping point on December 28 that Panda had not recorded. The payment is a timing difference. The invoice is a liability Panda should have recorded, because it owned the goods once they shipped, so the correct balance is \$58,000.
+| Difference at year-end | Who has it right? | What the client does |
+|---|---|---|
+| Payment in the mail | Client | Nothing |
+| Goods in transit, shipped FOB destination | Client | Nothing until they arrive |
+| Goods in transit, shipped FOB shipping point | Vendor | Records the purchase and the payable |
+| Credit memo that the client did not record | Vendor | Reduces the payable |
+
+**Example.** Panda Industries' records show \$48,000 owed to a supplier at December 31. The supplier's statement shows \$70,000. The difference consists of a \$12,000 check that Panda mailed on December 30 and the supplier recorded on January 4, and a \$10,000 invoice for goods shipped FOB shipping point on December 28 that Panda had not recorded. The payment is a timing difference. The invoice is a liability Panda should have recorded, because it owned the goods once they shipped, so the correct balance is \$58,000. Correcting the supplier's side is the check: \$70,000 - \$12,000 = \$58,000. When the two sides do not meet, a difference is still unexplained.
 
 ```drawing
 id: FIG-AUD-00289
@@ -386,7 +407,31 @@ The auditor reviews expense accounts for items that belong elsewhere, a test of 
 
 Most expense accounts are tested with a mix of **analytical procedures** and **tests of details**. The auditor compares each expense by month and against the prior year and the budget, and investigates fluctuations that the auditor's understanding of the business does not explain. Expenses that can be predicted, such as rent under a lease or depreciation, are often tested by recalculation. The auditor also examines large or unusual entries, vouching them to invoices and approvals, and tests **prepaid expenses** and **accrued liabilities** together with the expense accounts they affect.
 
-Data analytics makes some expenditure tests far more powerful. The auditor can scan every disbursement for the year to find **duplicate payments** (same vendor, amount, and invoice number) or compare the vendor master file with the employee master file to find vendors that share an address or bank account with an employee, a common sign of fictitious vendor fraud.
+**Example.** On October 1, Polar Supply Inc. paid \$36,000 for 12 months of insurance and charged all of it to expense. Three months had passed by December 31, so the expense of Year 1 is \$36,000 × 3/12 = \$9,000, and the other \$27,000 is a prepaid asset. One computation has tested both accounts, and it shows that insurance expense is overstated by \$27,000.
+
+**Example.** Polar's repairs expense runs at about \$5,000 or \$6,000 a month, except in September, when it was \$51,000. The auditor vouches the month's entries and finds two invoices: \$5,000 to fix a loading door, and \$46,000 for a new forklift that will last eight years. The forklift is real, and its amount is right, but it is in the wrong account, so the misstatement is one of classification. Polar moves the \$46,000 to equipment and depreciates it.
+
+```drawing
+id: FIG-AUD-01720
+# One month of repairs does not look like the others
+text: Repairs expense by month. July $5,000, August $6,000, September $51,000, October $6,000, and November $5,000. September includes a forklift for $46,000, which is an asset.
+slide: aud/11.10/spike
+columns h=360 $
+- Jul | 5,000
+- Aug | 6,000
+- green Sep | 51,000
+- Oct | 6,000
+- Nov | 5,000
+small September includes a new forklift for $46,000, which is an asset.
+```
+
+The same error can go the other way. An asset charged to expense is found in the expense accounts, above all in repairs. An expense recorded as an asset, which makes profit look better, is found by vouching the additions to property and equipment.
+
+<Picture name="lawyer" />
+
+Some expense accounts are worth vouching even when their amounts are small, because the invoices say something that the amounts do not. Legal fees may show a lawsuit, or a lawyer, that management never mentioned. Consulting fees for vague "services" raise the question of whether there is a contract and whether any work was done. Officers' travel and expense reports show whether someone other than the officer approved them and whether the trip was for the business.
+
+Data analytics makes some expenditure tests far more powerful. The auditor can scan every disbursement for the year to find **duplicate payments** (same vendor, amount, and invoice number) or compare the vendor master file with the employee master file to find vendors that share an address or bank account with an employee, a common sign of fictitious vendor fraud. Neither search replaces the other. A clerk who bills the company every month through a made-up consulting firm gives each invoice a new number, so a search for duplicates finds nothing.
 
 :::warning[Common Exam Trap]
 

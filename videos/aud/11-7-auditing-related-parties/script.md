@@ -30,10 +30,10 @@ list plain
 --- @debt
 # If the family didn't pay, __@ti3=yellow Adelphia had to__
 logo adelphia
-svg h=360
+svg h=390
 <g data-at="debt"><icon name="building-2" x="30" y="30" size="56" /><text x="84" y="74">The family's companies</text><path d="M560 60H760V170H1010" fill="none" stroke="var(--quiet)" stroke-width="4" /></g>
 <g data-at="debt"><icon name="building-2" x="30" y="260" size="56" /><text x="84" y="304" hl="ti3+0.4=yellow">Adelphia</text><path d="M290 290H760V190H1010" fill="none" stroke="var(--quiet)" stroke-width="4" /></g>
-<picture name="bank" x="1140" y="270" width="230" height="200" /><text x="1140" y="330" text-anchor="middle" ring="bn2">$1.6 billion</text>
+<picture name="bank" x="1140" y="270" width="230" height="200" /><text x="1140" y="330" text-anchor="middle" ring="bn2">$1.6 billion</text><text class="ax" data-at="bn" x="1140" y="382" text-anchor="middle">End of 2000</text>
 list
 - (x@rep) @rep The annual report __@rep+0.6=yellow* didn't say so__
 - (v@aud) @aud Its auditor, Deloitte, __@aud+0.9* had the loan agreements__
@@ -272,10 +272,10 @@ There's one more thing to notice about Rosa. [d1] She can say no to anything. [d
 # The note has to say __@ti1 four things__
 [left 62]
 doc Note 9: Related parties ;; Cub Entertainment
-- @n1 Buyer | __@n1+0.6 Owned by the CEO's brother__
-- @n2 Deal | __@n2+0.2 40 used projectors__
-- @n3 Amount | __@n3+0.2 $600,000__
-- @n4 Still owed | __@n4+0.2* $600,000__
+- @n1 Buyer | __@n1b The CEO's brother's company__
+- @n2 Deal | __@n2b 40 used projectors__
+- @n3 Amount | __@n3b $600,000__
+- @n4 Still owed | __@n4b* $600,000__
 [right]
 image notes 1:1 w=400
 --- @n5
@@ -297,7 +297,7 @@ table What happened | A note?
 text @x4 That owner could __@x4+0.8 move customers__ // from one to the other __@x4b* at any time__
 ```
 
-So what does the note have to say? [ti1] Four things. [n1] How the buyer is related, [n2] what the deal was, [n3] how much it was for, [n4] and how much is still owed. [n5] Cub wants to add one more line. [n5b] It says that Juniper got [ti3] the same terms as anyone would. [arm] That's called an arm's-length claim, [prove] and Cub can only make it if it can prove it. [cut] A dealer would pay $200,000. So the line [cut2] has to come out. [need] The exam also likes to ask [ti2] what needs a note. [x1] Rosa's ordinary salary? [x1b] No. [x2] A sale to a company that Cub owns and consolidates? [x2b] No, because that sale is eliminated. [x3] And what about another company with the same owner, and no deals at all this year? [x3b] Yes. The note describes the relationship itself, [x4] because the owner could move customers from one company to the other [x4b] at any time.
+So what does the note have to say? [ti1] Four things. [n1] First, how the buyer is related: [n1b] it's owned by the CEO's brother. [n2] Then what the deal was: [n2b] 40 used projectors. [n3] How much it was for: [n3b] $600,000. [n4] And how much is still owed, which is [n4b] all of it. [n5] Cub wants to add one more line. [n5b] It says that Juniper got [ti3] the same terms as anyone would. [arm] That's called an arm's-length claim, [prove] and Cub can only make it if it can prove it. [cut] A dealer would pay $200,000. So the line [cut2] has to come out. [need] The exam also likes to ask [ti2] what needs a note. [x1] Rosa's ordinary salary? [x1b] No. [x2] A sale to a company that Cub owns and consolidates? [x2b] No, because that sale is eliminated. [x3] And what about another company with the same owner, and no deals at all this year? [x3b] Yes. The note describes the relationship itself, [x4] because the owner could move customers from one company to the other [x4b] at any time.
 
 ## What happens to the opinion (report)
 
@@ -329,13 +329,13 @@ list plain
 [left 38]
 image ticker 1:1 w=480
 [right]
-table Whose rules? |
-- @pu1 Not public | __@pu1+0.4 AICPA auditing standards (GAAS)__
-- @pu2 Public | __@pu2+0.4 PCAOB standards__
+table Public? | The rules that we follow
+- @pu1 No | __@pu1+0.6 AICPA standards (GAAS)__
+- @pu2 Yes | __@pu2+0.6 PCAOB standards__
 text @pu3 For a public company, we also look at // how it __@pu3b pays its executives__, // and __@pu3c* lends to them__
 ```
 
-In the end, there are [ti1] three ways this can go. [o1] If the number and the note are right, the opinion is [o1b] unmodified, even for a very large deal. [o2] If one of them is wrong, and Cub won't fix it, it's [o2b] qualified, or adverse. [o3] And if Cub won't show us the records, it's [o3b] qualified, or a disclaimer. [de] Now, back to Adelphia. The SEC found that Deloitte [ti2] asked for a better note. [dr] It put in the amount of the family's debt, quote, [dr2] "in at least six drafts" of the annual report. [fin] Management resisted, Deloitte stopped asking, [fin2] and the report came out without it. [les] So finding it [ti3] isn't enough. [le0] Deloitte's opinion that year was unqualified. [le1] It paid $50 million, without admitting or denying what the SEC found. [le2] If the note is wrong, and it stays wrong, the opinion has to change. [pub] One last thing. Cub [ti4] isn't public, [pu1] so we used AICPA auditing standards. [pu2] For a public company, it's PCAOB standards. [pu3] There, we also look at how the company [pu3b] pays its executives, and at [pu3c] any loans that it makes to them.
+In the end, there are [ti1] three ways this can go. [o1] If the number and the note are right, the opinion is [o1b] unmodified, even for a very large deal. [o2] If one of them is wrong, and Cub won't fix it, it's [o2b] qualified, or adverse if the problem is pervasive. [o3] And if Cub won't show us the records, it's [o3b] qualified, or a disclaimer. [de] Now, back to Adelphia. The SEC found that Deloitte [ti2] asked for a better note. [dr] It put in the amount of the family's debt, quote, [dr2] "in at least six drafts" of the annual report. [fin] Management resisted, Deloitte stopped asking, [fin2] and the report came out without it. [les] So finding it [ti3] isn't enough. [le0] Deloitte's opinion that year was unqualified. [le1] It paid $50 million, without admitting or denying what the SEC found. [le2] If the note is wrong, and it stays wrong, the opinion has to change. [pub] One last thing. Cub [ti4] isn't public, [pu1] so we used AICPA auditing standards. [pu2] For a public company, it's PCAOB standards. [pu3] There, we also look at how the company [pu3b] pays its executives, and at [pu3c] any loans that it makes to them.
 
 ## The whole thing on one screen (recap)
 
@@ -354,4 +354,4 @@ So ask, and then [ti1] look for yourself. [r1] When a deal is strange, ask if [z
 
 ## Where to go next (outro)
 
-[links] So when a deal doesn't make sense, find out who's on the other side. [next] In the next video, the year is over, and things keep happening. We'll sort out which ones change the financial statements.
+[links] So when a deal doesn't make sense, find out who's on the other side. [next] In the next video, we'll do it again at another company, where one line in a bank's letter gives the name away.
