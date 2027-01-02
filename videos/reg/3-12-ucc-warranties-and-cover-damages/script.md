@@ -16,7 +16,7 @@ image heater 1:1 w=480
 [right]
 list plain
 - @say Some are __@say2* made by the seller__
-- @law And some are __@law2* added by the law__
+- @law And some are __@law2* added by the law__: // the __@ucc Uniform Commercial Code (UCC)__
 - @brk If a promise is broken, // __@brk2 the seller has to pay__
 --- @sam
 # In 2016, __@ti2 Samsung__ took back a phone
@@ -37,7 +37,7 @@ list plain
 - @pic But it is a good picture of the rule: // some promises __@pic2* come with the goods__
 ```
 
-A [ti1] warranty is a promise about the goods that somebody sells. [say] Some of these promises are [say2] made by the seller. [law] And some are [law2] added by the law. [brk] If one is broken, [brk2] the seller has to pay. [sam] In 2016, [ti2] Samsung recalled [nt] the Galaxy Note7, [mil] about 1.9 million phones. The safety agency said that the batteries [q] [qq] "can overheat and catch fire." [nob] Does a seller [ti3] have to tell you that a phone won't burn? [rec] This was [rec2] a safety recall, and not a court's ruling on a warranty. [pic] But it's a good picture of the rule. Some promises [pic2] come with the goods. [title] In this video, [terrace] a hotel buys 30 heaters, and they go out. We'll look at [express] what the brochure promised, [usual hilltop] what the law added, and [asis] what the words "as is" take away. Then we'll [reject] send the heaters back, and [cover choices] work out what the seller owes. And at the end, [seller] it's the buyer who breaks the deal.
+A [ti1] warranty is a promise about the goods that somebody sells. [say] Some of these promises are [say2] made by the seller. [law] And some are [law2] added by the law, the [ucc] Uniform Commercial Code. [brk] If one is broken, [brk2] the seller has to pay. [sam] In 2016, [ti2] Samsung took back a phone that it had sold, [nt] the Galaxy Note7, [mil] about 1.9 million of them. The safety agency said that the batteries [q] [qq] "can overheat and catch fire." [nob] Does a seller [ti3] have to tell you that a phone won't burn? [rec] This was [rec2] a safety recall, and not a court's ruling on a warranty. [pic] But it's a good picture of the rule. Some promises [pic2] come with the goods. [title] In this video, [terrace] a hotel buys 30 heaters, and they go out. We'll look at [express] what the brochure promised, [usual hilltop] what the law added, and [asis] what the words "as is" take away. Then we'll [reject] send the heaters back, and [cover choices] work out what the seller owes. And at the end, [seller] it's the buyer who breaks the deal.
 
 ## Thirty heaters on a windy hill (terrace)
 
@@ -138,7 +138,7 @@ buckets h=250
 text @n3 This is not their ordinary purpose, // so Kodiak Corp. __@n3b* probably kept its promise__
 ```
 
-What if the seller says nothing at all? The law still adds a promise of its own, the [ti1] implied warranty of merchantability. [mm] It comes from [mm2] a merchant who deals in that kind of goods, and Kodiak sells heaters every day. [m1] The goods have to be fit for [m1b] their ordinary purpose. [m2] They have to be of [m2b] fair average quality, [m3] and packaged and labeled as they should be. [cal] So did Kodiak [ti2] break this promise? [n1] On a calm night, all 30 heaters [n1b] work. [n2] They [n2b] go out only in a strong wind, on a hill. [n3] That's not the ordinary purpose of an outdoor heater, so Kodiak [n3b] probably kept this one.
+What if the seller says nothing at all? The law still adds a promise of its own, the [ti1] implied warranty of merchantability. [mm] It comes from [mm2] a merchant who deals in that kind of goods, and Kodiak sells heaters every day. [m1] The goods have to be fit for [m1b] their ordinary purpose. [m2] They have to be of [m2b] fair average quality, [m3] and packaged and labeled as they should be. [cal] So did Kodiak [ti2] break this promise? [n1] On a calm night, they all [n1b] work. [n2] They [n2b] go out only in a strong wind, on a hill. [n3] That's not the ordinary purpose of an outdoor heater, so Kodiak [n3b] probably kept this one.
 
 ## What the buyer asked for (hilltop)
 
@@ -209,7 +209,7 @@ list
 text @w4 In most states, and only __@w4b if they are hurt__
 ```
 
-In every sale, the law adds one more promise: [ti1] title. [t1] The goods are [t1b] the seller's own to sell, [t2] and nobody has a claim on them [t2b] that the buyer doesn't know about. [t3] A merchant also promises that they don't use [t3b] somebody else's patent or trademark. [as] Say that Kodiak's contract had [as2] two more words in it, [ti2] "as is." [a1] Merchantability [a1b] [a1c] is gone, [a2] and so [a2b] [a2c] is fitness. [a3] But the facts in the brochure [a3b] [a3c] are still promises, [a4] and so [a4b] [a4c] is title. [di] A seller can also [ti3] take out one at a time. [d1] For merchantability, it has to use [d1b] that word, and if it's in writing, it has to be [d1c] easy to notice. [d2] For fitness, it has to be [d2b] in writing, and easy to notice. [d3] Title takes [d3b] specific words, or a sale like a sheriff's sale. [d4] And an express warranty [d4b] stays, whatever the small print says. [who] Who [ti4] can use a warranty? Say that Fern buys a heater for her home, and it has a defect. [ia] It burns Ian, who was [ia2] only a guest. He didn't buy anything. [w1] But in most states, a warranty covers the buyer's [w1b] family and household, [w2] and a [w2b] guest in the home, [w4] if [w4b] they're hurt. [w3] It doesn't cover a neighbor [w3b] who walks past.
+In every sale, the law adds one more promise: [ti1] title. [t1] The goods are [t1b] the seller's own to sell, [t2] and nobody has a claim on them [t2b] that the buyer doesn't know about. [t3] A merchant also promises that they don't use [t3b] somebody else's patent or trademark. [as] Say that Kodiak's contract had [as2] two more words in it, [ti2] "as is." That means that you take the goods the way they are. [a1] Merchantability [a1b] [a1c] is gone, [a2] and so [a2b] [a2c] is fitness. [a3] But the facts in the brochure [a3b] [a3c] are still promises, [a4] and so [a4b] [a4c] is title. [di] A seller can also [ti3] take out one at a time. [d1] For merchantability, it has to use [d1b] that word, and if it's in writing, it has to be [d1c] easy to notice. [d2] For fitness, it has to be [d2b] in writing, and easy to notice. [d3] Title takes [d3b] specific words, or a sale like a sheriff's sale. [d4] And an express warranty [d4b] stays, whatever the small print says. [who] Who [ti4] can use a warranty? Say that Fern buys a heater for her home, and it has a defect. [ia] It burns Ian, who was [ia2] only a guest. He didn't buy anything. [w1] But in most states, a warranty covers the buyer's [w1b] family and household, [w2] and a [w2b] guest in the home, [w4] if [w4b] they're hurt. [w3] It doesn't cover a neighbor [w3b] who walks past.
 
 ## Send them back (reject)
 
@@ -248,6 +248,7 @@ So what can Fern do? [k1] She can [k1b] reject them all, [k2] [k2b] keep them al
 [left 38]
 image delivery-truck 1:1 w=490
 [right]
+text @may On May 20, __@may2=yellow nothing better has come__
 text @can She has not paid, so she can __@can2 cancel__
 big @cv Then she buys: this is __@cv2* cover__
 list plain
@@ -278,15 +279,15 @@ list
 text @w3 If not, the answer is // $5,000 + $600 = __@w3b $5,600__
 ```
 
-May 20 comes, and Kodiak hasn't sent anything better. [can] Fern hasn't paid yet, so she [can2] cancels, and buys 30 heaters [ti1] from another seller. [cv] That's called [cv2] cover. [cv3] She has to do it in [cv3b] good faith, [cv4] and [cv4b] without waiting too long. [c1] Kodiak's price was [c1b] [c2] $24,000. [c3] The new heaters cost [c3b] $29,000. [c4] She always had to pay the first $24,000. [c5] So on the price, Kodiak owes [ti2] the difference, [c5b] $5,000. [sum] Then ask [ti3] what else it cost her. [b1] Start with $5,000. [b2] She paid [b2b] $600 for fast shipping. Those are [b2c] incidental damages. [b3] And the terrace stayed closed for two nights, so the hotel lost [b3b] $2,000 of profit. Those are [b3c] consequential damages. [b4] Altogether, that's [b4b] $7,600. [why] But [ti4] a lost profit doesn't always count. [w1] When they made the deal, the seller [w1b] had to have reason to know about it. Rex knew about the terrace. [w2] And the buyer [w2b] couldn't reasonably have avoided it. [w3] If one of those is missing, you leave it out, and the answer is [w3b] $5,600.
+[may] May 20 comes, and Kodiak [may2] hasn't sent anything better. [can] Fern hasn't paid yet, so she [can2] cancels, and buys 30 heaters [ti1] from another seller. [cv] That's called [cv2] cover. [cv3] She has to do it in [cv3b] good faith, [cv4] and [cv4b] without waiting too long. [c1] Kodiak's price was [c1b] [c2] $24,000. [c3] The new heaters cost [c3b] $29,000. [c4] She always had to pay the first $24,000. [c5] So on the price, Kodiak owes [ti2] the difference, [c5b] $5,000. [sum] Then ask [ti3] what else it cost her. [b1] Start with $5,000. [b2] She paid [b2b] $600 for fast shipping. Those are [b2c] incidental damages. [b3] And the terrace stayed closed for two nights, so the hotel lost [b3b] $2,000 of profit. Those are [b3c] consequential damages. [b4] Altogether, that's [b4b] $7,600. [why] But [ti4] a lost profit doesn't always count. [w1] When they made the deal, the seller [w1b] had to have reason to know about it. Rex knew about the terrace. [w2] And the buyer [w2b] couldn't reasonably have avoided it. [w3] If one of those is missing, you leave it out, and the answer is [w3b] $5,600.
 
 ## If the buyer does something else (choices)
 
 ```screen
 # The damages follow __@ti1 what the buyer did__
 table If Fern | The math | She gets
-- @q1 Buys them elsewhere | @q1b __@q1c The new price__, less the contract: // $29,000 - $24,000 | @q1c+1 $5,000
-- @q2 Does not buy any | @q2b __@q2c The market price__, less the contract: // __@q2m=black $27,500__ - $24,000 | @q2d ((@q2e $3,500))
+- @q1 Buys them elsewhere | @q1b __@q1c The new price__, less the contract: // $29,000 - $24,000 | @q1d! __@q1e $5,000__
+- @q2 Does not buy any | @q2b __@q2c The market price__ when she learned // of the breach, less the contract: // __@q2m=black $27,500__ - $24,000 | @q2d ((@q2e $3,500))
 --- @q3
 # If she keeps them, __@ti4 compare the values__
 stack max=24000 What they would be worth __@q3b if they were right__: $24,000
@@ -305,7 +306,7 @@ list
 - (x@l3) @l3 For consumer goods, "We do not pay // if you get hurt" is presumed // __@l3b=yellow* unconscionable__
 ```
 
-Fern doesn't have to cover. [ti1] The damages follow what she did. [q1] If she buys them elsewhere, [q1b] you use [q1c] the price that she really paid. [q2] If she doesn't buy any, [q2b] you use [q2c] the market price, on the day that she learned of the breach. If that was [q2m] $27,500, [q2d] then she gets [q2e] $3,500. [q3] And if she keeps the bad ones, you [ti4] compare two values. What would they be worth [q3b] if they were right? Say $24,000. [q3m] And what are they worth now? Say [q3n] $9,000. [q3d] Then she gets [q3e] $15,000. [q4] And whatever she did, you add [q4b] the extras. [lim] But a contract can [ti2] limit all of this. [li] Many sellers promise only to repair or replace. [l1] That's allowed, as long as [l1b] the repairs work. [l2] If Kodiak can't fix them, Fern gets [l2b] all the other remedies back. [l3] And with consumer goods, a line like "We don't pay if you get hurt" is presumed to be [l3b] unconscionable, which means too unfair to enforce.
+Fern doesn't have to cover. [ti1] The damages follow what she did. [q1] If she buys them elsewhere, [q1b] you use [q1c] the price that she really paid, [q1d] and she gets [q1e] $5,000. [q2] If she doesn't buy any, [q2b] you use [q2c] the market price, on the day that she learned of the breach. If that was [q2m] $27,500, [q2d] then she gets [q2e] $3,500. [q3] And if she keeps the bad ones, you [ti4] compare two values. What would they be worth [q3b] if they were right? Say $24,000. [q3m] And what are they worth now? Say [q3n] $9,000. [q3d] Then she gets [q3e] $15,000. [q4] And whatever she did, you add [q4b] the extras. [lim] But a contract can [ti2] limit all of this. [li] Many sellers promise only to repair or replace. [l1] That's allowed, as long as [l1b] the repairs work. [l2] If Kodiak can't fix them, Fern gets [l2b] all the other remedies back. [l3] And with consumer goods, a line like "We don't pay if you get hurt" is presumed to be [l3b] unconscionable, which means too unfair to enforce.
 
 ## If the buyer breaks the deal (seller)
 

@@ -20,7 +20,7 @@ cards h=210
 - @p4 ![bike-shop] __@p4b Delivered__
 text @wh In a sale of goods, it depends on __@whb* where they are__
 --- @mc
-# __@ti2 McDonald's__ was waiting for 23 cash registers
+# In 1969, __@ti2 McDonald's__ was waiting for 23 cash registers
 logo mcdonalds
 [left 38]
 image register 1:1 w=480
@@ -46,16 +46,17 @@ doc The order ;; Kodiak Inc. to Panda Industries, April 1
 - @d2 Due | __@d2b June 1__
 - @d3 To be paid | __@d3b 30 days later__
 --- @may
-# On May 5, it writes, __@ti2=yellow "We will not take them"__
+# May 5: __@ti2=yellow "We will not take them"__
 [left 38]
 image letter 1:1 w=480
 [right]
-big @two Kodiak Inc. __@twob has a choice__
+big @ar That is an // __@arb* anticipatory repudiation__
 list plain
+- @two Kodiak Inc. __@twob has a choice__:
 - @c1 __@c1b* Act now__, as if the day had come
 - @c2 Or __@c2b* wait a reasonable time__, // and hope that the buyer comes back
 --- @bk
-# Can Panda Industries __@ti3 change its mind__?
+# Can Panda Industries __@ti3 retract it__?
 timeline 0..10
 - @t1 0.8 April 1 ;; The order
 - @t2 4.6 May 5 ;; "No"
@@ -64,7 +65,7 @@ timeline 0..10
 text @x0 It is __@x0b=yellow too late__ if Kodiak Inc. has // __@x1 canceled__, __@x2 sold the bikes__, or __@x3 said that it's final__
 ```
 
-Kodiak Inc. builds bikes. On April 1, Panda Industries orders [ti1] 100 of them for its shops. [d1] They're $500 each, so that's [d1b] $50,000. [d2] They're due on [d2b] June 1, [d3] and Panda will pay [d3b] 30 days later. [may] But on May 5, Panda writes, [ti2] "We will not take them." Nothing's due yet, [two] but Kodiak [twob] has a choice. [c1] It can [c1b] act now, as if the day had come. [c2] Or it can [c2b] wait a reasonable time, and hope that Panda comes back. [bk] And Panda can [ti3] change its mind. [t1] The order was in April, [t2] the "no" came on May 5, [bk2] and [bk2b] it can still come back, [t3] until the bikes are due, on [t3b] June 1. [x0] But it's [x0b] too late if Kodiak has [x1] canceled the deal, [x2] sold the bikes to somebody else, [x3] or said that its answer is final.
+Kodiak Inc. builds bikes. On April 1, Panda Industries orders [ti1] 100 of them for its shops. [d1] They're $500 each, so that's [d1b] $50,000. [d2] They're due on [d2b] June 1, [d3] and Panda will pay [d3b] 30 days later. [may] But on May 5, Panda writes, [ti2] "We will not take them." [ar] Saying no before the day comes is called [arb] an anticipatory repudiation. Nothing's due yet, [two] but Kodiak already [twob] has a choice. [c1] It can [c1b] act now, as if the day had come. [c2] Or it can [c2b] wait a reasonable time, and hope that Panda comes back. [bk] And Panda can [ti3] retract it, which means that it takes its "no" back. [t1] The order was in April, [t2] the "no" came on May 5, [bk2] and [bk2b] it can still come back, [t3] until the bikes are due, on [t3b] June 1. [x0] But it's [x0b] too late if Kodiak has [x1] canceled the deal, [x2] sold the bikes to somebody else, [x3] or said that its answer is final.
 
 ## The other side looks shaky (shaky)
 
@@ -110,7 +111,7 @@ Now, what if nobody says no? [m1] In 1968, McDonald's tried a new, computerized 
 
 ```screen
 strip 2
-# The bikes are done, and __@ti1=yellow nobody will take them__
+# 100 bikes are done, and __@ti1=yellow nobody will take them__
 [left 38]
 image tagged-bikes 1:1 w=490
 [right]
@@ -121,7 +122,7 @@ list ticks
 --- @a0
 # Another shop __@ti2 pays $45,000__
 bridge h=400 $
-- @a1 (start) Lost on the price | ((@a1b 5,000))
+- @a1 (start) $50,000 - $45,000 | ((@a1b 5,000))
 - @a2 Storage and an ad | ((@a2b=black +700))
 - @a3 Delivery it saved | ((@a3b=black -1,000))
 - @a4 (total) What it gets | ((@a4b 4,700))
@@ -192,7 +193,7 @@ strip 2
 [left 38]
 image painted-bikes 1:1 w=490
 [right]
-big @n2 It can ask for __@n2b* the whole price__
+big @n2 It can ask for __@n2b* the whole price, $50,000__
 list plain
 - @n1 It tried to sell them, // and __@n1b=yellow nobody wants them__
 - @n3 It has to __@n3b hold them for the buyer__
@@ -254,13 +255,13 @@ This time, the bikes are [ti1] on the road. [t0] Can it call the trucking compan
 strip 4
 # The bikes are there, and the buyer __@ti1=yellow can't pay__
 timeline 0..14
-- @r1 1 __@r1b June 1__ ;; Delivered, on credit
+- @r1 1 __@r1b June 1__ ;; Delivered, with // __@r1c 30 days to pay__
 - @r2 6 __@r2b June 6__ ;; Kodiak Inc. finds out
 - @r4 11 __@r4b June 11__ ;; The last day to ask
 - @r3 span green 1..11 __@r3b* Ten days__
 text @r5 It was __@r5b=yellow insolvent__ when the bikes came
 --- @lf
-# It gets back __@ti2 what is left__
+# It can __@ti2* reclaim__ what is left
 [left 46]
 stack max=100 100 bikes
 - @l2 green 70 70 ;; Still there: // they go back
@@ -281,7 +282,7 @@ list plain
 - @y3 In the __@y3b* 3 months // before the delivery__
 ```
 
-[r1] Now the bikes get there, on [r1b] June 1, and Panda has 30 days to pay. [r2] But on [r2b] June 6, Kodiak finds out that Panda [ti1] can't pay. [r5] It was [r5b] insolvent when they came. Is it too late? [r3] Not yet. A seller has [r3b] ten days from the delivery to ask for the goods, [r4] so Kodiak has until [r4b] June 11. [lf] It gets back [ti2] what's left. [l1] Panda has already sold 30 of the bikes, [l2] so 70 go back. [l3] For those, Kodiak gets [l3b] no other damages. [l4] For the 30, it's still owed [l4b] $15,000, [l5] and it waits for that [l5b] with everybody else. [li] And one thing lifts the ten days: [ti3] a false statement in writing. [y1] Say that Panda wrote to Kodiak that [y1b] it was solvent. [y2] It has to be to [y2b] this seller, [y3] and in the [y3b] three months before the delivery.
+[r1] Now the bikes get there, on [r1b] June 1, and Panda has [r1c] 30 days to pay. [r2] But on [r2b] June 6, Kodiak finds out that Panda [ti1] can't pay. [r5] It was [r5b] insolvent when they came. Is it too late? [r3] Not yet. A seller has [r3b] ten days from the delivery to ask for the goods, [r4] so Kodiak has until [r4b] June 11. [lf] Taking them back is called [ti2] reclaiming the goods, and it only works for what's left. [l1] Panda has already sold 30 of the bikes, [l2] so 70 go back. [l3] For those, Kodiak gets [l3b] no other damages. [l4] For the 30, it's still owed [l4b] $15,000, [l5] and it waits for that [l5b] with everybody else. [li] And one thing lifts the ten days: [ti3] a false statement in writing. [y1] Say that Panda wrote to Kodiak that [y1b] it was solvent. [y2] It has to be to [y2b] this seller, [y3] and in the [y3b] three months before the delivery.
 
 ## When the seller gets it wrong (reject)
 
@@ -322,7 +323,7 @@ Now let's turn it around. [n1] On June 1, Kodiak brings this year's bikes, with 
 
 ```screen
 strip off
-# Lettuce, at __@ti1 9 cents a pound__
+# In 1991, lettuce at __@ti1 9 cents a pound__
 [left 38]
 image lettuce 1:1 w=490
 [right]
@@ -339,17 +340,17 @@ chart h=430 x=0..30 y=48000..58000:2000 $ xt="4 May 5, 30 June 1"
 - @m1 line green 4,52000 30,56000 at=16,56400 ;; What bikes cost
 - @m1 (ring@m1b) dot green 4,52000 at=6.4,50900 ;; $52,000
 - @m2 (ring@m2b) dot dark 30,56000 ;; $56,000
-text @m3 Look at the day when the buyer __@m3b* learned about it__
+text @m3 On the day when the buyer __@m3b* learned about it__: __@m4 $52,000 - $50,000 = $2,000__
 --- @on
 # One thing that __@ti3=yellow only a buyer__ can get
 table | The seller | The buyer
 - @x1 Incidental costs, like storage | @x1s Yes | @x1t __@x1b Yes__
 - @x2 What it saved | @x2s Comes off | @x2t __@x2b Comes off__
-- @x3 Sales that it lost with others | @x4 __@x4b=yellow* No__ | @x3t __@x3b* Yes__
+- @x3 Consequential: lost sales to others | @x4 __@x4b=yellow* No__ | @x3t __@x3b* Yes__
 text @x5 But only if the seller __@x5b had reason to know__, // and the buyer __@x6b could not avoid the loss__
 ```
 
-So what does a buyer get? In California, a grower had promised one [l1] [l1b] 14 truckloads of lettuce a week, at [ti1] 9 cents a pound. In 1991, the price shot up, and the grower [l2b] sold to others. [l3] The buyer covered. It bought lettuce somewhere else, for about [l3b] $656,000 more. [l4] It still owed the grower [l4b] $233,000 for earlier loads, [l5] so it got about [l5b] $423,000. [mk] And if you [ti2] don't buy others? [m0] Say that on May 5, it's Kodiak that says no. [m1] That day, bikes like these cost [m1b] $52,000. [m2] By June 1, it's [m2b] $56,000. [m3] A buyer looks at the day when it [m3b] learned about the breach, so Panda gets $2,000, and not $6,000. [on] Now put the two sides together. [x1] [x1s] [x1t] Both can get [x1b] incidental costs. [x2] [x2s] For both, what they saved [x2t] [x2b] comes off. [x3] But without bikes, Panda loses sales of its own. [x3t] It [x3b] can get those, [x5] if Kodiak [x5b] had reason to know, and if Panda [x6b] couldn't have avoided that by buying other bikes. [ti3] Only a buyer can. [x4] For a seller, it's [x4b] no.
+So what does a buyer get? In California, a grower had promised one [l1] [l1b] 14 truckloads of lettuce a week, at [ti1] 9 cents a pound. In 1991, the price shot up, and the grower [l2b] sold to others. [l3] The buyer covered, which means that it bought lettuce somewhere else. That cost about [l3b] $656,000 more. [l4] It still owed the grower [l4b] $233,000 for earlier loads, [l5] so it got about [l5b] $423,000. [mk] And if you [ti2] don't buy others? [m0] Say that on May 5, it's Kodiak that says no. [m1] That day, bikes like these cost [m1b] $52,000. [m2] By June 1, it's [m2b] $56,000. [m3] A buyer looks at the day when it [m3b] learned about the breach, so Panda gets [m4] $2,000. [on] Now put the two sides together. [x1] [x1s] [x1t] Both can get [x1b] incidental costs. [x2] [x2s] For both, what they saved [x2t] [x2b] comes off. [x3] But without bikes, Panda loses sales of its own. Those are consequential damages. [x3t] It [x3b] can get them, [x5] if Kodiak [x5b] had reason to know, and if Panda [x6b] couldn't have avoided that by buying other bikes. [ti3] Only a buyer can. [x4] For a seller, it's [x4b] no.
 
 ## Where the goods are, and what you can do (recap)
 
@@ -369,4 +370,4 @@ So first, ask [ti1] where the goods are. [ra] If they're not due yet, ask for as
 
 ## Where to go next (outro)
 
-[links] So when a deal breaks, look at where the goods are, because that tells you what you can still do. [next] In the next video, a company can't pay back its loan, and three people have signed for it. We'll see how much each of them owes.
+[links] So when a deal breaks, look at where the goods are, because that tells you what you can still do. [next] In the next video, a company fires its buyer, and the buyer keeps on ordering in its name. We'll see when the company still has to pay.

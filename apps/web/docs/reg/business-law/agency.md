@@ -855,7 +855,16 @@ A principal is generally not liable for the torts of an independent contractor. 
 
 <Picture name="hourglass" />
 
-An agency ends by **mutual agreement**, by **expiration** of its term, or when its **purpose is accomplished**. Either party may also end it unilaterally: the principal by **revocation**, or the agent by **renunciation**. A party always has the **power** to end the agency this way, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages.
+An agency ends by **mutual agreement**, by **expiration** of its term, or when its **purpose is accomplished**. Either party may also end it unilaterally: the principal by **revocation**, or the agent by **renunciation**. A party always has the **power** to end the agency this way, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages. When the contract sets no term, either party may end the agency at any time, and neither owes damages for that alone.
+
+> **Example:** On February 1, Bear Co. hires Dana as the buyer for its bakeries, for two years at \$5,000 a month, and the contract allows neither side to end it early without cause. On August 1, Bear fires Dana without cause, with 18 months left.
+>
+> - **Authority:** Dana's actual authority ends on August 1, because Bear always has the power to revoke it.
+> - **Pay for the rest of the term:** 18 × \$5,000 = \$90,000
+> - **Less what Dana earns instead:** Dana must make a reasonable effort to find similar work, and after six months finds a job at the same pay: 12 × \$5,000 = \$60,000
+> - **Damages:** \$90,000 - \$60,000 = **\$30,000**
+>
+> If Dana had quit without cause instead, the agency would have ended too, and Dana would owe the damages. A court will not order anyone to keep working for someone else.
 
 <MultipleChoice id="MCQ-REG-00110">
 
@@ -891,6 +900,14 @@ timeline 0..24
 An agency ends automatically on the **death** or **incapacity** of either party, the **bankruptcy** of the principal, the **destruction** of the subject matter, or a change in law that makes the agency **illegal**.
 
 An **agency coupled with an interest**, in which the agent holds a property interest in the subject matter (for example, a lender authorized to sell the collateral), is an exception. The principal cannot revoke it, and it survives the principal's death or incapacity. A **durable power of attorney** also survives the principal's incapacity, but not the principal's death.
+
+A **commission** is not an interest in this sense. A lender with a security interest has a right in the property itself, and the power to sell protects that right. An agent who is promised 6% of the price if the property sells has only a right to be paid, so the principal can still revoke the authority.
+
+| Does the agency go on when the principal... | Ordinary agency | Durable power of attorney | Coupled with an interest |
+|---|---|---|---|
+| Revokes it | No | No, while the principal has capacity to revoke | Yes |
+| Loses capacity | No | Yes | Yes |
+| Dies | No | No | Yes |
 
 <MultipleChoice id="MCQ-REG-00111">
 
@@ -947,6 +964,8 @@ timeline 0..10
 
 When an agency ends by operation of law, such as the principal's death, authority ends immediately and no notice is required. That is the traditional rule. Under the Restatement (Third) of Agency, a principal's death ends the agent's actual authority only once the agent has notice of it.
 
+> **Example:** Abe asks Ruby to sell his shares in a family business. Abe dies in the morning, and that afternoon Ruby, who has not heard, sells the shares to a buyer who has not heard either. Under the traditional rule, Ruby's authority ended when Abe died, so the sale does not bind his estate. Under the Restatement (Third), Ruby still had actual authority, so it does.
+
 :::tip[Exam Tip]
 
 When a fact pattern says the principal "revoked" an agent's authority, check whether the third party was told. Without notice, apparent authority survives and the principal is still bound.
@@ -979,6 +998,36 @@ fork
 ```
 
 </MultipleChoice>
+
+#### When the Third Party Was Never Told {/* #when-the-third-party-was-never-told */}
+
+A principal that forgets to give notice can be bound long after the agency ends. A doctor in Nebraska had bought malpractice insurance from Aetna through a local agency. In August 1970, Aetna's contract with the agency was canceled, apparently without anyone telling the doctor. A year later, a patient made a claim against him. He called the agency that had sold him the policy and sent it the papers, and it passed them to the wrong insurance company. Aetna refused to defend him, since his policy required him to notify Aetna immediately. In 1975, [Nebraska's highest court](https://static.case.law/neb/195/html/0059-01.html) held that his notice to the former agency was notice to Aetna. Ending an agent's authority has no effect on third persons "until they receive notice of the termination."
+
+<Picture name="newspaper" />
+
+The kind of notice follows from what the principal can know. It knows who has dealt with its agent, so it must reach each of them, by a call, a letter, or an email. It cannot know everyone who has heard of the agent, so for them it only has to publish, and the notice works even if they never read it. A third party who had never heard of the agency needs no notice, because the principal never led that party to believe anything.
+
+> **Example:** Bear Co. fires Dana, its buyer, on August 1. On August 3, it publishes a notice in the bakers' newspaper, which none of Dana's suppliers reads, and it tells no one directly. On August 10, Dana places three orders in Bear's name:
+>
+> | Supplier | Before August 1 | Notice it needed | Is Bear bound? |
+> |---|---|---|---|
+> | Kodiak Corp., \$14,000 | Had sold to Dana since February | Actual | Yes |
+> | Panda Industries, \$8,000 | Saw Dana's name in an ad | Constructive | No |
+> | Koala Inc., \$5,000 | Had never heard of Dana | None | No |
+>
+> Bear must pay Kodiak the \$14,000, and it can recover its loss from Dana, who had no actual authority to order. Dana is liable to Panda and Koala for \$8,000 + \$5,000 = \$13,000, for breaching the [implied warranty of authority](#when-nobody-is-bound). A supplier that knew Dana had been fired could hold neither of them liable.
+
+```drawing
+id: FIG-REG-01393
+# One email would have saved Bear Co. $14,000
+text: Two bars of the same length for the three orders, $27,000 in all. With the newspaper alone, Bear Co. pays $14,000, to Kodiak Corp., and nothing on the other $13,000. With an email to Kodiak Corp. on August 5 as well, Bear Co. pays nothing on all $27,000.
+slide: reg/3.14/suppliers/5
+stack max=27000 With the newspaper alone
+- green 14000 __Bear Co. pays $14,000__ ;; Kodiak Corp.
+- gray 13000 $13,000 ;; The other two
+stack max=27000 With an email to Kodiak Corp. on August 5
+- gray 27000 Bear Co. pays nothing ;; $27,000 of orders
+```
 
 ---
 
