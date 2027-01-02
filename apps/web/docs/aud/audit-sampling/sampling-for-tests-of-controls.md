@@ -811,6 +811,16 @@ If the upper deviation rate exceeds the tolerable rate, the auditor cannot rely 
 
 For example, the auditor of Panda Industries sets a 5% tolerable rate for the monthly review of bank reconciliations, but the upper deviation rate from the sample is 8.3%. The auditor stops relying on the review and expands substantive testing of cash, for example by obtaining a cutoff bank statement directly from the bank and testing the year-end reconciling items in detail.
 
+**What "more testing" means.** When a control fails, a misstatement is more likely to be in the account, so the auditor can accept less risk of missing one. Three things can change:
+
+- **Nature:** better evidence, such as asking suppliers what they are owed rather than reading the company's own records.
+- **Timing:** testing at year-end rather than in October.
+- **Extent:** a larger sample, such as 75 balances in place of 25.
+
+**When another control covers the same risk.** Suppose a manager is supposed to check every bill before it is paid, and that control fails. Every Friday, though, an accountant matches each payment with its bill. This is a **compensating control**. It helps only if it is precise enough to catch a misstatement that matters, and the auditor has to test it before relying on it. Even if it works, the manager's check is still deficient. The compensating control counts when the auditor judges how serious that deficiency is.
+
+**What does not make a deficiency go away.** Finding no wrong amounts does not, because severity depends on what **could** get through, not only on what did. Neither does doing more substantive testing, which helps the audit but does not repair the company's control. A significant deficiency or a material weakness is communicated in writing to management and those charged with governance.
+
 :::warning[Common Pitfall]
 
 An auditor whose initial sample fails may test more items, but the original and additional items must be evaluated together as one sample. The auditor cannot discard the original deviations or keep adding items until the results look acceptable.
@@ -843,6 +853,12 @@ When the upper deviation rate exceeds the tolerable rate, the auditor reassesses
 <Picture name="hush-pay" />
 
 The auditor sets the sample size so that, if the deviation rate in the population were at or above the critical rate, the sample would almost certainly contain at least one. If the sample turns up no deviations, the auditor concludes, at the planned confidence level, that the rate is below the critical rate. If even one deviation appears, that conclusion is no longer possible, and the auditor typically stops sampling and investigates the deviation directly.
+
+<RealExample logos="koss" title="Seventeen wires in one month">
+
+Koss makes headphones, and a senior accounting officer stole more than \$30 million from it with wire transfers and cashier's checks (see [Fraud Risk](../audit-planning-and-risk-assessment/fraud-risk.md)). In October 2009 alone, the [SEC](https://www.sec.gov/files/litigation/complaints/2011/comp22138.pdf) said, 17 wires took about \$1.5 million, or almost \$90,000 each on average. With payments like these, nobody asks whether the failure rate is low enough to accept. Finding just one is a reason to stop and look at the rest.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00631">
 
@@ -898,6 +914,17 @@ chart h=520 x=0..200 y=0..100:25 % left=130 xt="0 0, 50 50, 100 100, 150 150, 20
 - dot dark 149,95.1 at=142,84 ;; 149 for 95%
 small Transfers tested, if 2% of all of them are unauthorized
 ```
+
+**Where the sizes come from.** The sizes follow from the chance of missing every deviation. Suppose 1% of a company's wires are unauthorized:
+
+- **One wire:** each wire the auditor picks has a 99% chance of being a good one.
+- **100 wires:** the chance that all of them are good is $0.99^{100}$, or about 37%. So the sample catches at least one bad wire only **63%** of the time.
+- **90% confidence:** it takes **230** wires to cut the chance of missing them all to 10%.
+- **95% confidence:** it takes **299** wires to cut it to 5%.
+
+**If the sample finds none,** that does not prove that there are none. Suppose a company sent 12,000 wires, and all 299 in the sample were approved. The auditor is 95% confident that fewer than 1% of the wires are bad, and 1% of 12,000 is 120. There could still be a few.
+
+**If the sample finds one,** the auditor does not finish the sample and report that 1 in 299 is less than 1%, pick another wire in its place, or accept a signature added now. The auditor finds out who sent the wire and where the money went, looks at what else that person sent, and reconsiders the risk of fraud. The matter goes to managers above the person involved or, when that person is a manager, to those charged with governance.
 
 <MultipleChoice id="MCQ-AUD-00632">
 

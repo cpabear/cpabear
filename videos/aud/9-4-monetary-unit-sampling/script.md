@@ -36,7 +36,7 @@ text @bd You would rather look // __@bd2=yellow where the money is__
 text @num So give __@num2* every dollar__ a number
 ```
 
-Monetary unit sampling is a way to test a balance that's too big to check in full. [ti0] You pick dollars, not customers, [mus] so the biggest balances are [mus2] the most likely to be tested. [mk] Take Grizzly Industries. It makes [mk2] bicycles, and it says that its customers owe it [ti1] $1,000,000. [cust] There are [c6] 600 of them, all bike shops. [fifty] We're its auditors, and we'll check [fi2] about 50. So which 50? [hat] You could [ti2] draw names out of a hat. [sm] But then a shop that owes $300 gets [k1] one chance, [lg] and a shop that owes $30,000 gets [k2] one chance, too. [bd] That isn't great. You'd rather look [bd2] where the money is. [num] So give [num2] every dollar a number, and draw dollars. [title] In this video, we'll see [dollars] how it works, and [interval picking] how to choose the dollars. Then we'll work out [project small] what a few mistakes say about the whole $1,000,000. We'll add [limit] some room for bad luck, and [decide] decide. And we'll see [blind] what this method can miss.
+Monetary unit sampling is a way to test a balance that's too big to check in full. [ti0] You pick dollars, not customers, [mus] so the biggest balances are [mus2] the most likely to be tested. [mk] Take Grizzly Industries. It makes [mk2] bicycles, and it says that its customers owe it [ti1] $1,000,000. [cust] There are [c6] 600 of them, all bike shops. [fifty] We're its auditors, and we'll check [fi2] about 50. So which 50? [hat] You could [ti2] draw names out of a hat. [sm] But then a shop that owes $300 gets [k1] one chance, [lg] and a shop that owes $30,000 gets [k2] one chance, too. [bd] You'd rather look [bd2] where the money is. [num] So give [num2] every dollar a number, and draw dollars. [title] In this video, we'll see [dollars] how it works, and [interval picking] how to choose the dollars. Then we'll work out [project small] what a few mistakes say about the whole $1,000,000. We'll add [limit] some room for bad luck, and [decide] decide. And we'll see [blind] what this method can miss.
 
 ## Draw dollars, not shops (dollars)
 
@@ -64,7 +64,7 @@ image invoice 1:1 w=470
 [right]
 list plain
 - @od Dollar number 7,000 // __@od2 belongs to a bike shop__
-- @wb So the auditor tests // __@wb2* that shop's whole balance__
+- @wb So we test // __@wb2* that shop's whole balance__
 --- @names
 # __@ti4 Three names__ for the same thing
 table You may see | Because
@@ -148,18 +148,18 @@ text @skip __@skip2=yellow Shops 1 and 5__ are not picked: no chosen dollar is t
 image big-stone 1:1 w=480
 [right]
 list plain
-- @big Shop 3 owes $32,000, // __@mt more than the interval__
+- @big Shop 3 owes $32,000, and // __@mt one step is $20,000__
 - @alw A balance as big as the interval, // or bigger, is __@alw2* always picked__
 - @few A very large balance can be hit __@few2 twice__, // leaving __@few3 fewer unique shops__ than picks
 - @sml The smaller ones __@sml2 need some luck__
 ```
 
-Now we pick. You need [ti1] a random place to start, [rs] somewhere in [rs2] the first $20,000. [evr] After that, you just [evr2] go up by 20,000 each time. [sev] Say that we draw [sev2] dollar number 7,000. [pick] We find it in the line, [h1] and it belongs to shop 2, so we'll test shop 2. [evy] Then we go up by [evy2] 20,000. [h2] Dollar 27,000 lands on shop 3. [h3] 47,000 is shop 4. [h4] And 67,000 is shop 6. [skip] We skip [skip2] shops 1 and 5, because none of our dollars landed on them. [stone] Now look at shop 3 again. [big] It owes $32,000, which is [mt] more than the interval. We take steps of 20,000, so we [ti3] can't step over it. [alw] A balance that's as big as the interval, or bigger, [alw2] always gets picked, wherever you start. [few] And a very large balance can be hit [few2] more than once, which leaves [few3] fewer unique shops to test than your calculated dollar picks. [sml] The smaller ones [sml2] need some luck.
+Now we pick. You need [ti1] a random place to start, [rs] somewhere in [rs2] the first $20,000. [evr] After that, you just [evr2] go up by 20,000 each time. [sev] Say that we draw [sev2] dollar number 7,000. [pick] In the line, [h1] it belongs to shop 2, so we'll test shop 2. [evy] Then we go up by [evy2] 20,000. [h2] Dollar 27,000 lands on shop 3. [h3] 47,000 is shop 4. [h4] And 67,000 is shop 6. [skip] We skip [skip2] shops 1 and 5, because none of our dollars landed on them. [stone] Now look at shop 3 again. [big] It owes $32,000, and [mt] one of our steps is only 20,000. So we [ti3] can't step over it. [alw] A balance that's as big as the interval, or bigger, [alw2] always gets picked, wherever you start. [few] And a very large balance can be hit [few2] more than once, which leaves [few3] fewer unique shops to test than your calculated dollar picks. [sml] The smaller ones [sml2] need some luck.
 
 ## Three mistakes (project)
 
 ```screen
-# The auditor asks 50 shops __@ti1 what they owe__
+# We ask 50 shops __@ti1 what they owe__
 [left 40]
 image envelope 1:1 w=450
 [right]
@@ -173,28 +173,30 @@ table Bike shop | On the books | Really owed | Too high by
 - @f2 4 | 10,000 | ((@a2=black 9,000)) | ((@g2 1,000))
 - @f3 38 | 800 | ((@a3=black 400)) | ((@g3 400))
 - (total) @sum | | | __@sm2* $2,400__
+text @smil That is out of __@smil+0.4 $1,000,000__
 --- @oth
 # But what about __@oth2=yellow the other 550__?
 svg h=330
 <many name="store" count="60" across="15" x="0" y="10" size="52" step="80" green="5" data-at="oth" />
-small Each one is 10 bike shops. The auditor tested the green ones.
-text @prj So the auditor __@prj2* projects__ each mistake to the rest
+small Each one is 10 bike shops. We tested 50, the green ones.
+text @prj So we __@prj2* project__ each mistake to the rest
 --- @own
 # A big one __@ti3 only stands for itself__
 svg h=130
 <g data-at="own"><bar x="0" y="10" width="1580" height="100" class="gray" /></g>
-text @own Shop 3 owes $32,000 on the books: __@own2 bigger than the interval__
+text @own Shop 3 owes $32,000: __@own2 bigger than the interval__
 table tight Shop 3 |
 - @af We found | $1,000
 - (total) @af2 We count | __@af3* $1,000__
-text @why Every balance this big is tested, so the auditor counts the error __@why2 as found__
+text @why It is counted __@why2* as found__
 --- @st
 # A smaller one stands for __@ti4 a whole stretch__
 svg h=130
 <g data-at="st"><bar x="0" y="10" width="494" height="100" class="gray" /></g>
 <g data-at="strc" data-fx="sweep"><bar x="514" y="10" width="474" height="100" class="hatch" /></g>
 <text x="1030" y="74" data-at="strc" hl="str2">Stands for $20,000</text>
-text @st Shop 4 owes $10,000 on the books: __@st2 smaller than the interval__
+text @st Shop 4 owes $10,000: __@st2 smaller than the interval__
+text @spk Shop 4 __@spk2* speaks for all of it__
 --- @ten
 # So project __@ti5 the percentage__
 [left 38]
@@ -208,7 +210,7 @@ table tight Shop 4 |
 text @twm The same $1,000 mistake // counts __@twc twice as much__
 ```
 
-So we write to our 50 shops, and ask [ti1] what they owe. [ok47] 47 of the balances [ok2] are right. [tp] The other three are [th] too high. [f0] Here [f02] they are. [f1] Shop 3 really owes [a1] $31,000, so the books are too high by [g1] $1,000. [f2] Shop 4 owes [a2] $9,000, and that's [g2] another $1,000. [f3] And farther down the list, shop 38 is on the books for $800, and it only owes [a3] $400. [g3] So that's $400 more. [sum] Altogether, it's [sm2] $2,400, out of $1,000,000. It sounds like nothing. But we [oth] haven't looked at [oth2] the other 550 shops, so we have to [prj] [prj2] project each mistake. [own] Shop 3 is [own2] bigger than the interval. We test every balance that size, so it [ti3] only stands for itself. [af] We found $1,000, [af2] and we count [af3] $1,000. [why] That's called [why2] as found. [st] Shop 4 is [st2] smaller than the interval. [strc] So when we picked it, it [str2] stood for [ti4] a whole stretch of 20,000 dollars. [ten] It was wrong by $1,000 out of $10,000. [tn1] That's 10%, and that percentage is called [tnt2] the tainting. [ap] So we [ti5] say that 10% of the whole stretch is wrong, [two] and that's [two2] $2,000. [twm] It's the same $1,000 mistake, and it counts [twc] twice as much.
+So we write to our 50 shops, and ask [ti1] what they owe. [ok47] 47 of the balances [ok2] are right. [tp] The other three are [th] too high. [f0] Here [f02] they are. [f1] Shop 3 really owes [a1] $31,000, so the books are too high by [g1] $1,000. [f2] Shop 4 owes [a2] $9,000, and that's [g2] another $1,000. [f3] And farther down the list, shop 38 is on the books for $800, and it only owes [a3] $400. [g3] So that's $400 more. [sum] Altogether, it's [sm2] $2,400, [smil] out of $1,000,000. It sounds like nothing. [oth] But we only tested 50 shops, the green ones here. We haven't looked at [oth2] the other 550. [prj] So we [prj2] project each mistake, which means that we work out what it says about the rest. [own] Start with shop 3, which is [own2] bigger than the interval. We test every balance that size, so it [ti3] only stands for itself. [af] We found a mistake of $1,000, [af2] and we count [af3] $1,000. [why] We say that it's counted [why2] as found. [st] Shop 4 is [st2] smaller than the interval. [strc] So when we picked it, it [str2] stood for [ti4] a whole stretch of 20,000 dollars. [spk] We only picked one dollar there, so shop 4 [spk2] speaks for all of it. [ten] It was wrong by $1,000 out of $10,000. [tn1] That's 10%, and that percentage is called [tnt2] the tainting. [ap] So we [ti5] say that 10% of the whole stretch is wrong, [two] and that's [two2] $2,000. [twm] It's a $1,000 mistake, too, and it counts [twc] twice as much.
 
 ## The tiny one counts the most (small)
 
@@ -227,8 +229,8 @@ table tight
 stack max=20000 Shop 38 stands for $20,000
 - @strt green 10000 __@tk $10,000__ ;; Wrong
 - 10000 $10,000 ;; Right
-text @fr It projects $10,000 __@fr2=yellow from a $400 mistake__
-text @how What counts is __@how2* how wrong the balance is__, not how big the mistake is
+text @fr All of it is __@fr2=yellow from a $400 mistake__
+text @how What counts is __@how2* how wrong the balance is__
 --- @tb
 # Add up the __@ti3 projected misstatement__
 bridge h=430 $
@@ -238,7 +240,7 @@ bridge h=430 $
 - (total) @tot Projected | ((@tot2 13,000))
 ```
 
-Now try [ti1] the tiny one, shop 38. [bk] The books say $800, [ac] and it should be [ac2] $400. So how much do we project? [hf] Well, [hf2] half of the balance is wrong. [strt] So we take [ti2] half of the stretch, and that's [tk] $10,000. [fr] All of that comes [fr2] from a $400 mistake. [how] The size of the mistake isn't what counts. It's [how2] how wrong the balance was. [tb] Now let's add them up. [p1] $1,000 for shop 3, [p2] $2,000 for shop 4, [p3] and $10,000 for shop 38. [tot] That makes [tot2] $13,000. It's called [ti3] the projected misstatement, and it's our best guess of what's wrong in all of the receivables.
+Now try [ti1] the tiny one, shop 38. [bk] The books say $800, [ac] and it should be [ac2] $400. So how much do we project? [hf] Well, [hf2] half of the balance is wrong. [strt] This shop stands for a stretch of $20,000, too. So we take [ti2] half of the stretch, and that's [tk] $10,000. [fr] All of that comes [fr2] from a $400 mistake. [how] The size of the mistake isn't what counts. It's [how2] how wrong the balance was. [tb] Now let's add them up. [p1] $1,000 for shop 3, [p2] $2,000 for shop 4, [p3] and $10,000 for shop 38. [tot] That makes [tot2] $13,000. It's called [ti3] the projected misstatement, and it's our best guess of what's wrong in all of the receivables.
 
 ## Add room for bad luck (limit)
 
@@ -250,7 +252,7 @@ image bad-apple 1:1 w=480
 list plain
 - @apl One __@apl2=yellow bad apple__ // from a good crate
 - @gd Or __@gd2 a good apple__ // from a bad crate
-text @alw So the auditor adds // __@alw2* an allowance for sampling risk__
+text @alw So we add __@alw2* an allowance // for sampling risk__
 --- @bp
 # First, __@ti2 basic precision__
 eq @e1 Reliability factor of 3.00 | @e2 × $20,000 | @e3 = [g:**$60,000**]
@@ -258,7 +260,7 @@ stack max=60000
 - @e2 green 20000 $20,000
 - @e2+0.4 green 20000 $20,000
 - @e2+0.8 green 20000 $20,000
-text @ev The auditor adds it __@ev2* even with no mistakes at all__
+text @ev We add it __@ev2* even with no mistakes at all__
 --- @inc
 # Each mistake __@ti3 raises the factor__
 table Mistakes | Reliability factor | Goes up by | Less 1
@@ -272,7 +274,7 @@ table Biggest first | Projected | Times | Allowance
 - @m1 Shop 38 | $10,000 | 0.75 | ((@m1b $7,500))
 - @m2 Shop 4 | 2,000 | 0.55 | ((@m2b 1,100))
 - (total) @m3 Incremental allowance | | | __@m3b* $8,600__
-text @lv __@lv2=yellow Leave out shop 3__: the auditor tested all of it
+text @lv __@lv2=yellow Leave out shop 3__: we tested all of it
 --- @all
 # Stack them up to __@ti4 the upper limit__
 bridge h=440 $
@@ -280,7 +282,7 @@ bridge h=440 $
 - @u2 Basic precision | +60,000
 - @u3 Incremental | +8,600
 - (total) @u4 Upper misstatement // limit | ((@u5 81,600))
-text @sr The auditor is 95% sure that __@sr2* no more than this__ is wrong
+text @sr We are 95% sure that __@sr2* no more than this__ is wrong
 ```
 
 But a best guess comes from a sample, and a sample can be [ti1] unlucky. [apl] You could pull [apl2] one bad apple out of a good crate, [gd] or [gd2] a good one out of a bad crate. [alw] So we add some room for that. It's called [alw2] the allowance for sampling risk. [bp] The first part is [ti2] basic precision. [e1] Take the reliability factor, 3, [e2] times the interval, $20,000, [e3] and that's $60,000. [ev] You add it [ev2] even if you don't find a single mistake. [inc] The second part is for the mistakes that you did find, because each one makes you less sure, and [ti3] the factor goes up. [w0] With none, it's 3. [w1] With one mistake, it's [w1b] 4.75. That's 1.75 more, [cn] but 1 of that is [cn2] counted already, in the projected amount. So [w1c] 0.75 is left. [w2] And the second mistake adds [w2c] 0.55. [lv] Now use those. Leave out [lv2] shop 3, because we tested all of it, and [ti5] take the others, the biggest one first. [m1] $10,000, times 0.75, [m1b] is $7,500. [m2] $2,000, times 0.55, is [m2b] $1,100. [m3] Together, it's [m3b] $8,600. [all] Now stack them up. [u1] $13,000 projected, [u2] $60,000 of basic precision, [u3] and $8,600 more. [u4] The total is [u5] $81,600, and it's called [ti4] the upper misstatement limit. [sr] We're 95% sure that the receivables are too high by [sr2] no more than that.
@@ -303,14 +305,14 @@ table What we have | Amount | Over $60,000?
 stack max=100000 No mistakes: a limit of $60,000
 - @non green 60000 __@ex $60,000__ ;; Basic precision
 - (mark) @non+0.4 60000 Tolerable: $60,000
-text @acc The auditor __@acc2 accepts the balance__
-text @zero This sample was planned for __@zero2=yellow* no mistakes at all__
+text @acc We __@acc2 accept the balance__
+text @zero We planned this sample for __@zero2=yellow* no mistakes at all__
 --- @what
 # We found three, so __@ti3 what now__?
 cards h=210
 - @fix ![search] __@fix2 Investigate__ ;; The company corrects its books
-- @more ![checklist] __@more2 Test more__ ;; The auditor looks at more balances
-- @adj ![strike-line] __@adj2 Adjust__ ;; The auditor proposes an entry
+- @more ![checklist] __@more2 Test more__ ;; We look at more balances
+- @adj ![strike-line] __@adj2 Adjust__ ;; We propose an entry
 --- @plan
 # Or plan for __@ti4 a few mistakes__
 columns h=420
@@ -320,7 +322,7 @@ text Balances to test, with $60,000 of tolerable misstatement
 small $1,000,000 × 3.00 ÷ ($60,000 - __@asd $10,000 × 1.6__) = 68.2, rounded up. The 1.6 is the expansion factor at 95%.
 ```
 
-So, can we accept the receivables? [lim] Our limit is $81,600, [tol] and we can tolerate $60,000. Here's the trap. [fd] We only found $2,400, [fd2] and we only projected $13,000. Both of those look fine. [cm] But it's [ti1] the limit that you compare, and [cm2] $81,600 is [cm3] too much. So we can't accept this balance as it is. [non] What if we hadn't found any mistakes? Then the limit is just the basic precision, [ex] exactly $60,000, so [ti2] it just fits, [acc] and [acc2] we accept the balance. [zero] We planned this sample for [zero2] no mistakes at all, so there wasn't room for even one. [what] And we found three. [ti3] So what now? [fix] Grizzly can [fix2] look into it, and correct its books. [more] We can [more2] test more balances. [adj] Or we can [adj2] propose an adjustment. [plan] You can also plan for [ti4] a few mistakes from the start. [pl0] If you don't expect any, you test [pl0b] 50 balances. [pl1] If you expect about $10,000, you set [asd] some of the $60,000 aside for it. The interval is smaller, so you test [pl2] 69, and that gives you some room.
+So, can we accept the receivables? [lim] Our limit is $81,600, [tol] and we can tolerate $60,000. Here's the trap. [fd] We only found $2,400, [fd2] and we only projected $13,000. Both of those look fine. [cm] But it's [ti1] the limit that you compare, and [cm2] $81,600 is [cm3] too much. So we can't accept this balance as it is. [non] What if we hadn't found any mistakes? Then the limit is just the basic precision, [ex] exactly $60,000, so [ti2] it just fits, [acc] and [acc2] we accept the balance. [zero] We planned this sample for [zero2] no mistakes at all, so there wasn't room for even one. [what] And we found three. [ti3] So what now? [fix] We can ask Grizzly to [fix2] look into the mistakes, and correct its books. [more] We can [more2] test more balances, to see if the limit comes down. [adj] Or we can [adj2] propose an adjustment to the books. [plan] You can also plan for [ti4] a few mistakes from the start. [pl0] If you don't expect any, you test [pl0b] 50 balances. [pl1] If you expect about $10,000, you set [asd] some of the $60,000 aside for it. The interval is smaller, so you test [pl2] 69, and that gives you some room.
 
 ## What it cannot see (blind)
 

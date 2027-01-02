@@ -38,7 +38,7 @@ cards h=250
 - @cc2 ![cash] __@cc22 For a balance__ ;; How many dollars are wrong?
 ```
 
-In 2018, [h1] federal auditors reported on [h12] about 7 million people in California. [h2] Medicaid had paid for their health care, and the question was if they [h22] really qualified. [h3] The auditors tested [ti0] [h32] 125. [hos] [r1] Remember that number, [r12] 125. [r2] Now look at one hospital, where the same office had about 3,000 claims to check. [r22] It tested 240. So the smaller group got the [ti1] larger sample. They were two different audits, with different questions. But [r3] the size of the group clearly [r32] isn't what decides. [so] So [ti2] what does? [cc1] You need to know it [cc12] for a control, [cc2] and [cc22] for a balance. [title] In this video, we'll put the two side by side. [same] First, the three questions that they share, [tol exp sure] and what each answer does to the sample. [chain] Then how one test can change the other, [crowd] and what happens when the company grows, [spread] or when the items are very different. And last, [facts] we'll take some facts, like the ones on the exam, and find what's behind them.
+In 2018, [h1] federal auditors reported on [h12] about 7 million people in California. [h2] Medicaid had paid for their health care, and the question was if they [h22] really qualified. [h3] The auditors tested [ti0] [h32] 125. [hos] [r1] Remember that number, [r12] 125. [r2] Now look at one hospital, where the same office had about 3,000 claims to check. [r22] It tested 240. So the smaller group got the [ti1] larger sample. They were two different audits, with different questions. But [r3] the size of the group clearly [r32] isn't what decides. [so] So [ti2] what does? [cc1] You need to know it [cc12] for a control, where you ask how often it fails. [cc2] And you need to know it [cc22] for a balance, where you ask how many dollars are wrong. [title] In this video, we'll put the two side by side. [same] First, the three questions that they share, [tol exp sure] and what each answer does to the sample. [chain] Then how one test can change the other, [crowd] and what happens when the company grows, [spread] or when the items are very different. And last, [facts] we'll take some facts, like the ones on the exam, and find what's behind them.
 
 ## The same three questions (same)
 
@@ -66,12 +66,12 @@ columns h=430
 - @s2 green The balance | ((@s22 60))
 [right]
 list plain
-- @a1 Accept 5%, or $100,000
+- @a1 Accept 5%, // or __@a12 $100,000 of $2,000,000__
 - @a2 Expect __@a22 no mistakes__
 - @a3 Be __@a32 95% sure__
 ```
 
-Take Cub Entertainment. It runs movie theaters, and other companies owe it [ti1] $2,000,000. [k2] They pay it to show [k22] ads before the movies. [k3] And before a bill goes out, a manager [k32] checks it. [k4] So we have two things to test: [k42] the control, [k43] and the balance. [q0] One counts mistakes, and the other counts dollars. But both sizes come from [ti2] the same three questions. [q1] How much can we accept? For the control, it's the [q12] tolerable deviation rate. For the balance, it's [q13] tolerable misstatement. [q2] How much do we expect to find? It's [q22] a rate again, [q23] and an amount. [q3] And what risk do we take of being wrong? That's [q32] overreliance, [q33] or incorrect acceptance. [st] Now give both of them the same answers. [a1] We can accept 5%, and 5% of $2,000,000 is $100,000. [a2] We expect [a22] no mistakes, [a3] and we want to be [a32] 95% sure. [s1] The control takes [s12] 59 bills, [s2] and the balance takes [s22] 60. They [ti3] start almost even, so let's change one answer at a time.
+Take Cub Entertainment. It runs movie theaters, and other companies owe it [ti1] $2,000,000. [k2] They pay it to show [k22] ads before the movies. [k3] And before a bill goes out, a manager [k32] checks it. [k4] So we have two things to test: [k42] the control, [k43] and the balance. [q0] One counts mistakes, and the other counts dollars. But both sizes come from [ti2] the same three questions. [q1] How much can we accept? For the control, it's the [q12] tolerable deviation rate. For the balance, it's [q13] tolerable misstatement. [q2] How much do we expect to find? It's [q22] a rate again, [q23] and an amount. [q3] And what risk do we take of being wrong? That's [q32] overreliance, [q33] or incorrect acceptance. [st] Now give both of them the same answers. [a1] We can accept 5%, and [a12] 5% of $2,000,000 is $100,000. [a2] We expect [a22] no mistakes, [a3] and we want to be [a32] 95% sure. [s1] The control takes [s12] 59 bills, [s2] and the balance takes [s22] 60. They [ti3] start almost even, so let's change one answer at a time.
 
 ## How much can you accept? (tol)
 
@@ -112,7 +112,7 @@ small Cub Entertainment, 95% confidence, and 5% or $100,000 is tolerable
 stack max=100000 Expect no mistakes: 60 balances
 - @m1 green 100000 $100,000 ;; Room to work with
 stack max=100000 Expect $40,000: 167 balances
-- @m2 (hatch) 64000 ((@m22=black $64,000)) ;; $40,000 × 1.6, set aside
+- @m2 (hatch) 64000 ((@m22=black $64,000)) ;; $40,000 × __@fac 1.6__, set aside
 - @m3 green 36000 __@m32 $36,000__ ;; What is left
 --- @too
 # If you expect __@ti3=yellow too much__, stop
@@ -132,7 +132,7 @@ list plain
 - @y3 The sample is __@y32 larger__ // before you start
 ```
 
-The second question is what you expect to find. [e1] With no mistakes, we had 59 and 60. [e2] If you expect just 1%, it's 93, and 89. [e3] And at 2%, it's [e32] 181, [e33] and 167. [ti1] So if you expect more, you test more, [rm] and it goes up fast. That's because a mistake that you expect uses up some of the room, and at last you [ti2] run out of it. [m1] You can tolerate $100,000. [m2] If you expect $40,000, the formula sets [m22] $64,000 aside, which is $1.60 for each dollar, [m3] and only [m32] $36,000 is left to work with. [too] And what if you expect [ti3] too much? [o1] For the control, [o12] it can't pass, so you [o13] don't even test it. You just don't rely on it. [o2] For the balance, [o22] you take a much larger sample, or you look at [o23] every item. [ly] So how do you know [ti4] what to expect? [y1] A good place to start is [y12] last year's audit. [y2] If it found a lot of mistakes, you expect them again, [y3] and the sample is [y32] larger before you even start.
+The second question is what you expect to find. [e1] With no mistakes, we had 59 and 60. [e2] If you expect just 1%, it's 93, and 89. [e3] And at 2%, it's [e32] 181, [e33] and 167. [ti1] So if you expect more, you test more, [rm] and it goes up fast. That's because a mistake that you expect uses up some of the room, and at last you [ti2] run out of it. [m1] You can tolerate $100,000. [m2] If you expect $40,000, the formula multiplies it by [fac] 1.6, a factor from a table, and sets that much aside. It's [m22] $64,000, [m3] so only [m32] $36,000 is left to work with. [too] And what if you expect [ti3] too much? [o1] For the control, [o12] it can't pass, so you [o13] don't even test it. You just don't rely on it. [o2] For the balance, [o22] you take a much larger sample, or you look at [o23] every item. [ly] So how do you know [ti4] what to expect? [y1] A good place to start is [y12] last year's audit. [y2] If it found a lot of mistakes, you expect them again, [y3] and the sample is [y32] larger before you even start.
 
 ## How sure do you have to be? (sure)
 
@@ -169,6 +169,7 @@ list numbers
 - @c2 The balance is more likely // to be wrong
 - @c3 So we accept __@c32 less risk__ // of missing it
 - @c4 We test __@c42* more balances__
+text @c5 Does the control work well? // Then we can test __@c52 fewer__
 --- @fa
 # From 20 balances __@ti2 to 60__
 eq @f1 $2,000,000 | @f1+1 ÷ $100,000 | @f12 = 20
@@ -186,7 +187,7 @@ list plain
 - @p3 So the sample can be __@p32* smaller__
 ```
 
-These two tests are also connected. Say that the control fails. [c1] Managers [c12] didn't check the bills. [c2] Now the balance is more likely to be wrong, [c3] so we accept [c32] less risk of missing it, [c4] and we test [c42] more balances. [ti1] So when one test fails, the other sample grows. And if the control works well, we can test fewer. [fa] How much? If you don't use statistics, there's a simple formula. [f1] $2,000,000, divided by $100,000, [f12] is 20. [f2] If both risks are low, multiply it by 1, and it's [f22] 20 balances. [f3] If both are at the maximum, multiply it by 3, and it's [f32] [ti2] 60. [ot] It works the other way, too. [p1] From the ad prices, you could work out about [p12] how much the ads should bring in. [p2] If that's precise, and the books agree with it, you already have [p22] some evidence. [p3] So [ti3] the sample can be [p32] smaller.
+These two tests are also connected. Say that the control fails. [c1] Managers [c12] didn't check the bills. [c2] Now the balance is more likely to be wrong, [c3] so we accept [c32] less risk of missing it, [c4] and we test [c42] more balances. [ti1] So when one test fails, the other sample grows. [c5] And if the control works well, we can test [c52] fewer. [fa] How much? If you don't use statistics, there's a simple formula. [f1] $2,000,000, divided by $100,000, [f12] is 20. [f2] If both risks are low, multiply it by 1, and it's [f22] 20 balances. [f3] If both are at the maximum, multiply it by 3, and it's [f32] [ti2] 60. [ot] It works the other way, too. [p1] From the ad prices, you could work out about [p12] how much the ads should bring in. [p2] If that's precise, and the books agree with it, you already have [p22] some evidence. [p3] So [ti3] the sample can be [p32] smaller.
 
 ## What if the company grows? (crowd)
 
@@ -292,16 +293,16 @@ On the exam, nobody tells you the factor. They give you a fact, and you ask your
 ```screen
 # What __@ti1 makes a sample bigger__
 recap
-- @r1 :ruler: What you can accept | __@y1* Less__, so a larger sample
-- @r2 :eye: What you expect | __@y2* More__, so a larger sample
-- @r3 :shield-check: The risk you accept | __@y3* Less__, so a larger sample
-- @r4 :shuffle: How different they are | __@y4* More__, so larger, until you sort them
+- @r1 :ruler: What you can accept | __@y1* Less__
+- @r2 :eye: The mistakes you expect | __@y2* More__
+- @r3 :shield-check: The risk you accept | __@y3* Less__
+- @r4 :shuffle: How different the amounts are | __@y4* More__, until you sort them
 - @r5 :files: The number of items | It __@y5=yellow* hardly matters__
 - @r6 :dollar-sign: The dollars | Compare them with __@y6* what you can tolerate__
 ```
 
-So, what [ti1] makes a sample bigger? [r1] You can accept [y1] less. [r2] You expect [y2] more mistakes. [r3] You accept [y3] less risk, which is the same as being more sure. [r4] Or, in a balance, the amounts are [y4] more different, until you sort them. [r5] The number of items [y5] hardly matters. [r6] And the dollars only matter next to [y6] what you can tolerate.
+So, what [ti1] makes a sample bigger? [r1] You can accept [y1] less, so you have to look harder. [r2] You expect [y2] more mistakes, so you have less room. [r3] You accept [y3] less risk, which is the same as being more sure. [r4] Or, in a balance, the amounts are [y4] more different, until you sort them. [r5] The number of items [y5] hardly matters. [r6] And the dollars only matter next to [y6] what you can tolerate.
 
 ## Where to go next (outro)
 
-[links] And that's the end of our unit on sampling. When you see a fact, find what it changes, and the size follows. [next] In the next video, we'll turn to cash, and look for money that seems to be in two places at once.
+[links] So when you see a fact, find what it changes, and the size follows. [next] In the next video, we'll ask what comes before the size: which list you pick from, and how you pick. And we'll meet a huge sample that got it wrong.

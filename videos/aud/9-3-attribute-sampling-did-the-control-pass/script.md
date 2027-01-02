@@ -36,11 +36,10 @@ stack max=8 100 bills tested
 - @stk green 2 __@stk+1 2%__ ;; Failed
 - (mark) @lin 6 The most we can tolerate: 6%
 list plain
-- @low 2 is a lot less than 6
-- @nop But we __@nop+0.6=yellow* can't rely__ on this control
+- @low 2 is a lot less than 6, // but we __@nop+0.6=yellow* can't rely on it__
 ```
 
-You've tested a sample of a control. [ti1] Now you decide. [rel] Can you rely on it, or not? [cnt] You count the failures. [wor] You find out how bad it could really be. [cmp] And you compare that with the most that you can tolerate. [hon] Take Honey Entertainment, which runs movie theaters. [two] There, two people have to [ti2] approve every bill over $1,000. [hun] We test 100 of those bills. [fnd] 98 are fine, and two have only one approval. [stk] So that's 2%. [lin] Before we began, we decided that we could tolerate 6%. [low] And 2 is a lot less than 6, so the control passes, right? [nop] It doesn't. [ti3] We can't rely on it. [title] In this video, we'll see why. [count] First, what counts as a failure. [upper compare] Then the number that you really compare with the 6%. [why fails] Then what you ask, and what you do, when a control fails. [both cards kinds] And last, two controls at once, a real case, and two other kinds of samples.
+You've tested a sample of a control. [ti1] Now you decide. [rel] Can you rely on it, or not? [cnt] You count the failures. [wor] You find out how bad it could really be. [cmp] And you compare that with the most that you can tolerate. [hon] Take Honey Entertainment, which runs movie theaters. [two] There, two people have to [ti2] approve every bill over $1,000. [hun] We test 100 of those bills. [fnd] 98 are fine, and two have only one approval. [stk] So that's 2% of the bills that we tested. [lin] Before we began, we decided that we could tolerate 6%. [low] And 2 is a lot less than 6, so it looks like the control passes. [nop] It doesn't. [ti3] We can't rely on it. [title] In this video, we'll see why. [count] First, what counts as a failure. [upper compare] Then the number that you really compare with the 6%. [why fails] Then what you ask, and what you do, when a control fails. [both cards kinds] And last, two controls at once, a real case, and two other kinds of samples.
 
 ## Count the failures (count)
 
@@ -133,7 +132,7 @@ text @sml A smaller sample needs __@sml+0.8* a larger allowance__
 --- @frk
 # So you __@ti4 ask two questions__
 fork
-- @q1 Is the rate that you found __@q1+1 under your limit__? | @n1 No > It fails __@n1+2=yellow at once__
+- @q1 Is the rate that you found __@q1+1 under your limit__? | @n1 No > At 7%, it fails __@n1+2.6=yellow at once__
 - @q2 (no) Is the upper rate __@q2+0.6 at or under your limit__? | @n2 No > __@n3=yellow Don't rely on it as planned__
 - (end) Rely on it, once you know why it failed
 ```
