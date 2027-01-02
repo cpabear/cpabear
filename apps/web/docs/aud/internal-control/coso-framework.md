@@ -249,6 +249,12 @@ svg h=860
 
 </RealExample>
 
+<RealExample logos="hertz" title="Eleven weaknesses, and a tone at the top">
+
+Hertz shows that the tone itself can be the weakness. In July 2015, it restated its results for 2012, 2013, and earlier periods. It also reported eleven material weaknesses in its internal control. One was ["an inconsistent and sometimes inappropriate tone at the top"](https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf), in the words of the SEC's order of December 31, 2018, which quotes the company. Hertz settled with the SEC without admitting or denying its findings.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-AUD-00298">
 
 Which of the following at Bear Co. is part of the control environment component of internal control?
@@ -297,6 +303,8 @@ The control environment has five principles: commitment to integrity and ethical
 | 9 | The organization identifies and assesses **changes** that could significantly affect internal control |
 
 **Example:** Polar Inc. is replacing its billing system. Management identifies the risk that invoices could be lost or duplicated during the conversion (Principle 7), considers whether employees with new system access could create fictitious credit memos (Principle 8), and evaluates how the change affects existing reconciliation controls (Principle 9).
+
+Principle 8 looks at three kinds of fraud: **fraudulent reporting**, such as sales that never happened; **loss of assets**, such as stolen cash or inventory; and **corruption**, such as a bribe to win a contract. For each, management asks who has a reason to do it, who would have the chance, and how that person might justify it.
 
 Change has a principle of its own because it can take a control away without anyone deciding to. Suppose that Koala Inc. requires two signatures on every check, and then begins to pay its bills online. The signatures were part of the paper, so nobody signs the online payments, and one person can now send money alone.
 
@@ -358,6 +366,8 @@ Management then decides how to **respond**. COSO groups the responses into four 
 | **Share** | Transfers part of the risk to another party | Buying insurance, outsourcing an activity, or hedging |
 
 The choice links risk assessment to the next component. When management decides to reduce a risk, control activities are the way it carries out that decision.
+
+Insurance is easy to misread. A **fidelity bond**, which pays a company back if an employee steals, does not make a theft any less likely. It moves part of the loss to the insurer, so it shares the risk rather than reducing it.
 
 <Picture name="policy-office" />
 

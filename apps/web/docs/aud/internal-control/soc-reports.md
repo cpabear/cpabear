@@ -242,7 +242,7 @@ The user auditor's work with a SOC 1 report follows a logical sequence.
 
 1. **Understand the services.** Determine the nature and significance of the services the service organization provides and how they affect the user entity's internal control and its risks of material misstatement.
 2. **Evaluate the service auditor and the report.** Be satisfied with the service auditor's professional competence and independence from the service organization, and with the adequacy of the standards under which the report was issued.
-3. **Check relevance and timing.** Determine whether the controls and control objectives described address the assertions that matter to the user entity, and whether the report's date or period is appropriate for the audit.
+3. **Check relevance and timing.** Determine whether the controls and control objectives described address the assertions that matter to the user entity, and whether the report's date or period is appropriate for the audit. Check also that the report covers the service the user entity buys, since a provider may sell others that the report leaves out.
 4. **Evaluate the tests and results (Type 2).** Decide whether the tests and their results provide sufficient appropriate evidence for the user auditor's purposes, and consider the effect of any **deviations** the service auditor found. If a relevant control did not operate effectively, or the service auditor's opinion on a relevant control objective is modified, the user auditor cannot rely on that control as planned and does more work at the user entity instead, such as testing the user entity's own controls over the outsourced data or performing more substantive procedures.
 5. **Address the gap.** If the report period does not cover all of the user entity's year, obtain evidence about the remaining period, for example by asking the service organization about significant changes (often documented in a **bridge letter** from service organization management) and by performing procedures at the user entity.
 6. **Consider complementary user entity controls.** Determine whether the user entity has the controls the service organization assumes its customers have, and test them if the auditor plans to rely on them.
@@ -297,7 +297,7 @@ The user auditor works through a sequence when using a SOC 1 report: understand 
 
 Service organizations rarely time their reports to each customer's year-end. A SOC 1 Type 2 report may cover, say, October 1 through September 30, which leaves a gap of three months before a user entity's December 31 year-end. Step 5 above calls for evidence about that remaining period. A frequent source is a **bridge letter** (also called a gap letter): a letter from service organization management stating whether there have been significant changes in the system or its controls since the report period ended, and whether management is aware of any deficiencies.
 
-A bridge letter is useful, but it is a representation by the service organization's management, not a report by the service auditor. No one has examined it, and it carries no opinion. The user auditor therefore treats it as inquiry evidence and decides what else is needed, considering how long the gap is, how significant the risks are, how much it plans to rely on the controls, and what controls the user entity itself has over the outsourced processing. A short gap and modest reliance may call for little more than the bridge letter and the user entity's own monitoring, such as its review of the reports the service organization sends. A long gap, or heavy reliance, calls for more, such as tests of the user entity's controls over the processing or more substantive procedures for the gap months.
+A bridge letter is useful, but it is a representation by the service organization's management, not a report by the service auditor. No one has examined it, and it carries no opinion. The user auditor therefore treats it as inquiry evidence and decides what else is needed, considering how long the gap is, how significant the risks are, how much it plans to rely on the controls, and what controls the user entity itself has over the outsourced processing. A short gap and modest reliance may call for little more than the bridge letter and the user entity's own monitoring, such as its review of the reports the service organization sends. A long gap, or heavy reliance, calls for more, such as tests of the user entity's controls over the processing or more substantive procedures for the gap months. Waiting for the next report seldom helps: if a report runs through June, the one that covers the rest of the calendar year will not come out until the following summer, long after the audit report is due.
 
 <RealExample logos="aws" title="A SOC 1 report with a three-month gap">
 
@@ -381,7 +381,7 @@ stack max=12 And if it ends one month early
 
 A Type 2 report describes every test of controls and its results, including **deviations**: items in the service auditor's sample for which a control did not operate as described. Deviations do not always lead the service auditor to modify its opinion. The opinion is on whether the controls operated effectively to achieve the stated **control objectives**, and the service auditor may conclude that an objective was achieved despite a few deviations, for example because they were isolated or because other controls supporting the same objective worked. The deviations still appear in the description of tests and results.
 
-The user auditor cannot stop at the opinion. Its question is narrower than the service auditor's: whether the specific controls it plans to rely on operated well enough to support its own risk assessment for the user entity's assertions. So for each relevant control, it reads the results and considers the nature and cause of any deviations; an isolated lapse is different from a control that was skipped for a month. Deviations in a control it plans to rely on may lead it to reduce that reliance and obtain more evidence at the user entity, even though the opinion is unmodified.
+The user auditor cannot stop at the opinion. Its question is narrower than the service auditor's: whether the specific controls it plans to rely on operated well enough to support its own risk assessment for the user entity's assertions. So for each relevant control, it reads the results and considers the nature and cause of any deviations; an isolated lapse is different from a control that was skipped for a month, or an automated check that an update turned off, so that it stopped nothing until someone noticed. Deviations in a control it plans to rely on may lead it to reduce that reliance and obtain more evidence at the user entity, even though the opinion is unmodified.
 
 **Example:** Kodiak Partners' investment custodian receives an unmodified opinion. The report shows that, in a sample of 40 trades, the review of trade confirmations was not performed for 3, all in the same month, when the reviewer was on leave. Kodiak's auditor, who planned to rely on that review, considers the cause and extends its testing of Kodiak's own reconciliations of its holdings to cover that month.
 
@@ -539,6 +539,33 @@ The SOC 1 Type 2 report of Kodiak Partners' payroll processor uses the carve-out
 A service organization's report handles a subservice organization in one of two ways. The inclusive method brings the subservice organization's relevant controls into the description and the tests; the carve-out method leaves them out and lists the complementary subservice organization controls the service organization assumes. Under the carve-out method, the user auditor obtains evidence about relevant subservice controls from another source, such as the subservice organization's own SOC 1 report or procedures performed there.
 
 </MultipleChoice>
+
+### When Two Holes Line Up {/* #when-two-holes-line-up */}
+
+A report can have several holes at once, and the auditor cannot judge them one at a time, because what was going to fill one hole may itself be missing.
+
+**Example:** Panda Retail Corp. pays its workers \$18 million a year, or \$1.5 million a month, through Polar Payroll Co. Its auditor sets materiality at \$600,000. Polar's SOC 1 Type 2 report runs from July 1, Year 1, through June 30, Year 2, and its opinion is unmodified.
+
+- **The gap:** The last six months of Year 2, or \$9 million of payroll, are outside the report. Polar's managers send a bridge letter, but six months is too long and the amount too large for a letter alone.
+- **The client's own control:** The report lists, as a CUEC, a review of each month's payroll report before the money goes out. Panda's payroll manager did that review, and the auditor planned to use it to cover the gap. The manager left at the end of September, and nobody took over.
+- **Where they line up:** From January to June there is Polar's report, and from July to September there is the manager's review, which the auditor tests. From October to December there is neither. That is 3 × \$1.5 million = **\$4.5 million** with no control to rely on.
+- **What fills it:** For those three months, the auditor tests the payroll itself: pay rates to contracts, hours to time records, and net pay to the bank. The review that stopped is also a deficiency in Panda's own internal control, which the auditor communicates, in writing if it is a significant deficiency or a material weakness.
+
+```drawing
+id: FIG-AUD-01719
+# For three months, nothing covers the payroll
+text: A timeline of Panda Retail Corp.'s Year 2. From January to June, Polar Payroll's SOC 1 report covers the payroll. From July to September, the payroll manager's monthly review does. From October to December, there is no control to rely on, for $4.5 million of payroll.
+slide: aud/6.20/line/3
+timeline 0..12 pad=0
+- year gray 0..12 Year 2
+- 6 w=300 June 30 ;; The report stops
+- 9 w=340 September 30 ;; The review stops
+- span green 0..6 Polar Payroll's report
+- span green 6..9 Monthly review
+- span gray 9..12 __=yellow Nothing__
+```
+
+If nothing could fill the hole, for example because the time records were gone, the auditor would have a scope limitation.
 
 ---
 

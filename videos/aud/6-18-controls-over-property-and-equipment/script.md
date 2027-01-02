@@ -1,339 +1,286 @@
 ---
 number: 6.18
 title: Controls over // property and equipment
-subtitle: Approvals, tags, counts, and disposals from purchase to retirement
+subtitle: From the day that a machine is bought to the day that it's gone
 bear: watering-can
 voice: Reece
 spoken: shine
-strip: Approve | Classify | Track | Verify | Dispose
 links: Controls in Business Processes: the chapter and practice questions
 ---
 
-## Why equipment controls look different (hook)
+## Where did the computers go? (hook)
 
 ```screen
-# Property and equipment: __@ti1 few deals, big dollars__
+# Property and equipment __@h0 stays for years__
+cards h=230
+- @a1 ![conveyor] __@a1 Few__ purchases
+- @a2 ![cash] But __@a2 expensive__ ones
+- @a3 ![calendar] And you have to // __@a3+1.1* keep track of them__
+--- @ih
+# In 2008, somebody __@ih0 went and looked__
 [left 38]
-image factory-machine 1:1 w=490
+image laptops 1:1 w=490
 [right]
-big @pp Property and equipment
+big @b1 At the head office of a U.S. agency
 list plain
-- @fv __@fv2 Few transactions__ // in a typical year
-- @bg Each one carries // __@bg2* large dollar amounts__
---- @mix
-# So the process leans on __@ti2 approvals and counts__
-buckets h=210
-- @au ![audit] Less on automation
-  - @au2 Fewer routine daily // edit checks
-- @ma ![checklist] More on people
-  - @ma2 __@ma2b* Written approvals__ // before buying or retiring
-  - @ma3 __@ma3b* Periodic counts__ // of what is still there
---- @cat
-# Preventive controls stop errors __@ti3 before recording__
-table Preventive control | At Panda Industries
-- @c1 __@c1b Authorizations__ | Board approves major purchases
-- @c2 __@c2b Verifications__ | Accounting checks invoice coding
-- @c4 __@c4b Physical controls__ | Tags and locked plant access
-- @c5 __@c5b Segregation of duties__ | Custody kept away from records
---- @det
-# Detective controls catch errors __@ti4 afterward__
-[left 38]
-image ledger 1:1 w=480
-[right]
-big @c3 Reconciliations and reviews
-list plain
-- @c3b Tie the fixed asset register // to __@c3c* the general ledger__
-- @c3d Review large repair bills // __@c3e* after posting__
+- @b2 Over __@b2+0.5=yellow 1,100__ computers and other items // were missing
+- @b3 That was about __@b3+0.6=yellow* 36%__ of the ones on the books
+small U.S. Government Accountability Office, report on the Indian Health Service, June 2008
 ```
 
-Property and equipment is [ti1] different from sales or payroll. [pp] Most companies have [fv] [fv2] very few equipment transactions in a year, [bg] yet each one involves [bg2] large dollar amounts. [mix] Because volume is low and stakes are high, the process leans [au] [au2] less on automated transaction checks, and [ma] [ti2] more on people: [ma2] [ma2b] written approvals before buying or retiring an asset, [ma3] and [ma3b] periodic counts to verify it is still there. [cat] Those controls still use the same five types across the cycle. Four of them stop errors [ti3] before recording: [c1] [c1b] authorizations, [c2] [c2b] verifications, [c4] [c4b] physical controls, [c5] and [c5b] segregation of duties. [det] Detective controls catch errors [ti4] afterward in time to fix them, [c3] such as [c3b] reconciling the fixed asset register to [c3c] the general ledger, [c3d] or reviewing large repair bills [c3e] after posting. [title] In this video, we follow Panda Industries' equipment from start to finish: [buy] capital budget approvals, [policy] capitalization versus repairs, [service] construction in progress, [register] asset tags and transfers, [verify] two-way physical counts, [dispose] disposals, [flow] and automated versus report-based controls.
+Property and equipment means things like machines, trucks, and computers, and a company [h0] keeps them for years. [a1] It doesn't buy many in a year. [a2] But each one's expensive, [a3] and somebody has to keep track of it for a long time. What happens when nobody does? [ih] In 2008, government auditors [ih0] went and looked. [b1] They counted the computer equipment at the head office of the Indian Health Service, which is part of the U.S. government. [b2] More than 1,100 items weren't there. [b3] That was about 36% of everything on the books. [title] In this video, we'll follow the machines at one factory, from start to finish. We'll see who [buy] has to say yes, and what [policy] counts as a machine at all. We'll see what happens when [service] nobody says that it's ready, and what [register] the company's list can tell you. Then we'll [count] go and look, and [leave] watch a machine leave. And at the end, we'll [system] see how much of this the computer can do.
 
-## Capital budget and approval (buy)
+## Who has to say yes? (buy)
 
 ```screen
-strip 1
-strip done 1 @b1 Budget
-# Big purchases start with __@ti1 a capital budget__
+# Panda Industries makes __@ti1 a plan__ first
 [left 38]
-image budget-blueprint-desk 1:1 w=490
+image factory 1:1 w=490
 [right]
-big Panda Industries, Year 2
+big @p1 The capital budget
 list plain
-- @b1 Planned spending goes into // __@b1b* an annual capital budget__
-- @b2 Every new machine needs // __@b2b a signed purchase request__
-- @b3 Checked against the budget // __@b3b* before__ ordering
---- @tier
-# Who approves depends on __@ti2 the dollar size__
+- @p2 What it will __@p2+0.4 buy__ next year
+- @p3 And __@p3+0.3 how much__ it can spend
+text @p4 The factory writes __@p4+1.4* a request__
+text @p5 Is it __@p5+0.6 in the plan__?
+--- @wh
+# The bigger the price, __@wh0 the higher it goes__
+columns h=400 $
+- @q1 A plant manager, // up to here | 25000
+- @q2 A vice president, // up to here | 100000
+- @q3 green The new press | 140000
+text @q5 Anything over $100,000 goes to __@q5+0.8* the board__
+--- @no
+# What if nobody __@no0=yellow said yes__?
 [left 38]
-image board 1:1 w=480
-[right]
-table Purchase amount | Approval required
-- @t1 Up to $25,000 | Plant manager
-- @t2 $25,000 to $100,000 | __@t2b Vice president__
-- @t3 Over $100,000 | __@t3b* Board of directors__
---- @prs
-# A $140,000 press goes straight to __@ti4 the board__
-[left 38]
-image factory-machine 1:1 w=470
-[right]
-big @t4 New packaging press: __@t4c $140,000__
-list plain
-- @t4d Exceeds the $100,000 // __@t4e board threshold__
-- @t4b __@t4f* Preventive authorization__ // stops unbudgeted orders
---- @noap
-# What if somebody buys __@ti3=yellow without approval__?
-[left 38]
-image signing 1:1 w=460
+image machine-setup 1:1 w=480
 [right]
 list
-- (v@n1) @n1 The invoice matches // the machine on the floor
-- (v@n2) @n2 The asset __@n2b really exists__ // in the ledger
-- (x@n3) @n3 Cash went to an asset // __@n3b=yellow* nobody agreed to buy__
+- (v@r1) @r1 The machine __@r1+0.3 is there__
+- (v@r2) @r2 The books say __@r2+0.8 $140,000__, // and they're right
+- (x@r3) @r3 The money went to something // that __@r3+1.5=yellow nobody agreed to__
+text @r4 An approval protects __@r4+1.0* the money__
 ```
 
-Let's follow Panda Industries through Year 2. [b1] Before the year starts, management puts planned equipment spending into [ti1] [b1b] an annual capital budget. [b2] Any plant requesting a machine completes [b2b] a signed purchase request. [b3] Purchasing checks it against the budget [b3b] before sending an order. [tier] Who signs off depends on [ti2] the dollar size. [t1] Up to $25,000, the plant manager approves. [t2] Between $25,000 and $100,000, [t2b] a vice president signs. [t3] Over $100,000, [t3b] the board of directors must approve. [prs] So when Plant 1 requests [t4] a packaging press for [t4c] $140,000, [t4d] it passes the [t4e] $100,000 threshold and goes straight to [ti4] the board. [t4b] That [t4f] preventive authorization stops unbudgeted orders before money leaves. [noap] What if a manager buys a machine [ti3] without approval? [n1] The invoice matches the machine on the floor, [n2] so the asset [n2b] really exists in the ledger. [n3] The harm is that cash went to something [n3b] nobody agreed to buy.
+Our company is Panda Industries. Before the year starts, it makes [ti1] a plan. [p1] It's called the capital budget. [p2] It says what the company will buy next year, [p3] and how much it can spend. [p4] When somebody at the factory needs a machine, they write a request, [p5] and it's checked against that plan. [wh] Then somebody has to say yes, and the bigger the price, [wh0] the higher it goes. [q1] Up to $25,000, a plant manager can approve it. [q2] Up to $100,000, it takes a vice president. [q3] The factory wants a new press, and it costs $140,000. [q5] That's over $100,000, so it goes to the board. [no] Now, what if nobody [no0] said yes, and somebody bought it anyway? [r1] The machine is there. [r2] It cost $140,000, and that's what the books say, so the books are right. [r3] But the money went to something that nobody agreed to. [r4] So an approval protects the company's money, even when it doesn't change a single number.
 
-## Capitalize or expense? (policy)
+## Is it a machine, or a repair? (policy)
 
 ```screen
-strip 2
-strip done 2 @p1 Policy
-# A written policy draws __@ti1 the dollar line__
+# A written policy __@ti1 draws the line__
+table It's equipment if... | At Panda Industries
+- @s1 It costs enough | __@s1+0.7 $3,000__ or more
+- @s2 It lasts more than a year | Or it makes an old machine __@s2+1.4 last longer, or do more__
+- @s3 Anything else | __@s3+0.6* An expense__, this year
+--- @er
+# Two mistakes push __@er0=yellow opposite ways__
+table | Property | Repairs expense
+- @t1 A $4,500 cutter goes to repairs | @t1b __@t1b=yellow Too low__ | @t1c __@t1c=yellow Too high__
+- @t2 A $12,000 repair goes to equipment | @t2b __@t2b=yellow Too high__ | @t2c __@t2c=yellow Too low__
+--- @rv
+# So somebody __@rv0 reads the big repair bills__
 [left 38]
-image warranty-fix 1:1 w=490
-[right]
-big Panda Industries' capitalization policy
-list plain
-- @p1 Written threshold: __@p1b* $3,000__
-- @p2 Must extend __@p2b useful life or capacity__ // to be capitalized
-- @p3 Routine upkeep goes to // __@p3b repairs expense__
---- @opp
-# Two coding mistakes run __@ti2 opposite ways__
-table What happened | Property and equipment | Repairs expense
-- @o1 $9,000 machine // coded to repairs | __@o1b=yellow* Too low__ ;; Completeness | __@o1c Too high__
-- @o2 $12,000 repair // coded to equipment | __@o2b=yellow* Too high__ ;; Existence | __@o2c Too low__
---- @rev
-# Accounting reviews __@ti3 large repair invoices__
-doc Repairs review ;; Panda Industries, Q4 Year 2
-- @r1 Filter | Every repair invoice over __@r1b $3,000__
-- @r2 Reviewer | __@r2b Accounting__, outside the plant
-- @r3 Check | Vendor description vs. // __@r3b* policy criteria__
---- @hid
-# Why look inside __@ti4 repairs expense__?
-[left 38]
-image magnifier 1:1 w=470
+image warranty-fix 1:1 w=480
 [right]
 list plain
-- @h1 New machines coded to repairs // never hit __@h1b the asset register__
-- @h2 Reviewing large repair bills // catches __@h2b* completeness errors__
-- @h3 Works after posting: // a __@h3b* detective control__
+- @u1 Every three months, // __@u1+0.6 every repair over $3,000__
+- @u2 By __@u2+0.3* an accountant__, and not the factory
+text @u0 Why look there __@u0+1.0 for a machine__?
+text @u3 If it went to repairs, // it __@u3+1.3=yellow isn't on any list__ of machines, // and __@u4=yellow* nobody will look for it__
 ```
 
-Once an approved asset arrives, the next choice is whether to capitalize it or expense it. [p1] Panda Industries' written capitalization policy draws [ti1] the dollar line at [p1b] $3,000. [p2] To be capitalized, a purchase must clear $3,000 and [p2b] extend useful life or capacity. [p3] Routine upkeep goes to [p3b] repairs expense. [opp] Watch how [ti2] two coding mistakes push the statements in opposite ways. [o1] Charging a $9,000 machine to repairs leaves property [o1b] too low, a completeness error, and repairs [o1c] too high. [o2] Capitalizing a $12,000 routine repair leaves property [o2b] too high, an existence error, and repairs [o2c] too low. [rev] That is why accounting [ti3] reviews large repair invoices every quarter. [r1] An accountant pulls every repair invoice over [r1b] $3,000, [r2] working [r2b] outside the plant, [r3] and compares the vendor's description with the [r3b] policy criteria. [hid] Why look inside [ti4] repairs expense? [h1] Because a machine expensed by mistake never reaches [h1b] the asset register. [h2] Scanning large repair bills catches those [h2b] completeness errors, [h3] acting as a [h3b] detective control after posting.
+The machine comes, and now somebody has to record it. Is it equipment, or is it an expense? A written policy [ti1] draws the line. [s1] First, it has to cost enough. At Panda, that's $3,000. [s2] And it has to last more than a year, or make an old machine last longer, or do more. [s3] Anything else is an expense this year. [er] People get this wrong, and the two mistakes push [er0] opposite ways. [t1] Say that a $4,500 cutter goes to repairs. [t1b] Then property is too low, [t1c] and the expense is too high. [t2] Or a $12,000 repair goes to equipment. [t2b] Then property is too high, [t2c] and the expense is too low. [rv] So somebody has to [rv0] read the big repair bills. [u1] Every three months, Panda looks at every repair over $3,000. [u2] An accountant does it, and not the people at the factory. [u0] And why look in repairs for a missing machine? [u3] Because a machine that went to repairs isn't on any list of machines. [u4] Nobody will look for it there.
 
-## Ready for use, and still waiting (service)
+## Ready, and nobody said so (service)
 
 ```screen
-# An asset in use __@ti1 must start depreciating__
+# Depreciation starts when it's __@ti1 ready to use__
 [left 38]
-image ski-build 1:1 w=490
+image conveyor 1:1 w=490
 [right]
-big @ci Construction in progress (CIP)
+big @v1 Panda Industries builds a conveyor
 list plain
-- @ci1 Holds assets // __@ci1b not yet ready__ for use
-- @ci2 Nothing in CIP // __@ci2b=yellow* is depreciated__
-- @ci3 New conveyor: __@ci3b $120,000__ // (10-year life, straight-line)
---- @lat
-# Six months late __@ti2=yellow overstates the asset__
+- @v2 It costs __@v2+0.5 $120,000__, and lasts 10 years
+- @v3 Until it's ready, the cost waits in // __@v3+1.3* construction in progress__
+- @v4 And there, it has __@v4+0.7=yellow no depreciation__
+--- @tm
+# It was ready in May, and __@tm0=yellow nobody told accounting__
 timeline 0..12 pad=0
-- @t0 year gray 0..12 Year 2
-- @t1 0 w=260 January 1 ;; Build starts
-- @t2 4 w=320 __@t2b May 1__ ;; Conveyor runs
-- @t3 10 w=360 __@t3b=yellow November 1__ ;; Accounting told
-- @t4 span gray 0..4 In CIP
-- @t5 span green 4..10 __@t5b=yellow* 6 months missed__
---- @dep
-# What six silent months __@ti3 do to the books__
-eq @e1 $120,000 ÷ 120 months | @e2 = $1,000 a month | @e3 × 6 months = ((@e4 $6,000))
-table Line item | Effect of starting late
-- @d1 Depreciation expense | __@d1b=yellow Understated by $6,000__
-- @d2 Net property and equipment | __@d2b=yellow* Overstated by $6,000__ ;; Accuracy, valuation, and allocation
---- @fix
-# Two controls keep CIP __@ti4 up to date__
-cards h=240
-- @f1 ![signing] __@f1b* Placed-in-service notice__ ;; Plant reports // the start date
-- @f2 ![checklist] __@f2b* Monthly CIP review__ ;; Accounting questions // old open projects
+- year gray 0..12 Year 1
+- @w1 4 w=420 May 1 ;; It's ready
+- @w2 10 w=420 November 1 ;; Accounting hears
+- @w3 span green 4..10 __@w3+0.5=yellow* Six months missed__
+--- @ho
+# How much is __@ho0 six months__?
+eq @x1 $120,000 ÷ 120 months | @x1b = $1,000 a month
+eq @x2 6 months × $1,000 | @x2b = ((@x2b+0.3 $6,000))
+text @x3 Depreciation is __@x3+0.5=yellow* too low__, and property is __@x3b=yellow* too high__
+--- @fi
+# Two things would have __@fi0 caught it__
+cards h=250
+- @y1 ![signing] __@y1+0.3* A note__ from the factory, // the day it's ready
+- @y2 ![magnifier] Every month, ask about // __@y2+1.4* each open project__
 ```
 
-Sometimes the cost is capitalized properly, and the carrying amount is still wrong. [ci] Construction in progress, or CIP, holds costs of assets [ci1] [ci1b] not yet ready for use. [ci2] While an asset sits in CIP, nothing [ci2b] is depreciated. [ci3] Suppose Panda Industries builds a conveyor for [ci3b] $120,000 with a 10-year straight-line life. [ti1] The day it is ready for use, depreciation must begin. [lat] Look at the Year 2 timeline. [t0] [t1] Building starts January 1 [t4] and stays in CIP for four months. [t2] The conveyor begins running on [t2b] May 1. [t3] Plant staff forget to tell accounting until [t3b] November 1, leaving [t5] [t5b] six months missed, which [ti2] overstates the asset. [dep] See what those six silent months [ti3] do to the books. [e1] Divide $120,000 by 120 months to get [e2] $1,000 a month. [e3] Six missed months equal [e4] $6,000. [d1] Depreciation expense is [d1b] understated by $6,000, [d2] and net property is [d2b] overstated by $6,000, a valuation error. [fix] Two controls keep CIP [ti4] up to date: [f1] a [f1b] placed-in-service notice the day equipment starts running, [f2] and a [f2b] monthly CIP review of projects sitting open too long.
+Sometimes a cost is in the right account, and the books are still wrong. Depreciation starts when a machine is [ti1] ready to use. [v1] Say that Panda builds its own conveyor. [v2] It costs $120,000, and it'll last 10 years. [v3] Until it's ready, that cost waits in an account called construction in progress. [v4] And while it waits, there's no depreciation. [tm] Now, here's what happened. [w1] The conveyor was ready on May 1, and the factory started to use it. But [tm0] nobody told accounting. [w2] They heard about it on November 1. [w3] So they missed six months. [ho] How much is [ho0] that? [x1] Ten years is 120 months, [x1b] so that's $1,000 a month. [x2] Six months at $1,000 [x2b] is $6,000. [x3] So depreciation is too low by $6,000, [x3b] and property is too high. [fi] Two things would have [fi0] caught it. [y1] The factory sends a note on the day that a machine is ready. [y2] And every month, accounting goes through the projects that are still open, and asks about each one.
 
-## Tags, the register, and transfers (register)
+## What the list can tell you (register)
 
 ```screen
-strip 3
-strip done 3 @rg1 Register
-# Every asset gets __@ti1 a tag and a record__
+# Every machine gets __@ti1 a tag and a line__
+doc Fixed asset register ;; Panda Industries
+- @z1 Tag number | __@z1+0.3 1042__
+- @z2 What, and where | __@z2+0.4 Press, Plant 1__
+- @z3 Cost | __@z3+0.3 $140,000__
+- @z4 Useful life | __@z4+0.3 10 years__
+text @z5 Every month, it has to __@z5+1.4* add up to the ledger__
+--- @mv
+# A press __@mv0 moves to Plant 2__
+buckets h=200
+- @m1 ![forklift] What goes wrong
+  - @m2 The total __@m2+0.4 is still right__
+  - @m3 The depreciation goes to // __@m3+0.9=yellow* the wrong plant__
+- @m4 ![signing] What stops it
+  - @m5 A transfer form
+  - @m6 Signed by __@m6+0.2* the plant that gets it__
+--- @wo
+# Who can change __@wo0 the list__?
 [left 38]
-image machine-tags 1:1 w=490
+image laptop-thief 1:1 w=480
 [right]
-big @rg1 Fixed asset register
 list plain
-- @rg2 __@rg2b Tag number__ attached at arrival
-- @rg3 Cost, location, and __@rg3b useful life__
-- @rg4 __@rg4b Accumulated depreciation__
-- @rg5 Reconciled monthly to // __@rg5b the general ledger__
---- @trf
-# Moving a machine changes __@ti2 which department pays__
+- @n1 Somebody keeps __@n1+0.4 the spare laptops__
+- @n2 And can __@n2+0.3=yellow take one off the list__
+text @n3 Then a count __@n3+0.6=yellow* finds nothing wrong__
+text @n4 So keep those jobs __@n4+0.7* apart__
+```
+
+So how does Panda keep track of it all? Every machine gets [ti1] a tag, and a line on a list. The list is called the fixed asset register. [z1] Here's the new press, with its tag number. [z2] It says what it is, and where. [z3] It has the cost, [z4] and how long it should last. [z5] Each month, somebody checks that the list adds up to the ledger. [mv] Now say that the press [mv0] moves to Plant 2, and nobody writes it down. [m1] What goes wrong? [m2] The total is still right. [m3] But the depreciation goes to the wrong plant. [m4] What stops that [m5] is a transfer form, [m6] signed by the plant that gets the machine. [wo] And who can change [wo0] the list? [n1] Say that one person keeps the spare laptops, [n2] and can also take one off the list. They could take a laptop home, and delete its line. [n3] Then a count finds nothing wrong, because the laptop isn't on the list. [n4] So we keep those jobs apart.
+
+## Go and look (count)
+
+```screen
+# Take the list, and __@ti1 go to the machines__
 [left 38]
-image factory 1:1 w=470
+image missing-machine-on-floor 1:1 w=480
+[right]
+big @aa1 Plant 1 has 40 machines on the list
+list plain
+- @aa2 __@aa2+0.3 37__ are there
+- @aa3 __@aa3+0.3=yellow 3__ went for scrap, and nobody said so
+text @aa4 List to floor: are they real? // That's __@aa5* existence__
+--- @bk
+# Now start from the floor, and __@bk0 find the list__
+[left 54]
+image machine-tags 2:1 w=780
+[right]
+list plain
+- @bb1 2 machines have __@bb1+0.6=yellow no tag__
+- @bb2 They cost $4,500 each, // and went to __@bb2+1.6 repairs__
+text @bb3 Floor to list: is anything missing? // That's __@bb4* completeness__
+--- @wy
+# The list __@wy0=yellow agreed with the ledger__ every month
+table Machines | On the list | In the ledger | On the floor
+- @cc1 3 are gone | Yes | Yes | @cc1b __@cc1b=yellow No__
+- @cc2 2 have no tag | No | No | @cc2b __@cc2b=yellow Yes__
+text @cc3 Two records can agree, and __@cc3+1.0=yellow* both be wrong__
+--- @wq
+# Who should __@wq0 do the count__?
+cards h=250
+- (v@dd1) @dd1 ![audit] __@dd1+0.3* Internal audit__
+- (x@dd2) @dd2 ![maintenance-cart] The people who // __@dd2+0.8=yellow* use the machines__
+```
+
+A list is only a list. So once a year, somebody has to [ti1] go to the machines. [aa1] The list says that Plant 1 has 40. [aa2] They find 37. [aa3] The other three went for scrap, and nobody told accounting. [aa4] When you go from the list to the floor, you're asking if the machines are real. [aa5] That's existence. [bk] Then you turn around. You start from the floor, and look for each machine [bk0] on the list. [bb1] Two machines have no tag. [bb2] They cost $4,500 each, and somebody charged them to repairs. So there's our cutter. [bb3] This way, you're asking if anything is missing. [bb4] That's completeness. [wy] But wait. The list [wy0] agreed with the ledger every month. Why didn't that help? [cc1] Take the three that are gone. They were on the list, and in the ledger, [cc1b] and they aren't on the floor. [cc2] The two with no tag weren't in either one, [cc2b] and there they are. [cc3] So two records can agree, and both be wrong. [wq] And who should [wq0] do the count? [dd1] Somebody from outside the factory, such as internal audit. [dd2] It shouldn't be the people who use the machines, because they'd be checking on themselves.
+
+## When a machine leaves (leave)
+
+```screen
+# Nothing leaves without __@ti1 a form__
+svg h=380
+<trail y="230" stops="e1 200, e2 720, e3 1240" />
+<g data-at="e1"><picture name="signs-report" x="200" y="180" width="210" height="175" /><text x="200" y="320" text-anchor="middle" hl="e1+0.4">A manager signs it</text></g>
+<g data-at="e2"><picture name="form" x="720" y="180" width="180" height="175" /><text x="720" y="320" text-anchor="middle" hl="e2+0.6">It has a number</text></g>
+<g data-at="e3"><picture name="ledger" x="1240" y="180" width="210" height="175" /><text x="1240" y="320" text-anchor="middle" hl="e3+0.4*">Accounting gets it</text></g>
+--- @sc
+# Did anybody __@sc0 get paid for it__?
+[left 38]
+image cash 1:1 w=450
+[right]
+text @f1 Scrap metal is __@f1+0.5 worth money__
+text @f2 Cash for scrap, and no form? // A machine may be __@f2+2.0=yellow* gone__
+--- @e0
+# What was left __@e00 on the books__?
+bridge h=430 $
+- (start) @g1 The 3 machines // cost | 60000
+- @g2 Depreciation // so far | -45000
+- (total) @g3 Carrying // amount | 15000
+--- @ej
+# Take the 3 machines __@ej0 off__
+journal
+- @g4 Dr. Accumulated Depreciation | 45,000
+- @g5 Dr. Loss on Disposal of Equipment | __@g5+0.5* 15,000__
+- @g6 Cr. Equipment | 60,000
+--- @e9
+# And put the other 2 __@e90 on__
+journal
+- @i1 Dr. Equipment | 9,000
+- @i2 Cr. Repairs Expense | 9,000
+text @i3 Property was __@i3+0.6 $15,000 too high__, // and __@i3c $9,000 too low__
+text @i3b It isn't __@i3b+0.5=yellow $6,000__. // It's two problems, and __@i3d* two fixes__
+```
+
+The last day matters as much as the first. At Panda, nothing should leave without [ti1] a form. [e1] A manager signs it before the machine goes. [e2] Each form has a number, so you can see if one is missing. [e3] And it goes to accounting, so they can take the machine off the list. [sc] Then ask if anybody [sc0] got paid for it. [f1] Scrap metal is worth money. [f2] So if cash came in for scrap, and there's no form, a machine may be gone. [e0] Now let's fix Panda's books. First, the three machines that are gone. What was still [e00] on the books? [g1] They cost $60,000, [g2] and $45,000 had been depreciated. [g3] So that leaves $15,000, and Panda got nothing for them. [ej] So we take them [ej0] off. [g4] Debit accumulated depreciation for $45,000. [g5] Debit a loss of $15,000. [g6] And credit equipment for the whole $60,000. [e9] Then put the other two [e90] on. [i1] Debit equipment for $9,000, [i2] and credit repairs. [i3] So property was $15,000 too high, [i3c] and $9,000 too low. [i3b] Don't call it a $6,000 mistake. [i3d] Those are two problems, and each one needs its own fix.
+
+## What the computer can do (system)
+
+```screen
+# The system works out __@ti1 the depreciation__
+[left 38]
+image servers 1:1 w=450
 [right]
 list
-- @m1 A machine moves from // __@m1b Plant 1 to Plant 2__
-- (x@m2) @m2 Nobody sends // __@m2b=yellow a signed transfer form__
-- (!) @m3 Total equipment is right, but // depreciation hits __@m3b=yellow* the wrong plant__
-text @m4 Assertion at risk: __@m4b* classification__
---- @sod
-# Never give one person __@ti3=yellow both keys__
-[left 38]
-image ledger 1:1 w=470
-[right]
-list
-- (x@s1) @s1 Manager holds // __@s1b=yellow spare laptops__ (custody)
-- (x@s2) @s2 Same manager edits // __@s2b=yellow the register__ (records)
-- (!) @s3 Takes a laptop, deletes its row: // __@s3b=yellow* counts still agree__
-text @s4 Keep __@s4b* authorization, custody,__ // and __@s4c* recordkeeping__ apart
-```
-
-Once an asset is in service, how does Panda Industries track it? [rg1] Every machine gets [ti1] [rg2] [rg2b] a physical tag number at arrival and a line in the fixed asset register, recording [rg3] cost, location, and [rg3b] useful life, [rg4] plus [rg4b] accumulated depreciation. [rg5] Each month, accounting ties the register total to [rg5b] the general ledger. [trf] Tracking also covers internal transfers. [m1] Say a press moves from [m1b] Plant 1 to Plant 2, [m2] and nobody sends [m2b] a signed transfer form from the receiving plant. [m3] Total equipment stays right, yet depreciation hits [m3b] [ti2] the wrong department. [m4] That is a [m4b] classification error. [sod] And guard segregation of duties so nobody holds [ti3] both keys. [s1] If one manager holds [s1b] spare laptops in storage [s2] and also edits [s2b] the asset register, custody and recordkeeping combine. [s3] That person could take a laptop, delete its row, and [s3b] every count would still agree. [s4] Keep [s4b] authorization, custody, and [s4c] recordkeeping in separate hands.
-
-## Physical verification in both directions (verify)
-
-```screen
-strip 4
-strip done 4 @v1 Both ways
-# One count checks __@ti1 two different directions__
-[left 38]
-image watched-count 1:1 w=490
-[right]
-big @v1 Panda Industries, Plant 1
-list plain
-- @v2 Register lists __@v2b 40 machines__
-- @v3 Internal audit counts, // __@v3b* independent__ of plant staff
-- @v4 Works __@v4b* in both directions__
---- @r2f
-# Register to floor tests __@ti2* existence__
-stack max=40 Register: 40 machines
-- @e1 green 37 37 ;; Found on the floor
-- @e2 gray 3 __@e2b=yellow* 3 scrapped__ ;; No disposal notice
-text @e2c Scrapped machines stayed on the register // and __@e2d=yellow kept depreciating__
---- @scr
-# What the 3 missing machines __@ti5 carried on the books__
-table The 3 scrapped machines | Amount
-- @e3 Original cost | $60,000
-- @e4 Less accumulated depreciation | 45,000
-- (total) @e5 Carrying amount (proceeds: $0) | ((@e5b=yellow $15,000))
-text @e6 Property is overstated by // __@e6b=yellow* $15,000__
---- @f2r
-# Floor to register tests __@ti3* completeness__
-[left 38]
-image factory-machine 1:1 w=470
-[right]
-list plain
-- @f1 __@f1b 2 machines__ on the floor // have __@f1c=yellow no asset tags__
-- @f2 Cost: $4,500 each, // or __@f2b $9,000 together__
-- @f3 Both exceed $3,000, // yet hit __@f3b=yellow repairs expense__
-- @f4 Delivered at year-end: // __@f4b* understated by $9,000__
---- @net
-# Why the monthly ledger tie-out __@ti4=yellow missed both__
-columns h=300 $
-- @n1 gray Scrapped (too high) | 15000
-- @n2 gray Untagged (too low) | 9000
-- @n3 green Net overstated | 6000
-text @n4 Register and general ledger agreed: // __@n4b=yellow* both shared the same two errors__
-```
-
-Now look at the control that catches what every ledger check misses: [v1] [ti1] physical verification in both directions. [v2] At Plant 1, Panda Industries' register lists [v2b] 40 machines. [v3] Internal audit, [v3b] independent of plant staff, inspects the plant [v4] [v4b] in both directions. [r2f] First, register to floor tests [ti2] existence. [e1] Thirty-seven machines are running. [e2] The other [e2b] three were scrapped with no disposal notice. [e2c] They stayed on the register and [e2d] kept depreciating. [scr] Look at what those three [ti5] carried on the books. [e3] They cost $60,000, [e4] with $45,000 of accumulated depreciation, [e5] leaving a carrying amount of [e5b] $15,000 and zero proceeds. [e6] So property is overstated by [e6b] $15,000. [f2r] Second, floor to register tests [ti3] completeness. [f1] Internal audit spots [f1b] two machines with [f1c] no tags. [f2] They cost $4,500 each, or [f2b] $9,000 together, [f3] both above $3,000, yet coded to [f3b] repairs expense. [f4] Delivered at year-end, they leave property [f4b] understated by $9,000. [net] Combine both errors: [n1] $15,000 too high minus [n2] $9,000 too low equals [n3] $6,000 net overstated. [n4] Why did the monthly tie-out [ti4] miss both? Because the register and ledger [n4b] shared both errors and still agreed.
-
-## Disposals and the correcting entries (dispose)
-
-```screen
-strip 5
-strip done 5 @ds1 Disposals
-# Every disposal needs __@ti1 written approval__
-[left 38]
-image truck-sale 1:1 w=490
-[right]
+- (v@k1) @k1 It does it __@k1+0.3 the same way__ every month
+- (!) @k2 If __@k2+0.4=yellow nobody can change__ the program
+- (!) @k3 And if somebody gave it __@k3+0.8=yellow* the right life__
+--- @rp
+# A person reads __@rp0 a list from the system__
+table Repairs over $3,000 | What's on the list?
+- @l1 All of them | 14 bills
+- @l2 With the wrong filter | @l2b __@l2b=yellow* 9 bills__
+text @l3 She can't ask about the other __@l3+1.2=yellow* 5__
+--- @ck
+# So __@ck0 check the list__ first
 list numbers
-- @ds1 __@ds1b* Written authorization__ // before sale, trade-in, or scrap
-- @ds2 __@ds2b* Prenumbered disposal form__ // sent straight to accounting
-- @ds3 Inquiry into any __@ds3b scrap cash__ // so proceeds are recorded
---- @je1
-# Entry 1: remove the __@ti2 3 scrapped machines__
-journal December 31, Year 2
-- @j1 Dr Accumulated depreciation | 45,000
-- @j2 Dr Loss on disposal of equipment | 15,000
-- @j3 Cr Equipment | 60,000
-text @j4 Clears cost and depreciation, // and records __@j4b* the $15,000 loss__
---- @je2
-# Entry 2: record the __@ti3 2 untagged machines__
-journal December 31, Year 2
-- @k1 Dr Equipment | 9,000
-- @k2 Cr Repairs and maintenance expense | 9,000
-text @k3 Moves misclassified machines // __@k3b* onto the asset register__
+- @o1 Does it ask for __@o1+0.5 the right things__?
+- @o2 Does it add up to __@o2+0.5* the ledger__?
+- @o3 Can somebody __@o3+0.4 change the report__?
+text @o4 Then test __@o4+0.4* the review__
+--- @te
+# How would you __@te0 test the rest__?
+cards h=240
+- @te1 ![magnifier] Pick new machines: // who __@te1+1.2 signed__?
+- @te2 ![form] Disposal forms: // is __@te2+1.2 a number missing__?
+- @te3 ![watched-count] Go and __@te3+0.4* watch the count__
 ```
 
-To keep retired assets off the books, disposals need controls of their own. [ds1] Before any sale, trade-in, or scrap, a manager signs [ti1] [ds1b] written authorization. [ds2] Plant staff send a [ds2b] prenumbered disposal form straight to accounting, so missing numbers stand out. [ds3] Accounting also asks about any [ds3b] scrap cash so proceeds are never pocketed or unrecorded. [je1] Now Panda Industries corrects both count findings. First, remove the [ti2] three scrapped machines. [j1] Debit accumulated depreciation for $45,000. [j2] Debit loss on disposal of equipment for $15,000. [j3] Credit equipment for $60,000. [j4] That clears the cost and records [j4b] the $15,000 loss. [je2] Second, record the [ti3] two untagged machines. [k1] Debit equipment for $9,000 [k2] and credit repairs and maintenance expense for $9,000, [k3] putting them [k3b] onto the asset register.
+So how much of this can the computer do? It works out [ti1] the depreciation. [k1] It does that the same way every month, so an auditor may need to test it only once. [k2] But that's only if nobody can change the program when they shouldn't. [k3] And it's only right if somebody gave it the right life for each machine. [rp] Then there's that accountant, who reads the big repair bills. That's a person, but she works from [rp0] a list that the system makes. [l1] This time, there were 14 repairs over $3,000. [l2] But somebody set the filter wrong, [l2b] and the list had nine. [l3] She can be as careful as you like, and she'll never ask about the other five. [ck] So before we rely on her review, we [ck0] check the list. [o1] Does it ask for the right things? [o2] Does it add up to the ledger? [o3] And can somebody change the report without anybody knowing? [o4] After that, we can test the review. [te] And how would you [te0] test the rest? [te1] Pick some new machines, and look for the right signature on each one. [te2] Go through the numbers on the disposal forms, and see if one is missing. [te3] And when Panda counts its machines, go and watch.
 
-## Automated and manual controls in the flow (flow)
-
-```screen
-strip off
-# Automated controls depend on __@ti1 ITGCs__
-[left 38]
-image audit 1:1 w=480
-[right]
-big @au0 ERP depreciation run
-list plain
-- @au1 Runs the same way // __@au1b every single month__
-- @au2 One test covers the year // only with __@au2b* effective ITGCs__
-- @au3 Settings must fit the risk // (useful life and __@au3b salvage value__)
-small @au2 ITGCs: IT general controls; ERP: enterprise resource planning
---- @ipe
-# Manual reviews often depend on __@ti2 a system report__
-[left 38]
-image checklist 1:1 w=470
-[right]
-big @ip0 IT-dependent manual control
-list plain
-- @ip1 Accountant reviews an ERP list // of __@ip1b repairs over $3,000__
-- @ip2 That list is __@ip2b* IPE__ // (information produced by the entity)
-- @ip3 If the report drops invoices, // __@ip3b=yellow* the review misses them__
---- @chk
-# How we test __@ti3 an IT-dependent review__
-stairs
-- @q1 Is the report's // logic and filter right? | @q1n No > __@q1b=yellow Incomplete list__
-- @q2 Do its totals agree // to the ledger, with ITGCs? | @q2n No > __@q2b=yellow Untested data__
-- @q3 (end) Test the review // itself, and rely on it
-```
-
-Finally, connect property controls back to IT, because the exam tests how automated and manual controls work together. [au0] In Panda Industries' enterprise resource planning, or ERP, system, monthly depreciation is an automated control. [au1] Once configured, the program calculates depreciation the same way [au1b] every month without fatigue. [au2] An auditor can test that calculation once and rely on it all year, but only if [ti1] [au2b] IT general controls, or {ITGCs|I T G C's}, prevent unauthorized changes to the program or settings, [au3] and if useful life and [au3b] salvage value are set properly for the risk. [ipe] Now look at the quarterly review of repairs over $3,000. [ip0] A person performs the review, [ip1] yet she works from [ti2] an ERP report of [ip1b] repairs over $3,000. [ip2] That makes it an IT-dependent manual control, and the report is [ip2b] information produced by the entity, or {IPE|I P E}. [ip3] If a bad filter drops invoices, [ip3b] the review controls nothing about them. [chk] So before relying on [ti3] an IT-dependent review, climb two steps first. [q1] Test the report's logic and filter parameters, [q1n] or the list may be [q1b] incomplete. [q2] Agree totals to the ledger and test the {ITGCs|I T G C's} behind the application, [q2n] or you hold [q2b] untested data. [q3] Only then do we test the review itself and rely on it.
-
-## The whole cycle on one screen (recap)
+## Recap (recap)
 
 ```screen
-strip off
-# Recap: __@ti1 property and equipment controls__
+# One machine, __@ti1 from start to finish__
 recap
-- @z1 :stamp: Capital budget | __@z1b* Written approval__ first; board for largest
-- @z2 :wrench: Policy | Written threshold; review __@z2b* large repairs__
-- @z3 :hard-hat: In service | Start notice and __@z3b* monthly CIP review__
-- @z4 :tags: Register | Keep __@z4b* custody and records__ apart
-- @z5 :scan-search: Two-way count | Register to floor; __@z5b* floor to register__
-- @z6 :file-check: Disposals and IPE | __@z6b* Prenumbered forms__; validate __@z6c* reports__
+- @v01 :stamp: Before | The right person __@v1b* says yes__
+- @v02 :ruler: The policy | Is it __@v2b* equipment, or a repair__?
+- @v03 :play: Ready | Tell accounting, so __@v3b* depreciation starts__
+- @v04 :tag: The list | Keep it away from __@v4b* whoever has the machines__
+- @v05 :footprints: The count | Go __@v5b* both ways__: the list, and the floor
+- @v06 :trash-2: The end | No machine leaves __@v6b* without a form__
 ```
 
-Let's bring [ti1] the whole cycle together. [z1] Start with a capital budget and [z1b] written approval before ordering, with the board signing the largest purchases. [z2] Apply a written capitalization threshold and review [z2b] large repair invoices. [z3] Use a placed-in-service notice and a [z3b] monthly CIP review so depreciation begins on time. [z4] Tag assets on arrival, track transfers with signed forms, and keep [z4b] custody and records in separate hands. [z5] Run independent physical counts both ways: register to floor for existence, and [z5b] floor to register for completeness, because a ledger reconciliation misses both. [z6] Require [z6b] prenumbered disposal forms when assets leave, and always validate [z6c] system reports, or {IPE|I P E}, behind manual reviews.
+So that's one machine, [ti1] from start to finish. [v01] Before you buy it, the right person [v1b] says yes. [v02] A policy tells you if it's [v2b] equipment, or a repair. [v03] When it's ready, tell accounting, so the [v3b] depreciation starts. [v04] Keep the list away from [v4b] whoever has the machines. [v05] Go and count, and go [v5b] both ways. [v06] And no machine leaves [v6b] without a form.
 
-## Where to go next (outro)
+## Send-off (outro)
 
-[links] Equipment deals are few, but each missing notice or unrecorded machine moves the numbers fast. [next] In the next video, we leave the plant floor for four modern IT risks: spreadsheets, the cloud, AI, and cyberattacks. [date] Before you go, put today's rule in your own words.
+[links] So when a list and a ledger agree, ask who went and looked. [next] In the next video, we get to the newer risks: a spreadsheet with a mistake in it, a company that runs in the cloud, an AI that codes the bills, and a cyberattack.

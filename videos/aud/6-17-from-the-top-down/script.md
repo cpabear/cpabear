@@ -1,330 +1,273 @@
 ---
 number: 6.17
 title: From the top down
-subtitle: Entity-level controls, significant accounts, and what to test
+subtitle: How an auditor picks the controls that are worth testing
 bear: textbook
 voice: Wren
 spoken: shine
-strip: Statements | Entity-level | Accounts | Walkthrough | Test
 links: COSO Framework and Reporting on Internal Control: the chapters, practice questions, and simulations
 ---
 
-## Start at the top, not the bottom (hook)
+## 380 controls (hook)
 
 ```screen
-# Do not start __@ti1 at the bottom__
-[left 38]
-image top-down-control-funnel 1:1 w=460
-[right]
-big @td __@td2* Top-down, risk-based approach__
-list plain
-- @as Required by __@as2* PCAOB AS 2201__ // for __@sox* SOX Section 404__ audits
-- @no You do __@no2=yellow not test every control__
-- @nr Narrow from company-wide risks // down to __@nr2* controls that matter__
---- @why
-# Why __@ti2 top-down__ beats bottom-up
-buckets h=180
-- @b1 ![no-review] __@b1b=yellow Bottom-up testing__
-  - @u1 Wastes hours on // __@u1b petty cash__ and small tabs
-  - @u2 Can miss __@u2b pervasive risks__ // at the financial close
-- @b2 ![shield] __@b2b* Top-down approach__
-  - @t1 Evaluates __@t1b tone and oversight__ first
-  - @t2 Focuses testing on // __@t2b material misstatements__
---- @pub
-# Public issuers: __@ti3* SOX Section 404__
-[left 38]
-image pcaob-board 1:1 w=460
-[right]
-list plain
-- @p1 Accelerated filers need an integrated // audit of __@p1b* ICFR__ under __@p1c PCAOB AS 2201__
-- @p2 Internal Control over Financial Reporting // uses the __@p2b COSO__ framework
---- @prv
-# Private companies: __@ti4* AICPA GAAS__
-[left 38]
-image audit 1:1 w=460
-[right]
-list plain
-- @pr1 Optional integrated audits // under __@pr1b* AICPA__ standards
-- @pr2 Same __@pr2b COSO__ risk-assessment logic // on every financial audit
+# One company has __@h0 380 controls__
+svg h=450
+<many name="square-check" count="380" across="38" x="0" y="0" size="30" step="41" green="35" data-at="h4" />
+--- @st
+# Where would you __@st0 start__?
+cards h=270
+- @s1 ![new-chest] At the bottom ;; With __@s1+0.9 the petty cash__, // and __@s1b=yellow months of work__
+- @s2 ![board] At the top ;; With __@s2+0.5 the people in charge__: // __@s2b* the top-down approach__
 ```
 
-A large public company can document 400 or 500 internal controls. [td] Under [as] [as2] PCAOB AS 2201 for [sox] Sarbanes-Oxley, or SOX, Section 404 audits, an auditor does [ti1] not start at the bottom testing every rubber stamp. You use a [td2] top-down, risk-based approach. [no] You do [no2] not test every control; [nr] you narrow from company-wide risks down to [nr2] the controls that matter. [why] See why [ti2] top-down beats bottom-up. [b1] [b1b] Bottom-up testing [u1] burns hours on [u1b] petty cash receipts [u2] while missing [u2b] pervasive risks at the financial close. [b2] A [b2b] top-down approach [t1] checks [t1b] tone and oversight first, [t2] then aims testing straight at [t2b] material misstatements. [pub] Where does it apply? First, [ti3] SOX Section 404 for public issuers. [p1] Accelerated filers require an integrated audit of internal control over financial reporting, or [p1b] ICFR, under [p1c] PCAOB AS 2201, [p2] evaluated against the [p2b] COSO framework. [prv] Second, [ti4] AICPA GAAS for private companies: [pr1] optional integrated audits under [pr1b] AICPA rules, such as for regulated banks, [pr2] plus the same [pr2b] COSO risk-assessment logic on every single financial statement audit. [title] In this video, we'll audit one company through [funnel] five top-down levels, [elc] entity-level controls, [env] the COSO control environment, [accounts] significant accounts and assertions, [walk] walkthroughs, and [select] risk-based testing and precision.
+Say that you're auditing a company, and it has [h0] 380 controls. You can't test them all, and you don't have to. You'll probably test [h4] about 35. So which ones? [st] That depends on where you [st0] start. [s1] You could start at the bottom, with the petty cash in one of the offices, and work your way up. [s1b] You'd be busy for months, and you might never get to what matters. [s2] So auditors start at the top, with the people in charge, and work down. [s2b] That's called the top-down approach. [title] In this video, we'll go down the [five] five steps, at one company. We'll look at the controls that cover [whole] the whole company, and at [tone] the people who run it. We'll see [precise] when one big control can save us a lot of work, [accounts] which accounts matter, and [wrong] what could go wrong in them. And then we'll [pick] pick the controls to test.
 
-## Five levels from top to bottom (funnel)
+## Five steps down (five)
 
 ```screen
 # Meet __@ti1 Panda Supply Inc.__
 [left 38]
-image warehouse 1:1 w=460
+image warehouse 1:1 w=500
 [right]
-big Panda Supply Inc.
 list plain
-- @rev __@rev2 $80,000,000__ kitchen-equipment seller
-- @fil Large accelerated filer: __@fil2 SOX 404(b)__
-- @mat Year 2 materiality: __@mat2 $800,000__
-- @ctl __@ctl2 380 controls__ across 12 sites, // audited by __@aud Bear Partners LLP__
---- @fnl
-strip 1
-# Narrow __@ti2 380 controls__ down to __@ti2b 35__
+- @p1 It sells __@p1+0.5 kitchen equipment__ to restaurants
+- @p2 It has __@p2+0.4 12 warehouses__ ;; and sales of __@p2b $80 million__
+- @p3 For us, __@p3+0.3* $800,000__ is material
+--- @dn
+# Each step leaves __@dn0 less to look at__
 svg h=450
-<g data-at="l1"><path d="M40 4H1540L1518 80H62Z" fill="var(--track)" /><text x="790" y="55" text-anchor="middle" hl="l1b">1. Financial statement level</text></g>
-<g data-at="l2"><path d="M145 94H1435L1413 170H167Z" fill="var(--track)" /><text x="790" y="145" text-anchor="middle" hl="l2b">2. Entity-level controls</text></g>
-<g data-at="l3"><path d="M250 184H1330L1308 260H272Z" fill="var(--track)" /><text x="790" y="235" text-anchor="middle" hl="l3b">3. Significant accounts and assertions</text></g>
-<g data-at="l4"><path d="M355 274H1225L1203 350H377Z" fill="var(--track)" /><text x="790" y="325" text-anchor="middle" hl="l4b">4. Likely sources of misstatement</text></g>
-<g data-at="l5"><path d="M510 364H1070L1048 440H532Z" fill="var(--tint)" /><text x="790" y="415" text-anchor="middle" font-weight="500" hl="l5b*">5. Controls to test (35)</text></g>
---- @stp1
-# Step one: begin at __@ti3 the financial statement level__
-strip done 1 @stp1 Overall risks
-[left 38]
-image books-close 1:1 w=460
-[right]
-list plain
-- @ov1 Understand __@ov1b overall risks__ to ICFR
-- @ov2 Weigh industry pressure, // __@ov2b fraud risk__, and leadership
-- @ov3 Shapes every decision __@ov3b further down__
+<path d="M0 4H1500L1477 80H23Z" fill="var(--track)" /><text x="750" y="55" text-anchor="middle" data-at="f1">1. The financial statements as a whole</text>
+<path d="M105 94H1395L1372 170H128Z" fill="var(--track)" /><text x="750" y="145" text-anchor="middle" data-at="f2">2. Entity-level controls</text>
+<path d="M210 184H1290L1267 260H233Z" fill="var(--track)" /><text x="750" y="235" text-anchor="middle" data-at="f3">3. Significant accounts and assertions</text>
+<path d="M315 274H1185L1162 350H338Z" fill="var(--track)" /><text x="750" y="325" text-anchor="middle" data-at="f4">4. What could go wrong</text>
+<path d="M470 364H1030L1007 440H493Z" fill="var(--tint)" /><text x="750" y="415" text-anchor="middle" font-weight="500" data-at="f5">5. Controls to test</text>
+--- @ru
+# Who __@ru0 has to__ work this way?
+buckets h=200
+- @a1 ![office] A large public company
+  - @a2 Two opinions, and one is // __@a2b* on its controls__
+  - @a3 The PCAOB's rules __@a3+0.6* require it__
+- @b1 ![shop] A private company
+  - @b2 Usually one opinion, // __@b2+0.5 on the statements__
+  - @b3 The AICPA's rules __@b3+0.8 start // at the top__, too
 ```
 
-Meet [ti1] Panda Supply Inc. [rev] It sells [rev2] $80 million of commercial kitchen equipment a year. [fil] As a large accelerated filer under [fil2] SOX 404(b), it needs an integrated audit. [mat] Year 2 materiality is [mat2] $800,000, [ctl] and management has [ctl2] 380 documented controls across 12 sites, audited by [aud] Bear Partners. [fnl] Watch how the top-down funnel narrows [ti2] 380 controls down to [ti2b] 35 key controls. [l1] Level one: [l1b] the financial statement level. [l2] Level two: [l2b] entity-level controls. [l3] Level three: [l3b] significant accounts and relevant assertions. [l4] Level four: [l4b] likely sources of misstatement. [l5] Level five: [l5b] the 35 controls we actually test. [stp1] Step one begins at [ti3] the financial statement level. [ov1] Before touching any single account, Bear Partners understands [ov1b] overall risks to ICFR, [ov2] weighing industry pressure, [ov2b] fraud risk, and leadership. [ov3] Everything learned here shapes every step [ov3b] further down the funnel.
+Our company is [ti1] Panda Supply Inc. [p1] It sells kitchen equipment to restaurants. [p2] It has 12 warehouses, and [p2b] sales of $80 million a year. [p3] And for us, a mistake of $800,000 would be material. Now, here are the five steps, and [dn] each one leaves you [dn0] less to look at. [f1] First, the financial statements as a whole. What kind of business is this, and what are its biggest risks? [f2] Second, the entity-level controls. Those are the ones that cover the whole company. [f3] Third, the accounts that matter, and what could be wrong with each. [f4] Fourth, how a mistake like that could happen. [f5] And only then, the controls to test. [ru] Who [ru0] has to work this way? [a1] Panda Supply is public, and big enough that [a2] we give two opinions. One is on its statements, and [a2b] one is on its controls. [a3] For that, the {PCAOB|P C A O B}'s rules require the top-down approach. [b1] At a private company, [b2] there's usually one opinion, on the statements. [b3] But the {AICPA|A I C P A}'s rules also have you start at the top, with the company and its risks.
 
-## Entity-level controls come first (elc)
+## Controls over the whole company (whole)
 
 ```screen
-strip 2
-# Two levels of __@ti1 internal control__
-buckets h=180
-- @e1 ![cabinet-guard] __@e1b* Entity-level controls__
-  - @u1 Pervasive across __@u1b the whole company__
-  - @u2 Shape how reliably // __@u2b other controls__ operate
-- @e2 ![stamp] __@e2b* Transaction-level controls__
-  - @t1 Operate inside __@t1b one business process__
-  - @t2 Three-way match, // __@t2b credit approval__, counts
---- @el1
-# PCAOB AS 2201: __@ti2 governance and risk__
-cards h=190
-- @g1 ![boss] __@g1b Control environment__ ;; Tone at the top and // board oversight
-- @g2 ![shield] __@g2b Override controls__ ;; Checks on executive // journal entries
-- @g3 ![clear] __@g3b Risk assessment__ ;; How management // spots new risks
---- @el2
-# Entity-level controls: __@ti3 close and monitoring__
-cards h=190
-- @m1 ![books-close] __@m1b* Period-end close__ ;; Always evaluated; // touches every account
-- @m2 ![servers] __@m2b Centralized IT__ ;; Shared services and // system controls
-- @m3 ![audit] __@m3b Monitoring__ ;; Internal audit and // operations reviews
---- @trp
-# Exam check: __@ti4 which one__ is entity-level?
-table Control at Panda Supply Inc. | Control level
-- @k1 Controls over __@k1b period-end financial reporting__ | __@k1c* Entity-level__
-- @k2 Matching invoices to purchase orders and receipts | __@k2b Transaction-level__
-- @k3 Approving customer credit before shipping | __@k3b Transaction-level__
-- @k4 Comparing physical counts to perpetual inventory | __@k4b Transaction-level__
---- @prec
-# How entity-level controls __@ti5 change your testing__
-strip done 2 @prec Precision checked
-list numbers
-- @p1 __@p1b Indirect__ (tone at the top) ;; Shapes risk; __@p1c=yellow cannot replace__ process tests
-- @p2 __@p2b Monitoring__ (variance reviews) ;; Can __@p2c narrow__ process-level testing
-- @p3 __@p3b* Direct and precise__ (at materiality) ;; Can __@p3c* catch misstatements__ on its own
+# Does it cover __@ti1 one process__, or __@ti2 everything__?
+table At Panda Supply Inc. | Entity-level?
+- @c1 An order, a receipt, and a bill have to agree | @c1b __@c1b No__, only purchases
+- @c2 Somebody approves each customer's credit | @c2b __@c2b No__, only sales
+- @c3 The audit committee meets with internal audit | @c3b __@c3b* Yes__
+- @c4 Somebody reviews every entry at year-end | @c4b __@c4b* Yes__
+--- @al
+# We __@al0 always__ look at the year-end close
+[left 38]
+image preparer 1:1 w=490
+[right]
+note @e1 The period-end financial reporting process ;; How the ledger __@e1+1.9 becomes the statements__
+list
+- @e2 __@e2+0.3 Totals__ go in from the ledger
+- @e3 People make __@e3+0.5 adjusting entries__
+- @e4 Somebody writes __@e4+0.4 the notes__
+text @e5 Every account __@e5+0.5* goes through it__
 ```
 
-Step two evaluates entity-level controls. First, separate [ti1] two levels of control. [e1] [e1b] Entity-level controls are [u1] pervasive across [u1b] the whole company [u2] and shape how reliably [u2b] every other control works. [e2] [e2b] Transaction-level controls [t1] sit inside [t1b] one business process, [t2] like a three-way match, [t2b] customer credit check, or warehouse count. [el1] PCAOB AS 2201 highlights key entity-level controls. First, [ti2] governance and risk: [g1] [g1b] the control environment, [g2] controls over [g2b] management override, [g3] and the company's [g3b] risk assessment process. [el2] Second, [ti3] close and monitoring: [m1] controls over the [m1b] period-end financial reporting process, always evaluated because the close affects every account; [m2] [m2b] centralized IT and shared services; [m3] and [m3b] monitoring controls like internal audit. [trp] Try a classic exam check: [ti4] which one is entity-level? [k1] Controls over [k1b] period-end financial reporting are [k1c] entity-level. [k2] A three-way match is [k2b] transaction-level. [k3] Credit approval is [k3b] transaction-level. [k4] Physical count comparisons are [k4b] transaction-level. [prec] How much do entity-level controls [ti5] change your process testing? Precision decides. [p1] [p1b] Indirect controls like tone at the top shape risk, but [p1c] never replace process tests. [p2] [p2b] Monitoring controls can [p2c] narrow process testing if tight enough. [p3] Only [p3b] direct, precise entity-level controls operating at materiality can [p3c] catch material misstatements on their own.
+Step one, we know the business. So step two: which controls are entity-level? Ask whether a control covers [ti1] one process, or [ti2] everything. [c1] Before Panda Supply pays a bill, the order, the receipt, and the bill have to agree. [c1b] That's only purchases, so no. [c2] Somebody approves each customer's credit. [c2b] That's only sales. [c3] The audit committee meets with the internal auditors. [c3b] That one covers the whole company. [c4] And somebody reviews every entry that's made at year-end. [c4b] That's entity-level, too. [al] And it's the one that we [al0] always look at. [e1] Its full name is the period-end financial reporting process, and it's how the ledger becomes the statements. [e2] Totals go in from the ledger. [e3] People make adjusting entries. [e4] And somebody writes the notes. [e5] Every account goes through it, so if it fails, good controls everywhere else can't save you.
 
-## The COSO control environment (env)
+## The people who run it (tone)
 
 ```screen
-# Why the __@ti1* control environment__ sits on top
-[left 38]
-image boss 1:1 w=460
-[right]
-big @ce __@ce2* Tone at the top__
-small Committee of Sponsoring Organizations (COSO)
+# Every control rests on __@ti1 the control environment__
+svg h=420
+<building x="0" y="0" width="640" height="420" />
+<picture name="stamp" x="170" y="230" width="190" height="170" data-at="k1" /><picture name="locked-files" x="470" y="230" width="190" height="170" data-at="k1" />
+<path d="M0 240H640" stroke="var(--page)" stroke-width="6" fill="none" /><picture name="board" x="320" y="412" width="260" height="165" data-at="k2" />
+<text x="730" y="140" data-at="k1">Approvals, locks, and reviews</text>
+<text x="730" y="330" data-at="k2" hl="k2+0.5*">The people who run the company</text>
+--- @pr
+# It has __@pr0 five principles__
+table Principle | At Panda Supply Inc.
+- @r1 __@r1 Integrity__ | @r1b The CEO follows the same rules as everybody else
+- @r2 __@r2 An independent board__ | @r2b The audit committee __@r2b+0.9 isn't management__
+- @r3 __@r3 Clear authority__ | @r3b Everybody knows who can approve what
+- @r4 __@r4 Competent people__ | @r4b The accountants get training
+- @r5 __@r5 Accountability__ | @r5b If a manager skips a control, __@r5b+1.2 the CEO asks why__
+--- @hz
+# At Hertz, the trouble __@hz0=yellow started at the top__
+logo hertz
+big @z1 In 2015, it corrected years of financial statements
 list plain
-- @fn Foundation for __@fn2 all five COSO components__
-- @wk Strong checklists __@wk2=yellow will not survive__ // leaders who ignore them
---- @p13
-# COSO Principles 1 to 3: __@ti2 ethics, board, authority__
-list numbers
-- @c1 __@c1b* Integrity and ethics__ ;; Leaders model and enforce conduct rules
-- @c2 __@c2b* Independent board__ ;; Audit committee oversees internal control
-- @c3 __@c3b* Clear authority__ ;; Structures and reporting lines match duties
---- @p45
-# Principles 4 and 5: __@ti3 competence and accountability__
+- @z2 It found __@z2+0.5=yellow* 11 material weaknesses__
+- @z3 "an inconsistent and sometimes // inappropriate __@z3+2.4=line tone at the top__"
+small SEC order against Hertz, December 31, 2018
+--- @ac
+# What if __@ac0 the audit committee__ isn't doing its job?
 [left 38]
-image staff-class 1:1 w=460
-[right]
-list plain
-- @c4 Principle 4: attract, develop, // and retain __@c4b* competent people__
-- @c5 Principle 5: hold staff __@c5b* accountable__ // through reviews, pay, and discipline
-- @ev Rating controls in annual bonuses // supports __@ev2* Principle 5__
---- @wkac
-# What if __@ti4=yellow the audit committee__ is ineffective?
-[left 38]
-image board 1:1 w=460
+image shrug 1:1 w=480
 [right]
 list
-- (!@a1) @a1 Strong indicator of // a __@a1b=yellow* material weakness__
-- (v@a2) @a2 Under PCAOB rules, communicate // __@a2b* in writing__ to the __@a2c* full board__
-- (x@a3) @a3 Do __@a3b=yellow not__ send it only to the CFO // or to the audit committee itself
+- (!) @o1 It's a sign of __@o1+0.4=yellow* a material weakness__
+- @o2 We tell __@o2+0.3* the whole board__, in writing
 ```
 
-At the heart of entity-level controls sits the COSO [ti1] control environment, [ce] known as [ce2] tone at the top. [fn] In the Committee of Sponsoring Organizations, or COSO, framework, it is the foundation for [fn2] all five components. [wk] Even neat process controls [wk2] break down under leaders who wave them aside. [p13] Five COSO principles build this foundation. First come [ti2] ethics, board, and authority. [c1] Principle 1: [c1b] integrity and ethical values. [c2] Principle 2: an [c2b] independent board and audit committee overseeing internal control. [c3] Principle 3: [c3b] clear structures, reporting lines, and approval authority. [p45] Next come [ti3] competence and accountability. [c4] Principle 4 commits to attracting and keeping [c4b] competent people. [c5] Principle 5 holds individuals [c5b] accountable through performance reviews, incentives, and discipline. [ev] When Panda ties part of each manager's bonus to control ratings, that supports [ev2] Principle 5. [wkac] Watch one critical PCAOB rule: what if [ti4] the audit committee's oversight is ineffective? [a1] That is a strong indicator of a [a1b] material weakness. [a2] Because the finding involves the committee itself, Bear Partners communicates it [a2b] in writing directly to the [a2c] full board of directors, [a3] [a3b] not to the CFO or just back to the committee.
+The most important thing at the top is the people. COSO calls it [ti1] the control environment, and you may hear it called the tone at the top. [k1] Approvals, locks, and reviews all sit on top of it. [k2] If the people who run the company don't care about them, nobody else will. [pr] It has [pr0] five principles. [r1] One, integrity. [r1b] The CEO follows the same rules as everybody else. [r2] Two, a board that's independent. [r2b] The audit committee isn't part of management. [r3] Three, clear authority. [r3b] Everybody knows who can approve what. [r4] Four, competent people, [r4b] so the accountants get training. [r5] And five, accountability. [r5b] If a manager skips a control, the CEO asks why. [hz] At Hertz, the car rental company, the trouble [hz0] started at the top. [z1] In 2015, it corrected years of its financial statements, [z2] and found 11 material weaknesses in its controls. [z3] One thing that it admitted to was "an inconsistent and sometimes inappropriate tone at the top." [ac] So what if it's [ac0] the audit committee that isn't doing its job? [o1] That's a sign of a material weakness, the worst kind of problem that controls can have. [o2] And we can't just tell the committee about itself. So we tell the whole board, in writing.
 
-## Significant accounts and assertions (accounts)
+## How close does it look? (precise)
 
 ```screen
-strip 3
-# What makes an account __@ti1* significant__?
+# Can one review __@ti1 save us work__?
+table | Payroll | Purchases
+- @v1 Who looks? | The controller | @v1b The CFO
+- @v2 How often? | Every month | @v2b Every month
+- @v3 At what? | @v3 Each warehouse's __@v3+1.4 pay, // against its staff__ | @v3b Spending, // __@v3b+0.7 against the budget__
+- @v4 Any difference over... | @v4 __@v4+1.2* $20,000__ | @v4b __@v4b+0.5=yellow* $2.5 million__
+--- @ga
+# What gets past __@ga0 the CFO__?
+stack max=3200 A mistake in purchases
+- @g1 gray 800 Under $800,000 ;; Not material
+- @g2 (hatch) 1700 $800,000 to $2.5 million ;; __@g2+1.2=yellow* Nobody sees it__
+- @g3 green 700 Over $2.5 million ;; The CFO asks
+text @g4 A review is only as good as __@g5* its precision__: // how small a mistake would it catch?
+--- @th
+# So there are __@th0 three kinds__
+table An entity-level control... | How much does it save?
+- @x1 The tone at the top | @x1b __@x1b* It helps__, but we still test the rest
+- @x2 Checking that other controls work | @x2b We may test those __@x2b+0.5* less__
+- @x3 The $20,000 payroll review | @x3b It may be __@x3b+0.5* enough on its own__
+```
+
+Now, sometimes one of these controls can [ti1] save us a lot of work. Here are two reviews at Panda Supply. [v1] The controller reviews payroll, [v1b] and the CFO reviews purchases. [v2] Both of them [v2b] do it every month. [v3] The controller compares each warehouse's pay with the people who work there. [v3b] The CFO compares spending with the budget. [v4] The controller asks about any difference over $20,000. [v4b] The CFO asks about any over $2.5 million. [ga] So what gets past [ga0] the CFO? [g1] A mistake under $800,000 isn't material to us. [g3] Over $2.5 million, the CFO asks about it. [g2] But between $800,000 and $2.5 million, a mistake is material, and nobody sees it. [g4] A CFO sounds important. But what counts is how small a mistake the review would catch. [g5] The exam calls that precision. [th] So there are [th0] three kinds of entity-level control. [x1] The tone at the top [x1b] helps everything, but we still have to test other controls. [x2] Some controls check that the others work, such as internal audit, [x2b] and then we may test those less. [x3] And a few are precise, like that payroll review. [x3b] If it works, we may not need to test anything else for that risk.
+
+## Which accounts matter? (accounts)
+
+```screen
+# An account is significant if __@ti1 two things are true__
 stairs
-- @q1 Reasonable possibility // of __@q1b misstatement__? | @q1n No > Skip account
-- @q2 Could the effect // be __@q2b material__? | @q2n No > Skip account
-- @q3 (end) __@q3b* Significant account__
---- @inh
-# Judge accounts on __@ti2* inherent risk__
+- @q1 Could it reasonably // be wrong? | No > Leave it
+- @q2 Could that // be material? | No > Leave it
+- (end) @q3 A significant // account
+--- @be
+# We ask __@be0 before we think about controls__
 [left 38]
-image magnifier 1:1 w=460
+image blender-shelf 1:1 w=480
 [right]
 list
-- (v@in1) @in1 Evaluate __@in1b* before__ subtracting // the effect of controls
-- (x@in2) @in2 Strong controls __@in2b=yellow never disqualify__ // a significant account
---- @tbl
-# Picking accounts at __@ti3 Panda Supply Inc.__
-table Account (Materiality: $800,000) | Balance | Significant?
-- @r1 Revenue | $80,000,000 | __@r1b* Yes__ (Occurrence, Cutoff)
-- @r2 Inventory | $14,000,000 | __@r2b* Yes__ (Existence, Valuation)
-- @r3 Accrued liabilities | $180,000 | __@r3b* Yes__ (__@r3c* Completeness__)
-- @r4 Prepaid insurance | $90,000 | __@r4b=yellow No__ (Remote risk)
---- @sml
-# Why __@ti4 $180,000__ beats $800,000 materiality
-stack max=800000 Accrued liabilities exposure
-- @bk green 180000 $180,000 ;; Recorded balance
-- @un (hatch) 620000 __@un2=yellow* Unrecorded bills can exceed $800,000__
-text @cp Recorded balance caps __@cp2 overstatement__, // __@cp3=yellow* never understatement__
---- @ass
-# Test only the __@ti5* relevant assertions__
-strip done 3 @ass Accounts picked
+- (x@u1) @u1 "The controls are good, so inventory // __@u1+1.5=yellow isn't significant__."
+- (v@u2) @u2 It is, and __@u2+0.5* that's why__ // its controls matter
+--- @ps
+# Which accounts at __@ps0 Panda Supply Inc.__?
+table tight | Balance | Significant?
+- @w1 Revenue | $80,000,000 | @w1b __@w1b* Yes__: is it real, and in the right year?
+- @w2 Inventory | 14,000,000 | @w2b __@w2b* Yes__: is it there, and worth that much?
+- @w3 Prepaid insurance | 90,000 | @w3b __@w3b No__
+- @w4 Accrued liabilities | 180,000 | @w4b __@w4b=yellow* Yes__: is anything missing?
+--- @sm
+# How can __@sm0 $180,000__ matter?
+stack max=1300 On the books
+- @n1 dark 180 $180,000
+stack max=1300 What's material
+- @n3 gray 800 $800,000
+stack max=1300 What was left out
+- @n2 (hatch) 1300 __@n2+1.0=yellow* Nobody knows how much__
+--- @nn
+# Which mistake has __@nn0=yellow no limit__?
 [left 38]
-image notes-check 1:1 w=460
+image bills 1:1 w=450
 [right]
 list plain
-- @a1 Every significant account has // specific __@a1b* relevant assertions__
-- @a2 Relevance means a __@a2b reasonable possibility__ // of material misstatement
-- @a3 Focus controls on __@a3b what can go wrong__, // not every assertion blindly
+- @nn1 The books say __@nn1+0.3 too much__: // by $180,000 at the most
+- @nn2 The books say __@nn2+0.3=yellow* too little__: // by any amount
 ```
 
-Step three identifies [ti1] significant accounts, disclosures, and their relevant assertions. [q1] First, is there a reasonable possibility, meaning more than remote, of [q1b] misstatement? [q1n] If remote, skip it. [q2] Second, could the misstatement be [q2b] material, alone or combined? [q2n] If not, skip it. [q3] Yes to both makes it a [q3b] significant account. [inh] Always judge on [ti2] inherent risk. [in1] Evaluate every account [in1b] before considering the effect of internal controls, [in2] because strong controls [in2b] never remove an account from your significant list. [tbl] Apply that test to [ti3] Panda Supply Inc., with $800,000 materiality. [r1] Revenue at $80 million: [r1b] yes, significant, for occurrence and cutoff. [r2] Inventory at $14 million: [r2b] yes, significant, for existence and valuation. [r3] Accrued liabilities at just $180,000: [r3b] yes, still significant for [r3c] completeness. [r4] Prepaid insurance at $90,000: [r4b] no, remote risk. [sml] Why does a [ti4] $180,000 liability beat $800,000 materiality? [bk] The recorded balance is $180,000, [un] but [un2] unrecorded liabilities can easily exceed $800,000. [cp] Remember: a recorded balance caps [cp2] overstatement, [cp3] never understatement. [ass] Even inside a significant account, test only [ti5] relevant assertions. [a1] Identify the specific [a1b] assertions with [a2] a [a2b] reasonable possibility of material misstatement, [a3] focusing controls straight on [a3b] what can genuinely go wrong rather than testing every assertion blindly.
+Step three: which accounts are significant? [ti1] Two things have to be true. [q1] Could it reasonably be wrong? If not, leave it. [q2] And could that be material, alone or together with others? If not, leave it. [q3] If it's yes twice, it's a significant account. [be] And we ask [be0] before we think about the controls. [u1] You can't say that the controls are good, so inventory isn't significant. [u2] It is significant, and that's why its controls matter. [ps] So let's look at the accounts at [ps0] Panda Supply. [w1] Revenue is $80 million. [w1b] Yes. Is it real, and is it in the right year? [w2] Inventory is $14 million. [w2b] Yes. Is it there, and is it worth that much? [w3] Prepaid insurance is $90,000. [w3b] No. [w4] And accrued liabilities are only $180,000. [w4b] But that's a yes. [sm] How can [sm0] $180,000 matter? [n1] That's only what's on the books. [n3] A mistake has to reach $800,000 to be material. [n2] But what was left out could be far more than that, and nobody knows how much. [nn] So think about which mistake has [nn0] no limit. [nn1] If the books say too much, they can't be wrong by more than the $180,000 that's on them. [nn2] But if they say too little, they could be wrong by any amount.
 
-## Walkthroughs find what could go wrong (walk)
+## What could go wrong? (wrong)
 
 ```screen
-strip 4
-# Step four: perform __@ti1* a walkthrough__
-svg h=350
-<trail y="172" stops="w1 180, w2 580, w3 980, w4 1380" />
-<g data-at="w1"><icon name="clipboard-list" x="180" y="66" size="64" /><text x="180" y="244" text-anchor="middle" hl="w1b">Order</text><text class="ax" x="180" y="294" text-anchor="middle">Sales entry</text></g>
-<g data-at="w2"><icon name="truck" x="580" y="66" size="64" /><text x="580" y="244" text-anchor="middle" hl="w2b">Ship</text><text class="ax" x="580" y="294" text-anchor="middle">Dock log</text></g>
-<g data-at="w3"><icon name="receipt-text" x="980" y="66" size="64" /><text x="980" y="244" text-anchor="middle" hl="w3b">Bill</text><text class="ax" x="980" y="294" text-anchor="middle">Invoice</text></g>
-<g data-at="w4"><icon name="book-open" x="1380" y="66" size="64" /><text x="1380" y="244" text-anchor="middle" hl="w4b">Record</text><text class="ax" x="1380" y="294" text-anchor="middle">General ledger</text></g>
---- @how
-# Use the __@ti2 same documents and IT__ as staff
-[left 38]
-image shipping-log 1:1 w=460
-[right]
-list
-- (v@h1) @h1 Follow one transaction from // __@h1b initiation through recording__
-- (v@h2) @h2 Combine inquiry with // __@h2b* observation and inspection__
-- (x@h3) @h3 Inquiry alone is // __@h3b=yellow* never enough__
---- @what
-# What a walkthrough __@ti3 tells you__
-cards h=200
-- @k1 ![clear] __@k1b Misstatement points__ ;; Where errors could // enter the books
-- @k2 ![checklist] __@k2b Control design__ ;; Would the control // stop or catch it?
-- @k3 ![stamp] __@k3b* Implementation__ ;; Is it placed in // operation today?
---- @und
-# Understanding vs. __@ti4* operating effectiveness__
-strip done 4 @und Risks mapped
-table Audit step | When it is required
-- @u1 __@u1b* Design and implementation__ | __@u1c* Every audit__ (GAAS and PCAOB), // even fully substantive
-- @u2 __@u2b* Operating effectiveness__ | To __@u2c rely on controls__, when substantive // alone fails, or in an __@u2d* ICFR audit__
+# Now ask how a mistake __@ti1 could happen__
+svg h=420
+<trail y="250" stops="y1 120, y2 550, y3 980, y4 1410" />
+<g data-at="y1"><picture name="phonecall" x="120" y="195" width="180" height="190" /><text x="120" y="340" text-anchor="middle">Order</text></g>
+<g data-at="y2"><picture name="delivery-truck" x="550" y="195" width="200" height="190" /><text x="550" y="340" text-anchor="middle">Delivery</text></g>
+<g data-at="y3"><picture name="invoice" x="980" y="195" width="200" height="190" /><text x="980" y="340" text-anchor="middle">Bill</text></g>
+<g data-at="y4"><picture name="ledger" x="1410" y="195" width="200" height="190" /><text x="1410" y="340" text-anchor="middle">Ledger</text></g>
+--- @yy
+# What if the bill __@yy0=yellow goes out first__?
+timeline 0..12 pad=0
+- span gray 0..6 Year 1
+- span gray 6..12 Year 2
+- @y5 4 w=420 December 30 ;; The bill goes out
+- @y6 8 w=420 January 4 ;; The oven is delivered
+text @y7 The sale is in __@y7+0.5=yellow* the wrong year__
+--- @wk
+# A walkthrough answers __@wk0 three questions__
+table | It shows you
+- @j1 What could go wrong? | __@j1+0.4* Yes__
+- @j2 Would the control stop it? | __@j2+0.4* Yes__
+- @j3 Is the control really in use? | __@j3+0.4* Yes__
+- @j4 Did it work all year? | @j4b __@j4b=yellow* No, that takes a test__
 ```
 
-Step four finds likely sources of misstatement by performing [ti1] a walkthrough. Follow one Panda Supply Inc. kitchen-equipment sale end to end: [w1] [w1b] order entry, [w2] [w2b] warehouse shipping dock, [w3] [w3b] automated invoicing, [w4] and [w4b] general ledger posting. [how] How do you run it right? [h1] Trace from [h1b] initiation through recording using [ti2] the same documents and IT systems staff use. [h2] Combine inquiry with [h2b] observation and inspection. [h3] On the exam, inquiry alone is [h3b] never enough. [what] Watch what a walkthrough [ti3] tells you. [k1] [k1b] Likely misstatement points, what could go wrong. [k2] [k2b] Control design: would it stop or catch an error? [k3] And [k3b] implementation, placed in operation: is someone using it? [und] Keep this split sharp: [u1] evaluating [u1b] design and implementation is required on [u1c] every audit under GAAS and PCAOB, even fully substantive audits. [u2] Testing [ti4] [u2b] operating effectiveness all year is required only to [u2c] rely on controls, when substantive tests alone fail, or in an [u2d] integrated ICFR audit.
+Step four. For each of those accounts, ask how a mistake [ti1] could happen. The best way is a walkthrough, where you follow one sale through the whole process. [y1] An order comes in. [y2] The oven is delivered. [y3] A bill goes out, [y4] and the sale goes in the ledger. And at each step, you ask, "What if?" [yy] What if the bill [yy0] goes out first? [y5] It's sent on December 30, [y6] and the oven isn't delivered until January 4. [y7] Then it's a sale of Year 2, and it's sitting in Year 1. It's in the wrong year. [wk] So a walkthrough answers [wk0] three questions. [j1] What could go wrong? [j2] Would the control stop it? [j3] And is the control really in use? [j4] But it was only one sale. So did the control work all year? [j4b] It can't tell you that. For that, you need a test.
 
-## Select controls, match risk, check precision (select)
+## Pick the controls to test (pick)
 
 ```screen
-strip 5
-# Step five: select __@ti1* controls to test__
+# For each risk, pick __@ti1 enough controls__, and no more
+svg h=450
+<many name="square-check" count="380" across="38" x="0" y="0" size="30" step="41" green="35" data-at="l0" />
+--- @sk
+# Three controls for __@sk0 one risk__
+table The sale is in the wrong year | Test it?
+- @d1 The system won't bill before the truck leaves | @d1b __@d1b* Yes__
+- @d2 A clerk also compares the two dates | @d2b __@d2b No__, it does the same job
+- @d3 A manager reads the list of bills | @d3b __@d3b No__, it's too rough to catch this
+--- @mo
+# More risk takes __@mo0 more proof__
+buckets h=200
+- @i1 ![typing] Low risk
+  - @i2 The same small entry, // __@i2+0.6 every month__
+  - @i3 __@i3+0.3 Less testing__, and internal audit // can do some of it
+- @i4 ![tilted-scale] High risk
+  - @i5 An estimate that // __@i5+0.4=yellow takes judgment__
+  - @i6 __@i6+0.3* More testing__, nearer year-end, // and __@i6b* we do it ourselves__
+--- @lo
+# Do we go to __@lo0 all 12 warehouses__?
+svg h=410
+<many picture="warehouse" count="12" across="6" x="0" y="0" size="150" step="250" green="3" data-at="lo1" />
+text @lo2 Three of them hold __@lo2+0.7 most of the inventory__
+text @lo3 A mistake at the others wouldn't be material, // even __@lo4* all together__
+--- @yr
+# Last year's tests __@yr0=yellow aren't enough__
 [left 38]
-image top-down-control-funnel 1:1 w=460
+image calendar 1:1 w=450
 [right]
-list
-- (v@s1) @s1 Pick controls that address // __@s1b* each relevant assertion__
-- (x@s2) @s2 Skip redundant controls // or __@s2b=yellow low-risk noise__
-- (v@s3) @s3 Test both __@s3b design and operating__ // effectiveness
---- @rhi
-# PCAOB AS 2201: __@ti2* higher-risk controls__
-[left 38]
-image clear 1:1 w=460
-[right]
-big Higher-risk areas
-list plain
-- @h1 Manual, complex, or // __@h1b judgment-heavy__ controls
-- @h2 Demand __@h2b* more persuasive evidence__ // and larger samples
-- @h3 Test __@h3b closer to year-end__, // performed directly by the auditor
---- @rlo
-# Lower-risk controls and __@ti3* work of others__
-[left 38]
-image second-partner-review 1:1 w=460
-[right]
-list
-- (v@l1) @l1 Automated, routine controls // with a __@l1b clean history__ need less evidence
-- (v@l2) @l2 Use competent, objective // __@l2b* internal audit__ mainly in lower-risk areas
-- (v@l3) @l3 As risk rises, external auditor // does __@l3b* more work directly__
---- @cmp
-# When a control fails: __@ti4* compensating controls__
-[left 38]
-image compensating-control-bridge 1:1 w=460
-[right]
-big @fl Three-way match fails on purchases
-list plain
-- @cf Management points to the CFO's // __@cf2 monthly expense variance review__
-- @th CFO flags only variances above // __@th2=yellow $2,500,000__
---- @prc
-# Precision decides __@ti5 if it compensates__
-stack max=3000000 Size of a purchase misstatement (Materiality: $800,000)
-- @z1 gray 800000 Under $800k ;; Not material
-- @z2 (hatch) 1700000 __@z2b=yellow* $800k to $2.5M__ ;; __@z2c=yellow* Material and uncaught__
-- @z3 green 500000 Over $2.5M ;; CFO flags it
-text @gd A __@gd2=yellow $1,700,000 blind spot__: review is __@gd3=yellow* too coarse__
---- @ver
-# Coarse reviews __@ti6=yellow do not compensate__
-strip done 5 @ver 35 key controls
-[left 38]
-image watched-count 1:1 w=460
-[right]
-list
-- (x@v1) @v1 Senior title or monthly timing // __@v1b=yellow cannot fix__ coarse precision
-- (v@v2) @v2 Must operate precisely enough to // catch a __@v2b* material misstatement__
-- (!@v3) @v3 No mitigation: missing match // remains a __@v3b=yellow* material weakness__
+text @m1 Our opinion is on the controls // __@m1+0.6 at the end of this year__
+text @m2 So we test them __@m2+0.5* every year__
 ```
 
-Step five: [ti1] select the controls to test. [s1] Pick controls addressing [s1b] each relevant assertion, [s2] skipping [s2b] redundant or low-risk controls. [s3] Then test their [s3b] design and operating effectiveness. [rhi] Under PCAOB AS 2201, evidence scales with risk. First, [ti2] higher-risk controls: [h1] manual, complex, or [h1b] judgment-heavy processes. [h2] They demand [h2b] more persuasive evidence and larger samples, [h3] tested [h3b] closer to year-end directly by the auditor. [rlo] Contrast that with lower-risk areas and [ti3] the work of others. [l1] Automated, routine controls with a [l1b] clean history require less evidence. [l2] Even when [l2b] internal audit is highly competent and objective, use their work mainly in lower-risk areas. [l3] As risk climbs, Bear Partners performs [l3b] more of the testing directly. [cmp] Finally, suppose a control fails and management cites [ti4] a compensating control. [fl] At Panda, the three-way match over purchases fails. [cf] Management points to the CFO's [cf2] monthly variance review. [th] The catch: the CFO checks only variances above [th2] $2.5 million. [prc] Look at the math: [ti5] precision decides if it compensates. [z1] Errors under $800,000 are immaterial. [z3] Errors over $2.5 million get flagged. [z2] Everything from [z2b] $800,000 to $2.5 million is [z2c] material and completely uncaught. [gd] That [gd2] $1.7 million blind spot is [gd3] too coarse. [ver] Remember: [ti6] coarse reviews never compensate. [v1] A senior title or monthly frequency [v1b] cannot fix a loose threshold. [v2] A compensating control mitigates a deficiency only if it can catch a [v2b] material misstatement. [v3] Here, the missing match stays a [v3b] material weakness.
+And step five: [ti1] pick enough controls for each risk, and no more. [l0] That's how 380 become 35. [sk] Take [sk0] one risk, that a sale is in the wrong year. Panda Supply has three controls for it. [d1] The system won't send a bill before the truck leaves. [d1b] We test that one. [d2] A clerk also compares the two dates. [d2b] That does the same job, so we don't need it. [d3] And a manager reads a list of the bills. [d3b] That's too rough to catch this. [mo] Then, more risk takes [mo0] more proof. [i1] When the risk is low, as with [i2] the same small entry every month, [i3] we test less, and good internal auditors can do some of it for us. [i4] When the risk is high, as with [i5] an estimate that takes judgment, [i6] we test more, and nearer year-end, [i6b] and we do it ourselves. [lo] Do we have to go to [lo0] all 12 warehouses? No, we go where the risk is. [lo1] We pick three, [lo2] because they hold most of the inventory. [lo3] The others can stay off our list only if a mistake there wouldn't be material, [lo4] even if you added them all together. [yr] And last year's tests [yr0] aren't enough. [m1] Our opinion is on the controls at the end of this year. [m2] So we need new proof every year.
 
-## Working from the top down (recap)
+## Recap (recap)
 
 ```screen
-strip off
-# Working __@ti1 from the top down__
+# The whole way __@ti1 down__
 recap
-- @r1 :filter: Five levels | Statements, __@z1* entity-level__, accounts, walkthrough, test
-- @r2 :building-2: Entity-level | Tone, override, __@z2* period-end close__, monitoring
-- @r3 :crown: Environment | __@z3* 5 COSO principles__; weak committee goes to board
-- @r4 :layers: Accounts | __@z4* Inherent risk__; small liabilities can be material
-- @r5 :footprints: Walkthroughs | End to end; __@z5* inquiry alone is never enough__
-- @r6 :scale: Risk & precision | Auditor takes high risk; __@z6* coarse reviews fail__
+- @t1 :building-2: The whole | Know the business, and __@t1b* its biggest risks__
+- @t2 :users: Entity-level | Always look at __@t2b* the year-end close__
+- @t3 :search: Precision | How small a mistake __@t3b* would it catch__?
+- @t4 :list-checks: Accounts | Small ones count, if __@t4b* something could be missing__
+- @t5 :footprints: Walkthrough | One sale shows __@t5b* what could go wrong__
+- @t6 :target: Controls | Enough for each risk, and __@t6b* no more__
 ```
 
-Let's review [ti1] the entire top-down funnel. [r1] Follow five levels: statements, [z1] entity-level controls, significant accounts, walkthroughs, and controls to test. [r2] Entity-level controls include tone, override, monitoring, and always the [z2] period-end financial close. [r3] The control environment rests on [z3] five COSO principles, and an ineffective audit committee goes in writing to the full board. [r4] Pick significant accounts on [z4] inherent risk before controls, remembering small liability balances still carry understatement risk. [r5] Run walkthroughs end to end, because [z5] inquiry alone is never enough. [r6] And match testing to risk, saving internal audit for lower risk and rejecting [z6] coarse reviews that miss material misstatements.
+So here's the whole way [ti1] down. [t1] Start with the company as a whole, and [t1b] its biggest risks. [t2] Then the entity-level controls, and always [t2b] the year-end close. [t3] With a review, ask how small a mistake [t3b] it would catch. [t4] Pick the accounts, and keep a small one if [t4b] something could be missing. [t5] Follow one sale, to see [t5b] what could go wrong. [t6] And then test enough controls for each risk, and [t6b] no more.
 
-## Where to go next (outro)
+## Send-off (outro)
 
-[links] Start at the top, keep your eyes on precision and risk, and 380 controls quickly narrow to the ones protecting the statements. [next] Next, we apply these ideas inside a specific business cycle, looking at controls over property and equipment: approvals, asset tags, physical counts, and disposals.
+[links] When you don't know where to start with a question about controls, start at the top. [next] In the next video, we go all the way down to a few machines in a factory: who approves them, who counts them, and who takes them off the books.

@@ -36,10 +36,10 @@ image team 16:9 w=640
 [right]
 list
 - (x@v1) @v1 They would all test // __@v1+1.0=yellow the same controls__
-- (v@v2) @v2 __@v2+1.2* One CPA__ tests them, // and each auditor reads the report
+- (v@v2) @v2 __@v2+1.2 One CPA__ tests them, // and __@v3* each auditor reads the report__
 ```
 
-A [ti1] SOC 1 report tells you about controls at a company that isn't your client. [soc] SOC stands for System and Organization Controls. [nd] You need one when another company does part of your client's work, [nd2] and that work ends up in your client's financial statements. [adp] Take payroll. In the United States, {ADP|A D P} pays [ti2] one in six workers, [cl] and it has more than 1.1 million clients. [mv] In one year, it moved $3.5 trillion. [vis] Now think of any company that size. What if [ti3] every client's auditor came to visit? [v1] They'd all be testing the same controls. [v2] So a service company can hire one CPA to test them, and give the report to its clients and their auditors. [title] In this video, we'll see [who] who's who, [kinds] and which report you want. We'll see what you can rely on from [type] a type 1 and a type 2. Then we'll read a report: [gap] where it stops, [letter] what fills the gap, [tests] and what went wrong in the tests. We'll look at [half] what your client has to do itself, [none] what to do if there's no report, [ours] and what to say in ours.
+A [ti1] SOC 1 report tells you about controls at a company that isn't your client. [soc] SOC stands for System and Organization Controls. [nd] You need one when another company does part of your client's work, [nd2] and that work ends up in your client's financial statements. [adp] Take payroll. In the United States, {ADP|A D P} pays [ti2] one in six workers, [cl] and it has more than 1.1 million clients. [mv] In one year, it moved $3.5 trillion. [vis] Now think of any company that size. What if [ti3] every client's auditor came to visit? [v1] They'd all be testing the same controls. [v2] So a service company can hire one CPA to test them, [v3] and give the report to its clients and their auditors. [title] In this video, we'll see [who] who's who, [kinds] and which report you want. We'll see what you can rely on from [type] a type 1 and a type 2. Then we'll read a report: [gap] where it stops, [letter] what fills the gap, [tests] and what went wrong in the tests. We'll look at [half] what your client has to do itself, [none] what to do if there's no report, [ours] and what to say in ours.
 
 ## Who is who (who)
 
@@ -59,28 +59,49 @@ table | Gives the service | Uses the service
 - Its auditor | @n2 A CPA that Paw Tickets hires: // __@n2+0.5* service auditor__ | @n4 Us: // __@n4+0.2* user auditor__
 --- @rul
 # Whose __@ti3 rules__ do we follow?
-cards h=220
+cards h=250
 - @u1 ![cinema] A private company ;; __@u1+0.7* AICPA auditing standards__ // (GAAS)
 - @u2 ![office] A public company ;; __@u2+0.6* PCAOB standards__
-- @u3 ![bank] The client's bank ;; __@u3b=yellow Neither one__ applies
-text @u3c How much we rely on a provider depends on the __@u3d* degree of interaction__
+--- @bk
+# Its bank is __@bk0=yellow* not a service organization__
+[left 38]
+image bank 1:1 w=470
+[right]
+list plain
+- @bk1 The bank only clears checks // that our client __@bk1b approved__
+- @bk2 Our client __@bk2b keeps its own records__
+- @bk3 So those rules __@bk3b=yellow* do not apply__
+--- @dg
+# How much can our client __@dg0 check by itself__?
+text @dg1 This is called the __@dg1b* degree of interaction__
+buckets h=190
+- @dg2 ![pay-stubs] Its payroll company
+  - @dg3 Our client approves __@dg3b each payroll__
+  - @dg4 High: it can check // __@dg4b what comes back__
+- @dg5 ![phone-ticket] Paw Tickets
+  - @dg6 Sells each ticket, // and __@dg6b records the sale__
+  - @dg7 Lower: __@dg7b* its own controls__ // matter more
 ```
 
-Our client is [ti1] Grizzly Cinemas. In Year 2, it sold $12 million of tickets. [door] It sold $3 million at its own doors. [paw] Another company, Paw Tickets, sold the other [paw2] $9 million online. [thr] That's three out of four. [nm] The exam has [ti2] a name for everybody. [n1] Paw gives the service, so it's the service organization, [n2] and its CPA is the service auditor. [n3] Grizzly uses the service, so it's the user entity, [n4] and we're the user auditor. [rul] And whose [ti3] rules do we follow? [u1] Grizzly is private, so we follow AICPA auditing standards, or GAAS. [u2] For a public company, we follow PCAOB standards. [u3] And what about our client's bank? If all it does is clear checks that Grizzly approves and records itself, [u3b] neither set of service organization rules applies. [u3c] More broadly, how much we depend on a provider's controls turns on the [u3d] degree of interaction between the user entity and the service organization: the less Grizzly can check on its own, the more Paw's controls matter.
+Our client is [ti1] Grizzly Cinemas. In Year 2, it sold $12 million of tickets. [door] It sold $3 million at its own doors. [paw] Another company, Paw Tickets, sold the other [paw2] $9 million online. [thr] That's three out of four. [nm] The exam has [ti2] a name for everybody. [n1] Paw gives the service, so it's the service organization. [n2] It hires a CPA to look at its controls, and that's the service auditor. [n3] Grizzly uses the service, so it's the user entity. [n4] And we audit Grizzly, so we're the user auditor. [rul] And whose [ti3] rules do we follow? [u1] Grizzly is private, so we follow AICPA auditing standards, or GAAS. [u2] For a public company, we follow PCAOB standards. Both have rules for service organizations. [bk] But our client's bank is [bk0] not a service organization. [bk1] All it does is clear checks that Grizzly [bk1b] approved, [bk2] and Grizzly [bk2b] keeps its own records of them. [bk3] So those rules [bk3b] don't apply to it. [dg] For any other provider, ask how much your client can [dg0] check by itself. [dg1] That's called [dg1b] the degree of interaction. [dg2] Take payroll. [dg3] Grizzly approves [dg3b] each payroll before it goes out, [dg4] so interaction is high. It can check [dg4b] what comes back. [dg5] Paw is different. [dg6] It sells each ticket, and [dg6b] records the sale itself. [dg7] There, interaction is lower, so [dg7b] Paw's own controls matter more.
 
 ## Three reports, one that we need (kinds)
 
 ```screen
 # Which one is about __@ti1 the ticket money__?
-svg h=440 w=1680
-<g data-at="s1" data-fx="fade"><rect x="0" y="0" width="500" height="400" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><text x="40" y="84" font-weight="500" style="font-size:1.35em" hl="one*">SOC 1</text><path class="gr" d="M40 118H460" />
-<text x="40" y="194" style="font-size:1.1em">Controls behind</text><text x="40" y="246" style="font-size:1.1em">financial statements</text><text x="40" y="342" style="fill:var(--quiet)" data-at="s1b" data-fx="fade">Restricted use</text></g>
-<g data-at="s2" data-fx="fade"><rect x="590" y="0" width="500" height="400" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><text x="630" y="84" font-weight="500" style="font-size:1.35em">SOC 2</text><path class="gr" d="M630 118H1050" />
-<text x="630" y="194" style="font-size:1.1em" >Security of a system,</text><text x="630" y="246" style="font-size:1.1em">and sometimes more</text><text x="630" y="342" style="fill:var(--quiet)">Restricted use</text></g>
-<g data-at="s3" data-fx="fade"><rect x="1180" y="0" width="500" height="400" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><text x="1220" y="84" font-weight="500" style="font-size:1.35em">SOC 3</text><path class="gr" d="M1220 118H1640" />
-<text x="1220" y="194" style="font-size:1.1em">Like SOC 2,</text><text x="1220" y="246" style="font-size:1.1em">but short</text><text x="1220" y="342" style="fill:var(--quiet)">General use</text></g>
+buckets h=190
+- @s1 ![ledger] __@one* SOC 1__
+  - @s1a Controls behind // __@s1a+1.6 financial statements__
+  - @s1b __@s1b+0.2 Restricted use__
+- @s2 ![servers] SOC 2
+  - @s2a __@s2a+0.4 How a system is run__
+  - @s2b __@s2b+0.3 Restricted use__
+- @s3 ![bike-website] SOC 3
+  - @s3a __@s3a+0.2 A short SOC 2__
+  - @s3b __@s3b+0.2 General use__: anybody
 --- @five
 # What does __@ti5 a SOC 2__ cover?
+text @tc It is measured against the __@tcb* Trust Services Criteria__
 svg h=360
 <g data-at="c1"><icon name="shield-check" x="130" y="46" size="76" /><text x="130" y="176" text-anchor="middle" hl="c1b*">Security</text></g>
 <g data-at="c2"><icon name="clock" x="460" y="46" size="76" /><text x="460" y="176" text-anchor="middle">Availability</text></g>
@@ -102,9 +123,9 @@ list
 - (v@y3) @y3 And if the money got to // __@y3+0.7* the right theater__
 ```
 
-Paw has more than one report. So which one is about [ti1] the ticket money? [s1] A SOC 1 is about controls that matter to a customer's financial statements. [s1b] Its use is restricted to Paw, its customers, and their auditors. [s2] A SOC 2 is about how the system is run, and that one's restricted, too. [s3] And a SOC 3 is a short version of a SOC 2, for general use, so anybody can read it. [one] For an audit, you want the SOC 1. [five] What does [ti5] a SOC 2 cover? [c1] Security, [c1b] always. [opt] And up to four more, when they matter to the service: [c2] availability, [c3] processing integrity, [c4] confidentiality, [c5] and privacy. [why] So why isn't that enough for us? It isn't written for financial statements, and safe isn't [ti2] the same as right. [y1] A system can be secure, and still send Grizzly the wrong amount. [y2] We need to know if the tickets were sold at the right price, [y3] and if the money got to the right theater.
+Paw has more than one report. So which one is about [ti1] the ticket money? [s1] A SOC 1 is about [s1a] controls that matter to a customer's financial statements. [s1b] Its use is restricted to Paw, its customers, and their auditors. [s2] A SOC 2 is about [s2a] how the system is run, [s2b] and that one's restricted, too. [s3] And a SOC 3 is [s3a] a short version of a SOC 2, [s3b] for general use, so anybody can read it. [one] For an audit, you want the SOC 1. [five] What does [ti5] a SOC 2 cover? [tc] It's measured against the AICPA's [tcb] Trust Services Criteria, which have five parts. [c1] Security is in there [c1b] always. [opt] The other four come in when they matter to the service: [c2] availability, [c3] processing integrity, [c4] confidentiality, [c5] and privacy. [why] So why isn't that enough for us? It isn't written for financial statements, and safe isn't [ti2] the same as right. [y1] A system can be secure, and still send Grizzly the wrong amount. [y2] We need to know if the tickets were sold at the right price, [y3] and if the money got to the right theater.
 
-## A photo, or a movie (type)
+## Type 1 and type 2 (type)
 
 ```screen
 # There are __@ti1 two types__ of SOC 1
@@ -142,12 +163,12 @@ text @r5 With only a type 1, we'd have to __@r5+1.2 test them another way__
 image signing 1:1 w=480
 [right]
 list numbers
-- @c1 Is this CPA __@c1+0.3 competent__?
-- @c2 Is it __@c2+0.2 independent__ of Paw Tickets?
-- @c3 Did it use __@c3+0.3 the right standards__?
+- @c1 Is this CPA __@c1+0.3* competent__? ;; In this kind of work
+- @c2 Is it __@c2+0.3* independent__? ;; Of __@c2b Paw Tickets__
+- @c3 Did it use __@c3+0.5* the right standards__? ;; The AICPA's // __@c3b attestation standards__
 ```
 
-A SOC 1 comes in [ti1] two types. [p1] A type 1 is like a photo. [p1b] It's as of one date. [p2] A type 2 is like a movie. [p2b] It covers a whole period, such as a year. So what does [tb] each one [ti2] tell us? [b1] Paw's management writes a description of its system. Is that description fair? [b1y] Both types say. [b2] Are the controls designed well? [b2y] Both types say that, too. [b3] But did they work? [b3n] In a type 1, nobody tested them. [b3y] In a type 2, the service auditor did. [use] So what can we [ti3] rely on? [r1] A type 1 helps us understand Paw's controls. [r2] But it's no evidence that they worked. [r3] A type 2 can be that evidence, [r4] and then we can set control risk below the maximum. [r5] If all we had was a type 1, we'd have to test Paw's controls another way. Paw's is a type 2. [cpa] Before you lean on it, look at [ti4] who wrote it. [c1] Is this CPA competent, [c2] and independent of Paw? [c3] And did it use the right standards?
+A SOC 1 comes in [ti1] two types. [p1] A type 1 is like a photo. [p1b] It's as of one date. [p2] A type 2 is like a movie. [p2b] It covers a whole period, such as a year. So what does [tb] each one [ti2] tell us? [b1] Paw's management writes a description of its system. Is that description fair? [b1y] Both types say. [b2] Are the controls designed well? [b2y] Both types say that, too. [b3] But did they work? [b3n] In a type 1, nobody tested them. [b3y] In a type 2, the service auditor did. [use] So what can we [ti3] rely on? [r1] A type 1 helps us understand Paw's controls. [r2] But it's no evidence that they worked. [r3] A type 2 can be that evidence, [r4] and then we can set control risk below the maximum. [r5] If all we had was a type 1, we'd have to test Paw's controls another way. [cpa] Before you lean on it, look at [ti4] who wrote it. [c1] Is this CPA competent in this kind of work? [c2] Is it independent of the company that it reports on? [c2b] Here, that's Paw. [c3] And did it use the right standards? [c3b] For a SOC report, those are the AICPA's attestation standards.
 
 ## Where the report stops (gap)
 
@@ -182,7 +203,7 @@ svg h=460
 text @pct A quarter of the year, and __@pct+1.0 30%__ of the online sales
 ```
 
-[yr] Grizzly's year runs from January through December. [rep] But Paw's report runs from October 1 through September 30. [gp] So for the last three months, [ti1] nobody tested anything. That's [gp2] the gap. It isn't strange, because [gp3] Paw has many customers, and its report can't end on everybody's year-end. [busy] But for a theater, those are [ti2] busy months. [cov] The report covers $6.3 million of Paw's sales for Grizzly. [hot] The last three months are [hot2] $2.7 million. [pct] So it's a quarter of the year, and 30% of the online sales. What do we do about it?
+[yr] Grizzly's year runs from January through December. [rep] Paw's report is a type 2, and it runs from October 1 through September 30. [gp] So for the last three months, [ti1] nobody tested anything. That's [gp2] the gap. It isn't strange, because [gp3] Paw has many customers, and its report can't end on everybody's year-end. [busy] But for a theater, those are [ti2] busy months. [cov] The report covers $6.3 million of Paw's sales for Grizzly. [hot] The last three months are [hot2] $2.7 million. [pct] So it's a quarter of the year, and 30% of the online sales. What do we do about it?
 
 ## A letter for the gap (letter)
 
@@ -200,10 +221,11 @@ small Amazon Web Services, SOC FAQs, 2026
 --- @br
 # Look at __@ti2 who signs it__
 doc Bridge letter ;; Paw Tickets, October 1 to December 31, Year 2
-- @l1 Significant changes | None
+- @l1 Significant changes since September 30 | None
 - @l2 Problems that we know of | None
 - @l3 Signed by | __@l4=yellow* Paw Tickets' management__
 - @l5 Examined by | __@l5+0.2=yellow* Nobody__
+- @l6 So for us, it is | __@l6+0.3* Inquiry__, and not proof
 --- @mo
 # So we need __@ti3 something more__
 [left 38]
@@ -215,9 +237,9 @@ list plain
 text @m3 A longer gap, or more reliance: __@m3+0.8* more work__
 ```
 
-[a0] Amazon Web Services runs other companies' systems, and it has the same problem. So it reports [ti1] every quarter. [a1] Each SOC 1 covers 12 months, and a new one follows every three months. [a2] For the weeks after that, it writes what's called a bridge letter. [br] Paw sends us one, too. [l1] It says that there were no significant changes since September 30, [l2] and that Paw doesn't know of any problems. That helps. But look at [ti2] who signs it. [l3] [l4] It's Paw's own management. [l5] No CPA has examined it, so there's no opinion. We treat it as inquiry, like an answer to a question. [mo] So we need [ti3] something more. [m1] Every month, Grizzly compares Paw's statement with the tickets that were scanned at the door. [m2] We test that for October, November, and December. [m3] And the longer the gap is, or the more we rely on Paw, the more work we do.
+[a0] Amazon Web Services runs other companies' systems, and it has the same problem. So it reports [ti1] every quarter. [a1] Each SOC 1 covers 12 months, and a new one follows every three months. [a2] For the weeks after that, it writes what's called a bridge letter. [br] Paw sends us one, too. [l1] It says that there were no significant changes since September 30, [l2] and that Paw doesn't know of any problems. That helps. But look at [ti2] who signs it. [l3] [l4] It's Paw's own management. [l5] No CPA has examined it, so there's no opinion. [l6] We treat it as inquiry. It's an answer to a question, and not proof. [mo] So we need [ti3] something more. [m1] Every month, Grizzly compares Paw's statement with the tickets that were scanned at the door. [m2] We test that for October, November, and December. [m3] And the longer the gap is, or the more we rely on Paw, the more work we do.
 
-## Past the opinion (tests)
+## Reading past a clean opinion (tests)
 
 ```screen
 # The opinion is clean, so __@ti1=yellow keep reading__
@@ -250,7 +272,7 @@ list plain
 
 Now read the report itself. [o1] The opinion is unmodified, so it's clean. But [ti1] keep reading. We want to rely on one control: a second person approves every change in a ticket price. [o2] Paw's CPA tested 40 changes, [o3] and 3 weren't approved. The report calls those deviations. [o4] All 3 were in July, when the person who approves them was on leave. [how] So how can the opinion [ti2] still be clean? [g1] Paw's CPA asks if Paw met its control objective, which is the goal that its controls work toward. [g2] Overall, it did, maybe because other controls worked. [g3] We ask something narrower: can we rely on this one? [g4] Not for July. [jul] So we do [ti3] more work on July. [j1] We take the prices that Paw charged, [j2] and the prices that Grizzly set, [j3] and see if they agree. [ask] And there's one more question, for Grizzly's own management. Did Paw [ti4] tell you about anything that could affect your financial statements? [k5] It might be fraud, [k6] or a law that Paw didn't follow, [k7] or a mistake that it didn't correct.
 
-## The half that belongs to our client (half)
+## What our client has to do itself (half)
 
 ```screen
 # The report __@ti1 has a list for customers__
@@ -268,22 +290,33 @@ list plain
 - @k1 A manager __@k1+0.3 left in March__
 - @k2 That login can __@k2+0.4=yellow still change a price__
 - @k3 Nobody at Paw Tickets // __@k3+0.6 did anything wrong__
-text @k4 So we can't rely on it // without __@k4+0.9* more testing__
+list plain
+- @k4 So we can't rely on it // without __@k4+0.9* more testing__
+- @k5 We start with every price // that the login __@k5+1.0* changed since March__
 --- @sub
 # What if Paw Tickets __@ti3 hires a company__, too?
-text @i0 The exam calls it __@i0+0.5* a subservice organization__
-[left 48]
-big @i1 Inclusive
-text @i2 The report __@i2+0.3* covers__ // that company's controls
+[left 38]
+image data-center 1:1 w=480
 [right]
-big @i3 Carve-out
-text @i4 The report __@i4+0.3=yellow* leaves them out__ // and lists __@i4b* CSOCs__
-text @i5 We may need __@i5+0.4 that company's report__, // or other evidence
-[full]
-small @i4b CSOCs: complementary subservice organization controls
+big @i0 A data center __@i0+0.9 runs its computers__
+text @i0b It is __@i0b+0.3* a subservice organization__
+--- @me
+# The report can handle it in __@me0 two ways__
+cards h=250
+- @i1 ![report] Inclusive method ;; The data center's controls // are __@i2+0.4* in the report__
+- @i3 ![tax-tables-left-out] Carve-out method ;; They are __@i4+0.3=yellow* left out__
+--- @i5
+# Carved out, and __@i5b assumed to be there__
+[left 38]
+image tax-tables-left-out 1:1 w=470
+[right]
+list plain
+- @i5c The report lists the controls that // the data center __@i5c+0.8 should have__
+- @i6 Complementary subservice // organization controls __@i6+1.6* (CSOCs)__
+- @i7 We may need the // data center's __@i7b* own report__
 ```
 
-The report also [ti1] has a list for customers. Paw built its system for theaters that do their part. [h1] A theater compares the statement with its own count. [h1y] Grizzly does. [h2] It approves each price. [h2y] It does. [h3] And when somebody leaves, it removes their login. [h3n] Grizzly doesn't. [cu] The exam calls these complementary user entity controls. [log] So Grizzly has a login that [ti2] still works. [k1] A manager left in March, [k2] and that login can still change a price. [k3] Nobody at Paw did anything wrong. [k4] But at Grizzly, we can't rely on Paw's control without more testing. [sub] And what if Paw [ti3] hires a company, too, such as a data center? [i0] That's a subservice organization, and the report handles it in one of two ways. [i1] Under the inclusive method, [i2] it covers that company's controls. [i3] Under the carve-out method, [i4] it leaves them out, and lists the [i4b] complementary subservice organization controls that Paw assumes the data center performs. [i5] Then we may need that company's own report, or other evidence.
+The report also [ti1] has a list for customers. Paw built its system for theaters that do their part. [h1] A theater compares the statement with its own count. [h1y] Grizzly does. [h2] It approves each price. [h2y] It does. [h3] And when somebody leaves, it removes their login. [h3n] Grizzly doesn't. [cu] The exam calls these complementary user entity controls. [log] So Grizzly has a login that [ti2] still works. [k1] A manager left in March, [k2] and that login can still change a price. [k3] Nobody at Paw did anything wrong. [k4] But at Grizzly, we can't rely on Paw's control without more testing. [k5] So we start with every price that the login changed since March. [sub] And what if Paw [ti3] hires a company, too? [i0] Say that a data center runs its computers. [i0b] That's a subservice organization. [me] Paw's report can handle it in [me0] one of two ways. [i1] Under the inclusive method, [i2] the report covers the data center's controls, too. [i3] Under the carve-out method, [i4] it leaves them out. [i5] Then Paw just [i5b] assumes that they're there, [i5c] and the report lists the ones that the data center should have. [i6] They have a long name: complementary subservice organization controls. [i7] So we may need the data center's [i7b] own SOC 1 report, or other evidence.
 
 ## If there's no report (none)
 
@@ -301,10 +334,20 @@ image locked-files 1:1 w=470
 big @li Our scope is limited
 table The possible effect | Our opinion
 - @x1 Material, __@x1+0.6 not pervasive__ | __@x1b* Qualified__
-- @x2 Material, and __@x2+0.6 pervasive__ | __@x2b* A disclaimer__
+- @x2 Material, and __@x2+0.6 pervasive__ | __@x2b* A disclaimer__, // or we __@x3 withdraw__
+--- @pc
+# A public company has __@pc0 two opinions__
+[left 38]
+image pcaob-board 1:1 w=470
+[right]
+big @pc1 The second one is on // __@pc1b its internal control__
+list plain
+- @pc2 It is __@pc2b=yellow* never qualified__
+- @pc3 We __@pc3b* disclaim it, or withdraw__
+small PCAOB standards
 ```
 
-What if Paw doesn't have a report? Then there are [ti1] other ways. [w1] We could go to Paw, and test its controls ourselves. [w2] We could ask another auditor to do that for us. [w3] Or we could do more work on Grizzly's own records. [lim] And if [ti2] none of them work, [li] our scope is limited. [x1] If the possible effect is material, but not pervasive, [x1b] our opinion is qualified. [x2] If it's pervasive, too, [x2b] we disclaim an opinion.
+What if Paw doesn't have a report? Then there are [ti1] other ways. [w1] We could go to Paw, and test its controls ourselves. [w2] We could ask another auditor to do that for us. [w3] Or we could do more work on Grizzly's own records. [lim] And if [ti2] none of them work, [li] our scope is limited. [x1] If the possible effect is material, but not pervasive, [x1b] our opinion is qualified. [x2] If it's also pervasive, so it could reach all through the statements, [x2b] we disclaim an opinion, [x3] or withdraw from the audit. [pc] A public company's auditor gives [pc0] two opinions, [pc1] and the second one is on [pc1b] its internal control. [pc2] When the scope is limited, that one is [pc2b] never qualified. [pc3] The auditor [pc3b] disclaims it, or withdraws.
 
 ## Whose opinion is it? (ours)
 
@@ -316,14 +359,19 @@ doc Independent Auditor's Report ;; Grizzly Cinemas, Year 2
 - @q2 Signed by | __@q2+0.3* Our firm__
 - @q3 The service auditor | __@q3+0.2=yellow* Not a word__
 [right]
-list plain
-- @q4 It would sound like // __@q4+0.6=yellow sharing the opinion__
-- @q5 Unless a law // or a regulation __@q5+0.9 requires it__
-- @q7 Or to explain // __@q7+0.5 a modified opinion__
-text @q6 The opinion is __@q6+0.3* all ours__
+text @q4 It would sound like // __@q4+0.6=yellow* sharing the opinion__
+--- @ex
+# There are __@ex0 two exceptions__
+buckets h=210
+- @q5 ![law-books] The law
+  - @q5b A law or a regulation // __@q5b+0.4 requires it__
+- @q7 ![torn-report] A modified opinion
+  - @q7b It helps to __@q7b+0.2 explain why__
+  - @q8 We say that we are // __@q8b still responsible__
+text @q6 Either way, the opinion is __@q6b* all ours__
 ```
 
-Let's say that it all works out, [q1] and Grizzly gets a clean opinion. [q2] Our firm signs it. Do we [ti1] name the service auditor? [q3] No, not a word. [q4] It would sound like we're sharing the opinion with them. [q5] One exception is when a law or a regulation requires it. [q7] And if our opinion is modified, naming them may help to explain why. Then we say that we're still responsible for the opinion. [q6] We decided how much that report was worth, so the opinion is all ours.
+Let's say that it all works out, [q1] and Grizzly gets a clean opinion. [q2] Our firm signs it. Do we [ti1] name the service auditor? [q3] No, not a word. [q4] It would sound like we're sharing the opinion with them. [ex] There are [ex0] two exceptions. [q5] One is the law: [q5b] some law or regulation requires it. [q7] The other is when our opinion is modified, [q7b] and naming them helps to explain why. [q8] Then we also say that we're [q8b] still responsible for the opinion. [q6] We decided how much that report was worth, so the opinion is [q6b] all ours.
 
 ## Recap (recap)
 

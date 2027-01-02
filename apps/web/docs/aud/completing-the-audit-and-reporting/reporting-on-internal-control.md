@@ -165,6 +165,33 @@ small Where could an error get in? A control there is one to test.
 
 </MultipleChoice>
 
+### How Precise an Entity-Level Control Is {/* #how-precise-an-entity-level-control-is */}
+
+An entity-level control can save testing further down, but how much it saves depends on its **precision**: how small a misstatement it would catch, and how reliably. There are three kinds.
+
+| Kind of entity-level control | Example | Effect on testing |
+|---|---|---|
+| Indirect | The tone at the top | It changes how much testing other controls need, but does not replace it |
+| Monitors other controls | Internal audit checks that a control is performed | The auditor may test that control less |
+| Precise enough by itself | A review that would catch a material misstatement in time | No further testing may be needed for that risk |
+
+**Example:** At Panda Supply Inc., a misstatement of \$800,000 is material. Two people do a review every month.
+
+- **Payroll:** The controller compares each warehouse's pay with its staff and follows up any difference over \$20,000. This review is precise enough to catch a material misstatement. If it works, the auditor may not need to test another control over that risk.
+- **Purchases:** The CFO compares total spending with the budget and follows up any difference over \$2.5 million. A misstatement of \$1 million is material, and the review would let it pass, so the auditor still tests controls over individual purchases.
+
+The rank of the person who does a review says little about its precision. What counts is the detail the reviewer looks at, how closely it is tied to an account and an assertion, and the size of the difference that gets followed up.
+
+### From Significant Accounts to the Controls Tested {/* #from-significant-accounts-to-the-controls-tested */}
+
+The auditor picks significant accounts and relevant assertions **before** considering the controls over them. "The controls are good, so inventory is not significant" has the order backward: inventory is significant because a material misstatement is reasonably possible, and that is why its controls are worth testing.
+
+A small balance can be significant too, when the risk is that something is missing. Panda Supply reports accrued liabilities of \$180,000, far below its \$800,000 materiality. The balance can be overstated by no more than \$180,000, but nothing on the books says how much was left out. Prepaid insurance of \$90,000, a simple asset that could only be overstated by its own small amount, may not be significant at all.
+
+Then, for each relevant assertion, the auditor tests **enough controls to address the risk, and no more**. Suppose the risk is a sale recorded in the wrong year. The system will not bill a customer until the truck leaves, and a clerk also compares the two dates by hand. Either control covers the risk, so the second is **redundant**, and the auditor can test only the first. A third control, a manager's monthly look at the list of bills, is not precise enough to catch a few bills dated too early, so testing it would add little.
+
+Last year's tests do not carry over by themselves. The opinion on ICFR speaks as of this year-end, so the auditor tests the selected controls each year, although what it learned before can change how much testing is needed.
+
 ### Timing of Tests and Changes in Controls {/* #timing-of-tests-and-changes-in-controls */}
 
 <Picture name="calendar" />

@@ -14,7 +14,7 @@ links: Risk and Control Matrices: the chapter, practice questions, and simulatio
 # Each row starts with __@ti1 what could go wrong__
 table | One row, for buying goods
 - @r1 What could go wrong? | We pay for goods that __@r1+1.9=yellow* never came__
-- @r2 Which assertion? | __@r2+0.6 Occurrence__
+- @r2 Which assertion? | __@r2+0.6 Occurrence__: it __@r2b really happened__
 - @r3 What stops it? | The order, the receipt, and the bill __@r3+0.6* have to agree__
 - @r4 What kind of control? | __@r4+1.0 Automated__, before we pay
 - @r5 What proof is there? | __@r5+0.8 The setting__ in the system
@@ -25,7 +25,7 @@ buckets h=200
 - @w2 ![open-gate] Where __@w2+0.2=yellow* nothing__ stops the mistake
 ```
 
-A risk and control matrix is a table. Each row starts with something that [ti1] could go wrong. [r1] Say a company buys goods, and it pays for some that never came. [r2] The row says which assertion that hurts. [r3] It says which control stops it, [r4] and what kind of control that is. [r5] And it says what proof the control leaves behind. When it's done, [two] it tells you [ti2] two things: [w1] which controls you should test, [w2] and where there's nothing to stop the mistake. [title] In this video, we'll build one, a row at a time. We'll turn [risks] assertions into risks, [first count] find the controls, and [words] describe them well enough to test. We'll see what to do with [rest] an empty box, and with [seven] a control that only seems to fit. Then [whole public] we'll choose which rows to test.
+A risk and control matrix is a table. Each row starts with something that [ti1] could go wrong. [r1] Say a company buys goods, and it pays for some that never came. [r2] The row says which assertion that hurts. An assertion is something that the books claim, [r2b] here that the purchase really happened. [r3] It says what stops the mistake: the order, the receipt, and the bill have to agree. [r4] It says what kind of control that is. This one's automated, and it works before we pay. [r5] And it says what proof the control leaves behind. When the matrix is done, [two] it tells you [ti2] two things: [w1] which controls you should test, [w2] and where there's nothing to stop the mistake. [title] In this video, we'll build one, a row at a time. We'll turn [risks] assertions into risks, [first count] find the controls, and [words] describe them well enough to test. We'll see what to do with [rest] an empty box, and with [seven] a control that only seems to fit. Then [whole public] we'll choose which rows to test.
 
 ## Meet Kodiak Corp. (yard)
 
@@ -54,7 +54,7 @@ cards h=230
 - @p3 ![handshake] It __@p3+0.6 sells it__, // or scraps it
 ```
 
-Our client is Kodiak. It [ti1] rents out diggers, loaders, and other building machines. [y1] It's a private company, [y2] and we're its auditors. [y3] It has 160 machines, on the books for $9.6 million. That's about $60,000 each. So [four] what if [ti2] four of them were missing? [m1] That would be $240,000. [m2] And materiality is $200,000. [m3] So yes, it would matter. We'll build a matrix [proc] for one process, [ti3] from start to end. [p1] Kodiak buys a machine. [p2] It rents it out, and looks after it. [p3] And one day, it sells it or scraps it.
+Our client is Kodiak. It [ti1] rents out diggers, loaders, and other building machines. [y1] It's a private company, [y2] and we're its auditors. [y3] It has 160 machines, on the books for $9.6 million. [four] That's about $60,000 each. So what if [ti2] four of them were missing? [m1] That would be $240,000. [m2] And materiality is $200,000. [m3] So yes, it would matter. We'll build a matrix [proc] for one process, [ti3] from start to end. [p1] Kodiak buys a machine. [p2] It rents it out, and looks after it. [p3] And one day, it sells it or scraps it.
 
 ## Turn each assertion around (risks)
 
@@ -68,7 +68,7 @@ table The books say | So what could go wrong?
 # Three more, for __@ti2 the amounts__
 cards h=230
 - @c4 ![truck-repair] 4. __@c4+0.4 A repair__ goes in // as a machine ;; Classification
-- @c5 ![calendar] 5. The machine has // __@c5+0.6 the wrong life__ ;; Depreciation
+- @c5 ![calendar] 5. The machine has // __@c5+0.6 the wrong life__ ;; Accuracy, and valuation
 - @c6 ![idle-digger] 6. It __@c6+1.4 isn't worth__ // what the books say ;; Valuation
 --- @bad
 # "Nobody approves it" __@ti3=yellow isn't a risk__
@@ -80,7 +80,7 @@ list
 - (v@d3) @d3 "A machine leaves, // and __@d3+0.8* stays on the books"__ ;; That is __@d4* what could go wrong__
 ```
 
-Start with the first column, what could go wrong. There's an easy way to fill it in. Take an assertion, and [ti1] say the opposite. [a1] The books say that the machines are there. That's existence, and it can fail in two ways. [b1] One: a machine was recorded, and it never came. [b2] Two: it's gone, and it's still on the books. So that's two rows. [a3] The books also say that they're all recorded, which is completeness. [b3] So, three: a machine is here, and it's not on the books. [oth] Then there are [ti2] the amounts. [c4] Four: a repair is recorded as a machine, or the other way around. [c5] Five: the machine has the wrong life, so its depreciation is wrong. [c6] And six: it's on the books for more than it's worth to Kodiak. [bad] Here's a common mistake. People write, [d1] "nobody approves it when a machine is sold." That [ti3] isn't a risk. [d2] It's a missing control. [d3] What could go wrong is that a machine leaves, and stays on the books. [d4] Write it that way, and you may find a better control than an approval.
+Start with the first column, what could go wrong. There's an easy way to fill it in. Take an assertion, and [ti1] say the opposite. [a1] The books say that the machines are there. That's existence, and it can fail in two ways. [b1] One: a machine was recorded, and it never came. [b2] Two: it's gone, and it's still on the books. So that's two rows. [a3] The books also say that they're all recorded, which is completeness. [b3] So, three: a machine is here, and it's not on the books. [oth] Then there are [ti2] the amounts. [c4] Four: a repair is recorded as a machine, or the other way around. That's classification. [c5] Five: the machine has the wrong life, so its depreciation is wrong. That's accuracy, and valuation. [c6] And six: it's on the books for more than it's worth to Kodiak. That's valuation, too. [bad] Here's a common mistake. People write, [d1] "nobody approves it when a machine is sold." That [ti3] isn't a risk. [d2] It's a missing control. [d3] What could go wrong is that a machine leaves, and stays on the books. [d4] Write it that way, and you may find a better control than an approval.
 
 ## Rows one and two (first)
 
@@ -141,21 +141,18 @@ svg h=590
 # In June, it found __@ti3 two mistakes__
 doc The June count ;; Kodiak Corp., Year 2
 - @k1 A loader, on the list | __@k1+1.2=yellow* Not there__
-- @k2 What happened? | Sold in April, with __@k2+0.8=yellow no form__
-- @k3 A $4,000 trailer, in the yard | __@k3+1.1=yellow* Not on the list__
-- @k4 What happened? | Recorded as __@k4+0.4=yellow a repair__
+- @k2 | Sold in April, with __@k2+0.8 no form__
+- @k3 A $4,000 trailer | __@k3+1.1=yellow* Not on the list__
+- @k4 | Recorded as __@k4+0.4 a repair__
 --- @sof
 # That's __@ti4 three rows__ filled in
 table What could go wrong? | Assertion | What stops it, or finds it?
 - @so0 1. It never came | Existence | @so1 __@so1+0.3 The system__, and __@so3* the count__
 - @so0 2. It's gone | Existence | @so2 __@so2+0.2 The form__, and __@so3+0.4* the count__
 - @so0 3. It isn't on the list | Completeness | @so3 __@so3+0.8* The count__
-- (quiet) 4. |  |
-- (quiet) 5. |  |
-- (quiet) 6. |  |
 ```
 
-But there's a second control over row two. Every June and December, Kodiak [ti1] counts its machines. [h1] The office manager does it, [h2] and she doesn't run the yard, or keep the list. [h3] It's a detective control, because it finds a mistake after it happens. [dir] And look, it goes [ti2] both ways. [j1] She takes the list, and looks for each machine. [j2] That finds the ones that are gone, and the ones that never came. So it works for row one, too. [j3] Then she takes each machine, and looks for it on the list. [j4] That finds the ones that nobody recorded, in row three. [jun] In June, it found [ti3] two mistakes. [k1] A loader was on the list, and it wasn't there. [k2] It was sold in April, and nobody filled out the form. [k3] And a small trailer, for $4,000, wasn't on the list. [k4] It was recorded as a repair. [sof] So that's [ti4] three rows [so0] filled in. [so1] The system and [so2] the form try to stop a mistake, [so3] and the count finds what gets past them.
+But there's a second control over row two. Every June and December, Kodiak [ti1] counts its machines. [h1] The office manager does it, [h2] and she doesn't run the yard, or keep the list. [h3] It's a detective control, because it finds a mistake after it happens. [dir] And look, it goes [ti2] both ways. [j1] She takes the list, and looks for each machine. [j2] That finds the ones that are gone, and the ones that never came. So it works for row one, too. [j3] Then she takes each machine, and looks for it on the list. [j4] That finds the ones that nobody recorded, in row three. [jun] In June, it found [ti3] two mistakes. [k1] A loader was on the list, and it wasn't there. [k2] It was sold in April, and nobody filled out the form. [k3] And a small trailer, for $4,000, wasn't on the list. [k4] It was recorded as a repair. [sof] So that's [ti4] three rows [so0] filled in. [so1] For a machine that never came, we have the system. [so2] For one that's gone, we have the form. Both of those try to stop a mistake. [so3] And in all three rows, the count finds what gets past them.
 
 ## Write what really happens (words)
 
@@ -181,7 +178,7 @@ table Month | Count sheet
 text @q4 Write __@q4+0.6* what happens__: twice a year
 ```
 
-Now, how do you write that in the box? [n0] "Equipment is counted regularly." Could you [ti1] test that? You couldn't. So say [n1] who does it, [n2] what they do, [n3] and how often. [n4] Say what happens when something's wrong, [n5] and what they leave behind. [man] And one more thing. Kodiak's policy manual says that they count [ti2] every three months. But when we ask for the sheets, there's one from [q2] last December and one from [q1] June. [q3] There's nothing for March or September. [q4] So don't copy the manual. Write what really happens: twice a year.
+Now, how do you write that in the box? [n0] "Equipment is counted regularly." Could you [ti1] test that? You couldn't. So say [n1] who does it: the office manager. [n2] Say what she does. She finds each machine by its tag, both ways. [n3] Say how often: in June and December. [n4] Say what happens when something's wrong. The controller has it corrected. [n5] And say what she leaves behind: signed count sheets. [man] And one more thing. Kodiak's policy manual says that they count [ti2] every three months. But when we ask for the sheets, there's one from [q2] last December and one from [q1] June. [q3] There's nothing for March or September. [q4] So don't copy the manual. Write what really happens: twice a year.
 
 ## Three more rows (rest)
 
@@ -217,7 +214,7 @@ list plain
 - @u5 We ask which machines // __@u5+1.6 nobody rents__
 ```
 
-Row four is a repair recorded as a machine. [s1] Every month, the system makes a list of all the purchases and repairs over $5,000, and [ti1] someone reads it. [s2] She looks for any that are in the wrong account. So it's manual, and it's only as good as the list. [s3] That $4,000 trailer was too small to be on it. [lif] Row five is the wrong life, and here [ti2] the system does the work. [t1] It takes each life from a table, [t2] and only the controller can change that table. [t3] Then it works out the depreciation every month. [emp] Row six is a machine that isn't worth what the books say. And that box is [ti3] empty. [u1] So write "none." [u2] It's tempting to put the count there. But a count shows that a digger exists, not what it's worth. [u3] A missing control is a finding: a deficiency in design. [u4] Control risk is at the maximum, [u5] and we do our own work, such as asking which machines nobody rents.
+Row four is a repair recorded as a machine. [s1] Every month, the system makes a list of all the purchases and repairs over $5,000, and [ti1] someone reads it. [s2] She looks for any that are in the wrong account. So it's manual, and it's only as good as the list. [s3] That $4,000 trailer was too small to be on it. [lif] Row five is the wrong life, and here [ti2] the system does the work. [t1] It takes each life from a table, such as 10 years for a digger, [t2] and only the controller can change that table. [t3] Then it works out the depreciation every month. [emp] Row six is a machine that isn't worth what the books say. And that box is [ti3] empty. [u1] So write "none." [u2] It's tempting to put the count there. But a count shows that a digger exists, not what it's worth. [u3] A missing control is a finding: a deficiency in design. [u4] Control risk is at the maximum, [u5] and we do our own work, such as asking which machines nobody rents.
 
 ## It only seems to fit (seven)
 
@@ -257,7 +254,7 @@ Then the controller shows us one more. Every month, an accountant compares [v1] 
 # The whole thing: __@ti1 seven rows__
 table tight What could go wrong? | Assertion | Control
 - @aa1 1. It never came | Existence | The system, __@cn1* the count__
-- @aa2 2. It's gone | Existence | The form, __@cn1+0.3* the count__
+- (hl@rd) @aa2 2. It's gone | Existence | The form, __@cn1+0.3* the count__
 - @aa3 3. It isn't on the list | Completeness | __@cn1+0.6* The count__
 - @aa4 4. A repair, or a machine? | Classification | The list over $5,000
 - @aa5 5. The wrong life | Accuracy, valuation | The table of lives
@@ -271,9 +268,11 @@ cards h=220
 - @bb5 ![servers] __@bb5+0.2* The table of lives__ ;; With good general IT controls, // maybe __@bb6 one test__
 --- @no
 # And we __@ti4=yellow leave three out__
-cards h=220
-- @bb7 ![form] The form ;; __@bb8 Redundant__: the count // covers the same risk
-- @bb9 ![invoice] The system's check, // and the list over $5,000 ;; There are few big ones, so we // __@bb10 check them ourselves__
+cards h=210
+- @bb7 ![form] The form ;; It's __@bb8+0.2 redundant__
+- @bb9 ![machine-setup] The system's check // on new machines
+- @bb11 ![invoice] The list // over $5,000
+text @bb10 There are few big ones, so we __@bb12* check them ourselves__
 --- @hw
 # How do we __@ti3 test the count__?
 [left 44]
@@ -285,7 +284,7 @@ list plain
 - @cc3 See that June's two mistakes // __@cc3+1.2* were corrected__
 ```
 
-So here's the matrix, with all [ti1] seven rows. [aa1] A machine that never came, [aa2] one that's gone, [aa3] and one that nobody recorded. [aa4] The wrong account, [aa5] the wrong life, [aa6] and a value that nothing checks. [aa7] And a list that has to agree with the ledger. [cn1] The count is in three of the seven. [pk] So which controls do we test? Kodiak is a private company, so we test [ti2] the ones that we plan to rely on. [bb1] The count, yes. It's direct, and [bb2] it covers three rows. Finding 160 machines ourselves would take us much longer. [bb3] Then we need the comparison, too, [bb4] because the count stops at the list. [bb5] The table of lives is automated. If the general {IT|I T} controls work, [bb6] one test may be enough. [no] And we [ti4] leave three out. [bb7] The count covers the same risk as the form, [bb8] so the form is redundant. [bb9] And there aren't many big purchases or repairs, [bb10] so we can check those ourselves. [hw] So [ti3] how do you test a count? [cc1] Watch the next one, in December. [cc2] Look for some of the machines again yourself. [cc3] And read June's sheets, to see that both mistakes were corrected.
+So here's the matrix, with all [ti1] seven rows. [aa1] A machine that never came, [aa2] one that's gone, [aa3] and one that nobody recorded. [aa4] The wrong account, [aa5] the wrong life, [aa6] and a value that nothing checks. [aa7] And a list that has to agree with the ledger. [rd] Read one of them across. In row two, a machine is gone. That's existence, and the form and the count cover it. [cn1] Now look down the last column. The count is in three of the seven. [pk] So which controls do we test? Kodiak is a private company, so we test [ti2] the ones that we plan to rely on. [bb1] The count, yes. It's direct, and [bb2] it covers three rows. If we had to find every machine ourselves, it would take us much longer. [bb3] Then we need the comparison, too, [bb4] because the count stops at the list. [bb5] The table of lives is automated. If the general {IT|I T} controls work, [bb6] one test may be enough. [no] And we [ti4] leave three out. [bb7] The count covers the same risk as the form, [bb8] so the form is redundant. [bb9] We also skip the system's check on new machines, [bb11] and the list over $5,000. [bb10] There aren't many big purchases or repairs, [bb12] so we can check those ourselves. [hw] So [ti3] how do you test a count? [cc1] Watch the next one, in December. [cc2] Look for some of the machines again yourself. [cc3] And read June's sheets, to see that both mistakes were corrected.
 
 ## If it were a public company (public)
 
