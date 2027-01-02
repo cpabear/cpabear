@@ -3,210 +3,272 @@ number: 4.4
 title: What the dictionary says // and what the rows say
 subtitle: Six things wrong with one purchasing database
 bear: textbook
+spoken: shine
 links: Normalization and Database Review: the chapter, its practice questions, and a simulation
 ---
 
 ## Negative 300 boxes (hook)
 
 ```screen
-# One line on this order can't be right
-svg h=620
-<rect x="0" y="0" width="1000" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="l2+1" data-fx="sweep" data-hide="1" x="487.8" y="285.4" width="77.2" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="46" y="72" font-weight="500">Purchase order 7005</text><text x="46" y="122" class="ax">Polar Inc.</text><path class="gr" d="M46 160H954" /><g data-at="l1" data-fx="fade"><text x="46" y="226">Boxes</text><text x="560" y="226" text-anchor="end">4,000</text><text x="740" y="226" text-anchor="end">$4</text><text x="954" y="226" text-anchor="end">$16,000</text></g><g data-at="l2" data-fx="fade" data-hide="1"><text x="46" y="298">Boxes</text><text x="560" y="298" text-anchor="end">-300</text><text x="740" y="298" text-anchor="end">4</text><text x="954" y="298" text-anchor="end">-1,200</text></g><path class="gr" d="M46 356H954" /><text x="46" y="426" font-weight="500">Total</text><text x="954" y="426" text-anchor="end" font-weight="500">$14,800</text></g>
-<g data-at="lim" data-fx="fade"><text x="1090" y="72" font-weight="500">$15,000 or more</text><text x="1090" y="124" class="ax">The manager approves it</text></g><g data-at="thru" data-fx="fade"><text x="1090" y="236" font-weight="500">Less than that</text><text x="1090" y="288" class="ax">The buyer approves it</text></g>
+# A __@ti1* data dictionary__ is a list of rules for the data
+cards h=270
+- @a ![dictionary-of-fields] The dictionary ;; What __@a2 should be__ there
+- @b ![schema-inspection] The rows ;; What __@b2* is__ there
+--- @po
+# At Polar Inc., the manager approves __@ti2 big orders__
+[left 40]
+image packages 1:1 w=450
+[right]
+table Order total | <Who approves it
+- @lim __@lim2 $15,000 or more__ | <@lim The manager
+- @thru Less than that | <@thru The buyer, alone
+- @po2 (total) ((@po3 $14,800)) | <@thru2 __@thru3=yellow The buyer, alone__
+--- @add
+# Now look at __@ti3 how it adds up__
+table Order 7005 | Quantity | Each | Amount
+- @l1 Boxes | @l1 ((@l1b 4,000)) | @l1 $4 | @l1 ((@l1c $16,000))
+- @l2 Boxes | @l2 __@l2b=yellow* -300__ | @l2 4 | @l2 -1,200
+- @po9 (total) Total | @po9 | @po9 | @po9 $14,800
+text @tk Somebody typed it, and __@tk2=yellow the database took it__
 ```
 
-Here's an order for cardboard boxes, from Polar Inc., and it comes to $14,800. [lim] At Polar, the purchasing manager has to approve anything that's $15,000 or more. [thru] Under that, the buyer can approve it alone. So this one went straight through. Now look at how it adds up. [l1] There's a line for 4,000 boxes, and that's $16,000. [l2] And then there's a line for negative 300. [pause 1.5] How do you order negative 300 boxes? You don't. But somebody typed it, and the database took it. [title] In this video, you'll find out where the rule against that was written down, and what else got past it.
+[ti1] A data dictionary is a list that says what every field in a database should hold. [a] It tells you [a2] what should be there. [b] The rows tell you [b2] what is. When you put the two side by side, you find things. [po] Take Polar Inc. It has an order for cardboard boxes, and it comes to [po2] [po3] $14,800. [lim] At Polar, the [ti2] purchasing manager has to approve anything that's [lim2] $15,000 or more. [thru] Under that, the buyer can approve it alone. [thru2] So this one [thru3] went straight through. [add] Now look at [ti3] how it adds up. [l1] There's a line for [l1b] 4,000 boxes, and that's [l1c] $16,000. [l2] And then there's a line for [l2b] negative 300. [po9] [pause 1.5] How do you order negative 300 boxes? You don't. [tk] But somebody typed it, and [tk2] the database took it. [title] In this video, we'll see [dict] what's in a dictionary, [three] and the three things you compare. Then we'll go through one database. There are [orders] three things that got past it, [gap] a total that doesn't agree, [more] three more things, [okay] and two that only look wrong. Last, [fix] how do you fix one?
 
 ## The dictionary (dict)
 
 ```screen
-# There's a list of what every field should hold
-svg h=640
-<rect x="0" y="0" width="1240" height="540" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif"><text x="48" y="68" font-weight="500">Polar's data dictionary</text><text x="48" y="138" class="ax">Field</text><text x="328" y="138" class="ax">Type</text><text x="648" y="138" class="ax">Rule</text><path class="gr" d="M48 160H1192" />
-<g data-at="d1" data-fx="fade"><text x="48" y="214">Quantity</text><text x="328" y="214">Whole number</text><text x="648" y="214">More than zero</text></g>
-<g data-at="d2" data-fx="fade"><text x="48" y="286">TaxID</text><text x="328" y="286">Text</text><text x="648" y="286">Required, one vendor for each</text></g>
-<g data-at="d3" data-fx="fade"><text x="48" y="358">PONumber</text><text x="328" y="358">Whole number</text><text x="648" y="358">Primary key</text></g>
-<g data-at="d3+0.5" data-fx="fade"><text x="48" y="430">VendorID</text><text x="328" y="430">Whole number</text><text x="648" y="430">Must be an approved vendor</text></g>
-<g data-at="d3+1" data-fx="fade"><text x="48" y="502">BuyerID</text><text x="328" y="502">Whole number</text><text x="648" y="502">The buyer's employee number</text></g></g>
-<g data-at="meta" data-fx="fade"><text x="1310" y="200" font-weight="500">Metadata</text><text x="1310" y="252" class="ax">Data about data</text></g>
+# It has __@ti1 a rule for every field__
+table Field | <Type | <Rule
+- @d1 Quantity | <@d1b __@d1c Whole number__ | <@d1d __@d1e More than zero__
+- @d2 Tax ID | <@d2 Text | <@d2b __@d2c Required__, and __@d2e one vendor for each__
+- @d3 Order number | <@d3 Whole number | <@d3 Primary key
+- @d3 Vendor | <@d3 Whole number | <@d3 Must be an approved vendor
+text @meta __@meta2* Metadata__: data about your data
 --- @two
-# A list that nobody updates stops being true
-[left 56]
-image two-kinds 1:1 w=430
+# Can you __@ti2 trust it__?
+buckets
+- @act __@act2* Active__ ;; Built into the database
+  - @act3 It changes __@act4 when the database does__
+- @pas __@pas2=yellow* Passive__ ;; A document that somebody types
+  - @pas3 It's only as good as __@pas4=yellow the last update__
+--- @ent
+# What __@ti3 one entry__ tells you
+[left 42]
+image dictionary-of-fields 1:1 w=470
 [right]
-list plain
-- @act Active ;; Built into the database, so it keeps up
-- @pas Passive ;; A document that somebody has to update
+list plain tight
+- @en1 __@en1b The name__, and what it means
+- @en2 __@en2b The type and size__, and the values allowed
+- @en3 Is it __@en3b a key__?
+- @en4 __@en4b Where__ the data comes from
+- @en5 __@en5b Who owns it__
 ```
 
-Polar has a data dictionary. It says what each field means, what kind of value goes in it, and what the rules are. [d1] A quantity is a whole number, and it's more than zero. [d2] Every vendor has a tax ID, and no two vendors have the same one. [d3] And so on, for every field there is. [meta] It's data about your data, and that's called metadata. [two] So can you trust it? That depends on where it comes from. [act] If it's built into the database, it changes when the database does. That's an active dictionary. [pas] If it's a document that somebody types, it's called passive, and it's only as good as the last person who updated it.
+Polar has a data dictionary. It says what each field means, what kind of value goes in it, and [ti1] what the rules are. [d1] A quantity is [d1b] [d1c] a whole number, and it's [d1d] [d1e] more than zero. [d2] [d2b] Every vendor [d2c] has a tax ID, and [d2e] no two vendors have the same one. [d3] And so on, for every field there is. [meta] It's data about your data, and that's called [meta2] metadata. [two] So can you [ti2] trust it? That depends on where it comes from. [act] If it's built into the database, [act3] it changes [act4] when the database does. That's [act2] an active dictionary. [pas] If it's a document that somebody types, it's called [pas2] passive, [pas3] and it's only as good as [pas4] the last person who updated it. [pause 0.8] [ent] So what should you find in [ti3] one entry? [en1] You'd see [en1b] the field's name, and what it means. [en2] You'd see [en2b] its type and its size, and which values are allowed. [en3] Is it [en3b] a key? [en4] [en4b] Where does the data come from? [en5] And [en5b] who owns it, so that you know who to ask?
 
 ## Three things to compare (three)
 
 ```screen
-# Compare the rules, the checks, and the rows
-svg h=620
-<g data-at="n1" data-fx="fade"><icon name="file-text" x="840" y="0" size="96" /><text x="840" y="156" text-anchor="middle" font-weight="500">Dictionary</text><text x="840" y="206" text-anchor="middle" class="ax">What it should be</text></g>
-<g data-at="n2" data-fx="fade"><icon name="shield-check" x="260" y="380" size="96" /><text x="260" y="536" text-anchor="middle" font-weight="500">Schema</text><text x="260" y="586" text-anchor="middle" class="ax">What the database checks</text></g>
-<g data-at="n3" data-fx="fade"><icon name="table-2" x="1420" y="380" size="96" /><text x="1420" y="536" text-anchor="middle" font-weight="500">Rows</text><text x="1420" y="586" text-anchor="middle" class="ax">What's in there</text></g>
-<path data-at="e1" data-fx="draw" data-d="0.6" d="M660 210L380 372" fill="none" stroke="var(--road)" stroke-width="5" pathLength="1000" style="stroke-dasharray:1000 1000" /><path data-at="e2" data-fx="draw" data-d="0.6" d="M1020 210L1300 372" fill="none" stroke="var(--road)" stroke-width="5" pathLength="1000" style="stroke-dasharray:1000 1000" /><path data-at="e3" data-fx="draw" data-d="0.6" d="M400 430H1280" fill="none" stroke="var(--road)" stroke-width="5" pathLength="1000" style="stroke-dasharray:1000 1000" />
-<g data-at="e1" data-fx="fade"><text x="470" y="262" text-anchor="end">Nobody checks it</text></g><g data-at="e2" data-fx="fade"><text x="1210" y="262">It's already gone wrong</text></g><g data-at="e3" data-fx="fade"><text x="840" y="482" text-anchor="middle">The rule was off</text></g>
+# __@ti1 Three things__ to compare
+cards h=230
+- @n1 ![dictionary-of-fields] Dictionary ;; What it __@n1b should be__
+- @n2 ![control-panel] Schema ;; What the database // __@n2b really checks__
+- @n3 ![filing-cabinet] Rows ;; What's __@n3b in there__
+--- @e1
+# What each __@ti2 mismatch__ tells you
+table What you find | <What it means
+- @e1 A rule __@e1b only in the dictionary__ | <@e1c __@e1d=yellow* Nobody checks it__
+- @e2 A row breaks __@e2b the dictionary__ | <@e2c __@e2d=yellow* It's already wrong__
+- @e3 A row breaks __@e3b the schema__ | <@e3c __@e3d=yellow* The rule was off__
+--- @ck
+# __@ti3 Five things__ to check in each table
+[left 38]
+image checklist 1:1 w=430
+[right]
+list numbers
+- @k1 Does it have __@k1b a key__?
+- @k2 Do its links __@k2b point to something__?
+- @k3 Are its __@k3b values allowed__?
+- @k4 Does it __@k4b match the dictionary__?
+- @k5 Is anything __@k5b written down twice__?
 ```
 
-So how do you use it? You've got three things to compare. [n1] The dictionary says what the data should be. [n2] The schema is the design of the database, so it shows you what the database really checks. [n3] And the rows are what's in there. [e1] If a rule's in the dictionary and it isn't in the schema, then nobody's checking it. [e2] If a row breaks a rule in the dictionary, it's already gone wrong. [e3] And if a row breaks a rule that is in the schema, then the rule wasn't on yet, or somebody had turned it off.
+So how do you use it? You've got [ti1] three things to compare. [n1] The dictionary says what the data [n1b] should be. [n2] The schema is the design of the database, so it shows you what the database [n2b] really checks. [n3] And the rows are [n3b] what's in there. [e1] If a rule's in the dictionary and it [e1b] isn't in the schema, [ti2] [e1c] then [e1d] nobody's checking it. [e2] If a row breaks a rule [e2b] in the dictionary, [e2c] [e2d] it's already gone wrong. [e3] And if a row breaks a rule that [e3b] is in the schema, [e3c] then the rule wasn't on yet, or [e3d] somebody had turned it off. [pause 0.8] [ck] So for each table, there are [ti3] five things to check. [k1] Does it have [k1b] a key? [k2] Do its links [k2b] point to something? [k3] Are its [k3b] values allowed? [k4] Does it [k4b] match the dictionary? [k5] And is anything [k5b] written down twice? Polar's database has trouble with every one of them.
 
 ## What got past it (orders)
 
 ```screen
-# Nobody told the database what a quantity is
-svg h=640
-<rect x="0" y="0" width="920" height="104" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="q1" data-fx="sweep" data-hide="1" x="275" y="52.4" width="264.7" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="65" class="ax">Quantity</text><g data-at="q1" data-fx="fade"><text x="280" y="65">More than zero</text></g></g>
-<rect x="0" y="144" width="920" height="398" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="q2" data-fx="sweep" data-hide="1" x="807.8" y="491.4" width="77.2" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="212" class="ax">PONumber</text><text x="280" y="212" class="ax">Item</text><text x="880" y="212" text-anchor="end" class="ax">Quantity</text><path class="gr" d="M40 234H880" />
-<text x="40" y="288">7001</text><text x="280" y="288">Paper</text><text x="880" y="288" text-anchor="end">200</text>
-<text x="40" y="360">7004</text><text x="280" y="360">Consulting</text><text x="880" y="360" text-anchor="end">40</text>
-<text x="40" y="432">7005</text><text x="280" y="432">Boxes</text><text x="880" y="432" text-anchor="end">4,000</text>
-<text x="40" y="504">7005</text><text x="280" y="504">Boxes</text><text x="880" y="504" text-anchor="end">-300</text></g>
-<g data-at="q3" data-fx="fade"><text x="1000" y="65" font-weight="500">The database doesn't check</text><text x="1000" y="117" class="ax">Nobody told it to</text></g>
-<g data-at="q4" data-fx="fade"><text x="1000" y="250" font-weight="500">A $16,000 order went out</text><text x="1000" y="302" class="ax">The manager never saw it</text></g>
-<g data-at="q5" data-fx="fade"><text x="1000" y="435" font-weight="500">Domain integrity</text><text x="1000" y="487" class="ax">The values a field can hold</text></g>
+# Start with __@ti1 the boxes__
+table Quantity | <What it says
+- @q1 The dictionary | <@q1 __@q1b More than zero__
+- @q2 The row | <@q2 __@q2b=yellow -300__
+- @q3 The schema | <@q3 __@q3b=yellow* No rule__, so it never checked
+--- @may
+# __@ti2 Nobody knows yet__ why it's there
+[left 38]
+image shrug 1:1 w=430
+[right]
+list plain
+- @my1 Was it __@my1b a return__, typed in the wrong place?
+- @my2 Or did somebody want to __@my2b=yellow stay under $15,000__?
+- @q4 The manager __@q4b=yellow never saw__ a $16,000 order
+- @q5 __@q5b* Domain integrity__ ;; A bad value in a field
 --- @s2
-# Order 7003 went to two different vendors
-svg h=640
-<rect x="0" y="0" width="920" height="104" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="t1" data-fx="sweep" data-hide="1" x="275" y="52.4" width="218.1" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="65" class="ax">PONumber</text><g data-at="t1" data-fx="fade"><text x="280" y="65">Primary key</text></g></g>
-<rect x="0" y="144" width="920" height="492" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="t2" data-fx="sweep" data-hide="1" x="35" y="399.4" width="84.7" height="14.8" fill="var(--marker)" /><rect data-at="t2" data-fx="sweep" data-hide="1" x="35" y="461.4" width="84.7" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="212" class="ax">PONumber</text><text x="280" y="212" class="ax">VendorID</text><text x="486" y="212" class="ax">BuyerID</text><text x="668" y="212" class="ax">BuyerName</text><path class="gr" d="M40 234H880" />
-<text x="40" y="288">7001</text><text x="280" y="288">210</text><text x="486" y="288">31</text><text x="668" y="288">Dana Cole</text>
-<text x="40" y="350">7002</text><text x="280" y="350">220</text><text x="486" y="350">32</text><text x="668" y="350">Sam Ortiz</text>
-<text x="40" y="412">7003</text><text x="280" y="412">230</text><text x="486" y="412">31</text><text x="668" y="412">Dana Cole</text>
-<text x="40" y="474">7003</text><text x="280" y="474">220</text><text x="486" y="474">32</text><text x="668" y="474">Sam Ortiz</text>
-<text x="40" y="536">7004</text><text x="280" y="536">260</text><text x="486" y="536">31</text><text x="668" y="536">D. Cole</text>
-<text x="40" y="598">7005</text><text x="280" y="598">240</text><text x="486" y="598">32</text><text x="668" y="598">Sam Ortiz</text></g>
-<g data-at="t3" data-fx="fade"><text x="1000" y="65" font-weight="500">Two orders, one number</text><text x="1000" y="117" class="ax">A bill for 7003 could be</text><text x="1000" y="169" class="ax">matched to the wrong one</text></g>
-<g data-at="t4" data-fx="fade"><text x="1000" y="300" font-weight="500">Entity integrity</text><text x="1000" y="352" class="ax">The key is never repeated</text></g>
+# __@ti3=yellow One order number__, two vendors
+table Order | <Vendor | <The item
+- @t0 7002 | <@t0 Glacier Freight | <@t0 Freight
+- @t0 __@t2=yellow 7003__ | <@t0 __@t2b=yellow Tundra Supply__ | <@t0 Labels
+- @t0 __@t2=yellow 7003__ | <@t0 __@t2b=yellow Glacier Freight__ | <@t0 Labels
+text @t3 A bill for 7003 could go to __@t3b=yellow the wrong order__
+text @t4 __@t4b* Entity integrity__: the key can't repeat
 --- @s3
-# Order 7004 went to a vendor who isn't on the list
-svg h=640
-<rect x="0" y="0" width="920" height="104" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="g1" data-fx="sweep" data-hide="1" x="275" y="52.4" width="490.7" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="65" class="ax">VendorID</text><g data-at="g1" data-fx="fade"><text x="280" y="65">Must be an approved vendor</text></g></g>
-<rect x="0" y="144" width="920" height="492" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="g2" data-fx="sweep" data-hide="1" x="275" y="523.4" width="66" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="212" class="ax">PONumber</text><text x="280" y="212" class="ax">VendorID</text><text x="486" y="212" class="ax">BuyerID</text><text x="668" y="212" class="ax">BuyerName</text><path class="gr" d="M40 234H880" />
-<text x="40" y="288">7001</text><text x="280" y="288">210</text><text x="486" y="288">31</text><text x="668" y="288">Dana Cole</text>
-<text x="40" y="350">7002</text><text x="280" y="350">220</text><text x="486" y="350">32</text><text x="668" y="350">Sam Ortiz</text>
-<text x="40" y="412">7003</text><text x="280" y="412">230</text><text x="486" y="412">31</text><text x="668" y="412">Dana Cole</text>
-<text x="40" y="474">7003</text><text x="280" y="474">220</text><text x="486" y="474">32</text><text x="668" y="474">Sam Ortiz</text>
-<text x="40" y="536">7004</text><text x="280" y="536">260</text><text x="486" y="536">31</text><text x="668" y="536">D. Cole</text>
-<text x="40" y="598">7005</text><text x="280" y="598">240</text><text x="486" y="598">32</text><text x="668" y="598">Sam Ortiz</text></g>
-<g data-at="g3" data-fx="fade"><text x="1000" y="65" font-weight="500">The rule was turned off</text><text x="1000" y="117" class="ax">When the data was moved over</text></g>
-<g data-at="g4" data-fx="fade"><text x="1000" y="250" font-weight="500">$12,000 of consulting</text><text x="1000" y="302" class="ax">Don't pay it until you know</text><text x="1000" y="354" class="ax">who vendor 260 is</text></g>
-<g data-at="g5" data-fx="fade"><text x="1000" y="485" font-weight="500">Referential integrity</text><text x="1000" y="537" class="ax">The vendor has to exist</text></g>
+# Order 7004 went to __@ti4=yellow nobody on the list__
+[left 36]
+image consultant 1:1 w=420
+[right]
+table Approved vendors | <Name
+- @g1 __@g1b 210__ | <@g1 Arctic Paper Co.
+- @g1 __@g1b 220__ | <@g1 Glacier Freight
+- @g1 __@g1b 230__ | <@g1 Tundra Supply
+- @g1 __@g1b 240__ | <@g1 Tundra Supply Inc.
+text @g2 Order 7004 says __@g2b vendor 260__, and __@g2c=yellow there is none__
+--- @g3
+# The rule was there, and __@ti5=yellow somebody turned it off__
+[left 42]
+image misconfigured-gate 1:1 w=480
+[right]
+list plain
+- @g3b To __@g3c move the data over__, and it stayed off
+- @g6 $12,000 to a vendor that __@g6b=yellow nobody approved__ ;; A made-up vendor looks just like this
+- @g7 __@g7b=yellow Don't pay it__ until you know who it is
+- @g5 __@g5b* Referential integrity__ ;; The vendor has to exist
 ```
 
-Start with the boxes. [q1] The dictionary says more than zero. [q2] So negative 300 breaks the rule. [q3] But the schema doesn't have that rule, so the database never checked. Maybe it was a return, typed in the wrong place. Maybe somebody wanted to stay under $15,000. You don't know yet. [q4] But a $16,000 order went out, and the manager never saw it. [q5] A bad value in a field is a problem with domain integrity. [s2] Next, the order number. [t1] The dictionary says it's the primary key. [t2] But 7003 is here twice, for two vendors. [t3] So when a bill comes in for 7003, you could match it to the wrong order. [t4] That's entity integrity. [s3] Now the vendor. [g1] It has to be an approved one. [g2] But order 7004 went to vendor 260, and there's no vendor 260. [g3] This time, the schema did have the rule. Somebody turned it off to move the data over, and it never got turned back on. [g4] And the order's for $12,000 of consulting. A vendor that nobody approved is just what a made-up vendor looks like, so nobody should pay this until you know who it is. [g5] That's referential integrity.
+Start with [ti1] the boxes. [q1] The dictionary says [q1b] more than zero. [q2] So [q2b] negative 300 breaks the rule. [q3] But the schema [q3b] doesn't have that rule, so the database never checked. [may] [my1] Maybe it was [my1b] a return, typed in the wrong place. [my2] Maybe somebody wanted to [my2b] stay under $15,000. [ti2] You don't know yet. [q4] But a $16,000 order went out, and the manager [q4b] never saw it. [q5] A bad value in a field is a problem with [q5b] domain integrity. [s2] Next, [t0] the order number. The dictionary says it's the primary key. But [t2] 7003 is [ti3] here twice, [t2b] for two vendors. [t3] So when a bill comes in for 7003, you could match it to [t3b] the wrong order. [t4] That's [t4b] entity integrity. [s3] Now the vendor. [g1] It has to be [g1b] an approved one. [g2] But order 7004 went to [g2b] vendor 260, and [g2c] [ti4] there's no vendor 260. [g3] This time, the schema did have the rule. [ti5] Somebody turned it off [g3b] to [g3c] move the data over, and it never got turned back on. [g6] And the order's for $12,000 of consulting. A vendor that [g6b] nobody approved is just what a made-up vendor looks like, [g7] so [g7b] nobody should pay this until you know who it is. [g5] That's [g5b] referential integrity.
 
 ## A total that doesn't agree (gap)
 
 ```screen
-# One total, and two mistakes hiding in it
-[left 68]
+# Two totals that __@ti1=yellow should be the same__
+table The same orders, added up twice | Total
+- @b1 Every line on every order | @b1 ((@b1b $34,000))
+- @rp The report by vendor | @rp __@rp2=yellow 22,400__
+- @df (total) Missing | @df ((@df2 $11,600))
+text @nl There's __@nl2=yellow nothing on the list__ for $11,600
+--- @br
+# It's __@ti2=yellow two mistakes__, not one
 bridge h=520 $
-- @b1 (start) All the order lines | 34,000
-- @b2 No vendor to list | -12,000
-- @b3 Listed twice | +400
-- @b4 (total) Report by vendor | 22,400
-[right]
-image sql-table-join 1:1 w=370
+- @br (start) Every line | 34,000
+- @b2 Order 7004, // no vendor | -12,000
+- @b3 Order 7003, // twice | +400
+- @b4 (total) Report by // vendor | 22,400
 ```
 
-Those last two do something else. [b1] Add up every line on every order, and you get $34,000. But if you ask for a report by vendor, it says $22,400. That's $11,600 less, and there's nothing on the list for $11,600. Where did it go? [b2] The report leaves out the $12,000, because it doesn't have a vendor to put it under. [b3] And it counts $400 of labels twice, because order 7003 has two vendors. [b4] So when a report doesn't agree with the lines, don't look for one mistake.
+Those last two do something else. [b1] Add up every line on every order, and you get [b1b] $34,000. [rp] But if you ask for a report by vendor, [ti1] it says [rp2] $22,400. [df] That's [df2] $11,600 less, [nl] and there's [nl2] nothing on the list for $11,600. [br] Where did it go? [b2] The report leaves out the $12,000, because it doesn't have a vendor to put it under. [b3] And it counts $400 of labels twice, because order 7003 has two vendors. [b4] So when a report doesn't agree with the lines, [ti2] don't look for one mistake.
 
 ## Three more (more)
 
 ```screen
-# One buyer has two names
-svg h=640
-<rect x="0" y="0" width="920" height="104" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="u1" data-fx="sweep" data-hide="1" x="275" y="52.4" width="521.6" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="65" class="ax">BuyerID</text><g data-at="u1" data-fx="fade"><text x="280" y="65">The buyer's employee number</text></g></g>
-<rect x="0" y="144" width="920" height="492" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="u2" data-fx="sweep" data-hide="1" x="663" y="275.4" width="179.6" height="14.8" fill="var(--marker)" /><rect data-at="u2" data-fx="sweep" data-hide="1" x="663" y="399.4" width="179.6" height="14.8" fill="var(--marker)" /><rect data-at="u2" data-fx="sweep" data-hide="1" x="663" y="523.4" width="129.1" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="212" class="ax">PONumber</text><text x="280" y="212" class="ax">VendorID</text><text x="486" y="212" class="ax">BuyerID</text><text x="668" y="212" class="ax">BuyerName</text><path class="gr" d="M40 234H880" />
-<text x="40" y="288">7001</text><text x="280" y="288">210</text><text x="486" y="288">31</text><text x="668" y="288">Dana Cole</text>
-<text x="40" y="350">7002</text><text x="280" y="350">220</text><text x="486" y="350">32</text><text x="668" y="350">Sam Ortiz</text>
-<text x="40" y="412">7003</text><text x="280" y="412">230</text><text x="486" y="412">31</text><text x="668" y="412">Dana Cole</text>
-<text x="40" y="474">7003</text><text x="280" y="474">220</text><text x="486" y="474">32</text><text x="668" y="474">Sam Ortiz</text>
-<text x="40" y="536">7004</text><text x="280" y="536">260</text><text x="486" y="536">31</text><text x="668" y="536">D. Cole</text>
-<text x="40" y="598">7005</text><text x="280" y="598">240</text><text x="486" y="598">32</text><text x="668" y="598">Sam Ortiz</text></g>
-<g data-at="u3" data-fx="fade"><text x="1000" y="65" font-weight="500">Search for Dana Cole</text><text x="1000" y="117" class="ax">And you'd miss order 7004</text></g>
-<g data-at="u4" data-fx="fade"><text x="1000" y="250" font-weight="500">Third normal form</text><text x="1000" y="302" class="ax">The name goes with the buyer,</text><text x="1000" y="354" class="ax">not with the order</text></g>
+# One buyer has __@ti1=yellow two names__
+[left 32]
+image same-buyer-two-names 1:1 w=380
+[right]
+table Order | <Buyer | <Buyer's name
+- @u1 7001 | <@u1 __@u1b 31__ | <@u1c __@u2 Dana Cole__
+- @u1 7003 | <@u1 __@u1b 31__ | <@u1c __@u2 Dana Cole__
+- @u1 7004 | <@u1 __@u1b 31__ | <@u1c __@u2b=yellow D. Cole__
+text @u3 Search for Dana Cole, and you'd __@u3b=yellow miss the $12,000 order__
+text @u4 __@u4b* Third normal form__: the name goes with the buyer
 --- @s5
-# One company is in the list twice
-svg h=650
-<rect x="0" y="0" width="920" height="104" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="v1" data-fx="sweep" data-hide="1" x="275" y="52.4" width="518.8" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="65" class="ax">TaxID</text><g data-at="v1" data-fx="fade"><text x="280" y="65">Required, one vendor for each</text></g></g>
-<rect x="0" y="160" width="700" height="316" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><rect data-at="v2" data-fx="sweep" data-hide="1" x="469.8" y="355.4" width="189.2" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="46" y="228" class="ax">Vendor 230</text><text x="46" y="284" font-weight="500">Tundra Supply</text><path class="gr" d="M46 314H654" /><text x="46" y="368">TaxID</text><text x="654" y="368" text-anchor="end">36-5550001</text></g><g data-at="v3" data-fx="fade"><g style="font-family:'Source Serif 4',serif"><text x="46" y="436">Bank account</text><text x="654" y="436" text-anchor="end">3003-41</text></g></g>
-<rect x="980" y="160" width="700" height="316" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><rect data-at="v2" data-fx="sweep" data-hide="1" x="1449.8" y="355.4" width="189.2" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="1026" y="228" class="ax">Vendor 240</text><text x="1026" y="284" font-weight="500">Tundra Supply Inc.</text><path class="gr" d="M1026 314H1634" /><text x="1026" y="368">TaxID</text><text x="1634" y="368" text-anchor="end">36-5550001</text></g><g data-at="v3" data-fx="fade"><g style="font-family:'Source Serif 4',serif"><text x="1026" y="436">Bank account</text><text x="1634" y="436" text-anchor="end">5005-63</text></g></g>
-<g data-at="v4" data-fx="fade"><text x="0" y="568" font-weight="500">The same bill could be paid twice</text><text x="0" y="620" class="ax">Once to each account</text></g><g data-at="v5" data-fx="fade"><text x="980" y="568" font-weight="500">Order 7005 went here</text><text x="980" y="620" class="ax">4,000 boxes, less 300</text></g>
+# One company, __@ti2=yellow twice on the list__
+table Vendor | <Name | <Tax ID | <Bank account
+- @v1 230 | <@v1 Tundra Supply | <@v1 __@v2=yellow 36-5550001__ | <@v1 __@v3=yellow 3003-41__
+- @v1 240 | <@v1 Tundra Supply Inc. | <@v1 __@v2=yellow 36-5550001__ | <@v1 __@v3=yellow 5005-63__
+text @v4 The same bill could be __@v4b=yellow paid twice__
+text @v5 The boxes came from __@v5b=yellow vendor 240__
 --- @s6
-# Two columns hold the same kind of thing
-svg h=600
-<rect x="0" y="0" width="920" height="486" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="w1" data-fx="sweep" data-hide="1" x="265" y="353.4" width="133.2" height="14.8" fill="var(--marker)" /><rect data-at="w1" data-fx="sweep" data-hide="1" x="575" y="353.4" width="133.2" height="14.8" fill="var(--marker)" /><g style="font-family:'Source Serif 4',serif"><text x="40" y="68" font-weight="500">Vendors</text><text x="40" y="138" class="ax">VendorID</text><text x="270" y="138" class="ax">BankAccount1</text><text x="580" y="138" class="ax">BankAccount2</text><path class="gr" d="M40 160H880" />
-<text x="40" y="214">210</text><text x="270" y="214">1001-22</text>
-<text x="40" y="290">220</text><text x="270" y="290">2002-35</text>
-<text x="40" y="366">230</text><text x="270" y="366">3003-41</text><text x="580" y="366">4004-58</text>
-<text x="40" y="442">240</text><text x="270" y="442">5005-63</text></g>
-<g data-at="w2" data-fx="fade"><text x="1000" y="68" font-weight="500">What about a third account?</text><text x="1000" y="120" class="ax">There's no place for it</text></g><g data-at="w3" data-fx="fade"><text x="1000" y="230" font-weight="500">Search one column</text><text x="1000" y="282" class="ax">And you'd miss 4004-58</text></g><g data-at="w4" data-fx="fade"><text x="1000" y="392" font-weight="500">First normal form</text><text x="1000" y="444" class="ax">Two of the same thing in a row</text></g>
+# Two columns hold __@ti3=yellow the same kind of thing__
+table Vendor | <Bank account 1 | <Bank account 2
+- @w1 210 | <@w1 __@w3b 1001-22__ | <@w1
+- @w1 220 | <@w1 __@w3b 2002-35__ | <@w1
+- @w1 230 | <@w1 __@w3b 3003-41__ | <@w1 __@w3c=yellow 4004-58__
+- @w1 240 | <@w1 __@w3b 5005-63__ | <@w1
+text @w2 Where does __@w2b=yellow a third account__ go?
+text @w4 __@w4b* First normal form__: no repeating groups
 ```
 
-There are three more. [u1] Each order has the buyer's number, and that's all it needs. But it has the name, too. [u2] So buyer 31 is Dana Cole on two orders, and D. Cole on the third. [u3] And which one's the third? It's the $12,000 one. So if you looked up everything that Dana Cole bought, you'd miss it. [u4] The name goes with the buyer, and not with the order. That's third normal form. [s5] Now the tax ID. [v1] There should be one vendor for each. [v2] But these two have the same one, [v3] and different bank accounts. [v4] So the same bill could get paid twice, once to each. [v5] And look who got the order for the boxes. [s6] And here's the last one. [w1] The vendor table has two columns for bank accounts. [w2] So what do you do with a third one? [w3] And if you're checking whether a vendor shares an account with an employee, it's easy to check the first column and forget the second. [w4] That breaks first normal form.
+There are three more. [u1] Each order has [u1b] the buyer's number, and that's all it needs. [u1c] But it has the name, too. So [ti1] buyer 31 is [u2] Dana Cole on two orders, and [u2b] D. Cole on the third. [u3] And which one's the third? It's [u3b] the $12,000 one. So if you looked up everything that Dana Cole bought, you'd miss it. [u4] The name goes with the buyer, and not with the order. That's [u4b] third normal form. [s5] Now the tax ID. [v1] There should be one vendor for each. But [ti2] these two have [v2] the same one, and [v3] different bank accounts. [v4] So the same bill could get paid [v4b] twice, once to each. [v5] And look [v5b] who got the order for the boxes. [s6] And here's the last one. [w1] The vendor table has [ti3] two columns for bank accounts. [w2] So what do you do with [w2b] a third one? And if you're checking whether a vendor shares an account with an employee, it's easy to check [w3b] the first column and [w3c] forget the second. [w4] That breaks [w4b] first normal form.
+
+## Two that only look wrong (okay)
+
+```screen
+# __@ti1 Two things__ that only look wrong
+table Order | Line | <Item | Unit cost
+- @y0 __@y1 7004__ | @y0 __@y1 1__ | <@y0 Consulting | @y0 $300
+- @y0 __@y1 7005__ | @y0 __@y1 1__ | <@y0 Boxes | @y0 4
+- @y0 __@y1 7005__ | @y0 __@y1 2__ | <@y0 Boxes | @y0 4
+text @y2 A key with two fields? __@y3 An order has many lines__, __@y2b* so that's fine__
+--- @y4
+# Why is there __@ti2 a cost on every line__?
+[left 38]
+image price-tag 1:1 w=430
+[right]
+list plain
+- @y5 It's __@y5b what Polar Inc. agreed to pay__ ;; On that order
+- @y6 The vendor may charge __@y6b more next month__
+- @y7 This order __@y7b* doesn't change__, so that's fine
+- @y8 Ask __@y8b what a field is about__
+```
+
+Before you write anything up, there are [ti1] two things here that only look wrong. [y0] This is the table of order lines. [y1] Its key has two fields, the order number and the line number. [y2] Is that a mistake? No. One order can have [y3] many lines, so [y2b] it takes both to name one. [y4] And there's [ti2] a unit cost on every line. Shouldn't that be written down once, in some other table? [y5] No, because [y5b] it's the price that Polar agreed to on that order. [y6] If the vendor charges [y6b] more next month, [y7] this order [y7b] doesn't change. [y8] So ask [y8b] what a field is about, before you say that it's in the wrong place.
 
 ## Fix the rows, then add the rule (fix)
 
 ```screen
-# Only one of the six needed the rows
-svg h=560
-<g data-at="five+0.00" data-fx="fade"><icon name="file-text" x="140" y="60" size="120" /><text x="140" y="254" text-anchor="middle">Quantity</text></g>
-<g data-at="five+0.25" data-fx="fade"><icon name="file-text" x="420" y="60" size="120" /><text x="420" y="254" text-anchor="middle">PO number</text></g>
-<g data-at="five+0.50" data-fx="fade"><icon name="file-text" x="700" y="60" size="120" /><text x="700" y="254" text-anchor="middle">Buyer's name</text></g>
-<g data-at="five+0.75" data-fx="fade"><icon name="file-text" x="980" y="60" size="120" /><text x="980" y="254" text-anchor="middle">Tax ID</text></g>
-<g data-at="five+1.00" data-fx="fade"><icon name="file-text" x="1260" y="60" size="120" /><text x="1260" y="254" text-anchor="middle">Bank accounts</text></g>
-<g data-at="one" data-fx="fade"><icon name="table-2" x="1540" y="60" size="120" class="green" /><text x="1540" y="254" text-anchor="middle">Vendor 260</text></g>
-<g data-at="five+1.5" data-fx="fade"><path d="M10 310H1390" stroke="var(--road)" stroke-width="4" /><text x="700" y="384" text-anchor="middle" font-weight="500">The dictionary and the schema show you these</text></g><g data-at="one+0.8" data-fx="fade"><text x="1540" y="384" text-anchor="middle" font-weight="500">Takes the rows</text><path d="M1430 310H1650" stroke="var(--green)" stroke-width="4" /></g>
+# You could find __@ti1 five without one row__
+buckets
+- @five __@five3 Dictionary and schema__
+  - @five The quantity
+  - @five The order number
+  - @five The buyer's name
+  - @five The tax ID
+  - @five The bank accounts
+- @one __@one3=yellow* Only the rows__
+  - @one2 Vendor 260
 --- @do
-# Fix the rows first, or the rule won't go in
-svg h=560
-<rect x="0" y="0" width="660" height="334" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif"><text x="40" y="68" font-weight="500">Vendors</text><text x="40" y="138" class="ax">VendorID</text><text x="620" y="138" text-anchor="end" class="ax">TaxID</text><path class="gr" d="M40 160H620" />
-<text x="40" y="214">230</text><text x="620" y="214" text-anchor="end">36-5550001</text>
-<text x="40" y="290">240</text><text x="620" y="290" text-anchor="end">36-5550001</text></g>
-<g data-at="f1" data-fx="fade"><path d="M40 278H620" stroke="var(--quiet)" stroke-width="4" /></g>
-<g data-at="f1" data-fx="fade"><text x="760" y="68" class="ax">1</text><text x="820" y="68" font-weight="500">Fix the rows</text><text x="820" y="120" class="ax">Find the real account, and merge them</text></g>
-<g data-at="f2" data-fx="fade"><text x="760" y="230" class="ax">2</text><text x="820" y="230" font-weight="500">Add the rule</text><text x="820" y="282" class="ax">No two vendors share a tax ID</text></g>
-<g data-at="f3" data-fx="fade"><text x="0" y="440" font-weight="500">Rule first?</text><text x="420" y="440">The database won't take it while two vendors share one</text></g>
-<g data-at="f4" data-fx="fade"><text x="0" y="510" font-weight="500">Change the dictionary?</text><text x="420" y="510">That makes the mistake official</text></g>
+# Fix __@ti2 the rows first__
+[left 42]
+image pen-change 1:1 w=470
+[right]
+list numbers
+- @f1 __@f1b Fix the rows__ ;; @f1c Find the real account, and make two vendors one
+- @f2 __@f2b* Then add the rule__ ;; No two vendors can share a tax ID
+text @f3 The database __@f3b=yellow won't take the rule__ while two still share one
+--- @f4
+# Don't __@ti3=yellow change the dictionary__
+[left 42]
+image dictionary-of-fields 1:1 w=470
+[right]
+list plain
+- (x@f5) @f5 Change the rule to fit the rows ;; That makes __@f5b=yellow the mistake official__
+- (v@f6) @f6 __@f6b* Fix the rows__ to fit the rule
 ```
 
-That's six. And you know what's strange? [five] You could've found five of them without looking at a single row. You just read the dictionary and the schema, side by side. [one] The vendor who wasn't there is the only one that takes the rows, because on paper, that rule was fine. [do] So how do you fix one of these? [f1] First, you fix the rows. Find out which bank account is real, and make those two vendors one. [f2] Then you add the rule, so it can't happen again. [f3] It has to go in that order. If two vendors still share a tax ID, the database won't take a rule that says they can't. [f4] And you don't fix it by changing the dictionary. The rule wasn't what's wrong.
+That's six. And you know what's strange? [five] You could've found [ti1] five of them without looking at a single row. You just read [five3] the dictionary and the schema, side by side. [one] The vendor who wasn't there is [one2] [one3] the only one that takes the rows, because on paper, that rule was fine. [do] So how do you fix one of these? [f1] First, [ti2] you [f1b] fix the rows. [f1c] Find out which bank account is real, and make those two vendors one. [f2] Then you [f2b] add the rule, so it can't happen again. [f3] It has to go in that order. If two vendors still share a tax ID, the database [f3b] won't take a rule that says they can't. [f4] And you don't fix it by [ti3] [f5] changing the dictionary. [f5b] The rule wasn't [f6] [f6b] what's wrong.
 
 ## What to write down (recap)
 
 ```screen
-# Four things to say about each one
-[left 66]
+# __@ti1 Four things__ to say about each one
 recap
-- @p1 What's the rule? | One vendor for each tax ID
-- @p2 What could go wrong? | The same bill gets paid twice
-- @p3 Has it happened? | Two vendors share one already
-- @p4 What's the fix? | Merge them, then add the rule
-[right]
-image data-center 1:1 w=360
+- @p1 :book-open: The rule | @p1b __@p1c* One vendor__ for each tax ID
+- @p2 :triangle-alert: The risk | @p2b A bill __@p2c=yellow* paid twice__
+- @p3 :table: The evidence | @p3b __@p3c* Two vendors__ share one
+- @p4 :wrench: The fix | @p4b Merge them, __@p4c* then add the rule__
 ```
 
-So for each thing you find, say four things. [p1] What's the rule? [p2] What could go wrong if nobody follows it? [p3] Has it happened already? That's what the rows are for. [p4] And how do you fix it? The rows first, and then the rule.
+So for each thing you find, say [ti1] four things. [p1] What's [p1b] [p1c] the rule? [p2] What could go wrong [p2b] [p2c] if nobody follows it? [p3] Has it [p3b] happened already? [p3c] That's what the rows are for. [p4] And how do you [p4b] fix it? [p4c] The rows first, and then the rule.
 
 ## Where to go next (outro)
 
-[links] So the dictionary says what should be there, and the rows tell you what is. Look at both. [next] In the next video, we'll go back to Bear Co., and ask its database a question in the language that databases use. And you'll see why the first line you read is nearly the last one to run.
+[links] So the dictionary says what should be there, and the rows tell you what is. Look at both. [next] In the next video, we'll go back to Bear Co., and ask its database some questions in the language that databases use. You'll start with a query that's just two lines long.

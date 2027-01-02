@@ -1352,6 +1352,8 @@ WHERE c.CustomerID IS NULL;
 
 Against Bear Co.'s data it returns invoice 5007 (customer 199, \$4,000), which proves that, whatever the schema says, the rule was not applied when that invoice was saved. Similar short queries test the other rules: `GROUP BY` the key with `HAVING COUNT(*) > 1` for duplicate keys, `IS NULL` for missing required values, and `SELECT DISTINCT` on a coded field to compare its values with the allowed list.
 
+Finding the orphan is half the work. The other half is finding out who the customer was. The order and the shipping papers behind invoice 5007 show who got the goods. If a clerk typed the wrong number, Bear Co. corrects CustomerID, and the invoice was good all along. If nobody got any goods, there was no sale, and accounts receivable and sales are both \$4,000 too high. Then Bear Co. turns the rule back on. The orphan has to be fixed first, because most databases refuse a rule that a saved row already breaks.
+
 <MultipleChoice id="MCQ-ISC-00179">
 
 Panda Industries' schema declares `CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID) ON DELETE RESTRICT` in its Invoices table. An auditor runs this query against the live data:

@@ -386,6 +386,31 @@ timeline 0..55
 
 </MultipleChoice>
 
+### A Second Example: Koala Inc.'s Repairs {/* #a-second-example-koala-incs-repairs */}
+
+Here are the same three steps on a smaller table. Koala Inc. fixes bikes, and it keeps one table with a row for each kind of part used on each repair. One repair can use several parts, and one part is used on many repairs, so it takes both RepairID and PartID to name a row, and together they are the key:
+
+| RepairID | PartID | QuantityUsed | PartName | Mechanic | PayRate |
+|---|---|---:|---|---|---:|
+| 71 | P4 | 2 | Brake pad | Fern | 30 |
+| 71 | P9 | 1 | Chain | Fern | 30 |
+| 72 | P9 | 1 | Chain | Reed | 28 |
+
+- **First normal form.** Every field holds one value, no group of fields repeats, and the key names each row, so the table is already in 1NF.
+- **Second normal form: does each field need the whole key?** QuantityUsed does, because how many brake pads were used depends on the repair and on the part. PartName needs only the PartID, so it moves to a Parts table. Mechanic and PayRate need only the RepairID, so they move to a Repairs table.
+- **Third normal form: does a field get there through another field?** In the new Repairs table, the repair determines the mechanic, and the mechanic determines the pay rate. So PayRate moves again, to a Mechanics table, and Mechanic stays in Repairs as a foreign key. (A real shop would give each mechanic a number, because two can share a name.)
+
+| Table | Primary key | Other fields | Rows |
+|---|---|---|---:|
+| RepairParts | RepairID, PartID | QuantityUsed | 3 |
+| Parts | PartID | PartName | 2 |
+| Repairs | RepairID | Mechanic (foreign key) | 2 |
+| Mechanics | Mechanic | PayRate | 2 |
+
+If Fern gets a raise, one row changes. In the first table, every row with a part that Fern ever used would have to change, and a missed one would leave Fern with two rates.
+
+The third step assumes that a pay rate belongs to the mechanic. If Koala needed to know what it paid for the work on each repair, the rate paid that day would be a fact about the repair, and it would stay there, as the price charged stays on an invoice line.
+
 ### When Denormalization Is Deliberate {/* #when-denormalization-is-deliberate */}
 
 **Denormalization** stores some data redundantly on purpose, usually to make reading faster. A data warehouse's star schema keeps each dimension in one wide table so that reports need fewer joins (the [Database Schemas](./data-management.md#database-schemas) section of Data Management compares star and snowflake designs). Because those tables are loaded by a controlled ETL process and are not edited by users, the anomalies that come from changing one fact in several places do not arise.

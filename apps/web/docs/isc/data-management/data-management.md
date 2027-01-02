@@ -411,6 +411,34 @@ A star schema puts measurements in a fact table and descriptions in dimension ta
 
 </MultipleChoice>
 
+### Splitting a Sale into Facts and Dimensions {/* #splitting-a-sale-into-facts-and-dimensions */}
+
+One question decides where a value belongs: would anyone ever add it up? If so, it is a measurement, and it goes in the fact table. If not, it describes the event, and it goes in a dimension.
+
+**Example:** On March 14, Koala Inc., which sells bikes in 40 stores, sells 2 trail bikes to a customer named Juniper at its Denver store for \$1,200.
+
+| Value | Would you add it up? | Table |
+|---|---|---|
+| Quantity, 2 | Yes | Sales (fact) |
+| Amount, \$1,200 | Yes | Sales (fact) |
+| March 14, first quarter | No | Date (dimension) |
+| Juniper, in the West | No | Customer (dimension) |
+| Trail bike, in the Bikes category | No | Product (dimension) |
+| Denver | No | Store (dimension) |
+
+The fact row holds the two numbers and one key for each dimension. Its customer key is 88, for example, and row 88 of the customer table says that the customer is Juniper, in the West region.
+
+Every question is then answered the same way: choose the rows with the dimensions, and add up the facts. Suppose Koala wants its first-quarter sales in the West, and the fact table has these four sales, shown here with the region and the quarter that their keys lead to:
+
+| Customer | Region | Quarter | Amount |
+|---|---|---|---:|
+| Juniper | West | 1 | \$1,200 |
+| Fern | East | 1 | 90 |
+| Reed | West | 1 | 600 |
+| Reed | West | 2 | 30 |
+
+Two sales are both in the West and in the first quarter, so the answer is \$1,200 + \$600 = **\$1,800**. In SQL, that is a join from the fact table to each dimension the question uses, a `WHERE` on the dimensions' columns, and a `SUM` of the amount.
+
 ### The Grain of a Fact Table {/* #the-grain-of-a-fact-table */}
 
 Every fact table has a **grain**: the level of detail that one row represents. Polar Inc.'s sales fact table above has one row per sales line, the finest detail the sales system records. A fact table could instead hold one row per store per day, with each store's daily totals. The grain decides which questions the table can answer. A table can always be summed up to a coarser level (sales lines add up to daily store totals, and daily totals to monthly ones), but it can never be broken down below its grain. A row of daily store totals cannot say which customers bought or which products, because those details were summed away before loading, and the row has no customer or product key to join to a dimension.
