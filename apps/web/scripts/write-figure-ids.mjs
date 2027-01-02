@@ -18,7 +18,8 @@ import sidebars from "../sidebars.ts";
 const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
 
 // The chapters in the book's order, so that a run numbers new figures in it,
-// then the practice sets, whose explanations may have drawings too.
+// then the practice sets and the simulations, whose explanations may have
+// drawings too.
 const idsOf = (item) =>
   typeof item === "string" ? [item] : item.items ? item.items.flatMap(idsOf) : item.id ? [item.id] : [];
 const order = new Map(
@@ -27,9 +28,9 @@ const order = new Map(
     .map((id, place) => [id, place]),
 );
 const placeOf = (file) => order.get(file.replace(/\.mdx?$/, "")) ?? Infinity;
-const files = QUESTION_DIRS.flatMap((dir) =>
+const files = [...QUESTION_DIRS, "simulations"].flatMap((dir) =>
   readdirSync(join(ROOT, dir), { recursive: true })
-    .filter((file) => /\.mdx?$/.test(file))
+    .filter((file) => (dir === "simulations" ? /^\w+[\\/][\w-]+\.ts$/ : /\.mdx?$/).test(file))
     .sort()
     .sort((a, b) => (placeOf(a) === placeOf(b) ? 0 : placeOf(a) - placeOf(b)))
     .map((file) => ({ file, full: join(ROOT, dir, file) })),

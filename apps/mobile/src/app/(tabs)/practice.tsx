@@ -43,7 +43,7 @@ export default function Practice(): React.JSX.Element {
             onChange={(on) => changeSettings({ shuffleQuestions: on })}
           />
           <Switch
-            label="Include questions from the textbook"
+            label="Include textbook questions"
             on={textbook}
             onChange={(on) => changeSettings({ textbook: on })}
           />

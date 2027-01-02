@@ -3,14 +3,35 @@
    the page shares with the flashcards (src/components/ChapterPicker), and a
    session's page in the study view (SessionBook.tsx). */
 
-/* How to practice: a picture of each view, and the other choices beside
-   them. */
+/* How to practice: a picture of each view, and the other choices under them,
+   or beside them where the column has room for both. */
 .options {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 1.5rem 3rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
   align-items: center;
-  margin: 1.25rem 0 1.75rem;
+  margin: 0 0 1.75rem;
+}
+
+.options .views {
+  max-width: 26rem;
+}
+
+/* The second column is as wide as its longest row, so every label stays on one
+   line. */
+@container (min-width: 48rem) {
+  .options {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    gap: 1.5rem 2rem;
+  }
+
+  .options .segments label > span {
+    padding-inline: 0.5rem;
+  }
+}
+
+.options .settingLabel {
+  white-space: nowrap;
 }
 
 .views {
@@ -353,10 +374,6 @@
 }
 
 @media (max-width: 996px) {
-  .options {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .session {
     padding: 1.5rem 1rem 6rem;
   }

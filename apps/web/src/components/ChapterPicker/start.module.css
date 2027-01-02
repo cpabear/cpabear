@@ -1,0 +1,323 @@
+/* The two ways to start (StartPanel.tsx): a panel beside the chapters, and on a
+   window of 996px or less, a bar along its foot. The colors are the page's
+   (styles.module.css). */
+
+.panel {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 1.25rem);
+  border: 1px solid var(--pick-line);
+  border-radius: 0.875rem;
+  background: var(--cpab-page-background);
+}
+
+.way {
+  padding: 1.15rem 1.25rem 1.25rem;
+}
+
+.way + .way {
+  border-top: 1px solid var(--pick-line);
+}
+
+.head {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.title svg {
+  flex: none;
+  color: var(--cpab-link-accent);
+}
+
+.clear {
+  display: inline-flex;
+  flex: none;
+  gap: 0.25rem;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--pick-quiet);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 120ms;
+}
+
+@media (hover: hover) {
+  .clear:hover {
+    color: var(--ifm-font-color-base);
+  }
+}
+
+.list {
+  margin: 0.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  margin: 0;
+  padding: 0.15rem 0;
+}
+
+.detail {
+  margin: 0.35rem 0 0;
+  color: var(--pick-quiet);
+}
+
+.list + .detail {
+  margin-top: 0.6rem;
+}
+
+/* In the panel, whose list has the names, the line starts after them. */
+.detail::first-letter {
+  text-transform: uppercase;
+}
+
+.rest {
+  color: var(--pick-quiet);
+}
+
+/* The list says it, so its name is for screen readers alone. */
+.name {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.short {
+  display: none;
+}
+
+/* A quiet gray, but for the page's main button, in the same place and at the
+   same size. The light around the main one's edge is a square larger than the
+   edge it shows: clipped, it does not make a phone's page scroll sideways as it
+   passes the corner. */
+.button {
+  position: relative;
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  margin-top: 1rem;
+  padding: 0 1.1rem;
+  overflow: clip;
+  border-radius: 1.375rem;
+  background: color-mix(in srgb, var(--ifm-font-color-base) 7%, transparent);
+  color: var(--ifm-font-color-base);
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    background 200ms,
+    color 200ms;
+}
+
+.button svg {
+  flex: none;
+}
+
+.button[aria-disabled="true"] {
+  opacity: 0.5;
+}
+
+.main {
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-green);
+}
+
+@media (hover: hover) {
+  a.button:hover {
+    background: color-mix(in srgb, var(--ifm-font-color-base) 12%, transparent);
+    color: var(--ifm-font-color-base);
+    text-decoration: none;
+  }
+
+  a.main:hover {
+    background: color-mix(in srgb, var(--cpab-link-accent) 88%, #000000);
+    color: var(--cpab-on-green);
+  }
+}
+
+/* A setting over a button, such as Shuffle. */
+.setting {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.75rem;
+  cursor: pointer;
+}
+
+.setting svg {
+  flex: none;
+  color: var(--pick-quiet);
+}
+
+.setting > :last-child {
+  margin-left: auto;
+}
+
+/* The same one on the page, over the chapters, where the bar has no room for
+   it. */
+.setting.onPage {
+  display: none;
+}
+
+@media (max-width: 996px) {
+  .panel {
+    top: auto;
+    bottom: 0;
+    display: flex;
+    flex-direction: row-reverse;
+    margin-top: 2rem;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    border: 0;
+    border-radius: 0;
+  }
+
+  /* A hairline and a faint shadow along its top edge, over the chapters that
+     scroll under it. They span the window, not only the page's column: a border
+     image can paint past its box without making the page scroll sideways. */
+  .panel::before {
+    position: absolute;
+    right: 0;
+    bottom: 100%;
+    left: 0;
+    height: 0.5rem;
+    border-image: linear-gradient(to top, var(--pick-line) 1px, var(--pick-shadow) 1px, transparent) fill 0 / 0 / 0
+      100vmax;
+    content: "";
+    pointer-events: none;
+  }
+
+  /* What it opens, and the button beside it. */
+  .way {
+    display: flex;
+    flex: 1 1 0;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 0.75rem 0 0.75rem 1.25rem;
+  }
+
+  .way + .way {
+    padding: 0.75rem 1.25rem 0.75rem 0;
+    border-top: 0;
+    border-right: 1px solid var(--pick-line);
+  }
+
+  .text {
+    min-width: 0;
+  }
+
+  .head {
+    justify-content: flex-start;
+  }
+
+  .title {
+    gap: 0.4rem;
+    font-size: 0.9375rem;
+    line-height: 1.4;
+  }
+
+  /* Its x alone. */
+  .clear span,
+  .list,
+  .long,
+  .panel .setting {
+    display: none;
+  }
+
+  .short {
+    display: inline;
+  }
+
+  .name {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    white-space: normal;
+  }
+
+  .list + .detail,
+  .detail {
+    margin-top: 0.1rem;
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+
+  .button {
+    flex: none;
+    min-width: 7.25rem;
+    margin-top: 0;
+  }
+
+  /* The words beside a button say what its number counts. */
+  .noun {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .setting.onPage {
+    display: flex;
+    min-height: 2.75rem;
+    margin-top: 0;
+  }
+}
+
+/* One over the other, with the chapters' own start nearest to the thumb. */
+@media (max-width: 768px) {
+  .panel {
+    flex-direction: column-reverse;
+  }
+
+  .way {
+    flex: none;
+    padding: 0.55rem 0 0.6rem;
+  }
+
+  .way + .way {
+    padding: 0.6rem 0 0.55rem;
+    border-right: 0;
+    border-bottom: 1px solid var(--pick-line);
+  }
+}
+
+@media (max-width: 359px) {
+  .title {
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+
+  .beam {
+    display: none;
+  }
+}

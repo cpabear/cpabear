@@ -32,8 +32,8 @@ const TOPICS: Topic[] = [
           submitted.
         </p>
         <p>
-          Close practice test, at the top right, takes you back to the practice page. Your answers
-          are not kept.
+          Close practice test, at the top right, takes you back to the practice page, and the house
+          at the top left to the home page. Your answers are not kept.
         </p>
       </>
     ),

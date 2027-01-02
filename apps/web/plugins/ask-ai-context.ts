@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import path from "node:path";
 import { diagramId } from "./figure-ids";
 import type { FoundQuestion } from "./question-ids";
-import { DRAWINGS, drawingText } from "./remark-drawings";
+import { DRAWINGS } from "./remark-drawings";
 import type {
   AskAiChoice,
   AskAiPage,
@@ -10,6 +10,7 @@ import type {
   AskAiMeta,
 } from "@cpabear/core/ask-ai/protocol";
 import { questionShard } from "@cpabear/core/ask-ai/protocol";
+import { figureText } from "@cpabear/core/figure";
 import { FLASHCARD_PRESETS, PRESETS, SIMULATION_PRESETS } from "@cpabear/core/ask-ai/presets";
 import { cardChapter } from "@cpabear/core/flashcards/address";
 import {
@@ -123,7 +124,7 @@ export function cleanLines(
       } else if (marker[0] === fence[0] && marker.length >= fence.length) {
         fence = null;
         if (drawing) {
-          out.push(drawingText(drawing.join("\n")));
+          out.push(figureText(drawing.join("\n")));
           drawing = null;
           continue;
         }
@@ -179,7 +180,7 @@ export function parseMultipleChoice(lines: string[]): {
   const body = lines
     .filter((line) => !MCQ_OPEN.test(line) && !MCQ_CLOSE.test(line))
     .join("\n")
-    .replace(DRAWINGS, (_, source: string) => drawingText(source))
+    .replace(DRAWINGS, (_, source: string) => figureText(source))
     .split("\n");
   const stem: string[] = [];
   const explanation: string[] = [];

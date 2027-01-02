@@ -87,6 +87,26 @@ export function picksTitle<C extends Chapter>(catalog: Catalog<C>, picks: Pick<C
     : `${first.title} and ${plural(chapters.length - 1, "more chapter")}`;
 }
 
+/** What is picked, a line for each: "All of FAR", a part picked whole ("Assets
+ *  (all 8 chapters)"), or a chapter's title. With more than one exam section,
+ *  each line that is not a whole one starts with its section's code. */
+export function picksList<C extends Chapter>(catalog: Catalog<C>, picks: Pick<C>[]): string[] {
+  return picks.flatMap(({ exam, chapters, whole }) => {
+    const code = exam.toUpperCase();
+    if (whole) return [`All of ${code}`];
+    const uids = new Set(chapters.map((chapter) => chapter.uid));
+    const parts = catalog.find((section) => section.id === exam)?.parts ?? [];
+    return parts
+      .flatMap((part) => {
+        const own = part.chapters.filter(({ uid }) => uids.has(uid));
+        return own.length > 1 && own.length === part.chapters.length
+          ? [`${part.label} (all ${own.length} chapters)`]
+          : own.map(({ title }) => title);
+      })
+      .map((line) => (picks.length > 1 ? `${code}: ${line}` : line));
+  });
+}
+
 export const number = (n: number): string => n.toLocaleString("en-US");
 /** "1 chapter", "12 chapters". */
 export const plural = (n: number, one: string): string => `${number(n)} ${one}${n === 1 ? "" : "s"}`;

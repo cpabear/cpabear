@@ -2,8 +2,8 @@ import React from "react";
 import clsx from "clsx";
 import styles from "./styles.module.css";
 
-/** An on and off switch, on the practice pages and in the flashcards' dock. A
- *  label names it, around it or by its ID. */
+/** An on and off switch, on the practice and flashcards pages. A label names it,
+ *  around it or by its ID. */
 export default function Switch({
   id,
   on,

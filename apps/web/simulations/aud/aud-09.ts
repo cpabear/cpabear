@@ -1,5 +1,5 @@
 import type { TbsQuestion } from "@cpabear/core/simulation/types";
-import { cell, exhibit, grid, head, ol, p, picker } from "../build";
+import { cell, drawing, exhibit, grid, head, ol, p, picker } from "../build";
 
 // The home page's sample for AUD (src/components/Home/simulations.ts), which
 // is shorter than the others: it fits the preview there without scrolling.
@@ -66,7 +66,17 @@ export const simulations: TbsQuestion[] = [
           cell("4. Records destroyed"),
           opinion(
             "Disclaimer of opinion",
-            "Without evidence for most accounts, the possible effects are material and pervasive, so the auditor does not express an opinion.",
+            [
+              "Without evidence for most accounts, the possible effects are material and pervasive, so the auditor does not express an opinion.",
+              drawing(`
+id: FIG-AUD-01707
+# What is wrong, and how far it reaches
+text: A table for a material matter. A misstatement calls for a qualified opinion when it is not pervasive and an adverse opinion when it is. Missing evidence calls for a qualified opinion when the possible effects are not pervasive and a disclaimer when they are.
+table Material matter | Not pervasive | Pervasive
+- A misstatement | Qualified | Adverse
+- Missing evidence | Qualified | __Disclaimer__
+`),
+            ],
           ),
         ],
         [

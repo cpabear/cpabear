@@ -1,5 +1,5 @@
 import type { TbsQuestion } from "@cpabear/core/simulation/types";
-import { cell, exhibit, grid, head, p, picker, table } from "../build";
+import { cell, drawing, exhibit, grid, head, p, picker, table } from "../build";
 
 // The home page's sample for TCP (src/components/Home/simulations.ts), which
 // is shorter than the others: it fits the preview there without scrolling.
@@ -72,7 +72,21 @@ export const simulations: TbsQuestion[] = [
           cell("6. Trust for a sister"),
           gift(
             "Fully taxable",
-            "The sister has a future interest, which gets no annual exclusion, so all $15,000 is taxable.",
+            [
+              "The sister has a future interest, which gets no annual exclusion, so all $15,000 is taxable.",
+              drawing(`
+id: FIG-TCP-01151
+# The smallest of three gifts is the one taxed in full
+text: Three bars. The nephew's $19,000 is all covered by the annual exclusion. Of the friend's $25,000, the exclusion covers $19,000 and $6,000 is taxable. All $15,000 of the trust for a sister is taxable, since a future interest gets no exclusion.
+stack max=25000 The nephew: $19,000
+- gray 19000 $19,000 ;; Annual exclusion
+stack max=25000 The friend: $25,000
+- gray 19000 $19,000 ;; Annual exclusion
+- green 6000 $6,000 ;; Taxable
+stack max=25000 The trust for a sister: $15,000
+- green 15000 $15,000 ;; Taxable, with no exclusion
+`),
+            ],
           ),
         ],
       ]),

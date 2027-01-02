@@ -198,7 +198,6 @@ The exam view of a practice set or session (`src/components/Exam`) is light in b
 |---|---|---|
 | Teal | `#043a4e` | The ribbon, window title bars, icons, and links |
 | Orange | `#d5440b` | Try again, the current question number, and the card's left edge |
-| Green | `#008040` | Close practice test |
 | Red | `#b94a48` | A wrong response in a simulation's answers |
 | Page | `#ececec` | Behind the question card |
 

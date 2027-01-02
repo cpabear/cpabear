@@ -1,11 +1,16 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
-import { EXAM_SECTIONS } from "@cpabear/core/sections";
+import { loadFreshModule } from "@docusaurus/utils";
+import type { DrawnFigure } from "@cpabear/core/figure";
+import { EXAM_SECTIONS, type ExamSectionId } from "@cpabear/core/sections";
+import type { TbsQuestion } from "@cpabear/core/simulation/types";
+import { whyBlocks } from "@cpabear/core/simulation/why";
 import { QUERY, type HomeQuery } from "../src/components/Home/query";
 import { linesOf } from "../src/components/SqlBlock/language";
 import { findQuestions, sectionOf } from "./question-ids";
-import { DRAWINGS } from "./remark-drawings";
+import { DRAWINGS, drawingOf } from "./remark-drawings";
+import { drawTask } from "./simulation-drawings";
 
 // What the home page shows of the book, read from the chapters at build time
 // so it never drifts from them: a few real practice questions for the hero's
@@ -13,6 +18,10 @@ import { DRAWINGS } from "./remark-drawings";
 // has, and the chapters' titles. With them goes the SQL query to try, colored.
 // The home page reads it with usePluginData("home-content"), and so do the
 // sections' own pages and /textbooks, for the counts.
+//
+// What the home page alone needs, and is too large for every page to load, goes
+// in files of its own (src/components/Home/generated.d.ts): the simulations to
+// try, and the two explanations with a drawing.
 
 /** The questions the hero shows. Multiple choice: five per exam section,
  *  easiest first, picked to be approachable for a visitor who has not
@@ -36,6 +45,44 @@ const HOME_QUESTIONS = {
     tcp: "PRB-TCP-00008",
   },
 } as const;
+
+/** The explanations that show their drawing: a multiple-choice question, and one
+ *  response of the sample simulation for a section, by the row of its table, with
+ *  what the simulation asks about it as a question of its own. */
+const HOME_VISUALS = {
+  question: "MCQ-ISC-00087",
+  response: {
+    section: "bar",
+    row: 3,
+    asked: "Grizzly Inc. makes camp stoves. How does its total cost of electricity behave as volume changes?",
+  },
+} as const;
+
+const SAMPLES_FILE = "src/components/Home/simulations.ts";
+type Samples = Record<ExamSectionId, TbsQuestion>;
+
+export type HomeVisuals = {
+  question: {
+    id: string;
+    section: string;
+    stem: string;
+    answer: string;
+    /** The right choice's explanation, as Markdown. */
+    why: string;
+    drawing: DrawnFigure;
+  };
+  response: {
+    id: string;
+    section: string;
+    asked: string;
+    /** The response, and what its exhibit says of it. */
+    label: string;
+    facts: [name: string, value: string][];
+    answer: string;
+    why: string;
+    drawing: DrawnFigure;
+  };
+};
 
 export type HomeChoice = { label: string; note: string; correct: boolean };
 
@@ -64,6 +111,8 @@ export type HomeContent = {
     /** Multiple-choice questions, by exam section: the chapters' own and the
      *  practice sets'. */
     questions: Record<string, number>;
+    /** How many of them have a drawing in their explanation. */
+    drawn: number;
     /** Flashcards, by exam section. */
     flashcards: Record<string, number>;
     /** Task-based simulations, by exam section. */
@@ -78,6 +127,8 @@ export type HomeContent = {
   problems: Record<string, HomeProblem>;
   /** Every chapter's title, exam section, and URL. */
   chapters: { section: string; title: string; url: string }[];
+  /** The titles of the simulations to try. */
+  samples: Record<ExamSectionId, string>;
   /** The SQL to try, with its lines colored, as plugins/remark-sql.ts does for a chapter. */
   query: HomeQuery & { html: string };
 };
@@ -141,6 +192,45 @@ function readMultipleChoice(lines: string[]): Omit<HomeMultipleChoice, "id" | "u
   return { stem, choices, explanation };
 }
 
+/** A question's drawing, its right choice, and why that is right. */
+function visualQuestion(id: string, lines: string[]): HomeVisuals["question"] {
+  const { stem, choices } = readMultipleChoice(lines);
+  const right = choices.find(({ correct }) => correct);
+  const [[, source] = []] = lines.join("\n").matchAll(DRAWINGS);
+  if (!right || !source) throw new Error(`[home-content] ${id} has no drawing for the home page to show.`);
+  return {
+    id,
+    section: id.split("-")[1],
+    stem,
+    answer: right.label,
+    why: right.note,
+    drawing: drawingOf(source, "home-question"),
+  };
+}
+
+/** The same of one response of a simulation, by its row in the task's table,
+ *  with what that row of the first exhibit says of it. */
+function visualResponse(task: TbsQuestion, row: number): Omit<HomeVisuals["response"], "asked"> {
+  const facts = task.exhibits[0].blocks.find((block) => block.kind === "table");
+  const [label, answer] = task.body.find((block) => block.kind === "grid")?.rows[row] ?? [];
+  const why = answer?.kind === "options" ? whyBlocks(answer.why) : [];
+  const drawing = why.find((block) => typeof block === "object" && block.kind === "drawing");
+  if (!facts?.head || label?.kind !== "text" || answer?.kind !== "options" || !drawing?.drawn) {
+    throw new Error(`[home-content] ${task.id} has no drawing in row ${row} for the home page to show.`);
+  }
+  // After its number and its name
+  const values = facts.rows[row - 1].slice(2);
+  return {
+    id: task.id,
+    section: task.id.split("-")[1],
+    label: label.text.replace(/^\d+\. /, ""),
+    facts: facts.head[0].slice(2).map((name, i) => [name, `$${values[i]}`]),
+    answer: answer.options[answer.answer],
+    why: why.filter((block) => typeof block === "string").join(" "),
+    drawing: drawing.drawn,
+  };
+}
+
 const ITEM_NUMBER = /^(?:(\d+)\.|\*\*(\d+)\.\*\*)\s+/;
 const MARKER = /\{\/\*\s*#[A-Za-z]+-[^\s*]*\s*\*\/\}\s*/;
 
@@ -180,6 +270,7 @@ function readProblem(
 export default function homeContent(context: LoadContext): Plugin {
   return {
     name: "home-content",
+    getPathsToWatch: () => [path.join(context.siteDir, SAMPLES_FILE)],
 
     async allContentLoaded({ allContent, actions }) {
       const docs = (allContent["docusaurus-plugin-content-docs"]?.default as DocsContent | undefined)
@@ -195,12 +286,18 @@ export default function homeContent(context: LoadContext): Plugin {
       for (const [section, id] of Object.entries(HOME_QUESTIONS.problem)) {
         wanted.set(id, { kind: "problem", section, order: 0 });
       }
+      const loaded = (await loadFreshModule(path.join(context.siteDir, SAMPLES_FILE))) as { SIMULATIONS: Samples };
+      const samples = Object.fromEntries(
+        Object.entries(loaded.SIMULATIONS).map(([section, task]) => [section, drawTask(task)]),
+      ) as Samples;
+      let visual: HomeVisuals["question"] | null = null;
       const order = (id: string) => wanted.get(id)?.order ?? 0;
       const result: HomeContent = {
         counts: {
           chapters: {},
           multipleChoice: 0,
           questions: {},
+          drawn: 0,
           // A card of a deck starts with a heading that names it.
           flashcards: countIn(path.join(context.siteDir, "flashcards"), /^## /gm),
           simulations: countIn(path.join(context.siteDir, "simulations"), /^\s*id: "TBS-/gm),
@@ -212,12 +309,16 @@ export default function homeContent(context: LoadContext): Plugin {
         multipleChoice: {},
         problems: {},
         chapters: [],
+        samples: Object.fromEntries(
+          Object.entries(samples).map(([section, { title }]) => [section, title]),
+        ) as HomeContent["samples"],
         query: { ...QUERY, html: linesOf(QUERY.code).join("\n") },
       };
 
-      const countQuestion = (section: string) => {
+      const countQuestion = (section: string, lines: string[]) => {
         result.counts.multipleChoice++;
         result.counts.questions[section] = (result.counts.questions[section] ?? 0) + 1;
+        if (lines.some((line) => line.startsWith("```drawing"))) result.counts.drawn++;
       };
 
       for (const doc of docs) {
@@ -235,7 +336,9 @@ export default function homeContent(context: LoadContext): Plugin {
         result.counts.journals += (text.match(/^```journal\s*$/gm) ?? []).length;
         result.counts.statements += (text.match(/^```statement\s*$/gm) ?? []).length;
         for (const found of findQuestions(lines)) {
-          if (found.kind === "multiple-choice") countQuestion(section);
+          const own = lines.slice(found.line, found.end);
+          if (found.kind === "multiple-choice") countQuestion(section, own);
+          if (found.id === HOME_VISUALS.question) visual = visualQuestion(found.id, own);
           if (found.kind === "problem") result.counts.problems++;
           if (found.kind === "exercise") result.counts.exercises++;
           const want = found.id ? wanted.get(found.id) : undefined;
@@ -246,7 +349,7 @@ export default function homeContent(context: LoadContext): Plugin {
               id: found.id,
               url,
               chapter: doc.title,
-              ...readMultipleChoice(lines.slice(found.line, found.end)),
+              ...readMultipleChoice(own),
             });
           } else {
             result.problems[want.section] = {
@@ -269,7 +372,7 @@ export default function homeContent(context: LoadContext): Plugin {
         if (!section) continue;
         const lines = readFileSync(file, "utf8").split("\n");
         for (const found of findQuestions(lines)) {
-          if (found.kind === "multiple-choice") countQuestion(section);
+          if (found.kind === "multiple-choice") countQuestion(section, lines.slice(found.line, found.end));
         }
       }
 
@@ -286,6 +389,20 @@ export default function homeContent(context: LoadContext): Plugin {
         if (process.env.NODE_ENV === "production") throw new Error(message);
         console.warn(message);
       }
+      if (!visual) {
+        throw new Error(
+          `[home-content] ${HOME_VISUALS.question} is not in the chapters. Choose another in plugins/home-content.ts.`,
+        );
+      }
+      const { section, row, asked } = HOME_VISUALS.response;
+      const visuals: HomeVisuals = {
+        question: visual,
+        response: { ...visualResponse(samples[section], row), asked },
+      };
+      await Promise.all([
+        actions.createData("samples.json", JSON.stringify(samples)),
+        actions.createData("visuals.json", JSON.stringify(visuals)),
+      ]);
       actions.setGlobalData(result);
     },
   };

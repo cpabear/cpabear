@@ -7,8 +7,8 @@ import { SectionPicker } from "./HeroInteractive";
 import SectionCode from "@site/src/components/SectionCode";
 import { SESSION_PATH } from "@cpabear/core/practice/session";
 import { EXAM_SECTIONS, type ExamSectionId } from "@cpabear/core/sections";
+import type { TbsQuestion } from "@cpabear/core/simulation/types";
 import { SectionHeading, sectionById, useHomeContent } from "./shared";
-import { SIMULATIONS } from "./simulations";
 import styles from "./styles.module.css";
 
 // A short task-based simulation to try, in place of Dataslope's "Try the
@@ -18,7 +18,6 @@ import styles from "./styles.module.css";
 // the exam's own header opens the same simulation in practice, and one under the
 // window all of the section's simulations (simulations/).
 
-const ExamShell = lazy(() => import("@site/src/components/Exam/ExamShell"));
 
 /** How far off the screen the window may be when its code starts to load. */
 const NEAR = "600px";
@@ -26,9 +25,31 @@ const NEAR = "600px";
 /** A practice session of a section's simulations. */
 const practiceUrl = (section: ExamSectionId) => `${SESSION_PATH}?from=${section}&type=tbs`;
 
+/** The samples (simulations.ts) and the exam's screen. */
+const loadSamples = () => import("@generated/home-content/default/samples.json");
+const loadShell = () => import("@site/src/components/Exam/ExamShell");
+
+const Sample = lazy(async () => {
+  const [{ default: samples }, { default: ExamShell }] = await Promise.all([loadSamples(), loadShell()]);
+  return {
+    default: (props: { section: ExamSectionId; inView: boolean }) => (
+      <Test {...props} sample={samples[props.section]} ExamShell={ExamShell} />
+    ),
+  };
+});
+
 /** The sample, as a test of one simulation. */
-function Sample({ section, inView }: { section: ExamSectionId; inView: boolean }) {
-  const sample = SIMULATIONS[section];
+function Test({
+  section,
+  sample,
+  inView,
+  ExamShell,
+}: {
+  section: ExamSectionId;
+  sample: TbsQuestion;
+  inView: boolean;
+  ExamShell: Awaited<ReturnType<typeof loadShell>>["default"];
+}) {
   const exam = useMemo(
     () => ({
       title: `${section.toUpperCase()}: ${sample.title}`,
@@ -90,7 +111,10 @@ function Screen({ section }: { section: ExamSectionId }) {
 export default function SimulationPreview() {
   const [section, setSection] = useState<ExamSectionId>("far");
   const { name } = sectionById(section);
-  const { simulations } = useHomeContent().counts;
+  const {
+    counts: { simulations },
+    samples,
+  } = useHomeContent();
   const total = Object.values(simulations).reduce((sum, count) => sum + count, 0);
 
   return (
@@ -119,7 +143,7 @@ export default function SimulationPreview() {
               <span />
             </span>
             <span className={styles.windowTitle}>
-              {name}: {SIMULATIONS[section].title}
+              {name}: {samples[section]}
             </span>
           </div>
           <Screen section={section} />

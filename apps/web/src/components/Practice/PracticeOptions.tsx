@@ -75,7 +75,7 @@ export default function PracticeOptions({
         <SwitchSetting icon={Shuffle} label="Shuffle" on={useRandomOrder()} onChange={setRandomOrder} />
         <SwitchSetting
           icon={BookOpen}
-          label="Include questions from the textbook"
+          label="Include textbook questions"
           info="The textbook has multiple-choice questions of its own, at the end of its sections and chapters. While this is on, they join the practice questions, which are not in the textbook. Turn it off to skip questions you may have seen while reading."
           on={useTextbookQuestions()}
           onChange={setTextbookQuestions}

@@ -69,7 +69,7 @@
   margin: 0;
   color: var(--land-ink);
   font-size: 2.25rem;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.1;
   letter-spacing: -0.025em;
 }
@@ -950,8 +950,8 @@
 }
 
 /* Quick links: the books in one section and the clipboards in the next
-   (Shelves.tsx). They are six to a row where each still has room for its
-   section's name, then three, then two on a phone. */
+   (Shelves.tsx). They are three to a row, the core sections over the
+   disciplines, and two on a phone. */
 
 .shelfSection {
   padding: 3rem 1rem 5rem;
@@ -978,11 +978,10 @@
   }
 }
 
-@media (min-width: 1220px) {
+@media (min-width: 997px) {
   .shelf {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 1.5rem;
-    max-width: 76rem;
+    gap: 3.5rem 4rem;
+    max-width: 54rem;
   }
 }
 
@@ -1575,6 +1574,179 @@
 
   .sqlBear {
     width: 100%;
+  }
+}
+
+/* Two answered questions with their drawings (VisualExplanations.tsx). Each is
+   on a striped shell, the words on one side and the drawing on the other. */
+
+.visuals {
+  --visual-text: var(--cpab-text-scale);
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.visualList {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.visual {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid var(--home-hairline);
+  border-radius: 1rem;
+  background: var(--cpab-page-background);
+  color: var(--land-ink);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.visual p {
+  margin: 0;
+}
+
+.visualWords {
+  display: grid;
+  gap: 1.25rem;
+  align-content: center;
+  padding: 1.5rem 1.25rem;
+}
+
+.visualKind {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  color: var(--ifm-link-color);
+  font-weight: 600;
+}
+
+.visualAsked {
+  display: grid;
+  gap: 1rem;
+}
+
+/* As a chapter's answered question has its right choice. */
+.visualAnswer {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.625rem;
+  margin-inline: -0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background: color-mix(in srgb, var(--cpab-right-fill) 55%, var(--cpab-page-background));
+}
+
+[data-theme="dark"] .visualAnswer {
+  background: color-mix(in srgb, var(--cpab-right-solid) 9%, transparent);
+}
+
+.visualMark {
+  display: grid;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.25rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.visualRight {
+  font-weight: 600;
+}
+
+.visualFacts {
+  margin: 0;
+}
+
+.visualFacts > div {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding-block: 0.375rem;
+  border-top: 1px solid var(--home-hairline);
+}
+
+.visualFacts > .visualFactsHead {
+  border-top: 0;
+  font-weight: 600;
+}
+
+.visualFacts :is(dt, dd) {
+  margin: 0;
+  font-weight: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+.visualLink,
+.visualLink:hover {
+  display: inline-flex;
+  gap: 0.375rem;
+  align-items: center;
+  justify-self: start;
+  color: var(--land-ink);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.visualLink:hover {
+  color: var(--ifm-color-primary);
+}
+
+.visualDrawing {
+  display: grid;
+  align-content: center;
+  padding: 1.75rem 1.25rem;
+  border-top: 1px solid var(--home-hairline);
+}
+
+.visualDrawing.visualDrawing > * {
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .visuals {
+    padding-inline: 1.5rem;
+  }
+
+  .visualWords,
+  .visualDrawing {
+    padding: 2rem;
+  }
+}
+
+/* The drawings are larger than in a question, to fill their half. */
+@media (min-width: 900px) {
+  .visualDrawing {
+    --cpab-text-scale: calc(var(--visual-text) * 1.2);
+  }
+
+  .visual {
+    grid-template-columns: minmax(0, 9fr) minmax(0, 11fr);
+  }
+
+  .visualFlip {
+    grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+  }
+
+  .visualWords,
+  .visualDrawing {
+    padding: 2.25rem 2.5rem;
+  }
+
+  .visualDrawing {
+    border-top: 0;
+    border-left: 1px solid var(--home-hairline);
+  }
+
+  .visualFlip .visualDrawing {
+    order: -1;
+    border-right: 1px solid var(--home-hairline);
+    border-left: 0;
   }
 }
 

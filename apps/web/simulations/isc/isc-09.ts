@@ -1,5 +1,5 @@
 import type { TbsQuestion } from "@cpabear/core/simulation/types";
-import { cell, exhibit, grid, head, ol, p, picker } from "../build";
+import { cell, drawing, exhibit, grid, head, ol, p, picker } from "../build";
 
 // The home page's sample for ISC (src/components/Home/simulations.ts), which
 // is shorter than the others: it fits the preview there without scrolling.
@@ -63,7 +63,24 @@ export const simulations: TbsQuestion[] = [
         ],
         [
           cell("6. Infected laptop isolated"),
-          control("Corrective", "Isolating and cleaning the laptop limits the damage of an event that has already happened."),
+          control("Corrective", [
+            "Isolating and cleaning the laptop limits the damage of an event that has already happened.",
+            drawing(`
+id: FIG-ISC-00787
+# What the control does to the event gives its type
+text: Three columns. A preventive control stops the event: the phone code and the firewall. A detective control finds it: the alerts and the account review. A corrective control repairs what it did: the restored backup and the cleaned laptop.
+buckets h=190
+- ![firewall] Preventive: stops it
+  - Phone code
+  - Firewall rules
+- ![siren] Detective: finds it
+  - Attack alerts
+  - Account review
+- ![tool-cabinet] Corrective: repairs it
+  - Restored backup
+  - Cleaned laptop
+`),
+          ]),
         ],
       ]),
     ],

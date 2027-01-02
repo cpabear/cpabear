@@ -33,7 +33,8 @@
 // A multiple-choice question may have one in its overall explanation, where it
 // is a size smaller, like the text around it, and nowhere else, since anywhere
 // else it would give the answer away or crowd the choices
-// (remark-multiple-choice.ts checks that).
+// (remark-multiple-choice.ts checks that). A simulation may have one in the
+// explanation of a response, in the same lines (simulation-drawings.ts).
 //
 // Each drawing is drawn three times: for a wide column, for a phone, and, in
 // the phone's layout with more room across, for a column between the two, as on
@@ -50,6 +51,7 @@ import { insideOf, webpShape } from "@cpabear/core/drawing/sources";
 import { wideOf } from "@cpabear/core/drawing/sizes";
 import { still } from "@cpabear/core/drawing/still";
 import { ink } from "@cpabear/core/drawing/strokes";
+import type { DrawnFigure } from "@cpabear/core/figure";
 
 import { bookFork } from "./book-fork";
 
@@ -122,17 +124,6 @@ function iconOf(name: string): string | null {
   return "renamed" in read ? iconOf(read.renamed) : read.inside;
 }
 
-export type DrawingParts = {
-  /** The figure's ID, where it has one (see figure-ids.ts). */
-  id?: string;
-  title: string;
-  /** What the drawing shows, in words. */
-  text: string;
-  wide: string;
-  middle: string;
-  phone: string;
-};
-
 type Block = { head: string; lines: string[] };
 type Part = { share: number; blocks: Block[] };
 
@@ -199,7 +190,7 @@ const forPhone = (head: string): string =>
     .replace(/^(stairs|fork)\b/, "fork branch=190");
 
 /** Reads the lines of a `drawing` fence, and draws it for the three widths. */
-export function drawingOf(source: string, id: string): DrawingParts {
+export function drawingOf(source: string, id: string): DrawnFigure {
   const problems: string[] = [];
   let figure = "";
   let title = "";
@@ -336,14 +327,6 @@ export default function remarkDrawings() {
     };
     visit(tree, false);
   };
-}
-
-/** A `drawing` fence as Ask AI reads it: its title and what it shows, on a
- *  line of its own. */
-export function drawingText(source: string): string {
-  const title = /^# (.+)$/m.exec(source)?.[1].trim() ?? "";
-  const text = /^text:\s*(.+)$/m.exec(source)?.[1].trim() ?? "";
-  return `[Figure: ${title}${/[.?!:]$/.test(title) ? "" : "."} ${text}]`;
 }
 
 /** A question's text as Ask AI reads it, without its drawings, for the app,

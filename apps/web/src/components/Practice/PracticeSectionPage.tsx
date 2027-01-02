@@ -4,14 +4,14 @@ import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { Play } from "lucide-react";
 import ChapterPicker, {
-  Dock,
   PageHead,
   SectionTabs,
-  StartButton,
   pickerStyles as picker,
 } from "@site/src/components/ChapterPicker";
+import StartPanel from "@site/src/components/ChapterPicker/StartPanel";
 import {
   number,
+  picksList,
   picksName,
   plural,
   readPicks,
@@ -49,11 +49,11 @@ const pageUrl = (section: string, from: string) =>
   `${examSection(section).practice}${from ? `?from=${from}` : ""}`;
 
 /**
- * /practice/<section>, from the navbar's Practice menu: how to practice
- * (PracticeOptions.tsx), then what: any chapters of the section, whole parts of
- * the book, or all of it, from the same index as the flashcards page
- * (src/components/ChapterPicker). Start opens a session (SessionPage.tsx), and
- * so does Quick start, by the title, with nothing to pick.
+ * /practice/<section>: how to practice (PracticeOptions.tsx), then what: any
+ * chapters of the section, whole parts of the book, or all of it, from the same
+ * index as the flashcards page (src/components/ChapterPicker). Beside them are
+ * the two ways to start a session (SessionPage.tsx): with what is ticked, or at
+ * once, with nothing to pick.
  */
 export default function PracticeSectionPage({
   catalog,
@@ -116,52 +116,55 @@ export default function PracticeSectionPage({
           section={sectionId}
           title={`Practice ${code}`}
           lead="Tick any chapters, whole parts, or the entire section. You can mix exam sections too."
-          quickStart={{
-            to: sessionUrl(sectionId, {
-              ...QUICK,
-              seed,
-              version: versionOf(catalog, [sectionId]),
-            }),
-            detail: `${QUICK.count} random multiple-choice questions from all of ${code}`,
-          }}
-          picking={chapters.length > 0}
         />
         <SectionTabs current={sectionId} picks={picks} to={(id) => pageUrl(id, from)} />
-        <PracticeOptions available={all} unit={`${one}s`} />
-        <ChapterPicker
-          section={section}
-          picked={picked}
-          onToggle={(list) =>
-            history.replace(pageUrl(sectionId, writePicks(catalog, togglePicks(picked, list))))
-          }
-          count={count}
-          unit={`${one}s`}
-          verb="Practice"
-          to={start}
-        />
-        <p className={styles.note}>
-          The exam view is not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
-        </p>
-        <Dock
-          name={chapters.length > 0 ? picksName(catalog, picks) : null}
-          detail={
-            stuck
-              ? `Enter 1 to ${number(all)}`
-              : drawn < all
-                ? `${number(drawn)} of ${plural(all, one)}`
-                : plural(all, one)
-          }
-          onClear={() => history.replace(pageUrl(sectionId, ""))}
-        >
-          <StartButton to={all > 0 && !stuck ? start(from) : null} icon={Play}>
-            <span>
-              Start
-              {all > 0 && !stuck ? (
-                <span className={picker.startCount}> {plural(drawn, one)}</span>
-              ) : null}
-            </span>
-          </StartButton>
-        </Dock>
+        <div className={picker.columns}>
+          <div className={picker.main}>
+            <PracticeOptions available={all} unit={`${one}s`} />
+            <ChapterPicker
+              section={section}
+              picked={picked}
+              onToggle={(list) =>
+                history.replace(pageUrl(sectionId, writePicks(catalog, togglePicks(picked, list))))
+              }
+              count={count}
+              unit={`${one}s`}
+              verb="Practice"
+              to={start}
+            />
+            <p className={styles.note}>
+              The exam view is not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+            </p>
+          </div>
+          <StartPanel
+            quick={{
+              to: sessionUrl(sectionId, {
+                ...QUICK,
+                seed,
+                version: versionOf(catalog, [sectionId]),
+              }),
+              label: [`Start ${QUICK.count}`, "questions"],
+              detail: `${QUICK.count} random multiple-choice questions from all of ${code}, right away.`,
+              short: `${QUICK.count} random questions, all of ${code}`,
+            }}
+            own={{
+              title: "Your own session",
+              icon: Play,
+              picked:
+                chapters.length > 0
+                  ? { name: picksName(catalog, picks), list: picksList(catalog, picks) }
+                  : null,
+              detail: stuck
+                ? `enter 1 to ${number(all)} for the number of ${one}s`
+                : `${drawn < all ? `${number(drawn)} of ` : ""}${plural(all, one)}${options.random ? ", shuffled" : ""}`,
+              hint: "Tick chapters in the list, and they show up here.",
+              shortHint: "Tick chapters to build one",
+              to: all > 0 && !stuck ? start(from) : null,
+              label: all > 0 && !stuck ? [`Start ${number(drawn)}`, drawn === 1 ? one : `${one}s`] : ["Start", ""],
+              onClear: () => history.replace(pageUrl(sectionId, "")),
+            }}
+          />
+        </div>
       </main>
     </Layout>
   );

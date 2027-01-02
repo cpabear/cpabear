@@ -1,5 +1,5 @@
 import type { TbsQuestion } from "@cpabear/core/simulation/types";
-import { cell, exhibit, grid, head, p, picker, table } from "../build";
+import { cell, drawing, exhibit, grid, head, p, picker, table } from "../build";
 
 // The home page's sample for REG (src/components/Home/simulations.ts), which
 // is shorter than the others: it fits the preview there without scrolling.
@@ -65,7 +65,19 @@ export const simulations: TbsQuestion[] = [
         [cell("5. Child support"), income("Excluded", "Child support is not income to the parent who receives it.")],
         [
           cell("6. Lottery winnings"),
-          income("Included", "Gambling and lottery winnings are included in gross income."),
+          income("Included", [
+            "Gambling and lottery winnings are included in gross income.",
+            drawing(`
+id: FIG-REG-01391
+# It is income unless a rule leaves it out
+text: Questions in order. Is it interest on a state's bonds? If yes: excluded, $800. Was it life insurance, paid because of a death? If yes: excluded, $100,000. Is it child support? If yes: excluded, $6,000. At the end, everything else is included: $9,500.
+fork
+- Is it interest on a state's bonds? | Yes > Excluded: $800
+- Is it life insurance paid at a death? | Yes > Excluded: $100,000
+- Is it child support? | Yes > Excluded: $6,000
+- (end) Everything else is income: $9,500
+`),
+          ]),
         ],
       ]),
     ],

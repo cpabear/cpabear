@@ -25,6 +25,7 @@ import { kindOf, readBears } from "./bear-ids";
 import { besideText } from "./remark-pictures";
 import { logosIn } from "./remark-real-examples";
 import { DRAWINGS, drawingOf, PICTURES_URL, VIDEOS } from "./remark-drawings";
+import { simulationFigures, simulationFiles } from "./simulation-drawings";
 
 const SHARED = /[\\/]packages[\\/]core[\\/]src[\\/]drawing[\\/]drawing\.css$/;
 /** Stronger than the chapters' own rules for tables, headings, and lists. */
@@ -91,6 +92,9 @@ export default function drawings(context: LoadContext): Plugin {
           const source = await readFile(path.join(context.siteDir, dir, file), "utf8");
           for (const at of [...picturesIn(source), ...logosIn(source), ...besideText(source)]) used.add(at);
         }
+      }
+      for (const { source } of simulationFiles(context.siteDir).flatMap(simulationFigures)) {
+        for (const at of picturesOf(source)) used.add(at);
       }
       const to = path.join(outDir, PICTURES_URL);
       await Promise.all(

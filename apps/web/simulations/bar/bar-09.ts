@@ -1,5 +1,5 @@
 import type { TbsQuestion } from "@cpabear/core/simulation/types";
-import { cell, exhibit, grid, head, p, picker, table } from "../build";
+import { cell, drawing, exhibit, grid, head, p, picker, table } from "../build";
 
 // The home page's sample for BAR (src/components/Home/simulations.ts), which
 // is shorter than the others: it fits the preview there without scrolling.
@@ -56,7 +56,20 @@ export const simulations: TbsQuestion[] = [
           cell("3. Electricity"),
           behavior(
             "Mixed",
-            "The total rises by $2,000 for 2,000 more stoves, or $1 a stove. At 4,000 stoves that explains $4,000 of the $9,000, and the other $5,000 is fixed.",
+            [
+              "The total rises by $2,000 for 2,000 more stoves, or $1 a stove. At 4,000 stoves that explains $4,000 of the $9,000, and the other $5,000 is fixed.",
+              drawing(`
+id: FIG-BAR-01482
+# Electricity starts at $5,000 and adds $1 a stove
+text: A line chart of the monthly cost of electricity as Grizzly makes more stoves. The line starts at $5,000 with no stoves, which is the fixed part, and rises by $1 a stove through March, $9,000 for 4,000 stoves, and April, $11,000 for 6,000 stoves.
+chart h=480 x=0..7500 y=0..15000:5000 $ xt="0 0, 4000 March, 6000 April"
+- area gray 0,0 0,5000 7200,5000 7200,0 at=3600,2100 ;; Fixed: $5,000
+- line green 0,5000 7200,12200
+- dot dark 4000,9000 at=2500,10600 ;; $9,000
+- dot dark 6000,11000 at=4500,12900 ;; $11,000
+small March: 4,000 stoves. April: 6,000 stoves.
+`),
+            ],
           ),
         ],
         [

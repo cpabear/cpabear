@@ -14,6 +14,7 @@ import SectionsBeam from "@site/src/components/Home/SectionsBeam";
 import { Practice, Textbooks } from "@site/src/components/Home/Shelves";
 import StatsBento from "@site/src/components/Home/StatsBento";
 import SimulationPreview from "@site/src/components/Home/SimulationPreview";
+import VisualExplanations from "@site/src/components/Home/VisualExplanations";
 import SqlPreview from "@site/src/components/Home/SqlPreview";
 import Pricing from "@site/src/components/Home/Pricing";
 import Faq from "@site/src/components/Home/Faq";
@@ -28,10 +29,10 @@ import styles from "@site/src/components/Home/styles.module.css";
 
 // The home page, after Dataslope's: two scrolling rows and a question to try
 // from the book, the six exam sections joined to the logo, quick links to each
-// one's textbook and practice, CPA Bear at a glance, a task-based simulation
-// and a SQL query to try, pricing, and questions readers ask. The parts are in
-// src/components/Home, and the Magic UI components they use in
-// src/components/magicui.
+// one's textbook and practice, CPA Bear at a glance, a task-based simulation to
+// try, two explanations with their drawings, a SQL query to run, pricing, and
+// questions readers ask. The parts are in src/components/Home, and the Magic UI
+// components they use in src/components/magicui.
 
 /** Words underlined in the link color as they come into view, kept on one
  *  line with the punctuation after them. The underline is drawn under the
@@ -146,6 +147,9 @@ export default function Home(): React.JSX.Element {
           <AnimationPauseGate>
             <SimulationPreview />
           </AnimationPauseGate>
+        </section>
+        <section className={styles.section}>
+          <VisualExplanations />
         </section>
         <section className={styles.section}>
           <SqlPreview />
