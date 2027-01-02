@@ -55,12 +55,12 @@ buckets h=250
 --- @two
 # There are only __@ti2 two directions__
 timeline 0..5 pad=0
-- @two year gray 0..1 Year 1
-- @two year gray 1..2 Year 2
+- @two year gray 0..1 __@y1* Year 1__
+- @two year gray 1..2 __@y2* Year 2__
 - @two year green 2..3 Year 3
 - @two year gray 3..4 Year 4
 - @two year gray 4..5 Year 5
-- @two 2 ^ w=420 January 1, Year 3 ;; The change
+- @two 2 ^ w=420 January 1, Year 3 ;; __@bef The change__
 - @pro span row=1 gray 2..5 __@pro2* Prospective__
 - @ret span row=2 green 0..5 __@ret2* Retrospective__
 --- @why
@@ -74,7 +74,7 @@ buckets h=210
   - @k3 So __@k3b* go back__
 ```
 
-Grizzly Inc. runs a sawmill. On January 1, Year 3, it makes [ti1] two changes. [g1] It decides that [g1b] a truck [g2] will last [g2b] 8 years, not 10. [g3] And it changes how it costs [g3b] its lumber, [g4] from FIFO to [g4b] weighted average. [two] There are only [ti2] two directions to go. [pro] [pro2] Prospective means from here on. Nothing before the change moves. [ret] [ret2] Retrospective means that you act as if you'd always used the new way, so the earlier years change, too. [why] Which one is it? Ask [ti3] what happened. [n1] If the company [n1b] learned something new, [n2] the old numbers [n2b] weren't wrong. They used the best information there was. [n3] So [n3b] go forward. [k1] If it [k1b] chose a different method, [k2] then this year and last year [k2b] have to match, or nobody can compare them. [k3] So [k3b] go back.
+Grizzly Inc. runs a sawmill. On January 1, Year 3, it makes [ti1] two changes. [g1] It decides that [g1b] a truck [g2] will last [g2b] 8 years, not 10. [g3] And it changes how it costs [g3b] its lumber, [g4] from FIFO to [g4b] weighted average. [two] There are only [ti2] two directions to go. [pro] [pro2] Prospective means from here on. Nothing before [bef] the change moves. [ret] [ret2] Retrospective means that you act as if you'd always used the new way, so [y1] Year 1 and [y2] Year 2 change, too. [why] Which one is it? Ask [ti3] what happened. [n1] If the company [n1b] learned something new, [n2] the old numbers [n2b] weren't wrong. They used the best information there was. [n3] So [n3b] go forward. [k1] If it [k1b] chose a different method, [k2] then this year and last year [k2b] have to match, or nobody can compare them. [k3] So [k3b] go back.
 
 ## A new estimate goes forward (estimate)
 
@@ -92,6 +92,7 @@ table January 1, Year 3 |
 chart h=470 x=0..10 y=0..150000:50000 $ xt="0 Bought, 2 Year 3 begins, 8 After 8 years, 10 After 10 years"
 - @lin line dark 0,150000 2,120000
 - @old line gray dash=1 2,120000 10,0 at=6.3,98000 to=5.4 ;; Old plan: $15,000 a year
+- @rg! ring date 8 w=230
 - @new line green 2,120000 8,0 at=0.4,42000 to=5 ;; New plan: $20,000 a year
 eq @e1 __@e1b $120,000__ ÷ __@e2 6 years left__ | @e3 = ((@e3b **$20,000**))
 --- @ent
@@ -119,13 +120,12 @@ eq @s4 $108,000 ÷ 6 | @s5 = ((@s5b **$18,000**))
 logo amazon
 table | 2024 | 2025
 - @z1 How long servers last | Six years | __@z1b Five years__, for some
-- @z2 Depreciation and amortization | $3.2 billion lower | $1.4 billion higher
 - @z3 Net income | $2.5 billion higher | ((@z3b $1.0 billion lower))
 - @z4 Earlier years | __@z4b* No change__ | __@z5b* No change__
 small Amazon's Forms 10-K for 2024 and 2025
 ```
 
-Start with the truck. [c1] It cost [c1b] $150,000, with a 10-year life and no salvage value. [c2] After two years, Grizzly has depreciated [c2b] $30,000. [c3] So on January 1, Year 3, the book value is [ti1] [c3b] $120,000. [lin] [old] The old plan was $15,000 a year, for eight more years. But now the truck will last 8 years in total, and two are gone. [e1] So take [e1b] what's left, and spread it over [e2] the six years that are left. [new] [e3] That's [e3b] $20,000 a year. The line gets steeper, and [ti2] nothing behind it moves. [ent] The change itself [ti3] doesn't need an entry. [j1] Year 3 just has a larger [j1b] depreciation expense, [j2] with the same credit to [j2b] accumulated depreciation. [j3] The first two years [j3b] keep their $15,000. [bad] Here are the wrong answers [ti4] you may see on the exam. [b1] One [b1b] starts again from the cost. [b2] The other uses the book value, but [b2b] forgets that two years are gone. [b3] Always use [b3b] what's left, over the years that are left. [sal] Now change one more fact. Grizzly thinks [ti5] the truck will [s1] sell for [s1b] $12,000 at the end. [s2] Take [s2b] that off first, [s3] and $108,000 is left to depreciate. [s4] Over six years, [s5] it's [s5b] $18,000 a year. [amz] And an estimate can change [ti6] again. [z1] In 2025, Amazon went back to [z1b] five years for some of its servers, because, it said, technology was moving faster. [z2] Its depreciation went up, [z3] and net income was [z3b] $1.0 billion lower. [z4] Both times, [z4b] the earlier years [z5b] didn't change.
+Start with the truck. [c1] It cost [c1b] $150,000, with a 10-year life and no salvage value. [c2] After two years, Grizzly has depreciated [c2b] $30,000. [c3] So on January 1, Year 3, the book value is [ti1] [c3b] $120,000. [lin] On this chart, the book value falls each year. [old] The old plan was $15,000 a year, for eight more years. But now the truck will last [rg] only 8 years in total, and two are gone. [e1] So take [e1b] what's left, and spread it over [e2] the six years that are left. [new] [e3] That's [e3b] $20,000 a year. The line gets steeper, and [ti2] nothing behind it moves. [ent] The change itself [ti3] doesn't need an entry. [j1] Year 3 just has a larger [j1b] depreciation expense, [j2] with the same credit to [j2b] accumulated depreciation. [j3] The first two years [j3b] keep their $15,000. [bad] Here are the wrong answers [ti4] you may see on the exam. [b1] One [b1b] starts again from the cost, and divides $150,000 by 8. [b2] The other uses the book value, but divides it by 8, too. It [b2b] forgets that two years are gone. [b3] Always use [b3b] what's left, over the years that are left. [sal] Now change one more fact. Grizzly thinks [ti5] the truck will [s1] sell for [s1b] $12,000 at the end. [s2] Take [s2b] that off first, [s3] and $108,000 is left to depreciate. [s4] Over six years, [s5] it's [s5b] $18,000 a year. [amz] And an estimate can change [ti6] again. [z1] In 2025, Amazon went back to [z1b] five years for some of its servers, because, it said, technology was moving faster. Its depreciation went up, [z3] so net income was [z3b] $1.0 billion lower. [z4] Both times, [z4b] the earlier years [z5b] didn't change.
 
 ## A new depreciation method (method)
 
@@ -211,12 +211,18 @@ stack max=20000 During Year 2
 - @t4 green 7500 __@t4b $7,500__ ;; Out of net income
 --- @sta
 # Year 2, __@ti2 as if it had always been this way__
-statement Grizzly Inc. ;; Year 2 | First reported | As adjusted
-- @u1 __@u1b Income before income taxes__ | $80,000 | $70,000
+statement Grizzly Inc. ;; Income statement, Year 2 | First reported | __@asa As adjusted__
+- @u1 Income before income taxes | __@u1a $80,000__ | __@u1b $70,000__
 - @u2 __@u2+0.2 Income tax expense__ | (20,000) | (17,500)
-- @u3 (double) __@u3b Net income__ | $60,000 | ((@u3c $52,500))
-- @u4 __@u4b Retained earnings, January 1__ | $400,000 | ((@u4c $385,000))
-- @u5 (total) Retained earnings, December 31 | ((@u5d=black $460,000)) | ((@u5c $437,500))
+- @u3 (double) Net income | ((@u3a=black $60,000)) | ((@u3c $52,500))
+text @asb Not "as restated": __@asc=yellow* that is for errors__
+--- @ret
+# Retained earnings __@ti5 start lower__, and end lower
+statement Grizzly Inc. ;; Statement of retained earnings, Year 2 | First reported | As adjusted
+- @u4 Balance, January 1 | $400,000 | ((@u4c $385,000))
+- @u4n __@u4n+0.2 Net income__ | 60,000 | 52,500
+- @u5 (double) Balance, December 31 | ((@u5d=black $460,000)) | ((@u5c $437,500))
+text @u6 $15,000 + $7,500 = __@u6b* $22,500 less__
 --- @jou
 # One entry brings __@ti3 the books__ up to date
 journal January 1, Year 3
@@ -230,11 +236,20 @@ logo whirlpool
 stack max=114 Inventory: $114 million higher
 - @y1 gray 28 __@y1b $28 million__ ;; Deferred income taxes
 - @y2 green 86 __@y2b $86 million__ ;; Into retained earnings
-text @y3 Cumulative effect __@y3b through December 31, 2020__
-small At December 31, 2020. Whirlpool's Form 10-Q for the first quarter of 2021.
+text @y3 That is all of the years __@y3b through December 31, 2020__
+small Whirlpool's Form 10-Q for the first quarter of 2021
+--- @dip
+# So why did 2019 and 2020 __@ti6 go down__?
+logo whirlpool
+table Net earnings, after the change |
+- @p3 Before 2019 | __@p3b* Higher__
+- @p1 2019 | __@p1b $16 million lower__
+- @p2 2020 | __@p2b $6 million lower__
+- (total) @p4 All of the years together | ((@p4b $86 million higher))
+small Whirlpool's Form 8-K of April 2021, and Form 10-Q for the first quarter of 2021
 ```
 
-Both amounts are [ti1] net of tax. [t1] At 25%, [t1b] $5,000 of the first part is tax, [t2] so [t2b] $15,000 comes out of retained earnings. [t3] Take the tax out of the second part, too, [t4] and Year 2's net income drops by [t4b] $7,500. [sta] So this is Year 2 [ti2] as if Grizzly had always used weighted average. [u1] [u1b] Income before taxes is $10,000 lower. [u2] The tax expense is lower, too, [u3] and [u3b] net income goes from $60,000 to [u3c] $52,500. [u4] And [u4b] retained earnings start the year at [u4c] $385,000, not $400,000. [u5] So they end it at [u5c] $437,500, not [u5d] $460,000. That's $22,500 less. [jou] That's also what [ti3] the books need on January 1, Year 3. [x1] Debit [x1b] retained earnings for the $22,500, because it's all from past years. [x2] Debit the [x2b] deferred tax asset for the tax, [x3] and credit [x3b] inventory for the $30,000. [x4] None of it [x4b] goes in Year 3's income. [wh2] Whirlpool [ti4] did the same math, going up. Its inventory rose by $114 million. [y1] Of that, [y1b] $28 million was tax, [y2] and about [y2b] $86 million went into retained earnings. [y3] That was the cumulative effect [y3b] through December 31, 2020, after net earnings dipped $16 million in 2019 and $6 million in 2020, because larger increases had built up before 2019.
+Both amounts are [ti1] net of tax. [t1] At 25%, [t1b] $5,000 of the first part is tax, [t2] so [t2b] $15,000 comes out of retained earnings. [t3] Take the tax out of the second part, too, [t4] and Year 2's net income drops by [t4b] $7,500. [sta] So this is Year 2 [ti2] as if Grizzly had always used weighted average. [u1] Income before taxes goes from [u1a] $80,000 to [u1b] $70,000. [u2] The tax expense is lower, too, [u3] and net income goes from [u3a] $60,000 to [u3c] $52,500. The new column says [asa] as adjusted. [asb] It doesn't say as restated, because [asc] that word is for errors. [ret] Retained earnings [ti5] start the year lower, [u4] at [u4c] $385,000, not $400,000. [u4n] Add the new net income, [u5] and they end it at [u5c] $437,500, not [u5d] $460,000. [u6] The two parts together make it [u6b] $22,500 less. [jou] That's also what [ti3] the books need on January 1, Year 3. [x1] Debit [x1b] retained earnings for the $22,500, because it's all from past years. [x2] Debit the [x2b] deferred tax asset for the tax, [x3] and credit [x3b] inventory for the $30,000. [x4] None of it [x4b] goes in Year 3's income. [wh2] Whirlpool [ti4] did the same math, going up. Its inventory rose by $114 million. [y1] Of that, [y1b] $28 million was tax, [y2] and about [y2b] $86 million went into retained earnings. [y3] That's for all of the years [y3b] through 2020. [dip] But didn't its net earnings [ti6] go down? [p1] They did, by [p1b] $16 million in 2019, [p2] and [p2b] $6 million in 2020. [p3] The gains had built up [p3b] in the years before that, and they were larger. [p4] So the total was still [p4b] $86 million up.
 
 ## When you can't go back (limits)
 
@@ -331,7 +346,7 @@ table | The notes give
 - @y4 A new entity | The reason, and the effect on __@y4b* every year shown__
 ```
 
-A reader has to know that something changed. [k1] So the truck gets [ti1] a note. It says that [k1b] the useful life changed, [k2] and that Year 3's depreciation is $5,000 higher. [k3] After tax, net income is [k3b] $3,750 lower. [k4] It gives the effect [k4b] per share, too. [whe] Does [ti3] every new estimate need one? No. [k5] It does when it affects [k5b] several future years, like the truck, [k6] or when the effect is [k6b] material. [k7] The usual update to an allowance for credit losses [k7b] doesn't, unless the effect is material. [all] [y1] So for an estimate, it's [y1b] this year's effect. [y2] For a depreciation method, add why the new one is [y2b] preferable. [ti2] [y3] A new principle needs that, too, with the effect on [y3b] every year in the report. [y4] And so does [y4b] a new entity, with the reason for it.
+A reader has to know that something changed. [k1] So the truck gets [ti1] a note. It says that [k1b] the useful life changed, [k2] and that Year 3's depreciation is $5,000 higher. [k3] After tax, net income is [k3b] $3,750 lower. [k4] It gives the effect [k4b] per share, too. [whe] Does [ti3] every new estimate need one? No. [k5] It does when it affects [k5b] several future years, like the truck, [k6] or when the effect is [k6b] material. [k7] The usual update to an allowance for credit losses [k7b] doesn't, unless the effect is material. [all] So here's what each note gives. [y1] For a new estimate, it's [y1b] this year's effect on income. [y2] A new depreciation method gives the same, and [ti2] it says why the method is [y2b] preferable. [y3] A new principle says why, too, and then it gives the effect on [y3b] every year in the report. [y4] And so does [y4b] a new entity, with the reason for it.
 
 ## The whole thing on one screen (recap)
 

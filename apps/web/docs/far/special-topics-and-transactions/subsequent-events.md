@@ -227,6 +227,8 @@ On January 25, a fire destroys Polar Co.'s main warehouse, an uninsured loss of 
 
 > _Subsequent Event Disclosure:_ On January 25, a fire destroyed the Company's main warehouse, resulting in an estimated uninsured loss of approximately \$2,000,000. This event occurred after the balance sheet date and is not reflected in the accompanying financial statements.
 
+Move the same fire to December 28, and it is not a subsequent event at all. It happened before the year ended, so Polar Co. records the \$2,000,000 loss in that year, like any other loss of the year.
+
 <RealExample logos="allstate" title="Wildfires just after year-end">
 
 The size of the loss does not change the answer. In January 2025, wildfires destroyed or damaged thousands of homes and cars in southern California. Allstate, which insured some of them, had ended its year on December 31, 2024, and had not yet issued its statements. It estimated its losses at \$1.07 billion, after expected reinsurance, and disclosed them in a note rather than in its 2024 results ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/899051/000089905125000015/R11.htm)).

@@ -24,7 +24,7 @@ list plain
 logo morgan-stanley
 stack max=9.9 __@m1 $9.9 billion of revenue__
 - @m2 green 3.4 __@m2b* $3.4 billion__ ;; Its own debt lost value
-- gray 6.5 $6.5 billion ;; Everything else
+- @m4 gray 6.5 __@m4b $6.5 billion__ ;; Everything else
 text @m3 Investors __@m3b trusted its debt less__
 small Rounded, from Morgan Stanley's release of October 19, 2011
 --- @why
@@ -39,7 +39,7 @@ list plain
 small From Morgan Stanley's release of October 19, 2011
 ```
 
-A company can [ti1] choose to report some of its debts, and some of its investments, at fair value. That's the fair value option. [h1] Without it, a debt [h1b] stays near the amount that you borrowed. [h2] With it, the debt [h2b] moves with the market. [h3] And the change can go [h3b] through income. That once led to a strange result at Morgan Stanley. [ms] In [ti2] one quarter of 2011, the bank had [m1] $9.9 billion of revenue. [m2] And [m2b] $3.4 billion of that came from its own debt. [m3] Investors [m3b] trusted that debt less, so its price fell. [why] [w1] At the new price, the bank [w1b] owed less. [w2] And its release called that [w2b] "positive revenue". So weaker credit [ti3] looked like good news, and later, the rule was changed. [title] In this video, we'll see [who] what you can choose the option for, and [when] when. Then we'll follow [bond] one bond without the option, and [option] with it, through [later] its later years. We'll ask [side] what the owner of the bond does. And last, [fund] some funds report a value that has no level.
+A company can [ti1] choose to report some of its debts, and some of its investments, at fair value. That's the fair value option. [h1] Without it, a debt [h1b] stays near the amount that you borrowed. [h2] With it, the debt [h2b] moves with the market. [h3] And the change can go [h3b] through income. That once led to a strange result at Morgan Stanley. [ms] In [ti2] one quarter of 2011, the bank had [m1] $9.9 billion of revenue. [m2] And [m2b] $3.4 billion of that came from its own debt. [m4] Everything else that it did brought in [m4b] $6.5 billion. [m3] Why did the debt bring in anything? Investors [m3b] trusted it less, so its price fell. [why] The bank still had to pay back the same dollars. [w1] But at the new price, it [w1b] owed less. [w2] And its release called that [w2b] "positive revenue". So weaker credit [ti3] looked like good news, and later, the rule was changed. [title] In this video, we'll see [who] what you can choose the option for, and [when] when. Then we'll follow [bond] one bond without the option, and [option] with it, through [later] its later years. We'll ask [side] what the owner of the bond does. And last, [fund] some funds report a value that has no level.
 
 ## What you can choose it for (who)
 
@@ -166,7 +166,7 @@ buckets h=210
 --- @sta
 # Year 1, __@ti3 side by side__
 statement What the bonds change, before tax | Without | With
-- @a1 Interest expense | ($60,000) | ($60,000)
+- @a1 Interest expense | __@a1b ($60,000)__ | __@a1c ($60,000)__
 - @a2 Unrealized gain | - | __@a2b 30,000__
 - @a3 (total) Net income | __@a3b (60,000)__ | __@a3c* (30,000)__
 - @a4 OCI: its own credit | - | __@a4b 10,000__
@@ -185,12 +185,12 @@ logo morgan-stanley
 bridge h=410 $
 - @v1 (start) Net income | ((@v1b=black 1.8))
 - @v2 Its own credit | ((@v2b 3.8))
-- @v3 The rest // of OCI | 1.2
+- @v3 The rest // of OCI | ((@v3b=black 1.2))
 - @v4 (total) Comprehensive // income | ((@v4b=black 6.8))
 small In billions of dollars, after tax, first quarter of 2020. Rounded, from Morgan Stanley's Form 10-Q.
 ```
 
-Now say that Grizzly chose the option on the first day. It pays the same interest, and then it [ti1] records the drop. [c1] Debit [c1b] bonds payable for $40,000, because the debt is worth less now. [c2] Credit [c2b] a gain for $30,000. [c3] And credit [c3b] OCI, other comprehensive income, for the other $10,000. [spl] Why [ti2] two credits? [s1] Market rates moved the price of every bond like this one. [s2] That part is in [s2b] net income. [s3] But the rest is Grizzly's own credit, [s4] and it goes to [s4b] OCI. [s5] A company in trouble [s5b] must not report higher income because of it. [sta] Now put Year 1 [ti3] side by side, without the option and with it. [a1] Interest is $60,000 either way. [a2] The option adds [a2b] a $30,000 gain. [a3] So net income drops by [a3b] $60,000 without the option, and by [a3c] $30,000 with it. [a4] After that, OCI adds [a4b] $10,000. [a5] And comprehensive income drops by [a5b] only $20,000. [bal] On the balance sheet, [ti4] the debt is lower. [b1] Bonds payable are [b1b] $960,000. [b2] The $10,000 waits in equity, in [b2b] accumulated OCI. [b3] And debt at fair value is shown [b3b] apart from other debt, on a line of its own, or in parentheses. [yr] By 2020, Morgan Stanley was under this rule. [v1] In the first quarter, its net income was [v1b] $1.8 billion. [v2] Its debt lost value again, and that part, [v2b] $3.8 billion, [ti5] went to OCI, not to revenue. [v3] With the rest of OCI, [v4] comprehensive income was [v4b] $6.8 billion.
+Now say that Grizzly chose the option on the first day. It pays the same interest, and then it [ti1] records the drop. [c1] Debit [c1b] bonds payable for $40,000, because the debt is worth less now. [c2] Credit [c2b] a gain for $30,000. [c3] And credit [c3b] OCI, other comprehensive income, for the other $10,000. [spl] Why [ti2] two credits? [s1] Market rates moved the price of every bond like this one. [s2] That part is in [s2b] net income. [s3] But the rest is Grizzly's own credit, [s4] and it goes to [s4b] OCI. [s5] A company in trouble [s5b] must not report higher income because of it. [sta] Now put Year 1 [ti3] side by side, without the option and with it. [a1] Interest is [a1b] $60,000 without it, and [a1c] $60,000 with it. [a2] The option adds [a2b] a $30,000 gain. [a3] So net income drops by [a3b] $60,000 without the option, and by [a3c] $30,000 with it. [a4] After that, OCI adds [a4b] $10,000. [a5] And comprehensive income drops by [a5b] only $20,000. [bal] On the balance sheet, [ti4] the debt is lower. [b1] Bonds payable are [b1b] $960,000. [b2] The $10,000 waits in equity, in [b2b] accumulated OCI. [b3] And debt at fair value is shown [b3b] apart from other debt, on a line of its own, or in parentheses. [yr] By 2020, Morgan Stanley was under this rule. [v1] In the first quarter, its net income was [v1b] $1.8 billion. [v2] Its debt lost value again, and that part, [v2b] $3.8 billion, [ti5] went to OCI, not to revenue. [v3] The rest of OCI was another [v3b] $1.2 billion. [v4] So comprehensive income was [v4b] $6.8 billion.
 
 ## The costs, and the later years (later)
 
@@ -203,11 +203,12 @@ buckets h=200
   - @z4 __@z4b* All $20,000__ is // an expense in Year 1
 --- @crv
 # The bonds __@ti2 climb back to face value__
-chart h=560 x=0..5 y=940..1020:20 $ xt="0 Issued, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5" right=120
-- @y1 line gray 0,1000 5,1000 at=1.1,1012 ;; Without the option
-- @y2 line green 0,1000 1,960 2,975 3,990 4,995 5,1000 at=2.6,958 ;; With the option
-- @y3! ring 5,1000
-small Bonds payable, in thousands of dollars
+chart h=560 x=0..5 y=940000..1020000:20000 $ xt="0 Issued, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5" right=120
+- @y1 line gray 0,1000000 5,1000000 at=1.1,1012000 ;; Without the option
+- @y2 line green 0,1000000 1,960000 2,975000 3,990000 4,995000 5,1000000 at=2.6,958000 ;; With the option
+- @y4! ring 1,960000
+- @y3! ring 5,1000000
+small Bonds payable on the balance sheet
 --- @rev
 # So __@ti3 the gain does not last__
 table Change in fair value | Gain (loss)
@@ -224,7 +225,7 @@ journal Then, the same day
 text @r3 Once the debt is gone, its own-credit part // moves to __@r3b* net income__
 ```
 
-One more difference. Say that the bonds also [ti1] cost $20,000 to issue. [z1] Without the option, [z2] that lowers the bonds' carrying amount, and it becomes [z2b] interest expense over five years. [z3] With the option, nothing is deferred. [z4] [z4b] All $20,000 is an expense in Year 1. [crv] Next, leave those costs out, and look at the later years. [y1] Without the option, the bonds stay at $1 million. [y2] With it, they fall to $960,000, and then [ti2] climb back. They have to, [y3] because Grizzly still owes $1 million at the end. [rev] So [ti3] the gain doesn't last. [g1] Year 1 brought [g1b] $40,000, counting both parts. [g2] In Years 2 and 3, the bonds rise by $30,000, and for a debt, that's [g2b] a loss. [g3] In the last two years, there's another [g3b] $10,000 of losses. [g4] Over all five years, it comes to [g4b] zero. [ear] But what if Grizzly [ti4] buys the bonds back, on the first day of Year 2? [r0] It pays [r0b] $960,000, the amount on its books, so the purchase brings no gain. [r1] But [r1b] $10,000 is still in OCI. [r2] Now it becomes [r2b] a gain. [r3] When the debt is gone, the part from its own credit moves [r3b] to net income.
+One more difference. Say that the bonds also [ti1] cost $20,000 to issue. [z1] Without the option, [z2] that lowers the bonds' carrying amount, and it becomes [z2b] interest expense over five years. [z3] With the option, nothing is deferred. [z4] [z4b] All $20,000 is an expense in Year 1. [crv] Next, leave those costs out, and look at the later years. [y1] Without the option, the bonds stay at $1 million. [y2] With it, they fall to [y4] $960,000 at the end of Year 1. Then, year by year, they [ti2] climb back. They have to, [y3] because Grizzly must pay the whole $1 million at the end of Year 5. [rev] So [ti3] the gain doesn't last. [g1] Year 1 brought [g1b] $40,000, counting both parts. [g2] In Years 2 and 3, the bonds rise by $30,000, and for a debt, that's [g2b] a loss. [g3] In the last two years, there's another [g3b] $10,000 of losses. [g4] Over all five years, it comes to [g4b] zero. [ear] But what if Grizzly [ti4] buys the bonds back, on the first day of Year 2? [r0] It pays [r0b] $960,000, the amount on its books, so the purchase brings no gain. [r1] But [r1b] $10,000 is still in OCI. [r2] Now it becomes [r2b] a gain. [r3] When the debt is gone, the part from its own credit moves [r3b] to net income.
 
 ## The other side of the bond (side)
 
@@ -240,12 +241,12 @@ list plain
 --- @cmp
 # Weaker credit: __@ti2 whose is it__?
 table When Grizzly Inc.'s credit gets weaker | It has | It goes to
-- @q1 Grizzly Inc., which owes the bonds | A gain | __@q1b* OCI__
-- @q2 Panda Industries, which owns them | A loss | __@q2b* Net income__
+- @q1 Grizzly Inc., which owes the bonds | __@q1a A gain__ | __@q1b* OCI__
+- @q2 Panda Industries, which owns them | __@q2a A loss__ | __@q2b* Net income__
 text @q3 The OCI rule is only for __@q3b=yellow* your own debt__
 ```
 
-What about the company on the other side? Panda Industries [ti1] owns some of these bonds. [p1] It bought [p1b] $100,000 of them, and it chose the option, too. [p2] At 96, they're worth [p2b] $96,000. [p3] So Panda has a loss of [p3b] $4,000, and all of it is in net income. [cmp] One fourth of that came from Grizzly's weaker credit. So [ti2] whose credit is it? [q1] For Grizzly, it's its own, so its gain goes to [q1b] OCI. [q2] For Panda, it's somebody else's, so its loss goes to [q2b] net income. [q3] The OCI rule is only for [q3b] your own debt.
+What about the company on the other side? Panda Industries [ti1] owns some of these bonds. [p1] It bought [p1b] $100,000 of them, and it chose the option, too. [p2] At 96, they're worth [p2b] $96,000. [p3] So Panda has a loss of [p3b] $4,000, and all of it is in net income. [cmp] Part of that loss came from Grizzly's weaker credit. So [ti2] whose credit is it? [q1] Grizzly owes less, so it has [q1a] a gain. The credit is its own, so the gain goes to [q1b] OCI. [q2] Panda's bonds are worth less, so it has [q2a] a loss. And the credit is somebody else's, so the loss goes to [q2b] net income. [q3] The OCI rule is only for [q3b] your own debt.
 
 ## Funds with a value, but no level (fund)
 
@@ -261,8 +262,8 @@ list plain
 --- @nav
 # How Summit Fund __@ti2 works out its NAV__
 table Summit Fund | December 31, Year 1
-- @n1 Investments, at fair value | $53,000,000
-- @n2 What it owes | (2,000,000)
+- @n1 Investments, at fair value | __@n1b $53,000,000__
+- @n2 What it owes | __@n2b (2,000,000)__
 - @n3 (total) Net assets | ((@n3b=black $51,000,000))
 - @n4 Divided by 1,000,000 units | ((@n4b $51))
 --- @pol
@@ -277,9 +278,9 @@ list plain
 --- @lin
 # In the note, the fund has __@ti4 a line of its own__
 statement Bear Co.'s investments | Fair value
-- @t1 Level 1 | $300,000
-- @t2 Level 2 | 150,000
-- @t3 Level 3 | 50,000
+- @t1 Level 1 | __@t1b $300,000__
+- @t2 Level 2 | __@t2b 150,000__
+- @t3 Level 3 | __@t3b 50,000__
 - @t4 (total) In the three levels | __@t4b 500,000__
 - @t5 Fund at net asset value | __@t5b* 102,000__
 - @t6 (double) On the balance sheet | __@t6b $602,000__
@@ -301,7 +302,7 @@ buckets h=220
   - @x0 __@x0b* Use fair value__
 ```
 
-The last topic is a shortcut, for funds that [ti1] have no market price. [u1] Think of [u1b] a hedge fund, or a private equity fund. [u2] Nobody quotes a price for its units, but the fund reports a number: its [u2b] net asset value, or NAV, for each unit. [u3] An investor may use that number. The exam calls this [u3b] a practical expedient. [nav] Here's how Summit Fund [ti2] works it out. [n1] Its investments are worth $53 million, [n2] and it owes $2 million. [n3] That leaves [n3b] $51 million. [n4] With 1 million units, it's [n4b] $51 a unit. [pol] Bear Co. owns [ti3] 2,000 units. [l1] So its balance sheet has [l1b] $102,000. [l2] It paid [l2b] $100,000, [l3] so there's [l3b] a $2,000 gain in net income. [lin] In the note, the fund gets [ti4] a line of its own. [t1] Bear's other investments are in Level 1, [t2] Level 2, [t3] and Level 3, [t4] and they add up to [t4b] $500,000. [t5] The fund comes after them, [t5b] outside the levels. [t6] That way, the total agrees with [t6b] the balance sheet. [yal] At Yale, that line is [ti5] most of the total. In June 2026, the university had [w3] $59.3 billion of investments. [w4] Only [w4b] $9 billion of it was in the levels. [w5] The other [w5b] $50.3 billion was at net asset value. [lim] But NAV [ti6] isn't always the answer. [x5] A mutual fund publishes a price, and buys and sells at it, [x6] so [x6b] use that price, and put it in a level. [x7] If the last NAV is from an earlier date, [x8] it may need [x8b] an adjustment first. [x9] And if you'll probably sell your units for some other amount, [x0] [x0b] use fair value.
+The last topic is a shortcut, for funds that [ti1] have no market price. [u1] Think of [u1b] a hedge fund, or a private equity fund. [u2] Nobody quotes a price for its units, but the fund reports a number: its [u2b] net asset value, or NAV, for each unit. [u3] An investor may use that number. The rules call this [u3b] a practical expedient, which means a shortcut that you're allowed to take. [nav] Here's how Summit Fund [ti2] works it out. [n1] Its investments are worth [n1b] $53 million, [n2] and it owes [n2b] $2 million. [n3] That leaves [n3b] $51 million of net assets. [n4] Divide that by its 1 million units, and it's [n4b] $51 a unit. [pol] Bear Co. owns [ti3] 2,000 units. [l1] So its balance sheet has [l1b] $102,000. [l2] It paid [l2b] $100,000, [l3] so there's [l3b] a $2,000 gain in net income. [lin] In the note, the fund gets [ti4] a line of its own. Bear's other investments come first: [t1] [t1b] $300,000 in Level 1, [t2] [t2b] $150,000 in Level 2, [t3] and [t3b] $50,000 in Level 3. [t4] They add up to [t4b] $500,000. [t5] The fund comes after them, with [t5b] $102,000, outside the levels. [t6] That way, the total is [t6b] $602,000, the same as on the balance sheet. [yal] At Yale, that line is [ti5] most of the total. At the end of June 2026, the university had [w3] $59.3 billion of investments. [w4] Only [w4b] $9 billion of it was in the levels. [w5] The other [w5b] $50.3 billion was at net asset value. [lim] But NAV [ti6] isn't always the answer. [x5] A mutual fund publishes a price, and buys and sells at it, [x6] so [x6b] use that price, and put it in a level. [x7] If the last NAV is from an earlier date, [x8] it may need [x8b] an adjustment first. [x9] And if you'll probably sell your units for some other amount, [x0] [x0b] use fair value.
 
 ## The whole thing on one screen (recap)
 

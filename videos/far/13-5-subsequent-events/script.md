@@ -43,7 +43,7 @@ list plain
 small Morgan Stanley's Form 10-K for 2014
 ```
 
-[y1] A company's year ends on December 31. But its statements come out weeks later, and [ti1] things keep happening. [a1] A customer goes [a1b] bankrupt. [a2] A lawsuit is [a2b] settled. [a3] A warehouse [a3b] burns down. [a5] And then the statements come out. [a4] So does any of that change [a4b] the year that just ended? [mor] Here's one that did. [m1] Morgan Stanley's year ended with 2014. [m2] In January, it announced what it had earned. [m3] Then, on February 25, it set aside [m3b] $2.8 billion more for legal matters, mostly for a settlement over its old mortgage business. [ti2] But 2014 wasn't finished, [m4] because its annual report [m4b] wasn't out yet. [why] So the cost went into [ti3] 2014. [w1] It took [w1b] $2.7 billion off the income that the bank had already announced, [w2] or [w2b] $1.35 a share. [w3] Why 2014? Because the mortgages were [w3b] years old, so the problem was there before the year ended. [w4] Morgan Stanley called it, quote, "a [w4b] recognizable subsequent event." [title] In this video, we'll see [window] how long a company has to keep looking, and [test] the question that sorts every event. Then we'll [more] change some numbers, [disclose] write a note, and [sort] sort five more. After that, [trap] two events that break the pattern, and [dividends] what a dividend does. Last, [again] what if the statements are issued again?
+[y1] A company's year ends on December 31. But its statements come out weeks later, and [ti1] things keep happening. [a1] A customer goes [a1b] bankrupt. [a2] A lawsuit is [a2b] settled. [a3] A warehouse [a3b] burns down. [a5] And then the statements come out. [a4] So does any of that change [a4b] the year that just ended? [mor] Here's one that did. [m1] Morgan Stanley's year ended on December 31, 2014. [m2] In January, it announced what it had earned. [m3] Then, on February 25, it set aside [m3b] $2.8 billion more for legal matters, mostly for a settlement over its old mortgage business. [ti2] But 2014 wasn't finished, [m4] because its annual report [m4b] wasn't out yet. [why] So the cost went into [ti3] 2014. [w1] It took [w1b] $2.7 billion off the income that the bank had already announced, [w2] or [w2b] $1.35 a share. [w3] Why 2014? Because the mortgages were [w3b] years old, so the problem was there before the year ended. [w4] Morgan Stanley called it, quote, "a [w4b] recognizable subsequent event." [title] In this video, we'll see [window] how long a company has to keep looking, and [test] the question that sorts every event. Then we'll [more] change some numbers, [disclose] write a note, and [sort] sort five more. After that, [trap] two events that break the pattern, and [dividends] what a dividend does. Last, [again] what if the statements are issued again?
 
 ## How long do you have to look? (window)
 
@@ -85,7 +85,7 @@ text @e2 SEC filers __@e2b do not need__ // to give the date
 text @e3 State and local governments: // __@e3b* give it, too__
 ```
 
-A subsequent event happens after the year ends, but before the statements are out. When is that, exactly? [ti1] It depends on who the company is. [c1] Say the year ends on December 31. [c2] On February 20, the statements are available to be issued. [c4] On March 1, they're issued. [c5] A company that files with the SEC has to look [c5b] until the day they're issued. [c6] Most others stop once they're available. [who] So say that something happens on [ti4] February 25. [c3] A company that files with the SEC [c7] [c7b] hasn't issued its statements yet, [c8] so it [c8b] has to deal with this. [c9] The other one [c10] stopped looking [c10b] on February 20, [c11] so [c11b] it doesn't. [ava] Now, what does [ti2] available to be issued mean? [d1] The statements are [d1b] complete, [d2] they [d2b] follow GAAP, [d3] and everyone who has to approve them [d3b] has done it. [dat] Most companies have to [ti3] give the date in a note. [e1] They looked through [e1b] February 20, and that's when the statements were available. [e2] SEC filers [e2b] don't need to. The day they filed is public anyway. [e3] State and local governments work like most others, so they [e3b] give the date, too.
+A subsequent event happens after the year ends, but before the statements are out. When is that, exactly? [ti1] It depends on who the company is. [c1] Say the year ends on December 31. [c2] On February 20, the statements are available to be issued. [c4] On March 1, they're issued. [c5] A company that files with the SEC, the agency that watches the stock market, has to look [c5b] until the day they're issued. [c6] Most others stop once they're available. [who] So say that something happens on [ti4] February 25. [c3] A company that files with the SEC [c7] [c7b] hasn't issued its statements yet, [c8] so it [c8b] has to deal with this. [c9] The other one [c10] stopped looking [c10b] on February 20, [c11] so [c11b] it doesn't. [ava] Now, what does [ti2] available to be issued mean? [d1] The statements are [d1b] complete, [d2] they [d2b] follow GAAP, [d3] and everyone who has to approve them [d3b] has done it. [dat] Most companies have to [ti3] give the date in a note. [e1] They looked through [e1b] February 20, and that's when the statements were available. [e2] SEC filers [e2b] don't need to. The day they filed is public anyway. [e3] State and local governments work like most others, so they [e3b] give the date, too.
 
 ## Two shops, two answers (test)
 
@@ -98,6 +98,7 @@ list plain
 - @k1 Kodiak Corp. __@k1b makes skis__
 - @k2 Two ski shops owe it // __@k2b $50,000 each__
 - @k3 Both go bankrupt // __@k3b on January 20__
+- @k4 The answers are __@k4b* not the same__
 --- @whx
 # Ask __@ti2* why the customer failed__
 buckets h=280
@@ -122,7 +123,7 @@ journal December 31, Year 1
 text @j3 Lake Ski Shop: __@j3b=yellow* no entry in Year 1__
 ```
 
-[k1] Kodiak Corp. [k1b] makes skis. [k2] At the end of Year 1, two ski shops owe it [k2b] $50,000 each. [k3] On January 20, [k3b] both go bankrupt, so [ti1] neither customer can pay. It's the same day and the same amount. But they don't get the same answer. [whx] Ask [ti2] why each one failed. [p1] Pine Ski Shop [p2] had been losing money [p2b] since the summer. [p3] So on December 31, the problem [p3b] was already there. The bankruptcy just proved it. [l1] Lake Ski Shop was doing fine. [l2] Then, [l2b] in January, a pipe broke and ruined everything it had to sell. [l3] On December 31, [l3b] nothing was wrong. [nam] The two types [ti3] have names. [n1] {Type I|Type one} is [n1b] recognized, and {Type II|type two} is [n2] nonrecognized. [n3] In {Type I|type one}, the cause [n3b] was there at year-end. In {Type II|type two}, it [n4] came later. [n5] So {Type I|type one} [n5b] changes the numbers. {Type II|Type two} doesn't. You [n6] disclose it, if leaving it out would mislead people. [n7] That puts Pine on one side, and Lake on the other. [ent] So Pine Ski Shop goes into [ti4] the old year. [j1] Debit [j1b] credit loss expense in Year 1, because the loss was already there. [j2] And credit [j2b] the allowance, because that receivable won't be collected. [j3] For Lake Ski Shop, there's [j3b] no entry in Year 1.
+[k1] Kodiak Corp. [k1b] makes skis. [k2] At the end of Year 1, two ski shops owe it [k2b] $50,000 each. [k3] On January 20, [k3b] both go bankrupt, so [ti1] neither customer can pay. It's the same day and the same amount. [k4] But they [k4b] don't get the same answer. [whx] Ask [ti2] why each one failed. [p1] Pine Ski Shop [p2] had been losing money [p2b] since the summer. [p3] So at year-end, the problem [p3b] was already there. The bankruptcy just proved it. [l1] Lake Ski Shop was doing fine. [l2] Then, [l2b] in January, a pipe broke and ruined everything it had to sell. [l3] At year-end, [l3b] nothing was wrong. [nam] The two types [ti3] have names. [n1] {Type I|Type one} is [n1b] recognized, and {Type II|type two} is [n2] nonrecognized. [n3] In {Type I|type one}, the cause [n3b] was there at year-end. In {Type II|type two}, it [n4] came later. [n5] So {Type I|type one} [n5b] changes the numbers. {Type II|Type two} doesn't. You [n6] disclose it, if leaving it out would mislead people. [n7] That puts Pine on one side, and Lake on the other. [ent] So Pine Ski Shop goes into [ti4] the old year. Say that Kodiak had no allowance for it yet. [j1] Debit [j1b] credit loss expense in Year 1, because the loss was already there. [j2] And credit [j2b] the allowance, because that receivable won't be collected. [j3] For Lake Ski Shop, there's [j3b] no entry in Year 1.
 
 ## Two more that change the numbers (more)
 
@@ -147,7 +148,8 @@ text @q4 What counts is __@q4b* the day of the accident__
 [left 40]
 image last-skis 1:1 w=470
 [right]
-columns h=390 $ max=300
+text @i0 Kodiak Corp. has __@i0b 500 pairs__ left
+columns h=330 $ max=300
 - @i1 gray Cost of a pair | ((@i1b=black 300))
 - @i2 green Sold for | ((@i2b 260))
 text @i3 The price had dropped // __@i3b* before December 31__
@@ -160,7 +162,7 @@ journal December 31, Year 1
 - @o4 Cr __@o4b Inventory__ | 20,000
 ```
 
-Here are two more that change the numbers. [q5] Someone got hurt at Kodiak's factory [q5b] in October, and sued. [q6] At year-end, Kodiak had [q6b] $60,000 on the books for it. [q1] In February, it settles for [q1b] $85,000, [ti1] which is more than it expected. [q7] The difference is [q7b] $25,000. [law] The accident was in Year 1, so [ti4] Year 1 takes it. [q2] Debit [q2b] the loss, [q3] and credit [q3b] the liability, because that's what it really owed. [q4] And what counts is [q4b] the day of the accident. If the person had sued in January, the answer would be the same. [inv] Next, inventory. Kodiak has 500 pairs of last year's skis. [i1] They cost [i1b] $300 a pair. [i2] In February, it sells them for [i2b] $260, [ti2] so they went below cost. [i3] And the price had already dropped [i3b] before December 31. [wri] So [ti3] they were worth less at year-end, too. [o1] That's [o1b] $40 a pair. [o2] For 500 pairs, it's [o2b] $20,000. [o3] Debit [o3b] cost of goods sold for the write-down, [o4] and credit [o4b] inventory.
+Here are two more that change the numbers. [q5] Someone got hurt at Kodiak's factory [q5b] in October, and sued. [q6] At year-end, Kodiak had [q6b] $60,000 on the books for it. [q1] In February, it settles for [q1b] $85,000, [ti1] which is more than it expected. [q7] The difference is [q7b] $25,000. [law] The accident was in Year 1, so [ti4] Year 1 takes it. [q2] Debit [q2b] the loss, [q3] and credit [q3b] the liability, because that's what it really owed. [q4] And what counts is [q4b] the day of the accident. If the person had sued in January, the answer would be the same. [inv] Next, inventory. [i0] Kodiak has [i0b] 500 pairs of last year's skis. [i1] They cost [i1b] $300 a pair. [i2] In February, it sells them for [i2b] $260, [ti2] so they went below cost. [i3] And the price had already dropped [i3b] before December 31. [wri] So [ti3] they were worth less at year-end, too. [o1] That's [o1b] $40 a pair. [o2] For 500 pairs, it's [o2b] $20,000. [o3] Debit [o3b] cost of goods sold for the write-down, [o4] and credit [o4b] inventory.
 
 ## An event that goes in a note (disclose)
 
@@ -173,12 +175,12 @@ doc Note 9 ;; Subsequent events
 - @s1 (hl@s1b) On January 25, a fire destroyed
 - @s1+0.1 one of our warehouses.
 - @s2 (hl@s2b) Estimated loss, not insured | $2,000,000
-- @s3 It is not in these statements.
+- @s3 (hl@s3b) It is not in these statements.
 --- @one
 # Now __@ti2 change one fact__
 table The fire is on | Year 1's statements | Why
-- @t1 January 25 | __@t1b A note__ | The warehouse was fine at year-end
-- @t2 December 28 | __@t2b* The loss is recorded__ | It happened in Year 1
+- @t1 January 25 | __@t1b A note__ | __@t1c The warehouse was fine at year-end__
+- @t2 December 28 | __@t2b* The loss is recorded__ | __@t2c It happened in Year 1__
 --- @bon
 # Sometimes __@ti4 words are not enough__
 [left 40]
@@ -191,12 +193,12 @@ list plain
 --- @pro
 # That is called __@ti3 pro forma__
 table December 31, Year 1 | On the balance sheet | Pro forma, with the bonds
-- @u1 Cash | $1,000,000 | __@u1b $6,000,000__
-- @u2 Liabilities | $6,000,000 | ((@u2b $11,000,000))
+- @u1 Cash | __@u1a $1,000,000__ | __@u1b $6,000,000__
+- @u2 Liabilities | __@u2a $6,000,000__ | ((@u2b $11,000,000))
 text @u3 Next to the real numbers, __@u3b=yellow* never in place of them__
 ```
 
-Now a big one that isn't recorded. [s1] On January 25, [s1b] a fire destroys one of Kodiak's warehouses. Nobody is hurt. [s2] The loss is about [s2b] $2 million, and it isn't insured. On December 31, that building was standing, so there's [ti1] no entry in Year 1. But a reader would want to know. So a note says what happened, and how much it might cost. [s3] If nobody can estimate that yet, the note says so. [one] Now [ti2] change one fact. [t1] For January 25, it's [t1b] a note. [t2] But if the fire was on December 28, [t2b] the loss goes into Year 1. It isn't a subsequent event at all. [bon] And sometimes [ti4] words aren't enough. [u4] Say that Kodiak sells [u4b] $5 million of bonds on February 1, [u5] and its liabilities [u5b] almost double. [u6] Its note can show the year-end balance sheet [u6b] as if the bonds were already there. [pro] Those are [ti3] pro forma numbers. [u1] Cash would go from $1 million to [u1b] $6 million, [u2] and liabilities from $6 million to [u2b] $11 million. [u3] Those go next to the real numbers, and [u3b] never replace them.
+Now a big one that isn't recorded. [s1] On January 25, [s1b] a fire destroys one of Kodiak's warehouses. Nobody is hurt. [s2] The loss is about [s2b] $2 million, and it isn't insured. When the year ended, that building was standing, so there's [ti1] no entry in Year 1. But a reader would want to know. So a note says what happened, and about how much it cost, [s3] and that [s3b] it isn't in these statements. If nobody can estimate the loss yet, the note says that, too. [one] Now [ti2] change one fact. [t1] The fire on January 25 gets [t1b] a note, because the warehouse [t1c] was fine at year-end. [t2] But say that the fire was on December 28. Then [t2b] the loss is recorded, because it [t2c] happened in Year 1. It isn't a subsequent event at all. [bon] And sometimes [ti4] words aren't enough. [u4] Say that Kodiak sells [u4b] $5 million of bonds on February 1, [u5] and its liabilities [u5b] almost double. [u6] Its note can show the year-end balance sheet [u6b] as if the bonds were already there. [pro] Numbers like that are called [ti3] pro forma. They show what would have been. [u1] Cash would go from [u1a] $1 million to [u1b] $6 million, [u2] and liabilities from [u2a] $6 million to [u2b] $11 million. [u3] Those go next to the real numbers, and [u3b] never replace them.
 
 ## Adjust, or disclose? (sort)
 
@@ -223,7 +225,7 @@ buckets h=220
   - @z6 __@z6b=yellow* Disclose__
 ```
 
-Let's sort five more. Each time, ask whether the cause was there [ti1] at year-end. [v1] Someone finds out that an employee has been stealing [v2] since [v2b] last summer. That was going on in Year 1, [v3] so [v3b] adjust. [v4] Kodiak buys another company. [v5] That's a new deal, [v5b] in January, [v6] so [v6b] disclose it. [v7] Its investments fall [v8] [v8b] in January. The price on December 31 was still the right one for that day, [v9] so [v9b] disclose this, too, if it's a big drop. [two] Now watch [ti2] the dates. [z1] Someone sues Kodiak over an accident. [z2] But the accident was [z2b] in January, [z3] so [z3b] disclose it. [z4] And in February, Kodiak decides to sell a building. [z5] On December 31, it [z5b] was still using it, so it stays in property, plant, and equipment. [z6] The notes [z6b] disclose the plan.
+Let's sort five more. Each time, ask whether the cause was there [ti1] at year-end. [v1] Someone finds out that an employee has been stealing [v2] since [v2b] last summer. That was going on in Year 1, [v3] so [v3b] adjust. [v4] Kodiak buys another company. [v5] That's a new deal, [v5b] in January, [v6] so [v6b] disclose it. [v7] Its investments fall [v8] [v8b] in January. The price at year-end was still the right one for that day, [v9] so [v9b] disclose this, too, if it's a big drop. [two] Now watch [ti2] the dates. [z1] Someone sues Kodiak over an accident. [z2] But the accident was [z2b] in January, [z3] so [z3b] disclose it. [z4] And in February, Kodiak decides to sell a building. [z5] At year-end, it [z5b] was still using it, so it stays in property, plant, and equipment. [z6] The notes [z6b] disclose the plan.
 
 ## Two that break the pattern (trap)
 
@@ -240,8 +242,8 @@ list plain
 --- @flp
 # If Kodiak Corp. __@ti3 were the one paying__
 table A $300,000 settlement in February | Kodiak Corp. gets it | Kodiak Corp. pays it
-- @g5 Year 1's statements | A note | __@g5b* The loss__
-- @g6 Year 2's statements | __@g6b* The gain__ | Nothing more
+- @g5 Year 1's statements | __@g5a A note__ | __@g5b* The loss__
+- @g6 Year 2's statements | __@g6b* The gain__ | __@g6c Nothing more__
 --- @tax
 # Taxes use __@ti2 the law at year-end__
 [left 38]
@@ -253,7 +255,7 @@ list plain
 - @x3 Both are in __@x3b* the year they happen__
 ```
 
-Two events break the pattern. This time, [g1] Kodiak is the one who [g1b] sued. The case began in Year 1. [g2] In February, before the statements are out, the other company agrees to pay [g2b] $300,000. The cause was there at year-end, so it looks like you should record it. [ti1] But a gain has to wait until it's realized. [g3] Year 1 has [g3b] only a note, [g4] and [g4b] the gain is in Year 2. [flp] What if Kodiak [ti3] were the one paying? [g5] Then Year 1 would take [g5b] the loss. [g6] Losses go in early, and [g6b] gains wait. [tax] The other one is income taxes. [x1] Say that an old tax dispute gets [x1b] settled in January. [x2] Or Congress [x2b] changes the tax rate. [ti2] Taxes are measured with the facts and the law at year-end. [x3] So both of these go in [x3b] the year they happen, and Year 1 gets a note if it's significant.
+Two events break the pattern. This time, [g1] Kodiak is the one who [g1b] sued. The case began in Year 1. [g2] In February, before the statements are out, the other company agrees to pay [g2b] $300,000. The cause was there at year-end, so it looks like you should record it. [ti1] But a gain has to wait until it's realized. [g3] Year 1 has [g3b] only a note, [g4] and [g4b] the gain is in Year 2. [flp] What if Kodiak [ti3] were the one paying? [g5] When it gets the money, Year 1 has [g5a] only a note. But if it had to pay, Year 1 would take [g5b] the loss. [g6] So in Year 2, there's [g6b] a gain on one side, and [g6c] nothing more on the other. Losses go in early, and gains wait. [tax] The other one is income taxes. [x1] Say that an old tax dispute gets [x1b] settled in January. [x2] Or Congress [x2b] changes the tax rate. [ti2] Taxes are measured with the facts and the law at year-end. [x3] So both of these go in [x3b] the year they happen, and Year 1 gets a note if it's significant.
 
 ## Dividends after year-end (dividends)
 
@@ -275,13 +277,13 @@ list plain
 --- @sto
 # Year 1's __@ti2 earnings per share__ change
 table Kodiak Corp., Year 1 | Before | After a 10% stock dividend
-- @h1 Net income | $330,000 | $330,000
-- @h2 Shares | 100,000 | __@h2b 110,000__
+- @h1 Net income | __@h1b $330,000__ | $330,000
+- @h2 Shares | __@h2a 100,000__ | __@h2b 110,000__
 - @h3 (total) Earnings per share (EPS) | ((@h3b=black $3.30)) | ((@h3c $3.00))
 text @h4 For __@h4b* every year in the report__
 ```
 
-What about dividends? [b2] Say that the board [b2b] declares a cash dividend on January 25. [b1] A dividend becomes a liability when it's declared. So on December 31, [ti1] nothing is owed yet, even if it's paid out of last year's profit. [b3] It gets a note, [b3b] if it's material. [shr] A stock dividend is the unusual one. [h5] Say that Kodiak declares [h5b] a 10% stock dividend in January. [ti3] That's only more shares. [h6] No money [h6b] comes in or goes out. [h7] It's a {Type II|type two} event, but it does [h7b] change one number. [sto] That's [ti2] earnings per share. [h1] Kodiak earned $330,000 in Year 1, [h2] on 100,000 shares. Now it has [h2b] 110,000. [h3] So earnings per share go from [h3b] $3.30 to [h3c] $3.00. [h4] And that's for [h4b] every year in the report, so readers can compare them.
+What about dividends? [b2] Say that the board [b2b] declares a cash dividend on January 25. [b1] A dividend becomes a liability when it's declared. So on December 31, [ti1] nothing is owed yet, even if it's paid out of last year's profit. [b3] It gets a note, [b3b] if it's material. [shr] A stock dividend is the unusual one. [h5] Say that Kodiak declares [h5b] a 10% stock dividend in January. [ti3] That's only more shares. [h6] No money [h6b] comes in or goes out. [h7] It's a {Type II|type two} event, but it does [h7b] change one number. [sto] That's [ti2] earnings per share. [h1] Kodiak earned [h1b] $330,000 in Year 1, [h2] on [h2a] 100,000 shares. Now it has [h2b] 110,000. [h3] So earnings per share go from [h3b] $3.30 to [h3c] $3.00. [h4] And that's for [h4b] every year in the report, so readers can compare them.
 
 ## If the statements are issued again (again)
 

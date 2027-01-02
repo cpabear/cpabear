@@ -17,8 +17,8 @@ links: Accounting Changes and Error Corrections: the chapter, practice questions
 image oldest-first 4:3 w=640
 [right]
 list plain
-- @a1 LIFO: __@a1b the newest costs__ go first
-- @a2 FIFO: __@a2b the oldest costs__ go first
+- @a1 LIFO is last in, first out: // __@a1b the newest costs__ leave first
+- @a2 FIFO is first in, first out: // __@a2b the oldest costs__ leave first
 - @a3 The old statements __@a3b weren't wrong__
 - @a4 They are __@a4b* shown again, on FIFO__
 --- @mil
@@ -34,7 +34,7 @@ list plain
 small MillerKnoll's Form 10-K for fiscal 2022
 ```
 
-Some companies cost their inventory with LIFO, [a1] where [a1b] the newest costs go to expense first. And some of them decide to change, [ti1] from LIFO to FIFO, [a2] where [a2b] the oldest go first. That's a change in accounting principle. [a3] The old statements [a3b] weren't wrong. [a4] But they're [a4b] shown again, as if the company had always used FIFO. [mil] [h1] MillerKnoll, the company behind [h1b] Herman Miller chairs, [ti2] did this in 2022, [h2] with [h2b] part of its inventory. [h3] And the retained earnings from a year earlier went up by [h3b] $10.9 million. So where does a number like that come from? [title] In this video, we'll [diff] cost the same coffee both ways, and see [split] which year gets which part of the difference. Then comes [entry] the entry, [again] the old statements, shown again, [open] and retained earnings. We'll check [cash] what happens to cash, and [note] write the note. Then we'll look at [lifo] a change to LIFO. And at the end, [mk] MillerKnoll's own table, where every number ties to another.
+Some companies measure their inventory with LIFO, [a1] last in, first out. That means [a1b] the newest costs go to expense first. And some of them decide to change, [ti1] from LIFO to FIFO, [a2] first in, first out, where [a2b] the oldest go first. That's a change in accounting principle. [a3] The old statements [a3b] weren't wrong. [a4] But they're [a4b] shown again, as if the company had always used FIFO. [mil] [h1] MillerKnoll, the company behind [h1b] Herman Miller chairs, [ti2] did this in 2022, [h2] with [h2b] part of its inventory. [h3] And the retained earnings from a year earlier went up by [h3b] $10.9 million. So where does a number like that come from? [title] In this video, we'll [diff] count the same coffee both ways, and see [split] which year gets which part of the difference. Then comes [entry] the entry, [again] the old statements, shown again, [open] and retained earnings. We'll check [cash] what happens to cash, and [note] write the note. Then we'll look at [lifo] a change to LIFO. And at the end, [mk] MillerKnoll's own table, where every number ties to another.
 
 ## Two methods, the same coffee (diff)
 
@@ -54,9 +54,9 @@ list plain
 columns h=420 $ stacked max=440000
 - (legend) gray On LIFO
 - (legend) green What FIFO adds
-- @y1 End of Year 1 | 300000 | ((@y1b 80000))
-- @y2 End of Year 2 | 310000 | ((@y2b 120000))
-- @y3 End of Year 3 | 340000 | ((@y3b 100000))
+- @y1 End of Year 1 | ((@y1a=black 300000)) | ((@y1b 80000))
+- @y2 End of Year 2 | ((@y2a=black 310000)) | ((@y2b 120000))
+- @y3 End of Year 3 | ((@y3a=black 340000)) | ((@y3b 100000))
 --- @who
 # Whose income is __@ti3 the $100,000__?
 strip done 1 @w1 $100,000
@@ -69,7 +69,7 @@ list plain
 - @w3 It built up over __@w3b* the years before__
 ```
 
-Kodiak [ti1] sells coffee beans, and [k1] it's always used [k1b] LIFO. [k2] On [k2b] January 1 of Year 4, it changes to FIFO. [k3] Its report always shows [k3b] three years, so Year 4's report has Years 2 and 3 in it, too. [k4] And its tax rate is [k4b] 25%. [both] Here's its inventory, counted both ways. [y1] At the end of Year 1, FIFO has [y1b] $80,000 more than LIFO. [y2] At the end of Year 2, [y2b] $120,000 more. [y3] And at the end of Year 3, [y3b] $100,000 more. [ti2] It's higher every year, because LIFO still holds old, low costs from years ago. [who] [w1] So on the day of the change, inventory goes up by [w1b] $100,000. Whose income is [ti3] that? [w2] It's [w2b] not Year 4's. Year 4 is a few minutes old, and it hasn't sold a single bean. [w3] The difference built up over [w3b] the years before. So each of them gets its part.
+Kodiak [ti1] sells coffee beans, and [k1] it's always used [k1b] LIFO. [k2] On [k2b] January 1 of Year 4, it changes to FIFO. [k3] Its report always shows [k3b] three years, so Year 4's report has Years 2 and 3 in it, too. [k4] And its tax rate is [k4b] 25%. [both] Here's its inventory, counted both ways. [y1] At the end of Year 1, it's [y1a] $300,000 on LIFO, and FIFO adds [y1b] $80,000. [y2] A year later, it's [y2a] $310,000, and FIFO adds [y2b] $120,000. [y3] And at the end of Year 3, it's [y3a] $340,000, and FIFO adds [y3b] $100,000. [ti2] FIFO is higher every year, because LIFO still holds old, low costs from years ago. [who] [w1] So on the day of the change, inventory goes up by [w1b] $100,000. Whose income is [ti3] that? [w2] It's [w2b] not Year 4's. Year 4 is a few minutes old, and it hasn't sold a single bean. [w3] The difference built up over [w3b] the years before. So each of them gets its part.
 
 ## Which year gets which part (split)
 
@@ -108,13 +108,13 @@ stack max=120000 The difference at the end of Year 2
 --- @tax
 # Then take off __@ti3 tax at 25%__
 table What the change does | Before tax | After tax
-- @x1 Before Year 2 | $80,000 | ((@x1b $60,000))
-- @x2 Year 2 | 40,000 | ((@x2b 30,000))
-- @x3 Year 3 | (20,000) | ((@x3b (15,000)))
+- @x1 Before Year 2 | __@x1a $80,000__ | ((@x1b $60,000))
+- @x2 Year 2 | __@x2a 40,000__ | ((@x2b 30,000))
+- @x3 Year 3 | __@x3a (20,000)__ | ((@x3b (15,000)))
 - @x4 (total) By January 1, Year 4 | $100,000 | ((@x4b $75,000))
 ```
 
-Put the three differences in a row. [d1] It starts at [d1b] $80,000. [d2] A year later, it's [d2b] $120,000, [d3] and then [d3b] $100,000. [ti1] Each year gets the change in the difference. [g2] In Year 2, it went up by [g2b] $40,000, and that's Year 2's part. [g3] In Year 3, it went down by [g3b] $20,000. [d0] And the first $80,000 is from [d0b] the years before this report. [why] Why the change? Look at Year 2. [c1] It starts with more expensive coffee, so FIFO puts [c1b] $80,000 more into its cost. [c2] And it ends with more expensive coffee, so [c2b] $120,000 more stays on the shelf. [c3] Together, [ti2] cost of goods sold is [c3b] $40,000 lower. [trap] Here's the mistake that people make. They see the $120,000 at the end of Year 2, and they give [tr1] all of it to Year 2. [tr2] But [tr2b] $80,000 of it was there a year before. [tr3] Only [tr3b] $40,000 is Year 2's own. [tax] Now [ti3] take off the tax. [x1] The years before get [x1b] $60,000. [x2] Year 2 gets [x2b] $30,000. [x3] Year 3 loses [x3b] $15,000. [x4] And together, that's [x4b] $75,000.
+Put the three differences in a row. [d1] It starts at [d1b] $80,000. [d2] A year later, it's [d2b] $120,000, [d3] and then [d3b] $100,000. [ti1] Each year gets the change in the difference. [g2] In Year 2, it went up by [g2b] $40,000, and that's Year 2's part. [g3] In Year 3, it went down by [g3b] $20,000. [d0] And the first $80,000 is from [d0b] the years before this report. [why] Why the change? Look at Year 2. [c1] It starts with more expensive coffee, so FIFO puts [c1b] $80,000 more into its cost. [c2] And it ends with more expensive coffee, so [c2b] $120,000 more stays on the shelf. [c3] Together, [ti2] cost of goods sold is [c3b] $40,000 lower. [trap] Here's the mistake that people make. They see the $120,000 at the end of Year 2, and they give [tr1] all of it to Year 2. [tr2] But [tr2b] $80,000 of it was there a year before. [tr3] Only [tr3b] $40,000 is Year 2's own. [tax] Now [ti3] take off the tax. [x1] The years before get [x1a] $80,000, and after tax, that's [x1b] $60,000. [x2] Year 2's [x2a] $40,000 becomes [x2b] $30,000. [x3] Year 3 loses [x3a] $20,000, and after tax, [x3b] $15,000. [x4] Together, that's [x4b] $75,000 after tax.
 
 ## One entry, on the first day (entry)
 
@@ -154,32 +154,32 @@ strip 3
 # Year 2 on FIFO: __@ti1 $30,000 more__
 statement Kodiak Corp. ;; Income statement, Year 2, on LIFO and on FIFO | As reported | As adjusted
 - @s1 Sales | $1,000,000 | $1,000,000
-- @s2 __@s2b Cost of goods sold__ | (600,000) | (560,000)
+- @s2 Cost of goods sold | __@s2a (600,000)__ | __@s2b (560,000)__
 - @s3 Operating expenses | (240,000) | (240,000)
 - @s4 (total) Income before taxes | 160,000 | 200,000
-- @s5 __@s5b Income tax expense__ | (40,000) | (50,000)
-- @s6 (double) __@s6b* Net income__ | $120,000 | $150,000
+- @s5 Income tax expense | __@s5a (40,000)__ | __@s5b (50,000)__
+- @s6 (double) Net income | __@s6a $120,000__ | __@s6b* $150,000__
 --- @thr
 # Year 3 on FIFO: __@ti2 $15,000 less__
 statement Kodiak Corp. ;; Income statement, Year 3, on LIFO and on FIFO | As reported | As adjusted
 - @u1 Sales | $1,060,000 | $1,060,000
-- @u2 __@u2b Cost of goods sold__ | (620,000) | (640,000)
+- @u2 Cost of goods sold | __@u2a (620,000)__ | __@u2b (640,000)__
 - @u3 Operating expenses | (240,000) | (240,000)
 - @u4 (total) Income before taxes | 200,000 | 180,000
-- @u5 Income tax expense | (50,000) | (45,000)
-- @u6 (double) __@u6b* Net income__ | $150,000 | $135,000
+- @u5 __@u5+0.2 Income tax expense__ | (50,000) | (45,000)
+- @u6 (double) Net income | __@u6a $150,000__ | __@u6b* $135,000__
 --- @trd
 # Was Year 3 __@ti3 better than Year 2__?
 [left 50]
 cap On LIFO: __@v1b yes__
 columns h=360 $ max=150000
 - @v1 gray Year 2 | 120000
-- @v1+0.3 green Year 3 | 150000
+- @v1c green Year 3 | ((@v1c+0.4 150000))
 [right]
 cap On FIFO: __@v2b=yellow no__
 columns h=360 $ max=150000
 - @v2 gray Year 2 | 150000
-- @v2+0.3 green Year 3 | 135000
+- @v2c green Year 3 | ((@v2c+0.4 135000))
 --- @alw
 # FIFO is __@al1=yellow not always higher__
 [left 40]
@@ -200,7 +200,7 @@ list plain
 - @z3 Now a reader can __@z3b* compare them__
 ```
 
-Next, the report shows Years 2 and 3 again. [s1] In Year 2, sales don't change, [s2] but [s2b] cost of goods sold drops by $40,000. [s3] Operating expenses stay as they were. [s4] So there's more income before taxes, [s5] and [s5b] more tax, $10,000 of it. [s6] And [s6b] net income goes from $120,000 to $150,000. [ti1] That's our $30,000. [thr] [u1] Year 3 goes the other way. [u2] Its [u2b] cost of goods sold is $20,000 higher, [u3] [u4] so there's less income, [u5] and less tax. [u6] [u6b] Net income drops from $150,000 to $135,000, [ti2] our $15,000. [trd] So was Kodiak's Year 3 [ti3] better than its Year 2? [v1] On LIFO, [v1b] yes. [v2] On FIFO, [v2b] no. [alw] Maybe you've learned that FIFO gives the higher income. [al1] Not always. [al2] It's [al2b] higher while the difference grows, as it does when prices rise. [al3] When the difference shrinks, it's [al3b] lower. [al4] And in Year 3, [al4b] coffee got cheaper. [fre] That's why one year can't stay on LIFO while the next is on FIFO. You'd see a trend that isn't there. [z1] So Years 2 and 3 are [z1b] adjusted, [z2] Year 4 is [z2b] on FIFO from the first day, [ti4] and every year uses the same method. [z3] Now a reader can [z3b] compare them.
+Next, the report shows Years 2 and 3 again. [s1] In Year 2, sales don't change, [s2] but cost of goods sold drops from [s2a] $600,000 to [s2b] $560,000. [s3] Operating expenses stay as they were. [s4] So there's more income before taxes, [s5] and the tax goes up, from [s5a] $40,000 to [s5b] $50,000. [s6] And net income goes from [s6a] $120,000 to [s6b] $150,000. [ti1] That's our $30,000. [thr] [u1] Year 3 goes the other way. [u2] Its cost of goods sold goes up, from [u2a] $620,000 to [u2b] $640,000. [u3] [u4] So there's less income before taxes, [u5] and less tax. [u6] Net income drops from [u6a] $150,000 to [u6b] $135,000. [ti2] That's our $15,000. [trd] So was Kodiak's Year 3 [ti3] better than its Year 2? On LIFO, [v1b] yes. [v1] Net income started at $120,000, and it rose to [v1c] $150,000. On FIFO, [v2b] no. [v2] It started at $150,000, and it fell to [v2c] $135,000. [alw] Maybe you've learned that FIFO gives the higher income. [al1] Not always. [al2] It's [al2b] higher while the difference grows, as it does when prices rise. [al3] When the difference shrinks, it's [al3b] lower. [al4] And in Year 3, [al4b] coffee got cheaper. [fre] That's why one year can't stay on LIFO while the next is on FIFO. You'd see a trend that isn't there. [z1] So Years 2 and 3 are [z1b] adjusted, [z2] Year 4 is [z2b] on FIFO from the first day, [ti4] and every year uses the same method. [z3] Now a reader can [z3b] compare them.
 
 ## Retained earnings, from the top (open)
 
@@ -217,12 +217,12 @@ list plain
 --- @sre
 # The years before are __@ti1 one line at the top__
 statement Kodiak Corp. ;; Retained earnings | Year 2 | Year 3
-- @o1 January 1, as reported | $500,000 |
+- @o1 January 1, as reported | __@o1b $500,000__ |
 - @o2 __@o2b* Change to FIFO, net of tax__ | 60,000 |
-- @o3 (total) January 1, as adjusted | 560,000 | $690,000
-- @o4 Net income, on FIFO | 150,000 | 135,000
-- @o5 Dividends | (20,000) | (20,000)
-- @o6 (double) December 31 | $690,000 | __@o6b $805,000__
+- @o3 (total) January 1, as adjusted | __@o3b 560,000__ | @o7 __@o7+0.2 $690,000__
+- @o4 Net income, on FIFO | __@o4b 150,000__ | @o8 135,000
+- @o5 Dividends | __@o5b (20,000)__ | @o8 (20,000)
+- @o6 (double) December 31 | __@o6c $690,000__ | @o9 __@o9b $805,000__
 --- @tie
 # It ends where __@ti2 the entry__ ends
 strip done 3 @q3 $805,000
@@ -232,13 +232,13 @@ stack max=805000 Retained earnings, end of Year 3
 text @q3 On FIFO, that makes __@q3b* $805,000__
 --- @few
 # What if the report shows __@ti3 fewer years__?
-table The first year shown | Opening retained earnings go up by
-- @f1 Year 2 | ((@f1b=black $60,000))
-- @f2 Year 3 | ((@f2b $90,000))
+table The first year shown | The difference, // the day before | After 25% tax
+- @f1 Year 2 | $80,000 | ((@f1b=black $60,000))
+- @f2 Year 3 | __@f2a $120,000__ | ((@f2b $90,000))
 text @f3 The line at the top takes in // __@f3b* every year that is not shown__
 ```
 
-So where do [op1] the years before Year 2 go? [op2] They're [op2b] not in the report, so there's no income statement to change. [op3] But they have [op3b] $60,000 of the change. [op4] It goes into [op4b] opening retained earnings. [sre] [ti1] It's one line. [o1] Kodiak had started Year 2 with $500,000 of retained earnings. [o2] The next line is [o2b] the change to FIFO, net of tax. [o3] So Year 2 starts at $560,000. [o4] Add net income, on FIFO, [o5] take off the dividends, [o6] and two years later, it's [o6b] $805,000. [tie] Does that fit [ti2] the entry? [q1] On LIFO, Kodiak had [q1b] $730,000. [q2] The entry adds [q2b] $75,000, [q3] and that's [q3b] $805,000. It ties. [few] Now change one fact. Say that the report [ti3] starts a year later. [f1] With Year 2 in it, the line at the top was [f1b] $60,000. [f2] If it starts with Year 3, the line is [f2b] $90,000. That's the $120,000 difference on the day before, after tax. [f3] So it always takes in [f3b] every year that isn't shown.
+So where do [op1] the years before Year 2 go? [op2] They're [op2b] not in the report, so there's no income statement to change. [op3] But they have [op3b] $60,000 of the change. [op4] It goes into [op4b] opening retained earnings. [sre] [ti1] It's one line. [o1] Kodiak had started Year 2 with [o1b] $500,000 of retained earnings. [o2] The next line is [o2b] the change to FIFO, net of tax. [o3] So Year 2 starts at [o3b] $560,000. [o4] Add [o4b] $150,000 of net income, on FIFO, [o5] and take off [o5b] $20,000 of dividends. [o6] Year 2 ends at [o6c] $690,000, [o7] and that's where Year 3 starts. [o8] Do the same for Year 3, [o9] and it ends at [o9b] $805,000. [tie] Does that fit [ti2] the entry? [q1] On LIFO, Kodiak had [q1b] $730,000. [q2] The entry adds [q2b] $75,000, [q3] and that's [q3b] $805,000. It ties. [few] Now change one fact. Say that the report [ti3] starts a year later. [f1] With Year 2 in it, the line at the top was [f1b] $60,000. [f2] If it starts with Year 3, go to the day before that. The difference then was [f2a] $120,000, and after tax, that's [f2b] $90,000. [f3] So it always takes in [f3b] every year that isn't shown.
 
 ## What happens to cash (cash)
 
@@ -249,19 +249,20 @@ strip 3
 image eli 1:1 w=480
 [right]
 list plain
+- @ca0 Year 2's income: __@ca0b $30,000 more__
 - @ca2 It bought __@ca2b the same beans__
 - @ca3 It paid __@ca3b the same bills__
 - @ca4 The tax __@ca4b is not paid yet__
 --- @cfo
 # The change __@ti1 moves no cash__
 table Year 2, cash from operations | On LIFO | On FIFO
-- @m1 Net income | $120,000 | __@m1b $150,000__
+- @m1 Net income | __@m1a $120,000__ | __@m1b $150,000__
 - @m2 Increase in deferred taxes | 0 | __@m2b 10,000__
-- @m3 Increase in inventory | (10,000) | __@m3b (50,000)__
+- @m3 Increase in inventory | __@m3a (10,000)__ | __@m3b (50,000)__
 - @m4 (total) Cash from operations | ((@m4b=black $110,000)) | ((@m4c $110,000))
 ```
 
-Year 2's income went up by $30,000. So did Kodiak [ca1] get any money? [ca2] It bought [ca2b] the same beans, [ca3] and paid [ca3b] the same bills. [ca4] And the extra tax [ca4b] isn't paid yet. [cfo] So [ti1] no cash moved, and the indirect method shows it. [m1] Net income is [m1b] $30,000 higher. [m2] The deferred tax goes up, so [m2b] add back $10,000. [m3] But inventory grew by [m3b] $50,000, and not $10,000. [m4] So it's [m4b] $110,000 on LIFO, [m4c] and $110,000 on FIFO.
+[ca0] Year 2's income went up by [ca0b] $30,000. So did Kodiak [ca1] get any money? [ca2] It bought [ca2b] the same beans, [ca3] and paid [ca3b] the same bills. [ca4] And the extra tax [ca4b] isn't paid yet. [cfo] So [ti1] no cash moved, and the indirect method shows it. [m1] Net income goes from [m1a] $120,000 to [m1b] $150,000. [m2] The deferred tax is an expense that wasn't paid, so add back [m2b] $10,000. [m3] But inventory grew by [m3a] $10,000 on LIFO, and by [m3b] $50,000 on FIFO. [m4] So it's [m4b] $110,000 on LIFO, [m4c] and $110,000 on FIFO.
 
 ## What the note has to say (note)
 
@@ -334,25 +335,26 @@ small MillerKnoll's Form 10-K for fiscal 2022
 --- @tw2
 # Fiscal 2022, the year of the change, __@z0 both ways__
 logo herman-miller
-columns h=380 $ max=36
+columns h=330 $ max=36
 - (legend) gray Net loss for its shareholders, in millions
 - @z1 gray On FIFO, as reported | ((@z1b=black 27.1))
 - @z2 gray On LIFO, to compare | ((@z2b 35.5))
+text @z3 FIFO made the loss __@z3b* $8.4 million smaller__
 small MillerKnoll's Form 10-K for fiscal 2022
 --- @inc
 # Fiscal 2021: __@ti2 lower cost, higher tax__
 logo herman-miller
 table In millions | As reported | Change | As adjusted
-- @t1 __@t1b Cost of sales__ | $1,515.9 | (1.9) | $1,514.0
-- @t2 __@t2b Income taxes__ | 47.9 | 0.4 | 48.3
+- @t1 Cost of sales | $1,515.9 | __@t1b (1.9)__ | $1,514.0
+- @t2 Income taxes | 47.9 | __@t2b 0.4__ | 48.3
 - @t3 (total) __@t3b* Net earnings__ | $178.8 | ((@t3c 1.5)) | $180.3
 small MillerKnoll's Form 10-K for fiscal 2022. Some lines are left out.
 --- @bal
 # The end of that year: inventory, tax, and equity
 logo herman-miller
 table In millions | As reported | __@ti3 Change__ | As adjusted
-- @g1 __@g1b Inventories__ | $213.6 | 15.0 | $228.6
-- @g2 __@g2b Other liabilities__ | 128.2 | 4.1 | 132.3
+- @g1 Inventories | $213.6 | __@g1b 15.0__ | $228.6
+- @g2 Other liabilities | 128.2 | __@g2b 4.1__ | 132.3
 - @g3 __@g3b* Retained earnings__ | 808.4 | ((@g3c 10.9)) | 819.3
 small May 29, 2021. MillerKnoll's Form 10-K for fiscal 2022.
 --- @sum
@@ -366,7 +368,7 @@ bridge h=400 $
 small In millions. MillerKnoll's Form 10-K for fiscal 2022.
 ```
 
-Now you can read a real one. [r1] MillerKnoll wrote that FIFO, quote, "more closely resembles [r2] [r2b] the physical flow of inventory [r3] being used in production." [ti1] That's Kodiak's reason, too. [tw2] Its note, too, shows the year of the change [z0] both ways. [z1] MillerKnoll lost [z1b] $27.1 million. [z2] On LIFO, it would've lost [z2b] $35.5 million. [inc] Now go back a year, to fiscal 2021. [t1] [t1b] Cost of sales went down by $1.9 million, [t2] and [t2b] taxes went up by $400,000, [ti2] because there was more income to tax. [t3] So [t3b] net earnings went up by [t3c] $1.5 million. [bal] Now follow [ti3] the change at the end of that year. [g1] [g1b] Inventories were up by $15 million. [g2] [g2b] Other liabilities were up by $4.1 million, and that's the tax. [g3] What's left is [g3b] retained earnings, up by [g3c] $10.9 million. [sum] There's the number we started with. And it has [ti4] its own parts, just like Kodiak's. [y1] [y1b] $9 million came from the years before the report, [y2] [y2b] $400,000 from fiscal 2020, [y3] and [y3b] $1.5 million from 2021. [y4] That makes [y4b] $10.9 million.
+Now you can read a real one. [r1] MillerKnoll wrote that FIFO, quote, "more closely resembles [r2] [r2b] the physical flow of inventory [r3] being used in production." [ti1] That's Kodiak's reason, too. [tw2] Its note, too, shows the year of the change [z0] both ways. [z1] MillerKnoll lost [z1b] $27.1 million. [z2] On LIFO, it would've lost [z2b] $35.5 million. [z3] So in that one year, the change was worth [z3b] $8.4 million. [inc] Now go back a year, to fiscal 2021. [t1] Cost of sales went down by [t1b] $1.9 million, [t2] and taxes went up by [t2b] $0.4 million, [ti2] because there was more income to tax. [t3] So [t3b] net earnings went up by [t3c] $1.5 million. [bal] Now follow [ti3] the change at the end of that year. [g1] Inventories were up by [g1b] $15 million. [g2] Other liabilities were up by [g2b] $4.1 million, and that's the tax. [g3] What's left is [g3b] retained earnings, up by [g3c] $10.9 million. [sum] There's the number we started with. And it has [ti4] its own parts, just like Kodiak's. [y1] [y1b] $9 million came from the years before the report, [y2] [y2b] $0.4 million from fiscal 2020, [y3] and [y3b] $1.5 million from fiscal 2021. [y4] That makes [y4b] $10.9 million.
 
 ## The whole thing on one screen (recap)
 

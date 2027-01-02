@@ -56,9 +56,9 @@ list plain
 --- @one
 # Year 1: the cost is too low, so __@ti2 income is too high__
 table Year 1 | Recorded | Should be
-- @d1 Goods it could sell | $300,000 | $300,000
+- @d1 Goods it could sell | __@d1b $300,000__ | $300,000
 - @d2 Ending inventory | ((@d2c=black (60,000))) | ((@d2b (50,000)))
-- @d3 (total) Cost of goods sold | $240,000 | $250,000
+- @d3 (total) Cost of goods sold | __@d3b $240,000__ | __@d3c $250,000__
 text @d4 Cost of goods sold is __@d4b* $10,000 too low__
 --- @two
 # Year 2: the cost is too high, so __@ti3 income is too low__
@@ -66,7 +66,7 @@ table Year 2 | Recorded | Should be
 - @e1 Beginning inventory | ((@e1b=black $60,000)) | $50,000
 - @e2 Purchases | 270,000 | 270,000
 - @e3 Ending inventory, __@e3b right__ | (70,000) | (70,000)
-- @e4 (total) Cost of goods sold | $260,000 | $250,000
+- @e4 (total) Cost of goods sold | __@e4b $260,000__ | __@e4c $250,000__
 text @e5 Cost of goods sold is __@e5b* $10,000 too high__
 --- @grd
 # By the end of Year 2, __@ti4 it fixed itself__
@@ -84,7 +84,7 @@ list plain
 - @h2 __@h2a Beginning__ inventory and income: // __@h2b* opposite ways__
 ```
 
-Polar has a ski shop. [c1] On [c1b] the last day of Year 1, somebody counts the skis, and counts a few of them [ti1] twice. [c2] So ending inventory is [c2b] $10,000 too high. [c3] We'll leave taxes [c3b] for later. [one] What does that do to income? [d1] In Year 1, Polar had $300,000 of goods that it could sell. [d2] Take off the skis that are left. That should be [d2b] $50,000, but the books say [d2c] $60,000. [d3] The rest is the cost of what it sold. [d4] So that cost is [d4b] $10,000 too low, and [ti2] income is $10,000 too high. [two] Now turn the page to Year 2. [e1] It starts with last year's count, so it starts with [e1b] $10,000 too much. [e2] Polar buys more skis, [e3] and at the end of the year, the count is [e3b] right. [e4] [e5] So this time, cost of goods sold is [e5b] $10,000 too high, and [ti3] income is too low. [grd] Put the two years side by side. [f1] Net income is [f1b] $10,000 too high, then [f1c] $10,000 too low. [f2] So retained earnings are [f2b] too high when Year 1 ends. [f3] And when Year 2 ends, they're [f3b] right. [ti4] It fixed itself. [rul] Here's a way to remember the direction. [h1] [h1a] Ending inventory and income go [h1b] the same way. [h2] [h2a] Beginning inventory and income go [h2b] opposite ways.
+Polar has a ski shop. [c1] On [c1b] the last day of Year 1, somebody counts the skis, and counts a few of them [ti1] twice. [c2] So ending inventory is [c2b] $10,000 too high. [c3] We'll leave taxes [c3b] for later. [one] What does that do to income? [d1] In Year 1, Polar had [d1b] $300,000 of goods that it could sell. [d2] Take off the skis that are left. That should be [d2b] $50,000, but the books say [d2c] $60,000. [d3] The rest is the cost of what it sold: [d3b] $240,000 in the books, when it should be [d3c] $250,000. [d4] So that cost is [d4b] $10,000 too low, and [ti2] income is $10,000 too high. [two] Now turn the page to Year 2. [e1] It starts with last year's count, so it starts with [e1b] $10,000 too much. [e2] Polar buys more skis, [e3] and at the end of the year, the count is [e3b] right. [e4] So the cost of what it sold comes to [e4b] $260,000, not [e4c] $250,000. [e5] This time, it's [e5b] $10,000 too high, and [ti3] income is too low. [grd] Put the two years side by side. [f1] Net income is [f1b] $10,000 too high, then [f1c] $10,000 too low. [f2] So retained earnings are [f2b] too high when Year 1 ends. [f3] And when Year 2 ends, they're [f3b] right. [ti4] It fixed itself. [rul] Here's a way to remember the direction. [h1] [h1a] Ending inventory and income go [h1b] the same way. [h2] [h2a] Beginning inventory and income go [h2b] opposite ways.
 
 ## Wages that nobody recorded (wag)
 
@@ -169,17 +169,17 @@ columns h=400 $ max=30000
 - @o4 End of // Year 4 | ((@o4b 0))
 ```
 
-[ti1] The last error is a machine. [m1] On the first day of Year 1, Polar pays [m1b] $40,000 for one that makes snow. [m2] It should last [m2b] four years, [m3] but somebody records it as [m3b] repairs expense. [mgr] [n1] So Year 1 takes all $40,000, and Year 2 takes nothing. [n2] Each of them should've had $10,000 of depreciation. [n3] So Year 1's income is [n3b] $30,000 too low, and Year 2's is [n3c] $10,000 too high. It's coming back, but slowly. [n4] When Year 2 ends, retained earnings are [ti2] still [n4b] $20,000 too low. [lng] $10,000 comes back every year. [o1] So it's [o1b] $30,000, [o2] then [o2b] $20,000, [o3] then [o3b] $10,000. [o4] And after four years, it's [o4b] zero. [ti3] That error lasts as long as the machine would.
+[ti1] The last error is a machine. [m1] On the first day of Year 1, Polar pays [m1b] $40,000 for one that makes snow. [m2] It should last [m2b] four years, [m3] but somebody records it as [m3b] repairs expense. [mgr] [n1] So Year 1 takes all $40,000, and Year 2 takes nothing. [n2] Each of them should've had $10,000 of depreciation. [n3] So Year 1's income is [n3b] $30,000 too low, and Year 2's is [n3c] $10,000 too high. It's coming back, but slowly. [n4] When Year 2 ends, retained earnings are [ti2] still [n4b] $20,000 too low. [lng] After that, $10,000 comes back every year. [o1] Retained earnings start out [o1b] $30,000 too low. [o2] A year later, it's [o2b] $20,000, [o3] and then it's [o3b] $10,000. [o4] And after four years, it's [o4b] zero. [ti3] That error lasts as long as the machine would.
 
 ## All four at once (all)
 
 ```screen
 # Put all four __@ti1 in one set of books__
 table Income is too high, or (too low) | Year 1 | Year 2
-- @p1 __@p1b Skis counted twice__ | $10,000 | $(10,000)
-- @p2 __@p2b Wages not recorded__ | 6,000 | (6,000)
-- @p3 __@p3b Lessons paid early__ | 15,000 | (15,000)
-- @p4 __@p4b Machine in expense__ | (30,000) | 10,000
+- @p1 Skis counted twice | __@p1b $10,000__ | $(10,000)
+- @p2 Wages not recorded | __@p2b 6,000__ | (6,000)
+- @p3 Lessons paid early | __@p3b 15,000__ | (15,000)
+- @p4 Machine in expense | __@p4b (30,000)__ | __@p4c 10,000__
 - @p5 (total) Together | ((@p5b $1,000)) | ((@p5c $(21,000)))
 --- @rep
 # Year 1 looks __@ti2 almost right__
@@ -187,8 +187,8 @@ table Income is too high, or (too low) | Year 1 | Year 2
 image four-tags 1:1 w=490
 [right]
 table Net income | Reported | Right
-- @q1 Year 1 | $100,000 | ((@q1b $99,000))
-- @q2 Year 2 | 120,000 | ((@q2b 141,000))
+- @q1 Year 1 | __@q1a $100,000__ | ((@q1b $99,000))
+- @q2 Year 2 | __@q2a 120,000__ | ((@q2b 141,000))
 --- @bal
 # But the balance sheet is __@ti3=yellow* wrong in four places__
 cards h=210
@@ -198,7 +198,7 @@ cards h=210
 - @r4 ![snow-machine] The snow // machine: // $30,000 // __@r4b missing__
 ```
 
-Now put all four [ti1] in one set of books. [p1] There's [p1b] the count, [p2] [p2b] the wages, [p3] [p3b] the lessons, [p4] and [p4b] the machine, which goes the other way. [p5] In Year 1, they add up to only [p5b] $1,000. In Year 2, it's [p5c] $21,000. [rep] [q1] Polar had reported $100,000 for Year 1, and the right number is [q1b] $99,000. So [ti2] it looks almost right. [q2] But Year 2 reported $120,000, and that should've been [q2b] $141,000. [bal] And is Year 1 really almost right? Look at its balance sheet. It's [ti3] wrong in four places. [r1] Inventory is [r1b] too high. [r2] Polar owes [r2b] wages [r3] and [r3b] lessons that it doesn't show. [r4] And [r4b] a whole machine is missing. Errors can hide each other in income, so check the balance sheet, too.
+Now put all four [ti1] in one set of books. [p1] In Year 1, the count makes income [p1b] $10,000 too high. [p2] The wages add [p2b] $6,000, [p3] and the lessons [p3b] $15,000. [p4] But the machine goes the other way, by [p4b] $30,000. [p5] So together, they're off by only [p5b] $1,000. In Year 2, the first three turn around, and only [p4c] $10,000 of the machine comes back. That's [p5c] $21,000 too low. [rep] [q1] Polar had reported [q1a] $100,000 for Year 1, and the right number is [q1b] $99,000. So [ti2] it looks almost right. [q2] But Year 2 reported [q2a] $120,000, and that should've been [q2b] $141,000. [bal] And is Year 1 really almost right? Look at its balance sheet. It's [ti3] wrong in four places. [r1] Inventory is [r1b] too high. [r2] Polar owes its workers $6,000, and [r2b] wages payable don't show it. [r3] It owes $15,000 of lessons, and [r3b] unearned revenue doesn't show that. [r4] And [r4b] a whole machine is missing. Errors can hide each other in income, so check the balance sheet, too.
 
 ## Correct them when you find them (when)
 
@@ -255,7 +255,7 @@ list plain
 - @z3 Material, and in the report? // __@z3b* Restate for all four__
 ```
 
-So how do you correct them? Say that they're all material. [s0] Then it depends on [ti1] when you find them. [s1] It could be while [s1b] Year 1 is still open, [s2] during [s2b] Year 2, [s3] or in [s3b] Year 3. [s4] It's one error, with [s4b] three answers. [y1e] Take the skis. If Year 1 is [ti2] still open, nothing is in retained earnings yet. So fix the accounts that are wrong. [t1] Debit [t1b] cost of goods sold, because it's too low, [t2] and credit [t2b] inventory, because it's too high. [y2e] In Year 2, last year's income is already in [ti3] retained earnings, so that's where the debits go. [u1] For the skis, assuming a periodic inventory system, credit [u1b] inventory to fix Year 2's beginning balance. [u2] For the wages, credit [u2b] wages expense, because Year 2 paid for Year 1's work. [u3] For the lessons, credit [u3b] revenue, because Year 2 did the teaching. [y2m] And the machine [ti4] comes back. [v1] Debit [v1b] the machine for its full cost. [v2] Credit [v2b] accumulated depreciation for Year 1, [v3] and credit [v3b] retained earnings for the $30,000 that Year 1 was missing. [v4] Then Year 2 takes [v4b] its own $10,000. [y3e] In Year 3, [ti5] only the machine needs an entry. [w1] It comes back, [w2] now with two years of depreciation, [w3] and retained earnings get $20,000. [w4] The other three need [w4b] no entry. [res] But that [ti6] doesn't mean no work. [z1] Retained earnings are [z1b] right. [z2] But the income of Years 1 and 2 is [z2b] still wrong. [z3] The errors are material, so if the report shows those years, [z3b] restate them, for all four.
+So how do you correct them? Say that they're all material. [s0] Then it depends on [ti1] when you find them. [s1] If [s1b] Year 1 is still open, you fix its own accounts. [s2] During [s2b] Year 2, you go through retained earnings. [s3] And from [s3b] Year 3 on, there's often no entry. [s4] So one error has [s4b] three answers. [y1e] Take the skis. If Year 1 is [ti2] still open, nothing is in retained earnings yet. So fix the accounts that are wrong. [t1] Debit [t1b] cost of goods sold, because it's too low, [t2] and credit [t2b] inventory, because it's too high. [y2e] In Year 2, last year's income is already in [ti3] retained earnings, so that's where the debits go. [u1] For the skis, assuming a periodic inventory system, credit [u1b] inventory to fix Year 2's beginning balance. [u2] For the wages, credit [u2b] wages expense, because Year 2 paid for Year 1's work. [u3] For the lessons, credit [u3b] revenue, because Year 2 did the teaching. [y2m] And the machine [ti4] comes back. [v1] Debit [v1b] the machine for its full cost. [v2] Credit [v2b] accumulated depreciation for Year 1, [v3] and credit [v3b] retained earnings for the $30,000 that Year 1 was missing. [v4] Then Year 2 takes [v4b] its own $10,000. [y3e] In Year 3, [ti5] only the machine needs an entry. [w1] It comes back, [w2] now with two years of depreciation, [w3] and retained earnings get $20,000. [w4] The other three need [w4b] no entry. [res] But that [ti6] doesn't mean no work. [z1] Retained earnings are [z1b] right. [z2] But the income of Years 1 and 2 is [z2b] still wrong. [z3] The errors are material, so if the report shows those years, [z3b] restate them, for all four.
 
 ## Put the taxes back in (tax)
 
@@ -290,10 +290,10 @@ image double-count 1:1 w=450
 [right]
 table Inventory is too high by |
 - @aa1 End of Year 1 | ((@aa1b=black $10,000))
-- @aa2 End of Year 2 | ((@aa2b $4,000))
+- @aa2 End of Year 2 | ((@aa2b 4,000))
 - @aa3 (total) Year 2's income | __@aa3b* $6,000 too low__
 --- @ste
-# Stein Mart lowered its prices, but __@ti2=yellow not its inventory__
+# Stein Mart __@ti2a lowered its prices__, but __@ti2=yellow not its inventory__
 [left 40]
 image sale-coat 1:1 w=470
 [right]
@@ -314,7 +314,7 @@ svg h=490
 small SEC order against Stein Mart, September 22, 2015
 ```
 
-One more. Say that Year 2 has [ti1] its own error. [aa1] Inventory was [aa1b] $10,000 too high at the end of Year 1, [aa2] and at the end of Year 2, it's [aa2b] $4,000 too high. [aa3] So Year 2's income is $4,000 too high, less the $10,000 that comes back. That's [aa3b] $6,000 too low. [ste] This happened to Stein Mart, a chain of discount clothing stores. When it cut a price for good, it should've lowered its inventory that day. [dd1] But the SEC found that for some items, it did that, quote, [dd2] [dd2b] "at the time the product was sold [dd3] as opposed to [dd3b] immediately when the markdown was taken." [ti2] So inventory was too high in between. [qua] And every quarter, old errors came back, [ti3] while new ones came in. [ee1] In fiscal 2011, the first quarter was [ee1b] about $3 million too high. [ee2] The second was [ee2b] almost $2 million too low. [ee3] The third, [ee3b] about $1 million too high. [ee4] The fourth, [ee4b] almost $3 million too low. [ee5] And the whole year? Only [ee5b] about $700,000 too low. So [ee6] a year can look almost right, while no quarter in it is.
+One more. Say that Year 2 has [ti1] its own error. [aa1] Inventory was [aa1b] $10,000 too high at the end of Year 1, [aa2] and at the end of Year 2, it's [aa2b] $4,000 too high. [aa3] So Year 2's income is $4,000 too high, less the $10,000 that comes back. That's [aa3b] $6,000 too low. [ste] This happened to Stein Mart, a chain of discount clothing stores. When it [ti2a] cut a price for good, it should've lowered its inventory that day. [dd1] But the SEC found that for some items, it did that, quote, [dd2] [dd2b] "at the time the product was sold [dd3] as opposed to [dd3b] immediately when the markdown was taken." [ti2] So inventory was too high in between. [qua] And every quarter, old errors came back, [ti3] while new ones came in. [ee1] In fiscal 2011, the first quarter was [ee1b] about $3 million too high. [ee2] The second was [ee2b] almost $2 million too low. [ee3] The third, [ee3b] about $1 million too high. [ee4] The fourth, [ee4b] almost $3 million too low. [ee5] And the whole year? Only [ee5b] about $700,000 too low. So [ee6] a year can look almost right, while no quarter in it is.
 
 ## The whole thing on one screen (recap)
 
