@@ -839,7 +839,8 @@
       "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-other-indefinite-lived-intangibles",
       "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill",
       "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-1-partial-impairment",
-      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill"
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill",
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#market-capitalization-and-the-control-premium"
     ]
   },
   {
@@ -898,7 +899,7 @@
     "title": "Is it research and development?",
     "folder": "7-5-research-and-development-costs",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 8,
     "visual": "Laboratory on the left, factory on the right, and one cost at a time set down on either side",
     "question": "MCQ-BAR-00579",
     "simulation": "TBS-BAR-00027",
@@ -906,6 +907,7 @@
     "sources": [
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule",
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#materials-equipment-facilities-and-purchased-intangibles",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#nonrefundable-advance-payments",
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd",
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-bear-co-computes-rd-expense"
     ]
@@ -915,13 +917,14 @@
     "title": "Research someone else pays for, or that you buy",
     "folder": "7-6-funded-research-and-acquired-iprd",
     "type": "lesson",
-    "minutes": 10,
-    "visual": "A funding fork splitting loan liability from contract revenue, followed by business combination versus asset acquisition for IPR&D",
+    "minutes": 9,
+    "visual": "Investors' money that is a loan or a job, then one drug project that is an asset with the whole company and an expense without it",
     "chapter": "Research and Development Costs",
     "sources": [
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd",
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#when-repayment-is-presumed",
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#impairment-testing-and-costs-to-complete",
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#in-process-rd-bought-with-other-assets"
     ]
   },
