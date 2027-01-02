@@ -32,16 +32,16 @@ list plain
 # None of the 2019 numbers __@ti3 had changed__
 logo norwegian-cruise-line
 big @q1 "__@q1b=line February 27, 2020, except__ with respect to ... // as to which the date is __@q2=line May 5, 2020__"
-text @lat So the report now had __@latb two dates__
+text @lat So the report now had __@latb two dates__. // Why not __@whyn one new date__?
 small Norwegian Cruise Line Holdings, Form 8-K, May 5, 2020 (Exhibit 99.1)
 ```
 
-At the bottom of every auditor's report, there's [ti1] a date. [one] Most reports have [oneb] just one. [two] This video is about the ones that have [twob] two. [ncl] Take Norwegian Cruise Line. [feb] On February 27, 2020, its auditor signed [febb] a report on its 2019 statements. [sto] Soon after that, {COVID-19|Covid nineteen} [ti2] [stob] stopped its ships. [again] So in May, it put out the same statements again, with [new] new notes. [now] None of the 2019 numbers [ti3] had changed. But now the report said, quote, [q1] [q1b] "February 27, 2020, except" for one matter, "as to which the date is [q2] May 5, 2020." [lat] One report, [latb] two dates. [title] In this video, we'll see [means] what a date promises, [between] and what happens when there's news after it. Then we'll look at [choices work] two ways to date the report again, and [storm] a storm that nobody mentions. After that, [ships three] two real companies, [copy] a bank that wants another copy, [consent] and a sale of shares.
+At the bottom of every auditor's report, there's [ti1] a date. [one] Most reports have [oneb] just one. [two] This video is about the ones that have [twob] two. [ncl] Take Norwegian Cruise Line. [feb] On February 27, 2020, its auditor signed [febb] a report on its 2019 statements. [sto] Soon after that, {COVID-19|Covid nineteen} [ti2] [stob] stopped its ships. [again] So in May, it put out the same statements again, with [new] new notes. [now] None of the 2019 numbers [ti3] had changed. But now the report said, quote, [q1] [q1b] "February 27, 2020, except" for one matter, "as to which the date is [q2] May 5, 2020." [lat] One report, [latb] two dates. Why not just give it [whyn] one new date? That's what this video explains. [title] First, we'll see [means] what a date promises, [between] and what happens when there's news after it. Then we'll look at [choices work] two ways to date the report again, and [storm] a storm that nobody mentions. After that, [ships three] two real companies, [copy] a bank that wants another copy, [consent] and a sale of shares.
 
 ## What the date promises (means)
 
 ```screen
-# The date is the day __@ti1 we have enough evidence__
+# No earlier than the day __@ti1 we have enough evidence__
 [left 38]
 image calendar 1:1 w=440
 [right]
@@ -68,7 +68,7 @@ list plain
 - @h3 We plan to release it // on __@h3b March 21__
 ```
 
-What day goes on a report? [ti1] It's the day we have enough evidence, or later. By then, [m1] our work [m1b] supports the opinion. [m2] The statements are finished, [m2b] with all their notes. [m3] And management has told us, in writing, that [m3b] they're its responsibility. [no] It [nob] isn't the day we hand the report over. [say] So the date [ti2] tells a reader something. [upto] Up to this day, [uptob] we were looking for anything that these statements should show, like a fire, a lawsuit, or a big purchase. [aft] After it, [aftb] we stopped. [let] And management's representation letter has [letb] the same date. [hon] Now meet Honey Entertainment. [ti3] It runs movie theaters, [h1] and it's [h1b] a public company. [h2] Our report on Year 1 is dated [h2b] March 4, [h3] and we plan to release it on [h3b] March 21.
+What day goes on a report? It can't be earlier than the day when [ti1] we have enough evidence. By then, [m1] our work [m1b] supports the opinion. [m2] The statements are finished, [m2b] with all their notes. [m3] And management has told us, in writing, that [m3b] they're its responsibility. [no] It [nob] isn't the day we hand the report over. [say] So the date [ti2] tells a reader something. [upto] Up to this day, [uptob] we were looking for anything that these statements should show, like a fire, a lawsuit, or a big purchase. [aft] After it, [aftb] we stopped. [let] And management's representation letter has [letb] the same date. [hon] Now meet Honey Entertainment. [ti3] It runs movie theaters, [h1] and it's [h1b] a public company. [h2] Our report on Year 1 is dated [h2b] March 4, [h3] and we plan to release it on [h3b] March 21.
 
 ## News after the report date (between)
 
@@ -122,12 +122,12 @@ timeline -8..17 pad=0
 - 0 w=230 March 4 ;; Report date
 - 5 w=230 March 9 ;; The deal
 - 13 w=230 March 17 ;; Note 14
-- @r1 span green -8..0 Two dates: __@r1b everything__
+- @r1 span green -8..0 Two dates: __@r1b all events__
 - @r2 span green 0..13 __@r2b Note 14 only__
-- @r3 span gray row=2 -8..13 One later date: __@r3b everything__
+- @r3 span gray row=2 -8..13 One later date: __@r3b all events__
 ```
 
-We have two choices. We can [ti1] add a date, or move it. If we add one, the report says [d1] [d1b] March 4, Year 2, [d2] except for [d2b] Note 14, [d3] as to which the date is [d3b] March 17. It's an old-fashioned way to say it, but that's the wording. [dd] That's called [ddb] dual dating. [o1] Or we can move the whole report to [o1b] March 17. [bo] [bob] Both are allowed, under the AICPA's standards and the PCAOB's. [reach] They look almost the same, but they [ti2] promise different things. [r1] With two dates, our search for [r1b] everything ends on March 4. [r2] After that, we answer for [r2b] Note 14, and nothing else. [r3] With one later date, we're saying that we looked for [r3b] everything, all the way to March 17.
+We have two choices. We can [ti1] add a date, or move it. If we add one, the report says [d1] [d1b] March 4, Year 2, [d2] except for [d2b] Note 14, [d3] as to which the date is [d3b] March 17. It's an old-fashioned way to say it, but that's the wording. [dd] That's called [ddb] dual dating. [o1] Or we can move the whole report to [o1b] March 17. [bo] [bob] Both are allowed, under the AICPA's standards and the PCAOB's. [reach] They look almost the same, but they [ti2] promise different things. [r1] With two dates, our search for [r1b] all events ends on March 4. [r2] After that, we answer for [r2b] Note 14, and nothing else. [r3] With one later date, we're saying that we looked for [r3b] all events, right up to March 17.
 
 ## The work behind each date (work)
 
@@ -141,10 +141,19 @@ list ticks
 - @a2 Agree __@a2b the $9 million__ in Note 14 to it
 - @a3 Read the minutes where // the board __@a3b said yes__
 - @a4 Perhaps get management's word // on the deal __@a4b in writing__
-small @a5 For a company that is not public, the AICPA // has us __@a5b ask in writing__, and about any other event
+--- @priv
+# What if the client is __@priv0 not public__?
+[left 38]
+image letter-desk 1:1 w=460
+[right]
+text @a5 Then we __@a5b have to__ ask management, // in writing, on the second date
+list numbers
+- @a6 Does anything that it told us before // __@a6b have to change__?
+- @a7 Has __@a7b any other event__ happened?
+small @a8 AICPA auditing standards
 --- @all
 # For one later date, we __@ti2 search again__
-cards h=230
+cards h=250
 - @c1 ![review-talk] __@c1b Ask management__ // what else happened
 - @c2 ![board] Read __@c2b new minutes__ // and statements
 - @c3 ![lawyer] Get __@c3b an update__ // from the lawyer
@@ -159,7 +168,7 @@ blocks 13 ;; March 5 | March 17
 text @us Two dates are __@usb* the usual choice__
 ```
 
-Each promise needs work behind it. [ti1] For two dates, we check the deal. [a1] We read [a1b] the signed agreement. [a2] We check that the note says [a2b] $9 million, like the agreement does. [a3] We read the minutes where the board [a3b] said yes. [a4] And we might ask management to confirm it all [a4b] in writing. [a5] If Honey weren't public, we'd [a5b] have to, and we'd also ask if anything else had happened. Then we're done. [all] For one later date, we [ti2] do the whole search again, up to March 17. [c1] We [c1b] ask management what else has happened. [c2] We [c2b] read any new minutes, and the latest monthly statements. [c3] We [c3b] ask Honey's lawyer for an update. [c4] And we get [c4b] a new representation letter, dated March 17. [why] So look at what each one costs us. [tw] With two dates, it's extra work on [twb] one note. [on] With one later date, it's another search for [onb] every kind of event, [wd] and that's [ti3] thirteen more days. [us] So it's no surprise that two dates are [usb] the usual choice.
+Each promise needs work behind it. [ti1] For two dates, we check the deal. [a1] We read [a1b] the signed agreement. [a2] We check that the note says [a2b] $9 million, like the agreement does. [a3] We read the minutes where the board [a3b] said yes. [a4] And we might ask management to confirm it all [a4b] in writing. Honey is a public company, so that last one is up to us. [priv] If a client [priv0] isn't public, we follow [a8] the AICPA's standards. Under those, [a5] we [a5b] have to ask, and it's about more than the note. [a6] Does anything that management told us before [a6b] have to change? [a7] And has [a7b] any other event happened? [all] For one later date, we [ti2] do the whole search again, up to March 17. [c1] We [c1b] ask management what else has happened. [c2] We [c2b] read any new minutes, and the latest monthly statements. [c3] We [c3b] ask Honey's lawyer for an update. [c4] And we get [c4b] a new representation letter, dated March 17. [why] So look at what each one costs us. [tw] With two dates, it's extra work on [twb] one note. [on] With one later date, it's another search for [onb] every kind of event, [wd] and that's [ti3] thirteen more days. [us] So it's no surprise that two dates are [usb] the usual choice.
 
 ## The storm nobody mentions (storm)
 
@@ -195,7 +204,7 @@ buckets h=190
 text @w3 If somebody calls about the storm // before March 21, __@w3b we have to act__
 ```
 
-Now here's something that we don't know. On March 13, [ti1] a storm hits [s0] Honey's [s0b] biggest theater, [s1] and [s1b] tears the roof off. [s2] [s2b] Nobody tells us. [s3] And on [s3b] March 21, our report goes out. [q] Should [ti2] our work have found it? [t1] Both reports cover [t1b] the deal, [t1c] because that's what Note 14 is about. [t2] But the storm? With two dates, [t2b] no. We'd stopped looking, except at one note. [t3] With one later date, [t3b] yes. The report says that we looked until March 17. [ask] And finding it wouldn't have been hard. [ti4] One question to management would've done it. [ask2] Has anything [askb] happened since year-end? [cl] So if we move the date and never ask, we're claiming [clb] work that we didn't do. [warn] One warning, though. The date says [ti3] what we have to look for. [w1] That part [w1b] depends on which date we pick. [w2] But we [w2b] can't ignore what we hear. [w3] If somebody calls about the storm before March 21, [w3b] we have to act, whatever the date says.
+Now here's something that we don't know. On March 13, [ti1] a storm hits [s0] Honey's [s0b] biggest theater, [s1] and [s1b] tears the roof off. [s2] [s2b] Nobody tells us. [s3] And on [s3b] March 21, our report goes out. [q] Should [ti2] our work have found it? [t1] Both reports cover [t1b] the deal, [t1c] because that's what Note 14 is about. [t2] But the storm? With two dates, [t2b] no. We'd stopped looking, except at one note. [t3] With one later date, [t3b] yes. The report says that we looked until March 17. [ask] And finding it wouldn't have been hard. [ti4] One question to management would've done it. [ask2] Has anything [askb] happened since year-end? [cl] So if we move the date and never ask, we're claiming [clb] work that we didn't do. [warn] One warning, though. The date says [ti3] what we have to look for. [w1] That part [w1b] depends on which date we pick. [w2] But we [w2b] can't ignore what we hear. That's why we acted on the deal. [w3] If somebody calls about the storm before March 21, [w3b] we have to act, whatever the date says.
 
 ## One cruise line, three reports (ships)
 
@@ -230,7 +239,7 @@ text @cov Each new date covers __@covb* one matter__
 small Norwegian Cruise Line Holdings, Forms 8-K, // May 5 and July 8, 2020 (Exhibit 99.1)
 ```
 
-Now go back to Norwegian. Its first report was [n0] [n0b] already out, and nothing was wrong with it. But you get the same two choices when statements are issued again. By May, [n1] it had [n1b] no voyages, and debts were coming due. So there was [ti1] substantial doubt that it could keep going. [n2] It added new notes about that, and the report got [n2b] a second date. [jul] By July, [n3] it had raised [n3b] almost $4 billion, before costs. The doubt [ti3] was gone. [n4] So it [n4b] changed the notes again, [n5] and the report came back [n5b] a third time. [tab] Put the three side by side. [f1] The first one says [f1b] February 27. [f2] The one in May says February 27, and [f2b] May 5 for the doubt. [f3] And in July, that second date [ti2] moved to [f3b] July 8. [cov] Each new date covers [covb] one matter. To move [mv] everything else to May, the auditor would've had to search for everything up to May.
+Now go back to Norwegian. Its first report was [n0] [n0b] already out, and nothing was wrong with it. But when statements are issued again, we have the same two choices. By May, [n1] it had [n1b] no voyages, and debts were coming due. So there was [ti1] substantial doubt that it could keep going. [n2] It added new notes about that, and the report got [n2b] a second date. [jul] By July, [n3] it had raised [n3b] almost $4 billion, before costs. The doubt [ti3] was gone. [n4] So it [n4b] changed the notes again, [n5] and the report came back [n5b] a third time. [tab] Put the three side by side. [f1] The first one says [f1b] February 27. [f2] The one in May says February 27, and [f2b] May 5 for the doubt. [f3] And in July, that second date [ti2] moved to [f3b] July 8. [cov] Each new date covers [covb] one matter. To move [mv] everything else to May, the auditor would've had to search for everything up to May.
 
 ## Three dates, and no bad news (three)
 
@@ -243,8 +252,8 @@ image shareholders 6:5 w=500
 list plain
 - @a0 March 2020: it is __@a0b still private__
 - @p1 A public company has to show more
-- @p2 Such as __@p2b loss per share__
-- @p3 And how each __@p3b segment__ did
+- @p2 Such as its loss __@p2b for each share__
+- @p3 And how each __@p3b part of it__ did
 --- @y
 # So its report on 2019 had __@ti3 three dates__
 logo airbnb
@@ -265,7 +274,7 @@ list plain
 - @x3 No mistake, and __@x3b no bad news__
 ```
 
-And a new date doesn't have to mean bad news. [a0] When Airbnb's auditor signed its report on 2019, Airbnb was [a0b] still private. Then it got ready to [ti1] sell shares to the public. [p1] A public company has to show more, [p2] like its [p2b] loss per share, [p3] and how each [p3b] segment did. So Airbnb added those. [y] That's how one report got [ti3] three dates. [a1] [a1b] March 3 is the audit. [a2] [a2b] August 19 is for what it added. [a3] And in October, it split its stock, so that part says [a3b] October 26. [wh] Why does [ti2] a split change notes about last year? [x1] Because every share [x1b] becomes two. [x2] So the statements show [x2b] the past years' shares that way, too. [x3] There were three dates, and [x3b] no mistake behind any of them.
+And a new date doesn't have to mean bad news. [a0] When Airbnb's auditor signed its report on 2019, Airbnb was [a0b] still private. Then it got ready to [ti1] sell shares to the public. [p1] A public company has to show more, [p2] like its loss [p2b] for each share, [p3] and how each [p3b] part of the company did. Those parts are called segments. So Airbnb added all that. [y] And that's how one report got [ti3] three dates. [a1] [a1b] March 3 covers the audit. [a2] [a2b] August 19 covers what it added, the loss per share and the segments. [a3] And in October, it split its stock, so a third date covers the split: [a3b] October 26. [wh] Why does [ti2] a split change notes about last year? [x1] Because every share [x1b] becomes two. [x2] So the statements show [x2b] the past years' shares that way, too. [x3] There were three dates, and [x3b] no mistake behind any of them.
 
 ## The bank wants another copy (copy)
 
@@ -297,7 +306,7 @@ table What we heard about | The report says
 small PCAOB auditing standards
 ```
 
-Sometimes nothing changes at all. [c1] Polar Inc. is [c1b] a public company, too, [c2] and our report on it is dated [c2b] March 5. In June, a bank [ti1] asks for a copy. [c3] So do we put [c3b] June on it? No. [old] It keeps [ti2] its original date. [k1] That tells the bank that [k1b] we looked until March 5, [k0] and [k0b] at nothing since. [k6] So we have [k6b] no new work to do. [k7] If we wrote June, we'd be saying that we [k7b] searched until June. [if] But what if we [ti3] have heard about something since then? [k2] If it changes [k2b] the numbers, those have to change first, [k2c] and then we're back to two dates, or [k2d] one later date. [k3] It's the same if it belongs in [k3b] the notes. [k4] But for the notes, there's one more way. Polar can add one that's marked [k4b] "unaudited," [k5] and the report still says [k5b] March 5.
+Sometimes nothing changes at all. [c1] Polar Inc. is [c1b] a public company, too, [c2] and our report on it is dated [c2b] March 5. In June, a bank [ti1] asks for a copy. [c3] So do we put [c3b] June on it? No. [old] The copy keeps [ti2] its original date. [k1] That tells the bank that [k1b] we were looking until March 5, [k0] and that we've [k0b] looked at nothing since. [k6] So as long as we know of no news, we have [k6b] no new work to do. [k7] But if we wrote June, we'd be saying that we [k7b] searched until June, and we didn't. [if] But what if we [ti3] have heard about something since then? [k2] If it changes [k2b] the numbers, those have to change first, [k2c] and then we're back to two dates, or [k2d] one later date. [k3] It's the same if it belongs in [k3b] the notes. [k4] But for the notes, there's one more way. Polar can add one that's marked [k4b] "unaudited," [k5] and the report still says [k5b] March 5.
 
 ## Before a company sells shares (consent)
 
@@ -313,11 +322,11 @@ list plain
 small Securities Act of 1933
 --- @before
 # Before we __@ti2 sign it__
+text @inv Investors __@invb can sue us__ if those statements // turn out to be badly wrong
 list numbers
 - @g1 Keep looking for events // up to __@g1b the effective date__
 - @g2 Read __@g2b what the filing says__ about us
 - @g3 Polar Inc. refuses to fix something? // We may __@g3b=yellow hold the consent back__
-text @inv Investors __@invb can sue us__ if those statements // turn out to be badly wrong
 ```
 
 Last case. Polar wants to sell new shares to the public. [e1] So it files [e1b] a registration statement, with our report in it. But it can't just put it there. [e2] By law, [ti1] it needs our [e2b] written consent. [e3] When Airbnb's auditor gave one, it listed [e3b] all three dates. [before] So what do we do before we [ti2] sign? This time, [inv] investors [invb] can sue us if those statements turn out to be badly wrong. [g1] So the search starts again. We keep looking for events, right up to [g1b] the day that the filing takes effect, and that can be months after March 5. [g2] We read [g2b] what it says about us. [g3] And if something needs fixing, and Polar refuses, we may [g3b] hold our consent back.
@@ -339,4 +348,4 @@ So, [ti1] here's what each date covers. [r1] The report's date says that [r1b] w
 
 ## The end (outro)
 
-[links] [next] In the next video, we'll build an auditor's report, one part at a time.
+[links] [next] In the next video, a company may not last another year, and we'll test management's plan to save it.

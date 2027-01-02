@@ -39,18 +39,18 @@ buckets h=190
   - @w3 __@w3a* A significant deficiency__
 ```
 
-When we find a serious problem with a client's controls, we have to write [ti1] a letter. [bd] It goes to [bd1] the board, [mg] and to [mg1] management. [nt] We can't just [nt1] talk about it. [fw] You can read some real ones. [ti2] The city of Fort Worth, in Texas, publishes the letters that [au] its auditor writes [au1] to the mayor and the council. [o1] One problem goes back to [o2] 2004. [o3] It's about how the city counts [o4] what it builds and owns. [y1] In the letter [y1a] for 2011, it's [w1] [w1a] a material weakness, which is the worst kind. [y2] In the letter [y2a] for 2012, it's down one level, [w2] [w3] to [w3a] a significant deficiency. But it's [ti3] still there. Why? [title] In this video, we'll see [who] who gets the letter, [parts] what has to be in it, and [one] how to describe one problem. We'll fix [draft] a draft with four mistakes. Then we'll look at [again] problems that come back, [when] when the letter is due, [small] what to do with the small ones, and [public] what changes if the company is public.
+When we find a serious problem with a client's controls, we have to write [ti1] a letter. [bd] It goes to [bd1] the board, [mg] and to [mg1] management. [nt] We can't just [nt1] talk about it. [fw] You can read some real ones. [ti2] The city of Fort Worth, in Texas, publishes the letters that [au] its auditor writes [au1] to the mayor and the council. [o1] One problem goes back to [o2] 2004. [o3] It's about how the city counts [o4] what it builds and owns. [y1] In the letter [y1a] for 2011, it's [w1] [w1a] a material weakness, which is the worst kind. [y2] In the letter [y2a] for 2012, it's down one level, [w2] [w3] to [w3a] a significant deficiency. But it's [ti3] still there. Why? [title] In this video, we'll see [who] who gets the letter, [parts] what has to be in it, and [one] how to describe one problem. We'll fix [draft] a draft with four mistakes. Then we'll look at [again] problems that come back, [when] when the letter is due, [small] what to do with the small ones, and [public] what changes if the company is public. And at the end, we'll read [done] the finished letter.
 
 ## Who gets the letter (who)
 
 ```screen
 # We found __@ti1 four problems__ at Grizzly Inc.
-table | What we do
-- @a1 Nobody checks the warranty estimate | __@a1a* In the letter__
-- @a2 One person adds vendors, and pays them | __@a2a* In the letter__
-- @a3 Anyone could change prices, until November | __@a3a* In the letter__
-- @a4 The petty cash box is not locked | __@a4a=black* Just tell someone__
-small Not a public company: American Institute of CPAs (AICPA) auditing standards
+table What we found | How bad | What we do
+- @a1 Nobody checks the warranty estimate | @a1a Material weakness | __@let1* In the letter__
+- @a2 One person adds vendors, and pays them | @a2a Significant deficiency | __@let1+0.3* In the letter__
+- @a3 Anyone could change prices, until November | @a3a Significant deficiency | __@let1+0.6* In the letter__
+- @a4 The petty cash box is not locked | @a4b Small | __@a4a=black* Just tell someone__
+small @aic Not a public company: __@aic+0.6 American Institute of CPAs__ (AICPA) auditing standards
 --- @g1
 # It goes to __@ti2 two places__
 buckets h=190
@@ -78,7 +78,7 @@ list plain
 - @ow3 So __@ow3a* one letter__ is enough
 ```
 
-This is Grizzly Inc. It sells mountain bikes, it isn't a public company, and we found [ti1] four problems with its controls. [a1] Nobody checks how much it sets aside for [a1a] warranty repairs. That's a material weakness. [a2] One person adds new vendors, and also [a2a] pays them. The controller looks at that every month, so it's a significant deficiency. [a3] So is this one: until November, anyone in the office could change [a3a] the selling prices. All three go in the letter. [a4] And the petty cash box isn't locked. That one's small, so we [a4a] just tell someone. [g1] The letter goes to [ti2] two places. [g1a] The board [g2] [g2a] always gets it. [g3] And [g3a] management gets it, too, [g4] [g4a] at the top, so that's the chief executive or the finance chief. [x1] But what if [ti3] one of them is the problem? Say that the finance chief approves [x1a] their own expenses, [x2] and some of them are [x2a] false. We don't send that to the finance chief. [x3] We take it to [x3a] the board. [ow] And in a small shop, [ti4] the owner may run everything. Then the owner is both [ow1] the board [ow2] and [ow2a] management, [ow3] so [ow3a] one letter is enough.
+This is Grizzly Inc. It sells mountain bikes, and we found [ti1] four problems with its controls. [aic] It isn't a public company, so we follow the standards of the American Institute of CPAs. [a1] Nobody checks how much Grizzly sets aside for warranty repairs. A material error could get through there, so that's [a1a] a material weakness. [a2] One person adds new vendors, and also pays them. The controller looks at that every month, so it's one level down, [a2a] a significant deficiency. [a3] So is this one: until November, anyone in the office could change [a3a] the selling prices. [let1] All three go in the letter. [a4] And the petty cash box isn't locked. That one's [a4b] small, so we [a4a] just tell someone. [g1] The letter goes to [ti2] two places. [g1a] The board [g2] [g2a] always gets it. [g3] And [g3a] management gets it, too, [g4] [g4a] at the top, so that's the chief executive or the finance chief. [x1] But what if [ti3] one of them is the problem? Say that the finance chief approves [x1a] their own expenses, [x2] and some of them are [x2a] false. We don't send that to the finance chief. [x3] We take it to [x3a] the board. [ow] And in a small shop, [ti4] the owner may run everything. Then there's nobody else to tell. The owner is both [ow1] the board [ow2] and [ow2a] management, [ow3] so [ow3a] one letter is enough.
 
 ## What has to be in it (parts)
 
@@ -92,6 +92,11 @@ doc Letter to the board ;; Grizzly Inc., Year 1
 - @p4 (hl@p4a) Who may use the letter
 [right]
 image checklist 1:1 w=400
+--- @df
+# The first part says __@df0 what the levels mean__
+doc Letter to the board ;; Part 1
+- @df1 __@df1+0.5 Material weakness__: there is a reasonable possibility that // a __@df2=line material error__ will not be stopped, or found in time.
+- @df3 __@df3+0.5 Significant deficiency__: it is less serious, but it is // important enough that __@df4=line the board should know__.
 --- @n1
 # The third part is about __@ti2 the limits__
 [left 38]
@@ -112,7 +117,7 @@ list
 - (v@b3) @b3 A government agency, __@b3a if a law // says it has to get the letter__
 ```
 
-The letter has [ti1] four parts. [p1] First, it explains [p1a] what the levels mean, so that the board knows what a material weakness is. [p2] Second, it describes [p2a] each problem, and what it could do. We'll write one in a minute. [p3] Third, it says [p3a] what our audit didn't do, [p4] and fourth, it says [p4a] who may use the letter. [n1] That third part is about [ti2] the limits. We looked at the controls [n1a] to plan our audit, and not to grade them. [n2] So we give [n2a] no opinion on whether they work. [n3] And there may be other problems that [n3a] we didn't find. [b1] The fourth part keeps the letter [ti3] inside the company. It's for the board, management, and [b1a] other people at Grizzly. [b2] It isn't for [b2a] its bank, even if the bank asks nicely. [b3] We can only add a government agency, [b3a] and only when a law or a rule says that it has to get the letter.
+The letter has [ti1] four parts. [p1] First, it explains [p1a] what the levels mean. [p2] Second, it describes [p2a] each problem, and what it could do. We'll write one in a minute. [p3] Third, it says [p3a] what our audit didn't do, [p4] and fourth, it says [p4a] who may use the letter. [df] Here's that first part, with [df0] the levels. [df1] A material weakness means that there's a reasonable possibility that [df2] a material error gets past the controls, and nobody stops it or finds it in time. [df3] A significant deficiency is less serious, but it's still important enough that [df4] the board should know. [n1] The third part is about [ti2] the limits. We looked at the controls [n1a] to plan our audit, and not to grade them. [n2] So we give [n2a] no opinion on whether they work. [n3] And there may be other problems that [n3a] we didn't find. [b1] The fourth part keeps the letter [ti3] inside the company. It's for the board, management, and [b1a] other people at Grizzly. [b2] It isn't for [b2a] its bank, even if the bank asks nicely. [b3] We can only add a government agency, [b3a] and only when a law or a rule says that it has to get the letter.
 
 ## How to describe one problem (one)
 
@@ -162,6 +167,7 @@ Now let's write one. [v1] "Controls over vendors [v1a] are weak." That's true, b
 [left 34]
 image crosses-out 1:1 w=440
 [right]
+text @dm It has __@dm0 four mistakes__
 list
 - (x@m1) @m1 "Except for these matters, // internal control __@m1a=yellow is effective__."
 - (v@f1) @f1 We give __@f1a no opinion__ on it
@@ -187,7 +193,7 @@ list
 - (v@gn2) @gn2 We found __@gn2a* no material weaknesses__ ;; With the same limits, // and only when it is true
 ```
 
-Somebody new on our team [ti1] writes the first draft, and it has four mistakes. See if you can catch them. [m1] "Except for these matters, internal control [m1a] is effective." [f1] That's an opinion, and we [f1a] don't give one. [m2] "We found [m2a] no other significant deficiencies." [f2] That sounds like there aren't any, and [f2a] there may be. [m3] Here are [ti2] the other two. "The problem with prices was fixed in November, so [m3a] we have left it out." [f3] No, [f3a] put it in. It was there during the year. We can say that it was fixed. [m4] And "The company's bank [m4a] may rely on this letter." [f4] You know this one. It's [f4a] not for the bank. [gn] So is there any good news that [ti3] we can write? [gn1] We can never write that we found [gn1a] no significant deficiencies. [gn2] But if a client needs it, we may write that we found [gn2a] no material weaknesses, as long as it's true, and we explain the same limits.
+Somebody new on our team [ti1] writes the first draft, [dm] and it has [dm0] four mistakes. Here are the first two. [m1] "Except for these matters, internal control [m1a] is effective." [f1] That's an opinion, and we [f1a] don't give one. [m2] "We found [m2a] no other significant deficiencies." [f2] That sounds like there aren't any, and [f2a] there may be. [m3] Here are [ti2] the other two. "The problem with prices was fixed in November, so [m3a] we have left it out." [f3] No, [f3a] put it in. It was there during the year. We can say that it was fixed. [m4] And "The company's bank [m4a] may rely on this letter." [f4] You know this one. It's [f4a] not for the bank. [gn] So is there any good news that [ti3] we can write? [gn1] We can never write that we found [gn1a] no significant deficiencies. [gn2] But if a client needs it, we may write that we found [gn2a] no material weaknesses, as long as it's true, and we explain the same limits.
 
 ## Problems that come back (again)
 
@@ -277,7 +283,7 @@ list plain
 - @r3 We say that we give // __@r3a=yellow* no opinion on the reply__
 ```
 
-And what about [ti1] the cash box? [s1] We tell [s1a] the office manager, who can lock it. That can be a conversation, [s2] but we [s2a] write down that we had it. [s3] And if they leave it open anyway, we [s3a] don't have to say it again next year. [s4] We might, if there's [s4b] a new manager, or if it has [s4a] grown. A small problem that nobody fixes can turn into a big one. [f0] So does a problem go in [ti3] this year's letter? Ask if it was there at any time [f0a] this year, even if it's fixed now. [f5] Then ask if it's in [f5a] the top two levels, even if you wrote about it last year. [f6] Two yeses, and it goes in. [r0] Then management may want to [ti2] write back. [r1] Its reply can go [r1a] in the same letter. [r2] Say that it promises to hire [r2a] a second person. [r3] We didn't audit that promise, so we say that we give [r3a] no opinion on it.
+And what about [ti1] the cash box? [s1] We tell [s1a] the office manager, who can lock it. That can be a conversation, [s2] but we [s2a] write down that we had it. [s3] And if they leave it open anyway, we [s3a] don't have to say it again next year. [s4] We might, if there's [s4b] a new manager, or if it has [s4a] grown. A small problem that nobody fixes can turn into a big one. [f0] So does a problem go in [ti3] this year's letter? First, ask if it was there at any time [f0a] this year, even if it's fixed now. If it wasn't, leave it out. [f5] Then ask if it's in [f5a] the top two levels, even if you wrote about it last year. If it isn't, just tell management. [f6] Two yeses, and it goes in. [r0] Then management may want to [ti2] write back. [r1] Its reply can go [r1a] in the same letter. [r2] Say that it promises to hire [r2a] a second person. [r3] We didn't audit that promise, so we say that we give [r3a] no opinion on it.
 
 ## What if the company is public? (public)
 
@@ -286,6 +292,7 @@ And what about [ti1] the cash box? [s1] We tell [s1a] the office manager, who ca
 table | Private: the AICPA | Public: the PCAOB
 - @u1 Who | The board, // and management | @u2 __@u2a The audit committee__, // and management
 - @u3 When | Within __@u3a=black 60 days__ // after the release | @u4 __@u4a* Before__ the report // goes out
+- @u5 The small ones | Just tell management, // if they matter | @u6 __@u6a* In writing__, all of them, // if we audit the controls, too
 small Public Company Accounting Oversight Board (PCAOB) auditing standards
 --- @q1
 # What if the committee __@ti2=yellow does not do its job__?
@@ -305,7 +312,22 @@ text @z2 It "__@z2a=line failed to communicate in writing__ // all material weak
 small PCAOB news release, September 24, 2024. Settled without admitting or denying.
 ```
 
-What if Grizzly were public? Then we'd follow the PCAOB. [u1] The letter goes to [u2] [u2a] the audit committee and management, [u3] and we don't get [u3a] 60 days after the report. [u4] They need it [ti1] sooner, [u4a] before the report goes out. [q1] And what if the committee [ti2] doesn't do its job? It should be watching [q1a] the financial reports. If we see that it isn't, writing to the committee won't help. [q2] So we write to [q2a] the whole board. [z1] This isn't only a rule on paper. In September 2024, the PCAOB said that a firm had [z2] [z2a] "failed to communicate in writing all material weaknesses to an issuer's audit committee." [ti3] It left something out, and it settled, without admitting or denying that.
+What if Grizzly were public? Then we'd follow the PCAOB. [u1] The letter goes to [u2] [u2a] the audit committee and management, [u3] and we don't get [u3a] 60 days after the report. [u4] They need it [ti1] sooner, [u4a] before the report goes out. [u5] And the small ones? For a public company, we often audit the controls, too. [u6] Then management gets all of them [u6a] in writing, and we tell the audit committee that it did. [q1] And what if the committee [ti2] doesn't do its job? It should be watching [q1a] the financial reports. If we see that it isn't, writing to the committee won't help. [q2] So we write to [q2a] the whole board. [z1] This isn't only a rule on paper. In September 2024, the PCAOB said that a firm had [z2] [z2a] "failed to communicate in writing all material weaknesses to an issuer's audit committee." [ti3] It left something out, and it settled, without admitting or denying that.
+
+## The finished letter (done)
+
+```screen
+# This is the letter, __@ti1 from top to bottom__
+doc To the board and management ;; Grizzly Inc., March 15
+- @e0 __@e0a=line What the two levels mean__
+- @e1 __@e1+0.4 Material weakness__: nobody checks the warranty estimate. // It could be __@e1b=line far too low__.
+- @e2 __@e2+0.4 Significant deficiency__: one person can add a vendor and pay it. // __@e2b=line A fake vendor__ could be paid.
+- @e3 __@e3+0.4 Significant deficiency__: anyone could change the selling prices. // A customer could get a wrong price. This was __@e3b=line fixed in November__.
+- @e4 We give __@e4b=line no opinion__ on the controls, and there may be other problems.
+- @e5 This letter is only for __@e5b=line people at Grizzly Inc.__
+```
+
+Now put it all together, and here's Grizzly's letter, [ti1] from top to bottom. [e0] It starts with [e0a] what the two levels mean. [e1] Then the worst problem goes first. Nobody checks the warranty estimate, so it could be [e1b] far too low, and nobody would know. [e2] Next, one person can add a vendor and pay it, so [e2b] a fake vendor could be paid. [e3] And anyone could change the selling prices, so a customer could get a wrong price. We say that this was [e3b] fixed in November. [e4] We give [e4b] no opinion on the controls, and we say that there may be other problems. [e5] And the letter is only for [e5b] people at Grizzly.
 
 ## The whole thing on one screen (recap)
 

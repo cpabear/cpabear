@@ -1,11 +1,11 @@
 ---
 number: 12.6
-title: Simulation: // uncorrected misstatements // and a loan covenant
-subtitle: How big does an error have to be?
+title: Small errors that hide // a broken loan covenant
+subtitle: One case, from the first error to the opinion
 bear: laptop
 voice: Wren
 spoken: shine
-links: This simulation, more like it, and the chapter
+links: Misstatements and Internal Control Deficiencies: the chapter, its practice questions, and a simulation
 ---
 
 ## How big does it have to be? (hook)
@@ -19,318 +19,319 @@ list numbers
 - @q1 __@q1+0.2 How big__ is it?
 - @q2 What does it __@q2b* change__?
 --- @kh
-# A small error, and it __@ti2 restated anyway__
+# This error was __@ti2a less than 1%__
 logo kraft-heinz
 text @kh Several employees, __@non none of them in senior management__, // had recorded __@wtm some supplier costs__ at the wrong time
 svg h=250
 <g data-at="k11"><text x="0" y="34">Net income, 2017: about $11 billion</text></g>
 <g data-at="k11" data-fx="sweep"><bar x="0" y="60" width="1500" height="64" class="gray" /></g>
 <g data-at="k69" data-fx="fade"><bar x="0" y="166" width="10" height="64" class="green" /></g>
-<g data-at="k69"><text x="40" y="211">The error: <tspan font-weight="500">about $69 million</tspan></text></g>
-text @kq "...due to __@kq2=line the qualitative nature of the matters__ identified..."
+<g data-at="k69"><text x="40" y="211">The error: <tspan font-weight="500">about $69 million</tspan><tspan data-at="less">, or less than 1%</tspan></text></g>
 small @kh Kraft Heinz, Form 8-K, item 4.02, May 6, 2019
---- @lar
-# Meet __@ti3 Larchmont Office Interiors Inc.__
+--- @res
+# And Kraft Heinz __@ti2 restated anyway__
 [left 38]
-image desk-seller 1:1 w=500
+image error-correction-eraser 1:1 w=440
+[right]
+text @kq "...due to __@kq2=line the qualitative nature__ // of the matters identified..."
+text @knd Qualitative means __@knd+0.6 what kind of error__ it is, // and not how big
+small @kq Kraft Heinz, Form 8-K, item 4.02, May 6, 2019
+--- @fin
+# Here is __@ti3 where we will end up__
+table Our case | Current ratio
+- @f1 What the bank asks for | @f1 __@f1b 2.00__, or more
+- @f2 What the company shows | @f2 __@f2b 2.10__
+- @f3 What it really has | @f3 ((@f3b 1.88))
+text @f4 The errors are small, and they __@f4b=yellow hide a broken promise__
+```
+
+When we find errors in the financial statements, we ask [ti1] two questions. [q1] How big is each one? [q2] And what does it [q2b] change? [kh] In 2019, Kraft Heinz said that several employees, [non] none of them in senior management, had recorded [wtm] some supplier costs at the wrong time. [k11] For 2017, net income was about $11 billion, [k69] and it was off by about $69 million. That's [less] [ti2a] less than 1%. [res] But the company [ti2] restated anyway, [kq] because of, quote, [kq2] "the qualitative nature of the matters." [knd] That means what kind of errors they were, and not how big. [fin] Now we'll work through a case of our own, and here's [ti3] where we'll end up. [f1] A bank asks a company for a current ratio of [f1b] 2.00 or more. [f2] The company shows [f2b] 2.10. [f3] But once we fix the errors, it's only [f3b] 1.88. [f4] So these small errors [f4b] hide a broken promise. [title] In this video, we'll [client] meet the company, and [plan] decide what to write down for each error. Then we'll take them one at a time: [bill] a power bill, [invoices] some old prices, [allowance] customers who won't pay, and [loan] a loan on the wrong line. After that, we'll [total] add them up, [ratio] work out the real ratio, and [decide] decide what it does to our opinion.
+
+## Kodiak Corp. and its bank (client)
+
+```screen
+# Kodiak Corp. __@ti1 makes kayaks__
+[left 38]
+image kayak-shop 1:1 w=500
 [right]
 list plain
-- @sell It sells __@sell+0.2 office furniture__
-- @owe It owes __@owe+0.3 $600,000__ to Arden Bank
-- @prom It promised to keep its current ratio // at __@p125* 1.25__ or higher
-- @cov That promise is __@cov+0.5* a loan covenant__
---- @lin
-# Larchmont is __@ti4 just above the limit__
-svg h=330
-<path d="M0 170H1480" fill="none" stroke="var(--text)" stroke-width="3" />
-<g data-at="need"><path d="M987 70V200" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="987" y="44" text-anchor="middle">The bank's limit</text><text x="987" y="254" text-anchor="middle">1.25</text></g>
-<g data-at="has"><circle cx="1283" cy="170" r="15" fill="var(--green)" /><text x="1283" y="118" text-anchor="middle">Larchmont</text><text x="1283" y="254" text-anchor="middle" ring="h128">1.28</text></g>
-<g data-at="def"><text class="ax" x="330" y="254" text-anchor="middle" hl="def+0.3=yellow">Under the limit, it is a default</text></g>
-eq @lin Current ratio = current assets ÷ current liabilities
+- @npc It is __@npc2 not a public company__
+- @owe It owes its bank __@owe2 $800,000__
+- @prom And it made the bank __@prom2* a promise__
+--- @cov
+# That promise is __@ti2 a loan covenant__
+big @frm Current ratio = __@frm1 current assets__ ÷ __@frm2 current liabilities__
+list plain
+- @ca Current assets: cash, and what turns into cash __@ca2 within a year__
+- @cl Current liabilities: what it has to pay __@cl2 within a year__
+text @at On December 31, the ratio has to be __@at2* at least 2.00__
+small @two That is __@two2 $2__ for every $1 that it soon has to pay
+--- @rec
+# On paper, it __@ti3 keeps its promise__
+table Kodiak Corp., December 31 | What it recorded
+- @c1 Current assets | @c1 __@c1b $5,250,000__
+- @c2 Current liabilities | @c2 __@c2b $2,500,000__
+- (total) @c3 Current ratio | @c3 ((@c3b 2.10))
+text @c4 That is only __@c4b just above__ the bank's limit
 ```
 
-When you find an error in the financial statements, there are [ti1] two questions to ask. [q1] How big is it? [q2] And what does it [q2b] change? [kh] In 2019, Kraft Heinz said that several employees, [non] none of them in senior management, had recorded [wtm] some supplier costs at the wrong time. [k11] For 2017, net income was about $11 billion, [k69] and it was off by about $69 million, but the company [ti2] restated anyway, because of, quote, [kq] [kq2] "the qualitative nature of the matters." That means what kind of errors they were, and not how big. [lar] This simulation has some small errors, too, at a client called [ti3] Larchmont. [sell] It sells office furniture, [owe] and it owes Arden Bank $600,000. [prom] It promised the bank that its current assets would be at least [p125] 1.25 times its current liabilities. [cov] That kind of promise is a loan covenant. [lin] Here's the bank's limit, [need] 1.25. [def] Under that, it's a default. [has] And Larchmont is at [h128] 1.28, so it's [ti4] just above the limit. [title] In this video, we'll look at [view] the screen, and [plan] decide what to write down. Then we'll take the errors one at a time: [roof] a roof, [inventory] some old prices, [warranty] a warranty, and [zeros] two that get a zero. We'll [income] add them up, [ratio] work out the ratio, and [conclude] choose the conclusion. And we'll see [alone] which error did the most damage.
+Our client is Kodiak Corp. It [ti1] makes kayaks, [npc] and it's [npc2] not a public company. [owe] It owes its bank [owe2] $800,000, [prom] and it made the bank [prom2] a promise. [cov] A promise like that is called [ti2] a loan covenant. [frm] This one is about the current ratio. You divide [frm1] current assets by [frm2] current liabilities. [ca] Current assets are cash, and things that turn into cash [ca2] within a year. [cl] Current liabilities are what the company has to pay [cl2] within a year. [at] Every December 31, the ratio has to be [at2] at least 2. [two] In other words, Kodiak needs [two2] two dollars for every dollar that it'll soon have to pay. [rec] And on paper, it [ti3] keeps that promise. [c1] It recorded current assets of [c1b] $5,250,000, [c2] and current liabilities of [c2b] $2,500,000. [c3] So the ratio is [c3b] 2.10. [c4] That's only [c4b] just above the limit, so a small error could matter.
 
-## What is on the screen (view)
-
-```screen
-# There are __@ti1 three exhibits__, and two parts
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1
-- @open (until@cells) box 2010,231,936,944 ;; 2
-- @cells box 793,1419,1039,278 ;; 3
-[right]
-list numbers
-- @exh Exhibits ;; Materiality, the errors, // and the loan
-- @open The loan ;; And __@open+2.4 the totals__ from // the balance sheet
-- @cells Part 1 ;; __@cells+0.6 A type__, and __@amt an amount__
-- @pt2 Part 2 ;; __@pt2b The ratio__, // and __@pt2c a conclusion__
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
-```
-
-This is the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti1] three exhibits along the top. One is a memo about materiality, one lists the errors, and one is the loan agreement. [open] That one's open here, with the promise at the top, and the balance sheet totals under it. [cells] In part 1, you pick a type for each error, [amt] and enter what it does to income. [pt2] Part 2 is farther down. It asks for [pt2b] the corrected ratio, and then for [pt2c] your conclusion.
-
-## Read the end first (plan)
+## What do we write down? (plan)
 
 ```screen
-# For each error, write down __@ti1 three things__
+# First, set the limits __@ti1 with real results__
+table Kodiak Corp., this year | Amount
+- @m1 Income before taxes | @m1 __@m1b $6,000,000__
+- @m2 Materiality, 5% of that | @m2 ((@m2b $300,000))
+- @m3 Clearly trivial | @m3 __@m3b Under $15,000__
+text @m4 And no errors are __@m4b left over from last year__
+--- @five
+# Five errors, and Kodiak Corp. __@ti2=yellow fixed none__
+table tight What we found | How much
+- @e1 A __@e1b power bill__ that nobody recorded | @e1 $30,000
+- @e2 Invoices at __@e2b old prices__ | @e2 $80,000
+- @e3 Customers who __@e3b will not pay__ | @e3 $40,000
+- @e4 A loan payment on __@e4b the wrong line__ | @e4 $200,000
+- @e5 Some __@e5b printer paper__ | @e5 $5,000
+--- @three
+# For each one, write down __@ti3 three things__
 cards h=230
-- @c1 ![coins] __@c1+0.4* Income__ ;; Part 1 asks for it
-- @c2 ![warehouse] __@c2+0.4* Current assets__ ;; You need it // for part 2
-- @c3 ![bills] __@c3+0.4* Current liabilities__ ;; You need it // for part 2
-text @onc Then you go through the list __@onc+0.6 only once__
---- @memo
-# The memo has __@ti2 two sets of numbers__
-table | September: __@m1b=yellow a forecast__ | Year-end: __@y0b* real__
-- @m1 Income before taxes | $5,600,000 | @y0 $5,200,000
-- @m2 Materiality | $280,000 | @y1 ((@y1b $260,000))
-- @m2 Performance materiality | $210,000 | @y2 ((@y2b $195,000))
-- @m2 Clearly trivial | $14,000 | @y3 ((@y3b $13,000))
-text @prr And __@prr+0.4* no errors are left over__ from Year 1
---- @six
-# There are __@ti3 six errors__, and one is fixed
-[left 38]
-image checklist 1:1 w=460
-[right]
-list plain
-- @dec Management __@dec+0.3=yellow declined__ to fix one to five
-- @fix It __@fix+0.4* already fixed number six__: // $58,000 of freight
-- @tot The balance sheet totals __@tot2 include that fix__
+- @t1 ![coins] __@t1b* Income__ ;; How big is it?
+- @t2 ![aging-piles] __@t2b* Current assets__ ;; For the ratio
+- @t3 ![bills] __@t3b* Current liabilities__ ;; For the ratio
+text @t4 Then we go through the list __@t4b only once__
 ```
 
-Read the end first, and you'll know what to look for. [c1] Part 1 only asks about income. But part 2 is about the current ratio. So for each error, write down [ti1] three things: income, [c2] current assets, [c3] and current liabilities. [onc] Then you only go through the list once. [memo] Next, the memo. It has [ti2] two sets of numbers. [m1] [m2] The first is from September, when the team only had [m1b] a forecast. [y0] The second one uses [y0b] the real income, so that's the one you want. [y1] Materiality is [y1b] $260,000. [y2] Performance materiality is [y2b] $195,000. [y3] And under [y3b] $13,000 is clearly trivial. It also says that [prr] no errors are left over from last year, so you only need this year's. [six] Then the list. There are [ti3] six errors, [dec] and management declined to fix the first five. [fix] It did fix number six, some freight, [tot] and the totals already [tot2] include that. So leave it alone.
+Before we look at any error, we set the limits, and we use [ti1] real results, not the forecast from when we planned the audit. [m1] Kodiak earned [m1b] $6 million before taxes. [m2] We use 5% of that, so materiality is [m2b] $300,000. An error that big matters by its size alone. [m3] And anything [m3b] under $15,000 is clearly trivial, so small that we can leave it out. [m4] We also check last year's list, because an old error can still be in the balance sheet. Here, nothing is [m4b] left over. [five] Now, this year's errors. We found five. [e1] A [e1b] power bill that nobody recorded. [e2] Invoices at [e2b] old prices. [e3] Some customers who [e3b] won't pay. [e4] A loan payment on [e4b] the wrong line. [e5] And some [e5b] printer paper. We asked Kodiak to fix all five, and [ti2] it said no, because they're too small. [three] So for each one, we write down [ti3] three things. [t1] What does it do to [t1b] income? That tells us how big it is. [t2] What does it do to [t2b] current assets, [t3] and to [t3b] current liabilities? The bank's ratio needs those two. [t4] If we write them down now, we go through the list [t4b] only once.
 
-## The roof (roof)
+## The power bill (bill)
 
 ```screen
-# The first error is __@ti1 a roof repair__
+# December's power bill __@ti1 came in January__
 [left 38]
-image new-roof 1:1 w=500
+image lightbulb 1:1 w=440
 [right]
 list plain
-- @bil The bill is __@bil+0.4 $46,000__
-- @wrk The work was finished __@wrk+0.6 in December__
-- @rcd Larchmont recorded it in January, // __@rcd+0.4=yellow when it paid__
---- @tl
-# At year-end, Larchmont __@ti2 already owed the money__
+- @b1 The bill is __@b1b $30,000__
+- @b2 It is for power that Kodiak Corp. // __@b2b used in December__
+- @b3 It was recorded __@b3b=yellow in January__
+--- @own
+# At year-end, Kodiak Corp. __@ti2 already owed it__
 timeline 0..10 pad=190
-- @dn 2 __@dn December 19__ ;; Repair finished
-- @ye 4.4 __@ye December 31__ ;; Year-end
-- @pd 8.2 __@pd January 24__ ;; Bill paid
-- @ow span green 2..8.2 It owes $46,000
-table tight | Type | Income | Current liabilities
-- @typ The roof | __@fac* Factual__ | @i46 ((@i46+0.4 +$46,000)) | @c46 ((@c46b=black -$46,000))
+- @d1 1.5 __@d1b December__ ;; It uses the power
+- @d2 5 __@d2b December 31__ ;; Year-end
+- @d3 8.5 __@d3b January 12__ ;; The bill comes
+- @d4 span green 1.5..8.5 It owes $30,000
+text @d5 We have the bill, so there is no doubt: __@d5b* factual__
+--- @brow
+# So __@ti3 the first line__ of our list is done
+table Our list | Income | Current assets | Current liabilities
+- @x1 The power bill | @x1 ((@x1b +$30,000)) | @x2 __@x2b 0__ | @x3 ((@x3b=black -$30,000))
+small @x1 + is too high, and - is too low
 ```
 
-The first error is [ti1] a roof repair. [bil] The bill is $46,000. [wrk] The work was finished in December, [rcd] but Larchmont didn't record it until it paid, in January. [tl] Look at the dates. [dn] The work was done on December 19, [pd] and the bill was paid on January 24. [ye] So at year-end, Larchmont [ow] [ti2] already owed the money, and its books didn't say so. [typ] We have a bill, and we have a date. There's no doubt, so the type is [fac] factual. [i46] An expense is missing from Year 2, so income is too high. The task wants that as a positive number, so enter 46,000. [c46] And on your own list, write that current liabilities are [c46b] $46,000 too low.
+The first error is [ti1] a power bill. [b1] It's for [b1b] $30,000, [b2] for electricity that Kodiak [b2b] used in December. [b3] But it was recorded [b3b] in January, when the bill came. [own] Look at the dates. [d1] Kodiak used the power [d1b] in December. [d2] The year ended on [d2b] December 31. [d3] And the bill came on [d3b] January 12. [d4] So at year-end, Kodiak [ti2] already owed the money, and its books didn't say so. [d5] We have the bill in our hands, and there's no doubt about it. So it's [d5b] a factual misstatement. [brow] Now [ti3] the first line of our list. [x1] An expense is missing, so income is [x1b] $30,000 too high. [x2] Current assets [x2b] don't change. [x3] And current liabilities are [x3b] $30,000 too low.
 
-## The old prices (inventory)
+## The old prices (invoices)
 
 ```screen
-# Some inventory was at __@ti1 old prices__
+# Some invoices used __@ti1 old prices__
 [left 38]
 image price-list 1:1 w=440
 [right]
 list plain
-- @oldp The price lists changed, // and __@oldp+0.8=yellow some items did not__
-- @smp The team tested __@smp2 a sample__ // of the inventory
-- @prj So the type is __@prj2* projected__
---- @prt
-# The sample points to __@n72 $72,000__
-stack max=72000 How much too high the inventory is
-- @nin green 9000 __@n9 $9,000__ ;; Found
-- @rst gray 63000 $63,000 ;; Our estimate of the rest
-text @inc9 The $72,000 __@inc9b* includes the $9,000__ that we found
---- @wh
-# __@ti2 Which number__ do you enter?
-list
-- (x@x9) @x9 $9,000 ;; That is __@x9b=yellow only what the sample found__
-- (x@x8) @x8 $81,000 ;; That __@x8b=yellow counts the $9,000 twice__
-- (v@v7) @v7 __@v7+0.2* $72,000__ ;; Income is too high by this much
-text @caa Current assets are __@ca72* $72,000 too high__, too
+- @i1 Kodiak Corp. __@i1b cut its prices__ in October
+- @i2 Some invoices still had // __@i2b=yellow the old, higher ones__
+- @i3 The customers __@i3b do not owe__ the difference
+--- @smp
+# Our sample __@ti2 points to $80,000__
+stack max=80000 We found
+- @s1 gray 4000 __@s1b $4,000__
+stack max=80000 Our estimate for all the invoices
+- @s2 green 80000 __@s2b $80,000__
+list plain
+- @s3 The error is __@s3b* $80,000__, and it is __@s3c projected__
+- @s4 The $4,000 is __@s4b already in it__
+--- @irow
+# Sales are too high, and so is __@ti3 what customers owe__
+table Our list | Income | Current assets | Current liabilities
+- The power bill | +$30,000 | 0 | -$30,000
+- @y1 The old prices | @y1 ((@y1b +80,000)) | @y2 ((@y2b=black +80,000)) | @y3 __@y3b 0__
+small + is too high, and - is too low
 ```
 
-Next, the inventory. [oldp] The price lists changed, and some items were still at [ti1] old prices that were too high. [smp] The team tested [smp2] a sample, [prj] so the type is [prj2] projected. [prt] [nin] It found [n9] $9,000 of overpricing in the sample. [rst] Then it estimated the rest. For all of the inventory, that's [n72] $72,000, [inc9] and the exhibit tells you that it [inc9b] includes the nine. [wh] So [ti2] which number do you enter? [x9] Not 9,000, because that's only [x9b] what the sample found. [x8] And not 81,000, because that [x8b] counts the nine twice. [v7] It's 72,000. When inventory at the end of the year is too high, cost of goods sold is too low, so income is too high. [caa] And inventory is a current asset, so on your list, current assets are [ca72] $72,000 too high.
+Next, [ti1] the old prices. [i1] Kodiak [i1b] cut its prices in October. [i2] But some invoices still went out with [i2b] the old, higher prices. [i3] The customers [i3b] don't owe the difference. [smp] We couldn't check every invoice, so we checked a sample, [s1] and we found [s1b] $4,000 of mistakes. [s2] Then we made an estimate for all of the invoices. The sample [ti2] points to [s2b] $80,000. [s3] So we use [s3b] $80,000, and we call it [s3c] a projected misstatement. [s4] Don't add the $4,000 to it, because it's [s4b] already in there. [irow] What does it do? [y1] Sales are too high, so income is [y1b] $80,000 too high. [y2] The money that [ti3] customers owe is a current asset, and that's [y2b] $80,000 too high, too. [y3] Current liabilities [y3b] don't change.
 
-## The warranty (warranty)
+## Customers who will not pay (allowance)
 
 ```screen
-# The warranty is __@ti1 an estimate__
+# Some customers __@ti1 will never pay__
 [left 38]
-image chair-wheel 1:1 w=500
+image aging-piles 1:1 w=480
 [right]
 list plain
-- @w1 Larchmont recorded __@w1+0.4 $180,000__
-- @w2 The team looked at __@w2+0.4 five years of claims__
-- @w3 Management says that its number // __@w3+0.6 is reasonable__
-- @w4 We do not agree: __@w4b* judgmental__
+- @a1 Kodiak Corp. expects to lose __@a1b $100,000__
+- @a2 We looked at __@a2b who paid late__ before
+- @a3 We do not think that its number // is reasonable: __@a3b* judgmental__
+small @a4 The allowance for credit losses
 --- @rng
 # Go to __@ti2 the nearest end__, and stop
 svg h=350
 <path d="M0 200H1500" fill="none" stroke="var(--text)" stroke-width="3" />
 <g data-at="lo" data-fx="sweep"><rect x="700" y="182" width="560" height="36" fill="var(--marker)" /></g>
-<g data-at="lo"><path d="M700 176V224" stroke="var(--text)" stroke-width="3" /><text x="700" y="280" text-anchor="middle" hl="ti2">$215,000</text></g>
-<g data-at="hi"><path d="M1260 176V224" stroke="var(--text)" stroke-width="3" /><text x="1260" y="280" text-anchor="middle">$250,000</text><text class="ax" x="980" y="332" text-anchor="middle">Our range</text></g>
-<g data-at="rng"><path d="M140 176V224" stroke="var(--text)" stroke-width="3" /><text x="140" y="280" text-anchor="middle">$180,000</text><text class="ax" x="140" y="332" text-anchor="middle">Recorded</text></g>
+<g data-at="lo"><path d="M700 176V224" stroke="var(--text)" stroke-width="3" /><text x="700" y="280" text-anchor="middle" hl="ti2">$140,000</text></g>
+<g data-at="hi"><path d="M1260 176V224" stroke="var(--text)" stroke-width="3" /><text x="1260" y="280" text-anchor="middle">$180,000</text><text class="ax" x="980" y="332" text-anchor="middle">What we think is reasonable</text></g>
+<g data-at="rng"><path d="M140 176V224" stroke="var(--text)" stroke-width="3" /><text x="140" y="280" text-anchor="middle">$100,000</text><text class="ax" x="140" y="332" text-anchor="middle">Recorded</text></g>
 <arrow x="150" y="84" width="540" class="green" data-at="near!" />
-<g data-at="near+0.4"><text x="420" y="48" text-anchor="middle" ring="n35">$35,000</text></g>
-list plain
-- @mid The middle of the range is __@mid+0.6=yellow too far__
-- @cur Claims are paid within a year: // current liabilities are __@c35* $35,000 too low__
+<g data-at="near+0.4"><text x="420" y="48" text-anchor="middle" ring="n40">$40,000</text></g>
+text @mid The middle of the range is __@mid2=yellow too far__
+--- @arow
+# A loss that is missing __@ti3 makes two numbers too high__
+table Our list | Income | Current assets | Current liabilities
+- The power bill | +$30,000 | 0 | -$30,000
+- The old prices | +80,000 | +80,000 | 0
+- @z1 Customers who will not pay | @z1 ((@z1b +40,000)) | @z2 ((@z2b=black +40,000)) | @z3 __@z3b 0__
+small + is too high, and - is too low
 ```
 
-The third error is the warranty, and it's [ti1] an estimate. [w1] Larchmont recorded $180,000 for repairs that it'll owe to its customers. [w2] The team looked at five years of claims, and thinks that's too low. [w3] Management says that its number is reasonable. [w4] We don't agree, so the type is [w4b] judgmental. [rng] How far off is it? Our range goes from [lo] $215,000 [hi] to $250,000. [near] So go to [ti2] the nearest end, and stop. That's [n35] $35,000, and income is too high by that much. [mid] If you went to the middle, you went too far, because 215 would've been fine with us. [cur] And these claims get paid within 12 months. So on your list, that's another [c35] $35,000 missing from current liabilities.
+The third error is about customers who [ti1] will never pay. [a1] Kodiak expects to lose [a1b] $100,000. [a4] That estimate is called the allowance for credit losses. [a2] We looked at [a2b] who paid late in the past, and we think that $100,000 is too low. [a3] Kodiak's managers don't agree. This is about judgment, so it's [a3b] a judgmental misstatement. [rng] How far off is it? We think that a reasonable number is anywhere from [lo] $140,000 [hi] to $180,000. [near] So we go to [ti2] the nearest end, and stop. That's [n40] $40,000. [mid] The middle would be [mid2] too far, because $140,000 would've been fine with us. [arow] A loss is missing, and that [ti3] makes two numbers too high. [z1] Income is [z1b] $40,000 too high. [z2] And so are current assets, by [z2b] the same $40,000, because Kodiak won't collect that money. [z3] Current liabilities [z3b] don't change.
 
-## Two zeros (zeros)
+## The loan, and the printer paper (loan)
 
 ```screen
-# The note to the bank is __@ti1 on the wrong line__
-stack max=600000 All $600,000 of it is in __@lt=yellow long-term liabilities__
-- @n15 green 150000 __@n15b $150,000__ ;; __@jun Due on June 30__
-- @n45 gray 450000 $450,000 ;; Due later
-text @cur4 The $150,000 belongs in __@cur4b* current liabilities__
---- @fct
-# The type is __@fct2* factual__, and the amount is 0
-[left 38]
-image loan 1:1 w=440
-[right]
-list plain
-- @fct The agreement has __@fct+0.6 a due date__, // so there is no doubt
-- @noi Moving it from one liability to another // __@noi+1.4=yellow does nothing to income__
-- @zer So enter __@zer+0.3* 0__
---- @sup
-# And the office supplies are __@ti2 clearly trivial__
+# Part of the loan is __@ti1=yellow on the wrong line__
+stack max=800000 The bank loan, $800,000, is all in __@l0 long-term liabilities__
+- @l1 green 200000 __@l1b $200,000__ ;; __@l1c Due on June 30__
+- @l2 gray 600000 $600,000 ;; Due later
+text @l3 The $200,000 has to be paid within a year, // so it belongs in __@l3b* current liabilities__
+--- @lrow
+# It does nothing to income, and it __@ti2 stays on the list__
+table Our list | Income | Current assets | Current liabilities
+- The power bill | +$30,000 | 0 | -$30,000
+- The old prices | +80,000 | +80,000 | 0
+- Customers who will not pay | +40,000 | +40,000 | 0
+- @w1 The loan payment | @w1 ((@w1b=black 0)) | @w2 __@w2b 0__ | @w3 ((@w3b -200,000))
+small + is too high, and - is too low
+--- @ppr
+# The printer paper is __@ti3 clearly trivial__
 [left 38]
 image paper-clips 1:1 w=440
 [right]
 list plain
-- @s4 Larchmont put $4,000 of supplies // in prepaid expenses
-- @s5 Its income __@s5+0.3 is too high__
-- @s6 But that is __@s6b* under $13,000__, so enter 0
---- @bth
-# Two zeros, for __@ti3 two different reasons__
-table | Income | On the summary? | Current liabilities
-- @b1 The note | ((@b1+0.4=black 0)) | __@b2* Yes__ | @b3 ((@b3b -$150,000))
-- @b4 The supplies | ((@b4+0.4=black 0)) | __@b5=yellow* No__ | @b4 Nothing to write down
+- @p1 Kodiak Corp. recorded __@p1b $5,000__ of paper // as an asset, and it is used up
+- @p2 That is under __@p2b $15,000__
+- @p3 So it __@p3b=yellow* stays off the list__
 ```
 
-The next two both get a zero. Error four is the $600,000 note to the bank. All of it is in [lt] long-term liabilities. [n15] But [n15b] $150,000 is [jun] due on June 30, [cur4] so that part belongs in [cur4b] current liabilities. [n45] The rest is fine. So it's all about [ti1] which line it's on. [fct] There's a due date, so there's no doubt, and it's [fct2] factual. [noi] Moving it from one liability to another does nothing to income, so enter [zer] zero. [sup] Error five is $4,000 of [s4] office supplies that should've been an expense. [s5] So income is too high. [s6] But it's [s6b] under $13,000, so it's [ti2] clearly trivial. Pick that as the type, and enter zero. [bth] Now watch the difference. [b1] The note has a zero for income, but it's [b2] still on the summary, [b3] and you need its [b3b] $150,000 for the ratio. [b4] The supplies [b5] aren't on it at all. That's [ti3] a different reason for a zero.
+The fourth error is the bank loan. [l0] Kodiak put all $800,000 of it in long-term liabilities. [l1] But [l1b] $200,000 of that is [l1c] due on June 30. [l2] Only the rest is due later. [l3] Money that has to be paid within a year is [l3b] a current liability, so that part is [ti1] on the wrong line. [lrow] [w1] Moving a debt from one line to another does [w1b] nothing to income, [w2] and nothing to [w2b] current assets. [w3] But current liabilities are [w3b] $200,000 too low. So write down the zero, and [ti2] keep this error on the list. [ppr] The last one is the printer paper. [p1] Kodiak recorded [p1b] $5,000 of it as an asset, and all of it is used up. So that's wrong, too. [p2] But it's under our [p2b] $15,000, so it's [ti3] clearly trivial, [p3] and it [p3b] stays off the list.
 
-## Add it up (income)
+## Add them up (total)
 
 ```screen
-# Now put them __@ti1 in one table__
-table On the summary | Income | Current assets | Current liabilities
-- @a1 The roof | +$46,000 | 0 | -$46,000
-- @a2 The inventory | +72,000 | +72,000 | 0
-- @a3 The warranty | +35,000 | 0 | -35,000
-- @a4 The note | 0 | 0 | -150,000
-- (total) @a5 The total | ((@a5b +$153,000)) | @a6 ((@a6b=black +$72,000)) | @a7 ((@a7b=black -$231,000))
-small @a1 + is overstated, and - is understated
---- @sz
-# By size, it is __@ti2 not material__
-stack max=280000 Income is too high by
-- @sz green 153000 __@szb $153,000__
-- (mark) @pm 195000 $195,000
-- (mark) @mt 260000 $260,000
-text @pm Performance materiality is __@pm+0.6 $195,000__, and materiality is __@mt+0.4 $260,000__
+# Now __@ti1 add up each column__
+table Not fixed | Income before taxes | Current assets | Current liabilities
+- The power bill | +$30,000 | 0 | -$30,000
+- The old prices | +80,000 | +80,000 | 0
+- Customers who will not pay | +40,000 | +40,000 | 0
+- The loan payment | 0 | 0 | -200,000
+- (total) @s5 The total | @s5 ((@s5b +$150,000)) | @s6 ((@s6b=black +$120,000)) | @s7 ((@s7b=black -$230,000))
+small + is too high, and - is too low
+--- @size
+# By size, it is __@ti2 only half__ of materiality
+stack max=340000 Income before taxes is too high by
+- @h1 green 150000 __@h1b $150,000__
+- (mark) @h2 300000 $300,000
 list plain
-- @stp So you could stop here, and sign. __@stp+1.4=yellow* Don't.__
-- @cols The other two columns make the ratio // __@cols2* look better than it is__
+- @h3 By size alone, this is __@h3b not material__
+- @h4 But that is only __@h4b=yellow the first question__
 ```
 
-Now put them [ti1] in one table. [a1] The roof, [a2] the inventory, [a3] the warranty, [a4] and the note. [a5] Income is too high by [a5b] $153,000. [a6] Current assets are too high by [a6b] $72,000. [a7] And current liabilities are too low by [a7b] $231,000. [sz] Look at income first. Is [szb] $153,000 a lot? [pm] It's less than performance materiality, [mt] and a lot less than materiality. So by size, it's [ti2] not material, and that's why this is such a good question. [stp] You could stop here, and sign. But we haven't used [cols] the other two columns yet. And both of them make the current ratio [cols2] look better than it is.
+Now we [ti1] add up each column. [s5] Income is too high by [s5b] $150,000. [s6] Current assets are too high by [s6b] $120,000. [s7] And current liabilities are too low by [s7b] $230,000. [size] So, the first question: how big is it? [h1] Income is off by [h1b] $150,000, [h2] and materiality is $300,000. That's [ti2] only half. [h3] By size alone, these errors are [h3b] not material, and it's easy to stop here. [h4] But that was only [h4b] the first question. We haven't asked what the errors change.
 
 ## The real ratio (ratio)
 
 ```screen
-# Correct both numbers, and __@ti1 divide again__
-table | Recorded | Correction | Corrected
-- @r1 Current assets | $4,100,000 | @r2 __@r2b -72,000__ | @r3 $4,028,000
-- @r4 Current liabilities | $3,200,000 | @r5 __@r5b +231,000__ | @r6 $3,431,000
-- (total) @r7 Current ratio | 1.28 | | @r8 ((@r8+0.3 1.17))
-text @lft If you got __@lft+0.3=yellow 1.23__, you left out __@lft2 the note__
+# Fix both numbers, and __@ti1 divide again__
+table | Recorded | Errors | Corrected
+- @r1 Current assets | $5,250,000 | @r2 __@r2b -120,000__ | @r3 __@r3b $5,130,000__
+- @r4 Current liabilities | $2,500,000 | @r5 __@r5b +230,000__ | @r6 __@r6b $2,730,000__
+- (total) @r7 Current ratio | 2.10 | | @r8 ((@r8b 1.88))
 --- @now
-# Larchmont is really __@ti2=yellow under the limit__
+# Kodiak Corp. is really __@ti2=yellow under the limit__
 svg h=330
 <path d="M0 170H1480" fill="none" stroke="var(--text)" stroke-width="3" />
-<path d="M987 70V200" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="987" y="44" text-anchor="middle">The bank's limit</text><text x="987" y="254" text-anchor="middle">1.25</text>
-<g data-at="now"><circle cx="1283" cy="170" r="15" fill="var(--quiet)" /><text x="1283" y="118" text-anchor="middle">Recorded</text><text x="1283" y="254" text-anchor="middle">1.28</text></g>
-<g data-at="fel"><circle cx="197" cy="170" r="15" fill="var(--green)" /><text x="197" y="118" text-anchor="middle">Corrected</text><text x="197" y="254" text-anchor="middle" ring="fel+0.4">1.17</text></g>
-text @dfl Under the loan agreement, that is __@dfl2=yellow* a default__
+<path d="M843 70V200" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="843" y="44" text-anchor="middle">The bank's limit</text><text x="843" y="254" text-anchor="middle">2.00</text>
+<g data-at="n1"><circle cx="1214" cy="170" r="15" fill="var(--quiet)" /><text x="1214" y="118" text-anchor="middle">Recorded</text><text x="1214" y="254" text-anchor="middle">2.10</text></g>
+<g data-at="n2"><circle cx="397" cy="170" r="15" fill="var(--green)" /><text x="397" y="118" text-anchor="middle">Corrected</text><text x="397" y="254" text-anchor="middle" ring="n2b">1.88</text></g>
+text @n3 It broke the covenant, and that is called __@n3b=yellow* a default__
+--- @one
+# Which error __@ti3 did the most damage__?
+table Fix only this one | The ratio is | The covenant
+- @o1 The power bill | @o1 2.08 | @o1 Kept
+- @o2 The old prices | @o2 2.07 | @o2 Kept
+- @o3 Customers who will not pay | @o3 2.08 | @o3 Kept
+- @o4 The loan payment | @o4 ((@o4b 1.94)) | @o4 __@o4c=yellow* Broken__
+text @o5 It did __@o5b nothing to income__, and it did the most damage
 ```
 
-So here's part 2. [r1] Larchmont recorded $4.1 million of current assets. [r2] Take off [r2b] the $72,000, [r3] and that's $4,028,000. [r4] It recorded $3.2 million of current liabilities. [r5] Add the [r5b] $231,000 that's missing, [r6] and that's $3,431,000. [r7] Now [ti1] divide, and round to two decimals. [r8] It's 1.17. [lft] If you got 1.23, you left out [lft2] the note, because it had a zero next to it. [now] So the balance sheet said 1.28, a little above the bank's limit. [fel] But with the errors fixed, it's 1.17, and that's [ti2] under the limit. [dfl] In the loan agreement, that's [dfl2] a default.
+So here's the second question: what do they change? Let's fix both numbers in the bank's ratio. [r1] Kodiak recorded current assets of $5,250,000. [r2] Take off the [r2b] $120,000, [r3] and that leaves [r3b] $5,130,000. [r4] It recorded current liabilities of $2,500,000. [r5] Add the [r5b] $230,000 that's missing, [r6] and that's [r6b] $2,730,000. [r7] Now [ti1] divide again, [r8] and the ratio is [r8b] 1.88. [now] [n1] So the balance sheet says 2.10, a little above the limit. [n2] But the real number is [n2b] 1.88, and that's [ti2] under it. [n3] Kodiak broke its covenant, and that's called [n3b] a default. [one] And which error [ti3] did the most damage? Try fixing only one at a time. [o1] With only the power bill, the ratio is still over 2. [o2] The same goes for the old prices, [o3] and for the customers who won't pay. [o4] But fix only the loan payment, and it drops to [o4b] 1.94, so the covenant is [o4c] broken. [o5] The error that did [o5b] nothing to income did the most damage.
 
-## Choose the conclusion (conclude)
+## What it does to our opinion (decide)
 
 ```screen
-# There are __@ti1 four choices__
-table The choice | Is it right?
-- @x1 Not material: below materiality, and no other factor | @k1 No, __@k1+0.3 the loan__ is a factor
-- @x2 Material: above performance materiality | @k2 No, __@k2+0.4 it is below__
-- @x3 Material: the projection needs an upper limit | @k3 No, we use __@k3+0.7 the best estimate__
-- @ok Material: __@ok2 correcting them breaks the covenant__ | @k4 __@k4+0.2* Yes__
---- @rug
-# These errors __@ti2 hide a default__
+# These errors __@ti1 hide a default__
 [left 38]
 image rug-hole 1:1 w=500
 [right]
 list plain
-- @bnk The bank __@bnk+0.3 reads these statements__ // to check the ratio
-- @say They say that __@say+0.3=yellow the loan is fine__, // and it is not
-- @sma The errors are __@sma+0.4* small__, // and they are __@sma2* material__
-```
-
-Now the conclusion, with [ti1] four choices. [x1] The first one says that it's not material, because it's below materiality, and nothing else matters. [k1] But the loan does. [x2] The second says that it's material, because it's above performance materiality. [k2] It isn't. 153 is less than 195. [x3] The third one wants an upper limit for the projected error. [k3] What goes on the summary is our best estimate, the 72. [ok] And the last one says that [ok2] correcting the errors breaks the covenant. [k4] That's the answer. [rug] Think about who's reading. [bnk] The bank uses these statements to check the ratio. [say] They tell it that the loan is fine, and it isn't. So the errors [ti2] hide a default. [sma] They're small, and they're [sma2] material.
-
-## Which one did the most damage? (alone)
-
-```screen
-# Which error does it __@ti1 all by itself__?
-svg h=370
-<path d="M0 170H1480" fill="none" stroke="var(--text)" stroke-width="3" />
-<path d="M987 70V200" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="987" y="44" text-anchor="middle">The bank's limit, 1.25</text>
-<g data-at="oth"><circle cx="1074" cy="170" r="14" fill="var(--quiet)" /><circle cx="1116" cy="170" r="14" fill="var(--quiet)" /><circle cx="1158" cy="170" r="14" fill="var(--quiet)" /><text x="1060" y="254">Inventory, roof, or warranty</text><text class="ax" x="1060" y="306">1.26 or 1.27: still fine</text></g>
-<g data-at="nte"><circle cx="729" cy="170" r="15" fill="var(--green)" /><text x="729" y="254" text-anchor="middle" hl="nte2*">The note</text><text x="729" y="306" text-anchor="middle" ring="n122">1.22</text></g>
-text @zro It has __@zro2=yellow a zero__ next to it, and it did __@zro3 the most damage__
---- @nxt
-# So __@ti2 what do we do now__?
+- @u1 The bank __@u1b reads these statements__ // to check the ratio
+- @u2 They say that __@u2b=yellow the loan is fine__, // and it is not
+- @u3 So the errors are small, // and they are __@u3b* material__
+--- @rest
+# And __@ti2 the rest of the loan__ may have to move
+stack max=800000 The bank loan, $800,000
+- @v1 gray 200000 $200,000 ;; Moved already
+- @v2 green 600000 __@v2b $600,000__ ;; The bank may now ask for it
+text @v3 Then it is __@v3b* a current liability__, too, unless the bank // gives up its right for __@v4 more than a year__
+--- @ask
+# So __@ti3 what do we do__?
 [left 38]
 image board 1:1 w=500
 [right]
-list plain
-- @h1 Tell the board __@h1+0.6 what we found__, // and ask for __@h1b the corrections__ again
-- @h2 If Larchmont makes them, the statements // show the bank __@h2+1.4* what is really going on__
---- @h3
-# And if Larchmont __@h3a=yellow says no__?
-[left 38]
-image signing-no 1:1 w=480
-[right]
-list plain
-- @h3 The statements are __@h3m materially misstated__
-- @few The errors are in __@few+0.6 a few accounts__
-- @opq That points to __@opq+0.4* a qualified opinion__
+list numbers
+- @g1 Tell the board __@g1b what the errors hide__
+- @g2 Ask for __@g2b the corrections__ again
+- @g3 Ask why the __@g3b controls__ missed them
+--- @op
+# The answer __@ti4 decides our opinion__
+table What Kodiak Corp. does | Our opinion
+- @j1 It fixes the errors, and our tests agree | @j1 __@j1b* Clean__
+- @j2 It says no, and they are __@j2b in a few accounts__ | @j2 __@j2c=yellow* Qualified__
+- @j3 It says no, and they are __@j3b all through the statements__ | @j3 __@j3c=yellow* Adverse__
 ```
 
-One more question. If you fixed only one of these errors, which one would break the covenant [ti1] all by itself? [oth] Not the inventory, the roof, or the warranty. With any one of those, the ratio is still over 1.25. [nte] But fix [nte2] the note, and nothing else, and it drops to [n122] 1.22. [zro] So the error with [zro2] a zero next to it did [zro3] the most damage. [nxt] And [ti2] what do we do now? [h1] We tell the board what we found, and ask for [h1b] the corrections again. [h2] If Larchmont makes them, the statements show the bank what's really going on. [h3] And if Larchmont [h3a] says no? Then the statements are [h3m] materially misstated. [few] The errors are in a few accounts, and they don't run all through the statements, [opq] so that points to a qualified opinion.
+Think about who's reading. [u1] The bank [u1b] reads these statements to check the ratio. [u2] They tell it that [u2b] the loan is fine, and it isn't. So the errors [ti1] hide a default. [u3] They're small, and they're [u3b] material. [rest] And there's one more thing to look at, [ti2] the rest of the loan. [v1] We've moved $200,000 of it already. [v2] But after a default, the bank can often ask for the other [v2b] $600,000, too. [v3] Then that's [v3b] a current liability as well, unless the bank gives up that right [v4] for more than a year. [ask] So [ti3] what do we do? [g1] We tell the board [g1b] what the errors hide. [g2] We ask for [g2b] the corrections again. [g3] And we ask why Kodiak's [g3b] controls missed all of this. [op] Then its answer [ti4] decides our opinion. [j1] If it fixes the errors, and our tests agree, the opinion is [j1b] clean. [j2] If it says no, the statements are materially misstated. Here, the errors are [j2b] in a few accounts, so the opinion is [j2c] qualified. [j3] If they ran [j3b] all through the statements, it would be [j3c] adverse.
 
-## Six habits (recap)
+## The finished page, and where people slip (recap)
 
 ```screen
-# For any list of misstatements
+# Our conclusion, __@ti1 on one page__
+doc Uncorrected misstatements ;; Kodiak Corp., December 31
+- @k1 Income is too high by __@k1b=line $150,000__. Materiality is $300,000.
+- @k2 The current ratio is __@k2b=line 1.88__, and not 2.10.
+- @k3 The bank asks for __@k3b=line at least 2.00__.
+- @k4 The errors hide a default, so they are __@k4b material__.
+--- @slip
+# Four places where __@ti2 people slip__
 recap
-- @s1 :flag: The end | Read it first, and you know __@z1* what to track__
-- @s2 :calendar-check: The numbers | Use materiality __@z2* from year-end__
-- @s3 :search: Projected | Enter __@z3* the whole projection__
-- @s4 :move-right: Judgmental | Go to __@z4* the nearest end__ of the range
-- @s5 :eraser: Clearly trivial | __@z5* Leave it off__ the summary
-- @s6 :circle-off: A zero for income | Ask __@z6* what else it moves__
+- @r1 :search: A projected error | Use __@z1* the whole projection__, and only once
+- @r2 :move-right: An estimate | Go to __@z2* the nearest end__ of the range
+- @r3 :circle-off: A zero for income | Ask __@z3* what else it moves__
+- @r4 :scale: A small total | Ask __@z4* what it changes__
 ```
 
-So here's what to take into the exam. [s1] Read the end first, so you know [z1] what to track. [s2] Use the materiality [z2] from year-end, and not from planning. [s3] For a projected error, enter [z3] the whole projection. [s4] For an estimate, go to [z4] the nearest end of the range. [s5] When it's clearly trivial, [z5] leave it off. [s6] And when an error does nothing to income, ask [z6] what else it moves.
+So here's our conclusion, [ti1] on one page. [k1] Income is too high by [k1b] $150,000, which is under materiality. [k2] But the current ratio is [k2b] 1.88, and not 2.10. [k3] The bank asks for [k3b] at least 2. [k4] So the errors hide a default, and they're [k4b] material. [slip] And here are four places where [ti2] people slip. [r1] For a projected error, use [z1] the whole projection, and only once. [r2] For an estimate, go to [z2] the nearest end of the range. [r3] When an error does nothing to income, ask [z3] what else it moves. [r4] And when the total looks small, ask [z4] what it changes.
 
 ## Where to go next (outro)
 

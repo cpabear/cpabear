@@ -16,6 +16,7 @@ links: Misstatements and Internal Control Deficiencies: the chapter, practice qu
 image bike-shop 1:1 w=500
 [right]
 list plain
+- @ctr A control is a check that __@ctr2 stops mistakes__, // or finds them
 - @griz Grizzly Inc. sells __@griz+0.6 mountain bikes__
 - @two2 We found __@two2+0.3 two problems__ with its controls
 --- @cash
@@ -26,7 +27,7 @@ cards h=250
 text @sec! The second one: we will __@brd* write to the board__ about it
 ```
 
-When a control at a company doesn't work, the auditor has to decide [ti1] how bad it is. [griz] This is Grizzly Inc. It sells mountain bikes, [two2] and we found two problems there. [cash] Somebody left the petty cash box open, and [c15] $1,500 was stolen. [ven] And in the office, one person can add a new vendor to the system, and then pay it. [v0] That hasn't cost Grizzly anything. [wor] So which one is worse? If you go by what it cost, it's the cash box. [sec] But it's the second one that we'll [brd] write to the board about. [title] In this video, we'll go through [levels] the three levels, and [two] the two questions that pick one. We'll see why [could] what could happen counts, and not only what did. Then we'll look at [move] what makes a problem smaller, [combine] what makes it bigger, and [signs] four signs that it's serious. And at the end, [tell] who has to hear about it, and [audit] what it does to our audit.
+[ctr] A control is a check inside a company that [ctr2] stops mistakes, or finds them. When one doesn't work, the auditor has to decide [ti1] how bad it is. [griz] This is Grizzly Inc. It sells mountain bikes, [two2] and we found two problems there. [cash] There's a box of petty cash, which is money for small things, like stamps. Somebody left it open, and [c15] $1,500 was stolen. [ven] And in the office, one person can add a new vendor, a company that Grizzly buys from, and then pay it. [v0] That hasn't cost Grizzly anything. [wor] So which one is worse? If you go by what it cost, it's the cash box. [sec] But it's the second one that we'll [brd] write to the board about. [title] In this video, we'll go through [levels] the three levels, and [two] the two questions that pick one. We'll see why [could] what could happen counts, and not only what did. Then we'll look at [move] what makes a problem smaller, [combine] what makes it bigger, and [signs] four signs that it's serious. And at the end, [tell] who has to hear about it, and [audit] what it does to our audit.
 
 ## Three levels (levels)
 
@@ -96,7 +97,7 @@ svg h=500
 # So __@ti4 what do we call them__?
 table | Large? | More than remote? | Level
 - @g1 Vendors | Yes | Yes | __@g1+1.0* Material weakness__
-- @g1 Warranty | Yes | Yes | __@g1+1.6* Material weakness__
+- @g1w Warranty | Yes | Yes | __@g1w+0.6* Material weakness__
 - @g2 Petty cash | __@g2+0.3=yellow No__ | Yes | Not a material weakness
 - @g3 A rare lease | Yes | __@g3+0.3=yellow No__ | Not a material weakness
 list plain
@@ -104,7 +105,7 @@ list plain
 - @g5 Petty cash, __@g5+0.7=yellow probably not__. The lease, __@g6+0.3 maybe__
 ```
 
-To pick a level, start with [ti1] how large the error could be. [mt] At Grizzly, materiality is $200,000. [b1] The petty cash box only holds $1,500. [b2] The payments to vendors were $2,400,000 this year. [b3] There's a warranty estimate of $600,000 that nobody checks. [b4] And there's a rare kind of lease, for about $900,000, that nobody would review. So [so3] three of these could be material, and [pno] the cash box can't. [lk] Then ask [ti2] how likely it is. [jdg] Nobody can measure that, so it's our judgment. [k1] Cash is easy to take. [k2] With the vendors, one person does everything. [k3] An estimate takes judgment, so it's easy to get wrong. [k4] But Grizzly only signs that lease about once in [k4b] ten years, [rmt] so the chance is remote. [map] Now put both answers on a map. It's large at the top, and likely on the right. [corner] A material weakness needs [ti3] both, so it's in this corner. [p1] The cash box is likely, but it's small. [p4] The lease is large, but it's remote. [p2] The vendors are in the corner, [p3] and so is the warranty. [rk] So [ti4] what do we call them? [g1] The vendors and the warranty are material weaknesses. [g2] The cash box isn't, [g3] and neither is the lease, because each one has a no. [g4] To choose between the two lower levels, ask if [g4b] the board should know. [g5] A box with $1,500 in it? Probably not. [g6] The lease? Maybe, because it's large.
+To pick a level, start with [ti1] how large the error could be. [mt] At Grizzly, materiality is $200,000. [b1] The petty cash box only holds $1,500. [b2] The payments to vendors were $2,400,000 this year. [b3] There's a warranty estimate of $600,000 that nobody checks. [b4] And there's a rare kind of lease, for about $900,000, that nobody would review. So [so3] three of these could be material, and [pno] the cash box can't. [lk] Then ask [ti2] how likely it is. [jdg] Nobody can measure that, so it's our judgment. [k1] Cash is easy to take. [k2] With the vendors, one person does everything. [k3] An estimate takes judgment, so it's easy to get wrong. [k4] But Grizzly only signs that lease about once in [k4b] ten years, [rmt] so the chance is remote. [map] Now put both answers on a map. It's large at the top, and likely on the right. [corner] A material weakness needs [ti3] both, so it's in this corner. [p1] The cash box is likely, but it's small. [p4] The lease is large, but it's remote. [p2] The vendors are in the corner, [p3] and so is the warranty. [rk] So [ti4] what do we call them? [g1] The vendors have two yeses, so they're a material weakness, [g1w] and so is the warranty. [g2] The cash box isn't one, because it's too small. [g3] And the lease isn't, because it's remote. [g4] To choose between the two lower levels, ask if [g4b] the board should know. [g5] A box with $1,500 in it? Probably not. [g6] The lease? Maybe, because it's large.
 
 ## What could happen, not what did (could)
 
@@ -181,8 +182,8 @@ Can anything make a problem smaller? Yes. Go back to the vendors. [ctl] Every mo
 image two-fences 1:1 w=500
 [right]
 list plain
-- @h1 Old prices can __@h1+0.8 stay in the system__
-- @h2 Nobody __@h2+0.8 checks the prices__ // after the count
+- @h1 Old prices can __@h1+0.8 stay in the system__ ;; By itself, __@h1d a deficiency__
+- @h2 Nobody __@h2+0.8 checks the prices__ // after the count ;; By itself, __@h2d a deficiency__
 --- @both
 # Put them __@ti2 together__
 cards h=220
@@ -193,11 +194,11 @@ note @lrg Together: __@cmw* a material weakness__ ;; __@thr=yellow Nothing is le
 # Judge them together when __@ti3 they share something__
 cards h=230
 - @sh1 ![warehouse] The same account ;; Like __@sh1+0.6 inventory__
-- @sh2 ![scale] The same assertion ;; Like __@sh2+0.6 valuation__
-- @sh3 ![cabinet-guard] The same component ;; Of internal control, // like __@sh3+0.8 monitoring__
+- @sh2 ![scale] The same assertion ;; A claim, like __@sh2b what // the inventory is worth__
+- @sh3 ![cabinet-guard] The same component ;; A part of internal control, // like __@sh3b monitoring__
 ```
 
-And what makes it bigger? Look at Grizzly's inventory. [h1] When a price changes, the old one can stay in the system. By itself, that's a deficiency, because somebody could still catch it. [h2] And after the inventory is counted, nobody checks the prices. By itself, that's a deficiency, too. But they're two holes [ti1] in the same place. [both] So put them [ti2] together. [dd1] Neither one is serious alone. [lrg] But now a wrong price goes in, and [thr] nothing's left to catch it. And Grizzly has a lot of inventory, so the mistake could be large. Together, they're [cmw] a material weakness. [when2] So judge problems together when [ti3] they share something. [sh1] That's the same account, like inventory, [sh2] the same assertion, like valuation, [sh3] or the same component of internal control, like monitoring.
+And what makes it bigger? Look at Grizzly's inventory. [h1] When a price changes, the old one can stay in the system. [h1d] By itself, that's a deficiency, because somebody could still catch it. [h2] And after the inventory is counted, nobody checks the prices. [h2d] By itself, that's a deficiency, too. But they're two holes [ti1] in the same place. [both] So put them [ti2] together. [dd1] Neither one is serious alone. [lrg] But now a wrong price goes in, and [thr] nothing's left to catch it. And Grizzly has a lot of inventory, so the mistake could be large. Together, they're [cmw] a material weakness. [when2] So judge problems together when [ti3] they share something. [sh1] It can be the same account, like inventory. [sh2] It can be the same assertion, which is a claim that the company makes, like [sh2b] what its inventory is worth. [sh3] Or it can be the same component, or part, of internal control. One is [sh3b] monitoring: checking that the other controls still work.
 
 ## Four signs (signs)
 
@@ -231,7 +232,7 @@ table | The board | Management
 - @w1 Material weakness | __@w1+0.8* In writing__ | @w2 In writing
 - @w1 Significant deficiency | __@w1+1.2* In writing__ | @w2 In writing
 - @w3 Others that matter | | @w3 __@w3+1.6 In writing, or just say it__
-small On the exam, the board is "those charged with governance"
+small @gov On the exam, the board is "those charged with governance"
 --- @fix2
 # Report it, __@fix3 even if it is not new__
 [left 38]
@@ -252,11 +253,16 @@ list plain
 - @prv At the latest: __@prv+0.8* 60 days__ after the release
 --- @pub
 # What if the company __@pub+0.4 is public__?
-table | Private: the AICPA | Public: the PCAOB
-- @pb1 Top two levels | The board and management, // in writing | __@pb1+0.6 The audit committee__ and // management, in writing
-- @pb2 When | Within 60 days after // the release | __@pb2b=yellow* Before__ the report // is issued
-- @pb3 Smaller ones | Management, if they matter, // in writing or not | Management, all of them, // __@pb3b* in writing__
-small @pb3 Public, smaller ones: when we audit the controls, too
+table The top two levels | Private: the AICPA | Public: the PCAOB
+- @pb1 Who gets them | The board // and management | __@pb1+0.6 The audit committee__ // and management
+- @pb2 When | Within 60 days // after the release | __@pb2b=yellow* Before__ the report // is issued
+--- @sml
+# And __@sm1 the smaller ones__?
+table | Private | Public, and we audit // the controls, too
+- @pb3 Which ones | The ones that matter | __@pb3a All of them__
+- @pb4 How | In writing, or just say it | __@pb3b* In writing__
+list plain
+- @ful Is the audit committee the problem? // Then write to __@ful2* the full board__
 --- @let
 # What does __@let+0.3 the letter__ say?
 [left 38]
@@ -274,7 +280,7 @@ list
 - (v@n2) @n2 We found no material weaknesses ;; You __@n2+0.6 may write this one__
 ```
 
-So who has to hear about it? [w1] The top two levels go to the board, [ti1] in writing. [w2] Management gets them, too, unless it's the problem. [w3] The smaller ones that matter go to management, and you can just say it. [fix2] And you report it, [fix3] even if it isn't new. If the company has already fixed it, you still report it. [old] And if you reported it last year, and it's still broken, you report it again. [when] And when is it due? [d1] Say that our report is dated March 1, [d2] and we release it on March 15. [bst] It's best to send the letter with it. [prv] But Grizzly is a private company, so we have up to [d3] 60 days after the release. That's [ti2] [d3b] May 14. Don't count from the date on the report. [pub] What if Grizzly were public? Then we'd follow the PCAOB. [pb1] The audit committee and management get the top two levels, in writing. [pb2] And they get them [pb2b] before the report is issued. [pb3] If we audit the controls, too, management gets every smaller one [pb3b] in writing, and we tell the audit committee so. [let] Now, the letter. [e1] It says what the levels mean, [e2] and what each problem could lead to. [e3] It says that we give no opinion on the controls, because that isn't what we were hired for, [e4] and that it's only for people at Grizzly, so not for its bank. [nev] And there's one sentence that you [ti4] can never write. [n1] "We found no significant deficiencies." Somebody could read that as [prm] a promise that the controls are fine. [n2] But you may write that you found no material weaknesses.
+So who has to hear about it? [w1] The top two levels go to the board, [ti1] in writing. [gov] The exam calls the board "those charged with governance." [w2] Management gets them, too, unless management is the problem. [w3] The smaller ones that matter go to management, and you can just say it. [fix2] And you report it, [fix3] even if it isn't new. If the company has already fixed it, you still report it. [old] And if you reported it last year, and it's still broken, you report it again. [when] And when is it due? [d1] Say that our report is dated March 1, [d2] and we release it on March 15. [bst] It's best to send the letter with it. [prv] But Grizzly is a private company, so we have up to [d3] 60 days after the release. That's [ti2] [d3b] May 14. Don't count from the date on the report. [pub] What if Grizzly were public? Then we'd follow the PCAOB. [pb1] The top two levels go to the audit committee and management, in writing. [pb2] But there, 60 days after is too late. They have to get them [pb2b] before the report is issued. [sml] And what about [sm1] the smaller ones? [pb3] If we audit a public company's controls, too, management gets [pb3a] all of them, [pb4] [pb3b] in writing, and we tell the audit committee that it did. [ful] And what if the audit committee is the problem, because it isn't watching? Then we write to [ful2] the full board. [let] Now, the letter. [e1] It says what the levels mean, [e2] and what each problem could lead to. [e3] It says that we give no opinion on the controls, because that isn't what we were hired for, [e4] and that it's only for people at Grizzly, so not for its bank. [nev] And there's one sentence that you [ti4] can never write. [n1] "We found no significant deficiencies." Somebody could read that as [prm] a promise that the controls are fine. [n2] But you may write that you found no material weaknesses.
 
 ## What it does to our audit (audit)
 

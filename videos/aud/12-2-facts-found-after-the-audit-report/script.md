@@ -111,7 +111,7 @@ buckets h=190
   - @d2 We __@d2b=yellow* modify our opinion__, // and then release the report
 ```
 
-We'll start with the second stretch, and [ti1] a lawsuit. [s1] In January, a customer [s1b] fell in one of Bear's stores, [s2] and now wants [s2b] money for it. [tl] The customer sued [s2c] on March 3, [s3] but we only hear about it on March 9. We still have [s4b] the report in our hands. [s4] It's dated, but it's [s4c] not released. [both] Here, [ti2] old and new both count. [o1] The lawsuit was there [o1b] before our report date, so [o1c] it [o1d] counts. [o2] What about a flood on [o2b] March 10? That's brand new, [o2c] and it can [o2d] count, too, [o3] if the statements [o3b] now have to disclose it. [steps] So [ti3] what do we do about the lawsuit? [t1] We talk to [t1b] management, and to the board if we need to. [t2] We decide if [t2b] the statements have to change. The fall was after year-end, so the numbers stay. But the claim is material, so they need [t2c] a new note. [t3] And we ask [t3b] what Bear will do. [dec] Then it's up to [ti4] Bear. [d1] If it adds the note, we test it, and [d1b] date the report again. [d2] If it refuses, we [d2b] modify our opinion before the report goes out.
+We'll start with the second stretch, and [ti1] a lawsuit. [s1] In January, a customer [s1b] fell in one of Bear's stores, [s2] and now wants [s2b] money for it. [tl] The customer sued [s2c] on March 3, [s3] but we only hear about it on March 9. We still have [s4b] the report in our hands. [s4] It's dated, but it's [s4c] not released, so we can still change it. [both] Here, [ti2] old and new both count. [o1] The lawsuit was there [o1b] before our report date, so [o1c] it [o1d] counts. [o2] What about a flood on [o2b] March 10? That's brand new, [o2c] and it can [o2d] count, too, [o3] if the statements [o3b] now have to disclose it. [steps] So [ti3] what do we do about the lawsuit? [t1] We talk to [t1b] management, and to the board if we need to. [t2] We decide if [t2b] the statements have to change. The fall was after year-end, so the numbers stay. But the claim is material, so they need [t2c] a new note. [t3] And we ask [t3b] what Bear will do. [dec] Then it's up to [ti4] Bear. [d1] If it adds the note, we test the note, and [d1b] date the report again. [d2] If it refuses, readers would be missing something important. So we [d2b] modify our opinion, and only then does the report go out.
 
 ## Two ways to date it again (dates)
 
@@ -134,11 +134,10 @@ timeline -6..12 pad=0
 - year gray 7..12 Released
 - 0 w=300 March 5 ;; Report date
 - 6 w=300 March 11 ;; Note 15 is ready
-- @r1 span green -6..0 Two dates: __@r1b everything__
-- @r2 span green 0..6 __@r2b Note 15 only__
-- @r3 span gray row=2 -6..6 One later date: __@r3b everything__
-note @r2 Two dates ;; After March 5, we answer for __@r2c* Note 15 only__
-note @r3 One later date ;; We answer for __@r3c* everything up to March 11__
+- @r1 span green -6..0 Two dates: __@r1b* everything__
+- @r2 span green 0..6 __@r2b* Note 15 only__
+- @r3 span gray row=2 -6..6 One later date: __@r3b* everything, up to March 11__
+text @how The date says __@how2 how much we looked at__, and until when
 --- @cost
 # One later date __@ti3=yellow takes more work__
 table From March 5 to March 11 | Two dates | One later date
@@ -148,7 +147,7 @@ table From March 5 to March 11 | Two dates | One later date
 text @us Two dates are __@us2 the usual choice__
 ```
 
-Bear adds the note, [d0] and we test it on [d0b] March 11. So which date goes on the report? It can have [ti1] both. It says [one] [one2] March 5, [two] "except for [two2] Note 15, as to which the date is [two3] March 11." [dd] That's called [dd2] dual dating. [reach] A date tells readers [ti2] how far our work reaches. [r1] With two dates, [r1b] everything else stops on March 5, [r2] and only [r2b] [r2c] Note 15 goes on to March 11. [r3] The other way is to put one later date on [r3b] the whole report. Then we answer for [r3c] everything up to March 11. [cost] And that [ti3] takes more work. [c1] We ask our questions [c1b] again, and we read any new minutes. [c2] With two dates, management only tells us [c2a] whether anything has changed since its letter. With one, we get [c2b] a whole new letter, dated March 11. [c3] And we usually get [c3b] an update from the lawyer. [us] So two dates are [us2] the usual choice.
+Bear adds the note, [d0] and we test it on [d0b] March 11. So which date goes on the report? It can have [ti1] both. It says [one] [one2] March 5, [two] "except for [two2] Note 15, as to which the date is [two3] March 11." [dd] That's called [dd2] dual dating. [reach] So [ti2] how far does our work reach? [how] That's what a date tells readers: [how2] how much we looked at, and until when. [r1] With two dates, our search for [r1b] everything else stops on March 5, [r2] and only [r2b] Note 15 goes on to March 11. [r3] The other way is to put one later date on the whole report. Then we answer for [r3b] everything up to March 11. [cost] And that [ti3] takes more work. [c1] We ask our questions [c1b] again, and we read any new minutes. [c2] With two dates, management only tells us [c2a] whether anything has changed since its letter. With one, we get [c2b] a whole new letter, dated March 11. [c3] And we usually get [c3b] an update from the lawyer. [us] So two dates are [us2] the usual choice.
 
 ## After the report goes out (after)
 
@@ -259,14 +258,14 @@ small WK Kellogg Co, Form 8-K, item 4.02, July 31, 2025, and Form 10-K/A for 202
 # Its profit had looked __@ti3 too small__
 logo wk-kellogg
 stack max=81 Profit for 2024, after tax
-- @m4 gray 72 __@m4b $72 million__ ;; First
+- @m4 gray 72 __@m4b $72 million__ ;; First, which was __@wor2 too low__
 stack max=81
 - @m5 green 81 __@m5b $81 million__ ;; Corrected
 text @m6 A mistake counts __@m6b* in either direction__
 small WK Kellogg Co, Form 10-K/A for 2024, Note 1
 ```
 
-What does a new report say? It has to [ti1] explain itself, and for Bear, [aic] we follow [aic2] the AICPA's rules. [a1] If the statements [a1b] were corrected for a material mistake, [a1c] we add [a1d] an emphasis-of-matter paragraph, which says so, and points to the note. [a2] And if [a2b] our opinion is different from last time, [a2c] we give [a2d] the old date, [a2e] the old opinion, and [a2f] the reasons for the change. [kp] {WK|W K} Kellogg [ti2] took this path. [m1] The clean report came on [m1b] February 25. [m2] On [m2b] July 31, the company told investors not to rely on those statements anymore. [m3] And on [m3b] August 7, it filed the corrected ones, and the report with two dates. [pcr] It's public, so its auditor follows [pcr2] the PCAOB's rules, but the path is the same. [pr] Its profit had looked [ti3] too small. [m4] It went from [m4b] $72 million [m5] to [m5b] $81 million. [m6] So a mistake counts [m6b] in either direction.
+What does a new report say? It has to [ti1] explain itself, and for Bear, [aic] we follow [aic2] the AICPA's rules. [a1] If the statements [a1b] were corrected for a material mistake, [a1c] we add [a1d] an emphasis-of-matter paragraph, which says so, and points to the note. [a2] And if [a2b] our opinion is different from last time, [a2c] we give [a2d] the old date, [a2e] the old opinion, and [a2f] the reasons for the change. [kp] {WK|W K} Kellogg [ti2] took this path. [m1] The clean report came on [m1b] February 25. [m2] On [m2b] July 31, the company told investors not to rely on those statements anymore. [m3] And on [m3b] August 7, it filed the corrected ones, and the report with two dates. [pcr] It's public, so its auditor follows [pcr2] the PCAOB's rules, but the path is the same. [pr] Its profit had looked [ti3] too small. [m4] It went from [m4b] $72 million [m5] to [m5b] $81 million. This mistake made the company [wor2] look worse than it was, and it still had to be fixed. [m6] So a mistake counts [m6b] in either direction.
 
 ## The test we never did (skipped)
 
@@ -280,31 +279,32 @@ list plain
 - @w2 We __@w2b=yellow never sent the letters__
 - @w3 __@w3b Nothing suggests__ that // the statements are wrong
 --- @sup
-# Under AICPA rules, __@ti2 can we still support it__?
+# The AICPA's rule: __@ti2 can we still support our opinion__?
 fork
-- @v1 Is our opinion __@v1b weaker__ without it? | @v1n No > Other work __@v1c covers it__
+- @v1 Is our opinion __@v1b weaker__ without that test? | @v1n No > Other work __@v1c covers it__
 - @v2 Is anyone __@v2b relying__ on our report, or likely to? | @v2n No > We do not have to go back
 - (end) @v3 Do that test now, or __@v3b* another one__
 text @v4 If we cannot do either one, we __@v4b ask a lawyer__
 --- @pub
-# For a public company, __@ti3 PCAOB AS 2901__ goes further
+# The PCAOB's rule, AS 2901, __@ti3 covers more__
 [left 38]
 image post-issuance-deficiency 1:1 w=500
 [right]
+big @p0 Any __@p0b* engagement deficiency__
 list plain
-- @p1 Covers any __@p1b engagement deficiency__, // not just a skipped test
-- @p2 Take __@p2b* prompt remedial action__ // and document it
-- @p3 If unsupported, notify and // __@p3b* prevent reliance__ on the report
-small Updated PCAOB standard, effective December 15, 2026
---- @sum
-# Three post-report cases, __@ti4 side by side__
-table What happened | Private: AICPA | Public: PCAOB
-- @x1 Fact found after release | @x1 True on report date? // __@x1b* Revise and notify__ | @x1c Same path
-- @x2 Work missing after release | @x2 __@x2b* Omitted procedures__: // test if still supported | @x2c __@x2d* Engagement deficiencies__: // prompt remediation
-- @x3 Report needs a new date | @x3 __@x3b* Dual date__ one note, // or move the date | @x3c Same two choices
+- @p1 A test that we __@p1b skipped__
+- @p2 __@p2b Too little evidence__ for our opinion
+- @p3 Any other __@p3b PCAOB rule__ that we did not follow
+--- @resp
+# What does a public company's auditor __@ti4 do then__?
+table What is wrong | What we do
+- @x1 Too little evidence | @x1b More work, until __@x1c* our opinion is supported__
+- @x2 __@x2c=yellow We cannot get it__ | @x2b __@x2d* Stop people from relying__ on our report
+- @x3 Anything else | @x3b Steps that fit __@x3c* how serious it is__
+text @x4 One exception: it is __@x4b probable that nobody relies__ on our report
 ```
 
-The last surprise is our own. Later, we check Bear's file and find [ti1] a test we never did. [w1] We planned to ask customers [w1b] to confirm balances, [w2] and [w2b] never sent the letters, [w3] though [w3b] nothing suggests an error. [sup] Under AICPA rules, [ti2] can we still support our opinion? [v1] Is it [v1b] weaker without that test? [v1n] If subsequent cash receipts [v1c] cover it, maybe not. [v2] If weaker, is anyone [v2b] relying on the report? [v2n] If not, we stop. [v3] Otherwise, do that test or [v3b] an alternative. [v4] If we can't, [v4b] consult counsel. [pub] For issuers, [ti3] PCAOB AS 2901 goes further. [p1] It covers any [p1b] engagement deficiency: skipped tests, insufficient evidence, or missed standards. [p2] Take [p2b] prompt remedial action, test if needed, and document it. [p3] If unsupported, notify leadership and regulators to [p3b] prevent reliance. [sum] Put all three cases [ti4] side by side. [x1] Post-release facts true on the report date: [x1b] revise and notify [x1c] under both. [x2] Missing work: AICPA covers [x2b] omitted procedures; [x2c] PCAOB covers [x2d] engagement deficiencies. [x3] New report date: [x3b] dual date or redate, [x3c] same two choices.
+The last surprise is our own. Months later, somebody checks our file, and finds [ti1] a test that we never did. [w1] We'd planned to ask Bear's customers [w1b] to confirm what they owed, [w2] and we [w2b] never sent the letters. [w3] But [w3b] nothing suggests that the statements are wrong. [sup] Bear isn't public, so we start with the AICPA's rule. It asks [ti2] if we can still support our opinion. [v1] First, is our opinion [v1b] weaker without that test? [v1n] Maybe not. If we checked the money that customers paid after year-end, then other work [v1c] covers it. [v2] But if it is weaker, is anyone [v2b] relying on our report? [v2n] If nobody is, we don't have to go back. [v3] If somebody is, we do that test now, or [v3b] another one that tells us the same thing. [v4] And if we can't do either one, we [v4b] ask a lawyer. [pub] For a public company, the PCAOB has its own rule, AS 2901, and it [ti3] covers more. [p0] It's about any [p0b] engagement deficiency. [p1] That can be a test that we [p1b] skipped. [p2] It can be [p2b] too little evidence. [p3] Or it can be any other [p3b] PCAOB rule that we didn't follow. [resp] So what does the auditor [ti4] do then? [x1] If there's too little evidence, [x1b] we do more work, until [x1c] our opinion is supported. [x2] If [x2c] we can't get that evidence, [x2b] we [x2d] stop people from relying on our report. [x3] For anything else, [x3b] we take steps that fit [x3c] how serious it is. [x4] There's one exception. We can leave it alone if it's [x4b] probable that nobody relies on our report anymore.
 
 ## Four facts to sort (sort)
 
@@ -316,20 +316,20 @@ timeline -6..34 pad=0
 - year gray 7..34 Released
 - 0 w=220 March 5 ;; Report date
 - 7 w=230 March 12 ;; Release date
-- @i1 4 ^ w=300 __@i1 March 9__ ;; A called loan
+- @i1 4 ^ w=300 __@i1 March 9__ ;; A bankruptcy
 - @i2 15 ^ w=300 __@i2 March 20__ ;; A flood
 - @i3 23 ^ w=300 __@i3 March 28__ ;; A $300 mistake
 - @i4 31 ^ w=250 __@i4 April 5__ ;; A __@i4b double count__
 --- @so
 # __@ti2 When was it true__, and who has the report?
 table What we learn | What decides it | What happens
-- @z1 A called loan | @z1 __@z1b Not released__ yet | @z1c The statements change, __@z1d* or we modify__
+- @z1 A bankruptcy | @z1 __@z1b Not released__ yet | @z1c Bear Co. adjusts, __@z1d* or we modify__
 - @z2 A flood | @z2 __@z2b New__, after release | @z2c __@z2d=yellow* No duty to act__
 - @z3 A $300 mistake | @z3 __@z3b Too small__ | @z3c __@z3d=yellow* No duty to act__
 - @z4 A double count | @z4 __@z4b True__ on March 5 | @z4c Bear Co. corrects it, __@z4d* and tells readers__
 ```
 
-Now [ti1] four facts to sort. [i1] March 9: the bank called a big loan on March 1. [i2] March 20: a flood hit two days earlier. [i3] March 28: a $300 mistake. [i4] April 5: inventory was counted [i4b] twice at year-end. [so] Ask [ti2] when it was true, and who has the report. [z1] The loan: [z1b] not released yet, so [z1c] adjust the statements [z1d] or modify our opinion. [z2] The flood: [z2b] new after release, [z2c] so [z2d] no duty to act. [z3] The $300 error: [z3b] too small, [z3c] so [z3d] no duty. [z4] The double count: [z4b] true on March 5 and material, so [z4c] Bear corrects and [z4d] notifies readers.
+Let's finish with [ti1] four facts to sort. [i1] On March 9, we hear that a big customer is bankrupt, after months of trouble. [i2] On March 20, a flood closes a store. [i3] On March 28, Bear finds a mistake of $300. [i4] And on April 5, it finds out that some tents were [i4b] counted twice at year-end. [so] For each one, ask [ti2] when it was true, and who has the report. [z1] When we hear about the bankruptcy, the report is [z1b] not released yet. [z1c] So Bear adjusts its year-end numbers, [z1d] or we modify our opinion. [z2] The flood is [z2b] new, and the report is already out, [z2c] so we have [z2d] no duty to act. [z3] The $300 mistake was true on March 5, but it's [z3b] too small to change our report. [z3c] So again, [z3d] no duty to act. [z4] The double count is big, and it was [z4b] true on March 5. [z4c] So Bear corrects it, [z4d] and tells its readers.
 
 ## What to remember (recap)
 
@@ -339,12 +339,12 @@ recap
 - @r1 :search: Up to the report date | __@y1* We search__ for new events
 - @r2 :pencil: Before the release | Old facts __@y2* and new events__ both count
 - @r3 :send: After the release | Only what was true __@y3* on the report date__
-- @r4 :megaphone: If it counts | The company corrects, __@y4* and tells its readers__
-- @r5 :calendar-range: Two dates | We answer for __@y5* one note__ after the first date
-- @r6 :clipboard-list: Missed work or deficiency | Can we __@y6* still support__ our opinion?
+- @r4 :megaphone: If it counts | The company corrects it, __@y4* and tells readers__
+- @r5 :calendar-range: Two dates | The second is for __@y5* one note only__
+- @r6 :clipboard-list: Work that we missed | Can we __@y6* still support__ our opinion?
 ```
 
-To recap: [r1] up to the report date, [y1] we search. [r2] Before release, old facts [y2] and new events count. [r3] After release, only facts true [y3] on the report date count. [r4] If material, the company corrects [y4] and tells readers. [r5] Two dates limit responsibility to [y5] one note. [r6] For missed work or a deficiency, check if we can [y6] still support our opinion.
+So here's what to remember. [r1] Up to the report date, [y1] we search for new events. [r2] After that we don't search, but until the release, old facts [y2] and new events both count. [r3] After the release, only what was already true [y3] on the report date counts. [r4] When a fact counts, the company corrects its statements, [y4] and tells the people who use them. [r5] When a report has two dates, the second one is for [y5] one note only. [r6] And when our own work has a hole in it, we ask if we can [y6] still support our opinion.
 
 ## Where to go next (outro)
 
