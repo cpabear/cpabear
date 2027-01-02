@@ -31,6 +31,17 @@ Traditional costing often spreads overhead using one broad base, such as labor h
 
 ABC also sorts activities by the level at which they consume resources. **Unit-level** activities happen for every unit (machine power, a final inspection of each unit). **Batch-level** activities happen once per batch, whatever its size (setups, purchase orders, moving materials). **Product-sustaining** activities support a product line whatever its volume (engineering design, keeping a parts list up to date), and **facility-level** activities support the plant as a whole (plant management, building depreciation). A rate based on volume treats every cost as if it were unit-level, which is why it misallocates batch-level and product-level costs. Facility-level costs have no good driver, and many ABC systems leave them unallocated rather than spread them arbitrarily.
 
+```drawing
+id: FIG-BAR-01484
+# What would make the cost go up?
+text: The four levels of cost, by what adds to them. One more unit adds a unit-level cost, such as machine power. One more batch adds a batch-level cost, such as a setup. One more product adds a product-sustaining cost, such as its design. A facility-level cost, such as the plant manager's pay, is there for the whole factory.
+cards
+- ![bike-lift] One more unit ;; Unit-level: // machine power
+- ![packages] One more batch ;; Batch-level: // a setup
+- ![bike-design] One more product ;; Product-sustaining: // its design
+- ![factory] The whole factory ;; Facility-level: // the plant manager
+```
+
 <MultipleChoice id="MCQ-BAR-00107">
 
 Grizzly Industries makes several products in batches of different sizes. It is designing an activity-based costing system and wants one cost pool for activities whose cost depends on the number of batches run, whatever the number of units in each batch. Which of the following activities belongs in that pool?
@@ -417,8 +428,6 @@ Absorption costing income | $130,000 | $270,000
 
 In Year 1, absorption costing put \$40,000 of the year's fixed overhead into the 2,000 units of ending inventory, which it carries at \$120,000 against \$80,000 under variable costing, so its income is \$40,000 higher. In Year 2 those units were sold, and the \$40,000 deferred from Year 1 came out of inventory into cost of goods sold, so absorption income is \$40,000 lower. Over the two years production equals sales (20,000 units), and both methods report the same total income, \$400,000. The methods never change total profit over the life of the inventory. They change when fixed overhead is expensed.
 
-If the fixed overhead per unit differs between years, because production volume or the fixed overhead budget changed, compute the amount deferred in ending inventory at the current year's rate and the amount released from beginning inventory at the prior year's rate. The shortcut formula above assumes the two rates are equal.
-
 ```drawing
 id: FIG-BAR-00027
 # The same $400,000, in different years
@@ -436,6 +445,19 @@ columns h=360 $
 - Year 2 | 310 | 270
 small In thousands. Inventory grows in Year 1 and shrinks in Year 2.
 ```
+
+If the fixed overhead per unit differs between years, because production volume or the fixed overhead budget changed, compute the amount deferred in ending inventory at the current year's rate and the amount released from beginning inventory at the prior year's rate. The shortcut formula above assumes the two rates are equal.
+
+Bear Co., for example, makes sleds, and its fixed manufacturing overhead is \$120,000 a year. It had no inventory at the start of Year 2. It makes 15,000 sleds in Year 2 and sells 10,000, then makes 10,000 in Year 3 and sells 15,000:
+
+| Bear Co. | Year 2 | Year 3 |
+|---|---:|---:|
+| Fixed overhead per sled | \$120,000 ÷ 15,000 = \$8 | \$120,000 ÷ 10,000 = \$12 |
+| Change in inventory | Up 5,000 sleds | Down 5,000 sleds |
+| Overhead that moves | 5,000 × \$8 = \$40,000 in | 5,000 × \$8 = \$40,000 out |
+| Absorption income, compared with variable | **\$40,000 higher** | **\$40,000 lower** |
+
+The sleds that leave inventory in Year 3 were made in Year 2, so they carry Year 2's \$8. Using Year 3's \$12 would take out \$60,000, more than was ever put in.
 
 <MultipleChoice id="MCQ-BAR-00114">
 

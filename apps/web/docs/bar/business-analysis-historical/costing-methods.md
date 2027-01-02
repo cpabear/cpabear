@@ -424,6 +424,19 @@ Because the rate was an estimate, the overhead applied rarely equals the overhea
 
 A **debit** balance means overhead was **underapplied**: jobs were charged \$20,000 less than was spent, so they are undercosted. A **credit** balance means overhead was **overapplied**. Bear Co.'s 1,000 extra labor hours raised applied overhead \$15,000 above the \$600,000 estimate, but actual overhead ran \$35,000 above it, which leaves \$20,000 unabsorbed.
 
+Two separate things are at work there. More activity than planned pushes the balance toward overapplied, because every extra hour applies more overhead. More spending than planned pushes it toward underapplied. The balance at year-end is the net of the two.
+
+```drawing
+id: FIG-BAR-01482
+# Spending passed the plan by more than the hours did
+text: Bear Co. planned $600,000 of overhead. Applied overhead went $15,000 over the plan, because of 1,000 extra labor hours at $15. Actual overhead went $35,000 over the plan. The $20,000 between them is underapplied.
+stack max=35000 Applied overhead, over the plan
+- green 15000 $15,000 ;; 1,000 extra hours at $15
+- (hatch) 20000 $20,000 ;; Underapplied
+stack max=35000 Actual overhead, over the plan
+- gray 35000 $35,000 ;; Extra spending
+```
+
 The balance is closed at year-end in one of two ways. If it is **immaterial**, the usual case, it is closed to Cost of Goods Sold, because most of the undercosted jobs have been sold anyway:
 
 ```journal
@@ -717,6 +730,39 @@ small The last 2,000 units are 30% converted: 600 units' worth of work.
 ```
 
 </MultipleChoice>
+
+### When Each Cost Goes In {/* #when-each-cost-goes-in */}
+
+A unit's percentage of completion measures its conversion. For every other cost, ask when it enters the process. That includes **transferred-in cost**, the cost that units bring with them from the department before:
+
+| The cost is added | Units still in process count |
+|---|---|
+| At the start, as transferred-in cost always is | In full |
+| Evenly, as conversion usually is | At their percentage of completion |
+| At one point, such as packaging at the end | In full once they have passed that point, and as zero before it |
+
+Suppose **Kodiak Inc.** makes paint, and its Canning Department received 800 gallons from Mixing in April, with none on hand at the start of the month. It finished 700 gallons and has 100 in process, 40% converted. The cans are added at the very end:
+
+| Equivalent units in Canning | Finished | In process | Total |
+|---|---:|---:|---:|
+| Transferred-in cost | 700 | 100 | 800 |
+| Conversion, 100 × 40% | 700 | 40 | 740 |
+| Cans | 700 | 0 | 700 |
+
+If Canning also stirred in a color at the 50% point, the 100 gallons would count as zero for the color, because they are only 40% of the way through. At 60%, they would count in full, as 100. They would never count as 40 or 60.
+
+```drawing
+id: FIG-BAR-01483
+# The same 100 gallons, counted three ways
+text: Kodiak Inc.'s 100 gallons in process in Canning are 40% converted. They count as 100 equivalent units of transferred-in cost, which is there from the start, as 40 of conversion, which is added evenly, and as 0 of cans, which are added at the end.
+stack max=100 The paint, transferred in at the start
+- green 100 100 ;; All of it is there
+stack max=100 Conversion, added evenly
+- green 40 40 ;; Done
+- (hatch) 60 Still to do
+stack max=100 The cans, added at the end
+- (hatch) 100 0 ;; None yet
+```
 
 ### The Production Cost Report {/* #the-production-cost-report */}
 

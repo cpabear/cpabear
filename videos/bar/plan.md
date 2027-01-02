@@ -92,7 +92,7 @@ Question and simulation IDs are from the book. Each source link opens the first 
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 0.1 | How the BAR exam works and how to use this series | Lesson | 6 | One bar in three parts, one for each area, with what FAR already covered shaded |  |  | [Business Analysis and Reporting](https://cpabear.com/textbook/bar#content-areas-and-weights) |
+| 0.1 | How the BAR exam works and how to use this series | Lesson | 10 | One bar in three parts, one for each area, and one ratio taken apart to say why it fell |  |  | [Business Analysis and Reporting](https://cpabear.com/textbook/bar#content-areas-and-weights) |
 
 ### 1. Reading a company's results
 
