@@ -70,7 +70,7 @@ buckets h=230
 --- @c0
 # Is it a lease? __@c1 Ask three questions__
 stairs
-- @q1 Is one asset // identified? | @q1+1.2 No > A service
+- @q1 Is one asset // identified? | @q1+1.2 No > __@q5b=yellow A service__
 - @q2 Do you get nearly // all its benefits? | @q2+1.2 No > A service
 - @q3 Do you decide // how it is used? | @q3+1.2 No > A service
 - @q4 (end) A lease
@@ -84,7 +84,7 @@ big @le The __@le+0.5* lessee__ // uses it, and pays
 text @fa FAR asks for __@fa+0.3* the lessee's accounting__
 ```
 
-Panda Industries makes bamboo chairs, and it has to [a1] get them to the shops. Kodiak Corporation owns trucks, and it makes [a2] two offers. Each one costs [a3] $20,000 a year. [a4] In the first, Kodiak [a4b] delivers the chairs. [a5] In the second, it [a5b] hands over a truck, and Panda does the driving. [b0] So the price is the same, but these are [b1] two different contracts. [b2] In the first one, Kodiak sends [b3] [b3b] any truck it likes, [b4] and it [b4b] plans the trips. [b5] The second one names [b6] [b6b] truck 7, and Panda has it for five years. [b7] Panda [b7b] picks the routes, and what goes in the back. [c0] Which one is a lease? [c1] Ask three questions. [q1] Is one asset identified? In the second contract, it's truck 7. [q2] Does Panda get nearly all of its benefits? Yes, nobody else uses it. [q3] And does Panda decide how it's used? It does. [q4] So the second contract is a lease. The first one fails at the first question, so it's a service. [sd] The exam has a name for [sd1] each side. [lo] Kodiak owns the truck, so it's the lessor. [le] Panda uses it and pays, so it's the lessee. [fa] And FAR asks for the lessee's accounting.
+Panda Industries makes bamboo chairs, and it has to [a1] get them to the shops. Kodiak Corporation owns trucks, and it makes [a2] two offers. Each one costs [a3] $20,000 a year. [a4] In the first, Kodiak [a4b] delivers the chairs. [a5] In the second, it [a5b] hands over a truck, and Panda does the driving. [b0] So the price is the same, but these are [b1] two different contracts. [b2] In the first one, Kodiak sends [b3] [b3b] any truck it likes, [b4] and it [b4b] plans the trips. [b5] The second one names [b6] [b6b] truck 7, and Panda has it for five years. [b7] Panda [b7b] picks the routes, and what goes in the back. [c0] Which one is a lease? [c1] Ask three questions. [q1] Is one asset identified? In the second contract, it's truck 7. [q2] Does Panda get nearly all of its benefits? Yes, nobody else uses it. [q3] And does Panda decide how it's used? It does. [q4] So the second contract is a lease. And the first one? No truck is identified, so it stops at the first question. It's [q5b] a service. [sd] The exam has a name for [sd1] each side. [lo] Kodiak owns the truck, so it's the lessor. [le] Panda uses it and pays, so it's the lessee. [fa] And FAR asks for the lessee's accounting.
 
 ## When the owner can swap it (swap)
 
@@ -103,6 +103,7 @@ text @s5 Both? Then __@s6* no truck is identified__
 table Could it swap? | Would it gain? | The contract is
 - @u2 Yes | Yes | A service
 - @u3 Yes | __@u3b No__ | __@u4* Still a lease__
+text @u5 Bringing another truck may __@u6 cost more than it saves__
 --- @p0
 # A share of something big __@p1 is rarely one asset__
 [left 38]
@@ -115,7 +116,7 @@ list plain
 - @p7 Or if it is __@p8* nearly all of the plant__
 ```
 
-Now, truck 7 is named in the contract, but [s1] a name may not be enough. [s2] Say that Kodiak has the right to [s2b] send another truck in its place. Ask two things about that right. [s3] Is Kodiak really [s3b] [s3c] able to swap? It has a yard full of trucks, so yes. [s4] And does it [s4b] [s4c] gain from swapping? Say that it does. [s5] Then the right is real, and [s6] no truck is identified. [u0] But some rights to swap [u1] change nothing. [u2] When the owner gains, it's a service. [u3] When it [u3b] wouldn't gain, the contract is [u4] still a lease. [p0] A share of something big [p1] is rarely one asset, either. [p2] Say Panda buys 20% of the power that a plant makes. [p3] No part of the plant is [p4] only for Panda, so there's no lease. [p5] A part counts if it's [p6] physically separate from the rest, [p7] or if it's [p8] nearly all of what the plant can make.
+Now, truck 7 is named in the contract, but [s1] a name may not be enough. [s2] Say that Kodiak has the right to [s2b] send another truck in its place. Ask two things about that right. [s3] Is Kodiak really [s3b] [s3c] able to swap? It has a yard full of trucks, so yes. [s4] And does it [s4b] [s4c] gain from swapping? Say that it does. [s5] Then the right is real, and [s6] no truck is identified. [u0] But some rights to swap [u1] change nothing. [u2] When the owner gains, it's a service. [u3] But say that Kodiak [u3b] wouldn't gain. [u5] Its other trucks are far away, and bringing one over would [u6] cost more than it saves. Then it won't really swap, so the contract is [u4] still a lease. [p0] A share of something big [p1] is rarely one asset, either. [p2] Say Panda buys 20% of the power that a plant makes. [p3] No part of the plant is [p4] only for Panda, so there's no lease. [p5] A part counts if it's [p6] physically separate from the rest, [p7] or if it's [p8] nearly all of what the plant can make.
 
 ## The same building, two answers (desk)
 
@@ -177,7 +178,7 @@ text @tx5 Spread it __@tx6* over the truck and the repairs__
 --- @j0
 # Or __@j1 keep the two together__
 [left 38]
-image tool-cabinet 1:1 w=460
+image truck-repair 1:1 w=500
 [right]
 big @j2 A practical expedient
 list plain
@@ -238,7 +239,7 @@ big @o3 __@o3b Operating lease__: it only rents
 # One yes __@oa1* makes it a finance lease__
 cards h=165
 - @o4 ![deed] __@o4+0.4 Ownership__ ;; It becomes yours
-- @o5 ![signing] __@o5+0.4 Written option__ ;; You are sure to use it
+- @o5 ![signing] __@o5+0.4 Written option__ ;; Reasonably certain to use it
 - @o6 ![coins] __@o6+0.4 Ninety percent__ ;; Of what it is worth
 - @o7 ![hourglass] __@o7+0.4 Economic life__ ;; 75% of what is left
 - @o8 ![factory-machine] __@o8+0.4 Specialized__ ;; No other use to the owner
@@ -272,6 +273,11 @@ stack max=100000 The truck is worth $100,000
 - @n4 green 84247 $84,247 ;; The payments
 - (mark) @n5 90000 90%
 text @n6 That is __@n7=yellow 84%, not enough__
+--- @su
+# Where do __@su1 90% and 75%__ come from?
+table The test | The rule's own words | The usual line
+- @su2 Ninety percent | __@su3 "Substantially all"__ of fair value | __@su4* 90%__
+- @su5 Economic life | The __@su6 "major part"__ of what is left | __@su7* 75%__
 --- @ga
 # One more promise: __@ga1* a residual value guarantee__
 [left 38]
@@ -296,7 +302,7 @@ table What you compare with $100,000 | Amount | Share
 - @r5 With the guarantee | 91,720 | ((@r5+0.6 92%))
 ```
 
-The third test takes some work. [n1] What are Panda's payments worth today? [n1b] It pays $20,000 at [n1c] the end of each year, for five years, and the rate is 6%. [n2] Multiply by the factor for an ordinary annuity, [n3] and that's $84,247. [n4] The truck itself is worth $100,000. [n5] The line is at 90%, [n6] and Panda is at [n7] 84%. That's not enough. [ga] But there's one more promise in the contract: [ga1] a residual value guarantee. [ga2] Panda promises that in five years, the truck will be worth [ga3] at least $10,000. [ga4] If it isn't, Panda [ga5] pays the difference. [g0] In this test, the guarantee [g1] counts in full. [g2] Bring the $10,000 back from the end of Year 5, [g3] and it's worth $7,473 today. [g4] Add it to the bar, [g5] and it goes past the line. [g6] Now it's [g7] 92%, so this is a finance lease. [r0] And here's the mistake to avoid: [r1] adding up the payments. [r2] Five times $20,000 is $100,000. [r3] That looks like 100%, and it's [r3b] wrong, because this test uses present value. [r4] Bring them back to today, and it's 84%, [r5] or 92% with the guarantee.
+The third test takes some work. [n1] What are Panda's payments worth today? [n1b] It pays $20,000 at [n1c] the end of each year, for five years, and the rate is 6%. [n2] Multiply by the factor for an ordinary annuity, [n3] and that's $84,247. [n4] The truck itself is worth $100,000. [n5] The line is at 90%, [n6] and Panda is at [n7] 84%. That's not enough. [su] By the way, where do [su1] those percentages come from? [su2] The rule itself only says [su3] "substantially all" of the truck's fair value, [su4] and 90% is the line that most companies use for that. [su5] For the economic life, it says [su6] "major part," [su7] and the usual line is 75%. [ga] But there's one more promise in the contract: [ga1] a residual value guarantee. [ga2] Panda promises that in five years, the truck will be worth [ga3] at least $10,000. [ga4] If it isn't, Panda [ga5] pays the difference. [g0] In this test, the guarantee [g1] counts in full. [g2] Bring the $10,000 back from the end of Year 5, [g3] and it's worth $7,473 today. [g4] Add it to the bar, [g5] and it goes past the line. [g6] Now it's [g7] 92%, so this is a finance lease. [r0] And here's the mistake to avoid: [r1] adding up the payments. [r2] Five times $20,000 is $100,000. [r3] That looks like 100%, and it's [r3b] wrong, because this test uses present value. [r4] Bring them back to today, and it's 84%, [r5] or 92% with the guarantee.
 
 ## Its life, and who else could use it (life)
 
@@ -334,7 +340,7 @@ table The five tests | Truck 7 | Met?
 - @y6 Specialized | An ordinary truck | No
 ```
 
-The fourth test is about time. Truck 7 has ten years of life left, [e2] and the lease covers five of them. That's [e1] half, [e3] or [e4] 50%. [e5] The line is [e6] 75%, so this one is [e7] a no. [x0] But sometimes you [x1] skip this test. [x2] Take some rail cars that last 40 years, [x3] and have [x3b] five years left. [x4] A five-year lease covers [x4b] all of it, [x5] but it starts in [x6] the last 25% of their life. So this test is out, and the other four decide. [z0] The fifth test asks if, after the lease, the truck will be [z1] no use to anyone but Panda. [z2] Truck 7 is ordinary, and anybody could use it, so that's [z3] a no. [z4] But if Kodiak built one just for Panda, in the shape of a chair, nobody else would want it. That's [z5] a yes. [y0] So add them up. [y2] Ownership, no. [y3] The option, no. [y4] The 90% test, [y4b] yes. [y5] Economic life, no. [y6] Specialized, no. And [y1] one yes is enough. Truck 7 is a finance lease.
+The fourth test is about time. Truck 7 has ten years of life left, [e2] and the lease covers five of them. That's [e1] half, [e3] or [e4] 50%. [e5] The line is [e6] 75%, so this one is [e7] a no. [x0] But sometimes you [x1] skip this test. [x2] Take some rail cars that last 40 years, [x3] and have [x3b] five years left. [x4] A five-year lease covers [x4b] all of it, [x5] but it starts in [x6] the last 25% of their life. So this test is out, and the other four decide. [z0] The fifth test asks if, after the lease, the truck will be [z1] no use to anyone but Panda. [z2] Truck 7 is ordinary, and anybody could use it, so that's [z3] a no. [z4] But if Kodiak built one just for Panda, in the shape of a chair, nobody else would want it. That's [z5] a yes. [y0] So add them up. [y2] Ownership, no. [y3] The option, no. [y4] The 90% test, [y4b] yes, with the guarantee. [y5] Economic life, no, because it's only half. [y6] Specialized, no. And [y1] one yes is enough. Truck 7 is a finance lease.
 
 ## The whole thing on one screen (recap)
 

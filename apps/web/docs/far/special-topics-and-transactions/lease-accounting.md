@@ -33,6 +33,12 @@ fork
 - (end) A lease
 ```
 
+<RealExample logos="wework" title="One building, with leases and services in it">
+
+The contract does not have to use the word "lease". WeWork sells memberships for desks and offices, and in 2021 it treated most of them as a service. Where it had configured a space for one member, it concluded that the contract met the [definition of a lease](https://www.sec.gov/Archives/edgar/data/1813756/000181375622000003/R38.htm). Of its \$2.5 billion of membership and service revenue that year, about \$1.6 billion came from services and \$0.9 billion from leases ([Form 10-K for 2021](https://www.sec.gov/Archives/edgar/data/1813756/000181375622000003/R27.htm)). WeWork is the lessor there, but the question is the same from either side: does the customer control the use of one identified space?
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00546">
 
 Which of the following contracts contains a lease for Bear Co.?
@@ -61,6 +67,31 @@ A contract may contain **lease components** (the right to use an asset) and **no
 The general rule is to separate each lease component and allocate the consideration based on relative standalone prices. As a **practical expedient**, a lessee may elect (by class of underlying asset) to combine lease and non-lease components into a single lease component.
 
 Bear Co. leases office space for \$10,000 per month. The payment includes \$1,500 per month for common area maintenance (CAM). If Bear Co. elects the practical expedient, the entire \$10,000 is treated as a lease payment. Otherwise, Bear Co. allocates the \$10,000 between the lease and the CAM service based on relative standalone prices.
+
+To allocate a payment, find what each component would cost on its own, and give each its share of the total. Kodiak Warehousing Co. pays \$60,000 at the end of each year for a warehouse and its maintenance. On its own, the warehouse would rent for \$54,000, and the maintenance would cost \$18,000:
+
+| Component | Standalone Price | Share | Allocated |
+|---|--:|--:|--:|
+| Warehouse (lease) | \$54,000 | 75% | \$45,000 |
+| Maintenance (service) | 18,000 | 25% | 15,000 |
+| **Total** | **\$72,000** | **100%** | **\$60,000** |
+
+Only the \$45,000 is a lease payment. The \$15,000 is expensed as the service is received.
+
+The expedient saves that work, but it makes the lease larger. Over five years at 6%, the lease liability is \$189,556 when Kodiak separates the maintenance (\$45,000 × 4.212364) and \$252,742 when it does not (\$60,000 × 4.212364). That can even change the classification, which the next section explains. If the warehouse has a fair value of \$270,000, the payments are worth 70% of it in the first case and 94% in the second, past the 90% that makes a lease a finance lease.
+
+```drawing
+id: FIG-FAR-01710
+# Combined, the same lease passes the 90% line
+text: Two bars of the warehouse's $270,000 fair value, each with a line at 90%. With the maintenance separated, the lease payments are worth $189,556, or 70%. With it combined, they are worth $252,742, or 94%, which is past the line.
+slide: far/11.8/combine/2
+stack max=270000 Separated: 70% of the fair value
+- gray 189556 $189,556
+- (mark) 243000 90%
+stack max=270000 Combined: 94%
+- green 252742 $252,742
+- (mark) 243000 90%
+```
 
 <MultipleChoice id="MCQ-FAR-00547">
 
@@ -102,7 +133,7 @@ A lessee classifies a lease as a **finance lease** if it meets **any one** of th
 
 <Picture name="railcars" />
 
-If **none** of the criteria are met, the lease is an **operating lease**. (U.S. GAAP says "substantially all" and "major part"; 90% and 75% are the commonly used thresholds. The economic life test is skipped when the lease begins at or near the end of the asset's economic life, commonly read as its last 25%.) Both kinds of leases put a **right-of-use (ROU) asset** and a **lease liability** on the balance sheet. The difference is in how expense is recognized.
+If **none** of the criteria are met, the lease is an **operating lease**. (U.S. GAAP says "substantially all" and "major part"; 90% and 75% are the commonly used thresholds. The economic life test is skipped when the lease begins at or near the end of the asset's economic life, commonly read as its last 25%. A 5-year lease of rail cars that last 40 years and have 5 left covers all of their remaining life, but the test does not apply to it.) Both kinds of leases put a **right-of-use (ROU) asset** and a **lease liability** on the balance sheet. The difference is in how expense is recognized.
 
 <MultipleChoice id="MCQ-FAR-00548">
 
@@ -176,9 +207,21 @@ stack max=10000 In the 90% test
 - green 10000 $10,000 ;; Counted
 ```
 
+<RealExample logos="meta" title="A huge guarantee, and no liability recorded for it">
+
+In October 2025, Meta agreed to lease a data center project in Louisiana. If it ends one of the leases or does not renew it, and the buildings are then worth less than a set amount, about \$28 billion in all, it may have to make up the difference. At the end of 2025, Meta said that such payments were "not probable and therefore, no liability has been recorded" ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/R14.htm)). The leases do not begin until 2029, so it had no lease liability for them yet either. What counts is the amount the lessee is likely to owe, not the size of the promise.
+
+</RealExample>
+
 <Picture name="price-basket" />
 
 **Variable payments.** Payments that vary with an **index or rate**, such as rent adjusted annually for the consumer price index, are included using the index or rate at commencement. Later changes in the index are recognized in expense as they occur; the liability is not remeasured for them alone. Payments based on **usage or performance**, such as rent equal to a percentage of the lessee's sales, are **excluded** from the lease liability entirely and expensed as incurred.
+
+<RealExample logos="mgm-resorts" title="A casino's rent that follows inflation after ten years">
+
+MGM Resorts has leased the Bellagio, in Las Vegas, since November 2019. The first term is 30 years, with two options to renew for 10 years each. The rent rises 2% a year for the first 10 years. After that, it rises by "the greater of 2% and the CPI increase during the prior year," up to a cap ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/789570/000078957026000018/R19.htm)). So one contract raises the questions above: which renewal periods are reasonably certain, and which part of the rent is a floor that the lessee cannot avoid. Under the rules above, the 2% is a floor, and only inflation beyond it is variable.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00549">
 
@@ -473,6 +516,16 @@ chart h=500 x=0..3 y=0..90000:30000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3"
 - line green 0,80812 1,54853 2,28096 3,0 at=0.35,38000 ;; ROU asset
 ```
 
+When the rent falls over the term, the gap goes the other way. Grizzly Fitness Inc. rents a studio for four years under an operating lease at 6%, paying \$60,000, \$50,000, \$40,000, and \$30,000 at the end of each year. The cost is \$180,000 ÷ 4 = \$45,000 a year. In Year 1, Grizzly pays \$15,000 more than that, which is prepaid rent, so at year-end the ROU asset (\$122,958) is \$15,000 above the liability (\$107,958).
+
+In a rent-free year, the liability grows. Suppose that the studio's rent is nothing in Year 1 and \$60,000 at the end of each of Years 2 through 4, which is \$180,000 again. The liability starts at \$151,303, adds \$9,078 of interest with no payment to cover it, and ends Year 1 at \$160,381. The ROU asset is still amortized, by \$45,000 - \$9,078 = \$35,922, and ends at \$115,381, because Year 1 costs \$45,000 like every other year.
+
+<RealExample logos="wework" title="Months of free rent that still had a cost">
+
+Most of WeWork's building leases gave it months of free rent and a rent that rose later. In 2019, the rent it owed for the year was about \$1.87 billion. Spreading all of the rent over the whole lease terms added \$0.92 billion, and money from its landlords took off \$0.24 billion, so the cost of its leases was \$2.55 billion ([Form 10-K for 2021](https://www.sec.gov/Archives/edgar/data/1813756/000181375622000003/R28.htm)).
+
+</RealExample>
+
 <RealExample logos="new-york-knicks" title="Rent that rises, and a lease cost that does not">
 
 <Picture name="stadium-seats" />
@@ -523,9 +576,39 @@ In late 2020, Dropbox made remote work its main way of working and planned to su
 
 </RealExample>
 
+Xponential Fitness, which has several brands of fitness studios, left some of its studios and wrote down the ROU assets of their leases by \$7.0 million in 2024 and \$6.8 million in 2025. At the end of 2025, its ROU assets were \$13.7 million, and its lease liabilities were still \$18.9 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1802156/000180215626000016/R18.htm)).
+
 For an operating lease, impairment also breaks the single flat lease cost pattern. From the date of impairment forward, the lessee amortizes the reduced ROU asset on a **straight-line basis** over the remaining lease term (unless another systematic basis is more representative) and adds the effective-interest accretion on the lease liability to arrive at each period's single operating lease cost. Because interest declines as the liability is paid down while amortization stays straight-line, total operating lease cost becomes front-loaded, like a finance lease's.
 
 At the end of Year 2 of a five-year operating lease, Polar Co. closes a store whose lease is tested as its own asset group. The ROU asset and the lease liability are each \$62,000, and the discount rate is 6%. The undiscounted cash flows fall short of the asset's carrying amount, and its fair value is \$24,000, so Polar recognizes a \$38,000 impairment loss. In Year 3, lease cost is \$8,000 of amortization (\$24,000 ÷ 3) plus \$3,720 of interest (\$62,000 × 6%), or \$11,720.
+
+The interest comes from the liability, which did not change, and not from the written-down asset. Taking 6% of \$24,000 would give \$9,440, which is too low. As the liability is paid down by \$23,195 of rent at the end of each year, the interest falls to \$2,552 in Year 4 and \$1,313 in Year 5, so lease cost falls to \$10,552 and \$9,313. Impairment moves cost into an earlier year but adds none: the loss and the three years of cost (\$38,000 + \$11,720 + \$10,552 + \$9,313) come to \$69,585, exactly the three payments that were left.
+
+```drawing
+id: FIG-FAR-01711
+# After the write-down, the cost is no longer flat
+text: Stacked columns of Polar's lease cost. In Years 1 and 2, amortization and interest always add up to $23,195. At the end of Year 2, the ROU asset is written down. After that, amortization is $8,000 every year, and interest shrinks from $3,720 in Year 3 to $2,552 and $1,313, so the cost is $11,720, $10,552, and $9,313. The $38,000 impairment loss of Year 2 is not in the columns.
+slide: far/11.9/after/3
+columns h=400 $ stacked
+- (legend) green ROU asset amortization
+- (legend) gray Interest on the liability
+- Year 1 | 17333 | 5862
+- Year 2 | 18373 | 4822
+- Year 3 | 8000 | 3720
+- Year 4 | 8000 | 2552
+- Year 5 | 8000 | 1313
+small Without the impairment loss of Year 2
+[phone]
+columns h=400 $ stacked
+- (legend) green ROU asset amortization
+- (legend) gray Interest on the liability
+- Year 1 | 17.3 | 5.9
+- Year 2 | 18.4 | 4.8
+- Year 3 | 8.0 | 3.7
+- Year 4 | 8.0 | 2.6
+- Year 5 | 8.0 | 1.3
+small In thousands of dollars, without the impairment loss of Year 2
+```
 
 <MultipleChoice id="MCQ-FAR-00555">
 
@@ -686,6 +769,12 @@ Finance and operating leases are also kept apart. The lessee either presents, or
 
 In Grizzly's schedule above, the liability at the end of Year 1 is \$59,912. Year 2's payment reduces it by \$19,004, so Grizzly reports \$19,004 as a current liability and \$40,908 as noncurrent. The \$2,996 of Year 2 interest is not yet a liability at the end of Year 1.
 
+<RealExample logos="microsoft" title="Next year's payment is not the current liability">
+
+Microsoft leases data centers. At June 30, 2026, its finance leases called for \$7.1 billion of payments in the next fiscal year, but only \$4.3 billion of the liability was current ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R23.htm)). Most of the other \$2.8 billion is interest that had not accrued yet.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00558">
 
 On January 1, Year 1, Polar Co. leased equipment for five years under a finance lease, paying \$30,000 at the end of each year. The rate implicit in the lease, 6%, is known to Polar, and the lease liability at commencement was \$126,371. The equipment's useful life is seven years. What amount should Polar report as the current portion of the lease liability in its December 31, Year 1, balance sheet?
@@ -781,6 +870,12 @@ How a lessee reports lease cash flows in the statement of cash flows depends on 
 
 Because obtaining an ROU asset in exchange for a lease liability involves no cash, a lessee reports **\$0 in investing activities** at commencement and discloses the ROU assets obtained in exchange for new lease liabilities as a supplemental noncash item. Under an operating lease, the entire periodic payment is an operating outflow (unless the lease payments are capitalized as part of the cost of constructing another asset, in which case they are investing outflows). Under a finance lease, each payment is split: the portion reducing the lease liability is a financing outflow, and the interest portion is an operating outflow.
 
+<RealExample logos="delta" title="Two kinds of lease, in two parts of the statement">
+
+At the end of 2025, Delta leased 122 of its planes: 102 under operating leases and 20 under finance leases. Counting all of its leases, airports and ground equipment included, it paid \$981 million on operating leases in 2025, all of it in operating activities. On its finance leases, \$36 million of interest was in operating activities too, but \$114 million of principal was in financing activities ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/R16.htm)).
+
+</RealExample>
+
 ---
 
 ## Lease Remeasurements and Modifications {/* #lease-remeasurements-and-modifications */}
@@ -794,6 +889,8 @@ A lessee remeasures its lease liability (without a contract modification) when a
 - **Change in lease term or purchase option assessment:** A significant event or change in circumstances within the lessee's control (such as installing major leasehold improvements whose economic life extends well past the noncancelable term, or electing to exercise or not exercise an option differently than originally assumed) changes whether the lessee is reasonably certain to exercise an extension, termination, or purchase option.
 - **Change in probable residual value guarantee (RVG):** The amount the lessee expects to owe under a residual value guarantee changes.
 - **Resolution of a contingency:** A contingency is resolved so that some or all variable lease payments become fixed payments for the remainder of the lease term.
+
+A change in the market is not enough on its own. If rents nearby rise so far that a renewal at the old price looks like a bargain, the lessee does not reassess the lease term for that reason alone, because the market is not within its control. It reassesses when it does something itself, such as building improvements it would not want to leave behind, or when it exercises an option it had not expected to use.
 
 :::warning[Index or rate changes alone do not trigger remeasurement]
 Under U.S. GAAP, a change in a reference index or rate (such as CPI or SOFR) **by itself does not trigger remeasurement** of the lease liability. The lessee records the extra (or lower) rent in current-period lease cost as a variable lease payment. However, **when the lease liability is remeasured for another reason** (such as a change in the lease term), the lessee **must update** the index- or rate-based payments using the index or rate in effect on the remeasurement date.
@@ -858,12 +955,36 @@ A **lease modification** is an agreed change to the terms and conditions of a co
 
 A lessee may elect **not** to recognize an ROU asset and lease liability for a lease with a term of **12 months or less** at commencement that has no purchase option the lessee is reasonably certain to exercise. The election is made by **class of underlying asset**, not lease by lease. Under this election, lease payments are recognized as expense on a **straight-line basis** over the lease term.
 
+Three leases that look short do not qualify:
+
+- **A likely renewal.** A 9-month lease that the lessee is reasonably certain to renew for 6 months has a 15-month term.
+- **A likely purchase.** A 10-month lease with a purchase option that the lessee is reasonably certain to exercise fails, however short it is.
+- **An old lease near its end.** A 5-year lease with 8 months left was a 5-year lease at commencement, which is when the test is made.
+
+A short-term lease can also stop being one. If the lessee later expects to stay more than 12 months past the end of the original term, or becomes reasonably certain to buy the asset, the lease goes on the balance sheet, and the date of that change is treated as its commencement date.
+
 Kodiak Partners leases a copier for 10 months at \$500 per month and has elected the exception for office equipment. Each month it records:
 
 ```journal
 Dr. Lease expense[x]              500
     Cr. Cash[a]                          500
 ```
+
+Free months do not change the straight-line pattern. Polar Offices Inc. leases a copier for 12 months from October 1, Year 1, and elects the exception. The first three months are free, and the other nine cost \$2,000 each, \$18,000 in all, or \$1,500 for each of the 12 months it uses the copier. Year 1 has three of those months, so Polar Offices has an expense before it has paid anything:
+
+```journal
+Dec 31, Year 1
+Dr. Lease expense[x]            4,500
+    Cr. Accrued rent[l]                4,500
+```
+
+The other \$13,500 is expense in Year 2, when Polar Offices pays the \$18,000 and the accrued rent goes away. The exception keeps the lease off the balance sheet, but not rent for months already used.
+
+<RealExample logos="conocophillips" title="Leases that never reach the balance sheet">
+
+ConocoPhillips, which looks for oil and gas, does not record leases of 12 months or less on its balance sheet. They cost it \$65 million in 2025, out of \$707 million of total lease cost, and the note to its financial statements shows them on a line of their own ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/R23.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00560">
 
@@ -892,6 +1013,29 @@ Improvements a lessee makes to leased property, such as interior build-outs, are
 
 - **Leasehold improvement amortization (applies to ALL entities, both public and private):** In a common-control lease, the lessee amortizes leasehold improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If the lessee later stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity.
 - **Written-terms practical expedient (applies ONLY to non-public business entities):** Private companies and not-for-profit entities that are not conduit bond obligors may elect to use the written terms and conditions of a common-control arrangement to determine whether a lease exists and how to classify and account for it. Public business entities cannot elect this practical expedient; they must still evaluate all legally enforceable terms and conditions, whether written or unwritten.
+
+Polar Holdings Inc. owns both Polar Offices Inc. and Polar Realty LLC. Polar Offices rents a building from Polar Realty for 3 years and spends \$120,000 on interior walls that will last 10 years. In an unrelated landlord's building, it would amortize the walls over the 3-year term. Here, the group can go on using them after the lease ends, so it amortizes them over their 10-year life:
+
+```drawing
+id: FIG-FAR-01712
+# In the family's building, the walls keep their full life
+text: Two columns of the yearly amortization of $120,000 of walls. In an unrelated landlord's building, they are amortized over the 3-year lease, $40,000 a year. In a building of a company under common control, they are amortized over their 10-year life, $12,000 a year.
+slide: far/11.10/walls/3
+columns h=340 $
+- gray Unrelated landlord: // over 3 years | 40000
+- green Common control: // over 10 years | 12000
+```
+
+If Polar Offices moves out after Year 3, \$84,000 of the walls is still on its books (\$120,000 - 3 × \$12,000). The walls stay with Polar Realty, inside the group, so the amount goes through equity, and there is no loss on the income statement:
+
+```journal
+End of Year 3
+Dr. Equity[e]                         84,000
+Dr. Accumulated amortization[ca]      36,000
+    Cr. Leasehold improvements[a]             120,000
+```
+
+Each rule has a limit. When the lessor itself rents the property from someone outside the group, the lessee's amortization period cannot be longer than the period the group as a whole would use. And the written-terms expedient needs terms in writing: when nothing is written down, the lessee has to work out which terms are legally enforceable.
 
 <MultipleChoice id="MCQ-FAR-00561">
 
@@ -927,7 +1071,7 @@ timeline 0..17 pad=110
 
 <Picture name="build-money" />
 
-Landlords often pay part of the cost of a tenant's build-out through a **tenant improvement allowance**. How the lessee accounts for it depends on who owns the improvements. When the improvements belong to the lessee, it records them as leasehold improvements at their full cost and amortizes them as described above. The allowance does not reduce their cost. It is a **lease incentive**, a payment from the lessor that reduces the cost of the lease. An allowance received at or before commencement is subtracted from the ROU asset; one the lessor will pay later reduces the lease payments used to measure the lease liability and, through it, the ROU asset. Either way, the allowance lowers lease cost over the lease term rather than the cost of the improvements. When the improvements belong to the lessor instead, the analysis is different.
+Landlords often pay part of the cost of a tenant's build-out through a **tenant improvement allowance**. How the lessee accounts for it depends on who owns the improvements. When the improvements belong to the lessee, it records them as leasehold improvements at their full cost and amortizes them as described above. The allowance does not reduce their cost. It is a **lease incentive**, a payment from the lessor that reduces the cost of the lease. An allowance received at or before commencement is subtracted from the ROU asset; one the lessor will pay later reduces the lease payments used to measure the lease liability and, through it, the ROU asset. Either way, the allowance lowers lease cost over the lease term rather than the cost of the improvements. When the improvements belong to the lessor instead, the lessee has no leasehold improvements to record. The landlord's money repays it for work on the landlord's own asset, and any part of the cost that the lessee bears itself is treated as rent paid in advance, which goes into the ROU asset.
 
 Bear Co. signs a 10-year operating lease of office space, with a lease liability of \$400,000. At commencement the landlord pays Bear \$50,000 toward improvements Bear will make and own, and Bear spends \$150,000 on improvements with a 15-year useful life. Bear records leasehold improvements of \$150,000, amortized over the 10-year lease term at \$15,000 a year, and an ROU asset of \$400,000 - \$50,000 = \$350,000.
 
@@ -943,6 +1087,10 @@ buckets h=210
 - ![office] The lease
   - ROU asset: $400,000 - $50,000 = __$350,000__
 ```
+
+If the landlord pays later, the allowance goes into the liability instead. Kodiak Warehousing Co. leases a warehouse for five years, and the lease payments of \$45,000 at the end of each year are worth \$189,556 at 6%. The landlord will pay Kodiak \$25,000 toward its improvements at the end of Year 1. Discounted for one year, that is \$25,000 × 0.943396 = \$23,585, so the lease liability starts at \$189,556 - \$23,585 = \$165,971, and the ROU asset starts from that lower amount.
+
+Companies have put this money in the wrong place. Stein Mart, a chain of clothing stores, had taken what its landlords paid toward its store interiors off the cost of its leasehold improvements. In 2013, it corrected its earlier financial statements, so that the improvements stood at their full cost and the landlords' money was recorded apart from them ([Form 10-K for fiscal 2012](https://www.sec.gov/Archives/edgar/data/884940/000119312513199332/d442808d10k.htm)). Under the lease rules of that time, the money was a deferred credit. Today, it reduces the ROU asset.
 
 <MultipleChoice id="MCQ-FAR-00562">
 
@@ -976,11 +1124,11 @@ stack max=600000 The improvements
 
 ## Disclosures {/* #disclosures */}
 
-Lessees disclose information about the nature of their leasing activities; finance and operating lease costs; a maturity analysis of lease liabilities (each of the next five years, then a total for the remaining years); the weighted-average remaining lease term and discount rate; and ROU assets obtained in exchange for new lease liabilities.
+Lessees disclose information about the nature of their leasing activities; finance and operating lease costs, with short-term and variable lease costs shown separately; a maturity analysis of lease liabilities (each of the next five years, then a total for the remaining years); the weighted-average remaining lease term and discount rate; and ROU assets obtained in exchange for new lease liabilities.
 
 ### The Maturity Analysis {/* #the-maturity-analysis */}
 
-The maturity analysis shows when the lessee's lease payments come due. It lists the **undiscounted** payments for each of the next five years and a total for the years after that, with finance leases and operating leases shown separately. Because the liability on the balance sheet is a present value, the lessee then reconciles the undiscounted total to the lease liability it reports, by subtracting the interest included in the remaining payments, often labeled imputed interest.
+The maturity analysis shows when the lessee's lease payments come due. It lists the **undiscounted** payments for each of the next five years and a total for the years after that, with finance leases and operating leases shown separately. Because the liability on the balance sheet is a present value, the lessee then reconciles the undiscounted total to the lease liability it reports, by subtracting the interest included in the remaining payments, often labeled imputed interest. Leases that the lessee keeps off the balance sheet under the short-term exception are not in the analysis, because they have no lease liability.
 
 For Grizzly's finance lease above, the analysis at the end of Year 1 would read:
 
