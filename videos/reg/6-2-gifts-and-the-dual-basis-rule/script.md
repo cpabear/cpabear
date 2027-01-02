@@ -133,13 +133,13 @@ table Leo's basis in the land |
 --- @trap
 # Watch out for __@ti5 two easy mistakes__
 table What you do with the $40,000 | Leo's basis
-- @m1 Add __@m1+0.4=yellow all of it__ | $109,000
-- @m2 Divide the growth by __@m2b=yellow the land's full value__ | 85,807
+- @m1 Add __@m1+0.4=yellow all of it__ | ((@m1c=black $109,000))
+- @m2 Divide the growth by __@m2b=yellow the land's full value__ | ((@m2c=black 85,807))
 - (total) @m3 Divide the growth by __@m3b* the taxable gift__ | ((@m89 $89,000))
 text @none If a gift has not grown, there is __@none2 nothing to add__
 ```
 
-One thing can raise the basis of a gift, and it's [ti1] gift tax. The giver pays it. [most] Most people [nev] never do, [life] because there's a large [exc] lifetime exclusion. [used] But say Leo's aunt has used hers up. [land] Then she gives him [ti4] some land. [lb] Her basis is [l69] $69,000, [lv] and it's worth [l119] $119,000. [lt] She pays [l40] $40,000 of gift tax. [frac] Does Leo add all of that to his basis? No. He adds only the tax on [ti2] the growth. [e1] So take the value of the land, [e2] and subtract [exn] the annual exclusion, [ex] $19,000 in 2026, which is free of gift tax. [e3] That leaves a taxable gift of [t100] $100,000. [gr] While his aunt had it, its value grew by [g50] $50,000. [hf] That's [hf2] half of the taxable gift. [add] So Leo takes [ti3] half of the tax. [a1] He starts with her basis, [a2] adds [a20] $20,000, [a3] and gets [a89] $89,000. [trap] There are [ti5] two easy mistakes here. [m1] One is adding the whole tax. [m2] The other is dividing the growth by [m2b] the full value of the land. [m3] You divide it by [m3b] the taxable gift, and get [m89] $89,000. [none] And if a gift hasn't grown at all, there's [none2] nothing to add.
+One thing can raise the basis of a gift, and it's [ti1] gift tax. The giver pays it. [most] Most people [nev] never do, [life] because there's a large [exc] lifetime exclusion. [used] But say Leo's aunt has used hers up. [land] Then she gives him [ti4] some land. [lb] Her basis is [l69] $69,000, [lv] and it's worth [l119] $119,000. [lt] She pays [l40] $40,000 of gift tax. [frac] Does Leo add all of that to his basis? No. He adds only the tax on [ti2] the growth. [e1] So take the value of the land, [e2] and subtract [exn] the annual exclusion, [ex] $19,000 in 2026, which is free of gift tax. [e3] That leaves a taxable gift of [t100] $100,000. [gr] While his aunt had it, its value grew by [g50] $50,000. [hf] That's [hf2] half of the taxable gift. [add] So Leo takes [ti3] half of the tax. [a1] He starts with his aunt's basis, $69,000. [a2] He adds half of the $40,000, and that's [a20] $20,000. [a3] So his basis in the land is [a89] $89,000. [trap] There are [ti5] two easy mistakes here. [m1] One is adding the whole tax. That comes out [m1c] too high. [m2] The other is dividing the growth by [m2b] the full value of the land. That comes out [m2c] too low. [m3] You divide it by [m3b] the taxable gift, and get [m89] $89,000. [none] And if a gift hasn't grown at all, there's [none2] nothing to add.
 
 ## A gift that went down (down)
 
@@ -204,14 +204,15 @@ list plain
 - @t5 So he reports __@q5* nothing__
 --- @lost
 # Leo's loss __@ti3 starts at the gift__
-stack @lost max=20000 His aunt paid $20,000, and Leo sells for $11,000
+eq @lo1 $20,000 - $11,000 | @lo2 = ((@lo2+0.3=black $9,000))
+stack @d1 max=20000 His aunt paid $20,000, and Leo sells for $11,000
 - @d1 gray 11000 $11,000 ;; What Leo gets
 - @d2 green 3000 __@n3 $3,000__ ;; Leo's loss
 - @d3 (hatch) 6000 __@n6=yellow $6,000__ ;; Nobody's loss
 text @ev __@ev2 Nobody ever deducts__ the $6,000 from before the gift
 ```
 
-Let's sell the shares three times. [s1] First, for [p23] $23,000. That's above both numbers, so it's a gain. [r1] Subtract his aunt's $20,000, [r1b] and the gain is [g3] $3,000. [s2] Next, for [p11] $11,000. That's below both numbers, so it's a loss. [r2] This time, use the $14,000, [r2b] and the loss is [l3] $3,000. [s3] And for [p17] $17,000? That's in between. [r3] So Leo reports [zero] nothing. Always find [ti1] the zone first. [mid] But [ti2] why nothing? Try it both ways. [t1] Use his aunt's $20,000, and you get [q1] a loss. [t2] But a loss [q2] has to use $14,000. [t3] So use that, and you get [q3] a gain. [t4] But a gain [q4] has to use $20,000. [t5] Neither one works, so he reports [q5] nothing. [lost] Now look again at the sale for $11,000. [d1] From his aunt's $20,000, the shares have lost $9,000 in all. [d2] Leo takes only [n3] the $3,000 that they lost [ti3] after the gift. [d3] The other [n6] $6,000 came before it, [ev] and [ev2] nobody ever deducts that.
+Let's sell the shares three times. [s1] First, for [p23] $23,000. That's above both numbers, so it's a gain. [r1] Subtract his aunt's $20,000, [r1b] and the gain is [g3] $3,000. [s2] Next, for [p11] $11,000. That's below both numbers, so it's a loss. [r2] This time, use the $14,000, [r2b] and the loss is [l3] $3,000. [s3] And for [p17] $17,000? That's in between. [r3] So Leo reports [zero] nothing. Always find [ti1] the zone first. [mid] But [ti2] why nothing? Try it both ways. [t1] Use his aunt's $20,000, and you get [q1] a loss. [t2] But a loss [q2] has to use $14,000. [t3] So use that, and you get [q3] a gain. [t4] But a gain [q4] has to use $20,000. [t5] Neither one works, so he reports [q5] nothing. [lost] Now look again at the sale for $11,000. [lo1] His aunt paid $20,000, so the shares have lost [lo2] $9,000 in all. [d1] Who gets to deduct that? [d2] Leo takes only [n3] the $3,000 that they lost [ti3] after the gift. [d3] The other [n6] $6,000 came before it, [ev] and [ev2] nobody ever deducts that.
 
 ## How long he has held it (hold)
 
@@ -318,7 +319,7 @@ fork
 - @o3 (end) Then __@v3 wait for the price__
 ```
 
-Here's how the exam can test all of this at once. Somebody drafts [ti1] Leo and Nora's tax return, and you check it. [f1] Bear Co., with [w1] a $4,000 gain. [f2] Kodiak Corp., sold for $17,000, with [w2] a $3,000 loss. [f3] And Nora's Polar shares, with [w3] a $3,000 loss. The subtraction is right on all three, but [fix] they all use [ti2] the wrong basis. [g1] The Bear Co. shares went up, so [u1] the value at the gift doesn't matter. [g1b] With his aunt's $20,000, the gain is [k1] $14,000. [g2] The Kodiak shares went down, and $17,000 is in the middle, so [u2] her basis doesn't work there. [g2b] Leo reports [k2] nothing. [g3] And Nora got her shares from her husband, so [u3] forget the value. [g3b] Her loss is [k3] $18,000. [order] So ask [ti3] in this order. [o1] Is it from a husband or a wife? [o1b] Then use [v1] their basis. [o2] If not, was it worth at least the giver's basis? [o2b] Then use [v2] the giver's. [o3] And if it was worth less, [v3] wait for the price.
+Now let's use all of it at once. Somebody drafts [ti1] Leo and Nora's tax return, and asks us to check it. [f1] Bear Co., with [w1] a $4,000 gain. [f2] Kodiak Corp., sold for $17,000, with [w2] a $3,000 loss. [f3] And Nora's Polar shares, with [w3] a $3,000 loss. The subtraction is right on all three, but [fix] they all use [ti2] the wrong basis. [g1] The Bear Co. shares went up, so [u1] the value at the gift doesn't matter. [g1b] With his aunt's $20,000, the gain is [k1] $14,000. [g2] The Kodiak shares went down, and Leo's price is in the middle, so [u2] her basis doesn't work there. [g2b] Leo reports [k2] nothing. [g3] And Nora got her shares from her husband, so [u3] forget the value. [g3b] Her loss is [k3] $18,000. [order] So ask [ti3] in this order. [o1] Is it from a husband or a wife? [o1b] Then use [v1] their basis. [o2] If not, was it worth at least the giver's basis? [o2b] Then use [v2] the giver's. [o3] And if it was worth less, [v3] wait for the price, since the price decides which number to use.
 
 ## The whole thing on one screen (recap)
 

@@ -1175,6 +1175,17 @@ No company fits.
 - Careful: Say "a couple". They are private people, and the husband died before the case. Don't joke about them. Steak 'n Shake, the company, had nothing to do with it, so don't use its logo. The horses were in an S corporation, which the voice can leave out. For horses, the shortcut is a profit in 2 years out of 7, and they never had it.
 - Source: https://static.case.law/f3d/811/cases/0890-01.json (opened, yes)
 
+## 6.12 Capitalize or deduct?
+
+### FedEx's visits to the engine shop (logo: fedex)
+- What happened: In 1993 and 1994, FedEx sent its jet engines to outside shops that took them apart, cleaned them, and replaced worn parts. It deducted the visits as repairs, and the IRS said that they had to be capitalized. FedEx paid the tax and the interest and sued for a refund. A federal court in Tennessee decided for FedEx in 2003, and the appeals court agreed in 2005.
+- What it shows: repair or improvement. The court looked at the whole airplane rather than the engine alone. The visits did not materially add to its value or appreciably prolong its life, so they were repairs, however large the bill.
+- Figures: about $1.1 million, the average visit for one of its larger engines; $70 million of tax and interest.
+- Quote, exact: "merely maintained"
+- For the slide's source line: FedEx Corp. v. United States, a federal court in Tennessee, 2003, and the appeals court, 2005
+- Careful: the case is older than today's regulations on repairs, so use it for the idea and not as the test.
+- Source: https://hallapproved.com/tn/cases/federal/district/2003/2512802/ (opened, yes) and https://hallapproved.com/us/cases/ca6/2005/790717/ (opened, yes)
+
 ## 7.1 MACRS and its conventions
 
 ### Amazon's servers: five years, six years, five years (logo: amazon)

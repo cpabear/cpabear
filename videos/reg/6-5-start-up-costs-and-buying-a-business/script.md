@@ -19,7 +19,7 @@ cards h=250
 # Intuit __@ti2 bought two companies__
 logo intuit
 stack @mc max=12 {mailchimp} $12 billion in all, 2021
-- @mc gray 3.9 $3.9 billion ;; Everything else
+- @mc gray 3.9 $3.9 billion ;; __@nm=black Everything else__
 - @g1 green 8.1 __@g1b $8.1 billion__ ;; Goodwill
 stack @ck max=12 {credit-karma} $7.2 billion in all, 2020
 - @ck gray 3.3 $3.3 billion ;; Everything else
@@ -35,7 +35,7 @@ text @dep It depends on __@dep2* how the deal is set up__
 small Intuit annual report (Form 10-K), fiscal 2022
 ```
 
-When you spend money to get a business, how much can you deduct, [ti1] and when? [buy] If [buy2] you buy one, you pay a single price for a lot of different things. [new] If [new2] you start one, you spend money before you've even opened. Let's look at a big one first. [in] Intuit makes TurboTax. In 2020 and 2021, it [ti2] bought two companies. [mc] It paid $12 billion for Mailchimp, [g1] and [g1b] more than $8 billion of that was for goodwill, which is what you pay on top of everything that you can put a name on. [ck] It paid about $7 billion for Credit Karma, [g2] and [g2b] almost $4 billion was goodwill. [can] So can Intuit [ti3] deduct that? [k1] In its report, it says that Mailchimp's goodwill is nearly all [k1b] "deductible". [k2] And Credit Karma's is [k2b] "non-deductible". [dep] It depends on [dep2] how a deal is set up. [title] In this video, the buyer pays for the business's assets, so he can deduct the goodwill. We'll see [classes] how to split one price, [left] where goodwill comes from, [s197] how long it takes to deduct it, and [runs] what happens if part of it runs out. Then somebody else starts a business, so there's [before] the money you spend before you open, and [five] the first $5,000 of it. At the end, we'll do [loan] the cost of a loan, [research] research, and [which] a list where you have to choose the rule.
+When you spend money to get a business, how much can you deduct, [ti1] and when? [buy] If [buy2] you buy one, you pay a single price for a lot of different things. [new] If [new2] you start one, you spend money before you've even opened. Let's look at a big one first. [in] Intuit makes TurboTax. In 2020 and 2021, it [ti2] bought two companies. [mc] It paid $12 billion for Mailchimp, [g1] and [g1b] more than $8 billion of that was for goodwill, which is what you pay on top of [nm] everything that you can put a name on. [ck] It paid about $7 billion for Credit Karma, [g2] and [g2b] almost $4 billion was goodwill. [can] So can Intuit [ti3] deduct that? [k1] In its report, it says that Mailchimp's goodwill is nearly all [k1b] "deductible". [k2] And Credit Karma's is [k2b] "non-deductible". [dep] So the same buyer got two different answers. It depends on [dep2] how a deal is set up. [title] In this video, the buyer pays for the business's assets, so he can deduct the goodwill. We'll see [classes] how to split one price, [left] where goodwill comes from, [s197] how long it takes to deduct it, and [runs] what happens if part of it runs out. Then somebody else starts a business, so there's [before] the money you spend before you open, and [five] the first $5,000 of it. At the end, we'll do [loan] the cost of a loan, [research] research, and [which] a list where you have to choose the rule.
 
 ## One price, seven classes (classes)
 
@@ -59,7 +59,7 @@ cards h=165
 - @g6 ![handshake] __@g6+0.3 A promise__ ;; $36,000
 text @cov The promise is __@cov+0.2* a covenant not to compete__
 --- @ord
-# Split it __@ti3 in a fixed order__
+# Split the $500,000 __@ti3 in a fixed order__
 table tight Class | What is in it | Hugo gets
 - @c1 I | __@c1+0.3 Cash__ | $10,000
 - @c2 II | __@c2+0.3 Stocks, certificates of deposit__ | 0
@@ -219,14 +219,15 @@ big @r2 Then the rest, __@r2b* over 180 months__
 text @r3 She starts with __@r3b the month that she opens__
 --- @big
 # Over $50,000, __@ti2 the $5,000 shrinks__
-chart h=560 x=0..60 y=0..6000:2000 $ xt="0 $0, 20 $20, 40 $40, 60 $60 thousand" right=170
+chart h=500 x=0..60 y=0..6000:2000 $ xt="0 $0, 20 $20, 40 $40, 60 $60 thousand" right=170
 - @a1 line green 0,5000 50,5000 dur=1.8
 - @a2 line green 50,5000 55,0 dur=1.0
 - @a3 line gray 55,0 60,0 dur=0.4
 - @a1b (hl@a1b+0.3) note 25,5600 ;; Deducted right away
 - @a4! arrow 40,1300 55,0 ;; Gone at $55,000
-- @a5 (ring@a6) dot green 51.8,3200 at=44,3100 ;; $3,200
+- @a7 (ring@a6) dot green 51.8,3200 at=44,3100 ;; $3,200
 small What she deducts right away, by what the pile cost
+eq @a5 __@a5a=black $51,800__ - $50,000 | @a5b-0.3 = ((@a5b=black $1,800)) over
 --- @org
 # Her organizational costs are __@ti3 $8,600__
 blocks 12 ;; January | December
@@ -234,7 +235,7 @@ blocks 12 ;; January | December
 - @apr green 9
 table @m1 First year |
 - @m1 Right away | $5,000
-- @m2 $3,600 ÷ 180 months × 9 | ((@m2b=black 180))
+- @m2 $3,600 ÷ 180 = __@m2a $20 a month__, for 9 months | ((@m2b=black 180))
 - (total) @m3 Deducted | ((@m3b $5,180))
 --- @stu
 # Her start-up costs are __@ti4 $51,800__
@@ -243,7 +244,7 @@ image wren-gym 1:1 w=480
 [right]
 table First year |
 - @u1 Right away | ((@u1b=black $3,200))
-- @u2 $48,600 ÷ 180 months × 9 | ((@u2b=black 2,430))
+- @u2 $48,600 ÷ 180 = __@u2a $270 a month__, // for 9 months | ((@u2b=black 2,430))
 - (total) @u3 Deducted | ((@u3b $5,630))
 --- @mix
 # Never __@ti5=yellow add the piles together__
@@ -253,7 +254,7 @@ columns h=440 $
 text @x3 $8,600 + $51,800 = $60,400, so __@x3b=yellow the $5,000 is gone__
 ```
 
-The rule is the same for both piles, and [ti1] each one gets its own $5,000. [r1] [r1c] In the year that she opens, she deducts [r1b] up to $5,000 of a pile right away. [r2] She spreads the rest [r2b] over 180 months, [r3] starting with [r3b] the month that she opens. [big] But if a pile is too big, [ti2] the $5,000 shrinks. [a1] Up to $50,000 of costs, [a1b] she gets all of it. [a2] After that, she loses a dollar for every dollar over, [a3] so at $55,000, [a4] it's gone. [a5] Wren's start-up costs are $51,800, so she's $1,800 over, and she only gets [a6] $3,200. [org] So here's her first year. Her organizational costs are [ti3] $8,600. [m1] She deducts $5,000 right away. [m2] The other $3,600 is $20 a month. [apr] She opens in April, so that's nine months, [m2b] $180. [m3] In all, [m3b] $5,180. [stu] Her start-up costs are [ti4] $51,800. [u1] She gets [u1b] $3,200 right away. [u2] The rest is $270 a month, and nine months of that is [u2b] $2,430. [u3] In all, [u3b] $5,630. [mix] What if she [ti5] added the piles together? [x1] Apart, she deducts [x1b] $10,810 this year. [x2] Together, it's only [x2b] $3,020, [x3] because a pile of $60,400 is so big that [x3b] the $5,000 is gone.
+The rule is the same for both piles, and [ti1] each one gets its own $5,000. [r1] [r1c] In the year that she opens, she deducts [r1b] up to $5,000 of a pile right away. [r2] She spreads the rest [r2b] over 180 months, [r3] starting with [r3b] the month that she opens. [big] But if a pile is too big, [ti2] the $5,000 shrinks. [a1] Up to $50,000 of costs, [a1b] she gets all of it. [a2] After that, she loses a dollar for every dollar over, [a3] so at $55,000, [a4] it's gone. [a5] Wren's start-up costs are [a5a] $51,800, so she's [a5b] $1,800 over, [a7] and she only gets [a6] $3,200. [org] So here's her first year. Her organizational costs are [ti3] $8,600. [m1] She deducts $5,000 right away. [m2] Divide the other $3,600 by 180 months, and that's [m2a] $20 a month. [apr] She opens in April, so that's nine months, [m2b] $180. [m3] In all, [m3b] $5,180. [stu] Her start-up costs are [ti4] $51,800. [u1] She gets [u1b] $3,200 right away. [u2] The rest is [u2a] $270 a month, and nine months of that is [u2b] $2,430. [u3] In all, [u3b] $5,630. [mix] What if she [ti5] added the piles together? [x1] Apart, she deducts [x1b] $10,810 this year. [x2] Together, it's only [x2b] $3,020, [x3] because a pile of $60,400 is so big that [x3b] the $5,000 is gone.
 
 ## What it costs to borrow (loan)
 
@@ -279,7 +280,7 @@ Wren borrowed money to build the walls, and the bank charged her [ti1] $7,200 in
 ## Research, here or abroad (research)
 
 ```screen
-# Koala Inc. pays for research __@ti1 in two places__
+# In 2026, Koala Inc. pays for research __@ti1 in two places__
 cards h=250
 - @q1 ![lab] __@q1b In the United States__ ;; $600,000
 - @q2 ![globe] __@q2b In Germany__ ;; $90,000
@@ -297,10 +298,10 @@ table | What it spent | First year
 - @d1 In the United States | $600,000 | ((@d1b $600,000))
 - @d2 In Germany, over 15 years | 90,000 | ((@d2b=black 3,000))
 - (total) @d3 Total | $690,000 | ((@d3b $603,000))
-text @d4 The first year of 15 is __@d4b=yellow* only half a year__
+text @d2c $90,000 ÷ 15 = __@d2d $6,000 a year__, but the first year is __@d4b=yellow* only half__
 ```
 
-Research has rules of its own, and it matters [ti1] where it's done. Say that in 2026, Koala spends [q1] [q1b] $600,000 on research here, [q2] and [q2b] $90,000 in Germany. Writing new software counts, too. [old] The rule for U.S. research [ti1b] has changed. [o1] From 2022 through 2024, a company had to spread it over five years. [o2] Now, it deducts all of it right away, unless it chooses to spread it out. [o3] And if it still had some left from the old years, it could take that [o3b] all in 2025, or over two years. [ded] So how much can Koala deduct [ti2] in 2026? [d1] For research in the United States, it's [d1b] all $600,000. [d2] Research abroad is spread over 15 years. That's $6,000 a year. [d4] But the first one is [d4b] only half a year, so it's [d2b] $3,000. [d3] In all, that's [d3b] $603,000.
+Research has rules of its own, and it matters [ti1] where it's done. Say that in 2026, Koala spends [q1] [q1b] $600,000 on research here, [q2] and [q2b] $90,000 in Germany. Writing new software counts, too. [old] The rule for U.S. research [ti1b] has changed. [o1] Starting in 2022, a company had to spread it over five years. [o2] Since 2025, it deducts all of it right away, unless it chooses to spread it out. [o3] And if it still had some left from the old years, it could take that [o3b] all in 2025, or over two years. [ded] So how much can Koala deduct [ti2] in 2026? [d1] For research in the United States, it's [d1b] all $600,000. [d2] Research abroad is spread over 15 years. [d2c] That's [d2d] $6,000 a year. But the first one is [d4b] only half a year, so it's [d2b] $3,000. [d3] In all, that's [d3b] $603,000.
 
 ## Which rule is it? (which)
 
@@ -314,7 +315,7 @@ table What they paid for | When they deduct it
 - @y5 A fee for selling shares | __@y5b=yellow Never__
 ```
 
-So let's try a few, and [ti1] say which rule they get. [y1] Wren trains her staff in March, before she opens. That's a start-up cost, so it [y1b] joins that pile, and most of it takes 180 months. [y2] She trains them again in June. Now the gym is open, so she deducts it [y2b] right away. [y3] The name of the toy store came with the business, so Hugo needs [y3b] 15 years. [y4] A fee for a loan goes over [y4b] the life of the loan. [y5] And a fee for selling shares is [y5b] never deducted.
+So let's try a few, and [ti1] say which rule they get. [y1] Wren trains her staff in March, before she opens. That's a start-up cost, so it [y1b] joins that pile, and gets spread out with the rest. [y2] She trains them again in June. Now the gym is open, so she deducts it [y2b] right away. [y3] The name of the toy store came with the business, so Hugo needs [y3b] 15 years. [y4] A fee for a loan goes over [y4b] the life of the loan. [y5] And a fee for selling shares is [y5b] never deducted.
 
 ## The whole thing on one screen (recap)
 

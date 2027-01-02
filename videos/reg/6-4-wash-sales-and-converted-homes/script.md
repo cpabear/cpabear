@@ -68,14 +68,14 @@ timeline 0..60 pad=120
 - @w4 51 __@w4b January 5__ ;; She buys
 - @w2 0 __@w2b November 15__
 - @w3 60 __@w3b January 14__
-- @wb span green 0..60 Buy in here, and it is a wash sale
+- @wb span green 0..60 61 days: buy in here, and it is a wash sale
 text @yr The new year __@yrb does not stop it__
 --- @early
 # She can also buy __@ti4 too early__
 [left 40]
 image calendar 1:1 w=480
 [right]
-table If she buys on | Wash sale?
+table If she buys 100 shares on | Wash sale?
 - @e1 December 1, before she sells | @e1b __@e1b+0.2=yellow Yes__
 - @e2 January 14, 30 days after | @e2b __@e2b+0.2=yellow Yes__
 - @e3 January 15, 31 days after | @e3b __@e3b+0.2 No__
@@ -161,7 +161,7 @@ svg h=460
 <g data-at="p2"><text x="600" y="310" font-weight="500" hl="p2b">75 not bought back</text><text class="ax" x="600" y="362">She deducts their loss now</text></g>
 --- @split
 # Go __@ti2 share by share__
-stack @split max=4000 The $4,000 loss is __@q0 $40 a share__
+stack @split max=4000 $4,000 ÷ 100 shares = __@q0 $40 a share__
 - @q1 (hatch) 1000 __@q1b $1,000__ ;; 25 shares
 - @q2 green 3000 __@q2b $3,000__ ;; 75 shares
 text @q3 This year, she deducts __@q3b* $3,000__
@@ -248,7 +248,7 @@ buckets h=210
   - @p2c A loss __@p2c+0.4 can count__
 ```
 
-The second loss is in [ti1] Nell's home. [a1] She paid [a1b] $480,000 for it, [a2] and she [a2b] lived there for years. [a3] In October 2026, she moves out, and [a3b] rents it to somebody else. [land] Before anything else, [ti2] take out the land, because you don't depreciate land. [b4] She paid $480,000 for everything, [b5] and [b5b] $80,000 of that was land. [b6] So the house cost her [b6b] $400,000. When she rents it out, the land is worth [b5c] $90,000, and the house, only [b6c] $330,000. [pers] So the house has lost value, [ti3] and it happened while it was her home. [d1] It's still worth [d1b] $330,000, [d2] and it has lost [d2b] $70,000. [d3] That's a personal loss, like the one on a used car, and [d3b] you can't deduct it. [diff] But from the day that it's a rental, [ti4] other rules apply. [p1] While it was her home, [p1b] she had no depreciation, [p1c] and a loss could never count. [p2] Now it's a rental, so [p2b] she deducts depreciation, [p2c] and a loss can count. That's why the law has to keep the $70,000 out.
+The second loss is in [ti1] Nell's home. [a1] She paid [a1b] $480,000 for it, [a2] and she [a2b] lived there for years. [a3] In October 2026, she moves out, and [a3b] rents it to somebody else. [land] Before anything else, [ti2] take out the land, because you don't depreciate land. [b4] She paid $480,000 for everything, [b5] and [b5b] $80,000 of that was land. [b6] So the house cost her [b6b] $400,000. When she rents it out, the land is worth [b5c] $90,000, and the house, only [b6c] $330,000. [pers] So the house has lost value, [ti3] and it happened while it was her home. [d1] It's still worth [d1b] $330,000, [d2] and it has lost [d2b] $70,000. [d3] That's a personal loss, like the one on a used car, and [d3b] you can't deduct it. [diff] But from the day that it's a rental, [ti4] other rules apply. [p1] While it was her home, [p1b] she had no depreciation, [p1c] and a loss could never count. [p2] Now it's a rental, so [p2b] she deducts depreciation, [p2c] and a loss can count. So the law has to keep the old loss out.
 
 ## What she can depreciate (dep)
 

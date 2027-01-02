@@ -185,9 +185,17 @@ NVIDIA's 10-for-1 split in June 2024 shows how little a split changes. Its share
 
 > **Example:** Jamie bought 100 shares of Polar Co. common stock for \$6,000, or \$60 a share. Polar declares a 20% stock dividend in common stock, and she receives 20 new shares. Her basis is still \$6,000, now spread over 120 shares, or \$50 a share. If she sells the 20 new shares a month later, her basis in them is \$1,000, and her gain or loss is long-term if she has held the original shares for more than a year.
 
+> **Example:** Nora has 200 common shares of Polar Inc., which she bought in 2023 for \$30,000. In 2026, Polar distributes 100 preferred shares to her, and she could not have chosen cash instead. That day, her common shares are worth \$40,000 and the preferred shares \$10,000, \$50,000 in all.
+>
+> - **Common shares:** \$30,000 × 80% = **\$24,000** of basis.
+> - **Preferred shares:** \$30,000 × 20% = **\$6,000** of basis, held since 2023.
+> - **A sale of the common shares for \$41,000:** \$41,000 - \$24,000 = **\$17,000** of long-term gain. Using the old \$30,000 would understate it.
+
+If Nora could have taken \$600 in cash but chose 10 shares worth \$600, she would have \$600 of income. Those shares would be a new purchase, in effect, with a basis of \$600 and a holding period that starts the next day.
+
 <MultipleChoice id="MCQ-REG-00267">
 
-In 2022, Morgan bought 300 shares of Grizzly Inc. common stock for \$36,000. In March 2026, Grizzly distributes a nontaxable stock dividend of 1 preferred share for every 2 common shares, when the common stock is worth \$150 a share and the preferred stock \$100. In May 2026, when the common stock is worth \$160 a share, Morgan sells the 150 preferred shares for \$16,500. What is Morgan's gain on the sale?
+In 2022, Morgan bought 300 shares of Grizzly Inc. common stock for \$36,000. In March 2026, Grizzly, which has no earnings and profits, distributes a nontaxable stock dividend of 1 preferred share for every 2 common shares, when the common stock is worth \$150 a share and the preferred stock \$100. In May 2026, when the common stock is worth \$160 a share, Morgan sells the 150 preferred shares for \$16,500. What is Morgan's gain on the sale?
 
 - \$1,500
   > This uses the preferred stock's \$15,000 value on the distribution date as its basis, as for a taxable dividend. A nontaxable stock dividend takes part of the old basis instead.
@@ -198,7 +206,7 @@ In 2022, Morgan bought 300 shares of Grizzly Inc. common stock for \$36,000. In 
 - \$16,500
   > This gives the preferred shares no basis. A nontaxable stock dividend is not income, but it takes over part of the basis of the shares it was paid on.
 
-On the distribution date, the common stock was worth 300 × \$150 = \$45,000 and the preferred 150 × \$100 = \$15,000, \$60,000 in all. Morgan allocates his \$36,000 basis by those values: \$9,000 to the preferred and \$27,000 to the common. His gain on the preferred is \$16,500 - \$9,000 = \$7,500, and it is long-term, because the holding period of the preferred includes the time he has held the common since 2022. The common's value at the date of the sale does not matter.
+On the distribution date, the common stock was worth 300 × \$150 = \$45,000 and the preferred 150 × \$100 = \$15,000, \$60,000 in all. Morgan allocates his \$36,000 basis by those values: \$9,000 to the preferred and \$27,000 to the common. His gain on the preferred is \$16,500 - \$9,000 = \$7,500, and it is long-term, because the holding period of the preferred includes the time he has held the common since 2022. The common's value at the date of the sale does not matter. If Grizzly had earnings and profits, the preferred would be **Section 306 stock**, and part of what Morgan received for it could be taxed like a dividend instead of as a gain.
 
 ```drawing
 id: FIG-REG-00283
@@ -215,6 +223,35 @@ small He sells the preferred for $16,500, a $7,500 gain.
 
 </MultipleChoice>
 
+### Which Shares Were Sold {/* #which-shares-were-sold */}
+
+Each purchase of a stock is a separate **lot**, with its own basis and its own holding period. When an investor sells only some of the shares, the lot they come from decides both the size of the gain and whether it is long-term.
+
+- **First in, first out (FIFO)** is the default. If the investor says nothing, the oldest shares are treated as sold first.
+- **Specific identification** lets the investor pick another lot, but only at the time of the sale: the investor tells the broker which shares to sell, and the broker confirms it in writing. When the tax return is prepared, it is too late to choose.
+- An **average basis** is allowed only for shares of mutual funds and of certain dividend reinvestment plans, not for other shares of stock.
+
+A **reinvested dividend** makes a new lot. The shareholder is taxed on the dividend as if it had been received in cash, and the same amount becomes the basis of the shares it buys. A shareholder who forgets that basis pays tax on the same dollars twice, once as a dividend and again as a gain.
+
+> **Example:** Nora buys 100 shares of Grizzly Inc. for \$4,000 in February 2024 and 100 more for \$7,000 in August 2025. In December 2025, a \$1,200 dividend is reinvested in 20 shares. In March 2026, the stock splits 2-for-1, and in June 2026, she sells 200 shares for \$8,000.
+>
+> - **Her lots after the split:** 200 shares with a basis of \$4,000, 200 shares with a basis of \$7,000, and 40 shares with a basis of \$1,200. Each lot keeps its date.
+> - **If she says nothing,** she has sold the first lot: \$8,000 - \$4,000 = **\$4,000** of long-term gain.
+> - **If she identifies the second lot,** her gain is \$8,000 - \$7,000 = **\$1,000**, and it is short-term, because she has held those shares for only 10 months.
+
+```drawing
+id: FIG-REG-01401
+# The same sale, two different gains
+text: Two bars, each a sale of 200 shares for $8,000. If the oldest shares are sold first, the basis is $4,000 and the gain is $4,000, long-term. If Nora identifies the second lot, the basis is $7,000 and the gain is $1,000, short-term.
+slide: reg/6.10/pick/3
+stack max=8000 The oldest shares first: $8,000
+- gray 4000 $4,000 ;; Basis
+- green 4000 $4,000 ;; Long-term gain
+stack max=8000 The second lot, by choice: $8,000
+- gray 7000 $7,000 ;; Basis
+- green 1000 $1,000 ;; Short-term gain
+```
+
 ---
 
 ## Capitalize or Expense? {/* #capitalize-or-expense */}
@@ -227,12 +264,22 @@ A cost that creates or improves an asset is **capitalized**: added to basis and 
 | Additions to property | Supplies used up during the year |
 | A new roof, HVAC system, or structural change | Painting, patching, and cleaning |
 
+The size of the bill does not settle the question. What counts is what the work did to the property. A new fan in an old heating system keeps it running and is deducted. A whole new system restores a major part of the building, and a larger one that also heats a new wing makes the building better, so both are capitalized.
+
+<RealExample logos="fedex" title="A million-dollar visit to the engine shop">
+
+<Picture name="cargo-plane" />
+
+In 1993 and 1994, FedEx sent its jet engines to outside shops that took them apart, cleaned them, and replaced worn parts. For one of its larger engines, a visit cost about \$1.1 million on average. FedEx deducted the visits as repairs, and the IRS said that they had to be capitalized. FedEx paid \$70 million of tax and interest and sued for a refund. In 2003, [a federal court in Tennessee](https://hallapproved.com/tn/cases/federal/district/2003/2512802/) looked at the whole airplane rather than the engine alone. The visits did not materially add to its value or appreciably prolong its life, and "merely maintained" it in working order, so they were repairs. [The appeals court agreed](https://hallapproved.com/us/cases/ca6/2005/790717/) in 2005.
+
+</RealExample>
+
 <Picture name="repair-vs-roof-upgrade" />
 
 Two simplifying rules let taxpayers deduct small items:
 
-- **Materials and supplies** may be deducted if an item costs **\$200 or less** or has a useful life of **12 months or less**.
-- Under the **de minimis safe harbor**, an annual election, a taxpayer may deduct items costing up to **\$5,000** per item or invoice if it has an **applicable financial statement** (such as audited financial statements), or up to **\$2,500** if it does not. The taxpayer must also expense these items on its books. A taxpayer with an applicable financial statement must have a written accounting policy to that effect at the start of the year.
+- **Materials and supplies** may be deducted if an item costs **\$200 or less** or has a useful life of **12 months or less**. Either test is enough. A \$160 ladder that lasts 10 years qualifies, and so do \$340 conveyor belts that wear out in 9 months. Most supplies are deducted in the year they are used.
+- Under the **de minimis safe harbor**, an annual election, a taxpayer may deduct items costing up to **\$5,000** per item or invoice if it has an **applicable financial statement** (such as audited financial statements), or up to **\$2,500** if it does not. The taxpayer must also expense these items on its books. A taxpayer with an applicable financial statement must have a written accounting policy to that effect at the start of the year. One without must also have the policy in place by then, but it need not be in writing.
 
 > **Example:** Polar Co. has audited financial statements and buys 20 laptops at \$2,400 each. Each laptop costs less than \$5,000, so Polar Co. may elect to deduct the full \$48,000 under the de minimis safe harbor instead of depreciating the laptops.
 
@@ -370,6 +417,16 @@ svg w=820 h=460
 
 The holding period follows the basis used. When the donor's basis is used, the donor's holding period tacks on. When the FMV at the gift date is used to compute a loss, the holding period starts on the date of the gift.
 
+Tacking does not make every gain long-term. If the donor held the stock for 5 months and the donee for 4, the two add up to 9 months, and the gain is short-term.
+
+<RealExample logos="peloton" title="One share, two basis numbers">
+
+<Picture name="exercise-bike" />
+
+Peloton first sold its stock to the public in September 2019 [for \$29.00 a share](https://www.sec.gov/Archives/edgar/data/1639825/000119312519255124/d738839d424b4.htm). On July 1, 2022, a share [closed at \$9.13](https://www.sec.gov/Archives/edgar/data/1639825/000163982524000010/pton-20231231.htm). Suppose an aunt bought a share at the first price and gave it to her nephew on that July day. He would have a gain only above \$29.00 and a loss only below \$9.13. At any price in between, he would report nothing, and no one would ever deduct the \$19.87 that the share lost while his aunt owned it.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00270">
 
 Marcus received shares of Polar Co. stock as a gift from his father. His father's adjusted basis in the shares was \$25,000, and their fair market value on the date of the gift was \$18,000. No gift tax was paid. Two years later, Marcus sold the shares to an unrelated buyer for \$14,000. What amount of loss does Marcus recognize on the sale?
@@ -406,6 +463,8 @@ timeline 13..26 pad=40
 Property transferred to a spouse, or to a former spouse as part of a divorce, follows its own rule. The transferor recognizes **no gain or loss**, even if the spouse pays for the property, and the spouse takes the transferor's **adjusted basis** in every case. Unlike an ordinary gift, there is no dual basis rule: when the property is worth less than its basis, the built-in loss carries over to the spouse, who can deduct it on a later sale to someone else. The transferor's holding period tacks on.
 
 > **Example:** Ben owns stock with an adjusted basis of \$50,000 and a fair market value of \$35,000. He sells it to his wife for \$35,000. Ben recognizes no loss, and his wife's basis is \$50,000. If she later sells the stock to an unrelated buyer for \$32,000, she recognizes an \$18,000 loss. Had Ben given the stock to his son instead, the son's basis for a loss would be the \$35,000 fair market value.
+
+Because the basis carries over, two assets of equal value are not always an equal share of a divorce settlement. A former spouse who receives \$100,000 in cash owes no tax on it. One who receives stock worth \$100,000 with a basis of \$20,000 also receives the \$80,000 of gain that comes with it.
 
 <MultipleChoice id="MCQ-REG-00271">
 
@@ -495,6 +554,24 @@ The executor may elect the **alternate valuation date** for the estate, but only
 
 > **Example:** An asset is worth \$100,000 at the date of death and \$90,000 six months later, and it is still in the estate. If the executor validly elects the alternate valuation date, the heir's basis is **\$90,000**.
 
+The second condition rules out most estates. An estate that owes no estate tax has none to reduce, so its executor cannot make the election. In 2026, the first \$15 million is not taxed, and neither is property left to a surviving spouse who is a U.S. citizen. If land worth \$420,000 at Arthur's death passes to his wife, Claire, and falls to \$380,000 six months later, her basis is still \$420,000.
+
+> **Example:** Otto dies on January 10, 2026, and leaves \$20 million of property to his daughter, Greta. The estate's tax is 40% of everything above \$15 million.
+>
+> | Property | At death | With the election | Why |
+> |---|---:|---:|---|
+> | Kodiak stock | \$9,000,000 | \$8,500,000 | Value after 6 months |
+> | Polar stock | 6,000,000 | 5,400,000 | Value in May, when Greta received it |
+> | Land | 4,600,000 | 4,500,000 | Price in March, when the estate sold it |
+> | IRA | 400,000 | 400,000 | No change |
+> | **Total** | **\$20,000,000** | **\$18,800,000** | |
+>
+> - **Tax without the election:** (\$20,000,000 - \$15,000,000) × 40% = \$2,000,000.
+> - **Tax with it:** (\$18,800,000 - \$15,000,000) × 40% = \$1,520,000.
+> - **Both amounts fall,** so the executor may elect, and the estate saves **\$480,000**.
+
+The saving has a price. Greta's basis in the stock is lower too, so she will have a larger gain when she sells it. The executor cannot avoid that by choosing the later date for only some of the property, and once made, the election cannot be undone.
+
 <MultipleChoice id="MCQ-REG-00273">
 
 When Jamie's aunt died, she owned stock she had bought for \$40,000. The stock was worth \$100,000 at her death. The executor distributed the stock to Jamie 4 months after the date of death, when it was worth \$92,000. Six months after the date of death, it was worth \$85,000. The executor validly elected the alternate valuation date for the estate. What is Jamie's basis in the stock?
@@ -529,6 +606,11 @@ Property acquired from a decedent is **always long-term**, however briefly the d
 ### Income in Respect of a Decedent {/* #income-in-respect-of-a-decedent */}
 
 The FMV rule does not apply to **income in respect of a decedent (IRD)**: amounts the decedent earned or was entitled to but had not yet included in income, such as traditional IRA and 401(k) balances, unpaid wages, and installment sale receivables. The heir takes the decedent's basis (often zero for pre-tax retirement accounts) and reports the income as it is received, with the same character it would have had for the decedent. If the IRD also bore estate tax, the heir may deduct the estate tax attributable to it.
+
+> **Example:** Greta inherits two rights to income on which her father was never taxed.
+>
+> - **A traditional IRA worth \$400,000, with no basis.** She withdraws all of it, \$415,000 by then, and has **\$415,000** of ordinary income. The estate paid \$160,000 of tax on the IRA. She may take that as an itemized deduction, but it is separate: she does not report \$255,000 of income instead.
+> - **An installment note from a sale of land, with a 60% gross profit percentage.** When a \$10,000 payment comes in, she reports **\$6,000** of capital gain, as he would have. The rest is a recovery of his basis.
 
 | Feature | Gifted Property | Inherited Property |
 |---|---|---|
@@ -568,6 +650,8 @@ When a married couple owns property as **joint tenants with right of survivorshi
 > **Example:** Robin and her husband, Sam, bought land as joint tenants for \$200,000. When Sam dies, the land is worth \$600,000. Robin's basis is \$100,000 (her half of the cost) + \$300,000 (half the value at death) = **\$400,000**.
 
 **Community property** gets a better result. In the community property states, such as California, Texas, and Arizona, both halves of a couple's community property take a basis equal to the fair market value at the first spouse's death, as long as at least half of the property's value is included in that spouse's estate. If Robin and Sam's land had been community property, Robin's basis would be the full \$600,000.
+
+When property has lost value, community property gives the lower basis. If the land had been worth only \$160,000 when Sam died, Robin's basis would be \$100,000 + \$80,000 = \$180,000 as a joint tenant, but \$160,000 for community property, because both halves step down.
 
 ```drawing
 id: FIG-REG-00094
@@ -638,6 +722,29 @@ columns h=360 $ stacked
 ```
 
 </MultipleChoice>
+
+### Joint Owners Who Are Not Married {/* #joint-owners-who-are-not-married */}
+
+Counting half of the property, whoever paid for it, is a rule for married couples only. When the joint tenants are a brother and sister, a parent and child, or two friends, the estate of the first to die includes **all** of the property, except for the part that the survivor can show they paid for. So the survivor's new basis depends on who paid, and on the records that prove it.
+
+> **Example:** Arthur and his sister, Claire, own land as joint tenants. It cost \$180,000, and it is worth \$420,000 when Arthur dies and it becomes hers alone.
+>
+> - **If Arthur paid for all of it,** all of it is in his estate, and Claire's basis is **\$420,000**.
+> - **If Claire paid for all of it,** none of it is in his estate, and her basis is still her cost, **\$180,000**.
+> - **If Arthur paid three quarters,** three quarters of the value is in his estate. Her basis is \$315,000 (¾ × \$420,000) + \$45,000 (¼ × \$180,000) = **\$360,000**.
+
+If the two had been husband and wife, outside a community property state, her basis would be \$90,000 + \$210,000 = \$300,000 in all three cases.
+
+```drawing
+id: FIG-REG-01402
+# Claire's basis depends on who paid
+text: Three columns of Claire's basis after Arthur dies. If she paid for all of the land, $180,000. If he paid three quarters, $360,000. If he paid for all of it, $420,000.
+slide: reg/6.11/friends/2
+columns h=340 $
+- She paid for all | 180000
+- He paid three quarters | 360000
+- green He paid for all | 420000
+```
 
 ---
 
@@ -988,6 +1095,8 @@ Fees a business pays to obtain a loan, such as points, commitment fees, and lega
 
 > **Example:** Kodiak Partners pays \$6,000 of fees to obtain a 5-year business loan on July 1. It amortizes \$100 a month (\$6,000 ÷ 60 months), deducting \$600 in the first year.
 
+Loan costs belong to the loan, not to the property that the loan pays for. Legal fees show the difference: a fee for drafting the loan documents is spread over the loan's term, while a fee for handling the purchase of a building is part of the building's basis.
+
 <MultipleChoice id="MCQ-REG-00282">
 
 On October 1, 2026, Grizzly Partners, a calendar-year partnership, pays \$9,000 of points and loan fees to obtain a 3-year loan for its business, and it amortizes them as required. On June 30, 2027, Grizzly pays off the loan early with cash from a new partner's contribution. What amount of the loan costs may Grizzly deduct for 2027?
@@ -1029,9 +1138,10 @@ small Green is the 2027 deduction, $8,250.
 | Capitalize vs. expense | Capitalize improvements; expense routine repairs; materials/supplies ≤ \$200 or ≤ 12 months; de minimis safe harbor up to \$5,000 with audited statements or \$2,500 without |
 | Digital assets | Property; cost + fees tracked wallet by wallet (FIFO default unless contemporaneous specific ID); mining, staking, and hard-fork airdrops are ordinary income at FMV (= basis); gifts use carryover/dual basis; inheritances use FMV at death and are long-term; reported on Form 1099-DA, Form 8949, and Schedule D |
 | Stock splits and nontaxable stock dividends | Spread existing basis over total shares (evenly for same class; by FMV for different class); holding period tacks |
+| Selling some of the shares | Each purchase, and each reinvested dividend, is a lot; FIFO unless the investor picks a lot at the time of the sale |
 | Gifted property | FMV ≥ donor's basis: carryover basis (+ gift tax on appreciation) and holding period tacks; FMV < donor's basis: dual-basis rule (gain basis = donor's basis, loss basis = gift-date FMV, between = no gain or loss) |
 | Transfers between spouses | No gain or loss recognized; carryover basis always (even with a built-in loss); holding period tacks |
-| Inherited property | FMV at date of death (or alternate valuation date); always long-term; IRD keeps decedent's basis; joint spouses step up 50%, community property steps up 100% |
+| Inherited property | FMV at date of death (or alternate valuation date); always long-term; IRD keeps decedent's basis; joint spouses step up 50%, community property steps up 100%; for unmarried joint tenants, the part the decedent paid for |
 | Wash sale stock | Disallowed loss adds to replacement basis and holding period tacks; partial replacement splits pro rata; spousal and IRA purchases trigger the rule, and an IRA purchase loses the deduction permanently |
 | Personal-to-business conversion | Depreciation and loss basis = lesser of adjusted basis or FMV at conversion (minus later depreciation); gain basis = adjusted basis minus later depreciation |
 | Business purchases and intangibles | Residual method across Classes I-VII (Form 8594); Section 197 amortized over 15 years; start-up and organizational costs each allow up to \$5,000 immediate deduction (phased out above \$50,000) plus 180-month amortization; loan costs amortized over loan term |
