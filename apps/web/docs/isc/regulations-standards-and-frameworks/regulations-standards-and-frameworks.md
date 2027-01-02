@@ -774,6 +774,8 @@ The data subject rights in the table above are exercised by request, and Article
 
 The rights themselves have limits, and the **right to erasure** shows them most clearly. A person can require erasure when, for example, the data is no longer needed for its purpose, consent has been withdrawn, or the data was processed unlawfully. But the right does not apply to the extent that processing remains necessary for, among other things, complying with a legal obligation, public health, or establishing, exercising, or defending legal claims.
 
+The **right to object** has one case with no such limits. When a person objects to processing that rests on the controller's legitimate interests, the controller must stop unless it shows compelling legitimate grounds that override the person's interests, or needs the data for legal claims. But a person may object to **direct marketing** at any time and without giving a reason, and the controller must then stop using the data for it.
+
 For example, on March 3, a former customer asks Sun Bear Analytics to erase all of his data. Sun Bear must answer by April 3, or by June 3 if the request is complex and it explains the extension by April 3. It erases his marketing profile but keeps the invoices that Irish tax law requires it to retain, and it tells him why.
 
 <MultipleChoice id="MCQ-ISC-00359">
