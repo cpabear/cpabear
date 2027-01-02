@@ -2361,6 +2361,7 @@
     "visual": "One shop with round numbers, and each ratio before and after a bill, a buyback, LIFO, and a lease",
     "chapter": "Financial Ratio Analysis",
     "sources": [
+      "/textbook/far/specialized-reporting/financial-ratio-analysis#what-one-transaction-does-to-the-ratios",
       "/textbook/far/specialized-reporting/financial-ratio-analysis#inventory-methods-and-the-ratios",
       "/textbook/far/specialized-reporting/financial-ratio-analysis#leases-and-the-ratios"
     ]
@@ -2374,6 +2375,7 @@
     "visual": "A coffee roaster misses its budget, and four managers' reasons are checked against the numbers",
     "chapter": "Financial Ratio Analysis",
     "sources": [
+      "/textbook/far/specialized-reporting/financial-ratio-analysis#testing-a-reason-against-the-numbers",
       "/textbook/far/specialized-reporting/financial-ratio-analysis#example-budget-variance-analysis",
       "/textbook/far/specialized-reporting/financial-ratio-analysis#reading-variances-with-care"
     ]

@@ -1,360 +1,358 @@
 ---
 number: 16.10
 title: Turn a year of cash records // into accrual statements
-subtitle: Every account in one conversion, and what happens to equity
+subtitle: One plumbing company, from its cash to all three statements
 bear: scale
 voice: Gillian
 spoken: shine
-strip: Revenue | Cost of goods | Expenses & van | Income & equity
-links: Modified Cash Basis: the chapter, practice questions, and a simulation
+links: Modified Cash Basis: the chapter, its practice questions, and a simulation
 ---
 
-## Cash books to full accrual (hook)
+## Two ways to count a year (hook)
 
 ```screen
-# Turning cash records into __@ti1 accrual statements__
+# Cash records show __@a0 when money moves__
 [left 42]
-image cash-to-accrual-bridge 4:3 w=540
+image cash-to-accrual-bridge 4:3 w=560
 [right]
-big One business, __@two two bases__
+big @a1 The accrual basis asks __@a1b* something else__
 list plain
-- @cb Cash basis tracks when __@cb2 cash moves__
-- @ab Accrual tracks when __@ab2* value is earned or used__
-- @cv Every off-book balance __@cv2* bridges the gap__
---- @qs
-# The exam asks __@ti2 two big questions__
-buckets h=210
-- @q1 ![register] The year's net income
-  - @q1a Use __@q1b* changes during the year__
-- @q2 ![ledger] Year-end equity
-  - @q2a Use __@q2b* ending balances__
---- @bn
-# Why a lender asks for __@ti3 accrual numbers__
-[left 38]
-image bank 1:1 w=460
+- @a2 Revenue: __@a2b when is the work done?__
+- @a3 Expenses: __@a3b when are things used up?__
+--- @b
+# A bank may ask for __@b0 accrual statements__
+[left 36]
+image banker 1:1 w=470
 [right]
+big @b1 Cash records leave things out
 list plain
-- @bn1 Cash books hide __@bn1b unpaid bills__ // and __@bn1c uncollected sales__
-- @bn2 Buying a van looks like // __@bn2b=yellow a huge loss__ right away
-- @bn3 Accrual shows __@bn3b* the real year__
+- @b2 Work that customers __@b2b haven't paid for yet__
+- @b3 Bills that the company __@b3b hasn't paid yet__
+--- @c
+# One year of cash becomes __@c0 three statements__
+cards h=210
+- @c1 ![market-stall] Income statement ;; What it earned // in the year
+- @c2 ![three-assets-on-the-lawn] Balance sheet ;; What it has and owes // on the last day
+- @c3 ![cash] Statement of cash flows ;; Where the cash // came from and went
 ```
 
-A small business with cash records only tracks [cb] when [cb2] cash moves in or out of the bank. [ab] Accrual accounting tracks when [ab2] work is earned and costs are actually used up. [ti1] Turning a full year of cash records into accrual statements means taking [two] one set of books and [cv] pulling every single off-book balance [cv2] across that bridge. [qs] On the exam, that work always leads to [ti2] two big questions. [q1] First, what was the year's accrual net income? [q1a] For income, you always use the [q1b] changes during the year. [q2] Second, what is accrual equity on the last day of the year? [q2a] For equity, you always use the [q2b] ending balances, never the changes. [bn] Why does a bank ask for [ti3] accrual numbers before making a loan? [bn1] Pure cash books hide [bn1b] unpaid supplier bills and [bn1c] uncollected customer sales, [bn2] and buying one work van looks like [bn2b] a sudden loss right away. [bn3] Accrual statements show [bn3b] how the year really went. [title] In this video, we'll convert one full year for Kodiak Plumbing Company. We'll inspect [facts] its cash records and balances, convert [revenue] its revenue, solve [cogs] cost of goods sold in two steps, adjust [opex] operating expenses and a new van, check [income] the shortcut income bridge, and finish with [equity] ending equity and full accrual statements.
+Many small companies keep their records on the cash basis. They write down [a0] when money comes in, and when it goes out. [a1] The accrual basis asks [a1b] something else. [a2] Revenue counts [a2b] when the work is done. [a3] And an expense counts [a3b] when something is used up. [b] So why would a company turn one into the other? Often, because a bank asks for [b0] accrual statements before it makes a loan. [b1] Cash records leave things out, [b2] like work that customers [b2b] haven't paid for yet, [b3] and bills that the company [b3b] hasn't paid yet. [c] So you turn one year of cash into [c0] three statements. [c1] The income statement shows what the company earned. [c2] The balance sheet shows what it has, and what it owes, on the last day. [c3] And the statement of cash flows shows where the cash came from, and where it went. [title] In this video, we'll do all of that for one plumbing company. We'll see [facts] what its records leave out, and fix [revenue] its revenue, [cogs] its parts, [costs] its insurance and wages, [van] and a new van. We'll put together [income] the income statement, [equity] the balance sheet, [flows] and the cash flows. And we'll finish with [already] books that are only partly cash.
 
-## Kodiak Plumbing Co.'s cash year (facts)
+## What the records show, and leave out (facts)
 
 ```screen
-# Kodiak Plumbing Co. keeps __@ti1 pure cash books__
+# Kodiak Plumbing Co. __@d0 only writes down cash__
 [left 38]
 image broken-pipe 1:1 w=480
 [right]
-big Repairs pipes and // sells plumbing parts
+big @d1 It fixes pipes, and __@d1b sells parts__
 list plain
-- @kp1 Began Year 2 with __@kp1b $50,000__ cash
-- @kp2 Needs __@kp2b GAAP statements__ for a bank loan
-- @kp3 No stock issued, no __@kp3b dividends__
---- @cr
-# Pure cash basis shows __@ti2 $95,000__ of income
+- @d2 It began Year 2 with __@d2b $50,000__ in the bank
+- @d3 Its owners put in nothing, // and __@d3b took nothing out__
+--- @e
+# On the cash basis, it made __@e0 $100,000__
 table Kodiak Plumbing Co., Year 2 | Cash basis
-- @c1 Collected from customers | $480,000
-- @c2 Paid to parts suppliers | (210,000)
-- @c3 Paid wages, rent, and insurance | (135,000)
-- @c4 Bought a service van on July 1 | __@c4b=yellow (40,000)__
-- (total) @c5 Cash-basis net income | ((@c5b=black $95,000))
---- @ce
-# Ending cash-basis equity is __@ti5 $145,000__
-bridge h=390 $ min=0 max=165000
-- @ce1 (start) Opening // cash | 50,000
-- @ce2 Cash-basis // net income | __@ce2b +95,000__
-- @ce3 (total) Ending cash // and equity | ((@ce3b 145,000))
-text @ce4 Pure cash books record __@ce4b=yellow no other assets or liabilities__
---- @ta
-# Three noncash __@ti3 asset balances__ sit off the books
-table Kodiak Plumbing Co. | __@ta0 January 1__ | __@ta1 December 31__
-- @ta2 Accounts receivable | $30,000 | __@ta2b $48,000__
-- @ta3 Parts inventory | 40,000 | __@ta3b 55,000__
-- @ta4 Prepaid insurance | 9,000 | __@ta4b 5,000__
---- @tl
-# Three __@ti6 liability balances__ sit off the books, too
-table Kodiak Plumbing Co. | __@tl0 January 1__ | __@tl1 December 31__
-- @tl2 Unearned service revenue | $12,000 | __@tl2b $20,000__
-- @tl3 Accounts payable to suppliers | 22,000 | __@tl3b 34,000__
-- @tl4 Accrued wages payable | 11,000 | __@tl4b 17,000__
---- @mp
-# Four stops to __@ti4 complete statements__
-cards h=190
-- @m1 ![invoice] __@m1b Revenue__ ;; A/R & unearned
-- @m2 ![packages] __@m2b Cost of goods__ ;; A/P & inventory
-- @m3 ![van] __@m3b Expenses__ ;; Prepaids & van
-- @m4 ![ledger] __@m4b Equity__ ;; Dec. 31 balances
+- @e1 Collected from customers | $500,000
+- @e2 Paid to suppliers, for parts | (210,000)
+- @e3 Paid for wages and insurance | (150,000)
+- @e4 Paid for a van | __@e4b=yellow (40,000)__
+- (total) @e5 Cash-basis income | ((@e5b=black $100,000))
+--- @f
+# The cash leaves out __@f0 three things that it has__
+table Kodiak Plumbing Co. | January 1 | December 31
+- @f1 Accounts receivable | $30,000 | @f1b $50,000
+- @f2 Inventory of parts | 40,000 | @f2b 55,000
+- @f3 Prepaid insurance | 9,000 | @f3b 5,000
+--- @g
+# And it leaves out __@g0 three things that it owes__
+table Kodiak Plumbing Co. | January 1 | December 31
+- @g1 Accounts payable | $20,000 | @g1b $30,000
+- @g2 Wages payable | 10,000 | @g2b 16,000
+- @g3 Unearned revenue | 15,000 | @g3b 25,000
+text @g4 Each of the six balances __@g4b* fixes one number__
 ```
 
-Meet Kodiak Plumbing Company. It repairs home pipes, sells parts, and keeps [ti1] pure cash books. [kp1] It opened Year 2 with [kp1b] $50,000 in cash, [kp2] and now its lender wants full [kp2b] GAAP statements before approving a loan. [kp3] To keep the math clear, it issued no stock and paid no [kp3b] dividends all year. [cr] Here is its Year 2 cash log. [c1] Customers paid $480,000. [c2] Suppliers took $210,000, [c3] and wages, rent, and insurance took $135,000. [c4] On July 1, it spent [c4b] $40,000 on a service van and expensed it right away. [c5] That leaves cash income of [ti2] [c5b] $95,000. [ce] [ce1] Take the opening bank balance, [ce2] add [ce2b] that cash income, [ce3] and ending cash and cash equity are both [ti5] [ce3b] $145,000, [ce4] because pure cash books record [ce4b] no other assets or liabilities. [ta] Now pull three off-book [ti3] asset balances on [ta0] January 1 and [ta1] December 31. [ta2] Receivables grew by $18,000, ending at [ta2b] $48,000. [ta3] Parts inventory grew by $15,000, to [ta3b] $55,000. [ta4] Prepaid insurance fell by $4,000, to [ta4b] $5,000. [tl] Next, pull three off-book [ti6] liability balances from [tl0] January 1 to [tl1] December 31. [tl2] Unearned revenue grew by $8,000, to [tl2b] $20,000. [tl3] Payables rose by $12,000, to [tl3b] $34,000. [tl4] Wages payable rose by $6,000, to [tl4b] $17,000. [mp] We'll build [ti4] complete accrual statements in four clear stops: [m1] [m1b] revenue, [m2] [m2b] cost of goods sold, [m3] [m3b] expenses and the van, [m4] and [m4b] ending equity.
+Kodiak Plumbing [d1] fixes pipes, and [d1b] sells parts. [d0] It only writes down cash. [d2] It began Year 2 with [d2b] $50,000 in the bank. [d3] Its owners put in no money during the year, and [d3b] took none out. [e] Here's Year 2, on the cash basis. [e1] Customers paid $500,000. [e2] Suppliers got $210,000 for parts. [e3] Wages and insurance took $150,000. [e4] And it paid [e4b] $40,000 for a van, which the cash basis treats like any other payment. [e5] So its cash-basis income is [e0] [e5b] $100,000. [f] Now, what does that leave out? You need two lists, one from the first day of the year, and one from the last. [f0] Start with what the company has. [f1] Accounts receivable, which is what customers owe it, went from $30,000 [f1b] to $50,000. [f2] Its inventory of parts went from $40,000 [f2b] to $55,000. [f3] Prepaid insurance is insurance that it has paid for, but hasn't used yet. That went down, from $9,000 [f3b] to $5,000. [g] Then, list [g0] what it owes. [g1] Accounts payable, to its suppliers, went from $20,000 [g1b] to $30,000. [g2] Wages payable, to its people, went from $10,000 [g2b] to $16,000. [g3] And unearned revenue is money from customers for work that isn't done yet. It went from $15,000 [g3b] to $25,000. [g4] That's six balances, and each one [g4b] fixes one number.
 
-## Converting cash collected to revenue (revenue)
+## Fix the revenue (revenue)
 
 ```screen
-strip 1
-# Receivables rose, so __@ti1 add $18,000__
-[left 38]
+# Customers owe more, so __@h0 add $20,000__
+[left 36]
 image invoice 1:1 w=460
 [right]
-big Accounts receivable: // __@r1 $30,000 to $48,000__
 list plain
-- @r1a Customers owe __@r1b $18,000 more__ // on December 31
-- @r1c Earned this year, not collected: // __@r1d* add $18,000__
---- @ru
-# Unearned revenue rose, so __@ti4=yellow subtract $8,000__
-[left 38]
-image calendar 1:1 w=460
+- @h1 $30,000 was __@h1a for Year 1's work__: __@h1b=yellow take it off__
+- @h2 $50,000 is still owed for Year 2's: __@h2b add it__
+eq @h3 $50,000 | @h3+0.5 - $30,000 | @h4 = ((@h4+0.3 $20,000))
+--- @i
+# More was paid early, so __@i0=yellow take off $10,000__
+[left 36]
+image calendar 1:1 w=450
 [right]
-big Unearned service revenue: // __@r2 $12,000 to $20,000__
 list plain
-- @r2a More customers paid upfront // for __@r2b Year 3 service__
-- @r2c Collected, not yet earned: // __@r2d=yellow* subtract $8,000__
---- @rb
-strip done 1 @rv4 $490,000
-# Accrual revenue is __@ti2 $490,000__
-bridge h=410 $ min=440000 max=515000
-- @rv1 (start) Cash // collected | 480,000
-- @rv2 Receivables // rose | __@rv2b +18,000__
-- @rv3 Unearned // rose | __@rv3b=yellow -8,000__
-- @rv4 (total) Accrual // revenue | ((@rv4b 490,000))
---- @rf
-# Flip the sign if __@ti3 unearned revenue falls__
-table Unearned revenue | What happened | Revenue effect
-- @f1 Rose $12k to $20k | More advance deposits | __@f1b=yellow Subtract $8,000__
-- @f2 Fell $20k to $12k | __@f2a Earned prior deposits__ | __@f2b* Add $8,000__
-text @f3 Cash + End A/R - Beg A/R + __@f3b Beg unearned - End unearned__
+- @i1 $15,000 was for Year 2's work: __@i1b add it__
+- @i2 $25,000 is for Year 3's work: __@i2b=yellow take it off__
+eq @i3 $15,000 | @i3+0.5 - $25,000 | @i4 = ((@i4+0.3=black -$10,000))
+--- @j
+# Year 2's revenue is __@j0 $510,000__
+bridge h=400 $ min=460000 max=540000
+- @j1 (start) Collected | 500000
+- @j2 Customers // owe more | +20000
+- @j3 More was // paid early | -10000
+- @j4 (total) Revenue | ((@j4b 510000))
+
 ```
 
-Start with revenue. First, receivables rose from [r1] $30,000 to $48,000. [r1a] Customers owe Kodiak [r1b] $18,000 more at year-end than at the start. That means Kodiak finished work it hasn't collected yet, [r1c] so we [ti1] [r1d] add $18,000 to cash collected. [ru] Second, unearned service revenue rose from [r2] $12,000 to $20,000. [r2a] More clients paid upfront deposits for [r2b] Year 3 contracts. That cash came in before work was done, [r2c] so we [ti4] [r2d] subtract $8,000. [rb] On the bridge, [rv1] start with cash collected, [rv2] add [rv2b] $18,000 for receivables, [rv3] subtract [rv3b] $8,000 for unearned revenue, [rv4] and accrual revenue hits [ti2] [rv4b] $490,000. [rf] Test the reverse case: what if [ti3] unearned revenue falls? [f1] When it rises, you [f1b] subtract because cash came early. [f2] When it falls, Kodiak [f2a] earned prior deposits during Year 2, so you [f2b] add $8,000 instead. [f3] That is why the formula always adds [f3b] beginning unearned and subtracts ending unearned.
+Two balances fix the revenue. The first is accounts receivable. [h1] On January 1, customers owed $30,000 [h1a] for Year 1's work. They paid it in Year 2, but it isn't Year 2's revenue, [h1b] so take it off. [h2] On December 31, they still owed $50,000 for work that was done in Year 2. That is revenue, [h2b] so add it. [h3] Put the two together, [h4] and [h0] you add $20,000, which is how much the balance went up. [i] The second is unearned revenue. [i1] On January 1, customers had already paid $15,000 for work that was done in Year 2, [i1b] so add that. [i2] On December 31, they had paid $25,000 for work in Year 3, [i2b] so take that off. [i3] Together, [i4] [i0] you take off $10,000. [j] Now walk from the cash to the revenue. [j1] Customers paid $500,000. [j2] Add $20,000, because they owe more, [j3] and take off $10,000, because more was paid early. [j4] That makes [j0] [j4b] $510,000 of revenue.
 
-## Cost of goods sold in two steps (cogs)
+## What did the parts cost? (cogs)
 
 ```screen
-strip 2
-# Convert __@ti1 COGS__ in two steps
-cards h=220
-- @g1 ![hardware-shop] __@g1b Step 1: Purchases__ ;; Cash paid + payable // change
-- @g2 ![packages] __@g2b Step 2: COGS__ ;; Beginning inventory // + purchases - ending
-small @g0 COGS: cost of goods sold
---- @ap
-# Step 1: solve accounts payable for __@ti2 purchases__
-[left 56]
+# $210,000 is __@k0=yellow not the cost of goods sold__
+[left 38]
+image packages 1:1 w=460
+[right]
+big @k1 Cash paid to suppliers: $210,000
+list plain
+- @k2 But did it __@k2b pay__ for everything that it bought?
+- @k3 And did it __@k3b sell__ everything that it bought?
+--- @l
+# So there are __@l0 two steps__
+buckets h=210
+- @l1 ![bills] Step 1: purchases
+  - @l2 What did it __@l2b* buy__?
+  - @l3 Use accounts payable
+- @l4 ![packages] Step 2: cost of goods sold
+  - @l5 What did it __@l5b* sell__?
+  - @l6 Use inventory
+--- @m
+# Step 1: it bought __@m0 $220,000__ of parts
+[left 54]
 tacct Accounts payable
-- @ap1 right Beginning | 22,000
-- @ap2 left Cash paid | 210,000
-- @ap3 right __@ap3b* Purchases__ | __@ap3c 222,000__
-- @ap4 right (total) Ending | 34,000
+- @m1 left Cash paid | 210,000
+- @m2 right Jan. 1 | 20,000
+- @m7 right __@m7b* Purchases__ | 220,000
+- @m3 right (total) Dec. 31 | 30,000
 [right]
 table Work backward |
-- @ap5 Cash paid | $210,000
-- @ap6 Plus: end | 34,000
-- @ap7 Less: start | (22,000)
-- (total) @ap8 Purchases | ((@ap8b $222,000))
---- @in
-strip done 2 @in8 $207,000
-# Step 2: solve inventory for __@ti3 COGS__
-[left 56]
-tacct Parts inventory
-- @in1 left Beginning | 40,000
-- @in2 left Purchases | 222,000
-- @in3 right __@in3b* Sold__ | __@in3c 207,000__
-- @in4 left (total) Ending | 55,000
+- @m4 Cash paid | $210,000
+- @m5 Owed at the end | 30,000
+- @m6 Owed at the start | (20,000)
+- (total) @m7 Purchases | ((@m7+0.5 $220,000))
+--- @n
+# Step 2: it sold __@n0 $205,000__ of them
+[left 54]
+tacct Inventory
+- @n1 left Jan. 1 | 40,000
+- @n2 left Purchases | 220,000
+- @n6 right __@n6b* Sold__ | 205,000
+- @n4 left (total) Dec. 31 | 55,000
 [right]
-table Solve for COGS |
-- @in5 Beginning | $40,000
-- @in6 Plus: purchases | 222,000
-- @in7 Less: ending | (55,000)
-- (total) @in8 COGS | ((@in8b $207,000))
---- @cg
-# Why COGS is __@ti4 lower than cash paid__
-bridge h=410 $ min=190000 max=230000
-- @cg1 (start) Cash paid // suppliers | 210,000
-- @cg2 Payables // rose | __@cg2b +12,000__
-- @cg3 Inventory // rose | __@cg3b=yellow -15,000__
-- @cg4 (total) Accrual // COGS | ((@cg4b 207,000))
---- @it
-# Watch the __@ti5=yellow* inventory trap__ for COGS
-buckets h=200
-- @it1 ![packages] Inventory rises
-  - @it1a Goods stay on shelves
-  - @it1b __@it1c* Subtract__ from COGS
-- @it2 ![register] Inventory falls
-  - @it2a Sold prior-year stock
-  - @it2b __@it2c=yellow* Add__ to COGS
+table What is missing? |
+- @n3 Could be sold | $260,000
+- @n5 Still on the shelf | (55,000)
+- (total) @n6 Sold | ((@n6+0.5 $205,000))
+
 ```
 
-Next is [g0] cost of goods sold, or [ti1] COGS. A merchandiser converts cash paid to suppliers in two clean steps. [g1] [g1b] Step 1 adjusts cash paid for payables to find purchases. [g2] [g2b] Step 2 runs those purchases through inventory to find COGS. [ap] Draw the payable T account to solve for [ti2] purchases. [ap1] Payables began at $22,000 [ap4] and ended at $34,000. [ap2] Kodiak paid $210,000 in cash. [ap3] Work backward: [ap5] take cash paid, [ap6] add the ending balance, [ap7] and subtract the start. [ap8] [ap3b] [ap3c] Purchases were [ap8b] $222,000. [in] Drop purchases into inventory to solve for [ti3] COGS. [in1] Parts began at $40,000, [in2] grew by purchases, [in4] and ended at $55,000. [in5] [in6] Total parts available were $262,000. [in7] Subtract the ending stock, [in8] and [in3] [in3b] [in3c] COGS is [in8b] $207,000. [cg] Look why COGS ended up [ti4] lower than cash paid. [cg1] Cash paid was $210,000. [cg2] Higher payables meant unpaid purchases, adding [cg2b] $12,000. [cg3] Rising inventory meant extra parts stayed unsold, subtracting [cg3b] $15,000, [cg4] and landing at [cg4b] $207,000. [it] Keep [ti5] the inventory sign straight. [it1] When inventory rises, [it1a] parts sit unsold, so [it1b] [it1c] subtract the rise from COGS. [it2] When inventory falls, [it2a] you sold older stock, so [it2b] [it2c] add the drop to COGS.
+Next, the parts. [k1] The company paid its suppliers $210,000, [k0] but that isn't its cost of goods sold. [k2] It may not have [k2b] paid for everything that it bought, [k3] and it may not have [k3b] sold it all. [l] So there are [l0] two steps. [l1] Step one finds the purchases: [l2] what did it [l2b] buy? [l3] For that, use accounts payable. [l4] Step two finds the cost of goods sold: [l5] what did it [l5b] sell? [l6] For that, use inventory. [m] Here's accounts payable. [m1] The company paid $210,000. [m2] It owed $20,000 at the start, [m3] and $30,000 at the end. What's missing is what it bought, so work backward. [m4] Take the cash that it paid, [m5] add what it owed at the end, [m6] and take off what it owed at the start. [m7] So [m7b] purchases were [m0] $220,000. [n] Now take that to inventory. [n1] The year began with $40,000 of parts, [n2] and it bought $220,000 more. [n3] So it had $260,000 of parts that it could sell. [n4] On December 31, $55,000 of them [n5] were still on the shelf. [n6] The rest were [n6b] sold, [n0] and they cost $205,000.
 
-## Operating expenses and the service van (opex)
+## Insurance and wages (costs)
 
 ```screen
-strip 3
-# Prepaid insurance fell, so __@ti1 add $4,000__
-[left 38]
+# It used more insurance than __@p0 it bought__
+[left 36]
 image insurance 1:1 w=460
 [right]
-big @ox0 Prepaid insurance: // __@ox1 $9,000 to $5,000__
+big @p1 Prepaid insurance: $9,000, then __@p1b $5,000__
 list plain
-- @ox1a Used up coverage paid // in __@ox1b Year 1__
-- @ox1c More expense than cash paid: // __@ox1d* add $4,000__
---- @ow
-# Wages payable rose, so __@ti7 add $6,000__
-[left 38]
-image pay-stubs 1:1 w=460
+- @p2 It used __@p2b $4,000__ that was paid for in Year 1
+- @p3 So __@p3b* add $4,000__ to the expense
+--- @q
+# Some of the year's wages __@q0 are not paid yet__
+[left 36]
+image overtime 1:1 w=440
 [right]
-big Accrued wages payable: // __@ox2 $11,000 to $17,000__
+big @q1 Wages payable: $10,000, then __@q1b $16,000__
 list plain
-- @ox2a Staff worked in late December // for __@ox2b Year 3 paychecks__
-- @ox2c Expense incurred, not paid: // __@ox2d* add $6,000__
---- @ob
-# Accrual operating expenses are __@ti2 $145,000__
-bridge h=410 $ min=125000 max=155000
-- @ob1 (start) Cash // paid | 135,000
-- @ob2 Prepaid // fell | __@ob2b +4,000__
-- @ob3 Wages // rose | __@ob3b +6,000__
-- @ob4 (total) Accrual // op. exp. | ((@ob4b 145,000))
---- @vn
-# Pure cash basis __@ti3=yellow expensed the whole van__
+- @q2 Work from late December // is __@q2b paid in January__
+- @q3 So __@q3b* add $6,000__ to the expense
+--- @r
+# Together, the expense is __@r0 $160,000__
+table Wages and insurance | Amount
+- @r1 Paid in Year 2 | $150,000
+- @r2 Insurance, __@r2b paid for in Year 1__ | 4,000
+- @r3 Wages, __@r3b paid in Year 3__ | 6,000
+- (total) @r4 Year 2's expense | ((@r4b $160,000))
+```
+
+Next, the insurance. [p1] Prepaid insurance went from $9,000 [p1b] to $5,000. [p0] So in Year 2, the company used more insurance than it bought. [p2] The extra [p2b] $4,000 was paid for in Year 1, [p3] so [p3b] add it to the expense. [q] [q1] Wages payable went from $10,000 [q1b] to $16,000. [q2] Its people worked in late December, [q2b] but they get that pay in January. [q0] It's still a cost of Year 2, [q3] so [q3b] add the $6,000 increase, too. [r] [r1] Start with the $150,000 that was paid. [r2] Add $4,000 for insurance [r2b] that was paid for last year, [r3] and $6,000 for wages [r3b] that will be paid next year. [r4] The expense is [r0] [r4b] $160,000.
+
+## The new van (van)
+
+```screen
+# The van will work for __@s0 more than one year__
 [left 42]
-image van 4:3 w=500
+image van 4:3 w=540
 [right]
-big Bought on __@vn1 July 1, Year 2__
+big @s1 Bought on July 1, Year 2, for __@s1b $40,000__
 list plain
-- @vn2 Cost: __@vn2b $40,000__ cash
-- @vn3 Useful life: __@vn3b 5 years__, // straight-line, no salvage
-- @vn4 Year 2 use: __@vn4b* six months__
---- @vs
-# Accrual __@ti4 spreads the van__ across ten half-years
+- @s2 It should last __@s2b five years__
+- @s3 It has no __@s3b salvage value__
+- @s4 Year 2 used it for __@s4b* six months__
+--- @t
+# Year 2 pays for __@t0 one half year out of ten__
 blocks 10 ;; July 1, Year 2 | June 30, Year 7
-- @vs1 green 1
-eq @vs2 $40,000 ÷ 5 years × 6/12 | @vs3 = ((@vs3b **$4,000**))
-text @vs4 Remaining net asset on December 31: __@vs4b* $36,000__
---- @vj1
-# Entry 1: __@ti5 capitalize__ the service van
-journal July 1, Year 2
-- @ja Dr __@jab Service van__ | 40,000
-- @jb Cr Cash | 40,000
-text @jc Removes the cash expense and __@jcb* creates an asset__
---- @vj2
-strip done 3 @je $149,000
-# Entry 2: record __@ti6 six months of depreciation__
-journal December 31, Year 2
-- @jd Dr __@jdb Depreciation expense__ | 4,000
-- @je Cr Accumulated depreciation | 4,000
-text @jf Total operating and depreciation expenses: __@jfb* $149,000__
+- @t1 green 1
+eq @t2 $40,000 ÷ 5 years | @t3 × 6/12 | @t4 = ((@t4+0.3 $4,000))
+text @t5 The other $36,000 is __@t5b* still an asset__
+--- @u
+# Two entries __@u0 fix the records__
+journal The van is an asset, not an expense
+- @u1 Dr __@u1b Van__ | 40,000
+- @u2 Cr Expenses on the cash basis | 40,000
+journal And Year 2 used some of it
+- @u3 Dr __@u3b Depreciation expense__ | 4,000
+- @u4 Cr Accumulated depreciation | 4,000
 ```
 
-Now convert operating expenses. [ox0] First, prepaid insurance dropped from [ox1] $9,000 to $5,000. [ox1a] Kodiak used coverage paid back in [ox1b] Year 1, [ox1c] so expense beat cash paid: [ti1] [ox1d] add $4,000. [ow] Second, wages payable rose from [ox2] $11,000 to $17,000. [ox2a] Staff worked in late December for [ox2b] Year 3 paychecks, [ox2c] so Year 2 owed more than it paid: [ti7] [ox2d] add $6,000. [ob] On the bridge, [ob1] start at cash paid, [ob2] add [ob2b] $4,000 for prepaids, [ob3] add [ob3b] $6,000 for wages, [ob4] and accrual operating expenses reach [ti2] [ob4b] $145,000. [vn] Next comes the service van. Cash basis [ti3] expensed the entire check on [vn1] July 1. [vn2] It cost [vn2b] $40,000, [vn3] lasts [vn3b] five years straight-line with no salvage, [vn4] and ran for [vn4b] six months of Year 2. [vs] Accrual [ti4] spreads that cost across ten half-years. [vs1] Year 2 gets one slice: [vs2] $40,000 divided by five times six twelfths [vs3] equals [vs3b] $4,000. [vs4] The remaining [vs4b] $36,000 stays as an asset. [vj1] Two entries fix it. On July 1, [ti5] capitalize the purchase: [ja] debit [jab] service van [jb] and credit cash, [jc] turning the expense into [jcb] an asset. [vj2] On December 31, record [ti6] six months of depreciation: [jd] debit [jdb] depreciation expense for $4,000 [je] and credit accumulated depreciation. [jf] Total operating and depreciation expenses are [jfb] $149,000.
+Now the van. [s1] The cash basis made it an expense on July 1, all [s1b] $40,000 of it. But [s0] it will work for more than one year. [s2] It should last [s2b] five, [s3] and after that it's worth nothing, so there's no [s3b] salvage value. [s4] In Year 2, it only worked for [s4b] six months. [t] So think of five years as ten half years. [t1] Year 2 gets [t0] one of them. [t2] On the straight-line method, take $40,000 over five years, [t3] for six months, [t4] and that's $4,000 of depreciation. [t5] The other $36,000 is [t5b] still an asset on December 31. [u] It takes [u0] two entries to fix the records. [u1] First, debit [u1b] the van for $40,000, [u2] and credit the expenses, because a van is an asset. [u3] Then debit [u3b] depreciation expense for $4,000, [u4] and credit accumulated depreciation.
 
-## One-step bridge to accrual net income (income)
+## The income statement, and a check (income)
 
 ```screen
-strip 4
-# Apply each change __@ti1 once to cash income__
-table Change during Year 2 | __@ru0 Increase__ | __@ru1 Decrease__
-- @ru2 Assets: A/R, inventory, prepaids | __@ru2b* Add__ | __@ru2c Subtract__
-- @ru3 Liabilities: A/P, wages, unearned | __@ru3b=yellow* Subtract__ | __@ru3c Add__
-text @ru4 From pure cash, __@ru4b add back equipment__ and __@ru4c subtract depreciation__
---- @nb
-# Every adjustment lands on __@ti2 $134,000__
-bridge h=410 $ min=80000 max=150000
-- @nb0 (start) Cash // income | 95,000
-- @nb1 A/R // up | +18,000
-- @nb2 Unearned // up | -8,000
-- @nb3 Inv. // up | +15,000
-- @nb4 A/P // up | -12,000
-- @nb5 Prepaid // down | -4,000
-- @nb6 Wages // up | -6,000
-- @nb7 Van, // net | __@nb7b +36,000__
-- @nb8 (total) Accrual // income | ((@nb8b 134,000))
---- @is
-# The line-by-line statement __@ti3 agrees exactly__
-statement Kodiak Plumbing Co. ;; Year 2 Accrual Income Statement | Amount
-- @is1 Service and parts revenue | $490,000
-- @is2 Cost of goods sold (COGS) | (207,000)
-- (total) @is3 Gross profit | 283,000
-- @is4 Operating expenses | (145,000)
-- @is5 Depreciation expense | (4,000)
-- (double) @is6 __@is6b=arrow Net income__ | ((@is6c $134,000))
---- @mc
-# What if Kodiak Plumbing Co. used __@ti4 modified cash__?
-columns h=370 $ lines=1
-- (legend) green Year 2 net income
-- @mc1 Pure cash basis | ((@mc1b=black $95,000))
-- @mc2 Modified cash (van capitalized) | ((@mc2b=black $131,000))
-- @mc3 Full accrual basis | ((@mc3b $134,000))
-text @mc4 If the van is already capitalized, __@mc4b=yellow* do not add it back again__
+# Here is the same year, __@v0 counted both ways__
+table Kodiak Plumbing Co., Year 2 | Cash basis | Accrual basis
+- @v1 Revenue | $500,000 | __@v1b $510,000__
+- @v2 Cost of goods sold | (210,000) | __@v2b (205,000)__
+- @v3 Wages and insurance | (150,000) | __@v3b (160,000)__
+- @v4 The van | (40,000) | __@v4b (4,000)__
+- (double) @v5 Net income | $100,000 | ((@v5b $141,000))
+--- @w
+# There is __@w0 a shorter way__, too
+table For net income | It goes up | It goes down
+- @w1 An asset, such as receivables | __@w1b Add__ | @w1c Subtract
+- @w2 A liability, such as wages payable | __@w2b=yellow Subtract__ | @w2c Add
+text @w3 Use it alone when you need __@w3b* only net income__, or to check
+--- @x
+# Six balances and a van lead __@x0 to the same number__
+bridge h=420 $ min=80000 max=155000
+- @x1 (start) Cash // income | 100000
+- @x2 Receiv- // ables | +20000
+- @x3 Inven- // tory | +15000
+- @x4 Prepaid | -4000
+- @x5 Accounts // payable | -10000
+- @x6 Wages // payable | -6000
+- @x7 Un- // earned | -10000
+- @x8 The // van | +36000
+- @x9 (total) Net // income | 141000
 ```
 
-When a question asks only for accrual net income, apply each balance change [ti1] once to cash income. [ru2] For noncash assets, an [ru0] increase [ru2b] adds and a [ru1] decrease [ru2c] subtracts. [ru3] For liabilities, an increase [ru3b] subtracts and a decrease [ru3c] adds. [ru4] From pure cash basis, also [ru4b] add back expensed equipment and [ru4c] subtract depreciation. [nb] Watch every line move. [nb0] Start at $95,000. [nb1] Add receivables, [nb2] subtract unearned revenue, [nb3] add inventory, [nb4] subtract payables, [nb5] subtract the prepaid drop, [nb6] and subtract higher wages. [nb7] Add back the van net of depreciation, [nb7b] plus $36,000, [nb8] and accrual income hits [ti2] [nb8b] $134,000. [is] Check the full statement. [is1] Revenue [is2] minus COGS [is3] gives $283,000 gross profit. [is4] Subtract operating expenses [is5] and depreciation, [is6] and [is6b] net income is [is6c] $134,000. [ti3] Both routes match. [mc] Watch one twist: what if the company kept [ti4] modified cash books? [mc1] Pure cash showed [mc1b] $95,000. [mc2] If modified cash already capitalized the van, it starts at [mc2b] $131,000, [mc3] just $3,000 shy of [mc3b] $134,000. [mc4] Always read the starting basis first, and [mc4b] never add equipment back twice.
+Now you can write [v0] the income statement. [v1] Revenue is [v1b] $510,000. [v2] The cost of goods sold is [v2b] $205,000. [v3] Wages and insurance are [v3b] $160,000. [v4] For the van, it's only [v4b] $4,000. [v5] So net income is [v5b] $141,000, and not $100,000. [w] There's [w0] a shorter way to get there. Start with the cash income, and use each change once. [w1] If an asset went up, [w1b] add the change, [w1c] and if it went down, subtract. [w2] If a liability went up, [w2b] subtract, [w2c] and if it went down, add. [w3] That's enough when you need [w3b] only net income, and here, it's a check. [x] [x1] Start with $100,000. [x2] Add $20,000 for receivables, [x3] and $15,000 for inventory. [x4] Take off $4,000 for prepaid insurance. [x5] The three liabilities went up, so take off $10,000, [x6] $6,000, [x7] and $10,000. [x8] For the van, add back its price, and take off the depreciation. That's plus $36,000. [x9] And you come [x0] to the same number, $141,000.
 
-## Converting equity with ending balances (equity)
+## The balance sheet (equity)
 
 ```screen
-# Income uses __@ti1 changes__; equity uses __@ti2 ending balances__
-timeline 0..12 pad=0
-- @tm0 year green 0..12 Year 2
-- @tm1 span gray 0..12 __@tm1b* Net income: changes during Year 2__
-- @tm2 0 January 1
-- @tm3 12 December 31 ;; __@tm3b* Equity: December 31 // ending balances__
---- @eq
-# Build December 31 equity __@ti3 from ending balances__
-table Kodiak Plumbing Co., Dec. 31, Year 2 | Amount
-- @eq1 Cash-basis equity (ending cash) | $145,000
-- @eq2 Plus: A/R, inventory, and prepaids | __@eq2b 108,000__
-- @eq3 Plus: service van, net | __@eq3b 36,000__
-- @eq4 Less: A/P, wages, and unearned | __@eq4b=yellow (71,000)__
-- (total) @eq5 __@eq5b=arrow Accrual equity__ | ((@eq5c $218,000))
---- @tr
-# The trap: __@ti4=yellow* using changes on equity__
-columns h=370 $ lines=1
-- (legend) green December 31, Year 2 equity
-- @tr1 Wrong: $145,000 + $39,000 change | ((@tr1b=black $184,000))
-- @tr2 Right: using ending balances | ((@tr2b $218,000))
-text @tr3 Using Year 2's change misses __@tr3b=yellow* $34,000__ from Year 1
---- @pf
-# Proof: tie beginning equity __@ti5 to ending equity__
-bridge h=410 $ min=40000 max=235000
-- @pf1 (start) Cash eq., // Jan. 1 | 50,000
-- @pf2 Jan. 1 // assets | +79,000
-- @pf3 Jan. 1 // liab. | -45,000
-- @pf4 Accrual // net inc. | __@pf4b +134,000__
-- @pf5 (total) Accrual eq., // Dec. 31 | ((@pf5b 218,000))
-text @pf6 Beginning accrual equity was __@pf6b* $84,000__
---- @bs
-strip done 4 @bs8 $218,000
-# The accrual __@ti6 balance sheet__ ties at $289,000
-statement Kodiak Plumbing Co., Dec. 31, Year 2 | Amount
-- @bs1 Cash | $145,000
-- @bs2 A/R, inventory, and prepaids | 108,000
-- @bs3 Service van, net | 36,000
-- (total) @bs4 __@bs4b Total assets__ | $289,000
-- @bs5 A/P, wages, and unearned | $71,000
-- @bs6 __@bs6b* Stockholders' equity__ | 218,000
-- (double) @bs7 Total liabilities and equity | ((@bs8 $289,000))
+# Income uses changes. Equity uses __@y0 the last day__
+timeline 0..12 pad=140
+- @y1 span gray 0..12 Net income: __@y1b how the balances changed__
+- 0 January 1
+- @y2 12 December 31 ;; __@y2b* Equity: the balances // on this day__
+--- @z
+# On December 31, the owners have __@z0 $225,000__
+statement Kodiak Plumbing Co. ;; Balance Sheet, December 31, Year 2 | Amount
+- @z1 Cash, $50,000 + __@z1b $100,000__ | __@z1c $150,000__
+- @z2 Receivables, inventory, and prepaid insurance | 110,000
+- @z3 Van, less depreciation | 36,000
+- (double) @z4 Total assets | $296,000
+- @z5 Payables and unearned revenue | $71,000
+- @z6 __@z6b=arrow Equity__ | ((@z6c 225,000))
+- (double) @z7 Total liabilities and equity | $296,000
+--- @aa
+# What if you use __@aa0=yellow the changes__ for equity?
+columns h=360 $ max=240000
+- @aa1 $150,000 of cash, // plus the $41,000 change | ((@aa1b=black 191000))
+- @aa2 green The balances // on the last day | ((@aa2b=black 225000))
+text @aa3 The $34,000 gap was __@aa3b* there on January 1__
+--- @bb
+# The first day __@bb0 proves it__
+bridge h=400 $ min=0 max=260000
+- @bb1 (start) Cash, // January 1 | 50000
+- @bb2 Other assets, // January 1 | +79000
+- @bb3 Liabilities, // January 1 | -45000
+- @bb4 Net income, // Year 2 | +141000
+- @bb5 (total) Equity, // December 31 | ((@bb5b 225000))
+text @bb6 On January 1, equity was __@bb6b* $84,000__, not $50,000
 ```
 
-Now turn to equity. [tm0] Net income covers the year, so [tm1] convert it with [ti1] [tm1b] changes. [tm2] [tm3] Equity is a snapshot on December 31 carrying every prior year forward, so convert it with [ti2] [tm3b] ending balances. [eq] Build [ti3] December 31 accrual equity. [eq1] Start with ending cash equity of $145,000. [eq2] Add ending receivables, inventory, and prepaids, [eq2b] $108,000. [eq3] Add the net van, [eq3b] $36,000. [eq4] Subtract all three ending liabilities, [eq4b] $71,000. [eq5] [eq5b] Accrual equity is [eq5c] $218,000. [tr] Watch [ti4] the equity trap. [tr1] Accrual income beat cash income by $39,000. Adding just that change to ending cash equity gives [tr1b] $184,000, [tr2] far below [tr2b] $218,000. [tr3] Why? Year 2's change forgets [tr3b] $34,000 already carried in from Year 1. [pf] Let's [ti5] prove it from January 1. [pf1] Opening cash equity was $50,000. [pf2] Add January 1 noncash assets [pf3] and subtract January 1 liabilities. [pf6] Opening accrual equity was [pf6b] $84,000, already $34,000 above cash. [pf4] Add accrual net income of [pf4b] $134,000, [pf5] and you land right on [pf5b] $218,000. [bs] Now the finished [ti6] balance sheet ties out cleanly. [bs1] Cash, [bs2] other current assets, [bs3] and the net van [bs4] give [bs4b] $289,000 in assets. [bs5] Liabilities are $71,000, [bs6] [bs6b] equity is $218,000, [bs7] and both sides tie at [bs8] $289,000.
+Next, the balance sheet. [y1] Net income is about the whole year, so it used [y1b] how the balances changed. [y2] But equity is about one day. So [y0] use [y2b] the balances on that day, all of them. [z] [z1] The company began with $50,000 in cash, [z1b] and that went up by $100,000, [z1c] so it has $150,000. [z2] Receivables, inventory, and prepaid insurance come to $110,000. [z3] The van, less its depreciation, is $36,000. [z4] That's $296,000 of assets. [z5] Take off the three liabilities, $71,000. [z6] What's left is [z6b] the owners' equity, [z0] [z6c] $225,000, [z7] and the two sides agree. [aa] Here's a common mistake. [aa1] You take the $150,000 of cash, and add only [aa0] the change for Year 2, $41,000. That gives you [aa1b] $191,000, [aa2] and not [aa2b] $225,000. [aa3] Why is it $34,000 short? Because the cash records were already missing that much [aa3b] on January 1. [bb] You can prove it from [bb0] the first day. [bb1] The company had $50,000 of cash, [bb2] and $79,000 of other assets, [bb3] and it owed $45,000. [bb6] So its equity was already [bb6b] $84,000. [bb4] Add net income of $141,000, [bb5] and you're at [bb5b] $225,000.
 
-## The whole conversion on one screen (recap)
+## The cash flows (flows)
 
 ```screen
-strip off
-# Cash to accrual, __@ti1 every account at once__
+# The cash records give you __@cc0 most of this one__
+statement Kodiak Plumbing Co. ;; Statement of Cash Flows, Year 2 | Amount
+- @cc1 From customers | $500,000
+- @cc2 To suppliers, and for wages and insurance | (360,000)
+- (total) @cc3 __@cc3b* Operating activities__ | ((@cc3c 140,000))
+- @cc4 __@cc4b* Investing activities__: the van | (40,000)
+- (total) @cc5 Increase in cash | 100,000
+- @cc6 Cash, January 1 | 50,000
+- (double) @cc7 Cash, December 31 | ((@cc7b=black $150,000))
+--- @dd
+# The same changes go back __@dd0 from income to cash__
+table Operating activities, the other way | Amount
+- @dd1 Net income | $141,000
+- @dd2 Depreciation, which used no cash | 4,000
+- @dd3 Three assets, which went up by $31,000 | __@dd3b=yellow (31,000)__
+- @dd4 Three liabilities, which went up by $26,000 | __@dd4b 26,000__
+- (double) @dd5 Cash from operating activities | ((@dd5b $140,000))
+```
+
+GAAP needs a statement of cash flows, too, and [cc0] the cash records give you most of it. [cc1] Customers paid $500,000. [cc2] Suppliers, wages, and insurance took $360,000. [cc3] So [cc3b] operating activities brought in [cc3c] $140,000. [cc4] The van goes under [cc4b] investing activities, $40,000. [cc5] Cash went up by $100,000, [cc6] from $50,000 [cc7] to [cc7b] $150,000. [dd] You can also get there from net income. [dd0] Use the same changes, with the signs turned around. [dd1] Start with $141,000. [dd2] Add back $4,000 of depreciation, because it used no cash. [dd3] The three assets went up by $31,000, [dd3b] so subtract that. [dd4] The three liabilities went up by $26,000, [dd4b] so add it. [dd5] And there's the same [dd5b] $140,000.
+
+## When the books are only partly cash (already)
+
+```screen
+# Some things may __@ee0 already be fixed__
+[left 42]
+image van 4:3 w=520
+[right]
+big @ee1 The __@ee1b* modified cash basis__
+list plain
+- @ee2 The van may already be __@ee2b an asset__
+- @ee3 Then the books show __@ee3b $136,000__
+- @ee4 Fix the six balances, __@ee4b=yellow but not the van__
+eq @ee5 $136,000 | @ee5+0.6 + $5,000 | @ee6 = ((@ee6+0.3 $141,000))
+--- @ff
+# It may be the same with __@ff0 the parts__
+[left 38]
+image packages 1:1 w=450
+[right]
+big @ff1 Some books wait until __@ff1b parts are sold__
+list plain
+- @ff2 Then the cost of goods sold __@ff2b is right__
+- @ff3 Leave __@ff3b* inventory and payables__ alone
+```
+
+What if the books aren't pure cash? [ee1] On [ee1b] the modified cash basis, a company has [ee0] already fixed some things. [ee2] Say that the van is already [ee2b] an asset, with its depreciation. [ee3] Then the income that you start with is [ee3b] $136,000. [ee4] So fix the six balances, [ee4b] but not the van, or you'd count it twice. [ee5] The six balances add $5,000, [ee6] and that's $141,000 again. [ff] It's the same with [ff0] the parts. [ff1] Some books wait to count their cost until [ff1b] the parts are sold. [ff2] Then the cost of goods sold [ff2b] is already right, [ff3] so leave [ff3b] inventory and accounts payable alone.
+
+## The whole thing on one screen (recap)
+
+```screen
+# From cash to accrual, __@rt one line at a time__
 recap
-- @rc1 :receipt: Revenue | @rc1b Cash + A/R rise - __@z1* unearned rise__
-- @rc2 :package: COGS | @rc2b Payables give purchases; __@z2* inventory gives COGS__
-- @rc3 :clock: Op. expenses | @rc3b Cash + payable rise + __@z3* prepaid drop__
-- @rc4 :truck: Equipment | @rc4b Capitalize cost, deduct __@z4* depreciation__
-- @rc5 :trending-up: Net income | @rc5b Apply __@z5* each balance's change__ once
-- @rc6 :scale: Ending equity | @rc6b Always use __@z6* December 31 balances__
+- @r1 :receipt: Revenue | @r1b Receivables up, add. __@r1c* Unearned up, subtract__
+- @r2 :package: Cost of goods sold | @r2b Find the purchases, __@r2c* then what was sold__
+- @r3 :clock: Other expenses | @r3b Add __@r3c* what is owed, and what was used up__
+- @r4 :truck: A van | @r4b An asset, with __@r4c* depreciation__
+- @r5 :trending-up: Net income | @r5b Use __@r5c* how each balance changed__
+- @r6 :scale: Equity | @r6b Use __@r6c* the balances on the last day__
 ```
 
-Here is the whole conversion, [ti1] every account at once. [rc1] For revenue, [rc1b] add rising receivables and subtract [z1] rising unearned revenue. [rc2] For COGS, [rc2b] payables solve purchases and [z2] inventory solves COGS. [rc3] For operating expenses, [rc3b] add rising payables and [z3] falling prepaids. [rc4] For equipment bought with cash, [rc4b] capitalize the asset and deduct [z4] depreciation. [rc5] For net income in one step, [rc5b] apply [z5] each balance's change once. [rc6] And for year-end equity, [rc6b] always use [z6] December 31 ending balances.
+Here it is, [rt] one line at a time. [r1] For revenue, [r1b] add if receivables went up, and [r1c] subtract if unearned revenue did. [r2] For the cost of goods sold, [r2b] find the purchases first, [r2c] and then what was sold. [r3] For other expenses, [r3b] add [r3c] what's owed, and what was used up. [r4] A van is [r4b] an asset, with [r4c] depreciation. [r5] For net income, [r5b] use [r5c] how each balance changed. [r6] And for equity, [r6b] use [r6c] the balances on the last day.
 
 ## Where to go next (outro)
 
-[links] Check whether the question asks for a year's income or year-end equity, and you'll pick changes or ending balances right every time. [next] Next, we'll keep one set of books on two different frameworks and prepare complete income tax basis statements, with the right titles.
+[links] So first ask what you need, a year's income or one day's equity, and you'll know which numbers to use. [next] In the next video, a company skips GAAP, and prepares its statements the way that it files its tax return.

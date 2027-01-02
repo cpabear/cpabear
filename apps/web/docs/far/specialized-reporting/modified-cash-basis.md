@@ -250,6 +250,21 @@ $$
 
 The signs are easy to rebuild. An increase in receivables means revenue was earned but not yet collected, so it is added. An increase in unearned revenue means cash was collected but not yet earned, so it is subtracted. Expenses work the same way with payables and prepaids.
 
+You can also do without the formulas. Draw a T-account for the balance, fill in the three amounts you know, and solve for the one that is missing. Suppose Cub Entertainment's receivables rose from \$40,000 to \$60,000 in a year when it collected \$250,000 from customers. What it billed makes receivables go up, and what it collected makes them go down, so \$40,000 + revenue - \$250,000 = \$60,000, and its revenue was \$270,000.
+
+```drawing
+id: FIG-FAR-01704
+# The missing amount is the revenue
+text: A T account for Cub's accounts receivable. It begins at $40,000, goes down by the $250,000 of cash collected, and ends at $60,000. So the amount that made it go up, the revenue, is $270,000.
+tacct Accounts receivable
+- left Beginning | 40,000
+- left __Revenue__ | 270,000
+- right Cash collected | 250,000
+- left (total) Ending | 60,000
+```
+
+The same account answers the opposite question, too: if you know that revenue was \$270,000, the missing amount is the cash, \$250,000.
+
 Continuing the Kodiak Partners example, assume these balances:
 
 | Account | Beginning | Ending |
@@ -528,6 +543,19 @@ timeline 0..12 pad=140
 - 12 December 31 ;; Equity: the // ending balances
 ```
 
+A common mistake is to convert equity with the year's changes. For Kodiak, that would be \$104,000 + \$10,000 + \$3,000 - \$2,000 - \$1,000 - \$1,500 = \$112,500, which is \$6,000 too low. The missing \$6,000 was there before the year began: on January 1, accrual capital was already \$26,000, and modified cash basis capital was \$20,000.
+
+```drawing
+id: FIG-FAR-01705
+# The year's changes miss what was there on January 1
+text: A bar. Accrual capital on December 31 is $14,500 higher than modified cash basis capital. $6,000 of that was already there on January 1, and $8,500 is from the year's changes.
+stack max=14500 Capital on December 31: $14,500 higher on the accrual basis
+- green 6000 $6,000 ;; __Already there__ // on January 1
+- gray 8500 $8,500 ;; From the year's changes
+```
+
+The same changes also lead the other way, from accrual net income back to cash. That is the reconciliation that a statement of cash flows needs for operating activities, and every sign turns around: add depreciation, subtract the increase in an asset, and add the increase in a liability. For Kodiak, \$92,500 + \$6,000 of depreciation - \$10,000 for receivables - \$3,000 for unearned fees + \$2,000 for salaries payable + \$1,000 for prepaid rent + \$1,500 for interest payable = \$90,000. That is the \$240,000 collected from clients less the \$150,000 paid for salaries and rent.
+
 <MultipleChoice id="MCQ-FAR-00807">
 
 Grizzly Inc. keeps its books on the cash basis and reported cash-basis net income of \$150,000 for Year 2. It bought no equipment in Year 2, and its depreciation on the accrual basis would be \$12,000. Its balances were:
@@ -637,6 +665,22 @@ Panda Industries files its tax return on the accrual method and prepares income 
 | **Excess of revenues over expenses before income taxes (income tax basis)** | **\$277,000** |
 
 The income statement equivalent would be titled "Statement of Revenues and Expenses (Income Tax Basis)," and the notes would describe the income tax basis and how it differs from GAAP.
+
+Tax depreciation also changes what the company's assets look like. Suppose Grizzly Dental Inc. opens on January 1 and buys \$100,000 of dental equipment that should last ten years. Under GAAP, straight-line depreciation takes \$10,000 in Year 1 and leaves an asset of \$90,000. MACRS takes 20% of the cost in the first year for equipment like this, or \$20,000, and leaves \$80,000. If the tax return deducts the whole cost in Year 1 as bonus depreciation, the income tax basis statements report the equipment at \$0, even though the company still uses it every day. Whatever the return deducts, the statements use the same amount.
+
+```drawing
+id: FIG-FAR-01706
+# The return decides what is left of the asset
+text: Three bars of $100,000 of dental equipment after Year 1. Under GAAP, $10,000 is used up and $90,000 is left. With MACRS, $20,000 is used up and $80,000 is left. With bonus depreciation, all $100,000 is used up and nothing is left.
+stack max=100 GAAP, over ten years
+- gray 10 $10,000 ;; Used up
+- green 90 $90,000 ;; Still an asset
+stack max=100 Income tax basis, with MACRS
+- gray 20 $20,000 ;; Used up
+- green 80 $80,000 ;; Still an asset
+stack max=100 Income tax basis, with bonus depreciation
+- gray 100 $100,000 ;; All used up: __the asset is $0__
+```
 
 <MultipleChoice id="MCQ-FAR-00809">
 
