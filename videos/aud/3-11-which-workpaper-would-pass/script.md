@@ -8,313 +8,291 @@ spoken: shine
 links: Engagement Documentation: the chapter, practice questions, and a simulation
 ---
 
-## Four workpapers on the desk (hook)
+## Four pages on the desk (hook)
 
 ```screen
-# Four workpapers wait for __@ti1 review notes__
+# Auditors __@a1 write everything down__
+[left 38]
+image ledger 1:1 w=460
+[right]
+big @a2 Each page is called __@a2b a workpaper__
+list plain
+- @a3 All of them together are the __@a3b* audit documentation__
+- @a4 If a test is not on a page, // __@a4b=yellow nobody can see that we did it__
+--- @rv
+# Before the report goes out, __@rv1 somebody reviews them__
 [left 38]
 image workpaper-review-notes 1:1 w=480
 [right]
-big Engagement documentation
 list plain
-- @if "If it is not documented, // __@if1* it was not done__"
-- @fo Four workpapers from // __@fo1 Kodiak Builders Corp.__, Year 1
-- @go Which ones __@go1 pass__ and // which __@go2=yellow go back__?
---- @exp
-# The test: __@ti2 the experienced auditor__ standard
-[left 38]
-image audit 1:1 w=480
-[right]
-big @ex0 An auditor with __@ex1* no prior connection__
-list numbers
-- @ex2 __@ex2b Nature, timing, and extent__ // of procedures
-- @ex3 __@ex3b Results__ and __@ex3c evidence__ obtained
-- @ex4 __@ex4b Significant findings__ and __@ex4c judgments__
-small Under AICPA (American Institute of CPAs) GAAS (generally accepted auditing standards)
---- @or
-# Can staff just __@ti3=yellow explain it out loud__?
-[left 38]
-image review-talk 1:1 w=480
-[right]
-list
-- (v@o1) @o1 Oral explanations can __@o1b clarify__ // what is already in the file
-- (x@o2) @o2 They can __@o2b=yellow* never support__ // work that is missing
---- @rd
-# Three outside readers __@ti4 open the file__
-cards h=200
-- @u1 ![checklist] Reviewers ;; __@u1b Before the report__ goes out
-- @u2 ![client-visit] Next year's team ;; To __@u2b plan__ next year's audit
-- @u3 ![magnifier] Inspectors ;; __@u3b Years later__, in peer review
+- @b1 Some pages __@b1b pass__
+- @b2 Some go back, __@b2b=yellow with a note__
+- @b3 Four pages are waiting, and // __@b3b* you are the reviewer__
 ```
 
-Auditors live by a blunt saying: [if] if it is not documented, [if1] it was not done. [fo] Today, four workpapers from our Year 1 audit of [fo1] Kodiak Builders Corp. sit on the manager's desk waiting for [ti1] review notes. [go] We are going to read all four and see which ones [go1] pass review and which ones [go2] go back with green flags on them. [exp] One benchmark rules every page: [ti2] the experienced auditor standard under AICPA GAAS. [ex0] Could an experienced auditor with [ex1] no previous connection to this audit open the file and understand three things? [ex2] First, the [ex2b] nature, timing, and extent of the procedures performed. [ex3] Second, the [ex3b] results and the [ex3c] evidence obtained. [ex4] Third, the [ex4b] significant findings, conclusions, and [ex4c] professional judgments made. [or] What if a staff accountant says, "I can just [ti3] explain it out loud if anybody asks"? [o1] Oral explanations can only [o1b] clarify what the file already shows. [o2] On their own, they can [o2b] never support undocumented work. [rd] Remember who [ti4] opens the file: [u1] internal reviewers [u1b] before the report goes out, [u2] next year's engagement team to [u2b] plan next year's audit, [u3] and peer reviewers or inspectors [u3b] years later when nobody remembers the job. [title] In this video, we'll inspect [wp1] workpaper one, [wp2] workpaper two, [wp3] workpaper three, and [wp4] workpaper four. Then we'll check [files] the two files, [owner] ownership and confidentiality, and [pcaob] deadlines for public companies.
+Auditors [a1] write everything down. What they tested, what they found, and what they decided. [a2] Each page is called [a2b] a workpaper, [a3] and all of them together are called the [a3b] audit documentation. [a4] If a test isn't on a page, [a4b] nobody can see that you did it. [rv] So before the report goes out, [rv1] somebody reviews the pages. [b1] Some of them [b1b] pass. [b2] And some go back [b2b] with a note. [b3] Today, four pages are waiting on the desk, and [b3b] you're the reviewer. [title] In this video, we start with [test] the one test that every page has to pass. Then we read the four: [sales] a test of sales, [loss] an estimate, [repairs] a page that leaves something out, [alone] and a very thin one. After that, we see [files] which file a page belongs in, [whose] who's allowed to look at it, and [lock] when the file closes.
 
-## Workpaper 1: sales cutoff (wp1)
+## One test for every page (test)
 
 ```screen
-# Workpaper 1: __@ti1 sales cutoff__ at year-end
+# Think of __@c1 a stranger__ who opens the file
+[left 38]
+image old-folder 1:1 w=480
+[right]
+big @c2 __@c2b An experienced auditor__ // who never worked on this job
+list plain
+- @c3 It could be an inspector, __@c3b two years from now__
+- @c4 You are not there __@c4b=yellow to explain__
+--- @th
+# The page alone has to __@th1 tell them three things__
+cards h=240
+- @d1 ![checklist] __@d1+0.3 What we did__ ;; What kind of test, // __@d1b when, and how much__
+- @d2 ![magnifier] __@d2+0.3 What we found__ ;; The results, and // __@d2b the evidence__
+- @d3 ![scale] __@d3+0.3 What we decided__ ;; The conclusion, and // __@d3b* the reasons for it__
+--- @ou
+# "I can just tell you" __@ou1=yellow is not enough__
+[left 38]
+image explains-books 1:1 w=480
+[right]
+list plain
+- @e1 Talking can __@e1b make a page clearer__
+- @e2 It can't __@e2b=yellow replace the page__
+- @e3 For a public company, we have to // __@e3b* prove that we did it__
+```
+
+Here's the test. Think of [c1] a stranger who opens the file. [c2] Not just anybody. It's [c2b] an experienced auditor, but one who never worked on this job. [c3] It could be an inspector, [c3b] two years from now. [c4] And you're not there [c4b] to explain. [th] The page alone has to [th1] tell that person three things. [d1] First, what you did. That means what kind of test it was, [d1b] when you did it, and how much you tested. You'll see that as the nature, timing, and extent. [d2] Second, what you found, with [d2b] the evidence. [d3] And third, what you decided, [d3b] with your reasons. [ou] What if somebody on the team says, "I can just tell you"? [ou1] It's not enough. [e1] Talking can [e1b] make a page clearer. [e2] But it can't [e2b] replace the page. [e3] And in the audit of a public company, if a test isn't written down, you have to [e3b] prove that you did it, with something better than your memory.
+
+## Page 1: a test of sales (sales)
+
+```screen
+# Kodiak Builders Corp. __@f1 sells small cabins__
+[left 38]
+image builder 1:1 w=480
+[right]
+big @f2 Did each sale go __@f2b in the right year__?
+list plain
+- @f3 That is called __@f3b* a cutoff test__
+- @f4 We compare the sales with __@f4b the delivery papers__
+--- @p1
+# Here is __@p1a the first page__
+doc Sales cutoff ;; Kodiak Builders Corp., Year 1
+- @g1 What we did | Checked __@h1b=yellow 25 sales__ near year-end
+- @g2 Amount | $420,000
+- @g3 Result | No problems
+- @g4 Prepared by | J. Rivera, February 10
+- @h2 Reviewed by | __@h2b=yellow (nothing)__
+--- @fx
+# Fixed: now we can __@fx1* find the same 25__
+table Invoice | Delivered | Amount
+- @i1 __@i1b 2207__ | December 29 | $16,500
+- @i2 __@i2b 2208__ | December 31 | $18,000
+- @i3 and 23 more | |
+text @i4 Reviewed by __@i4b M. Lin, February 14__
+--- @ot
+# Other tests __@ot1 need other details__
+table The test | What to write down
+- @j1 Payroll | __@j1b The employee's number__, and the pay date
+- @j2 Asking somebody | __@j2b The name__, the job, and the date
+- @j3 Watching a count | __@j3b Who, where,__ and when
+- @j4 Every bill over $25,000 | __@j4b The rule__, and which list we used
+```
+
+Our client is Kodiak Builders, which [f1] sells small cabins. The first page is a test of its sales. [f2] Did each sale go [f2b] in the right year? [f3] That's called [f3b] a cutoff test. [f4] You compare the sales around December 31 with [f4b] the delivery papers. [p1] And here's [p1a] the page. [g1] "Checked 25 sales near year-end." [g2] $420,000 in all. [g3] "No problems." [g4] Prepared by J. Rivera, on February 10. Would you pass it? No, for two reasons. First, [h1b] which 25 sales? A stranger could never find them. [h2] And second, who reviewed it, and when? [h2b] It doesn't say. [fx] So here's the fixed page. Now anybody can [fx1] find the same 25. [i1] Invoice [i1b] 2207, delivered on December 29, for $16,500. [i2] Invoice [i2b] 2208, delivered on December 31, for $18,000. [i3] And so on. The standards call these the identifying characteristics. [i4] And M. Lin [i4b] reviewed it on February 14. [ot] Other tests [ot1] need other details. [j1] For payroll, it's [j1b] the employee's number and the pay date. [j2] If you asked somebody, write down [j2b] the name, the job, and the date. [j3] If you watched a count, write [j3b] who, where, and when. [j4] And if you tested every bill over $25,000, you don't have to list them all. [j4b] The rule, and where you used it, is enough.
+
+## Page 2: an estimate (loss)
+
+```screen
+# Some customers __@k1 will never pay__
+[left 38]
+image what-if-weather 1:1 w=460
+[right]
+text @k0 Customers owe __@k0b=black* $2,000,000__ in all
+big @k2 The company's guess is __@k2b $62,000__
+list plain
+- @k3 This is the __@k3b* allowance for credit losses__
+- @k4 The page says, "We asked the // finance chief. __@k4b=yellow Looks reasonable.__"
+--- @sg
+# It goes back, because this is __@sg1 a significant matter__
+[left 38]
+image tipping-point 1:1 w=440
+[right]
+list ticks
+- @l1 It has __@l1b a significant risk__ of being wrong
+- @l2 Or we found signs of __@l2b a big mistake__
+- @l3 Or a test was __@l3b very hard to do__
+- @l4 Or it could __@l4b change our report__
+--- @wh
+# So the page needs __@wh1 the whole story__
 [left 52]
-doc Draft workpaper 1 ;; Kodiak Builders Corp., Year 1
-- @a1 Test | Haphazardly checked // __@a1b=yellow 25 year-end sales__
-- @a2 Total | __@a2b=yellow $420,000__ (18% of December)
-- @a3 Result | No exceptions noted
-- @a4 Sign-off | J. Rivera, Feb 10, Year 2
+columns h=300 max=70000 $
+- @m1 At 2.5% | 50000
+- @m2 At 3% | 60000
+- @m3 At 3.5% | 70000
 [right]
-image invoice 1:1 w=420
---- @f1
-# Sent back: __@ti2=yellow two required items__ are missing
-table What is missing | Why the reviewer flags it
-- @k1 __@k1b=yellow* Identifying characteristics__ | A count and dollar total cannot let // another auditor __@k1c find the 25 sales__
-- @k2 __@k2b=yellow* Evidence of review__ | Must show __@k2c who reviewed__ it, // the date, and the __@k2d extent__ of review
---- @fix1
-# How Workpaper 1 __@ti3 passes review__
-doc Revised workpaper 1 ;; Kodiak Builders Corp., Year 1
-- @r1 Specific items | __@r1b* Invoice number, date, and amount__ // for each of the 25 sales
-- @r2 Prepared by | J. Rivera, __@r2b Feb 10, Year 2__
-- @r3 Reviewed by | M. Lin, __@r3b Feb 14, Year 2__ (__@r3c full review__)
-- @r4 Conclusion | Sales cutoff is __@r4b fairly stated__
---- @id2
-# Identifying characteristics across __@ti4 common tests__
-table Procedure | What lets another auditor find it
-- @i1 Sales cutoff | __@i1b Invoice number, date, and amount__
-- @i2 Journal entries | __@i2b Entry number, date, and amount__
-- @i3 Payroll checks | __@i3b Employee number and pay date__
+list plain
+- @m4 __@m4b The reason__: $62,000 is // inside our range
+- @m5 __@m5b The other answers__ // that we tried
+- @m6 __@m6b Who we asked__ for help
+- @m7 __@m7b What we said__ to the client, // when, and to whom
+--- @ap
+# The client does __@ap1=yellow not have to approve it__
+[left 38]
+image stamp 1:1 w=440
+[right]
+big @ap2 We write down __@ap2b what was said__
+text @ap3 The conclusion __@ap3b* is ours__
 ```
 
-Here is [ti1] Workpaper 1: Kodiak Builders' Year 1 sales cutoff test. [a1] A staff accountant writes: "Haphazardly checked [a1b] 25 year-end sales against shipping documents." [a2] "Total tested: [a2b] $420,000, or 18% of December sales." [a3] "No exceptions noted." [a4] "Prepared by J. Rivera, February 10, Year 2." Would that pass? [f1] Sent straight back. [ti2] Two required items are missing. [k1] First, it lacks [k1b] identifying characteristics. A sample count and a dollar total never let another auditor [k1c] find those exact 25 sales. [k2] Second, it lacks [k2b] evidence of review. The senior looked it over, yet left no record of [k2c] who reviewed it, when, or the [k2d] extent of review. [fix1] Watch how Workpaper 1 [ti3] passes review. [r1] It records the [r1b] invoice number, date, and amount for every sale tested so anyone can pull the same 25 invoices. [r2] It shows who performed the work and [r2b] the completion date. [r3] It adds the reviewer, [r3b] review date, and [r3c] extent of review. [r4] And it states a clear [r4b] conclusion. [id2] Keep that exact pattern across [ti4] common tests: [i1] [i1b] invoice number, date, and amount for sales; [i2] [i2b] entry number, date, and amount for journal entries; [i3] and [i3b] employee number and pay date for payroll checks.
+Page 2 is harder. [k0] Customers owe Kodiak [k0b] $2 million, and some of them [k1] will never pay. So Kodiak has to guess how much it'll lose. [k2] Its guess is [k2b] $62,000. [k3] That's the [k3b] allowance for credit losses. [k4] And the page says, "We asked the finance chief. [k4b] Looks reasonable." [sg] That goes back too. This is [sg1] a significant matter, and those need more. What makes something significant? [l1] It has [l1b] a significant risk of being wrong, like this one. [l2] Or you found signs of [l2b] a big mistake. [l3] Or a test was [l3b] very hard to do. [l4] Or it could [l4b] change your report. [wh] For those, the page needs [wh1] the whole story. Say that you tried three rates. [m1] At 2.5%, the loss is $50,000. [m2] At 3%, it's $60,000. [m3] And at 3.5%, it's $70,000. [m4] So [m4b] your reason is that $62,000 is inside the range. [m5] You show [m5b] the other answers that you tried. [m6] You write down [m6b] who you asked for help, like your firm's own expert on loans. [m7] And you write down [m7b] what you said to the client, when, and to whom. [ap] One thing that you don't need is [ap1] the client's approval. [ap2] You write down [ap2b] what was said. [ap3] But the conclusion [ap3b] is yours.
 
-## Workpaper 2: credit loss estimate (wp2)
+## Page 3: something was left out (repairs)
 
 ```screen
-# Workpaper 2: __@ti1 allowance for credit losses__
-doc Draft workpaper 2 ;; Kodiak Builders Corp., Year 1
-- @b1 Risk level | __@b1b Significant risk__
-- @b2 Team note | Ran scenarios; spoke with CFO and credit specialist
-- @b3 Conclusion | Allowance of __@b3b $310,000__ appears reasonable
---- @sm
-# Four triggers for __@ti2 significant matters__
+# A broken cabin gets fixed __@n1 for free__
+[left 38]
+image warranty-fix 1:1 w=480
+[right]
+big @n2 It sold __@n2b 500 cabins__ this year
+list plain
+- @n3 That promise is called __@n3b* a warranty__
+- @n4 So the company records the cost of // __@n4b the repairs that it expects__
+--- @dg
+# Two numbers __@dg1=yellow don't agree__
+columns h=300 max=45
+- @o1 The accountants // expect 4% | ((@o1b=black 20))
+- @o2 The repair log // shows 9% | ((@o2b 45))
+text @o3 The page says: "The controller says // that it was __@o3b=yellow just a bad month.__"
+--- @st
+# Never hide the number __@st1=yellow that doesn't fit__
 list numbers
-- @s1 Matters involving __@s1b significant risks__
-- @s2 Results suggesting __@s2b=yellow material misstatement__ // or revised risk assessment
-- @s3 __@s3b Significant difficulty__ applying tests
-- @s4 Findings that could __@s4b=yellow modify the report__
---- @tr2
-# Sent back: hard calls need __@ti3 four records__
-svg h=320
-<trail y="155" stops="m1 180, m2 580, m3 980, m4 1380" />
-<g data-at="m1"><icon name="scale" x="180" y="68" size="50" /><text class="sm" x="180" y="218" text-anchor="middle" hl="m1b">Basis for the<tspan x="180" dy="44">conclusion</tspan></text></g>
-<g data-at="m2"><icon name="git-compare-arrows" x="580" y="68" size="50" /><text class="sm" x="580" y="218" text-anchor="middle" hl="m2b">Alternatives<tspan x="580" dy="44">considered</tspan></text></g>
-<g data-at="m3"><icon name="phone" x="980" y="68" size="50" /><text class="sm" x="980" y="218" text-anchor="middle" hl="m3b">Consultations<tspan x="980" dy="44">with others</tspan></text></g>
-<g data-at="m4"><icon name="messages-square" x="1380" y="68" size="50" /><text class="sm" x="1380" y="218" text-anchor="middle" hl="m4b">What, when,<tspan x="1380" dy="44">and with whom</tspan></text></g>
---- @talk
-# Documenting __@ti4 talks with management__
-[left 38]
-image board 1:1 w=480
-[right]
-list
-- (v@q1) @q1 Record __@q1b* what__ was discussed, // __@q1c* when__, and __@q1d* with whom__
-- (x@q2) @q2 Management's __@q2b=yellow written approval__ // of our conclusion is not required
+- @q1 Keep it __@q1b* in the file__
+- @q2 Find out __@q2b why__
+- @q3 Write down __@q3b how you settled it__
+--- @an
+# This time, __@an1 there was a good answer__
+bridge h=330
+- @s1 (start) Repairs // in the log | 45
+- @s2 With the // same bad hinge | -25
+- @s3 (total) What // is left | 20
+text @s4 The maker of the hinge __@s4b replaced them all__ in November, so now the page __@s5* passes__
 ```
 
-Workpaper 2 tests Kodiak Builders' [ti1] allowance for credit losses. [b1] Because estimation uncertainty is high, this account is a [b1b] significant risk. [b2] Yet the draft says only: "Ran scenarios; spoke with the CFO and our credit specialist." [b3] "Conclusion: allowance of [b3b] $310,000 appears reasonable." Sent right back. [sm] Four triggers elevate an item into a [ti2] significant finding or issue: [s1] [s1b] significant risks, [s2] results indicating [s2b] material misstatement or a need to revise risk assessments, [s3] [s3b] significant difficulty applying procedures, [s4] and findings that could [s4b] modify the auditor's report. [tr2] Every hard call like this needs [ti3] four clear records. [m1] First, the [m1b] basis for the conclusion, explaining why $310,000 holds up. [m2] Second, the [m2b] alternatives considered, including the exact loss-rate scenarios the team tested. [m3] Third, any [m3b] consultations with others, such as the firm's credit risk specialists. [m4] And fourth, records of [m4b] significant discussions. [talk] Watch how you document [ti4] talks with management or governance. [q1] Record [q1b] what was discussed, [q1c] when, and [q1d] with whom. [q2] And never fall for the exam trap: management's [q2b] written approval of our conclusion is never required.
+Page 3 is about repairs. If a cabin breaks in the first year, Kodiak fixes it [n1] for free. [n2] It sold [n2b] 500 cabins. [n3] The promise is called [n3b] a warranty, [n4] and Kodiak has to record the cost of [n4b] the repairs that it expects. [dg] But look. Two numbers [dg1] don't agree. [o1] The accountants expect [o1b] 20 repairs, which is 4%. [o2] But the repair log already shows [o2b] 45. That's 9%. [o3] And what does the page say? "The controller says that it was [o3b] just a bad month." So we believed it, and moved on. That page goes straight back. [st] Never hide the number [st1] that doesn't fit. Next year, somebody else will find that log, and ask whether you saw it. [q1] So it stays [q1b] in the file. [q2] You find out [q2b] why it's so high. [q3] And you write down [q3b] how you settled it. [an] This time, [an1] there was a good answer. [s1] Out of 45 repairs, [s2] 25 had the same bad hinge. [s3] Take them away, and you're back to 20. [s4] And the maker of the hinge [s4b] replaced them all in November. You saw the papers. So now the page [s5] passes. And if there had been no good answer? Then Kodiak would have to record more, and the page would say so.
 
-## Workpaper 3: conflicting data (wp3)
+## Page 4: a very thin file (alone)
 
 ```screen
-# Workpaper 3: __@ti1 conflicting warranty data__
-[left 52]
-doc Draft workpaper 3 ;; Kodiak Builders Corp., Year 1
-- @c1 Books | Used a __@c1b 4%__ return rate
-- @c2 Log | Showed a __@c2b=yellow 9%__ return rate
-- @c3 Note | Ignored 9% log; // __@c3b=yellow "controller said blip"__
-[right]
-image ai-schedule-magnifier 1:1 w=420
---- @inc
-# Never bury __@ti2=yellow inconsistent evidence__
+# One auditor did __@t1 this whole audit alone__
 [left 38]
-image workpaper-review-notes 1:1 w=460
+image desk 1:1 w=460
 [right]
+big @t2 It is __@t2b a small company__, and a thin file
 list plain
-- @i1 Evidence contradicts your // __@i1b final conclusion__ on a key matter
-- @i2 Document __@i2b* how the inconsistency // was addressed__ (AICPA and PCAOB)
-- @i3 Taking an untested verbal excuse // __@i3b=yellow fails review__
-small Public Company Accounting Oversight Board (PCAOB)
---- @dep
-# Departing from a __@ti3 "should" requirement__
+- @t3 One memo covers the plan, the risks, // and __@t3b what she decided__
+--- @tn
+# Is something missing? __@tn1* No__
+table What you don't see | Why that is fine
+- @u1 Notes from a team meeting | __@u1b There is no team__
+- @u2 A reviewer's name | __@u2b Nobody else__ is there
+- @u3 A checklist that says "we planned it" | __@u3b The plan__ is in the file
+- @u4 Her old drafts | __@u4b The final copy__ is enough
+--- @sl
+# But she still writes __@sl1 for the stranger__
 [left 38]
-image signpost 1:1 w=460
+image notes 1:1 w=440
 [right]
-big Presumptively mandatory ("should")
-list plain
-- @d1 Allowed only in __@d1b rare cases__
-- @d2 When the required step // would be __@d2b ineffective__ here
---- @dep2
-# What a departure __@ti4 must document__
-list numbers
-- @d3 The __@d3b* justification__ for departing // from the GAAS requirement
-- @d4 How __@d4b* alternative procedures__ // achieved the requirement's intent
+list ticks
+- @v1 __@v1b Which items__ she tested
+- @v2 __@v2b What she found__
+- @v3 __@v3b* Why she decided__ what she did
 ```
 
-Next is Workpaper 3: Kodiak Builders' [ti1] conflicting warranty data. [c1] Accounting accrued warranties at [c1b] 4%. [c2] Yet the customer service log shows [c2b] 9% returns in quarter four. [c3] The note brushes it off: [c3b] "Controller said blip; accepted 4%." Sent back. [inc] Under AICPA and PCAOB standards, never bury [ti2] inconsistent evidence. [i1] When evidence contradicts your [i1b] final conclusion on a significant matter, [i2] document [i2b] how you addressed that inconsistency. [i3] An untested verbal excuse [i3b] fails review. [dep] One related rule: departing from a [ti3] "should" requirement. [d1] A presumptively mandatory rule allows departure only in [d1b] rare cases [d2] where the required step would be [d2b] ineffective. [dep2] Then the file [ti4] must document [d3] your [d3b] justification under GAAS [d4] and how [d4b] alternative procedures met the intent.
+The last page comes from another audit, and it looks too thin. [t1] One auditor did the whole job alone. [t2] It was [t2b] a small company. [t3] One memo covers her plan, the risks, and [t3b] what she decided. [tn] So is something missing? [tn1] No. This one passes. [u1] There are no notes from a team meeting, because [u1b] there's no team. [u2] There's no reviewer's name, because [u2b] nobody else is there. [u3] There's no checklist that says "we planned the audit," because [u3b] the plan is in the file. [u4] And she threw away her old drafts. That's fine, because [u4b] the final copy is enough. [sl] But she still has to write [sl1] for the stranger. [v1] So the file shows [v1b] which items she tested, [v2] [v2b] what she found, [v3] and [v3b] why she decided what she did.
 
-## Workpaper 4: a lean audit file (wp4)
+## Which file does it go in? (files)
 
 ```screen
-# Workpaper 4: a __@ti1 sole-practitioner__ file
-doc Workpaper 4 ;; Small nonissuer audit, Year 1
-- @w1 Planning | __@w1b Single planning memo__ linked to supporting tests
-- @w2 Team notes | __@w2b None__ (partner performed all work alone)
-- @w3 Checklists | __@w3b No extra checklist__ (plan and __@w3c signed letter__ on file)
-- @w4 Drafts | Three earlier inventory drafts __@w4b discarded__ at assembly
---- @ok
-# Surprise: Workpaper 4 __@ti2 passes review__
-buckets h=190
-- @p1 ![checklist] Why it passes
-  - @p1a Plan and signed letter // __@p1b already prove compliance__
-  - @p1c Working alone means // __@p1d no team notes__
-- @p2 ![audit] What stays the same
-  - @p2a __@p2b* Experienced auditor__ test // still applies
-  - @p2c Must still document // __@p2d* significant judgments__
---- @drop
-# What the final file __@ti3 need not keep__
-[left 38]
-image privacy-shredder-vault 1:1 w=460
-[right]
-list plain
-- @x1 __@x1b Superseded drafts__ of memos // or financial statements
-- @x2 Notes of __@x2b preliminary thinking__ // and typo copies
-- @x3 __@x3b Duplicate documents__ // (discard before file locks)
+# There are __@w1 two files__ for each client
+buckets h=230
+- @x1 ![calendar] __@x1+0.3 The current file__
+  - @x2 __@x2b* Only this year__
+  - @x3 The sales test, // and the allowance
+  - @x4 Replies from customers
+- @y1 ![filing-cabinet] __@y1+0.3 The permanent file__
+  - @y2 __@y2b* Useful every year__
+  - @y3 The company's charter
+  - @y4 A lease for 10 years
+text @y5 Each year, we only check if they __@y5b have changed__
 ```
 
-Workpaper 4 is a small private audit by a [ti1] sole practitioner working alone. [w1] She combined understanding, risks, materiality, and plan into [w1b] one planning memo linked to tests. [w2] There are [w2b] no team notes or staff reviews. [w3] There is [w3b] no extra compliance checklist, because the plan and [w3c] signed engagement letter are already on file. [w4] And she [w4b] discarded early inventory drafts during assembly. [ok] Surprise: Workpaper 4 [ti2] passes review! [p1] [p1a] You never need a separate checklist when existing papers [p1b] already prove compliance. [p1c] And working solo means [p1d] team notes do not arise. [p2] Yet [p2a] the [p2b] experienced auditor test still applies: [p2c] she must document [p2d] significant judgments for peer reviewers. [drop] Also remember what the file [ti3] need not keep: [x1] [x1b] superseded drafts, [x2] [x2b] preliminary notes and typo copies, [x3] and [x3b] duplicates.
+Every page needs a place. There are [w1] two files for each client. [x1] The current file is about [x2] [x2b] this year only. [x3] The sales test and the allowance go there, [x4] and so do the replies from customers. [y1] The permanent file has whatever is [y2] [y2b] useful every year. [y3] The company's charter goes there, [y4] and so does a lease for 10 years. Next year's team doesn't have to ask for them again. [y5] It only checks whether they [y5b] have changed.
 
-## Scorecard and the two files (files)
+## Who may look inside? (whose)
 
 ```screen
-# Scorecard for the __@ti1 four workpapers__
-table Workpaper | Verdict | Key lesson
-- @t1 1: Sales cutoff | ((@t1b=black Sent back)) | Record __@t1c item identifiers__ and __@t1d review__
-- @t2 2: Credit losses | ((@t2b=black Sent back)) | Show __@t2c basis, alternatives, consultations__
-- @t3 3: Warranty log | ((@t3b=black Sent back)) | Show how __@t3c conflicts__ were addressed
-- @t4 4: Lean memo | ((@t4b Passes)) | Skip __@t4c redundant checklists__ and drafts
---- @cur
-# The __@ti2 current file__: this year's audit
+# The workpapers belong __@z1 to the auditor__
 [left 38]
-image three-folders 1:1 w=460
+image cabinet-guard 1:1 w=480
 [right]
-big Current-year work
-list plain
-- @f1 Working __@f1b trial balance__ and // lead schedules
-- @f2 Audit programs, __@f2b confirmations__, // and tests of balances
-- @f3 Adjusting entries, current memos, // and __@f3b representation letter__
---- @prm
-# The __@ti3 permanent file__: continuing items
-[left 38]
-image dusty-files 1:1 w=460
-[right]
-big Carries forward each year
-list plain
-- @p4 Articles, __@p4b bylaws__, org charts, // and chart of accounts
-- @p5 Long-term __@p5b debt and lease__ contracts, // bond indentures, pension plans
-- @p6 Each year, check whether any item // __@p6b* was amended__ or replaced
+big @z2 Not to the client
+text @z3 But they are full of __@z3b* the client's secrets__
+--- @wk
+# Somebody asks to see them
+table Who is asking? | Does the client have to agree?
+- @aa The client's bank | __@aab=black* Yes__
+- @ab The next auditor | __@abb=black* Yes__
+- @ac A court, with a valid subpoena | __@acb* No__
+- @ad A peer review, or a PCAOB inspection | __@adb* No__
+- @ae An AICPA or state ethics inquiry | __@aeb* No__
 ```
 
-Here is our [ti1] scorecard. [t1] Sales cutoff: [t1b] sent back for missing [t1c] item identifiers and [t1d] review sign-off. [t2] Credit losses: [t2b] sent back for missing [t2c] basis, alternatives, consultations, and talks. [t3] Warranty log: [t3b] sent back for ignoring [t3c] conflicting data. [t4] Lean memo: [t4b] passes, since [t4c] redundant checklists and old drafts are not required. [cur] Passed pages split into two files. First, the [ti2] current file holds this year's audit: [f1] working [f1b] trial balance and lead schedules, [f2] audit programs, [f2b] confirmations, and balance tests, [f3] adjusting entries, memos, and the [f3b] representation letter. [prm] Second, the [ti3] permanent file holds continuing items: [p4] articles, [p4b] bylaws, org charts, and charts of accounts, [p5] plus long-term [p5b] debt, lease, indenture, and pension contracts. [p6] Next year's team still checks whether any item [p6b] was amended or replaced.
+And who's allowed to look? The workpapers belong [z1] to the auditor, [z2] not to the client. [z3] But they're full of [z3b] the client's secrets, so you can't just hand them out. [wk] Say that somebody asks. [aa] The client's bank? [aab] Only if the client agrees. [ab] The next auditor? It feels like family, but [abb] the client still has to agree. [ac] A court, with a valid subpoena? That's an order to hand something over, so [acb] you don't need the client's consent. [ad] The same goes for a peer review, where another firm checks your work, or a PCAOB inspection. [adb] No consent needed. [ae] And if the AICPA or a state board opens an ethics inquiry, [aeb] you don't need it, either.
 
-## Ownership and confidentiality (owner)
+## The file closes (lock)
 
 ```screen
-# Who owns the workpapers? __@ti1 The auditor__
+# After the report, __@ba the clock starts__
+timeline 0..70 pad=0
+- @bb 0 w=300 __@bb+0.3 March 10__ ;; We release // the report
+- @bc 60 w=300 __@bc+0.3 May 9__ ;; The file // is closed
+- @bd span green 0..60 60 days
+text @be For a public company, it would be __@beb=yellow* 14 days__: March 24
+--- @dy
+# In those days, __@dy1 we only tidy up__
+buckets h=230
+- @dy2 ![sorting] We can
+  - @dy3 __@dy3b Sort the pages__
+  - @dy4 __@dy4b Throw out old drafts__
+- @dy5 ![magnifier] We can't
+  - @dy6 __@dy6b=yellow* Do a new test__, and // act as if it was done before
+--- @lk
+# Then __@lk1=yellow nothing comes out__
 [left 38]
-image locked-files 1:1 w=480
+image locked-files 1:1 w=460
 [right]
 list plain
-- @n1 Working papers are the // __@n1b* property of the auditor__
-- @n2 They __@n2b=yellow never replace__ the // client's accounting records
-- @n3 The firm must safeguard // __@n3b custody and confidentiality__
---- @ex3
-# Three exceptions __@ti2 without client consent__
-list numbers
-- @u1 A validly issued enforceable // __@u1b* subpoena or summons__
-- @u2 An authorized __@u2b peer review__ // or PCAOB inspection
-- @u3 An AICPA, __@u3b state board__, // or regulatory ethics inquiry
---- @suc
-# Watch the trap: __@ti3=yellow the successor auditor__
-[left 38]
-image predecessor-auditor-handover 1:1 w=480
-[right]
-list
-- (x@v1) @v1 Not an automatic exception to // __@v1b=yellow client confidentiality__
-- (v@v2) @v2 Predecessor still needs // __@v2b* client authorization__ first
-- (v@v3) @v3 Same rule for banks, buyers, // and __@v3b other outsiders__
+- @bf We keep it for __@bfb 5 years__
+- @bg For a public company, __@bgb 7 years__
+- @bh We can add a page that says // __@bhb* who, when, and why__
 ```
 
-Next question: who owns these papers? [n1] Even though they hold copies and summaries of client records, workpapers are the [ti1] [n1b] property of the auditor, not the client. [n2] They [n2b] never serve as a substitute for the client's own accounting records, [n3] and the firm must safeguard their [n3b] safe custody and confidentiality. [ex3] Only three recognized exceptions allow disclosure [ti2] without client consent: [u1] a validly issued enforceable [u1b] subpoena or summons, [u2] an authorized [u2b] peer review or PCAOB inspection, [u3] or an AICPA, [u3b] state board of accountancy, or regulatory ethics inquiry. [suc] Watch the favorite exam trap: [ti3] the successor auditor. [v1] A successor review is not an exception to [v1b] client confidentiality. [v2] The predecessor still needs [v2b] client authorization first, [v3] just as with banks, buyers, or [v3b] other outsiders.
+Last, the deadline. [ba] The clock starts on the day when you let the client use the report. [bb] Say that it's March 10. [bd] You have 60 days to put the file in order, [bc] so it closes on May 9. [be] If Kodiak were a public company, you'd get [beb] only 14 days, until March 24. [dy] In those days, [dy1] you only tidy up. [dy2] You can [dy3] [dy3b] sort the pages, [dy4] and [dy4b] throw out old drafts. [dy5] But you can't [dy6] [dy6b] do a new test, and act as if it was done before the report. By now, all of the evidence should already be there. [lk] And once the file is closed, [lk1] nothing comes out. [bf] You keep the file for [bfb] 5 years, [bg] or [bgb] 7 years for a public company. [bh] You can still add a page, if it says [bhb] who added it, when, and why.
 
-## Deadlines and PCAOB extras (pcaob)
-
-```screen
-# Both clocks start on the __@ti1* report release date__
-timeline -6..68 pad=0
-- @d0 year gray -6..68 Year 2
-- @d0 0 w=300 March 10 ;; Report release date // (permission to use)
-- @d1 14 w=320 __@d1b March 24__ ;; PCAOB: 14 days // (Polar Supply Co., issuer)
-- @d2 60 w=320 __@d2b May 9__ ;; AICPA: 60 days // (Kodiak Builders Corp.)
-- @d1 span green 0..14 14 days
-- @d2 span gray row=2 0..60 60 days
-text @d3 PCAOB shortened issuer assembly from the __@d3b=yellow old 45-day rule__ to __@d3c* 14 days__
---- @ret
-# AICPA vs. PCAOB: __@ti2 assembly and retention__
-table Rule | AICPA (nonissuer) | PCAOB (issuer)
-- @q1 Assembly window | __@q1b* 60 days__ after release | __@q1c* 14 days__ (not 45)
-- @q2 Workpaper retention | __@q2b* 5 years__ from release | __@q2c* 7 years__ from release
-text @q3 Firm-level QC 1000 docs stay __@q3b 5 years__; issuer workpapers stay __@q3c* 7 years__
---- @lock
-# Once the file locks, __@ti3=yellow nothing comes out__
-[left 38]
-image calendar 1:1 w=460
-[right]
-list
-- (x@l1) @l1 __@l1b=yellow* Never delete__ or discard // pages during retention
-- (v@l2) @l2 Additions allowed if they show // __@l2b* when__, __@l2c* who__, and __@l2d* why__
-- (x@l3) @l3 __@l3b=yellow Never backdate__ a late memo // to the report date
---- @ext
-# What the __@ti4 PCAOB__ adds beyond GAAS
-[left 38]
-image pcaob-board 1:1 w=480
-[right]
-list numbers
-- @p1 __@p1b* Engagement completion document__ // listing all significant findings
-- @p2 __@p2b Other auditors' work__: issuing // office obtains, retains, or accesses it
---- @mem
-# "I remember testing payroll" __@ti5=yellow fails PCAOB__
-[left 38]
-image worried 1:1 w=460
-[right]
-big Undocumented work presumption
-list
-- (x@e1) @e1 PCAOB presumes undocumented // work was __@e1b=yellow not performed__
-- (x@e2) @e2 Oral recollection alone is // __@e2b=yellow not persuasive evidence__
-- (v@e3) @e3 Must prove it with // __@e3b* persuasive other evidence__
-```
-
-Finish by comparing private Kodiak Builders under AICPA standards with public Polar Supply Co. under PCAOB standards. [d0] Both assembly and retention clocks start on the [ti1] report release date, the day you grant permission to use the report, not the report date itself. [d1] Under PCAOB rules for issuers, assembly closes in [d1b] 14 days, March 24 here. [d3] Remember that the PCAOB shortened issuer assembly from the [d3b] old 45-day rule to [d3c] 14 days. [d2] Under AICPA rules for nonissuers, you still get [d2b] 60 days, until May 9. [ret] Keep [ti2] assembly and retention sharp. [q1] Assembly is [q1b] 60 days for nonissuers and [q1c] 14 days for issuers. [q2] Retention from release is [q2b] 5 years for nonissuer workpapers and [q2c] 7 years for issuer engagement workpapers. [q3] Do not mix in firm-level QC 1000 docs, which stay [q3b] 5 years while issuer audit workpapers stay [q3c] 7 years. [lock] Once the documentation completion date passes, [ti3] nothing comes out. [l1] [l1b] Never delete or discard pages during retention. [l2] Additions are permitted only if they show [l2b] when made, [l2c] who made and reviewed them, and [l2d] the specific reasons. [l3] And [l3b] never backdate a late memo to the report date. [ext] Look at what the [ti4] PCAOB adds beyond GAAS: [p1] an [p1b] engagement completion document listing all significant findings cross-referenced to supporting workpapers, [p2] and obtaining, retaining, or having access to specified documentation of [p2b] other auditors' work. [mem] One last issuer trap: saying [ti5] "I remember testing payroll" fails PCAOB inspection. [e1] PCAOB presumes undocumented work was [e1b] not performed. [e2] Oral memory alone is [e2b] not persuasive evidence; [e3] the firm must prove it with [e3b] persuasive other evidence.
-
-## Recap (recap)
+## A page that passes (recap)
 
 ```screen
-# What makes a workpaper pass, __@ti1 in six lines__
+# What makes a page pass
 recap
-- @r1 :user-search: The benchmark | An __@r1b* experienced auditor__ with no prior connection
-- @r2 :hash: Specific items | Record __@r2b* identifiers__, preparer, reviewer, dates
-- @r3 :scale: Hard calls | Document __@r3b* basis, alternatives, consultations__, talks
-- @r4 :triangle-alert: Conflicts | Show how __@r4b* inconsistent evidence__ was resolved
-- @r5 :lock: Ownership | __@r5b* Auditor's property__; successor needs consent
-- @r6 :calendar-clock: Deadlines | AICPA __@r6b* 60 days / 5 yrs__; PCAOB __@r6c* 14 days / 7 yrs__
+- @r1 :user-search: The test | @r1b __@r1c* A stranger__ can understand it
+- @r2 :list-checks: What we tested | @r2b They can find __@r2c* the same items__
+- @r3 :pen-line: The names | @r3b __@r3c* Who did it, who reviewed it__
+- @r4 :scale: A hard decision | @r4b The reasons, and __@r4c* the other answers__
+- @r5 :triangle-alert: A number that doesn't fit | @r5b __@r5c=yellow* It stays__, with an answer
+- @r6 :lock: The file | @r6b It closes after __@r6c* 60 days, or 14__
 ```
 
-Here is what makes a workpaper pass, [ti1] in six lines. [r1] Write for an [r1b] experienced auditor with no prior connection. [r2] Record [r2b] identifying characteristics of items tested, plus preparer, reviewer, dates, and conclusions. [r3] For significant matters, document [r3b] basis, alternatives, consultations, and discussions. [r4] Never bury [r4b] inconsistent evidence: show how you resolved it. [r5] Workpapers are the [r5b] auditor's property, and even a successor auditor needs client consent. [r6] And from the report release date, AICPA gives [r6b] 60 days and 5 years, while PCAOB gives [r6c] 14 days and 7 years for issuer workpapers.
+So here's what makes a page pass, in six lines. [r1] [r1b] [r1c] A stranger who's an experienced auditor can understand it. [r2] [r2b] They can find [r2c] the same items that you tested. [r3] [r3b] It says [r3c] who did the work, who reviewed it, and when. [r4] For a hard decision, it has [r4b] your reasons, and [r4c] the other answers that you tried. [r5] A number that doesn't fit [r5b] [r5c] stays in the file, with an answer. [r6] And the file closes [r6b] [r6c] 60 days after the report is released, or 14 for a public company.
 
 ## Where to go next (outro)
 
-[links] Clear workpapers do not just survive review; they defend your audit opinion years after fieldwork ends. [next] In the next video, we place five essential audit letters side by side to see who signs, who reads, and what date belongs on each one.
+[links] So when you write a page, picture somebody you'll never meet trying to read it. [next] In the next video, we put five letters from one audit side by side, and ask who signs each one, who reads it, and what date goes on it.

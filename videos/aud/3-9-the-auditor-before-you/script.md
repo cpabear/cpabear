@@ -8,318 +8,315 @@ spoken: shine
 links: Engagement Acceptance and Terms: the chapter, practice questions, and a simulation
 ---
 
-## Stepping into another firm's audit (hook)
+## Taking over an audit (hook)
 
 ```screen
-# Replacing an auditor starts __@ti1* before you accept__
+# Sometimes, a company __@s1 changes auditors__
 [left 38]
-image predecessor-auditor-handover 1:1 w=480
+image fires-auditor 1:1 w=480
 [right]
-big @tw Two auditors, two strict phases
+big @s2 One firm leaves, and __@s2b another takes over__
 list plain
-- @p1 __@p1b* Predecessor__: the firm // that audited last year
-- @p2 __@p2b* Successor__: your firm // taking over this year
---- @tl
-# What comes __@ti2* before__ vs. __@ti2b* after__ acceptance
-timeline 0..12 pad=0
-- @t1 1.5 w=260 __@t1b Client agrees__ ;; Authorizes // full answers
-- @t2 4.5 ^ w=280 __@t2b Successor asks__ ;; Six required // topics
-- @t3 7.5 w=240 __@t3b Firm decides__ ;; Accept or // decline
-- @t4 10.5 ^ w=280 __@t4b Workpapers__ ;; Optional review // for opening balances
-- @t5 span green 0..7.5 __@t5b* Required before acceptance__
-- @t6 span gray row=2 7.5..12 __@t6b* Optional after__
+- @p1 The __@p1b* predecessor__ did last year's audit
+- @p2 The __@p2b* successor__ does this year's: __@p2c that is you__
 --- @op
-# And last year's ending is __@ti3* this year's start__
+# You start with __@op1 numbers that you never checked__
 [left 38]
 image two-auditors-two-years 1:1 w=480
 [right]
 list plain
-- @o1 Year 1 ending balances become // Year 2 __@o1b* opening balances__
-- @o2 You need your own evidence // before signing an __@o2b opinion__
+- @o1 Year 1 ends with its __@o1b closing balances__
+- @o2 They are Year 2's __@o2b* opening balances__
+- @o3 If they are wrong, __@o3b=yellow your year is wrong, too__
+--- @tl
+# The new auditor has four jobs, __@tl1 in this order__
+timeline 0..12 pad=0
+- @t1 1.5 w=270 __@t1+0.3 Ask__ ;; Talk to the // old auditor
+- @t2 4.5 ^ w=270 __@t2+0.3 Decide__ ;; Take the job, // or turn it down
+- @t3 7.5 w=270 __@t3+0.3 Read__ ;; Look at the // old auditor's files
+- @t4 10.5 ^ w=270 __@t4+0.3 Test__ ;; Check the // opening balances
+- @t5 span green 0..6 Before you accept
+- @t6 span gray 6..12 After you accept
 ```
 
-When a company switches auditors, the handover runs in two strict phases, starting [ti1] before you accept the audit. [tw] Auditing standards name two firms: [p1] the [p1b] predecessor audited last year's statements, [p2] and your firm is the [p2b] successor stepping in this year. [tl] Keep what comes [ti2] before acceptance separate from what comes [ti2b] after. [t5] [t5b] Before acceptance, three steps are mandatory: [t1] [t1b] the client authorizes full answers, [t2] [t2b] you ask six required questions, [t3] and [t3b] your firm decides whether to accept or decline. [t6] [t6b] After acceptance comes an optional step: [t4] reviewing the predecessor's [t4b] workpapers for opening balances. [op] Why do last year's files matter? Because last year's closing numbers become [ti3] this year's start. [o1] Every Year 1 ending balance rolls into Year 2 as an [o1b] opening balance, [o2] and you need your own sufficient evidence before signing an [o2b] opinion. [title] In this video, we meet [panda] Panda Logistics, cover [ask] the six required inquiries and issuer notice rule, handle [limits] restricted answers, review [papers] prior workpapers, test [opening] opening balances with numbers, and see [reports] how opening problems affect your report.
+[s1] Sometimes, a company changes auditors. [s2] One firm leaves, [s2b] and another takes over. [p1] The firm that did last year's audit is called [p1b] the predecessor. [p2] The firm that comes in is [p2b] the successor. And today, [p2c] that's you. [op] Here's what makes it hard. You start with [op1] numbers that you never checked. [o1] Year 1 ends with its [o1b] closing balances. [o2] On the next morning, they're Year 2's [o2b] opening balances. [o3] And if they're wrong, [o3b] your year is wrong, too. [tl] So the new auditor has four jobs, [tl1] in this order. [t1] You talk to the old auditor. [t2] You decide whether to take the job. [t5] Those two come before you accept. [t3] Then you can read the old auditor's files, [t4] and you test the opening balances. [t6] Those come after. [title] In this video, we'll take over one audit. We'll see [panda] who has to agree, [ask] what to ask, and [limits] what to do when somebody won't answer. Then we'll look at [papers] the old files, and [why test] the opening balances. And we'll finish with [reports] your report, and [old] an old mistake.
 
-## Panda Logistics switches auditors (panda)
+## Who calls, and who agrees (panda)
 
 ```screen
-# Meet __@ti1 Panda Logistics Inc.__
+# Panda Logistics Inc. __@a1 sells forklifts__
 [left 38]
-image warehouse 1:1 w=480
+image forklift 1:1 w=480
 [right]
-big @pn Panda Logistics Inc.
+big @a2 It is a __@a2b private company__
 list plain
-- @p1 A __@p1b private__ equipment distributor (nonissuer)
-- @p2 Audited by another firm in __@p2b Year 1__
-- @p3 Asks __@p3b Bear Partners LLP__ // to audit __@p3c Year 2__
+- @a3 Another firm __@a3b audited Year 1__
+- @a4 It asks __@a4b Bear Partners LLP__ to audit Year 2
+- @a5 That is __@a5b our firm__
 --- @ar
-# Who __@ti2 initiates__, and who __@ti2b must agree__?
-svg h=540
-<g data-at="a1"><picture name="audit" x="180" y="300" width="250" height="220" /><text x="180" y="352" text-anchor="middle">Successor (us)</text></g>
-<g data-at="a1"><picture name="boss" x="790" y="300" width="250" height="220" /><text x="790" y="352" text-anchor="middle">Management</text></g>
-<g data-at="a1"><picture name="lawyer" x="1400" y="300" width="250" height="220" /><text x="1400" y="352" text-anchor="middle">Predecessor</text></g>
-<arrow x="335" y="130" width="300" class="green" data-at="a2" text="1. Asks consent" />
-<arrow x="945" y="130" width="300" class="green" data-at="a3" text="2. Authorizes" />
-<text class="ax" x="790" y="422" text-anchor="middle" data-at="a3b">Confidentiality unlocks only after client consent</text>
-<arrow x="180" y="446" width="1220" class="gray" way="back" data-at="a4" text="3. Predecessor responds promptly and fully" />
+# First, we have to __@ar1 talk to the old auditor__
+svg h=520
+<g data-at="b1"><picture name="audit" x="180" y="330" width="290" height="250" /><text x="180" y="385" text-anchor="middle" hl="b1+0.2">Bear Partners LLP</text></g>
+<g data-at="b2"><picture name="boss" x="790" y="330" width="290" height="250" /><text x="790" y="385" text-anchor="middle" hl="b2+0.2">Panda Logistics Inc.</text></g>
+<g data-at="b3"><picture name="leaving" x="1400" y="330" width="250" height="250" /><text x="1400" y="385" text-anchor="middle" hl="b3+0.2">The old auditor</text></g>
+<arrow x="345" y="150" width="280" class="green" data-at="c1" text="1. May we?" />
+<arrow x="955" y="150" width="280" class="green" data-at="c2" text="2. Go ahead" />
+<arrow x="180" y="440" width="1220" class="gray" way="back" data-at="c3" text="3. A prompt and full answer" />
 --- @mx
-# Two roles candidates __@ti3=yellow mix up__
-buckets h=190
-- @m1 ![phonecall] Who starts the call?
-  - @m1a The __@m1b* successor__ initiates
-  - @m1c Never __@m1d=yellow wait__ for the predecessor
-- @m2 ![handshake] Whose permission counts?
-  - @m2a The __@m2b* client__ authorizes answers
-  - @m2c Predecessor has __@m2d=yellow no veto__ over switching
+# Two things are easy to __@mx1=yellow mix up__
+buckets h=230
+- @m1 ![phonecall] Who makes the call?
+  - @m1a __@m1b* The new auditor__
+  - @m1c Don't wait to be called
+- @m2 ![handshake] Who has to agree to it?
+  - @m2a __@m2b* The client__
+  - @m2c The old auditor can't stop the change
 ```
 
-Meet our case study. [pn] [ti1] Panda Logistics Inc. is [p1] a [p1b] private equipment distributor, a nonissuer following private-company standards. [p2] Another CPA firm audited [p2b] Year 1, [p3] and now management asks [p3b] Bear Partners LLP to audit [p3c] Year 2. [ar] Before saying yes, keep straight who [ti2] initiates the call and who [ti2b] must agree. [a1] Three parties sit in this loop: us as successor, management, and the predecessor. [a2] First, we initiate by asking management for permission to talk. [a3] Second, management authorizes the predecessor to answer in full. [a3b] Without client consent, client confidentiality locks the predecessor's lips. [a4] Third, once authorized, the predecessor responds promptly and fully. [mx] Watch two exam roles candidates routinely [ti3] mix up. [m1] First, [m1a] the [m1b] successor initiates the inquiry; [m1c] never [m1d] wait for the predecessor to call. [m2] Second, [m2a] only the [m2b] client's permission unlocks answers; [m2c] the predecessor has [m2d] no veto over switching auditors.
+Here's our company. Panda Logistics [a1] sells forklifts. [a2] It's [a2b] a private company. [a3] Another firm [a3b] audited Year 1, [a4] and now Panda asks [a4b] Bear Partners to audit Year 2. [a5] That's [a5b] our firm. [ar] Before we say yes, we have to [ar1] talk to the old auditor. [b1] Here we are, [b3] and here's the old auditor. But it can't talk about a client without the client's permission. [b2] So Panda is in this, too. [c1] First, we ask Panda for permission. [c2] Panda tells the old auditor to answer everything. [c3] And then the old auditor answers us, promptly and in full. [mx] Two things are easy to [mx1] mix up here. [m1] Who makes the call? [m1a] [m1b] The new auditor does. [m1c] You don't wait for the old one to call you. [m2] And who has to agree to it? [m2a] [m2b] The client does. [m2c] The old auditor has no vote. It can't stop the change.
 
-## Six things you must ask first (ask)
+## Six questions for the old auditor (ask)
 
 ```screen
-# First three __@ti1* required inquiries__
+# Three questions are about __@q0 the people__
 [left 38]
-image phonecall 1:1 w=480
+image review-talk 1:1 w=500
 [right]
 list numbers
-- @q1 Information bearing on // management's __@q1b* integrity__
-- @q2 __@q2b* Disagreements__ on accounting // policies or audit procedures
-- @q3 Reports to governance on // __@q3b* fraud__ and __@q3c* NOCLAR__
-small @q3 NOCLAR: noncompliance with laws and regulations
---- @q40
-# Next three __@ti2* required inquiries__
-[left 38]
-image checklist 1:1 w=480
-[right]
-list numbers
-- @q4 __@q4b* Control deficiencies__: // significant deficiencies & material weaknesses
-- @q5 __@q5b* Related parties__ and // significant unusual transactions
-- @q6 Why the client is // __@q6b* changing auditors__
+- @q1 Is there any doubt about // __@q1b* management's integrity__?
+- @q2 Did you __@q2b* disagree__ with them about // the accounting, or about the audit?
+- @q3 Why do you think the company is // __@q3b* changing auditors__?
+--- @qq
+# Three are about __@qq1 what the old auditor found__
+cards h=250
+- @q4 ![gavel] __@q4+0.3 Broken rules__ ;; Fraud, or broken laws, // told to __@q4b* the board__
+- @q5 ![weak-lock-or-left-open] __@q5+0.3 Weak controls__ ;; Significant deficiencies, // and __@q5b* material weaknesses__
+- @q6 ![related-party-hidden-string] __@q6+0.3 Hidden ties__ ;; __@q6b* Related parties__ // __@q6c* Significant unusual // transactions__
 --- @dc
-# Then __@ti3* document__ both sides
+# Then you __@dc1* write it all down__
 [left 38]
-image notes 1:1 w=480
+image notes 1:1 w=460
 [right]
-list
-- (v@d1) @d1 AICPA requires documenting // __@d1b* inquiries and responses__
-- (v@d2) @d2 PCAOB issuer audits also put // these inquiries __@d2b* before acceptance__
---- @nt
-# Leaving an issuer? __@ti4* PCAOB AS 1310__
-[left 38]
-image envelope 1:1 w=480
-[right]
-big @n0 Termination notice rule
-list numbers
-- @n1 Issuer reports departure on // __@n1b Form 8-K__ (or 20-F / 40-F)
-- @n2 If the issuer does __@n2b=yellow not__ file timely, // former auditor notifies __@n2c* SEC Chief Accountant__
-- @n3 Written notice due within // __@n3b* 5 business days__ (copy to board)
+list ticks
+- @d1 What you __@d1b asked__
+- @d2 What they __@d2b answered__
+text @d3 The PCAOB says so, too: ask __@d3b before you accept__
 ```
 
-Once Panda Logistics authorizes the call, you must ask six required topics before accepting. [ti1] First three: [q1] any information bearing on management's [q1b] integrity, since an audit relies on honest representations; [q2] [q2b] disagreements with management on accounting policies, audit procedures, or significant matters; [q3] and reports to governance on identified or suspected [q3b] fraud and [q3c] NOCLAR, noncompliance with laws and regulations. [q40] [ti2] Next three: [q4] [q4b] significant deficiencies and material weaknesses in internal control communicated to governance; [q5] the predecessor's understanding of [q5b] related parties and significant unusual transactions; [q6] and why the predecessor believes the client is [q6b] changing auditors. [dc] Do not stop at a phone call: [ti3] document both sides. [d1] AICPA standards require documenting [d1b] both your inquiries and the predecessor's responses. [d2] For public issuers, PCAOB standards also put these inquiries [d2b] before acceptance. [nt] One issuer rule belongs here: [ti4] PCAOB AS 1310. [n0] When an auditor-issuer relationship ends, [n1] the issuer reports the change on [n1b] Form 8-K, or the matching annual form for a foreign issuer. [n2] If it does [n2b] not file on time, the former auditor writes the [n2c] SEC Chief Accountant [n3] within [n3b] 5 business days, copying the board or management.
+So what do we ask? There are six questions, and [q0] three are about the people. [q1] Is there any reason to doubt [q1b] management's integrity? An audit leans on what managers tell you, so this one comes first. [q2] Did you [q2b] disagree with them about the accounting, or about the audit? [q3] And why do you think the company is [q3b] changing auditors? [qq] The other three are about [qq1] what the old auditor found. [q4] Was there any fraud, or any broken law, that it [q4b] told the board about? [q5] Were there serious weaknesses in the controls? The standards call those significant deficiencies, and the worst ones, [q5b] material weaknesses. [q6] And what does it know about [q6b] related parties, like a company that the owner's brother runs, and about [q6c] significant unusual transactions? [dc] Then you [dc1] write it all down, [d1] what you [d1b] asked, [d2] and what they [d2b] answered. [d3] The PCAOB has the same rule for public companies. You ask [d3b] before you accept.
 
-## When someone limits the answer (limits)
+## When somebody won't answer (limits)
 
 ```screen
-# What if management __@ti1=yellow limits__ the call?
+# What if __@l0=yellow the client__ limits the call?
 [left 38]
 image confirmation-refusal-stop 1:1 w=480
 [right]
-big @l0 "Do not ask about the suspected fraud"
+big @l1 "Don't ask them about __@l1b=yellow the fraud__"
 list
-- (x@l1) @l1 Do __@l1b=yellow not__ bypass management // (confidentiality still binds)
-- (x@l2) @l2 Do __@l2b=yellow not__ accept and check files later
-- (v@l3) @l3 __@l3b* Ask why__, and weigh the refusal // __@l3c* heavily__ before accepting
---- @lt
-# What if the __@ti2 predecessor__ limits its answer?
+- (x@l2) @l2 Call anyway, and __@l2b=yellow go around the client__
+- (x@l3) @l3 Accept now, and __@l3b=yellow look into it later__
+- (v@l4) @l4 __@l4b* Ask why__, and take it very seriously
+text @l5 Often, it is a reason to __@l5b turn the job down__
+--- @lo
+# What if __@lo1 the old auditor__ holds back?
 [left 38]
-image gavel 1:1 w=480
+image lawyer 1:1 w=460
 [right]
-big @p0 Unusual circumstances, like pending litigation
+big @v1 Say the two are __@v1b in a lawsuit__
 list plain
-- @p1 Predecessor may limit replies // when __@p1b legal disputes__ exist
-- @p2 Must explicitly __@p2b* state that its // response is limited__
-- @p3 Successor weighs the __@p3b implications__ // before deciding to accept
---- @fk
-# Decide how to respond to __@ti3 restricted answers__
-fork
-- @f1 Does management authorize // __@f1b full responses__? | @f1n No > __@f1c=yellow* Ask why & weigh heavily__
-- @f2 Does predecessor give // an __@f2b unlimited reply__? | @f2n No > __@f2c Weigh the stated limit__
-- @f3 (end) Evaluate answers and __@f3b* decide acceptance__
+- @v2 Then it may give __@v2b a limited answer__
+- @v3 But it has to __@v3b* say that it is limited__
+- @v4 And you ask yourself __@v4b what it left out__
 ```
 
-What if the required call hits a wall? Suppose management [ti1] limits the call: [l0] "Do not ask about the suspected fraud." [l1] Do [l1b] not bypass management and call anyway, because client confidentiality still binds the predecessor. [l2] And do [l2b] not accept the audit hoping to check workpapers later, since inquiries belong before acceptance. [l3] Instead, [l3b] ask why management restricted the call and weigh that refusal [l3c] heavily, often toward declining. [lt] Other times, [ti2] the predecessor limits its own reply. [p0] Under unusual circumstances like pending litigation or disciplinary action, [p1] [p1b] legal disputes can restrict what it shares. [p2] It must explicitly [p2b] state that its response is limited, [p3] so you can weigh the [p3b] implications before accepting. [fk] Put both [ti3] restricted answers on one decision path. [f1] Does management authorize [f1b] full responses? [f1n] If not, [f1c] ask why and weigh that red flag heavily. [f2] Does the predecessor give an [f2b] unlimited reply? [f2n] If not, [f2c] weigh the stated limit carefully. [f3] Only then do you [f3b] decide acceptance.
+Now, what if the answers don't come? Say [l0] the client limits the call. [l1] Panda's managers tell us, "Don't ask them about [l1b] the fraud." [l2] We can't [l2b] go around them, because the old auditor still needs their permission. [l3] And we don't accept the job now, and [l3b] look into it later. The questions come first. [l4] What we do is [l4b] ask why, and take the answer very seriously. [l5] A limit like that is often a reason to [l5b] turn the job down. [lo] It can also be [lo1] the old auditor who holds back. [v1] Say it's [v1b] in a lawsuit with Panda. [v2] Then it may give us [v2b] a limited answer. [v3] But it has to [v3b] say that the answer is limited, [v4] and we have to ask ourselves [v4b] what it left out.
 
-## Reviewing the prior workpapers (papers)
+## The old auditor's files (papers)
 
 ```screen
-# After accepting: reviewing __@ti1* prior workpapers__
+# We accept. Now we can ask for __@w0 the files__
 [left 38]
-image predecessor-auditor-handover 1:1 w=480
+image predecessor-auditor-handover 1:1 w=500
 [right]
-big @w0 Optional, and usually after acceptance
+big @w1 Auditors call them __@w1b* workpapers__
 list plain
-- @w1 Ask management to __@w1b authorize__ // the workpaper review too
-- @w2 Helps with __@w2b* opening balances__, // __@w2c* consistency__, and planning
---- @lt2
-# Predecessor may request __@ti2* two letters__ first
+- @w2 What the auditor __@w2b did, and what it found__
+- @w3 Reading them is usual, but __@w3b* not required__
+--- @wh
+# Again, both of them __@wh1 have a say__
+buckets h=230
+- @x1 ![boss] The client
+  - @x1a Has to __@x1b* give permission__ again
+- @x2 ![filing-cabinet] The old auditor
+  - @x2a Decides __@x2b* what you may see and copy__
+  - @x2c Shares what __@x2d still matters__, like inventory
+--- @le
+# The old auditor may want __@le1 two letters__ first
+cards h=250
+- @e1 ![signs-report] __@e1b From the client__ ;; "Yes, you may // open the files"
+- @e2 ![letter-desk] __@e2b From us__ ;; "This is how // we'll use them"
+text @e3 Both are __@e3b* normal__
+--- @ow
+# The opinion is __@ow1* yours alone__
 [left 38]
-image five-audit-letters 1:1 w=480
-[right]
-list numbers
-- @c1 From the __@c1b client__: // __@c1c* consent and acknowledgment__ letter
-- @c2 From the __@c2b successor__: // letter on __@c2c* how files will be used__
-text @c3 Both conditions are __@c3b* ordinary and acceptable__
---- @ct
-# The predecessor __@ti3* controls access__
-[left 38]
-image filing-cabinet 1:1 w=480
-[right]
-list plain
-- @ct1 Decides __@ct1b which workpapers__ to share // and which may be __@ct1c copied__
-- @ct2 Usually shares matters of // __@ct2b* continuing significance__
-- @ct3 Balance sheet analyses: // __@ct3b inventory, fixed assets, contingencies__
---- @sr
-# Your conclusions remain __@ti4* yours alone__
-[left 38]
-image report 1:1 w=480
+image report 1:1 w=440
 [right]
 list
-- (v@s1) @s1 Review __@s1b* may reduce__ the extent // of your opening-balance tests
-- (x@s2) @s2 Report may __@s2b=yellow* never refer__ to // predecessor's work as a basis
-- (v@s3) @s3 Procedures and opinion remain // __@s3b* solely the successor's__
+- (v@y1) @y1 The files can __@y1b save you some work__
+- (x@y2) @y2 Your report can't say that you __@y2b=yellow relied on the old firm__
 ```
 
-Suppose the inquiries go well and Bear Partners accepts Panda Logistics for Year 2. Now comes [ti1] reviewing prior workpapers. [w0] Unlike the mandatory call, this step is optional and normally happens after acceptance. [w1] Once again, ask management to [w1b] authorize the predecessor to open its files. [w2] Prior files efficiently help with [w2b] opening balances, [w2c] consistency of policies, and Year 2 planning. [lt2] Before granting access, the predecessor may request [ti2] two protective letters. [c1] From [c1b] the client, a [c1c] consent and acknowledgment letter. [c2] From [c2b] the successor, a letter on [c2c] how the files will be used. [c3] Exam trap: both requests are [c3b] ordinary and acceptable, never a scope limit. [ct] Remember who [ti3] controls access: the predecessor owns its files. [ct1] As a matter of judgment, it decides [ct1b] which files you inspect and which may be [ct1c] copied. [ct2] It ordinarily shares matters of [ct2b] continuing significance, [ct3] like analyses of [ct3b] inventory, fixed assets, and contingencies. [sr] Still, your conclusions remain [ti4] yours alone. [s1] What you learn [s1b] may reduce the extent of your opening-balance tests. [s2] Yet your report may [s2b] never refer to the predecessor's work as a basis for your opinion. [s3] Procedures and conclusions remain [s3b] solely the successor's responsibility.
+Say the answers are good, and we accept the job. Now we can ask for [w0] the old auditor's files. [w1] Auditors call them [w1b] workpapers. [w2] They show what the auditor [w2b] did, and what it found. [w3] The call was required. Reading the files is usual, but it's [w3b] not required. [wh] Again, both of them [wh1] have a say. [x1] The client [x1a] has to [x1b] give permission again, this time for the files. [x2] And the old auditor, who owns them, [x2a] decides [x2b] what you may see, and what you may copy. [x2c] Usually, it shares whatever [x2d] still matters this year, like its work on inventory, or on a lawsuit. [le] First, it may ask for [le1] two letters. [e1] One is [e1b] from the client, and says that the files may be opened. [e2] The other is [e2b] from us, and says how we'll use them. [e3] Both are [e3b] normal. They don't mean that somebody is hiding something. [ow] And remember that the opinion is [ow1] yours alone. [y1] The files can [y1b] save you some work. [y2] But your report can't say that you [y2b] relied on the old firm.
 
-## Testing opening balances (opening)
+## Why the opening balances matter (why)
 
 ```screen
-# Two __@ti1* AICPA__ goals in an initial audit
-cards h=240
-- @g1 ![two-auditors-two-years] __@g1b* Opening balances__ ;; Free of misstatements that // materially affect Year 2
-- @g2 ![scale] __@g2b* Consistent policies__ ;; Applied consistently, or changes // properly accounted & disclosed
+# The new auditor needs to know __@g0 two things__
+cards h=250
+- @g1 ![scale] __@g1+0.3 Are they right?__ ;; No mistake that is __@g1b* material__ // to this year's statements
+- @g2 ![two-books] __@g2+0.3 Same rules as last year?__ ;; Or a change that is handled // and __@g2b* disclosed properly__
 --- @br
-# Why __@ti2 opening inventory__ drives Year 2 income
+# Opening inventory __@br1 ends up in this year's cost__
 bridge h=440 $
 - @b1 (start) Opening // inventory | ((@b1b=black 300,000))
-- @b2 Year 2 // purchases | +1,200,000
+- @b2 Bought in // Year 2 | +1,200,000
 - @b3 Closing // inventory | -400,000
 - @b4 (total) Cost of // goods sold | ((@b4b 1,100,000))
-text @b5 If __@b5b=yellow $300,000__ is wrong, Year 2 income is wrong by the same amount
---- @au
-# When Year 1 __@ti3 was audited__
-[left 38]
-image pass-file 1:1 w=480
-[right]
-list
-- (v@h1) @h1 Reviewing predecessor __@h1b* workpapers__ // is the most efficient source
-- (v@h2) @h2 Supplement with __@h2b current-year tests__ // as needed
---- @un
-# When Year 1 was __@ti3b not audited__
-[left 38]
-image receipts 1:1 w=480
-[right]
-big @u0 Year 1 was compiled, reviewed, or unaudited
-list
-- (v@u1) @u1 Test Year 2 __@u1b* collections__ // of opening receivables
-- (v@u2) @u2 Test Year 2 __@u2b payments__ // and use of opening inventory
---- @cs
-# Goal 2: checking __@ti3c* consistent policies__
-[left 38]
-image two-books 1:1 w=480
-[right]
-list plain
-- @cs1 Verify Year 2 uses the // __@cs1b* same GAAP policies__ as Year 1
-- @cs2 If a policy changed, check // __@cs2b proper accounting & disclosure__
-- @cs3 Unjustified or improper change: // __@cs3b=yellow* qualified or adverse__
---- @no
-# What is __@ti4=yellow* never enough__ on its own?
-table Item offered for opening balances | Sufficient evidence?
-- @n1 Predecessor's __@n1b audit report__ alone | __@n1c=yellow* No__ (conclusion, not evidence)
-- @n2 Management's __@n2b written representations__ | __@n2c=yellow* No__ (supports, never replaces)
-- @n3 Year 2 __@n3b ending confirmations__ alone | __@n3c=yellow* No__ (tests Dec 31, not Jan 1)
+--- @wr
+# What if the opening inventory is __@wr1=yellow $50,000 too high__?
+table Year 2 | In the books | Correct
+- @h1 Opening inventory | $300,000 | @h1b ((@h1c=black $250,000))
+- @h2 Bought in Year 2 | 1,200,000 | 1,200,000
+- @h3 Closing inventory | (400,000) | (400,000)
+- @h4 (total) Cost of goods sold | $1,100,000 | @h4b ((@h4c $1,050,000))
+text @h5 So Year 2's profit is __@h5b=yellow $50,000 too low__
 ```
 
-In any initial audit, [ti1] AICPA standards set two core goals. [g1] Confirm [g1b] opening balances hold no misstatements materially affecting Year 2, [g2] and verify accounting policies were applied [g2b] consistently, or properly disclosed. [br] A quick bridge shows why [ti2] opening inventory drives Year 2 income. [b1] Panda Logistics opens with [b1b] $300,000 of inventory. [b2] Add $1,200,000 of Year 2 purchases, [b3] subtract $400,000 of closing inventory, [b4] and cost of goods sold equals [b4b] $1,100,000. [b5] If [b5b] $300,000 is wrong, Year 2 income is wrong too. [au] How do you test opening balances? When Year 1 [ti3] was audited, [h1] reviewing predecessor [h1b] workpapers is far faster than reauditing every account, [h2] supplemented by [h2b] current-year tests where needed. [un] When Year 1 was [ti3b] not audited, [u0] say compiled, reviewed, or unaudited, no audit workpapers exist. [u1] Test Year 2 [u1b] collections of opening receivables [u2] and check Year 2 [u2b] payments and sales of opening inventory. [cs] Do not skip Goal 2: [ti3c] consistent policies. [cs1] Verify Panda Logistics applies the [cs1b] same GAAP policies as Year 1. [cs2] If a method changed, verify [cs2b] preferability, accounting, and disclosure. [cs3] An improper material change triggers a [cs3b] qualified or adverse opinion. [no] Finally, reject three items [ti4] never enough on their own. [n1] The predecessor's [n1b] audit report alone? [n1c] No, a conclusion, not audit evidence. [n2] Management's [n2b] written representations? [n2c] No, they support and never replace evidence. [n3] Year 2 [n3b] ending confirmations alone? [n3c] No, they test December 31, not January 1.
+Now the opening balances. The new auditor needs to know [g0] two things about them. [g1] Are they right? You're looking for a mistake that's [g1b] material, so big that it matters to people who read this year's statements. [g2] And did the company use the same accounting rules as last year? If it changed one, the change has to be handled, and [g2b] disclosed properly. [br] Here's why you care about last year's numbers. They [br1] end up in this year's. [b1] Panda opens Year 2 with [b1b] $300,000 of forklifts. [b2] It buys another $1,200,000, [b3] and $400,000 are left at the end. [b4] So the cost of the ones it sold is [b4b] $1,100,000. [wr] Now say the opening number is [wr1] $50,000 too high. [h1] It should have been [h1b] [h1c] $250,000. [h2] The purchases are right, [h3] and the closing inventory is right. [h4] But the cost of goods sold [h4b] should be [h4c] $1,050,000. [h5] So the cost is too high, and Year 2's profit is [h5b] $50,000 too low. Yet nobody made a mistake in Year 2.
 
-## When opening balances fail (reports)
+## How to test them (test)
 
 ```screen
-# Missing evidence on __@ti1 opening inventory__
+# Did somebody __@k0 audit last year__?
+buckets h=230
+- @k1 ![pass-file] Yes
+  - @k1a Start with __@k1b* the old auditor's files__
+  - @k1c Then add __@k1d tests of your own__
+- @k2 ![empty-page] No
+  - @k2a There are __@k2b=yellow no audit files__ to read
+  - @k2c So you __@k2d* test the balances yourself__
+--- @re
+# For receivables, __@re1 follow the cash__
+[left 38]
+image cash 1:1 w=440
+[right]
+stack max=180000 Customers owed $180,000 on January 1
+- @r1 green 176000 __@r1b $176,000__ ;; Paid by March
+- @r2 gray 4000 __@r2b $4,000__
+text @r3 The cash came in, so __@r3b* the customers really owed it__
+--- @in
+# For inventory, __@in1 count now and work back__
+bridge h=420
+- @i1 (start) Counted on // March 31 | ((@i1b=black 42))
+- @i2 Sold since // January 1 | +25
+- @i3 Bought since // January 1 | -17
+- @i4 (total) There on // January 1 | ((@i4b 50))
+text @i5 50 forklifts × $6,000 = __@i5b* $300,000__
+--- @ne
+# Three things are __@ne1=yellow not enough by themselves__
+table What you have | Why it isn't enough
+- @n1 __@n1+0.2 The old auditor's report__ | It is an opinion, __@n1b=yellow not the evidence__
+- @n2 __@n2+0.2 A letter from management__ | It __@n2b=yellow backs up evidence__, but can't replace it
+- @n3 __@n3+0.2 A customer's letter on December 31__ | It proves __@n3b=yellow the end of the year__, not the start
+```
+
+So how do you test a balance from before your time? First, ask whether somebody [k0] audited last year. [k1] If they did, [k1a] start with [k1b] the old auditor's files, [k1c] and add [k1d] tests of your own where you need them. [k2] If nobody did, [k2a] there are [k2b] no audit files to read, [k2c] so you [k2d] test the balances yourself. [re] For receivables, you can [re1] follow the cash. [r1] Customers owed Panda $180,000 on January 1, and by March, they'd paid [r1b] $176,000 of it. [r2] Only [r2b] $4,000 is open. [r3] So the cash tells you that [r3b] they really owed it. [in] For inventory, you [in1] count it now, and work back. [i1] On March 31, we count [i1b] 42 forklifts. [i2] Panda has sold 25 since January 1, so we add those back. [i3] It has bought 17, so we take those out. [i4] On January 1, there must have been [i4b] 50. [i5] At $6,000 each, that's [i5b] $300,000, just what the books say. [ne] But three things are [ne1] not enough by themselves. [n1] One is the old auditor's report. It gives you an opinion, [n1b] not the evidence. [n2] One is a letter from Panda's managers. It [n2b] backs up other evidence, but it can't replace it. [n3] And one is a letter from a customer about December 31. That proves [n3b] the end of the year, not the start.
+
+## What it does to your report (reports)
+
+```screen
+# If it goes badly, there are __@w10 three opinions__
+cards h=250
+- @w11 ![one-bad-apple] __@w11+0.3 Qualified__ ;; All fine, __@w11b except // for one thing__
+- @w12 ![padlock] __@w12+0.3 Disclaimer__ ;; __@w12b We can't say__ // if it is right
+- @w13 ![torn-report] __@w13+0.3 Adverse__ ;; The statements are // __@w13b=yellow wrong as a whole__
+--- @pf
+# First, say we can't prove __@f0=yellow the opening inventory__
 [left 38]
 image watched-count 1:1 w=480
 [right]
-big @w1 We observed closing, not opening
+big @f1 We only counted it __@f1b at the end__ of Year 2
+table Statement | Our opinion
+- @f2 Balance sheet // at the end of Year 2 | __@f2b* Unmodified__
+- @f3 Income and cash flows | __@f3b=yellow* Qualified, // or a disclaimer__
+--- @mi
+# Or we find a mistake, and the company __@mi1=yellow won't fix it__
+[left 38]
+image quarrel 1:1 w=480
+[right]
+big @mi2 The opening inventory is __@mi2b $50,000 too high__
 list plain
-- @w2 Closing count supports the // __@w2b* December 31 balance sheet__
-- @w3 Missing opening $300,000 clouds // __@w3b=yellow cost of goods sold and income__
---- @sp0
-# So you can __@ti1b* split the opinion__
-[left 38]
-image scope-limitation-locked-door 1:1 w=460
-[right]
-table Year 2 statement | Opinion
-- @sp1 Ending __@sp1b balance sheet__ | __@sp1c* Unmodified__
-- @sp2 __@sp2b Income & cash flows__ | __@sp2c=yellow* Qualified // or disclaimer__
---- @er
-# Opening balance __@ti2=yellow misstated__ and unfixed
-[left 38]
-image adverse-vs-disclaimer-twin 1:1 w=480
-[right]
-big @er0 $300,000 Year 1 inventory overstatement
-list
-- (x@er1) @er1 Dumped into Year 2 // __@er1b=yellow cost of goods sold__
-- (v@er2) @er2 Under __@er2b ASC 250__, adjust // __@er2c* opening retained earnings__
-text @er3 Uncorrected material error: __@er3b=yellow* qualified or adverse__
---- @md
-# What if Year 1 was __@ti3 modified__?
+- @mi5 That is __@mi5b material__ to Year 2's profit
+- @mi3 So the opinion is __@mi3b=yellow* qualified, or adverse__
+--- @fk
+# Two questions __@fk1 settle it__
+fork
+- @z1 Do you have __@z1b enough evidence__? | @z1n No > Qualified, or __@z1c=yellow* a disclaimer__
+- @z2 Are the balances __@z2b right__? | @z2n No > Qualified, or __@z2c=yellow* adverse__
+- @z3 (end) No effect __@z3b* on your report__
+```
+
+A clean opinion is called unmodified. But if this goes badly, there are [w10] three others. [w11] Qualified means that everything is fine, [w11b] except for one thing. [w12] A disclaimer means that [w12b] we can't say. [w13] And adverse means that the statements are [w13b] wrong as a whole. [pf] First, say we can't prove [f0] the opening inventory. [f1] We were hired too late, and we only counted it [f1b] at the end of Year 2. [f2] That's enough for the balance sheet at the end of the year, so there, the opinion can be [f2b] unmodified. [f3] But the opening inventory runs through income and cash flows. There, the opinion is [f3b] qualified, or it's a disclaimer. [mi] Now say we do have the evidence, and it shows a mistake that Panda [mi1] won't fix. [mi2] The opening inventory is [mi2b] $50,000 too high, [mi5] and that's [mi5b] material to Year 2's profit. [mi3] Then the opinion is [mi3b] qualified, or adverse. [fk] So two questions [fk1] settle it. [z1] Do you have [z1b] enough evidence? [z1n] If not, it's qualified, or [z1c] a disclaimer. [z2] Are the balances [z2b] right? [z2n] If not, it's qualified, or [z2c] adverse. [z3] And if both answers are yes, last year has [z3b] no effect on your report.
+
+## Problems from last year (old)
+
+```screen
+# The old report had __@j0=yellow a problem in it__
 [left 38]
 image farmland 1:1 w=480
 [right]
-big @md0 Predecessor qualified Year 1: // land carried $400,000 above cost
+big @j1 The company's land is carried // __@j1b $400,000 above its cost__
 list plain
-- @md1 Evaluate whether the departure // __@md1b still affects Year 2__
-- @md2 If relevant and material, // __@md2b=yellow* modify Year 2 too__
---- @md3
-# Carry forward __@ti3b only if still wrong__
-table Panda Logistics Inc. land in Year 2 | Successor's Year 2 report
-- @md4 Land __@md4b still__ at appraised value | __@md4c=yellow* Qualified__ (still material)
-- @md5 Panda Logistics Inc. __@md5b restates__ to cost | __@md5c* Unmodified__ + emphasis-of-matter
---- @rv
-# Found a __@ti4 Year 1 error__? Call a three-way meeting
+- @j2 So Year 1's report was __@j2b=yellow qualified__
+- @j3 Still wrong in Year 2? __@j3b=yellow* Qualify again__
+- @j4 Corrected? __@j4b* An unmodified opinion__, // with an __@j4c emphasis-of-matter paragraph__
+--- @er
+# You find a mistake that __@er1 the old auditor missed__
 [left 38]
 image old-folder 1:1 w=480
 [right]
 list numbers
-- @rv1 Ask management to __@rv1b* tell the predecessor__
-- @rv2 Arrange a __@rv2b* three-way meeting__ // (management, predecessor, successor)
-- @rv3 Refusal or unresolved? // Evaluate impact & consider __@rv3b=yellow withdrawing__
---- @sm
-# Opening balances: __@ti5 all three report outcomes__
-table Opening-balance finding | Effect on Year 2 report
-- @sm1 Fully supported | __@sm1b* Unmodified__ (never cite predecessor work)
-- @sm2 Insufficient evidence | __@sm2b=yellow* Qualified or disclaimer__ on operations // (__@sm2c* unmodified__ possible on balance sheet)
-- @sm3 Material uncorrected error | __@sm3b=yellow* Qualified or adverse__ opinion
+- @u1 Ask the client to __@u1b* tell the old auditor__
+- @u2 __@u2b* All three__ of you talk it through
+- @u3 The client refuses? Think about __@u3b=yellow leaving the job__
+--- @bk
+# The fix belongs __@bk1 in Year 1__
+buckets h=230
+- @o5 ![error-correction-eraser] Correct Year 1
+  - @o5a __@o5b* Restate it__, if you show both years
+  - @o5c Or fix the __@o5d* opening retained earnings__
+- @o6 ![worried] Charge it to Year 2
+  - @o6a __@o6b=yellow Then Year 2 is wrong as well__
 ```
 
-Now see how opening-balance problems affect your audit report. First, suppose we cannot verify [ti1] opening inventory. [w1] Bear Partners observed the closing count, not January 1. [w2] That count supports the [w2b] December 31 balance sheet, [w3] while the unsupported $300,000 clouds [w3b] cost of goods sold and income. [sp0] So you can [ti1b] split the opinion. [sp1] The ending [sp1b] balance sheet still gets an [sp1c] unmodified opinion, [sp2] while [sp2b] income and cash flows get a [sp2c] qualified opinion or a disclaimer. [er] Second, suppose opening inventory was [ti2] overstated by $300,000. [er0] Instead of restating, management [er1] dumps the fix into Year 2 [er1b] cost of goods sold. [er2] Under [er2b] ASC 250, a prior error must restate Year 1 or adjust [er2c] opening retained earnings. [er3] Leaving Year 2 income understated calls for a [er3b] qualified or adverse opinion. [md] Third, what if the predecessor [ti3] modified Year 1? [md0] Say Panda Logistics carried land $400,000 above cost. [md1] Evaluate whether that GAAP departure [md1b] still affects Year 2. [md2] If still relevant and material, [md2b] modify Year 2 too. [md3] Carry it forward [ti3b] only if still wrong. [md4] Land [md4b] still above cost: [md4c] qualified again. [md5] [md5b] Restated to cost: [md5c] unmodified, plus an emphasis-of-matter paragraph for the restatement. [rv] Finally, if you uncover a [ti4] Year 1 misstatement, [rv1] ask management to [rv1b] tell the predecessor [rv2] and arrange a [rv2b] three-way meeting of all three parties. [rv3] If management refuses or it stays unresolved, evaluate the impact and consider [rv3b] withdrawing. [sm] Lock in [ti5] all three outcomes: [sm1] fully supported gives [sm1b] unmodified; [sm2] missing evidence gives [sm2b] qualified or disclaimer on operations, with an [sm2c] unmodified balance sheet possible; [sm3] uncorrected misstatement gives [sm3b] qualified or adverse.
+Two more things can come over from last year. The first is an old report with [j0] a problem in it. [j1] Panda carries its land at [j1b] $400,000 above its cost, and GAAP doesn't allow that. [j2] So the old auditor's opinion on Year 1 was [j2b] qualified. Is that our problem? [j3] If the land is still wrong in Year 2, and it's still material, yes. [j3b] We qualify again. [j4] If Panda has corrected it, we can give [j4b] an unmodified opinion, and add a paragraph that points to the change. That's called [j4c] an emphasis-of-matter paragraph. [er] The second is a mistake that [er1] the old auditor missed. [u1] You don't just call them. You ask the client to [u1b] tell the old auditor. [u2] Then [u2b] all three of you talk it through. [u3] And if the client refuses, you think about what that means for your audit, and even about [u3b] leaving the job. [bk] Either way, the fix belongs [bk1] in Year 1. [o5] [o5a] Panda [o5b] restates Year 1, if it shows both years. [o5c] If it shows only Year 2, it corrects [o5d] the opening retained earnings. [o6] It can't just charge the mistake to Year 2. [o6a] [o6b] Then Year 2 is wrong as well.
 
-## Six rules for taking over an audit (recap)
+## Taking over, step by step (recap)
 
 ```screen
 # The auditor before you
 recap
-- @r1 :phone: Required call | Successor calls __@z1* before accepting__, with consent
-- @r2 :clipboard-check: Six topics | Integrity, disagreements, __@z2* fraud, NOCLAR__, why
-- @r3 :hand: Limited answer | Ask why and __@z3=yellow* weigh heavily__; never bypass
-- @r4 :folder-open: Workpapers | Optional after acceptance; __@z4* predecessor controls__
-- @r5 :shield: Sole opinion | May reduce tests; __@z5=yellow* never cite__ predecessor
-- @r6 :scale: Opening balances | Missing: __@z6* split opinion__; error: __@z6b=yellow* qualified/adverse__
+- @r1 :phone: The call | @r1b Before you accept, __@r1c* with the client's permission__
+- @r2 :list-checks: Six questions | @r2b Three on __@r2c* the people__, three on __@r2d* what was found__
+- @r3 :hand: A limited answer | @r3b __@r3c=yellow* Ask why__, and take it seriously
+- @r4 :folder-open: The old files | @r4b After you accept, but __@r4c* the opinion is yours__
+- @r5 :scale: Opening balances | @r5b The files, later cash, and __@r5c* counting back__
+- @r6 :file-text: Your report | @r6b Qualified, or worse: __@r6c=yellow* a disclaimer__, or __@r6d=yellow* adverse__
 ```
 
-Let's lock in all six rules. [r1] The successor initiates predecessor inquiries [z1] before accepting, after getting client permission. [r2] Ask all six required topics, including [z2] fraud and NOCLAR, and document both inquiries and responses. [r3] If management limits the call, ask why and [z3] weigh it heavily; never bypass management. [r4] Reviewing prior workpapers is optional after acceptance, and the [z4] predecessor controls access and protective letters. [r5] A review can reduce your tests, yet you [z5] never cite the predecessor's work in your report. [r6] Missing opening evidence can [z6] split the opinion, while an uncorrected opening misstatement leads to [z6b] qualified or adverse.
+Let's go over it once more. [r1] The call comes [r1b] before you accept, and [r1c] with the client's permission. [r2] You ask six questions, [r2b] three about [r2c] the people, and three about [r2d] what the old auditor found. [r3] If somebody limits the answer, [r3b] [r3c] ask why, and take it seriously. [r4] You can read the old files [r4b] after you accept, but [r4c] the opinion is yours. [r5] You test the opening balances with [r5b] those files, with cash that came in later, and by [r5c] counting back. [r6] And if there's still a problem, [r6b] the opinion is qualified. Or worse, with no evidence, it's [r6c] a disclaimer, and with a mistake, it's [r6d] adverse.
 
 ## Where to go next (outro)
 
-[links] Taking over an audit starts with asking hard questions before you sign and ends with owning every opening balance once you do. [next] Next up, what happens when a client signs up for an audit and later asks to downgrade it to a review or a compilation? [date] Think it over until then.
+[links] So when you take over an audit, you take over its first numbers, too. Ask before you accept, and test them before you sign. [next] In the next video, a client signs up for an audit, and then wants less than that. Can it still change its mind? [date] See you there.

@@ -8,328 +8,279 @@ spoken: shine
 links: Quality Management: the chapter, practice questions, and a simulation
 ---
 
-## A fresh pair of eyes before release (hook)
+## A second pair of eyes (hook)
 
 ```screen
-# Before the report leaves, __@ti1 a second partner__ looks
+# An audit can be finished, __@a1=yellow and still be wrong__
 [left 38]
-image second-partner-review 1:1 w=480
+image signs-report 1:1 w=480
 [right]
-big __@eqr* Engagement quality review__ (EQR)
 list plain
-- @o1 An __@o1b objective evaluation__ // of the team's hard calls
-- @o2 Performed by someone // __@o2b* outside the engagement team__
-- @o3 Also called __@o3b EQCR__ or // the __@o3c concurring partner__
-small Engagement quality control reviewer (EQCR)
---- @two
-# Two levels of __@ti2 quality rules__ changed
-cards h=200
-- @t1 ![store] Private clients ;; __@t1b AICPA SQMS 1 and SQMS 2__
-- @t2 ![office] Public clients ;; __@t2b PCAOB QC 1000__ and Form QC
-small American Institute of CPAs (AICPA) Statements on Quality Management Standards (SQMS). // Public Company Accounting Oversight Board (PCAOB) Quality Control 1000 (QC 1000).
---- @firm
-# Meet __@ti3 Bear Partners LLP__ and two clients
-cards h=200
-- @f1 ![office] Kodiak Builders Corp. ;; __@f1b Public issuer__ // (PCAOB standards)
-- @f2 ![store] Polar Supply Co. ;; __@f2b Private nonissuer__ // (AICPA standards)
-text @f3 Watch how one firm applies __@f3b two distinct rulebooks__
+- @a2 The team is tired, and __@a2b=yellow sure that it's right__
+- @a3 So some audits get __@a3b* a second look__
+--- @eq
+# That is an __@eq1 engagement quality review__
+[left 42]
+image second-partner-review 1:1 w=540
+[right]
+list plain
+- @b1 Another partner looks at // __@b1b* the hardest decisions__
+- @b2 The report __@b2b=yellow has to wait__
+--- @fm
+# And who checks __@fm1 the whole firm__?
+[left 38]
+image pcaob-board 1:1 w=480
+[right]
+big @b3 QC 1000 is a rule __@b3b about the firm__
+text @b4 It comes from __@b4b the PCAOB__, which watches // the auditors of public companies
 ```
 
-Before a high-stakes audit report goes out, [ti1] a second partner sits down with the binder and a magnifying glass. [eqr] That step is an engagement quality review, or {EQR|E-Q-R}. [o1] It is an [o1b] objective evaluation of the team's significant judgments and conclusions, [o2] performed by someone [o2b] outside the engagement team. [o3] You will also see this reviewer called an [o3b] {EQCR|E-Q-C-R} or, under SEC rotation rules, [o3c] the concurring partner. [two] At the firm level, [ti2] both rulebooks moved from checklists to risk-based quality systems. [t1] For private clients, the AICPA sets [t1b] SQMS 1 and SQMS 2. [t2] For public clients, the PCAOB replaced its old interim standards with [t2b] QC 1000 and Form QC. [firm] Follow [ti3] Bear Partners, a registered firm with two clients: [f1] Kodiak Builders Corp., a [f1b] public issuer, [f2] and Polar Supply Co., a [f2b] private company. [f3] Watching both keeps the [f3b] two rulebooks separate. [title] In this video, we'll check [which] which audits need a second look, [who] who may serve and cooling-off, [scope] what the reviewer checks, [timing] what waits for review, [concerns] what happens on disagreements, and [qc1000 amend] what changed under QC 1000.
+An audit can be finished, [a1] and still be wrong. [a2] By the end, the team is tired, and [a2b] sure that it's right. [a3] So some audits get [a3b] a second look. [eq] That's called [eq1] an engagement quality review. [b1] Another partner, who wasn't on the team, looks at [b1b] the hardest decisions. [b2] And the report [b2b] has to wait until they're done. That takes care of one audit. [fm] But who checks [fm1] the whole firm? [b3] That's where QC 1000 comes in. It's a rule [b3b] about the firm, not about one audit. [b4] It comes from [b4b] the PCAOB, which watches the auditors of public companies. [title] In this video, we'll see [which] which audits need the second look, [who] who may do it, and [looks] what they look at. Then we'll follow [trains] one real question, [stuck] what happens if nobody agrees, and [waits] what exactly has to wait. And we'll finish with [firm] QC 1000, and [changed] what just changed in it.
 
-## Which engagements need an EQR? (which)
+## Who needs a second look? (which)
 
 ```screen
-# Does this engagement need an __@ti1 EQR__?
-flow
-- @w1 Is it an issuer's audit or // interim review? | Yes > @w1y __@w1b* Always__ (PCAOB)
-- @w2 Does law or regulation // require an EQR? | Yes > @w2y __@w2b Required__ (AICPA SQMS 1)
-- @w3 Do firm policies call for // one based on quality risks? | Yes > @w3y __@w3b* Required__ (AICPA SQMS 1)
-- @w4 (end) No EQR required
+# Our firm has __@c1 two clients__
+buckets h=230
+- @c2 ![toys] __@c2+0.3 Panda Toys Inc.__
+  - @c3 A __@c3b public company__
+  - @c4 __@c4b* Always__ needs the review
+- @c5 ![builder] __@c5+0.3 Kodiak Builders Corp.__
+  - @c6 A __@c6b private company__
+  - @c7 __@c7b=yellow* It depends__
+--- @dp
+# What does it __@dp1 depend on__?
+list ticks
+- @d1 __@d1b A law__ that says so
+- @d2 Or __@d2b our own firm's policy__
+text @d3 Our policy says yes when...
+list plain
+- @d4 __@d4b* A lot of people__ depend on the report
+- @d5 The company __@d5b might not last__ the year
+- @d6 The team has to __@d6b guess some big numbers__
+```
+
+Our firm, Bear Partners, has [c1] two clients. [c2] One is Panda Toys. [c3] It's [c3b] a public company, [c4] so it [c4b] always needs the review. That goes for the yearly audit, and also for the smaller reviews that we do each quarter. [c5] The other is Kodiak Builders, [c6] which is [c6b] private. [c7] Does it need one? [c7b] It depends. [dp] On what? [dp1] Two things. [d1] There could be [d1b] a law that says so. [d2] Or [d2b] our own firm's policy could say so. Every firm has to decide which private clients are risky enough. [d3] Ours says yes in three cases. [d4] When [d4b] a lot of people depend on the report, like a company with many lenders. [d5] When the company [d5b] might not last the year. [d6] And when the team has to [d6b] guess some big numbers.
+
+## Who can do it? (who)
+
+```screen
+# The reviewer has to be __@e1 somebody new to it__
+[left 38]
+image audit 1:1 w=480
+[right]
+list ticks
+- @e2 __@e2b* Not on the team__
+- @e3 Independent, __@e3b like the team__
+- @e4 Enough skill, and __@e4b enough time__
+- @e5 For a public company, __@e5b a partner__
+--- @ld
+# What if they __@ld1=yellow used to lead this audit__?
+timeline 0..5 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year gray 2..3 Year 3
+- year gray 3..4 Year 4
+- year gray 4..5 Year 5
+- @f1 span gray 0..2 Led the audit
+- @f2 span dark 2..4 Waits two years
+- @f3 span green 4..5 Can review
+text @f4 For a private company, __@f4b there is no fixed number__
+text @f7 A very small firm __@f7b can skip__ the two years
+--- @rt
+# And they can't __@rt1=yellow stay forever__
+[left 38]
+image hourglass 1:1 w=420
+[right]
+big @f5 After 5 years, __@f5b* they have to stop__
+text @f6 The SEC calls this person // the __@f6b concurring partner__
+```
+
+So who can do it? [e1] Somebody who's new to this audit. [e2] They're [e2b] not on the team. [e3] They're independent of the client, [e3b] like the team is. [e4] They know enough to judge the work, and they have [e4b] enough time to do it. [e5] For a public company, it's [e5b] a partner, or somebody just as senior, from our firm or another one. [ld] Now, what if a partner [ld1] used to lead this audit? They'd be checking their own old decisions. [f1] Say that a partner led Years 1 and 2. [f2] For a public company, they wait two years. So not Year 3, and not Year 4. [f3] They can review Year 5. [f4] For a private company, [f4b] there's no fixed number. The firm's own policy has to deal with it. [f7] And a very small firm, with fewer than five public clients and fewer than ten partners, [f7b] can skip the wait. [rt] And once they start, they can't [rt1] do this forever. [f5] On a public company's audit, [f5b] they have to stop after 5 years. [f6] You'll see that in the SEC's rules, where this person has an older name, [f6b] the concurring partner.
+
+## What do they look at? (looks)
+
+```screen
+# They read __@g1 what matters most__
+list ticks
+- @g2 __@g2b* The hardest decisions__, and the pages behind them
+- @g3 Did we __@g3b get advice__ when we needed it?
+- @g4 Are we really __@g4b independent__?
+- @g5 __@g5b The statements__, and our report
+--- @nt
+# But it is not __@nt1=yellow a second audit__
+[left 38]
+image warehouse 1:1 w=460
+[right]
+list
+- (x@h1) @h1 They don't __@h1b=yellow count the inventory again__
+- (x@h2) @h2 They don't __@h2b=yellow choose what we test__
+- (x@h3) @h3 They don't __@h3b=yellow sign the report__
+--- @wr
+# The reviewer writes things down, too
+[left 38]
+image ledger 1:1 w=460
+[right]
+list ticks
+- @wr1 __@wr1b Who__ did the review
+- @wr2 __@wr2b Which pages__ they read
+- @wr3 __@wr3b* The day__ when they finished
+```
+
+What do they look at? Not every page. [g1] They read what matters most. [g2] That's [g2b] the hardest decisions, and the pages behind them. They talk about those with the partner who leads the audit. [g3] Did the team [g3b] get advice when it needed some, and was the answer a good one? [g4] Are we really [g4b] independent of this client? [g5] And they read [g5b] the statements, and the report that we want to sign. [nt] But it isn't [nt1] a second audit. [h1] They don't [h1b] count the inventory again. [h2] They don't [h2b] choose what the team tests. [h3] And they don't [h3b] sign the report. Their name isn't on it. [wr] But they do leave a record in the file. [wr1] It says [wr1b] who did the review, [wr2] [wr2b] which pages they read, [wr3] and [wr3b] the day when they finished. If the report went out before that day, everybody can see it.
+
+## One question about toy trains (trains)
+
+```screen
+# There are __@i1 50,000 toy trains__ left
+[left 38]
+image toys 1:1 w=460
+[right]
+list plain
+- @i2 They cost __@i2b $20 each__, so $1,000,000
+- @i3 The company says, // "We'll sell them __@i3b for more__"
+- @i4 The team wrote down, __@i4b=yellow "That sounds right"__
+--- @qu
+# She asks, __@qu1* "How do we know?"__
+columns h=300 max=20 $
+- @j1 What a train // cost | ((@j1b=black 20))
+- @j2 What a train // brings in now | ((@j2b 16))
+text @j3 The team looks up __@j3b January's sales__
+--- @fx
+# So the number __@fx1 has to come down__
+bridge h=330 $
+- @k1 (start) On the // books | 1000000
+- @k2 50,000 trains, // $4 each | -200000
+- @k3 (total) What they // will bring in | 800000
+text @k4 __@k4b* One question__ found that
+```
+
+Let's follow one question. Panda Toys has [i1] 50,000 toy trains that it didn't sell. [i2] They cost [i2b] $20 each, so that's $1 million on its books. [i3] The company says, "No problem. We'll sell them [i3b] for more than that." [i4] And our team wrote down, [i4b] "That sounds right." [qu] The second partner reads the page, and she asks, [qu1] "How do we know?" She doesn't look it up herself. She sends the team back. [j3] So the team finds [j3b] the sales from January. [j1] A train [j1b] cost $20. [j2] But after the costs of selling it, a train now brings in only [j2b] $16. [fx] A company can't keep its inventory on the books for more than it'll bring in. So [fx1] the number has to come down. [k1] Start with $1 million. [k2] Take off $4 for each of the 50,000 trains. That's $200,000. [k3] And $800,000 is left. [k4] [k4b] One question found that.
+
+## What if nobody agrees? (stuck)
+
+```screen
+# The partner says, __@l1=yellow "The number stays"__
+[left 38]
+image quarrel 1:1 w=480
+[right]
+list numbers
+- @l2 She tells the partner // __@l2b who leads the audit__
+- @l3 Not fixed? She tells the firm that she // __@l3b* can't finish the review__
+- @l4 The firm __@l4b settles it__, by its own policy
+--- @nv
+# Until then, there are __@nv1 three things she won't do__
+[left 38]
+image held-check 1:1 w=460
+[right]
+list
+- (x@m1) @m1 __@m1b=yellow Test the number herself__
+- (x@m2) @m2 __@m2b=yellow Call the client's board__
+- (x@m3) @m3 __@m3b=yellow Say yes, with a note__ that she disagrees
+```
+
+But what if the partner who leads the audit says, [l1] "No, the number stays"? [l2] She's already told [l2b] that partner what worries her. That's step 1. [l3] If it isn't fixed, she tells the people in charge at the firm that she [l3b] can't finish the review. [l4] Then the firm has to [l4b] settle it, the way that its own policy says. [nv] And until then, there are [nv1] three things that she won't do. [m1] She won't [m1b] test the number herself, because that's the team's job. [m2] She won't [m2b] call the client's board. This is a question inside our firm. [m3] And she won't [m3b] say yes, with a note that she disagrees. It's yes, or the report waits.
+
+## What exactly has to wait? (waits)
+
+```screen
+# Three things __@n1 can be held up__
+table What isn't done | What has to wait
+- @o1 People in the firm disagree | We can't __@o1b* date__ the report
+- @o2 The review of a private company | We can't __@o2b* release__ the report
+- @o3 The review of a public company | The client can't __@o3b* use__ the report
+text @o4 The PCAOB calls her yes __@o4b concurring approval of issuance__
+--- @ny
+# For a public company, she says no __@ny1=yellow if we__
+list
+- (x@p1) @p1 Don't have __@p1b=yellow enough evidence__
+- (x@p2) @p2 Came to the __@p2b=yellow wrong conclusion__
+- (x@p3) @p3 Wrote the __@p3b=yellow wrong report__
+- (x@p4) @p4 Are __@p4b=yellow not independent__
+```
+
+So [n1] what exactly has to wait? It depends, and the words are close to each other. [o1] If people in the firm still disagree, we can't even [o1b] date the report. [o2] If a private company's review isn't finished, we can't [o2b] release it. [o3] And for a public company, we can't let the client [o3b] use it, until the second partner approves. [o4] The PCAOB calls that [o4b] concurring approval of issuance. [ny] When does she say no? [ny1] There are four reasons. [p1] We don't have [p1b] enough evidence. [p2] We came to [p2b] the wrong conclusion. [p3] We wrote [p3b] the wrong report. [p4] Or we're [p4b] not independent of the client. If she knows about any one of them, she can't approve.
+
+## The whole firm: QC 1000 (firm)
+
+```screen
+# Now say it happens __@q1=yellow in three audits__
+[left 38]
+image three-folders 1:1 w=440
+[right]
+big @q2 Three teams __@q2b=yellow never asked__ about a price
+list plain
+- @q3 So the problem is not one team. __@q3b* It is the firm__
+- @q4 Find out why, __@q4b fix it__, and check that it worked
+--- @sy
+# A good system __@sy1 asks three questions__ early
+cards h=230
+- @sy2 ![target] __@sy2+0.3 What do we want?__ ;; Teams that question // the client's numbers
+- @sy3 ![tipping-point] __@sy3+0.3=yellow What could go wrong?__ ;; New people just // write them down
+- @sy4 ![explains-books] __@sy4+0.3* What will we do?__ ;; Train them, and // check their work
+--- @tb
+# There are __@tb1 two rulebooks__ for that
+table | Private clients | Public clients
+- @s1 Who wrote it? | __@s1b The AICPA__ | __@s1c The PCAOB__
+- @s2 What is it called? | SQMS 1 | __@s2b* QC 1000__
+- @s3 How many parts? | __@s3b Eight__ | __@s3c The same eight__
+--- @yr
+# Every year, the firm asks, __@yr1* "Does our system work?"__
+buckets h=230
+- @s4 ![filing-cabinet] __@s4+0.3 Private clients__
+  - @s5 The answer __@s5b stays with the firm__
+- @s6 ![government] __@s6+0.3 Public clients__
+  - @s7 The answer goes __@s7b* to the PCAOB__
+  - @s8 On a form called __@s8b Form QC__
+  - @s9 The public __@s9b=yellow does not see it__
+```
+
+Now let's step back. Say that the same thing happens [q1] in three audits. [q2] Three teams took a price from the client, and [q2b] never asked about it. [q3] Then the problem isn't one team. [q3b] It's the firm. Maybe nobody was ever trained. [q4] So the firm has to find out why, [q4b] fix it, and check that it worked. [sy] And a good system tries to see it coming, with [sy1] three questions. [sy2] What do we want? Teams that question the client's numbers. [sy3] What could go wrong? Somebody new just writes them down. [sy4] So what will we do about it? Train them, and check their work. [tb] There are [tb1] two rulebooks for a system like that. [s1] [s1b] The AICPA wrote the one for private clients, and [s1c] the PCAOB wrote the one for public clients. [s2] The first is called SQMS 1. The second is [s2b] QC 1000. It's the newer one, and it started at the end of 2026. [s3] Both have [s3b] eight parts, and they're [s3c] the same eight. [yr] And both make the firm ask, every year, [yr1] "Does our system work?" The big difference is who gets the answer. [s4] With private clients, [s5] the answer [s5b] stays with the firm. [s6] With public clients, [s7] it goes [s7b] to the PCAOB. [s8] The firm fills in [s8b] Form QC. [s9] But the public [s9b] doesn't get to see it.
+
+## What just changed? (changed)
+
+```screen
+# QC 1000 __@t1 changed in 2026__
+table | Before | Now
+- @u1 The day for the yearly answer | September 30 | __@u1b* The firm picks it__
+- @u2 Keep the firm's records for | 7 years | __@u2b* 5 years__
+- @u3 Over 100 public clients | An outside check | __@u3b* Not required__
+- @u4 No part in these audits | A system anyway | __@u4b* No system needed__
+--- @cr
+# The last one is a __@cr1 compensating response__
+[left 42]
+image safety-net-below 1:1 w=520
+[right]
+list plain
+- @u5 One part of the system __@u5b=yellow is weak__
+- @u6 Another part __@u6b* catches the mistake__
+- @u7 Now that __@u7b can count__
 --- @ex
-# Apply the rule to __@ti2 both clients__
-buckets h=190
-- @e1 ![office] Kodiak Builders Corp. (PCAOB)
-  - @e1a Every audit __@e1b* always__ needs EQR
-  - @e1c Every __@e1d* interim review__ too
-- @e2 ![store] Polar Supply Co. (AICPA)
-  - @e2a No blanket standard forces EQR
-  - @e2c __@e2d* Firm policy__ decides
---- @trig
-# Common policy triggers for __@ti3 private audits__
-cards h=200
-- @g1 ![bank] Public interest ;; Many outside // __@g1b lenders or investors__
-- @g2 ![magnifier] High uncertainty ;; __@g2b Going concern doubt__ // or complex estimates
-- @g3 ![telescope] New ground ;; __@g3b New industry__ // or unusual events
-small Under AICPA SQMS 1 and SQMS 2, the firm sets these triggers in its own risk-based policies.
+# Two things to __@ex1=yellow watch out for__
+buckets h=230
+- @u8 ![locked-files] The workpapers of an audit
+  - @u9 Still __@u9b* 7 years__
+- @v1 ![calendar] These five changes
+  - @v2 On the exam from // __@v2b* July 12, 2027__
 ```
 
-First, which engagements need an [ti1] {EQR|E-Q-R}? Follow three questions. [w1] Is it an audit of an issuer, or a review of an issuer's interim financial information? [w1y] Under PCAOB standards, [w1b] always yes, however clean the client looks. [w2] For a nonissuer under AICPA SQMS 1, does law or regulation require one? [w2y] If yes, [w2b] required. [w3] Otherwise, do firm policies call for one to address quality risks? [w3y] If yes, [w3b] required. [w4] Otherwise, none is required. [ex] Apply that to [ti2] both clients. [e1] Public Kodiak Builders [e1a] [e1b] always gets an {EQR|E-Q-R} on its audit [e1c] and on every [e1d] interim review. [e2] For private Polar Supply, [e2a] no blanket AICPA rule forces one; [e2c] [e2d] firm policy decides. [trig] Firms often put three triggers in [ti3] private-audit policies under AICPA SQMS 1 and SQMS 2: [g1] significant public interest like many outside [g1b] lenders or investors, [g2] [g2b] going concern doubt or complex estimates, [g3] or a [g3b] new industry or unusual events.
+And QC 1000 has already [t1] changed. Five things are different. [u1] The day for the yearly answer was September 30. Now [u1b] the firm picks it. [u2] The firm's own quality records were kept for 7 years. Now it's [u2b] 5. [u3] If a firm had more than 100 public clients, an outsider had to help check its system. Now [u3b] that's not required. [u4] And a firm that had no real part in these audits still had to design a system. [u4b] Now it doesn't. [cr] The last change is called [cr1] a compensating response. [u5] Say that one part of the system [u5b] is weak, [u6] but another part [u6b] catches the mistakes. [u7] Now that [u7b] can count, when the firm decides if its system works. [ex] There are two things to [ex1] watch out for. [u8] The workpapers of a public company's audit aren't the firm's quality records. [u9] You still keep those for [u9b] 7 years. [v1] And these five changes [v2] are on the exam only from [v2b] July 12, 2027. Before that, it doesn't ask about them.
 
-## Who may review, and cooling-off (who)
-
-```screen
-# Who qualifies as the __@ti1 reviewer__?
-[left 38]
-image audit 1:1 w=460
-[right]
-list ticks
-- @a1 __@a1b* Not on the engagement team__ // (partner or equivalent for issuers)
-- @a2 Competence, capability, // __@a2b time__, and __@a2c authority__
-- @a3 Fully __@a3b objective and independent__
-- @a4 May come from __@a4b inside or // outside__ the firm
---- @cool
-# PCAOB cooling-off: sit out __@ti2* two audits__
-timeline 0..5 pad=0 Kodiak Builders Corp. (issuer)
-- @y1 year gray 0..1 Year 1
-- @y2 year gray 1..2 Year 2
-- @y3 year gray 2..3 Year 3
-- @y4 year gray 3..4 Year 4
-- @y5 year gray 4..5 Year 5
-- @s1 span gray 0..2 Leads the audit
-- @s2 span dark 2..4 Sits out 2 years
-- @s3 span green 4..5 Can review
-text @y6 Smallest firms (< 5 issuer clients and < 10 partners) can be exempt.
---- @aic
-# AICPA cooling-off vs. __@ti3 SEC partner rotation__
-table Rule | What it requires
-- @c1 AICPA SQMS 2 // (nonissuers) | __@c1b* No fixed number of years__; firm policies // must __@c1c address threats to objectivity__
-- @c2 PCAOB EQR // (issuers) | Former lead sits out __@c2b* 2 years__ // before serving as EQCR
-- @c3 SEC rotation // (issuers) | Concurring partner rotates off after // __@c3b* 5 years__ for a __@c3c 5-year__ time-out
---- @tm
-# Who is on the __@ti4 engagement team__ under GAAS?
-buckets h=190
-- @u1 ![team] On the engagement team
-  - @u1a Partners and staff // performing procedures
-  - @u1b __@u1c* Component auditors__ // in a group audit
-- @u2 ![second-partner-review] Not on the engagement team
-  - @u2a The __@u2b* engagement quality reviewer__
-  - @u2c External specialists and // internal auditors giving direct help
-```
-
-Who qualifies as the [ti1] reviewer? [a1] Someone [a1b] outside the engagement team, and for issuers, a partner or equivalent. [a2] They need competence, capability, [a2b] time, and [a2c] authority to push back. [a3] They must be [a3b] objective and independent, [a4] and may come from [a4b] inside or outside the firm. [cool] What about a former engagement partner? Under PCAOB standards, a partner who led either of the [ti2] two preceding audits cannot review. [y1] Say a partner led Kodiak Builders for Year 1 [y2] and Year 2. [s1] [y3] Year 3 is out, [y4] and Year 4 is out, [s2] [y5] [s3] so Year 5 is allowed. [y6] Small firms with fewer than five issuer clients and fewer than ten partners can be exempt. [aic] Keep three rules apart, including [ti3] SEC rotation. [c1] AICPA SQMS 2 sets [c1b] no fixed years; firm policies must [c1c] address threats to objectivity. [c2] PCAOB sets a [c2b] two-year cooling-off before serving as {EQCR|E-Q-C-R}. [c3] And SEC rules rotate the concurring partner off after [c3b] five years for a [c3c] five-year time-out. [tm] One quick GAAS trap on who is on the [ti4] engagement team: [u1] [u1a] partners, staff, and [u1b] [u1c] component auditors are on the team, [u2] while [u2a] the [u2b] engagement quality reviewer, [u2c] external specialists, and internal auditors giving direct assistance are not.
-
-## What the reviewer checks (scope)
+## The second look, in six lines (recap)
 
 ```screen
-# An evaluation, __@ti1 not a second audit__
-doc Engagement Quality Review Scope ;; Bear Partners LLP
-- @d1 Hard calls | Discuss __@d1b significant judgments__ with engagement partner and team
-- @d2 Workpapers | Review __@d2b selected workpapers__ tied to those judgments
-- @d3 Ethics | Evaluate basis for the team's __@d3b* independence__ conclusions
-- @d4 Output | Read the __@d4b financial statements__ and proposed auditor's report
---- @con
-# How the reviewer handles __@ti2 consultations__
-[left 38]
-image phonecall 1:1 w=460
-[right]
-big Team consulted national office on a lease
-list
-- (v@k1) @k1 Evaluate whether consultation and // its conclusions were __@k1b* appropriate__
-- (x@k2) @k2 __@k2b=yellow Never repeat__ the consultation // or skip it because experts weighed in
-- (x@k3) @k3 __@k3b=yellow Never decide__ the accounting herself
---- @not
-# What the reviewer __@ti3=yellow never does__
-buckets h=190
-- @n1 ![second-partner-review] Reviewer does
-  - @n1a Evaluates team's // __@n1b significant judgments__
-  - @n1c Evaluates independence // and __@n1d proposed report__
-- @n2 ![signing-no] Reviewer never does
-  - @n2a __@n2b=yellow Never reperforms__ audit tests
-  - @n2c Never selects samples // or __@n2d=yellow cosigns the report__
-```
-
-What does the reviewer check? It is an objective evaluation, [ti1] not a second audit. [d1] The reviewer discusses [d1b] significant judgments with the engagement partner and team, [d2] reviews [d2b] selected workpapers behind those judgments, [d3] evaluates the basis for [d3b] independence conclusions, [d4] and reads the [d4b] financial statements and proposed report. [con] Catch an exam favorite on [ti2] consultations: say the team consulted national office on a lease. [k1] The reviewer evaluates whether the consultation and its conclusions were [k1b] appropriate. [k2] She [k2b] never repeats the consultation and never skips it just because national office agreed. [k3] And she [k3b] never decides the accounting herself. [not] Contrast that with what the reviewer [ti3] never does. [n1] She [n1a] evaluates [n1b] significant judgments, [n1c] independence, and the [n1d] proposed report. [n2] She [n2a] [n2b] never reperforms tests like inventory pricing, [n2c] never picks confirmation samples, and [n2d] never cosigns the auditor's report.
-
-## Timing is the reviewer's authority (timing)
-
-```screen
-# Until review ends, __@ti1 the report waits__
-table Rule | What must wait until complete?
-- @t1 AICPA SQMS 2 (Polar Supply Co.) | Partner may not __@t1b* release__ the report until notified complete
-- @t2 PCAOB EQR (Kodiak Builders Corp.) | Firm may not __@t2b* permit use__ without __@t2c* concurring approval__
-- @t3 Differences of opinion (GAAS) | Partner may not __@t3b* date__ the report until resolved
---- @trap
-# Catch the __@ti2=yellow report-date trap__
-cards h=190
-- @p1 ![calendar] Report date ;; Unresolved // __@p1b* differences // of opinion__
-- @p2 ![report] Report release ;; Incomplete // __@p2b* AICPA EQR__
-- @p3 ![office] Client use ;; No PCAOB // __@p3b* concurring // approval__
-```
-
-Timing gives the reviewer teeth: until review ends, [ti1] the report waits. Keep each exact stop straight. [t1] Under AICPA SQMS 2 for private Polar Supply, the partner may not [t1b] release the report until notified the {EQR|E-Q-R} is complete. [t2] Under PCAOB rules for public Kodiak Builders, the firm may not [t2b] permit use of the report without [t2c] concurring approval of issuance. [t3] By contrast, unresolved differences of opinion under GAAS bar [t3b] dating the report. [trap] Lock in that [ti2] report-date trap: [p1] [p1b] differences of opinion hold up the report date; [p2] an incomplete [p2b] AICPA {EQR|E-Q-R} holds up releasing the report; [p3] and lacking PCAOB [p3b] concurring approval holds up letting the client use it.
-
-## When the reviewer has concerns (concerns)
-
-```screen
-# Polar Supply Co.'s __@ti1 inventory reserve__ sparks a clash
-[left 38]
-image review-talk 1:1 w=460
-[right]
-big Reviewer challenges future selling prices
-list plain
-- @r1 Reviewer thinks team accepted // management's reserve __@r1b=yellow too easily__
-- @r2 Engagement partner __@r2b pushes back__ // and disagrees
-- @r3 What must the reviewer do __@r3b next__?
---- @esc
-# AICPA escalation when __@ti2 concerns stay unresolved__
-flow
-- @f1 Does the engagement partner // resolve the concern? | Yes > @f1y Complete the EQR
-- @f2 Resolved under firm's // difference-of-opinion policy? | Yes > @f2y Complete the EQR
-- @f3 (end) __@f3b=yellow* Review cannot complete__: notify firm designees and hold the report
---- @noesc
-# Three things a dissenting reviewer __@ti5=yellow never does__
-[left 38]
-image signing-no 1:1 w=460
-[right]
-list
-- (x@x1) @x1 __@x1b=yellow Never test__ the warranty or // inventory data herself
-- (x@x2) @x2 __@x2b=yellow Never report__ straight to // the client's board
-- (x@x3) @x3 __@x3b=yellow* Never sign off__ with a // note of dissent
---- @sed
-# PCAOB: four __@ti3 significant engagement deficiencies__
-svg h=320
-<trail y="155" stops="s1 180, s2 580, s3 980, s4 1380" />
-<g data-at="s1"><icon name="file-x" x="180" y="68" size="50" /><text class="sm" x="180" y="218" text-anchor="middle" hl="s1b">Insufficient<tspan x="180" dy="44">evidence</tspan></text></g>
-<g data-at="s2"><icon name="scale" x="580" y="68" size="50" /><text class="sm" x="580" y="218" text-anchor="middle" hl="s2b">Inappropriate<tspan x="580" dy="44">conclusion</tspan></text></g>
-<g data-at="s3"><icon name="file-warning" x="980" y="68" size="50" /><text class="sm" x="980" y="218" text-anchor="middle" hl="s3b">Inappropriate<tspan x="980" dy="44">report</tspan></text></g>
-<g data-at="s4"><icon name="shield-off" x="1380" y="68" size="50" /><text class="sm" x="1380" y="218" text-anchor="middle" hl="s4b">Firm is not<tspan x="1380" dy="44">independent</tspan></text></g>
-text @s5 Aware of any one? __@s5b=yellow* No concurring approval__ under PCAOB rules.
---- @diff
-# Any __@ti4 difference of opinion__ stops the report date
-[left 38]
-image board 1:1 w=460
-[right]
-list plain
-- @d1 Applies to clashes within the team, // with consultants, or with the __@d1b reviewer__
-- @d2 Resolve under firm policy, // __@d2b document__, and __@d2c implement__
-- @d3 Under GAAS, __@d3b=yellow* never date__ // the report until resolved
-```
-
-Picture a clash over Polar Supply's [ti1] inventory reserve. [r1] The reviewer thinks the team accepted management's selling-price assumption [r1b] too easily. [r2] The engagement partner [r2b] pushes back. [r3] What does the reviewer do [r3b] next? [esc] Follow the AICPA escalation path when [ti2] concerns stay unresolved. [f1] First, notify the engagement partner; [f1y] if fixed, complete the {EQR|E-Q-R}. [f2] Otherwise, firm difference-of-opinion policy applies; [f2y] if resolved, finish the review. [f3] If still unresolved, the [f3b] review cannot complete: notify firm designees and hold the report. [noesc] Catch three things she [ti5] never does: [x1] [x1b] never test the data herself, [x2] [x2b] never call the client's board, [x3] and [x3b] never sign off with dissent. [sed] Under PCAOB rules, concurring approval stops if the reviewer knows of any [ti3] significant engagement deficiency: [s1] [s1b] insufficient evidence, [s2] an [s2b] inappropriate conclusion, [s3] an [s3b] inappropriate report, [s4] or lack of [s4b] independence. [s5] Aware of any one, [s5b] no concurring approval may be given. [diff] And any [ti4] difference of opinion [d1] within the team, with consultants, or with the [d1b] reviewer [d2] must be resolved under firm policy, [d2b] documented, and [d2c] implemented. [d3] Under GAAS, you [d3b] never date the report until resolved.
-
-## Firm quality: SQMS 1 vs. QC 1000 (qc1000)
-
-```screen
-# AICPA SQMS 1 and PCAOB QC 1000 share __@ti1 eight components__
-svg h=480
-<g data-at="p1"><text x="12" y="38" font-weight="500" hl="p1a">Risk assessment process (runs across all six)</text><path d="M12 72H1580" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" /></g>
-<g data-at="b1"><icon name="crown" x="135" y="160" size="52" /><text class="sm" x="135" y="252" text-anchor="middle">Governance,<tspan x="135" dy="42">leadership</tspan></text></g>
-<g data-at="b2"><icon name="scale" x="395" y="160" size="52" /><text class="sm" x="395" y="252" text-anchor="middle">Ethics and<tspan x="395" dy="42">independence</tspan></text></g>
-<g data-at="b3"><icon name="handshake" x="665" y="160" size="52" /><text class="sm" x="665" y="252" text-anchor="middle">Acceptance,<tspan x="665" dy="42">continuance</tspan></text></g>
-<g data-at="b4"><icon name="clipboard-check" x="935" y="160" size="52" /><text class="sm" x="935" y="252" text-anchor="middle">Engagement<tspan x="935" dy="42">performance</tspan></text></g>
-<g data-at="b5"><icon name="users" x="1200" y="160" size="52" /><text class="sm" x="1200" y="252" text-anchor="middle">Resources</text></g>
-<g data-at="b6"><icon name="megaphone" x="1450" y="160" size="52" /><text class="sm" x="1450" y="252" text-anchor="middle">Information,<tspan x="1450" dy="42">communication</tspan></text></g>
-<g data-at="p2"><path d="M12 365H1580" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" /><text x="12" y="430" font-weight="500" hl="p2a">Monitoring and remediation process</text></g>
---- @fqc
-# What __@ti2 QC 1000__ adds: private __@ti3 Form QC__
-[left 38]
-image government 1:1 w=460
-[right]
-big PCAOB QC 1000
-list plain
-- @g1 Replaced old interim PCAOB // __@g1b quality control__ rules
-- @g2 Active issuer firms evaluate // their system __@g2b annually__
-- @g3 Report results privately on // __@g3b* Form QC__ (not public)
---- @vs
-# AICPA SQMS 1 vs. PCAOB QC 1000, __@ti4 side by side__
-table Feature | AICPA SQMS 1 | PCAOB QC 1000
-- @v1 Applies to | Nonissuer audits, reviews, // compilations, attestation | __@v1b Issuer__ and broker-dealer // audits under PCAOB rules
-- @v2 Design | 8 risk-based components | Same __@v2b 8 components__
-- @v3 Annual check | Managing partner evaluates // __@v3b reasonable assurance__ | Annual evaluation + // __@v3c* private Form QC__
---- @eval
-# Three outcomes of the __@ti5 annual evaluation__ (AICPA)
-flow
-- @e1 Is a severe deficiency still open? | No > @e1y __@e1b Reasonable assurance__ ;; Like unmodified
-- @e2 Is it pervasive too? | No > @e2y __@e2b* Except for__ that matter ;; Like qualified
-- @e3 (end) __@e3b=yellow No reasonable assurance__ ;; Like adverse
---- @ext3
-# Outside checks: __@ti6 peer review__ and PCAOB inspections
-buckets h=190
-- @x1 ![filing-cabinet] AICPA peer review
-  - @x1a Audits or exams: // __@x1b* system review__
-  - @x1c Reviews or less: // __@x1d* engagement review__
-- @x2 ![pcaob-board] PCAOB inspections
-  - @x2a Over 100 issuers: // __@x2b* every year__
-  - @x2c 100 or fewer: // __@x2d* at least every 3 years__
-```
-
-Now zoom out to the whole firm. Both AICPA SQMS 1 and PCAOB QC 1000 share the same [ti1] eight risk-based components. [p1] Two processes span everything: [p1a] risk assessment at the top [p2] and [p2a] monitoring and remediation at the bottom. Between them sit six areas: [b1] governance and leadership, [b2] ethics and independence, [b3] acceptance and continuance, [b4] engagement performance, [b5] resources, [b6] and information and communication. [fqc] What does [ti2] QC 1000 add that nonissuer rules do not? [g1] It replaced the PCAOB's old interim [g1b] quality control standards. [g2] Every firm that leads or plays a substantial role in audits under PCAOB standards evaluates its system [g2b] annually [g3] and reports the results privately on [ti3] [g3b] Form QC, not made public. [vs] Put the two [ti4] side by side. [v1] AICPA SQMS 1 covers nonissuer engagements; PCAOB QC 1000 covers [v1b] issuer and broker-dealer audits. [v2] Both share the [v2b] same eight components. [v3] Both require an annual [v3b] reasonable assurance check, while only QC 1000 adds [v3c] private Form QC. [eval] Under AICPA rules, the managing partner's [ti5] annual evaluation has three outcomes: [e1] no open severe deficiency gives [e1y] [e1b] reasonable assurance; [e2] severe but not pervasive gives [e2y] [e2b] except-for assurance; [e3] severe and pervasive gives [e3b] no reasonable assurance. [ext3] Remember external oversight: [x1] AICPA [ti6] peer review is a [x1a] [x1b] system review for audits or exams, and an [x1c] [x1d] engagement review for reviews or less. [x2] PCAOB inspects firms [x2a] [x2b] yearly over 100 issuers, [x2c] or [x2d] at least every three years for 100 or fewer.
-
-## Five targeted amendments to QC 1000 (amend)
-
-```screen
-# Amendment 1: __@ti1 external QC function__ eliminated
-[left 38]
-image government 1:1 w=460
-[right]
-big External quality control function (EQCF)
-list plain
-- @a1 Earlier rule required an __@a1b EQCF__ // for firms auditing over 100 issuers
-- @a1c Amended PCAOB QC 1000 // __@a1d* eliminated__ the EQCF requirement
---- @dt2
-# Amendment 2: firm chooses its __@ti2 evaluation date__
-[left 38]
-image calendar 1:1 w=460
-[right]
-big Annual Form QC evaluation date
-list plain
-- @a2 Earlier rule fixed // __@a2a September 30__ for every firm
-- @a2b Amended PCAOB QC 1000 lets each firm // pick its own __@a2c* annual evaluation date__
---- @comp
-# Amendment 3: __@ti3 compensating responses__
-[left 38]
-image shield 1:1 w=460
-[right]
-big Evaluating quality deficiencies
-list ticks
-- @m1 Firms may __@m1b remediate__ // identified deficiencies
-- @m2 Or rely on __@m2b* compensating responses__ // that mitigate the quality risk
-small Under amended PCAOB QC 1000
---- @ex2
-# Amendment 4: firms with __@ti4 no issuer role__
-[left 38]
-image board 1:1 w=460
-[right]
-big Registration alone is not enough
-list
-- (x@x1) @x1 Old rule: registering alone forced // __@x1b=yellow designing a QC system__
-- (v@x2) @x2 Amended PCAOB QC 1000: firms // with __@x2b* no leading or substantial role__ // in issuer or broker-dealer audits // are __@x2c* exempt__
---- @ret
-# Amendment 5: watch the __@ti5=yellow retention trap__
-columns h=360
-- (legend) green Minimum retention (years)
-- @r1 Nonissuer // workpapers (AICPA) | 5
-- @r2 Firm QC 1000 // docs (amended) | 5
-- @r3 Issuer audit // workpapers (PCAOB) | 7
-small Firm QC 1000 docs dropped from 7 years to 5; issuer audit workpapers stay 7.
---- @sum5
-# All five __@ti6 QC 1000 amendments__ on one screen
-table tight Amendment | What changed for firms
-- @u1 1. External QC | __@u1b EQCF eliminated__ for firms over 100 issuers
-- @u2 2. Evaluation date | Firm picks its own __@u2b Form QC date__
-- @u3 3. Remediation | __@u3b Compensating responses__ permitted
-- @u4 4. Registration only | Firms with __@u4b no issuer role__ are exempt
-- @u5 5. QC retention | Firm QC docs __@u5b* 5 years__ (audit workpapers stay __@u5c* 7__)
-```
-
-Finish with the five targeted amendments to PCAOB QC 1000. [a1] First, the [ti1] external quality control function, or [a1b] {EQCF|E-Q-C-F}, once applied to firms auditing over 100 issuers; [a1c] the amendments [a1d] eliminated it. [dt2] Second, [ti2] evaluation date: [a2] instead of a fixed [a2a] September 30 date, [a2b] each firm picks its own annual [a2c] evaluation date for Form QC. [comp] Third, under amended PCAOB QC 1000, [ti3] compensating responses: [m1] firms may [m1b] remediate deficiencies directly, [m2] or rely on [m2b] compensating responses that mitigate the risk. [ex2] Fourth, firms with [ti4] no issuer role. [x1] Previously, registering alone forced [x1b] designing a QC system. [x2] Under amended PCAOB QC 1000, firms with [x2b] no leading or substantial role in issuer or broker-dealer audits are [x2c] exempt. [ret] Fifth, watch the [ti5] retention trap. [r1] Nonissuer workpapers under AICPA stay 5 years. [r2] Firm-level QC 1000 docs dropped from 7 years to 5 years. [r3] Yet individual issuer audit workpapers under PCAOB stay 7 years. [sum5] Review [ti6] all five amendments: [u1] [u1b] no {EQCF|E-Q-C-F}, [u2] firm-chosen [u2b] Form QC date, [u3] [u3b] compensating responses, [u4] [u4b] no-role firms exempt, [u5] and [u5b] 5-year QC docs beside [u5c] 7-year issuer workpapers.
-
-## Recap (recap)
-
-```screen
-# EQR and QC 1000, __@ti1 in six lines__
+# The second look, and the firm
 recap
-- @r1 :search-check: When required | PCAOB __@r1b* all issuer audits__; AICPA law or __@r1c* policy__
-- @r2 :clock: Cooling-off | PCAOB lead waits __@r2b* 2 yrs__; AICPA __@r2c* no fixed yrs__
-- @r3 :eye: Reviewer's job | Evaluate hard calls; __@r3b* never reperform__
-- @r4 :hourglass: Hard stop | AICPA blocks __@r4b* release__; PCAOB blocks __@r4c* client use__
-- @r5 :landmark: PCAOB QC 1000 | Same 8 parts as SQMS 1 + __@r5b* private Form QC__
-- @r6 :archive: Amended QC | No EQCF, own date, __@r6b* 5-yr QC__ (workpapers __@r6c* 7 yrs__)
+- @r1 :search-check: Who needs it? | @r1b __@r1c* Public: always.__ Private: it depends
+- @r2 :user-check: Who does it? | @r2b __@r2c* Not on the team__
+- @r3 :hourglass: A former leader | @r3b Waits __@r3c* two years__, if it's public
+- @r4 :scale: What do they do? | @r4b Look at __@r4c* the hard decisions__
+- @r5 :hand: Until they finish | @r5b __@r5c=yellow* The report waits__
+- @r6 :building-2: QC 1000 | @r6b A yearly answer, __@r6c* on Form QC__
 ```
 
-Here is the whole picture [ti1] in six lines. [r1] An {EQR|E-Q-R} is required for [r1b] every issuer audit and interim review under PCAOB rules, and when law or [r1c] firm policy requires it under AICPA rules. [r2] A former lead waits [r2b] two years under PCAOB rules, while AICPA sets [r2c] no fixed years. [r3] The reviewer evaluates hard calls, consultations, and independence, and [r3b] never reperforms tests. [r4] Until review ends, AICPA blocks [r4b] release and PCAOB blocks [r4c] client use without concurring approval. [r5] PCAOB QC 1000 shares SQMS 1's eight components and adds [r5b] private Form QC. [r6] And under amended QC 1000, there is no {EQCF|E-Q-C-F}, firms pick their date, compensating responses and exemptions apply, and [r6b] QC docs stay 5 years while issuer workpapers stay [r6c] 7 years.
+So here's the second look, in six lines. [r1] Who needs it? [r1b] [r1c] A public company, always. For a private one, it depends on the law, and on the firm's policy. [r2] Who does it? [r2b] Somebody who's [r2c] not on the team. [r3] A partner who used to lead the audit [r3b] waits [r3c] two years, if the client is public. [r4] They [r4b] look at [r4c] the hard decisions, and they don't do the audit again. [r5] Until they finish, [r5b] [r5c] the report waits. [r6] And under QC 1000, the firm [r6b] answers for its whole system every year, [r6c] on Form QC.
 
 ## Where to go next (outro)
 
-[links] Strong quality reviews and a live firm system catch weak judgments before a report ever leaves the office. [next] In the next video, we move into planning the audit, opening last year's file to fix the audit strategy and the audit plan. [date] Thanks for watching.
+[links] So the best question in an audit may be the shortest one. How do we know? [next] In the next video, we start to plan an audit. We open last year's file, and see what has to change in the strategy, and in the plan. [date] Thanks for watching.

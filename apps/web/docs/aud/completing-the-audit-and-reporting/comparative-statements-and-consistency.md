@@ -491,6 +491,43 @@ In an initial audit, the auditor needs evidence that opening balances are free o
 
 </MultipleChoice>
 
+### Testing Opening Balances {/* #testing-opening-balances */}
+
+How the auditor gets its evidence depends first on whether the prior year was audited. If it was, the auditor usually starts with the predecessor's working papers and adds tests of its own where they are needed. If the prior year was only compiled or reviewed, or nobody reported on it, there are no audit working papers to read, and the auditor tests the balances itself. Either way, much of the evidence comes from work on the current year:
+
+- **Receivables and payables.** Cash that customers pay in the new year for old invoices shows that they owed it at the start of the year. Payments to suppliers early in the year show the same for opening payables.
+- **Inventory.** The auditor observes a count in the current year and works back from it to the quantities at the start of the year, then tests the prices and the cutoff.
+- **Long-term assets and debt.** These change little from year to year, so the records behind the opening balance, or a confirmation from the lender, may be enough.
+
+<Picture name="forklift" />
+
+**Example.** Panda Logistics Inc. sells forklifts, and its books show \$300,000 of inventory on January 1, Year 2. Bear Partners LLP takes over the audit in March and observes a count of 42 forklifts on March 31.
+
+- **Quantity:** Panda has sold 25 forklifts since January 1 and bought 17, so it had 42 + 25 - 17 = **50** on January 1.
+- **Amount:** The purchase invoices show a cost of \$6,000 each, and 50 × \$6,000 = **\$300,000**, which agrees with the books.
+
+```drawing
+id: FIG-AUD-01710
+# Count now, and work back to January 1
+text: Working back from a count of 42 forklifts on March 31, Year 2. Adding the 25 sold since January 1, and taking out the 17 bought since January 1, gives 50 forklifts on January 1.
+slide: aud/3.9/test/3
+bridge h=420
+- (start) Counted on // March 31 | 42
+- Sold since // January 1 | +25
+- Bought since // January 1 | -17
+- (total) There on // January 1 | 50
+[phone]
+bridge h=420
+- (start) March 31 | 42
+- Sold | +25
+- Bought | -17
+- (total) January 1 | 50
+```
+
+Three things are not enough by themselves. The predecessor's report gives its conclusion, not the evidence for it. Management's written representations support other evidence but do not replace it. And a confirmation as of the end of the current year says what was owed then, not at the start.
+
+If the work turns up an error in an opening balance, the correction belongs to the earlier year: the company restates the prior period, or, when it presents only the current one, adjusts opening retained earnings. Charging the error to this year's cost of sales would leave this year's income wrong as well.
+
 ### When the Predecessor's Opinion Was Modified {/* #when-the-predecessors-opinion-was-modified */}
 
 An initial audit inherits the predecessor's conclusions as well as its balances. If the predecessor modified its opinion on the prior period, AICPA auditing standards have the auditor evaluate the effect of the matter that caused the modification when it assesses the risks of material misstatement in the current period. If the matter remains relevant and material to the current period's financial statements, the auditor modifies its own opinion on the current period as well.
