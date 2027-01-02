@@ -1,8 +1,12 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  chapterWith,
   checkCount,
+  questionSession,
+  questionUrl,
   readPlace,
+  readQuestion,
   readSession,
   sessionItems,
   sessionUrl,
@@ -118,6 +122,38 @@ describe("a session's address", () => {
   it("leaves out a count that is not a whole number from 1", () => {
     for (const count of ["0", "-5", "2.5", "1e3", "ten", ""]) {
       expect(readSession(catalog, `?from=far&count=${count}`)!.options.count).toBeNull();
+    }
+  });
+});
+
+describe("a session of one question", () => {
+  const { catalog, indexes } = book(60, 5);
+  const index = indexes.get("far")!;
+
+  it("has that question alone, from the practice set, the textbook, or the simulations", () => {
+    for (const [question, uid, kind] of [
+      [id("MCQ", 4), "far-inventory", "mcq"],
+      [id("MCQ", 5), "far-cash", "mcq"],
+      [id("TBS", 3), "far-cash", "tbs"],
+    ] as const) {
+      const url = questionUrl(question);
+      expect(url).toBe(`/practice/session?question=${question}`);
+      expect(readQuestion(url.slice(url.indexOf("?")))).toBe(question);
+      expect(chapterWith(index, question)).toBe(uid);
+      const session = questionSession(catalog, question, uid)!;
+      expect(session).toMatchObject({ question, name: uid, title: `FAR: ${uid}`, url });
+      expect(session.options.kind).toBe(kind);
+      expect(sessionItems(session, indexes).map((item) => item.id)).toEqual([question]);
+    }
+  });
+
+  it("is nothing without the question or its chapter", () => {
+    for (const search of ["", "?from=far", "?question=", "?question=far", "?question=PRB-FAR-00001"]) {
+      expect(readQuestion(search)).toBeNull();
+    }
+    expect(chapterWith(index, id("MCQ", 61))).toBeNull();
+    for (const uid of ["far-leases", "far", ""]) {
+      expect(questionSession(catalog, id("MCQ", 4), uid)).toBeNull();
     }
   });
 });

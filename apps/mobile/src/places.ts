@@ -2,7 +2,7 @@ import type { AppCatalog } from "@cpabear/core/app-content";
 import { STUDY_PATH } from "@cpabear/core/flashcards/address";
 import { studyUrl } from "@cpabear/core/flashcards/session";
 import { chaptersOf, readPicks, writePicks } from "@cpabear/core/picks";
-import { SESSION_PATH, sessionUrl, versionOf } from "@cpabear/core/practice/session";
+import { readQuestion, SESSION_PATH, sessionUrl, versionOf } from "@cpabear/core/practice/session";
 import { EXAM_SECTIONS, setUrl } from "@cpabear/core/sections";
 import { newSeed } from "@cpabear/core/shuffle";
 import type { Settings } from "./settings";
@@ -49,6 +49,8 @@ export function placeOf(catalog: AppCatalog | null, address: string, site: strin
   }
   if (url.origin !== new URL(site).origin && !SITES.test(url.origin)) return null;
   const path = url.pathname.replace(/\/$/, "");
+  // A question on its own, which may be a simulation, is the site's alone.
+  if (path === SESSION_PATH && readQuestion(url.search)) return null;
   if (path === SESSION_PATH || path === STUDY_PATH) return { href: path + url.search };
   if (TABS.includes(path)) return { href: path };
 

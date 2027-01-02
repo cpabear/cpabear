@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
-import { ArrowRight, Check, ClipboardList, ScrollText, type LucideIcon } from "lucide-react";
+import { Check, ClipboardList, ExternalLink, ScrollText, type LucideIcon } from "lucide-react";
 import visuals from "@generated/home-content/default/visuals.json";
-import { SESSION_PATH } from "@cpabear/core/practice/session";
+import { questionUrl } from "@cpabear/core/practice/session";
 import type { DrawnFigure } from "@cpabear/core/figure";
 import Drawing from "@site/src/components/Drawing";
 import SectionCode from "@site/src/components/SectionCode";
@@ -12,8 +12,8 @@ import styles from "./styles.module.css";
 
 // What a reader sees after answering: a multiple-choice question and one
 // response of a simulation, each with its right answer, why it is right, and the
-// drawing that goes with it. Neither can be answered here; a link opens it in
-// practice. plugins/home-content.ts takes both from the book, drawn, and counts
+// drawing that goes with it. Neither can be answered here; a link opens it alone in
+// the exam view. plugins/home-content.ts takes both from the book, drawn, and counts
 // the questions that have a drawing.
 
 function Panel({
@@ -24,7 +24,7 @@ function Panel({
   answer,
   why,
   drawing,
-  to,
+  id,
   open,
   flip = false,
 }: {
@@ -36,7 +36,8 @@ function Panel({
   answer: string;
   why: string;
   drawing: DrawnFigure;
-  to: string;
+  /** The question's or the simulation's ID. */
+  id: string;
   open: string;
   /** The drawing on the left, where there is room for two columns. */
   flip?: boolean;
@@ -65,9 +66,10 @@ function Panel({
             </div>
           </div>
           {/* The check cannot see a question in a session's address. */}
-          <Link to={to} className={styles.visualLink} data-noBrokenLinkCheck>
+          <Link to={questionUrl(id)} target="_blank" className={styles.visualLink} data-noBrokenLinkCheck>
             {open}
-            <ArrowRight size={16} className={styles.moreArrow} aria-hidden="true" />
+            <span className={styles.srOnly}> (in a new tab)</span>
+            <ExternalLink size={16} aria-hidden="true" />
           </Link>
         </div>
         <div className={styles.visualDrawing}>
@@ -98,7 +100,7 @@ export default function VisualExplanations() {
           answer={question.answer}
           why={question.why}
           drawing={question.drawing}
-          to={`/question?id=${question.id}`}
+          id={question.id}
           open="Open this question"
         >
           <BookMarkdown>{question.stem}</BookMarkdown>
@@ -110,7 +112,7 @@ export default function VisualExplanations() {
           answer={response.answer}
           why={response.why}
           drawing={response.drawing}
-          to={`${SESSION_PATH}?from=${response.section.toLowerCase()}&type=tbs#${response.id}`}
+          id={response.id}
           open="Open this simulation"
           flip
         >

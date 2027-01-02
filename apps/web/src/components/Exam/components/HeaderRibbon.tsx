@@ -1,8 +1,7 @@
-import type { RefObject } from "react";
+import { useEffect, useState, type RefObject } from "react";
 import Link from "@docusaurus/Link";
-import { ExternalLink, House, Settings, X } from "lucide-react";
-
-import { withCodes } from "@site/src/components/SectionCode";
+import { Check, ExternalLink, House, Link2, Settings, X } from "lucide-react";
+import { questionUrl } from "@cpabear/core/practice/session";
 
 interface HeaderRibbonProps {
   title: string;
@@ -11,12 +10,49 @@ interface HeaderRibbonProps {
 }
 
 interface RibbonActions {
+  /** The ID of the question on the screen, to copy a link to it. */
+  questionId: string;
   settings: { open: boolean; onOpen: () => void; gear: RefObject<HTMLButtonElement | null> };
   onClose: () => void;
 }
 
 const BUTTON = "exam-ribbon__button cpab-tap";
 const ICON_BUTTON = `${BUTTON} exam-ribbon__button--icon`;
+
+/** Copies the address that opens one question alone. */
+function CopyLink({ questionId }: { questionId: string }) {
+  const [copied, setCopied] = useState<"yes" | "failed" | null>(null);
+  useEffect(() => {
+    if (!copied) return undefined;
+    const timer = window.setTimeout(() => setCopied(null), 2000);
+    return () => window.clearTimeout(timer);
+  }, [copied]);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.origin + questionUrl(questionId));
+      setCopied("yes");
+    } catch {
+      setCopied("failed");
+    }
+  };
+  const said = copied === "yes" ? "Link copied" : copied === "failed" ? "Could not copy" : null;
+  return (
+    <>
+      <span className="exam-ribbon__said" role="status">
+        {said}
+      </span>
+      <button
+        type="button"
+        className={ICON_BUTTON}
+        aria-label="Copy a link to this question"
+        title="Copy a link to this question"
+        onClick={copy}
+      >
+        {copied === "yes" ? <Check aria-hidden /> : <Link2 aria-hidden />}
+      </button>
+    </>
+  );
+}
 
 export function HeaderRibbon({ title, actions }: HeaderRibbonProps) {
   const preview = "practice" in actions;
@@ -29,7 +65,7 @@ export function HeaderRibbon({ title, actions }: HeaderRibbonProps) {
         </Link>
       )}
       <div className="exam-ribbon__title" title={title}>
-        {withCodes(title)}
+        {title}
       </div>
       <div className="exam-ribbon__actions">
         {preview ? (
@@ -40,6 +76,7 @@ export function HeaderRibbon({ title, actions }: HeaderRibbonProps) {
           </Link>
         ) : (
           <>
+            <CopyLink key={actions.questionId} questionId={actions.questionId} />
             <button
               ref={actions.settings.gear}
               type="button"

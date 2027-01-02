@@ -5,7 +5,7 @@ import { ArrowRight, ClipboardList } from "lucide-react";
 import { ShimmerBorder } from "@site/src/components/magicui/shimmer-border";
 import { SectionPicker } from "./HeroInteractive";
 import SectionCode from "@site/src/components/SectionCode";
-import { SESSION_PATH } from "@cpabear/core/practice/session";
+import { questionUrl, SESSION_PATH } from "@cpabear/core/practice/session";
 import { EXAM_SECTIONS, type ExamSectionId } from "@cpabear/core/sections";
 import type { TbsQuestion } from "@cpabear/core/simulation/types";
 import { SectionHeading, sectionById, useHomeContent } from "./shared";
@@ -15,9 +15,8 @@ import styles from "./styles.module.css";
 // playground": a window on a striped shell, with a light moving around its
 // border, that holds the exam view itself (src/components/Exam), on a sample for
 // the section picked above it. Its code loads as the reader nears it. A link in
-// the exam's own header opens the same simulation in practice, and one under the
-// window all of the section's simulations (simulations/).
-
+// the exam's own header opens the same simulation alone in practice, and one
+// under the window all of the section's simulations (simulations/).
 
 /** How far off the screen the window may be when its code starts to load. */
 const NEAR = "600px";
@@ -63,7 +62,7 @@ function Test({
       questionOf={() => sample}
       visible
       preview={{
-        href: `${practiceUrl(section)}#${sample.id}`,
+        href: questionUrl(sample.id),
         running: inView,
         exhibits: [sample.exhibits[0].id],
       }}

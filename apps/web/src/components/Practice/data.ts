@@ -1,7 +1,8 @@
 import loaders from "@generated/practice-pages/default/loaders.js";
 import type { TbsQuestion } from "@cpabear/core/simulation/types";
 import { loader } from "@site/src/components/loader";
-import type { SectionIndex } from "@cpabear/core/practice/session";
+import { chapterWith, type SectionIndex } from "@cpabear/core/practice/session";
+import { EXAM_SECTIONS } from "@cpabear/core/sections";
 import type { PageContent } from "./textbook";
 
 // A session's questions, read as they are needed from the data
@@ -13,6 +14,19 @@ import type { PageContent } from "./textbook";
 export const indexes = loader<SectionIndex>(
   (exam) => import(`@generated/practice-pages/default/index/${exam}.json`),
 );
+
+/** The uid of the chapter that a question is in, or null when there is no such
+ *  question. Its ID names the exam section it was written for, so the others are
+ *  looked at only when it has moved to one of them. */
+export async function findChapter(question: string): Promise<string | null> {
+  const own = question.split("-")[1].toLowerCase();
+  const others = EXAM_SECTIONS.map(({ id }) => id as string).filter((id) => id !== own);
+  for (const exam of [own, ...others]) {
+    const uid = chapterWith(await indexes.load(exam), question);
+    if (uid) return uid;
+  }
+  return null;
+}
 
 /** What a chapter's questions are read from. */
 export type ChapterSource = {

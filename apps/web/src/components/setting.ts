@@ -36,15 +36,21 @@ export function createSetting<T extends string>(
     return () => listeners.delete(listener);
   };
 
+  /** For this visit alone: what the browser remembers stays as it is. */
+  const setForNow = (value: T): void => {
+    current = value;
+    listeners.forEach((listener) => listener());
+  };
+
   return {
+    setForNow,
     set(value: T): void {
-      current = value;
       try {
         localStorage.setItem(key, value);
       } catch {
         // Storage is blocked: the choice lasts until the page is reloaded.
       }
-      listeners.forEach((listener) => listener());
+      setForNow(value);
     },
     get: read,
     /** The choice. The static page shows the default. */
