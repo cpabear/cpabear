@@ -134,7 +134,7 @@ list plain
 text @w3 So learn one exception: // __@w3b* governmental funds__ use modified accrual
 ```
 
-Now, who uses which view? [g1] The fire station is in the [g1b] governmental funds, [g2] which pay for a city's general work, mostly from taxes and grants. [g3] They're the only ones that [ti1] use the first view, with modified accrual. [p1] The water company is in the [p1b] proprietary funds. [p2] It sends bills to customers, so it keeps books like a business, [p3] with accrual. [q1] And the pensions of people who worked for the city are in the [q1b] fiduciary funds, [q2] which hold money for others. [q3] They use accrual, too. [gw] Then there are the government-wide statements. [w1] They cover [w1b] the whole city, [w2] except for the fiduciary funds, because that money [w2b] isn't the city's. And they [ti2] use accrual. [w3] So there's one exception to learn, and it's [w3b] the governmental funds.
+Now, who uses which view? [g1] The fire station is paid for out of [g1b] governmental funds, [g2] which pay for a city's general work, mostly from taxes and grants. [g3] They're the only ones that [ti1] use the first view, with modified accrual. [p1] The water company has its books in [p1b] proprietary funds. [p2] It sends bills to customers, so it keeps books like a business, [p3] with accrual. [q1] And the pensions of people who worked for the city are in the [q1b] fiduciary funds, [q2] which hold money for others. [q3] They use accrual, too. [gw] Then there are the government-wide statements. [w1] They cover [w1b] the whole city, [w2] except for the fiduciary funds, because that money [w2b] isn't the city's. And they [ti2] use accrual. [w3] So there's one exception to learn, and it's [w3b] the governmental funds.
 
 ## A fire truck, both ways (truck)
 
@@ -180,7 +180,7 @@ columns h=400 $
 - @y2+0.8 Years 4 to 10, // each year | 0 | 20000
 ```
 
-Let's follow one thing. Bear City buys [tb] a fire truck. [b1] It costs [b1b] $200,000, [b2] and the city pays cash on January 1. [b3] It should last [b3b] ten years. [fund] The General Fund, the main governmental fund, asks what happened to the money that it can spend. [ti1] It's gone. That's called [j1] an expenditure, and not an expense, because the fund used up money it could spend. So debit [j1b] all of it, [j2] and credit cash. [j3] The fund [j3b] doesn't show a truck, [j4] so there's no [j4b] depreciation. [gwt] Government-wide, the city still has something worth $200,000. Now [ti2] it's a truck, and not cash. [t1] So debit a capital asset, [t2] and credit cash. [t3] And it'll use that truck [t3b] for ten years. [dep] So [ti3] each year, [d1] debit depreciation expense, [d2] and credit accumulated depreciation, [d3] for [d3b] $20,000. [cols] Put the years side by side. [y1] The fund shows all of it in Year 1, [y2] and then nothing. Government-wide, [ti4] it's spread over all ten years.
+Let's follow one thing. Bear City buys [tb] a fire truck. [b1] It costs [b1b] $200,000, [b2] and the city pays cash on January 1. [b3] It should last [b3b] ten years. [fund] The General Fund, the main governmental fund, asks what happened to the money that it can spend. [ti1] It's gone. That's called [j1] an expenditure, and not an expense, because the fund used up money it could spend. So debit [j1b] all of it, [j2] and credit cash. [j3] The fund [j3b] doesn't show a truck, [j4] so there's no [j4b] depreciation. [gwt] Government-wide, the city still has something worth $200,000. Now [ti2] it's a truck, and not cash. [t1] So debit a capital asset, [t2] and credit cash. [t3] And it'll use that truck [t3b] for ten years. [dep] Each year [ti3] uses up some of the truck. So at the end of the year, [d1] debit depreciation expense, [d2] and credit accumulated depreciation. [d3] The $200,000 is shared over 10 years, so that's [d3b] $20,000 a year. [cols] Put the years side by side. [y1] In Year 1, the fund shows all $200,000, [y2] and after that, nothing. Government-wide, [ti4] it's $20,000 in each of the ten years.
 
 ## What if the city borrows? (loan)
 
@@ -268,19 +268,23 @@ timeline 8..20 pad=0
 - @when year gray 12..20 Year 2
 - @w1 10 w=260 Bills go out ;; November
 - @w2 12 w=260 $300,000 is in ;; December 31
-- @w4 span green 12..20 __@w4b Revenue__, all year
+- @w4 span green 12..20 __@w4b Revenue of Year 2__
+text @w5 The cash came in Year 1, but __@w5b=yellow it is not revenue yet__
+--- @ej
+# The money waits as __@ti4 a deferred inflow__
 journal Both views, December 31, Year 1
 - @w3 Dr Cash | 300,000
-- @w3b Cr __@w3b+0.3* Deferred inflows of resources__ | 300,000
+- @w3b Cr __@w3b+0.3 Deferred inflows of resources__ | 300,000
+text @w6 In Year 2, it becomes __@w6b* revenue__
 --- @two
 # Two __@ti2 deferred inflows__, for two reasons
 table | Paid early | Not available yet
 - @i1 When | @i1b __@i1b+0.3 Before__ its year | @i1c __@i1c+0.3 After__ its year
 - @i2 In the fund | @i2b Yes | @i2b Yes
-- @i3 Government-wide | @i3b __@i3b+0.3* Yes__ | @i3c __@i3c+0.3=yellow No__
+- @i3 Government-wide | @i3b __@i3b+0.3* Yes__ | @i3c __@i3c+0.3=yellow No__ ;; No 60-day limit
 ```
 
-What about people who pay early? [o1] The city mails its bills [o1b] for Year 2 in November of Year 1, [o2] and some people [ti1] don't wait. [o2c] By December 31, they've paid [o2b] $300,000. [when] But [w1] these bills, [w2] and this money, are for Year 2, and a property tax is revenue [ti3] of the year that it's for. [w3] So both views debit cash, [w3b] and credit a deferred inflow of resources. [w4] It's [w4b] revenue in Year 2. [two] That makes two kinds of [ti2] deferred inflows, and they're easy to mix up. [i1] One is for a tax that's paid [i1b] before its year. The other is for a tax that comes in [i1c] too late. [i2] [i2b] In the fund, you see both. [i3] Government-wide, [i3b] you see the one that's paid early, [i3c] but not the late one, because there's no 60-day limit.
+What about people who pay early? [o1] The city mails its bills [o1b] for Year 2 in November of Year 1, [o2] and some people [ti1] don't wait. [o2c] By December 31, they've paid [o2b] $300,000. [when] But [w1] these bills, [w2] and this money, are for Year 2. A property tax is revenue [ti3] of the year that it's for, [w4] and that's [w4b] Year 2. [w5] So on December 31, [w5b] it isn't revenue yet. [ej] Here's the entry, and it's the same in both views. [w3] Debit cash, because the money is in. [w3b] And credit a deferred inflow of resources, [ti4] where it waits for its year. [w6] In Year 2, [w6b] it's revenue. [two] That makes two kinds of [ti2] deferred inflows, and they're easy to mix up. [i1] One is for a tax that's paid [i1b] before its year. The other is for a tax that comes in [i1c] too late. [i2] [i2b] In the fund, you see both. [i3] Government-wide, [i3b] you see the one that's paid early, [i3c] but not the late one, because there's no 60-day limit.
 
 ## A bill that is not due yet (due)
 
@@ -367,4 +371,4 @@ Here are the two views, [ti1] side by side. [r1] Governmental funds use [r1b] mo
 
 ## Where to go next (outro)
 
-[links] If you get stuck, ask which question the statement answers: what can we spend soon, or what do we own and owe? [next] Next, we'll walk around Bear City, and find the right kind of fund for everything in it. [date] See you there.
+[links] If you get stuck, ask which question the statement answers: what can we spend soon, or what do we own and owe? [next] Next, we'll walk around Bear City, and find the right kind of fund for everything in it.

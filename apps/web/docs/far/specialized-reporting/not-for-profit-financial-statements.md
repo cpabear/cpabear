@@ -290,6 +290,18 @@ stack max=200000 It fails any one of the three
 - gray 200000 $200,000 ;; Fundraising
 ```
 
+The list of people who get the mailing can change the answer by itself. Suppose that Kodiak Conservation Foundation pays for a booklet that tells campers to lock up their food, so that wild animals stay away, and that asks for a gift on its last page:
+
+| The mailing | Do the joint costs get split? |
+|---|---|
+| The booklet, to everyone with a camping permit | Yes: these people can act on the message |
+| The booklet, to past donors, picked because they gave before | No: it fails the audience criterion |
+| The booklet, to past donors who were picked because they also have a camping permit | It can: the need for the message is a main reason that they are on the list |
+| The booklet, to a bought list of people with high incomes | No: it fails the audience criterion |
+| A card to campers that says only "Wild animals need you, please give" | No: it fails the purpose and content criteria |
+
+Donors watch the result. Say that Kodiak's other costs for the year are \$600,000 of program expense, \$150,000 of management and general, and \$50,000 of fundraising, and that the booklet costs \$200,000, of which 60% is the advice to campers. When the cost may be split, programs are \$720,000 of the \$1,000,000 total, or 72 cents of each dollar. When it may not, they are \$600,000, or 60 cents, for the same booklet.
+
 <MultipleChoice id="MCQ-FAR-00715">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, spent \$90,000 to mail a brochure that urges parents to read to their children for 20 minutes a day and includes a reply card asking for donations. The content is, by Bruin's estimate, 40% educational. Bruin chose the recipients only because they had given to similar charities in the past. What amount, if any, of the mailing's cost should Bruin report as program services expense?
@@ -1043,6 +1055,16 @@ small The general fund is the board's own, so it is left out.
 
 **Colleges and universities.** Tuition revenue is reported net of scholarships that require no service from the student, which are shown as a **scholarship allowance** (a reduction of gross tuition). Payments to students who perform services, such as teaching assistantships, are **expenses**. If Polar University bills \$10,000,000 of tuition, awards \$1,500,000 of merit scholarships, and pays \$400,000 of assistantship stipends, it reports net tuition revenue of \$8,500,000 and \$400,000 of compensation expense.
 
+The entry for the tuition keeps both the gross amount and the allowance:
+
+```journal
+Dr. Student accounts receivable[a]              8,500,000
+Dr. Scholarship allowance[cr]                   1,500,000
+    Cr. Tuition revenue[r]                           10,000,000
+```
+
+It does not matter to tuition who pays for the scholarships. If donors gave Polar University \$600,000 to use for scholarships, the gifts would be contribution revenue with donor restrictions, released from restriction as the university awards the scholarships. Net tuition revenue would still be \$8,500,000.
+
 <Picture name="heart-screening" />
 
 **Health care.** NFP hospitals follow the revenue recognition standard for patient revenue, reported at the amount the provider expects to be entitled to: gross charges less contractual adjustments with insurers, discounts, and **implicit price concessions** (amounts the provider does not expect to collect at the time of service). **Charity care**, service provided to patients who are not expected to pay, is **never recognized as revenue**; the notes disclose the charity care policy and its cost. **Bad debt expense** arises only when a patient's ability to pay declines after the service.
@@ -1057,6 +1079,21 @@ Bear Valley Hospital has gross charges of \$5,000,000, contractual adjustments o
 | Net patient service revenue | \$3,650,000 |
 
 The charity care is excluded from revenue entirely. The notes disclose it at the hospital's cost of providing the care, not at the \$300,000 of standard charges.
+
+Charity care, implicit price concessions, and bad debts are all care that nobody pays for in full. What tells them apart is when the hospital knew:
+
+| What the hospital knew, and when | What it is | How it is reported |
+|---|---|---|
+| The patient qualifies for free care under its policy | Charity care | No revenue, and the cost in the notes |
+| At the time of service, it expected to collect less than it billed | Implicit price concession | Less revenue |
+| After the service, the patient's ability to pay got worse | Bad debt (a credit loss) | An expense, and revenue stays as it was |
+
+Suppose that patients who could pay when Bear Valley treated them later lose their jobs, and that the hospital no longer expects to collect \$40,000 from them. Net patient service revenue is still \$3,650,000, and the loss is an expense:
+
+```journal
+Dr. Credit loss expense (bad debt expense)[x]   40,000
+    Cr. Allowance for credit losses[ca]              40,000
+```
 
 <MultipleChoice id="MCQ-FAR-00737">
 

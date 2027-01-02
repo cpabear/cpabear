@@ -1080,6 +1080,12 @@ stack max=136160 The pledge, at present value: $136,160
 
 The quantitative part of the note starts with **financial assets**, not total assets, so prepaid expenses and property never enter it. It then subtracts the financial assets that are not available for general expenditures within the next year: those that donors or the board have put out of reach, and those that will not turn into cash within the year, such as a pledge installment due in a later year, whatever class of net assets they belong to. A board designation is subtracted even though it leaves the net assets without donor restrictions, because it is an internal limit on spending.
 
+A few amounts are easy to put on the wrong side:
+
+- **A pledge due within the year stays in** when its only restriction is time. It will turn into cash in time to be spent, on anything. If a donor promised it for one purpose, it comes out.
+- **A term endowment comes out** until its term ends, even though its principal may be spent later.
+- **Endowment return that the board has appropriated for next year stays in** when it may be spent on general needs. The appropriation makes it available, while the rest of the endowment and its return come out.
+
 ```statement
 Grizzly Wildlife Fund
 Note: Liquidity and availability
