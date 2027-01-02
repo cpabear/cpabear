@@ -1,311 +1,286 @@
 ---
 number: 10.10
 title: Leaving S status
-subtitle: How an S election ends, splitting the year, and pulling cash out tax-free
+subtitle: How an S election ends, and what the owners should do next
 bear: coffee
 voice: Brendon
 spoken: shine
 strip: How it ends | Split year | PTTP window | 5-year wait
-links: Tax Planning for S Corporations: the chapter, practice questions, and a simulation
+links: Tax Planning for S Corporations: the chapter, its practice questions, and a simulation
 ---
 
-## When an S corporation becomes a C corporation (hook)
+## A fund wants to buy in (hook)
 
 ```screen
-# Leaving S status starts __@ti1 two urgent clocks__
+# Leaving S status: __@ti1* from S to C__
 [left 38]
-image closed-office 1:1 w=450
+image closed-door 1:1 w=440
 [right]
-big @op On purpose, or by accident
+big @op The company __@op1 pays its own tax__
 list plain
-- @c1 Mid-year exit __@c1b* splits the year__ into S and C returns
-- @c2 __@c2b* 1-year window__ opens to pull out AAA in cash
-- @c3 __@c3b=yellow* 5-year lock__ blocks re-electing S status
---- @three
-# Three ways an S election __@ti2 comes to an end__
-cards h=190
-- @w1 ![signing] __@w1b Revocation__ ;; Over 50% consent
-- @w2 ![signing-no] __@w2b Disqualified__ ;; >100, bad buyer, 2nd class
-- @w3 ![hourglass] __@w3b Passive income__ ;; >25%, 3 years + AE&P
---- @when
-# Each exit takes effect on a __@ti3 different day__
-table How S status ends | Effective date
-- @e1 Revocation filed by March 15 | __@e1b* January 1__ of current year
-- @e2 Revocation filed after March 15 | __@e2b January 1__ of next year (or stated date)
-- @e3 Ceasing to qualify | __@e3b=yellow* Exact day__ the event happens
-- @e4 3 years excess passive income + AE&P | __@e4b January 1__ of year 4
+- @op2 It can happen __@op2b on purpose__
+- @op3 Or __@op3b=yellow by accident__
+- @op4 And the owners have __@op4b things to finish__
+--- @pin
+# Pine Ridge Inc. is __@p0 an S corporation__
+[left 38]
+image lodge 1:1 w=480
+[right]
+big @p1 Three owners: // __@p1b Maya, Owen, and Sam__
+list plain
+- @p2 __@p2b An investment fund__ wants to buy in
+- @p3 But the fund is a partnership, // and it __@p3b=yellow* can't own these shares__
 ```
 
-An S corporation doesn't stay one forever. [op] Sometimes owners leave on purpose to raise venture capital or keep profits at 21%, and sometimes someone breaks a rule by accident. Either way, leaving S status starts [ti1] two urgent clocks. [c1] A mid-year exit [c1b] splits the year into two corporate returns. [c2] A [c2b] one-year window opens to pull already-taxed AAA out in cash before C corporation dividend rules trap it. [c3] And a [c3b] five-year lock bars coming right back. [three] Three exits bring an S election [ti2] to an end: [w1] [w1b] voluntary revocation by over half the shares, [w2] [w2b] ceasing to qualify as a small business corporation, [w3] or [w3b] three straight years of excess passive income while carrying accumulated E&P. [when] Each hits a [ti3] different effective date: [e1] revoke by March 15 for [e1b] January 1 of this year; [e2] after March 15 for [e2b] January 1 of next year or a stated later date; [e3] break a rule, and it ends that [e3b] exact day; [e4] fail the passive test three years with AE&P, and it ends [e4b] January 1 of year four. [title] We'll cover [revoke] revocation, [accident] accidental breaks and passive income, [split] split short years, [pttp] pulling out tax-free cash, [losses] freeing suspended losses, and [fiveyr] the five-year wait.
+Leaving S status means that a company goes [ti1] from being an S corporation to being a C corporation. [op] From then on, it [op1] pays its own tax on its profits. [op2] It can happen [op2b] on purpose, [op3] or [op3b] by accident. [op4] Either way, the owners have [op4b] a few things to finish, and not much time. [pin] Pine Ridge Inc. runs a lodge in the woods. It's [p0] an S corporation, [p1] and it has three owners, [p1b] Maya, Owen, and Sam. [p2] Now [p2b] an investment fund wants to buy in. [p3] But the fund is a partnership, and a partnership [p3b] can't own shares of an S corporation. So they're thinking about leaving. [title] In this video, we'll see how a company leaves [vote] on purpose, [accident] and how it leaves by accident. Then we'll [split] cut a year in two, [cash] get the old profits out, [losses] and use up the old losses. [back] And we'll see when a company can come back.
 
-## Voluntary revocation and deadlines (revoke)
+## Leaving on purpose (vote)
 
 ```screen
 strip 1
-# Revoking takes __@ti1 more than 50%__, not 100%
-[left 40]
-image shareholders 5:4 w=470 | @my Maya | @ow Owen | @sm Sam
-[right]
-big @pr Pine Ridge Inc.: 1,000 shares total
+# Leaving takes __@v0* more than half the shares__
+stack max=100 Pine Ridge Inc.'s shares
+- @v1 green 34 __@v1b 34%__ ;; Maya: yes
+- @v2 green 24 __@v2b 24%__ ;; Owen: yes
+- @v3 gray 42 __@v3b 42%__ ;; Sam: no
+text @v4 Yes: __@v4b* 58%__
 list plain
-- @sh1 Maya (400) and Owen (200) consent: __@sh1b* 60%__
-- @sh2 Sam (400) says no: he __@sh2b=yellow cannot block__ it
-- @sh3 Electing S status takes __@sh3b 100%__; ending it takes __@sh3c >50%__
---- @mar
-# The __@ti2 March 15__ cutoff decides which year changes
-timeline 0..12 pad=0 w=350
-- @t1 year green 0..3.4 Jan-Mar
-- @t2 year gray 3.4..12 Apr-Dec
-- @t1 2.0 __@t1b Filed Mar 10, 2027__ ;; Retroactive to Jan 1, 2027
-- @t2 6.8 __@t2b Filed Apr 5, 2027__ ;; Effective Jan 1, 2028
-- @t3 10.2 ^ __@t3b Stated date__ ;; Any date on or after filing
---- @clean
-# Planning move: pick __@ti3 January 1__ for one clean year
+- @v5 Every share counts, __@v5b voting or nonvoting__
+- @v6 Going in was different: __@v6b everybody__ had to agree
+--- @dat
+# The filing date decides __@d0 which year changes__
+table When Pine Ridge Inc. revokes | S status ends
+- @d1 By March 15, 2027 | ((@d1b=black January 1, 2027))
+- @d2 After March 15, 2027 | ((@d2b=black January 1, 2028))
+- @d3 With a date in it, such as October 1, 2027 | @d3b __@d3c* On that date__
+small @d4 The date can't be earlier than the day they file
+--- @one
+# The easiest day to leave is __@on0* January 1__
 [left 38]
 image calendar 1:1 w=440
 [right]
-big @cl Why timing a revocation pays off
 list plain
-- @cl1 Effective January 1 means __@cl1b* no split year__ or extra short return
-- @cl2 File by the __@cl2b 15th day of the 3rd month__ (March 15)
-- @cl3 Count both __@cl3b voting and nonvoting__ shares in the >50% test
+- @on1 The whole year has __@on1b one kind of tax__
+- @on2 There's __@on2b one return__, not two
+- @on3 And __@on3b nobody has to split__ the income
 ```
 
-Start with an intentional exit: voluntary revocation. [pr] Pine Ridge Inc., a calendar-year S corporation, has 1,000 shares outstanding: [my] Maya owns 400, [ow] Owen owns 200, [sm] and Sam owns 400. [sh1] Maya and Owen want to revoke and hold 600 shares combined, or [sh1b] 60%. [sh2] Sam votes no, [sh2b] but his 40% cannot block the revocation. [sh3] Remember the contrast: making an S election requires [sh3b] 100% unanimous consent, whereas revoking it takes [ti1] [sh3c] more than 50% of all stock. [mar] Next, check the [ti2] March 15 cutoff when the revocation specifies no effective date. [t1] Filed on [t1b] March 10, 2027, it reaches back to January 1, 2027, so Pine Ridge is a C corporation all year. [t2] Filed on [t2b] April 5, 2027, it waits until January 1, 2028. [t3] Shareholders may also name any [t3b] prospective date on or after the filing date. [clean] [cl] That gives an easy planning rule: [ti3] pick January 1 when you can, [cl1] so you get [cl1b] no split year and no extra short return. [cl2] Just file by [cl2b] March 15 for the current year, [cl3] counting both [cl3b] voting and nonvoting shares toward the majority.
+To leave on purpose, a company revokes its election. Who has to agree? [v1] Maya has [v1b] 34% of the shares, and she says yes. [v2] So does Owen, with [v2b] 24%. [v3] Sam has [v3b] 42%, and he says no. [v4] That makes [v4b] 58% for leaving. It only takes [v0] more than half, so Sam can't stop it. [v5] And every share counts here, [v5b] voting or nonvoting. [v6] Going in was different. To become an S corporation, [v6b] everybody had to agree. [dat] So when does it end? That depends on [d0] when they file. [d1] If they file by March 15, 2027, it goes back to [d1b] January 1, and all of 2027 is a C corporation year. [d2] If they file after that, it waits until [d2b] January 1, 2028. [d3] Or they can name a date, like October 1, [d3b] and it ends [d3c] on that date. [d4] It just can't be earlier than the day they file. [one] If you can choose, the easiest day is [on0] January 1. [on1] Then the whole year has [on1b] one kind of tax. [on2] There's [on2b] one return, [on3] and [on3b] nobody has to split the income.
 
-## Accidental termination and passive income (accident)
+## Leaving by accident (accident)
 
 ```screen
-# Three ways to __@ti1 break S status__ on the spot
+# One wrong owner ends it __@a0=yellow* the same day__
 [left 38]
-image three-gates 4:3 w=470
+image shares 1:1 w=440
 [right]
-big @ac Ends on the __@acb=yellow* exact day__ it occurs
-list numbers
-- @a1 Exceeding __@a1b* 100 shareholders__
-- @a2 Even 1 share to an __@a2b* ineligible owner__ (foreign, corp, partnership)
-- @a3 Creating a __@a3b* second class of stock__ (voting differences fine)
---- @fix
-# Prevent it by contract, or seek __@ti2 inadvertent relief__
-[left 38]
-image contract 1:1 w=440
-[right]
+big @a1 Sam sells __@a1b a few shares__ to the fund
 list plain
-- @f1 __@f1b* Shareholder agreements__: buy-sell rules block ineligible sales
-- @f2 __@f2b* Inadvertent termination relief__: IRS can forgive an accidental break
-- @f3 Fix it __@f3b promptly__ once found and agree to IRS adjustments
+- @a2 S status ends __@a2b on that day__
+- @a3 The same goes for __@a3b a 101st owner__
+- @a4 Or for __@a4b a second class of stock__
+--- @pro
+# The owners can __@pr0 protect it__
+buckets h=200
+- @f1 ![contract] Before: an agreement
+  - @f2 Nobody may sell to __@f2b* an owner that isn't allowed__
+- @f3 ![wrong-heir-forgiven] After: ask the IRS
+  - @f4 They __@f4b fix it soon__ after they find out
+  - @f5 Then it's __@f5b* as if it never ended__
 --- @pas
-# The __@ti3 3-year passive income__ trap needs AE&P
+strip done 1 @n5 By choice or by accident
+# Old C corporation earnings bring __@n0=yellow* another risk__
 [left 38]
-image tilted-scale 1:1 w=440
+image old-chest 1:1 w=440
 [right]
-big @ps Only hits S corps with old C corp __@psb* AE&P__
 list plain
-- @p1 Passive investment income __@p1b* > 25%__ of gross receipts
-- @p2 Ending each of __@p2b 3 consecutive years__ with AE&P
-- @p3 __@p3b 21% tax__ each bad year; ends __@p3c=yellow Jan 1 of year 4__
---- @what
-# What counts in the __@ti4 25% passive test__?
-buckets h=180
-- @u1 ![store] __@u1b Not passive (helps!)__
-  - @u2 Active rental business with __@u2b* significant services__
-  - @u3 Counts in total gross receipts
-- @u4 ![warehouse] __@u4b Passive (hurts!)__
-  - @u5 Net-lease rent, interest, dividends, royalties
-  - @u6 Selling land? Only the __@u6b=yellow capital gain__ enters gross receipts
---- @purge
-strip done 1 @pg2 Zero AE&P = safe
-# Purge old AE&P to __@ti5 stop the trap cold__
-[left 38]
-image safe 1:1 w=440
-[right]
-big @pg No AE&P at year-end = __@pgb* never terminates__
-list plain
-- @pg1 Elect to pay out __@pg1b AE&P before AAA__ (or a deemed dividend)
-- @pg2 Clear AE&P before Year 3 ends, and risk __@pg2b* drops to zero__
+- @n1 Passive income is __@n1b over 25%__ of gross receipts
+- @n2 It happens __@n2b three years in a row__
+- @n3 Then S status ends // on the first day of __@n3b the fourth year__
+- @n5 No old earnings, __@n5b* no risk__
 ```
 
-Now look at accidental exits. [ac] Stop qualifying, and S status [ti1] breaks on the [acb] exact day it occurs: [a1] passing [a1b] 100 shareholders, [a2] selling one share to an [a2b] ineligible owner like a nonresident alien, corporation, or partnership, [a3] or adding a [a3b] second class of stock with different payout rights. [fix] Prevent that with [f1] [f1b] shareholder buy-sell agreements. If a slip happens anyway, [f2] [ti2] [f2b] inadvertent termination relief lets the IRS forgive it [f3] if fixed [f3b] promptly once discovered. [pas] Third is the [ti3] three-year passive income trap. [ps] It hits only S corporations carrying old C corporation [psb] AE&P. [p1] If passive income tops [p1b] 25% of gross receipts [p2] for [p2b] three straight years ending with AE&P, [p3] the company owes a [p3b] 21% excess net passive income tax each year, and S status ends [p3c] January 1 of year four. [what] Watch two rules in that [ti4] 25% test: [u1] [u1b] active rentals with [u2] [u2b] significant services stay out of passive income [u3] while boosting gross receipts; [u4] [u4b] [u5] net-lease rent, interest, dividends, and royalties are passive, [u6] and selling land adds only its [u6b] capital gain to gross receipts. [purge] To [ti5] stop the trap cold, [pg] eliminate AE&P so it [pgb] never fires: [pg1] elect [pg1b] AE&P-first or a deemed dividend before Year 3 ends, [pg2] and the risk [pg2b] drops to zero.
+It can also end by accident. [a1] Say that Sam sells [a1b] a few of his shares to the fund, and doesn't ask anybody. The fund can't be an owner, [a2] so S status ends [a2b] on that day. [a0] It doesn't wait for the end of the year. [a3] The same thing happens if there's [a3b] a 101st owner, [a4] or if the company makes [a4b] a second class of stock. [pro] So how do they [pr0] protect it? [f1] Before it happens, they can sign an agreement. [f2] It says that nobody may sell to [f2b] an owner that isn't allowed. [f3] And if it happens anyway, they can ask the IRS for relief. [f4] They have to [f4b] fix the problem soon after they find it. [f5] If the IRS agrees that it was an accident, it's [f5b] as if it never ended. [pas] There's [n0] another risk for a company that used to be a C corporation, and still has earnings from back then. [n1] Say that more than [n1b] 25% of its gross receipts are passive, like interest or most rent. [n2] If that happens [n2b] three years in a row, [n3] S status ends on the first day of [n3b] the fourth year. [n5] So if it pays those old earnings out, there's [n5b] no more risk.
 
-## Splitting the S and C short years (split)
+## One year, two kinds of company (split)
 
 ```screen
 strip 2
-# A mid-year break __@ti1 splits one year into two returns__
-[left 38]
-image two-books 1:1 w=440
+# Leaving on October 1 __@s0 cuts 2027 in two__
+[left 34]
+image year-cut-in-two 1:1 w=400
 [right]
-big @sp May 1, 2027: Sam sells 5% to a nonresident alien
-list plain
-- @s1 __@s1b S short year__ (Jan 1-Apr 30, 120 days): __@s1c Form 1120-S__
-- @s2 __@s2b C short year__ (May 1-Dec 31, 245 days): __@s2c Form 1120__ at 21%
---- @yr
-# Pine Ridge Inc. earns __@ti2 $730,000__ in 2027
-timeline 0..12 pad=0 w=360
-- @y1 year green 0..4 S year
-- @y2 year gray 4..12 C year
-- @y1 2.0 __@y1b Earned Jan-Apr__ ;; $400,000 (120 days)
-- @br 4 ^ __@brb May 1__ ;; Termination day
-- @y2 8.2 __@y2b Earned May-Dec__ ;; $330,000 (245 days)
---- @alloc
-# Two ways to divide the __@ti3 $730,000__ of income
-table Allocation of $730,000 | Daily pro rata | Close the books
-- @c2 S short year (Form 1120-S) | $240,000 (120/365) | @c2b $400,000
-- @c3 C short year (Form 1120) | ((@cv3=black $490,000)) (245/365) | @c3b ((@cv4 $330,000))
-text @c4 Pro rata is the __@c4b default__; closing the books uses __@c4c actual results__
---- @taxc
-# That choice shifts corporate tax by __@ti4 $33,600__
-columns h=340 max=120000 $
-- (legend) gray Default: daily pro rata (21% × $490,000)
-- (legend) green Close the books (21% × $330,000)
-- @c1 C short-year federal tax | ((@cv1=black 102900)) | ((@cv2 69300))
-text @c5 Shareholders weigh lower __@c5b corporate tax__ against higher __@c5c personal income__
---- @cb
-strip done 2 @cb3 Close if >=50% sold
-# Who must consent to __@ti5 close the books__?
+table In 2027 | Days | Form
+- @s1 S corporation ;; To September 30 | @s1b __@s1c 273__ | @s1d 1120-S
+- @s2 C corporation ;; From October 1 | @s2b __@s2c 92__ | @s2d 1120
+--- @two
+# There are __@w0 two ways__ to split __@w1b $365,000__
+stack max=365 By the day: __@w2 $1,000 a day__
+- @w2 green 273 __@w2c $273,000__ ;; The S part
+- @w3 gray 92 __@w3c $92,000__ ;; The C part
+stack max=365 Close the books: __@w4 what it really earned__
+- @w4 green 340 __@w4b $340,000__ ;; The S part
+- @w5 gray 25 __@w5b $25,000__ ;; The C part
+--- @tax
+# The company pays tax on __@w6 the C part__
+columns h=400 max=22000 $
+- (legend) gray By the day
+- (legend) green Close the books
+- @w6 21% of the C part | @w6c ((@w6d=black 19320)) | @w7 ((@w7b 5250))
+--- @whi
+# Closing the books moves __@h0* $67,000__ to the owners
 [left 38]
-image books-close 1:1 w=440
+image lodge 1:1 w=450
 [right]
 list plain
-- @cb1 Voluntary election needs __@cb1b* every S-year owner__
-- @cb2 Plus every owner on __@cb2b* day one__ of the C short year
-- @cb3 __@cb3b=yellow* Mandatory__ if 50% or more of stock changes hands that year
+- @h1 The company saves __@h1b $14,070__
+- @h2 The owners report __@h2b=yellow $67,000 more__, // at their own rates
+- @h3 But it's taxed __@h3b* only once__
+--- @who
+strip done 2 @k4b By the day, or close the books
+# To close the books, they all __@k4b* have to agree__
+buckets h=190
+- @k1 ![split-year-by-days] By the day
+  - @k2 It's __@k2b the usual way__
+- @k3 ![books-close] Close the books
+  - @k4 Every owner in the S part
+  - @k4c Every owner on __@k4d day one__ of the C part
+--- @hal
+# Sometimes, there is __@k6=yellow no choice__
+[left 38]
+image shares 1:1 w=430
+[right]
+big @k5 __@k5b* Half or more__ of the stock // is sold in the year
+list plain
+- @k7 Then they have to // __@k7b close the books__
+- @k8 The fund buys 30%, // so these owners __@k8b can choose__
 ```
 
-What happens when S status breaks mid-year? [sp] On May 1, 2027, Sam sells 5% of Pine Ridge Inc. to a nonresident alien, the year's only sale. That [ti1] splits 2027 into two returns: [s1] January 1 through April 30, 120 days, is the [s1b] S short year on [s1c] Form 1120-S; [s2] May 1 through December 31, 245 days, is the [s2b] C short year on [s2c] Form 1120 at 21%. [yr] Pine Ridge earns [ti2] $730,000 total: [y1] [y1b] $400,000 before [br] [brb] May 1, [y2] and [y2b] $330,000 afterward. [alloc] Two methods divide that [ti3] $730,000. [c4] Daily pro rata is the [c4b] default: [c2] 120 of 365 days gives $240,000 to the S year, [c3] and 245 days puts [cv3] $490,000 in the C year. Closing the books uses [c4c] actual earnings: [c2b] $400,000 in the S year [c3b] and [cv4] $330,000 in the C year. [taxc] [c1] At 21%, corporate tax drops from [cv1] $102,900 to [cv2] $69,300, a [ti4] $33,600 swing. [c5] Owners balance lower [c5b] corporate tax against higher [c5c] personal pass-through income. [cb] To [ti5] close the books voluntarily, [cb1] you need consent from [cb1b] every S-year owner [cb2] plus every owner on [cb2b] day one of the C year. [cb3] If [cb3b] 50% or more of stock changes hands that year, closing the books is mandatory.
+Now, say that the fund can't wait until January. So the owners name October 1, 2027, and [s0] that cuts the year in two. [s1] For the first [s1b] [s1c] 273 days, Pine Ridge is an S corporation, [s1d] and it files Form 1120-S. [s2] For the last [s2b] [s2c] 92 days, it's a C corporation, [s2d] and it files Form 1120. So how much of the income goes in each part? [two] The company earns [w1b] $365,000 that year, and there are [w0] two ways to split it. The first is by the day. [w2] That's $1,000 a day, so [w2c] $273,000 goes in the S part, [w3] and [w3c] $92,000 goes in the C part. The second way is to close the books on September 30, [w4] and use what it really earned. A lodge earns most of its money in the summer, so that's [w4b] $340,000 in the S part, [w5] and only [w5b] $25,000 in the C part. [tax] Now, the company pays tax [w6] only on the C part, at 21%. That's [w6c] [w6d] $19,320 if it goes by the day, [w7] and [w7b] $5,250 if it closes the books. [whi] So which one is better? Closing the books moves [h0] $67,000 from the company to the owners. [h1] The company saves [h1b] $14,070. [h2] But the owners report [h2b] $67,000 more, and pay tax at their own rates. [h3] Still, that money is taxed [h3b] only once. What the company keeps in the C part can be taxed again, as a dividend. [who] Who decides? [k1] By the day [k2] is [k2b] the usual way. [k3] To close the books, [k4] everybody who owned shares in the S part [k4b] has to agree, [k4c] and so does everybody who owns them on [k4d] the first day of the C part. [hal] But sometimes, there's [k6] no choice. [k5] If [k5b] half or more of the stock is sold during the year, [k7] they have to [k7b] close the books. [k8] Here, the fund is buying 30% of it, so these owners [k8b] can choose.
 
-## Pulling out AAA tax-free during the PTTP (pttp)
+## Getting the old profits out (cash)
 
 ```screen
 strip 3
-# One final window: the __@ti1 Post-Termination Transition Period__
+# The owners have __@c0 already paid tax__ on these profits
 [left 38]
-image scorp-basis-waterfall 1:1 w=450
+image jar-pour 1:1 w=440
 [right]
-big @pt PTTP: pulling remaining AAA out tax-free
+big @c5 S status ends on // __@c5b January 1, 2028__
 list plain
-- @p1 Runs until the __@p1b* later__ of two dates:
-- @p2 __@p2b 1 year__ after the last day of the last S year, or
-- @p3 The __@p3b due date__ (with extensions) of the last Form 1120-S
---- @csh
-# Inside the PTTP, AAA comes out tax-free __@ti2 in cash only__
+- @c2 The owners paid tax every year, // __@c2b even on what stayed in__
+--- @aaa
+# Those profits are in __@c1b AAA__
 [left 38]
-image cash 1:1 w=440
+image jar-tagged 1:1 w=430
 [right]
-big @cs Remaining AAA = profits already taxed to owners
+big @c1 The accumulated // adjustments account
 list plain
-- @cs1 __@cs1b* Cash distributions__ draw from AAA first, tax-free up to stock basis
-- @cs2 Distributing __@cs2b=yellow* property__ fails: taxed as a C corp distribution
-- @cs3 After the PTTP closes, leftover AAA is __@cs3b=yellow locked away__
---- @dt
-# Pine Ridge Inc. revokes effective __@ti3 January 1, 2027__
-[left 38]
-image weigh-dates 4:3 w=470
-[right]
-big @d0 Final 2026 Form 1120-S filed March 15, 2027
-list plain
-- @d1 Last S day Dec 31, 2026: PTTP ends __@d1b* Dec 31, 2027__
-- @d2 Starting AAA: __@d2b $70,000__; Maya's stock basis: __@d2c $90,000__
-- @d3 Pine Ridge Inc. has ample C corporation __@d3b E&P__
---- @two
-# One payout beats the clock; __@ti4=yellow one misses it__
-table Maya's cash distributions | Amount | In PTTP? | Taxable dividend
-- @m1 June 2027 | $50,000 | @m1b __@m1c* Yes__ | ((@mv1 $0))
-- @m2 March 2028 | 40,000 | @m2b __@m2c=yellow* No__ | ((@mv2 $40,000))
-text @m3 After June, __@m3b $20,000 of AAA__ was left, and waiting past Dec 31 wasted it
---- @over
-# What if PTTP cash __@ti5 exceeds AAA__?
-stack max=90000 Maya takes $90,000 cash in June 2027 (C-year E&P = $50,000)
-- @o1 green 70000 $70,000 ;; __@o1b* From AAA: tax-free__ (cuts stock basis to $20,000)
-- @o2 dark 20000 $20,000 ;; __@o2b=yellow Excess: C corp dividend__ out of E&P
-text @o3 Only cash up to __@o3b AAA and stock basis__ escapes dividend tax
+- @c3 Pine Ridge Inc. has __@c3b* $200,000__ in it
+- @c4 But now, a payout is usually __@c4b a dividend__
+- @c6 So it could be taxed __@c6b=yellow* a second time__
+--- @win
+# The law gives them __@i0* about a year__
+svg h=340
+<line x1="0" y1="180" x2="1560" y2="180" stroke="var(--road)" stroke-width="12" stroke-linecap="round" />
+<line x1="400" y1="180" x2="1160" y2="180" stroke="var(--green)" stroke-width="18" data-at="i3" />
+<circle cx="400" cy="180" r="17" fill="var(--text)" data-at="i2" />
+<circle cx="1160" cy="180" r="17" fill="var(--text)" data-at="i4" />
+<text x="190" y="120" text-anchor="middle" data-at="i1">S corporation</text>
+<text x="780" y="70" text-anchor="middle" data-at="i3">Post-termination</text>
+<text x="780" y="120" text-anchor="middle" data-at="i3">transition period, <tspan font-weight="500">PTTP</tspan></text>
+<text x="1370" y="120" text-anchor="middle" data-at="i4">Too late</text>
+<text x="400" y="254" text-anchor="middle" font-weight="500" data-at="i2" hl="i2b">December 31, 2027</text>
+<text x="400" y="304" text-anchor="middle" class="ax" data-at="i2">The last S day</text>
+<text x="1160" y="254" text-anchor="middle" font-weight="500" data-at="i4" hl="i4b">December 31, 2028</text>
+<text x="1160" y="304" text-anchor="middle" class="ax" data-at="i4">One year later</text>
+text @i5 Or until __@i5b the last S return is due__, with extensions, if later
+--- @pay
+# One payout is in time, and __@y0=yellow one is late__
+table Pine Ridge Inc. pays | Cash | It comes from | Tax at 20%
+- @y1 June 2028 | @y1b __@y1c $150,000__ | @y2 __@y2b* AAA__ | @y2c ((@y2d=black $0))
+- @y3 January 2029 | @y3b __@y3c 50,000__ | @y4 __@y4b=yellow* New earnings__ | @y4c ((@y4d $10,000))
+text @y5 Paid by __@y5b* December 31, 2028__, it would all be tax free
+--- @lim
+strip done 3 @l6 Cash, in time
+# The window has __@l0 three limits__
+cards h=200
+- @l1 ![cash] __@l1b* Cash__ only ;; Property doesn't count
+- @l2 ![jar-tagged] Up to __@l2b AAA__ ;; The rest can be a dividend
+- @l4 ![shares] Up to __@l4b stock basis__ ;; The rest is a gain
+text @l3 If it pays $260,000 in 2028, then __@l3b $60,000__ can be a dividend
 ```
 
-After S status ends, AAA holds profits owners already paid tax on. [pt] To let them pull that out before C corporation dividend rules lock it up, the law opens the [ti1] Post-Termination Transition Period, or {PTTP|P T T P}. [p1] It runs until the [p1b] later of [p2] [p2b] one year after the last S day, [p3] or the [p3b] extended due date of the last Form 1120-S. [csh] [cs] Inside that window, remaining AAA comes out tax-free [ti2] in cash only. [cs1] [cs1b] Cash distributions reduce AAA and stock basis tax-free. [cs2] Distributing [cs2b] noncash property doesn't qualify and triggers C corporation rules. [cs3] Once the {PTTP|P T T P} ends, leftover AAA is [cs3b] locked away. [dt] Check Pine Ridge Inc., assuming Maya is sole owner and revokes effective [ti3] January 1, 2027. [d0] It files Form 1120-S on March 15, 2027 without an extension, [d1] so the {PTTP|P T T P} runs through [d1b] December 31, 2027. [d2] AAA is [d2b] $70,000, stock basis is [d2c] $90,000, [d3] and C-year [d3b] E&P is ample. [two] [m1] In June 2027, [m1b] [m1c] inside the {PTTP|P T T P}, $50,000 cash comes from AAA: [mv1] zero dividend, leaving $20,000 AAA and $40,000 basis. [m2] In March 2028, [m2b] [m2c] past the deadline, $40,000 cash [ti4] misses the window: all [mv2] $40,000 is a dividend. [m3] Taking the last [m3b] $20,000 by December 31 would have kept it tax-free. [over] What if June's cash [ti5] exceeds AAA, say $90,000 with $50,000 of C-year E&P? [o1] $70,000 is [o1b] tax-free from AAA, [o2] and $20,000 is a [o2b] dividend. [o3] Only cash up to [o3b] AAA and stock basis escapes tax.
+[c5] Let's say that the fund can wait after all, so S status ends on [c5b] January 1, 2028. What about the old profits? [c2] The owners of an S corporation pay tax on its profits every year, [c2b] even if the money stays in the company. So they've [c0] already paid tax on these. [aaa] The company keeps track of them in [c1] the accumulated adjustments account, or [c1b] {AAA|triple A}. [c3] Pine Ridge has [c3b] $200,000 in it. [c4] But now it's a C corporation, and when that kind of company pays its owners, it's usually [c4b] a dividend. [c6] So this money could be taxed [c6b] a second time. [win] That wouldn't be fair, so the law gives them [i0] about a year. [i1] Pine Ridge is an S corporation until [i2] [i2b] December 31, 2027. [i3] Then comes the post-termination transition period, or {PTTP|P T T P}. [i4] It runs for one year, until [i4b] December 31, 2028. [i5] Or it runs [i5b] until the last S corporation return is due, with extensions, if that's later. [pay] In the window, cash comes out of {AAA|triple A} first. [y1] So in June 2028, Pine Ridge pays its owners [y1b] [y1c] $150,000. [y2] All of it comes from [y2b] {AAA|triple A}, [y2c] and the tax is [y2d] zero. [y3] Then it pays the other [y3b] [y3c] $50,000 in January 2029, and [y0] that's too late. [y4] Now it comes from [y4b] what the company earned as a C corporation. So it's a dividend, [y4c] and at 20%, they owe [y4d] $10,000. [y5] If they'd paid it by [y5b] December 31, 2028, they'd owe nothing. [lim] So remember the window, and its [l0] three limits. [l1] It's for [l1b] cash only. If the company hands out a truck, it doesn't count. [l2] It's only good for what's in [l2b] {AAA|triple A}. [l3] Say that they paid $260,000 in 2028. Then [l3b] $60,000 would be a dividend, if the company had earned that much. [l4] And it's only tax free up to each owner's [l4b] stock basis. [l6] After that, it's a gain.
 
-## Freeing suspended losses (losses)
+## Using up the old losses (losses)
 
 ```screen
-# The PTTP gives __@ti1 suspended losses__ one last shot
+# Some owners are left with __@b0 losses__, not profits
 [left 38]
-image basis-two-way-tanks 1:1 w=450
+image empty-cafe 1:1 w=450
 [right]
-big @ls Treated as incurred on the __@lsb* last day__ of the PTTP
+big @b1 Ben owns all of __@b1b Juniper Corp.__
 list plain
-- @l1 Deductible up to __@l1b* stock basis__ on that final day
-- @l2 Shareholder __@l2b=yellow* loans (debt basis) do not count__ in the PTTP
-- @l3 Any loss still uncovered at the deadline is __@l3b=yellow lost forever__
---- @ow
-# Owen has $50,000 of suspended losses and __@ti2 $0 basis__
-columns h=330 max=55000 $
-- (legend) green Cash for stock (Sept 2027)
-- (legend) gray Loan to corp (Nov 2027)
-- @o1 Money put in during PTTP | ((@ov1 20000)) | ((@ov2=black 25000))
-- @o2 Loss freed Dec 31, 2027 | ((@ov3 20000)) | ((@ov4=black 0))
-text @o3 Owen deducts __@o3b $20,000__; the other __@o3c=yellow $30,000__ disappears for good
---- @act
-strip done 3 @ac2 Stock basis only
-# Put in __@ti3 cash for stock__, not a loan, before Dec 31
-[left 38]
-image keys 1:1 w=440
-[right]
-list plain
-- @ac1 Contributing __@ac1b $30,000__ more cash by Dec 31 frees all $50,000
-- @ac2 Pair both PTTP rules: __@ac2b* cash out__ for AAA, __@ac2c* stock basis__ for losses
+- @b2 It lost money, and he __@b2b=yellow ran out of basis__
+- @b3 He still has __@b3b $45,000 of losses__ to deduct
+- @b4 One more chance: // the __@b4b* last day of the PTTP__
+- @b5 Today, his stock basis is __@b5b=yellow $0__
+--- @lon
+# He needs stock basis, so __@o0=yellow* a loan doesn't help__
+table Ben puts in $30,000 in 2028 | As a loan | For stock
+- @o1 His stock basis | @o1b ((@o1c=black $0)) | @o3 ((@o3b $30,000))
+- @o2 Loss he deducts | @o2b ((@o2c=black $0)) | @o4 ((@o4b $30,000))
+- @o5 Loss that's gone for good | @o5b $45,000 | @o6 $15,000
+text @o7 With __@o7b* $45,000__ for stock, he would deduct all of it
 ```
 
-The {PTTP|P T T P} also gives [ti1] suspended basis losses one last shot. [ls] Suspended losses are treated as incurred on the [lsb] last day of the {PTTP|P T T P}, [l1] deductible up to [l1b] stock basis that day. [l2] Watch the trap: [l2b] shareholder loans creating debt basis do not count in the {PTTP|P T T P}. [l3] Anything left uncovered is [l3b] lost forever. [ow] Owen leaves S status on January 1, 2027 with [ti2] zero basis and $50,000 of suspended losses, and a {PTTP|P T T P} ending December 31, 2027. [o1] He contributes [ov1] $20,000 cash for stock in September and lends [ov2] $25,000 in November. [o2] On December 31, the stock contribution frees [ov3] $20,000; the loan frees [ov4] zero. [o3] Owen deducts [o3b] $20,000, and [o3c] $30,000 vanishes. [act] Put in [ti3] cash for stock before December 31: [ac1] [ac1b] $30,000 more cash would have saved all $50,000. [ac2] Remember both rules: [ac2b] cash out for AAA, [ac2c] stock basis in for suspended losses.
+Not every S corporation leaves with profits. Some leave with [b0] losses. [b1] Ben owns all of [b1b] Juniper Corp., and it stops being an S corporation on the same day. [b2] It lost money for years, and Ben [b2b] ran out of basis, [b3] so he still has [b3b] $45,000 of losses that he couldn't deduct. [b4] They get one more chance, on the [b4b] last day of the {PTTP|P T T P}. He can deduct them up to his stock basis on that day. [b5] Right now, that's [b5b] zero, so he has to put money in. [lon] Say that he puts in $30,000 in 2028. If he lends it to the company, [o1] [o1b] his stock basis is still [o1c] zero. [o2] [o2b] So he deducts [o2c] nothing. [o0] While it was an S corporation, a loan would have helped. Now it doesn't. [o3] But if he puts it in for stock, he has [o3b] $30,000 of stock basis, [o4] and he deducts [o4b] $30,000. [o5] [o5b] [o6] The last $15,000 is gone for good. [o7] So if he can, he should put in [o7b] $45,000, and then he'd deduct all of it.
 
-## The five-year waiting period to re-elect (fiveyr)
+## When can they come back? (back)
 
 ```screen
 strip 4
-# After termination, the door locks for __@ti1 five tax years__
+# They have to wait __@g0=yellow* five years__
 [left 38]
-image wall 1:1 w=440
+image five-year-gate 1:1 w=430
 [right]
-big @lk No quick bounce back to S status
+big @g1 Pine Ridge Inc. left on // __@g1b January 1, 2028__
+blocks 6 ;; 2028 | 2033
+- @g2 gray 5
+- @g3 green 1
 list plain
-- @k1 Applies to __@k1b voluntary__ and __@k1c involuntary__ exits
-- @k2 Wait until the __@k2b* 5th tax year__ after the first C year
-- @k3 Unless the __@k3b IRS consents__ to an early re-election
---- @cnt
-strip done 4 @cn2 Wait until 2032
-# Counting five years from __@ti2 January 1, 2027__
-timeline 0..7 pad=0 w=360
-- @cn1 year gray 0..5 2027-2031
-- @cn2 year green 5..7 2032+
-- @cn1 2.4 __@cn1b Five C corp years__ ;; 2027, 2028, 2029, 2030, 2031
-- @cn2 5.9 __@cn2b* January 1, 2032__ ;; Earliest re-election
-text @cn3 Five full C years must pass before __@cn3b re-electing__ without IRS consent
+- @g2 2028 to 2032: __@g2b a C corporation__
+- @g3 It can come back for __@g3b* 2033__
 --- @irs
-# When will the IRS __@ti3 waive the 5-year wait__?
+strip done 4 @j4 Or ask the IRS
+# The IRS can __@j0 let them back sooner__
 [left 38]
-image tax-return 1:1 w=440
+image open-gate 4:3 w=480
 [right]
+big @j1 It looks at two things
 list plain
-- @i1 __@i1b* Ownership shift__: over 50% of stock moves to new owners
-- @i2 __@i2b* Outside control__: exit was beyond the corp's reasonable control
-- @i3 Separate from __@i3b inadvertent termination relief__, which erases the break
+- @j2 Do __@j2b new people__ own // more than half of the stock?
+- @j3 Was it __@j3b out of the company's control__?
 ```
 
-Finally, you can't dip out of S status and hop straight back. [lk] Termination locks the door for [ti1] five tax years, [k1] whether [k1b] voluntary or [k1c] involuntary. [k2] You wait until the [k2b] fifth tax year after the first C year, [k3] unless the [k3b] IRS consents. [cnt] Count from [ti2] January 1, 2027: [cn1] [cn1b] 2027, 2028, 2029, 2030, and 2031 are five full C corporation years. [cn2] The earliest re-election without IRS permission is [cn2b] January 1, 2032. [cn3] All five years must pass before [cn3b] re-electing. [irs] The IRS may [ti3] waive the wait if [i1] [i1b] over 50% of the stock shifts to new owners, [i2] or the exit was [i2b] beyond the corporation's control. [i3] Keep that separate from [i3b] inadvertent termination relief, which prevents the break in the first place.
+What if they change their minds? Then they [g0] usually have to wait five years. It doesn't matter if they left on purpose or by accident. [g1] Pine Ridge left on [g1b] January 1, 2028. [g2] So it's [g2b] a C corporation for 2028, 2029, 2030, 2031, and 2032. [g3] The first year that it can come back is [g3b] 2033. [irs] The IRS can [j0] let a company back sooner, if it asks. [j1] It looks at two things. [j2] Do [j2b] new people own more than half of the stock now? [j3] And was the ending [j3b] out of the company's control? [j4] If Maya, Owen, and Sam just changed their minds, they'll probably wait.
 
-## Leaving S status on one screen (recap)
+## Leaving S status, step by step (recap)
 
 ```screen
-# Leaving S status, from exit to re-election
+# After S status ends, __@ti the clock is running__
 recap
-- @r1 :file-signature: Voluntary revocation | @r1b __@z1* >50%__ consent; by __@z1b* March 15__ = Jan 1
-- @r2 :shield-alert: Accidental exit | @r2b >100, bad buyer, 2nd class: ends __@z2=yellow* that day__
-- @r3 :percent: Passive + AE&P | @r3b >25% for __@z3* 3 years__ with AE&P ends year 4
-- @r4 :split: Split S and C years | @r4b Daily default; __@z4* close books__ by consent (>=50% mandatory)
-- @r5 :clock: PTTP (1-year window) | @r5b __@z5* Cash only__ for AAA; __@z5b* stock basis__ for losses
-- @r6 :lock: Re-election lock | @r6b Generally __@z6* 5-year wait__ without IRS consent
+- @r1 :file-signature: __@r1a* On purpose__ | @r1b More than half the shares
+- @r2 :circle-alert: __@r2a=yellow* By accident__ | @r2b It ends the same day
+- @r3 :scissors: In the __@r3a* middle__ of a year | @r3b By the day, or close the books
+- @r4 :banknote: Old __@r4a* profits__ | @r4b Cash, from AAA, within about a year
+- @r5 :trending-down: Old __@r5a* losses__ | @r5b Stock basis on the last day, not a loan
+- @r6 :lock: Coming __@r6a* back__ | @r6b Five years, unless the IRS says yes
 ```
 
-Here is the whole exit map on one screen. [r1] Voluntary revocation [r1b] requires [z1] more than 50% consent, and filing by [z1b] March 15 reaches back to January 1. [r2] Break an eligibility rule, [r2b] and S status terminates [z2] that very day, unless the IRS grants inadvertent termination relief. [r3] Passive investment income over 25% [r3b] for [z3] three straight years with AE&P ends the election on January 1 of year four. [r4] A mid-year exit splits into S and C short years by days unless you [r4b] [z4] close the books, which is mandatory when 50% or more of stock changes hands. [r5] During the one-year {PTTP|P T T P}, [r5b] pull out remaining AAA in [z5] cash only, and add [z5b] stock basis, never shareholder loans, to rescue suspended losses. [r6] And once you leave, plan for a [r6b] [z6] five-year wait before re-electing without IRS consent.
+Here's all of it, in order. [r1] To leave [r1a] on purpose, [r1b] it takes more than half the shares. [r2] If it's [r2a] by accident, [r2b] it ends the same day. [r3] In the [r3a] middle of a year, [r3b] split the income by the day, or close the books. [ti] Then the clock is running. [r4] Take the old [r4a] profits out [r4b] in cash, from {AAA|triple A}, within about a year. [r5] For old [r5a] losses, [r5b] have stock basis on the last day, and not a loan. [r6] And to come [r6a] back, [r6b] wait five years, unless the IRS says yes.
 
 ## Where to go next (outro)
 
-[links] That's leaving S corporation status, splitting the year, and using the transition window before it closes. [next] Next up, we move into property transactions, starting with boot and mortgages in a like-kind exchange. [date] Keep at it.
+[links] So Pine Ridge leaves on January 1, pays out its old profits by the end of that year, and lets the fund in. [next] In the next video, we're back with a partnership. One partner puts in a building, and another one sells their share, so we'll plan for both. [date] Keep at it.

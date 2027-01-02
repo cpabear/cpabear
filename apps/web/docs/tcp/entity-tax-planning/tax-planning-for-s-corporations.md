@@ -392,6 +392,44 @@ stack max=160000 After expenses: $140,000
 
 </MultipleChoice>
 
+#### By Days or by the Books {/* #by-days-or-by-the-books */}
+
+When the year has to be split, the method decides who pays tax on income that came in unevenly. Income in the S short year is taxed once, to the shareholders. Income in the C short year is taxed to the corporation at 21%, and again when it is paid out as a dividend. Closing the books therefore helps most when the corporation earned most of its income before the election ended and its owners want the money, not only the business. Everyone affected has to consent, including whoever owns stock on the first day of the C short year, so the time to settle the method is while the sale of the stock is still being negotiated.
+
+> **Example:** Panda Industries earns \$1,095,000 in 2027, of which \$900,000 comes in by July 31. Its S election ends on August 1, when a partnership buys a few of Riley's shares. The S short year has 212 days, and the C short year 153.
+>
+> | | By days | By closing the books |
+> |---|---:|---:|
+> | S short year, taxed to the shareholders | \$636,000 | \$900,000 |
+> | C short year, taxed to Panda | \$459,000 | \$195,000 |
+> | Panda's tax at 21% | \$96,390 | \$40,950 |
+>
+> Closing the books moves \$264,000 to the shareholders and saves Panda \$55,440. The shareholders, who pay tax at 30%, owe \$79,200 on it.
+>
+> - **If Panda would keep its profits,** closing the books costs \$79,200 - \$55,440 = **\$23,760** more.
+> - **If Panda would pay them out,** the \$208,560 left after Panda's tax would be a dividend, taxed at 20%, or \$41,712. The two taxes would be \$97,152, so closing the books saves **\$17,952**.
+
+```drawing
+id: FIG-TCP-01185
+# One tax or two on the $264,000
+text: Bars to compare the tax on the $264,000 that closing the books moves. Taxed to the shareholders, it costs $79,200. Taxed to Panda Industries and then paid out as a dividend, it costs $55,440 and $41,712, $97,152 in all.
+stack max=97152 In the S short year: $79,200
+- gray 79200 $79,200 ;; Shareholders
+stack max=97152 In the C short year, then paid out: $97,152
+- green 55440 $55,440 ;; Panda Industries
+- gray 41712 $41,712 ;; Shareholders, on the dividend
+```
+
+#### Coming Back to S Status {/* #coming-back-to-s-status */}
+
+<Picture name="five-year-gate" />
+
+The 5-year wait is counted in tax years, and the first one is the year in which the termination takes effect. If an election ends on January 1, 2028, the corporation is a C corporation for 2028 through 2032 and can be an S corporation again from January 1, 2033. The election for that year is due by March 15, 2033, like any other.
+
+The IRS may consent to an earlier election. It helps if more than 50% of the stock now belongs to people who owned none when the election ended. Otherwise the IRS usually refuses, unless the corporation and its main shareholders could not reasonably have controlled the event that ended the election and had not planned it. So owners who revoke an election, or who sell a share to an ineligible buyer on purpose, should expect to wait the full time.
+
+A corporation that returns brings its C years with it. Earnings and profits from those years can make distributions taxable again and bring back the tax on passive income, and a new 5-year recognition period starts for the built-in gains tax.
+
 ### What Counts in the Passive Income Test {/* #what-counts-in-the-passive-income-test */}
 
 <Picture name="hands-on-landlord" />
@@ -1036,6 +1074,24 @@ timeline 0..8
 - 4 About a year later ;; Last day for old losses
 - span gray 4..8 Cash is a dividend first
 ```
+
+The window has limits that catch owners who have not read the rule closely:
+
+- **Cash only.** Land, equipment, or any other property distributed during the PTTP does not count against AAA. It is a dividend to the extent of E&P.
+- **Up to AAA.** Cash above AAA is a dividend to the extent of E&P, which includes what the corporation has earned since the election ended.
+- **For the old owners.** Only people who were shareholders when the election ended can receive AAA this way. Someone who bought stock in the meantime cannot.
+- **Stock basis, not debt basis.** A loan to an S corporation lets a shareholder deduct losses, but after the election has ended, only stock basis frees them.
+
+> **Example:** Panda Industries' S election ends on January 1, 2028. It files its last Form 1120-S on time, without an extension, so the PTTP runs through December 31, 2028. Panda has \$320,000 of AAA and earns more than enough E&P as a C corporation in 2028 and 2029. Riley, the sole shareholder, has \$500,000 of stock basis and pays 20% on dividends.
+>
+> | Panda distributes | Comes from | Riley's tax |
+> |---|---|---:|
+> | \$240,000 of cash in October 2028 | AAA, in the window | \$0 |
+> | \$80,000 of cash in March 2029 | E&P, a dividend | \$16,000 |
+>
+> Nothing about the \$80,000 changed but the date. Paid by December 31, 2028, it would have been tax-free too, so a bank loan to cover it in time could have cost far less than \$16,000.
+
+A shareholder with suspended losses needs the opposite plan, which is to put money in. Suppose Sam has \$120,000 of suspended losses and no stock basis when the election ends. Lending the corporation \$120,000 frees none of them. Contributing \$90,000 to its capital by the last day of the PTTP frees \$90,000, and the other \$30,000 is gone for good. The at-risk and passive activity limits still apply to what is freed, and the money is now in the business, so the deduction alone is a poor reason to contribute it.
 
 <MultipleChoice id="MCQ-TCP-00595">
 

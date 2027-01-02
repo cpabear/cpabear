@@ -738,6 +738,10 @@ For tax years beginning after December 31, 2025, OBBBA allows a corporation to d
 
 > **Example:** Bear Co. has \$2,000,000 of taxable income (as computed for the charitable limit) every year, so its floor is \$20,000 and its cap is \$200,000. If it gives \$40,000 in each of two years, it deducts \$20,000 each year, a total of \$40,000, and the other \$40,000 is lost because the cap was never exceeded. If it gives the full \$80,000 in one year, it deducts \$60,000. Bunching adds \$20,000 of deductions and saves **\$4,200** (21% × \$20,000).
 
+The year of a gift can be chosen after the year has ended. An accrual-method corporation may deduct a gift in the year its board authorized it, even if the money goes out later, as long as it pays by the 15th day of the 4th month after year-end (April 15 for a calendar year). Without that election, the gift counts in the year it is paid. Do not mix this up with the date for year-end bonuses, which is a month earlier, March 15.
+
+> **Example:** On December 10, 2026, Bear Co.'s board authorizes a \$40,000 gift, which Bear pays on April 1, 2027. It plans another \$40,000 gift in December 2027. Bear can elect to deduct the first gift in 2026, or leave both in 2027 and lose only one year's floor. It can wait to decide until it files its 2026 return, when it knows its income for 2026. If it paid the first gift on May 1, it would have no choice: both would be 2027 gifts.
+
 <MultipleChoice id="MCQ-TCP-00550">
 
 Kodiak Corp. expects taxable income, as computed for the charitable contribution limits, of \$1,500,000 in both 2026 and 2027. It plans to give \$60,000 to charity, either \$30,000 in each year or all \$60,000 in 2026. It has no other contributions and no carryovers. How much less federal income tax will Kodiak pay for the two years combined if it gives all \$60,000 in 2026 rather than \$30,000 in each year?
@@ -1113,6 +1117,35 @@ stack max=50000 The $40,000 loss, split the same way
 
 </MultipleChoice>
 
+#### Leasing Property Instead of Contributing It {/* #leasing-property-instead-of-contributing-it */}
+
+<Picture name="landlord" />
+
+Property that is likely to grow in value, land and buildings above all, is usually better kept out of a C corporation. Inside, the growth is taxed twice: to the corporation when it sells or distributes the property, and to the shareholder when the money comes out. A shareholder who keeps the property and leases it to the corporation is taxed on the growth once.
+
+> **Example:** Polar Inc. needs Marisol's land (basis \$80,000) for its trucks. She expects it to be sold for \$280,000 some years from now, and pays 20% on dividends and long-term capital gains.
+>
+> | The \$200,000 gain | She contributes the land | She keeps and leases it |
+> |---|---:|---:|
+> | Polar's tax at 21% | \$42,000 | \$0 |
+> | Marisol's tax at 20% | \$31,600 on a \$158,000 dividend | \$40,000 on the gain |
+> | **Both taxes** | **\$73,600** | **\$40,000** |
+>
+> Keeping the land saves **\$33,600**. The \$158,000 is what is left of the gain after Polar's tax.
+
+The rent helps too. Polar deducts it, so a fair rent of \$24,000 a year saves Polar 21% × \$24,000 = \$5,040, and only Marisol is taxed on it. A \$24,000 dividend would save Polar nothing. The lease should be in writing, at a fair market rent. Rent above that is a constructive dividend, which Marisol still reports and Polar cannot deduct.
+
+```drawing
+id: FIG-TCP-01184
+# Inside the corporation, the same gain is taxed twice
+text: Bars to compare the tax on a $200,000 gain on Marisol's land. If she contributes the land, Polar Inc. pays $42,000 and she pays $31,600, $73,600 in all. If she keeps it and leases it to Polar, she pays $40,000.
+stack max=73600 She contributes the land: $73,600
+- green 42000 $42,000 ;; Polar Inc.
+- gray 31600 $31,600 ;; Marisol
+stack max=73600 She keeps it and leases it: $40,000
+- gray 40000 $40,000 ;; Marisol
+```
+
 ### Distributing Property {/* #distributing-property */}
 
 A distribution of appreciated property is taxed twice: the corporation recognizes gain as if it sold the property, and the shareholder has a dividend equal to its FMV (to the extent of E&P).
@@ -1137,6 +1170,18 @@ cards
 - ![brick-shop] Polar pays $25,200 ;; 21% of its $120,000 gain
 - ![signing] Dana pays $71,400 ;; 23.8% of the $300,000 dividend
 ```
+
+> **Example:** Polar Inc. also has a truck worth \$36,000 with an adjusted basis of \$60,000, and Dana would like to have its value.
+>
+> | | Polar distributes the truck | Polar sells it and distributes the cash |
+> |---|---:|---:|
+> | Dana's dividend | \$36,000 | \$36,000 |
+> | Loss Polar deducts | \$0 | \$24,000 |
+> | Polar's tax saved at 21% | \$0 | **\$5,040** |
+>
+> The buyer cannot be Dana. She owns more than 50% of Polar, so a loss on a sale to her is disallowed (§267).
+
+Before any distribution of property, ask whether the shareholder needs to own it. If Dana only wants to use the land in the first example, she can rent it from Polar at a fair price, with no gain to Polar and no dividend to her. Using it for free, or for less than a fair rent, would be a constructive dividend of the difference.
 
 <MultipleChoice id="MCQ-TCP-00558">
 
