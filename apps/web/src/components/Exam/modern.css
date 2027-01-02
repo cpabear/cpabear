@@ -9,8 +9,8 @@
  * wins over the one it answers whichever stylesheet the page loads last. That
  * includes the ones for phones, which are here again at the end.
  *
- * The toolbar (the timer and the tools' names), the keys of the calculator, and
- * everything in the spreadsheet have the exam's type in both styles.
+ * The toolbar (the timer and the tools' names) and the windows of the calculator
+ * and the spreadsheet, title bars included, have the exam's type in both styles.
  */
 .exam.exam--modern {
   --exam-condensed: var(--exam-book-font);
@@ -23,7 +23,7 @@
   -webkit-font-smoothing: antialiased;
 }
 
-.exam.exam--modern :is(b, strong, th) {
+.exam.exam--modern :is(b, strong, th):not(.exam-window--calculator *, .exam-window--sheet *) {
   font-weight: 600;
 }
 
@@ -56,9 +56,9 @@
   padding-block: 1px;
 }
 
-/* ---- The toolbar, as it is in the classic style ----------------------- */
+/* ---- The toolbar and its two tools, as they are in the classic style --- */
 
-.exam.exam--modern .exam-toolbar {
+.exam.exam--modern :is(.exam-toolbar, .exam-window--calculator, .exam-window--sheet) {
   --exam-condensed: "Roboto Condensed", "Arial Narrow", sans-serif;
 
   font-family: Roboto, Arial, sans-serif;
@@ -116,37 +116,13 @@
   margin-top: calc(12.8px * var(--cpab-text-scale) - 6.5px);
 }
 
-/* ---- Tool windows ----------------------------------------------------- */
+/* ---- Windows ---------------------------------------------------------- */
 
-.exam.exam--modern .exam-window__title {
+.exam.exam--modern
+  .exam-window__title:not(.exam-window--calculator *, .exam-window--sheet *) {
   margin-top: 10px;
   font-size: 15px;
   font-weight: 500;
-}
-
-.exam.exam--modern .exam-window__save {
-  padding: 0 10px;
-  font-size: 13.5px;
-  font-weight: 500;
-  line-height: 28px;
-  text-transform: none;
-}
-
-.exam.exam--modern .ss {
-  letter-spacing: normal;
-}
-
-/* The keys keep the exam's typefaces. */
-.exam.exam--modern .exam-calc {
-  --exam-condensed: "Roboto Condensed", "Arial Narrow", sans-serif;
-
-  font-family: Roboto, Arial, sans-serif;
-  letter-spacing: normal;
-  -webkit-font-smoothing: auto;
-}
-
-.exam.exam--modern .exam-calc b {
-  font-weight: 700;
 }
 
 /* ---- Help and the Overview -------------------------------------------- */
@@ -369,10 +345,6 @@
 
 /* Either way up. */
 @container exam (max-width: 700px) or (max-height: 500px) {
-  .exam.exam--modern .exam-window--calculator .exam-window__title {
-    margin-top: 7px;
-  }
-
   .exam.exam--modern .exam-optionlist__option input {
     margin-top: 0;
   }
