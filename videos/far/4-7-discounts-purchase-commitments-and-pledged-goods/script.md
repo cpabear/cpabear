@@ -127,7 +127,7 @@ Now, two more bills come in [f0] for that flooring. [f1] Polar paid $2,400 to ha
 [left 38]
 image contract 1:1 w=490
 [right]
-eq @k1 20,000 feet | @k2 × $6.00 | @k3 = ((@k3+0.3=black $120,000))
+eq @k1 30,000 feet | @k2 × $4.50 | @k3 = ((@k3+0.3=black $135,000))
 list plain
 - @k4 It comes __@k4b on March 1__, in Year 2
 - @k5 It __@k5b=yellow can't be canceled__
@@ -139,66 +139,66 @@ list plain
 image share-drop 1:1 w=490
 [right]
 list plain
-- @x1 The contract says __@x1b $6.00__ a foot
-- @x2 On December 31, cedar is worth __@x2b=yellow $5.10__
-eq @x3 20,000 feet | @x3+0.5 × $0.90 | @x4 = ((@x4+0.3 $18,000))
+- @x1 The contract says __@x1b $4.50__ a foot
+- @x2 On December 31, cedar is worth __@x2b=yellow $3.80__
+eq @x3 30,000 feet | @x3+0.5 × $0.70 | @x4 = ((@x4+0.3 $21,000))
 --- @en
 # The loss goes in the books __@en1 in Year 1__
 journal December 31, Year 1
-- @e1 Dr __@e1b Estimated loss on purchase commitment__ | 18,000
-- @e2 Cr __@e2b Estimated liability on purchase commitment__ | 18,000
-text @e3 The $120,000 is __@e3b=yellow not in the books__. No cedar has come yet
+- @e1 Dr __@e1b Estimated loss on purchase commitment__ | 21,000
+- @e2 Cr __@e2b Estimated liability on purchase commitment__ | 21,000
+text @e3 The $135,000 is __@e3b=yellow not in the books__. No cedar has come yet
 --- @fe
 # What if it falls again __@fe1 in February__?
 timeline pad=0 0..6.8 w=340
 - @y1 year gray 0..3.0 Year 1
 - @y2 year green 3.0..6.8 Year 2
-- @y1 3.0 __@y1b December 31__ ;; $5.10: // __@y1c* a loss of $18,000__
-- @y2 4.9 ^ __@y2b February 15__ ;; $4.80, before the // statements come out
-text @y3 Year 1's loss is still $18,000. The rest belongs __@y3b* to Year 2__
+- @y1 3.0 __@y1b December 31__ ;; $3.80: // __@y1c* a loss of $21,000__
+- @y2 4.9 ^ __@y2b February 15__ ;; $3.40, before the // statements come out
+text @y3 Year 1's loss is still $21,000. The rest belongs __@y3b* to Year 2__
 ```
 
-The second deal is a promise. In October of Year 1, [k0] Polar signs a contract to buy cedar. [k1] It's for 20,000 feet, [k2] at $6 a foot, [k3] so $120,000. [k4] The wood comes [k4b] on March 1, in Year 2. [k5] And Polar [k5b] can't cancel. [k6] That makes it a [k6b] firm purchase commitment. [k7] Normally, you wouldn't book anything [k7b] until the wood comes. [fa] But then, [fa1] the price falls. [x1] Polar still has to pay [x1b] $6 a foot, [x2] and on December 31, cedar is worth [x2b] $5.10. [x3] So Polar loses 90 cents on each of 20,000 feet. [x4] That's $18,000. [en] And it books that loss [en1] in Year 1, the year when the price fell. [e1] Debit [e1b] estimated loss on purchase commitment, [e2] and credit [e2b] estimated liability on purchase commitment. [e3] Only the loss goes in. The $120,000 [e3b] stays out, because no cedar has come yet. [fe] What if the price drops again [fe1] in February, before the Year 1 statements come out? [y1] [y1b] Year 1's loss is measured on December 31, so it's [y1c] $18,000. [y2] The price on [y2b] February 15 is news about February, [y3] so that drop belongs [y3b] to Year 2.
+The second deal is a promise. In October of Year 1, [k0] Polar signs a contract to buy cedar. [k1] It's for 30,000 feet, [k2] at $4.50 a foot, [k3] so $135,000. [k4] The wood comes [k4b] on March 1, in Year 2. [k5] And Polar [k5b] can't cancel. [k6] That makes it a [k6b] firm purchase commitment. [k7] Normally, you wouldn't book anything [k7b] until the wood comes. [fa] But then, [fa1] the price falls. [x1] Polar still has to pay [x1b] $4.50 a foot, [x2] and on December 31, cedar is worth [x2b] $3.80. [x3] So Polar loses 70 cents on each of 30,000 feet. [x4] That's $21,000. [en] And it books that loss [en1] in Year 1, the year when the price fell. [e1] Debit [e1b] estimated loss on purchase commitment, [e2] and credit [e2b] estimated liability on purchase commitment. [e3] Only the loss goes in. The $135,000 [e3b] stays out, because no cedar has come yet. [fe] What if the price drops again [fe1] in February, before the Year 1 statements come out? [y1] [y1b] Year 1's loss is measured on December 31, so it's [y1c] $21,000. [y2] The price on [y2b] February 15 is news about February, [y3] so that drop belongs [y3b] to Year 2.
 
 ## The day the cedar comes (arrive)
 
 ```screen
-# __@vv March 1__: cedar is __@v0 still at $5.10__
-eq @v5 20,000 feet | @v5+0.4 × $5.10 | @v5+0.8 = $102,000
+# __@vv March 1__: cedar is __@v0 still at $3.80__
+eq @v5 30,000 feet | @v5+0.4 × $3.80 | @v5+0.8 = $114,000
 journal March 1, Year 2
-- @v1 Dr __@v1b* Inventory__ | 102,000
-- @v2 Dr __@v2b Estimated liability on purchase commitment__ | 18,000
-- @v3 Cr __@v3b Cash__ | 120,000
+- @v1 Dr __@v1b* Inventory__ | 114,000
+- @v2 Dr __@v2b Estimated liability on purchase commitment__ | 21,000
+- @v3 Cr __@v3b Cash__ | 135,000
 text @v4 Year 2 has __@v4b no loss__. Year 1 took it already
 --- @lo
-# What if cedar is __@lo1=yellow down to $4.80__?
+# What if cedar is __@lo1=yellow down to $3.40__?
 journal March 1, Year 2
-- @w1 Dr __@w1b* Inventory__ | 96,000
-- @w2 Dr __@w2b Estimated liability on purchase commitment__ | 18,000
-- @w3 Dr __@w3b=yellow* Loss on purchase commitment__ | 6,000
-- @w4 Cr __@w4b Cash__ | 120,000
+- @w1 Dr __@w1b* Inventory__ | 102,000
+- @w2 Dr __@w2b Estimated liability on purchase commitment__ | 21,000
+- @w3 Dr __@w3b=yellow* Loss on purchase commitment__ | 12,000
+- @w4 Cr __@w4b Cash__ | 135,000
 text @tt Each year takes __@tt1* its own part of the loss__
 ```
 
-On [vv] March 1, the cedar comes, and Polar pays the $120,000 that it promised. Say that cedar is [v0] still worth $5.10 a foot. [v5] So 20,000 feet are worth $102,000. [v1] Debit [v1b] inventory for that, and not for what Polar pays. [v2] Debit [v2b] the liability for $18,000, because it's done its job. [v3] And credit [v3b] cash for the $120,000. [v4] So Year 2 has [v4b] no loss, because Year 1 already took it. [lo] Now say that cedar [lo1] is down to $4.80. [w1] The wood is worth only $96,000, so that's what goes in [w1b] inventory. [w2] The liability [w2b] still goes away, with the same $18,000. [w4] Credit [w4b] cash for $120,000. [w3] And this time, $6,000 is missing. That's [w3b] a loss in Year 2. [tt] So each year takes [tt1] its own part of the loss.
+On [vv] March 1, the cedar comes, and Polar pays the $135,000 it promised. Say that cedar is [v0] still worth $3.80 a foot. [v5] So 30,000 feet are worth $114,000. [v1] Debit [v1b] inventory for that, and not for what Polar pays. [v2] Debit [v2b] the liability for $21,000, because it's done its job. [v3] And credit [v3b] cash for the $135,000. [v4] So Year 2 has [v4b] no loss, because Year 1 already took it. [lo] Now say that cedar [lo1] is down to $3.40. [w1] The wood is worth only $102,000, so that's what goes in [w1b] inventory. [w2] The liability [w2b] still goes away, with the same $21,000. [w4] Credit [w4b] cash for $135,000. [w3] And this time, $12,000 is missing. That's [w3b] a loss in Year 2. [tt] So each year takes [tt1] its own part of the loss.
 
 ## A sale that protects you (protect)
 
 ```screen
 # A second promise, __@o0 this time for oak__
-stack max=200000 Polar Lumber Co. will pay $200,000
-- @o2 gray 170000 __@o2b $170,000__ ;; What the oak is worth on December 31
-- @o3 dark 30000 __@o3b=yellow $30,000__ ;; A loss?
+stack max=180000 Polar Lumber Co. will pay $180,000
+- @o2 gray 152000 __@o2b $152,000__ ;; What the oak is worth on December 31
+- @o3 dark 28000 __@o3b=yellow $28,000__ ;; A loss?
 --- @sa
 # But the oak is __@sa1 already sold__
 [left 34]
 image builder 1:1 w=440
 [right]
 table Oak beams for a builder | Amount
-- @p1 Firm sales contract | @p1+0.2 $260,000
-- @p2 Cost to cut and deliver | @p2+0.2 (40,000)
-- @p3 (total) What the oak brings in | ((@p3b $220,000))
-- @p4 What the oak costs | __@p4b $200,000__
+- @p1 Firm sales contract | @p1+0.2 $250,000
+- @p2 Cost to cut and deliver | @p2+0.2 (45,000)
+- @p3 (total) What the oak brings in | ((@p3b $205,000))
+- @p4 What the oak costs | __@p4b $180,000__
 text @p5 All of the money comes back, // so there is __@p5b* no loss__
 --- @hf
 # What if the sale covers __@hf1=yellow only half__?
@@ -206,7 +206,7 @@ buckets h=200
 - @h1 ![builder] The half that is sold
   - @h1b __@h1c No loss__
 - @h2 ![sawmill] The half that is not
-  - @h2b Half of $30,000 // is __@h2c=yellow* a $15,000 loss__
+  - @h2b Half of $28,000 // is __@h2c=yellow* a $14,000 loss__
 --- @up
 # And what if the price __@up1 goes up__?
 [left 38]
@@ -218,7 +218,7 @@ list plain
 - @u3 The profit comes __@u3b when the goods are sold__
 ```
 
-Does a lower price always mean a loss? No. There's one exception. [o0] Polar has also promised to buy some oak, for $200,000, and it can't cancel that, either. [o2] On December 31, the oak is worth [o2b] $170,000, [o3] so that looks like [o3b] a $30,000 loss. [sa] But Polar has [sa1] already sold that oak. [p1] A builder has signed a firm contract to buy it as beams, for $260,000. [p2] Cutting and delivering them will cost $40,000, [p3] so the oak brings in [p3b] $220,000. [p4] And it costs only [p4b] $200,000. [p5] Polar gets all of its money back, so there's [p5b] no loss, and the oak will go into inventory at its full price. [hf] What if the builder had ordered [hf1] only half as much? [h1] [h1b] Then the sale protects [h1c] that half, and nothing else. [h2] The other half has no buyer, [h2b] so half of the $30,000 [h2c] is a loss now. [up] And what if the price of oak [up1] goes up? [u1] Then Polar has a bargain, [u2] but there's [u2b] no gain to book. [u3] The profit comes later, [u3b] when it sells the goods.
+Does a lower price always mean a loss? No. There's one exception. [o0] Polar has also promised to buy some oak, for $180,000, and it can't cancel that, either. [o2] On December 31, the oak is worth [o2b] $152,000, [o3] so that looks like [o3b] a $28,000 loss. [sa] But Polar has [sa1] already sold that oak. [p1] A builder has signed a firm contract to buy it as beams, for $250,000. [p2] Cutting and delivering them will cost $45,000, [p3] so the oak brings in [p3b] $205,000. [p4] And it costs only [p4b] $180,000. [p5] Polar gets all of its money back, so there's [p5b] no loss, and the oak will go into inventory at its full price. [hf] What if the builder had ordered [hf1] only half as much? [h1] [h1b] Then the sale protects [h1c] that half, and nothing else. [h2] The other half has no buyer, [h2b] so half of the $28,000 [h2c] is a loss now. [up] And what if the price of oak [up1] goes up? [u1] Then Polar has a bargain, [u2] but there's [u2b] no gain to book. [u3] The profit comes later, [u3b] when it sells the goods.
 
 ## Goods behind a loan (pledge)
 
@@ -246,11 +246,11 @@ The third kind of deal starts out simple. On December 31, [g0] Polar borrows [g1
 ```screen
 # Polar Lumber Co. "sells" __@m0 some lumber__
 timeline pad=0 0..7.0 w=340
-- @m1 year gray 0..3.5 Year 1
-- @m1 year green 3.5..7.0 Year 2
-- @m1 1.4 __@m1b November 1__ ;; Gets __@m1c* $150,000__ for lumber // that cost $120,000
-- @m2 5.9 __@m2b April 30__ ;; Has to buy it back // for __@m2c=yellow* $159,000__
-text @mk It looks like __@mk1=yellow a sale with a $30,000 profit__
+- @m1 year gray 0..3.0 Year 1
+- @m1 year green 3.0..7.0 Year 2
+- @m1 1.35 __@m1b October 1__ ;; Gets __@m1c* $240,000__ for lumber // that cost $190,000
+- @m2 5.75 __@m2b May 31__ ;; Has to buy it back // for __@m2c=yellow* $256,000__
+text @mk It looks like __@mk1=yellow a sale with a $50,000 profit__
 --- @pw
 # It works like __@pw0 a pawnshop__
 [left 48]
@@ -268,60 +268,60 @@ buckets h=200
 - @ct1 ![forklift] Who controls the lumber?
   - @ct2 The finance company has to // __@ct2b give it back__
   - @ct3 So control __@ct3b* never passed__
-- @ct4 ![coins] What is the extra $9,000?
+- @ct4 ![coins] What is the extra $16,000?
   - @ct5 More to pay back // __@ct5b than it got__
   - @ct6 So that is __@ct6b* interest__
 text @ct7 It is called __@ct7b a financing arrangement__
 --- @nv
-# November 1: __@nv1 cash in, and a debt__
-journal November 1, Year 1
-- @n1 Dr __@n1b Cash__ | 150,000
-- @n2 Cr __@n2b* Liability to buy back the lumber__ | 150,000
-text @n3 No revenue, and the lumber __@n3b stays in inventory, at $120,000__
+# October 1: __@nv1 cash in, and a debt__
+journal October 1, Year 1
+- @n1 Dr __@n1b Cash__ | 240,000
+- @n2 Cr __@n2b* Liability to buy back the lumber__ | 240,000
+text @n3 No revenue, and the lumber __@n3b stays in inventory, at $190,000__
 --- @de
-# December 31: __@de1 two months of interest__
-eq @i1 $9,000 | @i1+0.4 ÷ 6 months | @i2 = $1,500 a month | @i3 × 2 = ((@i3b $3,000))
+# December 31: __@de1 three months of interest__
+eq @i1 $16,000 | @i1+0.4 ÷ 8 months | @i2 = $2,000 a month | @i3 × 3 = ((@i3b $6,000))
 journal December 31, Year 1
-- @i4 Dr __@i4b Interest expense__ | 3,000
-- @i5 Cr __@i5b Liability to buy back the lumber__ | 3,000
-text @i6 The liability is now __@i6b* $153,000__
+- @i4 Dr __@i4b Interest expense__ | 6,000
+- @i5 Cr __@i5b Liability to buy back the lumber__ | 6,000
+text @i6 The liability is now __@i6b* $246,000__
 --- @ap
-# April 30: __@ap1 the loan is paid off__
-journal April 30, Year 2
-- @r1 Dr __@r1b Interest expense__ (four months) | 6,000
-- @r2 Dr __@r2b Liability to buy back the lumber__ | 153,000
-- @r3 Cr __@r3b Cash__ | 159,000
+# May 31: __@ap1 the loan is paid off__
+journal May 31, Year 2
+- @r1 Dr __@r1b Interest expense__ (five months) | 10,000
+- @r2 Dr __@r2b Liability to buy back the lumber__ | 246,000
+- @r3 Cr __@r3b Cash__ | 256,000
 ```
 
-Now the deal that fools people. [m0] [m1] On [m1b] November 1, Polar ships lumber that cost $120,000 to a finance company, and gets [m1c] $150,000. [mk] So it looks like [mk1] a sale with a $30,000 profit. But the contract also says that [m2] on [m2b] April 30, Polar has to buy the lumber back, for [m2c] $159,000. [pw] Think of [pw0] a pawnshop. [pw1] You hand over [pw1b] your guitar, [pw2] and you get [pw2b] some cash. [pw3] Later, you pay back [pw3b] a little more, [pw4] and you [pw4b] take the guitar home. [pw5] You didn't sell it. You [pw5b] borrowed money. [ct] Polar's deal is [ct0] the same. [ct1] The finance company can't use the lumber, or sell it on, [ct2] because it has to [ct2b] give it back. [ct3] So control [ct3b] never passed, and without that, there's no sale. [ct4] And what's the extra $9,000? [ct5] Polar pays back [ct5b] more than it got, [ct6] so that's [ct6b] interest. [ct7] It's called [ct7b] a financing arrangement. [nv] So on November 1, [nv1] here's all that happens. [n1] Debit [n1b] cash for $150,000, [n2] and credit [n2b] a liability. [n3] There's no revenue, and the lumber [n3b] stays in inventory, at the $120,000 that it cost. [de] By December 31, [de1] two months have gone by. [i1] Spread the $9,000 over six months, [i2] and it's $1,500 a month, [i3] so [i3b] $3,000 so far. [i4] Debit [i4b] interest expense, [i5] and add it to [i5b] the liability. [i6] Now Polar owes [i6b] $153,000. [ap] And on April 30, [ap1] it all ends. [r1] Four more months of [r1b] interest make $6,000. [r2] The [r2b] liability goes away, [r3] and Polar pays [r3b] $159,000.
+Now the deal that fools people. [m0] [m1] On [m1b] October 1, Polar ships lumber that cost $190,000 to a finance company, and gets [m1c] $240,000. [mk] So it looks like [mk1] a sale with a $50,000 profit. But the contract also says that [m2] on [m2b] May 31, Polar has to buy the lumber back, for [m2c] $256,000. [pw] Think of [pw0] a pawnshop. [pw1] You hand over [pw1b] your guitar, [pw2] and you get [pw2b] some cash. [pw3] Later, you pay back [pw3b] a little more, [pw4] and you [pw4b] take the guitar home. [pw5] You didn't sell it. You [pw5b] borrowed money. [ct] Polar's deal is [ct0] the same. [ct1] The finance company can't use the lumber, or sell it on, [ct2] because it has to [ct2b] give it back. [ct3] So control [ct3b] never passed, and without that, there's no sale. [ct4] And what's the extra $16,000? [ct5] Polar pays back [ct5b] more than it got, [ct6] so that's [ct6b] interest. [ct7] It's called [ct7b] a financing arrangement. [nv] So on October 1, [nv1] here's all that happens. [n1] Debit [n1b] cash for $240,000, [n2] and credit [n2b] a liability. [n3] There's no revenue, and the lumber [n3b] stays in inventory, at the $190,000 that it cost. [de] By December 31, [de1] three months have gone by. [i1] Spread the $16,000 over eight months, [i2] and it's $2,000 a month, [i3] so [i3b] $6,000 so far. [i4] Debit [i4b] interest expense, [i5] and add it to [i5b] the liability. [i6] Now Polar owes [i6b] $246,000. [ap] And on May 31, [ap1] it all ends. [r1] Five more months of [r1b] interest make $10,000. [r2] The [r2b] liability goes away, [r3] and Polar pays [r3b] $256,000.
 
 ## The whole balance sheet (sheet)
 
 ```screen
 # December 31: first, __@s0 all of the inventory__
 bridge h=390 max=700000 $
-- @s1 (start) In its own // warehouse | 500,000
-- @s2 At the finance // company | 120,000
-- @s3 (total) Inventory | ((@s3b 620,000))
+- @s1 (start) In its own // warehouse | 450,000
+- @s2 At the finance // company | 190,000
+- @s3 (total) Inventory | ((@s3b 640,000))
 --- @li
 # Then __@li0 what it owes__
 statement Polar Lumber Co. ;; Balance Sheet (part), December 31, Year 1 | Amount
 - @c1 (label) Assets |
-- @c1 > __@c1b Inventory__ | $620,000
+- @c1 > __@c1b Inventory__ | $640,000
 - @c2 (label) Liabilities |
 - @c2 > __@c2b Notes payable__ | 100,000
-- @c3 > __@c3b Liability to buy back the lumber__ | 153,000
-- @c4 > __@c4b Estimated liability on purchase commitment__ | 18,000
+- @c3 > __@c3b Liability to buy back the lumber__ | 246,000
+- @c4 > __@c4b Estimated liability on purchase commitment__ | 21,000
 --- @ex
 # And __@ex0 what it cost Year 1__
 statement Polar Lumber Co. ;; Income Statement (part), Year 1 | Amount
 - @e1 __@e1b Purchase discounts lost__ | $1,600
-- @e2 __@e2b Estimated loss on purchase commitment__ | 18,000
-- @e3 __@e3b Interest expense__ | 3,000
+- @e2 __@e2b Estimated loss on purchase commitment__ | 21,000
+- @e3 __@e3b Interest expense__ | 6,000
 text @e4 Nothing for the oak, and __@e4b=yellow no sale to the finance company__
 ```
 
-Let's put all three deals on Polar's statements, at December 31, Year 1. [s0] Inventory first. [s1] The goods in its own warehouse cost $500,000, and that has the flooring and the pledged lumber in it. [s2] Add the $120,000 at the finance company, [s3] and it's [s3b] $620,000. [li] Then come [li0] the debts. [c1] Under that [c1b] inventory, [c2] there's the bank loan, in [c2b] notes payable, $100,000. [c3] There's [c3b] the buyback, $153,000. [c4] And there's [c4b] the promise to buy cedar, $18,000. [ex] On the income statement, [ex0] Year 1 takes three costs. [e1] [e1b] The missed discount, $1,600. [e2] [e2b] The loss on the cedar, $18,000. [e3] And two months of [e3b] interest, $3,000. [e4] There's nothing for the oak, and [e4b] no sale to the finance company.
+Let's put all three deals on Polar's statements, at December 31, Year 1. [s0] Inventory first. [s1] The goods in its own warehouse cost $450,000, counting the flooring and the pledged lumber. [s2] Add the $190,000 at the finance company, [s3] and it's [s3b] $640,000. [li] Then come [li0] the debts. [c1] Under that [c1b] inventory, [c2] there's the bank loan, in [c2b] notes payable, $100,000. [c3] There's [c3b] the buyback, $246,000. [c4] And there's [c4b] the promise to buy cedar, $21,000. [ex] On the income statement, [ex0] Year 1 takes three costs. [e1] [e1b] The missed discount, $1,600. [e2] [e2b] The loss on the cedar, $21,000. [e3] And three months of [e3b] interest, $6,000. [e4] There's nothing for the oak, and [e4b] no sale to the finance company.
 
 ## Three deals in six lines (recap)
 
