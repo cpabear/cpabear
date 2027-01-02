@@ -64,7 +64,7 @@ After an ownership change, §382 limits the annual use of pre-change NOLs to the
 | Planning approach | Detail |
 |---|---|
 | **Avoid an ownership change** | Keep the increase in 5% shareholders' ownership at 50 percentage points or less over the 3-year testing period |
-| **Value the NOLs realistically** | The annual limitation, times 21%, is the most tax the NOLs can save each year |
+| **Value the NOLs realistically** | The annual limitation, times 21%, is the most tax the NOLs can save in a normal year. A year can save more only when unused limitation from an earlier year, or a recognized built-in gain, adds to its limitation |
 | **Use built-in gains** | If the loss corporation has a net unrealized built-in gain, gains it recognizes within 5 years after the change increase the limitation |
 | **Watch built-in losses** | If it has a net unrealized built-in loss, losses it recognizes within 5 years (including depreciation on those assets) are limited like NOLs |
 
@@ -73,10 +73,38 @@ After an ownership change, §382 limits the annual use of pre-change NOLs to the
 > **Example:** Polar Inc. has \$2,000,000 of NOLs and is about to be acquired in a transaction that will be an ownership change. Its stock is worth \$5,000,000, and the long-term tax-exempt rate is 4%.
 >
 > 1. **Annual §382 limitation:** \$5,000,000 × 4% = **\$200,000**
-> 2. **Most the NOLs can save in a year:** 21% × \$200,000 = **\$42,000**
+> 2. **Most the NOLs can save in a normal year:** 21% × \$200,000 = **\$42,000**
 > 3. **Time to use them:** at least \$2,000,000 ÷ \$200,000 = 10 years
 >
 > So the buyer should value the NOLs at the present value of \$42,000 a year, far less than 21% of \$2,000,000.
+
+A second example follows the limit through two years and puts a price on the losses.
+
+> **Example:** Panda Industries has \$1,200,000 of NOLs from 2023 and 2024. Wren buys all of its stock from Otis at the end of 2026, when the stock is worth \$2,000,000 and the long-term tax-exempt rate is 4%, so the annual §382 limitation is **\$80,000**.
+>
+> | | 2027 | 2028 |
+> |---|---:|---:|
+> | Taxable income before the NOL deduction | \$60,000 | \$500,000 |
+> | 80% of taxable income | \$48,000 | \$400,000 |
+> | §382 limitation, with any unused amount from the year before | \$80,000 | \$112,000 |
+> | **NOL deduction** (the smaller) | **\$48,000** | **\$112,000** |
+> | Unused limitation that carries forward | \$32,000 | \$0 |
+>
+> At the end of 2028, \$1,200,000 - \$48,000 - \$112,000 = \$1,040,000 of the NOLs is still waiting.
+>
+> Otis asked for \$252,000 more, which is 21% of \$1,200,000. At \$80,000 a year, though, the NOLs save 21% × \$80,000 = \$16,800 a year for 15 years. To a buyer who wants an 8% return, 15 payments of \$16,800 are worth about **\$144,000** today, and only if Panda earns enough in every one of those years.
+
+```drawing
+id: FIG-TCP-01166
+# What $1,200,000 of old losses is worth to the buyer
+text: Two bars on one scale. At full value, 21% of Panda Industries' $1,200,000 of old losses is $252,000 of tax. Because only $80,000 a year gets past the Section 382 limit, the losses save $16,800 a year for 15 years, which is worth about $144,000 today at 8%.
+stack max=252000 What the seller asks for: 21% of the losses
+- gray 252000 $252,000
+stack max=252000 What $16,800 a year for 15 years is worth today, at 8%
+- green 144000 About $144,000
+```
+
+A built-in gain helps only if it is large for the corporation. A net unrealized built-in gain or loss counts only when it is more than the smaller of \$10,000,000 or 15% of the FMV of the corporation's assets, not counting cash (§382(h)(3)(B)). If Panda's assets are worth \$2,000,000, that is \$300,000. Suppose its only built-in gain is \$400,000 on land. If it sells the land in 2029, the limitation for that year rises from \$80,000 to \$480,000. With a \$100,000 built-in gain, the limitation would stay at \$80,000.
 
 <MultipleChoice id="MCQ-TCP-00537">
 
@@ -928,6 +956,15 @@ A shareholder who wants a current deduction for a loss should sell the property 
 :::
 
 Section 362(e)(2) applies when the property a shareholder contributes has a total basis above its total FMV. The corporation's basis in the loss property is reduced by that net built-in loss, while the shareholder's new stock still takes the property's full basis, so the loss survives once, in the stock. The shareholder and the corporation can instead elect to reduce the shareholder's stock basis to the property's FMV, which leaves the corporation the full carryover basis. The election suits a shareholder who expects to keep the stock and a corporation that expects to sell or depreciate the property.
+
+> **Example:** Marisol owns all of Polar Inc. and contributes a truck (FMV \$50,000, adjusted basis \$70,000), and nothing else, for more stock. Her \$20,000 loss is not recognized.
+>
+> | | Basis of her new stock | Polar's basis in the truck |
+> |---|---:|---:|
+> | General rule | \$70,000 | \$50,000 |
+> | If both of them elect | \$50,000 | \$70,000 |
+>
+> Either way, the \$20,000 loss is still there once, not twice. If she had contributed the truck together with land that had a larger built-in gain, the total basis would be below the total FMV, and §362(e)(2) would not apply.
 
 <MultipleChoice id="MCQ-TCP-00556">
 

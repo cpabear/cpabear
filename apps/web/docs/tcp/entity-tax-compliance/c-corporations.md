@@ -115,6 +115,8 @@ $$\S 382 \text{ limitation} = \text{Value of the loss corporation's stock just b
 
 The IRS publishes the long-term tax-exempt rate monthly, and an exam question will give it. Any unused limitation carries forward and increases the next year's limit. If the new owners do not continue the old business (or use a significant part of its assets) for 2 years, the limitation drops to zero.
 
+To test for an ownership change, add the increases of all the 5% shareholders during the three years that end on the day of each new purchase. An investor who buys 35% in 2025 and 20% in 2026 is up 55 points, and so are two investors who buy 30% and 25% in those years. Either way, there is an ownership change. If the 35% was bought more than three years before the 20%, only 20 points count, and there is none.
+
 > **Example:** Polar Inc. has a \$3,000,000 NOL. At the end of 2026, an investor buys 60% of its stock, an ownership change. Polar's stock is worth \$4,000,000 immediately before the change, and the long-term tax-exempt rate is 3.5%. The annual §382 limitation is \$4,000,000 × 3.5% = **\$140,000**. In 2027, Polar earns \$500,000 before the NOL deduction. The 80% limit would allow \$400,000, but §382 caps the pre-change NOL at **\$140,000**, so Polar's taxable income is \$360,000.
 
 ```drawing
@@ -301,6 +303,25 @@ stack max=100000 Grizzly's equipment: $100,000
 ```
 
 **Services.** Services are not property. A person who receives stock for services has ordinary income equal to the stock's FMV, and stock issued for services does not count toward control. So if a person who contributes only services ends up with more than 20% of the stock, the property transferors are left without control: §351 does not apply to anyone, and they recognize their realized gains in full. They recognize losses too, unless a transferor owns more than 50% of the stock: the related-party rule (§267) disallows that shareholder's loss.
+
+> **Example:** Marisol transfers land (FMV \$200,000, adjusted basis \$60,000) to Polar Inc. for 200 shares worth \$1,000 each. In the same deal, Otis receives shares of the same class for his work in setting up the company.
+>
+> - **Otis receives 50 shares:** Marisol owns 200 of 250 shares, exactly 80%, so §351 applies and she recognizes no gain. Otis has \$50,000 of ordinary income.
+> - **Otis receives 51 shares:** Marisol owns 200 of 251 shares, or 79.7%, so §351 does not apply. She recognizes her whole **\$140,000** gain, though she received no cash, and her stock basis is \$200,000. Otis has \$51,000 of ordinary income.
+
+```drawing
+id: FIG-TCP-01164
+# One more share, and her gain is taxed today
+text: Two bars of Polar Inc.'s shares. When Otis gets 50 shares for his work, Marisol owns 200 of 250 shares, or 80%, and her $140,000 gain can wait. When he gets 51 shares, she owns 200 of 251, or 79.7%, and the whole $140,000 is taxed now.
+stack max=100 Otis gets 50 shares: her gain waits
+- green 80 80% ;; Marisol, for land
+- gray 20 20% ;; Otis
+stack max=100 Otis gets 51 shares: __=yellow her $140,000 gain is taxed__
+- dark 79.7 79.7% ;; Marisol, for land
+- gray 20.3 20.3% ;; Otis
+```
+
+A person who contributes both property and services is a transferor of property, so **all** of that person's stock counts toward control, including the shares received for the services. The property cannot be a token amount, though. Under the IRS's ruling guideline, it should be worth at least 10% of the stock received for the services. If Otis had paid \$5,000 of cash for 5 more shares along with his \$50,000 of work, his 55 shares would all count, and he and Marisol together would have 100% control. He would still have \$50,000 of ordinary income.
 
 <MultipleChoice id="MCQ-TCP-00224">
 
@@ -490,6 +511,20 @@ stack max=150000
 - green 20000 $20,000 ;; Capital // gain
 ```
 
+The order of the two balances matters when a corporation pays more than once in a year and the stock changes hands in between.
+
+> **Example:** Morgan owns all of Grizzly Inc., which has \$40,000 of current E&P and \$20,000 of accumulated E&P. Grizzly distributes \$40,000 to Morgan on March 31. On July 1 she sells all of her stock to Alex, who receives a \$60,000 distribution on September 30.
+>
+> | | March 31 (Morgan) | September 30 (Alex) |
+> |---|---:|---:|
+> | Distribution | \$40,000 | \$60,000 |
+> | Current E&P, by size (40% and 60%) | \$16,000 | \$24,000 |
+> | Accumulated E&P, by date | 20,000 | 0 |
+> | **Dividend** | **\$36,000** | **\$24,000** |
+> | Return of capital, then gain | \$4,000 | \$36,000 |
+
+When there is more than one shareholder, E&P is shared in proportion to their stock, but from the second layer on, each shareholder uses his or her own basis. Suppose Grizzly has \$60,000 of E&P and distributes \$100,000: \$75,000 to Morgan, who owns 75% and has a basis of \$30,000, and \$25,000 to Alex, who owns 25% and has a basis of \$4,000. Morgan has a \$45,000 dividend and a \$30,000 return of capital. Alex has a \$15,000 dividend, a \$4,000 return of capital, and a **\$6,000** capital gain. The same payment on the same day gives one of them a gain and the other none.
+
 **Computing current E&P.** Current E&P starts with the year's taxable income and adjusts it toward what the corporation could actually pay out. The usual adjustments are:
 
 | Adjustment | Common items |
@@ -526,6 +561,14 @@ table Bear Co. in 2026 | Amount
 - (total) Current E&P | $530,000
 ```
 
+The distributions themselves are not on the list. Current E&P is figured for the whole year before any distribution to shareholders is taken out, and then it is compared with what was paid.
+
+Several of these adjustments turn around in later years, so that each dollar counts in E&P only once:
+
+- **Equipment.** Suppose a corporation deducts all of a \$20,000 machine in the first year as bonus depreciation, and ADS depreciation is \$2,000 that year and \$4,000 in the next. E&P adds back \$18,000 in the first year. In the next year, the return deducts nothing, but E&P still subtracts \$4,000. Had the corporation expensed the machine under Section 179, E&P would subtract \$4,000 a year for 5 years, and the first year's add-back would be \$16,000.
+- **Installment sales.** E&P counts the whole gain in the year of the sale. If the gain is \$30,000 and the return taxes \$10,000 of it that year, E&P adds the other \$20,000. In later years, it subtracts the gain that the return reports, because E&P has counted it already.
+- **Charitable contributions.** A gift reduces E&P in the year it is paid, including the part the return cannot deduct yet. When the return deducts a carryover of that gift, E&P adds the deduction back.
+
 **When an E&P balance is negative.** The layers above assume both E&P balances are positive. When one is a deficit:
 
 | Current E&P | Accumulated E&P | Dividend |
@@ -545,6 +588,17 @@ table Bear Co. in 2026 | Amount
 - The corporation's E&P increases by the recognized gain and decreases by the property's FMV (its adjusted basis, if higher), net of any liability the shareholder assumes.
 
 > **Example:** Panda Industries distributes land (FMV \$80,000, adjusted basis \$30,000, subject to a \$10,000 mortgage that the shareholder assumes) to its shareholder, Alex. Panda recognizes a **\$50,000** gain, which increases its E&P, and its E&P then decreases by \$70,000 for the distribution. Alex receives a distribution of \$80,000 - \$10,000 = **\$70,000**, a dividend to the extent of Panda's E&P. Alex's basis in the land is **\$80,000**.
+
+The corporation's tax on the gain reduces E&P as well, like any other federal income tax.
+
+> **Example:** Grizzly Inc. has \$200,000 of E&P before it distributes a lot (FMV \$90,000, adjusted basis \$40,000, no debt) to its sole shareholder, Morgan.
+>
+> - **Gain on the lot:** \$90,000 - \$40,000 = \$50,000, which adds to E&P
+> - **Tax on the gain:** 21% × \$50,000 = \$10,500, which reduces E&P
+> - **The lot itself:** \$90,000, its FMV, which reduces E&P
+> - **E&P afterward:** \$200,000 + \$50,000 - \$10,500 - \$90,000 = **\$149,500**
+>
+> Property that has declined works differently. If Grizzly distributes a machine with an FMV of \$30,000 and an adjusted basis of \$70,000, it recognizes no loss, and its E&P falls by the \$70,000 basis, while Morgan's distribution and her basis in the machine are only \$30,000. Selling the machine to an unrelated buyer and distributing the \$30,000 of cash gives Morgan the same dividend and gives Grizzly a \$40,000 loss, worth \$8,400 at 21% if it has other income to use it against.
 
 <MultipleChoice id="MCQ-TCP-00229">
 
@@ -633,6 +687,8 @@ A corporation does not have to declare a dividend to pay one. When it transfers 
 
 > **Example:** Grizzly Inc. pays its sole shareholder, Morgan, \$36,000 of rent for a warehouse whose fair rental value is \$24,000, and it pays \$5,000 for Morgan's family vacation, which it deducts as travel. Grizzly has ample E&P. Morgan has \$24,000 of rental income and a **\$17,000** constructive dividend: the \$12,000 of excess rent and the \$5,000 vacation. Grizzly deducts only the \$24,000 of fair rent.
 
+The cost of a constructive dividend usually falls on the corporation, through the deduction it loses. The shareholder may even owe less. Suppose Polar Inc. pays its owner a \$140,000 salary for work that is worth \$100,000. Polar loses a \$40,000 deduction, which costs it \$8,400 at 21%. For an owner in the 35% bracket, income tax on that \$40,000 falls from \$14,000 as salary to \$6,000 as a qualified dividend taxed at 15%. That is why a closely held corporation should be able to show, with pay for similar jobs, what the work is worth.
+
 <MultipleChoice id="MCQ-TCP-00231">
 
 Riley is an employee and the sole shareholder of Polar Inc., which has ample E&P. In 2026, Polar pays her a reasonable \$150,000 salary, sells her a car with an FMV of \$40,000 for \$25,000, lets her family vacation rent-free in its lake cabin (fair rental value \$9,000; Polar's depreciation, \$6,000), and pays \$8,000 of her personal bills, deducting them as travel. What is the amount of Riley's constructive dividends for 2026?
@@ -710,7 +766,17 @@ Losses are limited in two situations. No loss is allowed on a distribution to a 
 
 > **Example:** Bear Co. liquidates. It distributes land (FMV \$200,000, basis \$120,000) and equipment it bought years ago (FMV \$50,000, basis \$70,000) to its sole shareholder, Dana, whose stock basis is \$100,000. Bear Co. recognizes an \$80,000 gain on the land and a \$20,000 loss on the equipment (the distribution is pro rata, and the equipment was not recently contributed). Dana recognizes a capital gain of \$250,000 - \$100,000 = **\$150,000** and takes FMV bases of \$200,000 and \$50,000.
 
+Three points follow from treating a liquidation as two sales:
+
+- **Every asset counts,** including goodwill that the corporation built up itself and that has no basis.
+- **E&P does not matter to the shareholders.** A liquidating distribution is payment for the stock, so no part of it is a dividend, whatever the corporation's E&P.
+- **Each shareholder uses his or her own basis.** If a corporation has \$410,000 left after its tax, an owner of 25% receives \$102,500. An owner who recently paid \$110,000 for that 25% has a \$7,500 capital loss, while an owner who got in early at a low basis has a gain.
+
 **Liquidating a subsidiary (§332).** When a parent corporation owns at least 80% of a subsidiary's voting power and value, the liquidation is tax-free to both. The parent recognizes no gain or loss on its stock, the subsidiary recognizes none on the distributions to the parent (§337), and the parent takes a **carryover basis** in the assets along with the subsidiary's tax attributes, such as its NOLs and E&P.
+
+Minority shareholders are outside this rule. The subsidiary recognizes gain, but not loss (§336(d)(3)), on what it distributes to them, and they have a gain or loss on their stock as in any other liquidation.
+
+> **Example:** Cub Inc. liquidates. Bear Co. owns 90% of its stock, and Otis owns 10%, with a basis of \$15,000. Cub distributes a lot (FMV \$50,000, adjusted basis \$20,000) to Otis and everything else to Bear Co. Cub recognizes the **\$30,000** gain on the lot and nothing on the rest. Otis has a **\$35,000** capital gain and a \$50,000 basis in the lot.
 
 <MultipleChoice id="MCQ-TCP-00233">
 
@@ -915,7 +981,31 @@ For an individual shareholder, a loan to the corporation is usually a **nonbusin
 
 Stock that becomes worthless also produces a capital loss, treated as a sale on the last day of the tax year (§165(g)), long-term if the stock was held more than a year by then. Section 1244 can make part of a loss on qualifying small business stock ordinary, but it applies only to stock, never to a loan.
 
+The facts of [*Generes*](https://www.law.cornell.edu/supremecourt/text/405/93) show how the motive is weighed. Allen Generes owned 44% of a family construction company, for which he had paid about \$39,000. He was also its president, worked there six to eight hours a week, and had a salary of \$12,000. He had guaranteed the company's bonds, and when it defaulted on two projects in 1962, he had to pay about \$162,000, which the company never paid back. He deducted it as a business bad debt, and testified that he had signed only to protect his job. The Supreme Court held that the business motive has to be the dominant one, not merely a significant one. Set against his investment in the company and his family's place in it, a salary that the Court put at about \$7,000 after tax could not reasonably have been his main reason, so the loss was a nonbusiness bad debt.
+
 > **Example:** Dana owns all of Bear Co.'s stock (basis \$80,000, held 6 years) and lent it \$100,000 under a written loan agreement. Her \$30,000 salary from Bear Co. is small beside her investment, so her dominant motive for the loan was protecting the investment. In 2026, Bear Co. fails, and both the loan and the stock become worthless. Ignoring §1244, Dana has a **\$100,000 short-term capital loss** on the loan and an **\$80,000 long-term capital loss** on the stock.
+
+So a shareholder who chooses between lending money and buying more stock is also choosing how a loss would be treated:
+
+| | Loan | Stock |
+|---|---|---|
+| **Paid while the company runs** | Interest, which the corporation deducts | Dividends, which it cannot deduct |
+| **Money returned to the owner** | Repayment of principal, not income | A distribution, a dividend to the extent of E&P unless it qualifies as a redemption treated as a sale |
+| **If the company fails** | Nonbusiness bad debt: short-term capital loss | Capital loss, except for the part that §1244 makes ordinary |
+
+> **Example:** Reed, who is single, paid \$40,000 for Honey Corp.'s stock, which qualifies under §1244, and lent it \$100,000. Honey fails, and he loses all \$140,000. The \$40,000 loss on the stock is ordinary, and the \$100,000 loss on the loan is capital. If he had put in all \$140,000 for qualifying stock, **\$50,000** of the loss would be ordinary in that year, and \$90,000 would be capital. With no capital gains, Reed could deduct only \$3,000 of the capital loss a year against his other income.
+
+```drawing
+id: FIG-TCP-01165
+# Reed loses $140,000 either way, but not the same kind
+text: Two bars of Reed's $140,000 loss when Honey Corp. fails. With $40,000 of stock and a $100,000 loan, $40,000 is an ordinary loss under Section 1244 and $100,000 is a capital loss. With all $140,000 in stock, $50,000 is ordinary and $90,000 is capital.
+stack max=140000 With $40,000 of stock and a $100,000 loan
+- green 40000 $40,000 ;; Ordinary loss
+- gray 100000 $100,000 ;; Capital loss
+stack max=140000 With all $140,000 in stock
+- green 50000 $50,000 ;; Ordinary loss
+- gray 90000 $90,000 ;; Capital loss
+```
 
 <MultipleChoice id="MCQ-TCP-00238">
 

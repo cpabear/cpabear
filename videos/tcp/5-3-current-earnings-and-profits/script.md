@@ -4,150 +4,245 @@ title: Earnings and profits, // starting from taxable income
 subtitle: What could the company really pay out?
 bear: journal
 voice: Reece
+spoken: shine
 ---
 
 ## Twice what it made (hook)
 
 ```screen
-[left 44]
+# __@ti1* Earnings and profits__: what it could pay out
+[left 36]
+image jar-plain 1:1 w=430
+[right]
+list plain
+- @x1 A number that the tax law uses // for __@x1b every corporation__
+- @x2 It measures how much the company // __@x2b could pay its owners__
+- @x3 It is __@x3b=yellow not taxable income__
+--- @doc
+# Grizzly Inc. __@ti2 made $20,000__, says its tax return
+[left 36]
 image tax-return 1:1 w=430
 [right]
-# What could Grizzly really pay out?
-doc Grizzly's tax return ;; 2026
-- @t Taxable income | $20,000
-- @x Tax at 21% | $4,200
-- @l What's left | $15,800
-text @e! Earnings and profits: ==@e+0.8 $40,000==
+table Grizzly Inc. in 2026 | Amount
+- @t Taxable income | ((@t1 $20,000))
+- @x Tax at 21% | ((@x0=black (4,200)))
+- (total) @l What is left | ((@l1 $15,800))
+text @mo How much could it __@mo1 pay Morgan__, its owner?
+--- @two
+# But it could pay out __@ti3* a lot more__
+stack max=40 From the tax return
+- @a gray 15.8 __@a1=yellow $15,800__
+stack @b max=40 Earnings and profits
+- @b green 40 __@b1* $40,000__
 ```
 
-This is the bottom of Grizzly's tax return for 2026. [t] It says that the company made $20,000, [x] and that it owes $4,200 of tax. Morgan owns all of the stock, and she wants to know how much of this year's profit Grizzly could pay her. From these two lines, [l] you'd say a little under $16,000. [e] The tax law says $40,000. How can a company pay out twice what it made? [title] It can because the tax return wasn't built to answer that question. In this video, we'll start with taxable income, and turn it into the number that was. It's called earnings and profits.
+[ti1] Earnings and profits is a number that the tax law uses [x1] for [x1b] every corporation. [x2] It measures how much the company [x2b] could pay to its owners. [x3] And it's [x3b] not the same as taxable income. [doc] Here's the bottom of Grizzly's tax return for 2026. [t] It says that the company [ti2] made [t1] $20,000, [x] and that it owes [x0] $4,200 of tax. [mo] Morgan owns all of the stock, and she wants to know how much of this year's profit Grizzly [mo1] could pay her. [l] From these two lines, you'd say [l1] $15,800. [two] [a] That's [a1] your answer from the tax return. [b] The tax law says [b1] $40,000. [ti3] How can a company pay out twice what it made? [title] It can because the tax return wasn't built to answer that question. In this video, we'll see [idea] why there are two numbers. Then we'll start with Grizzly's taxable income, [up] add what goes up, [down] and subtract what goes down. We'll look at [more] five more items that come up on the exam, [turn] and at the ones that turn around later. And last, we'll [roll] carry the balance from year to year.
 
-## Four differences (idea)
+## Two numbers, two questions (idea)
 
 ```screen
-# Two numbers answer two different questions
-[left 68]
+# Each number answers __@ti1 its own question__
 table The number | What it tells you
-- @n1 Taxable income | @n1b What the company is taxed on
-- @n2 Earnings and profits (E&P) | @n2b What it could pay its owners
-note @n3 A payment to an owner is a dividend ;; @n3b Only when there is E&P behind it
+- @n1 Taxable income | @n1a What the company __@n1b is taxed on__
+- @n2 Earnings and profits (E&P) | @n2a What it __@n2b* could pay its owners__
+--- @div
+# When is a payment __@ti2 a dividend__?
+[left 38]
+image twice-sliced-pie 4:3 w=480
 [right]
-image milk-dividend 1:1 w=360
+list plain
+- @n3 The company pays tax // __@n3a on its profit__
+- @n4 The owner pays tax // __@n4a on a dividend__
+- @n5 It is a dividend only when // there is __@n5a* E&P behind it__
 --- @w
-# The tax return doesn't follow the money
-[left 68]
-table What the return does | So you
-- @a Leaves out money that came in | @a1 Add it
-- @b Deducts what nobody paid | @b1 Add it back
-- @c Deducts a cost too fast | @c1 Add back the extra
-- @d Won't deduct what was paid | @d1 Subtract it
+# The tax return __@ti3 doesn't follow the money__
+table What the return does | For E&P, you
+- @a Leaves out money that came in | @a1 __@a2 Add it__
+- @b Deducts what nobody paid | @b1 __@b2 Add it back__
+- @c Deducts a cost too fast | @c1 __@c2 Add back the extra__
+- @d Won't deduct what was paid | @d1 __@d2=yellow Subtract it__
+```
+
+First, why does anybody need another number? Well, each one answers [ti1] its own question. [n1] Taxable income [n1a] tells you what the company [n1b] is taxed on. [n2] Earnings and profits, or E&P, [n2a] is a rough measure of what it [n2b] could pay its owners. [div] And why does that matter? It tells you [ti2] when a payment is a dividend. [n3] A corporation pays tax [n3a] on its profit. [n4] Then the owner pays tax again, [n4a] on a dividend. [n5] But a payment is a dividend only when there's [n5a] E&P behind it. [w] And you can't use taxable income for that, because it [ti3] doesn't follow the money. There are four differences. [a] It leaves out some money that really came in. [a1] So you [a2] add it. [b] It takes some deductions that nobody ever paid. [b1] Add those [b2] back. [c] It takes some costs much faster than they're used up. [c1] Add back [c2] the extra. [d] And it won't deduct some things that the company really did pay. [d1] Those, [d2] you subtract.
+
+## Three items that go up (up)
+
+```screen
+# A deduction that __@ti1 nobody paid__
+[left 38]
+image shares 1:1 w=440
 [right]
-image section-351-control 1:1 w=360
-```
-
-First, why does anybody need another number? [n1] Well, taxable income [n1b] tells you what the company is taxed on. [n2] Earnings and profits, or E&P, [n2b] is a rough measure of what it could afford to pay its owners. [n3] In REG, you saw that a corporation's profits are taxed twice, and the second time is as a dividend. But a payment to an owner is a dividend [n3b] only when there's E&P behind it. [w] And you can't use taxable income for that, because it doesn't follow the money. There are four differences. [a] It leaves out some money that really came in. [a1] So you add it. [b] It takes some deductions that nobody ever paid. [b1] Add those back. [c] It takes some costs much faster than they're used up. [c1] Add back the extra. [d] And it won't deduct some things that the company really did pay. [d1] Those, you subtract.
-
-## The three that go up (up)
-
-```screen
-# Three things push it up to $47,000
-bridge h=330 $
-- @s (start) Taxable income | 20000
-- @d Dividends-received deduction | +4000
-- @p Extra depreciation | +18000
-- @i Tax-exempt interest | +5000
-- @t (total) So far | 47000
-table tight Why it comes back | The return | The money
-- @d1 Dividends of $8,000 | @d2 Deducted $4,000 | @d3 Paid nobody
-- @e1 Equipment for $20,000 | @e2 Deducted $20,000 | @e3 $2,000 this year
-```
-
-So let's do Grizzly's. [s] Start with $20,000. [d] Grizzly got $8,000 of dividends [d1] from another company, and the return let it deduct half of them. [d2] That's a $4,000 deduction. But did Grizzly pay $4,000 to anybody? [d3] No. It still has the money, so add it back. Next, depreciation. [e1] Grizzly bought $20,000 of equipment, and with bonus depreciation, [e2] it deducted the whole cost this year. E&P won't go that fast. It allows only straight-line depreciation, usually over a longer life, called {ADS|A D S}. [e3] This year, that's $2,000. [p] So the other $18,000 comes back. If Grizzly had used Section 179, it would be the same idea. E&P spreads that over five years. [i] And there's $5,000 of tax-exempt interest. It isn't taxed, but it's in the bank. [t] That's $47,000 so far.
-
-## The three that go down (down)
-
-```screen
-# Three payments bring it down to $40,000
-[left 68]
-bridge h=360 min=30000 max=50000 $
-- @s (start) So far | 47000
-- @x Income tax | -4200
-- @f A fine | -1000
-- @m The other half of meals | -1800
-- @t (total) green Current E&P | 40000
-small The bars start at $30,000
-eq @m1 $3,600 of meals | @m2 - $1,800 deducted | @m3 **= $1,800**
+table Dividends from another company | Amount
+- @d1 What came in | ((@d1b $8,000))
+- @d2 The return deducts half | ((@d2b=black (4,000)))
+- (total) @d3 Add back for E&P | ((@d3b $4,000))
+--- @eq
+# A cost that was __@ti2 deducted too fast__
+[left 36]
+image factory-machine 1:1 w=420
 [right]
-image buy-back 1:1 w=370
-```
-
-Now look for money that went out, with no deduction for it. [s] We're at $47,000. [x] The big one is the tax itself. A corporation can't deduct its federal income tax. But it can't hand that $4,200 to Morgan, either, so take it off. [f] Grizzly also paid a $1,000 fine. That isn't deductible, and the money's gone. [m1] And it spent $3,600 on business meals. Be careful with this one. [m2] The return already deducted half, so that half is inside the $20,000. [m3] [m] You only take off the other half. If you subtract all $3,600, you've counted some of it twice. [t] That leaves $40,000. It's called current E&P, and it means this year's.
-
-## Before this year (roll)
-
-```screen
-# What is left after a $50,000 payment?
-[left 68]
+stack max=20 What the return deducts: __@e1 $20,000__
+- @e0 gray 20 The whole cost, in 2026
+stack @e2 max=20 What E&P deducts, over the __@ad2 ADS__ life: __@e2b $2,000__
+- @e2 green 2
+- @e3 (hatch) 18 __@e3b $18,000__ ;; Add it back
+small @ad ADS: __@ad1 straight-line__, under the alternative depreciation system
+--- @fi
+# With __@ti5 Section 179__, E&P takes five years
+table The same $20,000 in its first year | Bonus | Section 179
+- @f1 The return deducts | $20,000 | $20,000
+- @f2 E&P deducts | ((@f2a=black 2,000)) | @f2b ((@f2c=black 4,000))
+- (total) @f3 Add back | @f3a ((@f3b $18,000)) | @f3c ((@f3d $16,000))
+text @f4 Grizzly Inc. took bonus depreciation: add __@f4b* $18,000__
+--- @int
+# Money that the return __@ti3 leaves out__
+[left 36]
+image city-bond 1:1 w=430
+[right]
+list plain
+- @i1 Interest on a city's bond: __@i1b $5,000__
+- @i2 It __@i2b isn't taxed__
+- @i3 But it is __@i3b* in the bank__, so add it
+--- @brg
+# __@ti4 Three things__ push it up
 bridge h=400 $
-- @a (start) January 1, 2024 | 10000
-- @b E&P for 2024 | +30000
-- @c! Dividend in 2024 | -40000
-- @d! E&P for 2025 | +20000
-- @e! (total) green January 1, 2026 | 20000
-note @n! Grizzly paid $50,000, but only $40,000 comes out ;; @n2! The other $10,000 wasn't a dividend
-[right]
-image lastday 1:1 w=370
+- @s (start) Taxable // income | ((@s1=black 20000))
+- @d The dividend // deduction | ((@dd +4000))
+- @p Extra // depreciation | ((@pp +18000))
+- @i Tax-exempt // interest | ((@ii +5000))
+- @t (total) So far | ((@tt 47000))
 ```
 
-What about the years before this one? They have a balance of their own, called accumulated E&P. So let's see how that one moves. [a] At the start of 2024, Grizzly has $10,000. [b] It earns another $30,000 of E&P that year. Then it pays Morgan $50,000. What's left? [pause 2] You might say that it's $10,000 in the hole. [c] It isn't. It's zero. [n] A payment uses up E&P only as far as there is any. [n2] The last $10,000 wasn't a dividend, so it didn't come out of here. Losses can take E&P below zero, but payments can't. [d] So the next year, when Grizzly earns $20,000 and pays out nothing, [e] all $20,000 is still there at the start of 2026. If you'd let it go below zero, you'd have only $10,000 now, and your next dividend would be wrong, too.
+So let's do Grizzly's. [d1] It owns some stock in another company, and it got [d1b] $8,000 of dividends. [d2] The return let it deduct [d2b] half of that. It's called the dividends-received deduction. But did Grizzly pay $4,000 to anybody? [ti1] Nobody paid anything. [d3] It still has the money, so add back [d3b] the $4,000. [eq] Next, depreciation. Grizzly bought some equipment for $20,000. [e0] With bonus depreciation, the return deducted [e1] the whole cost this year. [ti2] E&P won't go that fast. [ad] It uses [ad1] straight-line depreciation, over a life that's often a longer one, called [ad2] {ADS|A D S}. [e2] This year, that's only [e2b] $2,000. [e3] So the other [e3b] $18,000 comes back. [fi] What if Grizzly had used [ti5] Section 179? [f1] The return would still deduct all $20,000. [f2] With bonus depreciation, E&P took [f2a] $2,000. [f2b] But for Section 179, it has a rule of its own. It spreads the cost evenly over five years, so that's [f2c] $4,000. [f3] So instead of adding back [f3a] [f3b] $18,000, [f3c] you'd add back [f3d] $16,000. [f4] But Grizzly used bonus depreciation, so we'll stay with [f4b] the $18,000. [int] And the third one is money that [ti3] the return leaves out. [i1] Grizzly got [i1b] $5,000 of interest on a city's bond. [i2] It [i2b] isn't taxed, [i3] but it's [i3b] in the bank, so add it. [brg] Now put [ti4] all three together. [s] Start with [s1] $20,000. [d] Add [dd] $4,000, [p] then [pp] $18,000, [i] and [ii] $5,000. [t] That's [tt] $47,000 so far.
 
-## Up or down? (try)
+## Three items that go down (down)
 
 ```screen
-[left 60]
-# For E&P, do you add or subtract?
-table tight Also in the year | Amount
-- @a An old loss, deducted this year | $9,000
-- @b Life insurance that it collected | 50,000
-- @c A capital loss that it can't deduct | 6,000
-- @d The part of a gift above the limit | 2,000
+# Money that is gone, __@ti1 with no deduction__
+cards h=250
+- @x ![calculator-tape] Income tax ;; __@x1 $4,200__ // It __@x2 can't go to Morgan__
+- @f ![fine-notice] A fine ;; __@f1 $1,000__ // Paid, and never deducted
+- @m ![customer-lunch] Meals with customers ;; __@m1 $3,600__ // Half was deducted
+--- @me
+# Only __@ti2 the other half__ of the meals
+stack max=3600 The meals: $3,600
+- @m2 gray 1800 __@m2b $1,800__ ;; Deducted, so it is // already in the $20,000
+- @m3 green 1800 __@m3b $1,800__ ;; Not deducted, // so subtract it
+text @m4 Subtract all $3,600, and you __@m4b=yellow count half of it twice__
+--- @brg2
+# And that brings it down __@ti3 to $40,000__
+bridge h=390 min=30000 max=50000 $
+- @s (start) So far | ((@s1=black 47000))
+- @b1 Income tax | ((@b1b=black -4200))
+- @b2 The fine | ((@b2b=black -1000))
+- @b3 Half of // the meals | ((@b3b=black -1800))
+- @t (total) green Current // E&P | ((@tt* 40000))
+small The bars start at $30,000
+--- @own
+# One payment __@ti4=yellow isn't subtracted here__
+[left 38]
+image check 1:1 w=440
 [right]
-countdown Add or subtract?
-image gift-estate-vault 1:1 w=280
+list plain
+- @o1 The checks that go __@o1b to the owners__
+- @o2 Current E&P is __@o2b* the money to pay them from__
+- @o3 So count it for __@o3b the whole year__, // before any dividends
 ```
 
-There are more of these on the exam, so here are four to try. They aren't Grizzly's, so take each one by itself. [a] A net operating loss from an earlier year, that the return deducts this year. [b] Life insurance that the company collected. [c] A capital loss that it can't deduct yet. [d] And the part of a charitable gift that went over the limit. For each one, ask what happened to the money this year. [stop] Stop the video here, and work it out. [pause 8]
+Now look for money that went out, [ti1] with no deduction for it. [x] The big one is the tax itself, [x1] $4,200. A corporation can't deduct its federal income tax. But it [x2] can't hand that money to Morgan, either, so take it off. [f] Grizzly also paid [f1] a $1,000 fine. That isn't deductible, and the money's gone. [m] And it spent [m1] $3,600 on meals with customers. [me] Be careful with this one. [m2] The return already deducted half, [m2b] $1,800, so that half is inside the $20,000. [m3] You only take off [ti2] the other half, [m3b] which is $1,800, too. [m4] If you subtract all $3,600, [m4b] you've counted half of it twice. [brg2] So here's the way down. [s] We were at [s1] $47,000. [b1] Take off [b1b] the income tax, [b2] then [b2b] the fine, [b3] and then [b3b] the $1,800 for meals. [t] [ti3] That leaves [tt] $40,000. It's called current E&P, and it means this year's. [own] But there's [ti4] one payment that you don't subtract here. [o1] That's any check that went [o1b] to the owners. [o2] Current E&P is [o2b] the money to pay them from, so you can't take their checks off first. [o3] You count it for [o3b] the whole year, before any dividends, and then you see what the checks used up.
 
-## Follow the money (solved)
+## Five more that come up (more)
 
 ```screen
-# Ask what happened to the money this year
-table | The money | For E&P
-- @a Old loss, deducted now | @a1 Lost in an earlier year | @a2 Add $9,000
-- @b Life insurance | @b1 Came in, and isn't taxed | @b2 Add 50,000
-- @c Capital loss, not deducted | @c1 Lost this year | @c2 Subtract 6,000
-- @d Gift above the limit | @d1 Paid this year | @d2 Subtract 2,000
-note @e When the return deducts that gift in a later year ;; @e2 Add it back
+# Ask what happened to __@ti1* the money, this year__
+cards h=250
+- @q1 ![cash] It came in ;; The return left it out // __@q1b Add it__
+- @q2 ![pocket-to-pocket] It went out ;; The return didn't deduct it // __@q2b=yellow Subtract it__
+--- @up2
+# These two __@ti4 make E&P bigger__
+cards h=250
+- @a ![calendar] An old loss ;; __@a0 $9,000__, __@a9 lost years ago__ // __@a1 Add it back__
+- @b ![insurance] Life insurance ;; __@b0 $50,000__, and not taxed // __@b1 Add it__
+--- @ins
+# A building that is __@ti5b paid for over several years__
+[left 40]
+image building-and-four-payments 1:1 w=460
+[right]
+table The gain on the sale | This year
+- @e1 What E&P counts | ((@e1b $30,000))
+- @e2 What the return taxes | ((@e2b=black (10,000)))
+- (total) @e3 Add for E&P | ((@e3b $20,000))
+--- @dn
+# These two __@ti2=yellow make it smaller__
+cards h=250
+- @c ![share-drop] A capital loss ;; __@c0 $6,000__, and not deducted // __@c1=yellow Subtract it__
+- @g ![donation-jar] A gift to charity ;; __@g0 $2,000__, and not deducted // __@g1=yellow Subtract it__
+--- @lim
+# Why __@ti3 isn't all of it__ deducted?
+table Part of the year's gifts, from 2026 on | This year
+- @l1 The first 1% of taxable income | @l1a __@l1b=yellow Not deducted__
+- @l2 From 1% up to 10% | @l2a __@l2b Deducted__
+- @l3 Anything above 10% | @l3a __@l3b=yellow Not deducted__
+text @l4 Take __@l4b both ends__ off E&P
 ```
 
-[a] The old loss. [a1] That money was lost years ago, and nobody paid it this year. [a2] So add it back. [b] The life insurance [b1] came in, and the return leaves it out. [b2] Add it. [c] The capital loss [c1] is real. The company's out $6,000, even if the return won't let it use the loss yet. [c2] Subtract it. [d] And the gift. [d1] The money's gone, whatever the limit says. [d2] Subtract it. [e] Then someday, the rest of that gift is carried into a later year, and the return deducts it. [e2] That year, you add it back, because it's already been taken off here. So some of these come around twice.
+There are more of these on the exam, and nobody should have to memorize a list. So ask what happened to [ti1] the money, this year. [q1] If it came in, and the return left it out, [q1b] add it. [q2] If it went out, and the return didn't deduct it, [q2b] subtract it. Let's try that on five more, from other companies. Take each one by itself. [up2] The first two [ti4] make E&P bigger. [a] Here, the return deducts [a0] a $9,000 loss from an earlier year. It's called a net operating loss. That money was [a9] lost years ago, and nobody paid it this year. [a1] So add it back. [b] This company collected [b0] $50,000 of life insurance. The money came in, and the return leaves it out. [b1] Add it. [ins] The third one sold a building, and the buyer [ti5b] pays over several years. [e1] The whole gain is [e1b] $30,000, and E&P counts all of it in the year of the sale. [e2] But the return taxes it as the payments come in, and this year, that's [e2b] $10,000. [e3] So add [e3b] the other $20,000. [dn] The last two [ti2] make it smaller. [c] A company has [c0] a capital loss of $6,000, and the return can't use it yet. But the loss is real. [c1] Subtract it. [g] And this one gave money to a charity, and there's [g0] $2,000 that it can't deduct. The money's gone. [g1] Subtract it, too. [lim] And why [ti3] isn't all of it deducted? There are two limits. [l1] From 2026 on, the first part, up to 1% of taxable income, [l1a] [l1b] isn't deducted. [l2] From there to 10%, [l2a] [l2b] it is. [l3] And anything above 10% [l3a] [l3b] isn't deducted this year, either. [l4] The company paid all of it, so take [l4b] both ends off E&P.
 
-## The whole thing (recap)
+## The ones that turn around (turn)
 
 ```screen
-# From taxable income to E&P
-[left 64]
-list numbers
-- @r1 Start ;; Taxable income
-- @r2 Add ;; Money that the return leaves out
-- @r3 Add back ;; Deductions that nobody paid, or that came too fast
-- @r4 Subtract ;; Payments that the return won't deduct
-- @r5 The years before ;; Add this year, take off what was paid, stop at zero
-[right]
-image loss-inside 1:1 w=380
+# In the next year, __@ti1 some of them turn around__
+table The next year | The return | For E&P
+- @a The $20,000 of equipment | @a1 Deducts __@a1b nothing__ | @a2 __@a3=yellow Subtract $4,000__
+- @g The $2,000 gift | @g1 Deducts __@g1b $2,000__ | @g2 __@g3 Add back $2,000__
+text @z Each dollar counts for E&P __@z1* only once__
 ```
 
-Here's the whole thing. [r1] Start with taxable income. [r2] Add the money that the return left out. [r3] Add back deductions that nobody paid this year, like the one for dividends, and the extra depreciation. [r4] Then subtract what the company paid and couldn't deduct, and don't forget the income tax. [r5] And when you roll it from year to year, payments can bring it down to zero, but never below that.
+And keep an eye on the years after that, because [ti1] some of these turn around. [a] Remember the equipment? In the next year, the return [a1] deducts [a1b] nothing, since all of it was used. But E&P is still going, and it's a full year now. [a2] That's another [a3] $4,000 to subtract. [g] And say that the company gets to deduct its $2,000 gift [g1] [g1b] in the next year. E&P already took that off, [g2] so now you [g3] add it back. [z] Each dollar should count for E&P [z1] only once.
+
+## From one year to the next (roll)
+
+```screen
+# The years before have __@ti1 a balance of their own__
+[left 38]
+image books-close 1:1 w=450
+[right]
+table E&P | What it covers
+- @k1 __@k1b Current__ E&P | @k1c This year, __@k1d $40,000__
+- @k2 __@k2b Accumulated__ E&P | @k2c All the years before, // less what was paid out
+--- @br
+# What is left __@ti2 after a $50,000 payment__?
+bridge h=400 $
+- @a (start) January 1, // 2024 | ((@a1=black 10000))
+- @b E&P // for 2024 | ((@b1 +30000))
+- @c Dividend // in 2024 | ((@c1=black -40000))
+- @d E&P // for 2025 | ((@d1 +20000))
+- @e (total) green January 1, // 2026 | ((@e1* 20000))
+--- @zer
+# A payment can bring it __@ti3* to zero, and no further__
+stack max=50 What Grizzly Inc. paid in 2024: $50,000
+- @n green 40 __@n1 $40,000__ ;; A dividend: it uses up E&P
+- @n2 gray 10 __@n3 $10,000__ ;; Not a dividend
+text @o Only __@o1=yellow a loss__ can take E&P below zero
+text @h Forget that, and 2026 starts with __@h1=yellow only $10,000__
+```
+
+Now, what about the years before this one? They have [ti1] a balance of their own. [k1] This year has its own number, [k1b] current E&P, [k1c] and that's [k1d] the $40,000. [k2] The balance is called [k2b] accumulated E&P, [k2c] and it's whatever is left from all the years before. So let's see how that one moves. [br] [a] At the start of 2024, Grizzly has [a1] $10,000. [b] It earns another [b1] $30,000 of E&P that year. [ti2] Then it pays Morgan $50,000. So what's left? You might say that it's $10,000 in the hole. [c] It isn't. The payment takes out [c1] $40,000, and that leaves zero. [d] The next year, Grizzly earns [d1] $20,000, and pays out nothing. [e] So at the start of 2026, [e1] all $20,000 is still there. [zer] Why did it stop [ti3] at zero? [n] A payment uses up E&P only as far as there is any, and that was [n1] $40,000. [n2] The last [n3] $10,000 wasn't a dividend, so it didn't come out of here. [o] A loss can take E&P below zero, [o1] but a payment can't. [h] If you forget that, you'll start 2026 with [h1] only $10,000, and your next dividend will be wrong, too.
+
+## The whole thing on one screen (recap)
+
+```screen
+# From taxable income __@ti1 to E&P__
+recap
+- @r1 :file-text: Start | @r1b With __@r1c* taxable income__
+- @r2 :plus: Add | @r2b Money that __@r2c* the return leaves out__
+- @r3 :undo-2: Add back | @r3b Deductions __@r3c* not paid__, or too fast
+- @r4 :minus: Subtract | @r4b __@r4c* What was paid__, and not deducted
+- @r5 :landmark: The income tax | @r5b __@r5c* Always__ comes off
+- @r6 :calendar-days: The years before | @r6b Payments __@r6c* stop at zero__
+```
+
+Here's how you get [ti1] to E&P. [r1] Start [r1b] with [r1c] taxable income. [r2] Add the money that [r2b] [r2c] the return leaves out. [r3] Add back the deductions [r3b] that [r3c] nobody paid this year, and the extra depreciation. [r4] Then subtract [r4b] [r4c] what was paid and not deducted. [r5] And don't forget the income tax. [r5b] It [r5c] always comes off. [r6] When you go from year to year, [r6b] payments can bring the balance down, but they [r6c] stop at zero.
 
 ## Where to go next (outro)
 

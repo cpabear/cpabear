@@ -632,7 +632,7 @@
     "title": "Loans between a company and its owner",
     "folder": "5-6-shareholder-loans",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "A note as a document, with the terms that make it debt or stock marked, then a year of interest nobody charged",
     "question": "MCQ-TCP-00237",
     "simulation": "TBS-TCP-00018",
