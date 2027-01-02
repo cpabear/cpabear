@@ -624,6 +624,12 @@ small The $40,000 guaranteed payment does not change it.
 | **Gain or loss** | Amount realized - outside basis on the sale date |
 | **Character** | Capital, except for the part attributable to §751 hot assets |
 
+The seller's share of the debt is easy to forget, because no check comes with it. It is in the seller's outside basis, so it has to be in the amount realized too. A seller whose basis has been used up by losses can have a large gain and very little cash.
+
+> **Example:** Alex sells his interest in Kodiak Partners for \$5,000 of cash. His share of Kodiak's liabilities is \$90,000, and years of losses have brought his outside basis down to \$35,000. He realizes \$5,000 + \$90,000 = \$95,000, so his gain is **\$60,000**, 12 times the cash he received.
+
+The whole debt counts even when it is nonrecourse and is more than the property is worth. In *Commissioner v. Tufts* (1983), partners had sold their interests in a partnership that owned an apartment complex near Dallas. It was worth no more than \$1,400,000, and it carried a nonrecourse mortgage of \$1,851,500, which the buyer took over. The partners' returns indicated a loss of \$55,740, measured by the value of the property. The IRS said that they had a gain of about \$400,000, measured by the mortgage, and the [Supreme Court agreed](https://www.law.cornell.edu/supremecourt/text/461/300).
+
 ### Hot Assets (§751) {/* #hot-assets-751 */}
 
 The part of the gain attributable to the partnership's **hot assets** is ordinary income, because the seller would have had ordinary income if the partnership had sold them. For a sale of an interest, hot assets are:
@@ -752,7 +758,7 @@ stack max=45000 Capital loss: $45,000
 |---|---|
 | **Count the liabilities** | Relief from the seller's share of partnership debt is part of the amount realized, so a seller whose basis was used up by debt-financed losses can owe tax while receiving little cash |
 | **Offer the buyer a §754 election** | With a §754 election, the buyer gets a §743(b) basis adjustment that aligns inside and outside basis, which makes the interest more valuable to the buyer |
-| **Use the installment method** | The capital gain can be reported as payments are received; the §751 ordinary income from receivables, recapture, and inventory is taxed in the year of sale |
+| **Use the installment method** | The capital gain can be reported as payments are received; the §751 ordinary income from receivables, recapture, and inventory is taxed in the year of sale, even if most of the cash comes later |
 | **Do not expect to convert hot asset income** | Collecting receivables or selling inventory before the sale does not help: the seller's share of that ordinary income arrives through the K-1 instead of through §751 |
 | **Compare a sale with a retirement** | A retiring partner whose interest is liquidated by the partnership is taxed under §736 (below), which can produce different character and deductions |
 
