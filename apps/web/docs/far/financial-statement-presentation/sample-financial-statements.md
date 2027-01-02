@@ -657,6 +657,8 @@ tacct Accounts receivable, before the allowance
 
 Work from the balance sheet. If assets do not equal liabilities plus equity, roll forward retained earnings and AOCI first, since most errors in a set land there. If the statement of cash flows does not end at the balance sheet's cash, compare each balance sheet change with its line in the statement: an account that changed with no line to explain it, or a noncash item reported as cash, is usually the cause.
 
+The size of the gap is a clue, too. Look in the set for a number of exactly that size, which may have been left out of one statement: depreciation that was expensed and never taken off the equipment, say. Then look for a number that is half the gap. An amount that was added when it should have been subtracted throws the total off by twice as much, so a \$30,000 rise in receivables with the wrong sign leaves a gap of \$60,000.
+
 :::
 
 <RealExample logos="spirit-airlines" title="The right total, from the wrong sections">
@@ -1352,6 +1354,29 @@ Set side by side, the four companies' statements show how much an industry shape
 <Picture name="bulk-cart" />
 
 Costco earns 3 cents on each dollar of sales and Apple 28, yet both are highly profitable businesses: Costco's sales are more than three times its assets, while Apple earns a high margin and its sales are a little more than its assets. Con Edison's plant and JPMorgan Chase's loans show where each business keeps its capital. When an exam question gives you a set of statements, the shape of the balance sheet and the lines on the income statement tell you what kind of entity you are dealing with.
+
+<RealExample logos="apple, costco" title="Where a hundred dollars of sales goes">
+
+One company's sales are much larger than the other's, so their dollar amounts are hard to compare. Dividing every line by sales, which makes a **common-size** statement, takes size out of the comparison. Out of each \$100 of sales in fiscal 2026, Apple spent \$51 on the cost of what it sold, \$10 on research and development, and \$6 on selling, general, and administrative costs, which left \$33 of operating income. Costco spent \$87 on its merchandise and \$9 on selling, general, and administrative costs, which left \$4.
+
+```drawing
+id: FIG-FAR-01693
+# Apple keeps $33 of each $100, and Costco keeps $4
+text: Two bars of $100 of sales each. At Apple, $51 is the cost of sales, $16 is research and selling and administrative costs, and $33 is operating income. At Costco, $87 is the cost of merchandise, $9 is selling and administrative costs, and $4 is operating income.
+slide: far/1.5/bars
+stack max=100 $100 of sales at Apple
+- gray 51 $51 ;; Cost of sales
+- gray 16 $16 ;; Other costs
+- green 33 $33 ;; Operating income
+stack max=100 $100 of revenue at Costco
+- gray 87 $87 ;; Cost of merchandise
+- gray 9 $9 ;; Other
+- green 4 $4 ;; Left
+```
+
+Before you compare two lines, check what each one holds. Both income statements have a total for operating expenses, and it is 16% of Apple's sales and 96% of Costco's revenue. That gap says little, because Costco's total includes the cost of its merchandise and Apple's does not include its cost of sales. Selling, general, and administrative costs are a fair comparison: 6% at Apple and 9% at Costco. So is gross margin, once you work out Costco's: net sales of \$297.2 billion, without the membership fees, less merchandise costs of \$264.3 billion leaves \$33.0 billion, or 11% of net sales.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00989">
 

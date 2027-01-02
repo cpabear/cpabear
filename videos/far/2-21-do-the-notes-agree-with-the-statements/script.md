@@ -1,377 +1,280 @@
 ---
 number: 2.21
 title: Do the notes agree // with the statements?
-subtitle: Tie every note to the statements and the ledger
+subtitle: Five gaps, and which ones are mistakes
 bear: questions
 voice: Reece
 spoken: shine
-strip: Inventory | PP&E | Debt & leases | Taxes | Words
 links: Notes to Financial Statements: the chapter, practice questions, and simulations
 ---
 
-## Why notes and statements must match (hook)
+## Five numbers that don't match (hook)
 
 ```screen
-# Do the notes __@ti1 match the statements__?
+# The notes explain the statements, so __@ti1* the two have to agree__
 [left 38]
-image notes-tieout-clipboard 1:1 w=490
+image notes-check 1:1 w=500
 [right]
-big @job Tying out a draft report
+big @h1 Polar Logistics Corp.
 list plain
-- @same Notes and statements describe // __@same2 the exact same facts__
-- @gap When two numbers differ, // __@gap2* find which side is wrong__
-- @rule Disclosure __@rule2=yellow* never replaces__ // recognition on the face
---- @four
-# Four ways to __@ti2 check every note__
-[left 38]
-image notes-check 1:1 w=480
-[right]
-list numbers
-- @c1 __@c1b Tie the numbers__ ;; Footnotes to statements and ledger
-- @c2 __@c2b Match the policies__ ;; Note 1 methods to actual accounting
-- @c3 __@c3b Spot omissions__ ;; Probable losses and concentrations
-- @c4 __@c4b Check wording__ ;; Callable debt vs. balance sheet
---- @case
-# Polar Logistics Corp.'s __@ti3 six Year 2 checks__
-[left 48]
-table Numbers to tie |
-- @p1 Note 3: Inventory | $25k gap
-- @p2 Note 4: PP&E | $70k gap
-- @p3 Note 5: Debt | Covenant breach
-[right]
-table More to check |
-- @p4 Note 6: Leases | $50k gap
-- @p5 Note 7: Taxes | $4k DTL gap
-- @p6 Notes 1 & 8 | Policy & suits
---- @tree
-# Every gap ends in __@ti4 one of three ways__
-stairs
-- @q1 Does the ledger // match the statement? | @q1+1.0 No > Adjust statements
-- @q2 Does the note // match the ledger? | @q2+1.0 No > Fix the note
-- @q3 Is the gap a valid // __@q3b reconciling item__? | @q3+1.0 No > Re-check both
-- @q4 (end) Both sides __@q4b* agree__
+- @h2 Trucks and warehouses, and __@h2b a 25% tax rate__
+- @h3 This is its __@h3b draft__ for Year 2
+- @h4 Five numbers __@h4b=yellow do not match__
+--- @gap
+# Which of these gaps __@gp0=yellow are mistakes__?
+table Polar Logistics Corp., Year 2 | The note says | The statements say
+- @g1 Depreciation for the year | @g1a $80,000 | @g1b $150,000
+- @g2 Debt due within a year | @g2a $400,000 | @g2b $100,000
+- @g3 Lease of a warehouse | @g3a $280,000 | @g3b $230,000
+- @g4 Deferred tax this year | @g4a $24,000 | @g4b $20,000
+- @g5 A lawsuit | @g5a $60,000 or more | @g5b Nothing
 ```
 
-Notes and financial statements come from one single set of books. [job] [ti1] So always ask one clear question: do they actually match? [same] Both tell [same2] the exact same economic facts. [gap] When two lines clash, [gap2] trace them both back to the ledger to see which side is wrong. [rule] One core rule leads the whole review: a footnote [rule2] never replaces recording an item on the face. [four] Run [ti2] four checks on every draft set. [c1] [c1b] Tie every number to the face and ledger. [c2] [c2b] Match Note 1 policies to real methods. [c3] [c3b] Spot missing items. [c4] [c4b] And test debt classification wording. [case] We'll check [ti3] six Year 2 areas for Polar Logistics Corp., a public firm with a 25% tax rate: [p1] inventory, [p2] property, plant, and equipment, or PP&E, [p3] debt, [p4] leases, [p5] taxes with a deferred tax liability, or DTL, [p6] plus policies and suits. [tree] Every gap ends [ti4] one of three ways. [q1] Statements miss the ledger? Fix the statements. [q2] Note misses the ledger? Fix the note. [q3] Valid [q3b] reconciling item? Show the bridge so [q4] both sides [q4b] agree. [title] In this video, we'll tie [inv] inventory, [ppe] PP&E, [debt] debt and leases, [tax] taxes, [words] policies and suits, and [settle] settle every single gap.
+The notes explain the numbers in the financial statements, so [ti1] the two have to agree. [h1] Take Polar Logistics Corp. [h2] It runs trucks and warehouses, and its tax rate is [h2b] 25%. [h3] This is [h3b] a draft of its Year 2 report, [h4] and five numbers [h4b] don't match. [gap] Let me show you. [g1] For depreciation, [g1a] the note says $80,000, [g1b] and the income statement says $150,000. [g2] For debt that's due within a year, [g2a] the note says $400,000, [g2b] and the balance sheet says $100,000. [g3] For a warehouse lease, [g3a] it's $280,000 [g3b] and $230,000. [g4] For deferred tax, [g4a] it's $24,000 [g4b] and $20,000. [g5] And there's a lawsuit that could cost [g5a] $60,000 or more, [g5b] with nothing recorded. So [gp0] which of these are mistakes? Not all of them are. [title] In this video, we'll see [how] the three ways that a gap can end. Then we'll settle all five: [dep] the depreciation, [debt] the debt, [lease] the lease, [tax] the tax, and [suit] the lawsuit.
 
-## Tie the inventory note to the balance sheet (inv)
+## Three ways a gap can end (how)
 
 ```screen
-strip 1
-# Note 3 shows a write-down __@ti1 the balance sheet missed__
-[left 44]
-doc Balance sheet ;; Draft
-- @b1 Inventories | ((@b1b=black $480,000))
+# Before you fix anything, __@ti1* ask why__
+[left 38]
+image notes-tieout-clipboard 1:1 w=500
 [right]
-doc Note 3 ;; Inventories
-- @n1 Raw materials | $110,000
-- @n2 Work in process | 140,000
-- @n3 Finished goods, cost | 230,000
-- @n4 __@n4b=yellow NRV write-down__ | (25,000)
-- @n5 (total) Total | ((@n5b $455,000))
---- @wh
-# Check the warehouse: __@ti2 which side is right__?
+list plain
+- @a1 Go back to __@a1b the ledger__, // the company's own accounts
+- @a2 Go back to __@a2b the papers behind it__: // contracts, letters, and bills
+- @a3 See which side they __@a3b support__
+--- @wys
+# A gap can end in __@en0 three ways__
+cards h=230
+- @e1 ![ledger] The statements are wrong ;; __@e1b Record an entry__
+- @e2 ![notes] The note is wrong ;; __@e2b Rewrite the note__
+- @e3 ![scale] Both are right ;; __@e3b* Explain the difference__
+```
+
+When two numbers disagree, it's tempting to change one of them right away. Don't. First, [ti1] ask why. [a1] Go back to [a1b] the ledger, which is the company's own accounts. [a2] Go back to [a2b] the papers behind it, too, like contracts, letters, and bills. [a3] Then see which side they [a3b] support. [wys] From there, a gap can end in [en0] three ways. [e1] If the statements are wrong, [e1b] record an entry. [e2] If the note is wrong, [e2b] rewrite the note, and leave the books alone. [e3] And sometimes both of them are right, because they're measuring different things. Then the note has to [e3b] explain the difference.
+
+## The depreciation note (dep)
+
+```screen
+# The note is __@ti1=yellow $70,000 lower__
+[left 48]
+doc Note 4, draft ;; Property and equipment
+- @b1 Accumulated depreciation, start | $460,000
+- @b2 Accumulated depreciation, end | 540,000
+- (total) @b3 Depreciation for the year | __@b3b=yellow $80,000__
+[right]
+doc The statements ;; Year 2
+- @b4 Income statement | $150,000
+- @b5 Cash flow statement, added back | $150,000
+--- @tr
+# In the ledger, __@tr0 a truck was sold__
+[left 38]
+image truck-sale 1:1 w=500
+[right]
+list plain
+- @t1 The truck had cost __@t1b $120,000__
+- @t2 It had __@t2b $70,000__ of depreciation so far
+- @t3 When a truck goes, // its depreciation __@t3b* comes off the books, too__
+--- @ac
+# The account shows __@ac0 what happened__
+[left 52]
+tacct Accumulated depreciation
+- @c1 right Start | 460,000
+- @c2 left Truck sold | 70,000
+- @c3 right __@c3b Year 2__ | 150,000
+- @c4 right (total) End | 540,000
+[right]
+list plain
+- @c5 The end less the start // is only __@c5b=yellow $80,000__
+- @c6 It missed the truck
+- @c7 So __@c7b* rewrite the note__: $150,000
+- @c8 There is __@c8b no entry__ to make
+```
+
+Start with the depreciation. [b1] In the note, accumulated depreciation starts at $460,000 [b2] and ends at $540,000. [b3] So the note says that the year's depreciation was [b3b] $80,000. [b4] But the income statement says $150,000. [b5] And the cash flow statement adds back $150,000, too. [ti1] The note is $70,000 lower. Why? [tr] In the ledger, there's [tr0] a truck that Polar sold during the year. [t1] It had cost [t1b] $120,000, [t2] and it had [t2b] $70,000 of depreciation so far. [t3] When a truck goes, its depreciation [t3b] comes off the books with it. [ac] So look at [ac0] the whole account. [c1] It started at $460,000. [c2] The truck took $70,000 off. [c3] The year's depreciation [c3b] added $150,000. [c4] And that's how you get to $540,000. [c5] Whoever wrote the note took the end less the start, [c5b] $80,000, [c6] and forgot the truck. [c7] So here, the note is wrong. [c7b] Rewrite it. [c8] The books are right, so there's [c8b] no entry to make.
+
+## The debt note (debt)
+
+```screen
+# The total agrees, but __@ti1=yellow the split does not__
+table Polar Logistics Corp.'s debt | Balance sheet, draft | The note
+- @d1 Due within a year | $100,000 | @d1b __@d1c=yellow $400,000__
+- @d2 Due later | 700,000 | @d2b 400,000
+- (total) @d3 Total | $800,000 | @d3b $800,000
+--- @ow
+# The note lists __@ow0 two debts__
+table Polar Logistics Corp. | It owes | Due within a year
+- @y1 Loan for trucks, __@y1b $100,000 a year__ | $500,000 | @y1c __@y1d $100,000__
+- @y2 Bank loan, __@y2b due in Year 6__ | 300,000 | @y2c __@y2d=yellow 300,000__
+- (total) @y3 Total | $800,000 | @y3b $400,000
+text @y4 So why is the bank loan __@y4b=yellow due now__?
+--- @wy
+# It broke __@wy0 a promise to the bank__
+[left 38]
+image covenant-tripwire 1:1 w=480
+[right]
+list plain
+- @f2 It broke __@f2b a covenant__, // a promise in the loan agreement
+- @f3 So the bank can __@f3b=yellow ask for its money now__
+- @f4 That makes the loan __@f4b* a current liability__
+--- @wa
+# What could __@wa0 keep it long-term__?
+[left 38]
+image bank 1:1 w=480
+[right]
+list plain
+- @w1 A waiver: the bank gives up // its right __@w1b to ask for the money__
+- @w2 It has to last __@w2b* more than one year__ // from the balance sheet date
+- @w3 Here, there is __@w3b=yellow no waiver__
+--- @fx
+# So move the loan, __@fx0* and keep the total__
+table Balance sheet | Draft | Corrected
+- @x1 Current liabilities: debt | $100,000 | @x1b ((@x1c $400,000))
+- @x2 Long-term debt | 700,000 | @x2b 400,000
+- (total) @x3 Total | $800,000 | @x3b $800,000
+text @x4 Describing it in a note __@x4b=yellow does not fix the balance sheet__
+--- @cr
+# Does it matter? Look at __@cr0=yellow the current ratio__
+[left 50]
+big @u1 In the draft
+text @u2 $600,000 ÷ $300,000 = __@u2b 2.0__
+[right]
+big @u3 After the move
+text @u4 $600,000 ÷ $600,000 = __@u4b=yellow 1.0__
+[full]
+text @u5 A lender who reads the draft __@u5b=yellow would be misled__
+```
+
+Next, the debt. [d3] [d3b] Both sides say that Polar owes $800,000. [ti1] But they don't split it the same way. [d1] The balance sheet has $100,000 due within a year, [d1b] and the note has [d1c] $400,000. [d2] [d2b] The rest is due later. [ow] So look at [ow0] the two debts in the note. [y1] Polar borrowed to buy trucks, and it pays back [y1b] $100,000 a year. [y1c] So [y1d] $100,000 is due within a year, and both sides agree on that. [y2] It also has a bank loan, [y2b] due in Year 6. [y2c] But the note counts all [y2d] $300,000 of it as due now. [y3] [y3b] [y4] Why would a loan for Year 6 be [y4b] due now? [wy] Because Polar [wy0] broke a promise. [f2] In the loan agreement, it promised the bank to keep enough cash and other current assets. Before year-end, it broke [f2b] that covenant. [f3] So now the bank can [f3b] ask for all of its money, today if it likes. [f4] And a debt that the bank can call now is [f4b] a current liability. [wa] Is there anything that could [wa0] keep it long-term? [w1] Yes, a waiver. That's when the bank gives up its right [w1b] to ask for the money. [w2] But it has to last [w2b] more than one year from the balance sheet date. [w3] Polar [w3b] doesn't have one. [fx] So this time, the note is right, and the balance sheet is wrong. [x1] Move the loan, [x1b] and current debt goes from $100,000 to [x1c] $400,000. [x2] [x2b] Long-term debt goes down to $400,000. [x3] [x3b] The total is the same, [fx0] and that's why it was easy to miss. [x4] And remember, a note that describes the problem [x4b] doesn't fix the balance sheet. [cr] Does it matter, if the total's the same? Look at [cr0] the current ratio. Polar has $600,000 of current assets. [u1] In the draft, [u2] it has $300,000 of current liabilities, so the ratio is [u2b] 2. [u3] After the move, [u4] it has $600,000 of both, so the ratio is [u4b] only 1. [u5] Anybody who lends to Polar [u5b] needs to know that.
+
+## The lease note (lease)
+
+```screen
+# The note adds up __@ti1 every payment to come__
 [left 38]
 image warehouse 1:1 w=480
 [right]
-big @w1 Obsolete goods: __@w1b $25,000 loss__
+table Payments on the warehouse | Amount
+- @l1 Next five years, __@l1b $40,000 each__ | $200,000
+- @l2 After that | 80,000
+- (total) @l3 Total payments | ((@l3b $280,000))
+text @l4 The balance sheet says __@l4b=yellow $230,000__
+--- @in
+# The gap is __@in0* interest__, and both are right
+stack max=280000 Payments to come: $280,000
+- @i1 green 230000 $230,000 ;; Lease liability, on the balance sheet
+- @i2 (hatch) 50000 $50,000 ;; Interest to come
 list plain
-- @w2 Cost is $230,000; // NRV is __@w2b $205,000__
-- @w3 Note 3 has the __@w3b right total__
-- @w4 Writing it in Note 3 __@w4b=yellow* does not fix__ // an overstated balance sheet
---- @ije
-# Adjust the statements __@ti3 for the write-down__
-journal December 31, Year 2
-- @j1 Dr __@j1b Cost of goods sold__ | 25,000
-- @j2 Cr __@j2b* Inventories__ | ((@j2c 25,000))
-text @j3 Income falls $25,000 pretax; inventory drops to __@j3b $455,000__
---- @iok
-strip done 1 @k2 Fix statements
-# Now the balance sheet and Note 3 __@ti4 agree__
-buckets
-- @k1 __@k1b Before the entry__
-  - @k1c Balance sheet: $480,000
-  - @k1d Note 3 total: $455,000
-- @k2 __@k2b After the entry__
-  - @k2c Balance sheet: __@k2d* $455,000__
-  - @k2e Note 3 total: __@k2f* $455,000__
+- @i3 The balance sheet shows __@i3b what the payments are worth today__
+- @i4 The note should __@i4b take off the interest__, and end at $230,000
+--- @ro
+# Compare it with __@ro0 the right number__
+[left 38]
+image read-the-lease 1:1 w=480
+[right]
+list plain
+- @r1 The note goes with // __@r1b* the lease liability__, $230,000
+- @r2 Do not use the right-of-use asset, // the __@r2b=yellow $218,000__ next to it
+- @r3 Money from the landlord at the start // would make the asset __@r3b smaller__
 ```
 
-Start with Note 3, which shows a drop [ti1] the balance sheet missed completely. [b1] The draft balance sheet reports inventory at [b1b] $480,000. [n1] Note 3 lists $110,000 of raw materials, [n2] $140,000 of work in process, [n3] and $230,000 of finished goods at cost, [n4] then deducts a $25,000 [n4b] net realizable value, or NRV, write-down, [n5] totaling [n5b] $455,000. [wh] Check the warehouse report to see [ti2] which side is right. [w1] Obsolete stock really carries a [w1b] $25,000 loss: [w2] cost is $230,000 while NRV is only [w2b] $205,000. [w3] So Note 3 has [w3b] the right balance, and staff never booked the drop. [w4] Disclosing that loss in Note 3 [w4b] doesn't fix an overstated balance sheet. [ije] So book [ti3] the adjusting entry right away: [j1] debit [j1b] cost of goods sold $25,000, [j2] credit [j2b] inventories [j2c] $25,000. [j3] Ending stock drops cleanly to [j3b] $455,000. [iok] Now both sides [ti4] agree: [k1] [k1b] before, [k1c] $480,000 clashed with [k1d] $455,000; [k2] [k2b] after, [k2c] [k2d] the balance sheet and [k2e] [k2f] Note 3 match at $455,000.
+The third gap is a lease. Polar rents a warehouse, and its note adds up [ti1] every payment that's still to come. [l1] For the next five years, that's [l1b] $40,000 each, or $200,000. [l2] After that, there's another $80,000. [l3] So the payments come to [l3b] $280,000. [l4] But the balance sheet says [l4b] $230,000. Is that a mistake? [in] No. [in0] The gap is interest. [i3] A lease liability is what those payments [i3b] are worth today. [i1] That's $230,000. [i2] The other $50,000 is interest that Polar will recognize over the years to come. [i4] So the note should show that. It adds up the payments, [i4b] takes off the interest, and ends at $230,000. Nothing gets recorded. [ro] One warning, though. Make sure that you compare it with [ro0] the right number. [r1] The payments go with [r1b] the lease liability. [r2] Right next to it, there's a right-of-use asset, and it's [r2b] $218,000. That one isn't supposed to match. [r3] If the landlord gave Polar some money at the start, for example, the asset would be [r3b] smaller.
 
-## Roll forward PP&E depreciation (ppe)
+## The tax note (tax)
 
 ```screen
-strip 2
-# Note 4 clashes with __@ti1 two statements__
-[left 48]
-doc Note 4 ;; PP&E (Draft)
-- @d1 Accum. depr., end | $540,000
-- @d2 __@d2b=yellow Year 2 depr.__ | $80,000
-[right]
-doc Income & cash flows
-- @d3 Income statement | ((@d3b $150,000))
-- @d4 Cash flow add-back | ((@d4b $150,000))
---- @truck
-# Check the ledger: __@ti2 a truck was sold__
-[left 38]
-image truck-sale 1:1 w=470
-[right]
-big @tr1 Sold one delivery truck in Year 2
+# The liability went up more than __@ti1 the expense__
+[left 50]
+big @q1 Deferred tax liability
 list plain
-- @tr2 Original cost: $120,000
-- @tr3 Accum. depreciation removed: // __@tr3b* $70,000__
-- @tr4 Jan. 1 accum. depreciation: // __@tr4b $460,000__
---- @tacc
-# The T account proves __@ti3 $150,000 of depreciation__
-tacct Accumulated depreciation
-- @ta1 right Jan. 1 balance | 460,000
-- @ta2 left __@ta2b Removed on truck sale__ | 70,000
-- @ta3 right __@ta3b* Year 2 depreciation__ | ((@ta3c 150,000))
-- @ta4 right (total) Dec. 31 balance | 540,000
-text @ta5 $460,000 + $150,000 - $70,000 = __@ta5b $540,000__
---- @three
-# Depreciation must tie __@ti4 in three places__
-cards h=190
-- @th1 :file-text: __@th1b Note 4 (PP&E)__ ;; Fixed to __@th1c* $150,000__
-- @th2 :bar-chart-3: __@th2b Income statement__ ;; Already $150,000
-- @th3 :coins: __@th3b Cash flows__ ;; Add-back $150,000
---- @pok
-strip done 2 @pk2 Fix note only
-# Here the statements are right: __@ti5 no journal entry__
-buckets
-- @pk1 __@pk1b Why Note 4 was wrong__
-  - @pk1c Staff used the $80,000 net change
-  - @pk1d Forgot the $70,000 cleared // on the truck sale
-- @pk2 __@pk2b How we settle it__
-  - @pk2c Change Note 4 to __@pk2d* $150,000__
-  - @pk2e __@pk2f=yellow Zero__ journal entry needed
-```
-
-Now check Note 4, which clashes with [ti1] two main statements. [d1] Note 4 shows ending accumulated depreciation of $540,000 [d2] and [d2b] Year 2 expense of just $80,000. [d3] Yet the income statement reports [d3b] $150,000, [d4] and the cash flow add-back reports [d4b] $150,000 too. [truck] Open the fixed asset ledger, and the clue pops out: [tr1] Polar sold [ti2] a delivery truck in Year 2. [tr2] It cost $120,000, [tr3] cleared [tr3b] $70,000 of accumulated depreciation on disposal, [tr4] and the year began at [tr4b] $460,000. [tacc] Put all three facts in a T account to prove [ti3] $150,000. [ta1] Start at $460,000 on the right, [ta2] debit [ta2b] $70,000 on the left for the sale, [ta4] and end at $540,000. [ta3] So [ta3b] Year 2 depreciation had to be [ta3c] $150,000, [ta5] since $460 plus $150 less $70 equals [ta5b] $540. [three] Depreciation must tie [ti4] in all three spots: [th1] [th1b] Note 4 fixed to [th1c] $150,000, [th2] [th2b] the income statement, [th3] and [th3b] cash flows. [pok] Notice the opposite verdict here: [ti5] no journal entry at all! [pk1] [pk1b] Staff [pk1c] took the $80,000 net balance change [pk1d] and forgot the truck sale. [pk2] [pk2b] Simply [pk2c] fix Note 4 to [pk2d] $150,000, with [pk2e] [pk2f] zero ledger adjustment.
-
-## Check debt covenants and lease maturities (debt)
-
-```screen
-strip 3
-# Note 5 calls a loan due, __@ti1 the balance sheet says long-term__
-[left 46]
-doc Balance sheet ;; Draft
-- @db1 Current debt | $100,000
-- @db2 __@db2b=yellow Long-term debt__ | $700,000
+- @q2 Start of the year: $120,000
+- @q3 End of the year: $144,000
+- @q4 Up __@q4b $24,000__
 [right]
-doc Note 5 ;; Long-term debt
-- @dn1 Equip. note ($100k/yr) | $500,000
-- @dn2 Bank loan (due Yr 6) | 300,000
-- @dn3 __@dn3b=yellow Covenant broken__ | Callable
---- @cov
-# Callable debt is current __@ti2 without a 12-month waiver__
-[left 38]
-image debt-covenant-calendar 1:1 w=480
-[right]
-big @cv1 Covenant broken on Dec. 31
+big @q5 Deferred tax expense
 list plain
-- @cv2 Lender can demand $300,000 // __@cv2b* right now__
-- @cv3 No qualifying waiver: // __@cv3b* reclassify as current__
-- @cv4 Only a waiver past // __@cv4b 12 months__ keeps it long-term
---- @dfix
-# Reclassify the bank loan __@ti3 on the balance sheet__
-table Polar Logistics Corp. debt | Draft | Corrected
-- @df1 __@df1b Current portion__ | $100,000 | ((@df1c $400,000))
-- @df2 __@df2b Long-term debt__ | 700,000 | ((@df2c=black 400,000))
-- @df3 (total) Total debt | $800,000 | $800,000
-text @df4 Total debt stays $800,000; __@df4b* current liabilities__ jump $300,000
---- @lse
-# Note 6: lease payments exceed __@ti4 the balance sheet liability__
+- @q6 On the income statement: __@q6b $20,000__
+- @q7 So where is __@q7b=yellow the other $4,000__?
+--- @oc
+# Some tax __@oc0* skips the income statement__
 [left 38]
-image office 1:1 w=470
+image bond 1:1 w=460
 [right]
-table Operating leases, Dec. 31 |
-- @ls1 Years 3 to 7 ($40k × 5) | $200,000
-- @ls2 After Year 7 | 80,000
-- @ls3 (total) __@ls3b Undiscounted total__ | ((@ls3c $280,000))
-- @ls4 Balance sheet liability | ((@ls4b=black $230,000))
---- @lint
-# That $50,000 gap is __@ti5 imputed interest__, not an error
-stack max=280000 Undiscounted lease payments: $280,000
-- @li1 green 230000 __@li1b $230,000__ ;; __@li1c* Lease liability__ (present value)
-- @li2 (hatch) 50000 __@li2b $50,000__ ;; Imputed // interest
-text @li3 Add one reconciling line to Note 6; __@li3b* no statement error__
---- @ltrap
-strip done 3 @lt3 Reclass & tie
-# Reconcile to the liability, __@ti6 never the ROU asset__
-buckets
-- @lt1 __@lt1b Lease liability: $230,000__
-  - @lt1c Present value of payments
-  - @lt1d Note 6 reconciles __@lt1e* right here__
-- @lt2 __@lt2b ROU asset: $218,000__
-  - @lt2c Differs for prepaid rent // or lease incentives
-  - @lt3 __@lt2e=yellow* Never__ reconcile payments here
-```
-
-Next, check Note 5 on debt: the note calls a loan due, while [ti1] the balance sheet says long-term. [db1] The draft has $100,000 current [db2] and [db2b] $700,000 long-term. [dn1] Note 5 lists a $500,000 note paying $100,000 a year, [dn2] plus a $300,000 bank loan due in Year 6. [dn3] But Polar [dn3b] broke a covenant, making the bank loan callable. [cov] Callable debt is current [ti2] without a 12-month waiver. [cv1] With a year-end breach, [cv2] the bank can demand $300,000 [cv2b] right now. [cv3] With no waiver, [cv3b] move it to current. [cv4] Only a waiver past [cv4b] 12 months keeps it long-term, and Note 5 must state it. [dfix] Fix [ti3] the balance sheet: [df1] [df1b] current jumps to [df1c] $400,000, [df2] [df2b] long-term falls to [df2c] $400,000, [df3] total stays $800,000 [df4] while [df4b] current liabilities jump $300,000. [lse] Now look at Note 6 on leases, where payments top [ti4] the liability. [ls1] Five years at $40,000 make $200,000, [ls2] plus $80,000 later, [ls3] for [ls3b] [ls3c] $280,000 undiscounted, [ls4] while the balance sheet says [ls4b] $230,000. [lint] That $50,000 gap is [ti5] imputed interest, not an error. [li1] [li1b] $230,000 is the discounted [li1c] lease liability, [li2] and [li2b] $50,000 is future interest. [li3] Just add that tie line to Note 6; [li3b] no statement error. [ltrap] Watch one trap: tie to the liability, [ti6] never the right-of-use, or ROU, asset. [lt1] Note 6 ties to the $230,000 [lt1b] [lt1c] [lt1d] [lt1e] liability, [lt2] while the $218,000 [lt2b] ROU asset [lt2c] shifts for rent paid early or perks, so [lt3] [lt2e] never tie there.
-
-## Reconcile taxes across three statements (tax)
-
-```screen
-strip 4
-# Why did the DTL rise $24,000 __@ti1 on $20,000 of expense__?
-[left 38]
-image tax-return 1:1 w=470
-[right]
-table Polar Logistics Corp., Year 2 |
-- @tx1 DTL, Jan. 1 | $120,000
-- @tx2 DTL, Dec. 31 | 144,000
-- @tx3 (total) __@tx3b Change in DTL__ | ((@tx3c=black $24,000))
-- @tx4 Note 7 deferred tax expense | ((@tx4b $20,000))
---- @oci
-# The missing $4,000 went __@ti2 straight to OCI__
-stack max=24000 Total DTL increase: $24,000
-- @oc1 green 20000 __@oc1b $20,000__ ;; __@oc1c* Deferred tax expense__ (income statement)
-- @oc2 dark 4000 __@oc2b $4,000__ ;; __@oc2c Tax on // OCI gain__
-text @oc3 25% tax on $16,000 AFS unrealized gain __@oc3b* bypasses tax expense__
---- @tp
-# Now tie cash taxes paid __@ti3 with one T account__
+eq @o1 $16,000 | @o2 x 25% | @o3 = ((@o3+0.3 $4,000))
+list plain
+- @o4 The gain is on __@o4b bonds that it still has__
+- @o5 It is in __@o5b other comprehensive income (OCI)__
+- @o6 So its tax __@o6b* goes there, too__
+--- @pd
+# Now check __@pd0 the taxes it paid__
+[left 52]
 tacct Income taxes payable
-- @tp1 right Jan. 1 balance | 40,000
-- @tp2 right __@tp2b Current tax expense__ | 160,000
-- @tp3 left __@tp3b* Income taxes paid__ | ((@tp3c 152,000))
-- @tp4 right (total) Dec. 31 balance | 48,000
-text @tp5 Total tax expense ($180k) = $160k current + __@tp5b $20k deferred__
---- @tpaid
-# Taxes paid must tie __@ti4 in two places__
-buckets
-- @pd1 __@pd1b Statement of cash flows__
-  - @pd1c Supplemental disclosure: // __@pd1d* $152,000__ paid
-- @pd2 __@pd2b Note 7: Income taxes__
-  - @pd2c Split by federal, state, // and foreign taxes
-  - @pd2d Must sum to __@pd2e* $152,000__
---- @tok
-strip done 4 @tk2 Already ties
-# Both tax checks __@ti5 tie cleanly__
-cards h=190
-- @tk1 :layers: __@tk1b DTL change__ ;; $20k IS + $4k OCI = __@tk1c* $24k__
-- @tk2 :receipt: __@tk2b Taxes paid__ ;; Cash flows = Note 7 = __@tk2c* $152k__
-text @tk3 Knowing the OCI link stops you from booking __@tk3b=yellow* a bogus entry__
+- @p1 right Start | 40,000
+- @p2 right Year 2 | 160,000
+- @p3 left __@p3b Paid__ | 152,000
+- @p4 right (total) End | 48,000
+[right]
+list plain
+- @p5 Cash flow statement: __@p5b $152,000__
+- @p6 The tax note splits it into // __@p6b* federal, state, and foreign__
+- @p7 That has to add up to __@p7b $152,000, too__
 ```
 
-Check Note 7 on taxes, where a gap looks odd at first. [tx1] Polar's DTL opened at $120,000 [tx2] and closed at $144,000, [tx3] up [tx3b] [tx3c] $24,000. [tx4] Yet Note 7 and income show [tx4b] $20,000 of deferred tax expense. Why did DTL rise $24,000 [ti1] on $20,000 of expense? [oci] Check comprehensive income: the extra $4,000 went [ti2] straight to OCI! [oc1] [oc1b] $20,000 hit [oc1c] income tax expense. [oc2] The other [oc2b] $4,000 is [oc2c] 25% tax on a $16,000 unrealized available-for-sale, or AFS, bond gain, [oc3] which goes to OCI and [oc3b] skips tax expense. [tp] Next, tie cash taxes paid [ti3] in a T account. [tp1] Taxes payable started at $40,000, [tp2] added [tp2b] $160,000 current tax, [tp4] and ended at $48,000. [tp3] So [tp3b] cash paid is [tp3c] $152,000, [tp5] while total tax expense is $160 plus [tp5b] $20 deferred. [tpaid] That $152,000 must match [ti4] in two spots: [pd1] [pd1b] cash flows show [pd1c] [pd1d] $152,000, [pd2] and [pd2b] Note 7's [pd2c] federal, state, and foreign split must sum to [pd2d] [pd2e] $152,000 too. [tok] Both checks [ti5] tie cleanly: [tk1] [tk1b] DTL sums to [tk1c] $24 thousand, [tk2] [tk2b] cash paid matches at [tk2c] $152 thousand, [tk3] and knowing OCI stops [tk3b] a bad entry.
+Fourth, the tax. [q1] A deferred tax liability is income tax that Polar will pay later. [q2] It started the year at $120,000 [q3] and ended at $144,000. [q4] So it went up by [q4b] $24,000. [q5] But deferred tax expense, [q6] on the income statement, is only [q6b] $20,000. [ti1] [q7] Where's [q7b] the other $4,000? [oc] The answer is that some tax [oc0] skips the income statement. Polar has some bonds that went up in value. [o1] The gain is $16,000, [o2] and at 25%, [o3] the tax on it is $4,000. [o4] It still [o4b] has those bonds, [o5] so the gain goes in [o5b] other comprehensive income, or OCI. [o6] And its tax [o6b] goes there, too. So both numbers are right, again. [pd] While we're here, check [pd0] the taxes that Polar paid. [p1] It owed $40,000 at the start. [p2] This year's bill added $160,000. [p4] And it still owes $48,000. [p3] So it must have [p3b] paid $152,000. [p5] The cash flow statement [p5b] says the same. [p6] And the tax note splits that into [p6b] federal, state, and foreign. [p7] Add those three up, and you should get [p7b] $152,000 again.
 
-## Check the words, policies, and contingencies (words)
+## The lawsuit note (suit)
 
 ```screen
-strip 5
-# Note 1 policy __@ti1 conflicts with the ledger__
+# A note is not enough for __@ti1* a loss that is probable__
 [left 38]
-image signpost 1:1 w=470
+image courthouse 1:1 w=480
 [right]
-big @po1 Note 1 says __@po1b FIFO__
 list plain
-- @po2 Inventory subledger uses // __@po2b=yellow weighted average__
-- @po3 Policies must match // __@po3b* actual accounting__
-- @po4 Either fix the numbers, // or book a __@po4b principle change__
---- @suit
-# Note 8: a probable loss __@ti2 cannot stay note-only__
-[left 38]
-image courthouse 1:1 w=470
-[right]
-big @su1 Suit A: __@su1b probable__ loss
-list plain
-- @su2 Range: __@su2b $60,000 to $140,000__
-- @su3 No single best estimate
-- @su4 Under GAAP: accrue the // __@su4b* minimum ($60,000)__ and disclose
---- @sje
-# Accrue Suit A __@ti3 on the statements__
+- @s0 A customer is suing, and // __@s0b=yellow nothing is recorded__
+- @s1 The company will __@s1b probably lose__
+- @s2 It expects to pay // __@s2b $60,000 to $140,000__
+- @s3 No amount in between __@s3b is a better guess__
+- @s4 So record __@s4b* the lowest, $60,000__
+--- @je
+# The statements need __@je0 an entry__
 journal December 31, Year 2
-- @js1 Dr __@js1b Loss from litigation__ | 60,000
-- @js2 Cr __@js2b* Estimated liability__ | ((@js2c 60,000))
-text @js3 Disclose the full $60,000 to $140,000 range in __@js3b Note 8__
---- @other
-# Three contingency rules __@ti4 that already agree__
-buckets
-- @ot1 __@ot1b Reasonably possible__
-  - @ot1c Suit B ($200,000): // __@ot1d* disclose only__, $0 accrued
-- @ot2 __@ot2b Gain contingencies__
-  - @ot2c __@ot2d=yellow Never accrue__ early
-  - @ot2e Disclose with care
-- @ot3 __@ot3b Remote losses__
-  - @ot3c No note needed, // __@ot3d* except guarantees__
---- @conc
-# Spot one omitted risk: __@ti5 customer concentration__
-[left 46]
-doc Sales subledger ;; Year 2
-- @cn1 Top shipper | ((@cn1b 42% of sales))
-- @cn2 Related party? | No
-- @cn3 Note mention? | __@cn3b=yellow None__
-[right]
-list
-- (x@cn4) @cn4 Heavy volume does __@cn4b=yellow not__ make // a vendor or buyer related
-- (v@cn5) @cn5 Disclose as a __@cn5b* concentration__ // under risks and uncertainties
---- @habit
-strip done 5 @hb3 Fix both
-# Never stop after __@ti6 the numbers tie__
-list numbers
-- @hb1 __@hb1b Read Note 1__ ;; Match methods to the subledgers
-- @hb2 __@hb2b Scan contingencies__ ;; Probable losses must be accrued
-- @hb3 __@hb3b Check omissions__ ;; Estimates statement and concentrations
-```
-
-Even after totals tie, read the words. [po1] Note 1 says Polar uses first-in, first-out, or [po1b] FIFO, which [ti1] clashes with the ledger. [po2] The stock ledger uses [po2b] weighted average! [po3] Policies must match [po3b] real accounting: [po4] recompute on FIFO, or treat a true switch as a [po4b] principle change and update Note 1. [suit] Next, read Note 8 on suits. [su1] Suit A has a [su1b] probable loss [su2] from [su2b] $60,000 to $140,000, [su3] with no best estimate, yet zero accrual. It [ti2] can't stay note-only! [su4] Under GAAP, accrue [su4b] the $60,000 minimum and disclose the range. [sje] Book Suit A [ti3] on the face: [js1] debit [js1b] loss $60,000, [js2] credit [js2b] liability [js2c] $60,000, [js3] and keep the range in [js3b] Note 8. [other] Contrast three rules that [ti4] match zero accrual. [ot1] Suit B is [ot1b] reasonably possible for $200,000, so [ot1c] [ot1d] note-only is right. [ot2] [ot2b] Gain contingencies are [ot2c] [ot2d] never accrued [ot2e] and disclosed with care. [ot3] [ot3b] Remote losses need [ot3c] no note, [ot3d] except guarantees. [conc] Finally, catch one missing risk: [ti5] concentration. [cn1] One shipper is [cn1b] 42% of sales, [cn2] isn't a related party, [cn3] and has [cn3b] no note. [cn4] High sales [cn4b] don't make a buyer related, [cn5] so disclose a [cn5b] concentration under risks and uncertainties. [habit] Never stop once [ti6] numbers agree: [hb1] [hb1b] match Note 1, [hb2] [hb2b] accrue probable losses, [hb3] and [hb3b] check missing risk notes.
-
-## Settle every difference in one view (settle)
-
-```screen
-strip off
-# Three gaps where __@ti1 the statements were wrong__
-table Polar Logistics Corp. adjustments | What was off | Fix
-- @st1 __@st1b Inventory__ (Note 3) | Missed $25k NRV drop | __@st1c Dr COGS, Cr Inv.__
-- @st2 __@st2b Callable debt__ (Note 5) | $300k left long-term | __@st2c Move to current__
-- @st3 __@st3b Suit A__ (Note 8) | Probable loss unaccrued | __@st3c Accrue $60k min.__
-text @st4 Disclosing an error in a note __@st4b=yellow* never fixes__ the statements
---- @sfix
-# Three items where __@ti2 statements stayed untouched__
-table Note fixes and confirmed ties | Finding | Action
-- @sf1 __@sf1b PP&E depr.__ (Note 4) | Missed $70k sale | __@sf1c Fix Note 4 to $150k__
-- @sf2 __@sf2b Lease gap__ (Note 6) | $50k imputed interest | __@sf2c Add tie line__
-- @sf3 __@sf3b DTL & tax__ (Note 7) | $4k tax went to OCI | __@sf3c* Confirmed, no change__
---- @ledg
-# Let the ledger __@ti4 settle every conflict__
+- @j1 Dr Loss from lawsuit | 60,000
+- @j2 Cr Lawsuit liability | 60,000
+text @j3 And the note still says that it could be __@j3b* $80,000 more__
+--- @sb
+# A second lawsuit is __@sb0 in the note alone__
 [left 38]
-image ledger 1:1 w=470
+image lawyer 1:1 w=460
 [right]
-list
-- (v@lg1) @lg1 __@lg1b Missed entry or reclass__ ;; Adjust the statements
-- (v@lg2) @lg2 __@lg2b Bad schedule or wording__ ;; Edit the note only
-- (v@lg3) @lg3 __@lg3b Valid timing or OCI link__ ;; Confirm and keep both
---- @done
-# Ready to issue when __@ti3 every link ties__
-[left 38]
-image notes-tieout-clipboard 1:1 w=490
-[right]
-big @dn1 One set of books, __@dn1b one story__
 list plain
-- @dn2 Face totals equal __@dn2b footnote totals__
-- @dn3 Policies match __@dn3b real methods__
-- @dn4 Risks and covenants match __@dn4b* classifications__
+- @n1 It could cost __@n1b $200,000__
+- @n2 But losing is only __@n2b reasonably possible__
+- @n3 So there is __@n3b* nothing to record__
+--- @pr
+# How likely is it? __@pr0 That decides__
+table The loss is | In the statements | In a note
+- @k1 Probable, and you can estimate it | __@k1b Record it__ | @k1c Yes
+- @k2 Reasonably possible | @k2b No | __@k2c Yes__
+- @k3 Remote | @k3b No | @k3c Usually not
+- @k4 A gain, not won yet | @k4b __@k4c=yellow Never yet__ | @k4d Maybe, with care
 ```
 
-Now group all six findings side by side so you can see the pattern. First, the three gaps where [ti1] the statements were wrong. [st1] [st1b] Inventory missed a $25,000 NRV drop, so [st1c] debit COGS and credit inventory. [st2] [st2b] Callable debt of $300,000 [st2c] moves up to current liabilities. [st3] And [st3b] probable Suit A [st3c] accrues its $60,000 minimum loss. [st4] Writing any of those in a note [st4b] never fixes the face. [sfix] Next, the three checks where [ti2] the statements stayed clean. [sf1] [sf1b] Note 4 forgot $70,000 cleared on a truck sale, so [sf1c] fix Note 4 to $150,000. [sf2] [sf2b] Note 6's $50,000 gap is imputed interest, so [sf2c] add a tie line. [sf3] And [sf3b] Note 7's $4,000 DTL gap is OCI tax, [sf3c] already right. [ledg] Always let the ledger [ti4] settle every single clash: [lg1] [lg1b] missed entries adjust the face, [lg2] [lg2b] bad schedules fix the note, [lg3] and [lg3b] real links like OCI stay put. [done] A report is ready to issue when [ti3] every link ties: [dn1] one ledger tells [dn1b] one clean story, [dn2] face totals match [dn2b] note totals, [dn3] Note 1 matches [dn3b] real methods, [dn4] and risks match [dn4b] classifications.
+The last one is the lawsuit. [s0] A customer is suing Polar, and the note describes the case. But [s0b] nothing's been recorded. Is a note enough? [s1] Polar's lawyers say that it will [s1b] probably lose. [s2] They expect it to pay between [s2b] $60,000 and $140,000, [s3] and no amount in between [s3b] is a better guess than another. [ti1] When a loss is probable, and you can estimate it, a note isn't enough. You record it. [s4] And with a range like this one, you record [s4b] the lowest amount. [je] So here, the statements [je0] need an entry. [j1] Debit a loss for $60,000, [j2] and credit a liability. [j3] The note stays, because readers should know that it could be [j3b] $80,000 more. [sb] There's also a second lawsuit, and it's [sb0] only in the note. [n1] It could cost even more, [n1b] $200,000. [n2] But the lawyers say that losing is only [n2b] reasonably possible. That's less likely than probable, but more than remote. [n3] So there's [n3b] nothing to record, and the draft got that one right. [pr] You see, it isn't the size of the loss. It's [pr0] how likely it is. [k1] If it's probable, and you can estimate it, [k1b] record it, [k1c] and describe it. [k2] If it's only reasonably possible, [k2b] don't record it, [k2c] but describe it in a note. [k3] [k3b] If it's remote, [k3c] you usually don't need a note, unless it's a guarantee. [k4] And what if Polar is the one that's suing? [k4b] Then it's a gain, and you [k4c] never record it before it's won. [k4d] A note can mention it, but carefully.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Do the notes __@ti1 agree with the statements__?
+# Three of the five __@ti1 were mistakes__
 recap
-- @r1 :alert-triangle: Core rule | @r1b Disclosure __@r1c* never replaces__ recognition
-- @r2 :package: Inventory & PP&E | @r2b Book NRV drops; tie depr. in __@r2c* three places__
-- @r3 :lock-open: Debt covenants | @r3b Callable debt is __@r3c* current__ without a 12-month waiver
-- @r4 :building-2: Lease maturities | @r4b Undiscounted less __@r4c* interest__ ties to liability
-- @r5 :percent: Taxes & OCI | @r5b DTL moves for income __@r5c* and OCI__; tie taxes paid
-- @r6 :scale: Policies & risks | @r6b Match Note 1; accrue __@r6c* probable__ losses; note risks
+- @v1 :truck: Depreciation | @v1b The note forgot the truck: __@v1c* rewrite it__
+- @v2 :landmark: Debt | @v2b A broken covenant: __@v2c* move the loan to current__
+- @v3 :warehouse: Lease | @v3b Both are right: __@v3c* the gap is interest__
+- @v4 :percent: Deferred tax | @v4b Both are right: __@v4c* the rest is in OCI__
+- @v5 :scale: Lawsuit | @v5b Probable: __@v5c* record the lowest amount__
 ```
 
-Here's the full checklist to check if the notes [ti1] match the statements. [r1] Disclosure [r1b] [r1c] never replaces booking an item on the face. [r2] Book NRV write-downs, and tie depreciation in [r2b] [r2c] all three spots. [r3] Mark callable debt as [r3b] [r3c] current unless a 12-month waiver exists. [r4] Tie lease payments less [r4b] [r4c] imputed interest right to the liability. [r5] Track DTL across income [r5b] [r5c] and OCI, and tie cash taxes paid. [r6] Match Note 1 to the books, accrue [r6b] [r6c] probable losses, and disclose big risks.
+So which ones [ti1] were mistakes? Three of the five. [v1] The depreciation note [v1b] forgot a truck, [v1c] so rewrite the note. [v2] With the debt, [v2b] Polar broke a covenant, [v2c] so move the loan to current liabilities. [v3] The lease [v3b] was fine, [v3c] because the gap was interest. [v4] So was [v4b] the deferred tax, [v4c] because the rest was in OCI. [v5] And the lawsuit [v5b] was probable, [v5c] so record the lowest amount.
 
 ## Where to go next (outro)
 
-[links] When a note and a statement clash on exam day, trace both to the ledger and fix the side that broke the rule. [next] In the next video, we'll follow six transactions one by one through net income, the indirect adjustments, and all three sections of the cash flow statement.
+[links] So when a note and a statement disagree, find out why before you change either one. [next] In the next video, we'll take one transaction at a time, and follow it through the cash flow statement. [date] Stand up and stretch first, if you've been sitting a while.

@@ -1315,6 +1315,127 @@ Working capital of \$300,000 and a ratio of 2.0 mean current assets of \$600,000
 
 ---
 
+## From a Trial Balance to a Balance Sheet {/* #from-a-trial-balance-to-a-balance-sheet */}
+
+<Picture name="trial-balance-sorter" />
+
+A **trial balance** lists every account in the books with its balance, debits in one column and credits in the other. Once the year's revenues and expenses have been closed to retained earnings, every account that is left belongs on the balance sheet. So preparing the statement is a job of sorting: each account goes to assets, liabilities, or equity, and then to current or noncurrent.
+
+Panda Hardware Co. sells tools to small shops. This is its trial balance at December 31, Year 2, after closing:
+
+| Account | Debit | Credit | Where it goes |
+|---|---:|---:|---|
+| Cash | \$100,000 | | Current asset |
+| Restricted cash, to build a warehouse | 40,000 | | Noncurrent asset |
+| Accounts receivable | 160,000 | | Current asset |
+| Allowance for credit losses | | \$10,000 | Taken off accounts receivable |
+| Inventory | 210,000 | | Current asset |
+| Prepaid insurance, for Years 3 and 4 | 24,000 | | Half current, half noncurrent |
+| Land | 150,000 | | Noncurrent asset |
+| Building | 480,000 | | Noncurrent asset |
+| Accumulated depreciation | | 120,000 | Taken off the building |
+| Goodwill | 90,000 | | Noncurrent asset |
+| Accounts payable | | 120,000 | Current liability |
+| Unearned revenue, for tools not yet delivered | | 18,000 | Current liability |
+| Cash dividends payable | | 22,000 | Current liability |
+| Note payable on demand | | 40,000 | Current liability |
+| Note payable, \$50,000 each June 30 from Year 3 | | 200,000 | \$50,000 current, the rest noncurrent |
+| Bonds payable, due in Year 7 | | 300,000 | Noncurrent liability |
+| Discount on bonds payable | 15,000 | | Taken off the bonds |
+| Deferred tax liability | | 25,000 | Noncurrent liability |
+| Common stock | | 60,000 | Equity |
+| Additional paid-in capital | | 140,000 | Equity |
+| Stock dividend distributable | | 15,000 | Equity |
+| Retained earnings | | 249,000 | Equity |
+| Treasury stock, at cost | 50,000 | | Taken off equity |
+| **Total** | **\$1,319,000** | **\$1,319,000** | |
+
+The trial balance adds up to \$1,319,000, yet Panda's total assets will be \$1,124,000. The difference is the four **contra accounts**, the accounts that are taken off another account. The allowance and the accumulated depreciation are credits that lower assets, so \$130,000 of the debits does not reach total assets. The bond discount and the treasury stock are debits that lower a liability and equity, so their \$65,000 is not an asset at all.
+
+```drawing
+id: FIG-FAR-01690
+# The contra accounts explain the difference
+text: Panda Hardware Co.'s total debits of $1,319,000, less $130,000 for the allowance and accumulated depreciation, less the $15,000 discount on bonds, less $50,000 of treasury stock, come to total assets of $1,124,000.
+slide: far/2.18/pairs/2
+bridge h=440 min=900000 $
+- (start) Total debits | 1319000
+- Allowance and // depreciation | -130000
+- Discount // on bonds | -15000
+- Treasury // stock | -50000
+- (total) Total assets | 1124000
+[phone]
+table Panda Hardware Co. | Amount
+- Total debits | $1,319,000
+- Allowance and depreciation | -130,000
+- Discount on bonds | -15,000
+- Treasury stock | -50,000
+- (total) Total assets | $1,124,000
+```
+
+So work out total assets this way before you sort anything. It gives you a figure to check the finished statement against:
+
+```statement
+Panda Hardware Co.
+Balance Sheet
+December 31, Year 2
+
+| Amount
+# Assets
+Current assets:
+  Cash | $100,000
+  Accounts receivable, net of allowance of $10,000 | 150,000
+  Inventory | 210,000
+  Prepaid insurance | 12,000
+---
+    Total current assets | 472,000
+Land | 150,000
+Building, net of accumulated depreciation of $120,000 | 360,000
+Goodwill | 90,000
+Restricted cash | 40,000
+Prepaid insurance, noncurrent | 12,000
+---
+Total assets | $1,124,000
+===
+
+# Liabilities and stockholders' equity
+Current liabilities:
+  Accounts payable | $120,000
+  Unearned revenue | 18,000
+  Cash dividends payable | 22,000
+  Note payable on demand | 40,000
+  Current portion of long-term debt | 50,000
+---
+    Total current liabilities | 250,000
+Long-term debt, less current portion | 150,000
+Bonds payable, net of discount of $15,000 | 285,000
+Deferred tax liability | 25,000
+---
+    Total liabilities | 710,000
+Stockholders' equity:
+  Common stock | 60,000
+  Additional paid-in capital | 140,000
+  Stock dividend distributable | 15,000
+  Retained earnings | 249,000
+  Treasury stock, at cost | (50,000)
+---
+    Total stockholders' equity | 414,000
+---
+Total liabilities and stockholders' equity | $1,124,000
+===
+```
+
+The trial balance alone could not have told you five of these answers, because it gives a name and an amount and nothing else. Each one came from a fact behind the account:
+
+- **Restricted cash** is noncurrent because it is set aside to build a warehouse.
+- **Prepaid insurance** is split because the policy covers two years.
+- **The note payable on demand** is current even if Panda plans to pay it in Year 4, because the bank can ask for the money at any time.
+- **The installment note** is split at the payment due within one year.
+- **The stock dividend distributable** stays in equity because it will be paid in shares, while the cash dividend, which will be paid in money, is a current liability.
+
+Panda's working capital is \$222,000 (\$472,000 - \$250,000), and its current ratio is 1.89. If the bonds were due in eight months instead, with no sinking fund and no refinancing, total liabilities would still be \$710,000. But current liabilities would be \$535,000, working capital a deficit of \$63,000, and the current ratio 0.88.
+
+---
+
 ## Practice Problem {/* #practice-problem */}
 
 Sloth Security reports the following balances at December 31:

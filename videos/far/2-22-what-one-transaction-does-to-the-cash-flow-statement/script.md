@@ -1,358 +1,322 @@
 ---
 number: 2.22
 title: What one transaction does // to the cash flow statement
-subtitle: Follow six events through net income and all three sections
+subtitle: Six transactions, and every line that they touch
 bear: coins
 voice: Tegan
 spoken: shine
-strip: Van sale | Warehouse | Bond & lease | Equity dist. | Gross vs. net
 links: Statement of Cash Flows: the chapter, practice questions, and simulations
 ---
 
-## One transaction can hit three lines at once (hook)
+## One sale in three places (hook)
 
 ```screen
-# Follow __@ti1 one transaction__ all the way through
+# One sale, and it shows up __@ti1 in three places__
 [left 38]
-image cash-to-accrual-bridge 1:1 w=490
+image one-van 1:1 w=500
 [right]
-big @job Indirect cash flow statement (ASC 230)
-list plain
-- @ni One entry can hit __@ni2 net income__ // and __@ni3 indirect adjustments__
-- @sec It can also land in __@sec2* investing or financing__
-- @sum All three sections must sum to // __@sum2* the exact cash change__
+big @a1 Panda Foods sold a van for __@a1b $45,000__
+table On the cash flow statement | Amount
+- @a2 Net income | @a2b $10,000
+- @a3 An adjustment | @a3b (10,000)
+- @a4 Investing | @a4b 45,000
+text @a5 Which one is __@a5b=yellow the money that came in__?
 --- @six
-# Panda Foods: __@ti2 six Year 2 transactions__
-[left 48]
-table First three |
-- @t1 Sell van | $45k cash, $10k gain
-- @t2 Buy warehouse | $70k cash, $230k note
-- @t3 Bond interest | $52k exp., $42k cash
-[right]
-table Next three |
-- @t4 Finance lease | $50k payment
-- @t5 Bakery dividend | $45k distribution
-- @t6 60-day notes | $400k in, $340k out
---- @check
-# Three checks __@ti3 for every single entry__
-stairs
-- @q1 Hit net income? | @q1+1.0 No > Start at $0
-- @q2 Need an __@q2b offset__? | @q2+1.0 No > Keep NI
-- @q3 Hit investing // or financing? | @q3+1.0 No > Op. only
-- @q4 (end) Check __@q4b* sum = cash__
---- @rule
-# Why the __@ti4 cash check__ catches mistakes fast
-buckets
-- @ru1 __@ru1b On every transaction__
-  - @ru1c Operating + investing + financing // equals __@ru1d* cash received or paid__
-- @ru2 __@ru2b Noncash pieces__
-  - @ru2c Skip all three sections
-  - @ru2d Disclose in __@ru2e* supplemental notes__
+# Panda Foods had __@sx0 six transactions like that__
+cards h=190
+- @c1 ![van] Sold a van
+- @c2 ![warehouse] Bought a warehouse
+- @c3 ![bond] Owed interest on bonds
+- @c4 ![lease-agreement-clues] Paid on a lease
+- @c5 ![bakery] Got cash from a bakery
+- @c6 ![short-month-loan] Took short loans
 ```
 
-Most candidates look at one cash flow line at a time and miss half the picture. [job] [ti1] Under ASC 230, one single transaction can hit several lines at once: [ni] it can move [ni2] net income, trigger [ni3] an indirect adjustment, [sec] and also land in [sec2] investing or financing. [sum] Yet across all three sections, those lines must always sum to [sum2] the exact cash change. [six] Today we'll trace [ti2] six Year 2 transactions for Panda Foods under the indirect method: [t1] a van sold at a gain, [t2] a warehouse bought with a note, [t3] bond interest with a discount, [t4] a finance lease payment, [t5] an equity method dividend, [t6] and 60-day bank notes. [check] Run [ti3] three quick checks on every single entry. [q1] First, did it touch net income? [q2] Second, does operating need [q2b] an indirect offset? [q3] Third, did cash go to investing or financing? [q4] Then check that [q4b] all three sections sum to cash. [rule] That [ti4] cash check catches mistakes right away: [ru1] [ru1b] [ru1c] the three sections equal [ru1d] actual cash in or out, [ru2] while [ru2b] noncash parts [ru2c] skip the sections and go into [ru2d] [ru2e] supplemental disclosures. [title] In this video, we'll trace [van] the van sale, [wh] the warehouse, [bond] bond interest and the lease, [eqm] the equity dividend, [net] gross versus net reporting, and [all] tie all six together.
+One transaction can change several lines [ti1] on the cash flow statement at once. [a1] Say a grocery company, Panda Foods, sells a delivery van for [a1b] $45,000. [a2] The sale puts [a2b] $10,000 in net income. [a3] Then an adjustment takes [a3b] $10,000 back out. [a4] And then investing shows [a4b] $45,000. [a5] That's three numbers for one van. So which one is [a5b] the money that came in? [six] Panda Foods had [sx0] six transactions like that this year. [c1] It sold a van. [c2] It bought a warehouse. [c3] It owed interest on its bonds. [c4] It made a payment on a lease. [c5] It got cash from a bakery that it partly owns. [c6] And it took some short loans. [title] In this video, we'll start with [how] three questions to ask about any transaction. Then we'll take [van] the van, [wh] the warehouse, [bond] the interest, [lease] the lease, [bak] the bakery, and [net] the short loans. And at the end, we'll put [all] all six together.
 
-## Transaction 1: sell a van at a gain (van)
+## Three questions (how)
 
 ```screen
-strip 1
-# Panda Foods sells __@ti1 a delivery van at a gain__
+# The statement starts with __@ti1 net income__
 [left 38]
-image truck-sale 1:1 w=470
+image report 1:1 w=460
 [right]
-big @v1 Sold for __@v1b $45,000 cash__
 list plain
-- @v2 Original cost: $90,000
-- @v3 Accum. depreciation: $55,000 // (book value __@v3b $35,000__)
-- @v4 Gain on sale: __@v4b* $10,000__
---- @vje
-# The entry shows __@ti2 cash and gain together__
-journal Year 2 sale of delivery van
-- @jv1 Dr __@jv1b Cash__ | 45,000
-- @jv2 Dr Accumulated depreciation | 55,000
-- @jv3 Cr Equipment | 90,000
-- @jv4 Cr __@jv4b* Gain on sale__ | ((@jv4c 10,000))
---- @vtr
-# Trace the van sale __@ti3 across the statement__
-table In $k | NI | Adj. | Op. | Inv. | Fin. | Cash
-- @vt1 __@vt1b Sell van__ | +10 | ((@vt1c=black -10)) | __@vt1d 0__ | ((@vt1e +45)) | 0 | ((@vt1f +45))
-text @vt2 Subtract the $10,000 gain so it is __@vt2b=yellow* not counted twice__
---- @vbr
-# Why the operating section nets to __@ti4 zero__
-bridge h=350 $
-- @vb1 (start) Net // income | +10000
-- @vb2 Subtract // gain | -10000
-- @vb3 (total) Operating // cash | 0
-- @vb4 Investing // proceeds | +45000
-- @vb5 (total) Cash // change | ((@vb5b +45000))
---- @vloss
-strip done 1 @vl2 Inv. +$45k
-# Flip it: what if the van sold __@ti5 at a $6,000 loss__?
-buckets
-- @vl1 __@vl1b Sold for $29,000__ ($35k book)
-  - @vl1c Net income: -$6,000
-  - @vl1d Operating add-back: __@vl1e* +$6,000__
-- @vl2 __@vl2b Net effect on cash flows__
-  - @vl2c Operating: __@vl2d $0__
-  - @vl2e Investing: __@vl2f* +$29,000__ proceeds
+- @b1 This is __@b1b the indirect method__
+- @b2 Net income is not cash, // so __@b2b* adjustments__ turn it into cash
+- @b3 That gives you __@b3b operating__ cash
+- @b4 __@b4b Investing__ and __@b4c financing__ come after that
+--- @ask
+# Ask __@as0 three questions__ about every transaction
+buckets h=200
+- @q1 ![tax-return] Is it in net income?
+  - @q1b That is where the statement starts
+- @q2 ![scale] Is the cash different?
+  - @q2b If so, adjust for the difference
+- @q3 ![cash] Where does the cash go?
+  - @q3b Maybe investing or financing
+--- @ck
+# Then __@ck0* check it__ against the journal entry
+[left 38]
+image ledger 1:1 w=460
+[right]
+eq @k1 Operating | @k2 + investing | @k3 + financing
+big @k4 It has to equal __@k4b* the cash in the entry__
 ```
 
-Transaction one: Panda Foods sells [ti1] a delivery van at a gain. [v1] Cash received is [v1b] $45,000. [v2] The van cost $90,000 [v3] with $55,000 of accumulated depreciation, a [v3b] $35,000 book value, [v4] leaving a [v4b] $10,000 gain. [vje] Look at the entry showing [ti2] both cash and gain: [jv1] debit [jv1b] cash $45,000, [jv2] clear $55,000 depreciation, [jv3] credit equipment $90,000, [jv4] and credit [jv4b] gain [jv4c] $10,000. [vtr] Now trace it [ti3] across every column: [vt1] [vt1b] net income rises $10 thousand, operating subtracts [vt1c] $10 thousand so operating nets to [vt1d] zero, investing shows the full [vt1e] $45 thousand proceeds, and total cash is [vt1f] plus $45. [vt2] Removing the gain keeps it from being [vt2b] counted twice, since the full cash price sits in investing. [vbr] Watch why operating nets to [ti4] zero: [vb1] plus $10,000 in income [vb2] minus $10,000 adjustment [vb3] clears operating to zero, [vb4] so investing alone carries [vb5] [vb5b] $45,000. [vloss] Flip it: what if the van sold [ti5] at a $6,000 loss? [vl1] [vl1b] For $29,000 cash, [vl1c] income drops $6,000 [vl1d] and operating adds back [vl1e] $6,000. [vl2] [vl2b] Operating still nets to [vl2c] [vl2d] zero, while investing shows [vl2e] [vl2f] $29,000 cash in.
+Most companies use [b1] the indirect method, and it starts with [ti1] net income. [b1b] But net income isn't cash. [b2] So you make [b2b] adjustments, until you get to [b3] the cash from [b3b] operating activities. [b4] After that come [b4b] investing [b4c] and financing. [ask] So for any transaction, ask [as0] three questions. [q1] First, is it in net income? [q1b] If it is, it's in the statement from the very first line. [q2] Second, is the cash different from what's in net income? [q2b] If so, you need an adjustment. [q3] And third, where does the cash belong? [q3b] Some of it may go in investing or financing. [ck] Then [ck0] check your work. [k1] Add up operating, [k2] investing, [k3] and financing. [k4] For one transaction, they have to equal [k4b] the cash in its journal entry. If they don't, something's missing, or something's in there twice.
 
-## Transaction 2: buy a warehouse with a note (wh)
+## Selling a van (van)
 
 ```screen
-strip 2
-# Panda Foods buys __@ti1 a $300,000 warehouse__
-[left 38]
-image warehouse 1:1 w=470
+# The entry has __@ti1 the cash and the gain__
+[left 56]
+journal Panda Foods sells a van
+- @j1 Dr Cash | 45,000
+- @j2 Dr Accumulated depreciation | 55,000
+- @j3 Cr Delivery equipment | 90,000
+- @j4 Cr Gain on sale | 10,000
 [right]
-big @w1 Part cash, __@w1b part seller note__
 list plain
-- @w2 Cash down payment: __@w2b* $70,000__
-- @w3 Mortgage note to seller: // __@w3b $230,000__
-- @w4 Only cash enters __@w4b the statement__
---- @wje
-# The entry splits __@ti2 cash from noncash__
-journal Year 2 warehouse purchase
-- @jw1 Dr Building | 300,000
-- @jw2 Cr __@jw2b* Cash__ | ((@jw2c 70,000))
-- @jw3 Cr __@jw3b Mortgage note payable__ | 230,000
---- @wtr
-# Trace the warehouse __@ti3 across the statement__
-table In $k | NI | Adj. | Op. | Inv. | Fin. | Cash
-- @wt1 __@wt1b Buy warehouse__ | 0 | 0 | 0 | ((@wt1c -70)) | __@wt1d=yellow 0__ | ((@wt1e -70))
-text @wt2 Disclose the $230,000 seller note as __@wt2b* noncash investing and financing__
---- @wcomp
-strip done 2 @wc2 Inv. -$70k
-# Compare: seller finances versus __@ti4 a bank lends cash__
-buckets
-- @wc1 __@wc1b Seller takes a note__
-  - @wc1c Investing: __@wc1d -$70,000__
-  - @wc1e Financing: $0 (noncash $230k)
-- @wc2 __@wc2b Bank lends $230,000 cash__
-  - @wc2c Investing: __@wc2d -$300,000__
-  - @wc2e Financing: __@wc2f* +$230,000__ (noncash $0)
-text @wc3 Net cash is -$70,000 either way; __@wc3b* the sections differ__
+- @j5 The van's book value: __@j5b $35,000__
+- @j6 The gain: __@j6b $10,000__ more than that
+--- @vt
+# All of the cash goes __@vt0* in investing__
+[left 38]
+image one-van 1:1 w=460
+[right]
+table The van | Amount
+- @v1 Net income | @v1b $10,000
+- @v2 Take out the gain | @v2b __@v2c=yellow (10,000)__
+- (total) @v3 Operating | @v3b 0
+- @v4 Investing | @v4b 45,000
+- (total) @v5 Total cash | ((@v5b $45,000))
+--- @tw
+# Why take the gain out? It would __@tw0=yellow count twice__
+stack max=55000 If you leave the gain in
+- @w1 gray 10000 $10,000 ;; Operating
+- @w2 green 45000 $45,000 ;; Investing
+stack max=55000 If you take it out
+- @w3 green 45000 $45,000 ;; Investing
+text @w4 The $45,000 __@w4b* already has the gain in it__
+--- @lo
+# With a loss, you __@lo0* add it back__
+table The same van | Sold for $45,000 | Sold for $29,000
+- @x1 Net income | $10,000 | @x1b __@x1c=yellow ($6,000)__
+- @x2 Adjustment | (10,000) | @x2b __@x2c 6,000__
+- (total) @x3 Operating | 0 | @x3b 0
+- @x4 Investing | 45,000 | @x4b ((@x4c 29,000))
 ```
 
-Transaction two: Panda Foods buys [ti1] a $300,000 warehouse [w1] using part cash and [w1b] part seller note. [w2] It pays [w2b] $70,000 cash down [w3] and signs a [w3b] $230,000 mortgage directly to the seller. [w4] Only the cash paid enters [w4b] the statement. [wje] See how the entry splits [ti2] cash from noncash: [jw1] debit building $300,000, [jw2] credit [jw2b] cash [jw2c] $70,000, [jw3] and credit [jw3b] mortgage payable $230,000. [wtr] Trace it [ti3] across the columns: [wt1] [wt1b] zero net income, zero operating, [wt1c] minus $70 thousand investing, [wt1d] zero financing, and [wt1e] minus $70 cash. [wt2] Because no cash changed hands on the loan, the $230,000 note goes strictly to [wt2b] noncash disclosures, never grossed up inside the statement. [wcomp] Compare that with [ti4] borrowing from a bank. [wc1] [wc1b] With a seller note, [wc1c] investing is [wc1d] minus $70,000 [wc1e] and financing is zero. [wc2] [wc2b] If a bank lent $230,000 cash first, [wc2c] investing is [wc2d] minus $300,000 [wc2e] and financing is [wc2f] plus $230,000. [wc3] Net cash is minus $70,000 both ways, [wc3b] yet the sections look totally different!
+Start with the van. [j1] Panda Foods gets $45,000 in cash. [j2] The van had $55,000 of accumulated depreciation, [j3] and it had cost $90,000. [j5] So on the books, it was worth [j5b] $35,000. [j4] The company got $10,000 more than that, [j6] and that's [j6b] the gain. [ti1] Now, trace it through the statement. [vt] [v1] The gain is in net income, [v1b] so we start with $10,000. [v2] But selling vans isn't how this company earns its living, so the gain doesn't belong in operating cash. [v2b] [v2c] Take it out. [v3] [v3b] Operating is zero. [v4] Then put the whole price, [v4b] $45,000, [vt0] in investing. [v5] The total is [v5b] $45,000, and that matches the cash in the entry. [tw] What if you forgot to take out the gain? [w1] You'd have $10,000 in operating, [w2] and $45,000 in investing. That's $55,000, and nobody paid that much. [tw0] You counted the gain twice. [w3] Take it out, and only $45,000 is left. [w4] The price [w4b] already has the gain in it. [lo] Now, say the van sold for only $29,000. [x1] [x1b] That's $6,000 less than its book value, so there's [x1c] a loss. [x2] The loss made net income smaller, but no cash went out for it. [x2b] So [lo0] you add back [x2c] $6,000. [x3] [x3b] Operating is zero again, [x4] and investing has [x4b] the whole price, [x4c] $29,000.
 
-## Transactions 3 and 4: bond and lease (bond)
+## Buying a warehouse (wh)
 
 ```screen
-strip 3
-# Transaction 3: bond interest __@ti1 splits three ways__
+# It pays part now, and __@ti1 owes the seller__ the rest
 [left 38]
-image bond 1:1 w=470
+image seller-loan 1:1 w=480
 [right]
-big @b1 Interest expense: __@b1b $52,000__
+journal Panda Foods buys a warehouse
+- @m1 Dr Building | 300,000
+- @m2 Cr Cash | 70,000
+- @m3 Cr Note payable to the seller | 230,000
 list plain
-- @b2 Bond discount amortized: __@b2b $4,000__ (noncash)
-- @b3 Interest payable rose: __@b3b $6,000__ (unpaid)
-- @b4 Actual cash paid: __@b4b* $42,000__
---- @bje
-# Bond interest entry __@ti2 and operating bridge__
-journal Year 2 bond interest
-- @jb1 Dr __@jb1b Interest expense__ | 52,000
-- @jb2 Cr Discount on bonds | 4,000
-- @jb3 Cr Interest payable | 6,000
-- @jb4 Cr __@jb4b* Cash__ | ((@jb4c 42,000))
---- @bbr
-# Watch indirect adjustments __@ti3 reach $42,000 paid__
-bridge h=350 $
-- @bb1 (start) Net // income | -52000
-- @bb2 Discount // amort. | +4000
-- @bb3 Interest // payable | +6000
-- @bb4 (total) Operating // cash | ((@bb4b -42000))
-text @bb5 Under U.S. GAAP, interest paid is __@bb5b* operating__ and disclosed separately
---- @lse
-# Transaction 4: a finance lease __@ti4 splits across two sections__
-[left 38]
-image contract 1:1 w=470
+- @m4 The note __@m4b=yellow never was cash__
+--- @wt
+# Only the __@wt0* $70,000__ goes on the statement
+[left 50]
+big @n1 On the statement
+text @n2 Investing: __@n2b $70,000 paid__
 [right]
-journal Year 2 finance lease payment
-- @jl1 Dr __@jl1b Interest expense__ | 8,000
-- @jl2 Dr __@jl2b Lease liability__ | 42,000
-- @jl3 Cr __@jl3b* Cash__ | ((@jl3c 50,000))
---- @ltr
-# Trace the lease payment __@ti5 across the statement__
-table In $k | NI | Adj. | Op. | Inv. | Fin. | Cash
-- @lt1 __@lt1b Finance lease__ | -8 | 0 | -8 | 0 | ((@lt1d -42)) | ((@lt1e -50))
-text @lt2 Interest stays in __@lt2b* operating__; principal moves to __@lt2c* financing__
---- @lcomp
-strip done 3 @lc2 -$92k cash
-# Finance lease versus __@ti6 operating lease payment__
-buckets
-- @lc1 __@lc1b Finance lease ($50,000)__
-  - @lc1c Operating: __@lc1d -$8,000__ interest
-  - @lc1e Financing: __@lc1f* -$42,000__ principal
-- @lc2 __@lc2b Operating lease ($50,000)__
-  - @lc2c Single lease cost
-  - @lc2d All __@lc2e* -$50,000__ in operating
+big @n3 In the disclosures
+text @n4 A building for a note: __@n4b $230,000__
+[full]
+text @n5 No gain, no expense: __@n5b nothing in net income__
+--- @cm
+# What if __@cm0 a bank__ lends the $230,000?
+table The warehouse | The seller lends it | A bank lends it
+- @o1 Investing | @o1b ($70,000) | @o1c __@o1d=yellow ($300,000)__
+- @o2 Financing | @o2b 0 | @o2c __@o2d=yellow 230,000__
+- (total) @o3 Total cash | @o3b ($70,000) | @o3c ($70,000)
+text @o4 Ask whether the cash __@o4b* came to Panda Foods first__
 ```
 
-Transaction three: bond interest [ti1] splits three ways. [b1] Total expense is [b1b] $52,000, [b2] made up of [b2b] $4,000 noncash discount amortization, [b3] a [b3b] $6,000 rise in unpaid interest payable, [b4] and [b4b] $42,000 cash paid. [bje] Look at [ti2] the entry: [jb1] debit [jb1b] interest expense $52,000, [jb2] credit discount $4,000, [jb3] credit interest payable $6,000, [jb4] and credit [jb4b] cash [jb4c] $42,000. [bbr] Watch indirect adjustments [ti3] reach $42,000: [bb1] net income starts at minus $52,000, [bb2] add back $4,000 noncash amortization, [bb3] add back the $6,000 unpaid payable, [bb4] landing at [bb4b] minus $42,000 operating cash. [bb5] Under U.S. GAAP, interest paid is always [bb5b] operating and disclosed in the notes. [lse] Transaction four: a $50,000 finance lease payment [ti4] splits across two sections. [jl1] Debit [jl1b] interest expense $8,000, [jl2] debit [jl2b] lease liability $42,000, [jl3] credit [jl3b] cash [jl3c] $50,000. [ltr] Trace it [ti5] across the row: [lt1] [lt1b] minus $8 hits income and operating with no adjustment, [lt1d] minus $42 principal repays debt in financing, and total cash is [lt1e] minus $50. [lt2] Interest stays [lt2b] operating; principal is [lt2c] financing. [lcomp] Compare that with [ti6] an operating lease: [lc1] [lc1b] a finance lease splits [lc1c] [lc1d] $8,000 operating and [lc1e] [lc1f] $42,000 financing, [lc2] while [lc2b] an operating lease [lc2c] puts all [lc2d] [lc2e] $50,000 in operating.
+Next, Panda Foods buys a warehouse [m1] for $300,000. [m2] It pays $70,000 now. [m3] For the other $230,000, it signs [ti1] a note to the seller, a promise to pay later. [m4] That $230,000 [m4b] never was cash. The company got a building and a debt. [wt] So ask the three questions. [n5] Is it in net income? [n5b] No, and so there's nothing to adjust. [n1] Where does the cash go? [n2] Buying a building is investing, [n2b] and the cash was [wt0] $70,000. [n3] The rest goes in the disclosures, [n4] where readers can see that the company [n4b] took on a debt for a building. [cm] But what if it borrowed the $230,000 [cm0] from a bank? [o1] With the seller's note, [o1b] investing was $70,000, [o2] and financing was [o2b] zero. [o2c] With a bank, $230,000 of cash comes in first, and that's [o2d] financing. [o1c] Then all [o1d] $300,000 goes out to the seller, and that's investing. [o3] [o3b] The cash goes down by $70,000 [o3c] both ways. [o4] The sections are different, because this time the money really did [o4b] come to Panda Foods first.
 
-## Transaction 5: equity method distribution (eqm)
+## Interest on bonds (bond)
 
 ```screen
-strip 4
+# The expense is not __@ti1 what it paid__
+[left 38]
+image bond 1:1 w=460
+[right]
+list plain
+- @p0 Panda Foods sold bonds // to investors __@p0b years ago__
+- @pa Interest expense this year: __@pab $52,000__
+- @p1 Interest it paid in cash: __@p1b $42,000__
+- @pc So where is __@pcb=yellow the other $10,000__?
+--- @pw
+# It has __@pw0* two parts__, and neither one is cash
+table The other $10,000 | Amount
+- @p2 Interest it __@p4 has not paid yet__ | @p2b $6,000
+- @p3 This year's part of __@p3c the discount__ | @p3b 4,000
+- (total) @p6 In the expense, but not in cash | @p6b $10,000
+text @p5 The discount: it sold the bonds // __@p5b for less than it will pay back__
+text @p7 A little of that gap is __@p7b expense every year__
+--- @bt
+# Add back what __@bt0* was not paid__
+[left 38]
+image calculator-tape 1:1 w=460
+[right]
+table Interest on the bonds | Amount
+- @r1 Net income | @r1b ($52,000)
+- @r2 Add back: not paid yet | @r2b 6,000
+- @r3 Add back: the discount | @r3b 4,000
+- (total) @r4 Operating | ((@r4b ($42,000)))
+text @r5 Interest paid is __@r5b* operating__, not financing
+```
+
+The third one is interest. [p0] Panda Foods sold some bonds to investors [p0b] years ago. [pa] This year, its interest expense is [pab] $52,000. [ti1] But it didn't pay that much. [p1] It paid [p1b] $42,000 in cash. [pc] So where's [pcb] the other $10,000? [pw] It has [pw0] two parts. [p2] [p2b] First, there's $6,000 of interest that Panda Foods owes, [p4] and hasn't paid yet. [p3] [p3b] And $4,000 comes from [p3c] a discount. [p5] When the company sold the bonds, it got [p5b] less than it'll have to pay back. [p7] That gap is a cost, too, so a little of it goes [p7b] into interest expense every year. And no cash goes out for it this year. [p6] [p6b] Together, that's the $10,000. [bt] So here's the trace. [r1] Net income has the whole expense, [r1b] minus $52,000. [r2] Add back the $6,000 [r2b] that it still owes. [r3] Add back the $4,000 [r3b] from the discount. [bt0] Neither one was paid. [r4] Now operating is [r4b] minus $42,000, the same as the cash. [r5] And it stays there. The bonds are a debt, but under U.S. GAAP, interest that you pay is [r5b] operating.
+
+## Paying on a lease (lease)
+
+```screen
+# One payment, __@ti1 two sections__
+[left 38]
+image lease-or-buy-van 1:1 w=480
+[right]
+journal Lease payment on delivery vans
+- @s1 Dr Interest expense | 8,000
+- @s2 Dr Lease liability | 42,000
+- @s3 Cr Cash | 50,000
+list plain
+- @s4 This is __@s4b a finance lease__, // and it works like a loan
+--- @lt
+# The __@lt0 kind of lease__ decides
+table The $50,000 payment | Finance lease | Operating lease
+- @t1 Operating | @t1b __@t1c ($8,000)__ | @t1d __@t1e ($50,000)__
+- @t2 Financing | @t2b __@t2c (42,000)__ | @t2d 0
+- (total) @t3 Total cash | @t3b ($50,000) | @t3c ($50,000)
+text @t4 An operating lease is treated __@t4b* like rent__
+```
+
+Fourth, Panda Foods leases some delivery vans, [s3] and it pays $50,000 this year. [s4] It's [s4b] a finance lease, so it works like a loan. [s1] $8,000 of the payment is interest. [s2] The other $42,000 pays down what it owes. [ti1] So one payment goes in two sections. [lt] [t1] [t1b] The interest is in net income, and it was paid in cash, so there's nothing to adjust. It's [t1c] $8,000 of operating cash. [t2] [t2b] The rest pays back a debt, and that's [t2c] financing. [t3] Together, they're [t3b] $50,000. [lt0] But check which kind of lease it is. [t1d] If it were an operating lease, all [t1e] $50,000 would be operating, [t2d] with nothing in financing. [t3c] The cash is the same. [t4] An operating lease is just treated [t4b] like rent.
+
+## A check from a bakery (bak)
+
+```screen
 # Panda Foods owns __@ti1 30% of a bakery__
 [left 38]
-image shareholders 1:1 w=470
+image bakery-partners-split 1:1 w=480
 [right]
-table Equity method, cumulative | Year 1 | Year 2
-- @e1 Share of earnings | $40,000 | ((@e1b $20,000))
-- @e2 Cash distributions | 30,000 | ((@e2b 45,000))
-text @e3 Cumulative earnings: $60k; __@e3b* cumulative cash: $75k__
---- @ebar
-# Distributions pass earnings __@ti2 by $15,000__
-stack max=75000 Cumulative earnings share: $60,000
-- @eb1 gray 40000 $40,000 ;; Year 1
-- @eb2 dark 20000 $20,000 ;; Year 2
-stack max=75000 Cumulative distributions: $75,000
-- @eb3 gray 30000 $30,000 ;; Yr 1: op.
-- @eb4 green 30000 __@eb4b $30,000__ ;; __@eb4c* Yr 2: operating__
-- @eb5 dark 15000 __@eb5b $15,000__ ;; __@eb5c* Yr 2: // investing__
---- @etr
-# Trace the distribution __@ti3 under the indirect method__
-table In $k | NI | Adj. | Op. | Inv. | Fin. | Cash
-- @et1 __@et1b Equity dist.__ | +20 | ((@et1c +10)) | __@et1d +30__ | ((@et1e +15)) | 0 | ((@et1f +45))
-text @et2 Indirect adj. = -$20k noncash earnings + __@et2b* $30k operating dividend__
---- @epol
-# Two policy choices for __@ti4 equity method distributions__
-buckets
-- @ep1 __@ep1b Cumulative earnings__
-  - @ep1c Operating up to cumulative earnings
-  - @ep1d Excess is __@ep1e* investing__ // (return of investment)
-- @ep2 __@ep2b Nature of distribution__
-  - @ep2c Classify by the investee // activity that funded it
-  - @ep2d Fall back to cumulative if unknown
---- @echk
-strip done 4 @ek2 +$45k cash
-# Check the cash math on __@ti5 both sections__
-cards h=190
-- @ek1 :refresh-cw: __@ek1b Operating: +$30k__ ;; __@ek1c* Return on__ investment
-- @ek2 :arrow-down-left: __@ek2b Investing: +$15k__ ;; __@ek2c* Return of__ investment
-text @ek3 $30,000 operating + $15,000 investing = __@ek3b* $45,000 cash received__
+list plain
+- @u1 It uses __@u1b the equity method__
+- @u2 Its share of this year's earnings: // __@u2b $20,000__, in net income
+- @u3 The bakery sent it a check: // __@u3b $45,000__
+- @u4 So what are the __@u4b=yellow other $25,000__?
+--- @bs
+# Count __@bs0 all the years so far__
+stack max=75000 Its share of the earnings so far
+- @y1 gray 60000 $60,000 ;; Last year and this year
+stack max=75000 The checks so far
+- @y2 gray 30000 $30,000 ;; Last year
+- @y3 green 30000 $30,000 ;; This year, from earnings
+- @y4 dark 15000 $15,000 ;; This year, past them
+--- @sp
+# So this year's check __@sp0 goes in two sections__
+buckets h=230
+- @y5 ![baking] From earnings: $30,000
+  - @y5b __@y5c* Operating__
+- @y6 ![coin-move] Past the earnings: $15,000
+  - @y6b __@y6c* Investing__
+  - @y6d Its own money, coming back
+text @y7 This is called __@y7b the cumulative earnings approach__
+--- @bu
+# Operating should end at __@bu0 $30,000__
+[left 38]
+image bakery 1:1 w=460
+[right]
+table The bakery | Amount
+- @z1 Net income | @z1b $20,000
+- @z2 Adjustment | @z2b __@z2c 10,000__
+- (total) @z3 Operating | @z3b 30,000
+- @z4 Investing | @z4b 15,000
+- (total) @z5 Total cash | ((@z5b $45,000))
 ```
 
-Transaction five: Panda Foods owns [ti1] 30% of a bakery under the equity method, using the cumulative earnings approach. [e1] Its share of earnings was $40,000 in Year 1 and [e1b] $20,000 in Year 2. [e2] Cash dividends were $30,000 in Year 1 and [e2b] $45,000 in Year 2. [e3] Cumulative earnings are $60,000, while [e3b] cumulative distributions hit $75,000. [ebar] Distributions go past earnings [ti2] by $15,000! [eb1] [eb2] Cumulative earnings stop at $60,000. [eb3] Year 1's $30,000 was operating. [eb4] In Year 2, [eb4b] $30,000 stays within earnings as [eb4c] operating, [eb5] while the extra [eb5b] $15,000 is [eb5c] investing, because you're taking back part of your own capital. [etr] Trace it [ti3] through the indirect method: [et1] [et1b] net income holds plus $20 thousand. [et2] Subtract $20 noncash earnings and add [et2b] $30 operating dividend for a net [et1c] plus $10 adjustment, leaving [et1d] plus $30 operating, [et1e] plus $15 investing, and [et1f] plus $45 cash. [epol] GAAP lets firms pick [ti4] one of two policies: [ep1] [ep1b] [ep1c] cumulative earnings puts any excess in [ep1d] [ep1e] investing, [ep2] while [ep2b] nature of distribution [ep2c] looks at the underlying event and [ep2d] falls back if unknown. [echk] Check [ti5] both sections: [ek1] [ek1b] $30 thousand [ek1c] return on investment plus [ek2] [ek2b] $15 thousand [ek2c] return of investment equals [ek3] [ek3b] $45,000 cash received.
+The fifth one is the hardest. Panda Foods owns [ti1] 30% of a bakery, [u1] and it uses [u1b] the equity method. That means it puts 30% of whatever the bakery earns in its own net income, [u2] even if no cash comes in. This year, that's [u2b] $20,000. [u3] But the bakery also sent it a check, for [u3b] $45,000. [u4] So what are the [u4b] other $25,000? [bs] To find out, look at [bs0] every year so far. [y1] Over two years, Panda Foods' share of the earnings is $60,000. [y2] Last year's check was $30,000. That leaves $30,000 of earnings that it hasn't been paid. [y3] So $30,000 of this year's check comes from earnings, [y4] and $15,000 goes past them. [sp] So [sp0] split the check. [y5] The $30,000 from earnings [y5b] is [y5c] operating. [y6] And the $15,000 past them [y6b] is [y6c] investing, [y6d] because it's like getting some of your own money back. [y7] This is called [y7b] the cumulative earnings approach. [bu] Now the trace. [z1] Net income has [z1b] $20,000. [z2] But operating should end at [bu0] $30,000. [z2b] So the adjustment adds [z2c] $10,000, [z3] [z3b] and that gets you there. [z4] Put the other [z4b] $15,000 in investing. [z5] And it all comes to [z5b] $45,000, the same as the check.
 
-## Transaction 6: gross versus net reporting (net)
+## Loans for 60 days (net)
 
 ```screen
-strip 5
-# Transaction 6: 60-day bank notes __@ti1 qualify for net reporting__
+# Short loans can be __@ti1 one line__
 [left 38]
-image bank 1:1 w=470
+image short-month-loan 1:1 w=460
 [right]
-big @n1 60-day bank notes, Year 2
 list plain
-- @n2 Borrowed during Year 2: __@n2b $400,000__
-- @n3 Repaid during Year 2: __@n3b ($340,000)__
-- @n4 Net financing inflow: __@n4b* +$60,000__
---- @cut
-# Gross is the rule; __@ti2 three months__ is the cutoff
-[left 38]
-image calendar 1:1 w=470
-[right]
-big @cu1 Net reporting rules (ASC 230)
-list plain
-- @cu2 Quick turnover, large amounts, // and __@cu2b* original maturity <= 3 months__
-- @cu3 Covers debt, loans receivable, // and non-equivalent investments
-- @cu4 Also cash held for __@cu4b customers__ // (like bank deposits)
---- @qual
-# What may report net versus __@ti3 what must stay gross__
-buckets
-- @ql1 __@ql1b May report net__
-  - @ql1c 60-day bank notes
-  - @ql1d Debt due on demand
-  - @ql1e Bank customer deposits
-- @ql2 __@ql2b Must report gross__
-  - @ql2c Six-month or two-year loans
-  - @ql2d Six-month CDs
-  - @ql2e __@ql2f=yellow* Equipment__ (never net)
---- @ntr
-# Same financing subtotal, __@ti4 one line or two__
-table Financing activities, Year 2 | 60-day (Net) | 6-month (Gross)
-- @nt1 Borrowings | | $400,000
-- @nt2 Repayments | | (340,000)
-- @nt3 Net borrowings, 60-day notes | ((@nt3b $60,000)) |
-- @nt4 (total) __@nt4b Net financing cash__ | ((@nt4c $60,000)) | ((@nt4d=black $60,000))
---- @zero
-strip done 5 @zr3 Fin. +$60k
-# Bonus check: internal cash moves __@ti5 equal zero cash flow__
-[left 38]
-image coin-move 1:1 w=470
-[right]
-big @zr1 Moving $30,000 to restricted cash
-list plain
-- @zr2 Statement explains cash, equivalents, // and __@zr2b* restricted cash together__
-- @zr3 Operating $0, investing $0, // financing $0; __@zr3b=yellow* not a cash flow__
+- @d0 It is busy, so it borrows // __@d0b for 60 days at a time__
+- @d1 It borrowed __@d1b $400,000__ in all
+- @d2 It paid back __@d2b $340,000__
+- @d2c Normally, financing has __@d2c+0.3 two lines__
+- @d3 Here, it can have one: __@d3b* $60,000__
+--- @ne
+# You can do that only if __@ne0 three things are true__
+cards h=200
+- @e1 ![cycle] Quick ;; __@e1b In and out fast__
+- @e2 ![cash] Large ;; __@e2b Big amounts__
+- @e3 ![calendar] Short ;; __@e3b* 3 months or less__
+text @e4 Count from __@e4b the day it borrowed__
+--- @ng
+# A six-month loan needs __@ng0=yellow two lines__
+table In financing | 60-day loans | Six-month loans
+- @f1 Borrowed | | @f1b $400,000
+- @f2 Paid back | | @f2b (340,000)
+- (total) @f3 In all | @f3b $60,000 | @f3c $60,000
 ```
 
-Transaction six covers gross versus net reporting. [n1] Panda Foods uses [ti1] 60-day bank notes: [n2] it borrowed [n2b] $400,000 [n3] and repaid [n3b] $340,000, [n4] a [n4b] $60,000 net financing inflow. [cut] Normally cash flows are reported gross, and [ti2] three months is the cutoff. [cu1] Under ASC 230, net reporting is allowed when [cu2] turnover is quick, amounts are large, and [cu2b] original maturity is three months or less, never remaining days to maturity. [cu3] That covers debt, loans receivable, and short investments, [cu4] plus cash held for [cu4b] customers like bank deposits. [qual] Keep straight what may net versus [ti3] what must stay gross: [ql1] [ql1b] [ql1c] 60-day notes, [ql1d] demand loans, [ql1e] and customer deposits may net; [ql2] [ql2b] [ql2c] six-month loans, [ql2d] six-month certificates, [ql2e] and [ql2f] equipment never qualify for net reporting. [ntr] Notice it gives the same total on [ti4] one line or two: [nt3] 60-day notes show one [nt3b] $60,000 line, [nt1] while six-month notes show $400,000 in [nt2] and $340,000 out. [nt4] Both give [nt4b] [nt4c] [nt4d] $60,000 net financing. [zero] One bonus check: [zr1] moving $30,000 to restricted cash, or buying a 60-day Treasury bill, [ti5] equals zero cash flow! [zr2] The statement explains cash, cash equivalents, and [zr2b] restricted cash together, [zr3] so internal transfers are [zr3b] not a cash flow at all.
+The last one is easier. [d0] When its stores are busy, Panda Foods borrows from a bank [d0b] for 60 days at a time. [d1] Over the year, it borrowed [d1b] $400,000 [d2] and paid back [d2b] $340,000. That's all financing. Normally, you'd show two lines, [d2c] one for the cash in and one for the cash out. [ti1] But here, it can show just one line, [d3] for the difference, [d3b] $60,000. [ne] That's allowed only if [ne0] three things are true. [e1] The money comes in and goes out [e1b] quickly. [e2] The amounts are [e2b] large. [e3] And the loans are for [e3b] three months or less. [e4] You count that from [e4b] the day it borrowed, not from the end of the year. [ng] So what if the loans were for six months? Then it needs [ng0] both lines, [f1] [f1b] $400,000 borrowed, [f2] and [f2b] $340,000 paid back. [f3] [f3b] The total's the same [f3c] either way.
 
-## Put all six transactions on one page (all)
+## All six together (all)
 
 ```screen
-strip off
-# Every row proves __@ti1 Op + Inv + Fin = Cash__
-table In $k | NI | Adj. | Op. | Inv. | Fin. | Cash
-- @al1 1. Van sale | +10 | -10 | 0 | +45 | 0 | +45
-- @al2 2. Warehouse | 0 | 0 | 0 | -70 | 0 | -70
-- @al3 3. Bond int. | -52 | +10 | -42 | 0 | 0 | -42
-- @al4 4. Lease pmt | -8 | 0 | -8 | 0 | -42 | -50
-- @al5 5. Equity dist. | +20 | +10 | +30 | +15 | 0 | +45
-- @al6 6. 60-day notes | 0 | 0 | 0 | 0 | +60 | +60
-- @al7 (double) __@al7b=arrow Total__ | -30 | +10 | ((@al7c -20)) | ((@al7d -10)) | ((@al7e +18)) | ((@al7f -12))
---- @sbr
-# Three section totals __@ti2 tie to net cash__
-bridge h=360 $
-- @sb1 (start) Operating | -20000
-- @sb2 Investing | -10000
-- @sb3 Financing | +18000
-- @sb4 (total) Net cash // change | ((@sb4b -12000))
-text @sb5 Net income (-$30k) + indirect adjustments (+$10k) = __@sb5b* -$20k operating__
---- @supp
-# Do not forget __@ti3 the supplemental disclosures__
-buckets
-- @sp1 __@sp1b Cash paid (indirect method)__
-  - @sp1c Interest paid: __@sp1d* $50,000__ // ($42k bond + $8k lease)
-  - @sp1e Disclosed separately with // income taxes paid
-- @sp2 __@sp2b Noncash investing & financing__
-  - @sp2c Seller mortgage note: __@sp2d* $230,000__
-  - @sp2e Excluded from the three sections
---- @final
-# Remember what the total __@ti4 can and cannot prove__
+# Each row ends at __@ti1 the cash in its entry__
+table tight In thousands | Net income | Adjust | Operating | Investing | Financing | Cash
+- @g1 Van | $10 | ($10) | | $45 | | @g1b __@g1c $45__
+- @g2 Warehouse | | | | (70) | | @g2b __@g2c (70)__
+- @g3 Interest | (52) | 10 | (42) | | | @g3b __@g3c (42)__
+- @g4 Lease | (8) | | (8) | | (42) | @g4b __@g4c (50)__
+- @g5 Bakery | 20 | 10 | 30 | 15 | | @g5b __@g5c 45__
+- @g6 Loans | | | | | 60 | @g6b __@g6c 60__
+- (total) @g7 In all | @g7a ($30) | @g7b $10 | @g7c ($20) | @g7d ($10) | @g7e $18 | ((@g7f ($12)))
+--- @di
+# Two more things go __@di0 in the disclosures__
 [left 38]
-image ledger 1:1 w=470
+image notes 1:1 w=440
 [right]
-list
-- (v@fn1) @fn1 Catches __@fn1b missing items__, wrong signs, // or fake cash transfers
-- (x@fn2) @fn2 Does __@fn2b=yellow* not__ catch putting cash // in the wrong section
-- (v@fn3) @fn3 Always check __@fn3b both__ the section // and the cash total
+list plain
+- @i0 Interest it paid __@i0b in cash__
+- @i1 Bonds $42,000, and lease $8,000: // __@i1b* $50,000__
+- @i2 The part of the warehouse // that it still owes: __@i2b* $230,000__
 ```
 
-Put all six rows together, and every row proves [ti1] Operating plus Investing plus Financing equals Cash. [al1] Van sale: $0, plus $45, $0 gives plus $45. [al2] Warehouse: minus $70 investing. [al3] Bond interest: minus $42 operating. [al4] Finance lease: minus $8 operating and minus $42 financing. [al5] Equity dividend: plus $30 operating and plus $15 investing. [al6] 60-day notes: plus $60 financing. [al7] [al7b] Down the columns: [al7c] minus $20 operating, [al7d] minus $10 investing, [al7e] plus $18 financing, [al7f] minus $12 thousand cash. [sbr] Watch [ti2] the three totals bridge to net cash: [sb1] minus $20,000 operating, [sb2] minus $10,000 investing, [sb3] plus $18,000 financing [sb4] equal [sb4b] minus $12,000 cash, [sb5] with net income plus adjustments giving [sb5b] minus $20 thousand operating. [supp] Never forget [ti3] supplemental disclosures under the indirect method. [sp1] [sp1b] Disclose [sp1c] [sp1d] $50,000 cash paid for interest, $42,000 on the bond plus $8,000 on the lease, [sp1e] alongside income taxes paid. [sp2] [sp2b] And disclose the [sp2c] [sp2d] $230,000 seller mortgage [sp2e] as a noncash activity outside the sections. [final] Last, remember what the bottom line [ti4] can and can't prove: [fn1] it catches [fn1b] missing lines, wrong signs, and fake cash transfers, [fn2] but it [fn2b] never catches a cash flow placed in the wrong section, [fn3] so always check [fn3b] both the section and total.
+So let's put all six together, in thousands. [ti1] Every row ends at the cash in its own entry. [g1] [g1b] The van brought in [g1c] 45. [g2] [g2b] The warehouse took [g2c] 70. [g3] [g3b] The interest took [g3c] 42, [g4] [g4b] and the lease took [g4c] 50. [g5] [g5b] The bakery sent [g5c] 45, [g6] [g6b] and the short loans brought in [g6c] 60. [g7] Now read across the bottom. These six took [g7a] 30 from net income. [g7b] The adjustments added 10, [g7c] so operating is minus 20. [g7d] Investing is minus 10, [g7e] and financing is plus 18. [g7f] So cash went down by 12. Add up the last column, and you get minus 12 again. [di] And don't forget [di0] the disclosures. [i0] The company has to say how much interest it paid [i0b] in cash. [i1] That's $42,000 on the bonds and $8,000 on the lease, or [i1b] $50,000. [i2] And it has to tell readers about the [i2b] $230,000 that it still owes for the warehouse.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Trace __@ti1 one transaction__ across the statement
+# One transaction, __@ti1 every line that it touches__
 recap
-- @r1 :truck: Asset sales | @r1b Remove __@r1c* gain or loss__; proceeds investing
-- @r2 :warehouse: Part-cash buys | @r2b Cash in investing; seller note __@r2c* noncash__
-- @r3 :percent: Bond interest | @r3b Add back __@r3c* discount__ and unpaid accrual
-- @r4 :file-text: Finance leases | @r4b Interest __@r4c* operating__; principal financing
-- @r5 :pie-chart: Equity method | @r5b Cash past earnings goes to __@r5c* investing__
-- @r6 :calendar: Gross vs. net | @r6b Net at __@r6c* <= 3 months__ or customer funds
+- @l1 :truck: Van | @l1b Take out the gain: __@l1c* the whole price is investing__
+- @l2 :warehouse: Warehouse | @l2b A note to the seller __@l2c* is never cash__
+- @l3 :percent: Interest | @l3b Add back __@l3c* what was not paid__
+- @l4 :key: Lease | @l4b A finance lease __@l4c* goes in two sections__
+- @l5 :croissant: Bakery | @l5b Cash past the earnings __@l5c* is investing__
+- @l6 :calendar: Loans | @l6b One line, __@l6c* for three months or less__
 ```
 
-Here's the whole guide to trace [ti1] one transaction cleanly across the statement. [r1] On asset sales, remove [r1b] [r1c] the gain or loss in operating and put full proceeds in investing. [r2] On part-cash buys, only cash hits investing; seller notes are [r2b] [r2c] noncash disclosures. [r3] For bond interest, add back [r3b] [r3c] discount amortization and unpaid accruals to reach operating cash. [r4] Split finance lease checks into [r4b] [r4c] operating interest and financing principal. [r5] Equity method distributions past cumulative earnings are [r5b] [r5c] investing inflows. [r6] And report cash flows gross unless [r6b] [r6c] original maturity is three months or less, or you hold customer funds.
+Remember the van, with its three numbers? [l1] [l1b] The gain comes out of net income, and [l1c] the whole price is the money that came in. [l2] With the warehouse, [l2b] the note to the seller [l2c] never was cash. [l3] For the interest, [l3b] add back [l3c] whatever wasn't paid. [l4] A payment on a finance lease [l4b] goes in [l4c] two sections. [l5] With the bakery, [l5b] cash that goes past the earnings is [l5c] investing. [l6] And short loans can be [l6b] one line, if they're for [l6c] three months or less. [ti1] So follow each one all the way through, and check it against the cash.
 
 ## Where to go next (outro)
 
-[links] When you trace every transaction from its journal entry through net income and all three sections, the indirect method clicks into place. [next] In the next video, we'll move into cash and receivables and see exactly what counts as cash and cash equivalents on the balance sheet. [date] Keep at it.
+[links] Now you've seen the cash flow statement from every side. [next] In the next video, we'll start at the top of the balance sheet, with cash. One company's list says $100,000, and it's wrong. [date] See if you can guess why.

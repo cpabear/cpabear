@@ -210,6 +210,16 @@ A few classifications run against intuition, and they are tested constantly:
 | Bank overdrafts (not offset against an unrestricted balance at the same bank) | Financing | In substance a short-term bank borrowing |
 | Cash paid to tax authorities for shares withheld to cover employees' taxes on share-based awards | Financing | Treated like a share repurchase under GAAP |
 
+For interest, dividends, and taxes, one question settles the section: does the payment or receipt enter net income? Interest paid, interest and dividends received, and income taxes do, so they are operating. Dividends paid never do, because they are a share of the profit rather than a cost of earning it, so they are financing.
+
+<RealExample logos="fedex" title="Three kinds of payments, in three sections">
+
+<Picture name="cargo-plane" />
+
+FedEx has a familiar payment in each section. In fiscal 2026, it spent about \$3.8 billion on planes, trucks, and other equipment, which its statement calls capital expenditures: investing. It paid its shareholders about \$1.4 billion of dividends: financing. And it paid its lenders \$881 million of interest (net of the interest that it capitalized): operating, even though the loans themselves are financing. The interest has no line of its own on the statement. It is already inside the \$8.9 billion that operating activities brought in, and a note gives the amount ([statement of cash flows](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/R8.htm) and [supplemental cash flow information](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/R25.htm), Form 10-K for fiscal 2026).
+
+</RealExample>
+
 The cash side of a journal entry gives the amount, and the other account usually gives the classification. When Kodiak Corp. debits Equipment and credits Cash for \$80,000, the \$80,000 is an investing outflow. When it debits Cash and credits Bonds Payable, the inflow is financing. When it collects \$25,000 of principal on a note receivable from another company, the inflow is investing; the interest it collects on the same note is operating.
 
 <Picture name="far/2.10/wrong-tray" />
@@ -701,6 +711,17 @@ Three noncash items show up frequently in indirect-method questions and catch ca
 - **Bond discount and premium amortization.** For a borrower, amortizing a bond discount (or debt issue costs) increases interest expense without using cash, so it is **added back** to net income. Amortizing a bond premium decreases interest expense without bringing in cash, so it is **subtracted** from net income. For an investor holding bonds, the signs reverse: discount amortization raised interest income without cash (subtract), and premium amortization reduced interest income without cash (add back).
 - **Stock-based compensation.** Stock-based compensation expense reduces net income without using cash, so it is **added back** to net income in operating activities. If the employer later withholds shares on vesting and pays cash to tax authorities to cover employees' income tax withholding, that cash payment is reported as a **financing outflow**, like a share repurchase.
 
+A small example shows why credit loss expense is added back with one change in receivables and not with the other. In its first year, Cub Co. makes \$100,000 of sales on credit, collects \$90,000, and records \$2,000 of credit loss expense. It writes nothing off and has no other revenue or expenses, so its net income is \$98,000. Gross receivables rise by \$10,000, and net receivables, after the \$2,000 allowance, by \$8,000:
+
+| | Change in gross receivables | Change in net receivables |
+| --- | ---: | ---: |
+| Net income | \$98,000 | \$98,000 |
+| Credit loss expense | 2,000 | None |
+| Increase in accounts receivable | (10,000) | (8,000) |
+| **Cash from operating activities** | **\$90,000** | **\$90,000** |
+
+Either way gives the \$90,000 that Cub collected. Adding back the \$2,000 and also using the net change would give \$92,000, which counts the expense twice.
+
 ### Payables for Equipment {/* #payables-for-equipment */}
 
 The working capital adjustments cover operating assets and liabilities only. When an entity buys equipment on credit, the amount it owes the equipment vendor is not an operating liability, so the change in that payable does not belong in the operating section, even when the entity records it in accounts payable. No cash moves at the purchase, and an unpaid purchase at year-end is a noncash investing activity, disclosed if significant. When the entity pays the vendor at the purchase or soon after it, the payment is an investing outflow, the purchase of equipment. When the seller instead finances the purchase over a longer term, the later principal payments are financing outflows, repayments of debt, just as they are on a mortgage note given to the seller of a building.
@@ -740,11 +761,50 @@ The truck bought on credit is a noncash investing activity in Year 2, disclosed 
 
 </MultipleChoice>
 
+### Following One Transaction Through the Statement {/* #following-one-transaction-through-the-statement */}
+
+One transaction can touch several lines of an indirect-method statement. To find them all, ask three questions about it. Is it in net income? Is the cash different from the amount in net income, so that it needs an adjustment? And where does the cash itself belong? Then check the answer: for one transaction, operating, investing, and financing together have to equal the cash line of its journal entry.
+
+<Picture name="one-van" />
+
+Panda Foods, a grocery company, sells a delivery van for \$45,000. The van cost \$90,000 and has \$55,000 of accumulated depreciation, so its book value is \$35,000 and the gain is \$10,000:
+
+```journal
+Dr. Cash[a] 45,000
+Dr. Accumulated depreciation[ca] 55,000
+Cr. Delivery equipment[a] 90,000
+Cr. Gain on sale of equipment[g] 10,000
+```
+
+Net income starts the trace at \$10,000, the adjustment takes the gain out, operating activities end at zero, and investing activities show the whole \$45,000. If nobody took the gain out, the statement would report \$55,000 from a van that brought in \$45,000.
+
+A loss runs the other way. If the van sells for \$29,000, the \$6,000 loss lowers net income, the adjustment adds it back, and investing activities show \$29,000.
+
+Panda Foods has five more transactions in the same year, and here are the traces of all six:
+
+| In thousands | Net income | Adjustments | Operating | Investing | Financing | Cash |
+|---|---:|---:|---:|---:|---:|---:|
+| Van | \$10 | (\$10) | \$0 | \$45 | \$0 | \$45 |
+| Warehouse | 0 | 0 | 0 | (70) | 0 | (70) |
+| Bond interest | (52) | 10 | (42) | 0 | 0 | (42) |
+| Lease payment | (8) | 0 | (8) | 0 | (42) | (50) |
+| Bakery distribution | 20 | 10 | 30 | 15 | 0 | 45 |
+| 60-day loans | 0 | 0 | 0 | 0 | 60 | 60 |
+| **Total** | **(\$30)** | **\$10** | **(\$20)** | **(\$10)** | **\$18** | **(\$12)** |
+
+- **Warehouse.** It costs \$300,000: \$70,000 in cash and a \$230,000 note to the seller. Only the \$70,000 is a cash flow. The note goes in the noncash disclosures. Had a bank lent Panda Foods the \$230,000, the statement would show a \$230,000 financing inflow and a \$300,000 investing outflow.
+- **Bond interest.** Interest expense is \$52,000. Of that, \$6,000 is owed and not yet paid (an increase in interest payable), and \$4,000 is amortization of the bond discount. Add both back to reach the \$42,000 that Panda Foods paid.
+- **Lease payment.** A \$50,000 payment on a finance lease is \$8,000 of interest, which is operating, and \$42,000 of principal, which is financing. On an operating lease, all \$50,000 would be operating.
+- **Bakery distribution.** Panda Foods owns 30% of a bakery under the equity method. Its share of the bakery's earnings is \$20,000 this year and \$60,000 in the two years so far, and it received \$30,000 last year and \$45,000 this year. Under the cumulative earnings approach, \$30,000 of this year's distribution is operating and \$15,000 is investing. Net income already has \$20,000, so the adjustment is only the other \$10,000.
+- **60-day loans.** Panda Foods borrows \$400,000 and repays \$340,000 over the year. The turnover is quick, the amounts are large, and the original maturity is three months or less, so it may report the \$60,000 [net](#when-cash-flows-may-be-reported-net). Six-month loans would need both lines.
+
+The last column adds up to the same \$12,000 decrease as the three sections do: -\$20,000 - \$10,000 + \$18,000. Two amounts go in the supplemental disclosures: interest paid of \$50,000 (\$42,000 on the bonds and \$8,000 on the lease), and the \$230,000 note given for the warehouse.
+
 ---
 
 ## The Direct Method {/* #the-direct-method */}
 
-The **direct method** reports the actual cash receipts and payments from operating activities. It is more informative but rarely used in practice:
+The **direct method** reports the actual cash receipts and payments from operating activities. U.S. GAAP encourages it, because real receipts and payments tell readers more, but it is rarely used in practice: in December 2023, the SEC's Chief Accountant wrote that "nearly all issuers continue to use the indirect method" ([statement on the statement of cash flows](https://www.sec.gov/news/statement/munter-statement-cash-flows-120423)). Here is an operating section by the direct method:
 
 ```statement
 Panda Industries
@@ -965,6 +1025,12 @@ stack max=385000 What went out, and what is left
 - dark 50000 $50,000 ;; Financing
 - (hatch) 180000 $180,000 ;; End of year
 ```
+
+<RealExample logos="fedex" title="A whole year of planes and packages in four numbers">
+
+The same is true of a company with thousands of lines behind its totals. In the fiscal year that ended May 31, 2025, FedEx's operations brought in about \$7.0 billion of cash. It used \$4.1 billion in investing, nearly all of it for capital expenditures, and \$4.0 billion in financing, mostly to buy back its own stock and to pay dividends. Exchange rates added about \$0.1 billion, because FedEx holds cash in other currencies. Together, that is a decrease of \$1.0 billion, and it takes FedEx's cash from \$6.5 billion to \$5.5 billion ([statement of cash flows](https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/R8.htm), Form 10-K for fiscal 2025).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00120">
 
@@ -1509,6 +1575,24 @@ Comparing the draft against the supporting documents uncovers four errors:
 4. **Restricted cash omitted.** The draft excluded restricted cash from beginning and ending cash and reported the \$5,000 transfer from Bear's checking account to its restricted account as an investing outflow. Transfers between unrestricted and restricted cash are not cash flows: remove the \$5,000 investing outflow (add \$5,000 to investing), raise the net increase by \$5,000 to \$54,000, and include restricted cash in beginning (\$80,000) and ending (\$134,000) totals.
 
 Summing each section's adjustments confirms the corrected subtotals: operating rises by \$4,000 (+\$29,000 - \$25,000 = +\$4,000, to \$198,000), investing improves by \$90,000 (+\$25,000 + \$60,000 + \$5,000, from (\$155,000) to (\$65,000)), and financing falls by \$89,000 (-\$29,000 - \$60,000, from \$10,000 to (\$79,000)). Bear also discloses \$85,000 of noncash investing and financing activities (\$60,000 seller note plus \$25,000 unpaid equipment).
+
+### When the Draft Misses the Ending Cash {/* #when-the-draft-misses-the-ending-cash */}
+
+An item in the wrong section leaves the change in cash alone. A wrong sign or a missing account does not, and the size of the gap is a clue:
+
+- **A wrong sign counts twice.** An item that is added when it should be subtracted puts the total off by twice its amount.
+- **A missing account counts once.** Every balance sheet account that changed needs a place on the statement. Leave one out, and the total is off by its change.
+
+Suppose that Cub Co.'s draft shows a \$20,000 increase in cash, while the cash on its balance sheets rose by \$64,000. Three errors in the operating section explain the \$44,000 gap:
+
+| Error in the draft | Correction |
+| --- | ---: |
+| A \$15,000 gain on a truck was added, not subtracted | (\$30,000) |
+| A \$30,000 decrease in inventory was subtracted, not added | 60,000 |
+| A \$14,000 increase in customer deposits was left out | 14,000 |
+| **Total** | **\$44,000** |
+
+Reaching the right ending cash does not prove that a draft is right, because errors can hide each other. If Cub's only errors were the \$15,000 gain with the wrong sign (\$30,000 too high) and a \$15,000 decrease in receivables with the wrong sign (\$30,000 too low), the change in cash would be right and two lines would be wrong. So check each line for its section, its sign, and its amount, such as dividends paid rather than dividends declared, and compare the total with the balance sheets last.
 
 ---
 
