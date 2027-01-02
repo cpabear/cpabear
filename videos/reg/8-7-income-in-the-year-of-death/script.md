@@ -65,7 +65,7 @@ buckets h=200
   - @y1 It is on __@y2* his final return__
 - @n ![estate] No
   - @n1 It is taxed to __@n2* whoever receives it__
-text @cm He used __@cm2 the cash method__, so the day it came is what counts
+text @cm He used __@cm2* the cash method__
 --- @est
 # Very often, that is __@ti4 his estate__
 [left 38]
@@ -77,7 +77,7 @@ list plain
 - @e5 It files __@e6 Form 1041__
 ```
 
-This is [ti1] Seth's family. [se] Seth was [jb] a park ranger. [be] He was married to Carol, [em] and they have a grown daughter, Emma. [dt] He died on [dt2] July 2, 2026. [ln] Picture that year as a line. His last return starts on January 1, [his] and it [ti2] stops [jl] on the day he died. [fm] It's an ordinary [fm2] Form 1040. [oth] Later income goes on other people's returns. [ask] So for each amount of income, there's [ti3] one question. [q] Did he have it [q2] by July 2? [y] If he did, [y1] it's on [y2] his final return. [n] If he didn't, [n1] it's taxed to [n2] whoever receives it. [cm] Like most people, Seth used [cm2] the cash method, so the day it came is what counts. [est] And who receives it? Very often, it's [ti4] his estate. [e1] That's [e2] everything he owned, until it's passed on to his family. [e3] For income tax, the estate is [e4] a taxpayer of its own, [e5] and it files its own return, [e6] Form 1041.
+This is [ti1] Seth's family. [se] Seth was [jb] a park ranger. [be] He was married to Carol, [em] and they have a grown daughter, Emma. [dt] He died on [dt2] July 2, 2026. [ln] Picture that year as a line. His last return starts on January 1, [his] and it [ti2] stops [jl] on the day he died. [fm] It's an ordinary [fm2] Form 1040. [oth] Later income goes on other people's returns. [ask] So for each amount of income, there's [ti3] one question. [q] Did he have it [q2] by July 2? [y] If he did, [y1] it's on [y2] his final return. [n] If he didn't, [n1] it's taxed to [n2] whoever receives it. [cm] Like most people, Seth used [cm2] the cash method. So income counts on the day it comes, and not on the day it's earned. [est] And who receives it? Very often, it's [ti4] his estate. [e1] That's [e2] everything he owned, until it's passed on to his family. [e3] For income tax, the estate is [e4] a taxpayer of its own, [e5] and it files its own return, [e6] Form 1041.
 
 ## What he already had (had)
 
@@ -118,7 +118,7 @@ doc Final Form 1040 ;; Seth, January 1 to July 2, 2026
 - (total) @f5 Income | ((@f5b $39,000))
 ```
 
-Let's start with what he had. [ti1] Some of it is easy. [s] He was paid six times by July 2, and that's [s2] $36,000. [d] And he'd received [d2] $1,500 of dividends. [ck] Seth owned a small cabin, [c1] and he rented it out for [c2] $1,100 a month in the summer. [c3] June's check came in the mail [c4] on June 28. [c5] On July 2, it was [c6] still in his desk. But a check is income [ti2] on the day it comes, [c7] so it's his, [c8] cashed or not. [in] It's the same for interest. [i1] His savings account earned [i2] $400, [i3] and the bank added it [i4] on June 30. He never touched it, but [ti3] he could have taken it out. [i5] When money is there for you to take, you have [i6] constructive receipt, and for tax, that counts as having it. [fr] So here's his final return. [f1] There's his salary, [f2] his dividends, [f3] and the two that people leave out, [f3b] the rent [f4] and [f4b] the interest. [f5] All together, it's [f5b] $39,000 [ti4] on his final return.
+Let's start with what he had. [ti1] Some of it is easy. [s] He was paid six times by July 2, and that's [s2] $36,000. [d] And he'd received [d2] $1,500 of dividends. [ck] Seth owned a small cabin, [c1] and he rented it out for June, for [c2] $1,100. [c3] The check came in the mail [c4] on June 28. [c5] On July 2, it was [c6] still in his desk. But a check is income [ti2] on the day it comes, [c7] so it's his, [c8] cashed or not. [in] It's the same for interest. [i1] His savings account earned [i2] $400, [i3] and the bank added it [i4] on June 30. He never touched it, but [ti3] he could have taken it out. [i5] When money is there for you to take, you have [i6] constructive receipt, and for tax, that counts as having it. [fr] So here's his final return. [f1] There's his salary, [f2] his dividends, [f3] and the two that people leave out, [f3b] the rent [f4] and [f4b] the interest. [f5] All together, it's [f5b] $39,000 [ti4] on his final return.
 
 ## What came after (came)
 
@@ -163,7 +163,7 @@ buckets h=190
   - @k4 __@k4b* A capital gain__ for the family
 ```
 
-But [ti1] more money comes in. [t1] On [t1b] July 10, his employer sent his pay for June, $6,000. [t0] It's for work that he'd finished, but it came eight days too late. [t2] In [t2b] November, Emma took $20,000 out of the IRA that he'd left her. [t3] And on [t3b] December 31, the bank paid a year's interest on another account, $1,200. [nm] The law has [ti2] a long name for income like this. [m1] It's [m2] income in respect of a decedent. {IRD|I R D}, for short. [m3] The decedent is [m4] the person who died. [m5] [m6] He'd earned it, or he had a right to it, but he hadn't received it yet. [spl] But look at that interest. It's for the whole year, and he was alive for [ti3] half of it. [p1] The [p1b] $600 that built up by July 2 is {IRD|I R D}. [p2] The other [p2b] $600 was never his. It's the estate's own income. [p3] The estate's taxed on all of it, but an exam question may ask [p3b] only for the {IRD|I R D}. [who] So who's taxed? It's [ti4] whoever receives it. [o1] His last pay went to [o1b] his estate, [o2] and the interest [o2b] did, too. [o3] But the IRA went straight to Emma, so [o3b] she's taxed on that. [kd] And the income stays [ti5] the same kind that it would've been for him. [k1] His pay was ordinary income, [k2] so it's [k2b] ordinary income for his estate. [k3] If he'd sold some land, and the buyer was still paying for it, his profit would've been a capital gain, [k4] and it's [k4b] a capital gain for his family.
+But [ti1] more money comes in. [t1] On [t1b] July 10, his employer sent his pay for June, $6,000. [t0] It's for work that he'd finished, but it came eight days too late. [t2] In [t2b] November, Emma took $20,000 out of the IRA that he'd left her. [t3] And on December 31, the bank paid a year's interest on another account. That was [t3b] $1,200. [nm] The law has [ti2] a long name for income like this. [m1] It's [m2] income in respect of a decedent. {IRD|I R D}, for short. [m3] The decedent is [m4] the person who died. [m5] [m6] He'd earned it, or he had a right to it, but he hadn't received it yet. [spl] But look at that interest. It's for the whole year, and he was alive for [ti3] half of it. [p1] The [p1b] $600 that built up by July 2 is {IRD|I R D}. [p2] The other [p2b] $600 was never his. It's the estate's own income. [p3] The estate's taxed on all of it, but an exam question may ask [p3b] only for the {IRD|I R D}. [who] So who's taxed? It's [ti4] whoever receives it. [o1] His last pay went to [o1b] his estate, [o2] and the interest [o2b] did, too. [o3] But the IRA went straight to Emma, so [o3b] she's taxed on that. [kd] And the income stays [ti5] the same kind that it would've been for him. [k1] His pay was ordinary income, [k2] so it's [k2b] ordinary income for his estate. [k3] If he'd sold some land, and the buyer was still paying for it, his profit would've been a capital gain, [k4] and it's [k4b] a capital gain for his family.
 
 ## The shares and the IRA (basis)
 
@@ -271,7 +271,7 @@ stack max=89000 Their joint return: $89,000
 text @y3 If you stop her pay on July 2 as well, // __@y3b=yellow* you leave out $25,000__
 --- @no
 # And __@ti3 nothing is cut in half__
-table The joint return for 2026 |
+table The joint return, with both under 65 |
 - @z1 Income | $89,000
 - @z2 The standard deduction, all of it | ((@z2b=black 32,200))
 - (total) @z3 Taxable income | ((@z3b $56,800))
@@ -319,10 +319,12 @@ text @g4 Leave out __@g4b=yellow* the $600 that built up after July 2__
 columns h=330 $
 - @v1 gray Final return // Paid July 10 | 39000
 - @v2 green Final return // Paid July 1 | ((@v2b 45000))
-text @v3 It is the same work and the same pay. // __@v3b* Only the day it came is different__
+list plain
+- @v2c The estate has __@v2d $6,000 less__
+- @v3 __@v3b* Only the day it came is different__
 ```
 
-Let's put [ti1] the whole year together. [a] What he had by July 2 is on [a1] his final return, or on the joint one. [b] His last pay goes to [b1] the estate, [c] and [c1] so does the interest. [d] The IRA money is [d1] Emma's income. [e] And the life insurance isn't anywhere. [f] That makes three taxpayers. [ird] How much of it is [ti2] {IRD|I R D}? [g1] There's [g1b] $6,000 of pay, [g2] [g2b] $600 of interest, [g3] and [g3b] $20,000 from the IRA. [g5] That's [g5b] $26,600 for 2026. [g4] The other half of the interest [g4b] isn't part of it. [wif] Now change one fact. What if his employer had paid him on [ti3] July 1, and not July 10? [v1] His final return had $39,000. [v2] Now it has [v2b] $45,000, and the estate has $6,000 less. [v3] It's the same work and the same pay. [v3b] Only the day it came is different.
+Let's put [ti1] the whole year together. [a] What he had by July 2 is on [a1] his final return, or on the joint one. [b] His last pay goes to [b1] the estate, [c] and [c1] so does the interest. [d] The IRA money is [d1] Emma's income. [e] And the life insurance isn't anywhere. [f] That makes three taxpayers. [ird] How much of it is [ti2] {IRD|I R D}? [g1] There's [g1b] $6,000 of pay, [g2] [g2b] $600 of interest, [g3] and [g3b] $20,000 from the IRA. [g5] That's [g5b] $26,600 for 2026. [g4] The other half of the interest [g4b] isn't part of it. [wif] Now change one fact. What if his employer had paid him on [ti3] July 1, and not July 10? [v1] His final return had $39,000. [v2] Now it has [v2b] $45,000, [v2c] and the estate has [v2d] $6,000 less. [v3] It's the same work and the same pay. [v3b] Only the day it came is different.
 
 ## Six things to keep (recap)
 

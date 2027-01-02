@@ -1,322 +1,300 @@
 ---
 number: 8.11
 title: Rent, prizes, // and other income
-subtitle: Advance rent, awards, gambling, unemployment, and refunds
+subtitle: What counts when it isn't pay, interest, or a dividend
 bear: trophy
 voice: Wren
 spoken: shine
-links: Gross Income: the chapter, practice questions, and a simulation
+links: Gross Income: the chapter, practice questions, and simulations
 ---
 
-## Five items beyond a paycheck (hook)
+## A free car, and a tax bill (hook)
 
 ```screen
-# Gross income reaches __@ti1 past wages__
-cards h=190
-- @a1 ![rental] __@a1b Advance rent__
-- @a2 ![race-winner] __@a2b Prizes__
-- @a3 ![lottery-balls] __@a3b Gambling__
-- @a4 ![envelope] __@a4b Unemployment__
---- @rl
-# Every dollar starts __@ti2* in gross income__
-[left 38]
-image statehouse 1:1 w=460
+# In 2004, a whole audience __@ti1 won a car__
+[left 42]
+image convertible-pod 1:1 w=500
 [right]
-big @b1 Plus a __@b1b state tax refund__ // from last year
-list plain
-- @b2 Each item has a __@b2b* timing or netting trap__
-- @b3 Never net expenses or losses // __@b3b=yellow* before gross income__
-```
-
-Gross income reaches far [ti1] past a paycheck. [a1] There's [a1b] advance rent, [a2] [a2b] prizes and awards, [a3] [a3b] gambling winnings, [a4] [a4b] unemployment pay, [rl] [b1] and a [b1b] refund of last year's state tax. [ti2] Every dollar starts inside gross income unless a specific tax rule keeps it out. [b2] Each of these five items carries a [b2b] timing or netting trap, [b3] so never net expenses or losses [b3b] before reporting gross income. [title] In this video, we'll track [rent] advance rent, deposits, and tenant-paid bills, sort [prizes] prizes and employer awards, work [gambling] gambling under the 90% loss rule, read [unemp] {Form 1099-G|Form ten ninety-nine G}, apply [refund] the tax benefit rule, and place [forms] each item on the right schedule.
-
-## Rent, deposits, and advance checks (rent)
-
-```screen
-# Nora rents out a house for __@ti1 $2,000 a month__
-[left 46]
-image landlord 4:3 w=540
-[right]
-list plain
-- @r1 Cash rent received for 2026: __@r1b $23,200__
-- @r2 Tenant paid Nora's __@r2b $800 property tax__ // and took it off rent
-- @r3 Kept __@r3b $1,200__ of old deposit for damage
-- @r4 New tenant paid a __@r4b refundable $3,000__ deposit
+table One TV show, one day |
+- @a1 Cars given away | ((@a1b=black 276))
+- @a2 What each one was worth | ((@a2b=black $28,500))
+small Source: HISTORY, on September 13, 2004
 --- @tx
-# A tenant-paid bill is __@ti6 still rent__
-[left 38]
-image check 1:1 w=440
+# Then came __@ti2=yellow the income tax__
+stack max=28500 What most winners got: a $28,500 car
+- @b1 green 6000 __@b1b About $6,000__ ;; Income tax
+- @b2 gray 22500 What was left ;; "Not really a free car"
+big @b3 A prize is income, // at __@b3b* what it is worth__
+```
+
+In 2004, Oprah Winfrey gave a new car to everybody in her studio audience. [ti1] They all won. [a1] There were [a1b] 276 cars, [a2] and each one was worth [a2b] $28,500. [tx] Then came [ti2] the income tax. [b1] For most of the winners, it was [b1b] about $6,000. [b2] One of them said that it wasn't really a free car. [b3] A prize is income, at [b3b] what it's worth, even when nobody gives you any money to pay the tax with. [title] In this video, we'll look at income that isn't pay, interest, or a dividend. There's [rent] rent, [prize] prizes, [trade] trades and hobbies, and [gamble] gambling. Then there's [gov] unemployment pay, [back] and tax that comes back from the state. At the end, [year] we'll put one person's year together.
+
+## More than the monthly check (rent)
+
+```screen
+# Ines rents out a house for __@ti1 $1,500 a month__
+[left 46]
+image landlord 1:1 w=520
 [right]
-table Tenant pays Nora's $800 tax | Effect on Schedule E
-- @x1 Gross rental income | __@x1b* +$800__
-- @x2 Property tax expense | __@x2b -$800__
-text @x3 Never omit it; report __@x3b both the rent and the expense__
+text @i0 In 2026, __@i0b four other things__ happen:
+list numbers
+- @i1 The tenant pays a bill __@i1b for her__
+- @i2 He pays January's rent __@i2b early__
+- @i3 She keeps part of __@i3b an old deposit__
+- @i4 She takes __@i4b a new deposit__
+--- @bl
+# The tenant pays __@ti2 her $400 tax bill__
+[left 40]
+image check 1:1 w=460
+[right]
+table He takes it off the rent | On her return
+- @x1 Money that he pays her: $1,100 | $1,100 of rent
+- @x2 Her property tax, that he pays: $400 | __@x2b* $400 of rent__
+- @x3 The same $400 | __@x3b $400 of expense__
 --- @ad
-# Advance rent is taxed __@ti2 when received__
+# January's rent comes __@ti3 in December__
 timeline pad=0 0..10
-- @t0 year gray 0..5 2026
-- @t0 year gray 5..10 2027
-- @t1 4.1 ^ w=380 __@t1b December 29, 2026__ ;; Pays $2,000 for January
-- @t2 6.8 ^ w=320 January 2027 ;; Month lived in
-text @t3 __@t3b* Income in 2026__, under both cash and accrual methods
+- @ad year gray 0..5 2026
+- @ad year gray 5..10 2027
+- @t1 4.2 ^ w=380 __@t1b December 28__ ;; He pays $1,500
+- @t2 6.3 w=340 __@t2b January__ ;; He lives there
+big @t3 It is income in __@t3b* 2026__
+text @t4 That goes for __@t4b the cash and the accrual method__
 --- @dp
-# Two security deposits, __@ti3 two answers__
+# A deposit is income only if __@ti4 she keeps it__
 buckets h=200
-- @d1 ![keys] Refundable deposit ($3,000)
-  - @d2 Must be returned at move-out
-  - @d3 Income now: __@d3b* $0__
-- @d4 ![broken-pipe] Deposit kept ($1,200)
-  - @d5 Kept for damage or broken lease
-  - @d6 Income when kept: __@d6b* $1,200__
-text @d7 Repairing the damage ($1,000) is a separate __@d7b rental expense__
+- @d1 ![piggybank] The new tenant's: $2,500
+  - @d2 She has to __@d2b give it back__ one day
+  - @d3 Not income: __@d3b* $0__
+- @d4 ![broken-pipe] The old tenant's: $700
+  - @d5 She kept it, for __@d5b a broken pipe__
+  - @d6 Income: __@d6b=yellow* $700__
 --- @br
-# Nora's gross rental income is __@ti4 $27,200__
-bridge h=440 $
-- @b1 (start) Cash rent // received | 23200
-- @b2 Tenant-paid // property tax | ((@b2b +800))
-- @b3 Kept // deposit | ((@b3b +1200))
-- @b4 January // advance rent | ((@b4b +2000))
-- @b5 (total) Gross // rent | ((@b5b 27200))
-text @b6 Deduct the $800 tax and $1,000 repair on __@b6b Schedule E__
---- @sc
-# Schedule E or __@ti5 Schedule C__?
+# So how much rent is that __@ti5 for 2026__?
+bridge h=400 min=15000 $
+- @s1 (start) Money from // the tenants | 17600
+- @s2 The bill // he paid | +400
+- @s3 January's // rent | +1500
+- @s4 The deposit // she kept | +700
+- @s5 (total) Rental // income | ((@s5b 20200))
+small The columns start at $15,000
+--- @ex
+# Her expenses come off __@ti6 after that__
 buckets h=200
-- @s1 ![rental] Schedule E (standard rental)
-  - @s2 Real estate rent, basic upkeep
-  - @s3 __@s3b* No self-employment tax__; net loss generally passive
-- @s4 ![hotel-beds] Schedule C (substantial services)
-  - @s5 Daily cleaning and meals, like a __@s5b bed and breakfast__
-  - @s6 Subject to __@s6b=yellow* self-employment tax__
+- @e1 ![rental] Ines rents out a house
+  - @e2 __@e2b Schedule E__, less her expenses
+  - @e3 __@e3b* No self-employment tax__
+- @e4 ![hotel-beds] If she ran a small hotel
+  - @e5 She would clean the rooms and cook
+  - @e6 __@e6b Schedule C__, like a business
+  - @e7 __@e7b=yellow* Self-employment tax__
 ```
 
-Start with rent. Nora rents out a house for [ti1] $2,000 a month in 2026. [r1] She collects [r1b] $23,200 in cash rent, [r2] because her tenant paid her [r2b] $800 property tax bill and deducted it from rent. [r3] She kept [r3b] $1,200 of a departing tenant's deposit for damage costing $1,000 to repair, [r4] and collected a [r4b] refundable $3,000 deposit from a new tenant. [tx] First rule: a landlord bill paid by the tenant is [ti6] still rent. [x1] Nora adds [x1b] $800 to gross rental income, [x2] and deducts [x2b] $800 of property tax as if she had paid it herself. [x3] Report [x3b] both sides rather than omitting the tax. [ad] On [t1] [t1b] December 29, 2026, the tenant sends $2,000 for [t2] January 2027. [t0] [t3] Advance rent is [ti2] taxed when received: [t3b] 2026 income under both cash and accrual methods. [dp] Security deposits give [ti3] two answers. [d1] The $3,000 deposit [d2] must be returned at move-out, [d3] so income now is [d3b] zero. [d4] The $1,200 kept [d5] for damage [d6] is [d6b] $1,200 of income in the year kept. [d7] The $1,000 repair is a separate [d7b] rental expense. [br] Add up [ti4] gross rental income: [b1] $23,200 cash, [b2] [b2b] $800 tenant-paid tax, [b3] [b3b] $1,200 kept deposit, [b4] and [b4b] $2,000 advance rent [b5] make [b5b] $27,200. [b6] Her expenses come off next on [b6b] Schedule E. [sc] Schedule E or [ti5] Schedule C? [s1] Ordinary real estate rent with basic upkeep [s2] belongs on Schedule E, [s3] with [s3b] no self-employment tax and losses generally passive. [s4] Substantial services for guests, [s5] like daily cleaning and meals at a [s5b] bed and breakfast, move it to Schedule C [s6] with [s6b] self-employment tax.
+Ines rents out a house for [ti1] $1,500 a month. [i0] But rent isn't only the monthly check. In 2026, [i0b] four other things happen. [i1] Her tenant pays a bill [i1b] for her. [i2] He pays January's rent [i2b] early. [i3] She keeps part of [i3b] an old deposit, [i4] and she takes [i4b] a new one. [bl] First, the bill. Ines owes [ti2] $400 of property tax. Her tenant pays it, and takes it off his rent. [x1] So that month, she gets only $1,100. [x2] But the $400 [x2b] is rent, too, because he paid it for her. [x3] Then she deducts [x3b] the same $400, as if she'd paid it herself. [ad] Next, [ti3] January's rent. [t1] He sends her $1,500 on [t1b] December 28, [t2] for a month that [t2b] hasn't started. [t3] It's income in [t3b] 2026, the year when she gets it. [t4] Rent in advance works that way under [t4b] either accounting method. [dp] Now the two [ti4] deposits. [d1] The new tenant gives her $2,500, [d2] and she has to [d2b] give it back when he leaves. [d3] So that's [d3b] not income. [d4] But when the old tenant left, she kept $700 of his, [d5] because of [d5b] a pipe that he broke. [d6] That's [d6b] income in the year when she keeps it. [br] Let's [ti5] add it up. [s1] The tenants paid her $17,600 in money. [s2] The bill adds $400, [s3] January's rent adds $1,500, [s4] and the old deposit adds $700. [s5] That's [s5b] $20,200 of rental income. [ex] Her expenses, like the tax and the new pipe, [ti6] come off after that. [e1] All of it goes on [e2] [e2b] Schedule E, [e3] with [e3b] no self-employment tax. [e4] What if she ran a small hotel, [e5] and cleaned the rooms and cooked breakfast? [e6] Then it's a business, on [e6b] Schedule C, [e7] and she'd owe [e7b] self-employment tax.
 
-## Prizes and employer awards (prizes)
+## Prizes (prize)
 
 ```screen
-# Prizes are taxed at __@ti1 fair market value__
-[left 38]
-image race-winner 1:1 w=460
+# Flora wins __@ti1 a boat__
+[left 44]
+image boat 1:1 w=520 | @fl Flora
 [right]
-big @p1 Cash, cars, trips, and __@p1b contest prizes__
+big @p1 It is worth __@p1b $14,000__
 list plain
-- @p2 Included in income at __@p2b* fair market value__
-- @p3 Taxed even if the winner __@p3b never bought a ticket__
---- @ch
-# Can you avoid tax by __@ti1b donating a prize__?
+- @p2 Income: __@p2b* its fair market value__
+- @p3 She never __@p3b bought a ticket__
+--- @gv
+# What if she __@ti2 gives it away__?
 buckets h=200
-- @u1 ![race-winner] Ordinary contest or game show
-  - @u2 Taxed at __@u2b=yellow* fair market value__
-  - @u3 Later gift goes to __@u3b Schedule A__ only
-- @u4 ![donation-jar] Qualifying achievement award
-  - @u5 Civic, scientific, or charitable award
-  - @u6 Assigned __@u6b* directly to charity__: $0 income
---- @em
-# Employer "gifts" are __@ti2=yellow wages__, not gifts
-buckets h=200
-- @e1 ![donation] De minimis fringe (excluded)
-  - @e2 Modest tangible item: __@e2b holiday ham__ or flowers
-  - @e3 Too small to track
-- @e4 ![gift-card] Cash or gift cards (taxable)
-  - @e5 Cash equivalents are __@e5b=yellow* never de minimis__
-  - @e6 Even a __@e6b $50 gift card__ is wages
---- @aw
-# Employee __@ti3 achievement awards__ have strict caps
+- @g1 ![donation-jar] Flora gives her boat to a charity
+  - @g2 Still __@g2b=yellow* $14,000 of income__
+  - @g3 Then __@g3b a deduction__, with limits
+- @g4 ![lab] A scientist wins for her work
+  - @g5 She __@g5b never entered__, and owes no work for it
+  - @g6 It goes __@g6b straight to a charity__
+  - @g7 Income: __@g7b* $0__
+--- @bo
+# A prize from your boss is __@ti3 pay__
 [left 38]
-image clock-gift 1:1 w=460
+image television 1:1 w=460
 [right]
+big @o1 Her company has a drawing, // and she wins __@o1b a $600 television__
 list plain
-- @w1 __@w1b* Tangible personal property__ only // (never cash, gift cards, trips, or tickets)
-- @w2 Presented at a __@w2b meaningful ceremony__
-- @w3 Cap: __@w3b* $400__ without a qualified plan; // __@w3c* $1,600__ with a qualified plan
---- @wh
-# Length of service and safety __@ti5 add two bars__
-buckets h=200
-- @h1 ![calendar] Length-of-service award
-  - @h2 Barred during __@h2b=yellow* first 5 years__
-  - @h3 Barred if another award came // in the __@h3b prior 4 years__
-- @h4 ![shield] Safety achievement award
-  - @h5 Barred for __@h5b=yellow* managers__, administrators, // clerical, or professional staff
---- @kd
-# Four coworkers at __@ti4 Kodiak Corp.__
-table No qualified plan (cap: $400) | Value | Taxable
-- @k1 Dot: watch for 10 years of service | $350 | __@k1b* $0__
-- @k2 Cy: television for 15 years of service | 600 | __@k2b $200__
-- @k3 Ava: safety clock (plant manager) | 300 | __@k3b=yellow 300__
-- @k4 Ty: grocery store gift card | 75 | __@k4b=yellow 75__
+- @o2 __@o2b* It is wages__, on her Form W-2
+- @o3 So is __@o3b a gift card__, of any size
+- @o4 It is not __@o4b=yellow a gift__
 ```
 
-Next, prizes and awards. [p1] Cash, cars, trips, and [p1b] contest prizes [p2] enter gross income at [ti1] [p2b] fair market value, [p3] even when the winner [p3b] never bought a ticket. [ch] Can a winner escape tax by [ti1b] donating the prize? [u1] For an ordinary contest or game show, no: [u2] it's taxed at [u2b] fair market value, [u3] and any later donation goes to [u3b] Schedule A only. [u4] Only a qualifying [u5] civic, scientific, or charitable achievement award [u6] assigned [u6b] directly by the payer to a charity escapes gross income. [em] Transfers from an employer aren't gifts either; they're [ti2] wages unless a specific exclusion fits. [e1] A de minimis fringe excludes [e2] a modest tangible item like a [e2b] holiday ham or flowers [e3] too small to track. [e4] [e5] Cash and gift cards are [e5b] never de minimis, [e6] so even a [e6b] $50 gift card is wages. [aw] An employee [ti3] achievement award can be excluded under strict rules. [w1] It must be [w1b] tangible personal property, never cash, gift cards, trips, or tickets, [w2] given at a [w2b] meaningful ceremony. [w3] The cap is [w3b] $400 without a qualified plan, or [w3c] $1,600 with a written nondiscriminatory qualified plan. [wh] Length of service and safety [ti5] add two bars. [h1] A length-of-service award is [h2] barred during the [h2b] first 5 years, [h3] or if the employee got one in the [h3b] prior 4 years. [h4] A safety award is [h5] barred for [h5b] managers, administrators, clerical, or professional staff. [kd] Test four coworkers at [ti4] Kodiak Corp., which has no qualified plan. [k1] Dot's $350 watch after 10 years: [k1b] zero. [k2] Cy's $600 television after 15 years: [k2b] $200 taxable above $400. [k3] Ava's $300 safety clock fails because she's a manager: [k3b] $300. [k4] Ty's $75 gift card is a cash equivalent: [k4b] $75.
+[fl] Flora's name is pulled out of a hat at a boat show, and she wins [ti1] a small motorboat. [p1] It's worth [p1b] $14,000, [p2] so she has $14,000 of income. That's [p2b] its fair market value. [p3] It doesn't matter that she never [p3b] bought a ticket. [gv] She doesn't want it. So what if she [ti2] gives it away? [g1] Say that she gives the boat to a charity. [g2] She still has [g2b] $14,000 of income. [g3] Then she may get [g3b] a deduction, but that has limits. [g4] There's one way out, and it's narrow. A scientist wins a prize for her work. [g5] She [g5b] never entered, and she doesn't have to do anything for it later. [g6] She asks that the prize go [g6b] straight to a charity. [g7] Then she has [g7b] no income. It works for prizes in fields like science, art, and teaching. [bo] What about a prize [ti3] at work? [o1] At the holiday party, Flora's company has a drawing, and she wins [o1b] a $600 television. [o2] That's [o2b] wages. [o3] So is [o3b] a gift card, however small. [o4] A company doesn't give [o4b] gifts to the people who work for it. For tax, it pays them.
 
-## Gambling winnings and 90% losses (gambling)
+## Trades and hobbies (trade)
 
 ```screen
-# Winnings and losses __@ti1 never net__
+# Two neighbors trade, and __@ti1 nobody pays__
 buckets h=200
-- @g1 ![lottery-balls] Gambling winnings
-  - @g2 Gross income __@g2b* in full__ on Schedule 1
-  - @g3 Taxable even with __@g3b no Form W-2G__
-- @g4 ![coin-grate] Gambling losses (from 2026)
-  - @g5 Itemized deduction on __@g5b* Schedule A only__
-  - @g6 Only __@g6b=yellow* 90%__ counts, capped at winnings
---- @be
-# Break even in 2026, and __@ti2=yellow still owe tax__
-stack @s0 max=10000 Leo wins $10,000 and loses $10,000 (itemizes)
-- @s1 gray 9000 __@s1b=black $9,000__ ;; Deductible: 90% of $10,000 losses
-- @s2 green 1000 __@s2b* $1,000__ ;; Taxed
-text @s3 All $10,000 enters AGI; __@s3b 10% of losses disappear__
---- @bg
-# Big losses still hit __@ti3 the winnings cap__
-columns h=370 $ bare lines=2
-- @c1 gray 90% of $15,000 // __@c1b=black $13,500__ | 13500
-- @c2 green Capped at winnings // __@c2b $10,000__ | 10000
-text @c3 Take 90% of __@c3b* the losses first__, then cap at winnings
-text @c4 Excess losses __@c4b=yellow never carry forward__
---- @sd
-# Without itemizing, losses give __@ti4=yellow $0 benefit__
+- @w1 ![broken-pipe] A plumber fixes the dentist's pipes
+  - @w2 Worth __@w2b $500__
+  - @w3 The plumber's income: __@w3b* $500__
+- @w4 ![dentist-chair] The dentist fixes his teeth
+  - @w5 Worth __@w5b $500__
+  - @w6 The dentist's income: __@w6b* $500__
+--- @hb
+# A hobby: the money counts, __@ti2=yellow the costs don't__
+[left 42]
+image musician 1:1 w=500
+[right]
+table He plays for fun, a few times a year |
+- @h1 What people paid him | __@h1b* $900 of income__
+- @h2 New strings, and gas | __@h2b=yellow No deduction__
+--- @nf
+# No form came. __@ti3 Is it still income?__
+table | Income?
+- @n1 Money for an odd job | __@n1b* Yes__
+- @n2 Something that you got in a trade | __@n2b* Yes__
+- @n3 Money back from the store, // for something that you bought | __@n3b No, a lower price__
+```
+
+Income doesn't have to be [ti1] money. [w1] A plumber fixes a dentist's pipes, [w2] and that's worth [w2b] $500. [w4] Then the dentist fixes his teeth, [w5] and that's worth [w5b] $500, too. It's called bartering. [w3] The plumber has [w3b] $500 of income, [w6] and so does [w6b] the dentist. [hb] What about [ti2] a hobby? This polar bear plays the guitar for fun, at a few parties a year. [h1] People paid him $900, [h1b] and all of that is income. [h2] But he can't deduct [h2b] what he spent on strings and gas. For a real business, he could. [nf] None of these people may get [ti3] a tax form. [n1] It's income anyway: [n1b] money for an odd job, [n2] or [n2b] something that you got in a trade. [n3] But if a store sends you money back for something that you bought, that [n3b] isn't income. You just paid less for it.
+
+## Gambling (gamble)
+
+```screen
+# Lenny wins $4,000, and __@ti1 loses $4,000__
+buckets h=200
+- @g1 ![lottery-balls] What he won
+  - @g2 Income, __@g2b* all $4,000__
+  - @g3 With or without __@g3b a tax form__
+- @g4 ![receipts] What he lost
+  - @g5 __@g5b An itemized deduction__
+  - @g6 Since 2026, only __@g6b=yellow* 90%__ of it
+  - @g7 Never more than __@g7b he won__
+--- @ev
+# He came out even, and __@ti2=yellow he is still taxed__
+stack max=4000 He won $4,000
+- @v1 gray 3600 __@v1b=black $3,600__ ;; Deducted: 90% of what he lost
+- @v2 green 400 __@v2b* $400__ ;; Taxed
+--- @mo
+# What if he lost __@ti3 $7,000__?
+columns h=340 $ bare lines=2
+- @m1 gray What he lost // __@m1b=black $7,000__ | 7000
+- @m2 gray First, 90% of it // __@m2b=black $6,300__ | 6300
+- @m3 green Then, no more than he won // __@m3b* $4,000__ | 4000
+text @m4 What is left over __@m4b=yellow is gone__: it never goes to another year
+--- @st
+# And if he __@ti4 doesn't itemize__?
+table Lenny, single, 2026 |
+- @s1 His gambling losses, at 90% | $3,600
+- @s2 Everything else that he could itemize | 5,000
+- (total) @s3 All of it | ((@s3b=black $8,600))
+- @s4 The standard deduction | ((@s4b=black $16,100))
+text @s5 He takes the $16,100, so his losses __@s5b=yellow* do nothing__
+--- @wh
+# Why not just __@ti5 subtract one from the other__?
+bridge h=340 $
+- @j1 (start) His other // income | 50000
+- @j2 What he // won | +4000
+- @j3 (total) Adjusted // gross income | ((@j3b 54000))
+text @j4 With a higher adjusted gross income, __@j4b more of his Social Security__ can be taxed
+text @j5 And __@j5b fewer medical bills__ can be deducted
+```
+
+Lenny goes to a casino. Over the year, he wins $4,000, and he also [ti1] loses $4,000. So he has nothing to report, right? No. [g1] What he won and what he lost go in two places. [g2] The winnings are income, [g2b] all $4,000, [g3] with or without [g3b] a form from the casino. [g4] The losses are [g5] [g5b] an itemized deduction, so they only help if he itemizes. [g6] Since 2026, he can deduct only [g6b] 90% of what he lost, [g7] and never more than [g7b] he won. [ev] Say that he does itemize. [v1] 90% of $4,000 is [v1b] $3,600. [v2] So he's taxed on [v2b] $400, [ti2] and he came out even. [mo] What if he'd lost [ti3] more, [m1] say, [m1b] $7,000? [m2] First take 90%. That's [m2b] $6,300. [m3] Then stop at what he won, so he deducts [m3b] $4,000. [m4] The rest [m4b] is gone. He can't use it next year. [st] But most people [ti4] don't itemize. [s1] Lenny has $3,600 of losses, [s2] and $5,000 of other things. [s3] Together, that's [s3b] $8,600. [s4] The standard deduction for a single person is [s4b] $16,100, and he'd rather have that. [s5] So his losses [s5b] do nothing for him, and all that he won is taxed. [wh] Does it matter that you can't [ti5] subtract one from the other? It does. [j1] Say that Lenny has $50,000 of other income. [j2] The $4,000 goes on top, [j3] so his adjusted gross income is [j3b] $54,000, even in a year when he came out even. [j4] And a higher number there can cost him in other places. [j4b] More of his Social Security can be taxed, [j5] and [j5b] fewer of his medical bills can be deducted.
+
+## Two kinds of money from the state (gov)
+
+```screen
+# Greer lost her job, and got __@ti1 a Form 1099-G__
+doc Form 1099-G ;; Greer, 2026
+- @f1 Box 1: Unemployment compensation | ((@f1b=black $5,200))
+- @f2 Box 2: State income tax refund | ((@f2b=black 950))
+- @f4 Box 4: Federal income tax withheld | ((@f4b=black 520))
+--- @b1
+# All of __@ti2 box 1__ is income
+stack max=5200 Box 1: $5,200
+- @u1 gray 4680 __@u1b=black $4,680__ ;; Paid to Greer
+- @u2 green 520 __@u2b $520__ ;; Box 4: held back for tax
+text @u3 Box 4 is __@u3b* already in box 1__. Don't add it again
+text @u4 On her return, it is __@u4b tax that she has paid__
+```
+
+Greer lost her job this year, and her state paid her unemployment compensation. In January, she got [ti1] {Form 1099-G|Form ten ninety-nine G}. [f1] Box 1 is the unemployment pay, [f1b] $5,200. [f2] Box 2 is [f2b] $950 of state income tax that came back to her. [f4] And box 4 is [f4b] $520 of federal tax that was held back. [b1] [ti2] All of box 1 is income. [u1] Only [u1b] $4,680 got to Greer, [u2] because [u2b] $520 was held back. [u3] But box 4 is [u3b] already in box 1, so don't add it again. [u4] On her return, it counts as [u4b] tax that she's paid. That leaves box 2.
+
+## Tax that comes back (back)
+
+```screen
+# Is __@ti1 her $950 refund__ income?
 [left 38]
-image receipts 1:1 w=440
+image statehouse 1:1 w=480
 [right]
-table Leo's standard deduction test (2026) | Amount
-- @n1 Other itemized deductions | $5,000
-- @n2 90% of $10,000 gambling losses | 9,000
-- @n3 Total itemized | __@n3b=yellow $14,000__
-- (total) @n4 2026 single standard deduction | ((@n4b $16,100))
-text @n5 Full $10,000 winnings still lift __@n5b* AGI__
---- @tr
-# Compare __@ti5 Leo's three years__
-table Leo, single ($16,100 standard) | Sched. 1 | Sched. A | Deducted
-- @t1 Wins $10k, loses $10k ($20k other) | $10,000 | $9,000 | __@t1b $9,000__
-- @t2 Wins $10k, loses $15k ($20k other) | 10,000 | 10,000 | __@t2b 10,000__
-- @t3 Wins $10k, loses $10k ($5k other) | 10,000 | $14k < $16.1k | __@t3b=yellow* $0__
-text @t4 All $10,000 stays in __@t4b* AGI__ in every row
-```
-
-Gambling has a sharp 2026 trap. [g1] Winnings and losses [ti1] never net. [g2] All winnings enter gross income [g2b] in full on Schedule 1, [g3] even with [g3b] no {Form W-2G|Form W two G}. [g4] Losses go [g5] only on [g5b] Schedule A, [g6] and starting in 2026 only [g6b] 90% count, capped at winnings. [be] Suppose Leo wins $10,000 and loses $10,000 while itemizing. [s0] [s3] All $10,000 enters AGI. [s1] Schedule A allows 90%, or [s1b] $9,000. [s2] That leaves [s2b] $1,000 taxed, [ti2] though he broke even, as [s3b] 10% of losses disappear. [bg] What if Leo loses $15,000? [c3] Apply 90% to [c3b] the losses first: [c1] 90% of $15,000 is [c1b] $13,500. [c2] Then cap at winnings, [ti3] giving [c2b] $10,000. [c4] Excess losses [c4b] never carry forward. [sd] Now watch the standard deduction trap. [n1] If Leo has only $5,000 of other itemized deductions [n2] plus $9,000 of gambling losses, [n3] his total is [n3b] $14,000, [n4] below his [n4b] $16,100 standard deduction. Taking the standard deduction gives [ti4] zero benefit from his losses, [n5] while full winnings still lift [n5b] AGI. [tr] Compare [ti5] all three years: [t1] [t1b] $9,000 deducted at break-even, [t2] [t2b] $10,000 with big losses, [t3] and [t3b] zero when he doesn't itemize, [t4] while all $10,000 stays in [t4b] AGI.
-
-## Unemployment and Form 1099-G (unemp)
-
-```screen
-# Form 1099-G holds __@ti1 two different items__
-[left 54]
-doc Form 1099-G ;; Hal, 2026
-- (hl@f1b) @f1 Box 1: Unemployment | __@f1b* $6,000__
-- @f2 Box 2: State tax refund | $1,100
-- @f3 Box 4: Federal tax withheld | ((@f3b=black $600))
+big @q1 Did deducting it __@q1b* save her tax__ // last year?
+text @q2 She took the standard deduction: __@q2b* $0 is income__
+text @q3 That is __@q3b the tax benefit rule__
+--- @it
+# What if she had __@ti2 itemized__ last year?
+[left 50]
+table Last year |
+- @k1 What she itemized | __@k1b=black $16,800__
+- @k2 Without the $950 | __@k2b=black $15,850__
+- @k3 The standard deduction | __@k3b $16,100__
 [right]
-image envelope 1:1 w=420
---- @wh
-# Box 4 is __@ti2=yellow already inside__ Box 1
-stack @w0 max=6000 Box 1 unemployment: $6,000
-- @w1 gray 5400 __@w1b=black $5,400__ ;; Paid to Hal
-- @w2 green 600 __@w2b $600__ ;; Box 4: withheld
-text @w3 Box 4 is a __@w3b* payment credit__, not extra income
---- @dr
-# Hal took the __@ti3 standard deduction__ in 2025
-table Hal's 2026 Form 1099-G | Draft | Correct
-- @d1 Box 1: Unemployment (Schedule 1) | $6,000 | ((@d1b $6,000))
-- @d2 Box 2: State tax refund | 1,100 | __@d2b* 0__
-- @d3 Box 4: Federal tax withheld | 600 | __@d3b=yellow 0__
-- (total) @d4 Gross income from form | $7,700 | ((@d4b $6,000))
-```
-
-{Form 1099-G|Form ten ninety-nine G} reports [ti1] two different items on one slip. [f1] Box 1 is unemployment pay: [f1b] $6,000 for Nora's brother Hal, 100% taxable on Schedule 1. [f2] Box 2 is a $1,100 state refund, taxable only if last year's deduction lowered federal tax. [f3] Box 4 shows [f3b] $600 of federal tax withheld. [wh] Never add box 4 to income, because it's [ti2] already inside box 1. [w0] Of Hal's $6,000, [w1] [w1b] $5,400 reached his bank [w2] and [w2b] $600 went to the IRS. [w3] Box 4 is a [w3b] payment credit, never extra income. [dr] Hal took [ti3] the standard deduction in 2025, yet a draft added all three boxes for $7,700. [d1] Only box 1 belongs in income at [d1b] $6,000. [d2] Box 2 adds [d2b] zero, [d3] box 4 adds [d3b] zero, [d4] and true gross income is [d4b] $6,000.
-
-## State refunds and the tax benefit rule (refund)
-
-```screen
-# Did last year's deduction __@ti1 reduce tax__?
-stairs
-- @s1 Did she __@s1b itemize__ // last year? | @s1+1.5 No > $0 income
-- @s2 Did SALT stay __@s2b at or // under the cap__? | @s2+1.6 No > Cut excess first
-- @s3 (end) Tax the __@s3b* lesser__ of refund // or itemized excess
---- @nr
-# Nora's 2026 deduction beat standard by __@ti2 $900__
-table Nora's 2026 return (single, under SALT cap) | Amount
-- @n3a 2026 itemized deductions | $17,000
-- @n3b 2026 single standard deduction | (16,100)
-- (total) @n3c Extra tax benefit from itemizing | ((@n3d $900))
---- @nc
-# Only __@ti2b $900__ of her $1,400 refund is income
-columns h=370 $ bare lines=2
-- @n1 gray The 2027 refund // __@n1b=black $1,400__ | 1400
-- @n2 green Excess over standard // __@n2b $900__ | 900
-text @n4 Only __@n4b* $900__ is income; __@n4c $500 never saved tax__
+big @k4 Of the $950:
+list plain
+- @k4b __@k4b* $700__ saved her tax
+- @k5 __@k5b=yellow $250__ saved her nothing
+--- @sm
+# Income is __@ti3 the smaller one__
+table | Amount
+- @y1 What came back | $950
+- @y2 How far itemizing beat the standard deduction | ((@y2b $700))
+text @y3 The same goes for __@y3b other things that come back__:
+text @y4 You deducted a medical bill, and __@y5 then the insurance paid it__
 --- @cp
-# Compare __@ti3 three 2026 returns__
-table Single filer ($16,100 standard; $1,400 refund) | 2027 income
-- @c1 Took the standard deduction | __@c1b* $0__
-- @c2 Itemized $17,000 ($900 over standard) | __@c2b $900__
-- @c3 Itemized $22,000 ($5,900 over standard) | __@c3b $1,400__
---- @my
-# Maya paid __@ti5 over the SALT cap__ in 2026
-[left 38]
-image statehouse 1:1 w=460
-[right]
-list plain
-- @y1 Paid __@y1b $44,000__ in state and local taxes
-- @y2 2026 SALT cap allowed __@y2b $40,400__
-- @y3 __@y3b=yellow* $3,600__ was never deducted
---- @sl
-# Tax __@ti4=yellow over the SALT cap__ never helped
-eq @m1 $44,000 paid - $40,400 cap | @m1+0.6 = ((@m1b=black $3,600))
-stack @m2 max=5000 Maya's $5,000 state refund in 2027
-- @m3 gray 3600 __@m3b=black $3,600__ ;; Never deducted: $0 income
-- @m4 green 1400 __@m4b* $1,400__ ;; Reversed deduction: income
+# Was some of it __@ti4 over the cap__ for 2026?
+eq @c1 $42,000 paid - $40,400, the most you can deduct | @c1+1.5 = ((@c1b=black $1,600))
+stack @c2 max=3000 Then $3,000 comes back
+- @c3 gray 1600 __@c3b=black $1,600__ ;; Never deducted: not income
+- @c4 green 1400 __@c4b* $1,400__ ;; Income, at most
 ```
 
-Under the tax benefit rule, a state tax refund is income only to the extent last year's deduction [ti1] reduced federal tax. [s1] First, did she [s1b] itemize last year? If not, zero income. [s2] Second, did state and local taxes, or SALT, stay [s2b] at or under the cap? If not, remove the undeducted excess first. [s3] Third, include the [s3b] lesser of the remaining refund or how much itemized deductions beat the standard deduction. [nr] Nora gets a $1,400 refund in 2027 after staying below the SALT cap in 2026. [n3a] Her $17,000 itemized deductions [n3b] minus the $16,100 standard deduction [n3c] gave a [ti2] [n3d] $900 benefit. [nc] Compare [n1] her [n1b] $1,400 refund [n2] with that [n2b] $900 excess. [n4] Only [ti2b] [n4b] $900 is income, because [n4c] $500 never lowered her 2026 taxable income. [cp] Compare [ti3] three returns for that $1,400 refund: [c1] standard deduction gives [c1b] zero, [c2] $17,000 itemized gives [c2b] $900, [c3] and $22,000 itemized taxes all [c3b] $1,400. [my] Now watch Maya, who paid [ti5] over the SALT cap in 2026. [y1] She paid [y1b] $44,000, [y2] deducted the [y2b] $40,400 cap, [y3] so [y3b] $3,600 was never deducted. [sl] Tax [ti4] over the SALT cap never helped. [m1] Subtract [m1b] $3,600 first. [m2] Out of her $5,000 refund in 2027, [m3] the first [m3b] $3,600 isn't income, [m4] leaving [m4b] $1,400 taxable.
+So is [ti1] the $950 income? [q1] Ask whether deducting that state tax [q1b] saved her anything last year. [q2] Greer took the standard deduction. She never deducted it, so [q2b] none of it is income. [q3] That's called [q3b] the tax benefit rule. [it] Now say that she'd [ti2] itemized. [k1] She deducted [k1b] $16,800. [k2] If you take out the $950, that's only [k2b] $15,850. [k3] But then she'd have taken the standard deduction instead, and that was [k3b] $16,100. [k4] So of the $950, only [k4b] $700 saved her any tax. [k5] The other [k5b] $250 didn't. [sm] So compare two numbers, and [ti3] take the smaller one. [y1] $950 came back, [y2] but itemizing was only [y2b] $700 better, so $700 is income. [y3] The rule works for [y3b] other things, too. [y4] Say that you deducted a medical bill, [y5] and a year later, the insurance pays you back. [cp] One more step. For 2026, most people can deduct [ti4] no more than $40,400 of state and local tax. [c1] Say that you paid $42,000. Then [c1b] $1,600 was never deducted. [c2] Next year, $3,000 comes back. [c3] The first [c3b] $1,600 isn't income, because it never helped you. [c4] At most, [c4b] $1,400 is.
 
-## Where every item lands (forms)
+## Greer's whole year (year)
 
 ```screen
-# Three places on __@ti1 Form 1040__
-svg h=480
-<icon name="home" x="80" y="96" size="56" class="green" data-at="p1" />
-<arrow x="150" y="64" width="1360" size="34" class="green" data-at="p1" text="Schedule E ;; Gross rent, then rental expenses" />
-<icon name="file-plus-2" x="80" y="246" size="56" data-at="p2" />
-<arrow x="150" y="214" width="1360" size="34" class="gray" data-at="p2" text="Schedule 1 ;; Prizes, gambling wins, unemployment, refunds" />
-<icon name="list-checks" x="80" y="396" size="56" data-at="p3" />
-<arrow x="150" y="364" width="1360" size="34" class="gray" data-at="p3" text="Schedule A ;; 90% of gambling losses (itemizers only)" />
---- @yr
-# Put Nora's __@ti2 gross income__ together
-table Item in 2026 | Where it lands | Gross income
-- @y1 Rental house (advance + kept + tax) | Schedule E | ((@y1b $27,200))
-- @y2 Employer grocery gift card | __@y2b Form W-2__ | __@y2c 75__
-- @y3 Gambling winnings in full | __@y3b Schedule 1__ | ((@y3c=black 6,000))
-- @y4 Unemployment (Form 1099-G, box 1) | Schedule 1 | __@y4b 4,000__
-- @y5 Taxable state refund | Schedule 1 | __@y5b 900__
-- (total) @y6 Total gross income from these | | ((@y6b $38,175))
---- @yd
-# Separate what __@ti2b stays out or deducts__
-table Item not netted above | Treatment on the return
-- @v1 Property tax ($800) and repair ($1,000) | __@v1b* Schedule E__ rental expenses
-- @v2 90% of $5,000 gambling losses | __@v2b* Schedule A__ ($4,500 if itemizing)
-- @v3 $350 service watch and $3,000 deposit | __@v3b $0__ gross income
---- @tr
-# Two netting errors that __@ti3=yellow ruin AGI__
-table Wrong shortcut | Why it breaks the return
-- @r1 Netting gambling losses // on Schedule 1 | Understates AGI and lets non-itemizers // __@r1b=yellow* deduct barred losses__
-- @r2 Skipping tenant-paid tax // or a kept deposit | Understates gross rent and __@r2b* hides // Schedule E expenses__
+# What goes in __@ti1 Greer's gross income__?
+table Greer, 2026 | Where it goes | Income
+- @a1 Unemployment pay | Schedule 1 | $5,200
+- @a2 A bicycle that she won | Schedule 1 | 900
+- @a3 She won $2,000 at cards, and lost $3,000 | Schedule 1 | __@a3b=yellow 2,000__
+- @a4 She rents out her garage, $200 a month | Schedule E | 2,400
+- @a5 January's rent, paid in December | Schedule E | __@a5b 200__
+- (total) @a6 Her gross income from these | | ((@a6b $10,700))
+--- @ou
+# And what __@ti2 stays out__?
+table | Why
+- @o1 $950 from her state | __@o1b She never deducted it__
+- @o2 The $520 in box 4 | __@o2b Already counted__
+- @o3 A $300 deposit on the garage | __@o3b She has to give it back__
+- @o4 The $3,000 that she lost | __@o4b She doesn't itemize__
 ```
 
-Put all five items onto [ti1] {Form 1040|Form ten forty}. [p1] Gross rent goes on Schedule E, where rental expenses come off next. [p2] Prizes, full gambling winnings, unemployment, and taxable state refunds land on Schedule 1. [p3] Ninety percent of gambling losses go only on Schedule A, up to winnings, for itemizers only. [yr] Watch Nora's [ti2] gross income come together. [y1] Her rental house adds [y1b] $27,200 of gross rent on Schedule E. [y2] Her employer gift card goes on [y2b] Form W-2 for [y2c] $75. [y3] Her gambling winnings go on [y3b] Schedule 1 in full at [y3c] $6,000. [y4] Unemployment adds [y4b] $4,000, [y5] and her taxable state refund adds [y5b] $900. [y6] Together, these add [y6b] $38,175 to gross income. [yd] Keep separate what [ti2b] stays out or deducts elsewhere. [v1] Her $800 property tax and $1,000 repair deduct as [v1b] Schedule E expenses. [v2] Ninety percent of her $5,000 gambling losses go to [v2b] Schedule A as $4,500 only if she itemizes. [v3] And her $350 length-of-service watch and $3,000 refundable deposit add [v3b] zero. [tr] Avoid [ti3] two shortcuts that ruin AGI. [r1] Netting gambling losses on Schedule 1 understates AGI and lets non-itemizers [r1b] deduct barred losses. [r2] Skipping tenant-paid tax or a kept deposit understates gross rent and [r2b] hides Schedule E expenses.
+Let's put [ti1] Greer's whole year together. [a1] Her unemployment pay is $5,200. [a2] She won a bicycle at a street fair, worth $900. [a3] She won $2,000 at cards, and lost $3,000 over the same year. That's still [a3b] $2,000 of income. [a4] She rents out her garage for $200 a month, which makes $2,400. [a5] And in December, she got [a5b] $200 for January. [a6] That's [a6b] $10,700. Now look at what [ou] [ti2] stays out. [o1] The $950 from her state, because [o1b] she never deducted it. [o2] The $520 in box 4, because it's [o2b] already counted. [o3] The $300 deposit, because [o3b] she has to give it back. [o4] And she gets nothing for what she lost at cards, because [o4b] she doesn't itemize.
 
 ## Six things to keep (recap)
 
 ```screen
-# Five kinds of income, __@ti1 six sharp rules__
+# Income that isn't pay
 recap
-- @r1 :key-round: Rent and deposits | Advance rent __@k1* taxed now__; deposits when kept
-- @r2 :trophy: Prizes and gifts | FMV is income; __@k2=yellow* gift cards are wages__
-- @r3 :award: Achievement awards | Tangible only: __@k3* $400__ or $1,600 cap
-- @r4 :dices: Gambling (2026+) | Full wins Sched 1; __@k4=yellow* 90% losses__ Sched A
-- @r5 :mail: Unemployment | Box 1 __@k5* 100% taxable__; box 4 inside it
-- @r6 :undo-2: State tax refund | Tax benefit: __@k6* cut SALT excess__, take lesser
+- @r1 :house: Rent | Early rent counts now, and a deposit __@k1* when you keep it__
+- @r2 :trophy: A prize | __@k2* What it is worth__
+- @r3 :arrow-right-left: A trade | What you got counts, __@k3* without a form__
+- @r4 :dices: Gambling | All that you won. Losses, __@k4=yellow* only if you itemize__
+- @r5 :briefcase: Unemployment pay | __@k5* All of it__
+- @r6 :undo-2: State tax back | Only __@k6* as far as it helped__
 ```
 
-Keep these [ti1] six rules ready. [r1] Advance rent is [k1] taxed when received, tenant-paid bills are rent, and deposits count only when kept. [r2] Prizes are taxed at fair market value, and employer [k2] gift cards are always wages. [r3] Employee achievement awards must be tangible property, capped at [k3] $400 or $1,600. [r4] Gambling winnings enter Schedule 1 in full, while [k4] 90% of losses are itemized on Schedule A up to winnings. [r5] Unemployment in box 1 is [k5] 100% taxable, and box 4 is already inside it. [r6] And a state tax refund is taxed only as far as it helped last year, after you [k6] cut SALT excess above the cap.
+Here's what to keep. [r1] Early rent counts when you get it, and a deposit counts [k1] when you keep it. [r2] A prize counts at [k2] what it's worth. [r3] So does what you get in a trade, [k3] even without a form. [r4] For gambling, count everything that you won. Losses only help [k4] if you itemize. [r5] Unemployment pay is income, [k5] all of it. [r6] And state tax that comes back is income only [k6] as far as deducting it helped you.
 
 ## Where to go next (outro)
 
-[links] Report gross income in full first, then let each schedule handle its own deductions. [next] In the next video, we'll look at adjustments, from gross income to AGI, to see which deductions come off first even without itemizing. [date] Work the numbers along with us.
+[links] So put the whole amount in first, and then look for what comes off. [next] That's the next video. It goes from gross income to adjusted gross income, with the deductions that you can take even if you don't itemize. [date] A short walk would do you good first.

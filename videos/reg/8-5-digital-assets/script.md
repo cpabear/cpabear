@@ -14,7 +14,7 @@ links: Gross Income: the chapter, practice questions, and a simulation
 # What counts as __@ti1 a digital asset__?
 cards h=220
 - @a ![digital-coin] A coin ;; Such as bitcoin
-- @b ![coins] A stablecoin ;; Often tied // to the dollar
+- @b ![cash] A stablecoin ;; Often tied // to the dollar
 - @c ![digital-art] An NFT ;; A token for // one certain thing
 text @key For tax, all three are __@key2* property, not money__
 --- @pz
@@ -28,15 +28,15 @@ list plain
 - @p2 Under today's rule, // that is __@p2b* a sale of the coins__
 small Bitcoin Forum post, May 22, 2010
 --- @ho
-# So paying with coins has __@ti3 a gain or a loss__
+# So there is __@ti3 a gain or a loss__
 cards h=230
 - @h1 ![two-pizzas] What the pizzas // were worth
 - @h2 ![digital-coin] Less what // the coins cost
-text @h3 What is left is __@h3b* a gain, or a loss__
-small @h4 The IRS first called it property in 2014
+- @h3 ![receipts] Is __@h3b* the gain, // or the loss__
+text @h4 The IRS, in 2014: property, and __@h4b still the rule__
 ```
 
-This video's about [ti1] digital assets. [a] That could be a coin, such as bitcoin. [b] It could be a stablecoin, which is often tied to the dollar. [c] Or it could be an {NFT|N F T}, a token that stands for one certain thing, such as a picture. [key] For tax, they're all the same kind of thing. [key2] They're property, not money. That sounds small, but look at what it does. [pz] In May 2010, somebody offered [ti2] 10,000 bitcoins for a couple of pizzas. [p0] A few days later came this post. [p1] The person had [p1b] traded 10,000 bitcoins for pizza. [p2] Under today's rule, that isn't only lunch. [p2b] It's a sale of the coins. [ho] So it has [ti3] a gain or a loss. [h1] You'd take what the pizzas were worth, [h2] and subtract what the coins cost. [h3] What's left is [h3b] the gain, or the loss. [h4] The IRS first called it property in 2014. [title] In this video, we'll follow one set of coins. Somebody is [paid] paid with them, [quiet] holds them, and [stake] earns one more. Then we'll [swap] swap some, [spend] spend some, and [which] sell some. We'll sell [loss] at a loss, too, and see [report] what goes on the return. At the end, we'll add up [year] the whole year.
+This video's about [ti1] digital assets. [a] That could be a coin, such as bitcoin. [b] It could be a stablecoin, which is often tied to the dollar. [c] Or it could be an {NFT|N F T}, a token that stands for one certain thing, such as a picture. [key] For tax, they're all the same kind of thing. [key2] They're property, not money. That sounds small, but look at what it does. [pz] In May 2010, somebody offered [ti2] 10,000 bitcoins for a couple of pizzas. [p0] A few days later came this post. [p1] The person had [p1b] traded 10,000 bitcoins for pizza. [p2] Under today's rule, that isn't only lunch. [p2b] It's a sale of the coins. [ho] So it has [ti3] a gain or a loss. [h1] You'd take what the pizzas were worth, [h2] and subtract what the coins cost. [h3] What's left is [h3b] the gain, or the loss. [h4] The IRS first called it property in 2014, in a notice about virtual currency, and [h4b] that's still the rule. [title] In this video, we'll follow one set of coins. Somebody is [paid] paid with them, [quiet] holds them, and [stake] earns one more. Then we'll [swap] swap some, [spend] spend some, and [which] sell some. We'll sell [loss] at a loss, too, and see [report] what goes on the return. At the end, we'll add up [year] the whole year.
 
 ## Paid in coins (paid)
 
@@ -83,11 +83,11 @@ cards h=220
 --- @by
 # In May 2025, she buys __@ti3 10 more__
 eq @y1 10 × $200 | @y2 + $50 fee | @y3 = ((@y3b $2,050))
-text @y4 The fee __@y4b* is a part of the basis__, so it is $205 a coin
+text @y4 The fee __@y4b* is a part of the basis__, so it is __@y4c $205 a coin__
 text @y5 These sit in an account __@y5b at a broker__, not in her own wallet
 ```
 
-Then she leaves those 20 coins alone for a year. [ln] By February 2026, a coin's gone from $150 to [pr] $300. It has doubled, and [ti1] nothing's taxed. [hd] She's only holding them, so there's [hd2] no gain yet. [th] In fact, there are three things that [ti2] aren't taxed. [c1] One is holding them. [c2] Another is moving them from [c2b] one of her own wallets to another. [c3] And the third is buying more [c3b] with dollars. [by] She does that in May 2025, when [ti3] she buys 10 more. [y1] They're $200 each, [y2] and there's a $50 fee, [y3] so she pays [y3b] $2,050. [y4] The fee [y4b] goes into her basis, and that makes it $205 a coin. [y5] Remember where these are. They're in an account [y5b] at a broker, and the first 20 are in her own wallet.
+Then she leaves those 20 coins alone for a year. [ln] By February 2026, a coin's gone from $150 to [pr] $300. It has doubled, and [ti1] nothing's taxed. [hd] She's only holding them, so there's [hd2] no gain yet. [th] In fact, there are three things that [ti2] aren't taxed. [c1] One is holding them. [c2] Another is moving them from [c2b] one of her own wallets to another. [c3] And the third is buying more [c3b] with dollars. [by] She does that in May 2025, when [ti3] she buys 10 more. [y1] They're $200 each, [y2] and there's a $50 fee, [y3] so she pays [y3b] $2,050. [y4] The fee [y4b] goes into her basis, and that makes it [y4c] $205 a coin. [y5] Remember where these are. They're in an account [y5b] at a broker, and the first 20 are in her own wallet.
 
 ## A coin for holding coins (stake)
 
@@ -107,10 +107,12 @@ table Where they came from | Income?
 - @n1 Staking: she locks up coins to help run the network | __@n1b Yes__
 - @n2 Mining: a computer does the work | __@n2b Yes__
 - @n3 A hard-fork airdrop, after a coin splits | __@n3b Yes__
-text @n4 Value when she __@n4b* gains control__ becomes basis; holding starts next day
+list plain
+- @n4 Her basis: what they are worth when she __@n4b* gains control__
+- @n5 Her holding period starts __@n5b the next day__
 ```
 
-In February 2026, [ti1] one more coin shows up in her wallet. [s0] It's a reward for [s0b] staking. She locked up her coins to help run the network, and the network paid her. [s1] It's worth $300 on the day that she can use it. [s2] So she has [s2b] ordinary income of [s2c] $300, [s3] and [s3b] its basis is $300, too. [nw] It works that way whenever [ti2] new coins come from the network. [n1] For staking, [n1b] it's income. [n2] For mining, [n2b] it's income. [n3] And if a hard fork splits a coin in two and she gets an airdrop of the new one, [n3b] that's ordinary income as well. [n4] Each time, use the value on the day she [n4b] gains control, and her holding period starts the next day.
+In February 2026, [ti1] one more coin shows up in her wallet. [s0] It's a reward for [s0b] staking. She locked up her coins to help run the network, and the network paid her. [s1] It's worth $300 on the day that she can use it. [s2] So she has [s2b] ordinary income of [s2c] $300, [s3] and [s3b] its basis is $300, too. [nw] It works that way whenever [ti2] new coins come from the network. [n1] For staking, [n1b] it's income. [n2] For mining, [n2b] it's income. [n3] And if a hard fork splits a coin in two and she gets an airdrop of the new one, [n3b] that's income as well. [n4] Each time, her income and her basis are what the coins are worth on the day when she [n4b] gains control of them. [n5] And her holding period starts [n5b] the next day.
 
 ## A swap is a sale (swap)
 
@@ -169,13 +171,12 @@ In June, she pays for [ti1] a telescope with 4 more of the first 20. This is the
 
 ```screen
 # In October, she sells __@ti1 10 coins for $4,200__
-[left 46]
-image digital-asset-wallets 3:2 w=580
-[right]
-list plain
-- @r1 Her own wallet: // __@r1b 8 paid coins__ and 1 reward
-- @r2 Her broker account: // __@r2b 20 coins__ she bought
-- @r5 Look only in __@r5b* the wallet or // account__ she sells from
+buckets h=200
+- @r1 ![wallet] Her own wallet
+  - @r1 __@r1b 9 coins__, with the reward
+- @r2 ![office] Her account at the broker
+  - @r2 __@r2b 20 coins__ that she bought
+text @r5 She sells from the account, so __@r5b* look only there__
 --- @lot
 # The account holds __@ti3 two sets__
 table When she bought them | Coins | Each | In all
@@ -183,19 +184,26 @@ table When she bought them | Coins | Each | In all
 - @r4 July 2026 | 10 | __@r4b $380__ | $3,800
 --- @ff
 # It is __@ti2 first in, first out__
-columns h=350 $ bare lines=2
-- @f1 green May: long-term gain // __@f1b $2,150__ | 2150
-- @f2 gray July: short-term gain // __@f2b $400__ | 400
+stack max=4200 The 10 coins from May, sold for $4,200
+- @f1 gray 2050 __@f1a=black $2,050__ ;; Basis
+- @f1b-0.2 green 2150 __@f1b $2,150__ ;; Gain, long-term
+stack max=4200 The 10 coins from July, if she picks them
+- @f2 gray 3800 $3,800 ;; Basis
+- @f2b-0.2 green 400 __@f2b $400__ ;; Short-term
 text @f3 She can pick, if she __@f3b* names the coins by the time she sells__
 --- @gi
 # What if coins are __@ti4 gifted or inherited__?
-table How she got them | Basis | Holding period
-- @gi1 Gift | __@gi1b* Carryover__ (or lower value for loss) | __@gi1c Tacks__ with donor's basis
-- @gi2 Inheritance | __@gi2b* Value at death__ (step-up or down) | __@gi2c* Always long-term__
-text @gi3 Same basis and holding rules as __@gi3b stock__
+buckets h=190
+- @gi1 ![gift] A gift
+  - @gi1b She takes over __@gi1c* the giver's basis__
+  - @gi1d For a loss: that day's value, if lower
+- @gi2 ![will] An inheritance
+  - @gi2b Basis: __@gi2c* the value at the death__
+  - @gi2d It is __@gi2e* always long-term__
+text @gi3 These are __@gi3b the same rules as for stock__
 ```
 
-In October, she sells [ti1] 10 coins for $4,200. But which ones? They don't all have the same basis. [r1] There are [r1b] 9 in her own wallet, with the one from staking, [r2] and [r2b] 20 in her account at the broker. [r5] She sells from the account, so look only in [r5b] the account. The wallet doesn't count. [lot] The account has [ti3] two sets. [r3] She bought 10 in May 2025, [r3b] at $205, [r4] and 10 more in July 2026, [r4b] at $380. [ff] So which 10 did she sell? Unless she says, it's [ti2] first in, first out. [f1] So it's the May coins, with a basis of $2,050. Her gain is [f1b] $2,150, and it's long-term. [f2] What if she'd picked the July coins? Then it's only [f2b] $400, but it's short-term. [f3] She's allowed to pick, as long as she [f3b] names the coins by the time she sells. Zoe didn't, so it's first in, first out. [gi] And what if coins are [ti4] gifted or inherited? [gi3] They follow the same rules as [gi3b] stock. [gi1] A gift takes the donor's [gi1b] carryover basis, with the dual-basis rule if fair market value dropped below basis, and the donor's holding period [gi1c] tacks on when carryover basis applies. [gi2] Inherited crypto steps up or down to [gi2b] fair market value at death, and it's [gi2c] always long-term.
+In October, she sells [ti1] 10 coins for $4,200. But which ones? They don't all have the same basis. [r1] There are [r1b] 9 in her own wallet, with the one from staking, [r2] and [r2b] 20 in her account at the broker. [r5] She sells from the account, so [r5b] look only there. The wallet doesn't count. [lot] The account has [ti3] two sets of coins. [r3] There are the 10 from May 2025, [r3b] at $205 each. [r4] And she bought 10 more in July 2026, [r4b] at $380 each. [ff] So which 10 did she sell? Unless she says, it's [ti2] first in, first out. [f1] So it's the 10 May coins, with a basis of [f1a] $2,050. Her gain is [f1b] $2,150, and it's long-term. [f2] What if she'd picked the July coins? Their basis is $3,800, so the gain's only [f2b] $400, but it's short-term. [f3] She's allowed to pick, as long as she [f3b] names the coins by the time she sells. Zoe didn't, so it's first in, first out. [gi] And what if coins are [ti4] gifted or inherited? [gi1] Say that somebody gives Zoe a few coins. [gi1b] She takes over [gi1c] the giver's basis, and how long they held the coins counts for her, too. [gi1d] But if the coins were worth less than that on the day of the gift, a loss starts from the lower value. [gi2] What if she inherits them? [gi2b] Then her basis is [gi2c] what they were worth at the death, [gi2d] and they're [gi2e] always long-term. [gi3] That's [gi3b] the same as it is for stock.
 
 ## Selling at a loss (loss)
 

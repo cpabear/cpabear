@@ -26,7 +26,7 @@ image soda-crate 1:1 w=480
 big @ko1 The __@ko1b 64th year__ in a row
 table One share, for a year |
 - @ko2 2025 | $2.04
-- @ko2+0.5 2026 | __@ko2b $2.12__
+- @ko2b 2026 | __@ko2b $2.12__
 - @ko3 1,000 shares in 2026 | ((@ko4 $2,120))
 small Coca-Cola, news release, February 19, 2026
 --- @tax
@@ -37,7 +37,7 @@ columns h=370 $ bare lines=2
 text @t3 It can come down to __@t3b* the day the shares were bought__
 ```
 
-Interest and dividends are both [ti1] money that your money earns. [len] Interest is what you get for [len2] lending it. [own] A dividend is what you get for [own2] owning a part of a company. [ko] Here's a real one. In 2026, [ti2] Coca-Cola raised its dividend [ko1] for the [ko1b] 64th year in a row, [ko2] to [ko2b] $2.12 a year for each share. [ko3] So somebody with 1,000 shares would get [ko4] $2,120. [tax] How much tax is that? It could be [ti3] one of two numbers. [t1] As ordinary income, at 24%, it's [t1b] $509. [t2] But a qualified dividend gets a lower rate, and at 15%, it's [t2b] $318. [t3] It's the same check, and the difference can come down to [t3b] the day they bought the shares. [title] In this video, we'll ask [who] who borrowed the money, [bond] buy a bond between two payments, and [days] count the days behind that lower rate. Then we'll see [paid] who paid the dividend, [kid] what happens to a child's savings, and [form] which lines of Form 1040 it all goes on.
+Interest and dividends are both [ti1] money that your money earns. [len] Interest is what you get for [len2] lending it. [own] A dividend is what you get for [own2] owning a part of a company. [ko] Here's a real one. In 2026, [ti2] Coca-Cola raised its dividend [ko1] for the [ko1b] 64th year in a row. [ko2] It went from $2.04 a year for each share to [ko2b] $2.12. [ko3] So somebody with 1,000 shares would get [ko4] $2,120. [tax] How much tax is that? It could be [ti3] one of two numbers. [t1] As ordinary income, at 24%, it's [t1b] $509. [t2] But a qualified dividend gets a lower rate, and at 15%, it's [t2b] $318. [t3] It's the same check, and the difference can come down to [t3b] the day they bought the shares. [title] In this video, we'll ask [who] who borrowed the money, [bond] buy a bond between two payments, and [days] count the days behind that lower rate. Then we'll see [paid] who paid the dividend, [kid] what happens to a child's savings, and [form] which lines of Form 1040 it all goes on.
 
 ## Who borrowed the money? (who)
 
@@ -60,6 +60,7 @@ cards h=220
 - @k2 ![government] The U.S. // Treasury ;; __@k2b Taxed__
 - @k3 ![new-bridge] A state, // or a city ;; __@k3b* Tax free__
 text @so Taxed so far: $1,200 + $600 = __@so2 $1,800__
+text @so3 Tax free: __@so3b* $500__
 --- @fs
 # A state return can go __@ti5 the other way__
 table Who borrowed it | Federal tax | State tax
@@ -82,11 +83,11 @@ buckets h=200
 - @m1 ![new-bridge] The city builds a bridge
   - @m1 Tax free
 - @m2 ![factory] It borrows __@m2b for a company__
-  - @m3 Still free of the regular tax
+  - @m2c __@m2d* A private activity bond__
   - @m4 __@m4b=yellow* It can count__ for the // alternative minimum tax (AMT)
 ```
 
-[pr] Priya's a nurse with some savings. In February, she gets six letters. Each one has a [fm] {Form 1099|Form ten ninety-nine}, which says what her money earned in 2026. [a] There's her bank, [b] the Treasury, [c] and a bond from her city. [d] There's a bond from Kodiak, [e] dividends on some shares, [f] and dividends from her credit union. It comes to [ti1] $6,000, but she won't be taxed on all of it. [brw] For interest, ask [ti2] who borrowed the money. [k1] If it's a bank or a company, it's [k1b] taxed. [k2] If it's the U.S. Treasury, it's [k2b] taxed, too. [k3] If it's a state or a city, it's [k3b] tax free. [so] So her bank and the Treasury make [so2] $1,800 that's taxed, and the $500 from her city isn't. [fs] Most states have an income tax, too, and there, it can go [ti5] the other way. [f1] A bank's interest is taxed by both. [f2] The Treasury's is taxed by the federal government, but [f2b] a state can't tax it. [f3] And a city's is [f3b] free of federal tax, but a state [f3c] often taxes it, if the city is in another state. [irs] But tax free doesn't mean it's [ti3] off the return. [i1] For 2023, about [i1b] 6.9 million returns reported this kind of interest, [i2] about [i2b] $66 billion. [i3] It isn't taxed, but people [i3b] still have to report it. [amt] And there's one kind to watch. [m1] If the city borrows to build a bridge, the interest is tax free. [m2] But sometimes, a city borrows money [m2b] for a private company. [m3] That's still free of the regular tax, [m4] but [m4b] it can count for [ti4] the AMT.
+[pr] Priya's a nurse with some savings. In February, she gets six letters. Each one has a [fm] {Form 1099|Form ten ninety-nine}, which says what her money earned in 2026. [a] There's her bank, [b] the Treasury, [c] and a bond from her city. [d] There's a bond from Kodiak, [e] dividends on some shares, [f] and dividends from her credit union. It comes to [ti1] $6,000, but she won't be taxed on all of it. [brw] For interest, ask [ti2] who borrowed the money. [k1] If it's a bank or a company, it's [k1b] taxed. [k2] If it's the U.S. Treasury, it's [k2b] taxed, too. [k3] If it's a state or a city, it's [k3b] tax free. [so] So her bank and the Treasury make [so2] $1,800 that's taxed. [so3] The [so3b] $500 from her city isn't. [fs] Most states have an income tax, too, and there, it can go [ti5] the other way. [f1] A bank's interest is taxed by both. [f2] The Treasury's is taxed by the federal government, but [f2b] a state can't tax it. [f3] And a city's is [f3b] free of federal tax, but a state [f3c] often taxes it, if the city is in another state. [irs] But tax free doesn't mean it's [ti3] off the return. [i1] For 2023, about [i1b] 6.9 million returns reported this kind of interest, [i2] about [i2b] $66 billion. [i3] It isn't taxed, but people [i3b] still have to report it. [amt] And there's one kind to watch. [m1] If the city borrows to build a bridge, the interest is tax free. [m2] But sometimes, a city borrows money [m2b] for a private company. [m2c] That's called [m2d] a private activity bond. Its interest is still free of the regular tax, [m4] but [m4b] it can count for the alternative minimum tax, [ti4] the AMT.
 
 ## A bond between two payments (bond)
 
@@ -103,14 +104,15 @@ table The Kodiak Corp. bond |
 --- @tl
 # The first two months were __@ti2 Dev's__
 timeline pad=0 0..12
-- @jan year gray 0..6 June: $1,200
-- @jan year gray 6..12 December: $1,200
+- @jan year gray 0..12 2026
+- @jan 6 w=300 June 30 ;; Pays $1,200
+- @jan 12 w=300 December 31 ;; Pays $1,200
 - @jan2 2 ^ w=260 __@mar1 March 1__ ;; Priya buys it
 - @jan span gray 0..2 Dev: $400
 - @mar span green 2..12 Priya: $2,000
-flow
-- @mar2 In June, Kodiak Corp. pays // __@mar3 whoever has the bond__
-- @fix So Priya pays Dev __@fix2* $400__ // on March 1
+list plain
+- @mar2 In June, Kodiak Corp. pays __@mar3 whoever has the bond__
+- @fix So Priya pays Dev __@fix2* $400__ on March 1
 --- @st
 # So $400 of it was __@ti3 her own money__
 stack max=2400 What Kodiak Corp. says it paid her: $2,400
@@ -162,20 +164,27 @@ list plain
 timeline pad=0 0..121
 - @ex 60 ^ w=520 __@ex2 The ex-dividend date__ ;; Too late to buy and still get it
 - @win span gray 0..121 121 days
-- @h2 span row=2 green 45..85 Polar Inc.
 list plain
 - @need She needs __@need2* more than 60 days__ of the 121
-- @h1 Grizzly Inc., for three years: __@h1b qualified__
-- @h4 Polar Inc., for 40 days: __@h4b=yellow* ordinary__
+- @h1 Grizzly Inc., for three years: __@h1b* qualified__
+--- @pol
+# She owned __@pol1 Polar Inc.__ for only 40 days
+timeline pad=0 0..121
+- @pol 60 ^ w=520 The ex-dividend date
+- @pol span gray 0..121 121 days
+- @h2 span row=2 green 45..85 Polar Inc.
+- @h2 45 w=340 Buys it ;; 15 days before
+- @h3 85 w=340 Sells it ;; 25 days after
+text @h4 15 + 25 = ((@h4a 40)) days, so it is __@h4b=yellow* ordinary__
 --- @hl
-# What if she __@ti4 waits__ to sell the Polar Inc. shares?
+# What if she __@ti4 waits__ to sell Polar Inc.?
 timeline pad=0 0..121
 - @hl 60 ^ w=520 The ex-dividend date
 - @hl span gray 0..121 121 days
 - @hl3 span row=2 green 45..106 61 days
 table Polar Inc.'s $300 | Days she owns it | The dividend
-- @hl2 Sold 25 days after the date | 40 | Ordinary
-- @hl3 Sold 46 days after the date | ((@hl4 61)) | __@hl5* Qualified__
+- @hl2 Sold 25 days after | ((@hl2b=black 40)) | Ordinary
+- @hl3 Sold 46 days after | ((@hl4 61)) | __@hl5* Qualified__
 --- @dif
 # What is that worth, __@ti3 on $800__?
 columns h=330 $ bare lines=2
@@ -184,7 +193,7 @@ columns h=330 $ bare lines=2
 text @d3 And on the Coca-Cola shares, // it was __@d3b $509 or $318__
 ```
 
-Next, the dividends. [gz] Priya got $800 from Grizzly, [po] and $300 from Polar. [o1] An ordinary dividend gets [o1b] the same rates as her wages. [o2] A [ti1] qualified one gets the lower rates, which are [o2b] 0%, 15%, or 20%. [cnt] To qualify, she has to own the shares [ti2] long enough. [ex] Find [ex2] the ex-dividend date. That's the first day when it's too late to buy the shares and still get the dividend. [win] Then start 60 days before it, and count 121 days. [need] She has to own the shares for [need2] more than 60 of those. [h1] She's had Grizzly for three years, so that's [h1b] qualified. [h2] But she bought Polar 15 days before the date, and sold it 25 days after. [h4] That's only 40 days, so it's [h4b] ordinary. [hl] What if she'd [ti4] waited, and sold the Polar shares a little later? [hl2] Selling 25 days after the date gave her only 40. [hl3] If she sells 46 days after it, that makes [hl4] 61 days, and the dividend is [hl5] qualified. [dif] What's that worth? Take [ti3] her $800. [d1] As ordinary income, at 24%, the tax would be [d1b] $192. [d2] As a qualified dividend, at 15%, it's [d2b] $120. [d3] And that's why the Coca-Cola dividend had [d3b] two answers. It depends on when the shares were bought, and when they're sold.
+Next, the dividends. [gz] Priya got $800 from Grizzly, [po] and $300 from Polar. [o1] An ordinary dividend gets [o1b] the same rates as her wages. [o2] A [ti1] qualified one gets the lower rates, which are [o2b] 0%, 15%, or 20%. [cnt] To qualify, she has to own the shares [ti2] long enough. [ex] Find [ex2] the ex-dividend date. That's the first day when it's too late to buy the shares and still get the dividend. [win] Then start 60 days before it, and count 121 days. [need] She has to own the shares for [need2] more than 60 of those. [h1] She's had Grizzly for three years, so that's [h1b] qualified. [pol] [pol1] Polar is different. She didn't keep those shares for long. [h2] She bought them 15 days before the date, [h3] and sold them 25 days after. [h4] Add the two, and that's only [h4a] 40 days, so it's [h4b] ordinary. [hl] What if she'd [ti4] waited, and sold the Polar shares a little later? [hl2] Selling 25 days after the date gave her only [hl2b] 40 days. That was too few. [hl3] But if she sells 46 days after it, she'll have owned them for [hl4] 61 days. That's more than 60, so the dividend is [hl5] qualified. [dif] What's that worth? Take [ti3] her $800. [d1] As ordinary income, at 24%, the tax would be [d1b] $192. [d2] As a qualified dividend, at 15%, it's [d2b] $120. [d3] And that's why the Coca-Cola dividend had [d3b] two answers. It depends on when the shares were bought, and when they're sold.
 
 ## Who paid the dividend? (paid)
 
@@ -207,9 +216,16 @@ list plain
 - @cu2 She has __@cu2b savings__ there, not shares
 - @cu3 The credit union __@cu3b borrowed her money__
 - @cu4 So it is __@cu4b* interest__
+--- @ot
+# A company or a fund can send __@ot0 other things__
+table What it is | How it is taxed
+- @o5 A reinvested dividend | __@o5b=yellow* Now__, like cash
+- @o6 A stock dividend | Usually __@o6b* not income__
+- @o7 A return of capital | It __@o7b* lowers your basis__
+- @o8 A capital gain distribution, // from a fund | __@o8b* Always long-term gain__
 ```
 
-For the low rate, the dividend also has to come from [ti1] the right company. [p1] A U.S. company is fine. [p2] A foreign company can be fine, too, for example, if its shares [p2b] trade in the U.S. [p3] But a credit union [p3b] never is. [cu] So what did [ti2] the credit union send Priya? [cu1] Her letter says dividends, $200. [cu2] But she only has [cu2b] savings there. She isn't an investor. [cu3] Ask our first question. Who [cu3b] borrowed her money? The credit union did. [cu4] So whatever it calls this, it's [cu4b] interest, at ordinary rates. It's the same for a cooperative bank, or a savings and loan.
+For the low rate, the dividend also has to come from [ti1] the right company. [p1] A U.S. company is fine. [p2] A foreign company can be fine, too, for example, if its shares [p2b] trade in the U.S. [p3] But a credit union [p3b] never is. [cu] So what did [ti2] the credit union send Priya? [cu1] Her letter says dividends, $200. [cu2] But she only has [cu2b] savings there. She isn't an investor. [cu3] Ask our first question. Who [cu3b] borrowed her money? The credit union did. [cu4] So whatever it calls this, it's [cu4b] interest, at ordinary rates. It's the same for a cooperative bank, or a savings and loan. [ot] Companies and funds can send [ot0] other things, too. [o5] You can have a dividend reinvested, which means that it buys you more shares. It's taxed [o5b] now, just like cash. [o6] A stock dividend gives every shareholder a few extra shares in place of cash. That's usually [o6b] not income. [o7] A return of capital is some of your own money, coming back. It isn't income. It [o7b] lowers your basis, and only what goes past your basis is a gain. [o8] And a mutual fund can pass on the gains from shares that it sold. That's called a capital gain distribution, and it's [o8b] always long-term, however long you've had the fund.
 
 ## A child with savings (kid)
 

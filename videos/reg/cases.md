@@ -1511,6 +1511,26 @@ Not looked for further: a case on research costs under Sections 174 and 174A. Th
 - Careful: the Census rule and the tax rule are two separate rules that happen to agree. Living at home does not make a 23-year-old a dependent: the other tests still apply.
 - Source: https://www.census.gov/newsroom/press-releases/2026/new-estimates-on-families-and-living-arrangements.html (opened, yes)
 
+## 8.10 Taking money out of retirement accounts
+
+### Two rollovers in one year (no logo)
+- What happened: In April 2008, a tax lawyer took $65,064 out of one IRA, and in June he took the same amount out of a second one. He repaid each. An IRS publication had read the limit as one rollover a year for each IRA. In 2014, the Tax Court read the law as one rollover a year for each taxpayer, so the June money could not be rolled over.
+- What it shows: the limit of one IRA rollover in 12 months counts all of a person's IRAs together.
+- Figures: $65,064, twice.
+- For the slide's source line: Bobrow v. Commissioner, U.S. Tax Court, 2014
+- Careful: say "a tax lawyer", and leave the name to the source line. The limit does not cover money that goes straight from one custodian to another. The IRS applied the new reading only to distributions from January 1, 2015 (Announcement 2014-15).
+- Source: https://www.journalofaccountancy.com/issues/2014/may/rollover-contribution-ira/ and https://www.irs.gov/pub/irs-drop/a-14-15.pdf (opened, yes)
+
+## 8.11 Rent, prizes, and other income
+
+### Oprah gives everyone a car (no logo)
+- What happened: In September 2004, Oprah Winfrey gave a new car to each of the 276 people in her studio audience. A prize is income at its fair market value, so each of them owed income tax on the car.
+- What it shows: a prize that is not money still brings a tax bill that has to be paid in money.
+- Figures: 276 cars, worth $28,500 each; about $6,000 of income tax for most of the winners.
+- For the slide's source line: HISTORY, "Oprah gives away nearly 300 new cars"
+- Careful: the tax is what the source reports, so say "about".
+- Source: https://www.history.com/this-day-in-history/september-13/oprah-gives-away-nearly-300-new-cars (opened, yes)
+
 ## 9.1 Adjustments: from gross income to AGI
 
 ### Who uses the line above AGI (official figure, no logo)

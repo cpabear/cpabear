@@ -9,6 +9,8 @@ description: "What counts in gross income: wages, fringe benefits, interest, ret
 
 Gross income is where every individual return begins. The Internal Revenue Code defines it as "all income from whatever source derived," so the working rule is simple: an increase in wealth is taxable unless a specific provision excludes it. That is why the exam's gross income questions are mostly about the exceptions.
 
+In 1955, the Supreme Court put the rule in words that are still quoted, in [*Commissioner v. Glenshaw Glass Co.*](https://www.law.cornell.edu/supremecourt/text/348/426). Two companies had collected punitive damages from others that had wronged them, and they said that the money was not income. The Court held that it was. It called the payments "undeniable accessions to wealth, clearly realized, and over which the taxpayers have complete dominion." In plain English, the companies were better off, the gain was real and not only on paper, and the money was theirs to use.
+
 This chapter starts with who must file, then works through the inclusions the exam tests most, the rules for capital gains (including digital assets), the major exclusions, the doctrines that decide whose income it is and when, and the final return in the year of death. It reflects the One Big Beautiful Bill Act (OBBBA, signed July 4, 2025), whose provisions with effective dates through 2026 have been eligible for REG testing since July 1, 2026. Filing status and the dependency tests are covered in the next chapter, [Filing Status and Dependency](./filing-status.md). [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return and its source documents.
 
 ---
@@ -113,6 +115,8 @@ A fringe benefit is taxable compensation unless a specific provision excludes it
 
 OBBBA also permanently ended two exclusions. Bicycle commuting reimbursements are now taxable, and so are moving expense reimbursements, except for members of the Armed Forces and certain intelligence-community employees.
 
+A **working condition fringe** is something that the employee could have deducted as a cost of doing the job, if he or she had paid for it: a laptop for work, a trade journal, or a flight to see a client. It is excluded however much it costs, but only for the business part. When an employee also drives a company car on weekends, the value of the personal use is wages. Discounts and no-additional-cost services are covered below, and de minimis fringes under [Gifts and Awards From an Employer](#gifts-and-awards-from-an-employer).
+
 <MultipleChoice id="MCQ-REG-00389">
 
 In 2026, Polar Co. pays its sales manager, Iris, a salary of \$95,000. Polar also provides the following benefits:
@@ -193,6 +197,12 @@ small 100 units × $0.23 × 12 months = $276, less the $60 that Mara pays = $216
 
 An employee discount is excluded only up to a limit that reflects what the employer gives up. For **merchandise**, the excluded discount cannot exceed the employer's **gross profit percentage** times the price charged to customers, so the employer may sell to employees at its cost but not below it. For **services**, the limit is **20%** of the price charged to customers. Any discount above the limit is taxable wages. The exclusion applies only to property or services the employer offers to customers in the line of business in which the employee works, and never to real estate or to investment property such as stock or gold coins.
 
+<RealExample logos="walmart" title="Ten percent off groceries, well under the limit">
+
+In August 2025, Walmart widened its 10% employee discount to nearly all groceries, so that it covers 95% of regularly priced items, [NBC News reported](https://www.nbcnews.com/business/consumer/walmart-gives-employees-grocery-discount-rcna224800). Walmart's gross profit was about 24% of its net sales in the year that ended January 31, 2026, according to its [annual report](https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000091/0000104169-26-000091.pdf). The test uses the gross profit percentage of the line of business in which the employee works, not of the whole company, but 10% is well under 24%. So what an employee saves on groceries should be tax free.
+
+</RealExample>
+
 <Picture name="empty-seat" />
 
 A **no-additional-cost service** is a separate exclusion with no dollar limit: a service the employer sells to customers in the employee's line of business that costs the employer nothing substantial to provide to the employee, such as a standby airline seat or a hotel room that would otherwise sit empty.
@@ -255,7 +265,9 @@ A **guaranteed payment** is a partnership's payment to a partner for services or
 
 ### Interest {/* #interest */}
 
-Interest on bank accounts, certificates of deposit, corporate bonds, and U.S. Treasury obligations is taxable. Interest on **state and local (municipal) bonds** is excluded from federal gross income, although interest on private activity bonds can be an AMT preference. Treasury interest runs the other way at the state level: it is taxable federally but exempt from state income tax.
+Interest on bank accounts, certificates of deposit, corporate bonds, and U.S. Treasury obligations is taxable. Interest on **state and local (municipal) bonds** is excluded from federal gross income, although interest on private activity bonds (which a government issues to pay for a project that a private business mostly uses) can be an AMT preference. Treasury interest runs the other way at the state level: it is taxable federally but exempt from state income tax.
+
+Excluded does not mean left off the return. Tax-exempt interest is reported on a line of its own, because other rules count it, such as the one that decides how much of a person's Social Security benefits is taxable. About 6.9 million returns for 2023 showed some, \$66 billion in all, according to the [IRS](https://www.irs.gov/pub/irs-pdf/p4801.pdf).
 
 <MultipleChoice id="MCQ-REG-00392">
 
@@ -334,6 +346,15 @@ In February 2026, Coca-Cola's board raised its quarterly cash dividend for the 6
 
 </RealExample>
 
+Not everything that a company sends its shareholders is a cash dividend:
+
+- **Reinvested dividends** are income, just as if the shareholder had received the cash and bought more shares with it. The amount reinvested is the basis of the new shares.
+- A **stock dividend**, which gives every shareholder more shares of the same stock, is generally not income. The basis of the old shares is spread over the old and the new ones. If any shareholder could have taken cash instead, the new shares are income at their fair market value.
+- A **return of capital** (a nondividend distribution, in box 3 of Form 1099-DIV) is a payment beyond the company's earnings and profits. It lowers the shareholder's basis first, and whatever is left once the basis reaches zero is a capital gain.
+- A **capital gain distribution** (box 2a) usually comes from a mutual fund. It is a long-term capital gain, however long the shareholder has owned the fund.
+
+> **Example:** Ines owns 100 shares of Grizzly Inc., which cost her \$2,200, and receives 10 more as a stock dividend. She has no income. Her \$2,200 of basis is now spread over 110 shares, so each has a basis of \$20 instead of \$22.
+
 <MultipleChoice id="MCQ-REG-00394">
 
 In 2026, Rosa receives the following amounts:
@@ -376,6 +397,8 @@ fork
 Rental income is included in gross income and reduced by rental expenses such as mortgage interest, property taxes, insurance, repairs, and depreciation. A net rental loss is generally passive.
 
 Gross rental income includes more than the monthly checks. **Advance rent** is income in the year received, whatever period it covers and whatever the landlord's accounting method. A **security deposit** the landlord must return is not income when received; any part the landlord keeps because the tenant broke the lease or damaged the property is income in the year it is kept. An expense the tenant pays on the landlord's behalf, such as a property tax bill deducted from the rent, is rent (and the landlord may deduct the expense as if he or she had paid it).
+
+Most landlords report rent from real estate on **Schedule E**, and it bears no self-employment tax. A landlord who also provides **substantial services** for the tenant's convenience, as a hotel does with daily cleaning or meals, is running a business. That income goes on **Schedule C** and bears self-employment tax. Heat, light, and trash collection are not services of that kind.
 
 > **Example:** Kodiak Inc.'s sole shareholder owns a duplex that produces \$18,000 of rent and \$22,000 of deductible expenses, a \$4,000 loss. Because the owner actively participates and has modified AGI under \$100,000, the loss can offset nonpassive income under the \$25,000 rental allowance described in [Loss Limitations](./loss-limitations.md).
 
@@ -437,7 +460,9 @@ An MFS filer who lived with his or her spouse at any time during the year has a 
 
 <Picture name="reg/8.3/vera" />
 
-The base amounts catch far more people than they used to, because Congress never tied them to inflation. Social Security benefits were exempt from income tax until 1984, when a 1983 law began to tax up to half of them above \$25,000 of income for a single person and \$32,000 for a couple. The commission that proposed taxing benefits expected its plan to reach about 10% of the people who receive them. By 2019, about half paid some tax on them, according to a [report to Congress](https://www.congress.gov/crs_external_products/RL/PDF/RL32552/RL32552.42.pdf).
+For decades, benefits were not taxed at all. The first monthly retirement check, for \$22.54, went to Ida May Fuller of Ludlow, Vermont, on January 31, 1940, according to the [Social Security Administration](https://www.govinfo.gov/content/pkg/GOVPUB-SSA1-PURL-LPS5800/pdf/GOVPUB-SSA1-PURL-LPS5800.pdf). Benefits stayed exempt from income tax until 1984, when a 1983 law began to tax up to half of them above \$25,000 of income for a single person and \$32,000 for a couple.
+
+Those base amounts catch far more people than they used to, because Congress never tied them to inflation. The commission that proposed taxing benefits expected its plan to reach about 10% of the people who receive them. By 2019, about half paid some tax on them, according to a [report to Congress](https://www.congress.gov/crs_external_products/RL/PDF/RL32552/RL32552.42.pdf).
 
 **Computing the taxable amount.** Between the two base amounts, the taxable portion is the **lesser** of 50% of the benefits or 50% of provisional income above the first base amount. Above the second base amount, it is the lesser of 85% of the benefits or the sum of two pieces: 85% of provisional income above the second base amount, plus the smaller of 50% of the benefits or \$4,500 (\$6,000 MFJ). The worksheet in the Form 1040 instructions follows the same steps.
 
@@ -629,6 +654,8 @@ A distribution before age 59½ from a traditional IRA or an employer plan such a
 
 > **Example:** Wren, 50, takes \$12,000 from her traditional IRA and \$8,000 from her 401(k) to pay her son's college tuition. Both amounts are ordinary income. The IRA withdrawal escapes the 10% tax under the education exception, but the 401(k) withdrawal does not, so her additional tax is 10% × \$8,000 = \$800.
 
+An exception belongs to the account that pays, so moving the money can lose it. Say that Tilly leaves her job at 56. She can take money straight from that employer's 401(k) without the 10% tax. If she rolls the 401(k) over to an IRA first and then takes the same money from the IRA, the exception for leaving a job no longer applies, and she pays the 10%.
+
 <MultipleChoice id="MCQ-REG-00400">
 
 In 2026, Kim, age 56, receives the following distributions. She has never made a nondeductible or after-tax contribution to any of the accounts, and she rolls over none of the amounts.
@@ -676,17 +703,45 @@ small The 10% additional tax alone
 
 **Alimony** received under a divorce or separation instrument executed before 2019 is income; under a later instrument it is not. See [Adjustments and Deductions](./adjustments-and-deductions.md) for the full rules.
 
-**Unemployment compensation** is fully taxable.
+**Unemployment compensation** is fully taxable. The state reports it in box 1 of Form 1099-G. Any tax withheld, in box 4, is a payment of tax and does not lower the income.
 
 <Picture name="prize-bicycle" />
 
-**Prizes and awards** are taxable at fair market value, unless the winner of certain achievement awards assigns the award directly to a charity.
+**Prizes and awards** are taxable at fair market value, whether or not the winner entered or bought a ticket, and a winner who gives the prize away is still taxed on it. One narrow exception covers an award for an achievement in a field such as science, education, or the arts. It is excluded if the winner did nothing to enter, owes no substantial future services for it, and has it sent straight to a charity or a government. A prize that an employer gives an employee, such as a television won at the holiday party, is wages.
 
-**Gambling winnings** are included in full. Gambling losses are deductible only as an itemized deduction, limited to winnings, and starting in 2026 only 90% of losses count.
+In September 2004, Oprah Winfrey gave each of the 276 people in her studio audience a new car worth \$28,500, [HISTORY recounts](https://www.history.com/this-day-in-history/september-13/oprah-gives-away-nearly-300-new-cars). For most of them, the income tax on it came to about \$6,000. A prize that is not money still brings a tax bill that has to be paid in money.
 
-**Damages** depend on what they compensate. Compensatory damages for a **personal physical injury or physical sickness** are excluded from gross income. Damages for emotional distress not caused by a physical injury, for lost profits, or for back pay are taxable. **Punitive damages** are always taxable, even in a physical injury case.
+**Bartering** is income to both sides, even though no money changes hands. Each includes the fair market value of what he or she receives. If a plumber fixes a dentist's pipes, a job worth \$500, in return for \$500 of dental work, each has \$500 of income. Income from a **hobby** is taxable too, and what the hobby costs is not deductible, except for the cost of any goods sold (see [Losses and hobby activities](../taxation-of-entities/sole-proprietorship.md#losses-and-hobby-activities)). A store's **rebate** to a customer is not income. It only lowers the price that the customer paid.
+
+**Gambling winnings** are included in full, and losses do not reduce them. Gambling losses are deductible only as an itemized deduction, limited to winnings, and starting in 2026 only 90% of losses count. So a gambler can come out even and still be taxed.
+
+> **Example:** Lenny wins \$4,000 and loses \$4,000 on lottery tickets in 2026.
+>
+> - **Income:** all \$4,000 of winnings
+> - **Deduction if he itemizes:** 90% × \$4,000 = \$3,600, so he is taxed on **\$400**
+> - **Deduction if he takes the standard deduction:** none, so he is taxed on the whole **\$4,000**
+>
+> If he had lost \$7,000 instead, 90% would be \$6,300, but the deduction stops at his \$4,000 of winnings. The rest is lost, because it does not carry over to another year.
+
+```drawing
+id: FIG-REG-01415
+# He came out even, and he is still taxed
+text: A bar of the $4,000 that Lenny won. He deducts $3,600, which is 90% of what he lost, and the other $400 is taxed.
+slide: reg/8.11/gamble/2
+stack max=4000 He won $4,000
+- gray 3600 $3,600 ;; Deducted: 90% of what he lost
+- green 400 __$400__ ;; Taxed
+```
+
+**Damages** depend on what they compensate. Compensatory damages for a **personal physical injury or physical sickness** are excluded from gross income, and that includes wages lost because of the injury. Damages for emotional distress not caused by a physical injury, for lost profits, or for back pay are taxable. One part of an emotional distress award stays out: the amount that pays for medical care for the distress, if the taxpayer has not already deducted that care. **Punitive damages** are always taxable, even in a physical injury case.
 
 > **Example:** Dana is injured in a car accident and receives \$300,000 of compensatory damages for her injuries plus \$100,000 of punitive damages. She excludes the \$300,000 and includes the \$100,000 in gross income.
+
+<RealExample logos="mcdonalds" title="One award for hot coffee, and two tax answers">
+
+In 1994, a New Mexico jury found for a customer who had been badly burned by McDonald's coffee, in [*Liebeck v. McDonald's Restaurants*](https://www.law.cornell.edu/wex/Liebeck_v_McDonalds_Restaurants_1994). The compensatory damages came to \$160,000. The jury added \$2.7 million of punitive damages, which the judge cut to \$480,000. The two sides then settled and kept the terms private, and no court ever decided the tax. But had the customer been paid the judge's figures, the \$160,000 for a physical injury would be excluded, and the \$480,000 would be income.
+
+</RealExample>
 
 The Supreme Court settled the punitive part in 1996, in [*O'Gilvie v. United States*](https://www.law.cornell.edu/supct/html/95-966.ZO.html). A family had won \$1,525,000 of actual damages and \$10 million of punitive damages from a product's maker. They paid tax on the punitive damages and then asked for it back. The Court said no: punitive damages are not received "on account of" a personal injury, so they are income.
 
@@ -695,6 +750,8 @@ The Supreme Court settled the punitive part in 1996, in [*O'Gilvie v. United Sta
 **Discharge of indebtedness.** When a lender forgives debt, the borrower generally has gross income equal to the amount forgiven. The main exclusions apply when the debt is discharged in a Title 11 bankruptcy; when the taxpayer is insolvent (to the extent of the insolvency); for qualified farm debt or qualified real property business debt; and for qualified principal residence debt, but only if it was discharged before 2026 or under a written arrangement entered into before 2026. Student loans discharged because of the student's death or total and permanent disability are permanently excluded starting in 2026, but the broader exclusion for most other student loan discharges ended after 2025. A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
 
 > **Example:** Ivan owes \$200,000 on a business loan, and the lender accepts \$150,000 in full settlement, canceling \$50,000. Just before the discharge, Ivan has assets of \$500,000 and liabilities of \$600,000, so he is insolvent by \$100,000. Because his insolvency exceeds the \$50,000 discharged, he excludes the entire \$50,000.
+
+The basic rule goes back to [*United States v. Kirby Lumber Co.*](https://www.law.cornell.edu/supremecourt/text/284/1). In 1923, the company issued bonds for their full face value, and later that year it bought some of them back for \$137,521.30 less than it had received for them. In 1931, the Supreme Court held that the difference was income: "Here there was no shrinkage of assets and the taxpayer made a clear gain." Today, a lender that cancels \$600 or more generally reports it on **Form 1099-C**. Lenders sent about 5.5 million of those forms for 2023, for \$26.6 billion of debt, according to the [IRS](https://www.irs.gov/pub/irs-pdf/p5385.pdf). The form does not settle the tax, because an exclusion may still apply.
 
 <MultipleChoice id="MCQ-REG-00401">
 
@@ -780,7 +837,7 @@ buckets h=200
   - Move it between your own wallets
 ```
 
-**Reporting.** Brokers report sales on **Form 1099-DA** (gross proceeds since 2025, and basis for assets acquired in the account starting in 2026), the taxpayer reports each sale on Form 8949 and Schedule D, and every Form 1040 asks a yes-or-no question about digital asset transactions. When reviewing a return, compare the Forms 1099-DA and the taxpayer's own records against the gains reported, and remember that income received in digital assets (wages, staking rewards) does not appear on a 1099-DA at all. [Gains and Losses](../property-transactions/gains-and-losses.md) covers basis tracking, reporting, and the wash sale rule in more detail.
+**Reporting.** Brokers report sales on **Form 1099-DA** (gross proceeds since 2025, and basis for assets acquired in the account starting in 2026), the taxpayer reports each sale on Form 8949 and Schedule D, and every Form 1040 asks a yes-or-no question about digital asset transactions. Holding digital assets, or buying them with dollars, does not by itself make the answer yes. About 2.2 million returns for 2023, 1.4% of them all, [answered yes](https://www.irs.gov/pub/irs-pdf/p4801.pdf). When reviewing a return, compare the Forms 1099-DA and the taxpayer's own records against the gains reported, and remember that income received in digital assets (wages, staking rewards) does not appear on a 1099-DA at all. [Gains and Losses](../property-transactions/gains-and-losses.md) covers basis tracking, reporting, and the wash sale rule in more detail.
 
 <RealExample logos="coinbase" title="Customer records that the IRS went to court for">
 
@@ -1132,7 +1189,7 @@ stack max=120000 What each one reports
 
 ### The Tax Benefit Rule {/* #the-tax-benefit-rule */}
 
-Recovering an amount that was deducted in an earlier year is income only to the extent the earlier deduction **reduced tax**. The exam usually tests this with a **state income tax refund**.
+Recovering an amount that was deducted in an earlier year is income only to the extent the earlier deduction **reduced tax**. The rule covers any recovery, such as a medical bill that the taxpayer deducted and that insurance pays back the next year. The exam usually tests it with a **state income tax refund**.
 
 - If the taxpayer took the standard deduction in the year the tax was paid, the refund is not taxable, because the tax was never deducted.
 - If the taxpayer itemized, the taxable portion is the **lesser** of the refund or the amount by which the prior year's itemized deductions exceeded the standard deduction.
@@ -1283,6 +1340,8 @@ An owner of a partnership reports her share of the entity's income whether or no
 | Fringe benefits | Taxable unless a specific provision excludes them |
 | Qualified dividends | Taxed at 0%, 15%, or 20% |
 | Social Security | Up to 85% taxable, based on provisional income |
+| Prizes and barter | Taxable at fair market value, even though no money changes hands |
+| Gambling | All winnings are income; 90% of losses, up to winnings, and only as an itemized deduction |
 | Punitive damages | Always taxable |
 | Digital assets | Property: income at FMV when received; gain or loss on sale, exchange, or spending |
 | Gifts and inheritances | Excluded from income; carryover basis for gifts, FMV basis for inherited property |

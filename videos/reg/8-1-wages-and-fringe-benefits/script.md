@@ -35,7 +35,7 @@ buckets h=200
   - @w3 The seat was __@w3b* empty anyway__
 ```
 
-A [ti1] fringe benefit is something that a job gives you besides your wages. [b1] It can be [b1b] health insurance, [b2] [b2b] a free flight, [b3] or [b3b] a discount at the store. To the tax law, that's pay, too. [inc] So it's income, [unl] unless a rule keeps it out. [aa] Here's a real one. American Airlines tells its flight attendants [q] that they can fly free when there's [q1] space available. So they get [ti2] an empty seat, if there is one. [why] Is that income? [w1] It's [w1b] worth money, [w2] and they get it [w2b] for their work. [w3] But there's a rule for a seat that was [w3b] empty anyway, and it says that the flight is [ti3] not income. [title] In this video, we'll find [ask] a test that works for every benefit. We'll use it on [stock] stock, [sort limit] on everyday benefits, [disc seat] and on discounts and free flights. Then we'll do [life] life insurance and [gift] gifts, and [form] fill in box 1 of a W-2.
+A [ti1] fringe benefit is something that a job gives you besides your wages. [b1] It can be [b1b] health insurance, [b2] [b2b] a free flight, [b3] or [b3b] a discount at the store. To the tax law, that's pay, too. [inc] So it's income, [unl] unless a rule keeps it out. [aa] Here's a real one. American Airlines tells its flight attendants [q] that they can fly free when there's [q1] space available. So they get [ti2] an empty seat, if there is one. [why] Is that income? [w1] It looks like pay. It's [w1b] worth money, [w2] and they get it [w2b] for their work. [w3] But there's a rule for a seat that was [w3b] empty anyway, and it says that the flight is [ti3] not income. [title] In this video, we'll find [ask] a test that works for every benefit. We'll use it on [stock] stock, [sort limit] on everyday benefits, [disc seat] and on discounts and free flights. Then we'll do [life] life insurance and [gift] gifts, and [form] fill in box 1 of a W-2.
 
 ## Start with yes (ask)
 
@@ -66,7 +66,7 @@ text @ded The deductions come __@ded2 later on the return__
 text @ded3 The money is __@ded4* still in gross income__
 ```
 
-[may] Maya runs a kitchen store for Koala. [sal] In 2026, her salary is [sal2] $80,000. [box] But when her Form W-2 comes, box 1 says [box2] $83,130. So she has [ti1] two numbers, [dif] and the other [dif2] $3,130 isn't salary. [ben] It's [ben2] her benefits, and we'll find every dollar. [q0] For each one, ask [ti2] the same questions. [q1] Did she get it [q1b] for her work? [q1n] If not, it isn't pay. If she did, start with yes, it's income. [q2] Then look for a rule [q2b] that keeps it out. [q2n] Without one, all of it's income. [q3] And if the rule has a limit, whatever goes over it is income. [tip] What about [ti3] tips and overtime? They're wages, too. [t1] A worker who gets [t1b] $20 or more in cash tips in a month has to tell the employer. [t2] Overtime is [t2b] like any other pay. [ded] The new deductions for them come [ded2] later on the return, [ded3] so the money is [ded4] still in gross income.
+[may] Maya runs a kitchen store for a company called Koala. [sal] In 2026, her salary is [sal2] $80,000. [box] But when her Form W-2 comes, box 1 says [box2] $83,130. So she has [ti1] two numbers, [dif] and the other [dif2] $3,130 isn't salary. [ben] It's [ben2] her benefits, and we'll find every dollar. [q0] For each one, ask [ti2] the same questions. [q1] Did she get it [q1b] for her work? [q1n] If not, it isn't pay. If she did, start with yes, it's income. [q2] Then look for a rule [q2b] that keeps it out. [q2n] Without one, all of it's income. [q3] And if the rule has a limit, whatever goes over it is income. [tip] What about [ti3] tips and overtime? They're wages, too. [t1] A worker who gets [t1b] $20 or more in cash tips in a month has to tell the employer. [t2] Overtime is [t2b] like any other pay. [ded] The new deductions for them come [ded2] later on the return, [ded3] so the money is [ded4] still in gross income.
 
 ## Pay that isn't cash (stock)
 
@@ -112,7 +112,7 @@ buckets h=200
 text @b0 Maya's box 1 so far: $80,000 + $2,000 = __@b1* $82,000__
 ```
 
-Pay doesn't have to be cash. [ti1] Starbucks gives shares to eligible employees, even in its stores. [g] At first, the shares are only promised. [y1] The first half arrives after [y1b] one year, [y2] and the second half after [y2b] two. [qt] Then the employee can [qt2] hold them or sell them. [rul] The shares are wages [rul2] on the day they arrive, at that day's value. [get0] Back to Maya. [get] In December, Koala gives her [ti2] $2,000 of its own stock. [nc] There's [nc2] no cash in that, [hld] but she can [hld2] sell it whenever she likes. [r1] So [r1b] $2,000 goes into her wages for 2026. [sell] Say that the next [sell2] June, she sells the shares for $2,600. [grow] They went up by $600, [r2] and only [ti4] that growth is new. It's a [r2b] $600 capital gain. [bas] The first $2,000 isn't taxed again, because it's [bas2] her basis. [oth] And it isn't only [ti3] stock. [o1] If she's paid in [o1b] bitcoin, she has wages at [o1c] that day's value. [o2] If Koala pays [o2b] a personal bill, such as dues at a social club, [o2c] all of that is wages. [b0] So far, her box 1 is [b1] $82,000.
+Pay doesn't have to be cash. [ti1] Starbucks gives shares to eligible employees, even in its stores. [g] At first, the shares are only promised. [y1] The first half arrives after [y1b] one year, [y2] and the second half after [y2b] two. [qt] Then the employee can [qt2] hold them or sell them. [rul] The shares are wages [rul2] on the day they arrive, at that day's value. [get0] Back to Maya. [get] In December, Koala gives her [ti2] $2,000 of its own stock. [nc] There's [nc2] no cash in that, [hld] but she can [hld2] sell it whenever she likes. [r1] So [r1b] $2,000 goes into her wages for 2026. [sell] Say that the next [sell2] June, she sells the shares for $2,600. [grow] They went up by $600, [r2] and only [ti4] that growth is new. It's a [r2b] $600 capital gain. [bas] The first $2,000 isn't taxed again, because it's [bas2] her basis. [oth] And it isn't only [ti3] stock. [o1] If she's paid in [o1b] bitcoin, she has wages at [o1c] that day's value. [o2] If Koala pays [o2b] a personal bill, such as dues at a social club, [o2c] all of that is wages. [b0] So far, her box 1 is the $80,000 salary and the $2,000 of stock. That's [b1] $82,000.
 
 ## All out, or all in (sort)
 
@@ -125,6 +125,15 @@ buckets h=220
 - @h2 ![kitchen-lunch] Lunch at the store
   - @h2 Koala Inc. __@h2b needs her there__
   - @h2c For __@h2d* the employer's convenience__
+--- @wc
+# What they need __@ti3 for the job__ stays out, too
+[left 38]
+image laptops 1:1 w=460
+[right]
+big @w1 Laptops, to run the store
+list plain
+- @w2 If Maya bought her own, it would be // __@w2b a cost of doing her work__
+- @w3 So this is __@w3b* a working condition benefit__
 --- @in
 # Two benefits that __@ti2=yellow used to be free__
 buckets h=220
@@ -137,7 +146,7 @@ buckets h=220
 text @b0 Maya's box 1 so far: $82,000 + $300 = __@b1* $82,300__
 ```
 
-Now, everyday benefits. Some of them [ti1] stay out completely. [h1] Koala pays [h1b] $12,000 for her health insurance. [h1c] The rule for that has [h1d] no limit, so none of it's income. [h2] On busy days, Koala gives her lunch at the store, because it [h2b] needs her there. [h2c] The law calls that [h2d] the employer's convenience, and the meal is tax free. [in] Then there are two that [ti2] used to be free. [m1] Maya [m1b] bikes to work, and Koala pays her back $300 a year. That rule is gone, [m1c] so [m1d] all of it's income. [m2] And if a company pays for your [m2b] move to a new job, [m2c] that's income, too, [m3] except for [m3b] the Armed Forces, and some jobs in intelligence. [b0] So Maya's box 1 is now [b1] $82,300.
+Now, everyday benefits. Some of them [ti1] stay out completely. [h1] Koala pays [h1b] $12,000 for her health insurance. [h1c] The rule for that has [h1d] no limit, so none of it's income. [h2] On busy days, Koala gives her lunch at the store, because it [h2b] needs her there. [h2c] The law calls that [h2d] the employer's convenience, and the meal is tax free. [wc] What people need [ti3] for the job stays out, too. [w1] Koala gives Maya and her two helpers laptops, to run the store. [w2] If Maya had to buy her own, that would be [w2b] a cost of doing her work. [w3] So this is called [w3b] a working condition benefit, and it's tax free. [in] Then there are two that [ti2] used to be free. [m1] Maya [m1b] bikes to work, and Koala pays her back $300 a year. That rule is gone, [m1c] so [m1d] all of it's income. [m2] And if a company pays for your [m2b] move to a new job, [m2c] that's income, too, [m3] except for [m3b] the Armed Forces, and some jobs in intelligence. [b0] So Maya's box 1 is now [b1] $82,300.
 
 ## Benefits with a limit (limit)
 
@@ -213,7 +222,7 @@ table What she buys | The most that is tax free
 - @v4 Investments, such as gold coins | __@v4b=yellow Nothing__
 ```
 
-A discount at work can be tax free, too, up to the company's gross profit percentage. [wm] Take [ti1] Walmart, which gives its employees 10% off most of what it sells. [w1] On $100 of goods, that's [w1b] $10. [w2] And out of every $100 of sales, about [w2b] $24 is gross profit. So the discount is well under the limit. [mix] Now Maya buys [ti2] a mixer at her own store. [p1] Customers pay [p1b] $1,000 for it. [p2] The store's gross profit is 40%, so that's [p2b] $400, [p3] and the mixer cost Koala [p3b] $600. [p4] But Maya only pays [p4b] $500. [cut] So cut the price in three. [k0] She pays $500. [k1] Up to [k1b] $400 off is tax free. [k2] The [k2b] $100 in the middle is income. Why does the limit stop there? If she pays [ti3] the cost, Koala hasn't lost anything. [wy] Below that, it's [wy2] paying part of her bill, and that's pay. [b0] So box 1 is [b1] $82,900. [srv] The limit also depends on [ti4] what she buys. [v1] For goods, it's the [v1b] gross profit percentage. [v2] For a service, it's [v2b] 20% of the price. [v3] For real estate, [v3b] nothing is tax free, [v4] and it's [v4b] the same for investments.
+A discount at work can be tax free, too, up to the company's gross profit percentage. [wm] Take [ti1] Walmart, which gives its employees 10% off most of what it sells. [w1] On $100 of goods, that's [w1b] $10. [w2] And out of every $100 of sales, about [w2b] $24 is gross profit. So the discount is well under the limit. [mix] Now Maya buys [ti2] a mixer at her own store. [p1] Customers pay [p1b] $1,000 for it. [p2] The store's gross profit is 40%, so that's [p2b] $400, [p3] and the mixer cost Koala [p3b] $600. [p4] But Maya only pays [p4b] $500. [cut] So cut the price in three. [k0] She pays $500. [k1] Up to [k1b] $400 off is tax free. [k2] The [k2b] $100 in the middle is income. Why does the limit stop there? If she pays [ti3] the cost, Koala hasn't lost anything. [wy] Below that, it's [wy2] paying part of her bill, and that's pay. [b0] So box 1 is [b1] $82,900. [srv] The limit also depends on [ti4] what she buys. [v1] For goods, it's the [v1b] gross profit percentage. [v2] For a service, it's [v2b] 20% of the price. [v3] For real estate, [v3b] nothing is tax free, [v4] and it's [v4b] the same for investments, such as gold coins.
 
 ## The empty seat (seat)
 
@@ -294,21 +303,25 @@ Next is life insurance. [cov] Maya's insured through her job for [cov2] $150,000
 ```screen
 # A gift from an employer is __@ti1=yellow still pay__
 cards h=220
-- @g1 ![gift] A holiday ham ;; __@g1b Too small__ to count
+- @g1 ![gift] A holiday ham ;; Tax free: __@g1b* de minimis__
 - @g2 ![gift-card] A $50 gift card ;; __@g2b=yellow* All of it is income__
 - @g3 ![award-clock] A $300 clock, // for ten years ;; __@g3b Stays out__
 text @b0 Maya's box 1: $83,080 + $50 = __@b1* $83,130__
 --- @aw
 # Why __@ti2 the clock__ stays out
-table An award stays out if it is | What does not count
-- @a1 __@a1b An object__ | Cash, a gift card, or a trip
-- @a2 For __@a2b years of work__, or for safety | The first five years
-- @a3 Given at __@a3b a real event__ |
-- @a4 Worth __@a4b* $400 or less__ | Anything over that
-text @a5 With a written plan that is fair to everybody: __@a5b $1,600 a year__
+[left 34]
+image award-clock 1:1 w=400
+[right]
+big @a0 It is __@a0b an employee achievement award__
+list plain
+- @a1 __@a1b An object__, not cash or a trip
+- @a2 For __@a2b more than five years__ of work, // or for safety
+- @a3 Given at __@a3b a real event__
+- @a4 Worth __@a4b* $400 or less__
+- @a5 Or __@a5b $1,600__, with a fair written plan
 ```
 
-A gift from your family isn't income. But a gift from your employer is [ti1] still pay. [g1] In December, everybody gets a ham, but that's [g1b] too small to keep track of. [g2] Maya also gets a $50 gift card. That's like cash, so [g2b] it's always income. [g3] And she gets a clock, for ten years at Koala, and it [g3b] stays out. [b0] The gift card is the last piece of her box 1, and that makes [b1] $83,130. [aw] So why does [ti2] the clock stay out? [a1] It's [a1b] an object. Cash wouldn't work, and neither would a trip. [a2] It's for [a2b] years of work, and more than five of them. [a3] She got it at [a3b] a real event, a dinner. [a4] And it's worth [a4b] $400 or less. [a5] With a written plan that's fair to everybody, that can go up to [a5b] $1,600.
+A gift from your family isn't income. But a gift from your employer is [ti1] still pay. [g1] In December, everybody gets a ham, but that's too small to keep track of. The rules call it [g1b] de minimis, and it's tax free. [g2] Maya also gets a $50 gift card. That's like cash, so [g2b] it's always income. [g3] And she gets a clock, for ten years at Koala, and it [g3b] stays out. [b0] The gift card is the last piece of her box 1, and that makes [b1] $83,130. [aw] So why does [ti2] the clock stay out? [a0] It's [a0b] an employee achievement award. [a1] That has to be [a1b] an object. Cash wouldn't work, and neither would a trip. [a2] It's for [a2b] more than five years of work. An award for safety can count, too. [a3] She got it at [a3b] a real event, a dinner. [a4] And it's worth [a4b] $400 or less. [a5] The limit for a year can go up to [a5b] $1,600, if the company has a written plan that's fair to everybody.
 
 ## Maya's Form W-2 (form)
 

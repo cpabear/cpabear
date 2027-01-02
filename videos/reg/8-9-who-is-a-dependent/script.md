@@ -89,12 +89,12 @@ timeline pad=0 0..40
 - @o2 span green 19..24 Student
 - @o3 span gray 24..40 Permanently and totally disabled
 - @o1 19 w=300 __@o1b Under 19__
-- @o2 24 ^ w=300 __@o2b Under 24__ ;; In school full time
+- @o2 24 ^ w=300 __@o2b Under 24__ ;; In school full time, in five months
 - @ol year gray 0..40 Age at the end of the year
 text @o4 And __@o4b younger than you__, except with a disability
 ```
 
-There are [ti1] two ways to be a dependent: [c] a qualifying child, [r] or a qualifying relative. [c1] Always test for a child [c1b] first. [r1] The second way is only for somebody who's [r1b] nobody's qualifying child. [bo] For each way, ask [ti2] the same five questions. [t1] A child is [t1a] close family. As a relative, [t1b] even somebody who isn't family can pass. [t2] A child has to be young. For a relative, [t2b] any age is fine. [t3] A child lives with you for [t3a] more than half the year. Somebody who isn't family has to be there [t3b] all year. [t4] And here's what the exam likes. A child can have [t4a] any income, and a relative has to be [t4b] under $5,300, for 2026. [t5] Last, a child can't pay for [t5a] more than half of their own support. For a relative, [t5b] you have to pay for more than half. [li] Which family counts? The [ti3] second list is longer. [l1] Your children, stepchildren, and grandchildren are on both, [l2] and so are [l2b] your brothers, sisters, nieces, and nephews. [l3] Parents, aunts, uncles, and in-laws [l3b] are only on the second. [l4] And a cousin [l4b] isn't on either [l4c] one. [ol] And how old can [ti4] a child be? [o1] [o1b] Under 19, [o2] or [o2b] under 24 and a full-time student. [o3] Somebody who's permanently and totally disabled can be any age. [o4] And they have to be [o4b] younger than you, except with a disability.
+There are [ti1] two ways to be a dependent: [c] a qualifying child, [r] or a qualifying relative. [c1] Always test for a child [c1b] first. [r1] The second way is only for somebody who's [r1b] nobody's qualifying child. [bo] For each way, ask [ti2] the same five questions. [t1] A child is [t1a] close family. As a relative, [t1b] even somebody who isn't family can pass. [t2] A child has to be young. For a relative, [t2b] any age is fine. [t3] A child lives with you for [t3a] more than half the year. Somebody who isn't family has to be there [t3b] all year. [t4] And here's what the exam likes. A child can have [t4a] any income, and a relative has to be [t4b] under $5,300, for 2026. [t5] Last, a child can't pay for [t5a] more than half of their own support. For a relative, [t5b] you have to pay for more than half. [li] Which family counts? The [ti3] second list is longer. [l1] Your children, stepchildren, and grandchildren are on both, [l2] and so are [l2b] your brothers, sisters, nieces, and nephews. [l3] Parents, aunts, uncles, and in-laws [l3b] are only on the second. [l4] And a cousin [l4b] isn't on either [l4c] one. So a cousin is like a friend, and has to live with you all year. [ol] And how old can [ti4] a child be? [o1] [o1b] Under 19 at the end of the year, [o2] or [o2b] under 24 and a full-time student. Being enrolled full time in five months of the year is enough. [o3] Somebody who's permanently and totally disabled can be any age. [o4] And they have to be [o4b] younger than you, except with a disability.
 
 ## A son at college (noel)
 
@@ -196,7 +196,7 @@ buckets h=190
   - @m4 The __@m4b credit for child care__
 ```
 
-Sometimes two people could claim the same child. [de] Hattie's sister, [ed] Edna, lives with her, [ik] and so does Edna's son, Ike. [i1] He's 7. He's [ti1] Edna's son, and Hattie's nephew, [i2] so he passes all five tests [i2b] for both of them. [i3] But only [i3b] one return can have him. [fo] There's an order. [ti2] A parent goes first. [f1] If his mother claims him, [f1y] [f1z] she has him. [f2] If no parent does, somebody else can, but only if their adjusted gross income is higher than either parent's. [f2n] If it isn't, [f2z] Hattie can't. But she has $64,000, and that's higher than both of theirs, [f3] so [f3b] she can. [pa] What about [ti3] two parents who live apart? [p1] The child was with the mother for [p1b] 200 nights, [p2] and with the father for [p2b] 165. [p1c] So [p1d] the longer time wins. [p3] If it's equal, [p3b] the higher income does. [fm] If they're divorced or separated, the mother can let the father have the claim, by signing [ti4] Form 8332. [m1] He gets [m1b] the child tax credit. [m2] She still keeps head of household, [m3] the [m3b] earned income credit, [m4] and [m4b] the credit for child care.
+Sometimes two people could claim the same child. [de] Hattie's sister, [ed] Edna, lives with her, [ik] and so does Edna's son, Ike. [i1] He's 7. He's [ti1] Edna's son, and Hattie's nephew, [i2] so he passes all five tests [i2b] for both of them. [i3] But only [i3b] one return can have him. [fo] There's an order. [ti2] A parent goes first. [f1] If his mother claims him, [f1y] [f1z] she has him. [f2] If no parent does, somebody else can, but only if their adjusted gross income is higher than either parent's. [f2n] If it isn't, [f2z] Hattie can't. But she has $64,000, and that's higher than both of theirs, [f3] so [f3b] she can. [pa] What about [ti3] two parents who live apart? [p1] Say that the child was with the mother for [p1b] 200 nights, [p2] and with the father for [p2b] 165. [p1c] So [p1d] the longer time wins, and here that's the mother. [p3] If it's exactly equal, [p3b] the higher income does. [fm] If they're divorced or separated, the mother can let the father have the claim, by signing [ti4] Form 8332. [m1] He gets [m1b] the child tax credit. [m2] She still keeps head of household, [m3] the [m3b] earned income credit, [m4] and [m4b] the credit for child care.
 
 ## A father with some income (kurt)
 
@@ -244,7 +244,7 @@ text @s5 __@s5b Clothes, doctors, travel, and fun__ count, too
 --- @no
 # Leave out __@ti2=yellow what is not support__
 cards h=250
-- @n1 ![piggybank] __@n1b=yellow Money he saves__
+- @n1 ![piggybank] __@n1b=yellow Money he saves__ ;; @n1c $11,000
 - @n2 ![insurance] __@n2b=yellow Life insurance__
 - @n3 ![tax-return] __@n3b=yellow Taxes on // his own income__
 --- @st
@@ -256,7 +256,7 @@ stack max=20000 Spent on Kurt in 2026: $20,000
 text @a4 So he is __@a4b* her dependent__
 ```
 
-Then there's support. Hattie has to pay for more than half of what's spent on him. So what does [ti1] she pay? [s1] For his room, don't look at her mortgage. Use [s1b] a fair rent, and that's $7,800. [s2] His food is $3,400, [s3] and his health insurance is $2,300. [s4] That's [s4b] $13,500 in all. [s5] [s5b] Clothes, doctors, travel, and fun count, too. [no] But some things [ti2] aren't support. [n1] Kurt puts $11,000 of his Social Security [n1b] in the bank. Nobody spent it on him, so leave it out. [n2] Leave out [n2b] life insurance, [n3] and [n3b] the taxes on his own income. [st] So here's what was spent. [a1] Hattie paid [a1b] $13,500, [a2] and Kurt spent [a2b] $6,500 of his own. [a3] Half is $10,000, and she's [ti3] over it, [a4] so he's [a4b] her dependent.
+Then there's support. Hattie has to pay for more than half of what's spent on him. So what does [ti1] she pay? [s1] For his room, don't look at her mortgage. Use [s1b] a fair rent, and that's $7,800. [s2] His food is $3,400, [s3] and his health insurance is $2,300. [s4] That's [s4b] $13,500 in all. [s5] [s5b] Clothes, doctors, travel, and fun count, too. [no] But some things [ti2] aren't support. [n1] Kurt puts [n1c] $11,000 of his Social Security [n1b] in the bank. Nobody spent it on him, so leave it out. [n2] Leave out [n2b] life insurance, [n3] and [n3b] the taxes on his own income. [st] So here's what was spent. [a1] Hattie paid [a1b] $13,500, [a2] and Kurt spent [a2b] $6,500 of his own. [a3] Half is $10,000, and she's [ti3] over it, [a4] so he's [a4b] her dependent.
 
 ## When nobody pays over half (nobody)
 
@@ -266,7 +266,7 @@ stack max=100 Who pays for her support
 - @p1 green 40 __@p1b 40%__ ;; Hattie
 - @p2 green 35 __@p2b 35%__ ;; Hattie's brother
 - @p3 gray 17 __@p3b=black 17%__ ;; The aunt
-- @p4 gray 8 __@p4b=black 8%__ ;; The aunt's son
+- @p4 gray 8 __@p4b=black 8%__ ;; Her son
 text @p5 __@p5b=yellow* Nobody__ pays over half
 --- @mu
 # They can use __@ti2 a multiple support agreement__
@@ -281,7 +281,7 @@ table Who pays | How much | Can they claim her?
 - @w1 Hattie | 40% | __@w1b Yes__
 - @w2 Her brother | 35% | __@w2b Yes__
 - @w3 The aunt's son | 8% | __@w3b=yellow* No__
-small One of them claims her on Form 2120. The other one, over 10%, signs that they will not.
+text @w4 The other one signs, and it goes on __@w4b* Form 2120__
 --- @br
 # Abel is __@ti3 only a friend__
 [left 40]
@@ -302,7 +302,7 @@ buckets h=200
   - @c2 __@c2b=yellow* No__, that takes a relative
 ```
 
-What if nobody pays for more than half? Hattie's aunt passes the other tests, and she gets help [ti1] from three people. [p1] Hattie pays [p1b] 40%, [p2] her brother pays [p2b] 35%, [p3] the aunt pays [p3b] 17% herself, [p4] and her son pays [p4b] 8%. [p5] [p5b] Nobody's over half. [mu] So the family can use [ti2] a multiple support agreement. [m1] Together, the group has to pay for [m1b] more than half. [m2] The one who claims her has to pay [m2b] more than 10%. [m3] And the others who are over 10% have to [m3b] agree. [m4] Then [m4b] that one claims her. [wh] So who can [ti4] claim the aunt? [w1] Hattie [w1b] can. [w2] Or her brother [w2b] can, once the other one signs. [w3] Her son [w3b] can't, at only 8%. [br] Last, there's Abel. [bm] He's [ti3] only a friend. [b1] He [b1b] isn't a relative, [b3] but he's lived with Hattie [b3b] all year, as part of the household. [b4] He has [b4b] no income, [b5] and [b5b] she pays for everything. So he's her dependent, too. [cr] What [ti5] does that give her? [c1] [c1b] The $500 credit. [c2] But [c2b] not head of household, because for that, it takes a relative.
+What if nobody pays for more than half? Hattie's aunt passes the other tests, and she gets help [ti1] from three people. [p1] Hattie pays [p1b] 40%, [p2] her brother pays [p2b] 35%, [p3] the aunt pays [p3b] 17% herself, [p4] and her son pays [p4b] 8%. [p5] [p5b] Nobody's over half. [mu] So the family can use [ti2] a multiple support agreement. [m1] Together, the group has to pay for [m1b] more than half. [m2] The one who claims her has to pay [m2b] more than 10%. [m3] And the others who are over 10% have to [m3b] agree. [m4] Then [m4b] that one claims her. [wh] So who can [ti4] claim the aunt? [w1] Hattie pays 40%, so she [w1b] can. [w2] Or her brother [w2b] can, but not both of them. [w3] Her son [w3b] can't, because he pays only 8%. [w4] The one who doesn't claim her signs a statement, and it goes with [w4b] Form 2120. [br] Last, there's Abel. [bm] He's [ti3] only a friend. [b1] He [b1b] isn't a relative, [b3] but he's lived with Hattie [b3b] all year, as part of the household. [b4] He has [b4b] no income, [b5] and [b5b] she pays for everything. So he's her dependent, too. [cr] What [ti5] does that give her? [c1] She gets the $500 credit, [c1b] because he's her dependent. [c2] But he can't make her [c2b] head of household, because for that, it takes somebody who's really related to her.
 
 ## Six things to keep (recap)
 
@@ -321,4 +321,4 @@ So always start with the child's tests. [r1] A child is [k1] under 19, or a full
 
 ## Where to go next (outro)
 
-[links] So take each person, test them as a child, and then as a relative. [next] Now we know who's on the return. In the next video, we'll start on the numbers, and go from gross income down to adjusted gross income.
+[links] So take each person, test them as a child, and then as a relative. [next] Now we know who's on the return. In the next video, we'll come back to their income, and see what happens when they take money out of a retirement account.
