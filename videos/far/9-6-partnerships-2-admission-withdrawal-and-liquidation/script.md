@@ -19,7 +19,7 @@ cards h=290
 text @w Each time: who __@w1* gains__, and who __@w2=yellow* gives__?
 ```
 
-This is about what happens to a partnership when its partners change. [j] Somebody new [j1] joins. [l] Somebody [l1] leaves. [c] Or they all agree to [c1] close the business. [ti1] Their capital accounts change every time, and the exam wants the new balances. [w] So we'll keep asking the same thing: who [w1] gains, and who [w2] gives something up? [title] In this video, a new partner first [buy] buys in from a partner, and then pays the partnership instead, [more] more than the share is worth, and then [less] less. We'll look at [goodwill] the other method, and at [revalue] old values. Then [leave] a partner leaves, and [close below] the business closes. The last part is what to do [parts] when that takes months.
+This is about what happens to a partnership when its partners change. [j] Somebody new [j1] joins. [l] Somebody [l1] leaves. [c] Or they all agree to [c1] close the business. [ti1] Their capital accounts change every time, and you have to find the new balances. [w] So we'll keep asking the same thing: who [w1] gains, and who [w2] gives something up? [title] In this video, a new partner first [buy] buys in from a partner, and then pays the partnership instead, [more] more than the share is worth, and then [less] less. We'll look at [goodwill] the other method, and at [revalue] old values. Then [leave] a partner leaves, and [close below] the business closes. The last part is what to do [parts] when that takes months.
 
 ## Buying in from a partner (buy)
 
@@ -104,8 +104,8 @@ table Step | Amount
 # This time, __@ti3 the old partners give__
 journal Leo pays $60,000 for 25%
 - @d1 Dr __@d1b Cash__ | 60,000
-- @d2 Dr __@d2b=yellow Marco, capital__ | 18,000
-- @d3 Dr __@d3b=yellow Tara, capital__ | 12,000
+- @d2 Dr __@d2b=yellow Marco, capital__, 60% | 18,000
+- @d3 Dr __@d3b=yellow Tara, capital__, 40% | 12,000
 - @d4 Cr __@d4b* Leo, capital__ | 90,000
 ```
 
@@ -118,7 +118,7 @@ It can go the other way, too. Say that the bakery really [ti1] needs Leo. [b1] H
 eq @i $100,000 ÷ 20% | @i2 = __@i3* $500,000__
 stack @rec max=500 The whole partnership, at Leo's price
 - @rec gray 400 __@rec1 $400,000__ ;; On the books, with Leo's cash
-- @gw green 100 __@gw1* $100,000__ ;; Goodwill, for Marco and Tara, 60:40
+- @gw green 100 __@gw1* $100,000__ ;; Goodwill, for __@gw2 Marco and Tara__, 60:40
 --- @cmp
 # The same deal, __@ti2 two methods__
 table Capital | Bonus | Goodwill
@@ -133,10 +133,10 @@ eq @e1 $300,000 ÷ 75% | @e2 = __@e2b $400,000__
 stack @e3 max=400 The whole partnership, at the old partners' share
 - @e3 gray 360 __@e3b $360,000__ ;; On the books, with Leo's $60,000
 - @e4 green 40 __@e4b* $40,000__ ;; Goodwill, for Leo
-text @ex On the exam: use __@ex1* the method that the question names__
+text @ex Bonus or goodwill? Use __@ex1* the method that you are given__
 ```
 
-There's a second method, with goodwill. Go back to Leo paying [ti0] $100,000 for 20%. If that's the price of 20%, what's [ti1] all of it worth? [i] Divide, [i2] and you get [i3] $500,000. [rec] The books show only [rec1] $400,000, with his cash. [gw] So record the other [gw1] $100,000 as goodwill, and split it between the old partners, by the profit ratio. [cmp] Compare [ti2] the two methods. [g1] With goodwill, Marco ends up with [g1b] $240,000, [g2] and Tara with [g2b] $160,000. [g3] Leo has exactly [g3b] what he paid. [g4] And the total is [g4b] higher. The bonus method only moves capital around, while this one adds an asset. [low] What if he pays less than his share is worth? Then start with [ti3] the old partners. [lp] Say that he pays [lp1] $60,000 for 25%. [e1] Their $300,000 is the other 75%, [e2] so the whole thing is worth [e2b] $400,000. [e3] The books show [e3b] $360,000. [e4] The missing [e4b] $40,000 is goodwill, and it's Leo's. [ex] On the exam, use [ex1] the method that the question names.
+There's a second method, with goodwill. Go back to Leo paying [ti0] $100,000 for 20%. If that's the price of 20%, what's [ti1] all of it worth? [i] Divide, [i2] and you get [i3] $500,000. [rec] The books show only [rec1] $400,000, with his cash. [gw] So record the other [gw1] $100,000 as goodwill. It belongs to [gw2] the old partners, so split it by the profit ratio. [cmp] Compare [ti2] the two methods. [g1] With goodwill, Marco ends up with [g1b] $240,000, [g2] and Tara with [g2b] $160,000. [g3] Leo has exactly [g3b] what he paid. [g4] And the total is [g4b] higher. The bonus method only moves capital around, while this one adds an asset. [low] What if he pays less than his share is worth? Then start with [ti3] the old partners. [lp] Say that he pays [lp1] $60,000 for 25%. [e1] Their $300,000 is the other 75%, [e2] so the whole thing is worth [e2b] $400,000. [e3] The books show [e3b] $360,000. [e4] The missing [e4b] $40,000 is goodwill, and it's Leo's. [ex] So which is it, bonus or goodwill? Use [ex1] the method that you're given.
 
 ## Update the old values first (revalue)
 
@@ -181,7 +181,7 @@ table The deal | Amount
 - @b3 (double) Bonus to Leo | ((@b3b $16,000))
 --- @sp
 # The partners who stay __@ti3 pay for it__
-stack max=16 $16,000, shared __@sp1* 5 to 3__
+stack max=16 $16,000, shared __@sp0 50 to 30__, or __@sp1* 5 to 3__
 - @m1 gray 10 __@m1b $10,000__ ;; Marco, five eighths
 - @t1 dark 6 __@t1b $6,000__ ;; Tara, three eighths
 --- @je
@@ -201,7 +201,7 @@ table | Capital | Goodwill | After
 - @y2 Leo, 20% | 50,000 | __@y2b 16,000__ | ((@y2c $66,000))
 ```
 
-A few years later, there are [ti1] three partners. [a1] Marco has $200,000 of capital, and [a1b] 50% of profits and losses. [a2] Tara has $130,000, and [a2b] 30%. [a3] Leo has $50,000, and [a3b] 20%. [go] Now Leo wants [ti2] to leave. [b1] The others agree to pay him [b1b] $66,000. [b2] [b3] That's [b3b] $16,000 more than his capital, so it's a bonus. [sp] And [ti3] the partners who stay pay for it. Leave Leo's 20% out, and their ratio is 50 to 30, or [sp1] 5 to 3. [m1] Marco gives up [m1b] $10,000, [t1] and Tara gives up [t1b] $6,000. [je] In the entry, [d1] debit [d1b] Leo's capital for all of it, so his account [ti4] goes to zero. [d2] Debit [d2b] Marco and [d3] [d3b] Tara for the bonus. [d4] And credit [d4b] cash. [ls] If he took less than $50,000, the bonus would go [ls1] to the two who stay. [gm] With the other method, you [ti5] record goodwill first. [x1] The extra $16,000 is Leo's 20% of it, [x2] so all of it is [x2b] $80,000. [y1] Everybody gets a share. [y2] Leo's is [y2b] $16,000, and that brings his capital to [y2c] $66,000, which is what he's paid.
+A few years later, there are [ti1] three partners. [a1] Marco has $200,000 of capital, and [a1b] 50% of profits and losses. [a2] Tara has $130,000, and [a2b] 30%. [a3] Leo has $50,000, and [a3b] 20%. [go] Now Leo wants [ti2] to leave. [b1] The others agree to pay him [b1b] $66,000. [b2] [b3] That's [b3b] $16,000 more than his capital, so it's a bonus. [sp] And [ti3] the partners who stay pay for it. Leo's own share doesn't count anymore, so their ratio is [sp0] 50 to 30, or [sp1] 5 to 3. [m1] Marco gives up [m1b] $10,000, [t1] and Tara gives up [t1b] $6,000. [je] In the entry, [d1] debit [d1b] Leo's capital for all of it, so his account [ti4] goes to zero. [d2] Debit [d2b] Marco and [d3] [d3b] Tara for the bonus. [d4] And credit [d4b] cash. [ls] If he took less than $50,000, the bonus would go [ls1] to the two who stay. [gm] With the other method, you [ti5] record goodwill first. [x1] The extra $16,000 is Leo's 20% of it, [x2] so all of it is [x2b] $80,000. [y1] Everybody gets a share. [y2] Leo's is [y2b] $16,000, and that brings his capital to [y2c] $66,000, which is what he's paid.
 
 ## Closing the business (close)
 
@@ -258,7 +258,7 @@ Now say that Leo stays, and all three decide to close the bakery. That's a liqui
 ## When an account goes below zero (below)
 
 ```screen
-# The things sell for __@ti1=yellow only $170,000__
+# They sell for __@ti1=yellow only $170,000__, so __@ti1b $290,000 is lost__
 svg h=560
 <column x="30" y="60" width="170" height="400" class="gray" />
 <rect data-at="loss" data-hide="1" data-fx="fade" x="25" y="56" width="180" height="401" fill="#ffffff" /><g data-at="loss" data-hide="1" data-fx="fade"><bar x="30" y="60" width="170" height="286" class="hatch" /><column x="30" y="350" width="170" height="110" class="gray" /></g>
@@ -286,6 +286,7 @@ svg h=560
 image empty-pockets 1:1 w=480
 [right]
 list plain
+- @yl If he had lent it money, __@yl1 that loan // would go against the $8,000 first__
 - @y1 If he can pay, he __@y1b puts it in__, // and the others lose no more
 - @n1 If he can't, the others // __@n1b=yellow* cover it, 5 to 3__
 --- @cov
@@ -296,7 +297,7 @@ table | Marco | Tara | Leo | Total
 - @r3 (double) Cash | ((@r3b $50,000)) | ((@r3c $40,000)) | $0 | $90,000
 ```
 
-What if the sale goes even worse, and it brings in [ti1] only $170,000? The loss is $290,000. [loss] Marco still has $55,000 left, [tl] and Tara has $43,000. [ll] But Leo's share of the loss is $58,000, and he had only $50,000. [neg] His account goes below zero. That's called a capital deficiency, [ask] and it means that Leo owes the partnership [ti2] $8,000. [y1] If he can pay, he [y1b] puts it in, and the others don't lose any more. [n1] If he can't, the other two [n1b] cover it, 5 to 3. [cov] So if [ti3] Leo can't pay, [r1] start with what each account has after the loss. [r2] Marco takes [r2b] $5,000 of Leo's $8,000, and Tara takes [r2c] $3,000. [r3] There's $90,000 of cash after the creditors. Marco gets [r3b] $50,000 of it, and Tara gets [r3c] $40,000.
+What if the sale goes even worse, and it brings in [ti1] only $170,000? Then the loss is [ti1b] $290,000. [loss] Marco still has $55,000 left, [tl] and Tara has $43,000. [ll] But Leo's share of the loss is $58,000, and he had only $50,000. [neg] His account goes below zero. That's called a capital deficiency, [ask] and it means that Leo owes the partnership [ti2] $8,000. [yl] Look for a loan first. If Leo had lent the bakery money, [yl1] what it owed him would go against the $8,000. Here, there isn't one. [y1] If he can pay, he [y1b] puts it in, and the others don't lose any more. [n1] If he can't, the other two [n1b] cover it, 5 to 3. [cov] So if [ti3] Leo can't pay, [r1] start with what each account has after the loss. [r2] Marco takes [r2b] $5,000 of Leo's $8,000, and Tara takes [r2c] $3,000. [r3] There's $90,000 of cash after the creditors. Marco gets [r3b] $50,000 of it, and Tara gets [r3c] $40,000.
 
 ## Paying partners a little at a time (parts)
 
@@ -342,4 +343,4 @@ So follow the capital accounts. [r1] If somebody buys in from a partner, move th
 
 ## Where to go next (outro)
 
-[links] Whatever the partners do, somebody gains and somebody gives, and the capital accounts tell you who. [next] In the next video, we'll start on revenue, with the five steps that work for every contract. [date] Rest your eyes for a minute first.
+[links] Whatever the partners do, somebody gains and somebody gives, and the capital accounts tell you who. [next] In the next video, we'll go back to corporations, with rights to buy new stock, preferred stock that can change, and what one share is worth on the books. [date] Rest your eyes for a minute first.

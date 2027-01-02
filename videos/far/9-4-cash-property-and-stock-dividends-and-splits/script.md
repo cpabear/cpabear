@@ -50,9 +50,9 @@ timeline 0..45 pad=200
 - @b2 19 w=440 __@b2b March 20__ ;; The record date
 - @b3 45 w=440 __@b3b April 15__ ;; It pays the cash
 list plain
-- @b1c Declared: from now on, __@b1d Panda Industries owes it__
-- @b2c Record date: it checks __@b2d who owns the shares__
-- @b6 And if you buy the shares later, // __@b6b=yellow* somebody else gets the dividend__
+- @b1c March 1: now it __@b1d owes the money__
+- @b2c March 20: it checks __@b2d who owns the shares__
+- @b6 Buy them later, and __@b6b=yellow* somebody else is paid__
 --- @ent
 # But only two of them __@ti4 need an entry__
 journal March 1, declared
@@ -73,7 +73,7 @@ statement Panda Industries ;; Part of the balance sheet, March 31 | Before | Aft
 - (total) @c3 Total equity | $2,000,000 | ((@c3b $1,700,000))
 ```
 
-Panda Industries makes furniture, and [ti1] it pays a cash dividend. [a1] It has 100,000 shares outstanding, [a2] and it pays [a2b] $3 on each one. [a3] That's [a3b] $300,000. [a4] If it had treasury shares, those would [a4b] get nothing. [three] There are [ti2] three dates. [b1] On [b1b] March 1, the board declares it, [b1c] and from that moment, Panda [b1d] owes the money. [b2] [b2b] March 20 is the record date, [b2c] when it checks [b2d] who owns the shares. [b6] If you buy them after that, [b6b] somebody else gets this dividend. [b3] And on [b3b] April 15, it pays. [ent] But only two of those dates [ti4] need an entry. [b4] When it's declared, debit [b4b] retained earnings, and credit [b4c] dividends payable, a liability. [b7] On the record date, there's [b7b] nothing to record. [b5] When it's paid, debit [b5b] the payable, and credit [b5c] cash. [mar] What if the year ends [ti3] on March 31? [c1] The cash hasn't left yet, but [c1b] dividends payable is already [c1c] $300,000, [c2] and [c2b] retained earnings is down [c2c] to $700,000. [c3] So equity falls [c3b] on the day that it's declared, not on the day that it's paid.
+Panda Industries makes furniture, and [ti1] it pays a cash dividend. [a1] It has 100,000 shares outstanding, [a2] and it pays [a2b] $3 on each one. [a3] That's [a3b] $300,000. [a4] If it had treasury shares, those would [a4b] get nothing. [three] A cash dividend has [ti2] three dates. [b1] On [b1b] March 1, the board declares it, [b1c] and from that moment, Panda [b1d] owes the money. [b2] [b2b] March 20 is the record date. [b2c] On that day, Panda checks [b2d] who owns the shares, because those owners get the dividend. [b6] If you buy the shares after that, [b6b] somebody else gets paid. [b3] And on [b3b] April 15, the cash goes out. [ent] But only two of those dates [ti4] need an entry. [b4] When it's declared, debit [b4b] retained earnings, and credit [b4c] dividends payable, a liability. [b7] On the record date, there's [b7b] nothing to record. [b5] When it's paid, debit [b5b] the payable, and credit [b5c] cash. [mar] What if the year ends [ti3] on March 31? [c1] The cash hasn't left yet, but [c1b] dividends payable is already [c1c] $300,000, [c2] and [c2b] retained earnings is down [c2c] to $700,000. [c3] So equity falls [c3b] on the day that it's declared, not on the day that it's paid.
 
 ## More than it has earned (capital)
 
@@ -127,7 +127,7 @@ journal The day it is paid
 - @i5 Dr __@i5b Property dividends payable__ | 150,000
 - @i6 Cr __@i6b Investments__ | 150,000
 eq @i7 $120,000 | + $30,000 = __@i7b* $150,000__
-text @i8 The investments are on the books at fair value now, // so there is __@i8b=yellow* no second gain__
+text @i8 It is at fair value now, so there is __@i8b=yellow* no second gain__
 --- @miss
 # What if somebody __@ti3 skips the gain__?
 table | Right | Wrong
@@ -137,12 +137,12 @@ table | Right | Wrong
 text @j4 Retained earnings __@j4b=yellow* hides the mistake__
 ```
 
-A dividend can also be property. Panda owns some stock of another company, and [ti1] it gives that to its owners. [g1] It's on the books at [g1b] $120,000. [g2] But on the day the dividend is declared, it's worth [g2b] $150,000. [g3] What do you do with the [g3b] $30,000 in between? [gj] First, bring the asset [ti2] up to fair value. [i1] Debit [i1b] investments, [i2] and credit [i2b] a gain, which goes in net income. [i3] Then record the dividend at that fair value. Debit [i3b] retained earnings for $150,000, [i4] and credit [i4b] property dividends payable. [out] Later, the stock [ti4] leaves the company. [i5] Debit [i5b] the payable, [i6] and credit [i6b] investments. [i7] They're on the books [i7b] at $150,000 now, [i8] so there's [i8b] no second gain. [miss] What if somebody [ti3] skips the gain, and uses the $120,000? [j1] Then income is [j1b] $30,000 too low, [j2] and the dividend is [j2b] too low by the same amount. [j3] Retained earnings ends up in the same place, [j4] so it [j4b] hides the mistake.
+A dividend can also be property. Panda owns some stock of another company, and [ti1] it gives that to its owners. [g1] It's on the books at [g1b] $120,000. [g2] But on the day the dividend is declared, it's worth [g2b] $150,000. [g3] What do you do with the [g3b] $30,000 in between? [gj] First, bring the asset [ti2] up to fair value. [i1] Debit [i1b] investments, [i2] and credit [i2b] a gain, which goes in net income. [i3] Then record the dividend at that fair value. Debit [i3b] retained earnings for $150,000, [i4] and credit [i4b] property dividends payable. [out] Later, the stock [ti4] leaves the company. [i5] Debit [i5b] the payable, because Panda doesn't owe it anymore, [i6] and credit [i6b] investments. [i7] The stock was on the books at $120,000, and you added $30,000, so it's [i7b] at $150,000 now. [i8] That's why there's [i8b] no second gain. [miss] What if somebody [ti3] skips the gain, and uses the $120,000? [j1] Then income is [j1b] $30,000 too low, [j2] and the dividend is [j2b] too low by the same amount. [j3] Retained earnings ends up in the same place, [j4] so it [j4b] hides the mistake.
 
 ## A small stock dividend (small)
 
 ```screen
-# Now it gives out __@ti1 10% more shares__
+# Now it __@k0 gives out shares__, __@ti1 10% more__
 [left 38]
 image extra-share 1:1 w=500
 [right]
@@ -184,7 +184,7 @@ list plain
 small Our math, from Tootsie Roll Industries' Form 10-K for 2025
 ```
 
-Now let's give out shares, and start again from the same balance sheet. Panda declares a 10% stock dividend, so [ti1] every owner gets one new share for every 10. [k1] An owner with 10,000 shares ends up with [k1b] 11,000. [k2] But there are [k2b] 110,000 in all, [k3] so that's still [k3b] 10%. It's the same part of the same company. [fv] It still needs an entry, and a small stock dividend moves [ti2] the fair value. That's 10,000 new shares, at $30, or $300,000. [l1] [l1b] $50,000 of it is par, [l2] and [l2b] $250,000 is APIC. [l3] It leaves retained earnings, but [l3b] it stays in equity. [sj] So debit [m1] retained earnings [m1b] for $300,000. [m2] The shares aren't out yet, so [ti3] the par waits in [m2b] common stock dividend distributable. [m3] The rest is [m3b] APIC. [m4] Distributable sounds like a liability, but Panda will never pay it in cash, so it's [m4b] part of equity. [go] Here's all of that equity on three dates. [p5] While the shares are waiting, [p5b] $50,000 sits on the distributable line. [p4] When they go out, [ti5] it moves up [p4b] to common stock. [p6] APIC [p7] and retained earnings changed on the day that it was declared. [p8] And the total was [p8b] $2,000,000 the whole time. [roll] That's what happened at Tootsie Roll. [n1] Every year, it gives 3 new shares [n1b] for every 100. [n2] In 2025, that was about [n2b] 2.1 million shares, which comes to about $31 each. [n3] So nearly all of [ti4] that $66.4 million just moved, into [n3b] paid-in capital and common stock.
+Now Panda [k0] gives out its own shares. Start again from the same balance sheet. It declares [ti1] a 10% stock dividend, so every owner gets one new share for every 10. [k1] An owner with 10,000 shares ends up with [k1b] 11,000. [k2] But there are [k2b] 110,000 in all, [k3] so that's still [k3b] 10%. It's the same part of the same company. [fv] It still needs an entry, and a small stock dividend moves [ti2] the fair value. That's 10,000 new shares, at $30, or $300,000. [l1] [l1b] $50,000 of it is par, [l2] and [l2b] $250,000 is APIC. [l3] It leaves retained earnings, but [l3b] it stays in equity. [sj] So debit [m1] retained earnings [m1b] for $300,000. [m2] The shares aren't out yet, so [ti3] the par waits in [m2b] common stock dividend distributable. [m3] The rest is [m3b] APIC. [m4] Distributable sounds like a liability, but Panda will never pay it in cash, so it's [m4b] part of equity. [go] Here's all of that equity on three dates. [p5] While the shares are waiting, [p5b] $50,000 sits on the distributable line. [p4] When they go out, [ti5] it moves up [p4b] to common stock. [p6] APIC [p7] and retained earnings changed on the day that it was declared. [p8] And the total was [p8b] $2,000,000 the whole time. [roll] That's what happened at Tootsie Roll. [n1] Every year, it gives 3 new shares [n1b] for every 100. [n2] In 2025, that was about [n2b] 2.1 million shares, which comes to about $31 each. [n3] So nearly all of [ti4] that $66.4 million just moved, into [n3b] paid-in capital and common stock.
 
 ## A large stock dividend (large)
 
@@ -302,21 +302,21 @@ A board can also do something that isn't a dividend. Say it appropriates [w1] [w
 
 ```screen
 # Which ones make __@ti1 the total smaller__?
-text Panda Industries' total equity, in thousands
-columns h=300 $ max=2000
-- @x1 Before | 2000
-- @x2 Cash | ((@x2c=black 1700))
-- @x3 Property | ((@x3c=black 1880))
-- @x4 10% in stock | ((@x4b=black 2000))
-- @x5 50% in stock | ((@x5b=black 2000))
-- @x6 Split | ((@x6b=black 2000))
+text Panda Industries' total equity
+columns h=300 $ max=2000000
+- @x1 Before | 2000000
+- @x2 Cash | ((@x2c=black 1700000))
+- @x3 Property | ((@x3c=black 1880000))
+- @x4 10% in stock | ((@x4b=black 2000000))
+- @x5 50% in stock | ((@x5b=black 2000000))
+- @x6 Split | ((@x6b=black 2000000))
 --- @lines
 # The other three move __@ti3 only the lines__
-table In thousands | Before | 10% in stock | 50% in stock | Split
-- @x7 Common stock | $500 | $550 | ((@x7b=black $750)) | $500
-- @x8 APIC | 500 | ((@x8b=black 750)) | 500 | 500
-- @x9 Retained earnings | 1,000 | __@x9b 700__ | __@x9c 750__ | __@x9d 1,000__
-- (total) @xa Total equity | $2,000 | ((@xab $2,000)) | ((@xac $2,000)) | ((@xad $2,000))
+table | Before | 10% stock | 50% stock | Split
+- @x7 Common stock | $500,000 | $550,000 | ((@x7b=black $750,000)) | $500,000
+- @x8 APIC | 500,000 | ((@x8b=black 750,000)) | 500,000 | 500,000
+- @x9 Retained earnings | 1,000,000 | __@x9b 700,000__ | __@x9c 750,000__ | __@x9d 1,000,000__
+- (total) @xa Total equity | $2,000,000 | __@xab* $2,000,000__ | __@xac* $2,000,000__ | __@xad* $2,000,000__
 --- @eps
 # More shares also change __@ti2 last year's numbers__
 [left 32]
@@ -329,7 +329,7 @@ table Year 1 | Reported | Restated
 text @y4 Go back to __@y4b* the earliest year shown__, // for a split or a stock dividend
 ```
 
-Now put them side by side, and look at [ti1] the total. [x1] Before anything, Panda's equity is $2,000,000. [x2] The cash dividend takes it down [x2c] to $1,700,000. [x3] The property dividend takes it down, too, [x3c] to $1,880,000. [x4] The small stock dividend [x4b] doesn't, [x5] and the large one [x5b] doesn't, [x6] and the split [x6b] doesn't. [lines] Those three move [ti3] only the lines. [x7] The 50% dividend puts the most [x7b] in common stock. [x8] The 10% one puts the most [x8b] in APIC. [x9] Out of retained earnings, the 10% one takes [x9b] $300,000, the 50% one takes [x9c] $250,000, and the split [x9d] takes nothing. [xa] And the total [xab] [xac] [xad] never changes. [eps] There's one more thing that new shares change, and that's [ti2] last year's numbers. [y1] Say Panda earned $400,000 in Year 1, or $4 a share. [y2] After the split, there are [y2b] twice as many shares, [y3] so its Year 1 earnings per share become [y3b] $2. [y4] You restate them back to [y4b] the earliest year shown, or the years couldn't be compared.
+Now put them side by side, and look at [ti1] the total. [x1] Before anything, Panda's equity is $2,000,000. [x2] The cash dividend takes it down [x2c] to $1,700,000. [x3] The property dividend takes it down, too, [x3c] to $1,880,000. [x4] The small stock dividend [x4b] doesn't, [x5] and the large one [x5b] doesn't, [x6] and the split [x6b] doesn't. [lines] Those three move [ti3] only the lines. [x7] The 50% dividend puts the most [x7b] in common stock. [x8] The 10% one puts the most [x8b] in APIC. [x9] In retained earnings, the 10% one leaves [x9b] $700,000, the 50% one leaves [x9c] $750,000, and the split [x9d] leaves all of it. [xa] And the total [xab] [xac] [xad] never changes. [eps] There's one more thing that new shares change, and that's [ti2] last year's numbers. [y1] Say Panda earned $400,000 in Year 1, or $4 a share. [y2] After the split, there are [y2b] twice as many shares, [y3] so its Year 1 earnings per share become [y3b] $2. [y4] You restate them back to [y4b] the earliest year shown, or the years couldn't be compared.
 
 ## Dividends on one screen (recap)
 
