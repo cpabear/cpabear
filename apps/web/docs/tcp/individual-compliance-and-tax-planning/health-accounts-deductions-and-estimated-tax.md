@@ -21,11 +21,28 @@ Throughout, the chapter teaches the law as amended by OBBBA. The provisions disc
 
 Both accounts let a client pay medical costs with pretax dollars. When contributions go through an employer's cafeteria plan, they escape both income tax and FICA. The differences lie in what happens to unspent money, who can open an account, and whether the balance can be invested. The blueprint asks you to project the tax savings from using them.
 
+A 401(k) makes a useful comparison, because its pretax deferrals escape income tax but not FICA.
+
+> **Example:** Jordan is in the 22% bracket, earns \$90,000, and can set aside \$2,000 of pay for 2026. FICA takes 7.65% of each dollar at that salary.
+>
+> | Where the \$2,000 goes | Income tax saved | FICA saved | Total |
+> |---|---:|---:|---:|
+> | 401(k), pretax | \$440 | \$0 | \$440 |
+> | Health FSA | \$440 | \$153 | **\$593** |
+> | HSA, through payroll | \$440 | \$153 | **\$593** |
+> | HSA, by Jordan's own check | \$440 | \$0 | \$440 |
+>
+> The last line is a deduction for AGI on the return, which comes too late to change FICA. The difference also shows on the W-2: a 401(k) deferral lowers the wages reported for income tax but not those for Social Security and Medicare, while an FSA or a payroll HSA lowers both.
+
+The 7.65% has two parts, and the 6.2% for Social Security stops at the wage base (\$184,500 for 2026). For an employee who earns more than that, the same \$2,000 saves only the Medicare tax (see [Retirement and Health Accounts](./year-end-planning-for-investments-and-retirement.md#retirement-and-health-accounts)).
+
 ### Flexible Spending Accounts {/* #flexible-spending-accounts */}
 
 <Picture name="use-it-or-lose-it" />
 
-A **health FSA** is funded by salary reduction up to an indexed limit (\$3,400 for 2026 and \$3,500 for 2027). The full annual election is available from the first day of the plan year. Unspent amounts are generally forfeited at year end, although a plan may allow a limited carryover or a grace period of up to two and a half months.
+A **health FSA** is funded by salary reduction up to an indexed limit (\$3,400 for 2026 and \$3,500 for 2027). The full annual election is available from the first day of the plan year. Unspent amounts are generally forfeited at year end, although a plan may allow a limited carryover (up to \$680 from 2026 to 2027) or a grace period of up to two and a half months. It may offer one of the two, not both.
+
+Losing a little money need not make the election a mistake, because the tax saved may be worth more. If Jordan, above, puts \$2,000 in the FSA and spends only \$1,500, the \$500 is lost, but \$593 of tax was saved, so Jordan is still \$93 ahead. Jordan comes out behind only by spending less than \$2,000 - \$593 = \$1,407.
 
 A **dependent care FSA** (a dependent care assistance program under §129) is also funded by salary reduction, and it pays for child care. Unlike a health FSA, it does not have to make the full election available on the first day, so a plan generally reimburses only what the employee has contributed so far. Starting in 2026, the exclusion rises from \$5,000 to **\$7,500** (\$3,750 for married filing separately). This amount is fixed in the statute and not indexed.
 
