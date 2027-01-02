@@ -11,7 +11,7 @@ links: Consolidated Financial Statements: the chapter, practice questions, and s
 ## Sales that stay for years (hook)
 
 ```screen
-# Some deals inside a group __@ti1 last for years__
+# Some deals __@ti0 inside a group__ __@ti1 last for years__
 cards h=250
 - @h1 ![empty-lot] __@h1b Land__ ;; Until someone // outside buys it
 - @h2 ![delivery-truck] __@h2b Equipment__ ;; Until it // wears out
@@ -30,7 +30,7 @@ list plain
 small From Deere & Company's earnings release for fiscal 2026
 ```
 
-When a parent and its subsidiary deal with each other, the group has to leave that out. And some of those deals [ti1] last for years. [h1] [h1b] Land can stay in the group for decades. [h2] [h2b] Equipment wears out a little every year. [h3] And [h3b] bonds take years to pay back. But one idea covers all three. [h4] The group reports as if it were [h4b] one company. [dee] Deere does this with tractors. [d1] One part of Deere builds a tractor, and [d1b] sells it at a profit to Deere's own finance company. [d2] That one [ti2] [d2b] rents it out to a customer, and depreciates it. [d3] So when Deere puts the group together, it takes out [d3b] the profit, and the extra depreciation that came with it. [title] In this video, we'll do the same. We'll start with [land] a piece of land, then take [truck] a truck, [undo] undo its sale, and fix [dep] its depreciation. We'll see [back] how the gain comes back on its own, and finish with [owe] a company that [bond] owes money to itself.
+A parent company and the subsidiary that it controls report as one group. So when they sell something [ti0] to each other, the group has to leave that out. And some of those deals [ti1] last for years. [h1] [h1b] Land can stay in the group for decades. [h2] [h2b] Equipment wears out a little every year. [h3] And [h3b] bonds take years to pay back. But one idea covers all three. [h4] The group reports as if it were [h4b] one company. [dee] Deere does this with tractors. [d1] One part of Deere builds a tractor, and [d1b] sells it at a profit to Deere's own finance company. [d2] That one [ti2] [d2b] rents it out to a customer, and depreciates it. [d3] So when Deere puts the group together, it takes out [d3b] the profit, and the extra depreciation that came with it. [title] In this video, we'll do the same. We'll start with [land] a piece of land, then take [truck] a truck, [undo] undo its sale, and fix [dep] its depreciation. We'll see [back] how the gain comes back on its own, and finish with [owe] a company that [bond] owes money to itself.
 
 ## Land waits for an outsider (land)
 
@@ -96,9 +96,9 @@ table In Grizzly Inc.'s books | Amount
 --- @sl
 # Grizzly Inc. has __@t5a a gain__, and the park has a truck
 stack max=60000 What the park pays on January 1, Year 1: __@t4b $60,000__
-- @t4 gray 40000 $40,000 ;; What the truck was on the books for
+- @t4 gray 40000 $40,000 ;; On the books
 - @t5 green 20000 __@t5b* $20,000__ ;; Grizzly Inc.'s gain
-text @t6 In the park's books, it is a truck __@t6b* that cost $60,000__
+text @t6 In the park's books, the truck __@t6b* cost $60,000__
 --- @prob
 # Two things in the park's books __@ti2 are wrong for the group__
 buckets h=230
@@ -110,7 +110,7 @@ buckets h=230
   - @p2c The group's amount: __@p2d* $10,000__
 ```
 
-A truck is harder, because it wears out. Grizzly has [ti1] a used truck that the park needs. [t1] It cost $100,000, [t2] and Grizzly has recorded $60,000 of depreciation since. [t3] So it's on the books for [t3b] $40,000. [sl] [t4] On January 1, the park pays [t4b] $60,000 for it, [t5] and Grizzly records [t5a] a gain of [t5b] $20,000. [t6] The park records a truck [t6b] that cost $60,000. [prob] But for the group, [ti2] two things are wrong with that. [p1] First, [p1b] the truck is there at $60,000, [p1c] when it should still be at [p1d] $40,000. [p2] Second, Cub depreciates its own price. [p2b] The truck has four years left, and no salvage value, so that's $15,000 a year. [p2c] The group should only have [p2d] $10,000. So there are two steps: one for the truck, and one for the depreciation.
+A truck is harder, because it wears out. Grizzly has [ti1] a used truck that the park needs. [t1] It cost $100,000, [t2] and Grizzly has recorded $60,000 of depreciation since. [t3] So it's on the books for [t3b] $40,000. [sl] [t4] On January 1, the park pays [t4b] $60,000 for it. That's more than the $40,000 on the books, [t5] so Grizzly records [t5a] a gain of [t5b] $20,000. [t6] The park records a truck [t6b] that cost $60,000. [prob] But for the group, [ti2] two things are wrong with that. [p1] First, [p1b] the truck is there at $60,000, [p1c] when it should still be at [p1d] $40,000. [p2] Second, Cub depreciates its own price. [p2b] The truck has four years left, and no salvage value, so that's $15,000 a year. [p2c] The group should only have [p2d] $10,000. So there are two steps: one for the truck, and one for the depreciation.
 
 ## Step 1: undo the sale (undo)
 
@@ -140,6 +140,7 @@ stack max=15000 The park: $60,000 over 4 years: __@d1b $15,000 a year__
 - @d2 green 5000 __@d2b* $5,000 too much__
 stack max=15000 The group: $40,000 over 4 years: __@d3b $10,000 a year__
 - @d3 gray 10000 $10,000
+text @d4 $20,000 of gain over 4 years: __@d4b $5,000 a year__
 --- @s2
 # So take out __@ti2 the extra $5,000__
 journal On the worksheet, each year
@@ -155,7 +156,7 @@ table Year 1 | Right | Wrong
 - @r4 (total) The group | ((@r4b $285,000)) | @r5 $275,000
 ```
 
-Step 2 is the depreciation. [d1] The park depreciates $60,000 over four years, and that's [d1b] $15,000 a year. [d3] The group has $40,000 left to depreciate, so that's [d3b] $10,000. [d2] The other [d2b] $5,000 is there only because [ti1] Grizzly put a gain in the price. It's that $20,000 gain, over four years. [s2] So take out [ti2] the extra. [k1] Debit [k1b] accumulated depreciation, [k2] and credit [k2b] the expense. [k3] That makes the group's income [k3b] $5,000 higher, every year. [trap] On the exam, you might get the total for each company. [r1] Say that Grizzly has $200,000 of depreciation, [r2] and Cub has $90,000. [r3] Take out only [r3b] the extra $5,000, [r4] and the group has [r4b] $285,000. [r5] A common mistake is to take out [r5b] all $15,000. But the group still uses the truck, and the truck still wears out.
+Step 2 is the depreciation. [d1] The park depreciates $60,000 over four years, and that's [d1b] $15,000 a year. [d3] The group has $40,000 left to depreciate, so that's [d3b] $10,000. [d2] The other [d2b] $5,000 is there only because [ti1] Grizzly put a gain in the price. [d4] It's that $20,000 gain, [d4b] over four years. [s2] So take out [ti2] the extra. [k1] Debit [k1b] accumulated depreciation, because there's too much of it. [k2] And credit [k2b] the expense. [k3] That makes the group's income [k3b] $5,000 higher, every year. [trap] On the exam, you might get the total for each company. [r1] Say that Grizzly has $200,000 of depreciation, [r2] and Cub has $90,000. [r3] Take out only [r3b] the extra $5,000, [r4] and the group has [r4b] $285,000. [r5] A common mistake is to take out [r5b] all $15,000. But the group still uses the truck, and the truck still wears out.
 
 ## The gain comes back by itself (back)
 
@@ -168,7 +169,8 @@ chart h=560 x=0..4 y=0..60000:20000 $ xt="0 Sold, 1 Year 1, 2 Year 2, 3 Year 3, 
 # After a year, what is the truck __@t1y on the books for__?
 table December 31, Year 1 | In the park's books | The group
 - @y1 What it cost | $60,000 | $100,000
-- @y2 Accumulated depreciation | (15,000) | @y3 __@y3b (70,000)__
+- @y2 Depreciation before the sale | 0 | @y3 __@y3b (60,000)__
+- @y2 Depreciation in Year 1 | __@y2b (15,000)__ | @y3 __@y3c (10,000)__
 - @y4 (total) On the books | ((@y4b=black $45,000)) | ((@y4c $30,000))
 --- @rel
 # The use of the truck __@ti2 earns the gain__
@@ -184,6 +186,13 @@ buckets h=210
 - @z2 ![three-folders] Year 2
   - @z2b What is left: $15,000
   - @z2c __@z2d* Debit beginning retained earnings__
+--- @yr2
+# The whole Year 2 entry, __@t3y in one place__
+journal On the worksheet, Year 2
+- @e5 Dr __@e5b Beginning retained earnings__ | 15,000
+- @e6 Dr __@e6b Equipment__ | 40,000
+- @e7 Cr __@e7b Accumulated depreciation__ | 55,000
+text @e8 The group's $70,000, less __@e8b* the park's $15,000__
 --- @dir
 # Who __@ti3 has to wait__ for the gain?
 buckets h=230
@@ -193,7 +202,7 @@ buckets h=230
   - @w2b __@w2c* The other owners share it__
 ```
 
-So what happens to the gain? Land had to wait for an outsider. A truck doesn't. [c1] In the park's books, it starts at $60,000, and goes down to zero in four years. [c2] For the group, it starts at $40,000, and gets to zero on the same day. [ti1] The gap between them gets smaller every year. [oneyr] Stop after one year, and [t1y] look at the two amounts. [y1] [y2] The park shows $60,000, less a year of depreciation. [y3] The group shows the old $100,000, less [y3b] $70,000: the $60,000 from before, and $10,000 for this year. [y4] So it's [y4b] $45,000 in the park's books, and [y4c] $30,000 for the group. [rel] That gap is the gain that's still waiting. [v1] After Year 1, [v1b] $5,000 has come back, [v3] and [v3b] $15,000 is still waiting. [v2] Another $5,000 comes back each year, [v4] and after Year 4, there's [v4b] nothing left. The truck did its work in the park, and [ti2] that's how the group earned it. [nxt] And as with land, [z1] in Year 1, [z1b] [z1c] you [z1d] debit the gain. [z2] In Year 2, the gain is in retained earnings, so you [z2c] [z2d] debit that. [z2b] But only for [t2y] the $15,000 that's still waiting. [dir] As with goods, ask [ti3] who sold it. [w1] When the parent sold the truck, [w1b] the wait is [w1c] all the parent's. [w2] When the subsidiary sells, the entries are the same, [w2b] but [w2c] the other owners share the wait, and what comes back.
+So what happens to the gain? Land had to wait for an outsider. A truck doesn't. [c1] In the park's books, it starts at $60,000, and goes down to zero in four years. [c2] For the group, it starts at $40,000, and gets to zero on the same day. [ti1] The gap between them gets smaller every year. [oneyr] Stop after one year, and [t1y] look at the two amounts. [y1] [y2] The park shows $60,000, less [y2b] $15,000 for the first year. [y3] The group shows the old $100,000, less [y3b] the $60,000 from before, and less [y3c] $10,000 for this year. [y4] So it's [y4b] $45,000 in the park's books, and [y4c] $30,000 for the group. [rel] That gap is the gain that's still waiting. [v1] After Year 1, [v1b] $5,000 has come back, [v3] and [v3b] $15,000 is still waiting. [v2] Another $5,000 comes back each year, [v4] and after Year 4, there's [v4b] nothing left. The truck did its work in the park, and [ti2] that's how the group earned it. [nxt] And as with land, [z1] in Year 1, [z1b] [z1c] you [z1d] debit the gain. [z2] In Year 2, the gain is in retained earnings, so you [z2c] [z2d] debit that. [z2b] But only for [t2y] the $15,000 that's still waiting. [yr2] Here's [t3y] the whole entry. [e5] Debit [e5b] retained earnings for $15,000. [e6] Debit [e6b] equipment for $40,000, the same as last year, because the old cost hasn't changed. [e7] And credit [e7b] accumulated depreciation for $55,000. [e8] That's the group's $70,000, less [e8b] the $15,000 that the park's own books have by now. [dir] As with goods, ask [ti3] who sold it. [w1] When the parent sold the truck, [w1b] the wait is [w1c] all the parent's. [w2] When the subsidiary sells, the entries are the same, [w2b] but [w2c] the other owners share the wait, and what comes back.
 
 ## A debt to yourself (owe)
 
@@ -234,7 +243,7 @@ table December 31, 2009 | On their own | The group
 small From Ford's Form 10-Q for the third quarter of 2010
 ```
 
-Bonds bring up a strange question. Can you owe money to yourself? [b1] Say that Grizzly borrowed from investors, [b1b] and gave them bonds. [b1c] So it [b1d] owes them money. A few years later, interest rates have gone up, and the bonds are cheap. [b2] So Cub buys [ti0] Grizzly's bonds [b2b] from those investors. [b2c] Now it's Cub that [b2d] is owed the money. [mir] But look at the group. [b3] It [b3b] owes that money to itself, [b4] and no outsider [b4b] is waiting to be paid. So for the group, [ti1] the debt is gone. [fd] Can a real company [ti2] owe itself money? At the end of 2009, Ford did. [f1] Ford Credit is [f1b] its finance company, and it had borrowed money. [f2] Some of that debt was in the hands of Ford itself: [f2b] $646 million. [f4] Ford Credit [f4b] had never cancelled it, so the paper was still there. [fd2] But look at the group's balance sheet. [f5] The debt [f5b] came off one side, [f6] and Ford's investment [f6b] came off [ti3] the other.
+Bonds bring up a strange question. Can you owe money to yourself? [b1] Say that Grizzly borrowed from investors, [b1b] and gave them bonds. [b1c] So it [b1d] owes them money. A few years later, interest rates have gone up, and the bonds are cheap. [b2] So Cub buys [ti0] Grizzly's bonds [b2b] from those investors. [b2c] Now it's Cub that [b2d] is owed the money. [mir] But look at the group. [b3] It [b3b] owes that money to itself, [b4] and no outsider [b4b] is waiting to be paid. So for the group, [ti1] the debt is gone. [fd] Can a real company [ti2] owe itself money? At the end of 2009, Ford did. [f1] Ford Credit is [f1b] its finance company, and it had borrowed money. [f2] Some of that debt was in the hands of Ford itself: [f2b] $646 million. [f4] Ford Credit [f4b] had never cancelled it, so the paper was still there. [fd2] But look at the group's balance sheet. [f5] What Ford Credit owes Ford isn't owed to an outsider, so [f5b] it came off one side. [f6] And Ford's investment in that debt [f6b] came off [ti3] the other. It's the same $646 million, and the group shows none of it.
 
 ## The gain that nobody recorded (bond)
 
@@ -254,23 +263,32 @@ journal On the worksheet
 - @n4 Cr __@n4b* Gain on constructive retirement__ | 5,000
 --- @way
 # Is it __@tw a gain, or a loss__?
-buckets h=210
-- @x1 ![drawer-check] Paid less than the books say
-  - @x1b $91,000 for a $96,000 debt
-  - @x1c __@x1d* A gain__
-- @x2 ![scale] Paid more than the books say
-  - @x2b $99,000 for a $96,000 debt
-  - @x2c __@x2d=yellow* A loss__
+table What the park pays | The debt, on the books | For the group
+- @x1 Less: __@x1b $91,000__ | @x1b $96,000 | @x1c __@x1d* A gain of $5,000__
+- @x2 More: __@x2b $99,000__ | @x2b $96,000 | @x2c __@x2d=yellow* A loss of $3,000__
+--- @whose
+# Whose gain is it? __@tg Look at whose debt is gone__
+buckets h=230
+- @g5 ![factory] Grizzly Inc.'s bonds
+  - @g5b __@g5c* All of it is the parent's__
+- @g6 ![coaster] Cub Entertainment's bonds
+  - @g6b __@g6c* The other owners share it__
 --- @intr
-# Later years: interest __@tn comes out, too__
+# In later years, the interest __@tn comes out, too__
 [left 38]
 image bond-exchange 1:1 w=460
 [right]
 list plain
-- @i1 Grizzly Inc. records __@i1b interest expense__
-- @i2 Cub Entertainment's __@i2b interest revenue__ is larger
-- @i3 The gap amortizes the __@i3b* $5,000 gain__
-- @i4 Eliminating both __@i4b* avoids double-counting__ it
+- @i1 Grizzly Inc. still records __@i1b interest expense__
+- @i2 Cub Entertainment still records __@i2b interest revenue__
+- @i3 No outsider pays it, or gets it, // so __@i3b* take out both__
+--- @gap
+# Why are the two amounts __@t4y not the same__?
+table One year, with five years left | Expense | Revenue
+- @i4 Interest paid: 6% of $100,000 | $6,000 | $6,000
+- @i5 A fifth of the discount, $4,000 or $9,000 | @i5 __@i5b 800__ | @i6 __@i6b 1,800__
+- @i7 (total) On each company's books | $6,800 | ((@i7b $7,800))
+text @i8 $1,000 a year, for five years: __@i8b* the $5,000 gain again__
 --- @part
 # What if the park buys __@ti3 only 40% of the bonds__?
 stack max=96000 Grizzly Inc.'s bonds, on its books: $96,000
@@ -285,7 +303,7 @@ table The park pays $41,000 | Amount
 - @q3 (total) The group's loss | __@q3b=yellow* ($2,600)__
 ```
 
-Because the debt is gone, the group may have a gain or a loss. [m1] The bonds have a face amount of $100,000, and [m2] a discount of $4,000 left, so they're on the books for [m3] $96,000. [m4] Cub gets them for [m4b] $91,000. [m5] So the group got rid of its debt for [ti1] $5,000 less, and that's [m5b] a gain. [bent] And here's the odd part. Neither company recorded it. Grizzly didn't do anything, and Cub just bought an investment. [ti2] So the worksheet records it. [n1] Debit [n1b] the bonds, and they're gone. [n2] Credit [n2b] the discount, [n3] and [n3b] Cub's investment, [n4] and the difference is the gain. We call it [n4b] constructive, because only the group has it. It goes in the group's income. [way] Could it be [tw] a loss? Sure. [x1] When the group pays less than the debt on its books, [x1b] [x1c] it has [x1d] a gain. [x2] If the price had gone up, and Cub had paid [x2b] $99,000, [x2c] the group would have [x2d] a loss of $3,000. [intr] And in later years, [i1] Grizzly still records [i1b] interest expense, [i2] while Cub records [i2b] interest revenue that is larger, because Cub bought the bonds at a deeper discount. [i3] Each year, that difference amortizes part of the [i3b] $5,000 constructive gain. [i4] Eliminating both [tn] removes that piecemeal amortization and [i4b] avoids double-counting the gain the group already recognized in Year 1. [part] Now, what if Cub buys [ti3] only some of the bonds, say 40% of them? [q1] On Grizzly's books, that's 40% of $96,000, [q1b] or $38,400. [q4] The other 60% is still owed to outsiders, so it [q4b] stays in the group's debt. [pl] So compare the price with [ti4] only that 40%. [q2] The books say $38,400. [q2b] If Cub pays $41,000, [q3] the group has [q3b] a loss of $2,600.
+Because the debt is gone, the group may have a gain or a loss. [m1] The bonds have a face amount of $100,000, and [m2] a discount of $4,000 left, so they're on the books for [m3] $96,000. [m4] Cub gets them for [m4b] $91,000. [m5] So the group got rid of its debt for [ti1] $5,000 less, and that's [m5b] a gain. [bent] And here's the odd part. Neither company recorded it. Grizzly didn't do anything, and Cub just bought an investment. [ti2] So the worksheet records it. [n1] Debit [n1b] the bonds, and they're gone. [n2] Credit [n2b] the discount, [n3] and [n3b] Cub's investment, [n4] and the difference is the gain. We call it [n4b] constructive, because only the group has it. It goes in the group's income. [way] Could it be [tw] a loss? Sure. [x1] When the group pays less than the debt on its books, [x1b] [x1c] it has [x1d] a gain. [x2] If the price had gone up, and Cub had paid [x2b] $99,000, [x2c] the group would have [x2d] a loss of $3,000. [whose] And whose gain is it? [tg] Look at whose debt is gone. [g5] These were Grizzly's bonds, [g5b] so the gain is [g5c] all the parent's. [g6] If they'd been Cub's bonds, [g6b] [g6c] the other owners would share it. [intr] The bonds still exist on paper, so there's interest every year. [i1] Grizzly records [i1b] the expense, [i2] and Cub records [i2b] the revenue. [i3] But no outsider pays it, or gets it, so [tn] [i3b] the worksheet takes out both. [gap] The two amounts [t4y] aren't the same. [i4] Say that the bonds pay 6%, or $6,000 a year, and they have five years left. [i5] Grizzly adds [i5b] a fifth of its $4,000 discount. [i6] Cub paid $9,000 less than the face amount, so it adds a fifth of that, [i6b] $1,800. [i7] So Cub has [i7b] more revenue than Grizzly has expense. [i8] It's $1,000 a year, and in five years, [i8b] that's the same $5,000 gain, a second time. So both lines have to go. [part] Now, what if Cub buys [ti3] only some of the bonds, say 40% of them? [q1] On Grizzly's books, that's 40% of $96,000, [q1b] or $38,400. [q4] The other 60% is still owed to outsiders, so it [q4b] stays in the group's debt. [pl] So compare the price with [ti4] only that 40%. [q2] The books say $38,400. [q2b] If Cub pays $41,000, [q3] the group has [q3b] a loss of $2,600.
 
 ## The whole thing on one screen (recap)
 
