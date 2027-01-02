@@ -3,7 +3,7 @@ number: 15.4
 title: Contributed services, // gifts in kind, // and passing gifts through
 subtitle: When a gift is not money, or not yours
 bear: watering-can
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Not-for-Profit Accounting: the chapter, practice questions, and simulations
 ---

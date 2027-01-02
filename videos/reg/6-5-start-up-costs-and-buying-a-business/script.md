@@ -3,7 +3,7 @@ number: 6.5
 title: Start-up costs and buying a business
 subtitle: What one price pays for, and what it costs to open the doors
 bear: balloons
-voice: Rob
+voice: Wren
 spoken: shine
 links: Determination of Basis: the chapter, practice questions, and a simulation
 ---

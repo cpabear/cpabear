@@ -3,6 +3,7 @@ number: 10.6
 title: Where the translation // adjustment waits, // and when it leaves
 subtitle: It sits in equity for years, until you let go of the business
 bear: sitting-cross-legged
+voice: Tegan
 links: Foreign Currency Translation: the chapter, practice questions, and a simulation
 ---
 

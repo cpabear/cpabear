@@ -3,7 +3,7 @@ number: 13.5
 title: Stock basis, in order
 subtitle: Income goes in first, and losses come out last
 bear: watering-can
-voice: Rob
+voice: Boyd
 spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---

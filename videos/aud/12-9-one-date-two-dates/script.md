@@ -3,7 +3,7 @@ number: 12.9
 title: One date, // two dates
 subtitle: What the date on an auditor's report promises, and how it changes
 bear: birthday-cake
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Subsequent Events: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 5.2
 title: Capitalized interest
 subtitle: When interest belongs in the asset
 bear: hourglass
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 strip: Average the spending | Apply the rates | Check the cap

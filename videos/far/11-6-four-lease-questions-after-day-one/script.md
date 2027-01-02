@@ -3,7 +3,7 @@ number: 11.6
 title: Four lease questions // after day one
 subtitle: Year-end, the current portion, free rent, and the shelves
 bear: camera
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Year-end | Current portion | The office | The shelves
 links: Lease Accounting: the chapter, practice questions, and simulations

@@ -3,6 +3,7 @@ number: 9.2
 title: Goodwill, and the deal // that was a bargain
 subtitle: Two bars, and a name for the gap between them
 bear: coins
+voice: Boyd
 ---
 
 ## Twice what the books say (hook)

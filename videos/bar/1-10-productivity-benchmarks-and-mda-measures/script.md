@@ -3,7 +3,7 @@ number: 1.10
 title: Productivity, benchmarks, // and the measures in MD&A
 subtitle: Partial vs. total factor productivity, weighted averages, and EBITDAR
 bear: calculator
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 

@@ -3,7 +3,7 @@ number: 9.11
 title: Wireless networks, VPNs, // and hardened machines
 subtitle: Closing a network one opening at a time
 bear: laptop
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Wireless | VPNs | Hardening | Allowlist
 links: Security Mitigation: the chapter, practice questions, and a simulation

@@ -3,7 +3,7 @@ number: 7.4
 title: Loss and // gain contingencies
 subtitle: Accrue it, disclose it, or leave it out
 bear: scale
-voice: Rob
+voice: Wren
 spoken: shine
 links: Contingencies: the chapter and its practice questions
 ---

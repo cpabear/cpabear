@@ -3,7 +3,7 @@ number: 3.12
 title: Warranties and remedies: // covering the loss
 subtitle: What the seller promised, and what the buyer gets
 bear: lantern
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 

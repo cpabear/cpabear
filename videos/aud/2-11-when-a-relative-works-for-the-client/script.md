@@ -3,7 +3,7 @@ number: 2.11
 title: When a relative works // for the client
 subtitle: Family tiers, key positions, job offers, and leaving the firm
 bear: scale
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Code of Professional Conduct: the chapter, practice questions, and a simulation
 ---

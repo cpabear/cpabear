@@ -3,7 +3,7 @@ number: 14.5
 title: Foreign currency // receivables and payables
 subtitle: Why the same bill changes in dollars before anyone pays it
 bear: globe
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Foreign Currency Issues: the chapter, practice questions, and a simulation
 ---

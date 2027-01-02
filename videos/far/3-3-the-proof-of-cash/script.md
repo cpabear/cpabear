@@ -3,7 +3,7 @@ number: 3.3
 title: The proof of cash
 subtitle: Four columns, for the bank and for the books, that have to meet
 bear: coins
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Reconciliations and Rollforwards: the chapter, practice questions, and simulations
 ---

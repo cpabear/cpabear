@@ -3,7 +3,7 @@ number: 13.2
 title: From LIFO to FIFO
 subtitle: One change, and three years of statements
 bear: laptop
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Difference | Entry | Old years | Note
 links: Accounting Changes and Error Corrections: the chapter, practice questions, and simulations

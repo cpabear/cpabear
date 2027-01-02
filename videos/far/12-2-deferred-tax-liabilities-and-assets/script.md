@@ -3,7 +3,7 @@ number: 12.2
 title: Deferred tax // liabilities and assets
 subtitle: Tax that moves from one year to another
 bear: watering-can
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 ---

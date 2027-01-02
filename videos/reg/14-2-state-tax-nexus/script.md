@@ -3,7 +3,7 @@ number: 14.2
 title: Can the state tax you: // nexus
 subtitle: Enough of a tie between a business and a state
 bear: camera
-voice: Rob
+voice: Reece
 spoken: shine
 ---
 

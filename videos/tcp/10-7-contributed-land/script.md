@@ -3,6 +3,7 @@ number: 10.7
 title: Contributed land: three ways // its old gain comes back
 subtitle: One deed starts two clocks
 bear: flag
+voice: Wren
 links: Tax Planning for Partnerships: the chapter, its practice questions, and a simulation
 ---
 

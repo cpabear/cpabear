@@ -3,7 +3,7 @@ number: 11.10
 title: Hedging a purchase // that has not happened
 subtitle: Cash flow hedges, AOCI reclassification, option time value, and discontinuing hedges under ASC 815
 bear: hourglass
-voice: Rob
+voice: Gillian
 spoken: shine
 ---
 
@@ -132,7 +132,7 @@ table Discontinued cash flow hedge | AOCI balance | Reclassify NOW?
 image shield 1:1 w=400
 ```
 
-Finish with the exam's favorite ASC 815 question: what happens when a hedge ends early, fails effectiveness, or is dedesignated? [ti1] Discontinuing hedge accounting is always prospective, never restating prior periods, and any ongoing derivative now goes straight to earnings. What about amounts already recorded? [f1] [f1a] For a fair value hedge, the cumulative basis adjustment [f2] [f2a] stays inside the hedged debt or asset and [f3] amortizes to earnings over its remaining life, like Grizzly Industries amortizing a [f3a] $30,000 bond adjustment at $10,000 a year over three remaining years. [c1] [c1a] For a cash flow hedge, memorize the golden trigger: [c2] if management simply dedesignates the hedge or the purchase slips slightly, [c2a] existing AOCI stays in AOCI until the original transaction affects earnings! [c3] Reclassify AOCI into earnings [c3b] immediately only when the forecasted transaction becomes [c3a] probable NOT to occur, meaning unlikely even within an extra two-month grace period. [panda] Test [ti2] Panda Industries' three hedges at year-end: [p1] a one-month shipping delay stays inside the two-month window, so the $12,000 gain [a1] stays in AOCI. [p2] A dedesignated hedge where Panda will still buy the copper also [a2] stays in AOCI. [p3] Only the canceled customer order makes the transaction probable not to occur, forcing Panda to release [a3] $30,000 to earnings right now.
+Finish with the exam's favorite ASC 815 question: what happens when a hedge ends early, fails effectiveness, or is dedesignated? [ti1] Discontinuing hedge accounting is always prospective, never restating prior periods, and any ongoing derivative now goes straight to earnings. What about amounts already recorded? [f1] [f1a] For a fair value hedge, the cumulative basis adjustment [f2] [f2a] stays inside the hedged debt or asset and [f3] amortizes to earnings over its remaining life, like Grizzly Industries amortizing a [f3a] $30,000 bond adjustment at $10,000 a year over three remaining years. [c1] [c1a] For a cash flow hedge, memorize the golden trigger: [c2] if management simply dedesignates the hedge or the purchase slips slightly, [c2a] existing AOCI stays in AOCI until the original transaction affects earnings! [c3] Reclassify AOCI into earnings [c3b] immediately only when the forecasted transaction becomes [c3a] probable not to occur, meaning unlikely even within an extra two-month grace period. [panda] Test [ti2] Panda Industries' three hedges at year-end: [p1] a one-month shipping delay stays inside the two-month window, so the $12,000 gain [a1] stays in AOCI. [p2] A dedesignated hedge where Panda will still buy the copper also [a2] stays in AOCI. [p3] Only the canceled customer order makes the transaction probable not to occur, forcing Panda to release [a3] $30,000 to earnings right now.
 
 ## The whole thing on one screen (recap)
 

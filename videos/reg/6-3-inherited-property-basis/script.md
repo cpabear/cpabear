@@ -3,7 +3,7 @@ number: 6.3
 title: Inherited property
 subtitle: The value at death becomes the basis, with one big exception
 bear: lantern
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Determination of Basis: the chapter, practice questions, and a simulation
 ---

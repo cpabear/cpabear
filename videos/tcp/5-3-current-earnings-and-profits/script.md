@@ -3,6 +3,7 @@ number: 5.3
 title: Earnings and profits, // starting from taxable income
 subtitle: What could the company really pay out?
 bear: journal
+voice: Reece
 ---
 
 ## Twice what it made (hook)

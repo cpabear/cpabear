@@ -3,6 +3,7 @@ number: 6.7
 title: Will a higher price // raise revenue?
 subtitle: The same 20%, on two different tickets
 bear: chart
+voice: Reece
 links: Economic and Market Influences on Business: the chapter, its practice questions, and a simulation
 ---
 

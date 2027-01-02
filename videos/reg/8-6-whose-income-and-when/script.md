@@ -3,7 +3,7 @@ number: 8.6
 title: Whose income, and when
 subtitle: A tree, some fruit, and New Year's Eve
 bear: fishing
-voice: Rob
+voice: Reece
 spoken: shine
 links: Gross Income: the chapter, practice questions, and a simulation
 ---

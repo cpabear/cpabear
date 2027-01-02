@@ -3,7 +3,7 @@ number: 15.7
 title: Reporting on compliance: // three settings
 subtitle: One question, and three reports that answer it
 bear: questions
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Reporting on Compliance: the chapter and practice questions
 ---

@@ -3,7 +3,7 @@ number: 12.8
 title: Simulation: a tax provision // with a new rate
 subtitle: One new law, one bill, and eight answers
 bear: graduate
-voice: Rob
+voice: Brendon
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

@@ -3,7 +3,7 @@ number: 4.11
 title: Insurance as a plan
 subtitle: Four policies that protect income, care, and wealth
 bear: hourglass
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Life insurance | Disability | Long-term care | Umbrella
 links: Personal Financial Planning: the chapter, practice questions, and a simulation

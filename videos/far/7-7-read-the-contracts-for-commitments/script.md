@@ -3,7 +3,7 @@ number: 7.7
 title: Read the contracts // for commitments
 subtitle: Seven papers: an entry, a note, or nothing?
 bear: books
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Jars | Honey | Guarantee | Bank letter | Storeroom | Lease | Offer
 links: Commitments and Warranties: the chapter, practice questions, and a simulation

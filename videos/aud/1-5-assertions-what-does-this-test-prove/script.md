@@ -3,7 +3,7 @@ number: 1.5
 title: Assertions: what does // this test prove?
 subtitle: From what the auditor did, back to the claim it checks
 bear: lantern
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Financial Statement Assertions: the chapter and its practice questions
 ---

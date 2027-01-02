@@ -3,7 +3,7 @@ number: 6.18
 title: Controls over // property and equipment
 subtitle: Approvals, tags, counts, and disposals from purchase to retirement
 bear: watering-can
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Approve | Classify | Track | Verify | Dispose
 links: Controls in Business Processes: the chapter and practice questions
@@ -316,7 +316,7 @@ stairs
 - @q3 (end) Test the review // itself, and rely on it
 ```
 
-Finally, connect property controls back to IT, because the exam tests how automated and manual controls work together. [au0] In Panda Industries' enterprise resource planning, or ERP, system, monthly depreciation is an automated control. [au1] Once configured, the program calculates depreciation the same way [au1b] every month without fatigue. [au2] An auditor can test that calculation once and rely on it all year, but only if [ti1] [au2b] IT general controls, or {ITGCs|I T G Cs}, prevent unauthorized changes to the program or settings, [au3] and if useful life and [au3b] salvage value are set properly for the risk. [ipe] Now look at the quarterly review of repairs over $3,000. [ip0] A person performs the review, [ip1] yet she works from [ti2] an ERP report of [ip1b] repairs over $3,000. [ip2] That makes it an IT-dependent manual control, and the report is [ip2b] information produced by the entity, or {IPE|I P E}. [ip3] If a bad filter drops invoices, [ip3b] the review controls nothing about them. [chk] So before relying on [ti3] an IT-dependent review, climb two steps first. [q1] Test the report's logic and filter parameters, [q1n] or the list may be [q1b] incomplete. [q2] Agree totals to the ledger and test the {ITGCs|I T G Cs} behind the application, [q2n] or you hold [q2b] untested data. [q3] Only then do we test the review itself and rely on it.
+Finally, connect property controls back to IT, because the exam tests how automated and manual controls work together. [au0] In Panda Industries' enterprise resource planning, or ERP, system, monthly depreciation is an automated control. [au1] Once configured, the program calculates depreciation the same way [au1b] every month without fatigue. [au2] An auditor can test that calculation once and rely on it all year, but only if [ti1] [au2b] IT general controls, or {ITGCs|I T G C's}, prevent unauthorized changes to the program or settings, [au3] and if useful life and [au3b] salvage value are set properly for the risk. [ipe] Now look at the quarterly review of repairs over $3,000. [ip0] A person performs the review, [ip1] yet she works from [ti2] an ERP report of [ip1b] repairs over $3,000. [ip2] That makes it an IT-dependent manual control, and the report is [ip2b] information produced by the entity, or {IPE|I P E}. [ip3] If a bad filter drops invoices, [ip3b] the review controls nothing about them. [chk] So before relying on [ti3] an IT-dependent review, climb two steps first. [q1] Test the report's logic and filter parameters, [q1n] or the list may be [q1b] incomplete. [q2] Agree totals to the ledger and test the {ITGCs|I T G C's} behind the application, [q2n] or you hold [q2b] untested data. [q3] Only then do we test the review itself and rely on it.
 
 ## The whole cycle on one screen (recap)
 

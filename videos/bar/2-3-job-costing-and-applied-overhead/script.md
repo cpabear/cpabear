@@ -3,6 +3,7 @@ number: 2.3
 title: Job costing: an overhead rate // set before the year begins
 subtitle: What a boat costs when the bills aren't in yet
 bear: fishing
+voice: Wren
 ---
 
 ## A price by Friday (hook)

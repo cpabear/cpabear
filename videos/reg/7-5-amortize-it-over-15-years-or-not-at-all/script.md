@@ -3,7 +3,7 @@ number: 7.5
 title: Amortize it over 15 years, // or not at all
 subtitle: Goodwill, licenses, software, and research
 bear: idea
-voice: Rob
+voice: Boyd
 spoken: shine
 ---
 

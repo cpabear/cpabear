@@ -3,6 +3,7 @@ number: 14.7
 title: Fund balance in five layers
 subtitle: How much of the money is really free?
 bear: pie
+voice: Gillian
 links: Fund Balances and Components: the chapter, practice questions, and a simulation
 ---
 

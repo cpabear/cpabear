@@ -3,7 +3,7 @@ number: 11.4
 title: Find the differences // in a trial balance
 subtitle: What moved, what the money bought, and one list at the end
 bear: camera
-voice: Rob
+voice: Gillian
 spoken: shine
 ---
 

@@ -3,6 +3,7 @@ number: 11.6
 title: The lessor's three kinds of lease
 subtitle: Two gates, and a way out at each one
 bear: checklist
+voice: Wren
 links: Leases: the chapter, its practice questions, and a simulation
 ---
 

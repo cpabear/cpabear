@@ -3,6 +3,7 @@ number: 14.2
 title: Taxes and grants: // when is it revenue?
 subtitle: Four checks, and only one of them counts today
 bear: hourglass
+voice: Boyd
 links: Nonexchange Revenue Transactions: the chapter, practice questions, and a simulation
 ---
 

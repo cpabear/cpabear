@@ -3,6 +3,7 @@ number: 8.7
 title: Stock appreciation rights: // a cost that moves every year
 subtitle: From the first promise to the last check
 bear: biplane
+voice: Reece
 links: Stock Compensation: the chapter, its practice questions, and a simulation
 ---
 

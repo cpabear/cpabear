@@ -3,7 +3,7 @@ number: 8.8
 title: Confirmations 2: // what the replies tell you
 subtitle: Five customers, and none of them says yes
 bear: laptop
-voice: Rob
+voice: Gillian
 spoken: shine
 links: External Confirmations: the chapter, practice questions, and simulations
 ---

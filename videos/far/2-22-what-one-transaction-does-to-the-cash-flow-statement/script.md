@@ -3,7 +3,7 @@ number: 2.22
 title: What one transaction does // to the cash flow statement
 subtitle: Follow six events through net income and all three sections
 bear: coins
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Van sale | Warehouse | Bond & lease | Equity dist. | Gross vs. net
 links: Statement of Cash Flows: the chapter, practice questions, and simulations

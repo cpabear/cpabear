@@ -3,7 +3,7 @@ number: 8.11
 title: Rent, prizes, // and other income
 subtitle: Advance rent, awards, gambling, unemployment, and refunds
 bear: trophy
-voice: Rob
+voice: Wren
 spoken: shine
 links: Gross Income: the chapter, practice questions, and a simulation
 ---

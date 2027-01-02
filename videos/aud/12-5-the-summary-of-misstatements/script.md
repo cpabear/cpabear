@@ -3,7 +3,7 @@ number: 12.5
 title: Add up the errors: // the summary of misstatements
 subtitle: Three small errors, a limit that moves, and the opinion
 bear: pie
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Misstatements and Internal Control Deficiencies: the chapter, practice questions, and simulations
 ---

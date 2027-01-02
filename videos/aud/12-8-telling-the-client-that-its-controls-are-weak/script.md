@@ -3,7 +3,7 @@ number: 12.8
 title: Telling the client // that its controls are weak
 subtitle: A letter that must not say too much, or too little
 bear: idea
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Communication With Management and Those Charged With Governance: the chapter and its practice questions
 ---

@@ -3,7 +3,7 @@ number: 7.8
 title: Payables reconciliation // and cutoff
 subtitle: What do we really owe on December 31?
 bear: aud
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Reconciling Inventory, PP&E, and Payables: the chapter, exercises, and practice questions
 ---

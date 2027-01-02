@@ -3,7 +3,7 @@ number: 1.6
 title: Closing the books
 subtitle: Contra accounts, normal balances, and resetting for a new year
 bear: journal
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Normal balances | Contra accounts | Closing entries | Post-closing
 links: Types of Accounts: the chapter and its practice questions

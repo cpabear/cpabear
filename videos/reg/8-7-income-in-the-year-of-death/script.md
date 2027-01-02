@@ -3,7 +3,7 @@ number: 8.7
 title: The final return: // income in the year of death
 subtitle: Which income was theirs, and who is taxed on the rest
 bear: sitting-cross-legged
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Gross Income: the chapter, practice questions, and a simulation
 ---

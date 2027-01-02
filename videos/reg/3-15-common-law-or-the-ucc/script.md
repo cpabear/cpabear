@@ -3,7 +3,7 @@ number: 3.15
 title: Common law // or the UCC?
 subtitle: The same deal for services and for goods, rule by rule
 bear: chapters
-voice: Rob
+voice: Wren
 spoken: shine
 links: Sales Article of the UCC: the chapter, its practice questions, and a simulation
 ---

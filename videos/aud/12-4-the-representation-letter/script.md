@@ -3,7 +3,7 @@ number: 12.4
 title: The representation letter: // what management // must put in writing
 subtitle: Who signs it, when, and what happens if they won't
 bear: flag
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Written Representations: the chapter, practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 5.3
 title: Depreciation methods compared
 subtitle: One printing press, depreciated four ways
 bear: chart
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---

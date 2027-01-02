@@ -3,6 +3,7 @@ number: 13.8
 title: Simulation: from the change in fund balances // to the change in net position
 subtitle: Maple Hollow County, ten lines to fill in
 bear: checklist
+voice: Reece
 strip: Assets | Bonds | Zeros | Workers | Taxes | Total
 links: This simulation, more like it, and the chapter
 ---

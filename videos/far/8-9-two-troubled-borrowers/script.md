@@ -3,7 +3,7 @@ number: 8.9
 title: Two troubled borrowers
 subtitle: New terms, an asset handed over, and the 10% test
 bear: hub
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Is it a TDR? | Asset transfer | New terms | The 10% test
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations

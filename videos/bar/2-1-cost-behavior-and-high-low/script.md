@@ -3,6 +3,7 @@ number: 2.1
 title: Fixed, variable, or mixed: // the high-low method
 subtitle: Two bills are enough to take a cost apart
 bear: calculator
+voice: Gillian
 ---
 
 ## Three times the hours (hook)

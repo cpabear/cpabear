@@ -3,7 +3,7 @@ number: 9.5
 title: Which entity // for this owner?
 subtitle: Three business owners, three entities, and the cost to switch later
 bear: checklist
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: C corp & 1202 | S corp & FICA | Partnership & debt | Switching later
 links: Formation and Liquidation: the chapter, practice questions, and a simulation

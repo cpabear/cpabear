@@ -3,7 +3,7 @@ number: 14.6
 title: An opinion on one statement // or one account
 subtitle: Its own materiality, and what an adverse opinion on the whole rules out
 bear: fishing
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Narrow scope | Own materiality | Split opinions | Piecemeal rule
 links: Forming an Opinion and Reporting: the full chapter and its practice questions

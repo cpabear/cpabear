@@ -3,6 +3,7 @@ number: 11.1
 title: Boot and mortgages // in a like-kind exchange
 subtitle: Two buildings, two loans, and one tax bill
 bear: dancing
+voice: Boyd
 links: Nontaxable Disposition of Assets: the chapter, practice questions, and a simulation
 ---
 

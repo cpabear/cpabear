@@ -3,7 +3,7 @@ number: 14.2
 title: Everything else // in the annual report
 subtitle: What the auditor does with the pages around the statements
 bear: textbook
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Other and Supplementary Information: two chapters, their practice questions, and a simulation
 ---

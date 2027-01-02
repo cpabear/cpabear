@@ -3,7 +3,7 @@ number: 8.2
 title: Notes payable // at present value
 subtitle: Where the interest hides, and how it comes out
 bear: piggy
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
 ---

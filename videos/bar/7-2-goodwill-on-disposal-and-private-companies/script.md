@@ -3,6 +3,7 @@ number: 7.2
 title: Goodwill later on: sell part // of the unit, or amortize it
 subtitle: A slice that leaves, and a line that slopes down
 bear: pie
+voice: Tegan
 ---
 
 ## A gain that shrank (hook)

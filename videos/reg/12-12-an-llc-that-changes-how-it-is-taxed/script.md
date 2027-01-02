@@ -3,7 +3,7 @@ number: 12.12
 title: An LLC that changes // how it is taxed
 subtitle: A second member, an election, and what is treated as sold
 bear: biplane
-voice: Rob
+voice: Wren
 spoken: shine
 links: Limited Liability Company: the chapter, its practice questions, and a simulation
 ---

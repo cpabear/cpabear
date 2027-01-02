@@ -3,7 +3,7 @@ number: 5.9
 title: The cheapest mix // of debt and equity
 subtitle: Preferred stock, marginal cost of capital, and capital structure theory
 bear: scale
-voice: Rob
+voice: Wren
 spoken: shine
 ---
 

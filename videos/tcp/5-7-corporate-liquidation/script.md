@@ -3,6 +3,7 @@ number: 5.7
 title: Closing a C corporation: // one gain, taxed twice
 subtitle: The company pays first, and then the owner does
 bear: lantern
+voice: Gillian
 links: C Corporations: the chapter, its practice questions, and a simulation
 ---
 

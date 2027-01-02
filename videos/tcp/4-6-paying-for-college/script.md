@@ -3,6 +3,7 @@ number: 4.6
 title: Paying for college: // which dollar pays which bill
 subtitle: The same $27,000, with $2,500 back
 bear: graduate
+voice: Boyd
 ---
 
 ## One bill, three pots (hook)

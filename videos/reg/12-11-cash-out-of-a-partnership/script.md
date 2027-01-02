@@ -3,7 +3,7 @@ number: 12.11
 title: Cash out of // a partnership
 subtitle: When cash crosses zero, and the order of a year's changes
 bear: coffee
-voice: Rob
+voice: Boyd
 spoken: shine
 links: General Partnership: the chapter, its practice questions, and a simulation
 ---

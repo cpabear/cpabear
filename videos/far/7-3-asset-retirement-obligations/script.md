@@ -3,7 +3,7 @@ number: 7.3
 title: Asset retirement obligations
 subtitle: Paying to take something down, years before it happens
 bear: watering-can
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Current Liabilities: the chapter, practice questions, and simulations
 ---

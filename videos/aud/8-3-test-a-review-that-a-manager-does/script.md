@@ -3,7 +3,7 @@ number: 8.3
 title: Test a review // that a manager does
 subtitle: What a signature proves, and what it doesn't
 bear: knitting
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Tests of Controls: the chapter, practice questions, and simulations
 ---

@@ -3,6 +3,7 @@ number: 12.3
 title: Two pension plans, // two sets of statements
 subtitle: Whoever takes the risk decides what gets reported
 bear: fishing
+voice: Brendon
 links: Financial Statements of Employee Benefit Plans: the chapter, its practice questions, and a simulation
 ---
 

@@ -3,6 +3,7 @@ number: 13.6
 title: Who belongs // in the city's report?
 subtitle: Drawn in, set beside, or left out
 bear: flag
+voice: Wren
 ---
 
 ## Three boards, and one of them is out (hook)

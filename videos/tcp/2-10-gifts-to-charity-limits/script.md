@@ -3,7 +3,7 @@ number: 2.10
 title: Gifts to charity: limits, // foundations, and bargain sales
 subtitle: What counts, how much fits, and who receives it
 bear: scale
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: What counts | AGI limits | Foundations | Bargain sales
 links: Health Accounts, Deductions, and Estimated Tax: the chapter, practice questions, and a simulation
@@ -140,7 +140,7 @@ list plain
 - @aft Applies __@af2 after__ SALT cap and 0.5% floor
 ```
 
-Starting in 2026, {OBBBA|O B B B A} added two trims on top of the AGI limits. First, [ti1] a 0.5% AGI floor trims every itemized charitable gift. [s1] Take Nora's $40,000 of Kodiak stock [s2] and $10,000 basis for her Grizzly stock. [s3] Together that is $50,000, well within her ceilings. [flr] Subtract [fl2] half of 1% of her $200,000 AGI, or [f1] $1,000. [net] She deducts [d49] $49,000. Always apply the floor to AGI, never to the gift. [cap37] Second, for top-bracket donors, [ob37] {OBBBA|O B B B A} repealed the old Pease rule and created [ti2] the 2/37 limit. It cuts itemized deductions by two thirty-sevenths of the lesser of total itemized deductions, or taxable income plus itemized deductions above the 37% bracket start, [br7] $768,700 jointly in 2026. [ti8] Say a couple has $800,000 of taxable income before this rule [b1] and $74,000 of itemized deductions. Together that is $874,000, over the line by $105,300, so the lesser number is $74,000. [b2] Two thirty-sevenths cuts [cut] $4,000, [b3] leaving [alw7] $70,000. [chk] At 37%, $70,000 saves $25,900, [eq2] which is [eq3] 35% of $74,000. [trap37] Watch the trap: [ti3] add deductions back before testing the 37% line. [ex] Even with taxable income of [t75] $750,200, [add] adding back $74,000 reaches [sum] $824,200. [ovr] That exceeds the start by [ov5] $55,500, [red] cutting [c3] $3,000. [aft] This cap comes [af2] last, after the SALT cap and 0.5% floor.
+Starting in 2026, {OBBBA|O B B B A} added two trims on top of the AGI limits. First, [ti1] a 0.5% AGI floor trims every itemized charitable gift. [s1] Take Nora's $40,000 of Kodiak stock [s2] and $10,000 basis for her Grizzly stock. [s3] Together that is $50,000, well within her ceilings. [flr] Subtract [fl2] half of 1% of her $200,000 AGI, or [f1] $1,000. [net] She deducts [d49] $49,000. Always apply the floor to AGI, never to the gift. [cap37] Second, for top-bracket donors, [ob37] {OBBBA|O B B B A} repealed the old Pease rule and created [ti2] the {2/37|two thirty-sevenths} limit. It cuts itemized deductions by two thirty-sevenths of the lesser of total itemized deductions, or taxable income plus itemized deductions above the 37% bracket start, [br7] $768,700 jointly in 2026. [ti8] Say a couple has $800,000 of taxable income before this rule [b1] and $74,000 of itemized deductions. Together that is $874,000, over the line by $105,300, so the lesser number is $74,000. [b2] Two thirty-sevenths cuts [cut] $4,000, [b3] leaving [alw7] $70,000. [chk] At 37%, $70,000 saves $25,900, [eq2] which is [eq3] 35% of $74,000. [trap37] Watch the trap: [ti3] add deductions back before testing the 37% line. [ex] Even with taxable income of [t75] $750,200, [add] adding back $74,000 reaches [sum] $824,200. [ovr] That exceeds the start by [ov5] $55,500, [red] cutting [c3] $3,000. [aft] This cap comes [af2] last, after the SALT cap and 0.5% floor.
 
 ## Public charity or private foundation (foundation)
 
@@ -226,7 +226,7 @@ recap
 - @r6 :split: Bargain sale / debt | @r6b Basis × __@z6* price divided by value__
 ```
 
-Here are all six takeaways [ti1] on one screen. [r1] For long-term capital gain property given to a public charity, [r1b] deduct [z1] fair market value and skip tax on the gain. [r2] Short-term property and unrelated-use art [r2b] stop at [z2] basis, and sell losers first. [r3] Remember the four AGI ceilings: [r3b] [z3] 60% cash, 50% ordinary, 30% long-term property, and 20% for a private foundation, with a five-year carryforward. [r4] Starting in 2026 under {OBBBA|O B B B A}, apply [r4b] the [z4] 0.5% AGI floor and the [z4b] 2/37 cap after adding deductions back. [r5] Private nonoperating foundations limit property to [r5b] [z5] basis unless it is qualified publicly traded stock. [r6] And in any bargain sale or mortgaged gift, [r6b] allocate basis using [z6] price divided by fair market value.
+Here are all six takeaways [ti1] on one screen. [r1] For long-term capital gain property given to a public charity, [r1b] deduct [z1] fair market value and skip tax on the gain. [r2] Short-term property and unrelated-use art [r2b] stop at [z2] basis, and sell losers first. [r3] Remember the four AGI ceilings: [r3b] [z3] 60% cash, 50% ordinary, 30% long-term property, and 20% for a private foundation, with a five-year carryforward. [r4] Starting in 2026 under {OBBBA|O B B B A}, apply [r4b] the [z4] 0.5% AGI floor and the [z4b] {2/37|two thirty-sevenths} cap after adding deductions back. [r5] Private nonoperating foundations limit property to [r5b] [z5] basis unless it is qualified publicly traded stock. [r6] And in any bargain sale or mortgaged gift, [r6b] allocate basis using [z6] price divided by fair market value.
 
 ## Where to go next (outro)
 

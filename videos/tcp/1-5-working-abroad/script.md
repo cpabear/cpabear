@@ -3,6 +3,7 @@ number: 1.5
 title: Working abroad: what is excluded // and what is still taxed
 subtitle: $132,900 comes off, but not where you'd think
 bear: biplane
+voice: Wren
 ---
 
 ## Owen's new desk (hook)

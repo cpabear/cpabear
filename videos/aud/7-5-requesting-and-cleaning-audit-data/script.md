@@ -3,7 +3,7 @@ number: 7.5
 title: Ask for the data, // then clean it
 subtitle: Get all of it, fix what is wrong, and keep the row that matters
 bear: watering-can
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Audit Data Analytics: the chapter, practice questions, and simulations
 ---
@@ -233,7 +233,7 @@ table Check | <In the file | <Kind of field | <Clean
 text @fx2 Text becomes __@fx2b* a real date__, in one format
 ```
 
-[t3] Now check 703. Its date is [t3b] 05/12, so it looks as if Kit was paid on [may] [may2] May 12. But Kit was [hir] hired on [hir2] October 1. Was somebody paid almost five months [ti1] too early? [syd] Before you worry, ask [ti2] who typed the date. [sy1] Kit works in [sy1b] Sydney. [sy0] In the United States, the month comes first. [sy2] In Australia, the day does. So this is [sy3] December 5, the same payday as the rest. [fix] And if one date from Sydney is like that, you check [ti3] every date from that office. [fx0] In the file, every date is only text. [fx1] We turn each one [fx1b] [fx2] into [fx2b] a real date, in one format.
+[t3] Now check 703. Its date is [t3b] {05/12|zero five slash twelve}, so it looks as if Kit was paid on [may] [may2] May 12. But Kit was [hir] hired on [hir2] October 1. Was somebody paid almost five months [ti1] too early? [syd] Before you worry, ask [ti2] who typed the date. [sy1] Kit works in [sy1b] Sydney. [sy0] In the United States, the month comes first. [sy2] In Australia, the day does. So this is [sy3] December 5, the same payday as the rest. [fix] And if one date from Sydney is like that, you check [ti3] every date from that office. [fx0] In the file, every date is only text. [fx1] We turn each one [fx1b] [fx2] into [fx2b] a real date, in one format.
 
 ## The blank on check 706 (blank)
 

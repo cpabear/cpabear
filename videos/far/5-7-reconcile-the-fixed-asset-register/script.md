@@ -3,7 +3,7 @@ number: 5.7
 title: Simulation: reconcile // the fixed asset register
 subtitle: Two records of the same machines, $56,000 apart
 bear: checklist
-voice: Rob
+voice: Reece
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

@@ -3,6 +3,7 @@ number: 6.1
 title: Who may file // a consolidated return
 subtitle: Six companies, and only some of them fit
 bear: high-five
+voice: Wren
 ---
 
 ## Two returns, or one (hook)

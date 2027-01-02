@@ -3,7 +3,7 @@ number: 3.11
 title: Who bears the loss // when the goods burn
 subtitle: The point where the risk moves from seller to buyer
 bear: scale
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Sales Article of the UCC: the chapter, its practice questions, and a simulation
 ---

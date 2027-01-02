@@ -3,6 +3,7 @@ number: 3.1
 title: The flexible budget: // too few sold, // or too much spent?
 subtitle: The column that is missing from the report
 bear: lantern
+voice: Boyd
 ---
 
 ## Under budget, and proud of it (hook)

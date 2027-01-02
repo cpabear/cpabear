@@ -3,7 +3,7 @@ number: 6.8
 title: Selling a home
 subtitle: How much of the gain is never taxed, and which parts still are
 bear: knitting
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Gains and Losses: the chapter and its practice questions
 ---

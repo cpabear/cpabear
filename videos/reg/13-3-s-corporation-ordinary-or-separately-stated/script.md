@@ -3,7 +3,7 @@ number: 13.3
 title: Ordinary or separately // stated on Form 1120-S
 subtitle: One total, and a line of its own for the rest
 bear: laptop
-voice: Rob
+voice: Brendon
 spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---

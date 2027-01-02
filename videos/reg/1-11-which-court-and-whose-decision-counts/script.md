@@ -3,7 +3,7 @@ number: 1.11
 title: Which court, and whose // decision counts
 subtitle: Three trial courts, appeals, small cases, and precedent
 bear: flag
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Federal Tax Procedures: the chapter and its practice questions
 ---

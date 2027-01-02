@@ -3,7 +3,7 @@ number: 11.2
 title: Debt and equity: // read the contract, // then test the covenant
 subtitle: One line in a loan agreement can change the balance sheet
 bear: books
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Auditing Debt and Equity: the chapter, practice questions, and simulations
 ---

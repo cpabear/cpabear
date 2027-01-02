@@ -3,7 +3,7 @@ number: 10.8
 title: Check the losses // on a draft return
 subtitle: What counts now, what waits, and what never counts
 bear: chart
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Schedule D | Orchard | Cottage | Total
 links: Review Exercise: Form 1040: another draft to correct on your own, and practice questions

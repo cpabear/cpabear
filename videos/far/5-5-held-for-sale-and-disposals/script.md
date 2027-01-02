@@ -3,7 +3,7 @@ number: 5.5
 title: Held for sale, // and disposals
 subtitle: What changes when an asset is on its way out
 bear: camera
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---

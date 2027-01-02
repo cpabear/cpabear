@@ -3,7 +3,7 @@ number: 3.9
 title: A note taken // for a sale
 subtitle: Zero-interest and below-market notes, plus nontrade receivables
 bear: calculator
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Cash price | Present value | Credit balances | Nontrade items
 links: Cash and Receivables: the chapter, practice questions, and simulations

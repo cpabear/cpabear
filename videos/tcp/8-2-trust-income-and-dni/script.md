@@ -3,6 +3,7 @@ number: 8.2
 title: From accounting income // to DNI
 subtitle: Five lines, and three columns
 bear: calculator
+voice: Brendon
 links: Trusts: the chapter, its practice questions, and a simulation
 ---
 

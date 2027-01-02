@@ -3,7 +3,7 @@ number: 3.8
 title: Who checks the auditors? // Quality management
 subtitle: A system for the firm, and a second look at the audit
 bear: questions
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Quality Management: the chapter, practice questions, and a simulation
 ---

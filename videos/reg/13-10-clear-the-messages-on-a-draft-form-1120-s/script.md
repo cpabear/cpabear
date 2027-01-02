@@ -3,7 +3,7 @@ number: 13.10
 title: Clear the messages // on a draft Form 1120-S
 subtitle: The software tells you where to look, not what to do
 bear: idea
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Gain | Gift | Depreciation | Officer's pay | Schedule M-1 | Schedule L
 links: The chapter on reviewing these forms, with exercises, and a simulation

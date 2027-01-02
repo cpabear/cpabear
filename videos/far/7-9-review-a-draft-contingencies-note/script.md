@@ -3,7 +3,7 @@ number: 7.9
 title: Simulation: review // a draft contingencies note
 subtitle: Three losses, a gain, and a guarantee
 bear: lantern
-voice: Rob
+voice: Boyd
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

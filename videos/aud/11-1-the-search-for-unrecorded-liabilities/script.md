@@ -3,7 +3,7 @@ number: 11.1
 title: The search for // unrecorded liabilities
 subtitle: A list of bills cannot show you what is missing from it
 bear: lantern
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Auditing Payables and Expenses: the chapter, practice questions, and simulations
 ---

@@ -3,6 +3,7 @@ number: 5.4
 title: Net present value: // only the cash that changes
 subtitle: What would be different if we said yes?
 bear: watering-can
+voice: Reece
 ---
 
 ## The machine that got a no (hook)

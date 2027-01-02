@@ -3,7 +3,7 @@ number: 9.8
 title: Choosing the population // and the sample
 subtitle: The right list, the right unit, and random, systematic, or haphazard
 bear: chart
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Direction | Complete | Units | Selection
 links: Audit Sampling Concepts: the chapter, practice questions, and a simulation

@@ -3,7 +3,7 @@ number: 4.6
 title: Payments a bankruptcy trustee // can take back
 subtitle: Preferences, insiders, safe harbors, and the 90 days before
 bear: piggy
-voice: Rob
+voice: Wren
 spoken: shine
 links: Debtor-Creditor Relationships: the chapter, its practice questions, and a simulation
 ---

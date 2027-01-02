@@ -3,7 +3,7 @@ number: 6.10
 title: One investment, four methods
 subtitle: Trading, AFS, HTM, equity method, and transfers
 bear: books
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Debt three ways | Equity method | Compare all four | Transfers | Cash flows
 links: Investments: the chapter, practice questions, and simulations

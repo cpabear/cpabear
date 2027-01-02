@@ -3,7 +3,7 @@ number: 6.12
 title: Simulation: // walk through a payroll process
 subtitle: Six controls on paper, and two that hold up
 bear: checklist
-voice: Rob
+voice: Reece
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

@@ -3,7 +3,7 @@ number: 6.2
 title: Trading and available-for-sale // debt securities
 subtitle: Same bond, same profit, different years
 bear: balloons
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Investments: the chapter, practice questions, and simulations
 ---

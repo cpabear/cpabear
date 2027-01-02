@@ -3,6 +3,7 @@ number: 12.1
 title: Section 1231 and // the five-year lookback
 subtitle: How an old loss changes the tax on a new gain
 bear: watering-can
+voice: Brendon
 links: Gains and Losses on Asset Disposition: the chapter, its practice questions, and a simulation
 ---
 

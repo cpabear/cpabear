@@ -3,7 +3,7 @@ number: 5.5
 title: Who pays when the // business fails: LP, LLC, LLP, // or corporation
 subtitle: Where the law puts up a wall
 bear: idea
-voice: Rob
+voice: Gillian
 spoken: shine
 ---
 

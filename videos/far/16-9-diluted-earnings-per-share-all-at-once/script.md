@@ -3,7 +3,7 @@ number: 16.9
 title: Diluted earnings per share, // all at once
 subtitle: Options, preferred stock, and bonds in one company, in the right order, and a year with a loss
 bear: calculator
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Basic EPS | Incremental rank | Step-by-step | Mid-year & loss
 links: Public Company Reporting: the chapter, practice questions, and a simulation

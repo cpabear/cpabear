@@ -3,7 +3,7 @@ number: 13.7
 title: What changes when // the auditor could not look
 subtitle: A qualified opinion for a scope limitation, line by line
 bear: coffee
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Nonissuer opinion | Nonissuer basis | Issuer (PCAOB) | Client limits
 links: Sample Audit Reports: the chapter and its practice questions

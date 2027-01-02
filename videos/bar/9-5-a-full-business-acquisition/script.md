@@ -3,7 +3,7 @@ number: 9.5
 title: An acquisition with // everything in it
 subtitle: Full ASC 805 goodwill calculation, deferred taxes, measurement period, and joint ventures
 bear: books
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 

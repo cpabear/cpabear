@@ -3,7 +3,7 @@ number: 5.7
 title: The financial close
 subtitle: Journal entries, consolidations, and one-time transactions
 bear: hourglass
-voice: Rob
+voice: Reece
 spoken: shine
 links: Business Processes and Walkthroughs: the chapter, practice questions, and simulations
 ---

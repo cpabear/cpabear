@@ -3,7 +3,7 @@ number: 13.9
 title: A general fund // from its trial balance
 subtitle: Building the operating statement, closing entry, and balance sheet under modified accrual
 bear: books
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 
@@ -110,7 +110,7 @@ table GASB 54 layer | Who sets the constraint? | Which funds can show positive?
 - @g5 5. Unassigned | Residual balance (no constraints) | __@c5=yellow* General Fund ONLY__ (+ deficits)
 ```
 
-Keep all five GASB 54 layers straight when you classify ending fund balance, ranked from [ti1] tightest constraint to [ti2] loosest. [g1] Nonspendable covers assets not in spendable form, like Grizzly's $60,000 inventory, or permanent fund principal that must stay intact. [g2] Restricted reflects [c2] external limits from state statutes, bond covenants, or grantors. [g3] Committed requires formal action by the government's [c3] highest decision-making body, such as a city council ordinance. [g4] Assigned captures management's intended use, or positive residual balances in special revenue, debt service, or capital projects funds. [g5] And watch the #1 exam trap on Unassigned: only the [c5] General Fund can report a positive Unassigned fund balance! Other governmental funds only use Unassigned if they have a negative deficit balance.
+Keep all five GASB 54 layers straight when you classify ending fund balance, ranked from [ti1] tightest constraint to [ti2] loosest. [g1] Nonspendable covers assets not in spendable form, like Grizzly's $60,000 inventory, or permanent fund principal that must stay intact. [g2] Restricted reflects [c2] external limits from state statutes, bond covenants, or grantors. [g3] Committed requires formal action by the government's [c3] highest decision-making body, such as a city council ordinance. [g4] Assigned captures management's intended use, or positive residual balances in special revenue, debt service, or capital projects funds. [g5] And watch the {#1|number one} exam trap on Unassigned: only the [c5] General Fund can report a positive Unassigned fund balance! Other governmental funds only use Unassigned if they have a negative deficit balance.
 
 ## Special revenue fund check (road)
 

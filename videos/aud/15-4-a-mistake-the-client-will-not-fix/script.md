@@ -3,7 +3,7 @@ number: 15.4
 title: A mistake // the client will not fix
 subtitle: One broken machine, and what each reader is told about it
 bear: books
-voice: Rob
+voice: Wren
 spoken: shine
 links: Accounting and Review Services: the chapter, practice questions, and simulations
 ---

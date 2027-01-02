@@ -3,7 +3,7 @@ number: 13.7
 title: Fair value: markets, approaches, and the three levels
 subtitle: Whose price counts, and how sure the number is
 bear: painting
-voice: Rob
+voice: Reece
 spoken: shine
 links: Fair Value Measurement: the chapter, practice questions, and simulations
 ---

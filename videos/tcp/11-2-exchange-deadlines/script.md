@@ -3,6 +3,7 @@ number: 11.2
 title: 45 days and 180 days
 subtitle: Sell the old building first, and find the new one later
 bear: hourglass
+voice: Wren
 links: Nontaxable Disposition of Assets: the chapter, practice questions, and a simulation
 ---
 

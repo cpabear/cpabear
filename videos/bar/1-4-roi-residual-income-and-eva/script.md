@@ -3,6 +3,7 @@ number: 1.4
 title: The division that says no: // ROI, residual income, and EVA
 subtitle: The project is good. The score is the problem.
 bear: scale
+voice: Gillian
 ---
 
 ## No, thank you (hook)

@@ -3,7 +3,7 @@ number: 11.8
 title: Related parties // that nobody mentioned
 subtitle: Where to look, and what to do after finding one
 bear: calculator
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Hunt | Dominance | Respond | Report
 links: Auditing Related Parties: the chapter, practice questions, and simulations

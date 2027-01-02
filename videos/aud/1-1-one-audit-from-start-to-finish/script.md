@@ -3,7 +3,7 @@ number: 1.1
 title: One audit // from start to finish
 subtitle: Bear Co., from the first call to the signed report
 bear: flag
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Accept | Plan | Test controls | Test balances | Report
 links: Nature and Scope of Engagements: the chapter and practice questions

@@ -3,7 +3,7 @@ number: 4.7
 title: Discounts, purchase commitments, // and pledged goods
 subtitle: Gross and net, a contract gone bad, and a sale that is really a loan
 bear: flag
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Gross vs. net | Commitments | Sales protection | Pledged goods
 links: Inventory: the chapter, practice questions, and simulations

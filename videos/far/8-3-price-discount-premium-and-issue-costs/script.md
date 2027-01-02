@@ -3,7 +3,7 @@ number: 8.3
 title: Bonds 1: price, discount, // premium, and issue costs
 subtitle: Why a bond sells for more or less than its face
 bear: coins
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Long-Term Liabilities and Bonds Payable: the chapter and practice questions
 ---

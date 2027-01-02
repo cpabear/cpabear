@@ -3,6 +3,7 @@ number: 10.2
 title: Buy more, sell some, // lose control
 subtitle: Only one of the three reaches net income
 bear: star
+voice: Gillian
 ---
 
 ## Three deals, one gain (hook)

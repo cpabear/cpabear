@@ -3,7 +3,7 @@ number: 10.1
 title: How the tax // is stacked
 subtitle: Brackets first, and long-term gain on top
 bear: coins
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 

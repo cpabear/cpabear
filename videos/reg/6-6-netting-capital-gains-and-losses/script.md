@@ -3,7 +3,7 @@ number: 6.6
 title: Netting capital // gains and losses
 subtitle: Two groups, a set order, and what a loss is worth
 bear: calculator
-voice: Rob
+voice: Reece
 spoken: shine
 links: Gains and Losses: the chapter, practice questions, and a simulation
 ---

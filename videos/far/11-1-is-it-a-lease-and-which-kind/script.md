@@ -3,7 +3,7 @@ number: 11.1
 title: Is it a lease, // and which kind?
 subtitle: One truck, two contracts, and five tests
 bear: checklist
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Lease Accounting: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 5.6
 title: Impairing a group of assets
 subtitle: One loss, shared by the assets that work together
 bear: biplane
-voice: Rob
+voice: Wren
 spoken: shine
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations
 ---

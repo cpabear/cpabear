@@ -3,7 +3,7 @@ number: 7.11
 title: Test everything, some things, // or a sample
 subtitle: Three ways to choose items, and what each can prove
 bear: painting
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Audit Evidence: the chapter, practice questions, and simulations
 ---

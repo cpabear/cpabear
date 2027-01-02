@@ -3,7 +3,7 @@ number: 6.6
 title: Draw the flowchart: // from order to cash
 subtitle: One sale, one shape at a time, until the holes show
 bear: painting
-voice: Rob
+voice: Reece
 spoken: shine
 links: Business Processes and Walkthroughs: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 2.6
 title: Partner rotation // and the cooling-off year
 subtitle: How long a partner can stay, and when a client can hire one of us
 bear: hourglass
-voice: Rob
+voice: Wren
 spoken: shine
 links: SEC, PCAOB, and Other Independence Rules: the chapter and its practice questions
 ---

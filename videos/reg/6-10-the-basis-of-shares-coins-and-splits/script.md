@@ -3,7 +3,7 @@ number: 6.10
 title: The basis of shares, // coins, and splits
 subtitle: Lots, reinvested dividends, splits, and holding periods
 bear: chart
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Determination of Basis: the chapter, practice questions, and a simulation
 ---

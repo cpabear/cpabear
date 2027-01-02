@@ -3,7 +3,7 @@ number: 10.2
 title: Steps 1 and 2: contracts, // modifications, and obligations
 subtitle: One word decides most of it: distinct
 bear: checklist
-voice: Rob
+voice: Reece
 spoken: shine
 links: Revenue Recognition: the chapter, practice questions, and simulations
 ---

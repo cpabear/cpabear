@@ -3,7 +3,7 @@ number: 1.5
 title: Reading real statements: // Apple and Costco
 subtitle: Two income statements, side by side
 bear: guest
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Sample Financial Statements: the chapter and its practice questions
 ---

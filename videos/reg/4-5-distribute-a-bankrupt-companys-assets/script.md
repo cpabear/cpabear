@@ -3,7 +3,7 @@ number: 4.5
 title: Simulation: distribute a // bankrupt company's assets
 subtitle: Lowell Kitchen Supply's last $126,850
 bear: pie
-voice: Rob
+voice: Boyd
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

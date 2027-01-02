@@ -3,7 +3,7 @@ number: 2.14
 title: Cash flows 4: the direct // method and disclosures
 subtitle: From each line of the income statement to cash
 bear: lantern
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Customers | Suppliers | Expenses | Interest | Taxes
 links: Statement of Cash Flows: the chapter, practice questions, and simulations

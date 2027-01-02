@@ -3,7 +3,7 @@ number: 2.12
 title: Cash flows 3: a full statement // from two balance sheets
 subtitle: Find the missing number in every account
 bear: journal
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Investing | Financing | Operating | Cash
 links: Statement of Cash Flows: the chapter, practice questions, and simulations

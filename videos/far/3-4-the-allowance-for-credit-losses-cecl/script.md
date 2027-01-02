@@ -3,7 +3,7 @@ number: 3.4
 title: The allowance for // credit losses (CECL)
 subtitle: From the aging schedule to the entry
 bear: watering-can
-voice: Rob
+voice: Wren
 spoken: shine
 links: Cash and Receivables: the chapter, practice questions, and simulations
 ---

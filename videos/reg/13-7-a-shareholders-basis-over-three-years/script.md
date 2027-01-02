@@ -3,7 +3,7 @@ number: 13.7
 title: A shareholder's basis // over three years
 subtitle: Two accounts, stock and debt, side by side
 bear: bicycle
-voice: Rob
+voice: Reece
 spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---

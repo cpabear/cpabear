@@ -3,7 +3,7 @@ number: 11.9
 title: Uneven rent, and a // right-of-use asset that loses value
 subtitle: Why the asset and the liability drift apart, and what impairment changes
 bear: fishing
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Rising rent | Accrued vs. prepaid | Impairment test | After impairment
 links: Lease Accounting: the chapter, practice questions, and simulations

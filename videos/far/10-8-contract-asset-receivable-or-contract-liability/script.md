@@ -3,7 +3,7 @@ number: 10.8
 title: Contract asset, receivable, // or contract liability?
 subtitle: Who went first, and what is the money waiting for?
 bear: scale
-voice: Rob
+voice: Reece
 spoken: shine
 links: Revenue Recognition: the chapter, practice questions, and simulations
 ---

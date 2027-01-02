@@ -3,7 +3,7 @@ number: 8.2
 title: Controls tested in October, // or last year
 subtitle: How far one test can take you
 bear: hourglass
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Tests of Controls: the chapter, practice questions, and simulations
 ---

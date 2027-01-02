@@ -3,7 +3,7 @@ number: 9.6
 title: Partnerships 2: admission, // withdrawal, and liquidation
 subtitle: Who gains and who gives when partners come and go
 bear: bicycle
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Partnership Accounting: the chapter, practice questions, and a simulation
 ---
@@ -253,7 +253,7 @@ buckets h=220
   - @x3 Not __@x3b=yellow 50:30:20 again__
 ```
 
-Now say that Leo stays, and all three decide to close the bakery. That's a liquidation, and it has [ti1] four steps. [s1] First, [s1b] sell the assets. [s2] Then divide [s2b] the gain or loss. [s3] Pay [s3b] the creditors. [s4] And [s4b] the partners come last. [dw] This order matters. [dw1] Dewey and {LeBoeuf|luh-BUFF} was a big New York law firm, and a partnership. [dw2] It went bankrupt in May 2012. [dw3] Before that, it had [dw3b] paid back capital to partners who left. [dw4] A court held that this [dw4b] wasn't paying a debt. It was handing out equity, and [ti2] creditors come first. [bk] Back to the bakery, [ti6] before the sale. [o1] It has [o1b] $460,000 of things to sell, [o2] and $20,000 of cash. [o3] It owes [o3b] $100,000 to creditors, [o4] and the other [o4b] $380,000 is the partners' capital. [go] [a1] Now the things sell for [ti3] only [a2] [a2b] $260,000. [a3] After the creditors are paid, [a4] there's [a4b] $180,000 for the partners. [sch] Who gets what? Make a schedule for [ti4] each partner. [r1] Start with the capital accounts. [r2] The sale lost [r2b] $200,000, and that's divided 50, 30, 20. [r3] What's left in each account is [r3b] the cash: [r3c] $100,000 for Marco, [r3d] $70,000 for Tara, and [r3e] $10,000 for Leo. [trap] So there are [ti5] two different splits. [x1] [x1b] Gains and losses go by [x1c] the profit ratio. [x2] [x2b] But the last of the cash goes by [x2c] the capital balances. [x3] The classic mistake is to split it [x3b] 50, 30, 20 again.
+Now say that Leo stays, and all three decide to close the bakery. That's a liquidation, and it has [ti1] four steps. [s1] First, [s1b] sell the assets. [s2] Then divide [s2b] the gain or loss. [s3] Pay [s3b] the creditors. [s4] And [s4b] the partners come last. [dw] This order matters. [dw1] Dewey and LeBoeuf was a big New York law firm, and a partnership. [dw2] It went bankrupt in May 2012. [dw3] Before that, it had [dw3b] paid back capital to partners who left. [dw4] A court held that this [dw4b] wasn't paying a debt. It was handing out equity, and [ti2] creditors come first. [bk] Back to the bakery, [ti6] before the sale. [o1] It has [o1b] $460,000 of things to sell, [o2] and $20,000 of cash. [o3] It owes [o3b] $100,000 to creditors, [o4] and the other [o4b] $380,000 is the partners' capital. [go] [a1] Now the things sell for [ti3] only [a2] [a2b] $260,000. [a3] After the creditors are paid, [a4] there's [a4b] $180,000 for the partners. [sch] Who gets what? Make a schedule for [ti4] each partner. [r1] Start with the capital accounts. [r2] The sale lost [r2b] $200,000, and that's divided 50, 30, 20. [r3] What's left in each account is [r3b] the cash: [r3c] $100,000 for Marco, [r3d] $70,000 for Tara, and [r3e] $10,000 for Leo. [trap] So there are [ti5] two different splits. [x1] [x1b] Gains and losses go by [x1c] the profit ratio. [x2] [x2b] But the last of the cash goes by [x2c] the capital balances. [x3] The classic mistake is to split it [x3b] 50, 30, 20 again.
 
 ## When an account goes below zero (below)
 

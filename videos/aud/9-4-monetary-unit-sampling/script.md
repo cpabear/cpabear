@@ -3,7 +3,7 @@ number: 9.4
 title: Monetary unit sampling: // every dollar gets a number
 subtitle: Pick the dollars, project the errors, and decide
 bear: coins
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Sampling for Substantive Tests: the chapter, practice questions, and simulations
 ---

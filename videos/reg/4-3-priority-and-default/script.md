@@ -3,7 +3,7 @@ number: 4.3
 title: Who gets the collateral: // priority and default
 subtitle: Two lenders, one machine, and not enough money
 bear: coins
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 

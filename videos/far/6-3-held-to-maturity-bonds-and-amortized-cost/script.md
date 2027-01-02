@@ -3,7 +3,7 @@ number: 6.3
 title: Held-to-maturity bonds // and amortized cost
 subtitle: Why the price along the way does not count
 bear: hourglass
-voice: Rob
+voice: Wren
 spoken: shine
 links: Investments: the chapter, practice questions, and simulations
 ---

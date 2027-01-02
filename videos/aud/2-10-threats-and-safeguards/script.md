@@ -3,7 +3,7 @@ number: 2.10
 title: Threats // and safeguards
 subtitle: Six principles, gray areas, and safeguards that actually work
 bear: chapters
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Code of Professional Conduct: the chapter, practice questions, and a simulation
 ---

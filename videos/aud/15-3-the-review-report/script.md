@@ -3,7 +3,7 @@ number: 15.3
 title: The review report: // not aware of any changes
 subtitle: What a CPA does to earn that odd sentence
 bear: aud
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Accounting and Review Services: the chapter, practice questions, and simulations
 ---

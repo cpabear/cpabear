@@ -3,6 +3,7 @@ number: 10.8
 title: Four ways // to pay a partner
 subtitle: One check for $60,000, and what each way does with it
 bear: trophy
+voice: Reece
 links: Tax Planning for Partnerships: the chapter, its practice questions, and a simulation
 ---
 

@@ -3,7 +3,7 @@ number: 1.7
 title: What bias looks like // in an audit
 subtitle: Five hidden traps, tight budgets, and how a team pushes back
 bear: journal
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Professional Skepticism and Professional Judgment: the chapter, practice questions, and a simulation
 ---

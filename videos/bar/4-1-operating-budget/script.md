@@ -3,6 +3,7 @@ number: 4.1
 title: From a sales forecast // to a purchase order
 subtitle: Start at the end, and work backward
 bear: knitting
+voice: Brendon
 ---
 
 ## An easy order (hook)

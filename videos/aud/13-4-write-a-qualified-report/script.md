@@ -3,7 +3,7 @@ number: 13.4
 title: Simulation: // write a qualified report
 subtitle: Work out the effects, and then fix the draft
 bear: laptop
-voice: Rob
+voice: Wren
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

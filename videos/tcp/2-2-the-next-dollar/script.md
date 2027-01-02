@@ -3,6 +3,7 @@ number: 2.2
 title: What the next dollar // really costs
 subtitle: The bracket is only the first slice
 bear: pie
+voice: Brendon
 ---
 
 ## One dollar from an IRA (hook)

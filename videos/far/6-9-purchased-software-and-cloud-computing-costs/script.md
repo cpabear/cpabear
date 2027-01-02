@@ -3,7 +3,7 @@ number: 6.9
 title: Purchased software // and cloud computing costs
 subtitle: Buy it or rent it, and what goes on the books
 bear: rocket
-voice: Rob
+voice: Wren
 spoken: shine
 links: Intangible Assets: the chapter, practice questions, and a simulation
 ---

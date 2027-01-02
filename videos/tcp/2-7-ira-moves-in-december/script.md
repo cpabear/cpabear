@@ -3,6 +3,7 @@ number: 2.7
 title: IRA money in December: // required withdrawals, // gifts, and conversions
 subtitle: Three moves, and only one order that works
 bear: sitting-cross-legged
+voice: Tegan
 ---
 
 ## Three things to do (hook)

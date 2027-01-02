@@ -3,7 +3,7 @@ number: 16.8
 title: Budget variances, // and a full ratio analysis
 subtitle: Sales beat the plan, so why did income miss it?
 bear: graduate
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Financial Ratio Analysis: the chapter, practice questions, and a simulation
 ---

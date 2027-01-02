@@ -3,7 +3,7 @@ number: 15.14
 title: Twelve transactions, and // the fund for each
 subtitle: Pick the fund and its basis, from property taxes to a new bridge
 bear: flag
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Governmental | Proprietary | Fiduciary | Special assessments
 links: Governmental Accounting: the chapter, practice questions, and simulations

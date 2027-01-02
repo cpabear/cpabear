@@ -3,7 +3,7 @@ number: 3.6
 title: Void, voidable, // or not in writing
 subtitle: Who can walk away from a signed contract?
 bear: aud
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 

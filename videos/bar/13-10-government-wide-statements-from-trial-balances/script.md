@@ -3,7 +3,7 @@ number: 13.10
 title: The government-wide statements // from trial balances
 subtitle: Full-accrual conversion worksheet entries, Statement of Activities, and internal service funds
 bear: journal
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 
@@ -146,7 +146,7 @@ bridge h=400 $k
 - @b3 (total) GW Public Works expense | 4,960
 ```
 
-Finish with the third pillar of the worksheet: internal service funds, or {ISF|I S F}s, like a city motor pool or IT shop. Because they mainly serve governmental departments, GASB 34 folds them into [ti1] governmental activities using three steps. [s1] First, add the {ISF|I S F}'s net position (assets and liabilities) into governmental activities. [s2] Second, eliminate internal billings so costs aren't counted twice, once in the department and again in the motor pool. [s3] Third, run the **look-back adjustment**: allocate the {ISF|I S F}'s profit or loss back to the functions it billed so expenses reflect [s3a] actual cost! [fleet] Watch Grizzly County's fleet fund: [f1] it billed Public Safety $600,000 (60%) [f2] and Public Works $400,000 (40%), [f3] while actual costs were $900,000, [f4] [f4a] leaving a [ti2] $100,000 profit, meaning departments were overcharged! [b1] Public Works starts at $5,000,000 including its $400,000 billing. [b2] Allocate 40% of the $100,000 overcharge, minus $40,000, back to Public Works (and minus $60,000 to Public Safety), [b3] bringing government-wide Public Works expense to $4,960,000. Had the fleet fund lost money instead, departments were undercharged, so you would add the loss to their expenses.
+Finish with the third pillar of the worksheet: internal service funds, or {ISFs|I S F's}, like a city motor pool or IT shop. Because they mainly serve governmental departments, GASB 34 folds them into [ti1] governmental activities using three steps. [s1] First, add the {ISF|I S F}'s net position (assets and liabilities) into governmental activities. [s2] Second, eliminate internal billings so costs aren't counted twice, once in the department and again in the motor pool. [s3] Third, run the look-back adjustment: allocate the {ISF|I S F}'s profit or loss back to the functions it billed so expenses reflect [s3a] actual cost! [fleet] Watch Grizzly County's fleet fund: [f1] it billed Public Safety $600,000 (60%) [f2] and Public Works $400,000 (40%), [f3] while actual costs were $900,000, [f4] [f4a] leaving a [ti2] $100,000 profit, meaning departments were overcharged! [b1] Public Works starts at $5,000,000 including its $400,000 billing. [b2] Allocate 40% of the $100,000 overcharge, minus $40,000, back to Public Works (and minus $60,000 to Public Safety), [b3] bringing government-wide Public Works expense to $4,960,000. Had the fleet fund lost money instead, departments were undercharged, so you would add the loss to their expenses.
 
 ## The whole thing on one screen (recap)
 

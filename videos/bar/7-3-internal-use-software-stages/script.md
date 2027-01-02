@@ -3,6 +3,7 @@ number: 7.3
 title: Software for your own use: // three stages
 subtitle: Two invoices for $12,000, and only one is an asset
 bear: laptop
+voice: Brendon
 ---
 
 ## Two invoices (hook)

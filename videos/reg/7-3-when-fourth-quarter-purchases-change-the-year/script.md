@@ -3,7 +3,7 @@ number: 7.3
 title: When fourth-quarter // purchases change the year
 subtitle: The 40% test, and what it does to the rest of your purchases
 bear: pie
-voice: Rob
+voice: Brendon
 spoken: shine
 ---
 

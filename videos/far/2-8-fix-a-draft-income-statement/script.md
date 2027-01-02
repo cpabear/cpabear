@@ -3,7 +3,7 @@ number: 2.8
 title: Find what is wrong // with a draft income statement
 subtitle: Eight mistakes that almost cancel out
 bear: idea
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Which line? | Which statement? | Which year?
 links: Income Statement: the chapter, practice questions, and a simulation

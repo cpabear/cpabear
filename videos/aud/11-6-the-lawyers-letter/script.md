@@ -3,7 +3,7 @@ number: 11.6
 title: What the lawyer's letter // really says
 subtitle: Good news, or just careful words?
 bear: scale
-voice: Rob
+voice: Wren
 spoken: shine
 links: Litigation, Claims, and Assessments: the chapter, practice questions, and simulations
 ---

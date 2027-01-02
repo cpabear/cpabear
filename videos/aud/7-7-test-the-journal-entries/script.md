@@ -3,7 +3,7 @@ number: 7.7
 title: Simulation: test // the journal entries
 subtitle: A year of entries, and seven that the software flagged
 bear: laptop
-voice: Rob
+voice: Gillian
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

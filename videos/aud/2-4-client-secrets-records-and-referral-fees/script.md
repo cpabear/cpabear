@@ -3,7 +3,7 @@ number: 2.4
 title: Client secrets, client records, // and referral fees
 subtitle: What a bakery can ask of its accountants
 bear: guest
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Code of Professional Conduct: the chapter, practice questions, and a simulation
 ---
@@ -287,7 +287,7 @@ list
 - (x@m3) @m3 A name or an ad that is // __@m3b=yellow false or misleading__
 ```
 
-Ruth finds a new firm, and she sees that [ti1] one of its owners isn't a {CPA|C P A}. Is that allowed? [cp] Four {CPAs|C P As} own 90% of it, [it] and an {IT|I T} specialist owns 10%. [ma] That's fine, because {CPAs|C P As} have to own a majority, of the money and of the votes. [wo] The other owner has to work there, as the main job. [an] And a {CPA|C P A} has to be responsible for the audits. [inv] So could [ti3] just anybody own a part of it? [v1] Not somebody who only puts in money. [v2] And three people who aren't {CPAs|C P As} can't own 60% together. [v3] It has to be somebody whose main job is serving the firm's clients. [nam] What about [ti2] the firm's name? [m1] It can keep the name of a past owner. [m2] It can say, "members of the AICPA," if all of its {CPA|C P A} owners are. [m3] And no name, and no ad, can be [m3b] false or misleading.
+Ruth finds a new firm, and she sees that [ti1] one of its owners isn't a {CPA|C P A}. Is that allowed? [cp] Four CPAs own 90% of it, [it] and an {IT|I T} specialist owns 10%. [ma] That's fine, because CPAs have to own a majority, of the money and of the votes. [wo] The other owner has to work there, as the main job. [an] And a {CPA|C P A} has to be responsible for the audits. [inv] So could [ti3] just anybody own a part of it? [v1] Not somebody who only puts in money. [v2] And three people who aren't CPAs can't own 60% together. [v3] It has to be somebody whose main job is serving the firm's clients. [nam] What about [ti2] the firm's name? [m1] It can keep the name of a past owner. [m2] It can say, "members of the AICPA," if all of its {CPA|C P A} owners are. [m3] And no name, and no ad, can be [m3b] false or misleading.
 
 ## Recap (recap)
 

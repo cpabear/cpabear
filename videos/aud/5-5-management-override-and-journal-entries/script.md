@@ -3,7 +3,7 @@ number: 5.5
 title: Management override: // three tests in every audit
 subtitle: What do you do when the boss can skip the rules?
 bear: flag
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Limitations of Controls and Management Override: the chapter, practice questions, and a simulation
 ---

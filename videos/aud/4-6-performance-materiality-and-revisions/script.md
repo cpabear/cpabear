@@ -3,7 +3,7 @@ number: 4.6
 title: Materiality 2: performance materiality, // and changing your mind
 subtitle: A smaller number to test with, and what to do when the year changes
 bear: biplane
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Materiality: the chapter, practice questions, and a simulation
 ---

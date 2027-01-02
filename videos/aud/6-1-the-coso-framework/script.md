@@ -3,7 +3,7 @@ number: 6.1
 title: The five parts of COSO // in one small company
 subtitle: One missing $28,000, and five places to look
 bear: lantern
-voice: Rob
+voice: Tegan
 spoken: shine
 links: COSO Framework: the chapter, practice questions, and a simulation
 ---

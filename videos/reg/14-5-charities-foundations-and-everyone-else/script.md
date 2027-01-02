@@ -3,7 +3,7 @@ number: 14.5
 title: Charities, foundations, // and everyone else
 subtitle: Which gifts are deductible, and what each kind may not do
 bear: globe
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Tax-Exempt Organizations: the chapter, its practice questions, and a simulation
 ---
@@ -330,7 +330,7 @@ fork
 - @f4 (end) Tiered tax: __@f4b* 1.4%, 4%, or 8%__
 ```
 
-Finish with two excise taxes that changed in 2026. First, excess compensation, [ti1] expanded in 2026. [l1] An exempt group owes a [l1b] 21% tax on pay over [l1c] $1,000,000. [l2] Starting in 2026, that covers [l2b] any current employee, and any former employee employed after 2016, [l3] up from only the top five before 2026. [med] Just note the [ti1b] medical and veterinary carve-out: [m1] direct care pay is [m1b] excluded [m2] for licensed doctors, nurses, and vets providing [m2b] medical or veterinary care, [m3] while non-medical executive pay over $1,000,000 is [m3b] still taxed. [col] Second, private college endowments face [ti2] three tests, [u1] with a [u1b] higher threshold in 2026: [u2] at least [u2b] 3,000 tuition-paying students, up from 500, [u3] more than half [u3b] in the U.S., [u4] and an endowment of [u4b] $500,000+ per student. [endow] Run a college down the fork for the [ti3] endowment tax. [f1] At least [f1b] 3,000 students? [f1n] Under that, no tax. [f2] More than half [f2b] in the U.S.? [f2n] No tax. [f3] Endowment at least [f3b] $500,000 per student? [f3n] No tax. [f4] Pass all three for a tiered tax of [f4b] 1.4%, 4%, or 8% on net investment income.
+Finish with two excise taxes that changed in 2026. First, excess compensation, [ti1] expanded in 2026. [l1] An exempt group owes a [l1b] 21% tax on pay over [l1c] $1,000,000. [l2] Starting in 2026, that covers [l2b] any current employee, and any former employee employed after 2016, [l3] up from only the top five before 2026. [med] Just note the [ti1b] medical and veterinary carve-out: [m1] direct care pay is [m1b] excluded [m2] for licensed doctors, nurses, and vets providing [m2b] medical or veterinary care, [m3] while non-medical executive pay over $1,000,000 is [m3b] still taxed. [col] Second, private college endowments face [ti2] three tests, [u1] with a [u1b] higher threshold in 2026: [u2] at least [u2b] 3,000 tuition-paying students, up from 500, [u3] more than half [u3b] in the U.S., [u4] and an endowment of [u4b] {$500,000+|at least $500,000} per student. [endow] Run a college down the fork for the [ti3] endowment tax. [f1] At least [f1b] 3,000 students? [f1n] Under that, no tax. [f2] More than half [f2b] in the U.S.? [f2n] No tax. [f3] Endowment at least [f3b] $500,000 per student? [f3n] No tax. [f4] Pass all three for a tiered tax of [f4b] 1.4%, 4%, or 8% on net investment income.
 
 ## All of it on one screen (recap)
 

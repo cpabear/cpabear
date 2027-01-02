@@ -3,7 +3,7 @@ number: 12.10
 title: Deferred taxes // over three years
 subtitle: Scheduling reversals across enacted future tax rates
 bear: chart
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Enacted rates | Year 1 | Year 2 | Year 3
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations

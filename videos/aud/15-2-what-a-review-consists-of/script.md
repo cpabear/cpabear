@@ -3,7 +3,7 @@ number: 15.2
 title: What a review consists of
 subtitle: One small company, from the first question to a signed letter
 bear: checklist
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Accounting and Review Services: the chapter, practice questions, and simulations
 ---

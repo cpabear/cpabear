@@ -3,6 +3,7 @@ number: 2.1
 title: Tips, overtime, // seniors, and car loans: // the 2025-2028 deductions
 subtitle: Four new deductions, and what each one leaves out
 bear: coffee
+voice: Tegan
 ---
 
 ## Four people in a booth (hook)

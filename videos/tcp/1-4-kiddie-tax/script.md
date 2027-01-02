@@ -3,6 +3,7 @@ number: 1.4
 title: The kiddie tax: // whose rate applies
 subtitle: What a gift of bonds to a child really saves
 bear: birthday-cake
+voice: Boyd
 ---
 
 ## Nora's plan (hook)

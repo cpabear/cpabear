@@ -3,7 +3,7 @@ number: 4.6
 title: Inventory rollforward // and count differences
 subtitle: The count is short. How much of it is really gone?
 bear: checklist
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Reconciling Inventory, PP&E, and Payables: the chapter, exercises, and practice questions
 ---

@@ -3,7 +3,7 @@ number: 3.4
 title: Offer and acceptance, by mail
 subtitle: When a yes counts, and when it comes too late
 bear: biplane
-voice: Rob
+voice: Reece
 spoken: shine
 links: Contracts: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 6.4
 title: Wash sales and homes // turned into rentals
 subtitle: Two losses that the tax law keeps back
 bear: piggy
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Determination of Basis: the chapter, practice questions, and a simulation
 ---

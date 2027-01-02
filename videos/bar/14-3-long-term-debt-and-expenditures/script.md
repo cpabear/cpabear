@@ -3,6 +3,7 @@ number: 14.3
 title: Bonds, a building, and unused vacation: // expenditure or expense?
 subtitle: The same three events in two sets of books
 bear: journal
+voice: Wren
 links: General and Proprietary Long-Term Liabilities: the chapter, practice questions, and a simulation
 ---
 

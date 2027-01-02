@@ -3,7 +3,7 @@ number: 8.7
 title: Debt covenants
 subtitle: How to default without missing a payment
 bear: checklist
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 13.9
 title: The fair value option, // and net asset value
 subtitle: One bond, with and without the choice, and a fund with no level
 bear: pie
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Fair Value Measurement: the chapter, practice questions, and simulations
 ---

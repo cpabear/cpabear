@@ -3,7 +3,7 @@ number: 11.12
 title: A sale and leaseback // that fails
 subtitle: Failed sale-leaseback financing and off-market pricing under ASC 842 and ASC 606
 bear: piggy
-voice: Rob
+voice: Wren
 spoken: shine
 ---
 
@@ -131,7 +131,7 @@ text @x4 Always compare __@x4a* fair value minus carrying amount__ to lock in th
 image loan 1:1 w=400
 ```
 
-Finally, what if the transfer does qualify as a real sale, yet the sale price does not match fair value? That happens all the time when a seller accepts a lower sale price in exchange for below-market rent, or takes extra cash upfront in exchange for higher rent later. [ti1] ASC 842 gives one golden rule: always compute the gain or loss on sale from **fair value minus carrying value**, then account for the off-market gap separately! [a1] [a1a] First, price above fair value at Panda Industries: [a2] Panda's building carries at $700,000 with a [a2a] $1,000,000 fair value, yet the buyer pays [a2b] $1,100,000. [a3] Panda's gain is $1,000,000 minus $700,000, or [a3a] $300,000, not $400,000! [a4] The extra $100,000 cash is additional financing, booked as a [a4a] financial liability separate from the lease liability. [b1] [b1a] Second, price below fair value at Grizzly Industries: [b2] Grizzly's building carries at $500,000 with an [b2a] $800,000 fair value, yet sells for only [b2b] $700,000 in exchange for lower lease payments. [b3] Gain is still fair value minus carrying value: $800,000 minus $500,000, or [b3a] $300,000, not $200,000! [b4] The $100,000 price cut is [b4a] prepaid rent. [rou] Watch what that does to Grizzly's initial [ti2] ROU asset: [x1] start from the $252,742 present value of lease payments, [x2] add the $100,000 prepaid rent, [x3] giving an initial ROU asset of $352,742, while the lease liability stays at $252,742. [x4] One formula anchors both sides: [x4a] fair value minus carrying value sets the gain!
+Finally, what if the transfer does qualify as a real sale, yet the sale price does not match fair value? That happens all the time when a seller accepts a lower sale price in exchange for below-market rent, or takes extra cash upfront in exchange for higher rent later. [ti1] ASC 842 gives one golden rule: always compute the gain or loss on sale from fair value minus carrying value, then account for the off-market gap separately! [a1] [a1a] First, price above fair value at Panda Industries: [a2] Panda's building carries at $700,000 with a [a2a] $1,000,000 fair value, yet the buyer pays [a2b] $1,100,000. [a3] Panda's gain is $1,000,000 minus $700,000, or [a3a] $300,000, not $400,000! [a4] The extra $100,000 cash is additional financing, booked as a [a4a] financial liability separate from the lease liability. [b1] [b1a] Second, price below fair value at Grizzly Industries: [b2] Grizzly's building carries at $500,000 with an [b2a] $800,000 fair value, yet sells for only [b2b] $700,000 in exchange for lower lease payments. [b3] Gain is still fair value minus carrying value: $800,000 minus $500,000, or [b3a] $300,000, not $200,000! [b4] The $100,000 price cut is [b4a] prepaid rent. [rou] Watch what that does to Grizzly's initial [ti2] ROU asset: [x1] start from the $252,742 present value of lease payments, [x2] add the $100,000 prepaid rent, [x3] giving an initial ROU asset of $352,742, while the lease liability stays at $252,742. [x4] One formula anchors both sides: [x4a] fair value minus carrying value sets the gain!
 
 ## The whole thing on one screen (recap)
 

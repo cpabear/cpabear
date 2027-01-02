@@ -3,7 +3,7 @@ number: 2.18
 title: From a trial balance // to a balance sheet
 subtitle: Sort every account, split what is due soon, and balance both sides
 bear: scale
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Assets | Liabilities | Equity | Liquidity
 links: Balance Sheet: the chapter, practice questions, and a simulation

@@ -3,7 +3,7 @@ number: 16.12
 title: What a transaction does // to a ratio
 subtitle: Pay a bill, buy back stock, switch to LIFO, or sign a lease: up, down, or no change
 bear: pie
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Pay a bill | Buy back stock | LIFO vs. FIFO | Sign a lease
 links: Financial Ratio Analysis: the chapter and its practice questions

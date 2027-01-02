@@ -3,7 +3,7 @@ number: 10.7
 title: Match the return // to its W-2s and 1099s
 subtitle: Every box has a line, and some boxes are not income
 bear: books
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Reviewing a Form 1040: the chapter, practice questions, and a simulation
 ---

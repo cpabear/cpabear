@@ -3,7 +3,7 @@ number: 6.5
 title: Equity securities and // the measurement alternative
 subtitle: What to do when there is no price to look up
 bear: crystal-ball
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Investments: the chapter, practice questions, and simulations
 ---

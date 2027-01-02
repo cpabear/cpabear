@@ -3,6 +3,7 @@ number: 7.8
 title: Review a partner's // basis schedule
 subtitle: Two numbers on a K-1 can tell you if it is wrong
 bear: lantern
+voice: Tegan
 links: Review Exercise: Basis Schedules, a simulation, and practice questions
 ---
 

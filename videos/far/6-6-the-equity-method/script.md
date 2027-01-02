@@ -3,7 +3,7 @@ number: 6.6
 title: The equity method
 subtitle: One account, and everything that moves it
 bear: piggy
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Investments: the chapter, practice questions, and simulations
 ---

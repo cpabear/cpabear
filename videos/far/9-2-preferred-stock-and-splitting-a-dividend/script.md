@@ -3,7 +3,7 @@ number: 9.2
 title: Preferred stock and // splitting a dividend
 subtitle: Who gets paid first, and how much
 bear: pie
-voice: Rob
+voice: Wren
 spoken: shine
 links: Stockholders' Equity: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 13.5
 title: Emphasis of matter // or other matter?
 subtitle: Two extra paragraphs, and neither one changes the opinion
 bear: idea
-voice: Rob
+voice: Reece
 spoken: shine
 links: Emphasis of Matter and Other Matter Paragraphs: the chapter, practice questions, and a simulation
 ---

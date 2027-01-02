@@ -3,7 +3,7 @@ number: 11.4
 title: Accounting estimates 2: // outside the range, // and always the same way
 subtitle: Measure the ones that miss, then look at which way they lean
 bear: piggy
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Auditing Accounting Estimates: the chapter, practice questions, and simulations
 ---

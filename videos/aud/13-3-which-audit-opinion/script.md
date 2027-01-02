@@ -3,7 +3,7 @@ number: 13.3
 title: Which opinion? // Material, pervasive, or neither
 subtitle: Two questions lead to every opinion
 bear: scale
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Audit Reports: the chapter, sample reports, and simulations
 ---

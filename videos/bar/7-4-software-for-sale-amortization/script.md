@@ -3,6 +3,7 @@ number: 7.4
 title: Software to sell: // amortize, then test
 subtitle: Work it out two ways every year, and take the bigger one
 bear: rocket
+voice: Gillian
 ---
 
 ## A tenth of the money, a quarter of the cost (hook)

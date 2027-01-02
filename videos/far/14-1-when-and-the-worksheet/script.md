@@ -3,7 +3,7 @@ number: 14.1
 title: Consolidation 1: when, and the worksheet
 subtitle: How two sets of books become one
 bear: high-five
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations
 ---

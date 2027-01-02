@@ -3,7 +3,7 @@ number: 2.6
 title: Which authority wins
 subtitle: What to follow when two sources of tax law disagree
 bear: books
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Federal Tax Procedures: the chapter and its practice questions
 ---

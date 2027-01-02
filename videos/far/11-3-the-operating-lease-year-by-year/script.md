@@ -3,7 +3,7 @@ number: 11.3
 title: The operating lease, // year by year
 subtitle: One flat cost, whatever the rent does
 bear: bicycle
-voice: Rob
+voice: Wren
 spoken: shine
 links: Lease Accounting: the chapter, practice questions, and simulations
 ---

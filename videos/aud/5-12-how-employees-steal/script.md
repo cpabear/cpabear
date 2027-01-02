@@ -3,7 +3,7 @@ number: 5.12
 title: How employees steal
 subtitle: Three classic employee theft schemes and the test that catches each
 bear: coffee
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Skimming | Ghosts | False vendors | Inventory
 links: Fraud Risk: the chapter, practice questions, and simulations

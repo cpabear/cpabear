@@ -3,7 +3,7 @@ number: 6.17
 title: From the top down
 subtitle: Entity-level controls, significant accounts, and what to test
 bear: textbook
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Statements | Entity-level | Accounts | Walkthrough | Test
 links: COSO Framework and Reporting on Internal Control: the chapters, practice questions, and simulations

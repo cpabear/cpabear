@@ -3,7 +3,7 @@ number: 5.10
 title: Significant risks, // and the step back
 subtitle: What a significant risk requires, and the check on what was left out
 bear: hub
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Identify | Controls | Substantive | Stand back
 links: Risk Assessment Procedures: the chapter, practice questions, and a simulation

@@ -3,7 +3,7 @@ number: 7.9
 title: Property out of // an S corporation
 subtitle: Deemed sales, basis ordering, and when a loss counts
 bear: calculator
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Appreciated | Depreciated | Liquidation | Liabilities
 links: S Corporations: the chapter, practice questions, and a simulation

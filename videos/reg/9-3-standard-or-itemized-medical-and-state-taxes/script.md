@@ -3,7 +3,7 @@ number: 9.3
 title: Standard or itemized: // medical costs and state taxes
 subtitle: A stack of bills has to beat one number
 bear: scale
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Adjustments and Deductions: the chapter, practice questions, and a simulation
 ---

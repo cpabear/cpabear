@@ -3,7 +3,7 @@ number: 10.2
 title: Simulation: // a bank reconciliation // and four transfers
 subtitle: The arithmetic is perfect. The balance is not.
 bear: calculator
-voice: Rob
+voice: Boyd
 spoken: shine
 links: This simulation, more like it, and the chapter
 ---

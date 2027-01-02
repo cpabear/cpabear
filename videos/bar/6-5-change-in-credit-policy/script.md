@@ -3,6 +3,7 @@ number: 6.5
 title: Should we // loosen credit?
 subtitle: More sales, and less money
 bear: scale
+voice: Boyd
 ---
 
 ## A plan to sell more (hook)

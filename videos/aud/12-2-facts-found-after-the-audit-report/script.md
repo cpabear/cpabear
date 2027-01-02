@@ -3,7 +3,7 @@ number: 12.2
 title: Facts that surface // after the report is signed
 subtitle: What you learned, when it was true, and who has the report
 bear: bicycle
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Subsequent Events: the chapter, practice questions, and simulations
 ---

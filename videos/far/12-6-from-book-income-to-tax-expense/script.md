@@ -3,7 +3,7 @@ number: 12.6
 title: Four tax questions // about one year
 subtitle: What is owed, what is saved, and what goes to expense
 bear: star
-voice: Rob
+voice: Reece
 spoken: shine
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 ---

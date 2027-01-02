@@ -3,6 +3,7 @@ number: 5.8
 title: A net operating loss // after the company is sold
 subtitle: The old losses come out a little at a time
 bear: piggy
+voice: Boyd
 links: C Corporations: the chapter, its practice questions, and a simulation
 ---
 

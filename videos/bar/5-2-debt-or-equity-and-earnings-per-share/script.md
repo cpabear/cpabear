@@ -3,6 +3,7 @@ number: 5.2
 title: Debt or equity: which // plan earns more per share?
 subtitle: The answer flips at one level of earnings
 bear: coins
+voice: Boyd
 ---
 
 ## Two years, two answers (hook)

@@ -3,7 +3,7 @@ number: 12.7
 title: Four tax questions // when plans change
 subtitle: A new rate, a loss, an allowance, and an audit
 bear: rocket
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 ---

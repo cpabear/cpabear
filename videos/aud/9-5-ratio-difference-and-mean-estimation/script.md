@@ -3,7 +3,7 @@ number: 9.5
 title: Ratio, difference, and mean: // project the error three ways
 subtitle: One sample, three estimates, and when to use each
 bear: idea
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Sampling for Substantive Tests: the chapter, practice questions, and simulations
 ---

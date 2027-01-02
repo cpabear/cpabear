@@ -3,7 +3,7 @@ number: 9.4
 title: Mortgage and // investment interest
 subtitle: What the money was for, and how much of it counts
 bear: chart
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Adjustments and Deductions: the chapter, practice questions, and a simulation
 ---

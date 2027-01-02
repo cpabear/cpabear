@@ -3,7 +3,7 @@ number: 11.13
 title: Read the lawyer's reply
 subtitle: Clear answers, careful phrases, and a lawyer who will not answer
 bear: crystal-ball
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Clear replies | Careful words | Limits | Refusal
 links: Litigation, Claims, and Assessments: the chapter, practice questions, and simulations

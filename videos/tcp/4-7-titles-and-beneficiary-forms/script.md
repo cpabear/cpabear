@@ -3,6 +3,7 @@ number: 4.7
 title: Insurance, titles, // and beneficiary forms
 subtitle: The papers that can overrule a will
 bear: lantern
+voice: Wren
 ---
 
 ## Connelly (hook)

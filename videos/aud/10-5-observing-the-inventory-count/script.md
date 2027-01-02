@@ -3,7 +3,7 @@ number: 10.5
 title: The inventory count: // watch, test, and tie it out
 subtitle: Every test count starts in one of two places
 bear: lantern
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and simulations
 ---

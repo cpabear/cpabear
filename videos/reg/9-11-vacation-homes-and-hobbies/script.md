@@ -3,7 +3,7 @@ number: 9.11
 title: Vacation homes // and hobbies
 subtitle: Count the days, and then share the costs
 bear: fishing
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: 14 days or fewer | A residence | Mostly rented | A hobby
 ---

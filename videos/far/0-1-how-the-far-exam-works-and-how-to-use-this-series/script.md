@@ -3,7 +3,7 @@ number: 0.1
 title: How the FAR exam works // and how to use this series
 subtitle: What is on it, and how to study for it
 bear: textbook
-voice: Rob
+voice: Brendon
 spoken: shine
 links: The free FAR textbook, practice questions, simulations, and flashcards
 ---

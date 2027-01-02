@@ -3,7 +3,7 @@ number: 6.16
 title: The COSO components // people forget
 subtitle: Risk assessment, information, and monitoring in one company
 bear: balloons
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Risk assessment | Information | Monitoring
 links: COSO Framework: the chapter, practice questions, and simulations

@@ -3,7 +3,7 @@ number: 8.1
 title: Testing a control: // how, when, and how often
 subtitle: A signature is a start, but it is not proof
 bear: checklist
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Tests of Controls: the chapter, practice questions, and simulations
 ---

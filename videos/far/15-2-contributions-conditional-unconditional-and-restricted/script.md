@@ -3,7 +3,7 @@ number: 15.2
 title: Contributions: conditional, unconditional, and restricted
 subtitle: When a gift is revenue, and which jar it goes in
 bear: piggy
-voice: Rob
+voice: Wren
 spoken: shine
 links: Not-for-Profit Accounting: the chapter, practice questions, and simulations
 ---

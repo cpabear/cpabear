@@ -3,6 +3,7 @@ number: 8.6
 title: Vesting conditions: // which one is in the price?
 subtitle: Two managers miss their targets
 bear: star
+voice: Wren
 ---
 
 ## Two people who got nothing (hook)

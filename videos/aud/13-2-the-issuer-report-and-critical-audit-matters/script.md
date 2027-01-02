@@ -3,7 +3,7 @@ number: 13.2
 title: The public company report // and its critical audit matters
 subtitle: What it adds to the report we know, and how to pick what goes in
 bear: flag
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Audit Reports: the chapter, practice questions, and simulations
 ---

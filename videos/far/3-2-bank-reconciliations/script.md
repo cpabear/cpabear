@@ -3,7 +3,7 @@ number: 3.2
 title: Bank reconciliations
 subtitle: Two records of the same cash, and how they meet
 bear: high-five
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Cash and Receivables: the chapter, practice questions, and simulations
 ---

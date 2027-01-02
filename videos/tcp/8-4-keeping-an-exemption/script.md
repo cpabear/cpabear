@@ -3,6 +3,7 @@ number: 8.4
 title: Winning an exemption // and keeping it
 subtitle: Two tests, one letter, and what can void it
 bear: flag
+voice: Boyd
 links: Tax-Exempt Organizations: the chapter, its practice questions, and a simulation
 ---
 

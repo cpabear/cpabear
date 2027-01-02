@@ -3,7 +3,7 @@ number: 10.6
 title: When the price changes // after the deal
 subtitle: How much is for work already done?
 bear: bicycle
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: The deal | The price goes up | The price goes down | A new deal
 links: Revenue Recognition: the chapter, practice questions, and simulations

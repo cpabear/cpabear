@@ -3,7 +3,7 @@ number: 3.1
 title: Actual, apparent, // and ratified authority
 subtitle: Three ways to be bound by a contract that you never signed
 bear: flag
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Agency: the chapter, its practice questions, and a simulation
 ---

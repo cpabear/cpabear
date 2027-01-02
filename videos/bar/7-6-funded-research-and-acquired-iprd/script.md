@@ -3,7 +3,7 @@ number: 7.6
 title: Research someone else pays for, // or that you buy
 subtitle: Funded R&D arrangements and acquired in-process R&D under ASC 730 and ASC 805
 bear: idea
-voice: Rob
+voice: Wren
 spoken: shine
 ---
 

@@ -3,7 +3,7 @@ number: 3.8
 title: A year in // the allowance account
 subtitle: Aging, write-offs, recoveries, and the year-end adjustment
 bear: piggy
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Write-offs | Recoveries | Aging target | Credit loss entry
 links: Cash and Receivables: the chapter, practice questions, and simulations

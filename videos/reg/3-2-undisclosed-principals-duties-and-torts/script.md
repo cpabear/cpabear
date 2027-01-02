@@ -3,7 +3,7 @@ number: 3.2
 title: Who is liable: hidden // principals, duties, and torts
 subtitle: What an agent signs, what an agent owes, and what an agent breaks
 bear: bicycle
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Agency: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 8.14
 title: An exception: // one mistake, or a pattern?
 subtitle: Ask why it happened, and decide what else it touches
 bear: checklist
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Classify | Project | Measure | Controls
 links: Substantive Procedures: the chapter, practice questions, and a simulation

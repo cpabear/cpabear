@@ -3,7 +3,7 @@ number: 11.1
 title: Permanent // or temporary
 subtitle: Some gaps between the books and the return close, and some never do
 bear: journal
-voice: Rob
+voice: Reece
 spoken: shine
 ---
 

@@ -3,6 +3,7 @@ number: 8.1
 title: One contract, // read line by line
 subtitle: Seven lines, and which one decides what
 bear: books
+voice: Reece
 links: Revenue Recognition: the chapter, its practice questions, and a simulation
 ---
 

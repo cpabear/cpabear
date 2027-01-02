@@ -3,7 +3,7 @@ number: 3.1
 title: Should we // take this client?
 subtitle: Three questions to ask before you say yes
 bear: balloons
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Engagement Acceptance: the chapter, practice questions, and a simulation
 ---
@@ -112,7 +112,7 @@ list plain
 - @toye And we __@toye+0.5=yellow* decline__
 ```
 
-First, what must be [ti1] there before an audit starts? Two things: [p1] an acceptable financial reporting framework, [p2] and management accepting its part. [pc] The exam calls these preconditions. [who] Start with the framework. Fair by [ti2] whose rules? [f1] Businesses use [f1b] U.S. GAAP from the FASB, or IFRS from the IASB. [f2] A state or county uses [f2b] the GASB. [f3] A federal agency uses [f3b] the {FASAB|FAZ-ab}. [pre] Each is presumed acceptable only for [pre2] the entity it was written for. [toy] If a toy factory wants the GASB's rules, [toyb] those are for [toyc] governments. [toyd] A precondition is missing, [toye] so you decline.
+First, what must be [ti1] there before an audit starts? Two things: [p1] an acceptable financial reporting framework, [p2] and management accepting its part. [pc] The exam calls these preconditions. [who] Start with the framework. Fair by [ti2] whose rules? [f1] Businesses use [f1b] U.S. GAAP from the FASB, or IFRS from the IASB. [f2] A state or county uses [f2b] the GASB. [f3] A federal agency uses [f3b] the FASAB. [pre] Each is presumed acceptable only for [pre2] the entity it was written for. [toy] If a toy factory wants the GASB's rules, [toyb] those are for [toyc] governments. [toyd] A precondition is missing, [toye] so you decline.
 
 ## When it is not GAAP (special)
 

@@ -3,7 +3,7 @@ number: 8.15
 title: The last look // at the whole picture
 subtitle: Analytics near the end of the audit, and an explanation that does not hold up
 bear: chapters
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Step back | Inquire | Corroborate | Revise
 links: Analytical Procedures: the chapter, practice questions, and simulations

@@ -3,7 +3,7 @@ number: 12.1
 title: Permanent and // temporary differences
 subtitle: Why the books and the tax return disagree
 bear: reg
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Accounting for Income Taxes: the chapter, practice questions, and simulations
 ---

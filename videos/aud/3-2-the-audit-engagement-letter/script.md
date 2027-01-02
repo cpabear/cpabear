@@ -3,7 +3,7 @@ number: 3.2
 title: The engagement letter, // clause by clause
 subtitle: What you promised, and what you didn't
 bear: journal
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Engagement Terms: the chapter, a sample letter, practice questions, and simulations
 ---

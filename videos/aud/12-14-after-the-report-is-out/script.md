@@ -3,7 +3,7 @@ number: 12.14
 title: After the report // is out
 subtitle: Omitted procedures, issuer deficiencies, and 1933 Act stock offerings
 bear: star
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Omitted test | Issuer rules | 1933 Act | Consent & comfort
 links: Subsequent Events: the chapter, practice questions, and simulations

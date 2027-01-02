@@ -3,7 +3,7 @@ number: 12.12
 title: Can another control // make up for it?
 subtitle: Compensating controls, precision, and four deficiencies ranked
 bear: rocket
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Precision | Understatements | Four cases | Prudent official
 links: Reporting on Internal Control: the chapter and its practice questions

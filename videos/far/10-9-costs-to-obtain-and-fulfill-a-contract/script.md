@@ -3,7 +3,7 @@ number: 10.9
 title: Costs to obtain and fulfill a contract
 subtitle: Which costs of a new contract wait on the balance sheet
 bear: piggy
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Revenue Recognition: the chapter, practice questions, and simulations
 ---

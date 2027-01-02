@@ -3,7 +3,7 @@ number: 7.12
 title: Services, and sales // in disguise
 subtitle: Two transfers that Section 721 does not protect
 bear: idea
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Capital vs. profits | Partner pay | Disguised sales | Two-year clock
 links: Partnerships: the chapter, practice questions, and a simulation

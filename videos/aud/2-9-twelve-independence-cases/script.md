@@ -3,7 +3,7 @@ number: 2.9
 title: Twelve // independence cases
 subtitle: Each one comes down to one question
 bear: laptop
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Independence Cases: the chapter, and practice questions
 ---

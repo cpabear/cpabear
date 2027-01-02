@@ -3,7 +3,7 @@ number: 12.11
 title: A loss sold to family, // and what happens next
 subtitle: Three resale zones under Section 267, plus Section 1239
 bear: books
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Loss disallowed | Three resale zones | Two traps | Section 1239
 links: Related Party Transactions: the chapter, practice questions, and a simulation

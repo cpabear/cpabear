@@ -3,7 +3,7 @@ number: 10.3
 title: Schedule C and // the self-employment tax
 subtitle: One profit, taxed twice
 bear: camera
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Sole Proprietorship: the chapter, practice questions, and a simulation
 ---

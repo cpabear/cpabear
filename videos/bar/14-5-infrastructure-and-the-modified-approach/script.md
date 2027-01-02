@@ -3,6 +3,7 @@ number: 14.5
 title: Roads that are never depreciated
 subtitle: What a county has to promise, and then prove
 bear: bicycle
+voice: Tegan
 links: Capital Assets and Infrastructure Assets: the chapter, practice questions, and a simulation
 ---
 

@@ -3,7 +3,7 @@ number: 15.7
 title: Endowments and their returns
 subtitle: The gift stays, and the return has two steps to go
 bear: knitting
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: The gift | The return | The market falls | The note
 links: Not-for-Profit Accounting: the chapter, practice questions, and simulations

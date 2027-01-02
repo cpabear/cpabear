@@ -3,6 +3,7 @@ number: 11.8
 title: Sell the building and stay in it
 subtitle: A sale, or a loan with a building in it?
 bear: high-five
+voice: Tegan
 links: Leases: the chapter, its practice questions, and a simulation
 ---
 

@@ -3,7 +3,7 @@ number: 8.10
 title: Taking money out of // retirement accounts
 subtitle: Rollovers, Form 8606 basis, early exceptions, and QCDs
 bear: calculator
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Gross Income and Form 1040: the chapters, practice questions, and simulations
 ---

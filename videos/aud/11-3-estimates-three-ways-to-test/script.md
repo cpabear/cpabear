@@ -3,7 +3,7 @@ number: 11.3
 title: Accounting estimates 1: // three ways to test a guess
 subtitle: Wait and see, check the work, or make your own
 bear: crystal-ball
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Auditing Accounting Estimates: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 6.3
 title: IT general controls: who can change the program?
 subtitle: One extra zero, and $42,000 that nobody approved
 bear: isc
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Information Technology Controls: the chapter, practice questions, and a simulation
 ---

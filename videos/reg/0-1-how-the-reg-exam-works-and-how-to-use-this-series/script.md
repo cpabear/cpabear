@@ -3,7 +3,7 @@ number: 0.1
 title: How the REG exam works // and how to use this series
 subtitle: What is on it, and what you have to memorize
 bear: reg
-voice: Rob
+voice: Boyd
 spoken: shine
 links: The free REG textbook, practice questions, simulations, and flashcards
 ---

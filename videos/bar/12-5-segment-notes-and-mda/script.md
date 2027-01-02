@@ -3,7 +3,7 @@ number: 12.5
 title: Segment notes // and MD&A
 subtitle: Expanded ASC 280 segment expenses, major customers, SEC Item 303 MD&A, and XBRL
 bear: chart
-voice: Rob
+voice: Boyd
 spoken: shine
 ---
 

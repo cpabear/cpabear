@@ -3,7 +3,7 @@ number: 10.4
 title: Two surtaxes: 0.9% and 3.8%
 subtitle: One is on your pay, and one is on your investments
 bear: bar
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Other Individual Taxes: the chapter and its practice questions
 ---

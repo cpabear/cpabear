@@ -3,7 +3,7 @@ number: 5.9
 title: Components, composite rates, // and depletion
 subtitle: A roof, a fleet of trucks, and a mine
 bear: bicycle
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Components | Composite | Retirement | Depletion | Ore sold
 links: Property, Plant, and Equipment: the chapter, practice questions, and simulations

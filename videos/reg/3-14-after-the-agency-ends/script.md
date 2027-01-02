@@ -3,7 +3,7 @@ number: 3.14
 title: After the agency ends
 subtitle: Ending authority, irrevocable powers, and customers nobody told
 bear: hub
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Agency: the chapter, its practice questions, and a simulation
 ---

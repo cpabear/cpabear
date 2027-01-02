@@ -3,7 +3,7 @@ number: 8.12
 title: Planning and checking a group audit
 subtitle: One chocolate company, planned and checked from start to finish
 bear: journal
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Group Audits: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 15.13
 title: Three reports // on the same claim
 subtitle: An examination, a review, and agreed-upon procedures, sentence by sentence
 bear: painting
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Sample Accountant's Reports: the chapter and practice questions
 ---

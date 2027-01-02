@@ -3,7 +3,7 @@ number: 2.11
 title: What a CPA may tell, // and to whom
 subtitle: Consent, a subpoena, a sale of the firm, and who owns the papers
 bear: lantern
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Legal Duties and Responsibilities: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 8.11
 title: Group audits: // who does the work, // and who signs
 subtitle: One report, several firms, and who is responsible for what
 bear: globe
-voice: Rob
+voice: Reece
 spoken: shine
 links: Group Audits: the chapter, practice questions, and simulations
 ---

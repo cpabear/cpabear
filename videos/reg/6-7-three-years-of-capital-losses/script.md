@@ -3,7 +3,7 @@ number: 6.7
 title: Three years // of capital losses
 subtitle: What a loss uses up, and what goes on to next year
 bear: journal
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: 2025 | 2026 | 2027
 links: Gains and Losses: the chapter, practice questions, and a simulation

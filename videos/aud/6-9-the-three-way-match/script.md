@@ -3,7 +3,7 @@ number: 6.9
 title: Buying and paying: // the three-way match
 subtitle: An honest-looking bill that's $1,000 too high
 bear: high-five
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Auditing Payables and Expenses: the chapter, practice questions, and simulations
 ---

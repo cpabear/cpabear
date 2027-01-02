@@ -3,7 +3,7 @@ number: 1.1
 title: Accounts, debits, and credits // in one picture
 subtitle: Starting from nothing at all
 bear: coins
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Types of Accounts: the chapter and its practice questions
 ---

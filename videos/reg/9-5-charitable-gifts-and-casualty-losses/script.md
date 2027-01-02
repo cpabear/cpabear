@@ -3,7 +3,7 @@ number: 9.5
 title: Charitable gifts // and casualty losses
 subtitle: How much of a gift counts, and how much of a loss
 bear: high-five
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Adjustments and Deductions: the chapter, practice questions, and a simulation
 ---

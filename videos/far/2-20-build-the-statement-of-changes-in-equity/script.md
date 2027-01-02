@@ -3,7 +3,7 @@ number: 2.20
 title: Build the statement // of changes in equity
 subtitle: A year of stock events, column by column
 bear: pie
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Start | Issue & div | Treasury | Convert | Year-end
 links: Statement of Changes in Stockholders' Equity: the chapter, practice questions, and a simulation

@@ -3,6 +3,7 @@ number: 7.1
 title: The trade name first, // then goodwill
 subtitle: Why the order changes the size of the loss
 bear: painting
+voice: Reece
 ---
 
 ## Two write-downs in one quarter (hook)

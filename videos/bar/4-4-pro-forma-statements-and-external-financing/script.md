@@ -3,6 +3,7 @@ number: 4.4
 title: Pro forma statements // and the money still missing
 subtitle: Growth has to be paid for
 bear: watering-can
+voice: Wren
 ---
 
 ## A good year, and a hole in it (hook)

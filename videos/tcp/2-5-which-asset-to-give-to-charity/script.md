@@ -3,6 +3,7 @@ number: 2.5
 title: Which asset // to give to charity
 subtitle: Give the winner, and sell the loser
 bear: painting
+voice: Wren
 ---
 
 ## Two blocks of stock (hook)

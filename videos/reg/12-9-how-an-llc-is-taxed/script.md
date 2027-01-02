@@ -3,7 +3,7 @@ number: 12.9
 title: How an LLC is taxed
 subtitle: A state creates it, and tax law sorts it
 bear: flag
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Limited Liability Company: the chapter, its practice questions, and a simulation
 ---

@@ -3,6 +3,7 @@ number: 2.9
 title: A year-end plan for one couple: // three options compared
 subtitle: Why the savings don't add up, and how to price them
 bear: star
+voice: Gillian
 ---
 
 ## Where did $869 go? (hook)

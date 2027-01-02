@@ -3,6 +3,7 @@ number: 3.3
 title: Netting passive activities, // and the rental that // turns against you
 subtitle: Which loss waits, and why your own rent cannot help it
 bear: knitting
+voice: Tegan
 links: At-risk and passive losses: the chapter, practice questions, and simulations
 ---
 

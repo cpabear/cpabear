@@ -3,6 +3,7 @@ number: 5.6
 title: Make, buy, or lease: // only what differs
 subtitle: Some costs stay, no matter what you choose
 bear: bicycle
+voice: Brendon
 ---
 
 ## Three dollars cheaper (hook)

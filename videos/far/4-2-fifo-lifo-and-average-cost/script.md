@@ -3,7 +3,7 @@ number: 4.2
 title: FIFO, LIFO, and average cost
 subtitle: Same goods, five different answers
 bear: lantern
-voice: Rob
+voice: Reece
 spoken: shine
 links: Inventory: the chapter, practice questions, and simulations
 ---

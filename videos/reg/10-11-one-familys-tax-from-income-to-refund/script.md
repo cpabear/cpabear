@@ -3,7 +3,7 @@ number: 10.11
 title: One family's tax, // from income to refund
 subtitle: Brackets, capital gains, the net investment tax, credits, and payments, in order
 bear: high-five
-voice: Rob
+voice: Wren
 spoken: shine
 links: Tax Computation and Credits: the chapter, practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 9.4
 title: Cash, property, // and stock dividends, and splits
 subtitle: What leaves equity, and what only moves
 bear: birthday-cake
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Stockholders' Equity: the chapter, practice questions, and simulations
 ---

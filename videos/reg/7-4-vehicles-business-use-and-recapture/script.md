@@ -3,7 +3,7 @@ number: 7.4
 title: A car used for // work and for home
 subtitle: The 50% line, and what happens when you cross it
 bear: biplane
-voice: Rob
+voice: Gillian
 spoken: shine
 ---
 
@@ -39,7 +39,7 @@ text @crs Critics called it a __@cr2=line "SUV tax loophole"__
 small The most that Section 179 could deduct at once. Congressional Research Service, 2005
 ```
 
-You can drive a car to work, and [ti1] drive the same car on vacation. So [lp] the tax law has a name for things like that, [lp2] listed property, and it asks two questions about them. [hm] How much of it [hm2] is for business? [yr] And how much can you deduct [yr2] each year? The second answer depends on what you drive. [co] [lim] A passenger car has [li2] a yearly limit on its depreciation. [ovr] But over 6,000 pounds, there's [ov2] no limit. [ti2] That was meant for working trucks, [frm] on [fr2] farms and in construction. [bgs] But a big {SUV|S U V} can [bg2] weigh that much, too. [now] In 2003, Congress raised another deduction, Section 179, [b03] from [b0x] $25,000 [y03] to [y0x] $100,000. So if you bought a heavy {SUV|S U V} mainly for business, [ti3] you could deduct a lot at once. [crs] Critics called it [cr2] a tax loophole. [y04] The next year, for those {SUVs|S U Vs}, Congress went back to [y4x] $25,000. [title] In this video, we'll see how to read [log line] a mileage log, and the line at 50%. Then [car suv] what a car and a big {SUV|S U V} get, [years back ads] what happens when you drive less for work, and [nico] one more driver, at exactly 50%.
+You can drive a car to work, and [ti1] drive the same car on vacation. So [lp] the tax law has a name for things like that, [lp2] listed property, and it asks two questions about them. [hm] How much of it [hm2] is for business? [yr] And how much can you deduct [yr2] each year? The second answer depends on what you drive. [co] [lim] A passenger car has [li2] a yearly limit on its depreciation. [ovr] But over 6,000 pounds, there's [ov2] no limit. [ti2] That was meant for working trucks, [frm] on [fr2] farms and in construction. [bgs] But a big {SUV|S U V} can [bg2] weigh that much, too. [now] In 2003, Congress raised another deduction, Section 179, [b03] from [b0x] $25,000 [y03] to [y0x] $100,000. So if you bought a heavy {SUV|S U V} mainly for business, [ti3] you could deduct a lot at once. [crs] Critics called it [cr2] a tax loophole. [y04] The next year, for those {SUVs|S U V's}, Congress went back to [y4x] $25,000. [title] In this video, we'll see how to read [log line] a mileage log, and the line at 50%. Then [car suv] what a car and a big {SUV|S U V} get, [years back ads] what happens when you drive less for work, and [nico] one more driver, at exactly 50%.
 
 ## Rosa's mileage log (log)
 

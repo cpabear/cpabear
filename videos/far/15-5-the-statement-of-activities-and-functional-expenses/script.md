@@ -3,7 +3,7 @@ number: 15.5
 title: The statement of activities // and functional expenses
 subtitle: Two columns for the money, and two labels for each cost
 bear: pie
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Not-for-Profit Accounting: the chapter, practice questions, and simulations
 ---

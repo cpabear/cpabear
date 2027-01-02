@@ -3,7 +3,7 @@ number: 7.10
 title: Is this enough // evidence?
 subtitle: One account, everything the team found, and the decision
 bear: globe
-voice: Rob
+voice: Reece
 spoken: shine
 links: Audit Evidence: the chapter, practice questions, and simulations
 ---

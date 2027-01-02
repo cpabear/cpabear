@@ -3,7 +3,7 @@ number: 16.6
 title: Ratios 1: // liquidity and activity
 subtitle: Can it pay its bills, and how fast does cash come back?
 bear: hourglass
-voice: Rob
+voice: Wren
 spoken: shine
 links: Financial Ratio Analysis: the chapter and its practice questions
 ---

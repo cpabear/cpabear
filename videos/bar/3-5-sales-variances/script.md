@@ -3,6 +3,7 @@ number: 3.5
 title: Sales variances: price, // volume, mix, and market share
 subtitle: Sold more, made less
 bear: pie
+voice: Tegan
 ---
 
 ## A record season (hook)

@@ -3,6 +3,7 @@ number: 10.2
 title: Simulation: a service team // in another state
 subtitle: Eight people move, and a new state can tax the company
 bear: globe
+voice: Reece
 strip: Who can tax | Today | With the team | The cost
 links: This simulation, more like it, and the chapter
 ---

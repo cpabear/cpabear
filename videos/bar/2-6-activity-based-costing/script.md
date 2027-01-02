@@ -3,6 +3,7 @@ number: 2.6
 title: Activity-based costing: // the product that was // losing money
 subtitle: One rate for everything can hide a loss
 bear: bicycle
+voice: Brendon
 ---
 
 ## The star of the lineup (hook)

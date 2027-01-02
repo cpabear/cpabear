@@ -3,7 +3,7 @@ number: 7.3
 title: The interview: // what did the sales manager // just say?
 subtitle: What to ask next, and what an answer is worth
 bear: coffee
-voice: Rob
+voice: Wren
 spoken: shine
 links: Audit Evidence: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 13.4
 title: Separately stated // or not? Twenty items
 subtitle: The same year, on two returns
 bear: calculator
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Page 1 | A line of its own | Nobody deducts | It depends | They differ
 links: The chapter on reviewing these forms, with exercises, and a simulation

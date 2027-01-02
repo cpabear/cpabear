@@ -3,7 +3,7 @@ number: 16.11
 title: Prepare income tax basis // statements
 subtitle: One set of books on two bases, with the right titles
 bear: journal
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Titles & notes | Timing items | Permanent & tax | Full statements
 links: Modified Cash Basis: the chapter, practice questions, and a simulation

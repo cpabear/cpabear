@@ -3,7 +3,7 @@ number: 8.5
 title: Bonds 3: // between interest dates, warrants, and conversion
 subtitle: When a bond comes with something extra
 bear: books
-voice: Rob
+voice: Wren
 spoken: shine
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
 ---

@@ -3,6 +3,7 @@ number: 4.2
 title: The cash budget: // which month needs the loan?
 subtitle: Sales can grow while the cash runs out
 bear: piggy
+voice: Gillian
 ---
 
 ## A record month (hook)

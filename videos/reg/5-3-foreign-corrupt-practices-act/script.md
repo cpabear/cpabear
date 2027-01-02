@@ -3,7 +3,7 @@ number: 5.3
 title: Paying officials abroad: // the FCPA
 subtitle: How one payment can break the law twice
 bear: globe
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 

@@ -3,7 +3,7 @@ number: 3.6
 title: Patches, emergencies, // and small IT teams
 subtitle: Keeping control when the normal change process cannot run
 bear: lantern
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Unpatchable | Emergency | Standard | Small IT
 links: Change Management: the chapter, practice questions, and a simulation

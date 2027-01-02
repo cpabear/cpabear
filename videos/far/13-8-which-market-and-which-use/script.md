@@ -3,7 +3,7 @@ number: 13.8
 title: Which market, // and which use?
 subtitle: One price for the beans, one for the land, and one for each machine
 bear: globe
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Beans | Property | Machines | Balance sheet
 links: Fair Value Measurement: the chapter, practice questions, and simulations

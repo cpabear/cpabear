@@ -3,7 +3,7 @@ number: 16.7
 title: Ratios 2: solvency, // profitability, and performance
 subtitle: Where a high return on equity comes from
 bear: calculator
-voice: Rob
+voice: Reece
 spoken: shine
 links: Financial Ratio Analysis: the chapter and its practice questions
 ---
@@ -314,7 +314,7 @@ list
 - (x@pp7) Common dividends // __@pp7b=yellow They go to the same owners__
 ```
 
-Last, some investors start with the price. One share of Polar [ti1] costs $32. [z1] It earned [z1b] $2 a share, [z5] so investors pay [z5b] 16 times its earnings. [z6] That's the price-to-earnings ratio, or [z6b] P/E. A high one usually means that they expect growth. [div] Polar also paid [ti3] a part of its earnings to them, [z2] a dividend of [z2b] 80 cents, [z7] and kept the rest. [z3] Compare that with the earnings, and the payout ratio is [z3b] 40%. [z4] Compare it with the price, and the dividend yield is [z4b] 2.5%. [pf] And if a company has preferred stock, [ti2] that's paid first. Say that $100,000 of Polar's equity is 8% preferred stock. [pp1] From net income, [pp2] take off [pp2b] $8,000 of preferred dividends, [pp3] and divide what's left [pp4] by the common equity, [pp4b] $400,000. [pp5] The return on common equity is [pp5b] 48%. [wh] So which dividends [ti4] come off? [pp6] The preferred ones, because [pp6b] they go to somebody else. [pp7] But not the common ones. [pp7b] They go to the same owners whose return you're measuring.
+Last, some investors start with the price. One share of Polar [ti1] costs $32. [z1] It earned [z1b] $2 a share, [z5] so investors pay [z5b] 16 times its earnings. [z6] That's the price-to-earnings ratio, or [z6b] {P/E|P E}. A high one usually means that they expect growth. [div] Polar also paid [ti3] a part of its earnings to them, [z2] a dividend of [z2b] 80 cents, [z7] and kept the rest. [z3] Compare that with the earnings, and the payout ratio is [z3b] 40%. [z4] Compare it with the price, and the dividend yield is [z4b] 2.5%. [pf] And if a company has preferred stock, [ti2] that's paid first. Say that $100,000 of Polar's equity is 8% preferred stock. [pp1] From net income, [pp2] take off [pp2b] $8,000 of preferred dividends, [pp3] and divide what's left [pp4] by the common equity, [pp4b] $400,000. [pp5] The return on common equity is [pp5b] 48%. [wh] So which dividends [ti4] come off? [pp6] The preferred ones, because [pp6b] they go to somebody else. [pp7] But not the common ones. [pp7b] They go to the same owners whose return you're measuring.
 
 ## The whole thing on one screen (recap)
 

@@ -3,7 +3,7 @@ number: 11.9
 title: Auditing payroll
 subtitle: From the hiring file to the accrual, and ghosts on the payroll
 bear: flag
-voice: Rob
+voice: Brendon
 spoken: shine
 strip: Controls | Ghosts | Analytics | Accrual
 links: Auditing Debt and Equity: the chapter, practice questions, and simulations

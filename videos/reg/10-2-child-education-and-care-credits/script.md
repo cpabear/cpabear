@@ -3,7 +3,7 @@ number: 10.2
 title: Child, education, // and care credits
 subtitle: What stops at zero, and what comes back
 bear: graduate
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Tax Computation and Credits: the chapter, practice questions, and a simulation
 ---

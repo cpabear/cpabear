@@ -3,7 +3,7 @@ number: 5.11
 title: More work, better work, // or later work
 subtitle: Change the nature, timing, and extent of a test when the risk goes up
 bear: star
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Nature | Timing | Extent | Revise
 links: Risk Assessment Procedures: the chapter, practice questions, and a simulation

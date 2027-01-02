@@ -3,7 +3,7 @@ number: 4.5
 title: Estimating inventory: // gross profit and retail methods
 subtitle: How to value inventory when nobody can count every piece
 bear: calculator
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Inventory: the chapter, practice questions, and simulations
 ---

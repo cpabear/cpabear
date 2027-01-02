@@ -3,6 +3,7 @@ number: 7.6
 title: Selling a partnership interest: // the gain and the hot assets
 subtitle: More gain than the check says, and not all of it capital
 bear: coffee
+voice: Wren
 links: Partnerships: the chapter, a simulation, and practice questions
 ---
 

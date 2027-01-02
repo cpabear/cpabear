@@ -3,7 +3,7 @@ number: 3.3
 title: Who is bound? // Six cases
 subtitle: Somebody has to pay, and one fact decides who
 bear: idea
-voice: Rob
+voice: Wren
 spoken: shine
 links: Agency: the chapter, its practice questions, and a simulation
 ---

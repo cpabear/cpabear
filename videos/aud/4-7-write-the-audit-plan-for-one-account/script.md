@@ -3,7 +3,7 @@ number: 4.7
 title: Write the audit plan // for one account
 subtitle: From last year's file to hours, staff, and supervision
 bear: bicycle
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Planning the Audit: the chapter, practice questions, and a simulation
 ---

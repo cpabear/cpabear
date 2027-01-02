@@ -3,7 +3,7 @@ number: 8.7
 title: Confirmations 1: // keep control of the request
 subtitle: Who writes to the bank, and who opens the reply
 bear: star
-voice: Rob
+voice: Brendon
 spoken: shine
 links: External Confirmations: the chapter, practice questions, and simulations
 ---

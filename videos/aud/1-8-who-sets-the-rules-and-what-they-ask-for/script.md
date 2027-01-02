@@ -3,7 +3,7 @@ number: 1.8
 title: Who sets the rules, // and what they ask for
 subtitle: AICPA, PCAOB, GAO, and the five duties of every GAAS audit
 bear: checklist
-voice: Rob
+voice: Wren
 spoken: shine
 links: Nature and Scope of Engagements: the chapter and practice questions
 ---

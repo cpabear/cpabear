@@ -3,6 +3,7 @@ number: 0.1
 title: How the BAR exam works // and how to use this series
 subtitle: The number is where the question starts
 bear: bar
+voice: Wren
 links: The free BAR textbook, practice questions, simulations, and flashcards
 ---
 

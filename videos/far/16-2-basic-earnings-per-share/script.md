@@ -3,7 +3,7 @@ number: 16.2
 title: Basic earnings per share
 subtitle: What each common share earned
 bear: coins
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Public Company Reporting: the chapter, practice questions, and a simulation
 ---
@@ -33,7 +33,7 @@ text @n5 And __@n5b* both numbers are right__
 small Net income is rounded. From NVIDIA's Forms 10-K // for fiscal 2024 and fiscal 2026.
 ```
 
-Earnings per share, or EPS, tells you what [ti1] one share of a company's common stock earned in a year. [d1] Think of a pizza. [d2] The whole pizza is [d2b] the profit that belongs to the common shareholders. [d3] You cut it into one slice for each [d3b] common share. [d4] And EPS is [d4b] the size of one slice. [nv] Now look at {NVIDIA|en-VID-ee-uh}, which designs computer chips. [n1] In its fiscal 2024, it earned about $29.8 billion. [n2] Its annual report said that was [n2b] $12.05 a share. [n3] Two years later, it reported [ti2] the same year again, with the same profit. [n4] But now it was [n4b] $1.21 a share. [n5] Nobody made a mistake. [n5b] Both numbers are right, and soon you'll know why. [title] In this video, we'll see why [halves] the easy answer is wrong, and we'll fix [top] the top, and then [bottom] the bottom. We'll [eps] put them together, and see what happens [loss] when there's a loss. Then comes [split] a stock split, [prior] which changes last year, too, and [dates] two more dates that the exam likes.
+Earnings per share, or EPS, tells you what [ti1] one share of a company's common stock earned in a year. [d1] Think of a pizza. [d2] The whole pizza is [d2b] the profit that belongs to the common shareholders. [d3] You cut it into one slice for each [d3b] common share. [d4] And EPS is [d4b] the size of one slice. [nv] Now look at NVIDIA, which designs computer chips. [n1] In its fiscal 2024, it earned about $29.8 billion. [n2] Its annual report said that was [n2b] $12.05 a share. [n3] Two years later, it reported [ti2] the same year again, with the same profit. [n4] But now it was [n4b] $1.21 a share. [n5] Nobody made a mistake. [n5b] Both numbers are right, and soon you'll know why. [title] In this video, we'll see why [halves] the easy answer is wrong, and we'll fix [top] the top, and then [bottom] the bottom. We'll [eps] put them together, and see what happens [loss] when there's a loss. Then comes [split] a stock split, [prior] which changes last year, too, and [dates] two more dates that the exam likes.
 
 ## The easy answer is wrong twice (halves)
 
@@ -269,7 +269,7 @@ text @v3 "...have been retrospectively adjusted // __@v3b=line to reflect the St
 small NVIDIA's Forms 10-K for fiscal 2024 and fiscal 2026. Share counts are rounded.
 ```
 
-But the annual report shows two years, side by side. [x1] Put Year 1 [ti1] beside it, at the [x1b] $5.50 that Kodiak first reported, [x2] and then [x2b] $3. [x3] It looks like [x3b] a terrible year. [x4] But Kodiak [x4b] earned more. The first number is for [x5] big slices, and the second one is for [x6] small ones. [yy] So go back, and [ti2] restate Year 1, too. [z1] The profit for the common shareholders doesn't change. [z2] The shares double, [z2b] to 200,000, [z3] and EPS becomes [z3b] $2.75. [z4] Now you can see that it was [z4b] a good year. [z5] The rule is to go back to [z5b] the start of the earliest year in the report. [nw] And that's [ti3] what {NVIDIA|en-VID-ee-uh} did. In June 2024, it split its stock ten for one. [v1] So in its next reports, the average for that older year went from [v1a] about 2.5 billion shares [v1b] to about 25 billion. [v2] Ten times the shares, so a tenth of the EPS: [v2b] $1.21. [v3] Its report says that the amounts "have been retrospectively adjusted [v3b] to reflect the Stock Split."
+But the annual report shows two years, side by side. [x1] Put Year 1 [ti1] beside it, at the [x1b] $5.50 that Kodiak first reported, [x2] and then [x2b] $3. [x3] It looks like [x3b] a terrible year. [x4] But Kodiak [x4b] earned more. The first number is for [x5] big slices, and the second one is for [x6] small ones. [yy] So go back, and [ti2] restate Year 1, too. [z1] The profit for the common shareholders doesn't change. [z2] The shares double, [z2b] to 200,000, [z3] and EPS becomes [z3b] $2.75. [z4] Now you can see that it was [z4b] a good year. [z5] The rule is to go back to [z5b] the start of the earliest year in the report. [nw] And that's [ti3] what NVIDIA did. In June 2024, it split its stock ten for one. [v1] So in its next reports, the average for that older year went from [v1a] about 2.5 billion shares [v1b] to about 25 billion. [v2] Ten times the shares, so a tenth of the EPS: [v2b] $1.21. [v3] Its report says that the amounts "have been retrospectively adjusted [v3b] to reflect the Stock Split."
 
 ## A stock dividend, and a late split (dates)
 

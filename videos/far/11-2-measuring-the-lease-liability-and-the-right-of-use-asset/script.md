@@ -3,7 +3,7 @@ number: 11.2
 title: Measuring the lease liability // and the right-of-use asset
 subtitle: Which years, which payments, and which rate
 bear: calculator
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Lease Accounting: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 3.10
 title: Goods change the rules: // firm offers and // the battle of the forms
 subtitle: Two forms that don't match, and a contract anyway
 bear: dancing
-voice: Rob
+voice: Reece
 spoken: shine
 links: Sales Article of the UCC: the chapter, its practice questions, and a simulation
 ---

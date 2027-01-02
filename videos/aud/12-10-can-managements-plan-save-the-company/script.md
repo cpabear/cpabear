@@ -3,7 +3,7 @@ number: 12.10
 title: Can management's plan // save the company?
 subtitle: A loan, a sale, and a promise from the owner: probable or not
 bear: hourglass
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: The gap | Refinance & sell | Owner support | Notes & report
 links: Going Concern: the chapter, practice questions, and simulations

@@ -3,6 +3,7 @@ number: 9.4
 title: After the closing: earn-outs // and the measurement period
 subtitle: Was it already true on the day of the deal?
 bear: hourglass
+voice: Reece
 ---
 
 ## Goodwill that moved (hook)

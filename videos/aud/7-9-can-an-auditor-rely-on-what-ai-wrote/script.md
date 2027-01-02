@@ -3,7 +3,7 @@ number: 7.9
 title: Can an auditor rely // on what AI wrote?
 subtitle: Four checks on a schedule built by a machine
 bear: high-five
-voice: Rob
+voice: Wren
 spoken: shine
 links: Reliability of Data and Information: the chapter, practice questions, and simulations
 ---

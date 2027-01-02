@@ -3,7 +3,7 @@ number: 2.21
 title: Do the notes agree // with the statements?
 subtitle: Tie every note to the statements and the ledger
 bear: questions
-voice: Rob
+voice: Reece
 spoken: shine
 strip: Inventory | PP&E | Debt & leases | Taxes | Words
 links: Notes to Financial Statements: the chapter, practice questions, and simulations

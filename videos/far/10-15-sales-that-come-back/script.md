@@ -3,7 +3,7 @@ number: 10.15
 title: Sales that come back
 subtitle: Buybacks, material rights, points, and gift cards
 bear: balloons
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Buybacks | Put options | Options & points | Gift cards
 links: Revenue: Contract Costs and Special Arrangements: the chapter and practice questions

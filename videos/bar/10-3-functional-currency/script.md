@@ -3,6 +3,7 @@ number: 10.3
 title: Three currencies: the books, // the business, and the report
 subtitle: Which one do you measure a foreign subsidiary in?
 bear: globe
+voice: Boyd
 ---
 
 ## Three currencies, one company (hook)

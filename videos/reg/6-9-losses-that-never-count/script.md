@@ -3,7 +3,7 @@ number: 6.9
 title: Losses that never count: // relatives, personal property, // and hobbies
 subtitle: You lost the money, and you cannot deduct it
 bear: coins
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Gains and Losses, and Loss Limitations: the chapters, practice questions, and a simulation
 ---

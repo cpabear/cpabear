@@ -3,7 +3,7 @@ number: 9.2
 title: Attribute sampling 1: // how many items to test
 subtitle: Three judgments that set the size of the sample
 bear: checklist
-voice: Rob
+voice: Tegan
 spoken: shine
 links: Sampling for Tests of Controls: the chapter, practice questions, and a simulation
 ---

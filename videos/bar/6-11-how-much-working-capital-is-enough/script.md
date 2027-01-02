@@ -3,7 +3,7 @@ number: 6.11
 title: How much working capital // is enough?
 subtitle: Conservative, matching, and aggressive strategies, plus cash management
 bear: piggy
-voice: Rob
+voice: Boyd
 spoken: shine
 ---
 
@@ -168,7 +168,7 @@ buckets h=190
   - @z3 Kodiak Partners frees $300k // × 4% - $3k fee = __@z3a* $9,000/yr__
 ```
 
-Once cash hits the banking system, stop idle balances from sitting scattered across regional branches. [ti1] Two sweep tools cover inflows and outflows. [c1] [c1a] Concentration banking handles collections: [c2] automated daily transfers sweep deposits from local banks into [c2a] one central master account. [c3] At Panda Industries, pulling four regional balances down from $600,000 to $100,000 frees $500,000, earning [c3a] $20,000 a year at 4% while giving the treasurer one balance to invest or borrow against. [z1] [z1a] Zero-balance accounts, or {ZBA|Z B A}s, handle disbursements: [z2] payroll and division checking accounts sit at [z2a] zero, and each day the bank transfers exact cash from the master account to cover presented checks. [z3] At Kodiak Partners, freeing $300,000 across five accounts earns $12,000 at 4% minus a $3,000 bank fee, netting [z3a] $9,000 a year while each division keeps its own clean records.
+Once cash hits the banking system, stop idle balances from sitting scattered across regional branches. [ti1] Two sweep tools cover inflows and outflows. [c1] [c1a] Concentration banking handles collections: [c2] automated daily transfers sweep deposits from local banks into [c2a] one central master account. [c3] At Panda Industries, pulling four regional balances down from $600,000 to $100,000 frees $500,000, earning [c3a] $20,000 a year at 4% while giving the treasurer one balance to invest or borrow against. [z1] [z1a] Zero-balance accounts, or {ZBAs|Z B A's}, handle disbursements: [z2] payroll and division checking accounts sit at [z2a] zero, and each day the bank transfers exact cash from the master account to cover presented checks. [z3] At Kodiak Partners, freeing $300,000 across five accounts earns $12,000 at 4% minus a $3,000 bank fee, netting [z3a] $9,000 a year while each division keeps its own clean records.
 
 ## Short-term investments and after-tax yields (invest)
 

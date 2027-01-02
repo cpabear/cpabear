@@ -3,7 +3,7 @@ number: 8.6
 title: Changing debt: modification, // extinguishment, or TDR?
 subtitle: Two questions, asked in order
 bear: idea
-voice: Rob
+voice: Reece
 spoken: shine
 links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
 ---

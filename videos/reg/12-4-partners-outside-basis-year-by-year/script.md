@@ -3,7 +3,7 @@ number: 12.4
 title: A partner's outside basis, // year by year
 subtitle: A balance that rises, falls, and stops at zero
 bear: biplane
-voice: Rob
+voice: Gillian
 spoken: shine
 links: General Partnership: the chapter, its practice questions, and a simulation
 ---

@@ -3,7 +3,7 @@ number: 13.1
 title: Accounting changes: // prospective or retrospective?
 subtitle: Which years change, and by how much
 bear: hourglass
-voice: Rob
+voice: Reece
 spoken: shine
 links: Accounting Changes and Error Corrections: the chapter, practice questions, and simulations
 ---

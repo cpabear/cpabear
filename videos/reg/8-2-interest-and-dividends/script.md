@@ -3,7 +3,7 @@ number: 8.2
 title: Interest and dividends
 subtitle: Who paid it, why, and which line it goes on
 bear: watering-can
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Gross Income: the chapter, practice questions, and a simulation
 ---

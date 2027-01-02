@@ -3,7 +3,7 @@ number: 7.5
 title: Cleanup costs, insurance, // and claims nobody has made
 subtitle: The loss, and the money that may come back
 bear: balloons
-voice: Rob
+voice: Reece
 spoken: shine
 strip: The cost | Its share | The liability | The insurance
 links: Contingencies: the chapter and its practice questions

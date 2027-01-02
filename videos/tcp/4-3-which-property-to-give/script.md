@@ -3,6 +3,7 @@ number: 4.3
 title: Which property // to give away
 subtitle: The same value today, and a very different saving
 bear: rocket
+voice: Tegan
 ---
 
 ## Shares, or the cabin? (hook)

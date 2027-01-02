@@ -3,6 +3,7 @@ number: 10.4
 title: Buying back shares: // sale or dividend
 subtitle: Count the whole family's stock
 bear: pie
+voice: Brendon
 links: Tax Planning for C Corporations: the chapter, its practice questions, and a simulation
 ---
 

@@ -3,7 +3,7 @@ number: 3.7
 title: Receivables rollforward: // ledger against subledger
 subtitle: Two records, and the balance they should both show
 bear: fishing
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Reconciliations and Rollforwards: the chapter and practice questions
 ---

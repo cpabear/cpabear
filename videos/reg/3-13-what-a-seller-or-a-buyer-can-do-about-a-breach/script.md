@@ -3,7 +3,7 @@ number: 3.13
 title: What a seller or a buyer // can do about a breach
 subtitle: It depends on where the goods are
 bear: checklist
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Not due yet | At the seller's | On the truck | Delivered
 links: Sales Article of the UCC: the chapter, its practice questions, and a simulation

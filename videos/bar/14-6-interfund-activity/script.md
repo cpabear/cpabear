@@ -3,6 +3,7 @@ number: 14.6
 title: Money between funds: // loaned, charged, // given, or repaid
 subtitle: What the funds record, and what the whole city leaves out
 bear: high-five
+voice: Brendon
 links: Interfund Activity and Transfers: the chapter, practice questions, and a simulation
 ---
 

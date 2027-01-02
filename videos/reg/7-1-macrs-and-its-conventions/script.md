@@ -3,7 +3,7 @@ number: 7.1
 title: MACRS and // its conventions
 subtitle: How long, how fast, and when the first year starts
 bear: hourglass
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 

@@ -3,6 +3,7 @@ number: 3.5
 title: What frees a suspended loss: // a sale, a gift, or a death
 subtitle: One loss, and four ways to let go of it
 bear: lantern
+voice: Gillian
 links: At-risk and passive losses: the chapter, practice questions, and simulations
 ---
 

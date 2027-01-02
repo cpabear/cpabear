@@ -3,7 +3,7 @@ number: 7.10
 title: Build Form 7203 // over three years
 subtitle: Stock basis, debt basis, and what happens when the loan comes back
 bear: calculator
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Year 1: losses | Year 2: restore | Year 3: repay | Who files
 links: S Corporations: the chapter, practice questions, and a simulation

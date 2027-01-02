@@ -3,6 +3,7 @@ number: 10.5
 title: The built-in // gains tax
 subtitle: Old gain, and a five-year wait
 bear: chart
+voice: Gillian
 links: Tax Planning for S Corporations: the chapter, its practice questions, and a simulation
 ---
 

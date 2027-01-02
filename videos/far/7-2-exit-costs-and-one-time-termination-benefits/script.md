@@ -3,7 +3,7 @@ number: 7.2
 title: Exit costs and // one-time termination benefits
 subtitle: Closing a factory, one cost at a time
 bear: biplane
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Current Liabilities: the chapter, practice questions, and simulations
 ---

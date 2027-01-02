@@ -3,7 +3,7 @@ number: 8.4
 title: In or out: damages, gifts, // and canceled debt
 subtitle: Money that isn't pay, and which of it is taxed
 bear: birthday-cake
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Gross Income: the chapter, practice questions, and a simulation
 ---

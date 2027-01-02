@@ -3,6 +3,7 @@ number: 11.9
 title: Reading a lease as the lessee
 subtitle: Seven clauses, and one liability
 bear: textbook
+voice: Brendon
 links: Leases: the chapter, its practice questions, and a simulation
 ---
 

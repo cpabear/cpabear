@@ -3,7 +3,7 @@ number: 9.1
 title: Issuing stock: cash, property, // services, and subscriptions
 subtitle: Every share splits in two
 bear: coins
-voice: Rob
+voice: Boyd
 spoken: shine
 links: Stockholders' Equity: the chapter, practice questions, and simulations
 ---

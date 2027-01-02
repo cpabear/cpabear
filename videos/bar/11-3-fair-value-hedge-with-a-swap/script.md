@@ -3,6 +3,7 @@ number: 11.3
 title: Fair value hedge: // a fixed-rate note and a swap
 subtitle: The debt that goes down without a payment
 bear: scale
+voice: Boyd
 links: Derivatives and Hedge Accounting: the chapter, its practice questions, and a simulation
 ---
 

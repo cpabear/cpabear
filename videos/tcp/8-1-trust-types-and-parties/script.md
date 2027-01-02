@@ -3,6 +3,7 @@ number: 8.1
 title: Who is who in a trust, // and who pays the tax
 subtitle: One trust, and four ways to write it
 bear: piggy
+voice: Tegan
 links: Trusts: the chapter, its practice questions, and a simulation
 ---
 

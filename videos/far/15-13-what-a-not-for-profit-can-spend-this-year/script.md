@@ -3,7 +3,7 @@ number: 15.13
 title: What a not-for-profit // can spend this year
 subtitle: The liquidity note, board designations, and colleges and hospitals
 bear: piggy
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Financial assets | Liquidity note | Board reserves | Colleges & hospitals
 links: NFP Statement of Financial Position: the chapter, practice questions, and simulations

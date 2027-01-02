@@ -3,7 +3,7 @@ number: 10.11
 title: Contributed property, // and selling an interest
 subtitle: Three allocation methods, and planning a clean exit
 bear: scale
-voice: Rob
+voice: Gillian
 spoken: shine
 strip: Book vs. tax | Three methods | Hot assets | Buyer's step-up
 links: Tax Planning for Partnerships: the chapter, practice questions, and a simulation

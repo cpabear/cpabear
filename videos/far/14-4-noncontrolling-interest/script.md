@@ -3,7 +3,7 @@ number: 14.4
 title: Consolidation 4: // noncontrolling interest
 subtitle: How the group's income is split between two sets of owners
 bear: knitting
-voice: Rob
+voice: Reece
 spoken: shine
 links: Consolidated Financial Statements: the chapter, practice questions, and simulations
 ---

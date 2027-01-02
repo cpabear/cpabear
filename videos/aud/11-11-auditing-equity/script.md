@@ -3,7 +3,7 @@ number: 11.11
 title: Auditing equity
 subtitle: Minutes, the transfer agent, treasury stock, and dividends
 bear: bicycle
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Authorize | Confirm | Treasury | Dividends
 links: Auditing Debt and Equity: the chapter, practice questions, and simulations

@@ -3,7 +3,7 @@ number: 4.1
 title: Whose inventory is it? // Shipping terms and consignment
 subtitle: Do not ask where the goods are. Ask who owns them
 bear: biplane
-voice: Rob
+voice: Wren
 spoken: shine
 links: Inventory: the chapter, practice questions, and simulations
 ---

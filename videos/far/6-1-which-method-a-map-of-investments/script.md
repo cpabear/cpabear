@@ -3,7 +3,7 @@ number: 6.1
 title: Which method? // A map of investments
 subtitle: Three questions for any investment
 bear: globe
-voice: Rob
+voice: Gillian
 spoken: shine
 links: Investments: the chapter, practice questions, and simulations
 ---

@@ -3,7 +3,7 @@ number: 10.1
 title: The five steps of revenue
 subtitle: One phone contract, from the store to the statements
 bear: far
-voice: Rob
+voice: Wren
 spoken: shine
 strip: Contract | Obligations | Price | Allocate | Recognize
 links: Revenue Recognition: the chapter, practice questions, and simulations

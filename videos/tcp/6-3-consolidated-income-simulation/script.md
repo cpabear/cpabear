@@ -3,6 +3,7 @@ number: 6.3
 title: Simulation: // consolidated taxable income
 subtitle: Three incomes, seven notes, and one number at the end
 bear: laptop
+voice: Tegan
 strip: Who is in | Inside the group | Group totals | The answer
 links: This simulation, more like it, and the chapter
 ---

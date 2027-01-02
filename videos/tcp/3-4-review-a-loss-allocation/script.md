@@ -3,6 +3,7 @@ number: 3.4
 title: Review a loss through four limits, // and the NOL that is left
 subtitle: One wrong number at every limit
 bear: checklist
+voice: Brendon
 links: Reviewing basis schedules: the exercises, practice questions, and simulations
 ---
 

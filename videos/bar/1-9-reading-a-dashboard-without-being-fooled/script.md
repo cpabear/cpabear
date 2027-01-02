@@ -3,7 +3,7 @@ number: 1.9
 title: Read a dashboard // without being fooled
 subtitle: Trends, outliers, correlations, and the data underneath
 bear: chart
-voice: Rob
+voice: Tegan
 spoken: shine
 ---
 

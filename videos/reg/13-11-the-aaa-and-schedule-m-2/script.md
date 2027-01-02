@@ -3,7 +3,7 @@ number: 13.11
 title: The AAA and Schedule M-2
 subtitle: A year with a loss, a distribution, and old earnings and profits
 bear: fishing
-voice: Rob
+voice: Boyd
 spoken: shine
 links: S Corporation: the chapter, its practice questions, and a simulation
 ---

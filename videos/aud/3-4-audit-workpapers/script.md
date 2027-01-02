@@ -3,7 +3,7 @@ number: 3.4
 title: Workpapers: could a // stranger follow your work?
 subtitle: One thin page, rebuilt line by line
 bear: knitting
-voice: Rob
+voice: Wren
 spoken: shine
 links: Engagement Documentation: the chapter, practice questions, and a simulation
 ---

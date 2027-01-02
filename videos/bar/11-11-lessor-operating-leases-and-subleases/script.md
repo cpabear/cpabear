@@ -3,7 +3,7 @@ number: 11.11
 title: The lessor's operating lease, // and a sublease
 subtitle: Straight-line income, variable lease payments, and sublease classification under ASC 842
 bear: journal
-voice: Rob
+voice: Boyd
 spoken: shine
 ---
 
@@ -120,7 +120,7 @@ text @w1 Under ASC 842, test 4 ÷ 10 = __@w1a* 40%__ (NOT 96%!), giving an __@w1
 image factory-machine 1:1 w=420
 ```
 
-Now tackle the single trickiest topic in BAR leases: subleases. Suppose you lease a warehouse or machine from a landlord (the head lease), and then sublease it to another company. You are now an **intermediate lessor**, wearing two hats at once: lessee on the head lease and lessor on the sublease. [q1] You account for the two leases separately. [q2] Here is the #1 exam rule under ASC 842: when you classify the sublease, test the five criteria against [ti1] [q2a] the **underlying physical asset**, never against your own {ROU|R O U} asset! If it fails the criteria, it's an [n1] operating sublease; if it passes, it's a [q3] [q3a] sales-type or direct financing sublease. [trap] Look how dramatic that distinction is at Grizzly Industries. Grizzly leases a machine with a 10-year remaining economic life under a 4.17-year head lease, then subleases it for 4 years at 30% of the machine's fair value. [b1] Compare the 4-year sublease to Grizzly's [ti2] ROU asset and it covers 96% of the ROU! [a1] [a2] Compare it to the underlying machine and it's only [ti3] [a2a] 4 out of 10 years, or 40%, and 30% of fair value. [w1] ASC 842 forces you to use [w1a] 40% of the underlying machine, making it an [w1b] operating sublease!
+Now tackle the single trickiest topic in BAR leases: subleases. Suppose you lease a warehouse or machine from a landlord (the head lease), and then sublease it to another company. You are now an intermediate lessor, wearing two hats at once: lessee on the head lease and lessor on the sublease. [q1] You account for the two leases separately. [q2] Here is the {#1|number one} exam rule under ASC 842: when you classify the sublease, test the five criteria against [ti1] [q2a] the underlying physical asset, never against your own {ROU|R O U} asset! If it fails the criteria, it's an [n1] operating sublease; if it passes, it's a [q3] [q3a] sales-type or direct financing sublease. [trap] Look how dramatic that distinction is at Grizzly Industries. Grizzly leases a machine with a 10-year remaining economic life under a 4.17-year head lease, then subleases it for 4 years at 30% of the machine's fair value. [b1] Compare the 4-year sublease to Grizzly's [ti2] ROU asset and it covers 96% of the ROU! [a1] [a2] Compare it to the underlying machine and it's only [ti3] [a2a] 4 out of 10 years, or 40%, and 30% of fair value. [w1] ASC 842 forces you to use [w1a] 40% of the underlying machine, making it an [w1b] operating sublease!
 
 ## Operating vs. sales-type sublease (two)
 

@@ -3,7 +3,7 @@ number: 2.13
 title: Find a missing cash flow
 subtitle: Four steps, and a T account with a gap
 bear: crystal-ball
-voice: Rob
+voice: Boyd
 spoken: shine
 strip: Equipment | Taxes | Dividends | Debt
 links: Statement of Cash Flows: the chapter, practice questions, and simulations

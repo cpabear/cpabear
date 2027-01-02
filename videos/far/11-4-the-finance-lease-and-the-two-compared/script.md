@@ -3,7 +3,7 @@ number: 11.4
 title: The finance lease, // and the two compared
 subtitle: The same rent, treated as a purchase
 bear: scale
-voice: Rob
+voice: Reece
 spoken: shine
 links: Lease Accounting: the chapter, practice questions, and simulations
 ---

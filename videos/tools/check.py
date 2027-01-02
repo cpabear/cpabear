@@ -24,7 +24,7 @@ def format_of(text, talk, entry, folder, sec, boards_end):
     screens = [(re.match(r"## .*\((\w+)\)", part)[1], re.search(r"```screen\n(.*?)```", part, re.S)[1]) for part in re.split(r"\n(?=## )", text)[1:] if "```screen\n" in part]
     if re.search(r"^## .*\((?:question|answer)\d*\)", text, re.M) or re.search(r"^countdown\b", text, re.M) or re.search(r"stop the video", talk, re.I): fix.append("no practice question and no 'Stop the video': work the problem out loud")
     for m in re.finditer(r"\bvideos? \d+\.\d+", text): fix.append(f"a video's number, {m[0]!r}: name the topic")
-    if sec == "reg" and not re.search(r"^voice: (?:Rob|Brendon|Gillian)$", text, re.M): fix.append("the front matter needs `voice: Rob`, `voice: Brendon`, or `voice: Gillian`")
+    if sec == "reg" and not re.search(r"^voice: (?:Rob|Brendon|Boyd|Reece|Gillian|Wren|Tegan)$", text, re.M): fix.append("the front matter needs `voice: Rob` or a MOSS voice (`Brendon`, `Boyd`, `Reece`, `Gillian`, `Wren`, `Tegan`)")
     if "years: as recorded" in text and not re.match(r"5-1-emp|2-3-dis|12-3-going", folder): fix.append("take out `years: as recorded`: it is for old recordings")
     boards = [b for _, s in screens for b in re.split(r"^---.*\n", s, flags=re.M)]
     if boards_end and boards_end / max(1, len(boards)) > 21: look.append(f"{len(boards)} boards in {boards_end / 60:.1f} minutes, one for every {boards_end / len(boards):.0f} s: 17 to 20 is right, so what could have a slide of its own?")

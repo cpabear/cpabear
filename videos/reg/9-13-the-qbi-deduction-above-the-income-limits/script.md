@@ -3,7 +3,7 @@ number: 9.13
 title: The QBI deduction // above the income limits
 subtitle: Wages, property, service businesses, and the phase-in
 bear: pie
-voice: Rob
+voice: Reece
 spoken: shine
 links: Adjustments and Deductions: the chapter, practice questions, and a simulation
 ---

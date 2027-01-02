@@ -3,7 +3,7 @@ number: 5.8
 title: How an auditor // finds the risks
 subtitle: Inquiry, analytics, observation, and the team's brainstorm
 bear: lantern
-voice: Rob
+voice: Tegan
 spoken: shine
 strip: Inquiry | Analytics | Observe | Discuss
 links: Risk Assessment Procedures: the chapter, practice questions, and a simulation
