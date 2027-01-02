@@ -1010,7 +1010,7 @@ Bonus depreciation covers MACRS property with a recovery period of 20 years or l
 
 <Picture name="factory" />
 
-Although 39-year buildings do not qualify for regular bonus depreciation, OBBBA added a separate, **elective 100% special depreciation allowance** for **qualified production property (QPP)**: the portion of U.S. nonresidential real property used as an integral part of a qualified manufacturing, production, or refining activity. To qualify, construction must begin after January 19, 2025 and before 2029, and the property must be placed in service before 2031. Unlike regular bonus depreciation, which broadly covers used equipment, QPP must **generally be new** property whose original use begins with the taxpayer (with a narrow exception for certain acquired existing buildings that were not used in a qualified production activity during the prior 10-year lookback period).
+Although 39-year buildings do not qualify for regular bonus depreciation, OBBBA added a separate, **elective 100% special depreciation allowance** for **qualified production property (QPP)**: the portion of U.S. nonresidential real property used as an integral part of a qualified manufacturing, production, or refining activity. To qualify, construction must begin after January 19, 2025 and before 2029, and the property must be placed in service before 2031. Unlike regular bonus depreciation, which broadly covers used equipment, QPP must **generally be new** property whose original use begins with the taxpayer (with a narrow exception for an existing building that the taxpayer buys, if nobody used it in a qualified production activity from January 1, 2021 to May 12, 2025).
 
 Non-production space inside the same facility does not qualify:
 

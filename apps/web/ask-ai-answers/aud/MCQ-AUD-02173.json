@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02173",
+  "hash": "d3c8bdf00860",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02173.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is knowing or reckless statements that are false or misleading. The PCAOB's ethics standard on integrity and objectivity bars knowingly or recklessly misrepresenting facts, and it names false or misleading statements as one way to do it.\n\n**Only intentional misstatements of fact made to investors.** The word \"only\" makes this wrong, twice. The ban covers reckless statements as well as intentional ones, and it covers the auditor's professional work, not only what investors read. A memorandum to an audit committee is part of that work.\n\n**Knowing or reckless statements that are false or misleading.** This is the answer. Reckless means going ahead without caring whether the statement is true. Misleading covers a statement whose every word is true, but which leaves the reader with a false picture.\n\n**Honest differences in judgment on complex accounting estimates.** Two careful auditors may reach different ranges for the same estimate. That is normal. Integrity asks for an honest view that rests on evidence, not for the same view.\n\n**Disagreements with client management over immaterial audit adjustments.** Raising adjustments with management is ordinary audit work. What the standard bars is giving in, letting management's wishes replace the auditor's own judgment.\n\nFor the manager in the question, the practical point is to check the memorandum as a whole. Leaving out a finding that the committee would want to know about can make an accurate document misleading.",
+      "followups": [
+        "What does \"reckless\" mean here?",
+        "Can leaving something out make a statement misleading?",
+        "What is subordinating judgment?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    },
+    {
+      "id": "MCQ-AUD-02173.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what integrity requires of an auditor under the PCAOB's ethics standard, *Integrity and Objectivity*.\n\nThe standard asks for two qualities:\n\n- **Integrity** is being honest and candid. Two things break it: knowingly or recklessly misrepresenting facts, and subordinating professional judgment to someone else, whether client management or a boss at the firm.\n- **Objectivity** is being impartial, intellectually honest, and free of conflicts of interest.\n\nMisrepresenting facts is broader than telling a lie. It includes making a materially false or misleading statement, signing a document that contains one, and failing to correct one when the person has the authority or the duty to.\n\nState of mind sorts out the hard cases:\n\n| What the auditor did | Violation? |\n|---|---|\n| Stated something known to be false | Yes, knowing |\n| Stated something without caring whether it was true | Yes, reckless |\n| Reached an honest judgment that another auditor would not share | No |\n\nThe manager is writing to an issuer's audit committee, which relies on the auditor for a candid account of the findings. A statement that is false or misleading, made knowingly or recklessly, is what the standard names. Honest differences over estimates and arguments with management are part of the job. See [PCAOB Ethics](/textbooks/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-ethics-ei-1000).",
+      "followups": [
+        "What should an auditor do who disagrees with a supervisor?",
+        "How do integrity and objectivity differ?",
+        "Who has to follow this standard?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-02"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02173.mcq-explain-choices": 1,
+    "MCQ-AUD-02173.mcq-concept": 1
+  }
+}
