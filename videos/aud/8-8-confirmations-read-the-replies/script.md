@@ -28,14 +28,14 @@ image bank-visit 1:1 w=500
 big __@lt Longtop__
 list plain
 - @lt A Chinese __@l2 software company__, // listed in New York
-- @had Its auditor already had // __@h2 written replies__ from its banks
+- @had In 2011, its auditor had // __@h2 written replies__ from its banks
 - @vis It went to see some of // the banks __@v2* anyway__
 --- @quo
 # And the replies __@ti3=yellow might be false__
 text @quo "...__@q1=line confirmation replies previously received__ // __@q2=line were said to be false__..."
 small @quo Longtop's auditor, resignation letter, May 22, 2011, in the company's Form 6-K
 timeline 0..10
-- @m17 2 w=440 __@m17+0.2 May 17, 2011__ ;; It writes to the banks again
+- @m17 2 w=440 __@m17+0.2 May 17, 2011__ ;; It asks the banks again
 - @off 2 ^ Company officials __@o2=yellow stop it__
 - @m22 8 w=440 __@m22+0.2 May 22, 2011__ ;; It __@r2 resigns__
 ```
@@ -77,7 +77,7 @@ cards h=250
 text @nt An exception is __@nt+0.8=yellow not a misstatement yet__
 ```
 
-Grizzly Inc. [mk] makes and sells kayaks, and [us] we're its auditors. We wrote to [ti1] five of its customers, and [ye] asked what they owed on [y2] December 31. [yes] What would [ti4] a yes tell us? [e1] That the money really is owed. For receivables, that's [e2] existence. [v1] It tells us much less about whether the customer can pay. That's [v2] valuation, and it needs other tests. [tb] But [ti2] not one of them agrees with the books. [c1] Sun Bear Rentals says that it owes [p1] a lot less. [c2b] So does [p2] Panda Paddle Club. [c3b] Kodiak Resort says that it owes [p3] nothing at all. [c4] Koala Camps [p4] never answered. [c5] And the letter to Moon Bear Marine [p5] came back. [ex] When a reply doesn't match, it's called [ti3] an exception, and it can mean four different things. [x1] It can be timing: a payment or some goods were still [w1] on the way. [x2] It can be a dispute, where the customer [w2] rejects the bill. [x3] It can be a misstatement, so [w3] the books are wrong. [x4] Or [w4] the customer got it wrong. [nt] So an exception isn't a misstatement yet. We have to find out why.
+Grizzly Inc. [mk] makes and sells kayaks, and [us] we're its auditors. We wrote to [ti1] five of its customers, and [ye] asked what they owed on [y2] December 31. [yes] What would [ti4] a yes tell us? [e1] That the money really is owed. For receivables, that's [e2] existence. [v1] It tells us much less about whether the customer can pay. That's [v2] valuation, and it needs other tests. [tb] But [ti2] not one of them agrees with the books. [c1] The books say that Sun Bear Rentals owes $24,000, and it says [p1] $9,000. [c2b] For Panda Paddle Club, it's 18,000, and it says [p2] 12,000. [c3b] Kodiak Resort is down for 40,000, and it says that it owes [p3] nothing at all. [c4] Koala Camps [p4] never answered. [c5] And the letter to Moon Bear Marine [p5] came back. [ex] When a reply doesn't match, it's called [ti3] an exception, and it can mean four different things. [x1] It can be timing: a payment or some goods were still [w1] on the way. [x2] It can be a dispute, where the customer [w2] rejects the bill. [x3] It can be a misstatement, so [w3] the books are wrong. [x4] Or [w4] the customer got it wrong. [nt] So an exception isn't a misstatement yet. We have to find out why.
 
 ## Reply 1: a check in the mail (sun)
 
@@ -103,9 +103,8 @@ timeline 0..10 pad=0
 # But we __@ti3 check it ourselves__
 [left 54]
 doc Cash receipts, January of Year 2 ;; Grizzly Inc.
-- January 2, sales at the shop | $3,200
+- January 2, shop sales | $3,200
 - (hl@j3) January 3, Sun Bear Rentals | 15,000
-- January 5, sales at the shop | 2,750
 [right]
 list
 - (v@v1) @v1 The check is there
@@ -113,7 +112,7 @@ list
 note @fine __@f2* Timing__ ;; The books are right
 ```
 
-Sun Bear rents out kayaks at the beach. [d1] Grizzly's books say that it owes $24,000. [d2] Sun Bear says that it [ti1] mailed [chk] a check for $15,000 on December 29, [d3] so it only owes $9,000. Who's right? [line] [ti2] They both are. [t1] Sun Bear took the $15,000 off its books on the day that the check went in the mail. [t2] On December 31, [way] the check was still on its way. [t3] And Grizzly didn't have it until January 3. [look] But we don't take Sun Bear's word for that. We [ti3] look at Grizzly's cash receipts for January, [v1] and there it is, [j3] $15,000. [v2] It came in after year-end, so Grizzly recorded it in the right year. [fine] That's [f2] a timing difference, and nothing has to change.
+Sun Bear rents out kayaks at the beach. [d1] Grizzly's books say that it owes $24,000. [d2] Sun Bear says that it [ti1] mailed [chk] a check for $15,000 on December 29, [d3] so it only owes $9,000. Who's right? [line] [ti2] They both are. [t1] Sun Bear took the $15,000 off its books on the day that the check went in the mail. [t2] On December 31, [way] the check was still on its way. [t3] And Grizzly didn't have it until January 3. [look] But we don't take Sun Bear's word for that. We [ti3] look at Grizzly's cash receipts for January, [v1] and there it is, [j3] $15,000. [v2] It came in on January 3, after year-end, so Grizzly recorded it in the right year. [fine] That's [f2] a timing difference, and nothing has to change.
 
 ## Reply 2: a return nobody recorded (panda)
 
@@ -150,7 +149,7 @@ table Say that... | It is | So we
 - @g2 The club __@k4 forgot a kayak__ that it bought | __@k5* Its mistake__ | Clear it up __@k6 with the club__
 ```
 
-Panda Paddle Club owes $6,000 less than [d1] the books say, and it's not about a check. [d2] It [ti1] sent back [r3] three cracked kayaks in the fall, [d3] and it isn't going to pay for them. [log] So we go to Grizzly's warehouse, and read the receiving log. [n20] There they are, on November 20. The kayaks came back, and [ti2] nobody told accounting, [no] so Panda never got its credit. [wr] This time, the customer is right, and [ti3] the books are $6,000 too high. That's a misstatement. [j1] We propose an entry that takes $6,000 off sales and off receivables. [oth] And we ask one more question. If this return got missed, were there others? [chg] Now [ti4] change the story a little. [g1] Say that Grizzly looks at those kayaks, and says that [k1] they were never cracked. That's [k2] a dispute, so we look into it, and ask if [k3] the balance is still right. [g2] Or say that the club just [k4] forgot about a kayak that it bought. Then it's [k5] the customer's mistake, and we clear it up [k6] with the customer.
+Panda Paddle Club owes $6,000 less than [d1] the books say, and it's not about a check. [d2] It [ti1] sent back [r3] three cracked kayaks in the fall, [d3] and it isn't going to pay for them. [log] So we go to Grizzly's warehouse, and read the receiving log. That's where it writes down whatever comes in. [n20] There they are, on November 20. The kayaks came back, and [ti2] nobody told accounting, [no] so Panda never got its credit. [wr] This time, the customer is right, and [ti3] the books are $6,000 too high. That's a misstatement. [j1] We propose an entry that takes $6,000 off sales and off receivables. [oth] And we ask one more question. If this return got missed, were there others? [chg] Now [ti4] change the story a little. [g1] Say that Grizzly looks at those kayaks, and says that [k1] they were never cracked. That's [k2] a dispute, so we look into it, and ask if [k3] the balance is still right. [g2] Or say that the club just [k4] forgot about a kayak that it bought. Then it's [k5] the customer's mistake, and we clear it up [k6] with the customer.
 
 ## Reply 3: a sale that never happened (kodiak)
 
@@ -312,7 +311,7 @@ list
 - @u3 Longtop's auditor said not to rely // on __@u3b=yellow its earlier reports__, either
 ```
 
-Banks like to add [ti1] small print to their replies, and the exam likes to ask about it. [s1] The first bank says that this is a courtesy, [z1] without warranty or liability. [ok] That's fine. It only [o2] protects the bank. [s2] The second one says that this information may [z2] not include all accounts. [bad] That's a problem, because it's about [b2] the answer itself. [mor] So when we read a line like this, we ask if it's about the bank, or [ti2] about the answer. [r1] For use [e1] only in your audit? [r1b] That's fine. [r2] Not guaranteed to be [e2] accurate or current? [r2b] Not yet. [r3] We [e3] may not rely on it? [r3b] Not yet, either. [clr] We ask the bank to clear it up, or we [els] find the evidence somewhere else. [bel] And if we decide that we can't believe a reply, that's [ti3] about more than one balance. [u1] We go back and look at [u1b] the risks again, [u1c] fraud included, [u2] and we change [u2b] our other tests to fit. [u3] At Longtop, the auditor said that nobody should rely on [u3b] its earlier reports, either.
+Banks like to add [ti1] small print to their replies, and the exam likes to ask about it. [s1] The first bank says that this is a courtesy, [z1] without warranty or liability. [ok] That's fine. It only [o2] protects the bank. [s2] The second one says that this information may [z2] not include all accounts. [bad] That's a problem, because it's about [b2] the answer itself. [mor] So when we read a line like this, we ask if it's about the bank, or [ti2] about the answer. [r1] Say that it's [e1] only for use in our audit. Can we use it? [r1b] Yes, that's fine. [r2] Say that the bank doesn't guarantee that it's [e2] accurate or current. [r2b] Then no, not yet. [r3] And if it says that we [e3] may not rely on it, [r3b] that's a no for now, too. [clr] We ask the bank to clear it up, or we [els] find the evidence somewhere else. [bel] And if we decide that we can't believe a reply, that's [ti3] about more than one balance. [u1] We go back and look at [u1b] the risks again, [u1c] fraud included, [u2] and we change [u2b] our other tests to fit. [u3] At Longtop, the auditor said that nobody should rely on [u3b] its earlier reports, either.
 
 ## What each reply means (recap)
 

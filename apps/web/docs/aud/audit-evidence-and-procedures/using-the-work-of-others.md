@@ -73,6 +73,16 @@ Under AICPA auditing standards, the external auditor may use the internal audit 
 
 Even a strong internal audit function cannot take over the external auditor's judgments. The external auditor makes **all significant judgments** and does more of the work directly when the work involves more judgment, the assessed risk of material misstatement is higher, the function's objectivity is less strongly supported, or its competence is lower. Before using the function's work, the external auditor performs procedures on it, including reperforming some of it, to confirm it is adequate for the audit's purposes. The audit documentation records the evaluation of the function, the work used, and the procedures the external auditor performed on it.
 
+**Example:** Sun Bear Hotels, a nonissuer, has an internal audit function that is objective, competent, and disciplined. How far its external auditor uses the function's tests depends on the area:
+
+| Area | Judgment and Risk | Who Does the Work |
+|---|---|---|
+| Invoices for supplies | Routine, low risk | Mostly internal audit, which tested 500 invoices. The external auditor reperforms 40 of them and compares the results |
+| Payroll bank account | A little more risk | The external auditor does more of the work itself |
+| Allowance for credit losses | An estimate, with significant judgment | The external auditor does the work itself |
+
+If the 40 invoices give the same results, the function's work on the invoices holds up. If they do not, the external auditor cannot rely on the other 460 without finding out why.
+
 <MultipleChoice id="MCQ-AUD-00584">
 
 The internal audit function of Bear Co., a nonissuer, meets every condition for the external auditor to use its work, and during the year it performed procedures in each of the areas below. In which of the following areas should the external auditor do the most of the work directly, relying least on internal audit's work?

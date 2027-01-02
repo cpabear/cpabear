@@ -20,14 +20,15 @@ list
 - (v@d1) @d1 An answer in writing
 - (v@d2) @d2 From __@d2+0.4 somebody outside__
 - (v@d3) @d3 __@d3+0.4 Straight to the auditor__
+text @mid The client can't __@mid+1.4=yellow get in the middle__
 --- @per
 # This one went __@ti2=yellow to the wrong place__
 [left 38]
 image po-boxes 1:1 w=490
 [right]
 big @per Peregrine Financial Group ;; It held its customers' money
-text @sta Its auditor "__@sta+1.2=line relied on Peregrine's__ // __@sta+2.0=line accounting staff__" for the address
-text @box A post office box "__@box+1.4=line secretly controlled__" // by its chief executive
+text @sta For 2011, its auditor "__@stb=line relied on Peregrine's__ // __@stb+1.0=line accounting staff__" for the address
+text @box A post office box "__@box+1.4=line secretly controlled__" // by its chief executive, and __@fo=yellow a forged answer__
 small @sta CFTC (Commodity Futures Trading Commission), // release 6675-13, August 26, 2013
 --- @gone
 # Most of the money __@ti3=yellow was not there__
@@ -37,7 +38,7 @@ columns h=400 lines=1
 small @gone The CFTC's complaint, July 10, 2012: over $220 million claimed, about $5.1 million held
 ```
 
-How do you know that a company really has the money it says it has? You can ask somebody [ti1] outside the company, like its bank. [def] That's called an external confirmation. [d1] It's an answer in writing, [d2] from somebody outside, [d3] and it comes straight to the auditor. But that only works if the client can't get in the middle. [per] Peregrine Financial Group held money for its customers. [sta] The {CFTC|C F T C} found that for 2011, its auditor let Peregrine's own staff prepare the request to the bank, and say where to send it. [box] It went to [ti2] a post office box that the chief executive secretly controlled, and the answer that came back was forged. [gone] In July 2012, the {CFTC|C F T C} said that Peregrine claimed over $220 million of its customers' money, [had] and it held about $5.1 million. So [ti3] most of the money wasn't there. [title] In this video, you'll learn how to keep control of the request. [direct path address] We follow one from your desk to the bank and back. [forms ask neg] Then we choose the right kind of letter, [must refuse] and we find out when you have to send one, and what to do when the client says no.
+How do you know that a company really has the money it says it has? You can ask somebody [ti1] outside the company, like its bank. [def] That's called an external confirmation. [d1] It's an answer in writing, [d2] from somebody outside, [d3] and it comes straight to the auditor. [mid] But that only works if the client can't get in the middle. [per] Peregrine Financial Group held money for its customers. [sta] The {CFTC|C F T C} found that for 2011, its auditor let [stb] Peregrine's own staff prepare the request to the bank, and say where to send it. [box] It went to [ti2] a post office box that the chief executive secretly controlled, [fo] and the answer that came back was forged. [gone] In July 2012, the {CFTC|C F T C} said that Peregrine claimed over $220 million of its customers' money, [had] and it held about $5.1 million. So [ti3] most of the money wasn't there. [title] In this video, you'll learn how to keep control of the request. [direct path address] We follow one from your desk to the bank and back. [forms ask neg] Then we choose the right kind of letter, [must refuse] and we find out when you have to send one, and what to do when the client says no.
 
 ## Straight to the auditor (direct)
 
@@ -55,6 +56,7 @@ svg h=460
 cards h=240
 - @out ![bank] From outside ;; Not written // by the client
 - @str ![envelope] Straight to us ;; Not carried // by the client
+text @los If it stops at the client, __@los+1.6=yellow we lose the best part__
 --- @ln
 # A bank can tell us __@ti3 more than the balance__
 cards h=230
@@ -63,7 +65,7 @@ cards h=230
 - @l3 ![deed] Collateral ;; What it __@l3+0.8 pledged__ // for a loan
 ```
 
-[cli] Our client is Kodiak Partners. It sells tents, and it keeps its cash at Black Bear Bank. How much is there? [stmt] We could look at the bank statement. The bank wrote that, so it's not bad. [hand] But it went to Kodiak first, and [ti1] Kodiak gave it to us. Somebody there could have changed it. [conf] A confirmation goes straight from the bank to us. [both] So it needs [ti2] two things. [out] It comes from outside, [str] and it comes directly to the auditor. If it stops at Kodiak on the way, we've lost the best part. [ln] And a bank can tell us [ti3] more than the balance. [l1] Does Kodiak have a loan there, [l2] or a line of credit? [l3] And what did it pledge as collateral? Those may not be on the books at all.
+[cli] Our client is Kodiak Partners. It sells tents, and it keeps its cash at Black Bear Bank. How much is there? [stmt] We could look at the bank statement. The bank wrote that, so it's not bad. [hand] But it went to Kodiak first, and [ti1] Kodiak gave it to us. Somebody there could have changed it. [conf] A confirmation goes straight from the bank to us. [both] So it needs [ti2] two things. [out] It comes from outside, so the client didn't write it. [str] And it comes straight to the auditor, so the client never touched it. [los] If it stops at Kodiak on the way, we've lost the best part. [ln] And a bank can tell us [ti3] more than the balance. [l1] Does Kodiak have a loan there, [l2] or a line of credit? [l3] And what did it pledge as collateral? Those may not be on the books at all.
 
 ## Four steps to control (path)
 
@@ -83,6 +85,7 @@ image ash-offers 1:1 w=520 | @ash+1.0 Ash
 table Ash says | We say
 - @o1 "Skip that one. // It's tiny." | @a1 __@a1+0.4 We choose__
 - @o2 "I'll mail them // for you." | @a2 __@a2+0.4 We send them__
+text @cou Ash could change a letter, // or __@cou+1.6=yellow never mail it__
 --- @rep
 # We __@ti3=yellow can't use__ this reply
 [left 38]
@@ -103,7 +106,7 @@ list
 - (v@pa3) @pa3 Nobody __@pa3+0.4 got in the way__
 ```
 
-So let's send one. There are four steps. [p1] You pick what to confirm, [p2] you check the address, [p3] you send the request, [p4] and you receive the reply. And the auditor controls [ti1] all four. [ash] Kodiak's controller is Ash, and Ash is [ti2] very helpful. [o1] "Oh, you can skip that one. It's tiny." [a1] No, we choose what to confirm. [o2] "I'm going to the post office. I'll mail them for you." [a2] Thank you, but we send them. If Ash mails a letter, Ash could change it, or never mail it at all. [rep] And a week later: "Good news. The bank's reply came!" [r1] It came to Kodiak's office, so [ti3] we can't use it. [r2] Somebody could have changed it. [r3] The bank has to answer us. [pap] So if you write on paper, [ti4] put in a return envelope [pa1] that has your own address on it. [pa2] Then the reply never goes to Kodiak. Ash may be completely honest. But you have to be able to show that [pa3] nobody got in the way.
+So let's send one. There are four steps. [p1] You pick what to confirm, [p2] you check the address, [p3] you send the request, [p4] and you receive the reply. And the auditor controls [ti1] all four. [ash] Kodiak's controller is Ash, and Ash is [ti2] very helpful. [o1] "Oh, you can skip that one. It's tiny." [a1] No, we choose what to confirm. [o2] "I'm going to the post office. I'll mail them for you." [a2] Thank you, but we send them. [cou] If Ash mails a letter, Ash could change it, or never mail it at all. [rep] And a week later: "Good news. The bank's reply came!" [r1] It came to Kodiak's office, so [ti3] we can't use it. [r2] Somebody could have changed it. [r3] The bank has to answer us. [pap] So if you write on paper, [ti4] put in a return envelope [pa1] that has your own address on it. [pa2] Then the reply never goes to Kodiak. Ash may be completely honest. But you have to be able to show that [pa3] nobody got in the way.
 
 ## Whose address is it? (address)
 
@@ -136,7 +139,7 @@ cards h=220
 small @i1 SOC: System and Organization Controls, a report on a service company's controls
 ```
 
-Now, where do we send it? [gave] Ash gives us an address, and it looks fine. [chek] We look for the bank's own website anyway. [real] The bank writes its name as one word. [odd] The one from Kodiak has [ti1] a hyphen. It could be a typo, or it could belong to somebody at Kodiak. If we'd used it, [wh] who would have answered? [chk] So you check every address somewhere that [ti4] the client doesn't control. [k1] That could be the bank's website, [k2] or a call to a phone number that you found yourself, [k3] or a business directory. [perm] What can the client do? [s1] Banks often need their customer's permission, so Kodiak signs the request. [ti2] But [s2] it never sends it. [onl] Today, most banks answer through an online service, so [ti3] you check that, too. [i1] You look at its controls, often in a SOC report. [i2] You ask how it knows who is answering. [i3] And you make sure that it has no connection to your client.
+Now, where do we send it? [gave] Ash gives us an address, and it looks fine. [chek] We look for the bank's own website anyway. [real] The bank writes its name as one word. [odd] The one from Kodiak has [ti1] a hyphen. It could be a typo, or it could belong to somebody at Kodiak. If we'd used it, [wh] who would have answered? [chk] So you check every address somewhere that [ti4] the client doesn't control. [k1] That could be the bank's website, [k2] or a call to a phone number that you found yourself, [k3] or a business directory. [perm] What can the client do? [s1] Banks often need their customer's permission, so Kodiak signs the request. [ti2] But [s2] it never sends it. [onl] Today, most banks answer through an online service, so [ti3] you check that, too. [i1] You look at its controls, often in a SOC report. That's another auditor's report on how the service is run. [i2] You ask how it knows who is answering. [i3] And you make sure that it has no connection to your client.
 
 ## Three ways to ask (forms)
 
@@ -158,7 +161,7 @@ text @fu __@fu+0.4* Filled in__: they say yes or no
 image mailbox 1:1 w=420
 [right]
 doc Kodiak Partners ;; To a customer
-- What you owe | $180
+- (hl@ne3) What you owe | $180
 - (hl@ne2=yellow) Write back only if you disagree |
 --- @cmp
 # Harder to answer means __@ti3 better evidence__
@@ -168,7 +171,7 @@ table | Blank | Filled in | Negative
 - @g3 No reply? | @g3a Follow up | @g3a Follow up | @g3b __@g3b+0.6=yellow* Taken as a yes__
 ```
 
-Next, the letter itself. Grizzly County buys tents from Kodiak for its parks, [gc] and we want to confirm what it owes. We can ask in three ways. [bl] We can leave the amount blank, and the county fills it in. [fu] Or we can write in $42,000, and ask if they agree. Both of those are [ti1] positive, so we want an answer either way. [ne] The third way is negative. [ne2] We say, write back [ti2] only if you disagree. [cmp] Which one is the best evidence? [g1] The blank one, because they have to go and look. [g1b] The one that's filled in is good, but a busy person might sign it without checking. [g1c] And the negative one is the weakest. [g2] Now, how many people reply? [g2a] A blank one is more work, so [ti3] fewer do. [g2b] More people answer one that's filled in. [g2c] And with a negative one, you only hear from those who disagree. [g3] What if nobody answers? [g3a] With a positive one, you follow up. [g3b] With a negative one, you take silence as a yes.
+Next, the letter itself. Grizzly County buys tents from Kodiak for its parks, [gc] and we want to confirm what it owes. We can ask in three ways. [bl] We can leave the amount blank, and the county fills it in. [fu] Or we can write in $42,000, and ask if they agree. Both of those are [ti1] positive, so we want an answer either way. [ne] The third way is negative. Kodiak also has a lot of small customers, [ne3] and this one owes $180. [ne2] We say, write back [ti2] only if you disagree. [cmp] Which one is the best evidence? [g1] The blank one, because they have to go and look. [g1b] The one that's filled in is good, but a busy person might sign it without checking. [g1c] And the negative one is the weakest. [g2] Now, how many people reply? [g2a] A blank one is more work, so [ti3] fewer do. [g2b] More people answer one that's filled in. [g2c] And with a negative one, you only hear from those who disagree. [g3] What if nobody answers? [g3a] With a positive one, you follow up. [g3b] With a negative one, you take silence as a yes.
 
 ## Ask what they can answer (ask)
 

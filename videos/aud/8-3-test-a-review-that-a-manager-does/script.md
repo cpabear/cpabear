@@ -72,12 +72,13 @@ list
 text @bx2 They always agree, __@bx2+1.0=yellow* even when the books are wrong__
 --- @who
 # And who is __@ti4 the reviewer__?
-cards h=250
+cards h=230
 - @kn ![magnifier] The knowledge ;; To __@kn+0.4 see a mistake__
 - @au ![stamp] The authority ;; To __@au+0.4* get it fixed__
+- @of ![hourglass] Often enough ;; To catch it __@of+1.2* in time__
 ```
 
-A test of a review has [ti1] two parts. [ds] The first is the design. If the controller does everything as planned, could the review catch a material mistake? [op] The second is the operation. Did it work that way, all year? [aic] For the audit of a private company, the AICPA's rules [ti5] want evidence of three things. [a1] How was the control done? [a2] Was it done the same way all year? [a3] And by whom? [a4] A signature only helps with the last one. [six] So behind the design and the operation, there are [ti2] six smaller questions. [q1] What does the controller compare? [q2] In how much detail? [q3] How big does a gap have to be before it gets a question? [q4] Where do the numbers come from? [q5] Who does the review? [q6] And what happened to each gap? Most of those are about the design. [q7] The last one is about the operation. [bud] Start with [ti3] the budget. [bv] It's useful if it was set before the year, from things that we can check. [bx] But if somebody changes it every month to match the books, then [bx2] the two will always agree, even when the books are wrong. [who] Then ask about [ti4] the person. [kn] They need the knowledge to see a mistake, [au] and the authority to get it fixed.
+A test of a review has [ti1] two parts. [ds] The first is the design. If the controller does everything as planned, could the review catch a material mistake? [op] The second is the operation. Did it work that way, all year? [aic] Grizzly is a private company, and for its audit, the AICPA's rules [ti5] want evidence of three things. [a1] How was the control done? [a2] Was it done the same way all year? [a3] And by whom? [a4] A signature only helps with the last one. [six] So behind the design and the operation, there are [ti2] six smaller questions. [q1] What does the controller compare? [q2] In how much detail? [q3] How big does a gap have to be before it gets a question? [q4] Where do the numbers come from? [q5] Who does the review? [q6] And what happened to each gap? Most of those are about the design. [q7] The last one is about the operation. [bud] Start with [ti3] the budget. [bv] It's useful if it was set before the year, from things that we can check. [bx] But if somebody changes it every month to match the books, then [bx2] the two will always agree, even when the books are wrong. [who] Then ask about [ti4] the person. [kn] They need the knowledge to see a mistake, [au] and the authority to get it fixed. [of] And they need to look often enough to catch a mistake in time, before it gets too big.
 
 ## How much detail (detail)
 
@@ -128,9 +129,17 @@ table Freight, over the budget | This month | Year to date
 - @ja January | $45,000 | $45,000
 - @fe February | 45,000 | ((@fe+1.2 90,000))
 text @fe2 Over $50,000, so __@fe2+0.3* it gets a question__ in February
+--- @oth
+# What else makes a review __@ti4 precise__?
+list numbers
+- @p1 Its purpose ;; To __@p1+1.0* find mistakes__, // not only to explain the numbers
+- @p2 Its timing ;; Done __@p2+0.6* every month__, // not now and then
+- @p3 The amounts ;; __@p3+0.6* Easy to predict__, such as rent
+- @p4 The link to the risk ;; It looks __@p4b* right at // what could be wrong__
+text @p5 Sales by region: they can't show __@p5b=yellow a sale that nobody recorded__
 ```
 
-Next, how big does a gap have to be? [mt] For this audit, materiality is $400,000. [lm] The controller asks about any gap over $50,000. [ok2] So [ti1] one big mistake would get a question. [sm] But what about [ti2] a small one that comes back every month? [mo] Say that freight is $45,000 too high in January, and in every month after that. [mo2] No month is over $50,000, so nobody asks. [adx] But by December, it has grown to [tot] $540,000. [mat] That's more than materiality, and it never got a question. [ytd] Grizzly's report has an answer for that. It also shows [ti3] the year to date. [ja] In January, the gap is $45,000. [fe] In February, the year so far is $90,000 over, [fe2] so it gets a question. When you judge a limit, always think about mistakes that repeat.
+Next, how big does a gap have to be? [mt] For this audit, materiality is $400,000. [lm] The controller asks about any gap over $50,000. [ok2] So [ti1] one big mistake would get a question. [sm] But what about [ti2] a small one that comes back every month? [mo] Suppose, this time, that freight is $45,000 too high in January, and in every month after that. [mo2] No month is over $50,000, so nobody asks. [adx] But by December, it has grown to [tot] $540,000. [mat] That's more than materiality, and it never got a question. [ytd] Grizzly's report has an answer for that. It also shows [ti3] the year to date. [ja] In January, the gap is $45,000. [fe] In February, the year so far is $90,000 over, [fe2] so it gets a question. So when you judge a limit, think about mistakes that repeat. [oth] What else makes a review [ti4] precise? [p1] Its purpose: is it there to find mistakes, or only to explain why the numbers moved? [p2] Its timing: a review that's done every month beats one that's done now and then. [p3] The amounts: rent is easy to predict, so a mistake in it stands out. Repairs are harder. [p4] And the link to the risk: does it look [p4b] right at what could be wrong? [p5] A review of sales by region won't show you [p5b] a sale that nobody recorded.
 
 ## A price check at JPMorgan (bank)
 
@@ -166,10 +175,12 @@ small @far The dot is a trader's price
 --- @fnd
 # The check found __@ti3 $17 million__
 logo jpmorgan-chase
-columns h=420 $ lines=2
+columns h=300 $ lines=2
+- (legend) gray In millions of dollars
 - @c17 green What the check // took off | ((@c17+0.4 17))
-- @c307 gray What the right limits // would have taken off | ((@c307+1.6=black 307))
-small @c17 In millions of dollars. The $307 million is from the bank's own internal auditors
+- @c307 gray What the right limits // would have taken off | ((@c308=black 307))
+text @dff It missed __@dff2=yellow* $290 million__
+small @c307 The $307 million is from the bank's own internal auditors
 --- @cst
 # The SEC called the unit __@ti4=yellow "understaffed"__
 logo jpmorgan-chase
@@ -185,7 +196,7 @@ text @plan Done every month, and it // __@miss=yellow* missed almost everything_
 small @sup SEC, Release No. 34-70458, September 2013
 ```
 
-What can a weak limit let through? [jp] In 2012, traders at JPMorgan in London [tr] put prices on their own investments, and those prices went into the bank's books. [ck] So [ti1] another unit compared them with outside prices. [fx] If one was too far off, the unit corrected it. [one] At the end of March, there were [cnt] 132 of them to check, and [ti2] one person did it. [far] How far off was too far? [nar] The bank had a policy for that. [nar2] Outside the limits, you correct the price. [wid] But in some cases, the limits were set [ti6] twice as wide. [wid2] So more of the prices got through. [fnd] In the end, the check took [ti3] [c17] $17 million off the value. [c307] With the right limits, the bank's own internal auditors worked out, it would have been $307 million. [cst] The SEC said that the unit was [sup] [ti4] "understaffed," and [sup2] "insufficiently supervised." [adm] JPMorgan admitted the facts of that check, [rst] and restated the quarter. [pen] It paid the SEC $200 million. So the check was done, [plan] at the end of every month. And it still [miss] missed almost everything that it was there to catch.
+What can a weak limit let through? [jp] In 2012, traders at JPMorgan in London [tr] put prices on their own investments, and those prices went into the bank's books. [ck] So [ti1] another unit compared them with outside prices. [fx] If one was too far off, the unit corrected it. [one] At the end of March, there were [cnt] 132 of them to check, and [ti2] one person did it. [far] How far off was too far? [nar] The bank had a policy for that. [nar2] Outside the limits, you correct the price. [wid] But in some cases, the limits were set [ti6] twice as wide. [wid2] So more of the prices got through. [fnd] In the end, the check took [ti3] [c17] $17 million off the value. [c307] The bank's own internal auditors worked out what the right limits would have done: [c308] $307 million. [dff] So the check missed [dff2] $290 million. [cst] The SEC said that the unit was [sup] [ti4] "understaffed," and [sup2] "insufficiently supervised." [adm] JPMorgan admitted the facts of that check, [rst] and restated the quarter. [pen] It paid the SEC $200 million. So the check was done, [plan] at the end of every month. And it still [miss] missed almost everything that it was there to catch.
 
 ## What is not on the report (data)
 
@@ -234,12 +245,13 @@ Back to Grizzly, and the fourth question. [ti1] The controller can only see what
 # We pick 3 months, and __@ti1 do the review again__
 blocks 12 ;; January | December
 - @pk gray 2
-- @pk+0.6 green 1
+- @pm green 1
 - @pk gray 2
-- @pk+1.0 green 1
+- @pj green 1
 - @pk gray 3
-- @pk+1.4 green 1
+- @po green 1
 - @pk gray 2
+text __@pm2 March__, __@pj2 June__, and __@po2 October__
 list
 - (v@qt) @qt Months __@qt+0.5 with big gaps__: // a quiet month shows us little
 - (v@rf) @rf Our own list of gaps, from the same report: // __@rf2* reperformance__
@@ -250,7 +262,7 @@ table Gaps over $50,000 | Our list | The controller's
 - @l1+0.6 June | 1 | 1
 - @l1+1.2 October | 1 | 1
 - (total) @l2 In all | 4 | __@l2+0.6 4__
-text @l3 If theirs were shorter, the review __@l3+1.0=yellow missed something__
+text @l3 If theirs were shorter, the review __@l3+1.6=yellow missed something__
 --- @tab
 # Then we __@ti2 follow each gap__
 table tight The gap | The controller | What we saw
@@ -275,11 +287,11 @@ image board 1:1 w=470
 [right]
 list
 - (x@mn) @mn The minutes may say // __@mn+0.6=yellow only that they met__
-- (v@si) @si __@si+0.3* Sit in__ on one
-small @mn PCAOB staff, Spotlight: Bank Financial Reporting Audits, September 2024
+- (v@si) @si Better: __@si+0.3* sit in__ on one
+small @sp PCAOB staff, Spotlight: Bank Financial Reporting Audits, September 2024
 ```
 
-That was the design. Did the review work that way, all year? To find out, we pick [pk] three months, and we [ti1] do the review again. [qt] We choose months with big gaps, because a quiet month shows us little. [rf] We take the same report, and make our own list of gaps. [rf2] That's called reperformance. [cmp2] Next, is it [ti5] the same as the controller's? [l1] We have two gaps in March, one in June, and one in October. [l2] That's four, and the controller has the same four. [l3] If that list were shorter than ours, the review missed something. [tab] Then we [ti2] follow each gap to its end. [m1] In March, the controller found the machine and moved it to equipment. [m1b] We see the invoice, and the correction. [m2] The missing pay [m2b] was fixed, too. [jn] In June, freight was $60,000 over, because the carrier's prices went up. [jn2] We see the new price list, so there's no mistake. A gap can have a good reason. [oc] In October, freight was $80,000 over. [tm] The controller wrote one word: "timing." [tmq] And that's all. [wt] [ti3] Timing of what? [dk] The controller says that it was fine, but can't show us why. [bl] So we look at the bills, and one of them, for $80,000, was recorded twice. [sw] The controller saw that gap, [sw2] and signed anyway. [inq] That's why asking the controller [inq2] isn't enough by itself. [mt2] And if a review is [ti4] a meeting? [mn] The minutes may say only that people met. In 2024, the PCAOB's staff wrote about bank audits with that problem. [si] It helps to sit in on a meeting.
+That was the design. Did the review work that way, all year? To find out, we pick [pk] three months: [pm] [pm2] March, [pj] [pj2] June, [po] [po2] and October. And we [ti1] do the review again. [qt] We choose months with big gaps, because a quiet month shows us little. [rf] We take the same report, and make our own list of gaps. [rf2] That's called reperformance. [cmp2] Next, is it [ti5] the same as the controller's? [l1] We have two gaps in March, one in June, and one in October. [l2] That's four, and the controller has the same four. [l3] If the controller's list were shorter than ours, the review would have missed something. [tab] Then we [ti2] follow each gap to its end. [m1] In March, the controller found the machine and moved it to equipment. [m1b] We see the invoice, and the correction. [m2] The missing pay [m2b] was fixed, too. [jn] In June, freight was $60,000 over, because the carrier's prices went up. [jn2] We see the new price list, so there's no mistake. A gap can have a good reason. [oc] In October, freight was $80,000 over. [tm] The controller wrote one word: "timing." [tmq] And that's all. [wt] [ti3] Timing of what? [dk] The controller says that it was fine, but can't show us why. [bl] So we look at the bills, and one of them, for $80,000, was recorded twice. [sw] The controller saw that gap, [sw2] and signed anyway. [inq] That's why asking the controller [inq2] isn't enough by itself. [mt2] And if a review is [ti4] a meeting? [mn] The minutes may say only that people met, and not what they asked. [sp] In 2024, the PCAOB's staff saw that problem in audits of banks. [si] Some auditors did better: they sat in on the meetings.
 
 ## When a review fails (fail)
 
@@ -318,10 +330,10 @@ recap
 - @r3 :ruler: The limit | Below materiality, and __@r3b* small ones add up__
 - @r4 :file-search: The report | __@r4b* Complete__, and right
 - @r5 :route: Each gap | Followed __@r5b* to its end__
-- @r6 :triangle-alert: A failure | Fixing the books does not fix the control
+- @r6 :triangle-alert: A failure | Fixing the books __@r6b* does not fix the control__
 ```
 
-So when you test a review, test [ti1] what's behind the signature. [r1] By itself, it shows that somebody signed, and [r1b] not much more. [r2] Look at the detail, because in a total, mistakes can [r2b] cancel out. [r3] Compare the limit with materiality, and remember that [r3b] small mistakes add up. [r4] Make sure that the report is [r4b] complete, and that its numbers are right. [r5] Then take the big gaps, and follow each one [r5b] to its end. [r6] And if the review failed, fixing the books doesn't fix the control.
+So when you test a review, test [ti1] what's behind the signature. [r1] By itself, it shows that somebody signed, and [r1b] not much more. [r2] Look at the detail, because in a total, mistakes can [r2b] cancel out. [r3] Compare the limit with materiality, and remember that [r3b] small mistakes add up. [r4] Make sure that the report is [r4b] complete, and that its numbers are right. [r5] Then take the big gaps, and follow each one [r5b] to its end. [r6] And if the review failed, fixing the books [r6b] doesn't fix the control.
 
 ## Send-off (outro)
 

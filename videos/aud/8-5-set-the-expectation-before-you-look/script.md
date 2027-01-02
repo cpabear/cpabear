@@ -20,19 +20,20 @@ big @nf What did Netflix owe on its notes in 2025?
 list plain
 - @av On average, about __@av+1.0 $15.1 billion__
 - @rt At a fixed rate of about __@rt+0.6 4.75%__
-- @ex So we expect about ((@ex+0.8 $717 million)) // of interest
+- @ex So we expect about __@ex+0.8* $717 million__ // of interest
 small @av Our own estimate, from Netflix, // Form 10-K for 2025, January 2026
 --- @bk
 # The books say __@ti2=yellow more__
 logo netflix
-columns h=390 $ lines=1
+columns h=350 $ lines=1
 - @bk+0.1 gray Our expectation | 717
 - @bk+0.6 green Netflix's interest expense | ((@bk1 777))
+text @g60 __@g60+0.4 $60 million more__
 text @gp Is something wrong, or __@gp2* did we miss something__?
 small In millions of dollars. Netflix, Form 10-K for 2025
 ```
 
-This video is about expectations. [ti1] That's a number of your own, that you work out before you look at the books. [nf] Take Netflix. It borrows money by selling notes. [av] In 2025, it owed about $15.1 billion on them, on average, [rt] and the rates came to about 4.75%. [ex] So you could expect about $717 million of interest. [bk] Now you look. The books say [ti2] [bk1] $777 million. That's $60 million more. [gp] Is something wrong, or [gp2] did we miss something? By the end, you'll know how to find out. [title] In this video, we work out a few numbers like that. [first] First, where does a good expectation come from? [loans] We build one for interest, [limit] decide what's close enough, [pay] and build one for payroll. [reason] Then we test a reason, [rent] and find two mistakes in the rent. [back debt] And we go back to Netflix, and to the national debt.
+This video is about expectations. [ti1] That's a number of your own, that you work out before you look at the books. [nf] Take Netflix. It borrows money by selling notes. [av] In 2025, it owed about $15.1 billion on them, on average, [rt] and the rates came to about 4.75%. [ex] So you could expect about $717 million of interest. [bk] Now you look. The books say [ti2] [bk1] $777 million. [g60] That's $60 million more. [gp] Is something wrong, or [gp2] did we miss something? By the end, you'll know how to find out. [title] In this video, we work out a few numbers like that. [first] First, where does a good expectation come from? [loans] We build one for interest, [limit] decide what's close enough, [pay] and build one for payroll. [reason] Then we test a reason, [rent] and find two mistakes in the rent. [back debt] And we go back to Netflix, and to the national debt.
 
 ## Where a good number comes from (first)
 
@@ -43,7 +44,7 @@ image sealed-number 1:1 w=480
 [right]
 list
 - (v@wr) @wr __@wr+0.4 First our number__, then the books
-- (x@dr) @dr First the books: // our number __@dr+1.4=yellow* moves toward them__
+- (x@dr) @dr First the books: // our number __@dr2=yellow* moves toward them__
 --- @src
 # It can come from __@ti2 five places__
 table The source | For example
@@ -67,7 +68,7 @@ cards h=250
 small @xa AICPA: American Institute of CPAs
 ```
 
-First, a rule. [wr] Write your number down [ti1] before you look. [dr] If you've seen the books first, then every choice you make moves your number a little toward them. [src] The rules name [ti2] five places that it can come from. [s1] It can be last year's number, plus what changed. [s2] It can be a budget, as long as that's a real forecast, and not just a goal. [s3] It can be another number from this year, like interest from the debt. [s4] It can be the industry, if the company is like the others. [s5] Or it can be something that isn't money, like pay from the number of employees. [who] Then ask [ti3] who made the data. [w1] For interest, we want the loan agreements, or a letter from the lender. [w2] For payroll, we want the personnel records, and the pay that was approved. [w3] For rent, we want the signed leases. [w4] The best data doesn't come from the people who record the expense. [xa] And [ti4] how exact does your number have to be? The AICPA's rules say that it depends. [x1] If this is your only test of the expense, you need a more exact number. [x2] If you also check some of the bills, it can be less exact.
+First, a rule. [wr] Write your number down [ti1] before you look. [dr] If you've seen the books first, then every choice you make [dr2] moves your number a little toward them. [src] The rules name [ti2] five places that it can come from. [s1] It can be last year's number, plus what changed. [s2] It can be a budget, as long as that's a real forecast, and not just a goal. [s3] It can be another number from this year, like interest from the debt. [s4] It can be the industry, if the company is like the others. [s5] Or it can be something that isn't money, like pay from the number of employees. [who] Then ask [ti3] who made the data. [w1] For interest, we want the loan agreements, or a letter from the lender. [w2] For payroll, we want the personnel records, and the pay that was approved. [w3] For rent, we want the signed leases. [w4] The best data doesn't come from the people who record the expense. [xa] And [ti4] how exact does your number have to be? The AICPA's rules say that it depends. [x1] If this is your only test of the expense, you need a more exact number. [x2] If you also check some of the bills, it can be less exact.
 
 ## Interest, one loan at a time (loans)
 
@@ -83,10 +84,10 @@ svg h=330 w=980
 <text x="0" y="318" class="sm">January</text><text x="490" y="318" class="sm" hl="l3">July 1</text><text x="980" y="318" class="sm" text-anchor="end">December</text>
 --- @bd
 # Each loan gets __@ti2 its own line__
-table Interest | Balance | Rate | Part of the year | Expected
-- @b1 First loan | $4,000,000 | 5% | All of it | ((@b1x $200,000))
-- @b2 Second loan | 1,000,000 | 8% | @b2h __@b2h+0.2 6 ÷ 12__ | ((@b2x 40,000))
-- (total) @b3 We expect | | | | __@b3+0.6* $240,000__
+table Interest | Balance | Rate | Full year | Months | Expected
+- @b1 First loan | $4,000,000 | 5% | @b1x $200,000 | @b1y 12 ÷ 12 | @b1y ((@b1y+0.6 $200,000))
+- @b2 Second loan | 1,000,000 | 8% | @b2f 80,000 | @b2h __@b2h+0.2 6 ÷ 12__ | @b2x ((@b2x 40,000))
+- (total) @b3 We expect | | | | | __@b3+0.6* $240,000__
 --- @sh
 # One average for both is __@ti3=yellow far too high__
 [left 38]
@@ -96,10 +97,11 @@ list plain
 - @a1 Average balance: $4,500,000
 - @a2 Average of 5% and 8%: __@a2+1.4 6.5%__
 - @a3 $4,500,000 × 6.5% = ((@a3x=black $292,500))
+text @ti3 That's __@ti3+0.8=yellow $52,500 too high__
 text @a4 It counts the small loan __@a4+0.8=yellow* as much as the big one__
 ```
 
-Let's build one. [cu] Cub Co. is a private company that runs 10 bakeries. [ti1] It has two loans. [l1] It owed $4,000,000 at 5%, all year. [l2] And it borrowed $1,000,000 more at 8%, [l3] on July 1. [bd] Give each loan [ti2] its own line. [b1] $4,000,000 at 5% is [b1x] $200,000. [b2] $1,000,000 at 8% is $80,000 for a whole year, [b2h] but it's only half a year, [b2x] so $40,000. [b3] Together, we expect $240,000. [sh] What if you're in a hurry, and you use averages? [a1] The average balance is $4,500,000. [a2] The average of the two rates is 6.5%. [a3] Multiply them, and you get [a3x] $292,500. That's [ti3] more than $50,000 too high. [a4] It counts the small loan as much as the big one.
+Let's build one. [cu] Cub Co. is a private company that runs 10 bakeries. [ti1] It has two loans. [l1] It owed $4,000,000 at 5%, all year. [l2] And it borrowed $1,000,000 more at 8%, [l3] on July 1. [bd] Give each loan [ti2] its own line. [b1] $4,000,000 at 5% is [b1x] $200,000, [b1y] and that's for all of the year. [b2] $1,000,000 at 8% is [b2f] $80,000 for a whole year, [b2h] but it's only half a year, [b2x] so $40,000. [b3] Together, we expect $240,000. [sh] What if you're in a hurry, and you use averages? [a1] The average balance is $4,500,000. [a2] The average of the two rates is 6.5%. [a3] Multiply them, and you get [a3x] $292,500. That's [ti3] $52,500 too high. [a4] It counts the small loan as much as the big one.
 
 ## What is close enough (limit)
 
@@ -120,7 +122,7 @@ table The federal guide | How far off is fine
 - @gv1 This is your only test | __@gv1+1.4* 20%__ or less of __@gvp performance materiality__
 - @gv2 You test details, too | __@gv2+0.8* 30%__ or less
 text @gv3 More to prove, so __@gv3+0.6 a smaller limit__
-small @gv GAO and CIGIE, Financial Audit Manual, June 2026, section 475. // GAO: Government Accountability Office. CIGIE: the council of federal inspectors general
+small @gv Government Accountability Office and the federal inspectors general, // Financial Audit Manual, June 2026
 --- @cb
 # For Cub Co., it's __@ti2 $30,000__
 svg h=370
@@ -129,10 +131,10 @@ svg h=370
 <path d="M790 114V246" stroke="var(--green)" stroke-width="6" /><text x="790" y="42" text-anchor="middle">We expect</text><text x="790" y="88" text-anchor="middle">$240,000</text>
 <g data-at="dot" data-hide="1"><circle cx="884" cy="180" r="14" fill="var(--text)" /><text x="884" y="290" text-anchor="middle">The books</text><text x="884" y="336" text-anchor="middle" hl="dot+0.6">$246,000</text></g>
 text @pm 20% of performance materiality, $150,000, is __@pm2 $30,000__
-text @in Inside the limit, so __@in+0.6* we accept it__, and __@od the limit came first__
+text @six __@six+0.4 $6,000 off__, and inside the limit, so __@in* we accept it__. __@od* The limit came first.__
 ```
 
-Now, before we look, [ti1] how far off is too far? [no] [no1] The rules of the AICPA and the PCAOB don't give a percentage. [no2] They say that it depends on materiality, [no3] and on how much this one test has to prove. [gv] But the people who audit the federal government [ti3] have a guide. [gv1] If this is your only test, stay at 20% or less of performance materiality. [gvp] That's a number below materiality, which leaves room for mistakes that nobody finds. [gv2] If you test the details, too, you can go up to 30%. [gv3] So the more this test has to prove, the smaller the limit. [cb] For Cub, [pm] performance materiality is $150,000, and we take 20% of it. [pm2] So our limit is [ti2] $30,000, [band] up or down. [dot] Now we can look. The books say $246,000. That's $6,000 off, [in] so we accept it. And notice the order. [od] We chose the limit first, because once you know the gap, it's easy to choose a limit that fits.
+Now, before we look, [ti1] how far off is too far? [no] [no1] The rules of the AICPA and the PCAOB don't give a percentage. [no2] They say that it depends on materiality, [no3] and on how much this one test has to prove. [gv] But the people who audit the federal government [ti3] have a guide. [gv1] If this is your only test, stay at 20% or less of performance materiality. [gvp] That's a number below materiality, which leaves room for mistakes that nobody finds. [gv2] If you test the details, too, you can go up to 30%. [gv3] So the more this test has to prove, the smaller the limit. [cb] For Cub, [pm] performance materiality is $150,000, and we take 20% of it. [pm2] So our limit is [ti2] $30,000, [band] up or down. [dot] Now we can look. The books say $246,000. [six] That's $6,000 off, [in] so we accept it. And notice the order. [od] We chose the limit first, because once you know the gap, it's easy to choose a limit that fits.
 
 ## Payroll, a piece at a time (pay)
 
@@ -145,7 +147,7 @@ timeline 0..12
 - @p1 0 w=220 January
 - @p2 6 w=200 July
 - @p3 9 w=240 October
-text @p4 Something changed twice, so __@p5* the year has 3 pieces__
+text @p4 A raise, and then 10 more people: __@p5* the year has 3 pieces__
 --- @tb
 # Three pieces make __@ti2 the year__
 table Payroll | Employees | Monthly pay | Months | Expected
@@ -154,7 +156,7 @@ table Payroll | Employees | Monthly pay | Months | Expected
 - @t3 October to December | 70 | 4,200 | 3 | ((@t3x 882,000))
 - (total) @t4 We expect | | | | __@t4+0.6* $3,078,000__
 --- @ro
-# One month times 12 is __@ti4=yellow too low__
+# One month times 12 is __@ti4=yellow $198,000 too low__
 columns h=380 $ lines=2
 - @ro1 gray January's pay, // times 12 | ((@ro1x=black 2880000))
 - @ro2 green Our three // pieces | ((@ro2+0.6 3078000))
@@ -175,7 +177,7 @@ eq @sp2 $25,000 | × 12 months | @sp3 = ((@sp3x=black $300,000))
 text @sp4 Each month is under $30,000. __@sp4+1.0=yellow* The year is not.__
 ```
 
-Next, payroll. In January, [p1] Cub had 60 employees, at $4,000 a month. [p2] In July, everybody got a raise, to $4,200. [p3] And in October, 10 more people started. [p4] Each time [ti1] something changes, we start a new piece, [p5] so this year has three. [tb] [t1] For the first six months, that's 60 people, times $4,000, times 6. [t1x] $1,440,000. [t2] The next three months [t2x] add $756,000. [t3] And the last three, with 70 people, [t3x] add $882,000. [t4] So for [ti2] the year, we expect $3,078,000. [ro] What if we took January, and just multiplied it by 12? [ro1] That's [ro1x] $2,880,000, and it's [ti4] $198,000 too low. [ro2] Our three pieces are better, [ro3] because January knows nothing about the raise, or about the 10 new people. [lk] Now we look. The books say $3,190,000. That's [ti3] $112,000 more. [pc] It's only 3.6%, and that sounds small. [pc2] But it's almost four times our limit. That's why the limit is an amount, and not a percentage. [sp] Could we look at each month, with $30,000 for each one? Looking at each month is good, but [ti5] we don't get 12 limits. [sp1] Say that every month is off by $25,000, in the same direction. [sp2] Over the year, [sp3] that's [sp3x] $300,000. [sp4] So look at each month, and then at the sum.
+Next, payroll. In January, [p1] Cub had 60 employees, at $4,000 a month. [p2] In July, everybody got a raise, to $4,200. [p3] And in October, 10 more people started, so that's 70. [p4] Each time [ti1] something changes, we start a new piece, [p5] so this year has three. [tb] [t1] For the first six months, that's 60 people, times $4,000, times 6. [t1x] $1,440,000. [t2] The next three months [t2x] add $756,000. [t3] And the last three, with 70 people, [t3x] add $882,000. [t4] So for [ti2] the year, we expect $3,078,000. [ro] What if we took January, and just multiplied it by 12? [ro1] That's [ro1x] $2,880,000, and it's [ti4] $198,000 too low. [ro2] Our three pieces are better, [ro3] because January knows nothing about the raise, or about the 10 new people. [lk] Now we look. The books say $3,190,000. That's [ti3] $112,000 more. [pc] It's only 3.6%, and that sounds small. [pc2] But it's almost four times our limit. That's why the limit is an amount, and not a percentage. [sp] Could we look at each month, with $30,000 for each one? Looking at each month is good, but [ti5] we don't get 12 limits. [sp1] Say that every month is off by $25,000, in the same direction. [sp2] Over the year, [sp3] that's [sp3x] $300,000. [sp4] So look at each month, and then at the sum.
 
 ## A reason needs an amount (reason)
 
@@ -186,7 +188,7 @@ image review-talk 1:1 w=520
 [right]
 list
 - (x@ot) @ot "There was a lot of overtime." // __@ot+2.0=yellow How much?__
-- (v@am) @am 2,500 hours × $36 = ((@amx $90,000))
+- (v@am) @am 2,500 hours × $36 is __@amx* $90,000__
 --- @ck
 # Then we __@ti2 check it__
 [left 38]
@@ -247,8 +249,8 @@ logo netflix
 image bridge 1:1 w=450
 [right]
 list
-- (x@n1) @n1 "We borrowed more." // __@n1+1.6=yellow Its notes went down__
-- (v@n2) @n2 It arranged a $59 billion loan, // and __@n2b borrowed nothing yet__
+- (x@n1) @n1 "We borrowed more." // __@n1b=yellow Its notes went down__: // $15.7 billion to $14.5 billion
+- (v@n2) @n2 It arranged a $59 billion loan, // and __@n2b borrowed none of it__ that year
 - (v@n3) @n3 Arranging it added // __@n3+1.4* about $60 million__ of interest expense
 small @n2 Netflix, Form 10-K for 2025, January 2026
 --- @cl
@@ -262,7 +264,7 @@ stack max=777 What we can explain
 text @c3 An auditor would still __@c3+0.8 read the loan agreement__
 ```
 
-So what about Netflix? Its books were $60 million higher than we expected. [n1] It can't say, "We borrowed more," because its notes went down that year. [n2] But its report has [ti1] a reason with an amount. In December, it arranged a loan of $59 billion, to buy another company. [n2b] It hadn't borrowed any of it yet, [n3] but arranging the loan added about $60 million to its interest expense. [cl] [c0] So of the $777 million, [c1] $717 million is the interest that we expected, [c2] and $60 million is the new loan. That's [ti2] almost all of it. [c3] An auditor would still read the loan agreement, and check the fees.
+So what about Netflix? Its books were $60 million higher than we expected. [n1] It can't say, "We borrowed more," because [n1b] its notes went down that year, from $15.7 billion to $14.5 billion. [n2] But its report has [ti1] a reason with an amount. In December, it arranged a loan of $59 billion, to buy another company. [n2b] By the end of the year, it hadn't borrowed any of it, [n3] but arranging the loan added about $60 million to its interest expense. [cl] [c0] So of the $777 million, [c1] $717 million is the interest that we expected, [c2] and $60 million is the new loan. That's [ti2] almost all of it. [c3] An auditor would still read the loan agreement, and check the fees.
 
 ## A small percentage of a big number (debt)
 
@@ -273,9 +275,9 @@ image government 1:1 w=450
 [right]
 big @o1 Federal debt held by the public
 list plain
-- @o2 End of fiscal 2025: ((@o2+1.0=black $30.3 trillion))
-- @o3 End of fiscal 2026: ((@o3+1.0=black $32.4 trillion))
-small @o1 GAO-27-108795, November 2026
+- @o2 End of fiscal 2025: __@o2+1.6 $30.3 trillion__
+- @o3 End of fiscal 2026: __@o3+1.0* $32.4 trillion__
+small @o1 Government Accountability Office, // report GAO-27-108795, November 2026
 --- @d0
 # For its interest, we are __@ti1 only 4% off__
 columns h=380 $ lines=1
@@ -290,7 +292,7 @@ image bond 1:1 w=430
 [right]
 list plain
 - @i1 Some bonds __@i1+0.6 grow with prices__
-- @i2 That added ((@i2+0.6 $70 billion)) in the year
+- @i2 That added __@i2+1.2 $70 billion__ in fiscal 2026
 - @i3 Our rates __@i3+0.5=yellow did not include it__
 text @i4 A gap can mean the books are wrong, // or __@i4+1.8* our number is__
 ```

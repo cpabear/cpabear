@@ -37,7 +37,7 @@ small @sec SEC order, May 15, 2001, settled without // admitting or denying the 
 text @cl The ratios could not prove it. // They could show __@cl2 where to look__.
 ```
 
-One number from a company's books doesn't tell you much. [ti1] Put two of them side by side, and they can show you where the trouble might be. [sun] Take Sunbeam, which made blenders, toasters, and grills. [sal] In 1997, its sales went up by 19%. [rec] The amount that customers owed it went up by 38%. [inv] And its inventory went up by 58%. Those usually grow about as fast as sales do, so why did they grow [ti2] two and three times as fast? [sec] Later, [ti3] Sunbeam corrected its numbers for 1997. The SEC found that the new income was only [half] about half of what it had reported. [cl] The ratios couldn't prove that. But they could show you [cl2] where to look. [title] In this video, we do that for a company that makes winter coats. [twice] We look at the start of the audit, and at the end. [days margin turn] We learn three ratios, [push] and which way each mistake moves them. [months] Then we look at the sales by month, [test again] and find out what went wrong.
+One number from a company's books doesn't tell you much. [ti1] Put two of them side by side, in a ratio, and they can show you where the trouble might be. [sun] Take Sunbeam, which made blenders, toasters, and grills. [sal] In 1997, its sales went up by 19%. [rec] The amount that customers owed it went up by 38%. [inv] And its inventory went up by 58%. Those usually grow about as fast as sales do, so why did they grow [ti2] two and three times as fast? [sec] Later, [ti3] Sunbeam corrected its numbers for 1997. The SEC found that the new income was only [half] about half of what it had reported. [cl] The ratios couldn't prove that. But they could show you [cl2] where to look. [title] In this video, we do that for a company that makes winter coats. [twice] We look at the start of the audit, and at the end. [days margin turn] We learn three ratios, [push] and which way each mistake moves them. [months] Then we look at the sales by month, [test again] and find out what went wrong.
 
 ## Twice in every audit (twice)
 
@@ -65,12 +65,12 @@ There are [ti1] two times in every audit when we look at the whole picture. [pla
 
 ```screen
 # Our client sells __@ti1 winter coats__
-[left 38]
-image coat-rack 1:1 w=500
+[left 34]
+image coat-rack 1:1 w=450
 [right]
 table tight Polar Inc. | Year 1 | Year 2
-- @s1 Credit sales | $3,650,000 | $4,380,000
-- @s2 Receivables | 300,000 | __@s2+0.8=yellow 684,000__
+- @s1 Credit sales, __@s1+0.8 up 20%__ | $3,650,000 | $4,380,000
+- @s2 Receivables, __@s2+2.2=yellow up 128%__ | 300,000 | 684,000
 text @ask How long does __@ask+0.6 a customer take to pay__?
 --- @day
 # First, what does it sell __@ti4 in a day__?
@@ -95,7 +95,7 @@ cards h=250
 text @same Same customers, and the same 30 days to pay
 ```
 
-Our client is Polar, and it makes [ti1] winter coats. [s1] Its sales went up by 20%, to $4,380,000. [s2] But the amount that customers owe it has more than doubled. [ask] So how long do they take to pay? That's our first ratio, days' sales in receivables. [day] Take the credit sales, and divide them by 365. That's what Polar sells [ti4] in one day. [da1] In Year 1, it's $10,000. [da2] In Year 2, it's $12,000. [r] Now, how many days of sales are in the receivables? [y1] $300,000, at $10,000 a day, is 30 days. [y2] And $684,000, at $12,000 a day, is [ti2] 57 days. [mean] It's nearly twice as long, and [ti3] nothing explains it. [same] Polar has the same customers, and they still get 30 days to pay. So there are two things to worry about. [m1] Maybe some of them can't pay. Then is the amount [m1b] right? That's valuation. [m2] Or maybe some of them never bought anything. Then the sale never [m2b] happened, and the receivable doesn't exist.
+Our client is Polar, and it makes [ti1] winter coats. [s1] Its sales went up by 20%, to $4,380,000. [s2] But the amount that customers owe it went up by 128%. That's more than double. [ask] So how long do they take to pay? That's our first ratio, days' sales in receivables. [day] Take the credit sales, and divide them by 365. That's what Polar sells [ti4] in one day. [da1] In Year 1, it's $10,000. [da2] In Year 2, it's $12,000. [r] Now, how many days of sales are in the receivables? [y1] $300,000, at $10,000 a day, is 30 days. [y2] And $684,000, at $12,000 a day, is [ti2] 57 days. [mean] It's nearly twice as long, and [ti3] nothing explains it. [same] Polar has the same customers, and they still get 30 days to pay. So there are two things to worry about. [m1] Maybe some of them can't pay. Then is the amount [m1b] right? That's valuation. [m2] Or maybe some of them never bought anything. Then the sale never [m2b] happened, and the receivable doesn't exist.
 
 ## Ratio 2: how much is left? (margin)
 
@@ -158,7 +158,7 @@ svg h=330
 <g data-at="q0"><text x="560" y="70" text-anchor="middle" hl="q2=yellow">Receivables</text><path d="M330 104H790" stroke="var(--text)" stroke-width="4" /><text x="560" y="162" text-anchor="middle">Sales in a day</text></g>
 <g data-at="q2"><pointer from="880 84" to="880 20" class="green" data-at="q2" /><text x="920" y="70">up by the whole sale</text></g>
 <g data-at="q1"><text x="0" y="70" class="sm">A sale that</text><text x="0" y="114" class="sm" hl="q1+0.6=yellow">never happened</text></g>
-<g data-at="q3"><text x="920" y="162">up by very little</text></g>
+<g data-at="q3"><text x="920" y="162">up by the sale ÷ 365</text></g>
 <g data-at="q4"><text x="560" y="290" text-anchor="middle" hl="q4+0.6=yellow*">So the days go up</text></g>
 --- @tab
 # Each mistake pushes __@ti1 one of the two__
@@ -174,7 +174,7 @@ text @sb1 Days' sales in receivables
 columns h=280 lines=1
 - @sb1 gray 1996 | ((@sb1+2.0=black 79))
 - @sb1b green 1997 | ((@sb1b+0.4 92))
-text @sb2 In 1997 it reported a profit, and __@sb2b=yellow its operations used about $8 million of cash__
+text @sb2 In 1997 it reported a profit, but __@sb2b=yellow its operations used about $8 million of cash__
 small @sb1 Days are ours. Sunbeam Corporation, Form 10-K for 1997
 --- @sb3
 # Does the reason __@ti5=yellow explain it all__?
@@ -189,7 +189,7 @@ table tight Sunbeam | 1997
 small @sb3 Sunbeam Corporation, Form 10-K for 1997
 ```
 
-Which mistake moves which ratio? The exam likes to ask that. So take one at a time, and [q0] look at the two numbers in the ratio. [q1] Say that somebody makes up a credit sale. [q2] The whole sale is added to receivables, and nobody will ever pay it. [q3] But the sales in a day hardly change, because that one sale is spread over 365 days. [q4] So [ti3] the days go up. [tab] Now go through four mistakes. [p1] Credit sales that aren't real? [p1a] The days go up, [n1] and you worry about occurrence and existence. [p2] Real customers who can't pay? [p2a] The days go up again, [n2] but this time, it's valuation. [p3] Old stock that should have been written down? There's extra inventory, [p3a] so the turnover goes down. [n3] That's valuation, too. [p4] Stock that somebody counted twice? [p4a] That's extra inventory again, so the turnover goes down. [n4] And that's existence. So [ti1] each mistake points to one of these two ratios. [sbm] Now go [ti2] back to Sunbeam. [sb1] Its days' sales in receivables went from 79, [sb1b] to 92. That's our own math. [sb2] It reported a profit, [sb2b] and its operations still used about $8 million of cash. [sb3] What was the company's reason? Higher receivables, because of higher sales. [sb4] But sales were up by 19%, [sb5] and receivables were up by 38%. More sales [ti5] can explain only part of that, so you'd keep asking.
+Which mistake moves which ratio? The exam likes to ask that. So take one at a time, and [q0] look at the two numbers in the ratio. [q1] Say that somebody makes up a credit sale. [q2] The whole sale is added to receivables, and nobody will ever pay it. [q3] But the sales in a day hardly change, because that one sale is spread over 365 days. [q4] So [ti3] the days go up. [tab] Now go through four mistakes. [p1] Credit sales that aren't real? [p1a] The days go up, [n1] and you worry about occurrence and existence. [p2] Real customers who can't pay? [p2a] The days go up again, [n2] but this time, it's valuation. [p3] Old stock that should have been written down? There's extra inventory, [p3a] so the turnover goes down. [n3] That's valuation, too. [p4] Stock that somebody counted twice? [p4a] That's extra inventory again, so the turnover goes down. [n4] And that's existence. So [ti1] each mistake points to one of these two ratios. [sbm] Now go [ti2] back to Sunbeam. [sb1] Its days' sales in receivables went from 79 in 1996, [sb1b] to 92 in 1997. That's our own math. [sb2] And in 1997, it reported a profit. That should bring in cash, [sb2b] but its operations used about $8 million of it. [sb3] What was the company's reason? Higher receivables, because of higher sales. [sb4] But sales were up by 19%, [sb5] and receivables were up by 38%. More sales [ti5] can explain only part of that, so you'd keep asking.
 
 ## Look at the sales by month (months)
 

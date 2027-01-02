@@ -55,7 +55,7 @@ list
 - (x@l2) @l2 It left __@l2+0.4=yellow half of the year__ open
 ```
 
-A control is a step that [pre] prevents mistakes, [cat] or catches them. [sec] Think of a second person who checks every bill. When a control works, an auditor can [ti1] rely on it, and test fewer of the bills. [toc] But first, the auditor has to [ti0] test the control. [how] How do you do it? [whn] When? [oft] And how often? [old] Auditors don't always get it right. The PCAOB [ti2] inspects the audits of public companies, and [eig] in 2012, it reported on eight firms. [one] One audit team had tested the company's controls, and [six] it had stopped [six2] six months before year-end. [gap] For the rest of the year, it only asked questions, [ask] even about the controls with higher risk. [quo] The PCAOB said that this [ti4] wasn't enough. And its report gives the rule: "[q1] Inquiry alone does not provide [q2] sufficient evidence." So that work had two problems. [l1] The team only asked. [l2] And it left half of the year open. [title] In this video, we test one person's signature, and we fix both of those problems. [why] When do you have to test a control? [four program review] How do you test it? [miss] What if it fails? [rest last] And what about the rest of the year, and last year?
+A control is a step that [pre] prevents mistakes, [cat] or catches them. [sec] Think of a second person who checks every bill. When a control works, an auditor can [ti1] rely on it, and test fewer of the bills. [toc] But first, the auditor has to [ti0] test the control. [how] How do you do it? [whn] When? [oft] And how often do you have to do it again? [old] Auditors don't always get it right. The PCAOB [ti2] inspects the audits of public companies, and [eig] in 2012, it reported on eight firms. [one] One audit team had tested the company's controls, and [six] it had stopped [six2] six months before year-end. [gap] For the rest of the year, it only asked questions, [ask] even about the controls with higher risk. [quo] The PCAOB said that this [ti4] wasn't enough. And its report gives the rule: "[q1] Inquiry alone does not provide [q2] sufficient evidence." So that work had two problems. [l1] The team only asked. [l2] And it left half of the year open. [title] In this video, we test one person's signature, and we fix both of those problems. [why] When do you have to test a control? [four program review] How do you test it? [miss] What if it fails? [rest last] And what about the rest of the year, and last year?
 
 ## When you have to test one (why)
 
@@ -76,6 +76,7 @@ doc Invoice package ;; Koala Inc.
 - @rr Receiving report | What __@rr+0.4 came in__
 - @inv Invoice | What the supplier __@inv+0.5 billed__
 - @ok Approved | __@ok+0.8 Robin__
+text @ctl The control: one person __@ctl2 compares__, before __@ctl3 any money goes out__
 --- @two
 # Testing it is often __@ti3 your choice__
 stack max=100 We test Robin's control, and it works
@@ -93,7 +94,7 @@ cards h=250
 text @we We want to rely on Robin, so __@we2 we test__
 ```
 
-[koa] Koala makes tents, and it buys a lot of canvas. [aic] It isn't a public company, so we follow the AICPA's rules. [rob] Robin runs accounts payable there, and [ti1] approves every invoice. [sig] No supplier gets paid until Robin signs. [mat] Before that, Robin [ti2] compares three papers: [po] what Koala ordered, [rr] what came in, [inv] and what the supplier billed. [ok] If all three agree, Robin signs. [two] Do you have to test that? Often, it's [ti3] your choice. [c0] If you test the control, and it works, [c1] you can test fewer payments. Fewer, but never none. [s0] Or you leave the control alone, and test the payments only. [s1] Then control risk is [s1b] at the maximum. [must] But there are three times when you [ti4] have to test. [m1] When you plan to rely on the control. [m2] When your other tests can't do the job alone, because nearly everything happens inside a system. [m3] And in an integrated audit of a public company, where you give an opinion on internal control, too. [we] Here, we want to rely on Robin, so [we2] we test.
+[koa] Koala makes tents, and it buys a lot of canvas. [aic] It isn't a public company, so we follow the AICPA's rules. [rob] Robin runs accounts payable there, and [ti1] approves every invoice. [sig] No supplier gets paid until Robin signs. [mat] Before that, Robin [ti2] compares three papers: [po] what Koala ordered, [rr] what came in, [inv] and what the supplier billed. [ok] If all three agree, Robin signs. So [ctl] that's the control: one person, [ctl2] comparing three papers, before [ctl3] any money goes out. [two] Do you have to test that? Often, it's [ti3] your choice. [c0] If you test the control, and it works, [c1] you can test fewer payments. Fewer, but never none. [s0] Or you leave the control alone, and test the payments only. [s1] Then control risk is [s1b] at the maximum. [must] But there are three times when you [ti4] have to test. [m1] When you plan to rely on the control. [m2] When your other tests can't do the job alone, because nearly everything happens inside a system. [m3] And in an integrated audit of a public company, where you give an opinion on internal control, too. [we] Here, we want to rely on Robin, so [we2] we test.
 
 ## Four ways to test a control (four)
 
@@ -150,7 +151,7 @@ table | A person | A program
 - @w1 Works the same // way every time? | @w1a __@w1a+0.2=yellow No__ | @w1b Yes, __@w1b+0.6 until it changes__
 - @w2 So we test | @w2a __@w2a+0.4 A sample__ from // all over the year | @w2b As few as __@w2b+0.4 one__
 - @w3 As long as | | @w3 The __@w3+0.4* ITGCs__ work
-small @w3 ITGCs: information technology (IT) general controls, over access and program changes
+small @w3 ITGCs: information technology (IT) general controls, over __@w4 who gets in__ and __@w5 program changes__
 --- @ben
 # Next year, that test __@ti3 can still count__
 cards h=230
@@ -161,7 +162,7 @@ text @be4 __@be4+0.2* Benchmarking__, in the PCAOB's integrated audit
 small @be5 Automated controls only, and not forever
 ```
 
-How many times do you test? That depends on who does the checking. [w1] [ti1] A person gets tired, [w1a] so it isn't the same every time. [w1b] [ti2] A program does the same thing until somebody changes it. [w2] So for a person, [w2a] you test a sample from all over the year. [w2b] For a program, one test may be enough, [w3] as long as the IT general controls work. Those control who can get in, and who can change the program. [ben] In an integrated audit, that one test [ti3] can still count the next year. [be1] You test the program once, and that's the baseline. [be2] The next year, you test the general controls again, [be3] and check that the program hasn't changed. [be4] That's called benchmarking. [be5] It never works for people, and even a program needs a new baseline sooner or later.
+How many times do you test? That depends on who does the checking. [w1] [ti1] A person gets tired, [w1a] so it isn't the same every time. [w1b] [ti2] A program does the same thing until somebody changes it. [w2] So for a person, [w2a] you test a sample from all over the year. [w2b] For a program, one test may be enough, [w3] as long as the IT general controls work. Those control [w4] who can get in, and [w5] who can change the program. [ben] In an integrated audit, that one test [ti3] can still count the next year. [be1] You test the program once, and that's the baseline. [be2] The next year, you test the general controls again, [be3] and check that the program hasn't changed. [be4] That's called benchmarking. [be5] It never works for people, and even a program needs a new baseline sooner or later.
 
 ## When the control is a review (review)
 
@@ -264,6 +265,7 @@ cards h=230
 - @h1 ![longday] A lot of the year // is __@h1+0.4 still left__
 - @h2 ![broken-bridge] The risk // is __@h2+0.4 higher__
 - @h3 ![scissors] We plan to // __@h3+0.4 cut other work__ a lot
+text @h4 At Koala Inc.: __@h4b a quarter of the year__, and __@h5 a new person__
 --- @mid
 # A new control in July is __@ti4* a second control__
 timeline 0..12 pad=60
@@ -282,7 +284,7 @@ list ticks
 text @onc We test these __@onc+0.4 at the count__
 ```
 
-Now for the calendar. [jan] We tested payments from January [sep] [ti1] through September. That's an interim date. [gap] But three months are still open, [dec] and we want to rely on the control for the whole year. That was the second problem. [two] To fix it, you take [ti2] two steps. [s1] First, find out if the control has changed. You ask, [s1b] and you look at the invoices from the fall. They have a new signature. [lef] Robin left in October. [s2] Second, decide how much more to test. We pick some payments that the new person signed. [mor] The rules don't give you a number. You [ti3] test more when [h1] a lot of the year is left, [h2] when the risk is higher, [h3] or when you plan to cut a lot of your other work. [mid] And what if the control itself is new? [old1] At Cub Entertainment, a supervisor approved each refund through June. [new1] In July, the system took over. [two2] Those are [ti4] two controls, so you test each one for its own months. [one1] Other controls only work on [ti5] one day. At a year-end count, [o1] every tag has a number, [o2] and a supervisor counts again. [onc] You test that at the count.
+Now for the calendar. [jan] We tested payments from January [sep] [ti1] through September. That's an interim date. [gap] But three months are still open, [dec] and we want to rely on the control for the whole year. That was the second problem. [two] To fix it, you take [ti2] two steps. [s1] First, find out if the control has changed. You ask, [s1b] and you look at the invoices from the fall. They have a new signature. [lef] Robin left in October. [s2] Second, decide how much more to test. We pick some payments that the new person signed. [mor] The rules don't give you a number. You [ti3] test more when [h1] a lot of the year is left, [h2] when the risk is higher, [h3] or when you plan to cut a lot of your other work. [h4] At Koala, [h4b] a quarter of the year is left, and [h5] there's a new person, so one or two payments won't do. [mid] And what if the control itself is new? [old1] At Cub Entertainment, a supervisor approved each refund through June. [new1] In July, the system took over. [two2] Those are [ti4] two controls, so you test each one for its own months. [one1] Other controls only work on [ti5] one day. At a year-end count, [o1] every tag has a number, [o2] and a supervisor counts again. [onc] You test that at the count.
 
 ## Can last year's test still count? (last)
 
@@ -303,9 +305,10 @@ svg h=420
 <text data-at="chg" x="0" y="261">It changes in Year 2</text>
 <text data-at="sig" x="0" y="375">For a significant risk</text>
 <g data-at="y1"><icon name="flask-conical" x="840" y="110" size="50" class="green" /></g><g data-at="y2"><icon name="eye" x="1063" y="113" size="44" class="gray" /></g><g data-at="y3"><icon name="eye" x="1286" y="113" size="44" class="gray" /></g><g data-at="y4"><icon name="flask-conical" x="1509" y="110" size="50" class="green" /></g>
-<g data-at="chg"><icon name="flask-conical" x="840" y="224" size="50" class="green" /></g><g data-at="chg2"><icon name="flask-conical" x="1063" y="224" size="50" class="green" /></g>
+<g data-at="chg"><icon name="flask-conical" x="840" y="224" size="50" class="green" /></g><g data-at="chg2"><icon name="flask-conical" x="1063" y="224" size="50" class="green" /></g><g data-at="chg3"><icon name="eye" x="1286" y="227" size="44" class="gray" /><icon name="eye" x="1509" y="227" size="44" class="gray" /></g>
 <g data-at="sig2"><icon name="flask-conical" x="840" y="338" size="50" class="green" /><icon name="flask-conical" x="1063" y="338" size="50" class="green" /><icon name="flask-conical" x="1286" y="338" size="50" class="green" /><icon name="flask-conical" x="1509" y="338" size="50" class="green" /></g>
 text @y1 A flask is a test. An eye means: __@y2b+0.4 ask, and look__, to see that nothing changed
+text @som And we test __@som2* some controls in every audit__
 --- @pca
 # PCAOB: evidence __@ti2* every year__
 [left 38]
@@ -323,7 +326,7 @@ table The control | What we know | Test it now?
 - @t3 Reviewing late sales | __@t3+1.2=yellow A significant risk__ | @t3b __@t3b+0.2 Yes, every year__
 ```
 
-Do you need to do all of this every year, or can you use [ti0] an old test? [aic2] Koala follows the AICPA's rules, [yes2] and they say yes, within limits. [yrs] Here's how it [ti1] can count. [y1] You test a control in Year 1. [y2] If it hasn't changed, you can use that test in Year 2, [y3] and in Year 3. [y2b] But each year, you ask, and you also observe or inspect, to be sure that nothing changed. [y4] And you test it at least once in every third audit, so by Year 4, it's time. You also test some controls in every audit. [chg] If the control changes, [chg2] you test it that year. [sig] And if it's for a significant risk, [sig2] you test it every year. [pca] The PCAOB wants evidence [ti2] every year, [pc1] for each control that you rely on. [pc2] What you know from before can only make the test smaller. [pc3] There's no third-audit rule. [try] So let's say it's Year 3 at Koala. [ti3] What do you test? [t1] The approval of new suppliers was tested in Year 1, and nothing's changed. [t1b] It can wait. [t2] Price changes run on new software, [t2b] so test that. [t3] And the review of late sales is for a significant risk. [t3b] Test it, this year and every year.
+Do you need to do all of this every year, or can you use [ti0] an old test? [aic2] Koala follows the AICPA's rules, [yes2] and they say yes, within limits. [yrs] Here's how it [ti1] can count. [y1] You test a control in Year 1. [y2] If it hasn't changed, you can use that test in Year 2, [y3] and in Year 3. [y2b] But each year, you ask, and you also observe or inspect, to be sure that nothing changed. [y4] And you test it at least once in every third audit, so by Year 4, it's time. [chg] If the control changes, [chg2] you test it that year, [chg3] and then you start counting again. [sig] And if it's for a significant risk, one of the most serious ones, [sig2] you test it every year. [som] You can't test everything in one year, either, and then rest for two. So you test [som2] some of them in every audit. [pca] The PCAOB wants evidence [ti2] every year, [pc1] for each control that you rely on. [pc2] What you know from before can only make the test smaller. [pc3] There's no third-audit rule. [try] So let's say it's Year 3 at Koala. [ti3] What do you test? [t1] The approval of new suppliers was tested in Year 1, and nothing's changed. [t1b] It can wait. [t2] Price changes run on new software, [t2b] so test that. [t3] And the review of late sales is for a significant risk. [t3b] Test it, this year and every year.
 
 ## One sample, two tests (both)
 
