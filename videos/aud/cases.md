@@ -2348,7 +2348,7 @@ One short case at most.
 - Careful: a small matter of paperwork, and the opinion on compliance was unmodified. The report prints the Assistance Listing Number of the Pell Grant as 84.033, which looks like a slip (Pell is 84.063), so give no number. Its other finding, 2024-002, was still open the next year.
 - Source: https://doresearch.stanford.edu/sites/default/files/2025-05/Stanford%20Uniform%20Guidance%20Report_FY2024_2025-05-29-FINAL.pdf (opened, yes); the next year: https://doresearch.stanford.edu/sites/default/files/2026-05/Stanford%20University%20FY25%20Uniform%20Guidance%20Report_FINAL_2026-MAY-15.pdf (opened, yes)
 
-## 15.13 Three reports // on the same claim
+## 15.13 Three reports on the same claim
 
 ### Novolex's review of its emissions (no logo)
 - What happened: Novolex, a packaging company, publishes an accountants' review report on its 2024 greenhouse gas emissions.
@@ -2358,7 +2358,7 @@ One short case at most.
 - Careful: the report also describes an inherent limitation, since another acceptable way to measure emissions could have given materially different amounts.
 - Source: https://novolex.com/content/PDF/Novolex-2024-Limited-Assurance-Report.pdf (opened, yes)
 
-## 15.15 Yellow Book findings, // training, and peer review
+## 15.15 Yellow Book findings, training, and peer review
 
 ### A New York school district's doors (no logo)
 - What happened: in 2022, the New York State Comptroller's office issued a performance audit, under Government Auditing Standards, of how the Mount Pleasant Blythedale Union Free School District buys goods and services. The auditors found no indication that the district had asked for bids before it bought automatic doors for $25,611.
