@@ -24,7 +24,7 @@ list plain
 [left 40]
 image old-tv-shop 1:1 w=480
 [right]
-big @cra __@ce Crazy Eddie__, an electronics chain
+big @cra __@ce Crazy Eddie__, an electronics chain // in the 1980s
 list plain
 - @mar __@mar2 March 2, 1986__: it counts its inventory
 - @hi It comes out about __@hi2* $10 million__ too high
@@ -51,8 +51,9 @@ stack max=100 A true count
 - @a1 gray 80 $80 ;; Cost of goods sold
 - @a2 green 20 __@a20 $20__ ;; Ending inventory
 stack max=100 An inflated count
-- @b1 gray 70 __@b70* $70__ ;; Cost of goods sold
+- @b1 gray 70 __@b70 $70__ ;; Cost of goods sold
 - @b2 green 30 __@b30 $30__ ;; Ending inventory
+text @pf Profit is __@pf2=yellow* $10 higher__, and nothing extra was sold
 --- @nex
 # Next year, __@ti2 it turns around__
 table If nobody finds it | Year 1 | Year 2
@@ -60,9 +61,16 @@ table If nobody finds it | Year 1 | Year 2
 - @n2 Ending inventory | __@n2b $10 too high__ | Right
 - @n3 Cost of goods sold | __@n3b $10 too low__ | @n4 __@n4b $10 too high__
 - @n5 (total) Profit | __@n5b* $10 too high__ | @n6 __@n6b* $10 too low__
+--- @can
+# Two mistakes can __@cn1 cancel out__
+text @ck $10 of goods arrive on December 31. // They are __@ck2=yellow not counted, and not recorded__.
+table | December 31
+- @cp Purchases, and ending inventory | __@cp2 Both $10 too low__
+- @cg Cost of goods sold, and profit | __@cg2* Right__
+- @cb Inventory, and accounts payable | __@cb2=yellow* Both $10 too low__
 ```
 
-Why would anybody change a count sheet? [z1] Say that a store had [z1b] $100 of goods to sell this year. [z2] The count finds [z2b] $20 on the shelves, [z3] so [z3b] $80 must have been sold. That's [z3c] cost of goods sold. Nobody worked it out from the sales. [ti0] The count filled it in. [fake] Now somebody changes [ti1] only the count, [a2] [b2] from [a20] $20 to [b30] $30. [a1] [b1] Cost of goods sold drops from $80 to [b70] $70, so profit goes up by $10, and nothing extra was sold. [nex] But next year, [ti2] it turns around. [n2] This year's ending inventory is [n2b] $10 too high, [n3] so cost is [n3b] too low, [n5] and [n5b] profit is too high. [n1b] That same number starts next year, so the beginning inventory [n1c] is too high. [n4] Then cost is [n4b] too high, [n6] and [n6b] profit is too low. After two years, it evens out.
+Why would anybody change a count sheet? [z1] Say that a store had [z1b] $100 of goods to sell this year. [z2] The count finds [z2b] $20 on the shelves, [z3] so [z3b] $80 must have been sold. That's [z3c] cost of goods sold. Nobody worked it out from the sales. [ti0] The count filled it in. [fake] Now somebody changes [ti1] only the count, [a2] [b2] from [a20] $20 to [b30] $30. [a1] [b1] Cost of goods sold drops from $80 to [b70] $70. [pf] So profit goes up by [pf2] $10, and nothing extra was sold. [nex] But next year, [ti2] it turns around. [n2] This year's ending inventory is [n2b] $10 too high, [n3] so cost is [n3b] too low, [n5] and [n5b] profit is too high. [n1b] That same number starts next year, so the beginning inventory [n1c] is too high. [n4] Then cost is [n4b] too high, [n6] and [n6b] profit is too low. After two years, it evens out. [can] Sometimes two mistakes [cn1] cancel out. [ck] Say that $10 of goods arrive on December 31, and nobody [ck2] counts them or records the purchase. [cp] Then purchases are [cp2] $10 too low, and so is ending inventory. [cg] One lowers the cost of goods sold, and the other raises it, so the cost is [cg2] right, and so is profit. [cb] But on the balance sheet, inventory and accounts payable are [cb2] both $10 too low.
 
 ## Three numbers for the same goods (three)
 
@@ -161,7 +169,7 @@ table | Ledger | Records
 - @x4 (double) Corrected | ((@x4b $202,000)) | $202,000
 ```
 
-Now the books. The ledger is $1,000 higher [ti1] than the perpetual records, so start there. [k1] Sun Bear sent back [k1b] $1,000 of lamps to the supplier. [k2] The records [k2b] took them out, [k3] but the ledger [k3b] didn't. Which one is right? [k4] Ask the document. [k4b] The debit memo is Sun Bear's record of the return, so the ledger comes down. [ben] The next problem is in both. [b1] On [b1b] December 27, an invoice came for $4,000 of benches, and Sun Bear [b1c] recorded it. [b2] But on [b2b] December 31, they were [ti2] still on the road, and the terms were [fd] FOB destination. [b3] They weren't Sun Bear's until [b3b] they arrived, [b4] so take [b4b] $4,000 out of both. [csh] The last one goes the other way. [c1] On December 30, [c1b] $3,000 of cushions arrived, [ti3] with no invoice. [c2] They were counted, but [c2b] nobody recorded them. [c3] [c3b] The receiving report shows that they came before year-end, [c4] so put them in both. [sum] [k0] So start with the two balances. [x1] The lamps come out of the ledger, [x2] the benches come out of both, [x3] and the cushions go in. [x4] Now the books [ti4] agree. They both say [x4b] $202,000.
+Now the books. The ledger is $1,000 higher [ti1] than the perpetual records, so start there. [k1] Sun Bear sent back [k1b] $1,000 of lamps to the supplier. [k2] The records [k2b] took them out, [k3] but the ledger [k3b] didn't. Which one is right? [k4] Ask the document. [k4b] The debit memo is Sun Bear's record of the return, so the ledger comes down. [ben] The next problem is in both. [b1] On [b1b] December 27, an invoice came for $4,000 of benches, and Sun Bear [b1c] recorded it. [b2] But on [b2b] December 31, they were [ti2] still on the road, and the terms were [fd] FOB destination. [b3] They weren't Sun Bear's until [b3b] they arrived, [b4] so take [b4b] $4,000 out of both. [csh] The last one goes the other way. [c1] On December 30, [c1b] $3,000 of cushions arrived, [ti3] with no invoice. [c2] They were counted, but [c2b] nobody recorded them. [c3] [c3b] The receiving report shows that they came before year-end, [c4] so put them in both. [sum] [k0] So start with the two balances. [x1] The lamps come out of the ledger, for $1,000. [x2] The benches come out of both, for $4,000. [x3] And the cushions go in, for $3,000. [x4] Now the books [ti4] agree. They both say [x4b] $202,000.
 
 ## What is left is shrinkage (left)
 
@@ -187,7 +195,7 @@ image careless 1:1 w=480
 list plain
 - @all1 Cost of goods sold: __@all2=yellow $12,000 too high__
 - @all3 A bill for benches that __@all4=yellow had not arrived__
-- @all5 Inventory: __@all6=yellow* $10,000 too low__
+- @all5 Inventory: $190,000, which is __@all6=yellow* $10,000 too low__
 --- @tgt
 # Target __@ti2 estimates shrink__ during the year
 logo target
@@ -268,7 +276,7 @@ table __@h40 40 lounge chairs__, at FIFO | Each
 - @h4 (total) Net realizable value | ((@h4b $60))
 --- @hen
 # So it is a write-down, __@ti2 not shrinkage__
-eq @hen 40 × ($150 - $60) | @h6 = ((@h6b $3,600))
+eq @hen $150 - $60 = $90 each | @h5 × 40 chairs | @h6 = ((@h6b $3,600))
 journal December 31
 - @h7 Dr __@h7b* Loss on inventory write-down__ | 3,600
 - @h8 Cr Inventory | 3,600
@@ -282,7 +290,7 @@ buckets h=210
   - @m4 Points to goods __@m4b* stored badly, // or not selling__
 ```
 
-Now a different problem. The staff also find [h40] 40 lounge chairs with rust on them. They aren't missing. [ti1] They're still there, and they were counted at [h1] what they cost, [h1b] $150 each. [h2] But now, Sun Bear can sell one for only [h2b] $70, [h3] and it needs [h3b] $10 of new paint first. [h4] So its net realizable value is [h4b] $60. Sun Bear uses FIFO, so it reports the lower of the two. [hen] That's $90 less for each of 40 chairs, [h6] or [h6b] $3,600. [h7] Debit [h7b] a loss, [h8] and credit inventory. [h9] That takes it to [h9b] $196,400. This is a write-down, [ti2] not shrinkage. [two] In the rollforward, the two get separate lines, because they have [ti3] two causes. [m1] [m2] Shrinkage points to [m2b] a problem with control. [m3] [m4] A write-down points to goods that were [m4b] stored badly, or didn't sell.
+Now a different problem. The staff also find [h40] 40 lounge chairs with rust on them. They aren't missing. [ti1] They're still there, and they were counted at [h1] what they cost, [h1b] $150 each. [h2] But now, Sun Bear can sell one for only [h2b] $70, [h3] and it needs [h3b] $10 of new paint first. [h4] So its net realizable value is [h4b] $60. Sun Bear uses FIFO, so it reports the lower of the two. [hen] That's $90 less for each chair, [h5] and for 40 chairs, [h6] it's [h6b] $3,600. [h7] Debit [h7b] a loss, [h8] and credit inventory. [h9] That takes it to [h9b] $196,400. This is a write-down, [ti2] not shrinkage. [two] In the rollforward, the two get separate lines, because they have [ti3] two causes. [m1] [m2] Shrinkage points to [m2b] a problem with control. [m3] [m4] A write-down points to goods that were [m4b] stored badly, or didn't sell.
 
 ## No records to compare (periodic)
 
@@ -332,4 +340,4 @@ Here it is on one screen, and the order matters. [r1] Fix the count, so that it 
 
 ## Where to go next (outro)
 
-[links] So when a count comes up short, don't ask how much to write off. Ask what happened to each dollar. [next] In the next video, we'll move on to the things that a company buys to keep, and what goes into their cost.
+[links] So when a count comes up short, don't ask how much to write off. Ask what happened to each dollar. [next] In the next video, we'll finish inventory with three deals that are easy to get wrong: a discount for paying early, a promise to buy, and goods that are sold with a promise to buy them back.

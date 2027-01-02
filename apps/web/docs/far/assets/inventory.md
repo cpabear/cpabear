@@ -100,6 +100,16 @@ Dr. Purchase discounts lost[x] 1,000
 
 The materials stay at \$49,000. Under the gross method, they would have been recorded at \$50,000, the amount Panda paid, and the lost discount would never have appeared in the accounts.
 
+If Panda had paid within the 10 days, the two methods would have ended in the same place. Under the net method, it would have paid off the \$49,000 payable and nothing else. Under the gross method, with a perpetual system, the discount taken brings the materials down to \$49,000 (with a periodic system, the \$1,000 goes to Purchase discounts instead):
+
+```journal
+Dr. Accounts payable[l] 50,000
+    Cr. Inventory[a] 1,000
+    Cr. Cash[a] 49,000
+```
+
+A **trade discount** is something else: a percentage that the supplier takes off its list price, for a large customer, say. It comes off before the invoice is written, so it is never in the books. Materials with a list price of \$62,500, less a 20% trade discount, are a \$50,000 purchase, and a cash discount is then a percentage of the \$50,000.
+
 <MultipleChoice id="MCQ-FAR-00207">
 
 On November 10, Year 2, Grizzly Inc., which uses the net method, bought merchandise invoiced at \$60,000, terms 2/10, n/30, FOB shipping point, and paid \$900 of freight to its store. It paid the invoice on December 5 and spent \$700 advertising the goods, all unsold at year-end. What amount should Grizzly report as the cost of the merchandise in its December 31, Year 2, inventory?
@@ -185,7 +195,21 @@ For a large retailer, goods on their way are a big part of inventory. TJX, which
 
 </RealExample>
 
+The same rule works for goods going out. Two more trucks leave Panda on December 30, full of tents for customers, and both arrive in January. The first load was sold FOB shipping point, so it belongs to the customer from December 30: Panda leaves it out of inventory and records the sale in Year 1. The second was sold FOB destination. It is still Panda's at year-end, and the sale waits for Year 2. Panda adds those tents to its inventory at the \$14,000 they cost, not at the \$22,000 that the customer will pay.
+
+<RealExample logos="tesla" title="Cars on their way to buyers">
+
+Tesla shows the seller's side of the rule. It records the sale of a car when the car is delivered to the customer, so until then, the car is in Tesla's own inventory. Its finished goods, \$4.8 billion at December 31, 2025, include "products-in-transit to fulfill customer orders," along with the vehicles and energy products that it has for sale. Tesla does not say how much of the total was in transit ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/R14.htm)).
+
+</RealExample>
+
 In a **consignment**, the consignor ships goods to a consignee (often a retailer) who sells them on the consignor's behalf. The consignor keeps title until the consignee sells the goods to a third party. If Panda Industries sends goods costing \$18,000 to a retailer on consignment, Panda records no sale when it ships them and continues to report the \$18,000 as inventory, even though the goods sit on the retailer's shelves. The retailer never includes them in its own inventory.
+
+<RealExample logos="kay-jewelers" title="$596 million of jewelry that isn't its own">
+
+Signet Jewelers, which owns Kay, Zales, and Jared, holds other companies' goods this way. At January 31, 2026, its balance sheet showed \$1.94 billion of inventory. It also held \$595.9 million of consignment inventory "which is not recorded on the consolidated balance sheets," and which it can return to the supplier without a penalty. So almost a quarter of the jewelry that it held was not its own ([annual report for fiscal 2026, Note 12](https://s26.q4cdn.com/755441662/files/doc_financials/annual/SIG-fy26-AR.pdf)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00997">
 
@@ -330,6 +354,35 @@ fork
 
 </MultipleChoice>
 
+### Goods Pledged for a Loan {/* #goods-pledged-for-a-loan */}
+
+A company that borrows often **pledges** inventory to the lender: if the loan is not repaid, the lender can take the goods. A pledge does not change who owns them. Polar Co. borrows \$100,000 from a bank on December 31 and pledges lumber that cost \$140,000. The lumber stays in Polar's inventory at \$140,000, and the loan is a \$100,000 note payable. Polar shows the two separately and never takes one from the other, and its notes say which goods are pledged.
+
+<Picture name="guitar-pawn" />
+
+A repurchase agreement that counts as a financing is the same thing in another form, and it works like a pawnshop. You hand over a guitar and get cash. Later, you pay back a little more and take the guitar home. You never sold it: you borrowed money. So the \$80,000 deal between Grizzly Inc. and the finance company, above, has the entries of a loan, with no revenue and no cost of goods sold:
+
+```journal
+Dec 1
+Dr. Cash[a] 80,000
+    Cr. Liability to repurchase goods[l] 80,000
+```
+
+```journal
+Dec 31
+Dr. Interest expense[x] 1,000
+    Cr. Liability to repurchase goods[l] 1,000
+```
+
+```journal
+Mar 1
+Dr. Interest expense[x] 2,000
+Dr. Liability to repurchase goods[l] 81,000
+    Cr. Cash[a] 83,000
+```
+
+If Grizzly recorded a sale instead, its December 31 statements would be wrong in four places. Inventory would be \$60,000 too low, the \$81,000 liability would be missing, the income statement would show \$20,000 of gross profit that Grizzly has not earned, and the \$1,000 of interest would not be there.
+
 ## Cost Flow Assumptions {/* #cost-flow-assumptions */}
 
 When identical units are bought at different prices, the company needs a rule for which costs go to cost of goods sold and which stay in ending inventory. U.S. generally accepted accounting principles (GAAP) permit several:
@@ -462,6 +515,32 @@ timeline 0..30
 
 </MultipleChoice>
 
+### The Same Goods Under a Perpetual System {/* #the-same-goods-under-a-perpetual-system */}
+
+The computations above wait until year-end and look at the whole year at once. A perpetual system works out the cost of each sale on the day it happens, from the units that are on hand that day. So the dates of the sales matter. Suppose that Bear sold its 220 units on two dates, 150 units on June 1 and 70 on December 1.
+
+**Perpetual LIFO** takes the newest units on hand at each sale:
+
+- **June 1:** Bear holds 100 units at \$12 and 100 at \$10. It sells the 100 at \$12, then 50 at \$10, for a cost of \$1,200 + \$500 = \$1,700.
+- **December 1:** Bear holds 50 units at \$10 and the 100 from October at \$14. It sells 70 at \$14, for a cost of \$980.
+- **For the year:** cost of goods sold is **\$2,680**. The 80 units left are 30 at \$14 and 50 at \$10, or **\$920**.
+
+Periodic LIFO sent all 100 of October's units to cost of goods sold, including 30 that Bear still holds. Perpetual LIFO cannot do that, because those units had not been bought when Bear made its June sale.
+
+The **moving average** is worked out again after each purchase, and each sale uses the latest one:
+
+- **After March 8:** 200 units cost \$2,200, an average of \$11. The June sale costs 150 × \$11 = \$1,650, which leaves 50 units at \$550.
+- **After October 2:** 150 units cost \$550 + \$1,400 = \$1,950, an average of \$13. The December sale costs 70 × \$13 = \$910.
+- **For the year:** cost of goods sold is **\$2,560**, and the 80 units left are at 80 × \$13 = **\$1,040**.
+
+| Method | Cost of goods sold, periodic | Cost of goods sold, perpetual |
+| --- | ---: | ---: |
+| FIFO | \$2,480 | \$2,480 |
+| LIFO | \$2,800 | \$2,680 |
+| Average cost | \$2,640 | \$2,560 |
+
+FIFO is the same both ways, because the oldest units are the oldest on any date. For LIFO and average cost, always check which system the company uses before you compute anything.
+
 ### LIFO Layers and Dollar-Value LIFO {/* #lifo-layers-and-dollar-value-lifo */}
 
 Under LIFO, each year in which a company buys more than it sells adds a new **layer** to inventory, priced at that year's costs, on top of the older layers. If the company later sells more than it buys, it dips into the old layers, a **LIFO liquidation**. When prices have been rising, those old, low costs flow into cost of goods sold and inflate income. A company that uses LIFO on its federal income tax return must also use it in its financial statements (the **LIFO conformity rule**), and LIFO companies commonly disclose the **LIFO reserve**, the difference between inventory at FIFO (or current cost) and at LIFO.
@@ -500,6 +579,14 @@ columns h=600 $ stacked | phone: columns h=700 $ stacked
 - Year 3 | 100 | 12
 small At the end of each year, in thousands of dollars at base-year prices
 ```
+
+A layer that is gone does not come back. Suppose that inventory at base-year prices grows again, to \$120,000 at the end of Year 4, when the index is 1.25. That is the same amount as at the end of Year 1, but the \$8,000 increase is a new layer, priced at Year 4's index: (\$100,000 × 1.00) + (\$12,000 × 1.10) + (\$8,000 × 1.25) = \$123,200.
+
+<RealExample logos="publix" title="Layers in dollars for thousands of groceries">
+
+A supermarket sells far too many products to keep layers for each one. Publix uses dollar-value LIFO for 83% of its inventories at December 27, 2025. Under FIFO, its inventories would have been \$989 million higher, which shows how far old layers can fall behind today's costs ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/81061/000008106126000038/R10.htm)).
+
+</RealExample>
 
 Where does the price index come from? Most companies compute it with the **double-extension method**, which prices every item in ending inventory twice, once at current-year cost and once at base-year cost:
 
@@ -607,6 +694,12 @@ Suppose Polar Co. uses LIFO, faces a 25% tax rate, and reports Year 2 LIFO cost 
 - **Year 2 FIFO COGS:** \$750,000 - \$12,000 = **\$738,000**.
 - **Cumulative tax savings:** \$42,000 × 25% = **\$10,500** (\$3,000 of which came from Year 2's \$12,000 reserve increase).
 
+<RealExample logos="kroger" title="A reserve that grew by $626 million in a year">
+
+Kroger prints both answers on its balance sheet: its inventory at FIFO, and under it a LIFO reserve that takes the amount down to LIFO. In fiscal 2022, a year of high food prices, the reserve grew from \$1.57 billion to \$2.20 billion, and inventory was \$9.76 billion at FIFO but \$7.56 billion at LIFO ([balance sheet](https://www.sec.gov/Archives/edgar/data/56873/000155837023004767/R2.htm)). The reserve's rise, \$626 million, went to the income statement as a "LIFO charge." Kroger earned \$2.9 billion before tax that year, and without the charge, it would have been about \$3.5 billion ([income statement](https://www.sec.gov/Archives/edgar/data/56873/000155837023004767/R4.htm)).
+
+</RealExample>
+
 ## Subsequent Measurement {/* #subsequent-measurement */}
 
 Inventory is recorded at cost, but it may not stay there. U.S. GAAP requires a departure from cost when the goods' utility falls below their cost, through damage, obsolescence, or falling prices, because inventory should not be carried above what the company can recover by selling it. Which test applies depends on the cost flow method:
@@ -615,6 +708,12 @@ Inventory is recorded at cost, but it may not stay there. U.S. GAAP requires a d
 | --- | --- |
 | FIFO, average cost, and every other method except LIFO and the retail method | Lower of cost and net realizable value |
 | LIFO or the retail inventory method | Lower of cost or market |
+
+<RealExample logos="kroger" title="One grocery company, two tests">
+
+A company with two cost methods needs both tests. In fiscal 2025, Kroger had about 91% of its inventory on LIFO, which it states at the lower of cost or market. The rest, including substantially all of its fuel, was on FIFO, which it states at the lower of cost or net realizable value ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/R10.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00215">
 
@@ -670,6 +769,14 @@ chart h=480 x=0..2 y=36..52:4 $ right=150 xt="0 Bought, 1 End of Year 1, 2 End o
 - dot green 2,41.5 at=2.03,41.5 ;; $41.5
 small In thousands of dollars
 ```
+
+The recovery is not lost. It reaches income when the goods are sold, because their cost of goods sold is only \$41,500.
+
+<RealExample logos="nvidia" title="Written down in one quarter, sold in the next">
+
+NVIDIA's notes say it plainly: once inventory has been written down, "it creates a new cost basis for the inventory that is not subsequently written-up" ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R10.htm)). In the quarter that ended in April 2025, it wrote down chips called the H20 (see [Firm Purchase Commitments](#firm-purchase-commitments)). In the next quarter, it sold about \$650 million of them to a customer outside China, and \$180 million that it had set aside came back into profit ([second quarter results](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2026)). The sale brought it back, not a write-up.
+
+</RealExample>
 
 **Aggregation level.** Under U.S. GAAP, a company may apply lower of cost and NRV (and likewise lower of cost or market) on an **item-by-item** basis, by **major category**, or to **total inventory**, as long as it uses the chosen level consistently from period to period. **Item-by-item** always produces the lowest ending inventory and the largest write-down, because an excess of NRV over cost on one item cannot offset a shortfall on another. **Total inventory** produces the highest ending inventory and the smallest write-down, with category-level testing in between. For example, suppose a company holds Item A (cost \$10,000, NRV \$12,000) and Item B (cost \$10,000, NRV \$7,000):
 
@@ -849,6 +956,28 @@ Dr. Estimated liability on purchase commitment[l]   16,000
     Cr. Cash[a]   90,000
 ```
 
+What if the price keeps falling? Suppose that the first drop came by the end of Year 1, and that the materials are worth only \$70,000 when they arrive in Year 2. The liability still clears for \$16,000, and the further \$4,000 is a loss of Year 2, when it happened:
+
+```journal
+Dr. Inventory[a]    70,000
+Dr. Estimated liability on purchase commitment[l]   16,000
+Dr. Loss on purchase commitment[lo]   4,000
+    Cr. Cash[a]   90,000
+```
+
+```drawing
+id: FIG-FAR-01689
+# Each year takes its own part of the loss
+text: A running total. Polar Co. pays $90,000 for the materials. Year 1's loss takes off $16,000 and Year 2's loss takes off $4,000, so the materials go into inventory at $70,000.
+bridge h=380 $
+- (start) Price // paid | 90000
+- Year 1 // loss | -16000
+- Year 2 // loss | -4000
+- (total) Cost on // the books | 70000
+```
+
+The rule works in one direction only. If the market price rises above the contract price, the contract has become a bargain, but Polar records no gain for it. The profit comes when it sells the goods.
+
 <RealExample logos="nvidia" title="Chips that needed an export license">
 
 <Picture name="graphics-card" />
@@ -899,6 +1028,8 @@ timeline 0..4
 A fall in the market price of goods under a purchase commitment hurts the company only if it will not get its money back when it uses or sells the goods. Under U.S. GAAP, there is no loss when the amounts the company will realize from the goods are **adequately protected by firm sales contracts**: for example, when it has already agreed to sell the goods, or the products it will make from them, at a price that covers the contract price and the remaining costs. The commitment's price is still above market, but the goods are worth what they cost to the company, so it records no loss and no liability, and the goods go into inventory at the contract price when they arrive. The protection reaches only the goods the sales contract covers. A commitment for other materials is still tested on its own.
 
 Return to Polar Co.'s \$90,000 commitment, whose market value fell to \$74,000. Suppose that before the decline, Polar had signed a noncancelable contract to sell the finished products made from the materials for \$140,000, and it expects \$30,000 of further costs to make and deliver them. Polar will realize \$110,000 from materials that cost it \$90,000, so the commitment is protected. Polar records no loss, and it records the materials at \$90,000 when they are delivered.
+
+If the sales contract had covered only half of the materials, it would have protected only that half. The other half has no buyer, so half of the \$16,000 decline, \$8,000, is a loss in the period of the decline.
 
 <MultipleChoice id="MCQ-FAR-00220">
 
@@ -1019,6 +1150,14 @@ Under the conventional method, the ratio is 60% (\$150,000 ÷ \$250,000), and en
 <RealExample logos="target" title="A large retailer on the retail method">
 
 Target uses the retail method, together with LIFO, for the vast majority of its inventory, which was \$12.3 billion at January 31, 2026. It describes the method as "an averaging method that has been widely used in the retail industry due to its practicality" ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/R19.htm)).
+
+</RealExample>
+
+What the method gives up is the cost of each item. One ratio stands for every product in a department, whether it cost 40% of its price or 70%.
+
+<RealExample logos="macys" title="A department store that gave up the average">
+
+Macy's used the retail method with LIFO for years, with one average cost-to-retail ratio for each merchandise department. On February 4, 2024, it changed to a LIFO cost method that gives each item its own cost, and said that this is more accurate for a single unit. It was a change of method, not the correction of an error ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/R11.htm)).
 
 </RealExample>
 
@@ -1186,6 +1325,18 @@ Under a perpetual system, the general ledger balance should agree with the inven
 Dr. Cost of goods sold[x]    1,500
     Cr. Inventory[a]         1,500
 ```
+
+<RealExample logos="target" title="An estimate first, and the count later">
+
+A large company cannot wait for a count to learn that goods are missing. Target estimates its shrinkage, which it calls shrink, during the year. The estimate "is based on historical losses and is adjusted to reflect results of actual physical inventory counts" ([Form 10-K for 2025](https://corporate.target.com/investors/annual/2025-annual-report/10-k-report/10-k-part-ii/item-7-management-s-discussion-and-analysis-of-financial-condition-and-results-of-operations)). It matters to profit: Target says that a 10% rise in the year-end reserve would have added about \$110 million to its cost of sales.
+
+</RealExample>
+
+All of this rests on an honest count, since the books are corrected to it. Every dollar of ending inventory that is not really there is a dollar missing from cost of goods sold, so it adds a dollar to the year's profit.
+
+<Picture name="old-tv-shop" />
+
+Crazy Eddie, a chain of electronics stores in the 1980s, shows what can go wrong. When it counted its inventory on March 2, 1986, count sheets or inventory tickets were falsified, and inventory was overstated by about \$10 million. Its founder admitted this in pleading guilty in a criminal case, and said that the main purpose was to raise the price of the company's stock ([SEC Litigation Release No. 15251](https://www.sec.gov/files/litigation/litreleases/lr15251.txt)).
 
 For reference, the basic perpetual entries are a purchase (debit Inventory, credit Accounts Payable) and, for each sale, two entries: one recording the revenue and receivable at the selling price, and one moving the cost of the goods from Inventory to Cost of Goods Sold.
 

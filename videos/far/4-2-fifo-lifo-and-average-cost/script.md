@@ -20,6 +20,7 @@ table Polar Co. paid | A lamp
 - @mar In March | ((@mr $15))
 - @oct In October | ((@oc $18))
 big @q So __@q2* what did this one cost?__
+text @q3 Three ways to answer: // __@q3+0.2 FIFO__, __@q4 LIFO__, and __@q5 average cost__
 --- @krog
 # Kroger's balance sheet shows __@ti2 two answers__
 logo kroger
@@ -33,7 +34,7 @@ table January 28, 2023 |
 small Rounded, from Kroger's Form 10-K for fiscal 2022
 ```
 
-When you sell something, what it cost you becomes an expense. But what if you paid a [ti1] different price each time you bought it? Polar Co. sells desk lamps. [jan] It paid [jn] $10 for each one in January, [mar] and [mr] $15 in March, [oct] and [oc] $18 in October. They're all the same lamp. [q] So when one is sold, [q2] what did it cost? [krog] The answer can be worth billions. Kroger's balance sheet [ti2] shows two of them. In January 2023, [kf] its inventory was [kf2] $9.8 billion by one method, FIFO. [kr] Then it takes off [kr2] $2.2 billion, to get to another one, LIFO, [kl] and that's [kl2] $7.6 billion, for the same groceries. [title] In this video, we'll follow Polar's lamps [pool] from the day it buys them. We'll cost them [fifo lifo] with FIFO, then LIFO, [average] then an average, and see [rise] what rising prices do to each. And then we'll change [system perplifo moving] one word in the question, and watch the answers move.
+When you sell something, what it cost you becomes an expense. But what if you paid a [ti1] different price each time you bought it? Polar Co. sells desk lamps. [jan] It paid [jn] $10 for each one in January, [mar] and [mr] $15 in March, [oct] and [oc] $18 in October. They're all the same lamp. [q] So when one is sold, [q2] what did it cost? There are three ways to answer that: [q3] FIFO, [q4] LIFO, and [q5] average cost. [krog] And the answer can be worth billions. Kroger's balance sheet [ti2] shows two of them. In January 2023, [kf] its inventory was [kf2] $9.8 billion by one method, FIFO. [kr] Then it takes off [kr2] $2.2 billion, to get to another one, LIFO, [kl] and that's [kl2] $7.6 billion, for the same goods. [title] In this video, we'll follow Polar's lamps [pool] from the day it buys them. We'll cost them [fifo lifo] with FIFO, then LIFO, [average] then an average, and see [rise] what rising prices do to each. And then we'll see how the answers change [system perplifo moving] when a company updates its records at every sale.
 
 ## Where every dollar goes (pool)
 
@@ -60,20 +61,22 @@ buckets h=230
   - @spec2 __@spec2+0.2* Specific identification__
 - @rule ![desk-lamp] All alike
   - @rule1 Pick a rule for the costs: // __@rule2* FIFO, LIFO, or an average__
+  - @cfa This is __@cfa2* a cost flow assumption__
   - @flow The lamps can leave __@flow2 in any order__
 ```
 
-[p1] In January, Polar buys [p1b] 300 lamps at $10. Each lamp in the picture stands for 100, so that's [p1a] $3,000. [p2] In March, it buys 200 more at $15, for [p2a] another $3,000. [p3] And in October, 100 at $18. That's [p3a] $1,800. [sum] So [ti1] all 600 lamps cost [sum2] $7,800. [split] During the year, it sells 400 of them, and [ti2] 200 are left. [sold] What the 400 cost goes to [sold2] cost of goods sold, on the income statement. [un] What the 200 cost stays in [un2] inventory, on the balance sheet. [every] Every dollar goes to [every2] one place or the other. So once you know one of them, you can [sub] subtract to get the other. [how] So [ti3] which dollars go where? [spec] If you sell paintings, no two are alike, [spec1] so you track [spec1b] what each one cost. [spec2] That's specific identification. [rule] But Polar's lamps are all alike, [rule1] so it picks a rule, [rule2] and that's FIFO, LIFO, or an average. [flow] It's a rule for the costs. The lamps themselves can leave [flow2] in any order.
+[p1] In January, Polar buys [p1b] 300 lamps at $10. Each lamp in the picture stands for 100, so that's [p1a] $3,000. [p2] In March, it buys 200 more at $15, for [p2a] another $3,000. [p3] And in October, 100 at $18. That's [p3a] $1,800. [sum] So [ti1] all 600 lamps cost [sum2] $7,800. [split] During the year, it sells 400 of them, and [ti2] 200 are left. [sold] What the 400 cost goes to [sold2] cost of goods sold, on the income statement. [un] What the 200 cost stays in [un2] inventory, on the balance sheet. [every] Every dollar goes to [every2] one place or the other. So once you know one of them, you can [sub] subtract to get the other. [how] So [ti3] which dollars go where? [spec] If you sell paintings, no two are alike, [spec1] so you track [spec1b] what each one cost. [spec2] That's specific identification. [rule] But Polar's lamps are all alike, [rule1] so it picks a rule, [rule2] and that's FIFO, LIFO, or an average. [cfa] The exam calls that rule [cfa2] a cost flow assumption. [flow] It's only about the costs. The lamps themselves can leave [flow2] in any order.
 
 ## First in, first out (fifo)
 
 ```screen
 # FIFO: __@ti1 the oldest costs__ go first
-svg h=360
-<many picture="desk-lamp" count="6" across="6" x="0" y="0" size="190" step="268" gone="1 2 3 4" data-at="go" />
-<text x="95" y="242" text-anchor="middle">$10</text><text x="363" y="242" text-anchor="middle">$10</text><text x="631" y="242" text-anchor="middle">$10</text><text x="899" y="242" text-anchor="middle">$15</text><text x="1167" y="242" text-anchor="middle">$15</text><text x="1435" y="242" text-anchor="middle">$18</text>
-<g data-at="go"><path d="M0 276H994" style="stroke:var(--quiet);stroke-width:3;fill:none" /><text x="497" y="338" text-anchor="middle" font-weight="500" hl="g4">400 sold: the oldest</text></g>
-<g data-at="stay"><path d="M1072 276H1530" style="stroke:var(--green);stroke-width:5;fill:none" /><text x="1301" y="338" text-anchor="middle" font-weight="500" hl="stay+0.4*">200 left: the newest</text></g>
+svg h=430
+<text x="363" y="34" text-anchor="middle" hl="gj">January: 300</text><text x="1033" y="34" text-anchor="middle" hl="gm">March: 200</text><text x="1435" y="34" text-anchor="middle" hl="lo">October: 100</text>
+<many picture="desk-lamp" count="6" across="6" x="0" y="64" size="190" step="268" gone="1 2 3 4" data-at="go" />
+<text x="95" y="306" text-anchor="middle">$10</text><text x="363" y="306" text-anchor="middle">$10</text><text x="631" y="306" text-anchor="middle">$10</text><text x="899" y="306" text-anchor="middle">$15</text><text x="1167" y="306" text-anchor="middle">$15</text><text x="1435" y="306" text-anchor="middle">$18</text>
+<g data-at="go"><path d="M0 340H994" style="stroke:var(--quiet);stroke-width:3;fill:none" /><text x="497" y="402" text-anchor="middle" font-weight="500" hl="g4">400 sold: the oldest</text></g>
+<g data-at="stay"><path d="M1072 340H1530" style="stroke:var(--green);stroke-width:5;fill:none" /><text x="1301" y="402" text-anchor="middle" font-weight="500" hl="stay+0.4*">200 left: the newest</text></g>
 --- @price
 # Price __@ti2 the ones that are left__
 [left 38]
@@ -104,17 +107,18 @@ statement Polar Co. ;; Balance sheet, December 31 |
 - @i4 __@i4b* Inventory__ | $3,300
 ```
 
-FIFO is first in, first out. [ti1] The oldest costs go to cost of goods sold first. [go] Polar sold [g4] 400 lamps, so take the 300 from January, and 100 from March. [stay] What's left is the newest: 100 from March, and 100 from October. [price] Fewer lamps are left than sold, so [ti2] price the ones that are left. [l1] 100 at $18 is [l1b] $1,800. [l2] 100 at $15 is [l2b] $1,500. [ei] So ending inventory is [ei2] $3,300. [sub] Then take the $7,800 that all of them cost, [sub2] and [ti3] subtract, [cg] and cost of goods sold is [cg2] $4,500. [chk] You can check it from the other side. 300 at $10, and 100 at $15, [chk2] is the same $4,500. [land] So [ti4] where do those numbers go? [i1] Polar sold the 400 lamps at $30 each, for $12,000. [i2] The [i2b] cost comes off, [i3] and gross profit is $7,500. [i4] And the balance sheet has [i4b] $3,300 of inventory.
+FIFO is first in, first out. [ti1] The oldest costs go to cost of goods sold first. [go] Polar sold [g4] 400 lamps, so take [gj] all 300 from January, and [gm] 100 of the 200 from March. [stay] What's left is the newest: the other 100 from March, and [lo] the 100 from October. [price] Fewer lamps are left than sold, so [ti2] price the ones that are left. [l1] 100 at $18 is [l1b] $1,800. [l2] 100 at $15 is [l2b] $1,500. [ei] So ending inventory is [ei2] $3,300. [sub] Then take the $7,800 that all of them cost, [sub2] and [ti3] subtract, [cg] and cost of goods sold is [cg2] $4,500. [chk] You can check it from the other side. 300 at $10, and 100 at $15, [chk2] is the same $4,500. [land] So [ti4] where do those numbers go? [i1] Polar sold the 400 lamps at $30 each, for $12,000. [i2] The [i2b] cost comes off, [i3] and gross profit is $7,500. [i4] And the balance sheet has [i4b] $3,300 of inventory.
 
 ## Last in, first out (lifo)
 
 ```screen
 # LIFO: __@ti1 the newest costs__ go first
-svg h=360
-<many picture="desk-lamp" count="6" across="6" x="0" y="0" size="190" step="268" gone="3 4 5 6" data-at="go" />
-<text x="95" y="242" text-anchor="middle">$10</text><text x="363" y="242" text-anchor="middle">$10</text><text x="631" y="242" text-anchor="middle">$10</text><text x="899" y="242" text-anchor="middle">$15</text><text x="1167" y="242" text-anchor="middle">$15</text><text x="1435" y="242" text-anchor="middle">$18</text>
-<g data-at="go"><path d="M536 276H1530" style="stroke:var(--quiet);stroke-width:3;fill:none" /><text x="1033" y="338" text-anchor="middle" font-weight="500" hl="g4">400 sold: the newest</text></g>
-<g data-at="stay"><path d="M0 276H458" style="stroke:var(--green);stroke-width:5;fill:none" /><text x="229" y="338" text-anchor="middle" font-weight="500" hl="stay+0.4*">200 left: the oldest</text></g>
+svg h=430
+<text x="363" y="34" text-anchor="middle" hl="gj">January: 300</text><text x="1033" y="34" text-anchor="middle" hl="gm">March: 200</text><text x="1435" y="34" text-anchor="middle" hl="go+0.3">October: 100</text>
+<many picture="desk-lamp" count="6" across="6" x="0" y="64" size="190" step="268" gone="3 4 5 6" data-at="go" />
+<text x="95" y="306" text-anchor="middle">$10</text><text x="363" y="306" text-anchor="middle">$10</text><text x="631" y="306" text-anchor="middle">$10</text><text x="899" y="306" text-anchor="middle">$15</text><text x="1167" y="306" text-anchor="middle">$15</text><text x="1435" y="306" text-anchor="middle">$18</text>
+<g data-at="go"><path d="M536 340H1530" style="stroke:var(--quiet);stroke-width:3;fill:none" /><text x="1033" y="402" text-anchor="middle" font-weight="500" hl="g4">400 sold: the newest</text></g>
+<g data-at="stay"><path d="M0 340H458" style="stroke:var(--green);stroke-width:5;fill:none" /><text x="229" y="402" text-anchor="middle" font-weight="500" hl="stay+0.4*">200 left: the oldest</text></g>
 --- @lp
 # The cheap costs __@ti3 stay in inventory__
 [left 38]
@@ -135,7 +139,7 @@ table Polar Co. | FIFO | LIFO
 note @dif LIFO moves $1,300 ;; __@dif2 Out of inventory__, and __@dif3 into cost of goods sold__
 ```
 
-LIFO is last in, first out, so it's [ti1] the newest costs that go first. [go] Start at the other end. [g4] Take the 100 from October, the 200 from March, and 100 from January. [stay] What's left is the oldest cost, 200 lamps from January. [lp] So LIFO keeps [ti3] the cheap costs in inventory. [a1] Take the same [a1b] $7,800. [ei] Ending inventory is 200 lamps at $10, or [ei2] $2,000. [cg] Cost of goods sold is the rest, [cg2] $5,800. [vs] Now put them side by side. [v1] LIFO has [v1b] less in inventory, [v2] and [v2b] more in cost of goods sold. [tot] Both of them add up to $7,800, as they should. [dif] But [ti2] LIFO takes $1,300 [dif2] out of inventory, [dif3] and puts it into cost of goods sold, for the very same lamps.
+LIFO is last in, first out, so it's [ti1] the newest costs that go first. Start at the other end. [go] Take the 100 from October, [gm] the 200 from March, [gj] and 100 of the 300 from January. [g4] That's the 400 that were sold. [stay] What's left is the oldest cost, 200 lamps from January. [lp] So LIFO keeps [ti3] the cheap costs in inventory. [a1] Take the same [a1b] $7,800. [ei] Ending inventory is 200 lamps at $10, or [ei2] $2,000. [cg] Cost of goods sold is the rest, [cg2] $5,800. [vs] Now put them side by side. [v1] LIFO has [v1b] less in inventory, [v2] and [v2b] more in cost of goods sold. [tot] Both of them add up to $7,800, as they should. [dif] But [ti2] LIFO takes $1,300 [dif2] out of inventory, [dif3] and puts it into cost of goods sold, for the very same lamps.
 
 ## The weighted average (average)
 
@@ -211,7 +215,7 @@ table | Prices rise | Prices fall
 text @f3 On the exam, first ask __@f4* which way prices went__
 ```
 
-Polar's prices went up all year. [s1] Sales are $12,000, whatever method it picks. [s2] But the costs aren't the same. [s3] FIFO takes the old, low ones, so it has the highest profit, [r1] $7,500. LIFO takes the new, high ones, so it has the lowest, [r2] $6,200, [r3] and the average is in between. [s4] Inventory goes the same way. So when prices rise, [ti1] LIFO means lowest. [kro] Kroger shows how big this can get. The gap between FIFO and LIFO is called [lg] the LIFO reserve. That's the green part, [k1] and at the end of fiscal 2021, it was [k1b] $1.6 billion. Then Kroger's costs went up fast. [k2] A year later, it was [k2b] $2.2 billion, so [ti2] it grew. [chg] And that growth went to the income statement. [c4] Kroger calls it the LIFO charge, [c5] and it was $626 million. [c6] It goes into cost, so profit is [c7] lower. [c1] Without it, earnings before tax would have been $3.5 billion. [c2] The charge took off about $600 million, [c3] and [ti3] left $2.9 billion. [fall] And when prices fall, [ti4] turn it all around. [f1] LIFO takes the new, low costs, [f1b] so it has the highest profit, [f2] and [f2b] FIFO has the lowest. [f3] So before you answer, check [f4] which way prices went.
+Polar's prices went up all year. [s1] Sales are $12,000, whatever method it picks. [s2] But the costs aren't the same. [s3] FIFO takes the old, low ones, so it has the highest profit, [r1] $7,500. LIFO takes the new, high ones, so it has the lowest, [r2] $6,200, [r3] and the average is in between. [s4] Inventory goes the same way. So when prices rise, [ti1] LIFO means lowest. [kro] Kroger shows how big this can get. The gap between FIFO and LIFO is called [lg] the LIFO reserve. That's the green part, [k1] and at the end of fiscal 2021, it was [k1b] $1.6 billion. Then Kroger's costs went up fast. [k2] A year later, it was [k2b] $2.2 billion, so [ti2] it grew. [chg] And that growth went to the income statement. [c4] Kroger calls it the LIFO charge, [c5] and it was $626 million. [c6] It goes into cost, so profit is [c7] lower. [c1] Without it, earnings before tax would have been $3.5 billion. [c2] The charge took off about $0.6 billion, [c3] and [ti3] left $2.9 billion. [fall] And when prices fall, [ti4] turn it all around. Now the newest costs are the low ones. [f1] LIFO sends those to cost of goods sold, [f1b] so it has the highest profit, and the highest inventory. [f2] And [f2b] FIFO has the lowest of both. [f3] So before you answer, check [f4] which way prices went.
 
 ## Once a year, or at every sale? (system)
 
@@ -238,32 +242,45 @@ text @not On June 1, the October lamps are __@not2=yellow not there yet__
 journal June 1, Year 1
 - @e1 Dr __@e1+0.3 Cost of goods sold__ | 4,500
 - @e2 Cr __@e2+0.3 Inventory__ | 4,500
-note @same The oldest lamps are the oldest __@same2* on any day__ ;; So FIFO gives the same answer, periodic or perpetual.
+note @same The oldest lamps are the oldest __@same2* on any day__ ;; So FIFO gives __@same3 the same answer__, periodic or perpetual.
 ```
 
-Everything so far was worked out at the end of the year. But there are [ti1] two ways to keep the records. [per] A periodic system [per1] counts what's left [per1b] at the end, and then works out the cost, [per2] with every purchase of the year in it. [ppt] A perpetual system [ppt1] updates the books at every sale, [ppt2] so it can only use [ppt3] the lamps that are there that day. [when] So now you need a date. Polar bought lamps in January and March, and [jun] sold the 400 [ti2] on June 1. [octo] The last 100 came in October. [not] So on [jn1] June 1, they're [not2] not there yet. [ent] In a perpetual system, the cost goes into the books with the sale. For FIFO, [e1] debit cost of goods sold for $4,500, because the lamps are gone, [e2] and credit inventory. And that's the same $4,500 [ti3] as before. [same] The oldest lamps are the oldest [same2] on any day, so FIFO never changes.
+Everything so far was worked out at the end of the year. But there are [ti1] two ways to keep the records. [per] A periodic system [per1] counts what's left [per1b] at the end, and then works out the cost, [per2] with every purchase of the year in it. [ppt] A perpetual system [ppt1] updates the books at every sale, [ppt2] so it can only use [ppt3] the lamps that are there that day. [when] So now you need to know when the sale was. Polar bought 300 lamps in January, and 200 in March. [jun] Then it sold 400 [ti2] on June 1. [octo] The last 100 came in October. [not] So on [jn1] June 1, those lamps are [not2] not there yet. [ent] In a perpetual system, the cost goes into the books with the sale. For FIFO, [e1] debit cost of goods sold for $4,500, because the lamps are gone, [e2] and credit inventory. And that's the same $4,500 [ti3] as before. [same] The oldest lamps are the oldest [same2] on any day, so FIFO gives [same3] the same answer either way.
 
 ## LIFO at every sale (perplifo)
 
 ```screen
 # Perpetual LIFO: on June 1, __@ti1 March is the newest__
 svg h=400
-<many picture="desk-lamp" count="5" across="5" x="0" y="0" size="190" step="268" gone="2 3 4 5" data-at="go" />
+<many picture="desk-lamp" count="3" across="3" x="0" y="0" size="190" step="268" gone="2 3" data-at="go2" /><many picture="desk-lamp" count="2" across="2" x="804" y="0" size="190" step="268" gone="1 2" data-at="go" />
 <path d="M1301 46V260" data-at="line" style="stroke:var(--green);stroke-width:5;fill:none" />
 <picture name="desk-lamp" x="1435" y="190" width="190" height="190" data-at="late!" data-fx="left" data-hide="1" />
 <text x="95" y="242" text-anchor="middle">$10</text><text x="363" y="242" text-anchor="middle">$10</text><text x="631" y="242" text-anchor="middle">$10</text><text x="899" y="242" text-anchor="middle">$15</text><text x="1167" y="242" text-anchor="middle">$15</text><g data-at="late!" data-hide="1"><text x="1435" y="242" text-anchor="middle">$18</text></g>
 <g data-at="line"><text x="1301" y="28" text-anchor="middle" font-weight="500">June 1</text></g>
-<g data-at="go"><path d="M268 276H1262" style="stroke:var(--quiet);stroke-width:3;fill:none" /><text x="697" y="338" text-anchor="middle" font-weight="500">400 sold</text></g>
+<g data-at="go"><path d="M804 276H1262" style="stroke:var(--quiet);stroke-width:3;fill:none" /><text x="1033" y="338" text-anchor="middle" font-weight="500" hl="go+0.4">200 from March</text></g>
+<g data-at="go2"><path d="M268 276H726" style="stroke:var(--quiet);stroke-width:3;fill:none" /><text x="497" y="338" text-anchor="middle" font-weight="500" hl="go2+0.4">200 from January</text></g>
 <g data-at="stay"><path d="M0 276H190" style="stroke:var(--green);stroke-width:5;fill:none" /><text x="95" y="338" text-anchor="middle" font-weight="500" hl="stay+0.3">100 left</text></g>
 <g data-at="late!" data-hide="1"><text x="1435" y="338" text-anchor="middle">October</text></g>
 --- @tab
+# So __@tb what did the 400 cost__?
+[left 38]
+svg w=600 h=330
+<picture name="desk-lamp" x="140" y="250" width="250" height="250" data-at="c1" data-fx="fade" /><picture name="desk-lamp" x="440" y="250" width="250" height="250" data-at="c2" data-fx="fade" />
+<g data-at="c1"><text x="140" y="310" text-anchor="middle" font-weight="500">$15</text></g><g data-at="c2"><text x="440" y="310" text-anchor="middle" font-weight="500">$10</text></g>
+[right]
+table Perpetual LIFO |
+- @c1 200 lamps at $15 | ((@c1b $3,000))
+- @c2 200 lamps at $10 | ((@c2b 2,000))
+- @c3 (total) Cost of goods sold | ((@c3a $5,000))
+--- @cmp
 # LIFO's answer __@ti2 depends on the system__
-table Cost of goods sold, LIFO | Perpetual | Periodic
-- @c0b __@c0b+0.3 From October__, at $18 | | $1,800
-- @c1 From March, at $15 | ((@c1b $3,000)) | @c0b+0.6 3,000
-- @c2 From January, at $10 | ((@c2b 2,000)) | @c0b+1.2 1,000
-- @c3 (total) Total | ((@c3a $5,000)) | @c0 ((@c58=black $5,800))
+table Cost of goods sold | Perpetual LIFO | Periodic LIFO
+- @c0b __@c0b+0.3 October__, at $18 | $0 | $1,800
+- @c0m March, at $15 | 3,000 | 3,000
+- @c0m+0.8 January, at $10 | 2,000 | 1,000
+- @c0t (total) Total | ((@c0p=black $5,000)) | ((@c58 $5,800))
 text @why Periodic LIFO sells October's lamps in June, // __@why2=yellow before they came in__
+text @al It is a rule __@al2* for the costs__, not for the lamps
 --- @pei
 # Perpetual LIFO keeps __@ti3 an old layer and a new one__
 [left 38]
@@ -278,7 +295,7 @@ table Ending inventory |
 - @n4 (quiet) Periodic LIFO, 200 at $10 | ((@n4b=black $2,000))
 ```
 
-LIFO does change. [line] On June 1, there are only 500 lamps, and the [ti1] newest ones are from March. [go] So take those 200, and then 200 from January. [stay] That leaves 100 from January. [late] And in October, the last 100 come in, too late for this sale. [tab] So what did the 400 cost? [c1] 200 at $15 is [c1b] $3,000. [c2] 200 at $10 is [c2b] $2,000. [c3] So perpetual LIFO has [c3a] $5,000 in cost of goods sold. [c0] Periodic LIFO had [c58] $5,800, because it started [c0b] with October. So [ti2] the system matters. [why] Periodic LIFO sells the October lamps in June, [why2] before they even came in. That's allowed. It's a rule for costs, remember, and not for lamps. [pei] And what's left? [n1] 100 lamps from January, at $10, [n2] and [ti3] the 100 from October, at $18. [n3] That's [n3b] $2,800 of ending inventory. [n4] Periodic LIFO had [n4b] $2,000.
+LIFO does change. [line] On June 1, there are only 500 lamps, and the [ti1] newest ones are from March. [go] So take those 200, and then [go2] 200 of the 300 from January. [stay] That leaves 100 from January. [late] And in October, the last 100 come in, too late for this sale. [tab] So [tb] what did the 400 cost? [c1] 200 at $15 is [c1b] $3,000. [c2] 200 at $10 is [c2b] $2,000. [c3] So perpetual LIFO has [c3a] $5,000 in cost of goods sold. [cmp] Put that beside periodic LIFO, and [ti2] you can see why the system matters. [c0b] Periodic LIFO started with the 100 lamps from October. [c0m] So it took only 100 from January. [c0t] That's [c0p] $5,000 against [c58] $5,800. [why] Periodic LIFO sells the October lamps in June, [why2] before they even came in. That's allowed, [al] because it's a rule [al2] for the costs, and not for the lamps. [pei] And what's left? [n1] 100 lamps from January, at $10, [n2] and [ti3] the 100 from October, at $18. [n3] That's [n3b] $2,800 of ending inventory. [n4] Periodic LIFO had [n4b] $2,000.
 
 ## An average that moves (moving)
 
