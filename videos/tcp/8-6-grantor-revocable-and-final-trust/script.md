@@ -1,312 +1,258 @@
 ---
 number: 8.6
 title: Grantor trusts, revocable trusts, // and the last year
-subtitle: When the trust is ignored, when it wakes up, and when it closes
+subtitle: One trust, and three answers to who pays the tax
 bear: hourglass
 voice: Reece
 spoken: shine
-strip: Grantor strings | Living trust | At death | Last year
+strip: Nora pays | The trust pays | Her kids pay
 links: Trusts: the chapter, practice questions, and a simulation
 ---
 
-## When a trust is ignored, and when it closes (hook)
+## Who pays the tax on a trust (hook)
 
 ```screen
-# Not every trust is __@ti1 a separate taxpayer__
+# A trust's tax bill __@ti1* can move__
 [left 38]
-image gift-estate-vault 5:4 w=470
+image gift-estate-vault 1:1 w=500
 [right]
-big @op Two moments break the usual trust rules
+big @a1 Nora sets up __@a2 the Pine Family Trust__
 list plain
-- @gr __@gr1* Grantor trusts__: owner keeps a string, // tax stays on __@gr2 Form 1040__
-- @fn __@fn1* The final year__: everything leaves, // carrying out __@fn2 gains__ and __@fn3 unused losses__
---- @vs
-# Two very different kinds of trust
-buckets h=190
-- @g1 ![owner] __@g1b Grantor trust__
-  - @g2 Grantor keeps control or benefit
-  - @g3 Taxed directly on __@g3b* Form 1040__
-- @i1 ![bank] __@i1b Irrevocable non-grantor trust__
-  - @i2 Grantor lets go completely
-  - @i3 Separate taxpayer on __@i3b* Form 1041__ and K-1
---- @life
-# One family trust can have __@ti2 three tax lives__
-timeline 0..10 pad=0 w=330
-- @l1 year gray 0..3.6 Life
-- @l2 year green 3.6..7.2 Death
-- @l3 year gray 7.2..10 End
-- @l1 1.6 __@l1b Revocable__ ;; Grantor pays on Form 1040
-- @l2 5.4 __@l2b Irrevocable__ ;; Separate taxpayer, FMV step-up
-- @l3 8.6 __@l3b Terminates__ ;; Gains, losses, and fees pass out
+- @b1 __@b2 First Polar Bank__ looks after it
+- @c1 It's for her two kids, __@c2 Tessa and Leo__
+--- @li
+# Who pays the tax? __@li1 It changes twice__
+cards h=230
+- @y1 ![retired] __@y1b Nora__ ;; While she's alive
+- @y2 ![locked-fund] __@y2b* The trust__ ;; After she dies
+- @y3 ![shares-for-the-student] __@y3b Tessa and Leo__ ;; In its last year
 ```
 
-Most trusts file their own return and split income with beneficiaries. But [ti1] not every trust is a separate taxpayer, and [op] two moments break the usual rules. [gr] In a [gr1] grantor trust, the owner kept a string, so every tax item stays on [gr2] Form 1040. [fn] In a trust's [fn1] final year, everything leaves at once, carrying out [fn2] capital gains and [fn3] unused losses to the people who inherit the property. [vs] Put the two setups side by side. [g1] In a [g1b] grantor trust, [g2] the grantor keeps control or benefit, so the IRS ignores the trust and taxes everything on [g3] [g3b] Form 1040. [i1] In an [i1b] irrevocable non-grantor trust, [i2] the grantor lets go, so it files [i3] [i3b] Form 1041 and issues Schedule K-1. [life] One family trust often moves through [ti2] three tax lives: [l1] [l1b] revocable during life, [l2] [l2b] irrevocable at death, [l3] and [l3b] closing in its final year. [title] We'll cover [strings] the five grantor strings, [grantor] Form 1040 math, [living] living trusts at death, [stepup] basis step-up and Section 645, and [finalgain] final-year gains plus [carryovers] passing out losses and excess fees.
+Every year, somebody has to pay the tax on what a trust earns. And over the life of one trust, [ti1] that can change. [a1] Nora has some stocks and bonds, and she puts them in [a2] the Pine Family Trust. [b1] A bank, [b2] First Polar Bank, looks after them. [c1] And one day, everything in it will go to her two kids, [c2] Tessa and Leo. [li] So who pays the tax? In this trust, [li1] the answer changes twice. [y1] While Nora's alive, [y1b] she pays it. [y2] After she dies, [y2b] the trust does. [y3] And in the trust's last year, it's [y3b] Tessa and Leo. [title] In this video, we'll follow that trust through its whole life. We'll see [strings] why Nora pays, and [year] how much. Then there's [death] the year that she dies, and [stepup] the good thing that happens to her stock. And we'll finish with [last] the trust's last year, and what happens to [losses] the deductions that are left over.
 
-## Five strings that keep the tax (strings)
+## Why Nora pays (strings)
 
 ```screen
 strip 1
-# Meet Nora's __@ti1 Pine Family Trust__
+# Nora kept __@ti1* a string on it__
 [left 38]
-image retired 1:1 w=450 | @no Nora
+image kites 1:1 w=480
 [right]
-big @no Pine Family Trust
+big @g1 She can take it all back
 list plain
-- @tr First Polar Bank __@trb manages the securities__ as trustee
-- @kd Nora's adult children, __@kdb Tessa and Leo__, are beneficiaries
-- @qs Does the trust pay tax, or __@qsb* does Nora__?
---- @s3
-# First three strings: __@ti2 control over the trust__
-table Power Nora keeps | Why it triggers grantor status
-- @p1 __@p1b* Revoke__ the trust | She can cancel it and take assets back
-- @p2 Control __@p2b* beneficial enjoyment__ | She decides who gets income or corpus
-- @p3 __@p3b* Administrative powers__ | __@p3c Swap equal-value assets__, or borrow without security
---- @s5
-# Other two strings: __@ti3 benefit coming back__
-cards h=200
-- @p4 ![scale] __@p4b* Reversion over 5%__ ;; Assets may return to Nora, worth >5%
-- @p5 ![couple] __@p5b* Grantor or spouse__ ;; Income may go to Nora or her spouse
-- @p6 ![keys] __@p6b* Any one string__ ;; One string ignores the trust
---- @not
-# Three things that __@ti4=yellow do not__ trigger it
-cards h=200
-- @n1 ![signing-no] __@n1b=yellow 5% or less__ ;; Reversion must exceed 5%
-- @n2 ![parent-child] __@n2b Adult child__ ;; Not Nora or her spouse
-- @n3 ![ledger] __@n3b Bank investing__ ;; Ordinary trustee duties
+- @g2 So the tax law acts as if __@g3 it's still hers__
+- @g4 That's called __@g5* a grantor trust__
+--- @fi
+# There are five strings, and __@fi1 one is enough__
+table The string | What Nora keeps
+- @s1 Revoke | @s1a __@s1b She can cancel the trust__
+- @s2 Control | @s2a __@s2b She decides who gets the money__
+- @s3 Easy terms | @s3a __@s3b She can borrow with no security__
+- @s4 Reversion | @s4a It may come back to her, __@s4b* and that's worth over 5%__
+- @s5 Income | @s5a __@s5b* It can go to her, or to her spouse__
+--- @nn
+# These three __@nn1=yellow* are not strings__
+cards h=230
+- @n1 ![note-given-to-daughter] __@n1b Her daughter__ ;; Gets the income
+- @n2 ![bank] __@n2b The bank__ ;; Buys and sells // the investments
+- @n3 ![stake] __@n3b A small chance__ ;; That it comes back, // worth 5% or less
 ```
 
-Follow one family from start to finish. [no] Nora puts a portfolio of securities into the [ti1] Pine Family Trust. [tr] First Polar Bank [trb] serves as trustee, managing the assets under the agreement, [kd] and her adult children, [kdb] Tessa and Leo, are the beneficiaries. [qs] Who pays the income tax each year? The trust, the children, or [qsb] Nora? Everything turns on whether Nora kept a string. [s3] Look at the first three strings, which all involve [ti2] control over the trust. [p1] One: power to [p1b] revoke the trust and take the property back. [p2] Two: power to control [p2b] beneficial enjoyment, meaning Nora can decide each year which child gets income or corpus. [p3] Three: [p3b] administrative powers kept for her own benefit, such as borrowing without adequate interest or security, dealing with trust property for less than full value, [p3c] or keeping a nonfiduciary power to swap trust assets for other property of equal value. Planners actually use that swap power on purpose when they want an irrevocable gift out of the estate while keeping the income tax on the grantor. [s5] Two more strings look at [ti3] benefit coming back. [p4] Four: a [p4b] reversionary interest worth more than 5% of the trust. [p5] Five: income that is or may be paid to, or accumulated for, [p5b] Nora or her spouse. [p6] [p6b] Any single string makes it a grantor trust. [not] Watch three exam traps that [ti4] do not trigger grantor status: [n1] a reversion worth [n1b] 5% or less, [n2] required income paid to an [n2b] adult child rather than a spouse, [n3] and a bank's [n3b] ordinary power to buy and sell investments.
+Let's start with why Nora pays. She signed everything over to the bank. But think of a kite. It's up in the air, [ti1] and she's still holding the string. [g1] Nora can cancel this trust whenever she wants, and take everything back. [g2] So the tax law acts [g3] as if it's still hers. [g4] The person who sets up a trust is the grantor, so this is called [g5] a grantor trust. [fi] There are five strings like that, and [fi1] one is enough. [s1] [s1a] The first is hers. [s1b] She can cancel the trust. [s2] [s2a] Or maybe she can't, but [s2b] she decides who gets the money. [s3] [s3a] Maybe she gets a deal that a stranger wouldn't, [s3b] like a loan with no security. [s4] [s4a] The property might come back to her someday. That's a reversion, and it counts [s4b] if it's worth more than 5% of the trust. [s5] [s5a] And the last one is income. It counts if that can go to her, [s5b] or to her spouse. [nn] Now, three things sound like strings, and [nn1] they aren't. [n1] Say that the income has to go to [n1b] her daughter, who's grown up. That's not Nora, and it's not her spouse. [n2] Or [n2b] the bank can buy and sell the investments. That's just its job. [n3] And if [n3b] the chance that it comes back is worth 5% or less, that doesn't count, either.
 
-## How a grantor trust is taxed (grantor)
+## What Nora pays (year)
 
 ```screen
-strip done 1 @gt Nora pays
-# Every item flows straight to __@ti1 Nora's Form 1040__
-table Pine Family Trust, 2026 | Amount | On Nora's Form 1040?
-- @a1 Taxable interest | ((@v1 $18,000)) | @r1 __@r1b Yes, interest__
-- @a2 Qualified dividends | ((@v2 12,000)) | @r2 __@r2b Yes, qualified__
-- @a3 Tax-exempt interest | ((@v3=black 4,000)) | @r3 __@r3b=yellow Excluded__
-- @a4 Long-term capital gain (corpus) | ((@v4 10,000)) | @r4 __@r4b* Yes, capital gain__
-- (total) @gt __@gtb=arrow Nora's gross income__ | | ((@v5 $40,000))
---- @flow
-# Paying cash to Tessa __@ti2=yellow changes nothing__
-svg h=350
-<building x="560" y="10" width="460" height="310" />
-<g><text x="790" y="185" text-anchor="middle" font-weight="500">Pine Family Trust</text><text class="ax" x="790" y="235" text-anchor="middle">$40,000 taxable items</text></g>
-<g data-at="f1"><icon name="user-round" x="120" y="130" size="76" /><text x="120" y="260" text-anchor="middle" font-weight="500">Nora</text><text class="ax" x="120" y="304" text-anchor="middle">Form 1040</text></g>
-<g data-at="f2"><icon name="user-round" x="1460" y="130" size="76" /><text x="1460" y="260" text-anchor="middle" font-weight="500">Tessa</text><text class="ax" x="1460" y="304" text-anchor="middle">Reports $0</text></g>
-<road y="170" from="1050" to="1390" around="1220" data-at="f2" />
-<g data-at="f2"><icon name="banknote" x="1220" y="134" size="68" /><text class="ax" x="1220" y="260" text-anchor="middle">$20,000 cash</text></g>
-<road y="170" from="530" to="190" around="360" data-at="f3" class="green" />
-<g data-at="f3"><icon name="receipt-text" x="360" y="134" size="68" class="green" /><text class="ax" x="360" y="260" text-anchor="middle">$40,000 taxed</text></g>
-text @f4 A grantor trust gets __@f4b=yellow* no distribution deduction__
---- @who
-# Who reports what on __@ti3 tax day__?
+# In 2026, all of it goes on __@ti1* Nora's tax return__
+table What the trust earns | Amount
+- @e1 Interest | ((@e1b $24,000))
+- @e2 Dividends | ((@e2b 12,000))
+- @e3 Long-term gain on a stock | ((@e3b 10,000))
+- @e4 (total) Nora's income | ((@e4b* $46,000))
+text @e5 The interest is still interest, and the gain is __@e6 still a long-term gain__
+--- @pa
+# Then the bank __@pa1 sends Tessa a check__
 [left 38]
-image tax-return 1:1 w=440
+image note-given-to-daughter 1:1 w=480
 [right]
-list plain
-- @w1 __@w1b Nora__: reports __@w1c $40,000__, keeping each item's character
-- @w2 __@w2b Tessa__: reports __@w2c $0__ on the $20,000 received
-- @w3 __@w3b Pine Family Trust__: pays __@w3c $0__ income tax
+big @p1 Tessa gets $20,000
+text @p2 Nora's income __@p3=yellow* doesn't go down__
+text @p4 It's as if Nora __@p5 gave it to her__
+--- @wh
+strip done 1 @w4 $46,000
+# So who is __@wh1 taxed on what__?
+table | Gets | Taxed on
+- @w1 Nora | @w1a $0 | @w1b ((@w1c* $46,000))
+- @w2 Tessa | @w2a 20,000 | @w2b ((@w2c=black 0))
+- @w3 The trust | | @w3b ((@w3c=black 0))
+text @w4 A grantor trust __@w4b=yellow can't deduct__ what it pays out
 ```
 
-Run the numbers when Nora keeps control over who gets income and corpus. Every 2026 item lands on [ti1] Nora's Form 1040. [a1] [v1] $18,000 of taxable interest goes [r1] [r1b] as interest. [a2] [v2] $12,000 of qualified dividends stay [r2] [r2b] qualified. [a3] [v3] $4,000 of tax-exempt interest stays [r3] [r3b] excluded. [a4] Even the [v4] $10,000 long-term capital gain in corpus [r4] [r4b] is taxed to Nora, because her control reaches corpus. [gt] [gtb] Nora's gross income is [v5] $40,000. [flow] Now the trap. Suppose the bank sends [f2] $20,000 of cash to Tessa. Does that lower [f1] Nora's income? It [ti2] changes nothing. [f3] The full $40,000 tax bill still hits Nora. [f4] A grantor trust has [f4b] no distribution deduction; the payout counts as Nora's own transfer. [who] On [ti3] tax day, [w1] [w1b] Nora reports [w1c] $40,000, [w2] [w2b] Tessa reports [w2c] zero, [w3] and [w3b] the trust pays [w3c] zero tax.
+So how much does Nora pay tax on? In 2026, whatever the trust earns goes [ti1] on her own return. [e1] There's [e1b] $24,000 of interest. [e2] There's [e2b] $12,000 of dividends. [e3] And the bank sells a stock at a long-term gain of [e3b] $10,000. With most trusts, that gain would be the trust's problem. But here, it's Nora's, too. [e4] So she's taxed on [e4b] $46,000. [e5] And nothing changes its type on the way. The interest is still interest, and the gain is [e6] still a long-term gain. [pa] Now, in the same year, [pa1] the bank sends Tessa a check. [p1] It's for $20,000. [p2] So does Nora's income go down by $20,000? [p3] No, it doesn't. [p4] It's treated as if the money was Nora's, [p5] and she gave it to her daughter. [wh] So look at [wh1] who's taxed on what. [w1] Nora [w1a] didn't get a dollar, [w1b] and [w1c] she's taxed on all $46,000. [w2] Tessa [w2a] got $20,000, [w2b] and [w2c] she's taxed on none of it. [w3] [w3b] The trust itself [w3c] pays nothing. [w4] A normal trust deducts what it pays out, but a grantor trust [w4b] can't, because for income tax, it isn't really there.
 
-## Revocable living trusts at death (living)
+## The year that Nora dies (death)
 
 ```screen
 strip 2
-# A revocable living trust: __@ti1 probate vs. estate tax__
+# In 2027, __@ti1 Nora dies__
 [left 38]
-image will 1:1 w=450
+image will 1:1 w=460
 [right]
-big @rv Nora can amend or revoke it anytime
 list plain
-- @pr Avoids __@prb* probate__, the court process for a will
-- @ge Stays __@geb=yellow* inside Nora's gross estate__ at death
-- @ir At death, turns __@irb irrevocable__ and wakes up as a taxpayer
---- @spl
-# Death __@ti2 splits the calendar year__ in two
-timeline 0..12 pad=0 w=360
-- @y1 year gray 0..4.5 Pre-death
-- @y2 year green 4.5..12 Post-death
-- @y1 2.2 __@y1b Grantor period__ ;; $9,000 on Nora's final Form 1040
-- @dth 4.5 ^ __@dthb Nora dies__ ;; April 1, 2026
-- @y2 8.4 __@y2b Irrevocable trust__ ;; $36,000 on Form 1041
---- @cx
-# After death, the trust files __@ti3 Form 1041__
+- @r1 Nobody can cancel the trust now: it's __@r2* irrevocable__
+- @r3 It skips __@r4 probate__, the court process for a will
+- @r5 But it's __@r6=yellow still in her estate__, for the estate tax
+--- @sp
+# The year is __@sp1 cut in two__
+timeline 0..12 pad=40 w=420
+- @d1 year gray 0..3 3 months
+- @d2 year green 3..12 9 months
+- @d0 3 ^ __@d0b March 31, 2027__ ;; The day she dies
+- @d1+1.2 1.5 __@d1b $9,000__ ;; Her last return
+- @d2+1.2 7.5 __@d2b* $27,000__ ;; The trust's own return
+text @ds The trust earns __@ds1 $3,000 a month__
+--- @tx
+strip done 2 @t3b $26,900
+# For the first time, __@tx1* the trust pays__
 [left 38]
-image estate 1:1 w=450
+image tax-return 1:1 w=440
 [right]
-table Apr 2 to Dec 31, 2026 | Amount
-- @c1 Interest earned after death | ((@cv1 $36,000))
-- @c2 Complex trust exemption | ((@cv2 (100)))
-- (total) @c3 __@c3b=arrow Trust taxable income__ | ((@cv3 $35,900))
-text @c4 Required to pay all income? Exemption is __@c4b $300__
---- @s645
-strip done 2 @e3 Estate rules
-# The __@ti4 Section 645__ election borrows estate rules
-[left 38]
-image calendar 1:1 w=440
-[right]
-big @e0 Filed on __@e0b Form 8855__ by executor and trustee
-list plain
-- @e1 Allows a __@e1b* fiscal year__, not just December 31
-- @e2 Raises the exemption to __@e2b* $600__ instead of $100 or $300
-- @e3 Runs up to __@e3b 2 years__ if no estate tax return is due
-small @e4 Income tax only; does not change estate inclusion or step-up
+table From April to December | Amount
+- @t1 Interest and dividends | ((@t1b $27,000))
+- @t2 Its exemption | ((@t2b (100)))
+- @t3 (total) Taxed to the trust | ((@t3b* $26,900))
+text @t4 That's if the bank __@t5 keeps it all in__
+--- @el
+# __@el1* The Section 645 election__ helps for a while
+table | On its own | With the election
+- @m0 The trust is | @m0a A trust | @m0b __@m0c Part of her estate__
+- @m1 Tax year | @m1a Calendar year | @m1b __@m1c Can end in another month__
+- @m2 Exemption | @m2a $100 or $300 | @m2b ((@m2c* $600))
+- @m3 For how long? | | @m3b About __@m3c two years__, with no estate tax return
+text @m4 The executor and the trustee both sign __@m5 Form 8855__
 ```
 
-The most common grantor trust is a [rv] revocable living trust. [pr] It avoids [prb] probate, the court process for a will. [ge] But separate [ti1] probate from estate tax: because Nora can revoke it, every asset stays [geb] inside her gross estate. [ir] At death, it turns [irb] irrevocable and wakes up as its own taxpayer. [spl] Death [ti2] splits the calendar year in two. Say Nora [dth] [dthb] dies April 1, 2026. [y1] $9,000 of interest earned before April 1 stays in the [y1b] grantor period on her final Form 1040. [y2] $36,000 earned afterward belongs to the [y2b] irrevocable trust. [cx] If the trustee may accumulate income and pays nothing out, on [ti3] Form 1041 [c1] the trust reports [cv1] $36,000, [c2] deducts the [cv2] $100 complex exemption, [c3] [c3b] leaving [cv3] $35,900 taxable. [c4] A trust required to pay all income currently gets [c4b] $300. [s645] One planning move right after death: the [ti4] Section 645 election. [e0] On [e0b] Form 8855, executor and trustee treat the former revocable trust as part of the estate, [e1] unlocking a [e1b] fiscal year [e2] and a [e2b] $600 exemption [e3] for up to [e3b] two years when no estate tax return is required. [e4] It affects income tax only.
+Then, [ti1] in 2027, Nora dies. [r1] She was the only one who could cancel the trust, so now nobody can. It's [r2] irrevocable. [r3] One good thing about a trust like this is that the property skips [r4] probate. That's the court process for a will. [r5] But it doesn't skip the estate tax. Nora could've taken everything back, so it's [r6] still counted in her estate. [sp] For income tax, [sp1] the year is cut in two. [ds] Say that the trust earns [ds1] $3,000 a month, in interest and dividends, [d0] and that she dies [d0b] on March 31. [d1] The first three months are still hers. [d1b] That $9,000 goes on her last tax return. [d2] After that, the string is gone, so the trust is a taxpayer of its own. [d2b] The other nine months are $27,000. [tx] So [tx1] for the first time, the trust pays tax. [t1] It earned [t1b] $27,000. [t2] A trust that can keep its income gets [t2b] a $100 exemption, [t3] so it's taxed on [t3b] $26,900. [t4] That's if the bank [t5] keeps all of it in. [el] There's one choice to make early on, and it's called [el1] the Section 645 election. The law is a little kinder to an estate than to a trust. [m0] [m0a] So for a while, [m0b] the trust can be treated as [m0c] part of Nora's estate. [m1] On its own, [m1a] a trust has to use the calendar year. [m1b] An estate can pick a year that [m1c] ends in another month. [m2] The exemption [m2a] goes from $100 [m2b] up to [m2c] $600. [m3] And if there's no estate tax return to file, [m3b] it lasts [m3c] about two years. [m4] The executor and the bank both sign it, on [m5] Form 8855.
 
-## Basis step-up after death (stepup)
+## What happens to her stock (stepup)
+
+```screen
+# One of her stocks __@ti1 went up a lot__
+columns h=330 max=165000 $
+- @u1 gray What Nora paid | 60000
+- @u2 green The day she dies | 150000
+- @u3 dark Ten months later | 165000
+--- @co
+# At death, the basis __@co1* starts over__
+stack max=165 The trust sells for $165,000
+- @v1 green 150 $150,000 ;; The new basis
+- @v2 dark 15 __@v2b* $15,000__ ;; Gain
+text @v3 The __@v4 $90,000__ that it went up in Nora's life is __@v5 never taxed__
+--- @gi
+# What if she had __@gi1=yellow given it away for good__?
+stack max=165 The same sale, from a trust with no strings
+- @x1 gray 60 $60,000 ;; Her old basis
+- @x2 dark 105 __@x2b=yellow* $105,000__ ;; Gain
+text @x3 She let go of the stock, so it was __@x4=yellow not in her estate__
+--- @lo
+# Ten months, and it's __@lo1* still a long-term gain__
+[left 38]
+image heirs-get-a-fresh-price 1:1 w=480
+[right]
+list plain
+- @o1 Normally, you need __@o2 more than a year__
+- @o3 But not for property from __@o4* somebody who died__
+```
+
+Being in Nora's estate sounds like bad news. But look what it does for one of her stocks. [ti1] It went up a lot. [u1] She bought it for $60,000. [u2] On the day that she dies, it's worth $150,000. [u3] And ten months later, the trust sells it for $165,000. [co] So what's the gain? When somebody dies, the basis of what's in their estate [co1] starts over, at what it's worth that day. [v1] So the trust's basis is $150,000, [v2] and its gain is only [v2b] $15,000. [v3] The [v4] $90,000 that it went up while Nora was alive [v5] is never taxed to anybody. [gi] What if Nora [gi1] had given the stock away for good, years ago, in a trust with no strings at all? [x1] Then her old basis of $60,000 goes along with it, [x2] and the gain is [x2b] $105,000. [x3] She let go of it, so it [x4] wasn't in her estate, and the basis didn't start over. [lo] And did you notice the ten months? It's [lo1] still a long-term gain. [o1] Normally, you have to own something for [o2] more than a year. [o3] But with property that you get from [o4] somebody who died, it's long-term right away.
+
+## The trust's last year (last)
 
 ```screen
 strip 3
-# Gross estate inclusion brings a __@ti1 basis step-up__
+# In 2031, __@ti1* the trust ends__
 [left 38]
-image partnership-basis-stepup 1:1 w=440
+image case-closed 1:1 w=470
 [right]
-big @su Stock Nora placed in her revocable trust in 2019
+big @h1 Leo turns 30
 list plain
-- @b1 Nora's original cost: __@b1b $60,000__
-- @b2 Fair market value at death (Apr 1): __@b2b* $150,000__
-- @b3 Trustee sells in Nov 2026 for __@b3b $165,000__
---- @cmp
-strip done 3 @g2 $15,000 gain
-# Revocable trust at death vs. __@ti2 irrevocable gift__
-stack max=165000 Revocable trust: basis steps up to $150,000
-- @g1 gray 60000 $60,000 ;; Original cost
-- @g2 green 90000 $90,000 ;; __@g2b* Step-up, never taxed__
-- @g3 dark 15000 $15,000 ;; __@g3b Gain taxed__
-stack max=165000 Irrevocable lifetime gift: carryover basis of $60,000
-- @k1 gray 60000 $60,000 ;; Carryover basis
-- @k2 dark 105000 $105,000 ;; __@k2b=yellow Whole gain taxed__
---- @lt
-# Even sold 7 months later, the gain is __@ti3 long-term__
-[left 38]
-image deed 1:1 w=440
-[right]
-big @h1 Property acquired from a decedent
-list plain
-- @h2 Treated as held __@h2b* more than one year__ automatically
-- @h3 The trustee's __@h3b $15,000__ gain gets long-term capital gain rates
-- @h4 Happens with or without a __@h4b Section 645__ election
+- @h2 Everything goes out: __@h3 $500,000__
+- @h4 That year, it earns __@h5 $20,000__ of interest
+- @h6 And it has __@h7* a $60,000 long-term gain__
+--- @no
+# In a normal year, __@no1 the gain stays in__
+stack max=80 What the trust made: $80,000
+- @i1 green 20 $20,000 ;; In DNI
+- @i2 gray 60 $60,000 ;; The trust pays the tax
+text @i1 DNI, __@i1b distributable net income__, is the most __@i4* the kids can be taxed on__
+--- @ly
+# In the last year, __@ly1* it all goes out__
+stack max=80 What the trust made: $80,000
+- @j1 green 80 __@j1b* $80,000__ ;; In DNI
+text @j2 So the trust __@j3 pays nothing__
+--- @ea
+strip done 3 @k5 $40,000 each
+# What does __@ea1 each of them__ get?
+table Each child's half | Amount | Taxed?
+- @k1 Interest | @k1a $10,000 | @k1a __@k1b Yes__
+- @k2 Long-term gain | @k2a 30,000 | @k2a __@k2b Yes__
+- @k3 The rest of the property | @k3a 210,000 | @k3a __@k3b* No__
+- @k4 (total) Total | @k4a $250,000 | @k5 ((@k5b* $40,000))
 ```
 
-Staying in Nora's gross estate brings a big upside: a [ti1] basis step-up. [su] Say Nora put stock in her revocable trust back in 2019. [b1] It cost her [b1b] $60,000, [b2] is worth [b2b] $150,000 when she dies on April 1, [b3] and sells in November for [b3b] $165,000. [cmp] Compare that with an [ti2] irrevocable lifetime gift. In the revocable trust, basis jumps from [g1] $60,000 to $150,000, so [g2] $90,000 of lifetime gain is [g2b] never taxed, [g3] leaving only [g3b] $15,000 of gain. With an irrevocable gift outside her estate, [k1] the $60,000 basis carries over, [k2] taxing [k2b] $105,000. [lt] Even sold seven months after death, that gain is [ti3] long-term: [h1] inherited property [h2] is automatically held [h2b] over one year, [h3] giving the [h3b] $15,000 long-term rates [h4] with or without a [h4b] Section 645 election.
+Now jump ahead to 2031. [h1] Leo turns 30, and Nora's trust says that that's when [ti1] it ends. [h2] So everything goes out to Tessa and Leo, half each. All together, it's [h3] $500,000. [h4] In that last year, the trust earns [h5] $20,000 of interest. [h6] And it sells some investments, [h7] at a long-term gain of $60,000. [no] In a normal year, [no1] that gain would stay in the trust. [i1] Only the interest would be in [i1b] distributable net income, or DNI. That's the most that [i4] the kids can be taxed on. [i2] The gain would stay where it is, and the trust would pay the tax on it. [ly] But in the last year, nothing stays in. [ly1] The gain goes out to the kids, along with everything else. [j1] So now the DNI is [j1b] $80,000, [j2] and the trust [j3] pays nothing at all. [ea] So what does [ea1] each of them get? [k1] Tessa's half of the interest is [k1a] $10,000. [k1b] She's taxed on that. [k2] Her half of the gain is [k2a] $30,000. [k2b] She's taxed on that, too, and it's still long-term. [k3] The rest of it [k3a] is $210,000, [k3b] and that isn't income. It's just the property that her mother left. [k4] [k4a] So she gets $250,000, [k5] and she's taxed on [k5b] $40,000. And it's the same for Leo.
 
-## Capital gains in the final year (finalgain)
+## What's left over (losses)
 
 ```screen
-strip 4
-# In the final year, __@ti1 everything leaves the trust__
+# What if the last year __@ti1 goes badly__?
+big @a1 It never used __@a1b $24,000__ of old capital losses
+table That last year | Amount
+- @a2 Income | @a2a $10,000
+- @a3 The bank's fees | ((@a3b (22,000)))
+- @a4 (total) Excess deductions | ((@a4b* ($12,000)))
+--- @go
+# It all goes to __@go1* Tessa and Leo__
+table | All of it | Each
+- @b1 Old capital loss | @b1a $24,000 | @b1b ((@b1c $12,000))
+- @b2 Excess deductions | @b2a 12,000 | @b2b ((@b2c 6,000))
+text @b3 The trust's $100 exemption __@b4=yellow* doesn't count__. It just disappears
+--- @ol
+# The old loss __@ol1* can wait__
+columns h=300 max=3000 $
+- @c1 green 2031 | 3000
+- @c2 green 2032 | 3000
+- @c3 green 2033 | 3000
+- @c4 green 2034 | 3000
+text @c5 If Tessa has no gains, it takes $3,000 a year __@c6 off her other income__
+--- @ed
+# The excess deductions __@ed1=yellow* can't wait__
 [left 38]
-image handover 1:1 w=460
+image hourglass 1:1 w=460
 [right]
-big @fn December 2030: Pine Family Trust terminates
+big @q1 Tessa's $6,000
 list plain
-- @f1 Distributes all __@f1b $500,000__ equally to Tessa and Leo
-- @f2 2030 income: __@f2b $20,000__ taxable interest
-- @f3 Plus a __@f3b* $60,000__ long-term capital gain on winding down
---- @dni
-# Final-year gains __@ti2 enter DNI__
-stack max=80000 Normal year: capital gains stay in corpus
-- @n1 gray 20000 $20,000 ;; __@n1b In DNI__
-- @n2 (hatch) 60000 $60,000 ;; __@n2b=yellow Taxed to the trust__
-stack max=80000 Final year: gains are actually distributed
-- @d1 green 20000 $20,000 ;; Taxable interest
-- @d2 green 60000 $60,000 ;; __@d2b* Capital gain in DNI__
-text @d3 Distributable net income (DNI) jumps to __@d3b $80,000__
---- @dist
-# Where all __@ti3 $500,000__ lands on Schedule K-1
-table Final-year split (DNI = $80,000) | Tessa | Leo | Trust
-- @t1 Taxable interest | ((@tv1 $10,000)) | $10,000 | $0
-- @t2 Long-term capital gain | ((@tv2 30,000)) | 30,000 | 0
-- @t3 Tax-free corpus | ((@tv3=black 210,000)) | 210,000 | 0
-- (total) @t4 __@t4b=arrow Total received / taxed__ | $250,000 | $250,000 | ((@tv4 $0))
---- @three
-# Three ways capital gains __@ti4 enter DNI__
-[left 38]
-image safe 1:1 w=440
-[right]
-list numbers
-- @w1 Instrument allocates capital gains to __@w1b income__
-- @w2 Trustee uses discretion to __@w2b actually distribute__ them
-- @w3 The trust __@w3b* terminates__ and distributes all assets
+- @q2 She can only use it __@q3=yellow in 2031__
+- @q4 It's the bank's fees, so she __@q5* doesn't have to itemize__
 ```
 
-Jump ahead four years to December 2030. [fn] The Pine Family Trust finishes its purpose and terminates, so [ti1] everything leaves the trust at once. [f1] First Polar Bank distributes all [f1b] $500,000 of remaining property equally to the two remaindermen, Tessa and Leo. [f2] In its final year, the trust earned [f2b] $20,000 of taxable interest [f3] and realized a [f3b] $60,000 long-term capital gain selling investments to close out. [dni] Normally, capital gains allocated to corpus stay out of distributable net income, [n1] leaving [n1b] DNI at just $20,000 [n2] while the $60,000 gain is [n2b] taxed to the trust at compressed rates. Not in the final year. Because everything is distributed, final-year gains [ti2] enter DNI. [d1] Take the $20,000 of interest, [d2] add the [d2b] $60,000 capital gain, [d3] and DNI jumps to [d3b] $80,000. [dist] Now trace where all [ti3] $500,000 lands on Schedule K-1. Splitting DNI 50-50, Tessa and Leo each report [t1] [tv1] $10,000 of taxable interest [t2] and [tv2] $30,000 of long-term capital gain, keeping its lower rate. [t3] The remaining [tv3] $210,000 each is tax-free corpus. [t4] [t4b] And the trust deducts all $80,000, leaving [tv4] zero taxable income. [three] Keep all three triggers for gains to [ti4] enter DNI together: [w1] the instrument allocates gains to [w1b] income, [w2] the trustee uses discretion to [w2b] distribute them, [w3] or the trust [w3b] terminates.
+That was a good last year. But [ti1] what if it goes badly? [a1] Say that the trust has an old capital loss that it never got to use. It's [a1b] $24,000. [a2] And this time, it only has [a2a] $10,000 of income, [a3] and the bank's fees for closing everything are [a3b] $22,000. [a4] That's [a4b] $12,000 of deductions that it can't use. They're called excess deductions. [go] The trust is gone, so it all goes to the ones who got the property, [go1] Tessa and Leo. [b1] [b1a] Each of them takes half of the old loss. [b1b] That's [b1c] $12,000. [b2] [b2a] And each takes half of the excess deductions. [b2b] That's [b2c] $6,000. [b3] One thing doesn't go along. The trust's own exemption [b4] just disappears. [ol] Now, those two don't last the same time. The old loss [ol1] can wait. First, Tessa uses it against any gains of her own. Say that she doesn't have any. [c5] Then it takes up to $3,000 a year [c6] off her other income. [c1] That's 2031, [c2] 2032, [c3] 2033, [c4] and 2034, and then it's used up. [ed] But the excess deductions [ed1] can't wait. [q1] She gets $6,000, [q2] and she can only use it [q3] in 2031. If she can't use all of it that year, the rest is lost. [q4] At least they're a trustee's fees, so she can deduct them, [q5] even if she doesn't itemize. And an estate works the same way, in its last year.
 
-## Passing out losses and excess fees (carryovers)
-
-```screen
-# What if the last year ends with __@ti1 losses and fees__?
-[left 38]
-image locked-files 1:1 w=440
-[right]
-big @lo Tax benefits do not die with the trust
-list plain
-- @l1 Unused __@l1b* capital loss__ and __@l1c* NOL__ carryovers pass out
-- @l2 Final-year __@l2b* excess deductions__ pass out too
-- @l3 They go to the __@l3b remaindermen__ receiving corpus
---- @nums
-# Pine Family Trust's __@ti2 alternate final year__
-table Final-year tax items | Amount | Passes out?
-- @m1 Unused long-term capital loss carryover | ((@mv1 $24,000)) | @mr1 __@mr1b* Yes__
-- @m2 Final-year gross income | $10,000 |
-- @m3 Deductible trustee closing fees | ((@mv3 22,000)) |
-- (total) @m4 __@m4b=arrow Excess deductions__ | ((@mv4 $12,000)) | @mr4 __@mr4b* Yes__
-- @m5 Trust exemption | ((@mv5=black $100)) | @mr5 __@mr5b=yellow* No__
---- @two
-# Carryovers and excess fees have __@ti3 different clocks__
-buckets h=180
-- @k1 ![hourglass] __@k1b Capital loss and NOL carryovers__
-  - @k2 Keep their __@k2b character__
-  - @k3 Use this year and __@k3b* carry forward__
-- @k4 ![weigh-dates] __@k4b Excess deductions__
-  - @k5 Trustee fees are deducted __@k5b for AGI__
-  - @k6 Use __@k6b=yellow* this year only__, no carryforward
---- @split
-strip done 4 @sp3 $18,000 each
-# Divided by __@ti4 corpus share__ (50% each)
-[left 38]
-image stake 1:1 w=440
-[right]
-table Tessa's 50% share | Amount
-- @sp1 Long-term capital loss (carries forward) | ((@sv1 $12,000))
-- @sp2 Excess trustee fees (__@sv2b=yellow 2030 only__) | ((@sv2 6,000))
-- (total) @sp3 __@sp3b=arrow Total to Tessa__ | ((@sv3 $18,000))
-small @sp4 Leo receives $18,000 too; neither gets $50 of the exemption
---- @ex
-# Two items that __@ti5=yellow never__ create excess deductions
-[left 38]
-image receipts 1:1 w=440
-[right]
-list plain
-- @x1 The trust's __@x1b=yellow* $100 or $300 exemption__ never passes out
-- @x2 The trust's __@x2b=yellow* charitable deduction__ never counts toward excess
-- @x3 A terminating __@x3b estate__ follows the exact same rules
-```
-
-Now flip the ending: what if the last year ends with [ti1] losses and heavy closing fees instead of a gain? [lo] Tax benefits the trust can no longer use do not die with it. [l1] Any unused [l1b] capital loss carryover or [l1c] NOL carryover passes out, [l2] along with final-year [l2b] excess deductions when closing deductions exceed gross income, [l3] going straight to the [l3b] remaindermen who receive the corpus. [nums] Check this [ti2] alternate final year. [m1] The trust still carries a [mv1] $24,000 long-term capital loss carryover from prior years. [mr1] [mr1b] That passes out. [m2] Its final-year gross income is $10,000, [m3] while deductible trustee and closing fees reach [mv3] $22,000. [m4] [m4b] That leaves [mv4] $12,000 of excess deductions. [mr4] [mr4b] That passes out too. [m5] What about the trust's [mv5] $100 exemption? [mr5] [mr5b] Leave it out. [two] Watch their [ti3] different clocks. [k1] [k1b] Capital loss and NOL carryovers [k2] keep their [k2b] character, [k3] so beneficiaries offset capital gains plus up to $3,000 of ordinary income now and [k3b] carry the rest forward. [k4] [k4b] Excess deductions are stricter: [k5] fees incurred only because property sat in trust are deducted [k5b] for AGI, [k6] but excess deductions work [k6b] in the termination year only, with no carryforward. [split] Everything splits by [ti4] corpus share. Tessa's half is [sp1] [sv1] $12,000 of long-term capital loss carryover [sp2] plus [sv2] $6,000 of excess fees for [sv2b] 2030 only. [sp3] [sp3b] That's [sv3] $18,000 to Tessa, [sp4] and $18,000 to Leo, never $18,050. [ex] Remember the two items that [ti5] never count toward excess deductions: [x1] the trust's [x1b] exemption [x2] and its [x2b] charitable deduction. [x3] And a terminating [x3b] estate follows these exact same rules.
-
-## The whole lifecycle on one screen (recap)
+## The whole life of a trust (recap)
 
 ```screen
-# Grantor trusts, living trusts, and the last year
+# Who pays, from start to finish
 recap
-- @r1 :key-round: Grantor strings | @r1b Revoke, control, swap, >5% reversion, spouse: __@z1* Form 1040__
-- @r2 :ban: No distribution deduction | @r2b Payouts do __@z2=yellow* not cut__ the grantor's tax
-- @r3 :scroll-text: Revocable at death | @r3b Irrevocable, in estate, __@z3* basis step-up__
-- @r4 :calendar: Section 645 election | @r4b Form 8855: __@z4* fiscal year__ and $600 exemption
-- @r5 :trending-up: Final-year gains | @r5b Distributed out, so they __@z5* enter DNI__ on K-1
-- @r6 :arrow-right-left: Carryovers and excess | @r6b Split by corpus; __@z6* carryovers carry forward__, excess 1 year
+- @r1 :key-round: Any string | @r1b __@r1c* The grantor__ pays on everything
+- @r2 :banknote: A check to her daughter | @r2b It __@r2c=yellow* changes nothing__
+- @r3 :calendar: After she dies | @r3b __@r3c* The trust__ is a taxpayer
+- @r4 :trending-up: Her stock | @r4b The basis __@r4c* starts over__
+- @r5 :log-out: The last year | @r5b The gains __@r5c* go out__, too
+- @r6 :hourglass: What's left over | @r6b Losses can wait, __@r6c=yellow* deductions can't__
 ```
 
-Here is the lifecycle on one screen. [r1] Keep any of the five strings, [r1b] and every item lands on [z1] Form 1040. [r2] A grantor trust gets no distribution deduction, [r2b] so payouts [z2] don't cut the grantor's tax. [r3] A revocable living trust avoids probate, [r3b] turns irrevocable at death, stays in the gross estate, and gets a [z3] fair market value basis step-up. [r4] Section 645 [r4b] borrows the estate's [z4] fiscal year and $600 exemption. [r5] In the final year, capital gains [r5b] [z5] enter DNI on Schedule K-1. [r6] And unused carryovers plus excess fees [r6b] split by corpus share, with [z6] carryovers carrying forward, excess deductions final year only, and no exemption passing out.
+So that's one trust, from start to finish. [r1] If the grantor keeps any string, [r1b] [r1c] she pays the tax on everything. [r2] And if the trust sends a check to her daughter, [r2b] [r2c] that doesn't change a thing. [r3] When she dies, [r3b] [r3c] the trust becomes a taxpayer. [r4] The property was still in her estate, [r4b] so its basis [r4c] starts over. [r5] In the last year, [r5b] the gains [r5c] go out with everything else. [r6] And of what's left over, [r6b] a capital loss can wait, [r6c] and the excess deductions can't.
 
 ## Where to go next (outro)
 
-[links] That's grantor trusts, revocable trusts, and a trust's final year. [next] Next up, we move into entity tax planning, comparing a C corporation with a pass-through over one year's profit.
+[links] So when you see a trust, ask who's holding the string, and then ask what year it is. [next] In the next video, we'll leave trusts behind, and help somebody start a business. Should it be a C corporation, or one where the profit goes straight to the owner?
