@@ -1,200 +1,263 @@
 ---
 number: 1.5
-title: Simulation: // year-end transactions // and a loan covenant
-subtitle: Both deals help, and only one is enough
+title: Saving a loan covenant: // four moves before year-end
+subtitle: Each move changes two ratios, and only one saves both
 bear: laptop
 voice: Boyd
-strip: Four ratios | Two deals | Three questions
-links: This simulation, more like it, and the chapter
+spoken: shine
+links: Financial Statement Analysis: the chapter, its practice questions, and a simulation
 ---
 
-## Nineteen days (hook)
+## Two weeks left (hook)
 
 ```screen
-# Winterbourne is about to break a promise
-svg h=280
-<path class="gr" d="M60 150H1620" />
-<path data-at="lim" data-fx="sweep" d="M660 150H1620" stroke="var(--green)" stroke-width="6" />
-<g data-at="lim" data-fx="fade"><path d="M660 120V180" stroke="var(--text)" stroke-width="5" /><text x="660" y="222" text-anchor="middle" font-weight="500">1.50</text><text x="660" y="266" text-anchor="middle" class="ax">The bank's minimum</text></g>
-<g data-at="last" data-fx="fade"><circle cx="1200" cy="150" r="16" fill="var(--quiet)" /><text x="1200" y="60" text-anchor="middle" font-weight="500">1.80</text><text x="1200" y="104" text-anchor="middle" class="ax">Last year</text></g>
-<g data-at="now" data-fx="fade"><circle cx="498" cy="150" r="16" fill="var(--quiet)" /><text x="498" y="60" text-anchor="middle" font-weight="500">1.41</text><text x="498" y="104" text-anchor="middle" class="ax">This year</text></g>
-note @days 19 days left ;; The bank tests the ratio on December 31
-```
-
-Winterbourne makes kitchen cabinets, and it borrows from a bank. In the loan agreement, it promised the bank [lim] that its current ratio would be at least 1.50 at the end of every year. [last] Last year, it was 1.80, so nobody worried. [now] This year, it's heading for 1.41. [days] It's December 12, so there are 19 days left. There are two deals that Winterbourne could close before then, and the chief financial officer wants to know which one saves it. Both of them make the ratio better. [title] In this simulation, you'll work out four ratios, run both deals through the balance sheet, and find the reasons that a board would ask for.
-
-## What is on the screen (view)
-
-```screen
-# Three exhibits, and three parts
-[left 68]
-shot exam-view.png
-- @exh (until@mail) box 38,400,1912,208 ;; 1
-- @mail (until@cells) box 2010,230,936,1400
-- @cells box 1232,1158,604,348
+# A loan covenant is __@ti1 a promise to a lender__
+[left 36]
+image covenant-tripwire 1:1 w=440
 [right]
-list numbers
-- @exh Three exhibits ;; Two statements and an email
-- @mail The email ;; The bank's rules, and both deals
-- @cells Answer cells ;; Four ratios in part 1
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
-```
-
-Here it is, in our practice exam view. The link is below the video. [exh] There are three exhibits: two years of balance sheets, two years of income statements, and an email from the CFO. [mail] The email has the bank's rules, some news about the year, and the two deals. [cells] Part 1 asks for four ratios. Part 2 asks for two of them again, after each deal. And part 3 asks which deal works, and why two of the ratios moved.
-
-## Read the email first (plan)
-
-```screen
-# The email tells you how to do the math
-[left 68]
-table The email says | So you
-- @w1 Ratios with both statements use averages | Average two balance sheets
-- @w2 Total liabilities to equity | Count everything owed
-- @w3 Evaluate each deal on its own | Start over for each one
-- @w4 Ignore income taxes | Take a loss straight to equity
+list plain
+- @h1 Keep __@h1b this ratio__ above a line
+- @h2 Break it, and the bank can // ask for __@h2b=yellow* all of its money now__
+--- @co
+# Grizzly Kayaks Inc. is about to __@ti2=yellow break one__
+[left 36]
+image kayak-shop 1:1 w=440
 [right]
-image npv-cash-ladder 1:1 w=360
+text @r0 It promised __@r0b a current ratio__ of at least 1.50
+table At December 31 | Ratio
+- @r1 Last year | __@r1b 1.80__
+- @r2 This year, as things are going | __@r2b=yellow* 1.40__
+- @r3 (total) The bank's minimum | __@r3b* 1.50__
+small @r4 December has __@r4b two weeks left__
 ```
 
-Before you touch the calculator, read the email. It isn't only background. It tells you how to do the math. [w1] When a ratio uses both statements, use the average of the opening and closing balances. [w2] The bank's second ratio uses total liabilities, not only the loans. [w3] Take each deal as if it's the only one, so don't stack the second on top of the first. [w4] And ignore taxes. In a simulation like this one, most wrong answers aren't bad arithmetic. They come from skipping one of these lines.
+A loan covenant is [ti1] a promise that you make to a lender. [h1] Often, it's about a ratio, and you promise to keep [h1b] that ratio above some line. [h2] If you break the promise, the bank can ask for [h2b] all of its money right now. [co] Grizzly Kayaks builds kayaks, and it's about to [ti2] break one. [r0] It promised its bank that [r0b] its current ratio would be at least 1.50 at the end of every year. [r1] Last year, the ratio was [r1b] 1.80. [r2] This year, it's heading for [r2b] 1.40, [r3] and that's below [r3b] the line. [r4] It's the middle of December, so there are [r4b] two weeks left. [title] In this video, we'll look at [promise] the two promises, and find out [why] why the ratio fell. Then we'll try four moves. Grizzly Kayaks could [pay] pay its suppliers early, [loan] take a new loan, [sell] sell what its customers owe, or [refi] refinance the debt that it has. And then we'll [judge] compare all four.
 
-## Your turn first (try)
+## The two promises (promise)
 
 ```screen
-# Try it before we work it
-[left 58]
-list numbers
-- @go Open the simulation linked below the video
-- @time Give yourself about 18 minutes
-- @no Finish all three parts before you open **Show Correct Answer**
+# This is what it expects __@ti1 on December 31__
+table tight | Amount
+- @a1 Cash | __@a1b $200,000__
+- @a2 Receivables | __@a2b 500,000__
+- @a3 Inventory | __@a3b 700,000__
+- (total) @a4 Current assets | ((@a4b $1,400,000))
+- @a5 Accounts payable | __@a5b $500,000__
+- @a6 Line of credit, due within a year | __@a6b 500,000__
+- (total) @a7 Current liabilities | ((@a7b $1,000,000))
+--- @two
+# It made the bank __@ti2 two promises__
+table The promise | The math | Ratio
+- @c1 Current ratio: __@c1b at least 1.50__ | @c2 $1,400,000 ÷ $1,000,000 | __@c2b=yellow* 1.40__
+- @c3 Debt to equity: __@c3b at most 1.80__ | @c4 $1,900,000 ÷ $1,100,000 | __@c4b* 1.73__
+small @c5 Debt is all of its liabilities: __@c5b $1,000,000 current__, and a __@c5c $900,000 bank loan__ due later
+--- @brk
+# If it breaks one, __@ti3=yellow the bank loan moves__
+columns h=360 $
+- @k1 gray Current // assets | 1400000
+- @k2 gray Current liabilities, // promise kept | 1000000
+- @k3 dark Current liabilities, // promise broken | ((@k3b=black 1900000))
+text @k4 The ratio would fall from 1.40 to __@k4b=yellow 0.74__
+```
+
+Here's what Grizzly Kayaks expects to have [ti1] on December 31. [a1] It'll have [a1b] $200,000 of cash, [a2] [a2b] $500,000 of receivables, [a3] and [a3b] $700,000 of inventory. [a4] So its current assets are [a4b] $1,400,000. [a5] It owes its suppliers [a5b] $500,000, [a6] and it owes [a6b] $500,000 on a line of credit, which is a loan that it has to pay back within a year. [a7] So its current liabilities are [a7b] $1,000,000. [two] Now, it made the bank [ti2] two promises. [c1] The first is a current ratio of [c1b] at least 1.50. [c2] Divide current assets by current liabilities, and you get [c2b] 1.40, which is too low. [c3] The second is debt to equity of [c3b] at most 1.80. [c5] The debt here is everything that it owes. That's the [c5b] $1,000,000, plus [c5c] a $900,000 bank loan that's due later. [c4] Divide the $1,900,000 by equity of $1,100,000, and you get [c4b] 1.73. So that promise is safe, for now. [brk] Why does one broken promise matter so much? [k1] These are the current assets, [k2] and these are the current liabilities. But if a promise is broken, [ti3] the bank can ask for the $900,000 loan now. [k3] So that loan moves to current liabilities, too, and they go [k3b] to $1,900,000, unless the bank gives up that right for more than a year. [k4] And then the ratio is only [k4b] 0.74.
+
+## Why did the ratio fall? (why)
+
+```screen
+# First, find __@ti1 what changed__
+table | Last year | This year | Change
+- @b1 Cash | $200,000 | $200,000 | __@b1b $0__
+- @b2 Receivables | 480,000 | 500,000 | __@b2b 20,000__
+- @b3 Inventory | 400,000 | 700,000 | __@b3b=yellow* 300,000__
+- @b4 Accounts payable | 400,000 | 500,000 | __@b4b 100,000__
+- @b5 Line of credit | 200,000 | 500,000 | __@b5b=yellow* 300,000__
+--- @cau
+# A cause has to __@ti2 push the ratio down__
+table The reason | The ratio would | So
+- @d1 Customers pay more slowly | __@d1b Go up__ | __@d1c No__
+- @d2 It bought land with a long-term loan | __@d2b Stay the same__ | __@d2c No__
+- @d3 It borrowed on the line of credit to build kayaks | __@d3b* Go down__ | __@d3c* Yes__
+--- @prf
+# The kayaks explain __@ti3 most of the drop__
+[left 36]
+image inventory-buildup 1:1 w=420
 [right]
-countdown Come back when you're done
-image dashboard-inspector 1:1 w=290
+table | Assets | Liabilities | Ratio
+- @e1 Last year | $1,080,000 | $600,000 | __@e1b 1.80__
+- @e2 Kayaks | __@e2b + 300,000__ | __@e2c + 300,000__ | 
+- @e3 (total) With them | $1,380,000 | $900,000 | __@e3b* 1.53__
+list plain
+- @e4 This year, it goes __@e4b down to 1.40__
+- @e5 It built __@e5b=yellow* more than it could sell__
 ```
 
-Try it yourself first. [go] Open the simulation from the link below. [time] Give it about 18 minutes, [no] and finish all three parts before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
+Before you fix a ratio, find out [ti1] why it moved. [b1] Cash is [b1b] the same as last year. [b2] Receivables are up by only [b2b] $20,000. [b3] But inventory is up by [b3b] $300,000. [b4] Accounts payable are up by [b4b] $100,000, [b5] and the line of credit is up by [b5b] $300,000. [cau] Now somebody offers you three reasons. A good reason has to [ti2] push the ratio the right way, and here that's down. [d1] Maybe customers are paying more slowly. Then receivables go up, and [d1b] the ratio goes up with them. [d1c] So that's not it. [d2] Maybe it bought land, with a loan that isn't due for years. Then nothing current moves, and [d2b] the ratio stays the same. [d2c] That's not it, either. [d3] Or maybe it borrowed on the line of credit to build more kayaks. Then inventory and the debt both go up, and [d3b] the ratio falls. [d3c] That fits. [prf] And you can check how much of the drop it explains. [e1] Last year, the ratio was [e1b] 1.80. [e2] Now add the kayaks. That's $300,000 [e2b] of inventory, [e2c] and $300,000 of debt. [e3] The ratio drops [e3b] to 1.53. [e4] This year, it's going [e4b] down to 1.40, so the kayaks are [ti3] most of the drop. [e5] Grizzly Kayaks built [e5b] more kayaks than it could sell, and it paid for them with short-term debt.
 
-## Two that need an average (activity)
+## Move 1: pay suppliers early (pay)
 
 ```screen
-strip 1
-# Two of the ratios need an average
-[left 70]
-table tight | Receivables | Inventory
-- @o1 Start of the year | $4,600,000 | @o1b $5,000,000
-- @o2 End of the year | 7,300,000 | @o2b 7,600,000
-- (total) @o3 Average | $5,950,000 | @o3b $6,300,000
-eq @d1 $5,950,000 ÷ $47,500,000 | @d1+0.5 × 365 | @d2 **= 45.7 days**
-eq @t1 $33,725,000 ÷ $6,300,000 | @t2 **= 5.35 times**
+# Paying a bill early __@ti1 raises the ratio__
+text @p0 Move 1: use __@p0b $150,000__ of cash to pay suppliers early
+table | Before | Pay $150,000 | After
+- @p1 Current assets | $1,400,000 | @p1b -$150,000 | __@p1c $1,250,000__
+- @p2 Current liabilities | $1,000,000 | @p2b -$150,000 | __@p2c $850,000__
+- @p3 (total) Current ratio | 1.40 | | __@p3b=yellow* 1.47__
+--- @bite
+# The same $150,000 is __@ti4 a bigger share of the smaller number__
+stack max=1400 Current assets: it takes away __@o1b about 11%__
+- @o1 gray 1250 $1,250,000
+- @o1 (hatch) 150 $150,000
+stack @o2 max=1400 Current liabilities: it takes away __@o2b* 15%__
+- @o2 gray 850 $850,000
+- @o2 (hatch) 150 $150,000
+text @p4 The difference, working capital, stays at __@p4b $400,000__
+--- @rule
+# The same payment __@ti2 works both ways__
+table Pay a bill with cash | Before | After | The ratio
+- @q1 The ratio is above 1 | 1.40 | 1.47 | __@q1b* Goes up__
+- @q2 The ratio is below 1 | __@q2a 0.80__ | __@q2c 0.75__ | __@q2b=yellow* Goes down__
+small @q3 $800,000 ÷ $1,000,000 is 0.80. Pay $200,000, and __@q3b $600,000 ÷ $800,000__ is 0.75.
+--- @all
+# To reach 1.50, it needs __@ti3=yellow all of its cash__
+[left 36]
+image coin-jar 1:1 w=400
 [right]
-image eoq-order-cycle 1:1 w=360
+text @s0 It would have to pay __@s0b $200,000__
+eq @s1 $1,200,000 | @s2 ÷ $800,000 | @s3 = ((@s3b 1.50))
+list plain
+- @s4 But that is __@s4b=yellow* every dollar__ that it has
+- @s5 And it still has to pay __@s5b its workers__
 ```
 
-Part 1. Days sales outstanding is how long it takes to collect from a customer. It uses receivables, from the balance sheet, and sales, from the income statement. So you need an average. [o1] $4.6 million at the start, [o2] $7.3 million at the end, [o3] and that's $5.95 million. [d1] Divide by sales, times 365, [d2] and it's 45.7 days. Last year it was 37.4. If you got 56.1, you used the year-end balance. [o1b] Now do the same with inventory. [o2b] It went from 5 to 7.6, [o3b] so the average is $6.3 million. [t1] Inventory turnover starts with cost of goods sold, not sales, because inventory is carried at cost. [t2] So that's 5.35 times, down from 6.13. Customers pay more slowly, and the cabinets sit longer. Remember that for part 3.
+So here's the first move. [p0] Grizzly Kayaks could pay its suppliers early, with [p0b] $150,000 of its cash. [p1] Current assets go down [p1b] by $150,000, [p1c] to $1,250,000. [p2] Current liabilities go down [p2b] by the same amount, [p2c] to $850,000. [p3] And the ratio [ti1] goes up, [p3b] to 1.47. [bite] But why did it move, if both numbers lost the same $150,000? [o1] Because that's [o1b] about 11% of the current assets, [o2] and it's [o2b] 15% of the current liabilities. So it's [ti4] a bigger bite out of the smaller number. [p4] Working capital is the difference between the two, and it's still [p4b] $400,000. [rule] And this [ti2] can go either way. [q1] If the ratio is above 1, paying a bill [q1b] makes it go up. [q2] But say that it's below 1, [q3] such as $800,000 over $1,000,000. That's [q2a] 0.80. If you pay $200,000, you have [q3b] $600,000 over $800,000, [q2c] and that's 0.75. [q2b] So then it goes down. [all] Now, 1.47 is close, but it isn't 1.50. [s0] To get there, it would have to pay [s0b] $200,000. [s1] That leaves $1,200,000 of current assets, [s2] over $800,000 of current liabilities, [s3] and that's [s3b] exactly 1.50. [s4] But it's also [s4b] every dollar of [ti3] the cash that it has. [s5] Then it couldn't pay [s5b] its workers. So this move isn't enough.
 
-## The two that the bank tests (tests)
-
-```screen
-strip 1
-# One of the bank's three tests fails
-table tight | Winterbourne | The bank's limit
-- (hl@bad) @c1 Current ratio | @c1b 1.41 | @c1c At least 1.50
-- @l1 Total liabilities to equity | @l1b 1.40 | @l1c No more than 1.75
-- @n1 Tangible net worth | @n1b $14,200,000 | @n1c At least $12,000,000
-eq @c1 Current: $15,950,000 ÷ $11,350,000 | @c1b **= 1.41**
-eq @l1 Liabilities: $19,850,000 ÷ $14,200,000 | @l1b **= 1.40**
-strip done 1 @bad The current ratio is too low
-```
-
-The other two come from the year-end balance sheet alone, so there's nothing to average. [c1] The current ratio is $15.95 million, over $11.35 million. [c1b] 1.41, [c1c] and the bank wants 1.50. [l1] Total liabilities are $19.85 million, over $14.2 million of equity. [l1b] That's 1.40, [l1c] and the limit is 1.75, so that one is fine. If you got 0.98, you only counted the loans. The third test is tangible net worth. [n1] That's equity without the intangible assets, and a note under the balance sheet says that there aren't any. [n1b] So it's $14.2 million, [n1c] and that's enough. [bad] One test fails, and it's the current ratio. So that's what a deal has to fix.
-
-## The first deal (term)
+## Move 2: take a new loan (loan)
 
 ```screen
-strip 2
-# The loan does not shrink, but most of it moves
-bridge h=390 $
-- @b1 (start) Current liabilities | 11,350,000
-- @b2 The credit line leaves | -3,900,000
-- @b3 Due in Year 3 | +780,000
-- @b4 (total) green After the deal | 8,230,000
-[left 52]
-eq @k1 $15,950,000 ÷ $8,230,000 | @k2 **= 1.94**
+# New long-term debt __@ti1 fixes the first promise__
+[left 34]
+image banker 1:1 w=420
 [right]
-text @same Liabilities to equity: ==@same2 still 1.40==
+text @l0 Move 2: __@l0b borrow $200,000__, and pay it back __@l0c after two years__
+table | Before | After
+- @l1 Current assets | $1,400,000 | __@l1b $1,600,000__
+- @l2 Current liabilities | $1,000,000 | __@l2b $1,000,000__
+- @l3 (total) Current ratio | 1.40 | __@l3b* 1.60__
+--- @brd
+# And it breaks __@ti2=yellow the second one__
+stack max=2100 Before: __@m1b 1.73__
+- @m1 gray 1900 $1,900,000 ;; Debt
+stack @m2 max=2100 After: __@m2b=yellow* 1.91__, and the limit is __@m2c 1.80__
+- @m2 gray 1900 $1,900,000
+- @m3 dark 200 $200,000
+--- @sm
+# Even the smallest loan __@ti3=yellow breaks a promise__
+table Borrow $100,000 | The math | Ratio
+- @m5 Current ratio | $1,500,000 ÷ $1,000,000 | __@m5b* 1.50__
+- @m4 Debt to equity | $2,000,000 ÷ $1,100,000 | __@m4b=yellow* 1.82__
+text @m6 Fix one promise this way, and you __@m6b break the other__
 ```
 
-Part 2, transaction 1. The bank offers to turn the credit line into a five-year term loan. No cash moves. All that changes is when it's due. [b1] Start with $11.35 million of current liabilities. [b2] The credit line leaves, $3.9 million. [b3] But the part that's due within a year has to come back, and that's $780,000. This is the step that people miss. [b4] So you have $8.23 million. [k1] The current assets are the same, [k2] and the ratio is 1.94. If you got 2.14, you forgot to bring back the $780,000. [same] What about liabilities to equity? Winterbourne owes exactly as much as it did before. [same2] So it's still 1.40, and you don't have to work it out again.
+The second move is a new loan. [l0] Say that Grizzly Kayaks [l0b] borrows $200,000, and it doesn't have to pay any of it back [l0c] for two years. [l1] The cash comes in, so current assets go up [l1b] to $1,600,000. [l2] The loan is long-term, so current liabilities [l2b] stay where they are. [l3] And the current ratio is [l3b] 1.60. So [ti1] the first promise is kept. But don't stop there, because there were two. [brd] [m1] The debt was $1,900,000, and debt to equity was [m1b] 1.73. [m2] [m3] Now there's $200,000 more of debt, and not a dollar more of equity. So the ratio goes [m2b] to 1.91, and the most that the bank allows is [m2c] 1.80. [ti2] That breaks the second promise. [sm] What about a smaller loan? [m5] To get the current ratio up [m5b] to 1.50, it has to borrow at least $100,000. [m4] And even that takes debt to equity [m4b] to 1.82, [ti3] so it breaks the second promise, too. [m6] If you fix one promise with a loan like this, [m6b] you break the other.
 
-## The second deal (sell)
-
-```screen
-strip 2
-# The receivables turn into cash, and the cash is gone
-table tight | Before | The deal | After
-- @s1 Current assets | $15,950,000 | @s1b (2,000,000) | @s1c $13,950,000
-- @s2 Current liabilities | 11,350,000 | @s2b (1,940,000) | @s2c 9,410,000
-- (total) @s3 Current ratio | 1.41 | | @s3b 1.48
-- @s4 Total liabilities | 19,850,000 | @s4b (1,940,000) | @s4c 17,910,000
-- @s5 Equity | 14,200,000 | @s5b (60,000) | @s5c 14,140,000
-- (total) @s6 Liabilities to equity | 1.40 | | @s6b 1.27
-strip done 2 @s6b 1.94 or 1.48
-```
-
-Now start over, for transaction 2. Winterbourne sells $2 million of its receivables, for $1.94 million in cash, and it uses all of the cash to pay suppliers. [s1] So what happens to current assets? The receivables go. The cash comes in, and goes right out again. [s1b] So they're down by the full $2 million, [s1c] to 13.95. [s2] Current liabilities are down by what was paid, [s2b] $1.94 million, [s2c] to 9.41. [s3] And the ratio is [s3b] 1.48. Better, but not enough. [s4] Now the other ratio. Total liabilities [s4b] fall by the same payment, [s4c] to 17.91. [s5] And equity? It isn't the same as before. Selling $2 million for less than $2 million is a loss, [s5b] and the $60,000 comes out of equity. [s5c] [s6] So the ratio is [s6b] 1.27. If you got 1.26, you missed the loss.
-
-## Which one saves it? (choose)
+## Move 3: sell the receivables (sell)
 
 ```screen
-strip 3
-# Selling receivables stops just short of the line
-svg h=280
-<path class="gr" d="M60 150H1620" />
-<path data-at="line" data-fx="sweep" d="M660 150H1620" stroke="var(--green)" stroke-width="6" />
-<g data-at="line" data-fx="fade"><path d="M660 120V180" stroke="var(--text)" stroke-width="5" /><text x="660" y="222" text-anchor="middle" font-weight="500">1.50</text><text x="660" y="266" text-anchor="middle" class="ax">The bank's minimum</text></g>
-<g data-at="z0" data-fx="fade"><circle cx="498" cy="150" r="16" fill="var(--quiet)" /><text x="514" y="60" text-anchor="end" font-weight="500">1.41</text><text x="514" y="104" text-anchor="end" class="ax">Now</text></g>
-<g data-at="z2" data-fx="fade"><circle cx="624" cy="150" r="16" fill="var(--quiet)" /><text x="608" y="60" text-anchor="start" font-weight="500">1.48</text><text x="608" y="104" text-anchor="start" class="ax">Sell receivables</text></g>
-<g data-at="z1" data-fx="fade"><circle cx="1452" cy="150" r="16" fill="var(--green)" /><text x="1452" y="60" text-anchor="middle" font-weight="500">1.94</text><text x="1452" y="104" text-anchor="middle" class="ax">Term loan</text></g>
-note @why Both sides fall by almost the same amount ;; So a ratio above 1 rises only a little
-```
-
-Part 3 starts with the big one. Which deal, by itself, meets all three of the bank's tests? [line] Here's the bank's line again. [z0] Without a deal, Winterbourne is at 1.41. [z2] Selling the receivables gets it to 1.48, [z1] and the term loan gets it to 1.94. The other two tests are fine either way. So the answer is transaction 1 only. [why] Why does the second deal do so little? It takes about $2 million off the top, and about $2 million off the bottom. When a ratio is above 1, that does move it up, but only a little. The first deal takes more than $3 million off the bottom, and leaves the top alone.
-
-## Why the ratios moved (reasons)
-
-```screen
-strip 3
-# Both reasons start in the second half of the year
-timeline 0..14 pad=150 w=400
-- @m0 0 January 1 ;; Year 2
-- @dov span green 6..12 Doverton pays in 75 days
-- @low span gray row=2 9..12 Lowick built
-- @m1 6 July 1 ;; New customer
-- @m2 13 February ;; Lowick goes on sale
-[left]
-note @a1 Slower collections ;; @a1b Doverton's 75-day terms
+# Selling receivables only __@ti1=yellow swaps one current asset__ for another
+[left 34]
+image invoice 1:1 w=400
 [right]
-note @a2 Slower inventory ;; @a2b Built for a line not on sale yet
-strip done 3 @a2b Doverton, and Lowick
+text @v0 Move 3: sell them to __@v0b a finance company__
+table | Amount
+- @v1 Receivables | __@v1b -$300,000__
+- @v2 Cash | __@v2b +$285,000__
+- @v3 (total) Loss | __@v3b=yellow* $15,000__
+text @v4 But receivables __@v4b were current, too__
+--- @eff
+# So both ratios get __@ti2=yellow a little worse__
+table | Before | After
+- @w1 Current assets | $1,400,000 | __@w1b $1,385,000__
+- @w2 Current ratio | 1.40 | __@w2b=yellow* 1.39__
+- @w3 Equity (__@w5b income taxes left out__) | $1,100,000 | __@w3b $1,085,000__
+- @w4 Debt to equity | 1.73 | __@w4b=yellow* 1.75__
+text @w6 The cash helps only if it __@w6b pays off something current__
 ```
 
-The last two questions ask for reasons, and the facts are in the email. [m0] Put them on a line. [dov] [m1] On July 1, Winterbourne signed up Doverton, a chain of home centers that gets 75 days to pay. Everybody else gets 30. It was about 30% of second-half sales. [low] From October to December, the plant built cabinets for a new line, called Lowick, [m2] and that doesn't go on sale until February. [a1] So why are collections slower? [a1b] Doverton. The choice about falling sales can't be right, because sales went up. [a2] And why is inventory turning more slowly? [a2b] It's the cabinets for Lowick. They're in the warehouse, and nobody can buy them yet. One choice says that cost of goods sold went up faster than sales. It did. But a higher cost of goods sold would push turnover up, not down. So when a reason sounds true, check that it pushes the number the right way.
+The third move is to sell receivables. Customers owe Grizzly Kayaks money, [v0] and [v0b] a finance company will buy that from it today. [v1] Say that it sells [v1b] $300,000 of receivables, [v2] and it gets [v2b] $285,000 of cash. [v3] The difference is a loss [v3b] of $15,000. [v4] That sounds like it should help, because now there's more cash. But [v4b] receivables were a current asset already. So this only [ti1] swaps one current asset for another, and for a little less. [eff] [w1] Current assets go down [w1b] to $1,385,000, [w2] and the current ratio goes [w2b] to 1.39. [w3] The loss also comes out of equity, and that leaves [w3b] $1,085,000. We're leaving out [w5b] income taxes. [w4] So debt to equity goes up [w4b] to 1.75. [ti2] Both ratios got a little worse. [w6] The cash helps only if you use it [w6b] to pay off something that's current.
 
-## What to take with you (recap)
+## Move 4: refinance the line (refi)
 
 ```screen
-# When a deal has to fix a ratio
+# The line of credit becomes __@ti1 a five-year loan__
+[left 34]
+image loan 1:1 w=400
+[right]
+table $500,000 that it owes | Before | After
+- @x1 Due within a year | $500,000 | __@x1b $100,000__
+- @x2 Due later | $0 | __@x2b $400,000__
+- @x3 (total) Total | $500,000 | __@x3b $500,000__
+--- @trp
+# The next payment __@ti2=yellow is still current__
+stack max=1000 Current liabilities before: __@y1b $1,000,000__
+- @y1 gray 500 $500,000 ;; Accounts payable
+- @y1 gray 500 $500,000 ;; Line of credit
+stack @y2 max=1000 After: $500,000 + __@y3b $100,000__ = __@y2b $600,000__
+- @y2 gray 500 $500,000
+- @y3 dark 100
+- @y4 (hatch) 400 $400,000
+--- @res
+# This one keeps __@ti3* both promises__
+table | The math | Ratio | Limit
+- @z1 Current ratio | $1,400,000 ÷ $600,000 | ((@z1b 2.33)) | At least 1.50
+- @z2 Debt to equity | $1,900,000 ÷ $1,100,000 | ((@z2b 1.73)) | At most 1.80
+text @z3 The new loan has to be __@z3b signed by December 31__
+```
+
+The fourth move doesn't bring in any money. Grizzly Kayaks asks a bank to turn the line of credit into [ti1] a five-year loan, and it pays back $100,000 of it every year. [x3] It still owes [x3b] $500,000. [x1] But only [x1b] $100,000 of that is due within a year, [x2] and the other [x2b] $400,000 is due later. [trp] Be careful here. It's tempting to move the whole $500,000 out of current liabilities. But [ti2] the next payment is still current. [y1] Before, current liabilities were [y1b] $1,000,000. [y2] After, there's the $500,000 that it owes its suppliers, [y3] and the next [y3b] $100,000 of the loan. [y4] The rest is long-term now. So current liabilities are [y2b] $600,000. [res] Now check both promises. [z1] $1,400,000 over $600,000 is [z1b] 2.33. [z2] Total debt didn't change, and neither did equity, so debt to equity is still [z2b] 1.73. [ti3] Both promises are kept. [z3] But it can't only be a plan. The bank looks at December 31, so the new loan has to be [z3b] signed by then.
+
+## All four, side by side (judge)
+
+```screen
+# Only the last move __@ti1* passes both tests__
+table The move | Current ratio // at least 1.50 | Debt to equity // at most 1.80 | Works?
+- @t0 Do nothing | 1.40 | 1.73 | No
+- @t1 Pay suppliers $150,000 | __@t1b=yellow 1.47__ | 1.59 | No
+- @t2 Borrow $200,000 | 1.60 | __@t2b=yellow 1.91__ | No
+- @t3 Sell receivables | __@t3b=yellow 1.39__ | 1.75 | No
+- @t4 Refinance the line | __@t4b* 2.33__ | __@t4c* 1.73__ | __@t4d* Yes__
+--- @st
+# Each move reaches __@ti2 the other statements__, too
+table The move | Income | Cash flow
+- @u1 Pay suppliers | No change | __@u1b Operating__, money out
+- @u2 Borrow | __@u2b Interest, later__ | __@u2c Financing__, money in
+- @u3 Sell receivables | __@u3b $15,000 loss__ | __@u3c Operating__, money in
+- @u4 Refinance | Interest may change | __@u4b Financing__: one in, one out
+--- @real
+# The ratio is fixed, and __@ti3=yellow the problem is not__
+buckets h=210
+- @i1 ![loan] What it fixed
+  - @i2 More time // __@i2b* to pay the debt__
+- @i3 ![kayak-shop] What it did not fix
+  - @i4 Too many kayaks // __@i4b=yellow* that nobody has bought__
+```
+
+Let's put them side by side. [t0] If it does nothing, it breaks the first promise. [t1] If it pays its suppliers early, it gets [t1b] to 1.47, and that's close, but it's not enough. [t2] If it borrows, the first ratio is fine, but the second one is [t2b] 1.91. [t3] If it sells receivables, the current ratio [t3b] is even lower. [t4] And if it refinances, it gets [t4b] 2.33 [t4c] and 1.73. [t4d] [ti1] That's the only one that passes both tests. [st] Each move also shows up on [ti2] the other statements. [u1] Paying suppliers is [u1b] an operating cash outflow. [u2] A new loan means [u2b] more interest expense later, and the cash that comes in is [u2c] a financing inflow. [u3] Selling the receivables puts [u3b] a $15,000 loss on the income statement, and the cash is [u3c] an operating inflow. [u4] And if one loan pays off the other, [u4b] both sides are financing. [real] But remember why the ratio fell. [i1] The new loan gives Grizzly Kayaks [i2] more time [i2b] to pay. That's real. [i3] But [ti3] the problem is still there. [i4] It has too many kayaks [i4b] that nobody has bought. If it keeps building, the ratio will fall again next year.
+
+## How to work one like this (recap)
+
+```screen
+# Work it in __@ti1 the same order__ every time
 recap
-- @r1 Read the promise | @r1b What it counts, and the date
-- @r2 Use averages | @r2b When both statements are in the ratio
-- @r3 Follow each account | @r3b And bring back what is due in a year
-- @r4 Look for the loss | @r4b It comes out of equity
-- @r5 Check the reason | @r5b Does it push the number that way?
+- @j1 :ruler: Start | Work out every ratio __@j1b* before the move__
+- @j2 :list: Each account | Change __@j2b* every one__ that the move touches
+- @j3 :calendar: Due within a year | The next payment __@j3b* stays current__
+- @j4 :scale: Test | Check __@j4b* every promise__, not only one
+- @j5 :search: Explain | The cause must push __@j5b* the right way__
 ```
 
-Here's what to take with you. [r1] Read the promise first, [r1b] to see what the ratio counts, and when. [r2] Use averages [r2b] when a ratio mixes the two statements. [r3] For each deal, go account by account, [r3b] and when debt moves to long-term, bring back the part that's due within a year. [r4] If something was sold for less than its amount, [r4b] take the loss out of equity. [r5] And before you pick a reason, [r5b] make sure it pushes the number the right way.
+So here's [ti1] the order to work in. [j1] Start with the ratios [j1b] before the move. [j2] Then change [j2b] every account that the move touches, and only those. [j3] When debt is refinanced, keep [j3b] the next payment in current liabilities. [j4] Then test [j4b] every promise, because a move can fix one and break another. [j5] And when you explain why a ratio moved, pick a cause that pushes it [j5b] the right way.
 
 ## Where to go next (outro)
 
-[links] The term loan keeps the promise this year. It doesn't get Doverton to pay any faster, and somebody should tell the board that, too. [next] Next, we go from a bank's favorite ratio to a number that companies love to talk about. We'll build EBITDA from net income, and then find out how much of it is really cash.
+[links] If you want more practice, the chapter is linked below. [next] In the next video, Sun Bear Co. rents out electric bikes. Its president says that it made half a million dollars last year, and almost none of that turned into cash. We'll walk from one number to the other. [date] Now go check a promise, before somebody else does.
