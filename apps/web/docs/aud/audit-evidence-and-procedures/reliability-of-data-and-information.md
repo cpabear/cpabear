@@ -576,6 +576,8 @@ If the auditor tests the controls over the tool and finds them effective, the au
 
 The same thinking applies to the audit team's own tools: evidence produced by the firm's software, including AI tools the firm has approved, is only as reliable as the data it used and the team's understanding of how it works. The team checks a tool's output against source documents before relying on it, just as it would review a staff member's work.
 
+When a tool sorts items into two piles, the team tests both. Suppose that the firm's tool reads 1,500 sales contracts and reports that 40 of them let the customer return the goods. Checking the 40 shows whether the tool raised false alarms. A return right that it missed can only be among the other 1,460, so the team reads some of those, too.
+
 <MultipleChoice id="MCQ-AUD-00478">
 
 Cub Entertainment uses a generative AI tool to read its customer contracts and produce a schedule of contract terms that management uses to measure revenue. The auditor obtains the schedule directly from the tool's run log and compares it with the schedule management gave the audit team. Which of the following attributes of reliability does this procedure mainly address?
@@ -609,6 +611,40 @@ The audit team for Polar Inc. uses an AI tool that its own firm has approved to 
 The same reliability thinking applies to the audit team's own tools. Evidence produced by the firm's software, including AI tools the firm has approved, is only as reliable as the data it used and the team's understanding of how it works. So the team checks the extracted terms against the signed contracts before using them, just as it would review a staff member's work.
 
 </MultipleChoice>
+
+#### What the Tests Find at Polar {/* #what-the-tests-find-at-polar */}
+
+Suppose that the auditor carries out the procedures in the table on Polar's schedule. Each one finds something:
+
+- **Completeness:** The tool's log shows that it read 231 of the 240 contracts and skipped 9 with bad scans or changes written on by hand. The cash disbursements show monthly payments to three landlords whose leases were never in the folder. Polar has 231 + 9 + 3 = 243 leases, so 12 are missing from the schedule.
+- **Accuracy:** For lease 118, the schedule has the right rent and the right term, but it also lists six months of free rent that the signed lease does not give. The tool made that up. It did the same for other leases, so the auditor does not stop at the sample and checks all 14 leases that the schedule shows with free rent.
+- **Authenticity:** The schedule agrees with the tool's own log, so nobody changed it afterward. But for lease 60, the tool had read an unsigned draft with a rent of \$7,200 a month. The signed lease says \$7,900. The tool read its page correctly, and the answer is still wrong.
+- **Susceptibility to management bias:** One line of the prompt says, "If the term is not clear, use the shorter one." The term was not clear in 36 leases, and all 36 got the shorter term, which makes the liability smaller. The auditor reads those 36 leases and asks who wrote that line, and why.
+- **Controls over the tool:** Polar tested the tool in April, and it worked well. In October, the vendor replaced the model, and nobody tested the new version, which made the schedule in December. April's test is not evidence about it, and the missing test is a control deficiency.
+
+The invented term in lease 118 shows what one wrong line does to the payments behind the liability:
+
+| Lease 118 | Months paid | Monthly rent | Total payments |
+|---|---:|---:|---:|
+| Signed lease | 60 | \$8,500 | \$510,000 |
+| AI-generated schedule | 54 | \$8,500 | \$459,000 |
+| **Left out** | **6** | | **\$51,000** |
+
+```drawing
+id: FIG-AUD-01723
+# The tool worked in April, and a new version made the schedule
+text: A timeline of Year 2. Polar tests the old version of the tool in April. The vendor replaces it in October, and nobody tests the new version. The new version makes the lease schedule in December, so April's test says nothing about it.
+slide: aud/7.9/controls/2
+timeline 0..12 pad=60
+- year gray 0..12 Year 2
+- span green 0..9.5 Old version
+- span gray 9.5..12 New version
+- 3.5 April ;; Polar tests the tool
+- 9.5 __=yellow October__ ;; Nobody tests it
+- 11.6 December ;; The schedule
+```
+
+The auditor does not rely on the schedule as it is. Polar adds the missing leases, corrects the terms, and reads the unclear leases again, and the auditor then tests the new schedule. Running the tool a second time is not a test, because a generative tool can give a different answer each time. If the new schedule fails, too, the auditor works from the signed leases. They are all available, so an unreliable schedule is not a scope limitation.
 
 ### Reconciliations Produced by Automation {/* #reconciliations-produced-by-automation */}
 

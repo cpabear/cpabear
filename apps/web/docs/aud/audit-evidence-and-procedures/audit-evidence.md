@@ -41,7 +41,7 @@ Risk assessment procedures help the auditor understand the entity and identify w
 
 <Picture name="dusty-files" />
 
-Evidence from earlier work is a natural starting point, but it was gathered for an earlier period. Before using information from previous audits, or from the firm's acceptance and continuance procedures, as audit evidence in the current audit, the auditor evaluates whether it **remains relevant and reliable**. A change since then, such as a new accounting system, new management, or a new line of business, can make last year's understanding out of date. The auditor can learn of changes through inquiry and confirm what it hears by observation or inspection, such as walking a transaction through the system again.
+Evidence from earlier work is a natural starting point, but it was gathered for an earlier period. Before using information from previous audits, or from the firm's acceptance and continuance procedures, as audit evidence in the current audit, the auditor evaluates whether it **remains relevant and reliable**. A change since then, such as a new accounting system, new management, or a new line of business, can make last year's understanding out of date. The auditor can learn of changes through inquiry and confirm what it hears by observation or inspection, such as walking a transaction through the system again. If restaurants ordered by phone last year and order in an app this year, for example, last year's notes describe a process that no longer exists, and following one order from start to end shows it.
 
 Evidence from prior-year **substantive procedures** rarely helps with this year's amounts, because balances and transactions turn over every year. In most cases it provides little or no evidence for the current period. The exceptions involve matters that have not changed, such as a legal opinion obtained in a previous audit on the structure of an arrangement whose terms are the same today. Evidence from prior-year tests of controls has its own rules, covered in [Tests of Controls](./tests-of-controls.md#using-evidence-from-prior-audits).
 
@@ -133,6 +133,8 @@ Information is not reliable just because software produced it. Whether a schedul
 - **Processing:** What does the tool do with the data? Can its results be explained, recalculated, or agreed to source documents?
 - **Controls:** Who can change the tool or its settings, and are changes tested and approved?
 - **Output risks:** Could the tool produce plausible but wrong results (for example, an AI summary that invents a contract term) or results biased toward a desired answer?
+
+Good inputs are not enough on their own. Suppose that Polar Inc.'s tool estimates its credit losses at \$620,000. The auditor has tested the sales and payments that went in, but the vendor will not explain how the tool gets from them to the answer. The estimate is still Polar's, not evidence from an independent source, and the auditor cannot rely on it alone. It can make an estimate of its own from past losses, look at what customers paid after year-end, or bring in a specialist.
 
 These questions apply the four reliability attributes discussed below (**completeness**, **accuracy**, **authenticity**, and **susceptibility to management bias**) to the tool and its output. The [Reliability of Data and Information](./reliability-of-data-and-information.md#information-generated-using-technology-and-ai) chapter works through an AI-generated schedule attribute by attribute.
 
@@ -466,6 +468,60 @@ The auditor evaluates evidence whether it corroborates or contradicts management
 
 </MultipleChoice>
 
+#### One Account, Question by Question {/* #one-account-question-by-question */}
+
+"Is this enough?" is easier to answer one assertion at a time. Suppose that Grizzly Supply Co. sells outdoor gear and reports \$6,000,000 of inventory on December 31, Year 2. After a week of work, the audit team sets each piece of evidence beside the question that it answers:
+
+| Assertion | What the team has | Enough? |
+|---|---|---|
+| **Existence** | 70 items from the inventory list, all found on the shelves | Yes |
+| **Completeness** | 70 items from the shelves, all found on the list | Yes |
+| **Rights** | 25 supplier invoices that show that Grizzly bought the goods | So far |
+| **Valuation** | Nothing yet | **No** |
+
+Counting more goods would not fill the gap, because a count says nothing about what the goods are worth. Two further steps change the picture.
+
+**The coats.** The winter was warm, and the team finds that shops paid only \$65 for a winter coat in January. Selling one costs Grizzly \$5, so its net realizable value is \$60, against a cost of \$80. For 10,000 coats, the inventory is 10,000 × \$20 = \$200,000 too high.
+
+**The tents.** A supplier writes directly to the team that 1,000 tents in Grizzly's warehouse still belong to the supplier. Grizzly's list says that Grizzly owns them. The team does not pick the document that it prefers, accept the manager's explanation, or go straight to a qualified opinion. It reads the contract, which says that Grizzly pays only after a tent sells, and finds no payment in the bank records. The tents are held **on consignment**, so \$300,000 comes out of inventory and out of accounts payable:
+
+```journal
+Dec 31, Year 2
+Dr. Accounts Payable[l] 300,000
+Cr. Inventory[a] 300,000
+```
+
+```drawing
+id: FIG-AUD-01721
+# Two gaps in the evidence hid $500,000
+text: The inventory of Grizzly Supply Co. starts at $6,000,000. The coats take off $200,000 and the tents take off $300,000, which leaves $5,500,000.
+slide: aud/7.10/decide
+bridge h=340 $
+- (start) On the list | 6000000
+- The coats | -200000
+- The tents | -300000
+- (total) Corrected | 5500000
+[phone]
+table Inventory | Amount
+- On the list | $6,000,000
+- The coats | (200,000)
+- The tents | (300,000)
+- (total) Corrected | $5,500,000
+```
+
+The surprise about the tents also affects the rest of the audit. The team asks whether other suppliers have the same arrangement, and why no control caught the error. Once it has good evidence for all four assertions, and Grizzly has corrected the amount, the evidence is enough.
+
+#### When the Evidence Cannot Be Obtained {/* #when-the-evidence-cannot-be-obtained */}
+
+Suppose instead that \$800,000 of Grizzly's goods sit in another country, and that the border closes before the count. The auditor first looks for another way, such as a count by auditors in that country, or January sales and customer payments that show that the goods were there. Only if nothing works is there a scope limitation, and it should not be confused with a misstatement that the auditor did find:
+
+| | Material, not pervasive | Material and pervasive |
+|---|---|---|
+| **Evidence cannot be obtained** | Qualified opinion | Disclaimer of opinion |
+| **A misstatement is found and not corrected** | Qualified opinion | Adverse opinion |
+
+An adverse opinion says that the financial statements are wrong. An auditor who could not obtain the evidence does not know that, so a scope limitation never leads to one.
+
 ---
 
 ## Audit Procedures for Obtaining Evidence {/* #audit-procedures-for-obtaining-evidence */}
@@ -663,6 +719,35 @@ stack max=6000000 Performance materiality
 ```
 
 </MultipleChoice>
+
+#### Specific Items and a Sample on One Account {/* #specific-items-and-a-sample-on-one-account */}
+
+Suppose that restaurants owe Kodiak Distribution Inc. \$5,000,000, and that performance materiality is \$200,000. The auditor splits the account in two:
+
+- **20 large chains** owe \$3,500,000. The auditor confirms every one of these balances and finds that they are overstated by \$35,000, or 1%.
+- **600 small restaurants** owe the other \$1,500,000, which is far more than performance materiality. The auditor cannot skip them, and cannot assume that they are 1% wrong, too. The chains were picked because they are large, so a small restaurant had no chance of being picked, and the chains say nothing about it.
+
+The auditor therefore draws a sample of 60 small restaurants, picked at random from the whole list rather than from its first page or from the neatest files. Their balances total \$150,000, and the auditor finds overstatements of \$6,000, or 4%. Because every small restaurant had a chance of being picked, this rate does project to all of them:
+
+| Part of the account | How it was tested | Misstatement |
+|---|---|---:|
+| 20 large chains, \$3,500,000 | Every balance | \$35,000 |
+| 600 small restaurants, \$1,500,000 | Sample of \$150,000 with \$6,000 of errors: 4% × \$1,500,000 | 60,000 |
+| **Total** | | **\$95,000** |
+
+```drawing
+id: FIG-AUD-01722
+# The sample speaks for the small balances, and the chains do not
+text: Receivables of $5,000,000. The 20 large chains owe $3,500,000, and every balance was tested, so the $35,000 found there is not projected. The 600 small restaurants owe $1,500,000, and the 4% found in a sample of them projects to $60,000.
+slide: aud/7.11/specific/2
+stack max=5000000 Restaurants owe $5,000,000
+- gray 3500000 $3,500,000 ;; 20 chains, every one tested: $35,000
+- green 1500000 $1,500,000 ;; 600 small ones, sampled: __$60,000__
+```
+
+The total of \$95,000 is under \$200,000, with room left for **sampling risk**, the chance that the 60 restaurants do not look like the 600. If the small balances had totaled only \$20,000, they could not have held a material misstatement, and the auditor could have stopped after the chains.
+
+Testing every item removes sampling risk, but not **nonsampling risk**: the auditor can still misread a reply or use the wrong procedure. And even a test of every item answers only the question that it asks. Software that recomputes price times quantity on all 50,000 lines of Kodiak's invoices proves the arithmetic. It does not prove that the price was right, or that the sale took place.
 
 ---
 
