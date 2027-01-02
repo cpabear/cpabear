@@ -59,7 +59,7 @@ Panda's terms are now net 30. Its customers take 45 days on average, and bad deb
 
 The supporting figures:
 
-- **A:** Receivables become \$40,150,000 ÷ 365 × 75 = \$8,250,000, an investment of \$6,600,000 at 80%, against \$3,600,000 now (\$4,500,000 × 80%). The \$3,000,000 increase costs \$300,000 at 10%. Bad debts become \$803,000 (2% × \$40,150,000), up \$438,000 from \$365,000.
+- **A:** Receivables become \$40,150,000 ÷ 365 × 75 = \$8,250,000, an investment of \$6,600,000 at 80%, against \$3,600,000 now (\$4,500,000 × 80%). The \$3,000,000 increase costs \$300,000 at 10%. Bad debts become \$803,000 (2% × \$40,150,000), up \$438,000 from \$365,000. Two details are easy to miss. Only \$750,000 of the \$3,750,000 increase in receivables comes from the new sales (\$10,000 a day × 75 days); the other \$3,000,000 is existing customers taking 30 more days to pay for goods they would have bought anyway. And the 2% applies to all sales. Applied to the \$3,650,000 of new sales alone, it would give \$73,000 and make the proposal look far better than it is.
 - **B:** Receivables fall to \$3,400,000 (34 days × \$100,000), an investment of \$2,720,000. The \$880,000 decrease saves \$88,000. Discounts cost 1% × 40% × \$36,500,000 = \$146,000. Bad debts fall to \$292,000, saving \$73,000.
 
 | Item | A: Net 60 | B: 1/10, net 30 |
@@ -247,7 +247,7 @@ The credit policy analysis prices a change in standards for customers as a group
 
 Character is about willingness to pay and capacity about ability. A customer with a spotless record can still fail to pay if its operations stop producing cash.
 
-Suppose a sporting goods chain asks Panda for \$200,000 of credit. It has paid other suppliers on time for years (character), and its equity is strong (capital). But its operating cash flow barely covers its loan payments (capacity), and a warm winter has cut sales across its industry (conditions). Panda's credit manager approves a \$50,000 limit, to be reviewed when the chain's cash flow recovers. Loosening standards means accepting customers who are weaker on one or more of the Cs, which is part of why Proposal A's bad debt rate doubled.
+Suppose a sporting goods chain asks Panda for \$200,000 of credit. It has paid other suppliers on time for years (character), and its equity is strong (capital). But its operating cash flow barely covers its loan payments (capacity), and a warm winter has cut sales across its industry (conditions). It offers nothing as security (collateral). Panda's credit manager approves a \$50,000 limit, to be reviewed when the chain's cash flow recovers. Loosening standards means accepting customers who are weaker on one or more of the Cs, which is part of why Proposal A's bad debt rate doubled.
 
 <MultipleChoice id="MCQ-BAR-00389">
 
@@ -1208,6 +1208,8 @@ Today Polar's current ratio is \$8,000,000 ÷ \$5,000,000 = 1.60. Drawing on the
 - **Leaving out factoring savings, or charging interest on the wrong base.** Subtract credit department costs and bad debts saved, and charge interest on the advance, not on the full receivables.
 - **Applying the compensating balance formula when the balance is already held.** A balance the company would keep anyway costs nothing extra.
 - **Approving a credit policy because sales and contribution margin rise.** Charge the carrying cost and bad debts on all affected receivables, including those from existing customers.
+- **Stopping before the square root.** $2DS/H$ for Panda's tent is 4,000,000, and the EOQ is its square root, 2,000. An order larger than a year's demand is a sign that the last step is missing.
+- **Using the EOQ when the price depends on the order size.** With a quantity discount, compare the total cost of each order size, purchase price included.
 
 ---
 

@@ -358,7 +358,7 @@ graph LR
     C --> D["Day 135<br/>Customer pays"]
 ```
 
-Panda's own cash is out from day 40, when it pays the supplier, to day 135, when the customer pays: 95 days. Across the business, that is \$8,000,000 tied up in receivables and inventory, net of payables (\$4,500,000 + \$6,300,000 - \$2,800,000).
+Panda's own cash is out from day 40, when it pays the supplier, to day 135, when the customer pays: 95 days. Across the business, that is \$8,000,000 tied up in receivables and inventory, net of payables (\$4,500,000 + \$6,300,000 - \$2,800,000). The days give the same total: for the 50 days between paying the supplier and selling the goods, Panda has \$70,000 a day tied up at cost (\$3,500,000), and for the 45 days until the customer pays, \$100,000 a day at selling price (\$4,500,000).
 
 <MultipleChoice id="MCQ-BAR-00364">
 
@@ -502,7 +502,7 @@ If Panda's sales grow 20% with the same days figures, sales per day rise to \$12
 | Payables (40 days) | (\$2,800,000) | (\$3,360,000) |
 | **Net investment** | **\$8,000,000** | **\$9,600,000** |
 
-Growth ties up another \$1,600,000, even though suppliers fund \$560,000 more of Panda's inventory. The need lasts as long as the higher sales do, so the matching principle calls for long-term money to finance it.
+Growth ties up another \$1,600,000, even though suppliers fund \$560,000 more of Panda's inventory. When sales and COGS grow at the same rate and no days figure changes, there is a shortcut: the net investment grows at that rate too, and 20% of \$8,000,000 is \$1,600,000. The need lasts as long as the higher sales do, so the matching principle calls for long-term money to finance it.
 
 A few businesses run a negative cycle, because they collect from customers before they pay suppliers. A retailer that is paid by card within 2 days, holds 20 days of inventory, and pays suppliers in 45 days has a cycle of 20 + 2 - 45 = -23 days. Its payables exceed its receivables and inventory combined, so suppliers finance its operations and then some, and growth releases cash instead of using it.
 
@@ -827,6 +827,8 @@ The commercial paper's after-tax yield is 4.4% × (1 - 25%) = 3.3%, or \$66,000,
 ---
 
 ## Common Traps {/* #common-traps */}
+
+- **Dividing inventory or payables by sales.** They are carried at cost, so divide them by COGS per day. Panda's \$6,300,000 of inventory is 90 days of COGS. Dividing it by sales per day gives 63 days, which looks reasonable and is wrong.
 
 - **Converting a change in the cash conversion cycle with one daily figure.** Convert DSO days at sales per day and DIO and DPO days at COGS per day, then add.
 - **Calling a high current ratio "good."** Excess current assets cost money; ask what the cushion costs and what risk it removes.

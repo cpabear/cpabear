@@ -221,6 +221,8 @@ For each significant risk, management chooses a response. COSO 2017 lists five:
 
 Sharing usually means insurance, hedging, or outsourcing. The risk does not disappear; a counterparty bears it in exchange for a premium or fee.
 
+On a heat map, each response moves the risk its own way. Accepting leaves it where it is, and avoiding takes it off the map, along with whatever the activity would have earned. Pursuing moves it toward the critical corner, on purpose. Reducing usually lowers its likelihood, as a second approval on payments does, but it may lower the impact instead, as a backup of the data does. Sharing leaves the likelihood alone and lowers the impact: a fire is as likely after Kodiak buys insurance as before, but it costs Kodiak less.
+
 <MultipleChoice id="MCQ-BAR-00334">
 
 Kodiak Partners must pay a Canadian supplier 5,000,000 Canadian dollars in six months. To stay within its CFO's tolerance for currency exposure, it enters into a forward contract with its bank to buy the Canadian dollars at a fixed rate. Under the COSO Enterprise Risk Management framework, which of the following risk responses has Kodiak chosen?
@@ -253,6 +255,8 @@ Every response has a cost. COSO lists the factors management weighs when it sele
 | Share (insurance) | 230,000 | 10,000 | 240,000 | 100,000 |
 
 The upgrades have the lowest expected cost. The insurance costs more than accepting the risk, which is normal: the premium must cover the insurer's expected payouts, \$190,000 here (10% × \$1,900,000), plus its own costs and profit. But expected cost is not the whole test. After the upgrades, Bear still faces a 4% chance of a \$2,000,000 loss. If its tolerance for any single loss is \$500,000, only a response that caps the loss, such as the insurance, brings the residual risk within it. In practice Bear might combine the two, since an insurer charges less to cover a company with stronger security.
+
+**If Bear combines them:** Once the upgrades are in place, the insurer expects to pay only 4% × \$1,900,000 = \$76,000 a year, so suppose it lowers the premium to \$85,000. Bear's total is then \$70,000 for the upgrades, \$85,000 for the insurance, and an expected loss of 4% × \$100,000 = \$4,000, or **\$159,000**. That is \$9,000 more than the upgrades alone, and the largest possible loss is now \$100,000, within the tolerance.
 
 ```drawing
 id: FIG-BAR-00069
@@ -439,7 +443,7 @@ Interest rate risk is the risk that rate changes will raise borrowing costs (on 
 | **Variable-rate borrowing** | Interest cost moves with the market | Rates are expected to fall |
 | **Interest rate swap** | Exchanges fixed payments for variable payments, or the reverse | To change existing exposure without refinancing |
 
-**Example (Bear Co.):** Bear Co. has a \$10,000,000 variable-rate loan at SOFR + 2%. Worried about rising rates, it enters into a pay-fixed, receive-variable swap: it pays 5% fixed and receives SOFR. Whatever SOFR does, Bear's net cost is fixed at 7%:
+**Example (Bear Co.):** Bear Co. has a \$10,000,000 variable-rate loan at SOFR + 2%. Worried about rising rates, it enters into a pay-fixed, receive-variable swap: it pays 5% fixed and receives SOFR, both on a **notional amount** of \$10,000,000. The notional amount never changes hands; it is only what the two rates are multiplied by. Whatever SOFR does, Bear's net cost is fixed at 7%:
 
 | | SOFR at 3% | SOFR at 4% |
 |---|---|---|
@@ -534,6 +538,8 @@ A swap fixes the borrower's rate, so the borrower gives up the benefit if rates 
 <Picture name="currency-option-floor" />
 
 With SOFR at 6%, the cap pays Bear 1% (\$100,000), so Bear pays 8% on the loan, less 1%, plus the 0.6% premium: 7.6%. With SOFR at 2%, the cap pays nothing, but under the collar Bear must pay the floor's buyer 1% (3% - 2%), which brings its cost to 5%. The cap costs a premium and keeps all of the benefit of falling rates; the collar costs nothing up front and keeps the benefit only down to the floor. As with swaps, add every rate the borrower pays, including the premium, and subtract every rate it receives.
+
+No tool is cheapest at every rate, so the choice depends on what the borrower fears. One that cannot stand any change in its interest cost fits the swap. One that fears a large rise but hopes for a fall fits the cap, because it is willing to pay a premium to keep the benefit of lower rates. One that fears a large rise and will not pay a premium fits the collar, and gives up the lowest rates instead.
 
 ```drawing
 id: FIG-BAR-00071

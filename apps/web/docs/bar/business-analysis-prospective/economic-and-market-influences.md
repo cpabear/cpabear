@@ -372,7 +372,7 @@ $$
 (1 + \text{Nominal Rate}) = (1 + \text{Real Rate}) \times (1 + \text{Inflation Rate})
 $$
 
-**Example (Bear Co.):** Bear Co. holds a bond yielding 7% nominal, and inflation is 3%. The approximate real rate is 7% - 3% = 4%. The exact real rate is (1.07 ÷ 1.03) - 1 = 3.88%.
+**Example (Bear Co.):** Bear Co. holds a bond yielding 7% nominal, and inflation is 3%. The approximate real rate is 7% - 3% = 4%. The exact real rate is (1.07 ÷ 1.03) - 1 = 3.88%. The division does for a rate what the price index does for a price: \$100 in the bond becomes \$107 in a year, but those dollars buy only what \$107 ÷ 1.03 = \$103.88 buys today.
 
 <MultipleChoice id="MCQ-BAR-00428">
 
@@ -413,7 +413,7 @@ stack max=10.24 The nominal rate Kodiak needs: 10.24%
 
 **Example (Polar Inc.):** Polar Inc. has a \$500,000 fixed-rate loan at 5% with three years remaining. If inflation runs at 4% a year, the loan's real cost is only about 1% (5% - 4%), so inflation is shrinking Polar's debt burden in real terms.
 
-To project a future expense, grow today's cost at the expected inflation rate. A \$200,000 annual maintenance contract that rises with 3% inflation will cost about \$200,000 × 1.03 × 1.03 × 1.03 = \$218,545 in three years.
+To project a future expense, grow today's cost at the expected inflation rate. A \$200,000 annual maintenance contract that rises with 3% inflation will cost about \$200,000 × 1.03 × 1.03 × 1.03 = \$218,545 in three years. Three years at 3% is a little more than 9%, because each increase is on top of the ones before it. If inflation turns out to be 4%, the contract will cost \$224,973, so a budget that assumed 3% runs over by \$6,428.
 
 **Deflation** (falling prices) has the opposite effect. It raises the real burden of debt, and it can feed on itself: buyers delay purchases while they expect lower prices, which reduces demand further.
 
@@ -485,6 +485,8 @@ stack max=2900000 Owed in fixed dollars: $2,900,000
 <Picture name="bond" />
 
 Interest rates touch almost every financial decision. When rates rise, borrowing costs more, the present value of future cash flows falls, and bond prices fall. When rates fall, the reverse happens.
+
+Expected inflation is one reason that rates rise. Lenders want a real return on top of the inflation they expect, so if they want 3% and now expect inflation of 4% rather than 3%, a new bond has to pay about 7% rather than 6%. A bond that was issued at 6% keeps paying 6%. Its payments cannot change, so its price falls until they earn a buyer the 7% available elsewhere.
 
 Bond prices move **inversely** to interest rates, and **duration** measures how strongly. Duration is the weighted-average time to receive a bond's cash flows, and it serves as a rule of thumb for price sensitivity:
 
@@ -658,6 +660,8 @@ A **forward contract** fixes an exchange rate today for an exchange on a future 
 - **With the hedge,** Grizzly receives 500,000 × \$1.08 = **\$540,000** however the euro moves.
 
 The forward protects \$20,000 in this scenario. The trade-off is that if the euro had strengthened, Grizzly would have given up the gain. A hedge buys certainty, not profit.
+
+The direction of the forward follows the direction of the exposure. A company that will receive euros sells them forward, as Grizzly does. One that will owe euros, such as an importer with a payable in euros, buys them forward, because it is hurt when the euro gets stronger.
 
 ```drawing
 id: FIG-BAR-00089
