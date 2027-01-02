@@ -56,6 +56,7 @@ timeline 0..10
 - @t3 8 May 3 ;; 10 feet longer, // for __@t3w $4,000 more__
 - @s1 span gray 0..4.5 __@s1w=yellow Before: it stays out__
 - @s2 span green 4.5..10 __@s2w* Later: it gets in__
+text @now Now Vera owes __@nowx* $24,000__
 --- @tw
 # Two more things __@ti3 that get in__
 buckets h=190
@@ -68,7 +69,7 @@ buckets h=190
   - @b2c They can explain // __@b2y* a word that is not clear__
 ```
 
-[gu] Gus builds docks. [ve] Vera owns a small hotel on a lake, and she wants [ti1] a dock for her guests. [pr] The price is [prw] $20,000, [se] and it has to be ready by [sew] the start of the season. [wh] The contract also says that this is [whw] the whole deal. [tl] A month later, they disagree about what they agreed. For the first two things, ask when [ti2] they said it. [t1] In March, Gus promised to add [t1w] a bench for free. [t2] But they signed in April, [s1] and the parol evidence rule [s1w] keeps out what came before the paper. It doesn't even matter if Gus admits it. [t3] In May, they agreed to make the dock longer, for [t3w] $4,000 more. [s2] That came after the paper, so it [s2w] gets in. Now Vera owes $24,000. [tw] And two more things [ti3] can get in. [b1] What if Gus had told her that he'd built 30 docks, [b1a] and he'd [b1w] built none? [b1b] That's older than the paper, but she can prove it, because it's [b1x] fraud. [b2] And when is the start of the season? [b2a] Vera means [b2w] the fishing season, in May. [b2b] Gus means [b2x] the hotel's season, in June. [b2c] The paper isn't clear, so both of them can [b2y] explain what they meant.
+[gu] Gus builds docks. [ve] Vera owns a small hotel on a lake, and she wants [ti1] a dock for her guests. [pr] The price is [prw] $20,000, [se] and it has to be ready by [sew] the start of the season. [wh] The contract also says that this is [whw] the whole deal. [tl] A month later, they disagree about what they agreed. For the first two things, ask when [ti2] they said it. [t1] In March, Gus promised to add [t1w] a bench for free. [t2] But they signed in April, [s1] and the parol evidence rule [s1w] keeps out what came before the paper. It doesn't even matter if Gus admits it. [t3] In May, they agreed to make the dock longer, for [t3w] $4,000 more. [s2] That came after the paper, so it [s2w] gets in. [now] Now Vera owes [nowx] $24,000. [tw] And two more things [ti3] can get in. [b1] What if Gus had told her that he'd built 30 docks, [b1a] and he'd [b1w] built none? [b1b] That's older than the paper, but she can prove it, because it's [b1x] fraud. [b2] And when is the start of the season? [b2a] Vera means [b2w] the fishing season, in May. [b2b] Gus means [b2x] the hotel's season, in June. [b2c] The paper isn't clear, so both of them can [b2y] explain what they meant.
 
 ## Back to the ice house (ice)
 
@@ -127,7 +128,7 @@ text @qu They apply the rules. They are // "not in the work of // __@quw=line cr
 small Bain v. Gillispie, Iowa Court of Appeals, 1984
 ```
 
-Now for the strangers. [ma] In [maw] March 1982, in a college basketball game, a referee called [ti1] a late foul. [pu] Purdue beat Iowa [puw] in the last minute. [sk] And then a shop asked the referee for [ti4] $175,000. [so] It was in Iowa City, and it sold [sow] souvenirs of the Iowa team. [ho] It had hoped to sell a lot more [how] to the fans of a champion. [wa] And it said that the referee worked under a contract, and that this contract [waw] was there to help it, too. [wy] But was that contract [ti2] made for the shop? [q1] Was it meant as [q1w] a gift to the shop? [q1a] [q1x] No. [q2] Was it meant to [q2w] pay a debt to the shop? [q2a] [q2x] No. [in] So even if there was a contract, the shop was only [inw] an incidental beneficiary. That's somebody who would've gained by chance, and can't sue. [ct] And here's what it said [ti3] about referees. [qu] They apply the rules. They're not in the business of [quw] creating a marketplace for others.
+Now for the strangers. [ma] In [maw] March 1982, in a college basketball game, a referee called [ti1] a late foul. [pu] Purdue beat Iowa [puw] in the last minute. [sk] And then a shop asked the referee for [ti4] $175,000. [so] It was in Iowa City, and it sold [sow] souvenirs of the Iowa team. [ho] It had hoped to sell a lot more [how] to the fans of a champion. [wa] And it said that the referee worked under a contract, and that this contract [waw] was there to help it, too. [wy] But was that contract [ti2] made for the shop? [q1] Was it meant as [q1w] a gift to the shop? [q1a] [q1x] No. [q2] Was it meant to [q2w] pay a debt to the shop? [q2a] [q2x] No. [in] So even if there was a contract, the shop was only [inw] an incidental beneficiary. That's somebody who would've gained by chance, and can't sue. [ct] And here's what it said [ti3] about referees. [qu] They apply the rules. They're not in the work of [quw] creating a marketplace for others.
 
 ## A present for a neighbor (gift)
 
@@ -170,16 +171,19 @@ small @ms In most states, and only before // she hears about the change
 
 ```screen
 # Gus does not want __@ti1 to wait for his money__
-svg h=560
+svg h=620
 <g data-at="g1" data-fx="fade"><picture name="builder" x="230" y="320" width="300" height="290" /></g>
 <g data-at="g1"><text x="230" y="385" text-anchor="middle" font-weight="500">Gus</text></g>
+<g data-at="g7"><text x="230" y="435" text-anchor="middle" hl="g7w">the assignor</text></g>
 <g data-at="g2" data-fx="fade"><picture name="bank" x="1250" y="320" width="320" height="290" /></g>
 <g data-at="g2"><text x="1250" y="385" text-anchor="middle" font-weight="500">The bank</text></g>
+<g data-at="g8"><text x="1250" y="435" text-anchor="middle" hl="g8w">the assignee</text></g>
 <g data-at="g3"><text x="740" y="80" text-anchor="middle" hl="g3w">The right to $24,000</text></g>
 <road y="130" from="440" to="1040" class="green" data-at="g3" />
 <g data-at="g4"><text x="740" y="300" text-anchor="middle">Cash today</text></g>
 <road y="240" from="1040" to="440" data-at="g4" />
-<g data-at="g5"><text x="0" y="500" font-weight="500" hl="g5w">An assignment</text></g><g data-at="g6"><text x="360" y="500" hl="g6w">Vera does not have to agree</text></g>
+<g data-at="g5"><text x="0" y="520" font-weight="500" hl="g5w">An assignment</text></g><g data-at="g6"><text x="360" y="520" hl="g6w">Vera does not have to agree</text></g>
+<g data-at="g9"><text x="360" y="580" hl="g9w">A ban in the contract usually cannot stop it</text></g>
 --- @wh
 # Who should Vera __@ti2 pay__?
 timeline 0..10
@@ -199,7 +203,7 @@ list plain
 - @p2 Until it comes, // she can __@p2w go on paying Gus__
 ```
 
-The dock's done, and Vera owes $24,000. [g1] But Gus doesn't want [ti1] to wait for it. [g2] So he goes to a bank. [g3] He gives it [g3w] his right to the money, [g4] and it gives him cash today. [g5] That's [g5w] an assignment. [g6] Vera [g6w] doesn't have to agree to it. Only the name on the check changes. [wh] So who should she [ti2] pay? [a1] Gus sells his right on June 1. [b1] Nobody's told Vera, so for now she [b1w] can still pay him, and it counts. [a2] On June 5, [a2w] a letter comes from the bank. [b2] From that day on, it's [b2w] only the bank. [a3] On June 8, she forgets, and she [a3w] pays Gus. [tw] So now she has to pay the bank, too, [tww] all $24,000. [fk] But anybody can write a letter. What if [ti3] it's a fake? [p1] She can [p1w] ask the bank for proof. [p2] And until she gets it, she can [p2w] go on paying Gus.
+The dock's done, and Vera owes $24,000. [g1] But Gus doesn't want [ti1] to wait for it. [g2] So he goes to a bank. [g3] He gives it [g3w] his right to the money, [g4] and it gives him cash today. [g5] That's [g5w] an assignment. [g7] Gus is [g7w] the assignor, [g8] and the bank is [g8w] the assignee. [g6] Vera [g6w] doesn't have to agree to it, because only the name on the check changes. [g9] Even a line in the contract that forbids it [g9w] usually can't stop a business from selling its right to be paid. [wh] So who should she [ti2] pay? [a1] Gus sells his right on June 1. [b1] Nobody's told Vera, so for now she [b1w] can still pay him, and it counts. [a2] On June 5, [a2w] a letter comes from the bank. [b2] From that day on, it's [b2w] only the bank. [a3] On June 8, she forgets, and she [a3w] pays Gus. [tw] So now she has to pay the bank, too, [tww] all $24,000. [fk] But anybody can write a letter. What if [ti3] it's a fake? [p1] She can [p1w] ask the bank for proof. [p2] And until she gets it, she can [p2w] go on paying Gus.
 
 ## What Vera can take off (less)
 
@@ -224,7 +228,7 @@ bridge h=430 $
 - @b4 (total) To the bank | 20,500
 ```
 
-Now say that Vera hasn't paid anybody yet, and that she has [ti1] three complaints. [p1] On June 20, she finds [p1w] loose boards on the dock, and it costs $3,000 to fix them. [p2] Last summer, Gus stayed at the hotel, and he never paid [p2w] the bill, for $500. [p3] And in July, he hits [p3w] her sign with his truck. What can she [wq] [ti3] take off? [c1] The boards are from [c1a] [c1x] the same contract. [c1b] So they count, [c1c] even after the letter. [c2] The hotel bill [c2a] has nothing to do with the dock. [c2b] But it's [c2x] older than the letter, [c2c] so it counts, too. [c3] The sign isn't about [c3a] the dock, [c3b] and it came after the letter, [c3c] so it [c3x] doesn't count against the bank. [br] So here's [ti2] what the bank gets. [b1] Start with $24,000. [b2] Take off the boards, [b3] and the hotel bill, [b4] and that leaves $20,500.
+Now say that Vera hasn't paid anybody yet, and that she has [ti1] three complaints. [p1] On June 20, she finds [p1w] loose boards on the dock, and it costs $3,000 to fix them. [p2] Last summer, Gus stayed at the hotel, and he never paid [p2w] the bill, for $500. [p3] And in July, he hits [p3w] her sign with his truck, and that costs her $800. What can she [wq] [ti3] take off? [c1] The boards are from [c1a] [c1x] the same contract. [c1b] So they count, [c1c] even after the letter. [c2] The hotel bill [c2a] has nothing to do with the dock. [c2b] But it's [c2x] older than the letter, [c2c] so it counts, too. [c3] The sign isn't about [c3a] the dock, [c3b] and it came after the letter, [c3c] so it [c3x] doesn't count against the bank. [br] So the bank stands in Gus's shoes. It gets [ti2] what he would've got, and no more. [b1] Start with $24,000. [b2] Take off $3,000 for the boards, [b3] and $500 for the hotel bill, [b4] and that leaves $20,500.
 
 ## A dock in the ocean (ocean)
 
@@ -265,6 +269,7 @@ image pizza 1:1 w=460
 [right]
 text @ra "Rare genius and extraordinary skill // __@raw=line are not transferable__"
 big @fi But anybody can // __@fiw* keep a machine full__
+text @por A famous painter __@pow=yellow cannot send // somebody else__ to paint your portrait
 small Macke Co. v. Pizza of Gaithersburg, // Maryland's highest court, 1970
 --- @cr
 # Rosa's landing __@ti3=yellow is crooked__
@@ -284,7 +289,7 @@ table What Gus does | What moves? | Is he still liable?
 - @r3 A novation | @r3a __@r3w The whole duty__ | @r3b __@r3x* No, if all three agree__
 ```
 
-So that's rights. What about the work? Take the case of some [ti1] drink machines. [vi] Virginia Coffee Service looked after them, in [viw] six pizza shops in Maryland. [mk] In December 1967, a bigger company, Macke, [mkw] took over its contracts. [sh] The shops said no. [shw] We picked Virginia, not you. [co] So does it take [ti2] a rare skill? In 1970, Maryland's highest court repeated an old line. [ra] Rare genius and extraordinary skill [raw] are not transferable. [fi] But you don't have to be a genius to [fiw] keep a drink machine full. So the shops had no right to get out. [cr] Now back to the lake. Rosa's got her landing, and [ti3] it's crooked. [an] Gus was too busy, so he had [anw] another builder do it. Who pays the $2,000 to fix it? [gs] Gus [gsw] does. He gave away the work, and he's still liable. [ot] The other builder agreed to do it, so he's [otw] liable, too. [on] But Rosa gets that money [onw] only once. [ta] So is Gus [ti4] still liable? [r1] With an assignment, [r1a] he gave away [r1w] a right, [r1b] and he still has to do his job. [r2] With a delegation, [r2a] he gave away [r2w] the work, [r2b] and [r2x] yes, he's still liable. [r3] To get out, he needs a novation, [r3a] which moves [r3w] the whole duty, [r3b] and [r3x] all three have to agree: Gus, the new builder, and the customer.
+So that's rights. What about the work? Take the case of some [ti1] drink machines. [vi] Virginia Coffee Service looked after them, in [viw] six pizza shops in Maryland. [mk] In December 1967, a bigger company, Macke, [mkw] took over its contracts. [sh] The shops said no. [shw] We picked Virginia, not you. [co] So does it take [ti2] a rare skill? In 1970, Maryland's highest court repeated an old line. [ra] Rare genius and extraordinary skill [raw] are not transferable. [fi] But you don't have to be a genius to [fiw] keep a drink machine full. So the shops had no right to get out. [por] It's different if you hire a famous painter for your portrait. That painter [pow] can't send somebody else. [cr] Now back to the lake. Rosa's got her landing, and [ti3] it's crooked. [an] Gus was too busy, so he had [anw] another builder do it. Who pays the $2,000 to fix it? [gs] Gus [gsw] does. He gave away the work, and he's still liable. [ot] The other builder agreed to do it, so he's [otw] liable, too. [on] But Rosa gets that money [onw] only once. [ta] So is Gus [ti4] still liable? [r1] With an assignment, [r1a] he gave away [r1w] a right, [r1b] and he still has to do his job. [r2] With a delegation, [r2a] he gave away [r2w] the work, [r2b] and [r2x] yes, he's still liable. [r3] To get out, he needs a novation, [r3a] which moves [r3w] the whole duty, [r3b] and [r3x] all three have to agree: Gus, the new builder, and the customer.
 
 ## Who is a stranger, and who is not (recap)
 

@@ -63,7 +63,7 @@ big @gol The contract says __@gow real gold paint__
 list plain
 - @oth By an honest mistake, // he uses __@otw=yellow another gold paint__
 - @cst It costs __@csw $1,200__ to fix
-- @ref Honey Entertainment will not // __@rew=yellow pay another dollar__
+- @ref Honey Entertainment has paid __@rep $20,000__, // and it will not __@rew=yellow pay another dollar__
 --- @sub
 # He still gets the price, __@ti2 less the harm__
 bridge h=430 $
@@ -75,11 +75,11 @@ bridge h=430 $
 # How big is __@ti3 the mistake__?
 table What went wrong? | What happens?
 - @s1 Small, and __@s1w honest__ | @s1a __@s1x* Substantial performance__: paid, less the harm
-- @s2 A __@s2w=yellow big mistake__ | @s2a __@s2x=yellow* Material breach__: they can stop, and sue
+- @s2 A __@s2w=yellow big mistake__: half the horses are missing | @s2a __@s2x=yellow* Material breach__: they can stop, and sue
 - @s3 A sale of __@s3w goods__ | @s3a __@s3x=yellow* Perfect tender__: they have to be exactly right
 ```
 
-[ni] Nick finishes on time, and it looks beautiful. But there's [ti1] one mistake. [gol] The contract says [gow] real gold paint. [oth] By an honest mistake, he used [otw] another kind. [cst] It would cost [csw] $1,200 to fix. [ref] Honey has already paid him $20,000, and now it won't [rew] pay another dollar. Can it do that? [pause 1] [sub] No. He did nearly everything, and he did it in good faith, so he gets the price, [ti2] less the harm. [b1] The price was $30,000. [b2] Take off the 20 that Honey already paid. [b3] Take off 1,200 for the paint. [b4] And Honey still owes him $8,800. [siz] So it depends on [ti3] the mistake. [s1] If it's small and [s1w] honest, [s1a] that's called [s1x] substantial performance, and he gets paid. [s2] If it's [s2w] big, like half of the horses missing, [s2a] it's [s2x] a material breach. Then Honey can stop paying, and sue him. [s3] And this isn't the rule for [s3w] goods. [s3a] Those have to be [s3x] exactly right.
+[ni] Nick finishes on time, and it looks beautiful. But there's [ti1] one mistake. [gol] The contract says [gow] real gold paint. [oth] By an honest mistake, he used [otw] another kind. [cst] It would cost [csw] $1,200 to fix. [ref] Honey has already paid him [rep] $20,000, and now it won't [rew] pay another dollar. Can it do that? [pause 1] [sub] No. He did nearly everything, and he did it in good faith, so he gets the price, [ti2] less the harm. [b1] The price was $30,000. [b2] Take off the $20,000 that Honey already paid. [b3] Take off $1,200 for the paint. [b4] And Honey still owes him $8,800. [siz] So it depends on [ti3] the mistake. [s1] If it's small and [s1w] honest, [s1a] that's called [s1x] substantial performance, and he gets paid. [s2] If it's [s2w] big, like half of the horses missing, [s2a] it's [s2x] a material breach. Then Honey can stop paying, and sue him. [s3] And this isn't the rule for [s3w] goods. [s3a] Those have to be exactly right, and that's called [s3x] perfect tender.
 
 ## The wrong pipe in the walls (pipe)
 
@@ -92,7 +92,7 @@ big @hou A country house, // for __@how more than $77,000__
 list plain
 - @rea The contract asks for // __@rew one brand of pipe__
 - @bra By mistake, some of it is // another brand. He says that it is // __@brw just as good__
-- @hel The owner __@hew=yellow holds back__ // the last $3,483.46
+- @hel The owner __@hew=yellow holds back__ // the last __@hep $3,483.46__
 --- @won
 # The builder __@ti2 won__
 [left 38]
@@ -109,10 +109,11 @@ small New York Court of Appeals, 1921
 image pipes 1:1 w=480
 [right]
 text "The transgressor whose default is // __@quw=line unintentional and trivial__ may hope for // mercy if he will offer atonement // for his wrong"
+text @onp On purpose, it would be __@onw=yellow another story__
 small Jacob & Youngs v. Kent, 1921
 ```
 
-But what if a small mistake costs a huge amount to fix? [hou] A builder had finished a country house, for [how] more than $77,000. [rea] The contract asked for [rew] one brand of pipe. [bra] By mistake, some of the pipe was [ti1] another brand, and the builder said that it was [brw] just as good. And most of it was already inside the walls. [hel] So the owner [hew] held back the last $3,483. [won] In 1921, New York's highest court said that [ti2] the builder should get his money. [wal] The owner couldn't take off what it costs to [waw] tear out the walls. [dif] He could take off only the difference in what the house was worth, and that was [diw] close to nothing. [quo] The court was [ti3] kind because the mistake was [quw] small, and nobody made it on purpose.
+But what if a small mistake costs a huge amount to fix? [hou] A builder had finished a country house, for [how] more than $77,000. [rea] The contract asked for [rew] one brand of pipe. [bra] By mistake, some of the pipe was [ti1] another brand, and the builder said that it was [brw] just as good. And most of it was already inside the walls. [hel] So the owner [hew] held back the last [hep] $3,483. [won] In 1921, New York's highest court said that [ti2] the builder should get his money. [wal] The owner couldn't take off what it costs to [waw] tear out the walls. [dif] He could take off only the difference in what the house was worth, and that was [diw] close to nothing. [quo] The court was [ti3] kind because the mistake was [quw] small, and nobody made it on purpose. [onp] If the builder had used the other pipe to save money, and said nothing, [onw] it could've gone the other way.
 
 ## When both sides agree to end it (agree)
 
@@ -165,7 +166,7 @@ buckets h=190
   - @n1b The bank has to ask Nick
 - @n2 ![letter] Nick gets paid // __@n2w after the bank writes__
   - @n2a The payment __@n2x=yellow* does not count__
-  - @n2b The park's owner has to __@n2y=yellow* pay again__
+  - @n2b Honey Entertainment // has to __@n2y=yellow* pay again__
 --- @thi
 # Who else __@ti3 can go to court__?
 table They did not sign the contract | Can they sue?
@@ -220,7 +221,7 @@ columns h=430 $
 text @ris A small rise is __@riw=yellow his own risk__. // __@rie An extreme one__ can end it: __@rix* commercial impracticability__
 ```
 
-The second question is if it's still reasonable. A flood takes away [ti1] the only bridge to the park. [wor] The job can [wow] still be done. [boa] But now everything has to come [bow] by small boats. [exp] And [exw] nobody expected a flood there. [cos] [k1] Nick planned to spend about $20,000 on the job. [k2] If paint costs a bit more, and it's now 23, [ris] that's [riw] his own risk. Prices go up. [k3] But after the flood, it's $100,000. That's [ti2] five times as much. When something that nobody expected makes the job [rie] extremely hard or expensive, a court can let him stop. It's called [rix] commercial impracticability.
+The second question is if it's still reasonable. A flood takes away [ti1] the only bridge to the park. [wor] The job can [wow] still be done. [boa] But now everything has to come [bow] by small boats. [exp] And [exw] nobody expected a flood there. [cos] [k1] Nick planned to spend about $20,000 on the job. [k2] If paint costs a bit more, and it's now $23,000, [ris] that's [riw] his own risk. Prices go up. [k3] But after the flood, it's $100,000. That's [ti2] five times as much. When something that nobody expected makes the job [rie] extremely hard or expensive, a court can let him stop. It's called [rix] commercial impracticability.
 
 ## Is there still a point? (purpose)
 
@@ -270,7 +271,7 @@ fork
 - @q4 (end) You still have to do it
 ```
 
-The last question is if there's still a point to it. [ner] Caffe Nero had rented a place in [new] Boston. [fif] The lease said that it could run its cafe there, [fiw] and nothing else. [ban] Then, in March 2020, the state said that nobody could [baw] eat or drink inside. That lasted for [ti1] three months. [poi] Caffe Nero could still pay the rent, but [ti4] the point was gone. [fru] That's called [frw] frustration of purpose. [v1] [v1w] The whole reason for the lease has to be gone, [v2] because of something that [v2w] nobody expected. [rul] A court in Massachusetts said that it owed [ruw] no rent for that time. [gp2] So what about Gap? [doo] From June 2020, it was allowed to [dow] hand orders to customers outside, and it did. [les] That isn't the same as an open store, but the space [lew] still had a use. So it [ti2] still owed the rent. [cou] In 2021, a federal court ruled [ti5] for the owner. [quo] It said that the pandemic was unfortunate, but it [quw] wasn't frustration. [all] Not every court agreed, but judges [alw] keep this rule narrow. [tre] So before you stop, ask [ti3] three questions. [q1] Is it still possible? [q2] Is the cost still reasonable? [q3] And is there still a point? [q4] If it's yes to all three, you still have to do it.
+The last question is if there's still a point to it. [ner] Caffe Nero had rented a place in [new] Boston. [fif] The lease said that it could run its cafe there, [fiw] and nothing else. [ban] Then, in March 2020, the state said that nobody could [baw] eat or drink inside. That lasted for [ti1] three months. [poi] Caffe Nero could still pay the rent, but [ti4] the point was gone. [fru] That's called [frw] frustration of purpose. [v1] [v1w] The whole reason for the lease has to be gone, [v2] because of something that [v2w] nobody expected. [rul] A court in Massachusetts said that it owed [ruw] no rent for that time. [gp2] So what about Gap? [doo] From June 2020, it was allowed to [dow] hand orders to customers outside, and it did. [les] That isn't the same as an open store, but the space [lew] still had a use. So it [ti2] still owed the rent. [cou] In 2021, a federal court ruled [ti5] for the owner. [quo] It said that the pandemic was unfortunate, but it [quw] wasn't frustration. [all] Not every court agreed, but judges [alw] keep this rule narrow. [tre] So before you stop, ask [ti3] three questions. [q1] Is it still possible? If not, that's impossibility. [q2] Is the cost still reasonable? If not, it's impracticability. [q3] And is there still a point? If not, it's frustration of purpose. [q4] If it's yes to all three, you still have to do it.
 
 ## When the law ends it (law)
 
@@ -295,7 +296,7 @@ text @mat __@max* A material alteration__: // a big change that the other side /
 text @fre Honey Entertainment // __@frw* does not have to pay__
 ```
 
-And sometimes the law [ti1] ends it for you. [l1] Say that somebody owes you money, and you wait [l1w] too long to go to court. [l1a] The time limit is [l1x] the statute of limitations, [l1b] and after that, it's too late. [l2] Or they go [l2w] bankrupt, [l2a] and a court can [l2x] end the debt. [alt] The last one is about the paper. [k1] Say that Nick has the signed contract, and he [ti2] changes the price. [k2] It says [k2w] $80,000 now. [k3] He doesn't tell anybody. [was] It was [waw] 30. [mat] That's called [max] a material alteration. It's a big change, and Honey never agreed to it. [fre] So Honey [frw] doesn't have to pay.
+And sometimes the law [ti1] ends it for you. [l1] Say that somebody owes you money, and you wait [l1w] too long to go to court. [l1a] The time limit is [l1x] the statute of limitations, [l1b] and after that, it's too late. [l2] Or they go [l2w] bankrupt, [l2a] and a court can [l2x] end the debt. [alt] The last one is about the paper. [k1] Say that Nick has the signed contract, and he [ti2] changes the price. [k2] It says [k2w] $80,000 now. [k3] He doesn't tell anybody. [was] It was [waw] $30,000. [mat] That's called [max] a material alteration. It's a big change, and Honey never agreed to it. [fre] So Honey [frw] doesn't have to pay.
 
 ## Is it over? (recap)
 

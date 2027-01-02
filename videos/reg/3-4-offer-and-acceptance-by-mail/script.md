@@ -20,7 +20,7 @@ list plain
 - @ac The other side __@acw accepts it__
 - @no With no offer, there is // __@now=yellow* nothing to accept__
 --- @pep
-# Pepsi's ad showed __@ti2 a fighter jet__
+# In 1996, Pepsi's ad showed __@ti2 a fighter jet__
 logo pepsi
 [left 38]
 image jet 1:1 w=480
@@ -39,7 +39,7 @@ text @bck Pepsi __@bcw=yellow* sent the check back__
 small Leonard v. Pepsico, federal court in New York, 1999
 ```
 
-A contract starts with [ti1] an offer and a yes. [of] One side [ofw] makes an offer, [ac] and the other side [acw] accepts it. [no] So if there was never an offer, there's [now] nothing to accept. And that can be worth a lot. [pep] In 1996, Pepsi had an ad with prizes, and at the end, it showed [ti2] a fighter jet. [pts] The price was [ptw] seven million Pepsi Points. [ten] But you could also buy points, for [tew] ten cents each. [chk] So a man did the math, and [chw] sent in a check. [jet] Did Pepsi have to [ti3] sell him the jet? [snt] He sent [snw] about $700,000, [cst] and a jet like that cost about [csw] $28 million. [bck] Pepsi [bcw] sent the check back, and he sued. [title] In this video, we'll see [offer smoke] what counts as an offer, and [ends mirror] what ends one. Then we'll see [act] how you can accept without saying a word. And at the end, [dates cross limits] we'll put a yes in the mail, and find the day that it counts.
+A contract starts with [ti1] an offer and a yes. [of] One side [ofw] makes an offer, [ac] and the other side [acw] accepts it. [no] So if there was never an offer, there's [now] nothing to accept. And that can be worth a lot. [pep] In 1996, Pepsi had an ad with prizes, and at the end, it showed [ti2] a fighter jet. [pts] The price was [ptw] seven million Pepsi Points. [ten] But you could also buy points, for [tew] ten cents each. [chk] So a man did the math, and [chw] sent in a check. [jet] Did Pepsi have to [ti3] sell him the jet? [snt] He sent [snw] about $700,000, [cst] and a jet like that cost about [csw] $28 million. That's a good deal, if it was an offer. [bck] But Pepsi [bcw] sent the check back, and he sued. [title] In this video, we'll see [offer smoke] what counts as an offer, and [ends mirror] what ends one. Then we'll see [act] how you can accept without saying a word. And at the end, [dates cross limits] we'll put a yes in the mail, and find the day that it counts.
 
 ## What counts as an offer (offer)
 
@@ -98,7 +98,7 @@ image courthouse 1:1 w=460
 big @bnk But the ad said that // __@bnw 1,000 pounds__ was in the bank
 list plain
 - @shw That was to show that it __@swm* meant it__
-- @pay So it __@pyw had to pay her__
+- @pay In 1892, a court said that // it __@pyw had to pay her__
 --- @cmp
 # So why was __@ti2 this one an offer__?
 table | Pepsi's jet | The smoke ball
@@ -108,7 +108,7 @@ table | Pepsi's jet | The smoke ball
 small Carlill v. Carbolic Smoke Ball Co., English Court of Appeal, 1892
 ```
 
-But once in a while, an ad is an offer. [sb] In the 1890s, an English company sold a smoke ball that was supposed to [sbw] keep influenza away, and its ad [ti1] promised 100 pounds. [thr] You had to use the ball as directed, three times a day, [thw] for two weeks. [flu] If you still [flw] caught influenza, the company would pay you. [did] A woman [diw] did all of that, and she caught it. [crt] The company said that it was [ti3] only an ad. [bnk] But the ad also said that [bnw] 1,000 pounds was in the bank, [shw] to show that the company [swm] meant it. [pay] So in 1892, a court said that it [pyw] had to pay her. [cmp] Why was [ti2] this one an offer, and not the jet? [c1] The jet was [c1a] a joke. This company put [c1b] money in the bank. [c2] Pepsi's ad [c2a] didn't tell you how to get the jet. This one told you [c2b] exactly what to do. [c3] So Pepsi's was [c3a] not an offer, and this one [c3b] was.
+But once in a while, an ad is an offer. [sb] In the 1890s, an English company sold a smoke ball that was supposed to [sbw] keep influenza away, and its ad [ti1] promised 100 pounds. [thr] You had to use the ball as directed, three times a day, [thw] for two weeks. [flu] If you still [flw] caught influenza, the company would pay you. [did] A woman [diw] did all of that, and she caught it. [crt] The company said that it was [ti3] only an ad. [bnk] But the ad also said that [bnw] 1,000 pounds was in the bank, [shw] to show that the company [swm] meant it. [pay] In 1892, a court said that it [pyw] had to pay her. [cmp] Why was [ti2] this one an offer, and not the jet? [c1] The jet was [c1a] a joke. This company put [c1b] money in the bank. [c2] Pepsi's ad [c2a] didn't tell you how to get the jet. This one told you [c2b] exactly what to do. [c3] So Pepsi's was [c3a] not an offer, and this one [c3b] was.
 
 ## Five ways that an offer ends (ends)
 
@@ -154,6 +154,12 @@ svg h=520
 <g data-at="s2"><picture name="handover" x="580" y="200" width="200" height="180" /><text x="580" y="330" text-anchor="middle" font-weight="500">Its answer</text><text x="580" y="380" text-anchor="middle" class="ax" hl="s2w">$5,000</text></g>
 <g data-at="s3"><picture name="torn-contract" x="990" y="200" width="200" height="180" /><text x="990" y="330" text-anchor="middle" font-weight="500">Her offer</text><text x="990" y="380" text-anchor="middle" class="ax" hl="s3w">It is gone</text></g>
 <g data-at="s4"><picture name="envelope" x="1400" y="200" width="200" height="180" /><text x="1400" y="330" text-anchor="middle" font-weight="500">"Fine, $6,000"</text><text x="1400" y="380" text-anchor="middle" class="ax" hl="s4w">A new offer</text></g>
+--- @oth
+# Two things that are __@ti3 not a counteroffer__
+table What she hears from Grizzly Inc. | What it means
+- @h1 "Would you __@h1w ever play for $5,000__?" | __@h1x Only a question__: // her $6,000 offer is still there
+- @h2 __@h2w Nothing at all__ | __@h2x=yellow Not a yes__, and not a no
+text @h3 Silence __@h3w* usually does not accept__ an offer
 --- @rule
 # It depends on __@ti2 what they are trading__
 buckets h=190
@@ -165,7 +171,7 @@ buckets h=190
   - @m2b The yes can __@m2x differ a little__
 ```
 
-[s1] Ava asked for [s1w] $6,000. [s2] Grizzly writes back, [ti1] "Yes, for [s2w] $5,000." That sounds like a yes, but it isn't one. It's a counteroffer, [s3] and it does two things. It makes a new offer, and it ends hers. [s3w] It's gone. [s4] So if Ava says no to five, Grizzly can't go back and say, "Fine, six." That would only be [s4w] a new offer, and now it's Ava who can say yes or no. [rule] This is called the mirror image rule, and it depends on [ti2] what they're trading. [m1] For [m1w] services, land, and jobs, [m1a] we use the common law, which is law that judges made. [m1b] The yes has to [m1x] match the offer exactly. [m2] For [m2w] goods, like a guitar, [m2a] there's the Uniform Commercial Code, [m2b] and a yes can [m2x] differ a little. There's a video on goods later on.
+[s1] Ava asked for [s1w] $6,000. [s2] Grizzly writes back, [ti1] "Yes, for [s2w] $5,000." That sounds like a yes, but it isn't one. It's a counteroffer, [s3] and it does two things. It makes a new offer, and it ends hers. [s3w] It's gone. [s4] So if Ava says no to $5,000, Grizzly can't go back and say, "Fine, $6,000." That would only be [s4w] a new offer, and now it's Ava who can say yes or no. [oth] But be careful, because two things [ti3] aren't a counteroffer. [h1] What if Grizzly only asks, "Would you [h1w] ever play for $5,000?" [h1x] That's a question. It doesn't say no, so her $6,000 offer is still there. [h2] And what if Ava hears [h2w] nothing at all? [h2x] That isn't a yes. [h3] Silence [h3w] usually doesn't accept an offer, even if her letter says that it will. [rule] The rule that a yes has to match is called the mirror image rule, and it depends on [ti2] what they're trading. [m1] For [m1w] services, land, and jobs, [m1a] we use the common law, which is law that judges made. [m1b] The yes has to [m1x] match the offer exactly. [m2] For [m2w] goods, like a guitar, [m2a] there's the Uniform Commercial Code, [m2b] and a yes can [m2x] differ a little. There's a video on goods later on.
 
 ## A yes without a word (act)
 
@@ -243,7 +249,7 @@ svg h=580
 <g><picture name="musician" x="150" y="330" width="260" height="280" /><text x="150" y="392" text-anchor="middle" font-weight="500">Ava</text></g>
 <g><picture name="lodge" x="1430" y="330" width="260" height="280" /><text x="1430" y="392" text-anchor="middle" font-weight="500">Grizzly Inc.</text></g>
 <road y="150" from="330" to="1250" data-at="r1" />
-<text data-at="r1" x="330" y="96">Her letter, mailed June 8</text>
+<text data-at="r1" x="330" y="96" hl="r1w">Her letter, mailed June 8</text>
 <text data-at="r2" x="1250" y="96" text-anchor="end" hl="r2w">Arrives June 12</text>
 <road y="290" from="1250" to="330" class="green" data-at="y1" />
 <text data-at="y1" x="1250" y="362" text-anchor="end" hl="y1w">Its yes, mailed June 10</text>
@@ -256,7 +262,7 @@ table What happens | Is there a contract?
 - @k3 Its yes __@k3w gets lost__ in the mail | __@k3x Yes__, it counted on June 10
 ```
 
-Now say that Ava finds a better job, and she wants to [ti1] take her offer back. [r1] On June 8, she mails a letter that says so, [r2] and it [r2w] arrives on June 12. [y1] But on June 10, while her letter is on its way, Grizzly [y1w] mails its yes. The two letters pass each other. Who wins? [pause 1] [ans] Grizzly does. Its yes [anw] counted on June 10, and her letter doesn't count until June 12, even though she sent it first. [chg] Now [ti2] change one fact at a time. [k1] Say that she [k1w] calls Grizzly on June 11. [k1x] There's still a contract, because she's one day late. [k2] Say that her letter [k2w] gets there on June 9. Then the offer was gone before Grizzly said yes, so [k2x] there's no contract. [k3] And if Grizzly's yes [k3w] gets lost, and never arrives? [k3x] There's still a contract. It counted on the day that it was mailed.
+Now say that Ava finds a better job, and she wants to [ti1] take her offer back. [r1] On June 8, she mails a letter that says so, [r2] and it [r2w] arrives on June 12. [y1] But on June 10, while her letter is on its way, Grizzly [y1w] mails its yes. The two letters pass each other. Who wins? [pause 1] [ans] Grizzly does. Its yes [anw] counted on June 10, and her letter doesn't count until June 12, even though [r1w] she sent it first. [chg] Now [ti2] change one fact at a time. [k1] Say that she [k1w] calls Grizzly on June 11. [k1x] There's still a contract, because she's one day late. [k2] Say that her letter [k2w] gets there on June 9. Then the offer was gone before Grizzly said yes, so [k2x] there's no contract. [k3] And if Grizzly's yes [k3w] gets lost, and never arrives? [k3x] There's still a contract. It counted on the day that it was mailed.
 
 ## When a yes has to arrive (limits)
 

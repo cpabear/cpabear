@@ -80,11 +80,12 @@ image student 1:1 w=480 | @kt Kate
 list
 - (v@kc) @kc Kate __@kcw* can cancel__, until she is // an adult, and a short time after
 - (x@ec) @ec Emil __@ecw=yellow* cannot__
+- (v@rt) @rt If she keeps the deal after that, // she __@rtw* ratifies it__, and it is final
 --- @roo
 # She still pays __@ti2 for what she needs__
 table Kate cancels after two months | A month | Two months
-- @w1 What the contract says | $900 | __@w1w=yellow $1,800__
-- @w2 What the room is really worth | $700 | ((@w2w $1,400))
+- @w1 What the contract says | __@w1m $900__ | __@w1w=yellow $1,800__
+- @w2 What the room is really worth | __@w2m $700__ | ((@w2w $1,400))
 text @nec Food and a place to live are __@new* necessaries__
 --- @zeh
 # He wrote it on __@ti3 a restaurant check__
@@ -107,7 +108,7 @@ text @lok "We must look to the // __@low=line outward expression__ of a person .
 small Lucy v. Zehmer, Virginia's highest court, 1954
 ```
 
-[kt] Say that Kate is [ti1] only 16. [kc] She [kcw] can cancel most contracts, until she's an adult, and for a short time after that. [ec] Emil is an adult, so he [ecw] can't. [roo] There's one thing that she does have to pay for. [nec] The law calls it [new] necessaries, like food, or [ti2] a place to live. Say that she rents a room, and she cancels after two months. [w1] The contract says [w1w] $1,800. [w2] But the room is really worth $700 a month, so she owes only [w2w] $1,400, and nothing for the months that she doesn't use. [zeh] Somebody who's too drunk or too ill to understand can sometimes cancel, too. But a few drinks aren't enough. [vir] [viw] In 1952, in Virginia, [dri] two men [drw] had been drinking. [far] On the back of [ti3] a restaurant check, one of them wrote that he'd [faw] sell his farm for $50,000. [wif] He and his wife [wiw] signed it. [jok] Then he said that it was [jow] only a joke. [hav] He [ti4] had to sell. [und] He'd been drinking, but he could still [unw] understand what he was signing. [lok] And a joke that you keep to yourself doesn't help. A court goes by what [low] other people could see.
+[kt] Say that Kate is [ti1] only 16. [kc] She [kcw] can cancel most contracts, until she's an adult, and for a short time after that. [ec] Emil is an adult, so he [ecw] can't. [rt] And if she grows up and just keeps the lighthouse, she [rtw] ratifies the deal, and it's too late to cancel. [roo] There's one thing that she does have to pay for. [nec] The law calls it [new] necessaries, like food, or [ti2] a place to live. Say that she rents a room, and she cancels after two months. [w1] The contract says [w1m] $900 a month, so that's [w1w] $1,800. [w2] But the room is really worth [w2m] $700 a month, so she owes only [w2w] $1,400, and nothing for the months that she doesn't use. [zeh] Somebody who's too drunk or too ill to understand can sometimes cancel, too. But a few drinks aren't enough. [vir] [viw] In 1952, in Virginia, [dri] two men [drw] had been drinking. [far] On the back of [ti3] a restaurant check, one of them wrote that he'd [faw] sell his farm for $50,000. [wif] He and his wife [wiw] signed it. [jok] Then he said that it was [jow] only a joke. [hav] He [ti4] had to sell. [und] He'd been drinking, but he could still [unw] understand what he was signing. [lok] And a joke that you keep to yourself doesn't help. A court goes by what [low] other people could see.
 
 ## What it cannot be about (legal)
 
@@ -226,13 +227,13 @@ timeline 0..19.8
 - @y0 year gray 8.9..19.8 Next year
 - @y1 1.9 w=300 June 1 ;; They agree
 - @y2 5.9 w=300 October 1 ;; __@y2w The job starts__
-- @y3 17.9 w=300 September 30 ;; It ends
+- @y3 17.9 w=300 September 30 ;; It ends, // __@y3w 16 months later__
 - @y4 span gray 1.9..13.9 One year
 text @cou Count from __@cow* the day that they agree__
 text @lif A job __@liw "for the rest of my life"__ needs no writing: // it __@lix=yellow could__ end this year
 ```
 
-Now say that nobody lies, but Kate and Emil only [ti1] shake hands. [shk] Is that [shw] enough? [pause 1] Not for a lighthouse. [sta] The rule is called [stw] the Statute of Frauds. [som] It says that [sow] some contracts need a signed writing. [wit] Without one, they're real, but [wix] unenforceable. [leg] To remember which ones, think of [ti2] {MY|my} {LEGS|legs}. [m1] [m1w] Marriage, when somebody promises something in return for it. [m2] [m2w] A year, when the job can't be done in one. [m3] [m3w] Land. [m4] [m4w] An executor, who promises to pay a dead person's debts with their own money. [m5] [m5w] Goods, for $500 or more. [m6] And [m6w] a surety, who promises to pay somebody else's debt. [yea] The year is the one that catches people. [y0] [y1] On June 1, Kate hires a guide [y2] for one year, [y2w] starting on October 1. [y3] The job ends 16 months after they agreed. [cou] [y4] The year runs from [cow] the day that they agree, so this one [ti3] needs a writing. [lif] But a job for [liw] the rest of your life doesn't, because you [lix] could die this year.
+Now say that nobody lies, but Kate and Emil only [ti1] shake hands. [shk] Is that [shw] enough? [pause 1] Not for a lighthouse. [sta] The rule is called [stw] the Statute of Frauds. [som] It says that [sow] some contracts need a signed writing. [wit] Without one, they're real, but [wix] unenforceable. [leg] To remember which ones, think of [ti2] {MY|my} {LEGS|legs}. [m1] [m1w] Marriage, when somebody promises something in return for it. [m2] [m2w] A year, when the job can't be done in one. [m3] [m3w] Land. [m4] [m4w] An executor, who promises to pay a dead person's debts with their own money. [m5] [m5w] Goods, for $500 or more. [m6] And [m6w] a surety, who promises to pay somebody else's debt. [yea] The year is the one that catches people. [y0] [y1] On June 1, Kate hires a guide [y2] for one year, [y2w] starting on October 1. [y3] The job ends [y3w] 16 months after they agreed. [cou] [y4] The year runs from [cow] the day that they agree, so this one [ti3] needs a writing. [lif] But a job for [liw] the rest of your life doesn't, because you [lix] could die this year.
 
 ## Who has to sign (sign)
 
@@ -256,7 +257,7 @@ small Federal E-SIGN Act, 2000
 text @eml It is __@emw another way to sign__. // It is __@emx=yellow not a way around__ the writing rule
 ```
 
-So what does the writing need? It doesn't have to be [ti1] fancy. Think of that restaurant check. [s1] It has to say [s1w] what the deal is. [s2] And it needs the signature of [s2w] the person that you want to hold to it. [onl] So say that [ti2] only Emil signs. [f1] If Kate goes to court, she can win, [f1y] because [f1w] his name is on the paper. [f2] But if Emil sues Kate, [f2y] he can't, because [f2w] hers isn't. [esg] And the signature can be [ti3] electronic. [esq] Since 2000, the federal {E-SIGN|E sign} Act has said that a contract can't be refused [esw] just because it's electronic. [eml] That gives you [emw] another way to sign, but it's [emx] not a way around the rule.
+So what does the writing need? It doesn't have to be [ti1] fancy. Think of that restaurant check. [s1] It has to say [s1w] what the deal is. [s2] And it needs the signature of [s2w] the person that you want to hold to it. [onl] So say that [ti2] only Emil signs. [f1] If Kate goes to court, she can win, [f1y] because [f1w] his name is on the paper. [f2] But if Emil sues Kate, [f2y] he can't, because [f2w] hers isn't. So always look for who signed. [esg] And the signature can be [ti3] electronic. [esq] Since 2000, the federal {E-SIGN|E sign} Act has said that a contract can't be refused [esw] just because it's electronic. [eml] That gives you [emw] another way to sign, but it's [emx] not a way around the rule.
 
 ## When a handshake is enough (exceptions)
 
@@ -276,9 +277,17 @@ table There is only a handshake, and then... | Can she get the lighthouse?
 - @b2 She moves in, and pays him $20,000 | __@b2x* Yes__
 - @b3 She moves in, and puts on a new roof | __@b3x* Yes__
 text @ord The court usually __@orw orders him to sell__
+--- @mai
+# Kate promises to pay __@ti3 $5,000 for her roofer__
+buckets h=190
+- @o1 ![handshake] She only wants // __@o1w to help him__
+  - @o1a That is a surety, // so it __@o1x=yellow* needs a writing__
+- @o2 ![lighthouse-roof] She wants // __@o2w her own roof done__
+  - @o2a Then saying it out loud // __@o2x* is enough__
+text @mpr This is __@mpw the main purpose rule__
 ```
 
-Now, back to that handshake. Nobody wrote anything down, but [kn] Kate has [ti1] already moved in. Can Emil still say that there's nothing in writing? [ppf] Usually not. It's called [ppw] part performance, and she needs two things. [a1] First, Emil [a1w] lets her move in. [a2] Second, she [a2w] pays part of the price, or she makes [a2x] big improvements. [ena] Is money alone [ti2] enough? [b1] Say that she only pays him $20,000. [b1x] Usually, no. He can just give it back. [b2] If she moves in and pays, [b2x] then yes. [b3] And if she moves in and puts on a new roof, [b3x] yes again. [ord] The court will usually [orw] order him to sell it to her.
+Now, back to that handshake. Nobody wrote anything down, but [kn] Kate has [ti1] already moved in. Can Emil still say that there's nothing in writing? [ppf] Usually not. It's called [ppw] part performance, and she needs two things. [a1] First, Emil [a1w] lets her move in. [a2] Second, she [a2w] pays part of the price, or she makes [a2x] big improvements. [ena] Is money alone [ti2] enough? [b1] Say that she only pays him $20,000. [b1x] Usually, no. He can just give it back. [b2] If she moves in and pays, [b2x] then yes. [b3] And if she moves in and puts on a new roof, [b3x] yes again. [ord] The court will usually [orw] order him to sell it to her. [mai] There's one more promise that can count without a writing. Kate's roofer owes a lumber yard [ti3] $5,000, and it won't send him any more wood. So Kate tells the yard that if he doesn't pay, she will. [o1] If she only wants [o1w] to help him, [o1a] she's a surety, so it [o1x] needs a writing. [o2] But if she mostly wants [o2w] to get her own roof done, [o2a] saying it [o2x] is enough. [mpr] That's [mpw] the main purpose rule.
 
 ## The promise that you left out (parol)
 

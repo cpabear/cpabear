@@ -26,7 +26,7 @@ logo pwc
 image servers 1:1 w=480
 [right]
 list plain
-- @tec __@tec+0.4 A technology company__ // that PwC audited
+- @tec In 2014, PwC audited // __@tec+0.9 a technology company__
 - @sof The SEC found that PwC also managed, // designed, and set up its software system
 - @let And that the company let PwC // "__@let1=line make those decisions for us__"
 --- @lett
@@ -37,11 +37,11 @@ buckets h=190
   - @le1 Assessments and recommendations
 - @wrk :user-cog: What the SEC found
   - @wr1 __@wr1+0.2=yellow A manager's job__
-text @pay PwC agreed to pay __@pay1 about $7.9 million__
+text @pay PwC agreed to pay __@pay1 about $7.9 million__, __@adm without admitting or denying it__
 small @pay SEC (Securities and Exchange Commission), // order against PricewaterhouseCoopers, September 23, 2019
 ```
 
-Your audit client likes you, and it starts [ti1] asking for favors. [do1] What may your firm do for it? [ch1] What may it charge? [ac1] And what may it accept? [pwc] Here's a real case, from 2014. [tec] {PwC|P W C} audited a technology company. [sof] And the SEC found that it also managed, designed, and set up [sof2] a software system for that client. [let] The company let {PwC|P W C}, quote, [let1] "make those decisions for us." [lett] The letter for the job called it [le1] assessments and recommendations. [wrk] But the SEC found that {PwC|P W C} had done [wr1] a manager's job. [pay] The firm agreed to pay about [pay1] $7.9 million, without admitting or denying it. What counts is [wk] the work that you do, not what the letter calls it. [title] In this video, one client sends six messages to its auditor: [books] keep our books, [value] value our brand, [share] take a share of our tax savings, [bill price] wait for your money, [gift] take a gift, [sue] and one that isn't a favor at all. We'll answer all six.
+Your audit client likes you, and it starts [ti1] asking for favors. [do1] What may your firm do for it? [ch1] What may it charge? [ac1] And what may it accept? [pwc] Here's a real case. [tec] In 2014, {PwC|P W C} audited a technology company. [sof] And the SEC found that it also managed, designed, and set up [sof2] a software system for that client. [let] The company let {PwC|P W C}, quote, [let1] "make those decisions for us." [lett] The letter for the job called it [le1] assessments and recommendations. [wrk] But the SEC found that {PwC|P W C} had done [wr1] a manager's job. [pay] The firm agreed to pay about [pay1] $7.9 million, [adm] without admitting or denying it. What counts is [wk] the work that you do, not what the letter calls it. [title] In this video, one client sends six messages to its auditor: [books] keep our books, [value] value our brand, [share] take a share of our tax savings, [bill price] wait for your money, [gift] take a gift, [sue] and one that isn't a favor at all. We'll answer all six.
 
 ## Keep our books (books)
 
@@ -94,7 +94,7 @@ buckets h=190
   - @c6 __@c6+0.3=yellow Hold__ the client's money
 ```
 
-[pan] Panda Industries makes bamboo furniture. [pri] It's a private company, so we use the AICPA's rules. [ben] Its {CFO|C F O} is Ben, and he writes to Maya, the partner on the audit. [bk] Message number one. Could you [ti2] keep our books? That isn't an audit or a review, [non] so the Code calls it a nonattest service. For a private client, a firm can do that. [wd] It all depends on who decides. [p1] The firm suggests an entry. [p2] Somebody at Panda approves it. [p3] Then the firm posts it, [p4] and Panda answers for its own books. [con] So before the work starts, [ti3] three things have to be true. [l1] Panda agrees to take all the management responsibilities, so it makes the decisions. [l2] It picks somebody to oversee the work and judge the results, a person with the skill, knowledge, or experience to do that. [l3] And Panda accepts responsibility for the results. [l4] The firm puts all of it [l4b] in writing first. So the books are a yes. [chk] Then Ben adds one more thing. Could you [ti4] sign our checks this summer? [s1] When you sign a check, you decide where Panda's money goes. [s2] That's a management responsibility, [s3] so it's a no, even for one summer. [sid] You can sort the rest [ti5] the same way. [can] [c1] The firm may suggest an entry, [c2] or post one that Panda approved, [c3] or recommend a better control. [cant] [c4] It may not approve a payment, [c5] or sign a check, [c6] or hold the client's money.
+[pan] Panda Industries makes bamboo furniture. [pri] It's a private company, so we use the AICPA's rules. [ben] Its {CFO|C F O} is Ben, and he writes to Maya, the partner on the audit. [bk] Message number one. Could you [ti2] keep our books? That isn't an audit or a review, [non] so the Code calls it a nonattest service. For a private client, a firm can do that. [wd] It all depends on who decides. [p1] The firm suggests an entry. [p2] Somebody at Panda approves it. [p3] Then the firm posts it, [p4] and Panda answers for its own books. [con] So before the work starts, [ti3] three things have to be true. [l1] Panda agrees to take all the management responsibilities, so it makes the decisions. [l2] It picks somebody to oversee the work and judge the results, a person with the skill, knowledge, or experience to do that. [l3] And Panda accepts responsibility for the results. [l4] The firm puts all of it [l4b] in writing first. So the books are a yes. [chk] Then Ben adds one more thing. Could you [ti4] sign our checks this summer? [s1] When you sign a check, you decide where Panda's money goes. [s2] That's a management responsibility, [s3] so it's a no, even for one summer. [sid] You can sort almost any other favor [ti5] the same way. [can] So what may the firm do? [c1] It may suggest an entry, [c2] or post one that Panda approved, [c3] or recommend a better control. [cant] And what may it not do? [c4] It may not approve a payment, [c5] or sign a check, [c6] or hold the client's money.
 
 ## What is our brand worth? (value)
 
@@ -149,7 +149,7 @@ image uniform-rack 1:1 w=480
 list plain
 - @au EY was its auditor, too
 - @tim The letters said that EY // would charge for __@tim+0.8 its time__
-- @bil The SEC found that it billed // __@bil+0.9=yellow a share of what it found__
+- @bil The SEC found that __@bil+1.0 for nine years__, // it billed __@bil+2.4=yellow a share of what it found__
 --- @pct
 # It billed __@ti3 a share of each credit__
 logo ey | cintas
@@ -165,15 +165,20 @@ logo ey | cintas
 text @not EY "__@not2=line was not independent of Cintas__ during that time period"
 small @not SEC, orders of December 10, 2021
 list plain
-- @fpl The orders were against __@fpl+0.4 four people__, not against the firm
-- @bth The SEC bans contingent fees with an audit client, // and __@bth+0.8 so does the AICPA__
+- @fpl The orders were against __@fpl+1.0 four people__, not against the firm
+- @bth The SEC bans contingent fees with an audit client, // and __@bth2 so does the AICPA__
 --- @who
 # When does the AICPA __@ti4 allow it__?
 flow
 - @k1 Do you audit or review the client? | @k1b Yes > Never allowed
 - @k2 Is it for a tax return, or a refund claim? | @k2b Yes > Never allowed
 - @k3 (end) Allowed, like a share of a lower phone bill
-small @k1b The AICPA's Code also bans it with an examination of prospective financial information, // or a compilation for third parties that does not disclose a lack of independence
+--- @cnt
+# Two other jobs __@ti6 count like an audit__
+cards h=230
+- @ct1 ![telescope] An examination // of a forecast ;; __@ct1+1.6 Prospective__ // financial information
+- @ct2 ![report] A compilation // for third parties ;; If the report __@ct2b=yellow does not say__ // that the firm is not independent
+text @ct3 No contingent fee from __@ct3+0.8=yellow these clients__, either
 --- @tx
 # And what about preparing __@ti5 its tax return__?
 [left 38]
@@ -185,7 +190,7 @@ list plain
 - @tx3 It asks about __@tx3+0.4 self-review and advocacy__
 ```
 
-Message number three. Find us some tax savings, and [ti1] keep 20% of them. [cf] That's a contingent fee, [cf1] and the trouble is that the firm earns more when its client gets more. [cin] It has happened. [cin2] Cintas rents out work uniforms, and {EY|E Y} looked for [ti2] tax credits for it. [au] {EY|E Y} was also its auditor. [tim] The letters said that {EY|E Y} would charge for its time. [bil] But the SEC found that for nine years, it billed a share of what it found: [pct] [f1] about 10% of the federal credits, [s1] and about 15% of the state and local ones. [ti3] [not] So, in the SEC's words, {EY|E Y} [not2] "was not [not3] independent of Cintas during that time period." [fpl] The SEC settled with four people, not with the firm, and they didn't admit or deny it. [bth] That was under the SEC's rules, and the AICPA bans it, too. [who] So when is a fee like this [ti4] allowed? [k1] Do you audit or review the client? [k1b] Then it's never allowed. [k2] Is it for a tax return, or a claim for a refund? [k2b] Then it's never allowed, either, with any client. [k3] But for other work, like a share of what you save them on the phone bill, it's fine. [tx] And [ti5] preparing Panda's tax return, for a normal fee? [tx1] That works like the books. [tx2] The AICPA has a new rule for it, though, from January 15, 2027. [tx3] It asks if the work makes you check yourself, or speak up for your client.
+Message number three. Find us some tax savings, and [ti1] keep 20% of them. [cf] That's a contingent fee, [cf1] and the trouble is that the firm earns more when its client gets more. [cin] It has happened. [cin2] Cintas rents out work uniforms, and {EY|E Y} looked for [ti2] tax credits for it. [au] {EY|E Y} was also its auditor. [tim] The letters said that {EY|E Y} would charge for its time. [bil] But the SEC found that for nine years, it billed a share of what it found: [pct] [f1] about 10% of [ti3] the federal credits, [s1] and about 15% of the state and local ones. Cintas kept the rest. [not] So, in the SEC's words, {EY|E Y} [not2] "was not [not3] independent of Cintas during that time period." [fpl] The SEC's orders were against four people, and not against the firm. They settled, and they didn't admit or deny it. [bth] The SEC bans contingent fees with an audit client, [bth2] and the AICPA does, too. [who] So when is a fee like this [ti4] allowed? [k1] Do you audit or review the client? [k1b] Then it's never allowed. [k2] Is it for a tax return, or a claim for a refund? [k2b] Then it's never allowed, either, with any client. [k3] But for other work, like a share of what you save them on the phone bill, it's fine. [cnt] And be careful with that first question, because two other jobs [ti6] count like an audit. [ct1] One is when you examine a forecast, which the Code calls prospective financial information. [ct2] The other is a compilation that outsiders will use, when the report [ct2b] doesn't say that you aren't independent. [ct3] You can't take a contingent fee from those clients, either. [tx] And [ti5] preparing Panda's tax return, for a normal fee? [tx1] That works like the books. [tx2] The AICPA has a new rule for it, though, from January 15, 2027. [tx3] It asks if the work makes you check yourself, or speak up for your client.
 
 ## Last year's bill (bill)
 
@@ -246,12 +251,11 @@ columns h=330 %
 - @y1+0.6 gray Year 3 | 33%
 - @y1+0.9 gray Year 4 | 35%
 - @yr5 green Year 5 | 38%
-text @y1 Panda Industries' share of all the fees that Maya's firm earns
-small @y1 Our own example, with made-up numbers
+text @y1 Panda Industries' share of the firm's fees
 text @yr5 After five years, __@fv* safeguards are required__
 ```
 
-[ti1] And what if Ben says, make the audit cheap, and we'll buy tax work from you, too? [mer] No. The audit fee has to be set on its own merits, [oth] and other services can't influence it. [dep] It's also a threat if one client pays [ti2] a big part of what your firm earns. [t1] You can't afford to lose it, [t1b] and that's self-interest. [t2] And the client knows it, so it can push you, [t2b] and that's undue influence. [t3] When the fees are significant, the firm has to weigh both. [y1] Say that Panda pays 30% of all your fees, and then a little more each year. If it goes on for [ti3] [yr5] five years, [fv] safeguards are required.
+[ti1] And what if Ben says, make the audit cheap, and we'll buy tax work from you, too? [mer] No. The audit fee has to be set on its own merits, [oth] and other services can't influence it. [dep] It's also a threat if one client pays [ti2] a big part of what your firm earns. [t1] You can't afford to lose it, [t1b] and that's self-interest. [t2] And the client knows it, so it can push you, [t2b] and that's undue influence. [t3] When the fees are significant, the firm has to weigh both. [y1] Say that Panda pays 30% of all your fees in Year 1, and then a little more each year. By Year 5, [yr5] it's 38%. Once it has gone on for [ti3] five years, the firm has no choice any more: [fv] safeguards are required.
 
 ## An armchair for Eli (gift)
 
@@ -263,7 +267,7 @@ image gift-chair 1:1 w=500 | @ti1 Eli
 list plain
 - @tm Eli is __@tm+0.3 on the audit team__
 - @inf The same goes for the firm, and anyone // who can __@inf+1.6 influence the audit__
-- @ins Its value has to be __@ins+0.6* clearly insignificant__ // to the person who gets it
+- @alr Fine only if its value is __@ins* clearly insignificant__ // to the person who gets it
 - @bck So the armchair __@bck+0.4=yellow goes back__
 --- @um
 # A gift is not the same as __@ti2 a dinner__
@@ -274,9 +278,15 @@ buckets h=200
 - @ent ![customer-lunch] __@ene Entertainment__
   - @din A dinner after the count: __@rs reasonable__?
   - @din2 What it costs, __@ho how often__, why, and __@wh who is there__
+--- @oth2
+# And what if the firm gives __@ti3 a gift to the client__?
+text @of3 The value has to be __@of3+0.5* reasonable__, too
+cards h=230
+- @of1 ![gift] A basket // for the holidays ;; __@of1+1.2* Reasonable__
+- @of2 ![beach-hotel] A vacation // at a resort ;; __@of2b=yellow* Not reasonable__
 ```
 
-Message number five is an armchair, and it's [ti1] for Eli. [tm] He's on the audit team, [inf] and the rule is the same for the firm itself, and for anyone who can influence the audit. A gift from the client is only all right if its value is [ins] clearly insignificant to the person who gets it. This one isn't, [bck] so it goes back. If he kept it, independence would be impaired. [um] So, what kind of gift is fine? [um2] An umbrella with Panda's name on it. [um3] But not an armchair. [ent] Now say that Ben takes the team to [ti2] dinner after the inventory count. That's [ene] entertainment, and there, the test is easier, for every covered member. [din] Is it [rs] reasonable? [din2] You look at what it costs, [ho] how often it happens, what it's for, [wh] and if somebody from the client is there, too. One dinner after a long day is fine.
+Message number five is an armchair, and it's [ti1] for Eli. [tm] He's on the audit team, [inf] and the rule is the same for the firm itself, and for anyone who can influence the audit. [alr] A gift from the client is only all right if its value is [ins] clearly insignificant to the person who gets it. This one isn't, [bck] so it goes back. If he kept it, independence would be impaired. [um] So, what kind of gift is fine? [um2] An umbrella with Panda's name on it. [um3] But not an armchair. [ent] Now say that Ben takes the team to [ti2] dinner after the inventory count. That's [ene] entertainment, and there, the test is easier, for every covered member. [din] Is it [rs] reasonable? [din2] You look at what it costs, [ho] how often it happens, what it's for, [wh] and if somebody from the client is there, too. One dinner after a long day is fine. [oth2] And when the firm [ti3] gives something to the client, [of3] that has to be reasonable, too. [of1] A basket for the holidays is reasonable. [of2] But if you send the {CFO|C F O} on a vacation at a resort, [of2b] independence is impaired.
 
 ## We are going to sue you (sue)
 

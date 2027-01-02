@@ -37,7 +37,7 @@ stack max=136
 small @co The audit committee helps choose the next partner: 2026 proxy statement
 ```
 
-Partner rotation is a limit on [ti1] how long one partner can work on the audit of a public company. [ro] After a set number of years, that partner has to leave the audit, and somebody new comes in. [wh] That's because over the years, an auditor can start to trust a client too much. [pg] Look at Procter & Gamble, the company behind Tide and Pampers. [q] In 2026, Deloitte's report said, quote, "We have served as the Company's auditor [q2] since 1890." [st] [yr] That's 136 years with [ti2] the same firm. And no U.S. rule makes the firm leave. [pa] But the partner who leads the audit has to change, because the SEC requires it. [fv] Today, that's after five years in a row, at the most. [co] And the company's audit committee helps to choose the next one. [title] In this video, we'll see [jobs] who has to rotate, [years] and work out three partners' years. We'll look at [clock] what happened when one partner had two jobs. Then we'll turn it around, [hire] and a client hires somebody from our team. We'll see [wait] which year counts, [ways] the two ways out, [ties] and why waiting isn't enough.
+Partner rotation is a limit on [ti1] how long one partner can work on the audit of a public company. [ro] After a set number of years, that partner has to leave the audit, and somebody new comes in. [wh] That's because over the years, an auditor can start to trust a client too much. [pg] Look at Procter & Gamble, which fills bathroom shelves with things like mouthwash and shampoo. [q] In 2026, Deloitte's report said, quote, "We have served as the Company's auditor [q2] since 1890." [st] [yr] That's 136 years with [ti2] the same firm. And no U.S. rule makes the firm leave. [pa] But the partner who leads the audit has to change, because the SEC requires it. [fv] Today, that's after five years in a row, at the most. [co] And the company's audit committee helps to choose the next one. [title] In this video, we'll see [jobs] who has to rotate, [years] and work out three partners' years. We'll look at [clock] what happened when one partner had two jobs. Then we'll turn it around, [hire] and a client hires somebody from our team. We'll see [wait] which year counts, [ways] the two ways out, [ties] and why waiting isn't enough.
 
 ## Who has to rotate (jobs)
 
@@ -114,7 +114,7 @@ table Grizzly Inc.'s audit in Year 8 |
 - @y4 Omar | In __@y4+0.7=yellow his last year__
 ```
 
-So [ti1] when does Nora have to leave? [na] She takes over the audit in [n1] Year 3. [nb] She can lead it for five years in a row, so her last one is [n2] Year 7. [nc] Then she's off for five years, from Year 8 [n3] to Year 12. [nd] And she can come back in [n4] Year 13. [n5] A lot of people add 5 to 3, and say that she's done [n5b] after Year 8. That's one year too many. Count them. [k1] Year 3 is the first one, [k2] then 4, [k3] 5, [k4] 6, [k5] and 7. [all] Now do [ti2] the other two. [va] Ivan started in Year 1. [vb] Five years on takes him to Year 5. [vc] He's off for five more, [vd] and he's back in [v4] Year 11. [oa] Omar started in Year 2. [ob] He gets seven years, so his last one is [o2] Year 8. [oc] He's off for only two, [o3] 9 and 10, [od] and he's back in Year 11, too. [ye] So look at the audit in [ti3] Year 8. [y1] It's still our firm. [y2] The lead partner is new, because Nora's five years are over. [y3] The quality reviewer already changed, in Year 6. [y4] And Omar is in his last year.
+So [ti1] when does Nora have to leave? [na] She takes over the audit in [n1] Year 3. [nb] She can lead it for five years in a row, so her last one is [n2] Year 7. [nc] Then she's off for five years, from Year 8 [n3] to Year 12. [nd] And she can come back in [n4] Year 13. [n5] A lot of people add 5 to 3, and say that she's done [n5b] after Year 8. That's one year too many. Count them. [k1] Year 3 is the first one, [k2] then 4, [k3] 5, [k4] 6, [k5] and 7. [all] Now do [ti2] the other two. [va] Ivan started in Year 1. [vb] Five years on takes him to Year 5. [vc] He's off for five more, [vd] and he's back in [v4] Year 11. [oa] Omar started in Year 2. [ob] He gets seven years, so his last one is [o2] Year 8. [oc] He's off for only two, [o3] 9 and 10, [od] and he's back in Year 11, too. [ye] So look at the audit in [ti3] Year 8. [y1] It's still our firm. [y2] The lead partner is new this year, because Nora's five are over. [y3] The quality reviewer isn't Ivan anymore. That changed in Year 6. [y4] And Omar is in his last year.
 
 ## One partner, two jobs (clock)
 
@@ -147,6 +147,16 @@ list plain
 - @fi2 It had __@fi2+0.3 reported itself__, and // it didn't admit or deny it
 - @iv After __@iv3+0.8 two years as our reviewer__, // Ivan could lead for __@iv2* three__
 small @fi PCAOB, order against Blue & Co., August 8, 2023
+--- @sm
+# A very small firm __@ti3 can be excused__
+[left 38]
+image newcomer-midyear 1:1 w=500
+[right]
+big @sm0 The PCAOB __@sm0+0.5* checks it__ instead
+list numbers
+- @sm1 __@sm1+0.5 Fewer than five__ public companies to audit
+- @sm2 And __@sm2+0.4 fewer than ten__ partners
+- @sm3 The PCAOB gives one of those audits // a special review, __@sm3b at least every three years__
 --- @pv
 # And at __@pv+0.5 a private company__?
 [left 38]
@@ -157,7 +167,7 @@ list plain
 - @pv2 But the firm still has to deal with // __@pv2+1.0 how close they've become__
 ```
 
-Could a partner [ti1] change jobs on the same audit, and start counting again? Here's a real case. [bl] Blue and Co. is an audit firm in Indiana, [bl1] and one of its partners had two jobs, one after the other, [bl2] on the audits of the same three savings plans. [bl3] Those plans file with the SEC, so its rules applied. [sv] Together, that made seven years. [q1] For 2013 and 2014, this partner was the quality reviewer. [q2] Then, from 2015 to 2019, the same partner led those audits. [lim] But the limit is five years for both jobs together. So [late] 2018 and 2019 were too many. [fin] That's what the PCAOB found, because the two jobs [ti2] share one count. [fi] In 2023, it fined the firm $75,000. [fi2] The firm had reported itself, and it settled without admitting or denying it. [iv] So back at Grizzly, say that Ivan had become the lead partner in Year 3, in place of Nora. [iv3] He'd been our reviewer for two years, so he could lead for [iv2] three more, not five. [pv] And what if the client is a private company? [pv1] The AICPA doesn't set a number of years. [pv2] But the firm still needs a way to deal with how close the partner and the client have become.
+Could a partner [ti1] change jobs on the same audit, and start counting again? Here's a real case. [bl] Blue and Co. is an audit firm in Indiana, [bl1] and one of its partners had two jobs, one after the other, [bl2] on the audits of the same three savings plans. [bl3] Those plans file with the SEC, so its rules applied. [sv] Together, that made seven years. [q1] For 2013 and 2014, this partner was the quality reviewer. [q2] Then, from 2015 to 2019, the same partner led those audits. [lim] But the limit is five years for both jobs together. So [late] 2018 and 2019 were too many. [fin] That's what the PCAOB found, because the two jobs [ti2] share one count. [fi] In 2023, it fined the firm $75,000. [fi2] The firm had reported itself, and it settled without admitting or denying it. [iv] So back at Grizzly, say that Ivan had become the lead partner in Year 3, in place of Nora. [iv3] He'd been our reviewer for two years, so he could lead for [iv2] three more, not five. [sm] There's one exception, because a very small firm may have nobody to rotate to. So [ti3] it can be excused, [sm0] if the PCAOB keeps an eye on it instead. [sm1] The firm has to audit fewer than five public companies, [sm2] and have fewer than ten partners. [sm3] And the PCAOB has to give at least one of those audits a special review, [sm3b] at least once every three years. [pv] And what if the client is a private company? [pv1] The AICPA doesn't set a number of years. [pv2] But the firm still needs a way to deal with how close the partner and the client have become.
 
 ## The client hires one of us (hire)
 
@@ -248,9 +258,9 @@ image leaving 1:1 w=480
 big CGI Holding, August 2004
 list plain
 - @cg1 A part of it hired a former partner // of its audit firm __@cg1+2.6 as CFO__
-- @cg2 So the firm __@cg2+0.4 stepped down__
+- @cg2 So the firm __@cg2+0.4 stepped down__, for
+- @cg3 "...the required __@cg3+0.4=line cooling off period of one year__"
 - @cg4 __@cg4 Nobody broke a rule__
-text @cg3 "...the required __@cg3+0.4=line cooling off period of one year__"
 small @cg CGI Holding, Form 8-K, August 31, 2004
 ```
 
@@ -268,6 +278,7 @@ list numbers
 - @t1 __@t1+0.3 No say__ in how our firm is run
 - @t2 __@t2+0.3 No money of hers__ left in our firm
 - @t3 If we still owe her anything, // the payments are __@t3b* fixed, and already funded__
+text @t4 So our firm's results // __@t4+0.5 can't change__ what she gets
 --- @rt
 # Somebody who __@ti3 never worked on the audit__
 [left 38]
@@ -277,6 +288,7 @@ big A retired tax partner becomes the CFO
 list
 - (v@rt1) @rt1 There's __@rt1+0.3 no year to wait__
 - (x@rt2) @rt2 But she still can't have // __@rt2+0.7=yellow* a say, or money__ in our firm
+text @rt3 The same for __@rt3+0.6 any accounting job__ there
 --- @pb
 # How long __@pb+1.2 can we stay__?
 table | A private client | A public client
@@ -291,11 +303,12 @@ table | A private client | A public client
 - @b4 What we still owe them | Fixed, and __@b4b small for us__ | Fixed, and __@b4c already funded__
 ```
 
-And the year by itself [ti1] isn't enough. When Tess goes, she really has to go. [t1] She can't have a say in how our firm is run. [t2] She can't leave any of her own money in it. [t3] And if we still owe her something, like a pension, those payments have to be [t3b] fixed, with the money already set aside. That way, how our firm does can't change what she gets. [rt] And say that a retired tax partner, who [ti3] never worked on that audit, becomes the CFO. [rt1] Then there's no year to wait. [rt2] But she still can't have a say in our firm, or money in it. [pb] So let's put private and public clients side by side. [b1] The audit firm can stay [b1b] with both. [b2] For the partners, a private client has no fixed limit. A public one has [b2b] five on and five off, [b2c] or seven on and two off. [hs] And when the client hires one of us? [b3] A private client has [b3a] no fixed wait, and a public one has [b3b] one year. [b4] What we still owe that person has to be fixed, either way. It has to be [b4b] small for our firm at a private client, [b4c] and already funded at a public one.
+And the year by itself [ti1] isn't enough. When Tess goes, she really has to go. [t1] She can't have a say in how our firm is run. [t2] She can't leave any of her own money in it. [t3] And if we still owe her something, like a pension, those payments have to be [t3b] fixed, with the money already set aside. [t4] That way, how our firm does can't change what she gets. [rt] And say that a retired tax partner, who [ti3] never worked on that audit, becomes the CFO. [rt1] Then there's no year to wait. [rt2] But she still can't have a say in our firm, or money in it. [rt3] That goes for any accounting job at the client, and not only the top ones. [pb] So let's put private and public clients side by side, and start with how long we can stay. [b1] The audit firm can stay [b1b] with both, for as long as they want it. [b2] For the partners, a private client has no fixed limit. A public one has [b2b] five on and five off, [b2c] or seven on and two off. [hs] And when the client hires one of us? [b3] A private client has [b3a] no fixed wait, and a public one has [b3b] one year. [b4] What we still owe that person has to be fixed, either way. It has to be [b4b] small for our firm at a private client, [b4c] and already funded at a public one.
 
 ## Before you go (recap)
 
 ```screen
+# How long can they __@ti1 stay__, and when can they __@ti2 leave__?
 recap
 - @r1 :building-2: The audit firm | __@r1+1.0* No limit__
 - @r2 :user-check: Lead partner and quality reviewer | __@r2+1.6* 5 on, 5 off__, in one count
@@ -305,7 +318,7 @@ recap
 - @r6 :split: Too soon? | __@r6+1.0* Change the auditor, or wait__
 ```
 
-Let's go over it. [r1] The audit firm can stay as long as it likes. [r2] The lead partner and the quality reviewer get five years on, and five off, and the two jobs share one count. [r3] Other audit partners get seven on, and two off. [r4] The first year counts, so Year 3 goes to Year 7. [r5] Somebody who takes a job over the financial reporting needs a year off the audit first. [r6] And if it's too soon, the company changes its auditor, or it waits.
+Let's go over who can [ti1] stay, and who can [ti2] leave for the client. [r1] The audit firm can stay as long as it likes. [r2] The lead partner and the quality reviewer get five years on, and five off, and the two jobs share one count. [r3] Other audit partners get seven on, and two off. [r4] The first year counts, so Year 3 goes to Year 7. [r5] Somebody who takes a job over the financial reporting needs a year off the audit first. [r6] And if it's too soon, the company changes its auditor, or it waits.
 
 ## See you there (outro)
 

@@ -239,6 +239,12 @@ Section 201 of SOX, implemented by the SEC's rules, prohibits a registered firm 
 
 Services not on the list, most notably **tax compliance and tax planning**, remain permitted if the audit committee preapproves them and they do not fall within the PCAOB's specific tax prohibitions described below. A related SEC rule keeps partners from pushing those services: the firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client.
 
+<RealExample logos="kpmg" title="A retired executive, lent back to the same job">
+
+In 2014, the SEC found that KPMG had provided prohibited services to companies affiliated with three of its audit clients, at various times from 2007 to 2011. The services included bookkeeping and payroll. In another case, KPMG hired a person who had just retired from a senior position at a client's affiliate, and then lent that person back to the affiliate to do the same work. So somebody from the audit firm was acting as a manager and an employee of the audit client. The SEC did not name the clients. KPMG agreed to pay [\$8.2 million](https://www.sec.gov/newsroom/press-releases/2014-12), including more than \$5.2 million of its fees, without admitting or denying the findings. The list of prohibited services reaches the client's affiliates, not only the company named in the audit report.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-AUD-00057">
 
 Polar Inc. is an issuer. Its audit committee is willing to preapprove any service that the independence rules allow. Which of the following services may Polar's auditor provide?
@@ -1259,6 +1265,8 @@ Because the DOL's rules look back over the whole period covered by the financial
 <Picture name="shares" />
 
 Publicly traded securities are those listed on a registered stock exchange with published daily quotations, regularly traded over the counter with published quotations, or traded on an officially recognized foreign exchange where the SEC deems the security to have a ready market. The exception covers only the look-back period. A holding during the engagement or at the opinion date still impairs independence, and the exception does not help a continuing auditor or cover stock that is not publicly traded.
+
+The exception dates from September 2022. Under the guidance that it replaced, from 1975, selling first did not help. In the department's [own example](https://www.govinfo.gov/content/pkg/FR-2022-09-06/html/2022-18898.htm), a plan changes accountants in March 2021 for the audit of its 2020 statements, and the new firm would have been ineligible "if even one partner of the firm held a single share of the publicly traded stock of the sponsor at any time during 2020, the year under audit". Now the partner can sell the share before the firm signs up and starts work.
 
 **Example:** Polar Inc., a listed company, engages Honeycomb & Hollow LLP for the first time to audit its 401(k) plan's Year 4 financial statements; another firm audited Year 3. A Honeycomb & Hollow partner owned Polar shares throughout Year 4. If she sells them before the firm signs the engagement letter or starts planning, whichever comes first, her Year 4 holding does not impair the firm's independence.
 

@@ -25,7 +25,7 @@ logo kpmg
 image safe 1:1 w=480
 [right]
 list plain
-- @k25 KPMG put __@k25b $25 million__ of its own cash // into a money market fund
+- @k25 In 2000, KPMG put __@k25b $25 million__ // of its own cash into a money market fund
 - @aud And it was __@aud+0.4=yellow the fund's auditor__
 --- @tl
 # It stayed there for __@ti3 seven months__
@@ -43,9 +43,10 @@ text @q "...the firm __@q1=line lacked adequate policies or procedures__ // to p
 small @q SEC (Securities and Exchange Commission), press release 2002-4, January 2002
 list plain
 - @cen The SEC __@cen+0.4 censured__ the firm: an official reprimand
+- @set KPMG settled, __@set+0.8 without admitting or denying__ it
 ```
 
-An auditor can't own [ti1] a piece of the company that it audits. That sounds simple, until you ask [who1] who counts as the auditor, [own1] and what counts as owning. [kp] Here's how it can go wrong. The SEC found that in 2000, the audit firm {KPMG|K P M G} put [k25] [k25b] $25 million of its own cash into a money market fund. [aud] And {KPMG|K P M G} was [ti2] the fund's auditor. [tl] The money went in [may] on May 5, and it came out [dec] on December 19, about [ti3] seven months later. [list] The firm had a list of investments that it wasn't allowed to make, and [list2] nobody had checked it. [q] The SEC said that {KPMG|K P M G}, quote, [q1] "lacked adequate policies or procedures to prevent or detect [q2] this independence problem," [cen] and it censured the firm, which is an official reprimand. {KPMG|K P M G} settled, without admitting or denying it. You don't have to do it [ti4] on purpose. [title] In this video, seven people at one firm each own ten shares of a client. We'll go through them [who] one by one, and see [own inherit loans] what they may own, inherit, or borrow. Then come [family] their families, [jobs] a job offer, [period] and the months between two audits.
+An auditor can't own [ti1] a piece of the company that it audits. That sounds simple, until you ask [who1] who counts as the auditor, [own1] and what counts as owning. [kp] Here's how it can go wrong. The SEC found that in 2000, the audit firm {KPMG|K P M G} put [k25] [k25b] $25 million of its own cash into a money market fund. [aud] And {KPMG|K P M G} was [ti2] the fund's auditor. [tl] The money went in [may] on May 5, and it came out [dec] on December 19, about [ti3] seven months later. [list] The firm had a list of investments that it wasn't allowed to make, and [list2] nobody had checked it. [q] The SEC said that {KPMG|K P M G}, quote, [q1] "lacked adequate policies or procedures to prevent or detect [q2] this independence problem," [cen] and it censured the firm, which is an official reprimand. [set] {KPMG|K P M G} settled, without admitting or denying it. You don't have to do it [ti4] on purpose. [title] In this video, seven people at one firm each own ten shares of a client. We'll go through them [who] one by one, and see [own inherit loans] what they may own, inherit, or borrow. Then come [family] their families, [jobs] a job offer, [period] and the months between two audits.
 
 ## Seven people, ten shares each (who)
 
@@ -80,6 +81,7 @@ cards h=230
 - @hank ![boss] Hank ;; Supervises // Maya ;; @hank2 __@hank2* Covered__
 - @june ![preparer] June ;; A manager: __@hrs 12 hours__ // of tax help ;; @june2 __@june2* Covered__
 - @leo ![signs-report] Leo ;; A partner in // another office ;; @leo2 __@leo2=yellow* Not covered__
+text @line The line for a partner or a manager: __@tenh 10 hours in a year__
 --- @map
 # __@ti4* Five of the seven__ are covered
 svg h=500
@@ -89,11 +91,11 @@ svg h=500
 <g data-at="map"><text class="sm" x="110" y="290" text-anchor="middle">Maya</text><text class="sm" x="290" y="290" text-anchor="middle">Eli</text><text class="sm" x="470" y="290" text-anchor="middle">Vera</text><text class="sm ax" x="650" y="290" text-anchor="middle">Sam</text></g>
 <g data-at="map"><icon name="user" x="980" y="130" size="96" class="green" /><icon name="user" x="1170" y="130" size="96" class="green" /><icon name="user" x="1360" y="130" size="96" class="gray" /></g>
 <g data-at="map"><text class="sm" x="980" y="290" text-anchor="middle">Hank</text><text class="sm" x="1170" y="290" text-anchor="middle">June</text><text class="sm ax" x="1360" y="290" text-anchor="middle">Leo</text></g>
-<text class="ax" x="380" y="430" text-anchor="middle">Denver</text><text class="ax" x="1170" y="430" text-anchor="middle">Chicago</text>
+<text class="ax" x="380" y="430" text-anchor="middle" hl="d3">Denver</text><text class="ax" x="1170" y="430" text-anchor="middle" hl="c2">Chicago</text>
 text @firm And __@firm+0.4* the firm itself__, with __@plans its employee benefit plans__
 ```
 
-[pol] Polar makes skis, [hon] and a firm called Honeycomb and Hollow audits it. [priv] Polar isn't a public company, [aic] so we use the AICPA's rules. [sev] Now it turns out that seven people at the firm each own [ti1] ten shares of Polar, [ten] about $300 worth. [prb] Whose shares are a problem? [cov] The Code has a name for the people who have to be independent: [cov2] covered members. [den] Start in [ti2] Denver. [maya] Maya leads the audit, [maya2] so she's covered. [eli] Eli's on her team, [eli2] so he is, too. [vera] Vera's a tax partner, and she's never worked on Polar. [vera2] But she's covered, because every partner in the lead partner's office is. [sam] Sam is on the staff in that office, and not on this audit. [sam2] He isn't covered. The office rule is only for partners. [chi] Now go to [ti3] Chicago. [hank] Hank supervises Maya, so he can influence the audit. [hank2] He's covered, even from another city. [june] June's a manager, and she gave Polar [hrs] 12 hours of tax help this year. [june2] For a partner or a manager, the line is 10 hours in a year, so she's covered. [leo] And Leo's a partner, but he does nothing for Polar, and he's in another office. [leo2] He isn't covered. [map] So that's [ti4] five of the seven. [firm] And the firm itself is covered, too, [plans] along with its own benefit plans.
+[pol] Polar makes skis, [hon] and a firm called Honeycomb and Hollow audits it. [priv] Polar isn't a public company, [aic] so we use the AICPA's rules. [sev] Now it turns out that seven people at the firm each own [ti1] ten shares of Polar, [ten] about $300 worth. [prb] Whose shares are a problem? [cov] The Code has a name for the people who have to be independent: [cov2] covered members. [den] Start in [ti2] Denver. [maya] Maya leads the audit, [maya2] so she's covered. [eli] Eli's on her team, [eli2] so he is, too. [vera] Vera's a tax partner, and she's never worked on Polar. [vera2] But she's covered, because every partner in the lead partner's office is. [sam] Sam is on the staff in that office, and not on this audit. [sam2] He isn't covered. The office rule is only for partners. [chi] Now go to [ti3] Chicago. [hank] Hank supervises Maya, so he can influence the audit. [hank2] He's covered, even from another city. [june] June's a manager, and she gave Polar [hrs] 12 hours of tax help this year. [line] For a partner or a manager, the line is [tenh] 10 hours in a year. [june2] So she's covered. [leo] And Leo's a partner, but he does nothing for Polar, and he's in another office. [leo2] He isn't covered. [map] So that's [ti4] five of the seven: three in [d3] Denver, and two in [c2] Chicago. [firm] And the firm itself is covered, too, [plans] along with its own benefit plans.
 
 ## Beyond one firm (wider)
 
@@ -114,10 +116,10 @@ list
 - (x@n2) @n2 __@n2+0.2 Outside specialists__ that the auditor hires
 - (x@n3) @n3 Another auditor whose work __@n3+0.7 our report refers to__
 text @new The AICPA's new definition: work that begins on or after __@new2 December 15, 2026__
-small @new On the exam from about the second quarter of 2027
+text @new3 On the exam from about __@new3+1.6 the second quarter of 2027__
 ```
 
-Some firms belong to a group that uses [ti1] one name around the world. [net] That's a network. [brand] Its firms share a brand, or profits, or a business strategy. [each] And each one has to be independent of the others' audit and review clients, [use] when anybody may use the report. [def] The AICPA has also written a new definition of [ti2] the audit team. It says who isn't on it: [n1] the client's internal auditors, [n2] outside specialists that the auditor hires, [n3] and another auditor whose work our report refers to. [new] It's for work that begins on or after [new2] December 15, 2026.
+Some firms belong to a group that uses [ti1] one name around the world. [net] That's a network. [brand] Its firms share a brand, or profits, or a business strategy. [each] And each one has to be independent of the others' audit and review clients, [use] when anybody may use the report. [def] The AICPA has also written a new definition of [ti2] the audit team. It says who isn't on it: [n1] the client's internal auditors, [n2] outside specialists that the auditor hires, [n3] and another auditor whose work our report refers to. [new] It's for work that begins on or after [new2] December 15, 2026. [new3] The exam should start to use it in about the second quarter of 2027.
 
 ## Direct or indirect (own)
 
@@ -130,7 +132,7 @@ svg h=245
 <text x="1580" y="136" text-anchor="end" data-at="s2">100,000 shares of Polar Inc.</text>
 list plain
 - @d1 Stock, bonds, or __@d1+0.8 a partnership interest__
-- @d2 Independence is impaired __@d2+0.9* at any size__
+- @d2 Independence is __@d3=yellow impaired__ // __@d2+0.9* at any size__
 --- @fund
 # In a fund, it is __@ti2* an indirect interest__
 svg h=290
@@ -141,9 +143,20 @@ svg h=290
 list plain
 - @i4 Impaired only if it is __@i4+0.6* material__
 - @i5 Material __@i6 to Eli__, not to Polar Inc., and not to the firm
+--- @five
+# Sam and Leo have __@ti3 a limit__, too
+[left 38]
+image typing 1:1 w=460
+[right]
+list
+- (v@fs) @fs Ten shares each: __@fl* no problem__
+- (x@fv) @fv __@fv2=yellow* More than 5%__ of a client: impaired
+list plain
+- @fw Of 100,000 shares, that is __@fw+0.8 over 5,000__
+- @fx Their __@fx+0.4 immediate family__ has the same limit
 ```
 
-So what may a covered member own? Eli's shares are [ti1] a direct interest. He owns a piece of Polar in his own name. [s1] It's only [s1b] 10 shares, [s2] out of 100,000. [d1] It could also be bonds, or a partnership interest. [d2] And the size doesn't matter. With one share, the firm's independence is impaired, which means broken. [fund] Now say that Eli sells them, and [i1] puts his money in [i2] a [i2b] diversified mutual fund. [i3] The fund owns a little bit of Polar. That's [ti2] an indirect interest, [i4] and it's only a problem if it's material. [i5] Material to whom? [i6] To Eli. Not to Polar, and not to the firm.
+So what may a covered member own? Eli's shares are [ti1] a direct interest. He owns a piece of Polar in his own name. [s1] It's only [s1b] 10 shares, [s2] out of 100,000. [d1] It could also be bonds, or a partnership interest. [d2] And the size doesn't matter. With only one share, the firm's independence is [d3] impaired, which means broken. [fund] Now say that Eli sells them, and [i1] puts his money in [i2] a [i2b] diversified mutual fund. [i3] The fund owns a little bit of Polar. That's [ti2] an indirect interest, [i4] and it's only a problem if it's material. [i5] Material to whom? [i6] To Eli. Not to Polar, and not to the firm. [five] And what about the two who aren't covered? [fs] Sam's ten shares are fine, [fl] and so are Leo's. But they do have [ti3] a limit. [fv] If any partner or professional at the firm owns [fv2] more than 5% of a client, independence is impaired. [fw] Here, that's more than 5,000 shares. [fx] And their immediate family has the same limit.
 
 ## Shares in a will (inherit)
 
@@ -244,7 +257,7 @@ image handshake 1:1 w=480
 list
 - (x@bo1) @bo1 A covered member, // in __@bo1+1.2=yellow any job__ at the client
 - (x@bo2) @bo2 A partner or a professional employee, // in __@bo3=yellow a key position__ there
-small @bo4 There are a few narrow exceptions. The AICPA's revised rule: September 15, 2026
+small @bo4 There are a few narrow exceptions
 --- @eli
 # Polar Inc. offers Eli __@ti1 a job__
 [left 38]
@@ -253,7 +266,7 @@ image job-offer 1:1 w=500 | @eli Eli
 list numbers
 - @j1 He __@j1+0.3 tells the firm__
 - @j2 He __@j2+0.3* steps off the audit__
-- @j3 He stays off until it is over: // he __@j3+1.0 turns it down__, or leaves
+- @j3 Until he __@j3+1.0 turns it down__, or leaves
 text @hop You can't audit a client // that you __@hop+1.2=yellow hope to work for__
 --- @fmr
 # Leo leaves, and becomes __@ti2 the client's CFO__
@@ -276,7 +289,7 @@ list plain
 small @wt2 The SEC has a waiting time for public companies: another video
 ```
 
-[ti0] Can you work for the client and the firm at the same time? [bo1] A covered member can't work for the client at all. [bo2] And nobody else on the professional staff can have [bo3] a key position there. [bo4] There are only a few exceptions. [eli] So what if Polar offers Eli [ti1] a job, and he's interested? [j1] He tells the firm, [j2] and he steps off the audit. [j3] He stays off until he's turned the job down, or he's gone. [hop] You can't audit a client that you hope to work for. [fmr] Now say that Leo leaves the firm, and becomes [ti2] Polar's {CFO|C F O}. That's allowed, [cut] if he's truly separate from the firm. [c1] What the firm still owes him, like a pension, has to be [c1b] immaterial to the firm. [c2] It has to follow a fixed formula, and not the firm's profits. [c3] And he can't take any part in the firm's business, or even seem to. [wt] And does he have to [ti3] wait a while first? [wt1] The AICPA's Code doesn't set a time. [wt2] For public companies, the SEC does. [saf] But Leo knows how the firm audits, so it may have to [saf2] change the team.
+[ti0] Can you work for the client and the firm at the same time? [bo1] A covered member can't work for the client at all. [bo2] And nobody else on the professional staff can have [bo3] a key position there. [bo4] There are only a few exceptions. [eli] So what if Polar offers Eli [ti1] a job, and he's interested? [j1] First, he has to tell the firm. [j2] Then he steps off the audit. [j3] And he stays off, until he's turned the job down, or he's gone. [hop] You can't audit a client that you hope to work for. [fmr] Now say that Leo leaves the firm, and becomes [ti2] Polar's {CFO|C F O}. That's allowed, [cut] if he's truly separate from the firm. [c1] What the firm still owes him, like a pension, has to be [c1b] immaterial to the firm. [c2] It has to follow a fixed formula, and not the firm's profits. [c3] And he can't take any part in the firm's business, or even seem to. [wt] And does he have to [ti3] wait a while first? [wt1] The AICPA's Code doesn't set a time. [wt2] For public companies, the SEC does. [saf] But Leo knows how the firm audits, so it may have to [saf2] change the team.
 
 ## Between two audits (period)
 
@@ -307,7 +320,7 @@ list plain
 - @nw7 Even if you had them during // __@nw7+1.4 the year that we audit__
 ```
 
-One more trap, and it's about time. Maya's husband is Tom. [r1] In March, the firm issues its report on Polar's Year 1 statements. [buy] In June, Tom buys some of Polar's stock. [sell] In September, he sells it. [l2] And the letter for the Year 2 audit comes in October. So he only had the shares [ti1] between two audits. [tom] Is that all right? [no] No, it's impaired. [eng] [run] The period doesn't stop and start again with each audit. [pe] So [ti3] when does it start, and when does it end? [nw1] It starts when you [nw2] sign the first engagement letter, or [nw3] begin the work, [nw5] whichever comes first. [pn] And it ends when one side [run2] says that it's over, or when [rp] the report is issued, [run3] whichever comes later. [new] So [ti2] a brand new client is different. [nw4] If you sold your shares before the period started, [nw6] you're fine, [nw7] even if you had them during the year that you're about to audit.
+One more trap, and it's about time. Maya's husband is Tom. [r1] In March, the firm issues its report on Polar's Year 1 statements. [buy] In June, Tom buys some of Polar's stock. [sell] In September, he sells it. [l2] And the letter for the Year 2 audit comes in October. So he only had the shares [ti1] between two audits. [tom] Is that all right? [no] No, it's impaired. [eng] [run] The period doesn't stop and start again with each audit. [pe] So [ti3] when does it start, and when does it end? [nw1] It starts when you [nw2] sign the first engagement letter, or when you [nw3] begin the work. If you begin before you sign, the work counts, because it's [nw5] whichever comes first. [pn] And it ends when one side [run2] says that it's over, or when [rp] the report is issued. This time, it's [run3] whichever comes later. [new] So [ti2] a brand new client is different. [nw4] If you sold your shares before the period started, [nw6] you're fine, [nw7] even if you had them during the year that you're about to audit.
 
 ## Recap (recap)
 

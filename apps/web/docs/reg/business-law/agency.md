@@ -112,7 +112,19 @@ svg h=750
 
 <Picture name="railcars" />
 
-What a supposed agent shows about itself can look convincing and still not count. In 2003, the railroad CSX let a man have old rail cars for scrap after he emailed from an address at recoveryexpress.com and said that he was with that company. His check bounced, and CSX sued Recovery Express for the \$115,757.36. In 2006, a [federal court in Massachusetts](https://static.case.law/f-supp-2d/415/html/0006-01.html) ruled for Recovery Express: on its own, an email address with a company's name does not create apparent authority, and neither does a business card.
+What a supposed agent shows about itself can look convincing and still not count. In 2003, the railroad CSX let a man have old rail cars for scrap after he emailed from an address at recoveryexpress.com and said that he was with that company. His check bounced, and CSX sued Recovery Express for the \$115,757.36. In 2006, a [federal court in Massachusetts](https://static.case.law/f-supp-2d/415/html/0006-01.html) ruled for Recovery Express: on its own, an email address with a company's name does not create apparent authority, and neither does a business card. At most, things like these show where someone works, and not what that person may sign.
+
+</RealExample>
+
+The belief also has to be **reasonable**. A third party who knows about a limit on the agent's authority, because the principal told it or for any other reason, has not been misled, so there is no apparent authority beyond the limit. The same is true when the contract is far outside what an agent in that position usually does. A vendor may believe that a sales manager can order supplies. It may not simply believe that the same manager can sell the company's factory, and it should ask the principal first.
+
+<Picture name="singer" />
+
+The agent's position matters because a third party may count on the usual authority of someone who holds it. The Edison company once put on recitals to sell its phonographs, and it put one man in charge of booking the singers. He hired a singer for a whole tour. The company later said that he could promise her only the recitals that record dealers would book and pay for. In 1917, a [federal court in New York](https://static.case.law/f/239/html/0405-01.html) and then an [appeals court](https://static.case.law/f/242/html/0923-01.html) sided with the singer, and her verdict of \$6,885.45 stood. Nothing about the recitals had hinted at such a limit, and a limit that the company kept to itself did not bind her.
+
+<RealExample logos="mcdonalds" title="The signs said McDonald's, and the contract did not">
+
+How things look to the customer can matter more than what two companies wrote to each other. A customer in Oregon bit into a sapphire in a Big Mac. A separate company ran the restaurant, and its franchise agreement with McDonald's said that it was not McDonald's agent. But the signs, the uniforms, and the menu all said McDonald's. In 1997, the [Oregon Court of Appeals](https://static.case.law/or-app/150/html/0274-01.html) let the customer's claim against McDonald's go to a jury, which could find that McDonald's had held the restaurant out as its own. The court did not decide that McDonald's was liable.
 
 </RealExample>
 
@@ -507,7 +519,7 @@ Bear is an undisclosed principal, and Ivy had actual authority to buy the cocoa.
 
 <Picture name="chair-shop" />
 
-An agent who signs without authority is usually liable for breaching the implied promise that it had authority. That promise protects a third party who was misled. A third party who **knows** that the agent lacks authority was not misled, so the agent is not liable to it (a [Wisconsin court](https://static.case.law/wis/255/html/0634-01.html) quotes this rule from the Restatement of Agency). For the same reason the agent has no apparent authority. Unless the principal ratifies, neither the principal nor the agent is bound.
+An agent who signs without authority is usually liable for breaching the implied promise that it had authority, which is called the **implied warranty of authority**. That promise protects a third party who was misled. A third party who **knows** that the agent lacks authority was not misled, so the agent is not liable to it (a [Wisconsin court](https://static.case.law/wis/255/html/0634-01.html) quotes this rule from the Restatement of Agency). For the same reason the agent has no apparent authority. Unless the principal ratifies, neither the principal nor the agent is bound.
 
 > **Example:** Grizzly Inc. sends Ida to buy chairs for its new hotel and tells the chair shop in writing that she may spend no more than \$5,000. The shop sells her \$9,000 of chairs anyway, and she signs for Grizzly. Ida had no actual authority for this order, and the shop knew it, so neither Grizzly nor Ida owes the \$9,000. If the shop had never heard of the limit, it could have relied on the authority that Grizzly gave her the appearance of having, and Grizzly alone would have owed the price.
 
@@ -924,7 +936,7 @@ Suppose Bear Co. fires its buyer on August 1, but a supplier that has dealt with
 id: FIG-REG-00040
 # Firing the buyer ends only the actual authority
 text: A timeline of August. Bear Co. fires its buyer on August 1, which ends the actual authority. The apparent authority lasts until August 20, when the supplier gets actual notice, so the order that the buyer signs on August 10 binds Bear Co.
-slide: reg/3.1/notice
+slide: reg/3.1/notice/2
 timeline 0..10
 - 2.6 August 1 ;; Bear Co. fires the buyer
 - 5.4 August 10 ;; The buyer signs an order

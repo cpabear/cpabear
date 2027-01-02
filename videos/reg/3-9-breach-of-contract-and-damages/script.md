@@ -92,14 +92,14 @@ text @ou So Joy is out __@ouw* $30,000 more__ than the deal
 [left 38]
 image receipts 1:1 w=460
 [right]
-table From here |
+table From March on |
 - @t1 The new builder | ((@t1w=black $170,000))
-- @t2 __@t2w What she had // left to pay Moe__ | (140,000)
+- @t2 __@t2w What she had // left to pay Moe__ | __@t2x (140,000)__
 - (total) @t3 Her extra cost | ((@t3w $30,000))
 text @nam This is __@naw* compensatory damages__
 ```
 
-So what does a court try to do about it? It wants to put Joy [ti1] where she'd be if he'd kept his promise. [p1] She'd have a finished hall, [p2] and it would've cost her [p2w] $200,000. [r1] Now look at what it takes instead. [r2] She's already paid Moe [r2w] $60,000. [r3] And a new builder wants [r3w] $170,000 to finish. That's [r4] $230,000, for the same hall. [ou] So she's out [ouw] $30,000 more than the deal. [trap] The mistake is to stop at [t1] the new builder's bill, [t1w] $170,000. [ti2] That's not the answer. [t2] Joy still had [t2w] $140,000 to pay on the old deal, and now Moe won't get it. [t3] What she lost is [t3w] the difference. [nam] That's called [naw] compensatory damages, because it makes up for what you lost.
+So what does a court try to do about it? It wants to put Joy [ti1] where she'd be if he'd kept his promise. [p1] She'd have a finished hall, [p2] and it would've cost her [p2w] $200,000. [r1] Now look at what it takes instead. [r2] She's already paid Moe [r2w] $60,000. [r3] And a new builder wants [r3w] $170,000 to finish. That's [r4] $230,000, for the same hall. [ou] So she's out [ouw] $30,000 more than the deal. [trap] The mistake is to stop at [t1] the new builder's bill, [t1w] $170,000. [ti2] That's not the answer. [t2] Joy still had [t2x] $140,000 [t2w] to pay on the old deal, and now Moe won't get it. [t3] What she lost is [t3w] the difference. [nam] That's called [naw] compensatory damages, because it makes up for what you lost.
 
 ## Could he have seen it coming? (foresee)
 
@@ -156,9 +156,9 @@ When somebody breaks a contract with you, you have [duw] a duty to mitigate. [du
 
 ```screen
 # Now change __@ti1 one fact__ at a time
-table What is different? | What does Moe owe?
-- @v1 She told him about the TV show // __@v1w before they signed__ | ((@v1x $115,000))
-- @v2 There was __@v2w no other bid__ | ((@v2x $45,000))
+table What is different? | It was $35,000 | Now Moe owes
+- @v1 She told him about the TV show // __@v1w before they signed__ | @v1a __@v1y Add $80,000__ | @v1b ((@v1x $115,000))
+- @v2 There was __@v2w no other bid__ | @v2a __@v2y Do not take off $10,000__ | @v2b ((@v2x $45,000))
 --- @wai
 # What if Joy __@ti3 just waits__?
 [left 38]
@@ -179,7 +179,7 @@ table She cancels before he starts |
 - (total) @f3 The promise was worth | ((@f3w $25,000))
 ```
 
-Now let's change [ti1] one fact at a time. [v1] Say that Joy told him about the {TV|T V} show [v1w] before they signed. Then you add the $80,000, and it's [v1x] $115,000. [v2] Or say that there was [v2w] no other bid. Then you don't take off the $10,000, and it's [v2x] $45,000. [wai] What if [ti3] Joy just waits? [v3] She could hire somebody [v3w] right away. [v4] But she doesn't, for no reason, and she [v4w] loses a second week of camp. Does she get that, too? No. She could've avoided it, [v5] so it's still [v5w] $35,000. [flip] And what if [ti2] Joy is the one who breaks it? She cancels before [mo] Moe has done any work. Ask the same question. Where would the promise have put him? [f1] He'd have been paid $200,000. [f2] And say that he'd have spent $175,000 to build it. [f3] So he's lost [f3w] $25,000.
+Now let's change [ti1] one fact at a time. [v1] Say that Joy told him about the {TV|T V} show [v1w] before they signed. [v1a] Then you add [v1y] the $80,000, [v1b] and it's [v1x] $115,000. [v2] Or say that there was [v2w] no other bid. [v2a] Then you don't take off [v2y] the $10,000, [v2b] and it's [v2x] $45,000. [wai] What if [ti3] Joy just waits? [v3] She could hire somebody [v3w] right away. [v4] But she doesn't, for no reason, and she [v4w] loses a second week of camp. Does she get that, too? No. She could've avoided it, [v5] so it's still [v5w] $35,000. [flip] And what if [ti2] Joy is the one who breaks it? She cancels before [mo] Moe has done any work. Ask the same question. Where would the promise have put him? [f1] He'd have been paid $200,000. [f2] And say that he'd have spent $175,000 to build it. [f3] So he's lost [f3w] $25,000.
 
 ## A price that is in the contract (price)
 
@@ -220,7 +220,7 @@ text @hrd The loss was __@hrw* hard to predict__ when he signed
 small NPS v. Minihane, Massachusetts Supreme Judicial Court, 2008
 ```
 
-Sometimes, [ti1] the contract itself names the amount. [k0] Say that Moe's contract had one more line, [k1] $1,000 for each day that he's late. [liq] Those are called [liw] liquidated damages. [ahd] The two sides agree on the amount [ahw] ahead of time. [egt] So if he's eight days late, he owes [egw] $8,000. [ask] Will a court [ti2] go along with that? Ask two questions. [q1] Was the loss [q1w] hard to estimate? [q2] And is the amount [q2w] reasonable? [q3] If it's yes twice, it holds. [two] So [x1] $1,000 a day [x1a] is probably [x1w] reasonable, [x1b] and a court would [x1x] use it. [x2] But what if it said [ti3] $100,000 a day? [x2a] That's far more than Joy could lose. [x2b] So it's [x2w] a penalty, and it's [x2x] void. [bck] Now you can see why [ti4] the football fan lost. [j1] The trial judge called the clause [j1w] a penalty, and gave the developer only [j1x] $6,000. [j2] The highest court said that it was [j2w] reasonable. [hrd] When he signed, the loss was [hrw] hard to predict. [j2x] So he owed all $65,500.
+Sometimes, [ti1] the contract itself names the amount. [k0] Say that Moe's contract had one more line, [k1] $1,000 for each day that he's late. [liq] Those are called [liw] liquidated damages. [ahd] The two sides agree on the amount [ahw] ahead of time. [egt] So if he's eight days late, he owes [egw] $8,000. [ask] Will a court [ti2] go along with that? Ask two questions. [q1] Was the loss [q1w] hard to estimate? Here, it was. In October, nobody could say how many families would cancel. [q2] And is the amount [q2w] reasonable? If it's far too high, it's a penalty. [q3] If it's yes twice, the amount holds. [two] So [x1] $1,000 a day [x1a] is probably [x1w] reasonable, [x1b] and a court would [x1x] use it. [x2] But what if it said [ti3] $100,000 a day? [x2a] That's far more than Joy could lose. [x2b] So it's [x2w] a penalty, and it's [x2x] void. [bck] Now you can see why [ti4] the football fan lost. [j1] The trial judge called the clause [j1w] a penalty, and gave the developer only [j1x] $6,000. [j2] The highest court said that it was [j2w] reasonable. [hrd] When he signed, the loss was [hrw] hard to predict. [j2x] So he owed all $65,500.
 
 ## When a court says to do it (force)
 
@@ -324,9 +324,10 @@ buckets h=190
   - @n1a That is __@n1w* a clear no__
 - @n2 ![vague] "I might be a little late"
   - @n2a That is __@n2w=yellow* not clear enough__
+  - @n2b If Joy cancels now, // __@n2x=yellow* she breaks the contract__
 ```
 
-What if they tell you before the job even starts? Joy also hires [ki] Kit, to [ti1] cook for the camp. [kj] The job [kjw] starts on June 1. [kn] But in April, Kit writes to her. "[knw] I took another job, so I won't be there." [tim] So [e1] they [e1w] signed on April 1, [e2] and Kit [e2w] said no on April 20. [e3] Nothing is due [e3w] until June. Does Joy [ti2] have to wait, and see if Kit comes? [pause 1] No. [e4] She can treat the contract as broken, and [e4w] sue right away. [ant] That's called [anw] anticipatory repudiation. [clr] But it has to be [ti3] a clear no. [n1] "I won't be there" [n1a] is [n1w] clear. [n2] "I might be a little late" [n2a] [n2w] isn't.
+What if they tell you before the job even starts? Joy also hires [ki] Kit, to [ti1] cook for the camp. [kj] The job [kjw] starts on June 1. [kn] But in April, Kit writes to her. "[knw] I took another job, so I won't be there." [tim] So [e1] they [e1w] signed on April 1, [e2] and Kit [e2w] said no on April 20. [e3] Nothing is due [e3w] until June. Does Joy [ti2] have to wait, and see if Kit comes? [pause 1] No. [e4] She can treat the contract as broken, and [e4w] sue right away. [ant] That's called [anw] anticipatory repudiation. [clr] But it has to be [ti3] a clear no. [n1] "I won't be there" [n1a] is [n1w] clear. [n2] "I might be a little late" [n2a] [n2w] isn't. [n2b] If Joy cancels after a letter like that, [n2x] she's the one who breaks the contract.
 
 ## Damages, one step at a time (recap)
 
