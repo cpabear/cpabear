@@ -25,13 +25,13 @@ list plain
 logo palantir
 table Palantir, 2025 | Basic | Diluted
 - @q3 Net income | $1.63 billion | @q3b $1.63 billion
-- @q4 Shares, on average | 2.37 billion | @q4b ((@q4c=black 2.57 billion))
+- @q4 Shares, on average | ((@q4b=black 2.37 billion)) | @q4c ((@q4d=black 2.57 billion))
 - (total) @q1 EPS | ((@q1b=black $0.69)) | @q2 ((@q2b $0.63))
 text @q5 The extra shares come from __@q5b* stock awards // that its employees hold__
 small Rounded, from Palantir's Form 10-K for 2025, note on earnings per share
 ```
 
-Basic earnings per share counts the shares that a company has. [h1] Diluted earnings per share asks how small [ti1] one slice could get, if everybody who could become a shareholder did. [h2] Picture one pizza, with [h2b] today's shareholders at the table. [h3] At the door are some people who [h3b] have a right to join them. [h4] If they all sit down, it's the same pizza, but with [h4b] smaller slices. [pl] Take Palantir, the software company. For 2025, it reported [ti2] two numbers. [q1] Basic EPS was [q1b] $0.69. [q2] Diluted EPS was [q2b] $0.63. [q3] The profit on top [q3b] is the same. [q4] But the bottom [q4b] goes up by [q4c] almost 200 million shares, [q5] and they come from [q5b] stock awards that employees hold. [title] In this video, we'll see [who] who's at the door, and we'll let them in, one kind at a time: [options] stock options, [bonds] convertible bonds, [preferred] and convertible preferred stock. We'll see [order] who goes first, and when to stop. Then we'll look at [loss] a loss, [year] at three dates that matter, and at [report] what investors get to see.
+Basic earnings per share counts the shares that a company has. [h1] Diluted earnings per share asks how small [ti1] one slice could get, if everybody who could become a shareholder did. [h2] Picture one pizza, with [h2b] today's shareholders at the table. [h3] At the door are some people who [h3b] have a right to join them. [h4] If they all sit down, it's the same pizza, but with [h4b] smaller slices. [pl] Take Palantir, the software company. For 2025, it reported [ti2] two numbers. [q1] Basic EPS was [q1b] $0.69. [q2] Diluted EPS was [q2b] $0.63. [q3] The profit on top [q3b] is the same. [q4] But the number of shares goes up, from [q4b] 2.37 billion [q4c] to [q4d] 2.57 billion. [q5] The extra ones come from [q5b] stock awards that employees hold. [title] In this video, we'll see [who] who's at the door, and we'll let them in, one kind at a time: [options] stock options, [bonds] convertible bonds, [preferred] and convertible preferred stock. We'll see [order] who goes first, and when to stop. Then we'll look at [loss] a loss, [year] at three dates that matter, and at [report] what investors get to see.
 
 ## Who is at the door? (who)
 
@@ -78,7 +78,8 @@ list plain
 - @o3 So assume that // __@o3b* they all use their options__
 --- @tm
 # Pretend that the money __@ti2* buys shares back__
-eq @t1 25,000 × $20 = __@t1b $500,000__ | @t2 ÷ $50 | @t3 = __@t3b 10,000 shares__
+eq @t1 25,000 × $20 = __@t1b $500,000__
+eq @t2 $500,000 ÷ $50 | @t3 = __@t3b 10,000 shares__
 stack max=25000 25,000 shares go out
 - @t4 gray 10000 10,000 ;; __@t4b Bought back__
 - @t5 green 15000 15,000 ;; __@t5b* New shares__
@@ -88,16 +89,17 @@ text @t6 This is __@t6b the treasury stock method__
 table Price to buy a share | Average price | Count them?
 - @r1 $20 | $50 | __@r1b Yes__
 - @r2 $55 | $50 | __@r2b=yellow* No__, the market is cheaper
+text @r4 __@r4b Warrants__ work the same way
 text @r3 Use __@r3b* the average price__ for the year, // not __@r3c=yellow the price on December 31__
 --- @oe
 # The options bring __@ti4=yellow nothing to the top__
 table | Before | With the options
 - @e1 The top | $900,000 | __@e1b $900,000__
-- @e2 The bottom | 225,000 | __@e2b 240,000__
+- @e2 The bottom | 225,000 | @e2a + 15,000 = __@e2b 240,000__
 - (total) @e3 EPS | $4.00 | ((@e3b $3.75))
 ```
 
-First, the options. Employees hold [ti1] 25,000 of them, [o1] and each one buys a share for [o1b] $20. [o2] This year, a share sold for [o2b] $50, on average. Would you pay $20 for something that sells for 50? [o3] Of course you would. So assume that [o3b] they all do it. [tm] Now Grizzly has money that it didn't have before. [t1] 25,000 times $20 [t1b] is $500,000. And the rule says to pretend that [ti2] it buys back its own stock, [t2] at $50 a share. [t3] That's [t3b] 10,000 shares. So 25,000 go out, [t4] [t4b] 10,000 come back, [t5] and only [t5b] 15,000 are new. [t6] That's called [t6b] the treasury stock method. [tr] Which options [ti3] count? [r1] At $20, [r1b] yes. [r2] But some options let you buy at $55. [r2b] Nobody would use those, because the market is cheaper, so leave them out. [r3] And always use [r3b] the average price for the year, [r3c] not the price on December 31. [oe] So what do the options bring to the top? [ti4] Nothing at all. [e1] The profit is [e1b] still $900,000, [e2] and the bottom gets [e2b] 15,000 more shares. [e3] EPS drops to [e3b] $3.75.
+First, the options. Employees hold [ti1] 25,000 of them, [o1] and each one buys a share for [o1b] $20. [o2] This year, a share sold for [o2b] $50, on average. Would you pay $20 for something that sells for 50? [o3] Of course you would. So assume that [o3b] they all do it. [tm] Now Grizzly has money that it didn't have before. [t1] 25,000 times $20 [t1b] is $500,000. And the rule says to pretend that [ti2] it buys back its own stock, [t2] at $50 a share. [t3] That's [t3b] 10,000 shares. So 25,000 go out, [t4] [t4b] 10,000 come back, [t5] and only [t5b] 15,000 are new. [t6] That's called [t6b] the treasury stock method. [tr] Which options [ti3] count? [r1] At $20, [r1b] yes. [r2] But some options let you buy at $55. [r2b] Nobody would use those, because the market is cheaper, so leave them out. [r4] Some investors hold [r4b] warrants, which also let them buy shares at a set price, so they work the same way. [r3] And always use [r3b] the average price for the year, [r3c] not the price on December 31. [oe] So what do the options bring to the top? [ti4] Nothing at all. [e1] The profit is [e1b] still $900,000, [e2] and the bottom [e2a] gets 15,000 more shares, so now it's [e2b] 240,000. [e3] EPS drops to [e3b] $3.75.
 
 ## Convertible bonds: no more interest (bonds)
 
@@ -131,7 +133,7 @@ stack max=132000 The interest expense: $132,000
 text @k7 The cash would give you __@k7b=yellow $90,000__, which is too low
 ```
 
-Next are the bonds. [c1] Grizzly owes [c1b] $1,500,000, [c2] and at 8%, it pays [c2b] $120,000 of interest a year. The holders can trade the bonds for [ti1] 60,000 shares. [c3] Act as if they did that on January 1. Then [c3b] there's no bond this year, and no interest. [ic] And without the interest, [ti2] there's more profit. How much more? [i2] The interest saved Grizzly some tax, and now [i2b] that's gone. At 25%, it's $30,000. [i3] So add back [i3b] the other $90,000. [i4] Spread that over 60,000 shares, [i5] and these guests bring [i5b] $1.50 each. [i6] It's called [i6b] the if-converted method. [dc] The exam can make this harder. What if the bonds were sold [ti3] at a discount? [k1] Grizzly still pays [k1b] $120,000 in cash. [k2] But it also amortizes the discount, say [k2b] $12,000 this year. [k3] So the interest expense is [k3b] $132,000. [k4] Take off the tax, [k5] and you add back [k5b] $99,000. The profit went down by [k6] the expense, so that's what you put back. [k7] If you use the cash, you get [k7b] $90,000, and that's too low.
+Next are the bonds. [c1] Grizzly owes [c1b] $1,500,000, [c2] and at 8%, it pays [c2b] $120,000 of interest a year. The holders can trade the bonds for [ti1] 60,000 shares. [c3] Act as if they did that on January 1. Then [c3b] there's no bond this year, and no interest. [ic] And without the interest, [ti2] there's more profit. How much more? [i2] The interest saved Grizzly some tax, and now [i2b] that's gone. At 25%, it's $30,000. [i3] So add back [i3b] the other $90,000. [i4] Spread that over 60,000 shares, [i5] and these guests bring [i5b] $1.50 each. [i6] It's called [i6b] the if-converted method. [dc] Now a harder case. What if the bonds were sold [ti3] at a discount? [k1] Grizzly still pays [k1b] $120,000 in cash. [k2] But it also amortizes the discount, say [k2b] $12,000 this year. [k3] So the interest expense is [k3b] $132,000. [k4] Take off the tax, [k5] and you add back [k5b] $99,000. The profit went down by [k6] the expense, so that's what you put back. [k7] If you use the cash, you get [k7b] $90,000, and that's too low.
 
 ## Convertible preferred: is there tax? (preferred)
 
@@ -207,7 +209,7 @@ table Is $3.50 less than... | EPS | Answer
 - @z3 EPS after the last step? | $3.30 | @z4 __@z4b* No__, so leave it out
 ```
 
-Now we know what everyone brings. So who goes first? [ti1] The ones who bring the least for each share. [n1] The options bring [n1b] nothing. [n2] The bonds bring [n2b] $1.50. [n3] And the preferred stock brings [n3b] $3.50. [n4] In that order, the first ones [n4b] shrink the slices the most. [go] Let's add the shares, one kind at a time, and [ti2] watch EPS. [s0] Basic is [s0t] $900,000, over [s0n] 225,000 shares, so [s0b] $4. [s1] Add the options. The top [s1t] stays the same, over [s1n] 240,000 shares. That's [s1b] $3.75. [s2] Add the bonds. Their $90,000 makes the top [s2t] $990,000, over [s2n] 300,000 shares. EPS falls again, to [s2b] $3.30. [s3] Now add [ti6] the preferred stock. [s3t] Its $140,000 takes the top to [s3a] $1,130,000, [s3n] and its shares take the bottom to [s3c] 340,000. [s3e] So EPS is [s3b] $3.32. [s3u] It [s3v] went up! [bk] So stop, and [ti5] go back one step. [q6] The top is [q6b] $990,000, [q7] the bottom is [q7b] 300,000 shares, [q8] and Grizzly's diluted EPS is [q8b] $3.30. [wy] Why did it [ti3] go up? [y1] After the bonds, one slice is worth [y1b] $3.30. [y2] Each of these guests brings [y2b] $3.50. That's more than they eat, [y3] so [y3b] everyone's slice gets bigger. [y4] The word for that is [y4b] antidilutive, and you leave it out. [tp] Here's the trap. [z1] If you compare $3.50 with basic EPS, [z2] [z2b] it's less than $4, so it looks dilutive. [z3] But it doesn't join at $4. It joins [ti4] after the last step, [z4] and there, [z4b] it's too much.
+Now we know what everyone brings. So who goes first? [ti1] The ones who bring the least for each share. [n1] The options bring [n1b] nothing. [n2] The bonds bring [n2b] $1.50. [n3] And the preferred stock brings [n3b] $3.50. [n4] In that order, the first ones [n4b] shrink the slices the most. [go] Let's add the shares, one kind at a time, and [ti2] watch EPS. [s0] Basic is [s0t] $900,000, over [s0n] 225,000 shares, so [s0b] $4. [s1] Add the options. The top [s1t] stays the same, over [s1n] 240,000 shares. That's [s1b] $3.75. [s2] Add the bonds, and the interest that they bring back. The top is now [s2t] $990,000, over [s2n] 300,000 shares. EPS falls again, to [s2b] $3.30. [s3] Now add [ti6] the preferred stock. [s3t] Its $140,000 takes the top to [s3a] $1,130,000, [s3n] and its shares take the bottom to [s3c] 340,000. [s3e] So EPS is [s3b] $3.32. [s3u] It [s3v] went up! [bk] So stop, and [ti5] go back one step. [q6] The top is [q6b] $990,000, [q7] the bottom is [q7b] 300,000 shares, [q8] and Grizzly's diluted EPS is [q8b] $3.30. [wy] Why did it [ti3] go up? [y1] After the bonds, one slice is worth [y1b] $3.30. [y2] Each of these guests brings [y2b] $3.50. That's more than they eat, [y3] so [y3b] everyone's slice gets bigger. [y4] The word for that is [y4b] antidilutive, and you leave it out. [tp] Here's the trap. [z1] If you compare $3.50 with basic EPS, [z2] [z2b] it's less than $4, so it looks dilutive. [z3] But it doesn't join at $4. It joins [ti4] after the last step, [z4] and there, [z4b] it's too much.
 
 ## What if there is a loss? (loss)
 
@@ -269,14 +271,24 @@ image cafe-promise 1:1 w=500
 big @a5 5,000 shares, // __@a5b if ten new cafes open__
 list plain
 - @a6 Ten are open on December 31: // __@a6b* count them in diluted EPS__
-- @a7 Only eight are open: // __@a7b=yellow* not yet__
+- @a8 Basic EPS: only from __@a8b* the day // the tenth one opens__
+- @a7 Only eight are open: // __@a7b=yellow* leave them out of both__
 ```
 
-Dates matter, too. So far, the bonds were there all year. But [ti1] what if Grizzly sold them on July 1? [j1] Then [j1b] that's when you start. [j2] Add back six months of interest, or [j2b] $45,000 after tax, [j3] and count the shares for six months, too. That's [j3b] 30,000. [cv] And what if the holders really did convert them, [ti2] on October 1? [v1] From that day, they're [v1a] real shares, so basic EPS counts them, for three months. That's [v1b] 15,000. [v2] For the nine months before that, they were [v2a] still bonds, so diluted EPS adds the rest, [v2b] 45,000, [v3] with [v3b] nine months of interest. [v4] Put them [v4a] together, and it's [v4b] 60,000 shares. None of them counts twice. [pr] The last date is for shares that are [ti3] only a promise. [a5] Say that Grizzly promised a manager 5,000 shares [a5b] if ten new cafes open. Look at the last day of the year. [a6] If all ten are open, [a6b] count those shares in diluted EPS, even if nobody has issued them yet. [a7] If only eight are open, [a7b] leave them out.
+Dates matter, too. So far, the bonds were there all year. But [ti1] what if Grizzly sold them on July 1? [j1] Then [j1b] that's when you start. [j2] Add back six months of interest, or [j2b] $45,000 after tax, [j3] and count the shares for six months, too. That's [j3b] 30,000. [cv] And what if the holders really did convert them, [ti2] on October 1? [v1] From that day, they're [v1a] real shares, so basic EPS counts them, for three months. That's [v1b] 15,000. [v2] For the nine months before that, they were [v2a] still bonds, so diluted EPS adds the rest, [v2b] 45,000, [v3] with [v3b] nine months of interest. [v4] Put them [v4a] together, and it's [v4b] 60,000 shares. None of them counts twice. [pr] The last date is for shares that are [ti3] only a promise. [a5] Say that on January 1, Grizzly promised a manager 5,000 shares [a5b] if ten new cafes open. Look at the last day of the year. [a6] If all ten are open, [a6b] count those shares in diluted EPS, for the whole year. [a8] Basic EPS waits longer. It counts them only from [a8b] the day the tenth one opens. [a7] And if only eight are open, [a7b] leave them out of both.
 
 ## What investors get to see (report)
 
 ```screen
+# Does every company need __@ti3 both numbers__?
+buckets h=220
+- @o1 ![shares] Simple capital structure
+  - @o2 Nobody is __@o2b at the door__
+  - @o3 Show __@o3b* basic EPS alone__
+- @o4 ![waiting-line] Complex capital structure
+  - @o5 Options, warrants, or // __@o5b anything convertible__
+  - @o6 Show __@o6b* basic and diluted__
+--- @bt
 # Both EPS numbers go __@ti1 on the income statement__
 statement Grizzly Inc. ;; Earnings per common share | Year 2
 - @f1 Basic | ((@f1b=black $4.00))
@@ -293,7 +305,7 @@ list ticks
 - @a3 They could still __@a3b=yellow shrink // the slices later__
 ```
 
-Grizzly has to put both numbers [ti1] on the income statement, [f1] [f1b] basic [f2] and [f2b] diluted. [f3] It can't hide the lower one in small print. [f3b] They get equal prominence. [nt] And [ti2] a note explains the difference. [a1] It goes from the basic top and bottom [a1b] to the diluted ones. [a2] It also lists what was [a2b] left out, like that preferred stock. It's antidilutive this year, [a3] but in another year, it could [a3b] make the slices smaller.
+Does every public company need [ti3] both numbers? [o1] Some have a simple capital structure. [o2] That means nobody [o2b] is waiting at the door, [o3] so they show [o3b] basic EPS alone. [o4] Others have a complex one. [o5] They have options, warrants, or [o5b] anything that can become common stock, [o6] so they show [o6b] both. [bt] That's Grizzly. It has to put both numbers [ti1] on the income statement, [f1] [f1b] basic [f2] and [f2b] diluted. [f3] It can't hide the lower one in small print. [f3b] They get equal prominence. [nt] And [ti2] a note explains the difference. [a1] It goes from the basic top and bottom [a1b] to the diluted ones. [a2] It also lists what was [a2b] left out, like that preferred stock. It's antidilutive this year, [a3] but in another year, it could [a3b] make the slices smaller.
 
 ## The whole thing on one screen (recap)
 
