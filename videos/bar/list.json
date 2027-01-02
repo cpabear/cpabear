@@ -727,15 +727,18 @@
     "title": "Will a higher price raise revenue?",
     "folder": "6-7-price-elasticity-and-revenue",
     "type": "lesson",
-    "minutes": 9,
-    "visual": "Demand curve with a revenue rectangle under it that changes shape as the price moves",
+    "minutes": 10,
+    "visual": "Revenue gained and lost when a ferry ticket and a cruise ticket each go up 20%, and supply and demand lines that move",
     "question": "MCQ-BAR-00423",
     "simulation": "TBS-BAR-00019",
     "chapter": "Economic and Market Influences on Business",
     "sources": [
       "/textbook/bar/business-analysis-prospective/economic-and-market-influences#supply-and-demand",
       "/textbook/bar/business-analysis-prospective/economic-and-market-influences#shifts-in-supply-and-demand",
-      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand"
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#when-both-curves-shift",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#cross-price-and-income-elasticity",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#necessities-and-luxuries"
     ]
   },
   {
@@ -743,8 +746,8 @@
     "title": "Buy the competitor, or sell the division?",
     "folder": "6-8-acquisition-or-divestiture",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "Bridge from EBITDA times a multiple to enterprise value, down to what the shares are worth",
+    "minutes": 9,
+    "visual": "Bridge from EBITDA times a multiple to what the shares are worth, and synergies beside the premium",
     "question": "MCQ-BAR-00441",
     "simulation": "TBS-BAR-00021",
     "chapter": "Economic and Market Influences on Business",
@@ -759,8 +762,8 @@
     "title": "From a SWOT table to a decision",
     "folder": "6-9-from-a-swot-table-to-a-decision",
     "type": "lesson",
-    "minutes": 10,
-    "visual": "Sloth Security four-quadrant SWOT grid mapped directly into the four SO, WO, ST, and WT cells of a TOWS matrix",
+    "minutes": 8,
+    "visual": "Sloth Security's facts sorted into a SWOT grid, then paired into the four moves of a TOWS matrix",
     "chapter": "Risk Management",
     "sources": [
       "/textbook/bar/business-analysis-prospective/risk-management#swot-analysis",
@@ -774,7 +777,7 @@
     "folder": "6-10-the-erm-framework-and-esg-risks",
     "type": "lesson",
     "minutes": 10,
-    "visual": "The five COSO ERM components running across one company with a water-scarcity ESG risk tracked through each step",
+    "visual": "One drying river followed through the five COSO ERM components, with its losses against the company's risk appetite",
     "chapter": "Risk Management",
     "sources": [
       "/textbook/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles",
@@ -788,12 +791,14 @@
     "folder": "6-11-how-much-working-capital-is-enough",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "Panda Industries conservative, matching, and aggressive financing layers beside lockbox float savings and concentration banking sweeps",
+    "visual": "Panda Industries' loans under a seasonal need in three strategies, then a lockbox, factoring, and ABC classes",
     "chapter": "Working Capital Management",
     "sources": [
       "/textbook/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries",
       "/textbook/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off",
-      "/textbook/bar/business-analysis-prospective/working-capital-management#managing-cash"
+      "/textbook/bar/business-analysis-prospective/working-capital-management#managing-cash",
+      "/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit",
+      "/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#abc-inventory-control"
     ]
   },
   {
@@ -801,13 +806,14 @@
     "title": "What you give up: special orders and suppliers",
     "folder": "6-12-special-orders-and-suppliers",
     "type": "worked problem",
-    "minutes": 10,
-    "visual": "Bear Co. special order at idle capacity versus full capacity, followed by sourcing and Porter five-forces responses",
+    "minutes": 9,
+    "visual": "One chocolate order priced with room, with a full factory, and almost full, then one supplier, four answers, and five forces",
     "chapter": "Economic and Market Influences on Business",
     "sources": [
       "/textbook/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity",
       "/textbook/bar/business-analysis-prospective/economic-and-market-influences#market-influences-on-business-strategy",
-      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces"
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost"
     ]
   },
   {

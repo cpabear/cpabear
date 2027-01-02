@@ -1,167 +1,252 @@
 ---
 number: 6.12
 title: What you give up: // special orders and suppliers
-subtitle: Opportunity cost at idle vs. full capacity, sourcing, and Five Forces
+subtitle: A low offer, a full factory, and a supplier that could let you down
 bear: idea
 voice: Wren
 spoken: shine
+links: Economic and Market Influences on Business: the chapter, its practice questions, and a simulation
 ---
 
-## Opportunity cost decides the price floor (hook)
+## An offer below cost (hook)
 
 ```screen
-# Capacity changes what a __@ti1 special order__ truly costs
-[left 40]
-image factory 1:1 w=480
+# __@t1 A special order__, for less than it costs?
+[left 38]
+image chocolate-line 1:1 w=480
 [right]
-big @one A one-time order below list price // turns on __@one2* idle vs. full capacity__
-list plain
-- @a1 __@a1a* Idle capacity:__ count incremental costs only
-- @a2 __@a2a* Full capacity:__ add __@a2b* lost regular margin__ // (the opportunity cost)
-- @a3 Same lens guides __@a3a* suppliers__ // and __@a3b* competitive strategy__
---- @far
-# Where FAR stops, and __@ti2 BAR prices the decision__
-buckets h=190
-- @f1 ![bookkeeper] FAR
-  - @f2 Packs fixed overhead into // inventory under absorption
-- @b1 ![scale] BAR
-  - @b2 Strips out __@b3* unavoidable fixed costs__ // and adds __@b4* opportunity cost__
-```
-
-A customer offers to buy twenty thousand notebooks in a single special order, well below your regular price. Should you say yes or walk away? [ti1] The answer turns completely on capacity, because capacity decides whether the order carries an opportunity cost. [one] [one2] Idle capacity versus full capacity flips the exact same offer from a clear profit to a steep loss. [a1] With [a1a] idle capacity, you count only the incremental costs the order adds. [a2] At [a2a] full capacity, every special unit pushes out a regular customer, so you must also cover the [a2b] contribution margin you give up. [a3] That same economic thinking guides long-term calls on [a3a] suppliers, diversification, and [a3b] competitive strategy. [far] In FAR, [f1] [f2] absorption costing spreads fixed overhead into every unit on the balance sheet. [b1] In [ti2] BAR, [b2] decision analysis strips out [b3] unavoidable fixed overhead and prices [b4] what you give up. [title] In this video, we'll price [bear] Bear Co.'s special order at idle and full capacity, work [var] setup fees and avoided commissions at Polar Inc. and Grizzly Industries, weigh [market] four strategic responses to market forces, and apply [porter] Porter's Five Forces to see where profit gets squeezed.
-
-## Bear Co.'s special order: idle vs. full capacity (bear)
-
-```screen
-# Bear Co. gets a __@ti1 $7.50 offer__ for 20,000 notebooks
-[left 40]
-image warehouse 1:1 w=450
+table Kodiak Chocolate Co. | One bar
+- @a1 The usual price | ((@a2 $5.00))
+- @a3 What it costs to make | ((@a4 $4.00))
+- @a5 A hotel's offer, for 40,000 bars | ((@a6=yellow $3.50))
+text @a7 It looks like __@a8=yellow a loss of $0.50__ on every bar
+--- @de
+# It depends on what you have to __@t2 give up__
+[left 38]
+image scale 1:1 w=480
 [right]
-big @o1 Retailer asks for 20,000 notebooks at $7.50
 list plain
-- @o2 Regular selling price: $10.00
-- @o3 Variable cost: $6.00
-- @o4 Fixed overhead allocated: $2.00 per unit
---- @card
-# Separate __@ti2 relevant__ costs from __@ti3 irrelevant__ ones
-table Bear Co. notebook | Per unit | Relevant?
-- @r1 Regular selling price | $10.00 | Only if full
-- @r2 Variable cost | 6.00 | __@v1* Yes__ (incremental)
-- (total) @r3 Regular contribution margin | ((@cm $4.00)) | Opportunity cost if full
-- @r4 Fixed overhead | $2.00 | __@fx=yellow* No__ (paid either way)
---- @two
-# Exact same $7.50 offer, __@ti4 opposite answers__
-buckets h=190
-- @i1 ![factory-machine] __@i1a* Idle capacity__
-  - @i2 Displaces __@i2a* zero__ regular sales
-  - @i3 Floor: __@i3a* $6.00__ variable cost
-  - @i4 Gain: 20,000 × ($7.50 - $6.00) // = __@i4a* +$30,000__ (Accept)
-- @f1 ![truck] __@f1a* Full capacity__
-  - @f2 Displaces 20,000 regular sales // (loses __@f2a=yellow* $4.00__ each)
-  - @f3 Floor: $6.00 + $4.00 = __@f3a* $10.00__
-  - @f4 Loss: 20,000 × ($7.50 - $10.00) // = __@f4a=yellow* -$50,000__ (Reject)
---- @walk
-# Full capacity swings income by __@ti5 -$80,000__
-bridge h=440 $k
-- @b1 (start) Idle-capacity gain | 30
-- @b2 green Lost regular CM (20k × -$4) | -80
-- @b3 (total) Full-capacity impact | -50
+- @b1 The factory has room? // You give up __@b1b* nothing__
+- @b2 The factory is full? // You give up __@b2b=yellow a regular sale__
+- @b3 That's called __@b3b* an opportunity cost__
 ```
 
-Work Bear Co.'s notebooks step by step. [o1] A retailer offers [ti1] $7.50 each for 20,000 notebooks. [o2] Bear normally sells them for $10.00, [o3] with $6.00 of variable cost [o4] and $2.00 of allocated fixed overhead at normal volume. [card] Before doing any math, separate [ti2] relevant costs from [ti3] irrelevant ones. [r1] The $10.00 list price matters only if the order displaces regular customers. [r2] The $6.00 variable cost is [v1] always relevant because Bear incurs it to build the extra notebooks. [r3] That leaves a regular contribution margin of [cm] $4.00 per unit. [r4] Fixed overhead of $2.00 is [fx] irrelevant, because Bear pays the factory rent either way. [two] Now watch capacity flip the exact same offer into [ti4] opposite decisions. [i1] With [i1a] idle capacity, [i2] Bear displaces [i2a] zero regular sales. [i3] Any price above [i3a] $6.00 adds profit, [i4] so $7.50 earns $1.50 per notebook, [i4a] plus $30,000 total: accept. [f1] At [f1a] full capacity, [f2] every notebook replaces a regular sale worth [f2a] $4.00 of margin. [f3] The price floor jumps to $6.00 plus $4.00, [f3a] $10.00. [f4] Accepting $7.50 leaves Bear [f4a] $50,000 worse off: reject. [walk] Look at [ti5] the bridge between the two worlds: [b1] plus $30,000 when idle, [b2] minus $80,000 of lost regular contribution margin at full capacity, [b3] landing at minus $50,000.
+Should you ever say yes to a price that's below your cost? That question comes up with [t1] a special order. It's a big order that comes once, at a low price. Kodiak Chocolate sells [a1] a bar of chocolate for [a2] five dollars. [a3] It costs [a4] four dollars to make. [a5] Now a hotel chain wants 40,000 bars, and it offers [a6] $3.50. [a7] That sounds like [a8] a loss of 50 cents on every bar. But it could be a very good deal. [de] It depends on what Kodiak has to [t2] give up. [b1] If the factory has room, it gives up [b1b] nothing. [b2] If the factory is full, every bar for the hotel is [b2b] a regular sale that it can't make. [b3] That's called [b3b] an opportunity cost. [title] In this video, we'll start with [opp] opportunity cost itself, and then see [costs] which costs an order really adds. We'll price the order when the factory [idle] has room, when it's [full] full, and when it's [some] almost full. Then we'll look at [supply] a supplier that could let you down, [market] four ways to answer a changing market, and [forces] the forces that squeeze your profit.
 
-## Setup fees and avoided commissions (var)
-
-```screen
-# Twist 1: idle capacity + __@ti1 logo setup__ (Polar Inc.)
-table Polar Inc. ski club order (5,000 jackets) | Per jacket | Include?
-- @p1 Variable manufacturing cost | $34.00 | __@p1a* Yes__
-- @p2 Sales commission (not paid here) | $6.00 | __@p2a=yellow No__ (avoided)
-- @p3 Fixed manufacturing overhead | $15.00 | __@p3a=yellow No__ (irrelevant)
-- @p4 Logo setup ($10,000 ÷ 5,000) | $2.00 | __@p4a* Yes__ (order-specific)
-- (total) @p5 __@p5a=arrow Minimum acceptable price__ | ((@pm $36.00)) |
---- @griz
-# Twist 2: full capacity at __@ti2 Grizzly Industries__
-stack max=40 Grizzly Industries' minimum price per unit: $36
-- @g1 gray 20 $20.00 ;; Order variable ($24 - $4 commission)
-- @g2 green 16 $16.00 ;; __@g2a* Lost regular CM__ ($40 - $24)
-text @g3 Regular sales earn $16 CM; special order pays no $4 commission, so __@g3a* $20 + $16 = $36__
-note @g4 Trap alert ;; Do not pick $40: __@g4a=yellow* saved commission lowers the floor__ even at full capacity
-```
-
-The exam loves adding two sharp twists to special orders: a one-time setup fee and a skipped sales commission. First, look at Polar Inc., which sells jackets for $80 and has idle capacity for a ski club's 5,000-jacket order needing [ti1] $10,000 of logo setup, with no sales commission. [p1] Include the $34 variable manufacturing cost, [p1a] yes. [p2] Exclude the $6 sales commission: [p2a] no, because Polar won't pay a commission on this direct order. [p3] Exclude the $15 fixed overhead: [p3a] no, paid either way. [p4] Include the order-specific logo setup: $10,000 divided by 5,000 jackets is [p4a] $2.00 per jacket. [p5] [p5a] Polar's floor is [pm] $36.00. [griz] Now work the full-capacity version at [ti2] Grizzly Industries, operating at full capacity of 50,000 units sold at $40, with $24 variable cost including a $4 commission, plus $8 fixed overhead. A distributor wants 8,000 units with no commission. [g1] Because no commission is paid on the order, its own incremental cost is $24 minus $4, or $20. [g2] Each displaced regular sale gave up $40 minus its full $24 variable cost, [g2a] $16 of contribution margin. [g3] Add them: [g3a] $20 plus $16 equals $36. [g4] Watch the trap: even at full capacity, [g4a] avoiding the $4 commission lowers the break-even floor to $36, four dollars below the $40 list price.
-
-## Four responses to market forces (market)
+## The best thing you didn't choose (opp)
 
 ```screen
-# Market responses: __@ti1 inputs__ and __@ti2 products__
-cards h=200
-- @m1 ![paper-mill] __@m1+0.2* Sourcing inputs__ ;; Spread across vendors or // __@m1a* buy a supplier__
-- @m2 ![factory-machine] __@m2+0.2* Innovate & diversify__ ;; __@m2a* Related__ (adjacent) vs. // __@m2b* unrelated__ (new industry)
---- @m2b_slide
-# Market responses: __@ti3 markets__ and __@ti4 costs__
-cards h=200
-- @m3 ![globe] __@m3+0.2* New markets__ ;; New regions add rule, // culture & currency risk
-- @m4 ![scale] __@m4+0.2* Cut costs__ ;; Automation, lean waste cuts, // outsourcing, scale
---- @sourcing
-# Fixing single-supplier risk: __@ti5 two choices__
-buckets h=190
-- @s1 ![three-trucks] __@s1a* Multi-sourcing__
-  - @s2 Spread purchases across // suppliers and regions
-  - @s3 Cuts disruption risk, // usually at __@s3a=yellow higher cost__
-- @s4 ![paper-mill] __@s4a* Backward integration__
-  - @s5 Buy a supplier outright // (Bear Co. buys a __@s5a* paper mill__)
-  - @s6 Secures supply, but // __@s6a=yellow ties up capital__
-```
-
-Now zoom out from one order to the market forces that reshape a company's long-term strategy. Management has four main strategic levers. First, [ti1] inputs and [ti2] products. [m1] Sourcing production inputs tackles concentration risk by spreading purchases or choosing to [m1a] buy a supplier. [m2] Innovating and diversifying products spreads demand risk: [m2a] related diversification moves into adjacent lines, like Sloth Security adding cybersecurity consulting beside physical security, while [m2b] unrelated diversification enters a brand-new industry, like a food company buying a tech firm. [m2b_slide] Next, [ti3] markets and [ti4] costs. [m3] Seeking new geographic or customer markets drives top-line growth, while introducing new regulations, cultural differences, and foreign currency exposure. [m4] Productivity and cost-cutting initiatives protect squeezed margins through automation, lean manufacturing to eliminate waste, outsourcing non-core functions, and economies of scale. [sourcing] Look closely at [ti5] Bear Co.'s two options after a fire at its sole paper mill halts deliveries for two months. [s1] [s1a] Multi-sourcing [s2] spreads paper orders across several mills and regions, [s3] cutting disruption risk at a slightly [s3a] higher unit cost. [s4] [s4a] Backward vertical integration [s5] buys a [s5a] paper mill of its own, securing supply [s6] at the cost of [s6a] tying up capital in running a new business. Buying your own supplier is backward integration, never diversification.
-
-## Porter's Five Forces (porter)
-
-```screen
-# Five forces shape __@ti1 industry profitability__
-table Force | Key question
-- @f1 __@f1a* Threat of new entrants__ | How low are barriers to enter?
-- @f2 __@f2a* Bargaining power of suppliers__ | Can few vendors raise input prices?
-- (hl@buy) @f3 __@f3a* Bargaining power of buyers__ | Can big customers force prices down?
-- @f4 __@f4a* Threat of substitutes__ | Can another product type replace ours?
-- @f5 __@f5a* Competitive rivalry__ | How fierce is fighting among rivals?
---- @kodiak
-# Worked check: __@ti2 Kodiak Partners__
-[left 40]
-image shops 1:1 w=450
+# What does __@t1 an empty shop__ cost you?
+cards h=230
+- @a1 ![closed-store] Keep boxes in it ;; __@a1b It seems free__
+- @a2 ![bakery] Rent it to a baker ;; __@a2b $24,000 a year__
+- @a3 ![bank] Rent it to a bank ;; __@a3b* $30,000 a year__
+text @a4 The boxes really cost __@a5=yellow $30,000 a year__
+--- @ru
+# Opportunity cost: __@t2 the best thing__ you didn't choose
+[left 38]
+image decision-tree-path 1:1 w=480
 [right]
-big @k1 Private-label cleaner maker
 list plain
-- @k2 Buys chemicals from __@k2a* dozens of vendors__ // (low supplier power)
-- @k3 __@k3a=yellow* Three retail chains__ buy 85% // and can switch cheaply
-- @k4 Dominant squeeze: __@k4a* buyer power__
---- @sub
-# Buyer power vs. __@ti3 threat of substitutes__
-buckets h=190
-- @u1 ![shops] __@u1a* Buyer power__
-  - @u2 Retailers switch to another // maker of the __@u2a* same product__
-- @u3 ![factory] __@u3a* Substitutes__
-  - @u4 Customers switch to a // __@u4a* different kind__ of product // (steam instead of spray)
+- @b1 Not $24,000: that wasn't the best
+- @b2 Not $54,000: __@b2b=yellow you can't rent it twice__
+- @b3 You won't find it __@b3b in the books__
+- @b4 But it should be __@b4b* in the decision__
 ```
 
-Finally, tie sourcing and pricing together with Michael Porter's Five Forces, which explains why high-barrier industries like pharmaceuticals enjoy wide margins while general retail battles for pennies. [ti1] Five forces compete for industry profit. [f1] [f1a] Threat of new entrants asks how easily newcomers can enter the market. [f2] [f2a] Bargaining power of suppliers asks whether a few vendors can dictate input terms. [f3] [buy] [f3a] Bargaining power of buyers asks whether concentrated customers can push prices down. [f4] [f4a] Threat of substitutes asks whether an alternative type of product meets the same need. [f5] [f5a] Competitive rivalry tracks how intensely existing competitors fight. [kodiak] Test that on [ti2] [k1] Kodiak Partners, which manufactures store-brand cleaning products. [k2] Kodiak buys chemicals from [k2a] dozens of suppliers, so supplier power is weak. [k3] Meanwhile, [k3a] just three retail chains buy 85% of its output and can move to another manufacturer cheaply. [k4] The force limiting Kodiak's margins is [k4a] bargaining power of buyers. [sub] And keep buyer power separate from [ti3] threat of substitutes: [u1] [u1a] buyer power is when [u2] chains threaten to move to another maker of the [u2a] same cleaning spray. [u3] [u3a] A substitute is when [u4] shoppers switch to a [u4a] different kind of product altogether, like steam cleaners with no chemicals.
+Kodiak owns [t1] an empty shop beside the factory. [a1] It keeps some old boxes in there. Does that cost anything? [a1b] Nobody sends a bill for it. But look at what else it could do. [a2] A baker would rent the shop for [a2b] 24,000 dollars a year. [a3] And a bank would pay [a3b] 30,000. [a4] So those boxes really cost Kodiak [a5] 30,000 dollars a year. So what's the rule? [ru] When you choose one thing, its opportunity cost is the value of [t2] the best thing that you didn't choose. [b1] It's not the baker's 24,000, because that wasn't the best offer. [b2] And it's not both of them together, because [b2b] you can't rent it twice. [b3] You won't find an opportunity cost [b3b] in the books, since no money was paid. [b4] But it should always be [b4b] in the decision.
+
+## Which costs does the order add? (costs)
+
+```screen
+# __@t1 What's inside__ the $4.00?
+stack max=4.3 One bar
+- @a1 dark 2.20 $2.20 ;; Chocolate and labor
+- @a3 gray 1.50 $1.50 ;; The factory itself
+- @a2 green 0.30 $0.30 ;; Commission
+text @a4 The factory is __@a4b=yellow paid for either way__
+--- @ch
+# So count only __@t2 what the order adds__
+table For each bar | | Why?
+- @c1 Chocolate and labor | @c2 $2.20 | @c3 __@c3b Every bar needs it__
+- @d1 Commission | @d2 $0 | @d3 __@d3b The hotel called us__
+- @e1 The factory | @e2 $0 | @e3 __@e3b We pay it anyway__
+- @f1 New wrapper: $8,000 ÷ 40,000 | @f2 $0.20 | @f3 __@f3b Only for this order__
+- (total) What the order adds | ((@g1 $2.40)) |
+```
+
+Now, back to the hotel. A bar costs four dollars, but [t1] what's inside that? [a1] There's $2.20 of chocolate and labor. [a2] There's a 30-cent commission for the salesperson. [a3] And there's $1.50 for the factory itself: the rent, the machines, and the manager's pay. [a4] But that part is fixed. The rent is [a4b] the same with the hotel's order or without it. [ch] So count only [t2] what the order adds. [c1] The chocolate and labor are [c2] $2.20, [c3] because [c3b] every bar needs them. [d1] There's [d2] no commission, [d3] because [d3b] the hotel called Kodiak by itself. [e1] The factory adds [e2] nothing, [e3] because [e3b] it's paid for anyway. [f1] And the hotel wants its own name on the wrapper. The new design costs 8,000 dollars. Divide that by 40,000 bars, and it's [f2] 20 cents a bar. [f3] That's [f3b] only for this order, so it counts. In all, the order adds [g1] $2.40 a bar.
+
+## When there's room (idle)
+
+```screen
+# The factory can make __@t1 100,000 bars__ a month
+[left 38]
+image half-used-plant 1:1 w=480
+[right]
+stack max=100000 A slow month
+- @s1 gray 50000 50,000 ;; Regular sales
+- @s2 green 40000 __@s2b* 40,000__ ;; The hotel
+text @s3 It fits, with __@s3b room for 10,000 more__
+--- @ta
+# So the order gives up __@t2* nothing__
+table The factory has room | One bar | 40,000 bars
+- @a1 The hotel pays | @a2 $3.50 | @b1 $140,000
+- @a3 The order adds | @a4 ($2.40) | @b2 ($96,000)
+- @a5 Regular sales given up | @a6 $0 | @b3 $0
+- (total) The gain | ((@a7 $1.10)) | ((@b4 $44,000))
+text @b5 With room to spare, any price __@b6* over $2.40__ helps
+```
+
+Kodiak's factory can make [t1] 100,000 bars a month. Say that it's a slow month, and half the machines are standing still. [s1] It makes 50,000 bars for its regular customers. [s2] So the hotel's [s2b] 40,000 fit in, [s3] and there's still [s3b] room for 10,000 more. That means the order [ta] gives up [t2] nothing. [a1] The hotel pays [a2] $3.50. [a3] The order adds [a4] $2.40. [a5] No regular sale is lost, so that's [a6] zero. And Kodiak gains [a7] $1.10 on every bar. [b1] [b2] [b3] For all 40,000, that's [b4] 44,000 dollars. So the price is below the full cost of four dollars, and the answer is still yes. [b5] With room to spare, any price [b6] over $2.40 helps.
+
+## When the factory is full (full)
+
+```screen
+# Now __@t1=yellow the factory is full__
+[left 38]
+image chocolate-shop 1:1 w=480
+[right]
+stack max=100000 December
+- @s1 gray 60000 60,000 ;; Regular sales
+- @s2 (hatch) 40000 __@s2b=yellow 40,000__ ;; The hotel, or regular sales
+--- @lo
+# What does it give up __@t2 on each bar__?
+table One regular sale, lost | One bar
+- @a1 The usual price | @a2 $5.00
+- @a3 Chocolate, labor, commission | @a4 ($2.50)
+- (total) Contribution margin | ((@a5 $2.50))
+text @a6 The factory's $1.50 stays out. It is __@a7=yellow paid for either way__
+--- @mi
+# What is __@t3 the lowest price__ it can take?
+eq @b1 $2.40 | @b2 + $2.50 | @b3 = ((@b4 $4.90))
+table Why isn't it $5.00? | One bar
+- @d1 The usual price | @d2 $5.00
+- @d3 No commission on this order | @d4 ($0.30)
+- @d5 The new wrapper | @d6 $0.20
+- (total) The lowest price | __@d7* $4.90__
+--- @an
+# The same offer, and now __@t4=yellow the answer is no__
+table The factory is full | One bar | 40,000 bars
+- @c1 The hotel pays | @c2 $3.50 | @c6 $140,000
+- @c3 The lowest price | @c4 ($4.90) | @c6 ($196,000)
+- (total) The loss | ((@c5=yellow ($1.40))) | ((@c7=yellow ($56,000)))
+```
+
+Now say that it's December, and [t1] the factory is full. It can sell every bar that it makes. [s1] So 60,000 bars still go to regular customers, [s2] but the other [s2b] 40,000 can only go to one of them: the hotel, or the people who pay five dollars. [lo] So what does Kodiak give up [t2] on each bar? [a1] It would have sold that bar for [a2] five dollars. [a3] It also would have paid for the chocolate, the labor, and the commission, and that's [a4] $2.50. So it gives up [a5] $2.50. That's the contribution margin of a regular sale. [a6] And no, the $1.50 for the factory doesn't count here, either. It's [a7] paid for either way. [mi] So what's [t3] the lowest price that Kodiak can take? [b1] Start with what the order adds, $2.40. [b2] Add what it gives up, $2.50. [b3] That's [b4] $4.90. You may have thought that it would be [d1] five dollars, [d2] the usual price. [d3] But there's no commission, so take off [d4] 30 cents. [d5] And there's a new wrapper, so add [d6] 20 cents. That's [d7] $4.90 again. [an] [c1] The hotel only offers [c2] $3.50. [c3] The lowest price is [c4] $4.90. So Kodiak would lose [c5] $1.40 a bar, [c6] and on the whole order, that's [c7] 56,000 dollars. It's the same offer, and now [t4] the answer is no.
+
+## When it's almost full (some)
+
+```screen
+# There's room for __@t1 25,000 bars__, and no more
+stack max=115000 A normal month
+- @s1 gray 75000 75,000 ;; Regular sales
+- @s2 green 25000 25,000 ;; The hotel, and it fits
+- @s3 (hatch) 15000 __@s3b=yellow 15,000__ ;; No room
+text @s4 So 15,000 regular bars __@s4b=yellow have to go__
+--- @wh
+# Take away __@t3 what those bars would earn__
+table The whole order |
+- @b1 The gain, with room for all of it | @b2 $44,000
+- @b3 Given up: 15,000 × $2.50 | @b4 ($37,500)
+- (total) The gain | ((@b5 $6,500))
+--- @be
+# Before you say yes, __@t2 ask two more things__
+[left 38]
+image price-haggle 1:1 w=480
+[right]
+list plain
+- @c1 Will regular customers __@c1b=yellow hear about it__, // and want that price, too?
+- @c2 Is it really __@c2b=yellow only once__? // In the long run, somebody pays the rent
+```
+
+Most of the time, it's somewhere in between. [s1] Say that Kodiak makes 75,000 bars for its regular customers. Then there's [t1] room for 25,000 more, [s2] and those don't push anybody out. [s3] But the hotel wants another [s3b] 15,000. [s4] So 15,000 regular bars [s4b] have to go. [wh] How do you price that? [b1] Go back to the gain with plenty of room, [b2] 44,000 dollars. [b3] Then take away [t3] what those regular bars would earn. That's 15,000 times $2.50, or [b4] 37,500. Kodiak still gains [b5] 6,500 dollars, so it's a yes, but only just. [be] And before you say yes, [t2] ask two more things. [c1] Will your regular customers [c1b] hear about it? They may want that price, too. [c2] And is this really [c2b] only once? If the hotel comes back every month, its price has to help pay the rent.
+
+## A supplier that could let you down (supply)
+
+```screen
+# All of its cocoa comes from __@t1=yellow one farm__
+[left 38]
+image beans 1:1 w=480
+[right]
+table Each year | 
+- @a1 A storm could stop the cocoa | @a2 10%
+- @a3 What that would cost | @a4 $600,000
+- (total) The loss, on average | ((@a5=black $60,000))
+--- @op
+# __@t2 Two ways__ to be safer
+buckets h=230
+- @b1 ![daily-small-deliveries] __@b1b* Buy from two farms__
+  - @b2 Adds __@b2b $40,000__ a year
+  - @b3 Less than the $60,000 it avoids
+- @b4 ![handshake] __@b4b* Buy the supplier__
+  - @bv Backward __@bv1 vertical integration__
+  - @b5 The cocoa is yours
+  - @b6 __@b6b=yellow But so is the farm's trouble__
+```
+
+What you give up matters with suppliers, too. Kodiak buys all of its cocoa from [t1] one farm. It's cheap, and it's easy. [a1] But there's a 10% chance each year that a storm stops the cocoa, [a2] [a3] and that would cost [a4] 600,000 dollars. So on average, it loses [a5] 60,000 dollars a year. That's the real price of having one supplier. There are [t2] [op] two ways to be safer. [b1] It can [b1b] buy from two farms, in two countries. One storm can't stop both. [b2] That adds [b2b] 40,000 dollars a year, [b3] and it's less than the 60,000 that it avoids. [b4] Or it can [b4b] buy its supplier, farm and all. [bv] That's called backward [bv1] vertical integration. You go back one step, to where your inputs come from, and you own it. [b5] Then the cocoa is yours, [b6] but [b6b] so is the farm's trouble. And a lot of money is tied up in it.
+
+## Four ways to answer the market (market)
+
+```screen
+# When the market changes, there are __@t1 four answers__
+table What you change | At Kodiak Chocolate Co. | What it costs you
+- @a1 __@a1b* Your suppliers__ | @a2 A second farm | @a3 A higher price
+- @b1 __@b1b* Your products__ | @b2 Cookies, or hotels | @b3 Time, and mistakes
+- @c1 __@c1b* Your markets__ | @c2 Selling abroad | @c3 New rules, and currency risk
+- @d1 __@d1b* Your costs__ | @d2 More machines, less waste | @d3 Money up front
+--- @di
+# Two kinds of __@t2 diversification__
+buckets h=230
+- @e1 ![cookie-tin] Cookies
+  - @e2 Close to what you know
+  - @e3 __@e3b* Related__
+- @f1 ![night-inn] Hotels
+  - @f2 A whole new business
+  - @f3 __@f3b* Unrelated__
+```
+
+A new supplier is one way to answer a market that's changing. In all, there are [t1] four, and the exam likes to ask which is which. [a1] You can change [a1b] your suppliers, [a2] [a3] as we just saw. [b1] You can change [b1b] your products, [b2] and make something new. [b3] That takes time, and you'll make mistakes. [c1] You can change [c1b] your markets, [c2] and sell abroad. [c3] Then you have new rules to follow, and a new currency to worry about. [d1] Or you can change [d1b] your costs, [d2] with more machines and less waste, [d3] and you pay for that up front. [di] New products come in two kinds, and that's called [t2] diversification. [e1] If Kodiak makes cookies, [e2] that's close to what it knows. [e3] It's [e3b] related. [f1] If Kodiak opens a hotel, [f2] that's a whole new business. [f3] It's [f3b] unrelated.
+
+## Who is squeezing your profit? (forces)
+
+```screen
+# __@t1 Porter's five forces__, in a chocolate factory
+table What you hear | Which force it is
+- @a1 "One chain buys most of our bars" | @a2 __@a2b* Buyer power__
+- @b1 "Only one country grows this cocoa" | @b2 __@b2b* Supplier power__
+- @c1 "People give flowers now" | @c2 __@c2b* Substitutes__
+- @d1 "Anybody can start making chocolate" | @d2 __@d2b* New entrants__
+- @e1 "The other brands cut their prices again" | @e2 __@e2b* Rivalry__
+--- @mx
+# Two that are __@t2=yellow easy to mix up__
+buckets h=230
+- @f1 ![supermarket] The chain buys __@f1b from another maker__
+  - @f2 It's still chocolate
+  - @f3 __@f3b* Buyer power__
+- @g1 ![gift] People buy __@g1b something else__
+  - @g2 It isn't chocolate at all
+  - @g3 __@g3b* A substitute__
+```
+
+One more thing. When profits are small, ask who's squeezing them. Michael Porter named [t1] five forces that do it. Here's how each one sounds. [a1] "One chain buys most of our bars." [a2] That's [a2b] buyer power. It can push your price down. [b1] "Only one country grows this cocoa." [b2] That's [b2b] supplier power. [c1] "People give flowers now, and not chocolate." [c2] Flowers are [c2b] a substitute. [d1] "Anybody can start making chocolate." [d2] That's the threat of [d2b] new entrants. [e1] And "the other brands cut their prices again" [e2] is [e2b] rivalry. [mx] Two of those are [t2] easy to mix up. [f1] If a chain can buy its chocolate [f1b] from another maker, [f2] it's still chocolate, [f3] so that's [f3b] buyer power. [g1] If people buy [g1b] something else, [g2] and it isn't chocolate at all, [g3] that's [g3b] a substitute.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Special orders, suppliers, and Five Forces
+# __@ti1 What do you give up__?
 recap
-- @r1 :factory: Idle capacity | Floor = __@r1a* incremental variable + setup__
-- @r2 :trending-up: Full capacity | Floor = incremental + __@r2a* lost regular CM__
-- @r3 :ban: Fixed & commissions | Drop __@r3a* unavoidable fixed__ and unpaid commissions
-- @r4 :truck: Supplier risk | Multi-sourcing vs. __@r4a* backward integration__
-- @r5 :git-branch: Diversification | __@r5a* Related__ (adjacent) vs. unrelated
-- @r6 :shield: Five Forces | Entrants, suppliers, __@r6a* buyers__, substitutes, rivalry
+- @r1 :door-open: Opportunity cost | @r1b __@r1c* The best thing__ you didn't choose
+- @r2 :calculator: What an order adds | @r2b Leave out what's __@r2c* paid either way__
+- @r3 :factory: The factory has room | @r3b The price must beat __@r3c* what it adds__
+- @r4 :ban: The factory is full | @r4b Add __@r4c* the margin you lose__
+- @r5 :truck: One supplier | @r5b Pay more to have two, __@r5c* or buy it__
+- @r6 :swords: Five forces | @r6b __@r6c* Who is squeezing__ the profit?
 ```
 
-Here's the whole thing on one screen. [r1] At idle capacity, a special order's floor is its [r1a] incremental variable costs plus any order-specific setup. [r2] At full capacity, add the [r2a] contribution margin lost on displaced regular sales. [r3] Always strip out [r3a] unavoidable fixed overhead and any sales commission the special order doesn't pay. [r4] To manage supplier concentration, weigh multi-sourcing against [r4a] backward vertical integration, which secures inputs while tying up capital. [r5] Keep [r5a] related diversification in adjacent products distinct from unrelated moves into new industries. [r6] And use Porter's Five Forces, entrants, suppliers, [r6a] buyers, substitutes, and rivalry, to pinpoint what squeezes an industry's margins.
+So whatever you decide, ask [ti1] what you give up. [r1] An opportunity cost is [r1b] [r1c] the best thing that you didn't choose. [r2] When you price a special order, [r2b] leave out anything that's [r2c] paid either way. [r3] If the factory has room, [r3b] the price only has to beat [r3c] what the order adds. [r4] If it's full, [r4b] add [r4c] the margin that you lose on regular sales. [r5] With one supplier, [r5b] you can pay a bit more to have two, [r5c] or buy the one that you have. [r6] And when profits are small, [r6b] look for [r6c] who's squeezing them.
 
 ## Where to go next (outro)
 
-[links] Whether you're pricing a one-time order or choosing a supplier strategy, the right call always counts what changes and what you give up. [next] That wraps up Area One. Next, we start Area Two on technical accounting and reporting, beginning with indefinite-lived intangible assets and goodwill impairment.
+[links] So when a low offer comes in, don't look at the price first. Look at the factory. [next] In the next video, we turn to accounting rules. In one quarter, Kraft Heinz wrote down its brand names and its goodwill, by billions of dollars. We'll find out why it matters which one you test first.

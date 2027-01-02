@@ -205,7 +205,7 @@ The conservative plan pays \$800,000 of interest on \$10,000,000 of long-term de
 id: FIG-BAR-00075
 # The aggressive plan cuts Panda's interest by $340,000
 text: A running total of Panda Industries' net interest cost for a year. The conservative plan pays $720,000. Matching takes off $120,000. The aggressive plan then holds fewer current assets, which takes off $160,000, and borrows short term at a lower rate, which takes off $60,000. It pays $380,000.
-slide: bar/6.11/three/4
+slide: bar/6.11/results/2
 bridge h=420 $
 - (start) Conservative // plan | 720000
 - Matching // instead | -120000
@@ -831,6 +831,7 @@ The commercial paper's after-tax yield is 4.4% × (1 - 25%) = 3.3%, or \$66,000,
 - **Dividing inventory or payables by sales.** They are carried at cost, so divide them by COGS per day. Panda's \$6,300,000 of inventory is 90 days of COGS. Dividing it by sales per day gives 63 days, which looks reasonable and is wrong.
 
 - **Converting a change in the cash conversion cycle with one daily figure.** Convert DSO days at sales per day and DIO and DPO days at COGS per day, then add.
+- **Subtracting a yearly cost from cash that is freed once.** A lockbox that frees \$250,000 does so one time. Its fees of \$11,475 come back every year, so compare them with the \$15,000 a year that the freed cash saves, not with the \$250,000.
 - **Calling a high current ratio "good."** Excess current assets cost money; ask what the cushion costs and what risk it removes.
 - **Assuming short-term debt is always cheaper.** It usually is, but not when the yield curve is inverted, and it always carries refinancing risk.
 

@@ -1,201 +1,256 @@
 ---
 number: 6.9
 title: From a SWOT table // to a decision
-subtitle: Sorting internal and external factors, then acting with the TOWS matrix
+subtitle: Sort the facts first, then pair them up in a TOWS matrix
 bear: flag
 voice: Brendon
 spoken: shine
+links: Risk Management: the chapter, its practice questions, and a simulation
 ---
 
-## Why a SWOT list alone is not a strategy (hook)
+## A list is not a decision (hook)
 
 ```screen
-# A SWOT list describes the room; __@ti1 TOWS picks the door__
-[left 40]
+# __@t1 A SWOT analysis__ has four boxes
+[left 38]
 image swot-compass-board 1:1 w=480
 [right]
-big @one SWOT sorts the facts // on __@one2* two dimensions__
 list plain
-- @d1 __@d1a* Internal__ vs. __@d1b* external__
-- @d2 __@d2a* Favorable__ vs. __@d2b* unfavorable__
-- @d3 Then __@d3a* TOWS__ pairs them // into four strategic moves
---- @far
-# Where FAR stops, and __@ti2 BAR looks ahead__
-buckets h=190
-- @f1 ![bookkeeper] FAR
-  - @f2 Reports what the company // already earned and owns
-- @b1 ![dashboard-inspector] BAR
-  - @b2 Evaluates __@b3* strategic choices__ // using SWOT and TOWS
+- @s1 __@s1b* Strengths__
+- @s2 __@s2b* Weaknesses__
+- @s3 __@s3b* Opportunities__
+- @s4 __@s4b* Threats__
+--- @n0
+# But __@t2=yellow a list isn't a decision__
+[left 46]
+flow
+- @n1 Sort // __@n1b* SWOT__
+- @n2 Pair // __@n2b* TOWS matrix__
+- (end) @n3 Choose // __@n3b* Recommendation__
+[right]
+image plan-on-the-table 1:1 w=480
 ```
 
-Nearly every business student has seen a SWOT grid before: strengths, weaknesses, opportunities, and threats. On the exam, simply listing four boxes is only step one. [ti1] A SWOT list describes the room; the {TOWS|tows} matrix picks the door you walk through. [one] SWOT sorts a company's facts on [one2] two clean dimensions: [d1] [d1a] internal versus [d1b] external, [d2] and [d2a] favorable versus [d2b] unfavorable. [d3] Then [d3a] {TOWS|tows} pairs one internal factor with one external factor to produce a concrete strategic decision. [far] In FAR, [f1] [f2] you report the financial history already in the books. [b1] In [ti2] BAR, [b2] you sit with management and evaluate [b3] strategic choices before the company commits its capital. [title] In this video, we'll nail down [sort] the four SWOT quadrants and the exam's favorite sorting trap, map [sloth] Sloth Security's facts ahead of a government expansion, turn that grid into [tows] four {TOWS|tows} strategies, test [panda] how to name a strategy cell at Panda Industries, and see [action] how to turn strategy into a grounded recommendation.
+Should a company go into a new market, or stay where it is? A good place to start is [t1] a SWOT analysis. That's [s1] [s1b] strengths, [s2] [s2b] weaknesses, [s3] [s3b] opportunities, [s4] and [s4b] threats. You may have filled in those four boxes before. And then most people stop. [n0] But [t2] a list isn't a decision. It doesn't tell you what to do on Monday morning. So we'll take it further. [n1] First, you sort the facts. [n1b] That's the SWOT. [n2] Then you pair them up, in something called [n2b] the {TOWS|tows} matrix. [n3] And then you choose what to do, and you have [n3b] a recommendation. [title] In this video, we'll start with [sort] the two questions behind the four boxes, and [tricky] the facts that land in the wrong one. Then we'll follow [sloth] one company that's looking at a new market, [tows] pair up its facts, and find [moves] four moves. We'll learn to [name] name any move, and [choose] choose between them, and we'll see [write] what a good recommendation sounds like.
 
-## Sorting facts on two dimensions (sort)
+## Two questions, four boxes (sort)
 
 ```screen
-# Two questions place __@ti1 every single fact__
+# __@t1 Two questions__ place every fact
+svg h=500
+<text x="560" y="36" text-anchor="middle" class="ax" hl="a1*">It helps</text><text x="1235" y="36" text-anchor="middle" class="ax" hl="a2*">It hurts</text>
+<text x="0" y="172" class="ax" hl="a3*">Inside</text><text x="0" y="382" class="ax" hl="a4*">Outside</text>
+<rect x="240" y="66" width="650" height="190" fill="var(--tint)" /><rect x="900" y="66" width="670" height="190" fill="var(--track)" />
+<rect x="240" y="268" width="650" height="190" fill="var(--tint)" /><rect x="900" y="268" width="670" height="190" fill="var(--track)" />
+<g data-at="b1!" data-fx="fade"><picture name="medal" x="330" y="231" width="140" height="140" /><text x="430" y="150" font-weight="500">Strength</text><text x="430" y="198" class="ax">A strong brand</text></g>
+<g data-at="b2!" data-fx="fade"><picture name="forgotten-tool" x="990" y="231" width="140" height="140" /><text x="1090" y="150" font-weight="500">Weakness</text><text x="1090" y="198" class="ax">Old equipment</text></g>
+<g data-at="b3!" data-fx="fade"><picture name="seed-to-big-tree" x="330" y="433" width="140" height="140" /><text x="430" y="352" font-weight="500">Opportunity</text><text x="430" y="400" class="ax">A growing market</text></g>
+<g data-at="b4!" data-fx="fade"><picture name="openday" x="990" y="433" width="140" height="140" /><text x="1090" y="352" font-weight="500">Threat</text><text x="1090" y="400" class="ax">A new competitor</text></g>
+```
+
+There are four boxes, but only [t1] two questions. First, does this fact [a1] help the company, [a2] or hurt it? Second, is it about something [a3] inside the company, [a4] or something outside? Let's fill them in. [b1] A strong brand is inside, and it helps. That's a strength. [b2] Old equipment is inside, too, but it hurts. That's a weakness. [b3] A growing market is outside. The company didn't make it grow, but it helps. That's an opportunity. [b4] And a new competitor is outside, and it hurts. That's a threat.
+
+## Facts that land in the wrong box (tricky)
+
+```screen
+# __@t0 Weakness or threat?__ Ask who can __@t1 change it__
+buckets h=230
+- @c1 ![worried] Our engineers __@c1b are unhappy__
+  - @c2 __@c2b The company__ can change that
+  - @c3 __@c3b* A weakness__
+- @d1 ![phonecall] Rivals __@d1b are hiring engineers__
+  - @d2 __@d2b Nobody here__ can change that
+  - @d3 __@d3b* A threat__
+--- @pl
+# __@t2=yellow A plan__ is not an opportunity
+[left 38]
+image telescope 1:1 w=480
+[right]
+table Somebody writes | It is really
+- @e1 We could hire more salespeople | __@e2=yellow A plan__
+- @e3 Our market is growing 12% a year | __@e4* An opportunity__
+--- @bo
+# One new rule can be __@t3 good or bad news__
+buckets h=230
+- @g1 ![padlock] You already follow it
+  - @g2 Your rivals have to catch up
+  - @g3 __@g3b* An opportunity__
+- @h1 ![hurdles] You don't follow it yet
+  - @h2 You are the one who is behind
+  - @h3 __@h3b* A threat__
+```
+
+That looks easy, but some facts land in the wrong box. [t0] A weakness and a threat are both bad news, so people mix them up. Ask who can [t1] change it. [c1] Our engineers [c1b] are unhappy. [c2] Who can change that? [c2b] The company can, [c3] so it's [c3b] a weakness. [d1] Now, our rivals [d1b] are hiring engineers. [d2] [d2b] Nobody here can stop that, [d3] so it's [d3b] a threat. [pl] Here's the second mix-up. [e1] Somebody writes, we could hire more salespeople. That's [t2] [e2] a plan. It's something you might do. [e3] An opportunity is a fact about the world. Our market is growing by 12% a year. [e4] That's an opportunity, whether you do anything or not. [bo] And sometimes, the same news goes in two different boxes. Say there's [t3] a new security rule. [g1] If you already follow it, [g2] your rivals have to catch up with you, [g3] so it's [g3b] an opportunity. [h1] If you don't, [h2] you're the one who's behind, [h3] and it's [h3b] a threat.
+
+## Sloth Security looks at a new market (sloth)
+
+```screen
+# Sloth Security wants __@t1 the government__ as a customer
+[left 38]
+image government 1:1 w=480
+[right]
+list plain
+- @o1 It protects other companies' // __@o1b computers__
+- @o2 Today, all of its customers // are __@o2b businesses__
+- @o3 Should it bid on // __@o3b government contracts__?
+--- @in
+# __@t2 Inside__ Sloth Security
+buckets h=210
+- @p1 ![firewall-shield-wall] __@p1b* Strengths__
+  - @p2 __@p2b Its own software__
+  - @p3 __@p3b 95% of its customers__ stay
+- @q1 ![team] __@q1b* Weaknesses__
+  - @q2 It has __@q2b=yellow no government customers__
+  - @q3 It depends on __@q3b=yellow three engineers__
+--- @ou
+# __@t3 Outside__ Sloth Security
+buckets h=210
+- @u1 ![trend] __@u1b* Opportunities__
+  - @u2 The government spends // __@u2b 12% more every year__
+  - @u3 __@u3b Few companies__ are approved to bid
+- @v1 ![office] __@v1b* Threats__
+  - @v2 __@v2b=yellow Large defense companies__ // are moving in
+  - @v3 __@v3b=yellow The rules__ are hard to follow
+```
+
+Now let's use it. Sloth Security [o1] protects other companies' [o1b] computers. [o2] Today, all of its customers are [o2b] businesses. [o3] Should it start to bid on [o3b] contracts with [t1] the government? [in] Start [t2] inside. [p1] It has real [p1b] strengths. [p2] It wrote [p2b] its own software, [p3] and [p3b] 95% of its customers stay with it, year after year. [q1] It has [q1b] weaknesses, too. [q2] It has [q2b] no government customers, so it's never done this kind of work, [q3] and it depends on [q3b] three engineers who know how everything works. [ou] Now look [t3] outside. [u1] There are [u1b] opportunities. [u2] The government spends [u2b] 12% more on computer security every year, [u3] and [u3b] few companies are approved to do the work. [v1] But there are [v1b] threats. [v2] [v2b] Large defense companies are moving in, [v3] and [v3b] the rules are hard to follow.
+
+## Pair them up (tows)
+
+```screen
+# The TOWS matrix: __@t1 one inside, one outside__
 svg h=560
-<path class="gr" d="M320 280H1560M940 10V520" />
-<text x="0" y="130" font-weight="500">Internal</text><text x="0" y="174" class="ax">Inside the firm</text>
-<text x="0" y="400" font-weight="500">External</text><text x="0" y="444" class="ax">In the market</text>
-<text x="630" y="556" text-anchor="middle" font-weight="500">Favorable</text>
-<text x="1250" y="556" text-anchor="middle" font-weight="500">Unfavorable</text>
-<g data-at="s1"><circle cx="380" cy="110" r="14" fill="var(--green)" /><text x="412" y="122" font-weight="500">Strengths</text><text x="412" y="168" class="ax">Brand, patents, low costs</text></g>
-<g data-at="s2"><circle cx="1000" cy="110" r="14" fill="var(--quiet)" /><text x="1032" y="122" font-weight="500">Weaknesses</text><text x="1032" y="168" class="ax">High turnover, aging gear</text></g>
-<g data-at="s3"><circle cx="380" cy="380" r="14" fill="var(--green)" /><text x="412" y="392" font-weight="500">Opportunities</text><text x="412" y="438" class="ax">Growing market, new tech</text></g>
-<g data-at="s4"><circle cx="1000" cy="380" r="14" fill="var(--quiet)" /><text x="1032" y="392" font-weight="500">Threats</text><text x="1032" y="438" class="ax">New rivals, downturns</text></g>
---- @trap
-# Panda Industries: __@ti2 weakness or threat__?
-[left 40]
-image warehouse 1:1 w=450
-[right]
-list ticks
-- (v@ok) __@ok2* Warehouse turnover:__ // inside Panda Industries (Weakness)
-- (x@no1) __@no1a=yellow Industry recession:__ // economy outside (Threat)
-- (x@no2) __@no2a=yellow Rival's lower prices:__ // competitor outside (Threat)
-- (x@no3) __@no3a=yellow Proposed tariffs:__ // government outside (Threat)
---- @why
-# The quick test: __@ti3 who controls it__?
-flow
-- @q1 Does the condition arise // inside the company itself? | No > External (Opportunity or Threat)
-- @q2 Does it help the company // reach its goal? | No > __@q2a* Weakness__ (internal, unfavorable)
-- (end) @q3 __@q3a* Strength__ (internal, favorable)
+<text x="0" y="36" class="ax" hl="w0">SWOT, backward</text>
+<text data-at="w3" data-fx="fade" x="600" y="36" text-anchor="middle" font-weight="500">Opportunities</text><text data-at="w4" data-fx="fade" x="1255" y="36" text-anchor="middle" font-weight="500">Threats</text>
+<text data-at="w1" data-fx="fade" x="0" y="172" font-weight="500">Strengths</text><text data-at="w2" data-fx="fade" x="0" y="382" font-weight="500">Weaknesses</text>
+<rect x="290" y="66" width="620" height="190" fill="var(--track)" /><rect x="920" y="66" width="650" height="190" fill="var(--track)" /><rect x="290" y="268" width="620" height="190" fill="var(--track)" /><rect x="920" y="268" width="650" height="190" fill="var(--track)" />
+<rect x="290" y="66" width="620" height="190" fill="var(--tint)" data-at="x5!" data-fx="fade" />
+<g data-at="x1!" data-fx="fade"><text x="330" y="150" font-weight="500" hl="x1+0.2*">SO</text><text x="330" y="206">Go after it</text></g>
+<g data-at="x2!" data-fx="fade"><text x="960" y="150" font-weight="500" hl="x2+0.2*">ST</text><text x="960" y="206">Defend yourself</text></g>
+<g data-at="x3!" data-fx="fade"><text x="330" y="352" font-weight="500" hl="x3+0.2*">WO</text><text x="330" y="408">Fix what is wrong</text></g>
+<g data-at="x4!" data-fx="fade"><text x="960" y="352" font-weight="500" hl="x4+0.2*">WT</text><text x="960" y="408">Protect yourself</text></g>
+<text data-at="x5!" data-fx="fade" x="290" y="526" hl="x5+0.3">SO: the one to hope for</text><text data-at="x6!" data-fx="fade" x="920" y="526" hl="x6+0.3">WT: the careful one</text>
 ```
 
-Before you build a strategy, get every fact into the right quadrant. [ti1] Two questions place every single item: does it live inside the company or outside in the environment, and does it help or hurt? [s1] Inside and helpful is a strength: a trusted brand, proprietary technology, or low-cost production. [s2] Inside and harmful is a weakness: high employee turnover, aging equipment, or a narrow product line. [s3] Outside and helpful is an opportunity: a fast-growing market, favorable regulation, or emerging technology. [s4] Outside and harmful is a threat: new competitors, a recession, or changing customer preferences. [trap] Here's the exam's favorite sorting trap at Panda Industries, which is deciding whether to expand into Canada. All four facts are unfavorable, so the only test is [ti2] weakness or threat. [no1] [no1a] A recession reducing industry demand comes from the broader economy: threat. [no2] [no2a] A competitor launching lower-priced products comes from a rival: threat. [no3] [no3a] Proposed tariffs on imported materials come from government policy: threat. [ok] Only [ok2] high turnover among Panda's own warehouse staff sits inside the company. That alone is the weakness. [why] Whenever you hesitate on a fact, ask [ti3] who controls it. [q1] If the condition sits outside management's direct control, it's external: an opportunity or a threat. [q2] If it sits inside the firm and works against it, it's a [q2a] weakness. [q3] Inside and helpful is a [q3a] strength.
+Every fact is in its box. But Sloth still doesn't know what to do. So take [t1] one fact from inside, and one from outside, and ask what they mean together. That's the {TOWS|tows} matrix. It's [w0] SWOT, spelled backward. [w1] Strengths go on the first row, [w2] and weaknesses on the second. [w3] Opportunities go over one column, [w4] and threats over the other. Now each box is a kind of move. [x1] A strength and an opportunity: use what you're good at, and go after it. [x2] A strength and a threat: use what you're good at to defend yourself. [x3] A weakness and an opportunity: use the opening to fix what's wrong. [x4] And a weakness and a threat: that's where you could really get hurt, so protect yourself. [x5] Strength and opportunity is usually the one to hope for. [x6] Weakness and threat is the careful one.
 
-## Sloth Security's SWOT before a big move (sloth)
+## Four moves for Sloth Security (moves)
 
 ```screen
-# Sloth Security eyes __@ti1 government contracts__
-[left 44]
-doc Strategy brief ;; Sloth Security
-- @o1 Business | Mid-size cybersecurity firm
-- @o2 Current focus | Commercial clients (95% retention)
-- @o3 Proposal | Expand into __@o3a* federal contracts__
-[right]
-image office 1:1 w=440
---- @int
-# Inside Sloth Security: __@ti2 strengths and weaknesses__
-buckets h=190
-- @s1 ![team] __@s1a* Strengths__ (internal)
-  - @s2 Experienced engineering team
-  - @s3 __@s3a* 95% client retention__
-  - @s4 __@s4a* Proprietary__ threat software
-- @w1 ![hourglass] __@w1a* Weaknesses__ (internal)
-  - @w2 Little __@w2a=yellow federal procurement__ // experience
-  - @w3 Small sales team
-  - @w4 Reliance on __@w4a=yellow three key engineers__
---- @ext
-# Outside Sloth Security: __@ti3 opportunities and threats__
-buckets h=190
-- @p1 ![trend] __@p1a* Opportunities__ (external)
-  - @p2 Federal cyber spending // growing __@p2a* 12% a year__
-  - @p3 Few rivals hold required // __@p3a* federal authorizations__
-- @t1 ![shield] __@t1a* Threats__ (external)
-  - @t2 __@t2a=yellow Large defense contractors__ // entering cybersecurity
-  - @t3 Complex federal // __@t3a=yellow compliance rules__
+# SO: a strength meets __@t1 an opportunity__
+cards h=230 join=+|=
+- @a1 ![firewall-shield-wall] __@a1b Its own software__ ;; Strength
+- @a2 ![trend] __@a2b A growing market__ ;; Opportunity
+- @a3 ![contract] __@a3b* Bid on contracts__ ;; In the new market
+--- @m2
+# WO: an opportunity __@t2 fixes a weakness__
+cards h=230 join=+|=
+- @b1 ![learning-to-build] __@b1b=yellow No experience__ ;; Weakness
+- @b2 ![trend] __@b2b A growing market__ ;; Opportunity
+- @b3 ![handshake] __@b3b* Find a partner__ ;; Who knows the rules
+--- @m3
+# ST: a strength __@t3 holds off a threat__
+cards h=230 join=+|=
+- @d1 ![client-visit] __@d1b Loyal customers__ ;; Strength
+- @d2 ![office] __@d2b=yellow Large rivals__ ;; Threat
+- @d3 ![contract] __@d3b* Sign for three years__ ;; Before the rivals arrive
+--- @m4
+# WT: a weakness meets __@t4=yellow a threat__
+cards h=230 join=+|=
+- @e1 ![team] __@e1b=yellow Three engineers__ ;; Weakness
+- @e2 ![leaving] __@e2b=yellow Rivals want them__ ;; Threat
+- @e3 ![security-training-room] __@e3b* Train more people__ ;; Not only three
 ```
 
-Now walk through one full company from start to finish. [o1] Sloth Security is a mid-size cybersecurity firm [o2] with a loyal commercial base. [o3] Leadership is asking whether to expand into [ti1] [o3a] federal government contracts, and the board wants a clear recommendation rather than a laundry list. [int] First, examine what sits [ti2] inside Sloth Security. [s1] Its [s1a] strengths give it a real edge: [s2] an experienced engineering team, [s3] a [s3a] 95% commercial client retention rate, [s4] and [s4a] proprietary threat-detection software that rivals cannot easily copy. [w1] Its [w1a] weaknesses are just as sharp: [w2] almost no experience with [w2a] government procurement, [w3] a small sales team, [w4] and heavy dependence on [w4a] three key engineers. [ext] Next, scan the market [ti3] outside Sloth Security. [p1] Its [p1a] opportunities look strong: [p2] federal cybersecurity spending is projected to grow [p2a] 12% a year, [p3] and very few competitors hold the required [p3a] federal security authorizations. [t1] Its [t1a] threats are serious too: [t2] [t2a] huge defense contractors are pushing into cybersecurity, [t3] and [t3a] complex federal compliance rules can trip up newcomers. Every fact sits cleanly in its quadrant, yet management still hasn't decided what to do.
+Let's do all four for Sloth. [a1] It has [a1b] its own software. [a2] There's [a2b] a growing market. [t1] [a3] Put them together, and the move is to [a3b] bid on government contracts. [m2] Next, a weakness with an opportunity. [b1] Sloth has [b1b] no experience with the government. [b2] But with [b2b] a market that's growing, [b3] it can [b3b] find a partner who knows the rules, and learn from them. The opportunity [t2] pays for the fix. [m3] Now a strength with a threat. [d1] Sloth has [d1b] loyal customers, [d2] and [d2b] large rivals are on their way. [d3] So it asks those customers to [d3b] sign for three years now, and that [t3] holds the rivals off. [m4] And last, a weakness with [t4] a threat. [e1] Sloth depends on [e1b] three engineers, [e2] and [e2b] the rivals would love to hire them. [e3] So it [e3b] trains more people, and nobody is the only one who knows something.
 
-## From SWOT to strategy: the TOWS matrix (tows)
+## Name any move in two steps (name)
 
 ```screen
-# TOWS turns a SWOT list into __@ti1 four kinds of strategy__
-table | Opportunities (O) | Threats (T)
-- @r1 Strengths (S) | __@so* SO:__ use strengths to // pursue opportunities | __@st* ST:__ use strengths to // counter threats
-- @r2 Weaknesses (W) | __@wo* WO:__ use opportunities to // overcome weaknesses | __@wt* WT:__ limit weaknesses // and avoid threats
-note @n1 Offensive to defensive ;; __@so2* SO__ leads with growth; __@wt2=yellow* WT__ protects against exposure
---- @so_wo
-# Growth and catch-up moves at __@ti2 Sloth Security__
-buckets h=190
-- @a1 ![swot-compass-board] __@a1a* Strength-Opportunity__
-  - @a2 Bid with __@a2a* proprietary software__
-  - @a3 Target growing federal market // with __@a3a* few authorized rivals__
-- @b1 ![handshake] __@b1a* Weakness-Opportunity__
-  - @b2 __@b2a* Partner__ with a seasoned // federal contractor
-  - @b3 Use the 12% market growth // to close the __@b3a* procurement gap__
---- @st_wt
-# Defensive moves at __@ti3 Sloth Security__
-buckets h=190
-- @c1 ![contract] __@c1a* Strength-Threat__
-  - @c2 Use __@c2a* 95% client retention__
-  - @c3 Lock commercial clients into // __@c3a* multiyear deals__ before // defense giants arrive
-- @d1 ![team] __@d1a* Weakness-Threat__
-  - @d2 __@d2a* Cross-train__ engineering staff
-  - @d3 Cut reliance on three engineers // before __@d3a=yellow giants poach them__
+# A new case: __@t1 Cub Bakery__
+[left 38]
+image bakery 1:1 w=480
+[right]
+table Cub Bakery | |
+- @f1 Strength | __@f1b Its own delivery truck__
+- @f2 Weakness | __@f2b Only one old oven__
+- @f3 Opportunity | __@f3b A store wants its bread__
+- @f4 Threat | __@f4b A big chain opens soon__
+--- @j0
+# The supermarket will __@t2 help to pay for a new oven__
+table Ask | Cub Bakery's move | So it is
+- @j1 What does it __@j1b use or fix__ inside? | __@j2 The old oven__ | @j3 __@j3b* W__
+- @j4 What is it about, __@j4b outside__? | __@j5 The supermarket's offer__ | @j6 __@j6b* O__
+- (total) @j7 The move | | __@j7b* WO__
+--- @k0
+# It delivers to homes now, __@t3 before the chain opens__
+table Ask | Cub Bakery's move | So it is
+- @k1 What does it use or fix inside? | __@k2 Its own truck__ | @k3 __@k3b* S__
+- @k4 What is it about, outside? | __@k5 The big chain__ | @k6 __@k6b* T__
+- (total) @k7 The move | | __@k7b* ST__
+text @k8 The oven has __@k8b=yellow nothing to do with this move__
 ```
 
-That's where the {TOWS|tows} matrix takes over, SWOT spelled backward. [r1] [r2] Put internal strengths and weaknesses down the side and external opportunities and threats across the top, and each intersection builds [ti1] one of four strategies. [so] Strength-opportunity uses what you do well to capture a favorable market shift. [st] Strength-threat uses an internal strength to push back against an external threat. [wo] Weakness-opportunity uses a market opening to fix an internal gap. [wt] Weakness-threat is defensive: shrinking a weakness while steering clear of a threat. [n1] Usually [so2] S-O is the most attractive growth play, while [wt2] W-T protects the company where a gap meets a danger. [so_wo] Watch how cleanly those four cells write [ti2] Sloth Security's playbook. [a1] For [a1a] S-O: [a2] bid on federal contracts with its [a2a] proprietary threat software [a3] in a growing space where [a3a] few rivals hold authorizations. [b1] For [b1a] W-O: [b2] [b2a] partner with an experienced federal contractor, [b3] letting the growing market fund and build the [b3a] procurement know-how Sloth lacks. [st_wt] Now look at the [ti3] defensive cells. [c1] For [c1a] S-T: [c2] lean on [c2a] 95% client retention [c3] to sign commercial customers onto [c3a] multiyear contracts before large defense contractors arrive. [d1] For [d1a] W-T: [d2] [d2a] cross-train engineers immediately [d3] so defense giants cannot cripple Sloth by [d3a] hiring away three key people.
+You can also go the other way. Somebody tells you the move, and you say which kind it is. Here's [t1] another company, Cub Bakery. [f1] Its strength is that it has [f1b] its own delivery truck. [f2] Its weakness is [f2b] one old oven. [f3] The opportunity is that [f3b] a supermarket wants to sell its bread. [f4] And the threat is [f4b] a big chain that opens nearby soon. [j0] Now, the move. The bakery agrees to bake for the supermarket, and the supermarket will [t2] help to pay for a new oven. [j1] First, what does that [j1b] use, or fix, inside the company? [j2] The old oven, [j3] so that's [j3b] a weakness. [j4] And what's it about, [j4b] outside? [j5] The supermarket's offer, [j6] so that's [j6b] an opportunity. [j7] Weakness and opportunity, or [j7b] {WO|W O}. [k0] One more. The bakery starts to deliver bread to people's homes, [t3] before the chain opens. [k1] What does it use? [k2] Its own truck, [k3] and that's [k3b] a strength. [k4] What's it about, outside? [k5] The big chain, [k6] so that's [k6b] a threat. [k7] It's [k7b] {ST|S T}. [k8] And the old oven? It has [k8b] nothing to do with this move. Only look at the two facts that the move is about.
 
-## Naming the TOWS cell on exam day (panda)
+## Which one comes first? (choose)
 
 ```screen
-# Name any __@ti1 TOWS strategy__ in two quick steps
-flow
-- @q1 Which internal SWOT factor // does the move use? ;; Strength (S) or Weakness (W) | S or W > First letter
-- @q2 Which external SWOT factor // does it address? ;; Opportunity (O) or Threat (T) | O or T > Second letter
-- (end) @q3 Combine the pair: __@q3a* SO, WO, ST, or WT__
---- @case
-# Worked check: __@ti2 Panda Industries__ matches price cuts
-[left 40]
-image scale 1:1 w=450
+# What the four boxes __@t0=yellow don't tell you__
+[left 38]
+image analysis-review-list 1:1 w=480
 [right]
-big @p1 Action: match rival's deep price cuts
 list plain
-- @p2 Internal SWOT factor used: // __@p2a* industry-low costs__ (Strength)
-- @p3 External SWOT factor faced: // __@p3a* rival's price cuts__ (Threat)
-- @p4 Cell: __@p4a* Strength-Threat (ST)__
---- @dist
-# Ignore __@ti3 unused SWOT factors__ in the stem
-[left 40]
-image magnifier 1:1 w=450
-[right]
-big @u1 What else did Panda Industries list?
-list plain
-- @u2 Strong brand (unused)
-- @u3 Small Canadian network (unused)
-- @u4 Growing online sales (unused)
-- @u5 Only the factors __@u5a* this move relies on__ // name the TOWS cell
+- @i1 Which fact __@i1b matters most__
+- @i2 Whether it is __@i2b true__: ask for evidence
+- @i3 How long it will __@i3b stay true__
+--- @nu
+# Sloth Security can't do __@t1=yellow everything at once__
+table Bid now, or find a partner first? | Alone | With a partner
+- @g1 Profit, if it wins | $2,000,000 | @g2 ((@g2b=black $1,000,000))
+- @g3 Chance that it wins | __@g3b 20%__ | @g4 __@g4b 60%__
+- (total) @g5 Worth, on average | ((@g5b=black $400,000)) | @g6 ((@g6b $600,000))
+--- @or
+# First fix __@t2 what stops you__
+svg h=420
+<trail y="200" stops="h1 220, h2 790, h3 1360" />
+<picture data-at="h1" name="security-training-room" x="220" y="130" width="190" height="190" /><picture data-at="h2" name="handshake" x="790" y="130" width="190" height="190" /><picture data-at="h3" name="contract" x="1360" y="130" width="190" height="190" />
+<text data-at="h1" x="220" y="290" text-anchor="middle" font-weight="500" hl="h1b">Protect what it has</text><text data-at="h1" x="220" y="340" text-anchor="middle" class="ax">Train people, sign customers</text>
+<text data-at="h2" x="790" y="290" text-anchor="middle" font-weight="500" hl="h2b">Find a partner</text><text data-at="h2" x="790" y="340" text-anchor="middle" class="ax">Learn the rules</text>
+<text data-at="h3" x="1360" y="290" text-anchor="middle" font-weight="500" hl="h3b">Then bid</text><text data-at="h3" x="1360" y="340" text-anchor="middle" class="ax">Before the market fills up</text>
 ```
 
-On the exam, a multiple-choice question or simulation often describes one strategic action and asks which [ti1] {TOWS|tows} cell it represents. Never guess from vague wording; run two checks in order. [q1] First, identify the internal SWOT factor the move actually uses: strength gives S, weakness gives W. [q2] Second, identify the external SWOT factor it responds to: opportunity gives O, threat gives T. [q3] Put the two letters together and you have [q3a] the exact cell. [case] Try it on [ti2] Panda Industries. Its SWOT analysis lists industry-low production costs, a strong brand, a small distribution network in Canada, growing online sales, and a large competitor's deep price cuts. [p1] Panda decides to match those price cuts, relying on its low costs to stay profitable. [p2] The internal factor it relies on is [p2a] industry-low production costs, a strength. [p3] The external factor it counters is [p3a] the rival's price cuts, a threat. [p4] Strength paired with threat makes this a [p4a] strength-threat, or {ST|S T}, strategy. [dist] And watch the distractor trap: [ti3] ignore unused SWOT factors sitting in the stem. [u1] Panda's table also mentioned [u2] a strong brand, [u3] a small Canadian network, [u4] and growing online sales. [u5] None of those drove the price-matching call. Only the internal and external factors [u5a] this specific move uses determine the {TOWS|tows} cell.
+So Sloth has four good moves. But there are three things the boxes [t0] don't tell you. [i1] They don't say which fact [i1b] matters most. [i2] They don't say if it's [i2b] true, so ask where it came from. [i3] And they don't say how long it will [i3b] stay true. It's a picture of one day, so do it again every year. [nu] Now, Sloth can't do [t1] everything at once. Which move comes first? Check the numbers. [g1] Say that a contract brings a profit of $2,000,000. [g2] With a partner, Sloth keeps half of it, or [g2b] $1,000,000. That sounds worse. [g3] But alone, with no experience, it has a [g3b] 20% chance to win. [g4] With a partner, it's [g4b] 60%. [g5] Multiply, and going alone is worth [g5b] $400,000 on average. [g6] With a partner, it's [g6b] $600,000. So the weakness has to be fixed first. [or] That's true in most plans. First fix [t2] what stops you. [h1] Sloth [h1b] protects what it already has. It trains more people, and it signs its customers. It can do that today. [h2] Next, it [h2b] finds a partner. [h3] And [h3b] then it bids, before the market fills up.
 
-## Turning strategy into action (action)
+## What a good recommendation sounds like (write)
 
 ```screen
-# What makes a __@ti1 recommendation__ strong
-cards h=190
-- @k1 ![magnifier] __@k1+0.2* Tied to facts__ ;; Cites exact S, W, O, T // from the exhibit
-- @k2 ![calendar] __@k2+0.2* Sequenced cleanly__ ;; Fixes blocking gaps // before expanding
-- @k3 ![calculator-tape] __@k3+0.2* Financially sound__ ;; Checks cash, margins, // and covenants
---- @sloth2
-# Sloth Security's __@ti2 three-step sequence__
-svg h=300
-<trail y="150" stops="a1 220, a2 790, a3 1360" />
-<g data-at="a1"><icon name="shield-check" x="220" y="64" size="50" class="green" /><text x="220" y="218" text-anchor="middle" class="sm" font-weight="500">1. Protect base<tspan x="220" dy="42">(ST and WT)</tspan></text></g>
-<g data-at="a2"><icon name="handshake" x="790" y="64" size="50" /><text x="790" y="218" text-anchor="middle" class="sm">2. Close gap<tspan x="790" dy="42">(WO partner)</tspan></text></g>
-<g data-at="a3"><icon name="rocket" x="1360" y="64" size="50" /><text x="1360" y="218" text-anchor="middle" class="sm">3. Bid and grow<tspan x="1360" dy="42">(SO software)</tspan></text></g>
+# A good recommendation __@t1 points to the facts__
+buckets h=200
+- @y1 ![sticky-notes] Too vague
+  - @y2 Sloth Security should // __@y2b=yellow grow in the government market__
+- @z1 ![checklist] Much better
+  - @z2 Sloth Security should __@z2b find a partner__, // because it has __@z3 no experience__, and // the market is __@z4 growing 12% a year__
+text @z5 No fact from inside, or none from outside? __@z6=yellow It's only a wish__
 ```
 
-One last skill matters for analysis questions and simulations: turning a four-box table into [ti1] a recommendation that actually earns full credit. Look for three qualities. [k1] First, tie every action directly to specific facts in the exhibit, naming the strength, weakness, opportunity, or threat behind it rather than offering generic advice. [k2] Second, sequence the moves logically: if a weakness blocks the company from seizing an opportunity, close that gap before committing full resources. [k3] Third, check the numbers alongside the strategy: confirm that cash flow, profit margins, and loan covenants can support the move. [sloth2] See how that puts [ti2] Sloth Security's plan in order. [a1] Step one: protect the commercial base with multiyear contracts and cross-train engineers immediately, before defense contractors move in. [a2] Step two: hire procurement specialists or partner with an experienced federal contractor to clear the compliance hurdle. [a3] Step three: bid on growing federal contracts with its proprietary software while few rivals hold security authorizations. Now the SWOT table has actually produced a decision.
+Now say it out loud. [y1] Here's a weak recommendation. [y2] Sloth should [y2b] grow in the government market. Well, yes. But how, and why? [z1] Here's a better one. [z2] Sloth should [z2b] find a partner, because it has [z3] no experience with the government, and the market is [z4] growing by 12% a year. It names a move, and it [t1] points to one fact from inside and one from outside. [z5] If you can't name both of those facts, it isn't a recommendation yet. [z6] It's a wish.
 
-## The whole thing on one screen (recap)
+## From a table to a decision (recap)
 
 ```screen
-# From a SWOT table to a TOWS decision
+# From a table to a decision
 recap
-- @r1 :layout-grid: SWOT axes | S and W sit __@r1a* inside__; O and T sit outside
-- @r2 :alert-triangle: Bad-news trap | Turnover is a __@r2a* weakness__; tariffs are threats
-- @r3 :compass: SO move | Use a __@r3a* strength__ to capture an opportunity
-- @r4 :wrench: WO move | Use an opportunity to __@r4a* fix a weakness__
-- @r5 :shield: ST move | Use a strength to __@r5a* counter a threat__
-- @r6 :lock: WT move | __@r6a* Defensive__: shrink a weakness, avoid a threat
+- @r1 :building-2: Inside the company | @r1b __@r1c* Strengths and weaknesses__
+- @r2 :globe: Outside the company | @r2b __@r2c* Opportunities and threats__
+- @r3 :circle-question-mark: Weakness or threat? | @r3b Ask __@r3c* who can change it__
+- @r4 :layout-grid: The TOWS matrix | @r4b __@r4c* One fact inside, one outside__
+- @r5 :list-ordered: What comes first | @r5b Fix __@r5c* what stops you__
+- @r6 :message-square: The recommendation | @r6b A move, and __@r6c* the two facts behind it__
 ```
 
-Here's the whole thing on one screen. [r1] Sort every SWOT fact along two axes: strengths and weaknesses live [r1a] inside the firm, while opportunities and threats live outside in the market. [r2] When all four choices look negative, check the source: internal turnover is a [r2a] weakness, while recessions, rivals, and tariffs are threats. [r3] In a {TOWS|tows} matrix, S-O pairs a [r3a] strength with an opportunity for growth. [r4] W-O uses an opportunity to [r4a] overcome a weakness. [r5] S-T uses a strength to [r5a] push back against a threat. [r6] And W-T is [r6a] defensive, reducing exposure where a weakness meets a threat.
+Let's go over it. [r1] Inside the company, you have [r1b] [r1c] strengths and weaknesses. [r2] Outside, you have [r2b] [r2c] opportunities and threats. [r3] If you can't tell a weakness from a threat, [r3b] ask [r3c] who can change it. [r4] For the {TOWS|tows} matrix, [r4b] pair [r4c] one fact from inside with one from outside. [r5] When you have several moves, [r5b] start by fixing [r5c] what stops you. [r6] And when you recommend something, [r6b] give the move, and [r6c] the two facts behind it.
 
 ## Where to go next (outro)
 
-[links] Whenever a case hands you a company's profile, sort the facts into SWOT first, then pair one inside factor with one outside factor to see which move actually fits. [next] In the next video, we'll walk through the five components of the COSO ERM framework and see how ESG and climate risks fit right inside it. [date] Go get a snack first.
+[links] So the next time somebody shows you four boxes, ask what they're going to do about them. [next] In the next video, we'll look at how a whole company keeps track of its risks. There's a framework for that, with five parts, and we'll follow one risk through all of them: a river that's running out of water. [date] Go get a snack first.
