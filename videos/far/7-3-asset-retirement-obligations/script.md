@@ -62,7 +62,7 @@ small ARO: asset retirement obligation
 --- @ts
 # Two questions __@ti2 find an ARO__
 stairs
-- @s1 Is the duty // __@s1b legal__? | @s1a No > __@s1m=yellow Not an ARO__
+- @s1 Is the duty // __@s1b legal__? | @s1a No > __@s1m=yellow Not an ARO__ ;; An old shed
 - @s2 Does it come from // __@s2b normal use__? | @s2n No > __@s2m=yellow Not an ARO__ ;; An environmental cost
 - @s3 (end) __@s3b* An ARO__
 --- @lk
@@ -154,7 +154,7 @@ bridge h=390 $
 text @b7 Accretion of $61,051, and depreciation of $100,000
 ```
 
-Then the years go by, and each year has two entries. First, [ti1] the liability grows, because the payment is getting closer. [a1] In Year 1, it grows by [a2] 10% of $100,000, [a3] which is [a3b] $10,000. [j1] Debit [j1b] accretion expense, [j2] and credit [j2b] the obligation. Now it's $110,000. [a5] So next year, the 10% is more: [a6] $11,000. [dp] Second, the $100,000 that you added to the dock [ti2] gets depreciated, like the rest of it. [p1] Over [p2] five years, [p3] that's [p3b] $20,000 a year. [p4] Debit [p4b] depreciation expense, [p5] and credit accumulated depreciation. [ch] Look at the two together. [l1] The liability goes up, until it's the full $161,051. [l2] [ti3] And the added cost goes down to zero. [tr] Now be careful with accretion. You work it out just like interest, but it [ti4] isn't interest. [tr1] It's an [tr2] operating expense, [tr3] [tr4] not interest expense, [tr5] and it's [tr6] never capitalized as interest. [al] So what does the removal cost each year? [b1] In Year 1, it's [b1b] $30,000, [b2] and [b3] it goes up a little [b4] every [b5] year. [b6] In all, it's [b6b] $161,051. [b7] That's [ti5] the whole removal, spread over the years that used the dock.
+Then the years go by, and each year has two entries. First, [ti1] the liability grows, because the payment is getting closer. [a1] In Year 1, it grows by [a2] 10% of $100,000, [a3] which is [a3b] $10,000. [j1] Debit [j1b] accretion expense, [j2] and credit [j2b] the obligation. Now it's $110,000. [a5] So next year, the 10% is more: [a6] $11,000. [dp] Second, the $100,000 that you added to the dock [ti2] gets depreciated, like the rest of it. [p1] Over [p2] five years, [p3] that's [p3b] $20,000 a year. [p4] Debit [p4b] depreciation expense, [p5] and credit accumulated depreciation. [ch] Look at the two together. Both start at $100,000 on the first day. [l1] The liability goes up a little faster each year, until it's the full $161,051. [l2] [ti3] And the added cost goes down by the same $20,000 each year, to zero. [tr] Now be careful with accretion. You work it out just like interest, but it [ti4] isn't interest. [tr1] It's an [tr2] operating expense, [tr3] [tr4] not interest expense, [tr5] and it's [tr6] never capitalized as interest. [al] So what does the removal cost each year? [b1] In Year 1, accretion and depreciation come to [b1b] $30,000. [b2] In Year 2, it's $31,000, [b3] and then $32,100. [b4] It goes up a little every year, [b5] to $34,641 in the last one. [b6] In all, it's [b6b] $161,051. [b7] That's [ti5] the whole removal, spread over the years that used the dock.
 
 ## On the statements (statements)
 
@@ -216,6 +216,7 @@ buckets h=220
 - @y2 ![scissors] The estimate goes down
   - @y2a It takes back part of __@y2b* the old layer__
   - @y2c So it keeps __@y2d the old rate__
+text @y3 For exit costs: __@y4=yellow the first rate, both ways__
 --- @bo
 # The dock __@ti3* changes by the same amount__
 journal December 31, Year 2: the increase
@@ -234,7 +235,7 @@ list plain
 small From Duke Energy's Form 10-K for 2025
 ```
 
-[ti1] Estimates change, though. Go back to the end of Year 2, with [ch] three years left. Say Grizzly finds out that the removal will cost [u1] [u1b] $20,000 more. Discount the increase at [u2] today's rate, which is now 8%, and it adds [u3] $15,877. [v1] But if it'll cost [v1b] $20,000 less, use [v2] the original rate, 10%. That takes off [v3] $15,026. [wy] Why [ti2] two rates? [y1] An increase is like [y1a] [y1b] a new layer of debt, added today, [y1c] so it gets [y1d] today's rate. [y2] A decrease [y2a] takes back part of [y2b] the old layer, [y2c] so it keeps [y2d] the old rate. That's different from closing a plant, where the first rate stays either way. [bo] And whichever way it goes, [ti3] the dock changes by the same amount. [o1] For the increase, debit [o1b] the dock, [o2] and credit [o2b] the obligation. [o3] Then depreciate the extra over [o4] the three years that are left. [dk] It happens to real companies, too. [dk1] In 2024, Duke Energy [ti4] raised its estimates by [dk2] about $1 billion. [dk3] That was mainly because of [dk4] a new federal rule on coal ash.
+[ti1] Estimates change, though. Go back to the end of Year 2, with [ch] three years left. Say Grizzly finds out that the removal will cost [u1] [u1b] $20,000 more. Discount the increase at [u2] today's rate, which is now 8%, and it adds [u3] $15,877. [v1] But if it'll cost [v1b] $20,000 less, use [v2] the original rate, 10%. That takes off [v3] $15,026. [wy] Why would one debt use [ti2] two rates? [y1] Think of it as layers. An increase is like [y1a] [y1b] a new layer of debt, added today, [y1c] so it gets [y1d] today's rate. [y2] A decrease [y2a] takes back part of [y2b] the old layer, [y2c] so it keeps [y2d] the old rate. [y3] That's different from the cost of closing a plant, where [y4] the first rate stays, up or down. [bo] And whichever way it goes, [ti3] the dock changes by the same amount. [o1] For the increase, debit [o1b] the dock, [o2] and credit [o2b] the obligation. [o3] Then depreciate the extra over [o4] the three years that are left. [dk] It happens to real companies, too. [dk1] In 2024, Duke Energy [ti4] raised its estimates by [dk2] about $1 billion. [dk3] That was mainly because of [dk4] a new federal rule on coal ash.
 
 ## One year at Chevron (chevron)
 
@@ -278,7 +279,7 @@ list plain
 text @g4 A __@g5* conditional__ asset retirement obligation
 --- @od
 # Put the doubt __@ti2* into the number__
-table When | __@wd Worth today__, at 10% | Chance | Weighted
+table When | __@wd $100,000, discounted__ at 10% | Chance | Weighted
 - @w1 In 10 years | $38,554 | __@w1b 60%__ | __@w1c $23,132__
 - @w2 In 20 years | 14,864 | __@w2b 40%__ | __@w2c 5,946__
 - @w3 (total) Record now | | | ((@w3b $29,078))

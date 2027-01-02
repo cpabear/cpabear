@@ -1306,7 +1306,7 @@ Dr. Environmental remediation expense[x] 750,000
 id: FIG-FAR-00168
 # The notice is new, but the contamination is not
 text: A timeline, not to scale. Grizzly ran the plant for years before closing it prior to Year 1. Its year ends on December 31, Year 2. The notice comes on January 18, Year 3, and the statements are available to be issued on March 12, Year 3. The notice arrives before that day, about something that happened years before the year-end, so the loss belongs in Year 2.
-slide: far/7.9/ollinger
+slide: far/7.9/shelf/2
 timeline pad=0 0..12
 - span green 0.3..3.6 The plant: prior years
 - 5.2 w=380 December 31, Year 2 ;; The year ends

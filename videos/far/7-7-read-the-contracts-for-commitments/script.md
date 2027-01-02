@@ -68,7 +68,7 @@ buckets h=190
   - @b2c __@b2d* A note__, if it is big enough to matter
 ```
 
-Let's follow one company. Honey Bear Foods [a1] buys honey, and [a1b] sells it in jars. [a2] It's [a2b] December 31, Year 1, and there are [ti1] seven papers on the desk. [a3] For each one, we'll decide: [a3b] an entry, a note, or nothing? [qs] We'll ask [ti2] the same two questions. [q1] First, is the company [q1b] bound to it? [q1n] If it can still walk away for free, stop there. [q2] Second, does it [q2b] already owe something, or has it already lost something? [q2n] If not, it's only a promise, and that goes in a note. [q3] If so, [q3b] record that amount. [bo] And one paper can lead to [ti3] both. [b1] The part that has [b1b] already happened [b1c] gets [b1d] an entry. [b2] The part that's only [b2b] promised [b2c] goes in [b2d] a note.
+Let's follow one company. Honey Bear Foods [a1] buys honey, and [a1b] sells it in jars. [a2] It's [a2b] December 31, Year 1, and there are [ti1] seven papers on the desk. [a3] For each one, we'll decide: [a3b] an entry, a note, or nothing? [qs] We'll ask [ti2] the same two questions. [q1] First, is the company [q1b] bound to it? [q1n] If it can still walk away for free, stop there. [q2] Second, does it [q2b] already owe something, or has it already lost something? [q2n] If not, it's only a promise, and that goes in a note. [q3] If so, [q3b] record that amount. [bo] And one paper can lead to [ti3] both. [b1] The part that has [b1b] already happened, such as work that's done, [b1c] gets [b1d] an entry. [b2] The part that's only [b2b] promised, such as work that's still to come, [b2c] goes in [b2d] a note.
 
 ## Jars, used or not (jars)
 
@@ -101,7 +101,7 @@ text @v3 "...__@v3b=line throughput and take-or-pay__ agreements..."
 small From Chevron's Form 10-K for 2025, with our totals
 ```
 
-On top is [ti1] a contract for jars. [j1] Honey Bear pays for a million jars a year, at 30 cents each. [j2] Now, look at these words: [j2b] "whether or not it takes delivery." That's a take-or-pay contract. [j3] And it can't [j3b] cancel. So yes, it's bound. Does it already owe something? [cal] No. The jars for the next five years haven't come, [k4] so it's [ti2] only a note. [k1] The note counts the fixed part: a million jars, [k1b] at 30 cents, [k2] is [k2b] $300,000 a year. [k3] [k3b] Five years are left, [k3c] so that's [k3d] $1,500,000. This contract needs that note for three reasons. [k5] It [k5b] can't be canceled. [k6] It [k6b] helped the glass company borrow for a new furnace. [k7] And it has [k7b] more than a year left. [cv] Chevron has contracts [ti3] like this, for things like pipelines. [v0] At the end of 2025, it still had to pay about $19 billion. [v1] About [v1b] 8 was for the next five years, [v2] and [v2b] 11 for the years after that. [v3] Its note calls them [v3b] "throughput and take-or-pay" agreements.
+On top is [ti1] a contract for jars. [j1] Honey Bear pays for a million jars a year, at 30 cents each. [j2] Now, look at these words: [j2b] "whether or not it takes delivery." That's a take-or-pay contract. [j3] And it can't [j3b] cancel. So yes, it's bound. Does it already owe something? [cal] No. The jars for the next five years haven't come, [k4] so it's [ti2] only a note. [k1] The note counts the fixed part: a million jars, [k1b] at 30 cents, [k2] is [k2b] $300,000 a year. [k3] [k3b] Five years are left, [k3c] so that's [k3d] $1,500,000. This contract needs that note for three reasons. [k5] It [k5b] can't be canceled. [k6] It [k6b] helped the glass company borrow for a new furnace. [k7] And it has [k7b] more than a year left. [cv] Chevron has contracts [ti3] like this, for things like pipelines. [v0] At the end of 2025, it still had to pay $19.3 billion. [v1] Of that, [v1b] $8.2 billion was for the next five years, [v2] and [v2b] $11.1 billion was for the years after that. [v3] Its note calls them [v3b] "throughput and take-or-pay" agreements.
 
 ## An order above the market (honey)
 
@@ -111,7 +111,7 @@ strip 2
 [left 38]
 image honey-barrels 1:1 w=470
 [right]
-table The order | One pound
+table @h0 The order: __@h0b 100,000 pounds__ | One pound
 - @h1 Price in the order | ((@h1b=black $2.50))
 - @h2 Price on December 31 | ((@h2b=black $2.20))
 - @h3 (total) The drop | ((@h3b $0.30))
@@ -127,10 +127,10 @@ strip done 2 @e2 $18,000
 journal December 31, Year 1
 - @e1 Dr __@e1b Estimated loss on purchase commitment__ | 18,000
 - @e2 Cr __@e2b Estimated liability on purchase commitment__ | 18,000
-text @e3 What if the price goes __@e3b up__ to $2.80? __@e3c=yellow* No entry, and no gain__
+text @e3 What if the price goes __@e3b up to $2.80__? // __@e3c=yellow* No entry, and no gain__
 ```
 
-The second paper is an order for honey: 100,000 pounds, coming in February. The words that matter are [ti1] "may not be canceled." So check today's price. [h1] The order says [h1b] $2.50 a pound. [h2] On December 31, the same honey costs [h2b] $2.20. [h3] That's a drop of [h3b] 30 cents. [so] But some of this honey [ti2] is already sold. [s1] For 40,000 pounds, Honey Bear has [s1b] firm sales contracts that cover its cost, so it won't lose there. [s2] The other [s2b] 60,000 pounds have [s2c] no buyer yet. [s3] So take 60,000 pounds, [s3b] times 30 cents. [s3c] It has lost [s3d] $18,000 already, because it can't get out. [en] The loss [ti3] goes in Year 1. [e1] Debit [e1b] the loss, [e2] and credit [e2b] a liability. The order is firm, so the note tells about it, too. [e3] What if the price had gone [e3b] up, to $2.80? [e3c] Then there's no entry. Nobody records a gain on an order.
+The second paper is an order for honey. [h0] It's for [h0b] 100,000 pounds, and they come in February. The words that matter are [ti1] "may not be canceled." So check today's price. [h1] The order says [h1b] $2.50 a pound. [h2] On December 31, the same honey costs [h2b] $2.20. [h3] That's a drop of [h3b] 30 cents. [so] But some of this honey [ti2] is already sold. [s1] For 40,000 pounds, Honey Bear has [s1b] firm sales contracts that cover its cost, so it won't lose there. [s2] The other [s2b] 60,000 pounds have [s2c] no buyer yet. [s3] So take 60,000 pounds, [s3b] times 30 cents. [s3c] It has lost [s3d] $18,000 already, because it can't get out. [en] No honey has come yet, but the price has already dropped. So the loss [ti3] goes in Year 1. [e1] Debit [e1b] the loss, [e2] and credit [e2b] a liability. The order is firm, so a note tells about it, too. [e3] What if the price had gone [e3b] up, to $2.80? [e3c] Then there's no entry. Nobody records a gain on an order.
 
 ## What the board said (minutes)
 
@@ -163,7 +163,7 @@ strip 4
 # The bank's letter __@ti1* has the answer__
 doc Letter from the bank ;; Balances at December 31, Year 1
 - @l1 (hl@l1b) Guarantee of the bee farm's loan, signed December 31 | $500,000
-- @l2 (hl@l2b) The company's own loan, with its packing plant "pledged as security" | $700,000
+- @l2 (hl@l2b) Loan, with the packing plant "pledged as security" | $700,000
 - @l3 (hl@l3b) Letter of credit, unused | $60,000
 --- @gu
 strip done 3 @r2 $12,000
@@ -198,7 +198,7 @@ list plain
 - @t3 The rule: __@t3b* disclose it anyway__
 ```
 
-The fourth paper is a letter from the bank, and it [ti1] has the answer. [l1] Honey Bear [l1b] signed the guarantee on December 31. [l2] There's a line about [l2b] the packing plant, [l3] and one about [l3b] a letter of credit. [gu] Start with the guarantee. Now Honey Bear has to stand ready to pay, so there's [ti2] a liability from day one. [r3] The farm paid a normal fee of $12,000, and [r3b] that's the fair value. [r1] Debit cash, [r2] and credit [r2b] a guarantee liability. [r4] The note gives the most it could have to pay, [r4b] $500,000. [pl] Now, don't put the letter down. [t1] The packing plant is [t1b] security for Honey Bear's own loan of $700,000. If it doesn't pay, [ti3] the bank can take the plant. [t2] The loan is [t2b] already on the books, but readers need to know about the plant, too. [t4] That's [t4b] for the notes. [lc] And the letter of credit? [t5] In it, the bank promises that it [t5b] will pay a seller if Honey Bear doesn't. [t6] Nobody has [t6b] used it yet, [t3] but the rule is to [t3b] disclose it anyway, so [ti4] it goes in the notes, too.
+The fourth paper is a letter from the bank, and it [ti1] has the answer. [l1] Somebody did sign. Honey Bear [l1b] guaranteed the farm's loan on December 31. [l2] The letter has two more lines. One is about [l2b] the packing plant, which is "pledged as security," [l3] and one is about [l3b] a letter of credit. We'll take all three. [gu] Start with the guarantee. Now Honey Bear has to stand ready to pay, so there's [ti2] a liability from day one. [r3] The farm paid a normal fee of $12,000, and [r3b] that's the fair value. [r1] Debit cash, [r2] and credit [r2b] a guarantee liability. [r4] The note gives the most it could have to pay, [r4b] $500,000. [pl] Now, don't put the letter down. [t1] The packing plant is [t1b] security for Honey Bear's own loan of $700,000. If it doesn't pay, [ti3] the bank can take the plant. [t2] The loan is [t2b] already on the books, but readers need to know about the plant, too. [t4] That's [t4b] for the notes. [lc] And the letter of credit? [t5] In it, the bank promises that it [t5b] will pay a seller if Honey Bear doesn't. [t6] Nobody has [t6b] used it yet, [t3] but the rule is to [t3b] disclose it anyway, so [ti4] it goes in the notes, too.
 
 ## A storeroom, partly built (room)
 
@@ -242,6 +242,7 @@ timeline pad=0 -1..6
 - @n4 4 w=420 March 1 ;; It gets the warehouse: // __@n4b* on the balance sheet__
 - @n3 span gray 0..4 __@n3b Only a promise__
 - @n5 span green 4..6 A lease
+text @n0 The rent: __@n0+0.3 $60,000 a year__, for five years
 --- @of
 strip done 7 @f3 Nothing
 # Nobody at Honey Bear Foods __@ti2=yellow has signed this one__
@@ -255,7 +256,7 @@ list plain
 - @f4 If it signs? Then it is __@f4b a commitment__
 ```
 
-The sixth paper is a lease of a warehouse: five years, at $60,000 a year. [n1] Honey Bear [n1b] signed it in November. But it's "available for use on March 1," so [ti1] the lease begins in March. [n2] On December 31, [n3] it's [n3b] only a promise, and that means [n2b] a note. [n4] When Honey Bear gets the warehouse, [n5] the lease goes [n4b] on the balance sheet. [of] And the last one? [f1] It says, "We are [f1b] pleased to offer" a filling machine for $250,000. Look at the foot of the page. [ti2] Nobody has signed it. [f2] So Honey Bear [f2b] isn't bound, [f3] and there's [f3b] nothing to do. [f4] If it had signed on December 30, it'd have [f4b] a commitment, for the note.
+The sixth paper is a lease of a warehouse, for [n0] five years, at $60,000 a year. [n1] Honey Bear [n1b] signed it in November. But it's "available for use on March 1," so [ti1] the lease begins in March. [n2] On December 31, [n3] it's [n3b] only a promise, and that means [n2b] a note. [n4] When Honey Bear gets the warehouse, [n5] the lease goes [n4b] on the balance sheet. [of] And the last one? [f1] It says, "We are [f1b] pleased to offer" a filling machine for $250,000. Look at the foot of the page. [ti2] Nobody has signed it. [f2] So Honey Bear [f2b] isn't bound, [f3] and there's [f3b] nothing to do. [f4] If it had signed on December 30, it'd have [f4b] a commitment, for the note.
 
 ## The seven papers, sorted (sorted)
 
@@ -289,7 +290,7 @@ table What if | December 31, Year 1
 - @i3 It gets the warehouse __@i3b on December 31__ | @i3c __@i3d The lease is on the books__
 ```
 
-Now let's sort them. [ti1] Three papers lead to an entry. [z2] The honey is [z2b] a liability of [z2c] $18,000. [z3] The guarantee is [z3b] [z3c] $12,000. [z5] And the storeroom is [z5b] [z5c] $90,000. Each of them needs a note, too. [on] The others [ti4] lead only to a note, or to nothing. [z1] The jars [z1b] are [z1c] $300,000 a year. [z4] From the bank's letter, there's the plant and the letter of credit, [z4b] [z4c] both of them. [z6] The lease is [z6b] [z6c] five years of rent. [z7] And the offer is [z7b] [z7c] nothing. [st] [u1] [u2] [u3] Add up the three entries, [u4] and liabilities go up [ti2] by [u4b] $120,000. [u5] But only the honey is a loss, [u5b] $18,000. [wi] Now change one fact, [ti3] and the answer can move. [i1] If it [i1b] can cancel the honey for free, [i1c] [i1d] there's no loss. [i2] If it signs the guarantee [i2b] in January, [i2c] [i2d] there's no liability yet. [i3] And if it gets the warehouse [i3b] on December 31, [i3c] [i3d] the lease goes on the books right then.
+Now let's sort them. [ti1] Three papers lead to an entry. [z2] The honey is [z2b] a liability of [z2c] $18,000. [z3] The guarantee is [z3b] [z3c] $12,000. [z5] And the storeroom is [z5b] [z5c] $90,000. Each of them needs a note, too. [on] The others [ti4] lead only to a note, or to nothing. [z1] The jars [z1b] are [z1c] $300,000 a year. [z4] From the bank's letter, there's the plant and the letter of credit, [z4b] [z4c] both of them. [z6] The lease is [z6b] [z6c] five years of rent. [z7] And the offer is [z7b] [z7c] nothing. [st] Add up the three entries. [u1] There's $90,000 for the storeroom, [u2] $18,000 for the honey, [u3] and $12,000 for the guarantee. [u4] So liabilities go up [ti2] by [u4b] $120,000. [u5] But only the honey is a loss, [u5b] $18,000. [wi] Now change one fact, [ti3] and the answer can move. [i1] Say that it [i1b] can cancel the honey for free. Then it isn't bound, [i1c] so [i1d] there's no loss. [i2] Say that it signs the guarantee [i2b] in January. [i2c] Then [i2d] there's no liability yet on December 31. [i3] And say that it gets the warehouse [i3b] on December 31. [i3c] Then [i3d] the lease goes on the books right away.
 
 ## The note, as it reads (note)
 
@@ -318,7 +319,7 @@ list plain
 - @d4 A company that you guaranteed __@d4b goes bankrupt__
 ```
 
-So here's the note at the end. First, it says [ti1] what's still to come. [c1] There are the jars, [c1b] $1,500,000 in all, used or not. [c2] There's the honey, [c2b] with the loss that's already recorded. [c3] For the storeroom, it's [c3b] only the work that's not done. [c4] And the lease is [c4b] $300,000 of rent, from March 1. [n2] Then it says [tn] what else could cost money. [c5] There's the guarantee, [c5b] and the most that Honey Bear could have to pay. [c6] There's [c6b] the plant that the bank could take, [c7] and [c7b] the letter of credit. [ag] And next year, [ti2] read the old papers again. [d1] The words will be the same, but [d1b] the facts can change. [d2] A price [d2b] drops. [d3] A builder [d3b] finishes more work. [d4] Or a company that you guaranteed [d4b] goes bankrupt, like Delphi did.
+So here's the note at the end. First, it says [ti1] what's still to come. [c1] There are the jars, [c1b] $1,500,000 in all, used or not. [c2] There's the honey, [c2b] with the loss that's already recorded. [c3] For the storeroom, it's [c3b] only the work that's not done. [c4] And the lease is [c4b] $300,000 of rent, from March 1. [n2] Then it says [tn] what else could cost money. [c5] There's the guarantee, [c5b] and the most that Honey Bear could have to pay is $500,000. [c6] There's [c6b] the packing plant, which the bank could take if the $700,000 isn't paid. [c7] And there's [c7b] the letter of credit, $60,000, which nobody has used. [ag] And next year, [ti2] read the old papers again. [d1] The words will be the same, but [d1b] the facts can change. [d2] A price [d2b] drops. [d3] A builder [d3b] finishes more work. [d4] Or a company that you guaranteed [d4b] goes bankrupt, like Delphi did.
 
 ## The whole thing on one screen (recap)
 
