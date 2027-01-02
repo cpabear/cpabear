@@ -103,9 +103,16 @@ table | Heidi | Norman | Together
 - @w1 No pay, just a split | ((@w1m=black $80,000)) | $80,000 | $160,000
 - @w2 Pay first, then a split | ((@w2m $110,000)) | ((@w2n $50,000)) | $160,000
 text @w3 The total is the same, but __@w3b* $30,000 moves__ to Heidi
+--- @dec
+# Her check for December __@ti4=yellow comes in January__
+table Heidi's $5,000 for December 2026 | Year
+- @v1 The partnership deducts it | @v1b __@v1b+0.1 2026__
+- @v2 Heidi gets the check | @v2b __@v2b+0.1=yellow 2027__
+- (total) @v3 Heidi reports it | @v3b ((@v3b+0.2 2026))
+text @v4 She goes by __@v4b* the partnership's year__, not by the check
 ```
 
-2026 is [ti1] a good year. [a1] Black Bear makes $160,000, before it pays Heidi. [a2] Her $60,000 comes off, because the partnership deducts a guaranteed payment like any other cost. [a3] That leaves $100,000 of ordinary business income. [sp] So her pay comes first, [ti2] and then the split. [h1] Heidi reports the [h1m] $60,000, [h2] and half of what's left, which is [h2m] $50,000. [h3] That's $110,000, and all of it is ordinary income. [n1] Norman reports his half, [n1m] $50,000, [n2] and that's all he has. [wo] Now, what if she had [ti3] no pay? [w1] They'd just split the $160,000, and report [w1m] $80,000 each. [w2] With pay, it's [w2m] $110,000 and [w2n] $50,000. [w3] The total is the same both ways. But [w3b] $30,000 moves from Norman to Heidi. In a way, he pays for half of her pay.
+2026 is [ti1] a good year. [a1] Black Bear makes $160,000, before it pays Heidi. [a2] Her $60,000 comes off, because the partnership deducts a guaranteed payment like any other cost. [a3] That leaves $100,000 of ordinary business income. [sp] So her pay comes first, [ti2] and then the split. [h1] Heidi reports the [h1m] $60,000, [h2] and half of what's left, which is [h2m] $50,000. [h3] That's $110,000, and all of it is ordinary income. [n1] Norman reports his half, [n1m] $50,000, [n2] and that's all he has. [wo] Now, what if she had [ti3] no pay? [w1] They'd just split the $160,000, and report [w1m] $80,000 each. [w2] With pay, it's [w2m] $110,000 and [w2n] $50,000. [w3] The total is the same both ways. But [w3b] $30,000 moves from Norman to Heidi. In a way, he pays for half of her pay. [dec] Now, the last check of the year. Heidi earns $5,000 a month, and the one for December [ti4] comes in January. [v1] Black Bear deducts that $5,000 [v1b] in 2026, when she did the work. [v2] She gets the check [v2b] in 2027. [v3] But she reports it [v3b] in 2026. [v4] A partner reports a guaranteed payment for the partnership's year [v4b] that deducts it, and not by the date on the check.
 
 ## A poor year (poor)
 
@@ -128,14 +135,14 @@ svg h=590
 <g data-at="h3!"><text x="120" y="574" font-weight="500" hl="h3+0.6">Heidi reports $50,000</text></g>
 <g data-at="n2"><text x="980" y="574" font-weight="500" hl="n2+0.4=yellow">Norman reports a loss</text></g>
 --- @tr
-# The trap is __@ti3=yellow $20,000__
-table You got, for Heidi | What went wrong
+# Two wrong numbers __@ti3=yellow for Heidi__
+table For Heidi | What it does
 - @x1 __@x1+0.1=yellow $20,000__ | It splits the $40,000, __@x1b as if pay were a distribution__
 - @x2 __@x2m=yellow $60,000__ | It leaves out __@x2b her half of the loss__
 - @x3 __@x3+0.1* $50,000__ | Her pay, less half of the loss
 ```
 
-2027 is [ti1] a poor one. The spring comes too early, and the sap stops. [a1] Black Bear makes only [a1m] $40,000. [a2] But it still owes Heidi [a2m] $60,000, [a3] and that turns the profit into a [a3m] $20,000 loss. [two] So here's one business, with [ti2] two very different years. [h1] Heidi reports her $60,000, because it's income to her even when the business has none. [h2] She also takes half of the loss, $10,000. [h3] So she reports $50,000. [n1] Norman takes the other [n1m] $10,000 of the loss, [n2] and that's his whole year. We'll assume that nothing limits those losses. [tr] The trap is [ti3] $20,000. [x1] That's half of the $40,000, [x1b] as if her pay were just cash coming out of the profit. [x2] And if you got [x2m] $60,000, you left out [x2b] her half of the loss. [x3] It's $50,000.
+2027 is [ti1] a poor one. The spring comes too early, and the sap stops. [a1] Black Bear makes only [a1m] $40,000. [a2] But it still owes Heidi [a2m] $60,000, [a3] and that turns the profit into a [a3m] $20,000 loss. [two] So here's one business, with [ti2] two very different years. [h1] Heidi reports her $60,000, because it's income to her even when the business has none. [h2] She also takes half of the loss, $10,000. [h3] So she reports $50,000. [n1] Norman takes the other [n1m] $10,000 of the loss, [n2] and that's his whole year. We'll assume that nothing limits those losses. [tr] Two wrong numbers [ti3] for Heidi are easy to get. [x1] $20,000 is half of the $40,000, [x1b] as if her pay were just cash coming out of the profit. [x2] And [x2m] $60,000 leaves out [x2b] her half of the loss. [x3] The right one is $50,000.
 
 ## Pay, a share, and cash (three)
 
@@ -151,7 +158,7 @@ table | Pay | Share of profit | Cash taken out
 - @r1 The partnership deducts it | @p1 __@p1+0.1* Yes__ | @s1 No | @c1 No
 - @r2 It is income to her | @p2 __@p2+0.1 Yes__ | @s2 __@s2+0.1 Yes__ | @c2 __@c2m=yellow Generally not__
 - @r3 Her basis | @p3 __@p3+0.1* No change__ | @s3 Goes up | @c3 Goes down
-- @r4 Qualified business income | @p4 __@p4+0.1=yellow* No__ | @s4 Yes | No
+- @r4 Qualified business income, // for the __@r4b 20% deduction__ | @p4 __@p4+0.1=yellow* No__ | @s4 Yes | No
 --- @bas
 # Her basis __@ti2 skips the pay__
 bridge h=400 $
@@ -162,7 +169,7 @@ bridge h=400 $
 text @b5 The $60,000 is __@b5m* not in it__, either way
 ```
 
-In 2026, Heidi has [ti1] three numbers. [p0] There's her pay. [s0] There's her share of the profit. [c0] And she also took out $25,000 of cash, as a distribution. [rul] Each one has [ti3] its own rules. [r1] Black Bear deducts [p1] the pay, [s1] but not the profit, [c1] and not the cash. [r2] For Heidi, [p2] the pay [s2] and the share are both income. [c2] The cash [c2m] generally isn't, because it's profit that she's already taxed on. [r3] Now her basis, which is what she has in the partnership, for tax. [p3] The pay doesn't change it. [s3] The share brings it up, [c3] and the cash brings it down. [r4] And partners can deduct up to 20% of qualified business income. [s4] The share counts for that. [p4] The pay doesn't. [bas] The basis is where people make mistakes. [b1] Say that she starts the year with $80,000. [b2] Add her share of the profit, [b3] take away the cash, [b4] and she ends with [b4m] $105,000. [b5] The $60,000 [b5m] isn't in there. Her basis [ti2] skips the pay.
+In 2026, Heidi has [ti1] three numbers. [p0] There's her pay. [s0] There's her share of the profit. [c0] And she also took out $25,000 of cash, as a distribution. [rul] Each one has [ti3] its own rules. [r1] Black Bear deducts [p1] the pay, [s1] but not the profit, [c1] and not the cash. [r2] For Heidi, [p2] the pay [s2] and the share are both income. [c2] The cash [c2m] generally isn't, because it's profit that she's already taxed on. [r3] Now her basis, which is what she has in the partnership, for tax. [p3] The pay doesn't change it. [s3] The share brings it up, [c3] and the cash brings it down. [r4] And partners can deduct [r4b] up to 20% of their qualified business income. [s4] The share counts for that. [p4] The pay doesn't. [bas] The basis is where people make mistakes. [b1] Say that she starts the year with $80,000. [b2] Add her share of the profit, [b3] take away the cash, [b4] and she ends with [b4m] $105,000. [b5] The $60,000 [b5m] isn't in there. Her basis [ti2] skips the pay.
 
 ## Who owes the other tax (who)
 
@@ -197,7 +204,7 @@ cards h=280
 - @o3 ![truck] __@o3+0.1 Gains__ ;; __@o3b=yellow Even recapture__
 ```
 
-Income tax isn't the only tax here. [e1] An employee [e2] pays half of the Social Security and Medicare tax, [e3] and the employer [e3m] pays the other half. [g1] But [ti1] nobody withholds these taxes for a partner. [g2] So a partner pays [g2m] both halves, [g3] and that's self-employment tax. [pw] Pay for work counts, for any partner: [f4] a general partner, [f5] and a limited one. [fk] But what about [ti2] a partner's share of the profit? [f1] First, does it come from the business itself? [f1n] If it doesn't, it's out. [f2] Second, is this the general partner? [f2n] If it's a limited partner, the share generally doesn't count, because an investor isn't working. [f3] Two times yes, and it's self-employment income. [out] So what isn't the business itself? [ti3] Three things stay out, even for Heidi. [o1] Rent from real estate, such as a cabin in the woods, unless it's run like a hotel. [o2] Interest and dividends. [o3] And gains on property, such as an old truck. [o3b] That includes any recapture that's inside the total on page 1.
+Income tax isn't the only tax here. [e1] An employee [e2] pays half of the Social Security and Medicare tax, [e3] and the employer [e3m] pays the other half. [g1] But [ti1] nobody withholds these taxes for a partner. [g2] So a partner pays [g2m] both halves, [g3] and that's self-employment tax. [pw] Pay for work is always part of it, whoever does the work. [f4] It counts for a general partner, such as Heidi, [f5] and it counts for a limited partner, too. [fk] But what about [ti2] a partner's share of the profit? [f1] First, does it come from the business itself? [f1n] If it doesn't, it's out. [f2] Second, is this the general partner? [f2n] If it's a limited partner, the share generally doesn't count, because an investor isn't working. [f3] Two times yes, and it's self-employment income. [out] So what isn't the business itself? [ti3] Three things stay out, even for Heidi. [o1] Rent from real estate, such as a cabin in the woods, unless it's run like a hotel. [o2] Interest and dividends. [o3] And gains on property, such as an old truck. [o3b] That includes any recapture that's inside the total on page 1.
 
 ## Work it out for both (work)
 
@@ -257,11 +264,11 @@ image gavel 1:1 w=450
 [right]
 big @c1 He plays __@c1m a big part in running it__
 list plain
-- @c2 Two courts: he is __@c2a=yellow not a limited partner__ // for this tax, so __@c2b his share can count__
+- @c2 Three courts: he is __@c2a=yellow not a limited partner__ // for this tax, so __@c2b his share can count__
 - @c3 On the exam: a limited partner // is __@c3m* an investor__, unless the facts // say otherwise
 ```
 
-But a limited partner can be paid, too. Say that Norman [ti1] paints a new label for the bottles. [p1] He's paid [p1m] $4,000. [p2] That's for work that he really did, [p3] so it's self-employment income, [p4] even though he's [p4m] a limited partner. [mon] And say that he leaves [ti2] some extra money in the business, for a bigger pan. [m1] For that, he's paid [m1m] $6,000 a year. [m2] It's set in advance, and it's for [m2m] the use of his money, so it's a guaranteed payment. [m3] Black Bear deducts it, and it's [m3m] ordinary income to him. [m4] But a limited partner owes self-employment tax only on pay for work. So for Norman, this [m4b] isn't self-employment income. [nam] Now, what about a limited partner [ti3] in name only? [c1] Say that Norman moves in, and plays [c1m] a big part in running the place. [c2] The Tax Court and a federal appeals court, the Fifth Circuit, have both said that a partner like that [c2a] isn't really a limited partner for this tax, so [c2b] his share can count. [c3] On the exam, a limited partner is just [c3m] an investor, unless the facts say otherwise.
+But a limited partner can be paid, too. Say that Norman [ti1] paints a new label for the bottles. [p1] He's paid [p1m] $4,000. [p2] That's for work that he really did, [p3] so it's self-employment income, [p4] even though he's [p4m] a limited partner. [mon] And say that he leaves [ti2] some extra money in the business, for a bigger pan. [m1] For that, he's paid [m1m] $6,000 a year. [m2] It's set in advance, and it's for [m2m] the use of his money, so it's a guaranteed payment. [m3] Black Bear deducts it, and it's [m3m] ordinary income to him. [m4] But a limited partner owes self-employment tax only on pay for work. So for Norman, this [m4b] isn't self-employment income. [nam] Now, what about a limited partner [ti3] in name only? [c1] Say that Norman moves in, and plays [c1m] a big part in running the place. [c2] The Tax Court and two federal appeals courts have said that a partner like that [c2a] isn't really a limited partner for this tax, so [c2b] his share can count. [c3] On the exam, a limited partner is just [c3m] an investor, unless the facts say otherwise.
 
 ## Heidi's health insurance (health)
 

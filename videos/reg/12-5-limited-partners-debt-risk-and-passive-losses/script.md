@@ -130,7 +130,7 @@ list plain
 - @ls4 $90,000 is under $240,000, // so __@ls4b* all of it passes__
 ```
 
-Those shares go into [ti1] each partner's basis. That's what a partner has in the business, for tax. [c] Start with the cash, [c1] 40,000 for Walter, and [c2] 60,000 for Rachel. [r] Add the roof loan. That's [r1] 50,000 for him, and [r2] nothing for her. [m] Then the mortgage, [m1] 120,000, and [m2] 180,000. [t] So Walter's basis is [t1] $210,000, and Rachel's is [t2] $240,000. [mst] [ms1] But she put in [ms1b] only $60,000. [ms2] The other [ms2b] $180,000 is [ti4] a loan that she won't have to pay herself. [dn] It works the other way, too. When a loan is paid, her basis [ti2] goes down. [dn1] Say she has [dn1b] 240,000, and the partnership pays the bank $50,000. [dn2] Her 60% of that is [dn2b] $30,000, [dn3] so she's down to [dn3b] $210,000. [dn4] The law treats that as [dn4b] cash paid to her. But let's say it hasn't happened yet. [ls] In 2026, two studios are empty, the wiring needs repairs, and the year goes [ti3] badly. [ls1] Kodiak Partners loses [ls1b] $150,000. [ls2] Rachel's 60% is [ls2b] $90,000. [ls3] The first limit is [ls3b] her basis, [ls4] and that's far more, so [ls4b] all of it passes.
+Those shares go into [ti1] each partner's basis. That's what a partner has in the business, for tax. [c] Start with the cash, [c1] 40,000 for Walter, and [c2] 60,000 for Rachel. [r] Add the roof loan. That's [r1] 50,000 for him, and [r2] nothing for her. [m] Then the mortgage, [m1] 120,000, and [m2] 180,000. [t] So Walter's basis is [t1] $210,000, and Rachel's is [t2] $240,000. [mst] But look at what's in there. [ms1] She put in [ms1b] only $60,000 herself. [ms2] The other [ms2b] $180,000 is [ti4] a loan that she won't have to pay herself. [dn] It works the other way, too. When a loan is paid, her basis [ti2] goes down. [dn1] Say she has [dn1b] 240,000, and the partnership pays the bank $50,000. [dn2] Her 60% of that is [dn2b] $30,000, [dn3] so she's down to [dn3b] $210,000. [dn4] The law treats that as [dn4b] cash paid to her. But let's say it hasn't happened yet. [ls] In 2026, two studios are empty, the wiring needs repairs, and the year goes [ti3] badly. [ls1] Kodiak Partners loses [ls1b] $150,000. [ls2] Rachel's 60% is [ls2b] $90,000. [ls3] The first limit is [ls3b] her basis, [ls4] and that's far more, so [ls4b] all of it passes.
 
 ## Basis is not the same as at risk (risk)
 
@@ -163,17 +163,17 @@ list plain
 --- @two
 # One loss, and __@ti4 two answers__
 stack @t0 max=240 The bank's loan
-- @t0 green 60 $60,000 ;; Cash, at risk
-- @t0 green 180 __@t0b $180,000__ ;; Mortgage, at risk
+- @t0a green 60 __@t0a+0.6 $60,000__ ;; Cash, at risk
+- @t0m green 180 __@t0b $180,000__ ;; Mortgage, at risk
 - (mark) @t1 90 Her loss, $90,000
 stack @t2 max=240 The seller's loan
 - @t2 green 60 __@t2b $60,000__ ;; Cash, at risk
-- @t2 (hatch) 180 $180,000 ;; Mortgage, not at risk
+- @t2m (hatch) 180 $180,000 ;; Mortgage, not at risk
 - (mark) @t3 90 Her loss, $90,000
 text @t4 With the seller's loan, __@t4b=yellow* $30,000 stops here__
 ```
 
-The second limit is the amount at risk. That's what she [ti1] could really lose. [k1] Her own cash counts [k1a] in both places, [k1b] because it could all be gone. [k2] A loan that she'd have to pay herself counts [k2a] in both, [k2b] too. [k3] But an ordinary nonrecourse loan is [k3a] in her basis, and [k3b] not at risk. Nobody can ask her for that money. [qn] Real estate has an exception, though. A bank's mortgage on the building usually [ti2] does count, on four conditions. [q1] It was borrowed to [q1b] hold real estate. [q2] It came from [q2b] a commercial lender, or from a government. [q3] The real estate [q3b] secures it. [q4] And the loan can't be turned into [q4b] a share of the business. [q5] The name for that is [q5b] qualified nonrecourse financing. [sl] Now change one thing. What if it was [ti3] the seller who made the loan? [sl1] The old owner lets them pay later, [sl1b] the same $300,000, for the same building. [sl2] It's still nonrecourse, so Rachel's [sl2b] basis is the same. [sl3] But a loan from the seller [sl3b] doesn't qualify. [two] So the same loss has [ti4] two answers. [t0] With the bank's loan, [t0b] the mortgage is at risk, too, [t1] so her loss fits. [t2] With the seller's loan, she has [t2b] only her 60,000, [t3] and the loss goes past it. [t4] $30,000 [t4b] stops right there.
+The second limit is the amount at risk. That's what she [ti1] could really lose. [k1] Her own cash counts [k1a] in both places, [k1b] because it could all be gone. [k2] A loan that she'd have to pay herself counts [k2a] in both, [k2b] too. [k3] But an ordinary nonrecourse loan is [k3a] in her basis, and [k3b] not at risk. Nobody can ask her for that money. [qn] Real estate has an exception, though. A bank's mortgage on the building usually [ti2] does count, on four conditions. [q1] It was borrowed to [q1b] hold real estate. [q2] It came from [q2b] a commercial lender, or from a government. [q3] The real estate [q3b] secures it. [q4] And the loan can't be turned into [q4b] a share of the business. [q5] The name for that is [q5b] qualified nonrecourse financing. [sl] Now change one thing. What if it was [ti3] the seller who made the loan? [sl1] The old owner lets them pay later, [sl1b] the same $300,000, for the same building. [sl2] It's still nonrecourse, so Rachel's [sl2b] basis is the same. [sl3] But a loan from the seller [sl3b] doesn't qualify. [two] So the same loss has [ti4] two answers. [t0] Start with the bank's loan. [t0a] Her $60,000 of cash is at risk, [t0m] and so is [t0b] her $180,000 of the mortgage. [t1] So the $90,000 loss fits, with room to spare. [t2] With the seller's loan, she has [t2b] only her $60,000, [t2m] because her share of the mortgage isn't at risk. [t3] Now the loss goes past it, [t4] and $30,000 [t4b] stops right there.
 
 ## Then the passive rule (passive)
 
@@ -182,6 +182,7 @@ The second limit is the amount at risk. That's what she [ti1] could really lose.
 [left 38]
 image radio-day 1:1 w=500
 [right]
+big @p0 __@p0b $90,000__ gets to the third limit
 list plain
 - @p1 It comes from __@p1b renting out a building__
 - @p2 And she is __@p2b a limited partner__
@@ -217,7 +218,7 @@ table Rachel's $90,000 | Bank | Seller
 text @s5 The $30,000 waits for __@s5b* more money at risk__
 ```
 
-Say it's the bank's loan, so all $90,000 has passed twice. Now comes the third limit. Her loss is [ti1] passive. [p1] It comes from [p1b] renting out a building, and that's generally passive for anybody. [p2] And she's [p2b] a limited partner, and most of their losses are passive, too. [p3] A passive loss can offset [p3b] only passive income. [in] So what [ti2] passive income does Rachel have? [i1] Her salary is [i1a] $70,000. She works for that, [i1b] so no. [i2] Her stock pays [i2a] 4,000 of dividends. [i2b] No. That's portfolio income. [i3] Kodiak Partners earned some interest, and her share is [i3a] 1,000. It's the same partnership, but interest is portfolio income, too, [i3b] so no. [fe] But she also [ti3] owns part of a ferry. [f4] She's a limited partner there, and she [f4b] doesn't work on it. [i4] Her share of its profit is [i4a] $15,000. [i5] And that is [i5b] passive income. [cut] So [f1] of her $90,000, [f2] [ti5] $15,000 [f2b] comes off now, [f3] and [f3b] $75,000 has to wait. [sb] Let's put [ti4] both lenders side by side. [s1] Nothing stops at basis. [s2] With the bank's loan, [s2a] nothing stops at risk, but with the seller's, [s2b] $30,000 does. [s3] Then the passive rule holds [s3a] 75,000, or [s3b] 45,000. [s4] This year, she deducts [s4a] $15,000 [s4b] either way. [s5] But that $30,000 needs [s5b] more money at risk before it can move.
+Say it's the bank's loan, so [p0] all [p0b] $90,000 has passed twice. Now comes the third limit. Her loss is [ti1] passive. [p1] It comes from [p1b] renting out a building, and that's generally passive for anybody. [p2] And she's [p2b] a limited partner, and most of their losses are passive, too. [p3] A passive loss can offset [p3b] only passive income. [in] So what [ti2] passive income does Rachel have? [i1] Her salary is [i1a] $70,000. She works for that, [i1b] so no. [i2] Her stock pays [i2a] 4,000 of dividends. [i2b] No. That's portfolio income. [i3] Kodiak Partners earned some interest, and her share is [i3a] 1,000. It's the same partnership, but interest is portfolio income, too, [i3b] so no. [fe] But she also [ti3] owns part of a ferry. [f4] She's a limited partner there, and she [f4b] doesn't work on it. [i4] Her share of its profit is [i4a] $15,000. [i5] And that is [i5b] passive income. [cut] So her loss [f1] of $90,000 is cut in two. [f2] [ti5] $15,000 [f2b] comes off now, against what the ferry made. [f3] And the other [f3b] $75,000 has to wait. [sb] Let's put [ti4] both lenders side by side. [s1] Nothing stops at basis. [s2] With the bank's loan, [s2a] nothing stops at risk, but with the seller's, [s2b] $30,000 does. [s3] Then the passive rule holds [s3a] 75,000, or [s3b] 45,000. [s4] This year, she deducts [s4a] $15,000 [s4b] either way. [s5] But that $30,000 needs [s5b] more money at risk before it can move.
 
 ## The break she cannot use (allow)
 
@@ -274,7 +275,7 @@ stack @far2 max=500 Rachel's hours, and the first test
 - @fa2 (hatch) 200 __@fa2b=yellow* More than 200__ ;; What she still needs
 ```
 
-Would it help if she worked there? For a rental, generally no. But say that they [ti1] open a noodle bar in the station instead. [n1] Now it's [n1b] a business, and its loss isn't passive for an owner who takes a real part in the work. [n2] Walter works there for [n2b] 300 hours this year. [n3] So does [n3b] Rachel, [n4] and nobody works [n4b] more than they do. [sm] You'd expect one answer for both, but there are [ti2] two. There's a test for more than 100 hours, when nobody else does more. [m5] Walter passes it, so his loss [m5b] isn't passive. [m6] For Rachel, it [m6b] still is, [m7] because a limited partner [m7b] can't use that test. [th] There are seven tests in all, and she can generally use [ti3] only three. [h1] One is [h1b] more than 500 hours this year. [h2] Another is that she took a real part in the work in [h2b] any 5 of the last 10 years. [h3] And the third is for a personal service, like a law firm, if she took a real part in [h3b] any 3 earlier years. [far] So [ti4] 300 hours isn't enough. [far2] For the first test, [fa1] she has [fa1b] her 300, [fa2] and she'd need [fa2b] more than 200 on top.
+Would it help if she worked there? For a rental, generally no. But say that they [ti1] open a noodle bar in the station instead. [n1] Now it's [n1b] a business, and its loss isn't passive for an owner who takes a real part in the work. [n2] Walter works there for [n2b] 300 hours this year. [n3] So does [n3b] Rachel, [n4] and nobody works [n4b] more than they do. [sm] You'd expect one answer for both, but there are [ti2] two. There's a test for more than 100 hours, when nobody else does more. [m5] Walter passes it, so his loss [m5b] isn't passive. [m6] For Rachel, it [m6b] still is, [m7] because a limited partner [m7b] can't use that test. [th] There are seven tests in all, and she can generally use [ti3] only three. [h1] One is [h1b] more than 500 hours this year. [h2] Another is that she took a real part in the work in [h2b] any 5 of the last 10 years. [h3] And the third is for a personal service, like a law firm, if she took a real part in [h3b] any 3 earlier years. [far] So [ti4] 300 hours isn't enough for her. [far2] The first test asks for more than 500. [fa1] She has worked [fa1b] 300, [fa2] so she'd need [fa2b] more than 200 on top of that.
 
 ## When the rest comes off (later)
 
@@ -294,7 +295,7 @@ image contract 1:1 w=460
 list plain
 - @sel1 She sells __@sel1b* her whole interest__, // and the sale is taxable
 - @sel2 The buyer is __@sel2b not related to her__
-- @sel3 Then the rest comes off, // even __@sel3b against her salary__
+- @sel3 Then the last __@sel3a $55,000__ comes off, // even __@sel3b against her salary__
 --- @eq
 # Enterprise Products __@ti2 says the same__
 logo enterprise-products
@@ -306,7 +307,7 @@ text @e2 After a sale of __@e2b* the entire investment__
 small Enterprise Products, Form S-3, 2026
 ```
 
-Let's go back to the rented studios, and [ti1] the $75,000. [y1] At the end of 2026, [y1b] all of it is waiting. [y4] In 2027, the ferry only breaks even. But the studios are full, and Rachel's share of the profit is [y4c] $20,000. That's passive income, so it [y4b] uses up $20,000 of the old loss, [y2] and [y2b] $55,000 is left. In 2028, she sells, [y3] and there's [y3b] nothing left. [sel] But it has to be [ti3] the right kind of sale. [sel1] She sells [sel1b] her whole interest, in a taxable sale. [sel2] And the buyer [sel2b] isn't related to her. [sel3] Then the last $55,000 comes off, even [sel3b] against her salary. [eq] Enterprise Products [ti2] tells its investors the same thing. [e1] A loss that waited [e1b] may be deducted in full, [e2] after a sale of [e2b] the entire investment. So a passive loss isn't lost. It waits.
+Let's go back to the rented studios, and [ti1] the $75,000. [y1] At the end of 2026, [y1b] all of it is waiting. [y4] In 2027, the ferry only breaks even. But the studios are full, and Rachel's share of the profit is [y4c] $20,000. That's passive income, so it [y4b] uses up $20,000 of the old loss, [y2] and [y2b] $55,000 is left. In 2028, she sells, [y3] and there's [y3b] nothing left. [sel] But it has to be [ti3] the right kind of sale. [sel1] She sells [sel1b] her whole interest, in a taxable sale. [sel2] And the buyer [sel2b] isn't related to her. [sel3] Then the last [sel3a] $55,000 comes off, even [sel3b] against her salary. [eq] Enterprise Products [ti2] tells its investors the same thing. [e1] A loss that waited [e1b] may be deducted in full, [e2] after a sale of [e2b] the entire investment. So a passive loss isn't lost. It waits.
 
 ## The limited partner on one screen (recap)
 

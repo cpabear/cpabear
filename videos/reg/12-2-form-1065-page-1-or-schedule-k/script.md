@@ -140,14 +140,22 @@ So page 1 has whatever is [ti1] the same for every partner. [s1] Sales. [s2] The
 
 ```screen
 # There is __@ti1 always a reason__
-buckets h=200
-- @k1 ![shares] __@k1b* A rate of its own__
-  - @k1c __@k1c+0.1 Long-term gains__
-  - @k1d __@k1d+0.1 Qualified dividends__
-- @k2 ![donation-jar] __@k2b* A limit for each partner__
-  - @k2c __@k2c+0.1 Gifts to charity__
-  - @k2d __@k2d+0.1 Section 179__
-  - @k2e __@k2em Investment interest expense__
+[left 38]
+image shares 1:1 w=450
+[right]
+big @k1 Some lines have // __@k1b* a rate of their own__
+list plain
+- @k1c __@k1c+0.1 Long-term gains__
+- @k1d __@k1d+0.1 Qualified dividends__
+--- @k2
+# Some have __@k2b a limit for each partner__
+[left 34]
+image donation-jar 1:1 w=400
+[right]
+table The line | What limits it
+- @k2c __@k2c+0.1 A gift to charity__ | The partner's __@k2c2* own income__
+- @k2d __@k2d+0.1 Section 179__ | @k2d1 __@k2d1+0.1* Dollars__, and __@k2d2* income__
+- @k2e __@k2em Investment interest__ | @k2e2 __@k2e2+0.1* Net investment income__
 --- @k3
 # And some lines are __@k3b* netted__
 [left 38]
@@ -167,7 +175,7 @@ table The line | Why it stands alone
 - @m4 __@m4+0.1 Tax-exempt interest__ | @m4b Not taxed, but it __@m4bm* raises basis__
 ```
 
-Everything else is separately stated, and there's [ti1] always a reason. [k1] Some lines have [k1b] a rate of their own, such as [k1c] long-term gains, [k1d] and qualified dividends. [k2] Some have [k2b] a limit that each partner has to check. [k2c] A gift to charity is limited by the partner's own income. [k2d] Section 179 has a dollar limit and an income limit, and they apply again to each partner. [k2e] And a partner can deduct [k2em] investment interest only up to their own net investment income. [k3] Then there are lines that get [k3b] netted with the partner's own. [k3c] Section 1231 gains and losses are, [k3d] and so are [k3dm] capital gains and losses, [k3e] the way that [k3em] Daphne netted hers. [mo] And there are [ti2] four more. [m1] Interest is [m1b] portfolio income, even from the business's own savings account. [m2] Rent from real estate goes under [m2b] the passive loss rules. [m3] Foreign taxes can be [m3b] a credit or a deduction. [m4] And tax-exempt interest [m4b] isn't taxed, but it [m4bm] raises each partner's basis.
+Everything else is separately stated, and there's [ti1] always a reason. [k1] Some lines have [k1b] a rate of their own, such as [k1c] long-term gains, [k1d] and qualified dividends. [k2] Some have [k2b] a limit that each partner has to check. [k2c] A gift to charity is limited by the partner's [k2c2] own income. [k2d] Section 179 has [k2d1] a dollar limit and [k2d2] an income limit, and they apply again to each partner. [k2e] And a partner can deduct [k2em] investment interest only up to [k2e2] their own net investment income. [k3] Then there are lines that get [k3b] netted with the partner's own. [k3c] Section 1231 gains and losses are, [k3d] and so are [k3dm] capital gains and losses, [k3e] the way that [k3em] Daphne netted hers. [mo] And there are [ti2] four more. [m1] Interest is [m1b] portfolio income, even from the business's own savings account. [m2] Rent from real estate goes under [m2b] the passive loss rules. [m3] Foreign taxes can be [m3b] a credit or a deduction. [m4] And tax-exempt interest [m4b] isn't taxed, but it [m4bm] raises each partner's basis.
 
 ## Lines that look alike (pairs)
 
@@ -228,15 +236,24 @@ The exam likes lines that look alike. Say that Sun Bear buys [ti1] a machine to 
 ## Costs that nobody can deduct (nobody)
 
 ```screen
-# Nobody can deduct __@ti1=yellow these__
+# Some costs __@ti1=yellow nobody can deduct__
+[left 38]
+image lunch-half 1:1 w=470
+[right]
+table A meal | Deducted
+- @n1 __@n1+0.2 With customers__ | @n1b ((@n1b+0.2=black Half))
+- @n0 Free, __@n0+0.5 for the staff__, // at work | @n0b __@n0b+0.2=yellow* None__
+text @n0b Starting __@n0c* in 2026__
+--- @n2
+# __@n2+0.1 Tickets__, and __@n3+0.1 a fine__
 cards h=300
-- @n1 ![lunch-half] Half of a meal ;; __@n1+0.8 With customers__
 - @n2 ![game-seats] Tickets to a game ;; __@n2b=yellow Even if you talk business__
---- @n3
-# A fine, and __@ti3 life insurance__
-cards h=300
 - @n3 ![loud-music] A fine ;; For __@n3b breaking a law__
+--- @n4
+# __@ti3 Life insurance__, and __@n5m politics__
+cards h=300
 - @n4 ![insurance] Life insurance ;; The partnership __@n4b gets the money__
+- @n5 ![statehouse] Political gifts ;; __@n5b And lobbying__, too
 --- @nd
 # But they still go __@ti2 on Schedule K__
 [left 38]
@@ -246,10 +263,9 @@ big @nd1 __@nd1+0.3* Nondeductible expenses__
 list plain
 - @nd2 The money __@nd2m is gone__
 - @nd3 So each partner's basis __@nd3m* goes down__
-- @nd4 __@nd4+0.1=yellow Political gifts__ go here, too
 ```
 
-Then there are costs that [ti1] nobody can deduct. [n1] Half of a meal with customers. [n2] Tickets to a game, [n2b] even if you talk business there. [n3] A fine, like the one that [n3b] the city gave Sun Bear, for loud music at night. [n4] And [ti3] life insurance on a partner, when [n4b] the partnership gets the money. [nd] So they aren't on page 1. But they still go [ti2] on Schedule K, [nd1] as nondeductible expenses, [nd2] because the money [nd2m] is gone, [nd3] so each partner's basis [nd3m] goes down. [nd4] Political gifts and lobbying go here, too.
+Then there are costs that [ti1] nobody can deduct. Start with meals. [n1] A meal with customers is [n1b] half deducted, and the other half is lost. [n0] Free meals for the staff, served at work because that suits the business, used to be the same. [n0b] Starting [n0c] in 2026, none of that cost is deducted. [n2] Tickets to a game aren't, either, [n2b] even if you talk business there. [n3] And a fine isn't, like the one that [n3b] the city gave Sun Bear, for loud music at night. [n4] The same goes for [ti3] life insurance on a partner, when [n4b] the partnership gets the money, [n5] and for [n5m] political gifts [n5b] and lobbying. [nd] So they aren't on page 1. But they still go [ti2] on Schedule K, [nd1] as nondeductible expenses, [nd2] because the money [nd2m] is gone, [nd3] so each partner's basis [nd3m] goes down.
 
 ## Three questions for any line (ask)
 
@@ -268,15 +284,16 @@ So here are [ti1] three questions that sort any line. [f1] First, is it income, 
 
 ```screen
 # What does __@ti1 page 1__ come to?
-bridge h=470 $
+bridge h=430 $
 - @a (start) Sales | 400000
 - @b Snacks sold | -50000
 - @c Wages | -120000
-- @d Daphne's pay | -60000
+- @d Daphne's // pay | -60000
 - @e Depreciation | -40000
 - @f Meals | ((@fm=black -4000))
 - @g green Truck | ((@g+1.6 +14000))
 - @h! (total) Ordinary income | ((@h+0.6 140000))
+text @f Meals with customers cost __@f+0.8 $8,000__, and __@fm half__ comes off
 --- @rest
 # The rest goes __@ti2 on Schedule K__
 [left 50]
@@ -294,15 +311,16 @@ doc Schedule K ;; For the partners' basis
 list plain
 - @j6 The partnership __@j6m=yellow has no // charitable deduction__
 --- @x0
-# If page 1 __@ti3 came out wrong__
-table You got | What went wrong
-- @x1 __@x1m=yellow $134,000__ | You deducted __@x1b the gift__
-- @x2 __@x2+0.1=yellow $110,000__ | You deducted __@x2b Section 179__
-- @x3 __@x3+0.1=yellow $90,000__ | You deducted __@x3b the cash paid out__
-- @x4 __@x4m=yellow $200,000__ | You left out __@x4b Daphne's pay__
+# Four ways that __@ti3 page 1 goes wrong__
+table The mistake | Page 1 says
+- @x0 None | $140,000
+- @x1 Deduct __@x1m the gift__ | @x1b __@x1b+0.1=yellow $134,000__
+- @x2 Deduct __@x2+0.4 Section 179__ | @x2b __@x2b+0.1=yellow $110,000__
+- @x3 Deduct __@x3+0.4 the cash paid out__ | @x3b __@x3b+0.1=yellow $90,000__
+- @x4 Leave out __@x4+0.4 Daphne's pay__ | @x4b __@x4b+0.1=yellow $200,000__
 ```
 
-Now let's sort the whole year, starting with [ti1] page 1. [a] The course took in $400,000. [b] The snacks that it sold cost $50,000. [c] Wages were $120,000, [d] and Daphne's pay was $60,000. [e] Depreciation, with bonus, was $40,000. [f] It spent $8,000 on meals with customers, [fm] so half of that comes off. [g] The truck's $14,000 of recapture goes in. [h] That makes $140,000 of ordinary business income. [rest] Everything else goes [ti2] on Schedule K. [i1] The gain on the stock. [i2] The last part of the gain on the truck. [i3] Interest on its savings. [i4] Rent from the apartment, after its costs. [i5] Section 179, for the ice cream machine. [i6] And a gift to a children's hospital. [j6] A partnership gets [j6m] no charitable deduction of its own. Its partners do. [i7] The nondeductible expenses are the other $4,000 of meals, the fine, and some tickets. [i8] And the partners took out $50,000 in cash. [x0] What if your page 1 [ti3] came out wrong? [x1] If you got [x1m] $134,000, you deducted [x1b] the gift. [x2] With $110,000, it was [x2b] Section 179. [x3] With $90,000, it was [x3b] the cash that the partners took. [x4] And with [x4m] $200,000, you left out [x4b] Daphne's pay.
+Now let's sort the whole year, starting with [ti1] page 1. [a] The course took in $400,000. [b] The snacks that it sold cost $50,000. [c] Wages were $120,000, [d] and Daphne's pay was $60,000. [e] Depreciation, with bonus, was $40,000. [f] It spent $8,000 on meals with customers, [fm] so half of that comes off. [g] The truck's $14,000 of recapture goes in. [h] That makes $140,000 of ordinary business income. [rest] Everything else goes [ti2] on Schedule K. [i1] The gain on the stock. [i2] The last part of the gain on the truck. [i3] Interest on its savings. [i4] Rent from the apartment, after its costs. [i5] Section 179, for the ice cream machine. [i6] And a gift to a children's hospital. [j6] A partnership gets [j6m] no charitable deduction of its own. Its partners do. [i7] The nondeductible expenses are the other $4,000 of meals, the fine, and some tickets. [i8] And the partners took out $50,000 in cash. [x0] So here's how [ti3] page 1 goes wrong. [x1] Deduct [x1m] the gift there, and $140,000 turns into [x1b] $134,000. [x2] Deduct Section 179, and it's [x2b] $110,000. [x3] Deduct the cash that the partners took, and it's [x3b] $90,000. [x4] And leave out Daphne's pay, and it's too high, [x4b] $200,000.
 
 ## Two partners, two K-1s (split)
 
@@ -317,8 +335,8 @@ text @oth And every other line __@othm splits the same way__
 --- @nn
 # Two lines __@ti2 only change basis__
 table | Schedule K | Daphne | Gerald
-- @n8 __@n8+0.1 Nondeductible expenses__ | $7,000 | $3,500 | $3,500
-- @di __@di+0.1 Distributions__ | 50,000 | 25,000 | 25,000
+- @n8 __@n8+0.1 Nondeductible expenses__ | $7,000 | @n8b __@n8b+0.1 $3,500__ | $3,500
+- @di __@di+0.1 Distributions__ | 50,000 | @dib __@dib+0.1 25,000__ | 25,000
 text @low Each partner's basis __@low+0.4* goes down__ by both
 --- @cs
 # __@ti3 Taxed on the share__, not on the cash
@@ -331,7 +349,7 @@ table Gerald's K-1 | Amount
 text @c3 If the cash had all stayed in, // he would __@c3b* still be taxed__
 ```
 
-Last step. Schedule K splits into [ti1] two K-1s. [o] Each partner gets half of the $140,000, [o1] which is $70,000. [gp] The guaranteed payment is [gp1] all Daphne's. [lg] The long-term gain splits, too, and it's still a long-term gain. [ch] And the gift is still a gift, so Gerald can deduct his half, under his own limit. [oth] Every other line [othm] works the same way. [nn] Two lines [ti2] only change basis: [n8] the nondeductible expenses, [di] and the distributions. [low] It goes down by both. [cs] And look at what Gerald is [ti3] taxed on. [c1] His share of the business income is [c1m] $70,000. [c2] He took out only [c2m] $25,000. [c3] Even if all of the cash had stayed in Sun Bear, he'd [c3b] still be taxed on his share.
+Last step. Schedule K splits into [ti1] two K-1s. [o] Each partner gets half of the $140,000, [o1] which is $70,000. [gp] The guaranteed payment is [gp1] all Daphne's. [lg] The long-term gain splits, too, and it's still a long-term gain. [ch] And the gift is still a gift, so Gerald can deduct his half, under his own limit. [oth] Every other line [othm] works the same way. [nn] And two lines [ti2] only change basis. [n8] One is the nondeductible expenses, [n8b] $3,500 each. [di] The other is the distributions, the cash that they took out, [dib] $25,000 each. [low] Each partner's basis goes down by both. [cs] And look at what Gerald is [ti3] taxed on. [c1] His share of the business income is [c1m] $70,000. [c2] He took out only [c2m] $25,000. [c3] Even if all of the cash had stayed in Sun Bear, he'd [c3b] still be taxed on his share.
 
 ## The whole form on one screen (recap)
 

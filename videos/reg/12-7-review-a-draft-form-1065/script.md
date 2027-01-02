@@ -1,351 +1,302 @@
 ---
 number: 12.7
-title: Simulation: // review a draft Form 1065
-subtitle: Hollowstone Surveying, one line at a time
+title: Review a draft // Form 1065
+subtitle: One ledger, one agreement, and seven mistakes
 bear: laptop
 voice: Reece
 spoken: shine
-links: This simulation, more like it, and the chapter
+links: General Partnership: the chapter, its practice questions, and a simulation
 ---
 
-## Check the draft against the facts (hook)
+## One draft, and three more returns (hook)
 
 ```screen
-# To review a return, __@ti1 check it against the facts__
+# To review a return, check it __@ti1 against the papers__
 [left 38]
 image tax-return 1:1 w=480
 [right]
-big @a1 Form 1065 is a partnership's return
+big @a1 Form 1065 is a partnership's tax return
 list plain
-- @a2 Somebody drafts it
-- @a3 You __@a3b* find what is wrong__, and fix it
-text @a4 Each partner's own return // __@a4b copies from it__
---- @wn
-# You __@ti2 fix nine numbers__ in this draft
-[left 38]
-image exhibits 1:1 w=500
-[right]
-big @w1 The software printed __@w1b three messages__
-list plain
-- @w2 They mention __@w2b two__ of the nine
-- @w3 The other __@w3b=yellow* seven are up to you__
+- @a2 One person __@a2b drafts__ it
+- @a3 Another person __@a3b* reviews__ it
+text @a4 For each amount: // __@a4b* which paper does it come from?__
+--- @cp
+# One mistake is __@ti2=yellow copied three times__
+cards h=240
+- @c1 ![form] __@c1+0.2 The draft__ ;; One line // is __@c1b=yellow wrong__
+- @c2 ![three-folders] __@c2+0.2 Three K-1s__ ;; One for // __@c2b each partner__
+- @c3 ![laptop] __@c3+0.2 Their own returns__ ;; Each one // __@c3b copies the K-1__
 ```
 
-When a tax return is drafted, somebody has to review it. That means you [ti1] check it against the facts. [a1] Form 1065 is the return of a partnership. [a2] One person drafts it, [a3] and another one [a3b] finds what's wrong, and fixes it. [a4] And it matters more than once, because each partner's own return [a4b] copies from it. [wn] In this simulation, you [ti2] fix nine numbers in a draft. [w1] The software checked it, and printed [w1b] three messages. [w2] They mention [w2b] two of the nine. [w3] The other [w3b] seven are up to you. [title] In this video, we'll work the whole simulation. We'll see [view] what's on the screen, and start with [lorna] the software's warning. Then we'll move [health] a partner's insurance, clean up [page1] page 1, and see [total] what the total was hiding. After that comes [se] the self-employment line, and [hana] one partner's K-1. And at the end, we'll [messages] answer all three messages.
+When you review a draft Form 1065, you [ti1] check it against the papers behind it. [a1] The form is a partnership's tax return. [a2] One person [a2b] drafts it, [a3] and another person [a3b] reviews it. [a4] For each amount, the reviewer asks [a4b] which paper it comes from. [cp] And that matters. [c1] Say that [c1b] one line of the draft is wrong. [c2] It goes onto a K-1 for [c2b] each partner. [c3] And each partner [c3b] copies the K-1 onto their own return. So with three partners, one mistake is [ti2] copied three times. [title] In this video, we'll review the return of a company that makes bamboo chairs. We'll see [plan] where we'll end up, and find out [paid] what each partner was paid. Then we'll see [page1] what leaves page 1, and work out [total] the new total, [se] self-employment income, and [k1] three K-1s. We'll [message] run the software again, and [trace] trace every number back.
 
-## What is on the screen (view)
+## Where we will end up (plan)
 
 ```screen
-# The client measures land, and __@ti4 you review its return__
-[left 38]
-image client-visit 1:1 w=460
-[right]
-big @cl Hollowstone Surveying LP
-list plain
-- @cl2 LP stands for __@cl2b limited partnership__
-- @cl3 It is the return __@cl3b* for 2026__
---- @par
-# It has __@ti1 three partners__
-cards h=290
-- @han ![hana] __@han+0.2 Hana Brekke__ ;; General partner. // 45%, and __@han2 works there__
-- @ste ![stefan] __@ste+0.2 Stefan Vrabel__ ;; General partner. // 45%, and __@ste2 works there__
-- @lor ![lorna] __@lor+0.2 Lorna Abernethy__ ;; __@lor3* Limited partner__. // 10%, and __@lor2 put in $100,000__
---- @shot
-# There are __@ti2 three exhibits__ and nine answers
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1
-- @open (until@colb) box 2008,228,940,1018 ;; 1
-- @colb (until@first) box 1314,1076,520,620 ;; 2
-- @first box 1314,1076,520,86 ;; 2
-[right]
+# Sloth Bear Chairs LP has __@ti1 three partners__
+cards h=250
+- @dot ![bamboo-chairs] __@dot+0.2 Dottie, 40%__ ;; General partner. // __@dot2 Makes the chairs__
+- @mar ![chair-shop] __@mar+0.2 Marvin, 40%__ ;; General partner. // __@mar2 Runs the shop__
+- @per ![hammock] __@per+0.2 Rufus, 20%__ ;; Limited partner. // Put in __@per2 $200,000__
+--- @fin
+# Here is __@ti2 where we end up__
+table Form 1065 for 2026 | Draft | Correct
+- @e1 Line 23, ordinary business income | $100,000 | ((@e1b $160,000))
+- @e2 Line 4a, guaranteed payments for services | 90,000 | ((@e2b 60,000))
+- @e3 Line 4b, guaranteed payments for capital | 0 | ((@e3b 10,000))
+- @e4 Line 14a, self-employment income | 190,000 | ((@e4b 188,000))
+text @e5 Seven mistakes, and the software // noticed __@e5b=yellow* only one__
+--- @ord
+# Each step __@ti3 feeds the next one__
 list numbers
-- @exh Exhibits ;; Each opens beside the task
-- @colb Your answers ;; The first one // __@firstb waits__
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
---- @ex
-# Ask __@ti3 two questions__ about each amount
-cards h=230
-- @e1 ![form] __@e1+0.2 The draft__ ;; What the preparer // did with it
-- @e2 ![ledger] __@e2+0.2 The ledger__ ;; __@e2b* How much__ is it?
-- @e3 ![contract] __@e3+0.2 The agreement__ ;; __@e3b* What__ is it, really?
+- @o1 __@o1b What the partners were paid__ ;; It changes page 1
+- @o2 __@o2b Page 1__ ;; It gives the total
+- @o3 __@o3b Self-employment income__ ;; It starts from that total
+- @o4 __@o4b The K-1s__ ;; They split all of it
 ```
 
-The client is [cl] Hollowstone Surveying LP. It measures land. [cl2] LP stands for [cl2b] limited partnership. [cl3] Somebody drafted its return [cl3b] for 2026, and [ti4] you review it. [par] It has [ti1] three partners. [han] Hana Brekke is a general partner with 45%, and she [han2] works there full time. [ste] Stefan Vrabel also has 45%, and he [ste2] works full time, too. [lor] Lorna Abernethy is [lor3] a limited partner with 10%. She [lor2] put in $100,000, and she doesn't help run it. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] At the top are [ti2] three exhibits, [open] and each one opens beside the task. [colb] You type the correct amounts in this column. [first] The first one is the total of page 1. It depends on other lines, so [firstb] we'll come back to it. [ex] The exhibits go together. For each amount, ask [ti3] two questions. [e1] The draft shows what the preparer did with it. [e2] The ledger says [e2b] how much it is. [e3] And the partnership agreement says [e3b] what it really is.
+Sloth Bear Chairs is a limited partnership with [ti1] three partners. [dot] Dottie [dot2] makes the chairs, [mar] and Marvin [mar2] runs the shop. They're the general partners, with 40% each. [per] Rufus is a limited partner, with 20%. He put in [per2] $200,000, and he doesn't work there. [fin] Somebody drafted the return for 2026, and here's [ti2] where we'll end up. [e1] The ordinary income of the business goes from 100,000 [e1b] up to $160,000. [e2] Guaranteed payments are what a partner is owed even without a profit. For services, they go from 90,000 [e2b] down to 60,000. [e3] For the use of a partner's money, they go from zero [e3b] to 10,000. [e4] And self-employment income goes from 190,000 [e4b] to 188,000. [e5] Behind all that are seven mistakes, and the software noticed [e5b] only one. [ord] We'll fix them in an order where each step [ti3] feeds the next one. [o1] What [o1b] the partners were paid changes page 1. [o2] [o2b] Page 1 gives us the total. [o3] [o3b] Self-employment income starts from that total. [o4] And [o4b] the K-1s split all of it, so they come last.
 
-## Start with the warning (lorna)
+## What was each partner paid? (paid)
 
 ```screen
-# The warning is about __@ti1 $6,000__
-[left 38]
-image lorna 1:1 w=500 | @n0 Lorna
-[right]
-big @n1 Distributions, on line 19a
-list plain
-- @n2 The draft has __@n2b=yellow $156,000__
-- @n3 The ledger has __@n3b $150,000__
-text @n4 The preparer wrote that Lorna's $6,000 // is "__@n4b=line a distribution of her capital__"
+# The ledger says __@ti1 who got money__
+doc General ledger, 2026 ;; Sloth Bear Chairs LP
+- @l1 Marvin, 12 payments of $5,000 | __@l1b $60,000__
+- @l2 Dottie, 12 payments of $2,500 | __@l2b 30,000__
+- @l3 Rufus, "interest" | __@l3b 10,000__
+text @l4 The draft has the first two as guaranteed payments, // and the last one __@l4b=yellow as interest__
 --- @ag
-# What does __@ti4 the agreement__ say?
-doc Partnership agreement ;; Hollowstone Surveying LP
-- @ag1 Hana, for her services | __@ag1b $72,000 a year__
-- @ag2 Stefan, for his services | __@ag2b $48,000 a year__
-- @ag3 Hana's health insurance | __@ag3b $14,000 for 2026__
-- @ag4 Lorna, on her $100,000 | __@ag4b* 6% a year__
-text @ag5 Each one is owed __@ag5b* whether or not there is income__
---- @is
-# So is it __@ti2 a distribution__?
-buckets h=230
-- @d1 ![coins] A distribution
-  - @d2 The general partners // __@d2b decide__ when, // and how much
-- @g1 ![cash] __@g1b* A guaranteed payment__
-  - @g2 It is owed // __@g2b even with no income__
-  - @g3 Lorna's is for the use // __@g3b* of her capital__
---- @la
-# Two answers, and __@ti3 a third line moves__
-table Schedule K | Draft | Correct
-- @l1 Line 19a, distributions | __@l1a $156,000__ | ((@l1b $150,000))
-- @l2 Line 4b, guaranteed payments for capital | __@l2a 0__ | ((@l2b 6,000))
-text @l3 Page 1 deducts it, so // income __@l3b* goes down by $6,000__
-```
-
-Start with the software's warning, because it's about [ti1] $6,000, and that's an easy amount to find. [n1] It's on the line for distributions. [n2] The draft says [n2b] $156,000, [n3] and the ledger says [n3b] $150,000. [n0] The $6,000 went to Lorna. [n4] The preparer called it [n4b] a distribution of her capital, and added it in. [ag] But what does [ti4] the agreement say? It promises four things. [ag1] Hana gets [ag1b] $72,000 a year for her services. [ag2] Stefan gets [ag2b] $48,000 for his. [ag3] The partnership pays for [ag3b] Hana's health insurance. [ag4] And Lorna gets [ag4b] 6% a year on the $100,000 that she put in. That's our $6,000. [ag5] And each one is owed [ag5b] whether or not there's income. [is] So is Lorna's payment [ti2] a distribution? [d1] With a distribution, [d2] the general partners [d2b] decide when to pay it, and how much. [g1] [g1b] A guaranteed payment is different. [g2] It's owed [g2b] even with no income. So that's what this is, [g3] and it's for the use [g3b] of her capital. [la] That fixes two answers. [l1] Distributions go from [l1a] 156,000 [l1b] down to $150,000. [l2] And guaranteed payments for capital go from [l2a] zero [l2b] to $6,000. And [ti3] a third line moves, too. [l3] A guaranteed payment is a deduction on page 1, so the income [l3b] goes down by $6,000.
-
-## Insurance on the wrong line (health)
-
-```screen
-# Hana's insurance is on __@ti1=yellow the wrong line__
-[left 38]
-image doctor 1:1 w=460
-[right]
-big @h1 The draft has $14,000 // in __@h1b employee benefits__
-list plain
-- @h2 Hana is __@h2b* a partner__, // and not an employee
-- @h3 The agreement promises it // __@h3b whether or not there is income__
---- @hb
-# So it is __@ti2 a guaranteed payment__, too
-table Line 4a, guaranteed payments for services | Amount
-- @s1 Hana's pay | __@s1a $72,000__
-- @s2 Stefan's pay | __@s2a 48,000__
-- @s3 Hana's health insurance | __@s3a* 14,000__
-- (total) @s4 Correct (the draft had $120,000) | ((@s4a $134,000))
---- @hc
-# Page 1 would __@ti3=yellow not show you this one__
-table Page 1 | Draft | Correct
-- @p1 Line 10, guaranteed payments | $120,000 | __@p1b $140,000__
-- @p2 Line 19, employee benefits | 14,000 | __@p2b 0__
-- (total) @p3 Both lines | $134,000 | $140,000
-text @p4 The only change in the total is __@p4b* Lorna's $6,000__
-```
-
-The next one has no message. The partnership paid $14,000 for Hana's health insurance, and the draft has it on [ti1] the wrong line. [h1] It's in [h1b] employee benefits. [h2] But Hana's [h2b] a partner, and a partner isn't an employee. [h3] And the agreement promises to pay it [h3b] whether or not there's income. [hb] So it's [ti2] a guaranteed payment, too. This one's for her services. [s1] Hana's pay is [s1a] 72,000, [s2] and Stefan's is [s2a] 48,000. That's the $120,000 in the draft. [s3] Add [s3a] her insurance, [s4] and line 4a is [s4a] $134,000. [hc] Now look at page 1, because it [ti3] wouldn't show you this mistake. [p1] Line 10 goes up to [p1b] 140,000, with both kinds of guaranteed payments. [p2] Line 19 goes [p2b] down to zero. [p3] Together, the two lines hardly move. [p4] The only change is [p4b] Lorna's $6,000. The insurance was deducted, just in the wrong place.
-
-## What does not belong on page 1 (page1)
-
-```screen
-# Two kinds of income on __@ti1=yellow the wrong page__
-[left 38]
-image shares 1:1 w=460
-[right]
-big @o1 Line 7, other income: $12,200
-list plain
-- @o2 Interest on savings: __@o2b $3,200__
-- @o3 A gain on stock: __@o3b $9,000__
-text @o4 Each partner's own return // __@o4b* taxes them in its own way__
---- @q
-# Only __@ti2 $4,000__ of line 21 stays
-stack @q0 max=19.5 Line 21 in the draft: $19,500
-- @q1 green 4 __@q1b $4,000__ ;; Half of the // client meals
-- @q2 gray 4 __@q2b=yellow $4,000__ ;; The other half
-- @q3 gray 2.5 __@q3b=yellow $2,500__ ;; The fine
-- @q4 gray 5 __@q4b=yellow $5,000__ ;; A gift // to charity
-- @q5 gray 4 __@q5b=yellow $4,000__ ;; Loss on // a truck
---- @tr
-# Why does __@ti3 the truck__ leave?
-[left 38]
-image survey-truck 1:1 w=500
-[right]
-list plain
-- @t1 They used it in the business // for __@t1b four years__, and sold it at a loss
-- @t2 That is __@t2b* a Section 1231 loss__, // on line 10 of Schedule K
-- @t3 Each partner adds it to // __@t3b their own Section 1231 gains and losses__
---- @gif
-# The partners __@ti5 share the gift__
-[left 38]
-image donation 1:1 w=460
-[right]
-big @gi1 A partnership __@gi1b=yellow does not deduct__ a gift
-list plain
-- @gi2 Hana and Stefan: __@gi2b $2,250__ each
-- @gi3 Lorna: __@gi3b $500__
-text @gi4 Each one deducts it // __@gi4b* on their own return__
---- @ka
-# Which lines do __@ti4 we fill in__?
-table Schedule K | Draft | Correct
-- @k1 Line 13a, cash contributions | $0 | ((@k1b $5,000))
-- @k2 Line 18c, nondeductible expenses | 0 | ((@k2b 6,500))
-text @k3 Half of the meals, $4,000, // and __@k3b the fine, $2,500__
-```
-
-Page 1 is only for the ordinary income of the business, and the draft has things there that don't belong. [o1] Line 7 has $12,200 of income on [ti1] the wrong page. [o2] It's [o2b] $3,200 of interest, [o3] and [o3b] a $9,000 gain on stock. [o4] Those go on Schedule K, because each partner's own return [o4b] taxes them in its own way. [q] Next, there's line 21. [q0] The draft has $19,500 there, and [ti2] only $4,000 of it stays. [q1] That's [q1b] half of the client meals. [q2] The other [q2b] half isn't deductible. [q3] Neither is [q3b] the fine, for an expired license. [q4] The gift [q4b] to charity goes to the partners, [q5] and so does the loss on [q5b] a survey truck. [tr] Why does [ti3] the truck leave? [t1] They used it in the business for [t1b] four years, and sold it at a loss. [t2] That makes it [t2b] a Section 1231 loss, on line 10 of Schedule K. [t3] Each partner puts it together with [t3b] their own Section 1231 gains and losses. [gif] It's the same with [ti5] the gift. [gi1] A partnership [gi1b] doesn't deduct one. [gi2] Hana and Stefan each get 45% of it, [gi2b] $2,250, [gi3] and Lorna gets [gi3b] $500. [gi4] Each of them can deduct it [gi4b] on their own return, within limits of their own. [ka] So which lines do [ti4] we fill in? [k1] The gift is on line 13a, [k1b] $5,000. [k2] And line 18c has the nondeductible costs, [k2b] $6,500. [k3] That's half of the meals, and [k3b] the fine. Nobody deducts them, but they do lower each partner's basis.
-
-## What the total was hiding (total)
-
-```screen
-# Now __@ti1 page 1 again__
-table Page 1, corrected | Amount
-- @c1 Receipts from surveying | __@c1b $1,240,000__
-- @c2 Wages | __@c2b (410,000)__
-- @c3 Guaranteed payments | __@c3b (140,000)__
-- @c4 Rent and depreciation | __@c4b (104,000)__
-- @c5 Half of the client meals | __@c5b (4,000)__
-- (total) @c6 Line 23, ordinary business income | ((@c6b $582,000))
---- @off
-# The draft was off by __@ti3=yellow only $2,700__
-[left 38]
-image magnifier 1:1 w=460
-[right]
-list plain
-- @of1 In the draft: __@of1b $584,700__
-- @of2 Correct: __@of2b $582,000__
-text @of3 It looks __@of3b=yellow* almost right__
---- @hid
-# The mistakes __@ti2=yellow* hid each other__
-svg h=520
-<path d="M760 10V400" stroke="var(--line)" stroke-width="4" data-at="hid" />
-<bar x="272" y="40" width="488" class="gray" data-at="v1" /><text x="800" y="82" data-at="v1" hl="v1b">-$12,200: line 7 was too high</text>
-<bar x="760" y="170" width="620" class="green" data-at="v2" /><text x="720" y="212" text-anchor="end" data-at="v2" hl="v2b">Line 21 was too high: +$15,500</text>
-<bar x="520" y="300" width="240" class="gray" data-at="v3" /><text x="800" y="342" data-at="v3" hl="v3b">-$6,000: Lorna's payment was missing</text>
-<text x="760" y="490" text-anchor="middle" font-weight="500" data-at="v4" hl="v4b">$584,700 in the draft, and $582,000 correct</text>
-text @v5 Check __@v5b* each line__, and not only the total
-```
-
-Now do [ti1] page 1 again, from the top. [c1] Receipts, [c1b] 1,240,000. [c2] Take off [c2b] the wages, [c3] [c3b] the guaranteed payments, [c4] [c4b] rent and depreciation, [c5] and [c5b] half of the meals. [c6] Ordinary business income is [c6b] $582,000, the first answer on the list. [off] [of1] The draft had [of1b] $584,700, [of2] and the right answer is [of2b] 582,000. So it was off by [ti3] only $2,700. [of3] If you'd checked the total first, it would've looked [of3b] almost right. [hid] Why so close? Because the mistakes [ti2] hid each other. [v1] Line 7 was too high, and fixing it takes off [v1b] $12,200. [v2] Line 21 was too high as well, and that's a deduction, so fixing it adds [v2b] $15,500. [v3] And Lorna's payment was missing. It takes off [v3b] $6,000. [v4] Put them together, and you get [v4b] from 584,700 to 582,000. [v5] So check [v5b] each line, and not only the total.
-
-## Who pays self-employment tax? (se)
-
-```screen
-# The software noticed __@ti1 a limited partner__
-[left 38]
-image laptop 1:1 w=460
-[right]
-big @f0 Line 14a: self-employment income
-list plain
-- @f01 The preparer left Lorna in "because // __@f01b=line the partnership's business is surveying__"
-- @f02 The kind of business // __@f02b=yellow* is not the test__
---- @ft
-# The test is __@ti4 the kind of partner__
-table What counts on line 14a? | Share of income | Pay for services
-- @f1 Hana and Stefan, general partners | __@f1a Yes__ | __@f1b Yes__
-- @f2 Lorna, limited partner | __@f2a=yellow* No__ | __@f2b Yes__
-text @f3 Her $6,000 is for her __@f3b=yellow capital__, so it does not count
---- @g
-# So Lorna's share __@ti2 comes out__
-stack @m0 max=582 Ordinary business income: $582,000
-- @m1 green 261.9 __@m1b $261,900__ ;; Hana, 45%
-- @m2 green 261.9 __@m2b $261,900__ ;; Stefan, 45%
-- @m3 (hatch) 58.2 __@m3b=yellow $58,200__ ;; Lorna
+# The agreement says __@ti2 what each payment is__
+doc Partnership agreement ;; Payments to partners
+- @g1 Marvin, for running the shop, // __@g1c with or without a profit__ | __@g1b $5,000 a month__
+- @g2 Dottie, __@g2b=yellow as an advance // on her share of the profit__ | $2,500 a month
+- @g3 Rufus, on his $200,000, // __@g3c* with or without a profit__ | __@g3b 5% a year__
+--- @qq
+# Is it __@ti3* owed without a profit__?
+table The payment | Owed? | So it is
+- @q1 Marvin's $60,000 | Yes | __@q1b Guaranteed, for services__
+- @q2 Dottie's $30,000 | __@q2a=yellow No__ | __@q2b* A distribution__
+- @q3 Rufus's $10,000 | Yes | __@q3b Guaranteed, for capital__
+text @q4 The name in the ledger __@q4b=yellow* does not decide__
 --- @ln
-# Then add the __@ti5 pay for services__
-table Line 14a, self-employment income | Amount
-- @x1 Hana's and Stefan's income | __@x1b $523,800__
-- @x2 Line 4a, pay for services | __@x2b 134,000__
-- (total) @x3 Correct (the draft had __@x4b=yellow $704,700__) | ((@x3b $657,800))
---- @wh
-# What if Lorna's $6,000 were __@ti3 for work__?
-[left 38]
-image lorna-maps 1:1 w=500
-[right]
-table Her $6,000 is for | Capital | Work
-- @z1 Its line | __@z1a 4b__ | __@z1b* 4a__
-- @z2 On line 14a? | __@z2a No__ | __@z2b* Yes__
-- @z3 Is it deducted? | __@z3a Yes__ | __@z3b Yes__
+# So the money __@ti4 changes lines__
+table Page 1 | Draft | Correct
+- @n1 Line 10, guaranteed payments | $90,000 | ((@n1b $70,000))
+- @n2 Line 15, interest | 10,000 | ((@n2b 0))
+- (total) @n3 Deducted | $100,000 | ((@n3b $70,000))
+text @n4 So the income on page 1 goes __@n4b* up by $30,000__
 ```
 
-The second message says that line 14a includes [ti1] a limited partner. [f0] That's the line for self-employment income. [f01] The preparer left Lorna in, because [f01b] the partnership's business is surveying. [f02] But the kind of business [f02b] isn't the test. [ft] Here, the test is [ti4] the kind of partner. [f1] For general partners like Hana and Stefan, [f1a] their share of the income counts, [f1b] and so does pay for their services. [f2] For a limited partner, the share of income generally [f2a] doesn't count. [f2b] Only pay for services does. [f3] And Lorna's $6,000 is for [f3b] her capital, not for any work. [g] So take [m0] the $582,000, [m1] and keep [m1b] Hana's 45%, [m2] and [m2b] Stefan's. [m3] [m3b] Lorna's part [ti2] comes out. [ln] [x1] That leaves [x1b] $523,800. [x2] Add line 4a, [ti5] the pay for services, [x2b] $134,000. [x3] And line 14a is [x3b] $657,800. The draft had [x4b] 704,700. [wh] Now change one fact. What if Lorna drew the maps, and the $6,000 were [ti3] for that work? [z1] Then it wouldn't be [z1a] on line 4b. It would be [z1b] on 4a, with the pay for services. [z2] And it wouldn't be [z2a] left out of line 14a. It would be [z2b] in there, even for a limited partner. [z3] Page 1 deducts it [z3a] either way, [z3b] so the total wouldn't tell you.
+Start with the partners. The ledger says [ti1] who got money. [l1] Marvin had 12 payments, [l1b] $60,000 in all. [l2] Dottie had 12 as well, [l2b] 30,000. [l3] And Rufus got [l3b] 10,000, which the ledger calls interest. [l4] The draft deducts the first two as guaranteed payments, and the last one [l4b] as interest. [ag] Is that right? The ledger can't tell you, so open the partnership agreement. It says [ti2] what each payment is. [g1] Marvin gets [g1b] $5,000 a month for running the shop, [g1c] with or without a profit. [g2] Dottie's 2,500 a month is [g2b] an advance. It comes out of her own share of the profit. [g3] And Rufus gets [g3b] 5% a year on the $200,000 that he put in, [g3c] with or without a profit. [qq] So ask one question about each payment: is it [ti3] owed without a profit? [q1] Marvin's is, so it's [q1b] a guaranteed payment, for his services. [q2] Dottie's [q2a] isn't. She just got some of her profit early, and that's [q2b] a distribution. [q3] Rufus's is owed, too. He isn't a lender. He's a partner, so this is [q3b] a guaranteed payment for the use of his capital. [q4] The name in the ledger [q4b] doesn't decide it. [ln] So the money [ti4] changes lines. [n1] Marvin's pay and Rufus's make guaranteed payments of [n1b] $70,000. [n2] Interest goes down [n2b] to zero. [n3] That's [n3b] 70,000 to deduct, and not 100,000. [n4] So the income on page 1 goes [n4b] up by $30,000.
 
-## One partner's K-1 (hana)
+## What leaves page 1 (page1)
 
 ```screen
-# The last two are on __@ti1 Hana's K-1__
+# Each amount has __@ti0 one right place__
+buckets h=230
+- @a1 ![form] Page 1
+  - @a1 Taxed __@a1b the same way__ // for every partner
+- @a2 ![three-folders] Schedule K
+  - @a2 Has a rate or a limit // __@a2b* of its own__
+  - @a3 Or __@a3b nobody__ can deduct it
+--- @ln7
+# Line 7 has __@ti1 two kinds of income__
+stack @s0 max=20000 Line 7, other income: $20,000
+- @s1 green 5000 __@s1b $5,000__ ;; Scrap bamboo: // it stays
+- @s2 (hatch) 15000 __@s2b=yellow $15,000__ ;; Dividends: // they leave
+text @s3 Dividends can have __@s3b* a tax rate of their own__, // so they go on Schedule K, line 6
+--- @saw
+# The software had __@ti2 one message__
 [left 38]
-image hana 1:1 w=500 | @kh Hana
+image bamboo-saw 1:1 w=500
 [right]
-big @b1 Box 1, ordinary business income
+big @m0 "Form 4562 has $40,000 of Section 179. // __@m0b=line Schedule K has none.__"
 list plain
-- @b11 Her share is 45% of $582,000
-- @b12 That is __@b1b* $261,900__
---- @bx
-# Her insurance __@ti3 belongs in box 14A__
-stack @b3 max=347.9 Hana's self-employment income
-- @b3 green 261.9 __@b3b $261,900__ ;; Her share // of the income
-- @b4 green 72 __@b4b $72,000__ ;; Her pay
-- @b5 green 14 __@b5b $14,000__ ;; Insurance
-text @bs In all: __@bsb* $347,900__
---- @bt
-# On the wrong line, it __@ti4=yellow left $14,000 out__
-table Hana's Schedule K-1 | Draft | Correct
-- @b6 Box 1, ordinary business income | __@b6a $263,115__ | ((@b6b $261,900))
-- @b7 Box 14A, self-employment income | __@b7a 335,115__ | ((@b7b 347,900))
---- @pr
-# The partners have to __@ti2 add up to the return__
-table Self-employment | Share of income | For services | Box 14A
-- @r1 Hana | $261,900 | $86,000 | __@r1b $347,900__
-- @r2 Stefan | 261,900 | 48,000 | __@r2b 309,900__
-- @r3 Lorna | Left out | 0 | __@r3b 0__
-- (total) @r4 Line 14a | $523,800 | $134,000 | __@r4b* $657,800__
+- @m1 The partnership bought a saw, // and deducted __@m1b all of it at once__
+- @m2 The draft has it on page 1, // __@m2b=yellow with the depreciation__
+- @m3 But each partner has // __@m3b* limits of their own__
+--- @dep
+# Only __@ti3 the regular depreciation__ stays
+stack @d0 max=70000 Line 16, depreciation: $70,000
+- @d1 green 30000 __@d1b $30,000__ ;; Regular depreciation: // it stays
+- @d2 (hatch) 40000 __@d2b=yellow $40,000__ ;; The saw: // Schedule K, line 12
+--- @oth
+# And __@ti4=yellow no message__ about line 21
+table Line 21, other deductions | Amount | Where it goes
+- @h1 Shipping, power, and phones | $45,000 | __@h1b Page 1__
+- @h2 A gift to an animal shelter | 2,000 | __@h2b Schedule K, line 13a__
+- @h3 Insurance on Marvin's life | 3,000 | __@h3b* Schedule K, line 18c__
+--- @lif
+# Why does __@ti5 nobody deduct__ the insurance?
+[left 38]
+image insurance 1:1 w=480
+[right]
+big @i01 If Marvin dies, // __@i01b the partnership__ gets the money
+list plain
+- @i02 That money is usually __@i02b tax free__
+- @i03 So its cost is __@i03b=yellow* not a deduction__
+- @i04 But it does __@i04b lower each partner's basis__
 ```
 
-The last two answers are on [ti1] Hana's K-1. [kh] A K-1 tells each partner what to put on their own return. [b1] Box 1 is her share of ordinary business income. [b11] It's 45% of the 582,000. [b12] That's [b1b] $261,900. [bx] Then there's box 14A, her self-employment income. [b3] It starts with [b3b] the same 261,900. [b4] Add [b4b] her pay, $72,000. [b5] And add [b5b] the insurance, 14,000, because [ti3] that belongs here, too. [bs] In all, that's [bsb] $347,900. [bt] So compare both boxes. [b6] In box 1, the draft had [b6a] 263,115, [b6b] a little too much. [b7] In box 14A, it had [b7a] 335,115, [b7b] and that's too little. The insurance was on the wrong line, so it [ti4] left $14,000 out of what she pays self-employment tax on. [pr] Then prove it. The partners have to [ti2] add up to the return. [r1] Hana has [r1b] 347,900. [r2] Stefan has the same share of income, and pay of 48,000, so [r2b] 309,900. [r3] Lorna [r3b] has none. [r4] Together, that's [r4b] $657,800, and it's exactly line 14a.
+Next is page 1, where each amount has [ti0] one right place. [a1] Page 1 is only for what's taxed [a1b] the same way for every partner. [a2] What has a rate or a limit [a2b] of its own goes on Schedule K, [a3] and so does a cost that [a3b] nobody can deduct. [ln7] [s0] Line 7 has $20,000 of other income, and it's [ti1] two kinds. [s1] [s1b] 5,000 came from selling scrap bamboo. That's the business, so it stays. [s2] But [s2b] 15,000 is dividends on stock. [s3] Dividends can have [s3b] a tax rate of their own, so they go on line 6 of Schedule K. [saw] And here's [ti2] the software's only message. [m0] One form has $40,000 of Section 179, and [m0b] Schedule K has none. What is that? [m1] The partnership bought a new saw, and chose to deduct [m1b] all of it at once. [m2] The draft has it on page 1, [m2b] with the depreciation. [m3] But each partner has [m3b] limits of their own for Section 179, so each one has to see it separately. [dep] [d0] So take the 70,000 of depreciation apart. [d1] [d1b] 30,000 is [ti3] the regular depreciation, and that stays. [d2] The saw's [d2b] 40,000 goes to line 12 of Schedule K. [oth] Now look at line 21, because there was [ti4] no message about it. [h1] Most of it, 45,000, [h1b] is fine where it is. [h2] But 2,000 was a gift to an animal shelter. Each partner deducts their own share of that, so it goes [h2b] on line 13a. [h3] And 3,000 was for insurance on Marvin's life. That goes [h3b] on line 18c, with the costs that nobody can deduct. [lif] Why [ti5] nobody? [i01] If Marvin dies, [i01b] the partnership gets the money. [i02] That money is usually [i02b] tax free, [i03] so what it costs [i03b] isn't a deduction. [i04] It's on the list because it still [i04b] lowers each partner's basis.
 
-## Three messages, three endings (messages)
+## The new total (total)
 
 ```screen
-# What happens to __@ti1 each message__?
-table The message | What you do
-- @y1 Line 19a is not the ledger's amount | __@y1b Move Lorna's $6,000__
-- @y2 Line 14a includes a limited partner | __@y2b Take her share out__
-- @y3 Receipts are over $250,000 | __@y3b* Nothing is wrong__
---- @inf
-# The third one is __@ti3 only information__
-[left 38]
-image filing-cabinet 1:1 w=460
-[right]
-big @y4 Receipts are over $250,000, // so three more parts are needed
-list plain
-- @y5 __@y5b Schedule L__: the balance sheet
-- @y6 __@y6b Schedule M-1__: books to return
-- @y7 __@y7b Schedule M-2__: the partners' capital
-text @y8 Read each message // __@y8b* before you change anything__
---- @no
-# Do not __@ti2=yellow* type over the answer__
+# Page 1 again, __@ti1 from the top__
+table Page 1, corrected | Amount
+- @p1 Chairs sold, and scrap bamboo | __@p1b $805,000__
+- @p2 Bamboo, wages, and rent | __@p2b (500,000)__
+- @p3 Guaranteed payments | __@p3b (70,000)__
+- @p4 Regular depreciation | __@p4b (30,000)__
+- @p5 Shipping, power, and phones | __@p5b (45,000)__
+- (total) @p6 Line 23, ordinary business income | ((@p6b $160,000))
+--- @br
+# What did __@ti2 each fix__ do?
+bridge h=460 $
+- @b0 (start) The draft | 100000
+- @b1 Dividends | ((@b1b=black -15000))
+- @b2 Dottie's // advance | ((@b2b +30000))
+- @b3 The saw | ((@b3b +40000))
+- @b4 The gift and // the insurance | ((@b4b +5000))
+- @b5 (total) Correct | ((@b5b 160000))
+--- @wi
+# What if Dottie's pay were __@ti3 owed without a profit__?
+table Income and pay | An advance | Owed anyway | Change
+- @w1 Dottie | $64,000 | __@w1b $82,000__ | +$18,000
+- @w2 Marvin | 124,000 | 112,000 | __@w2b -12,000__
+- @w3 Rufus | 42,000 | 36,000 | __@w3b -6,000__
+- (total) @w4 Together | $230,000 | __@w4b* $230,000__ | $0
+text @w5 A few words in the agreement move income // __@w5b* from partner to partner__
+```
+
+Now do [ti1] page 1 again, from the top. [p1] Chairs and scrap brought in [p1b] $805,000. [p2] Take off [p2b] 500,000 for bamboo, wages, and rent. [p3] Take off [p3b] the guaranteed payments, [p4] [p4b] the regular depreciation, [p5] and [p5b] shipping, power, and phones. [p6] Ordinary business income is [p6b] $160,000. [br] Now check it. What did [ti2] each fix do to the draft? [b0] It started at 100,000. [b1] The dividends took off [b1b] 15,000. [b2] Dottie's advance put back [b2b] 30,000, [b3] and the saw put back [b3b] 40,000. [b4] The gift and the insurance put back [b4b] 5,000 together. [b5] And that's [b5b] 160,000 again. [wi] Now change one fact. What if the agreement said that Dottie's pay was [ti3] owed without a profit? Then page 1 would deduct it. [w1] Dottie would have a smaller share of the income, plus the pay. That's [w1b] $82,000, and not 64,000. [w2] Marvin would have [w2b] 12,000 less, [w3] and Rufus [w3b] 6,000 less. [w4] Together, it's still [w4b] 230,000. [w5] So a few words in the agreement move income [w5b] from partner to partner.
+
+## The self-employment line (se)
+
+```screen
+# The draft put __@ti1=yellow everything__ on line 14a
+eq @z0 $100,000 + $90,000 | @z1 = __@z1b=yellow $190,000__
+table What counts for the tax? | Share of income | Pay for services
+- @f1 Dottie and Marvin, general partners | __@f1a Yes__ | __@f1b Yes__
+- @f2 Rufus, a limited partner | __@f2a=yellow* No__ | __@f2b Yes__
+--- @cu
+# So Rufus's share __@ti2 comes out__
+stack @u0 max=160000 Ordinary business income: $160,000
+- @u1 green 64000 __@u1b $64,000__ ;; Dottie, 40%
+- @u2 green 64000 __@u2b $64,000__ ;; Marvin, 40%
+- @u3 (hatch) 32000 __@u3b=yellow $32,000__ ;; Rufus, 20%
+eq @u4 $128,000 + $60,000 for Marvin's work | @u5 = ((@u5b $188,000))
+text @u6 Rufus's $10,000 is for __@u6b=yellow his money, and not for work__
+--- @al
+# The draft was __@ti3=yellow almost right, by accident__
+bridge h=460 $
+- @v0 (start) The draft | 190000
+- @v1 The new total | ((@v1b +60000))
+- @v2 Dottie's // advance | ((@v2b=black -30000))
+- @v3 Rufus's // share | ((@v3b=black -32000))
+- @v4 (total) Correct | ((@v4b 188000))
+```
+
+Next is line 14a, self-employment income. [z0] The draft added the old total to all of the pay, [z1] and got [z1b] $190,000. So it put [ti1] everything in. But who pays this tax? [f1] For general partners like Dottie and Marvin, [f1a] their share of the income counts, [f1b] and so does pay for their work. [f2] For a limited partner like Rufus, the share of income generally [f2a] doesn't count. [f2b] Only pay for work would. [cu] [u0] So take the new total, 160,000. [u1] Keep [u1b] Dottie's 64,000 [u2] and [u2b] Marvin's. [u3] Rufus's [u3b] 32,000 [ti2] comes out. [u4] That leaves 128,000. Add Marvin's 60,000, [u5] and the line is [u5b] $188,000. [u6] Rufus's $10,000 isn't in there, because it's for [u6b] his money, and not for work. [al] So the draft was [ti3] almost right, by accident. [v0] It started at 190,000. [v1] The total was [v1b] 60,000 too low. [v2] But Dottie's [v2b] 30,000 was in there, [v3] and so was [v3b] Rufus's 32,000. [v4] The mistakes nearly canceled out, [v4b] so if a number looks about right, that doesn't prove anything.
+
+## Three partners, three K-1s (k1)
+
+```screen
+# Now split it into __@ti1 three K-1s__
+table Schedule K | Total | Dottie | Marvin | Rufus
+- @k1 Ordinary business income | $160,000 | __@k1a $64,000__ | $64,000 | __@k1b $32,000__
+- @k2 Pay for services | 60,000 | 0 | __@k2b 60,000__ | 0
+- @k3 Pay for capital | 10,000 | 0 | 0 | __@k3b 10,000__
+- @k4 Line 14a, self-employment | ((@k4b 188,000)) | __@k4c 64,000__ | __@k4d 124,000__ | __@k4e 0__
+--- @ot
+# The rest goes __@ti2 40, 40, and 20%__
+table Schedule K | Total | Dottie | Marvin | Rufus
+- @x1 Dividends | $15,000 | __@x1b $6,000__ | $6,000 | __@x1c $3,000__
+- @x2 Section 179 | 40,000 | __@x2b 16,000__ | 16,000 | __@x2c 8,000__
+- @x3 Gift | 2,000 | __@x3b 800__ | 800 | 400
+- @x4 Life insurance | 3,000 | __@x4b 1,200__ | 1,200 | 600
+--- @di
+# And __@ti3 the cash__ goes that way, too
+eq @x5 $100,000 in December | @x5a + $30,000 early | @x5c = ((@x5d $130,000))
+stack @x6 max=52000 Dottie's 40% of it: $52,000
+- @x6a green 30000 __@x6b $30,000__ ;; Early, each month
+- @x6e gray 22000 __@x6c* $22,000__ ;; Her check // in December
+```
+
+Now that the totals are right, split them into [ti1] three K-1s. [k1] The ordinary income goes by the partners' shares: [k1a] 64,000 for Dottie and for Marvin, and [k1b] 32,000 for Rufus. [k2] The pay for services is [k2b] Marvin's alone. [k3] The pay for capital is [k3b] Rufus's alone. [k4] For self-employment, Dottie has [k4c] 64,000, Marvin has [k4d] 124,000, and Rufus has [k4e] none. Add them up, and it's [k4b] $188,000, the same as line 14a. [ot] The rest goes [ti2] 40, 40, and 20%. [x1] Of the dividends, Dottie and Marvin get [x1b] 6,000 each, and Rufus gets [x1c] 3,000. [x2] For the saw, it's [x2b] 16,000 each, and [x2c] 8,000. [x3] The gift [x3b] [x4] and the life insurance [x4b] go the same way. [di] And so does [ti3] the cash. [x5] The partners got 100,000 in December. [x5a] Add Dottie's advance, [x5c] and it's [x5d] $130,000. [x6] Her 40% is $52,000. [x6a] She'd had [x6b] 30,000 of that early, [x6e] so her December check was only [x6c] 22,000. That's what an advance means.
+
+## Run the software again (message)
+
+```screen
+# The old message is gone, and there is __@ti1 a new one__
 [left 38]
 image old-computer 1:1 w=460
 [right]
-big @u1 Type 150,000 on line 19a, // and __@u1b the warning goes away__
+big @r1 "Rufus's K-1 has // __@r1b=line nothing in box 14__"
 list plain
-- @u2 But Lorna's $6,000 // is then __@u2b=yellow nowhere on the return__
-- @u3 __@u3b* Fix what was entered__, and run it again
+- @r1c Box 14 is for // __@r1d self-employment income__
+--- @mis
+# Is that __@ti3 a mistake__?
+[left 38]
+image hammock 1:1 w=480
+[right]
+big @r2 __@r2b* No__
+list plain
+- @r3 He is __@r3b a limited partner__
+- @r4 His pay is __@r4b for his money__
+text @r5 The right answer can bring // __@r5b=yellow a new message__
+--- @nt
+# Leave the number, and __@ti2* write a note__
+[left 38]
+image workpaper-review-notes 1:1 w=480
+[right]
+list plain
+- @t1 What did you __@t1b find__?
+- @t2 Which __@t2b paper__ says so?
+text @t3 Never type in a number // just to __@t3b=yellow* make a message go away__
 ```
 
-So what happens to [ti1] each message? [y1] For the first, you [y1b] move Lorna's $6,000, and the warning goes away by itself. [y2] For the second, you [y2b] take her share out. [y3] And the third says that receipts are over $250,000. [y3b] Nothing's wrong there. [inf] It's [ti3] only information. [y4] A partnership of that size has to fill in three more parts. [y5] [y5b] Schedule L is its balance sheet. [y6] [y6b] Schedule {M-1|M one} goes from the books to the return. [y7] And [y7b] Schedule {M-2|M two} follows the partners' capital. [y8] So read each message [y8b] before you change anything. [no] And don't just [ti2] type over the answer. [u1] You could type 150,000 on line 19a, and [u1b] the warning would go away. [u2] But Lorna's $6,000 would be [u2b] nowhere on the return. [u3] So [u3b] fix what was entered, and run it again.
+Now run the software again. The message about the saw is gone, but there's [ti1] a new one. [r1] Rufus's K-1 has [r1b] nothing in box 14. [r1c] That's the box for [r1d] self-employment income. [mis] Is that [ti3] a mistake? [r2] [r2b] No. [r3] He's [r3b] a limited partner, [r4] and his pay is [r4b] for his money. [r5] So the right answer can bring [r5b] a new message. The software only saw an empty box. [nt] So leave the number alone, and [ti2] write a note. [t1] Say what you [t1b] found, [t2] and which [t2b] paper says so. Here, it's the partnership agreement. [t3] And never type in a number just to [t3b] make a message go away.
 
-## Six habits for a review (recap)
+## Trace each number back (trace)
 
 ```screen
-# __@ti1 Six habits__ for the next Form 1065
-recap
-- @i1 :message-square-warning: Read the message | Find __@i1b* the exact amount__ behind it
-- @i2 :file-text: Open the agreement | Owed without income? __@i2b* A guaranteed payment__
-- @i3 :user-x: Look for partners' benefits | A partner is __@i3b=yellow* not an employee__
-- @i4 :move-right: Clear page 1 | Taxed in a special way? __@i4b* Schedule K__
-- @i5 :hard-hat: Check line 14a | A limited partner has __@i5b* only pay for services__
-- @i6 :sigma: Add up the K-1s | They have to __@i6b* match the return__
+# Here is __@ti1 the finished return__
+table Line | Correct | Where it comes from
+- @y1 23, ordinary business income | $160,000 | __@y1b The ledger__, account by account
+- @y2 4a, pay for services | 60,000 | __@y2b The agreement__, for Marvin
+- @y3 4b, pay for capital | 10,000 | __@y3b The agreement__, for Rufus
+- @y4 14a, self-employment income | 188,000 | __@y4b The general partners'__ K-1s
+- @y5 19a, distributions | 130,000 | The ledger, and __@y5b Dottie's advance__
+--- @fo
+# And the four that __@ti2 left page 1__
+table Line | Correct | Where it comes from
+- @j1 6, dividends | $15,000 | __@j1b The broker's__ statement
+- @j2 12, Section 179 | 40,000 | __@j2b The invoice__ for the saw
+- @j3 13a, gifts | 2,000 | __@j3b The shelter's__ receipt
+- @j4 18c, not deductible | 3,000 | __@j4b The insurance policy__
+text @j5 The software saw one mistake. __@j5b* The papers showed all seven__
 ```
 
-Here are [ti1] six habits to take with you. [i1] Read the message, and find [i1b] the exact amount behind it. [i2] Open the agreement. If a payment is owed even without income, it's [i2b] a guaranteed payment. [i3] Look for partners' benefits, because a partner [i3b] isn't an employee. [i4] Clear page 1. What each partner's return taxes in its own way goes on [i4b] Schedule K. [i5] Check line 14a, where a limited partner has [i5b] only pay for services. [i6] And add up the K-1s, because they have to [i6b] match the return.
+Here's [ti1] the finished return, and each number goes back to something. [y1] The 160,000 comes from [y1b] the ledger, one account at a time. [y2] Marvin's pay comes from [y2b] the agreement, [y3] and so does [y3b] Rufus's. [y4] The 188,000 comes from the K-1s of [y4b] the two general partners. [y5] And the distributions come from the ledger, plus [y5b] Dottie's advance. [fo] And here are the four that [ti2] left page 1. [j1] The dividends, 15,000, are on [j1b] the broker's statement. [j2] The saw, 40,000, is on [j2b] its invoice. [j3] The gift of 2,000 has [j3b] a receipt from the shelter. [j4] And for the last 3,000, [j4b] the insurance policy says who gets the money. [j5] The software saw one of the seven mistakes. [j5b] The papers showed all of them.
+
+## A review, step by step (recap)
+
+```screen
+# A review, __@ti9 step by step__
+recap
+- @i1 :file-text: The agreement | Owed without a profit? __@i1b* A guaranteed payment__
+- @i2 :tag: The name | An "interest" payment __@i2b=yellow* can be a partner's pay__
+- @i3 :list: Page 1 | Only what is __@i3b* the same for every partner__
+- @i4 :hard-hat: Line 14a | Not a limited partner's __@i4b=yellow* share of the income__
+- @i5 :sigma: The K-1s | They __@i5b* add up to Schedule K__
+- @i6 :message-square-warning: A message | It is a question, and __@i6b* a paper answers it__
+```
+
+So that's a review, [ti9] step by step. [i1] Open the agreement first. What's owed without a profit is [i1b] a guaranteed payment. [i2] Don't trust a name, because what the ledger calls interest [i2b] can be a partner's pay. [i3] On page 1, keep only what's [i3b] the same for every partner. [i4] On line 14a, leave out a limited partner's [i4b] share of the income. [i5] Check that the K-1s [i5b] add up to Schedule K. [i6] And when the software asks you something, find [i6b] the paper that answers it.
 
 ## Where to go next (outro)
 
-[links] A return can agree with itself and still be wrong, so go back to the agreement and the ledger each time. [next] In the next video, there's another draft, and the software has a message on almost every page. We'll find the paper that clears each one.
+[links] So start with the papers, and not with the messages. You'll find what the software can't see. [next] In the next video, we'll review the return of a print shop. That draft has eight messages, and we'll find the papers that answer them. [date] See you there.

@@ -47,6 +47,10 @@ cards h=220
 - ![coins] Services, for a // profits interest ;; Generally not taxed yet
 ```
 
+> **Example:** Gloria builds tree houses for a partnership and is paid with a fully vested 10% capital interest. The partnership owns \$250,000 of land and cash and owes \$50,000, so her interest is worth 10% of \$200,000, or \$20,000. Gloria has **\$20,000 of ordinary income**. Her outside basis is that \$20,000 plus 10% of the debt, \$5,000, or **\$25,000**.
+
+A loss waits in the same way that a gain does. A partner who contributes property that is worth less than its basis deducts nothing on the contribution, and the property's higher basis carries over.
+
 <MultipleChoice id="MCQ-REG-00692">
 
 Four people form Kodiak Partners. For a 30% interest each, Jamie contributes land worth \$80,000 with a basis of \$30,000, Pat contributes equipment worth \$100,000 with a basis of \$60,000, subject to a \$20,000 loan that Kodiak assumes, and Sarah contributes \$80,000 of cash. For agreeing to manage the business, Jordan receives a fully vested 10% interest in capital and profits, worth \$24,000. Which of the partners recognizes income or gain on the formation?
@@ -148,6 +152,18 @@ svg h=960 w=820
 <g><picture name="cash" x="610" y="790" width="240" height="170" /><text x="610" y="850" text-anchor="middle" font-weight="500">The cash</text><text x="610" y="900" text-anchor="middle">$150,000</text></g>
 ```
 
+If the land gains more value after that, the partners share only the new part. Say that Koala Partners sells it for \$170,000 instead. The gain is \$110,000. The first \$90,000 is still Julia's alone. The other \$20,000 came after she put the land in, so she and Howard split it, \$10,000 each.
+
+```drawing
+id: FIG-REG-01404
+# Howard is not taxed on Julia's old gain
+text: One bar for the $110,000 gain when Koala Partners sells the land for $170,000. Julia alone is taxed on $90,000, the gain from before she put the land in. The partners share the other $20,000, $10,000 each.
+slide: reg/12.1/wait/3
+stack max=110000 Koala Partners' gain on the land: $110,000
+- gray 90000 $90,000 ;; Julia's alone: from before she put it in
+- green 20000 $20,000 ;; Shared: $10,000 each
+```
+
 These basis rules matter because outside basis decides how much loss a partner can deduct, whether a distribution is taxable, and the gain or loss when the partner sells the interest.
 
 <MultipleChoice id="MCQ-REG-00694">
@@ -177,6 +193,33 @@ stack max=30000 Sarah's basis in her interest
 ```
 
 </MultipleChoice>
+
+### A contribution with a mortgage {/* #a-contribution-with-a-mortgage */}
+
+After partners put in cash and property, their outside bases usually add up to the partnership's inside basis. That makes a quick check of your work.
+
+Say that Julia's forest land came with a \$50,000 mortgage, which Koala Partners takes over. Net of the loan, the land is worth \$100,000, so Howard puts in \$100,000 of cash for the other half. Each of them has half of the \$50,000 debt.
+
+| | Julia | Howard | Together |
+|---|---:|---:|---:|
+| Basis of what each put in | \$60,000 | \$100,000 | \$160,000 |
+| Debt that leaves Julia | (50,000) | 0 | (50,000) |
+| Half of the partnership's debt | 25,000 | 25,000 | 50,000 |
+| **Outside basis** | **\$35,000** | **\$125,000** | **\$160,000** |
+
+Inside, the mortgage changes nothing. The partnership has a basis of \$60,000 in the land, and it has \$100,000 of cash, so that side is \$160,000 too. A new loan raises both sides. If Koala Partners then borrows \$80,000 to build the tree houses, each partner's outside basis goes up by \$40,000, and the partnership has \$80,000 more cash, so each side comes to \$240,000.
+
+Too much debt is taxed. Suppose that the mortgage was \$130,000, so that Howard put in only \$20,000 for his half. The \$130,000 leaves Julia, and half of it, \$65,000, comes back. The other \$65,000 counts as cash paid to her, and her \$60,000 basis does not cover it. Her outside basis stops at zero, and the last \$5,000 is **gain**, although she received no cash. The partnership's basis in the land is still \$60,000.
+
+```drawing
+id: FIG-REG-01405
+# Julia's basis covers all but $5,000
+text: One bar for the $65,000 that counts as cash paid to Julia: the $130,000 mortgage that leaves her, less the $65,000 half that comes back. Her basis covers $60,000 and falls to zero, and the other $5,000 is gain.
+slide: reg/12.1/more/4
+stack max=65000 Like cash to Julia: $130,000 - $65,000 = $65,000
+- gray 60000 $60,000 ;; Uses up her basis
+- green 5000 $5,000 ;; Gain
+```
 
 ---
 
@@ -245,6 +288,19 @@ A partnership may use a different tax year only if it establishes a valid **busi
 | Foreign taxes paid | Credit or deduction at the partner level |
 | Investment interest expense | Limited to the partner's net investment income |
 | Guaranteed payments and self-employment earnings | Used for the partner's SE tax |
+
+One gain shows why the lines matter. Sun Bear Partners sells stock that it held as an investment, and each of its two partners has \$5,000 of the long-term capital gain. Gerald pays 24% on ordinary income and 15% on a long-term gain. Mixed into ordinary business income, his share would cost him \$1,200. On a line of its own, it costs him \$750. Daphne lost \$5,000 this year on stock of her own, so she nets the two and pays nothing, which she can do only because her K-1 says what kind of gain it is.
+
+```drawing
+id: FIG-REG-01406
+# The same $5,000, and two amounts of tax
+text: Two columns for the tax that Gerald pays on his $5,000 share of a long-term gain. Mixed into ordinary business income, $1,200, at 24%. On a line of its own, $750, at 15%.
+slide: reg/12.2/why/2
+columns h=340 $
+- (legend) gray Gerald's tax on his share of the gain
+- Mixed into page 1, // at 24% | 1200
+- On its own line, // at 15% | 750
+```
 
 > **Example:** Grizzly Partners, a general partnership with two equal partners, Jamie and Sarah, has \$600,000 of sales, \$250,000 of cost of goods sold, \$70,000 of employee wages, a \$60,000 guaranteed payment to Jamie for managing the business, \$20,000 of depreciation, \$30,000 of long-term capital gain, and \$10,000 of charitable contributions. Ordinary business income is \$600,000 - \$250,000 - \$70,000 - \$60,000 - \$20,000 = **\$200,000**. Each partner's K-1 shows \$100,000 of ordinary income, \$15,000 of long-term capital gain, and \$5,000 of charitable contributions, and Jamie's also shows the \$60,000 guaranteed payment. The contributions are separately stated because each partner's deduction depends on his or her own AGI.
 
@@ -458,11 +514,20 @@ stack max=160000 Sarah's ordinary income: $100,000
 - gray 100000 $100,000 ;; Half of $200,000
 ```
 
+The partner goes by the partnership's year, not by the date of the check. Say that Grizzly Partners uses the accrual method and pays Jamie \$5,000 a month, and that her pay for December 2026 arrives in January 2027. Grizzly deducts it in 2026, so Jamie reports it in 2026. If Grizzly instead had a tax year that ended on June 30, 2027, all of the pay that it deducted for that year, from July 2026 on, would be on Jamie's 2027 return.
+
 :::tip[Guaranteed Payments vs. Distributions]
 
 Guaranteed payments are compensation: deductible by the partnership and income to the partner. A **distribution** is a withdrawal of the partner's share of profits or capital: it is not deductible, is not separately taxed (the partner was already taxed on the income), and reduces outside basis. Expect a question that tests the difference.
 
 :::
+
+The name that the ledger gives a payment does not settle which one it is. The partnership agreement does. Ask whether the partner is owed the money even if there is no profit:
+
+- **An advance on a partner's share of the profit,** such as \$2,500 a month that is taken off the partner's share at the end of the year, is not owed without a profit. It is a distribution, even if the ledger calls it pay.
+- **"Interest" on what a partner put in,** such as 5% a year on a \$200,000 contribution, with or without a profit, is a guaranteed payment for the use of capital. The partner did not lend that money, so the payment does not go on the partnership's interest line. (Interest on a real loan from a partner to the partnership is ordinary interest.)
+
+A few words in the agreement can move income from one partner to another, as the worked review of [Sloth Bear Chairs](./reviewing-forms-1120-s-and-1065.md#a-second-review-sloth-bear-chairs-form-1065) shows.
 
 <RealExample logos="goldman-sachs" title="Distributions, not guaranteed payments">
 
@@ -798,6 +863,8 @@ stack max=22000 With a $5,000 distribution
 - (hatch) 12000 $12,000 ;; Suspended
 ```
 
+The timing of a distribution can matter for the same reason. Say that Ruby starts 2028 with a \$36,000 basis in Honey Partners. Her share of the year's loss is \$30,000, and her share of a nondeductible fine is \$2,000. If she takes \$14,000 of cash in December, she has room for only \$20,000 of the loss. If she waits until January 2029, she has room for \$34,000 and deducts all of it, which leaves her a basis of \$4,000. The cash is then tested against her basis for 2029, so waiting helps only if that year gives her enough basis to cover it.
+
 A loss that passes the basis test must then clear the at-risk limit, the passive activity limit, and the excess business loss limit (\$256,000 single / \$512,000 MFJ for 2026; \$264,000 / \$528,000 for 2027), in that order. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
 <MultipleChoice id="MCQ-REG-00706">
@@ -835,6 +902,44 @@ small Jamie's loss is $30,000, so the other $15,000 waits.
 ```
 
 </MultipleChoice>
+
+### One partner's basis over four years {/* #one-partners-basis-over-four-years */}
+
+<Picture name="water-slide" />
+
+Outside basis is a running balance, so each year starts where the last one ended. Judy and Ira are general partners in Brown Bear Partners, which runs a water park, and each has half. These are Judy's shares and the cash that she takes out:
+
+- **2026:** Judy puts in \$30,000 of cash, and the park borrows \$20,000. Her K-1 shows \$20,000 of ordinary business income, \$2,000 of tax-exempt interest, and \$2,000 of nondeductible expenses. She takes out \$10,000.
+- **2027:** Her share of the loss is \$60,000, and her share of the debt goes up by \$5,000. She takes out \$15,000.
+- **2028:** Her share of the income is \$35,000, and her share of the debt goes down by \$5,000.
+- **2029:** Her share of the income is \$5,000. The park pays off its loans, so her last \$10,000 of debt is gone, and she takes out \$13,000.
+
+| Judy's basis | 2026 | 2027 | 2028 | 2029 |
+|---|---:|---:|---:|---:|
+| Beginning | \$0 | \$50,000 | \$0 | \$10,000 |
+| Cash put in, income, and new debt | 62,000 | 5,000 | 35,000 | 5,000 |
+| Cash taken out, and debt that is gone | (10,000) | (15,000) | (5,000) | (23,000) |
+| Nondeductible expenses | (2,000) | 0 | 0 | 0 |
+| Losses deducted | 0 | (40,000) | (20,000) | 0 |
+| Gain | 0 | 0 | 0 | 8,000 |
+| **Ending** | **\$50,000** | **\$0** | **\$10,000** | **\$0** |
+
+```drawing
+id: FIG-REG-01407
+# Judy's basis stops at zero twice
+text: Judy's basis at the end of each year. In 2026, $50,000. In 2027, $0, and $20,000 of the loss is suspended. In 2028, $10,000, after she deducts the suspended loss. In 2029, $0, and $8,000 is gain.
+slide: reg/12.4/all
+columns h=340 $
+- (legend) gray Judy's basis at the end of the year
+- 2026 | 50000
+- 2027: $20,000 // of loss waits | 0
+- 2028: the old // loss fits | 10000
+- 2029: $8,000 // is gain | 0
+```
+
+In 2027, Judy has room for only \$40,000 of the loss, so \$20,000 is suspended. In 2028, the new income makes room for it, and Judy's net income from the park is \$35,000 - \$20,000 = \$15,000. In 2029, \$23,000 comes out of a basis of \$15,000, and the other \$8,000 is gain. (This assumes that her losses also clear the limits that come after basis.)
+
+Judy cannot choose the order. If the 2027 loss went first, she would deduct \$55,000 of it, and then no basis would be left, so all \$15,000 of her cash would be gain. The cash goes first, so it is tax free, and she deducts \$40,000. If she had left the cash in the partnership, she could have deducted \$55,000, and only \$5,000 would have been suspended.
 
 ---
 
@@ -883,7 +988,7 @@ A general partner's self-employment income comes from the partnership's trade or
 - Interest and dividends on the partnership's investments
 - Gains and losses on sales of property other than inventory: capital gains, §1231 gains, and the §1245 recapture included in ordinary business income
 
-Losses count, too. A general partner's share of an ordinary business loss reduces self-employment income, so it offsets a guaranteed payment for services or the partner's profit from another business, such as a sole proprietorship. The net amount is then multiplied by 92.35%, as for a sole proprietor, to find net earnings from self-employment.
+Losses count, too. A general partner's share of an ordinary business loss reduces self-employment income, so it offsets a guaranteed payment for services or the partner's profit from another business, such as a sole proprietorship. The net amount is then multiplied by 92.35%, as for a sole proprietor, to find net earnings from self-employment. The 7.65% that this leaves out stands for the half of the tax that an employer would pay.
 
 > **Example:** Jordan, a general partner in Kodiak Partners, receives a \$70,000 guaranteed payment for services. His share of Kodiak's ordinary business loss after deducting that payment is \$8,000. His K-1 also shows a \$5,000 share of net rental real estate income and a \$1,000 share of interest.
 >
@@ -979,6 +1084,25 @@ stack max=23000 How it is taxed
 
 Partners have to keep track of their own basis to apply this rule. For years, investors could buy units of Boston Celtics Limited Partnership, which owned the basketball team, and for its fiscal year 1995 it [declared \$3.00 of cash a unit](https://www.sec.gov/Archives/edgar/data/0000805009/000091064797000210/0000910647-97-000210.txt). When it planned a reorganization in 1998, its [filing with the SEC](https://www.sec.gov/Archives/edgar/data/0000805009/000095013398002229/0000950133-98-002229.txt) told the owners of its units that "gain is recognized to the partner to the extent that the cash distributed exceeds the adjusted basis." It also said that it did not have enough information to determine each owner's basis.
 
+Money that partners draw during the year against their share of the profit is tested at the end of the year, as if it came out on the last day, so the whole year's income goes into basis first. Say that Hugo, who owns half of Honey Partners, a coffee roastery, starts 2027 with an outside basis of \$18,000. He draws \$24,000 in June, and his share of the year's income is \$10,000. The draw is more than his basis was in June, but it is less than the \$28,000 that he has with the full year's income, so none of it is taxed.
+
+**When a partner receives property,** go in this order:
+
+1. **Cash comes first.** It reduces outside basis, and any cash above basis is gain.
+2. **Property comes next.** It takes the partnership's basis in it, or the partner's remaining outside basis if that is less. Its fair market value plays no part, so the partner is taxed on any built-in gain only when the partner sells the property.
+
+> **Example:** Ruby, the other partner, has an outside basis of \$45,000. She receives \$10,000 of cash and a coffee truck that is worth \$30,000 and has a \$20,000 basis to the partnership. She recognizes no gain. Her basis in the truck is \$20,000, and her outside basis falls to \$45,000 - \$10,000 - \$20,000 = **\$15,000**. If she then sells the truck for \$30,000, she has \$10,000 of gain.
+
+When outside basis is too small, the property takes only what is left. Suppose that Hugo's outside basis is \$16,000 and that he receives land with a \$25,000 basis to the partnership, together with cash. The amount of cash decides the rest:
+
+| | \$6,000 of cash | \$21,000 of cash |
+|---|---:|---:|
+| Gain | \$0 | \$5,000 |
+| Hugo's basis in the land | 10,000 | 0 |
+| Ending outside basis | 0 | 0 |
+
+Only the cash can produce the gain. The part of the land's basis that does not fit is not a gain or a loss today, but it makes Hugo's gain larger when he sells the land.
+
 <MultipleChoice id="MCQ-REG-00710">
 
 Sarah's outside basis in Grizzly Partners is \$20,000 just before a current distribution of \$26,000 of cash and land with a partnership basis of \$18,000 and a fair market value of \$30,000. The partnership has no liabilities, unrealized receivables, or inventory. What gain does Sarah recognize, and what is her basis in the land, respectively?
@@ -1010,6 +1134,34 @@ stack max=26000 The land, $18,000 to the partnership
 ### Liquidating distributions {/* #liquidating-distributions */}
 
 A liquidating distribution ends the partner's interest. The partner's remaining outside basis is allocated to the assets received. A loss can be recognized only when the partner receives nothing but cash, unrealized receivables, and inventory, and the total is less than outside basis.
+
+The reason is that receivables and inventory can never take more basis than the partnership had in them, so some of the partner's basis may be left with nowhere to go. Any other property takes all of it, even when that is more than the partnership's basis, and the loss waits until the partner sells the property.
+
+> **Example:** Hugo leaves Honey Partners for good when his outside basis is \$40,000. He receives \$12,000 of cash and coffee beans, which are inventory with an \$8,000 basis to the partnership. The \$20,000 of basis left over is a capital loss. If he had also received a delivery van, the van would have taken the \$20,000 as its basis, and he would have had no loss.
+
+```drawing
+id: FIG-REG-01408
+# The van takes the basis that would have been a loss
+text: Two bars for Hugo's $40,000 of outside basis. With cash and coffee beans, $12,000 goes to the cash, $8,000 goes to the beans, and $20,000 is a capital loss. With a van as well, the same $20,000 becomes his basis in the van, and there is no loss.
+slide: reg/12.11/leave/4
+stack max=40000 He gets cash and coffee beans
+- gray 12000 $12,000 ;; Cash
+- gray 8000 $8,000 ;; The beans
+- green 20000 $20,000 ;; Capital loss
+stack max=40000 He gets a van, too
+- gray 12000 $12,000 ;; Cash
+- gray 8000 $8,000 ;; The beans
+- (hatch) 20000 $20,000 ;; His basis in the van
+```
+
+The two kinds of distribution compare like this:
+
+| | Current | Liquidating |
+|---|---|---|
+| The partner | Stays a partner | Leaves |
+| Cash above outside basis | Gain | Gain |
+| Basis left after the cash | Goes to the property, up to the partnership's basis in it; the rest stays in the interest | All of it goes to the property, except that receivables and inventory take no more than the partnership's basis |
+| Loss | Never | Only with cash, unrealized receivables, and inventory alone |
 
 <MultipleChoice id="MCQ-REG-00711">
 
