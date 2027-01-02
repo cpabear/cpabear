@@ -32,7 +32,7 @@ table The question | The number
 - @b6 How much did it send to the government? | __@b6b Tax paid__
 ```
 
-Income taxes give a company [ti1] three different numbers for the same year, and an exam question usually wants just one of them. [a1] There's the current tax, on this year's return. [a2] There's the tax expense, on the income statement. [a3] And there's the cash that the company pays. [al] Look at Alphabet, which owns Google. In 2025, [b1] its current tax was [b1b] $18.4 billion. [b2] Its tax expense was [b2b] $26.7 billion, because more tax was deferred to later years. [b3] And it paid [b3b] $21.5 billion in cash, some of it for other years. So [ti2] no two were the same, [wy] and that's normal, because they answer [ti3] different questions. [b4] What's on [b4b] this year's return? [b5] What did this year's income [b5b] cost in tax? [b6] And how much [b6b] cash went out? [title] In this video, we'll take one company and one year, and answer four questions out loud. [facts] First, the facts. Then, [owes] what does it still owe? [saved] What will it save later? [expense] What's its tax expense, [rate] and why isn't it 21%? [shown] We'll put it all in the statements. Then [investee] the last question, about a company that it partly owns, and [twist] two facts that change the answer.
+Income taxes give a company [ti1] three different numbers for the same year, and an exam question usually wants just one of them. [a1] There's the current tax, on this year's return. [a2] There's the tax expense, on the income statement. [a3] And there's the cash that the company pays. [al] Look at Alphabet, which owns Google. In 2025, [b1] its current tax was [b1b] $18.4 billion. [b2] Its tax expense was [b2b] $26.7 billion, because more tax was deferred to later years. [b3] And it paid [b3b] $21.5 billion in cash, some of it for other years. So [ti2] no two were the same, [wy] and that's normal, because they answer [ti3] different questions. [b4] How much tax is on this year's return? That's [b4b] the current tax. [b5] What did this year's income cost in tax? That's [b5b] the tax expense. [b6] And how much cash went to the government? That's [b6b] the tax paid. [title] In this video, we'll take one company and one year, and answer four questions out loud. [facts] First, the facts. Then, [owes] what does it still owe? [saved] What will it save later? [expense] What's its tax expense, [rate] and why isn't it 21%? [shown] We'll put it all in the statements. Then [investee] the last question, about a company that it partly owns, and [twist] two facts that change the answer.
 
 ## Pianos, trucks, and city bonds (facts)
 
@@ -136,7 +136,7 @@ list plain
 - @k7 "For the year": __@k7b only what was added, $4,200__
 ```
 
-The second question is [j01] what Polar will save later, on those unpaid pianos. [j02] On the books, the loss is [j02b] already an expense. [j03] On the return, it's [j03b] a deduction [ti0] later, and that's a deferred tax asset. So how large is it at the end of Year 2? [al] You need [ti1] everything that Polar hasn't deducted yet, and that's the balance in the allowance. [j1] It started at $40,000. [j2] The expense added $50,000, [j3] and the write-offs took away $30,000. [j4] So it ends at [j4b] $60,000. [as] [k1] Take 21% of that, [k2] and the asset [ti2] is $12,600. [k3] When the year began, it was $8,400, [k4] so [k4b] [k5] it went up by [k5b] $4,200. [wh] Now read the question again, because there are two answers here. [k6] What's the asset at year-end? That's the balance, [k6b] $12,600. [k7] What's the tax benefit for the year? That's [ti3] only the change, [k7b] $4,200.
+The second question is [j01] what Polar will save later, on those unpaid pianos. [j02] On the books, the loss is [j02b] already an expense. [j03] On the return, it's [j03b] a deduction [ti0] later, and that's a deferred tax asset. So how large is it at the end of Year 2? [al] You need [ti1] everything that Polar hasn't deducted yet, and that's the balance in the allowance. [j1] It started at $40,000. [j2] The expense added $50,000, [j3] and the write-offs took away $30,000. [j4] So it ends at [j4b] $60,000. [as] [k1] Take 21% of that, [k2] and the asset [ti2] is $12,600. Now compare it with the start of the year. [k3] The allowance was $40,000 then, so the asset was $8,400. [k4] Now it's [k4b] $12,600, [k5] so it went up by [k5b] $4,200. [wh] Now read the question again, because there are two answers here. [k6] What's the asset at year-end? That's the balance, [k6b] $12,600. [k7] What's the tax benefit for the year? That's [ti3] only the change, [k7b] $4,200.
 
 ## What is the total tax expense? (expense)
 
@@ -200,6 +200,7 @@ table Effective tax rate, Year 2 | Percent
 - @p1 The rate in the law | 21.00%
 - @p2 Bond interest, never taxed | @p2b (0.84%)
 - @p3 (double) Effective rate | ((@p3b 20.16%))
+eq @p21 $4,200 saved | @p22 ÷ $500,000 | @p22+0.5 = __@p2b 0.84%__
 text @p6 In the notes: __@p6b* the rate reconciliation__
 --- @ck
 # That gives you __@ti2 a quick check__
@@ -211,7 +212,7 @@ eq @q4 $480,000 | @q4+0.4 × 21% | @q5 = ((@q5+0.4 $100,800))
 text @q6 The trucks and the unpaid pianos // only __@q6b* move tax to another year__
 ```
 
-[p01] Now take that expense, [p02] and divide it by $500,000 of income. [p03] You get 20.16%, [p04] and tax expense divided by [p04b] income before tax is called [ti0] the effective tax rate. [on] Why isn't it 21%? [p1] Start with the rate in the law. [p2] The [ti1] bond interest is never taxed. It saves $4,200, and that's [p2b] 0.84% of $500,000. [p3] So you get [p3b] 20.16%. Public companies show [p6] a table like this one in their notes. It's called [p6b] the rate reconciliation. [ck] And it gives you [ti2] a quick check. [q1] Take book income, [q2] less only the bond interest. [q3] That's $480,000, [q4] and 21% of it [q5] is $100,800 again. [q6] The trucks and the unpaid pianos aren't in there, because they just [q6b] move tax to another year.
+[p01] Now take that expense, [p02] and divide it by $500,000 of income. [p03] You get 20.16%, [p04] and tax expense divided by [p04b] income before tax is called [ti0] the effective tax rate. [on] Why isn't it 21%? [p1] Start with the rate in the law. [p2] The [ti1] bond interest is never taxed. At 21%, that saves [p21] $4,200, [p22] and out of $500,000, that's [p2b] 0.84%. [p3] So you get [p3b] 20.16%. Public companies show [p6] a table like this one in their notes. It's called [p6b] the rate reconciliation. [ck] And it gives you [ti2] a quick check. [q1] Take book income, [q2] less only the bond interest. [q3] That's $480,000, [q4] and 21% of it [q5] is $100,800 again. [q6] The trucks and the unpaid pianos aren't in there, because they just [q6b] move tax to another year.
 
 ## Where the numbers go (shown)
 
@@ -272,13 +273,15 @@ eq @w6 $60,000 | @w6+0.4 × 21% | @w7 = __@w7b=yellow $12,600__
 text @w8 The $12,000 of dividends // __@w8b* is taxed this year already__
 --- @sa
 # The tax moves, and __@ti4 the total stays__
-table If Koala Corp. is in the $500,000 | Before | Now
+table Income is still $500,000 | Before | Now
 - @y1 Current tax | $84,000 | @y1b $73,920
 - @y2 Deferred tax | 16,800 | @y2b 26,880
 - @y3 (double) Tax expense | $100,800 | ((@y3b $100,800))
+text @y0 Now it includes __@y0b Koala Corp.'s $60,000__
+text @y4 So __@y4b* $10,080__ moves to a later year
 ```
 
-For the last question, we change one fact. Say that part of Polar's income comes from [ti1] another company. It owns 30% of [u1] Koala, which makes violins, [u01] and it counts that with [u01b] the equity method. [u2] In Year 2, Koala earned [u2b] $200,000, [u3] and paid out [u3b] $40,000 of that in dividends. So what deferred tax does Polar need? [bo] The books and the return [ti2] count different things. [v1] On the books, the equity method takes [v2] 30% of Koala's income, [v2b] $60,000. [v3] The return takes only [v4] the dividends that Polar received, [v4b] $12,000. [ke] [w1] So $48,000 is on the books, [w2] but not taxed yet. Most of the money is still at Koala. It'll be taxed [ti3] when Koala pays it out. [w3] 21% of $48,000 [w4] is $10,080, [w5] and that's [w5b] a deferred tax liability. [fg] Some people [ti5] forget the dividends. [w6] They take 21% of the whole $60,000, [w7] and get [w7b] $12,600. That's too much, because [w8] the $12,000 is on [w8b] this year's return already. [sa] Now, what does this do to Polar's year? Keep its income at $500,000, with Koala's $60,000 inside it. [y1] The current tax goes down to [y1b] $73,920. [y2] The deferred tax goes up by the same $10,080, to [y2b] $26,880. [y3] So the tax [ti4] moves to a later year, and the total is still [y3b] $100,800.
+For the last question, we change one fact. Say that part of Polar's income comes from [ti1] another company. It owns 30% of [u1] Koala, which makes violins, [u01] and it counts that with [u01b] the equity method. [u2] In Year 2, Koala earned [u2b] $200,000, [u3] and paid out [u3b] $40,000 of that in dividends. So what deferred tax does Polar need? [bo] The books and the return [ti2] count different things. [v1] On the books, the equity method takes [v2] 30% of Koala's income, [v2b] $60,000. [v3] The return takes only [v4] the dividends that Polar received, [v4b] $12,000. [ke] [w1] So $48,000 is on the books, [w2] but not taxed yet. Most of the money is still at Koala. It'll be taxed [ti3] when Koala pays it out. [w3] 21% of $48,000 [w4] is $10,080, [w5] and that's [w5b] a deferred tax liability. [fg] Some people [ti5] forget the dividends. [w6] They take 21% of the whole $60,000, [w7] and get [w7b] $12,600. That's too much, because [w8] the $12,000 is on [w8b] this year's return already. [sa] Now, what does this do to Polar's year? Its income is still $500,000, [y0] but now, [y0b] $60,000 of that is from Koala. [y1] The current tax goes down to [y1b] $73,920. [y2] The deferred tax goes up to [y2b] $26,880. [y4] So [y4b] $10,080 of tax [ti4] moves to a later year, [y3] and the total is still [y3b] $100,800.
 
 ## Two facts that change the answer (twist)
 

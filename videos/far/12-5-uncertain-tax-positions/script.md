@@ -172,13 +172,20 @@ statement Panda Industries ;; Income statement, Year 1 | Amount
 [left 38]
 image kite-examiner 1:1 w=460
 [right]
+big @k0 The liability: __@k0+0.3 $30,000__
 list plain
 - @k1 It is about __@k1b the Year 1 return__
 - @k2 It is not __@k2b=yellow a deferred tax liability__
 - @k3 Nothing __@k3b reverses__ in a later year
+--- @cl
+# Most of the time, __@ti4 it is noncurrent__
+table How would it end up? | The $30,000 is
+- @q1 Paid within a year | @q1b A current liability
+- @q2 Paid later than that | @q2b __@q2b+0.3* A noncurrent liability__
+- @q3 Covered by a loss carryforward | @q3b __@q3b+0.3 Less deferred tax asset__
 ```
 
-So [j0] the return took $100,000, [j01] the books count $70,000, [j02] and $30,000 is left. [j1] Credit a liability, because Panda may have to pay that much to the IRS. Its name is long, [j1b] but it says what it is: a liability for unrecognized tax benefits. [j2] Debit income tax expense, because the books [ti1] can't count that saving yet. [is] Here's what that does to the income statement. [i1] Say that the tax on the return is $500,000. [i2] Add the $30,000 that Panda [i2b] can't count, [i3] and the expense is [i3b] $530,000. So it's [ti2] higher than the tax on the return. [bs] On the balance sheet, the $30,000 is [ti3] tax that Panda may have to pay, [k1] and it's about [k1b] the return for Year 1. [k2] So don't mix it up with [k2b] a deferred tax liability. That one comes from a difference between the books and the return that turns around later, and [k3] here, nothing [k3b] reverses.
+So [j0] the return took $100,000, [j01] the books count $70,000, [j02] and $30,000 is left. [j1] Credit a liability, because Panda may have to pay that much to the IRS. Its name is long, [j1b] but it says what it is: a liability for unrecognized tax benefits. [j2] Debit income tax expense, because the books [ti1] can't count that saving yet. [is] Here's what that does to the income statement. [i1] Say that the tax on the return is $500,000. [i2] Add the $30,000 that Panda [i2b] can't count, [i3] and the expense is [i3b] $530,000. So it's [ti2] higher than the tax on the return. [bs] On the balance sheet, [k0] the $30,000 is [ti3] tax that Panda may have to pay, [k1] and it's about [k1b] the return for Year 1. [k2] So don't mix it up with [k2b] a deferred tax liability. That one comes from a difference between the books and the return that turns around later, and [k3] here, nothing [k3b] reverses. [cl] So where does it go on the balance sheet? [q1] If Panda expects to pay it within a year, it's [q1b] a current liability. [q2] But an examination can take years, so most of the time [ti4] it's [q2b] noncurrent. And there's one exception. [q3] Say that Panda had a loss carryforward that could cover the extra tax. There'd be nothing to pay. [q3b] So the $30,000 would lower that deferred tax asset, and there'd be no liability.
 
 ## What if the chances change? (odds)
 
@@ -237,7 +244,7 @@ If the IRS wins, [ti1] it wants more than the tax. [p1] It wants interest, becau
 ## Three ways for it to end (ends)
 
 ```screen
-# The liability stays until __@ti1 one of these happens__
+# The $30,000 stays until __@ti1 one of these happens__
 cards h=230
 - @w1 ![gavel] __@w1+0.2 Better news__ ;; A court allows // the same deduction
 - @w2 ![handshake] __@w2+0.2 It is settled__ ;; With the IRS, // or in court
@@ -280,7 +287,7 @@ table Leaving out the interest | Amount
 - @z3 (double) Lower tax expense, Year 3 | ((@z3b $10,000))
 ```
 
-That $30,000 stays on the balance sheet until [ti1] one of three things happens. [w1] First, new information can raise the chances. A court might allow the same deduction for another company. [w2] Second, Panda and the IRS can settle it. [w3] And third, time can run out. The IRS has only so long to examine a return, and that limit is called [w3b] the statute of limitations. [tm] Let's see that one. [t0] The festival was [t1] in Year 1, [t01] and Panda filed the return [t2] in Year 2. [t4] For three years, [t02] the IRS could [t03] still look, and it never did. [t04] In Year 5, [t3] [t3b] [ti2] the time runs out. [te] Now nobody can take the saving away, so the liability [ti3] goes away. [y1] Debit it for $30,000, because Panda won't pay that. [y2] Debit the interest, $6,000, because there's no late tax. [y3] And credit income tax expense for $36,000. [no] [y4] All of that goes into the expense [y4b] of Year 5. You don't [ti5] go back and fix Year 1. [y5] It used what Panda [y5b] knew at the time, [y6] so it [y6b] wasn't an error. [se] What if they [ti4] settle in Year 3? [z1] Take the $30,000 liability. [z2] Panda agrees to pay [z2b] $20,000 of it. [z3] It keeps the other [z3b] $10,000, and that lowers the tax expense of Year 3.
+That $30,000 stays on the balance sheet until [ti1] one of three things happens. [w1] First, new information can raise the chances. A court might allow the same deduction for another company. [w2] Second, Panda and the IRS can settle it. [w3] And third, time can run out. The IRS has only so long to examine a return, and that limit is called [w3b] the statute of limitations. [tm] Let's see that one. [t0] The festival was [t1] in Year 1, [t01] and Panda filed the return for it [t2] in Year 2. That's when the clock starts. [t4] The IRS usually has three years from there. [t02] Year 3 goes by, [t03] and so does Year 4, and it never asks. [t04] Then, in Year 5, [t3] [t3b] [ti2] the time runs out. [te] Now nobody can take the saving away, so the liability [ti3] goes away. [y1] Debit it for $30,000, because Panda won't pay that. [y2] Debit the interest, $6,000, because there's no late tax. [y3] And credit income tax expense for $36,000. [no] [y4] All of that goes into the expense [y4b] of Year 5. You don't [ti5] go back and fix Year 1. [y5] It used what Panda [y5b] knew at the time, [y6] so it [y6b] wasn't an error. [se] What if they [ti4] settle in Year 3? [z1] Take the $30,000 liability. [z2] Panda agrees to pay [z2b] $20,000 of it. [z3] It keeps the other [z3b] $10,000, and that lowers the tax expense of Year 3.
 
 ## When the news is bad (worse)
 

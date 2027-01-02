@@ -59,11 +59,11 @@ cards h=280
 # Both of them deduct __@ti3 the same $100,000__
 table In thousands | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 | Total
 - @t1 Books | $20 | $20 | $20 | $20 | $20 | @t3 ((@t3+0.4 $100))
-- @t2 Return | $40 | $30 | $20 | $10 | $0 | @t3 ((@t3+1.1 $100))
+- @t2 Return | @t2a $40 | @t2b $30 | @t2c $20 | @t2d $10 | @t2e $0 | @t3 ((@t3+1.1 $100))
 text @t4 Only __@t4b* the timing__ is different
 ```
 
-Kodiak [ti1] makes drums. [k1] It just paid [k1b] $100,000 for a machine [k2] that cuts [k2b] the shells, [k3] and the machine will last [k3b] five years. [sp] [s1] Its books go at the speed of a snail, [s1b] $20,000 of depreciation, every year. [s2] Its tax return is [ti2] fast, like a hare. It deducts [s2b] $40,000 in the first year. [ta] Here are all five years. [t1] The books never change. [t2] The return starts at $40,000, and then it's 30, 20, 10, and nothing at all in Year 5. [t3] But add them up, and both of them deduct [ti3] the same $100,000. [t4] Only [t4b] the timing is different, so this is a temporary difference.
+Kodiak [ti1] makes drums. [k1] It just paid [k1b] $100,000 for a machine [k2] that cuts [k2b] the shells, [k3] and the machine will last [k3b] five years. [sp] [s1] Its books go at the speed of a snail, [s1b] $20,000 of depreciation, every year. [s2] Its tax return is [ti2] fast, like a hare. It deducts [s2b] $40,000 in the first year. [ta] Here are all five years. [t1] The books never change. [t2] The return starts at [t2a] $40,000, and then it goes down, to [t2b] 30 in Year 2, [t2c] 20 in Year 3, [t2d] 10 in Year 4, [t2e] and nothing at all in Year 5. [t3] But add them up, and both of them deduct [ti3] the same $100,000. [t4] Only [t4b] the timing is different, so this is a temporary difference.
 
 ## The gap, at the end of each year (gap)
 
@@ -73,7 +73,7 @@ chart h=440 x=0..5 y=0..100000:25000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 
 - @c1 line dark 0,100000 1,80000 2,60000 3,40000 4,20000 5,0 at=2.4,93000 to=2 ;; On the books
 - @c2 line green 0,100000 1,60000 2,30000 3,10000 4,0 5,0 at=0.35,12000 to=1.8 ;; On the return
 - @c3! span 1,62000 1,78000 dx=0
-text @c4 After Year 1, the gap is __@c4b* $20,000__
+text @c4 After Year 1: __@c4a $80,000__ less __@c4d $60,000__ is a gap of __@c4b* $20,000__
 --- @gt
 # The gap __@ti2 grows, and then it closes__
 table tight End of | Year 1 | Year 2 | Year 3 | Year 4 | Year 5
@@ -92,7 +92,7 @@ columns h=300 $
 - @l7 Year 5 | 0
 ```
 
-To measure it, compare [ti1] what's left of the machine at the end of each year. [c1] The books start at $100,000, and come down in a straight line. [c2] The return comes down faster, because it deducts more in the early years. Each line shows what's still left to deduct. [c3] At the end of Year 1, the books have $80,000 left, and the return has $60,000. [c4] So the gap is [c4b] $20,000. [gt] Now do that for every year. [g1] Here's what's left on the books, [g2] and here's what's left on the return. [g3] The gap is [g3a] $20,000 after Year 1, [g3b] then 30, [g3c] and it stays at 30. [g3d] Then it [ti2] closes, to 20, [g3e] and to zero. [g4] The exam calls this gap [g4b] the temporary difference. [li] It's income that will be taxed later. So the gap, times the tax rate, is [ti3] the liability. [l1] After Year 1, it's $20,000, [l2] times 21%, [l3] or $4,200. [l4] The liability starts there, [l5] goes up to $6,300, [l6] comes back down, [l7] and ends at zero.
+To measure it, compare [ti1] what's left of the machine at the end of each year. [c1] The books start at $100,000, and come down in a straight line. [c2] The return comes down faster, because it deducts more in the early years. Each line shows what's still left to deduct. [c4] At the end of Year 1, the books have [c4a] $80,000 left, and the return has [c4d] $60,000. [c3] So the gap is [c4b] $20,000. [gt] Now do that for every year. [g1] The books go down by $20,000 a year. [g2] The return goes down faster, and it has nothing left after Year 4. [g3] The gap is [g3a] $20,000 after Year 1, [g3b] and $30,000 after Year 2. [g3c] It stays there for a year. [g3d] Then it [ti2] closes, to $20,000, [g3e] and to zero. [g4] The exam calls this gap [g4b] the temporary difference. [li] It's income that will be taxed later. So the gap, times the tax rate, is [ti3] the liability. [l1] After Year 1, it's $20,000, [l2] times 21%, [l3] or $4,200. [l4] The liability starts there, [l5] goes up to $6,300, [l6] comes back down, [l7] and ends at zero.
 
 ## Record the change, not the balance (entry)
 
@@ -152,7 +152,7 @@ table tight | Year 1 | Year 2 | Year 3 | Year 4 | Year 5
 - @e3 (total) Income tax expense | @e3a ((@e3a+0.3 $21,000)) | @e3b $21,000 | @e3b+0.2 $21,000 | @e3b+0.4 $21,000 | @e3b+0.6 $21,000
 ```
 
-So why do we do this? Say that Kodiak earns [ti1] $100,000 every year, [y1] before tax, on its books. [y2] The tax rate is [y2b] 21%, [y3] so its tax expense should be [y3b] $21,000 a year. [st] Here's Year 1. [s1] The books show $100,000. [s2] But the return took $20,000 more depreciation, so the tax on the return is [s2b] $16,800. That's called current tax. [s3] The change in the liability is the [s3b] deferred part. So tax expense has [ti3] two parts, [s4] and together, they're [s4b] $21,000, [s5] and net income of $79,000. [ye] Now look at all five years. [e1] The tax on the return starts at [e1a] $16,800, and as the deductions run out, it climbs to [e1b] $25,200. [e2] The deferred tax goes the other way. [e2a] It adds $4,200 in Year 1, [e2b] and it takes off $4,200 in Year 5. [e3] So the total is [e3a] $21,000 in Year 1, [e3b] and in every other year. The tax bill moves, and [ti2] the expense doesn't.
+So why do we do this? Say that Kodiak earns [ti1] $100,000 every year, [y1] before tax, on its books. [y2] The tax rate is [y2b] 21%, [y3] so its tax expense should be [y3b] $21,000 a year. [st] Here's Year 1. [s1] The books show $100,000. But the return took $20,000 more depreciation, [s2] so it has only $80,000 to tax. At 21%, that's [s2b] $16,800, and it's called current tax. [s3] The change in the liability is the [s3b] deferred part. So tax expense has [ti3] two parts, [s4] and together, they're [s4b] $21,000, [s5] and net income of $79,000. [ye] Now look at all five years. [e1] The tax on the return starts at [e1a] $16,800, and as the deductions run out, it climbs to [e1b] $25,200. [e2] The deferred tax goes the other way. [e2a] It adds $4,200 in Year 1, [e2b] and it takes off $4,200 in Year 5. [e3] So the total is [e3a] $21,000 in Year 1, [e3b] and in every other year. The tax bill moves, and [ti2] the expense doesn't.
 
 ## The rate for the year it reverses (rates)
 

@@ -165,7 +165,7 @@ Some exam questions give you [ti0] only the balances, [o1] at the start of the y
 journal Bear Co., Year 3
 - @e4 Dr __@e4+0.3* Income tax expense__ | 79,800
 - @e3 Dr __@e3+0.3 Deferred tax asset__ | 3,150
-- @e1 Cr __@e1+0.3 Income taxes payable__ | 74,550
+- @e1 Cr __@e1+0.3 Income taxes payable__ | ((@e1b=black 74,550))
 - @e2 Cr __@e2+0.3 Deferred tax liability__ | 8,400
 --- @fd
 # You can always find __@ti2 the missing line__
@@ -179,7 +179,7 @@ table The expense | Amount
 - @e8 (double) Income tax expense | ((@e8b $79,800))
 ```
 
-All of that goes into one entry, with four lines. [e1] Credit income taxes payable, because Bear owes the government $74,550 for this year. [e2] Credit the deferred tax liability, because it went up by $8,400. [e3] Debit the deferred tax asset, because it went up by $3,150. [e4] Now, the expense [ti1] goes in last. Debit income tax expense for whatever makes the entry balance. [fd] So if a question gives you three of the lines, you can always find [ti2] the missing one. [e5] Take the tax payable, [e6] add the change in the liability, [e7] and subtract the change in the asset. [e8] That's [e8b] $79,800, again.
+All of that goes into one entry, with four lines. [e1] Credit income taxes payable, because Bear owes the government [e1b] $74,550 for this year. [e2] Credit the deferred tax liability, because it went up by $8,400. [e3] Debit the deferred tax asset, because it went up by $3,150. [e4] Now, the expense [ti1] goes in last. Debit income tax expense for whatever makes the entry balance. [fd] So if a question gives you three of the lines, you can always find [ti2] the missing one. [e5] Take the tax payable, [e6] add the change in the liability, [e7] and subtract the change in the asset. [e8] That's [e8b] $79,800, again.
 
 ## What does Bear Co. still owe? (paid)
 
@@ -248,6 +248,7 @@ table The liability, end of Year 3 | Reverses | Enacted rate | Tax
 - @v1 In Year 4 | $40,000 | 21% | ((@v1b=black $8,400))
 - @v2 In Year 5 | 60,000 | 25% | ((@v2b $15,000))
 - @v3 (double) New balance | $100,000 | | ((@v3b $23,400))
+text @v4 At 21% for all of it, it was $21,000, so this is __@v4b* $2,400 more__
 --- @ex
 # The extra $2,400 goes into __@ti3 this year's expense__
 table Income tax expense | One rate | New rate
@@ -256,7 +257,7 @@ table Income tax expense | One rate | New rate
 - @x3 (double) Total | $79,800 | ((@x3b $82,200))
 ```
 
-Now change the rate. [q6] Say that a new law was [q6b] enacted in Year 3. [q1] It leaves the rate at 21% for Year 4, [q2] and makes it [q2b] 25% for Year 5. Then you have to ask which year [ti1] each part reverses in. [q3] Of the machine's $100,000, [q3b] $40,000 reverses in Year 4, [q4] and [q4b] $60,000 in Year 5. [q5] The whole warranty, [q5b] $35,000, is paid in Year 4. [nr] So the asset doesn't change. For the liability, [v1] Year 4 is still at 21%, and that's [v1b] $8,400. [v2] But the part in Year 5 [ti2] gets the new rate. $60,000 times 25% is [v2b] $15,000. [v3] So the liability is [v3b] $23,400, and not $21,000. That's $2,400 more, [ex] and it goes into [ti3] this year's expense. [x1] The current tax is the same, because Year 3's own rate didn't change. [x2] The deferred part is now [x2b] $7,650, [x3] and the total is [x3b] $82,200.
+Now change the rate. [q6] Say that a new law was [q6b] enacted in Year 3. [q1] It leaves the rate at 21% for Year 4, [q2] and makes it [q2b] 25% for Year 5. Then you have to ask which year [ti1] each part reverses in. [q3] Of the machine's $100,000, [q3b] $40,000 reverses in Year 4, [q4] and [q4b] $60,000 in Year 5. [q5] The whole warranty, [q5b] $35,000, is paid in Year 4. [nr] So the asset doesn't change. For the liability, [v1] Year 4 is still at 21%, and that's [v1b] $8,400. [v2] But the part in Year 5 [ti2] gets the new rate. $60,000 times 25% is [v2b] $15,000. [v3] So the liability is [v3b] $23,400. [v4] Before, it was $21,000, so that's [v4b] $2,400 more. [ex] The extra $2,400 goes into [ti3] this year's expense. [x1] The current tax is the same, because Year 3's own rate didn't change. [x2] The deferred part is now [x2b] $7,650, [x3] and the total is [x3b] $82,200.
 
 ## Tax that belongs to another line (split)
 
@@ -295,7 +296,7 @@ buckets h=200
   - @h3b Shown __@h3c* net of tax__
 ```
 
-One last thing. Let's go back to 21%, and say that Bear also closed [ti1] its canoe rentals this year. [k1] They lost $50,000 before tax. [k2] That loss saves [k2b] $10,500 of tax. But the saving doesn't go into the $79,800. [k3] It stays with the loss, which becomes [k3b] $39,500. [bt] On the income statement, that gets [ti3] a line of its own. [y1] First, there's the $320,200 that we had before. [y2] Then the loss, [y2b] net of tax, [y3] and that leaves net income of [y3b] $280,700. [af] A gain that skips net income [ti4] works the same way. Say that Bear's available-for-sale bonds went up in value [z1] by [z1b] $30,000. [z2] The deferred tax on that is [z2b] $6,300. It doesn't go into income tax expense. [z3] Other comprehensive income just shows [z3b] $23,700. [fl] The name for all of this is intraperiod tax allocation. [h1] Continuing operations keep [h1b] their own tax, [h1c] $79,800. [h2] Discontinued operations [h2b] are shown [h2c] net of theirs. [h3] And so are the items [h3b] in other comprehensive income, [h3c] net of theirs. Everything carries [ti2] its own tax.
+One last thing. Let's go back to 21%, and say that Bear also closed [ti1] its canoe rentals this year. [k1] They lost $50,000 before tax. [k2] That loss saves [k2b] $10,500 of tax. But the saving doesn't go into the tax expense that we just worked out. [k3] It stays with the loss, which becomes [k3b] $39,500. [bt] On the income statement, that gets [ti3] a line of its own. [y1] First, there's the $320,200 that we had before. [y2] Then the loss, [y2b] net of tax, [y3] and that leaves net income of [y3b] $280,700. [af] A gain that skips net income [ti4] works the same way. Say that Bear's available-for-sale bonds went up in value [z1] by [z1b] $30,000. [z2] The deferred tax on that is [z2b] $6,300. It doesn't go into income tax expense. [z3] Other comprehensive income just shows [z3b] $23,700. [fl] The name for all of this is intraperiod tax allocation. [h1] Continuing operations keep [h1b] their own tax, [h1c] $79,800. [h2] Discontinued operations [h2b] are shown [h2c] net of theirs. [h3] And so are the items [h3b] in other comprehensive income, [h3c] net of theirs. Everything carries [ti2] its own tax.
 
 ## On one screen (recap)
 

@@ -1730,11 +1730,11 @@
   },
   {
     "number": "12.8",
-    "title": "Simulation: a tax provision with a new rate",
+    "title": "A tax provision in a year when the rate changes",
     "folder": "12-8-a-tax-provision-with-a-new-rate",
-    "type": "simulation",
+    "type": "worked problem",
     "minutes": 12,
-    "visual": "The exam view, exhibits first",
+    "visual": "One company's year, from income before tax to the entry and the statements, with a new law in October",
     "simulation": "TBS-FAR-00046",
     "chapter": "Accounting for Income Taxes",
     "sources": [

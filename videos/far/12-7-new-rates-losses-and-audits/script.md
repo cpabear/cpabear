@@ -246,7 +246,7 @@ list plain
 small Rounded, from Travelers' Form 10-K for 2025.
 ```
 
-The last question goes back to an old return. [s1] In Year 1, Panda took a deduction that saved $40,000 of tax, but the IRS [ti1] might not agree with it. So it counted only [s1b] $25,000, [s2] and it's had a liability for the other [s2b] $15,000 since then. [tl] [t0] [t00] It filed that return [t1] in Year 2, [t01] and the IRS [t3] could look at it for three years. [t02] Nobody ever did. [t03] In Year 5, [t2] [t2b] the time runs out, [ti2] and the IRS can't look any more. [tj] So the liability goes away, too. [t4] Debit it for $15,000, because Panda won't have to pay it. We're leaving out the interest here. [t5] And credit income tax expense, [ti5] in Year 5. [t6] Year 1 [t6b] isn't restated. [tv] The same thing happened [ti3] at Travelers, the insurance company. [v1] Early in 2023, it recorded a tax benefit of [v1b] $211 million, [v2] because the time ran out for [v2b] one tax question. [v3] That helped to bring its effective tax rate for the year down to [v3b] 11%. [v4] A year later, without it, the rate was [v4b] 19%.
+The last question goes back to an old return. [s1] In Year 1, Panda took a deduction that saved $40,000 of tax, but the IRS [ti1] might not agree with it. So it counted only [s1b] $25,000, [s2] and it's had a liability for the other [s2b] $15,000 since then. [tl] [t0] [t00] It filed that return [t1] in Year 2, [t3] and from then on, the IRS had three years to look at it. [t01] Year 3 went by, [t02] and so did Year 4, and nobody ever asked. [t03] Then, in Year 5, [t2] [t2b] the time runs out, [ti2] and the IRS can't look any more. [tj] So the liability goes away, too. [t4] Debit it for $15,000, because Panda won't have to pay it. We're leaving out the interest here. [t5] And credit income tax expense, [ti5] in Year 5. [t6] Year 1 [t6b] isn't restated. [tv] The same thing happened [ti3] at Travelers, the insurance company. [v1] Early in 2023, it recorded a tax benefit of [v1b] $211 million, [v2] because the time ran out for [v2b] one tax question. [v3] That helped to bring its effective tax rate for the year down to [v3b] 11%. [v4] A year later, without it, the rate was [v4b] 19%.
 
 ## Put Year 5 together (total)
 
@@ -263,10 +263,11 @@ statement Panda Industries ;; Income statement, Year 5 | Amount
 --- @ch
 # Check it: 25%, __@ti2 less two changes of plan__
 bridge h=330 $
-- @x1 (start) 25% of income | ((@x1b=black 75000))
+- @x1 (start) 25% of $300,000 | ((@x1b=black 75000))
 - @x2 Less doubt | __@x2b -15000__
 - @x3 Time ran out | __@x3b -15000__
 - @x4 (total) Tax expense | ((@x4b 45000))
+text @x8 The extra repairs __@x8b only move tax__ to another year
 --- @er
 # The effective rate is __@ti3 15%, not 25%__
 [left 38]
@@ -276,7 +277,7 @@ eq @x5 $45,000 | @x5+0.4 ÷ $300,000 | @x6 = ((@x6+0.4 15%))
 text @x7 The next year, it could be __@x7b* 25% again__
 ```
 
-Now put all of Year 5 together. [w1] Panda's income before tax is $300,000. [w2] The tax on this year's return is $90,000. [w3] The net asset went up, so take off $30,000. [w4] And time ran out on Year 1, so take off $15,000. [w5] That leaves [w5b] tax expense of [ti1] $45,000, [w6] and net income of $255,000. [ch] Does that make sense? [x1] 25% of $300,000 is [x1b] $75,000. Extra repairs just move tax to another year, so they don't matter here. But two plans changed, [ti2] and both changes were good news. [x2] There was less doubt, [x2b] and that's $15,000 less. [x3] Time ran out, [x3b] and that's another $15,000. [x4] So you're back at [x4b] $45,000. [er] [x5] Divide that by $300,000, [x6] and the effective rate [ti3] is only 15%. [x7] Good news like this comes once, so next year, it could be [x7b] 25% again.
+Now put all of Year 5 together. [w1] Panda's income before tax is $300,000. [w2] The tax on this year's return is $90,000. [w3] The net asset went up, so take off $30,000. [w4] And time ran out on Year 1, so take off $15,000. [w5] That leaves [w5b] tax expense of [ti1] $45,000, [w6] and net income of $255,000. [ch] Does that make sense? [x1] 25% of $300,000 is [x1b] $75,000. [x8] The extra repairs [x8b] only move tax to another year, so they don't matter here. But two plans changed, [ti2] and both changes were good news. [x2] There was less doubt, [x2b] and that's $15,000 less. [x3] Time ran out, [x3b] and that's another $15,000. [x4] So you're back at [x4b] $45,000. [er] [x5] Divide that by $300,000, [x6] and the effective rate [ti3] is only 15%. [x7] Good news like this comes once, so next year, it could be [x7b] 25% again.
 
 ## What can be netted? (sheet)
 
@@ -309,7 +310,7 @@ statement Panda Industries ;; Balance sheet, end of Year 5 | Amount
 text @z3 Not one line of $30,000: __@z3b=yellow* a state saving can't pay a federal tax__
 ```
 
-How does this look on the balance sheet? Panda has [ti0] both deferred tax assets and liabilities. [y01] You can net them only when [y02] they're for [y02b] the same company, [y03] and [y03b] the same government. [fe] [y1] For the federal tax, [y2] say that its machines gave it a liability of $110,000. [y3] Take off the net asset of $70,000. [y4] That's [y4b] a liability of $40,000. [y6] But Panda also has [y7] an asset of $10,000 for its state tax. [y8] That one [y8b] stays on its own, because you net [ti1] one government at a time. [sh] So the balance sheet has [ti2] two lines, and both are noncurrent. [z1] There's a $10,000 asset for the state, [z2] and a $40,000 liability for the federal tax. [z3] You can't make them one line of $30,000, because [z3b] a saving on state tax can't pay a federal bill.
+How does this look on the balance sheet? Panda has [ti0] both deferred tax assets and liabilities. [y01] You can net them only when [y02] they're for [y02b] the same company, [y03] and [y03b] the same government. [fe] [y1] For the federal tax, [y2] say that its machines gave it a liability of $110,000, years ago. [y3] Take off the net asset of $70,000. [y4] That's [y4b] a liability of $40,000. [y6] But Panda also has [y7] an asset of $10,000 for its state tax. [y8] That one [y8b] stays on its own, because you net [ti1] one government at a time. [sh] So the balance sheet has [ti2] two lines, and both are noncurrent. [z1] There's a $10,000 asset for the state, [z2] and a $40,000 liability for the federal tax. [z3] You can't make them one line of $30,000, because [z3b] a saving on state tax can't pay a federal bill.
 
 ## On one screen (recap)
 
@@ -327,4 +328,4 @@ Here it is on one screen. You record every change [ti1] in the year that it happ
 
 ## Where to go next (outro)
 
-[links] So when a question tells you about a change, find its date first, and you'll know whose expense it is. [next] In the next video, we'll work through a whole simulation, with a new tax rate in the middle of it.
+[links] So when a question tells you about a change, find its date first, and you'll know whose expense it is. [next] In the next video, we'll take one company from its books to its balance sheet, in a year when the tax rate changes.
