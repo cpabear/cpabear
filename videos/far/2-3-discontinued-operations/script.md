@@ -52,7 +52,7 @@ A discontinued operation is [what] [ti1] a part of a company that it has [b1] so
 strip 1
 # __@ti1 Three questions__ decide what gets split off
 stairs
-- @q1 Is it a __@q1c component__ // of the company? | @q1+1.2 No > Continuing
+- @q1 Is it a __@q1c component__ // of the company? | @no1 No > __@no1+0.3=yellow Continuing__
 - @q2 Is selling it // a strategic shift? | @q2+1.2 No > Continuing
 - @q3 By year-end, sold // or held for sale? | @q3+1.2 No > Continuing
 - @fn (end) Discontinued // operations
@@ -90,10 +90,10 @@ stairs
 cards h=165
 - @t1 ![plan] __@t1+0.4 Committed to // a plan to sell__
 - @t2 ![keys] __@t2+0.3 Ready to sell // as it is__
-- @t3 ![megaphone] __@t3+0.4 Marketed at // a fair price__
-- @t4 ![calendar] __@t4+0.1 Probably sold // within a year__
-- @more+0.7 ![search] __@more+0.8 Looking for // a buyer__
-- @more+1.8 ![settled] __@more+1.9 Not likely // to change__
+- @t3 ![search] __@t3+0.3 Looking for // a buyer__
+- @t4 ![megaphone] __@t4+0.3 Marketed at // a fair price__
+- @t5 ![calendar] __@t5+0.3 Probably sold // within a year__
+- @t6 ![settled] __@t6+0.3 Not likely // to change__
 --- @fn
 # Three questions decide what gets split off
 stairs
@@ -104,7 +104,7 @@ stairs
 - @sep (note) Reported separately
 ```
 
-You can't call something a discontinued operation just because it's losing money. [ti1] Three questions decide it. [q1] First, is it [q1c] a component? [comp] That means you can clearly tell [opr] its operations and [cfl] its cash flows [ti2] apart from the rest of the company. [q2] Second, is getting rid of it [q2c] a strategic shift, with a major effect on the company? [shift] Think of [line] a whole line of business, [region] a whole region, or [equity] a big investment under the equity method. [q3] And third, [q3y] by the end of the year, has it been sold, or does it meet the tests for [q3c] held for sale? [six] There are [ti3] six of those tests. In short, [t1] management has committed to a plan, [t2] the business is ready to sell and [t3] is being marketed at a fair price, and [t4] a sale within a year is [more] probable. [fn] If you get three yeses, [sep] it's reported separately.
+You can't call something a discontinued operation just because it's losing money. [ti1] Three questions decide it. [q1] First, is it [q1c] a component of the company? If the answer to any question is no, [no1] its results stay in continuing operations, with the regular numbers. [comp] A component is a part that you can clearly tell [ti2] apart from the rest. It has [opr] operations of its own, such as sales and costs, and [cfl] cash flows of its own. [q2] Second, is getting rid of it [q2c] a strategic shift? That's a change of direction, with a major effect on the company. [shift] The company might sell [line] a whole line of business, or leave [region] a whole region, or let go of [equity] a big investment that it reports by the equity method. [q3] And third, [q3y] by the end of the year, has it been sold? If it hasn't, does it meet the tests for [q3c] held for sale? [six] There are [ti3] six of those tests, and it has to meet them all. [t1] Management has committed to a plan to sell. [t2] The business is ready to sell as it is. [t3] The company is looking for a buyer, [t4] and it's asking a fair price. [t5] A sale will probably happen within a year. [t6] And the plan isn't likely to change. [fn] If you get three yeses, [sep] the business is a discontinued operation, and it's reported separately.
 
 ## Where real companies drew the line (real)
 
@@ -233,8 +233,8 @@ strip 2
 # Discontinued operations have __@ti1 two pieces__
 cards h=250
 - @pc ![register] The year's results ;; __@pc1 What the cafes earned or lost__
-- @pc ![marked] The write-down ;; Or, once sold, the gain or loss
-text @care __@care+0.4 Three costs need care__: depreciation, interest, and the head office
+- @pc ![marked] The write-down
+text @care __@care+0.4 Three costs__ need care
 --- @nine
 # Depreciation stops on __@stp October 1__
 blocks 12 ;; January | December
@@ -272,7 +272,7 @@ strip 3
 text @low Held for sale? Carry it at the __@low+0.3* lower__ of two numbers.
 cards h=270
 - @ca ![ledger] __@ca+0.4 Carrying amount__ ;; What the books say
-- @fs ![offer] __@fs+0.4 Fair value less costs to sell__ ;; What a sale would leave Koala Inc. with
+- @fs ![offer] __@fs+0.4 Fair value less costs to sell__ ;; What Koala Inc. would keep
 --- @carry
 # Compare __@ti2 the cafes__ with __@ti3 what a sale would bring__
 stack max=700
@@ -287,7 +287,7 @@ strip done 3 @j2 -$80,000
 journal December 31, Year 2
 - @j1 Dr __@j1+0.4 Loss on impairment (discontinued operations)__ | 80,000
 - @j2 Cr __@b7 Net assets of discontinued component__ | 80,000
-note @sold If they had been sold by year-end ;; The __@b8 gain or loss on the sale__ would go here instead.
+note @sold If already sold ;; The __@b8 gain or loss on the sale__ goes here
 ```
 
 The second piece is [ti1] the write-down. Something that's held for sale [low] is carried at the lower of two numbers: [ca] its carrying amount, or [fs] its fair value less costs to sell. [carry] [ti2] Koala's cafes are carried at [b5] $700,000. [fv] [ti3] A buyer would probably pay [b6] $640,000. [costs] But it'll cost Koala about [c20] $20,000 to sell them. [e1] So Koala can expect to keep [b1] $620,000, not $640,000. [loss] The rest is a loss, [b2] $80,000. Forgetting [b3] the costs to sell is one of the most common mistakes on this topic. [entry] Here's the entry. [j1] Debit an impairment loss, in discontinued operations, [j2] and credit [b7] the net assets of the cafes. [sold] If the cafes had already been sold, [b8] the gain or loss on the sale would take this place.
@@ -302,13 +302,13 @@ table Koala Inc.'s cafes | Before tax | __@r25 Tax at 25%__ | __@nt Net of tax__
 - @t2 Impairment loss | ((@w80 (80,000))) | @t2b ((@x3 20,000)) | @t2c ((@x4 (60,000)))
 - @t3 (double) __@t3+0.3=arrow Discontinued operations__ | ((@x5 ($140,000))) | @t3 $35,000 | @net ((@b5 ($105,000)))
 --- @why
-# __@ti2 Why__ keep the two taxes apart?
+strip done 4 @why -$105,000
+# __@ti2 Why__ keep __@why2+0.8 the two taxes apart__?
 stack max=100000 Tax on what the tea earned, $400,000
 - @why gray 100000 $100,000 ;; Its own tax, at 25%
 stack max=100000
 - @mix green 65000 $65,000 ;; With the cafes mixed in, __@mix2=yellow* it looks like 16%__
 - @save (hatch) 35000 $35,000 ;; __@save+0.3 The cafes' savings__
-text @why2 So each piece carries __@why2+0.8 its own tax__
 ```
 
 Now [ti1] the tax. Everything in this section is reported [nt] net of tax, at Koala's [r25] 25% rate. [t1] The [l60] $60,000 operating loss [t1b] saves Koala [x1] $15,000 of tax, [t1c] so it costs [x2] $45,000 after tax. [t2] The [w80] $80,000 write-down [t2b] saves [x3] $20,000, [t2c] and that leaves [x4] $60,000. [t3] Together, that's [x5] $140,000 before tax, [net] and [b5] $105,000 after. [why] [ti2] Why bother? Because if the [save] tax savings from the cafes were mixed in with the regular tax line, [mix] the tea business would look like it pays [mix2] less tax than it really does. [why2] Keeping each piece with its own tax keeps the two halves clean.
@@ -316,7 +316,7 @@ Now [ti1] the tax. Everything in this section is reported [nt] net of tax, at Ko
 ## The statement in two parts (split)
 
 ```screen
-strip done 4 @s4 -$105,000
+strip off
 # __@ti1 One statement__, in two parts
 statement Koala Inc. ;; The bottom of the income statement | Year 2 | __@yr1+0.1 Year 1__
 - @s1 __@tm Income before income taxes__ | $400,000 | @yr1 $360,000
@@ -357,12 +357,13 @@ blocks 12 ;; January | December
 bridge h=300 max=230000 $
 - @ops (start) __@tw1 Six months of income__ | ((@d3 80,000))
 - @g1 __@tw2 Gain on the sale__ | ((@d1 +120,000))
-- @tx Tax at 25% | ((@d4 -50,000))
+- @tx (total) Before tax | ((@d5=black 200,000))
+- @tx2 Tax at 25% | ((@d4 -50,000))
 - @tot (total) Net of tax | ((@d2 150,000))
 text @notloss Discontinued operations __@notloss+1.2 do not have to be a loss__
 ```
 
-The cafes were still waiting for a buyer. What if the business is [ti1] already gone by year-end? [pan] Take Panda Industries. [jun] It sold its toy division on [jun2] June 30, [sh] and the sale was a strategic shift. [six] The division's results go in only up to the day it was sold. [ops] In those [ti2] six months, it earned [d3] $80,000 before tax. [g1] Then add [ti3] the gain. Panda sold the division for [d1] $120,000 more than its carrying amount. [tx] That makes $200,000, and at 25%, the tax is [d4] $50,000. [tot] So discontinued operations are [d2] $150,000, net of tax. It's the same two pieces, [tw1] the year's results and [tw2] the disposal. [notloss] Discontinued operations don't have to be a loss.
+The cafes were still waiting for a buyer. What if the business is [ti1] already gone by year-end? [pan] Take Panda Industries. [jun] It sold its toy division on [jun2] June 30, [sh] and the sale was a strategic shift. [six] The division's results go in only up to the day it was sold. [ops] In those [ti2] six months, it earned [d3] $80,000 before tax. [g1] Then add [ti3] the gain. Panda sold the division for [d1] $120,000 more than its carrying amount. [tx] That makes [d5] $200,000, and [tx2] at 25%, the tax is [d4] $50,000. [tot] So discontinued operations are [d2] $150,000, net of tax. It's the same two pieces, [tw1] the year's results and [tw2] the disposal. [notloss] Discontinued operations don't have to be a loss.
 
 ## On the balance sheet, and per share (places)
 
@@ -407,8 +408,8 @@ The income statement isn't the only place with a split. [bs] [ti1] The balance s
 chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"
 - @back hline dark 700000 at=0.3,722000 ;; Carrying amount before the write-down
 - @low line dark 1,620000 8,730000 at=3.1,617000 ;; Fair value less costs to sell
-- @low dot dark 1,620000
-- @high dot dark 8,730000
+- @low dot dark 1,620000 at=0.3,598000 ;; $620,000
+- @high dot dark 8,730000 at=7.2,746000 ;; $730,000
 - @tenn! span 8,623000 8,727000 dx=66 anchor=start ;; $110,000 better
 --- @kept
 # Can the value go back up?
@@ -419,11 +420,10 @@ cards h=260
 # A recovery can only __@und undo the loss__
 chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"
 - @back hline dark 700000 at=0.3,722000 ;; Carrying amount before the write-down
-- @low line dark 1,620000 8,730000 at=3.1,617000 ;; Fair value less costs to sell
+- @low line dark 1,620000 8,730000
 - @low dot dark 1,620000
 - @high dot dark 8,730000
 - @cap dot green 8,700000
-- @tenn! span 8,623000 8,727000 dx=66 anchor=start ;; $110,000 better
 - @lim! ring 8,700000 w=44 h=44
 - @back8! span 8,623000 8,697000 dx=-66 ;; $80,000 gain
 eq @up Up $110,000, | @gain but the gain stops at [g:**$80,000**]

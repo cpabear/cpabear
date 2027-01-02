@@ -35,11 +35,11 @@ logo truist
 cards h=230
 - @o1 ![register] In net income ;; __@o1b=yellow* $4.7 billion of old losses__
 - @o2 ![waiting-suitcase] In OCI ;; __@o2b* An increase of $4.7 billion__
-text @o3 Moving it was __@o3b not a new loss__
-small Rounded and after tax, for the whole year, from Truist Financial Corporation's Form 10-K for 2024
+text @o3 That is __@o3b not a new loss__
+small After tax, for the year, from Truist Financial Corporation's Form 10-K for 2024
 ```
 
-Say that a company has bonds that it isn't trading, but might sell someday. [h1] A change in their value goes to [h1b] other comprehensive income, or OCI. It waits there. [h2] But when [h2b] the bonds are sold, it [ti1] comes back, [h3] and it goes in [h3b] net income. [tru] Take Truist, a large bank. [t1] When interest rates [t1b] went up in 2022, its bonds [ti2] lost value, [t2] and that loss went [t2b] to OCI. [t3] Two years later, it sold [t3b] $27.7 billion of them. [old] In 2024 as a whole, [o1] [o1b] $4.7 billion of old losses, after tax, [ti3] moved to net income. [o2] And in the same year, OCI went up by [o2b] the same $4.7 billion, [o3] so moving it was [o3b] not a new loss. [title] In this video, we'll follow a gain that [waits] waits in OCI, until [sale] the bonds are sold. We'll see [twice] why it has to leave OCI, with [entries] the entries, [tax] the tax, and [statement] both years' statements. Then we'll do [loss] a loss, and [share] another company's OCI.
+Say that a company has bonds that it isn't trading, but might sell someday. [h1] A change in their value goes to [h1b] other comprehensive income, or OCI. It waits there. [h2] But when [h2b] the bonds are sold, it [ti1] comes back, [h3] and it goes in [h3b] net income. [tru] Take Truist, a large bank. [t1] When interest rates [t1b] went up in 2022, its bonds [ti2] lost value, [t2] and that loss went [t2b] to OCI. [t3] Two years later, it sold [t3b] $27.7 billion of them. [old] In 2024 as a whole, [o1] [o1b] $4.7 billion of old losses, after tax, [ti3] moved to net income. [o2] And moving them added [o2b] the same $4.7 billion back to OCI. [o3] So this was [o3b] not a new loss. It had already been counted once. [title] In this video, we'll follow a gain that [waits] waits in OCI, until [sale] the bonds are sold. We'll see [twice] why it has to leave OCI, with [entries] the entries, [tax] the tax, and [statement] both years' statements. Then we'll do [loss] a loss, and [share] another company's OCI.
 
 ## Year 1: the gain waits in OCI (waits)
 
@@ -69,7 +69,7 @@ Let's use round numbers. [b1] Bear Co. sells [b1b] camping lanterns. In January 
 
 ```screen
 # The price slips, and Bear Co. __@ti1 sells__
-chart h=540 x=0..26 y=190000..230000:10000 $ xt="0 Bought, 12 End of Year 1, 21 Sold in Year 2"
+chart h=540 x=0..26 y=190000..230000:10000 $ xt="0 Bought, 12 End of Year 1, 21 Sold on September 30"
 - @s0 hline gray 200000
 - @s0 line green 0,200000 12,220000 21,212000 dur=2
 - (hl@s1b) @s1 dot green 21,212000 at=17.4,207000 ;; $212,000
@@ -162,7 +162,7 @@ journal September 30, Year 2
 text @r3 Now nothing is left __@r3b of the bonds__
 ```
 
-Here's how Bear records it. First, it [ti1] brings the bonds up to date. [e1] Debit [e1b] a holding loss, in OCI, for $8,000. [e2] Credit [e2b] the fair value adjustment. [e3] That puts the bonds at [e3b] the sale price. [tac] Look at that account for a second. [a1] It had [a1b] $20,000 from Year 1. [a2] Take off [a2b] $8,000, [a3] and [a3b] $12,000 is left. That's no accident. It [ti2] matches the gain, because it's the price less the cost. [sal] Next, [ti3] record the sale. [f1] Debit [f1b] cash for $212,000. [f2] Credit [f2b] the bonds for what they cost, [f3] and credit [f3b] a gain of $12,000, in net income. [rec] Last, take that gain [ti4] out of OCI. [r1] Debit [r1b] OCI for $12,000, [r2] and credit [r2b] the adjustment. [r3] The bonds are gone, and [r3b] both of their accounts are at zero.
+Here's how Bear records it. First, it [ti1] brings the bonds up to date. [e1] Debit [e1b] a holding loss, in OCI, for $8,000. [e2] Credit [e2b] the fair value adjustment, the account that takes the bonds from their cost to their fair value. [e3] That puts the bonds at [e3b] the sale price. [tac] Look at that account for a second. [a1] It had [a1b] $20,000 from Year 1. [a2] Take off [a2b] $8,000, [a3] and [a3b] $12,000 is left. That's no accident. It [ti2] matches the gain, because it's the price less the cost. [sal] Next, [ti3] record the sale. [f1] Debit [f1b] cash for $212,000. [f2] Credit [f2b] the bonds for what they cost, [f3] and credit [f3b] a gain of $12,000, in net income. [rec] Last, take that gain [ti4] out of OCI. [r1] Debit [r1b] the reclassification adjustment, in OCI, for $12,000, [r2] and credit [r2b] the fair value adjustment for the same amount. [r3] The bonds are gone, and [r3b] both of their accounts are at zero.
 
 ## Each amount has its own tax (tax)
 
@@ -179,7 +179,7 @@ buckets h=200
 - @d1 ![hourglass] __@d1b In OCI__
   - @d2 The deferred tax of $5,000 // __@d2b goes away__
 - @d3 ![tax-return] __@d3b In net income__
-  - @d4 Tax expense goes up // by __@d4b* $3,000__
+  - @d4 The $12,000 gain adds // __@d4b* $3,000 of tax expense__
 --- @ask
 # A question can ask for it __@ti3 either way__
 [left 38]
@@ -269,13 +269,14 @@ list plain
 - @j2 Polar Co. had OCI of $50,000
 - @j3 Bear Co.'s 30% is __@j3b $15,000__, // and it goes in __@j3c* Bear Co.'s own AOCI__
 --- @thi
-# Later, it sells __@ti2 a third of its shares__
+# Later, it sells __@ti2 a third of its shares__, and __@ti2b keeps 20%__
 [left 38]
 image third-of-shares 1:1 w=490
 [right]
 table Ignoring tax |
 - @l1 Sold for | ((@l1b=black $170,000))
 - @l2 A third of the investment, $450,000 | ((@l2b=black (150,000)))
+- (total) @l2c More than its carrying amount | ((@l2d=black 20,000))
 - @l3 A third of the AOCI, $15,000 | ((@l3b=black 5,000))
 - @l4 (total) Gain in net income | ((@l4b $25,000))
 --- @jrn
@@ -286,14 +287,14 @@ journal The day of the sale
 text @o3 The other $10,000 __@o3b waits in AOCI__
 ```
 
-OCI can also come from [ti1] another company. Bear owns 30% of Polar Co., which makes skis, [j1] and it uses [j1b] the equity method. [j2] When Polar has OCI of $50,000, [j3] Bear's share is [j3b] $15,000, and it goes in [j3c] Bear's own AOCI. Then it waits, just like the bonds' gain. [thi] A few years later, Bear sells [ti2] a third of those shares, and it keeps 20%. [l1] It gets [l1b] $170,000. [l2] The whole investment is on the books at $450,000, so a third is [l2b] $150,000. That's a gain of $20,000. [l3] But a third of the $15,000 comes out of AOCI, too, [l3b] $5,000. [l4] So the gain in net income is [l4b] $25,000. [jrn] Here's that last part. [o1] Debit [o1b] OCI for $5,000, [o2] and credit [o2b] the gain. Many people forget it, so remember that Bear's share of the OCI [ti3] is part of the gain. [o3] The other $10,000 [o3b] waits.
+OCI can also come from [ti1] another company. Bear owns 30% of Polar Co., which makes skis, [j1] and it uses [j1b] the equity method, so it reports its share of what Polar does. [j2] When Polar has OCI of $50,000, [j3] Bear's share is [j3b] $15,000, and it goes in [j3c] Bear's own AOCI. Then it waits, just like the bonds' gain. [thi] A few years later, Bear sells [ti2] a third of those shares, and it [ti2b] keeps 20% of Polar. [l1] It gets [l1b] $170,000. [l2] The whole investment is on the books at $450,000, so a third is [l2b] $150,000. [l2c] That's a gain of [l2d] $20,000 so far. [l3] But a third of the $15,000 comes out of AOCI, too, [l3b] $5,000. [l4] So the gain in net income is [l4b] $25,000. [jrn] Here's that last part. [o1] Debit [o1b] OCI for $5,000, [o2] and credit [o2b] the gain. Many people forget it, so remember that Bear's share of the OCI [ti3] is part of the gain. [o3] The other $10,000 [o3b] waits.
 
 ## What happens to the rest of it (rest)
 
 ```screen
 # The rest depends on __@ti1 its influence__
 buckets h=200
-- @f1 ![board] It __@f1b still has influence__
+- @f1 ![board] With 20%, it __@f1b still has influence__
   - @f2 The rest __@f2b* waits in AOCI__
 - @f3 ![empty-chair] It __@f3b lost its influence__
   - @f4 The rest goes __@f4b* against the investment__
@@ -313,13 +314,13 @@ What happens to the rest? [ti1] It depends on how much influence Bear has left. 
 ## The whole thing on one screen (recap)
 
 ```screen
-# OCI in the year of the sale, in short
+# OCI in the year of the sale
 recap
 - @r1 :banknote: The gain in net income | @r1b Price less __@z1* amortized cost__
-- @r2 :chart-line: This year's change | @r2b __@z2* Still goes in OCI__, up to the sale
+- @r2 :chart-line: This year's change | @r2b __@z2* Still goes in OCI__
 - @r3 :undo-2: The gain that is now in net income | @r3b __@z3* Comes out__ of OCI
 - @r4 :percent: Tax | @r4b __@z4* Moves with__ each amount
-- @r5 :trending-down: A loss | @r5b Coming out, it makes OCI __@z5* go up__
+- @r5 :trending-down: A loss | @r5b Makes OCI __@z5* go up__
 - @r6 :building-2: An investee's OCI | @r6b Joins the gain when __@z6* the shares are sold__
 ```
 

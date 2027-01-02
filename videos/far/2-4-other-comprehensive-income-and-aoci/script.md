@@ -156,7 +156,7 @@ journal December 31, Year 1
 text @x3 Income tax expense __@x3b=yellow does not change__
 ```
 
-Let's follow that bond. At the end of Year 1, Polar Co. records [ti1] the gain. [j1] Debit [j1b] the fair value adjustment, [j2] and credit [j2b] an unrealized gain, in OCI. [j3] That brings the bond up to [j3b] $58,000 on the balance sheet. [tax] But every gain in OCI brings [ti2] its own tax with it. At a 25% tax rate, [t2] that's [t2b] $2,000, [t1] so [t1b] $6,000 goes into AOCI. [t3] Polar Co. doesn't owe that tax [t3b] until it sells the bond, [t4] so for now it's [t4b] a deferred tax liability. [entry] Here's the entry, and [ti3] the tax follows the gain. [x1] Debit [x1b] OCI, not income tax expense, [x2] and credit [x2b] the deferred tax liability. [x3] Because the gain never touched net income, its tax [x3b] doesn't either.
+Let's follow that bond. At the end of Year 1, Polar Co. records [ti1] the gain. [j1] Debit [j1b] the fair value adjustment, an account that sits beside the bond's cost, [j2] and credit [j2b] an unrealized gain, in OCI. [j3] That brings the bond up to [j3b] $58,000 on the balance sheet. [tax] But every gain in OCI brings [ti2] its own tax with it. At a 25% tax rate, [t2] that's [t2b] $2,000, [t1] so [t1b] $6,000 goes into AOCI. [t3] Polar Co. doesn't owe that tax [t3b] until it sells the bond, [t4] so for now it's [t4b] a deferred tax liability. [entry] Here's the entry, and [ti3] the tax follows the gain. [x1] Debit [x1b] OCI, not income tax expense, [x2] and credit [x2b] the deferred tax liability. [x3] Because the gain never touched net income, its tax [x3b] doesn't either.
 
 ## When the gain comes back (back)
 
@@ -169,6 +169,12 @@ table June 30, Year 2 |
 - @s1 It sells for | ((@s1b=black $61,000))
 - @s2 It paid | ((@s2b=black (50,000)))
 - (total) @s3 Gain, in net income | ((@s3b $11,000))
+--- @sal
+# The sale puts the gain __@ti6 in net income__
+journal June 30, Year 2
+- @k1 Dr __@k1b Cash__ | 61,000
+- @k2 Cr __@k2b AFS debt securities__ | 50,000
+- @k3 Cr __@k3b* Realized gain (net income)__ | 11,000
 --- @twice
 # But part of that gain was __@ti2 counted already__
 table Before tax | Year 1 | Year 2 | Both years
@@ -183,7 +189,7 @@ image carry-coins 1:1 w=500
 [right]
 big @r1 A __@r1b* reclassification adjustment__
 list plain
-- @r2 First, Year 2's $3,000 gain goes __@r2b into OCI__
+- @r2 First, Year 2's $3,000 gain goes __@r2b into OCI__: // the bond goes __@r2c up to $61,000__
 - @r3 Then all $11,000 moves __@r3b out to net income__
 --- @rj
 # Year 2 goes in, and __@ti4 all $11,000 comes out__
@@ -202,7 +208,7 @@ table Before tax | Year 1 | Year 2 | Both years
 text @n4 Inside Year 2's OCI: __@n4a +$3,000 holding gain__, __@n4b* ($11,000) reclassified__
 ```
 
-On June 30, Year 2, Polar Co. [ti1] sells the bond. [s1] It gets [s1b] $61,000. [s2] It paid [s2b] $50,000, [s3] so the whole gain is [s3b] $11,000, and all of it goes in net income. [twice] There's just one problem. Part of that gain [ti2] was counted already. [w1] Net income has [w1b] $11,000 in Year 2, [w2] but OCI had [w2b] $8,000 of it in Year 1. [w3] Over both years, comprehensive income [w3b] would come to [w3c] $19,000, [w4] and Polar Co. only made [w4b] $11,000. [fix] So in Year 2, OCI [ti3] takes the gain back out. [r1] That's called [r1b] a reclassification adjustment. [r2] First, the bond's $3,000 gain in Year 2 goes [r2b] into OCI, bringing it up to the $61,000 sale price. [r3] Then the whole $11,000 realized gain moves [r3b] out to net income. [rj] Here are both steps together. [e1] Debit [e1b] the fair value adjustment [e1c] and credit [e1d] OCI for $3,000. [e2] Then debit [e2b] the reclassification adjustment in OCI for $11,000, so [ti4] all $11,000 comes out, [e2c] and credit [e2d] the fair value adjustment, clearing the bond to zero. [e3] Together, OCI drops by $8,000 before tax, and [e3b] the $2,000 of deferred tax comes back out, too. [once] Now look at the same table. [n2] In Year 2, net OCI is [n2b] negative $8,000, [n2c] so over both years, it's [n2d] zero. [n3] Year 2 has only the new gain, [n3b] $3,000. [n3c] And both years together have [n3d] $11,000, counted [ti5] only once. [n4] Inside Year 2's OCI, you see both parts: [n4a] the $3,000 holding gain, and [n4b] the $11,000 reclassified out.
+On June 30, Year 2, Polar Co. [ti1] sells the bond. [s1] It gets [s1b] $61,000. [s2] It paid [s2b] $50,000, [s3] so the whole gain is [s3b] $11,000. [sal] Here's the entry. [k1] Debit [k1b] cash for $61,000. [k2] Credit [k2b] the bond for what it cost, $50,000, [k3] and credit [k3b] a realized gain of $11,000. All of it goes [ti6] in net income. [twice] There's just one problem. Part of that gain [ti2] was counted already. [w1] Net income has [w1b] $11,000 in Year 2, [w2] but OCI had [w2b] $8,000 of it in Year 1. [w3] Over both years, comprehensive income [w3b] would come to [w3c] $19,000, [w4] and Polar Co. only made [w4b] $11,000. [fix] So in Year 2, OCI [ti3] takes the gain back out. [r1] That's called [r1b] a reclassification adjustment. [r2] First, the bond's $3,000 gain in Year 2 goes [r2b] into OCI, which brings the bond [r2c] up to $61,000, the sale price. [r3] Then the whole $11,000 realized gain moves [r3b] out to net income. [rj] Here are the entries for both steps. [e1] Debit [e1b] the fair value adjustment [e1c] and credit [e1d] OCI for $3,000. [e2] Then debit [e2b] the reclassification adjustment in OCI for $11,000, so [ti4] all $11,000 comes out, [e2c] and credit [e2d] the fair value adjustment, so nothing is left of the bond. [e3] Together, OCI drops by $8,000 before tax, and [e3b] the $2,000 of deferred tax comes back out, too. [once] Now look at the same table. [n2] In Year 2, net OCI is [n2b] negative $8,000, [n2c] so over both years, it's [n2d] zero. [n3] Year 2 has only the new gain, [n3b] $3,000. [n3c] And both years together have [n3d] $11,000, counted [ti5] only once. [n4] Inside Year 2's OCI, you see both parts: [n4a] the $3,000 holding gain, and [n4b] the $11,000 reclassified out.
 
 ## Pension amounts leave slowly (pension)
 
@@ -240,8 +246,8 @@ A bond's gain comes back all at once. Pension amounts [ti1] take longer. At the 
 ## The finished statement (statement)
 
 ```screen
-# Here is __@ti1 Polar Co.'s Year 2__
-statement Polar Co. ;; Statement of comprehensive income | Year 2
+# __@ti1 Polar Co.'s__ statement of comprehensive income
+statement | Year 2
 - @v1 __@v1b Net income__ | $200,000
 - @v2 (label) Other comprehensive income, __@v2b* net of tax__ |
 - @v3 > __@v3b Holding gain on the bond__ | 2,250
@@ -275,7 +281,7 @@ buckets h=190
 note @d3 __@d3b=yellow* Not allowed__ ;; Showing OCI only in the statement of changes in equity
 ```
 
-Now we can put together [ti1] Polar Co.'s Year 2. [v1] It starts with [v1b] net income, $200,000. [v2] Then comes other comprehensive income, with every item [v2b] net of tax. [v3] For the bond, there's [v3b] Year 2's $2,250 holding gain after tax, [v3c] and [v3d] the $8,250 reclassification of the realized gain moved to net income. Together, they net to minus $6,000. [v4] There's [v4b] a translation gain on the French subsidiary, $30,000. [v5] And there's [v5b] the prior service cost, $15,000 after tax. [v6] So [v6b] other comprehensive income is [v6c] $9,000, [v7] and [v7b] the bottom line is [v7c] $209,000. [run] On the balance sheet, AOCI is [ti2] the running total. [z1] It [z1c] started the year at [z1b] $6,000, from the bond. [z2] The bond's net minus $6,000 clears that out, [z3] the translation gain comes in, [z4] and the pension cost comes off. [z5] It [z5c] ends the year at [z5b] $15,000. [chk] You can also [ti3] check comprehensive income from equity, and a question may ask for it that way. [h1] Polar's equity went up by [h1b] $259,000. [h2] Take out [h2b] $100,000 of [h2c] new stock, [h3] add back [h3b] $50,000 of [h3c] dividends, [h4] and you're at [h4b] $209,000 again. [fmt] There are [ti4] two ways to present all this. [d1] It can be [d1b] one long statement, [d2] or [d2b] two in a row, where the second one [d2c] starts with net income. [d3] What's [d3b] not allowed is showing OCI only in the statement of changes in equity.
+Now we can put together [ti1] Polar Co.'s Year 2. [v1] It starts with [v1b] net income, $200,000. [v2] Then comes other comprehensive income, with every item [v2b] net of tax. [v3] For the bond, there's [v3b] Year 2's $2,250 holding gain after tax, [v3c] and the reclassification adjustment takes out [v3d] the realized gain, $8,250 after tax. [v4] There's [v4b] a translation gain on the French subsidiary, $30,000. [v5] And there's [v5b] the prior service cost, $15,000 after tax. [v6] So [v6b] other comprehensive income is [v6c] $9,000, [v7] and [v7b] the bottom line is [v7c] $209,000. [run] On the balance sheet, AOCI is [ti2] the running total. [z1] It [z1c] started the year at [z1b] $6,000, from the bond. [z2] The bond's net minus $6,000 clears that out, [z3] the translation gain comes in, [z4] and the pension cost comes off. [z5] It [z5c] ends the year at [z5b] $15,000. [chk] You can also [ti3] check comprehensive income from equity, and a question may ask for it that way. [h1] Polar's equity went up by [h1b] $259,000. [h2] Take out [h2b] $100,000 of [h2c] new stock, [h3] add back [h3b] $50,000 of [h3c] dividends, [h4] and you're at [h4b] $209,000 again. [fmt] There are [ti4] two ways to present all this. [d1] It can be [d1b] one long statement, with net income, then OCI, and then the total. [d2] Or it can be [d2b] two statements, one right after the other. The first one is the income statement, and the second one [d2c] starts with net income. [d3] What's [d3b] not allowed is showing OCI only in the statement of changes in equity.
 
 ## A share of someone else's OCI (share)
 
@@ -316,4 +322,4 @@ Here's all of it on one screen. [r1] What goes in OCI [r1b] spells [z1] {PUFI|pu
 
 ## Where to go next (outro)
 
-[links] That's other comprehensive income. [next] In the next video, we'll track multi-year OCI in detail, walking through reclassification adjustments for both gains and losses, side-by-side statements, and an investee's OCI. [date] Catch your breath first.
+[links] That's other comprehensive income. [next] In the next video, we'll stay with the year of the sale: what happens to OCI when the price has slipped since last year, when it's a loss, and when it belongs to another company. [date] Catch your breath first.

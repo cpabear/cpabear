@@ -564,7 +564,7 @@ For the year, net income includes the \$10,000 gain and OCI includes a \$10,000 
 id: FIG-FAR-00058
 # The adjustment keeps the gain from counting twice
 text: A running total of Kodiak's comprehensive income over the two years. In the year the value rose, OCI adds $10,000. In the year of the sale, net income adds $10,000, and the reclassification adjustment in OCI takes away $10,000. Both years together come to $10,000.
-slide: far/2.4/back/5
+slide: far/2.4/back/6
 bridge h=380 $
 - (start) green Year it rose: // OCI | 10000
 - Year of sale: // net income | +10000

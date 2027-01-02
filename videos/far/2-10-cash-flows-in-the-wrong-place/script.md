@@ -39,10 +39,10 @@ list plain
 - @w1 Its dealers __@w1b buy now and pay later__
 - @w2 It had put what they owe // __@w2b=yellow in investing__
 - @w3 Cash from dealers __@w3b* is operating__
-small Part of the money still came in through investing.
+text @w4 Part of the money __@w4b still came in through investing__
 ```
 
-Some cash flows keep ending up in [ti1] the wrong section of the statement of cash flows. [a1] The amount [a1b] is right. [a2] The total [a2b] is right. [a3] But the section [a3b] isn't. [cat] And the section matters. In its report for 2004, Caterpillar changed where one kind of cash goes, so its 2003 was [ti2] told twice. [c1] Before the change, operating activities had brought in [c1b] $2.1 billion. [c2] After it, they had used [c2b] $5.6 billion. [c3] Investing went the other way, from [c3b] $2.8 billion used, [c4] to [c4b] $4.9 billion coming in. [c5] And the change in cash? [c5b] $33 million, both times. [why] Nothing had happened to the money. [ti3] Only its section changed. [w1] Caterpillar's dealers [w1b] buy now and pay later. [w2] It had put what they owe [w2b] in investing. [w3] But a dealer is a customer, so that cash [w3b] is operating. [title] In this video, we'll sort one company's year, item by item: [money] interest and dividends, [notes] three notes, [groom] a machine that's paid for later, [shop] two buildings, and [odd] four odd ones. Then we'll see [year] what each mistake would've done to the totals.
+Some cash flows keep ending up in [ti1] the wrong section of the statement of cash flows. [a1] The amount [a1b] is right. [a2] The total [a2b] is right. [a3] But the section [a3b] isn't. And the section matters. [cat] In its report for 2004, Caterpillar changed where one kind of cash goes, so its 2003 was [ti2] told twice. [c1] Before the change, operating activities had brought in [c1b] $2.1 billion. [c2] After it, they had used [c2b] $5.6 billion. [c3] Investing went the other way, from [c3b] $2.8 billion used, [c4] to [c4b] $4.9 billion coming in. [c5] And the change in cash? [c5b] $33 million, both times. [why] Nothing had happened to the money. [ti3] Only its section changed. [w1] Caterpillar's dealers [w1b] buy now and pay later. [w2] It had put what they owe [w2b] in investing. [w3] But a dealer is a customer, so that cash [w3b] is operating. [w4] Part of the money [w4b] still came in through investing, and that's why operating ended up so low. [title] In this video, we'll sort one company's year, item by item: [money] interest and dividends, [notes] three notes, [groom] a machine that's paid for later, [shop] two buildings, and [odd] four odd ones. Then we'll see [year] what each mistake would've done to the totals.
 
 ## One company, and three questions (sort)
 
@@ -108,13 +108,14 @@ strip done 1
 [left 40]
 image inside-walls 1:1 w=460
 [right]
-journal Example: interest while a shop is built
+big @p1 Another company __@p1b builds a shop__, // with borrowed money
+journal Interest paid during the building
 - @p2 Dr __@p2b Building__ | 3,000
-- Cr Cash | 3,000
+- @p2 Cr Cash | 3,000
 text @p3 It is part of the cost, so it is __@p3b* investing__
 ```
 
-Start with interest and dividends. [m1] Kodiak paid $12,000 of interest on its loans. [m2] It received $2,000 of interest, [m3] and $5,000 of dividends on shares that it owns. [m4] And it paid $10,000 of dividends to its own shareholders. [ti1] Only one of these four is financing. [feel] Here's [ti2] why people miss them. [f1] Interest paid feels like [f1b] financing, because the loan is. [f2] But it's [f2b] operating. [f3] Interest and dividends received feel like [f3b] investing, because the shares are. [f4] They're [f4b] operating, too. [f5] And dividends paid feel like [f5b] operating, just one more cost. [f6] But they're [f6b] financing. [test] The test is [ti3] net income. [t1] Does it go through net income? [t1b] The interest that Kodiak pays does, [t1c] and so does what it receives. [t1d] That's operating. [t2] A dividend that it pays never does. [t2b] [t2c] It's a share of the profit, handed to the owners, [t2d] so it's financing. [cap] There's one exception, separate from Kodiak's Year 2 numbers. Say that in another year, a company were building a shop, and $3,000 of the interest it paid [ti4] became part of the building's cost. [p2] Then the entry debits [p2b] the building, and not interest expense. [p3] That $3,000 is [p3b] investing, like the rest of what the building costs.
+Start with interest and dividends. [m1] Kodiak paid $12,000 of interest on its loans. [m2] It received $2,000 of interest, [m3] and $5,000 of dividends on shares that it owns. [m4] And it paid $10,000 of dividends to its own shareholders. [ti1] Only one of these four is financing. [feel] Here's [ti2] why people miss them. [f1] Interest paid feels like [f1b] financing, because the loan is. [f2] But it's [f2b] operating. [f3] Interest and dividends received feel like [f3b] investing, because the shares are. [f4] They're [f4b] operating, too. [f5] And dividends paid feel like [f5b] operating, just one more cost. [f6] But they're [f6b] financing. [test] The test is [ti3] net income. [t1] Does it go through net income? [t1b] The interest that Kodiak pays does, [t1c] and so does what it receives. [t1d] That's operating. [t2] A dividend that it pays never does. [t2b] [t2c] It's a share of the profit, handed to the owners, [t2d] so it's financing. [cap] There's one exception. [p1] Say another company is [p1b] building a shop with borrowed money. The interest that it pays during the building [ti4] becomes part of the building's cost. [p2] So the entry debits [p2b] the building for $3,000, and not interest expense. [p3] That $3,000 is [p3b] investing, like the rest of what the building costs.
 
 ## Three notes (notes)
 
@@ -124,7 +125,7 @@ strip 2
 cards h=230
 - @n1 ![lodge-sleds] A ski lodge pays on // the note it signed ;; __@n1b $20,000 in__
 - @n2 ![friend-loan] A repair shop signs // a note for a loan ;; __@n2b $30,000 out__
-- @n3 ![snow-factory] Kodiak Corp.'s own // note, to the factory ;; __@n3b $15,000 out__
+- @n3 ![snow-factory] Kodiak Corp.'s own // note, __@n3c to the factory__ ;; __@n3b $15,000 out__
 --- @two
 strip 2
 # The entry __@ti2=yellow cannot tell you__ the section
@@ -167,7 +168,7 @@ small Caterpillar Inc.'s annual report for 2004, Note 2
 image excavator 1:1 w=380
 ```
 
-Next, [ti1] three notes. [n1] A ski lodge bought snowmobiles on a two-year note, and it paid Kodiak [n1b] $20,000 of principal. [n2] A repair shop signed a note, too, but only because Kodiak lent it [n2b] $30,000. [n3] And Kodiak paid [n3b] $15,000 on a two-year note of its own, to the factory that makes its snowmobiles. [two] Look at the first two entries. [j1] The lodge's payment [j1b] credits note receivable. [j2] The loan to the repair shop [j2b] debits note receivable. It's the same account, so [ti2] the entry can't tell you the section. Ask where the note came from. [j4] The lodge is a customer that bought something, so it's [j4b] operating, however long the note runs. [j5] The repair shop just borrowed money, so that's [j5b] investing. [own] Kodiak's own note is [ti3] the one that people miss the most. [o1] It's a debt, so it feels like [o1b] financing. [o2] But it pays for [o2b] goods that Kodiak buys to sell. [o3] So the principal is [o3b] operating, like a payment to any other supplier. [bank] What if [ti4] a bank had lent the money instead? [b1] Then the loan is [b1b] financing when it comes in. [b2] Paying the factory is still operating. [b3] And paying back the bank is financing again. [doc] That's what Caterpillar changed, and its reason [ti5] was the same. [d1] It said that the new way "properly classifies [d1b] cash receipts from the sale of inventory [d2] as operating activities."
+Next, [ti1] three notes. [n1] A ski lodge bought snowmobiles on a two-year note, and it paid Kodiak [n1b] $20,000 of principal. [n2] A repair shop signed a note, too, but only because Kodiak lent it [n2b] $30,000. [n3] And Kodiak paid [n3b] $15,000 on a two-year note of its own, [n3c] to the factory that makes its snowmobiles. [two] Look at the first two entries. [j1] The lodge's payment [j1b] credits note receivable. [j2] The loan to the repair shop [j2b] debits note receivable. It's the same account, so [ti2] the entry can't tell you the section. Ask where the note came from. [j4] The lodge is a customer that bought something, so it's [j4b] operating, however long the note runs. [j5] The repair shop just borrowed money, so that's [j5b] investing. [own] Kodiak's own note is [ti3] the one that people miss the most. [o1] It's a debt, so it feels like [o1b] financing. [o2] But it pays for [o2b] goods that Kodiak buys to sell. [o3] So the principal is [o3b] operating, like a payment to any other supplier. [bank] What if [ti4] a bank had lent the money instead? [b1] Then the loan is [b1b] financing when it comes in. [b2] Paying the factory is still operating. [b3] And paying back the bank is financing again. [doc] Now back to Caterpillar. Its dealers owe it money, too, but they owe it for machines. So its reason [ti5] was the same. [d1] In its words, "The reclassification properly classifies [d1b] cash receipts from the sale of inventory [d2] as operating activities."
 
 ## Bought now, paid for later (groom)
 
@@ -189,7 +190,7 @@ strip 3
 table | Year 2 | Year 3
 - @y1 Investing: groomer bought | ((@y1b ($25,000))) | @y2 ((@y2b ($15,000)))
 - @y3 Disclosed: bought, and not paid for yet | ((@y3b=black $15,000)) |
-note @y4 Not an operating payable ;; Keep it out of __@y4b=yellow* the change in accounts payable__.
+note @y4 Keep it out of __@y4b=yellow* the change in accounts payable__ ;; It is a debt __@y5 for a machine__, not for the everyday business
 --- @wait
 strip 3
 # How long does __@ti3 the seller__ wait?
@@ -202,7 +203,7 @@ buckets h=200
   - @w2b Principal of a debt: __@w2b+0.3* financing__
 ```
 
-Now for something that's bought now and paid for later. [g0] [g1] In November, Kodiak gets a machine that grooms snow trails, [ti1] on account, for [g1b] $40,000. [g2] It pays [g2b] $25,000 in December, [g3] and the last [g3b] $15,000 in January. So what goes in investing for Year 2? [paid] [ti2] Only what was paid: [y1] [y1b] $25,000. [y2] The other [y2b] $15,000 is on next year's statement, because that's when the cash goes out. [y3] Until then, [y3b] it's disclosed, as something bought without cash. [y4] And keep it away from [y4b] the change in accounts payable. That adjustment is for operating payables, and this isn't one. [wait] It also matters how long [ti3] the seller waits. [w1] [w1a] If the money is due at the purchase, or soon after it, Kodiak is still [w1b] buying a machine, and that's investing. [w2] [w2a] But if the seller lends it the price for three years, each payment of principal is [w2b] paying back a debt, and that's financing.
+Now for something that's bought now and paid for later. [g0] [g1] In November, Kodiak gets a machine that grooms snow trails, [ti1] on account, for [g1b] $40,000. [g2] It pays [g2b] $25,000 in December, [g3] and the last [g3b] $15,000 in January. So what goes in investing for Year 2? [paid] [ti2] Only what was paid: [y1] [y1b] $25,000. [y2] The other [y2b] $15,000 is on next year's statement, because that's when the cash goes out. [y3] Until then, [y3b] it's disclosed, as something bought without cash. [y4] And keep it away from [y4b] the change in accounts payable. You use that change to find the cash from operations, and this debt is [y5] for a machine, not for the everyday business. [wait] It also matters how long [ti3] the seller waits. [w1] [w1a] If the money is due at the purchase, or soon after it, Kodiak is still [w1b] buying a machine, and that's investing. [w2] [w2a] But if the seller lends it the price for three years, each payment of principal is [w2b] paying back a debt, and that's financing.
 
 ## Two buildings (shop)
 
@@ -243,7 +244,7 @@ journal The warehouse
 text @k3 __@k3b=yellow* No cash line__, so no line // on the statement
 ```
 
-Then there are two buildings. First, Kodiak buys [ti1] a shop. [s1] Debit [s1b] the building for $200,000. [s2] It pays $40,000 [s2b] in cash, [s3] and signs [s3b] a mortgage note to the seller for the other $160,000. [split] So how much of that is investing? [ti2] Only the cash. [h1] [h1b] $40,000 went out. [h2] The [h2b] $160,000 never moved, so it stays off the statement, and it's disclosed. [h3] Later in the year, Kodiak pays $8,000 of the principal, and that's [h3b] financing. [lend] What if [ti3] a bank had lent Kodiak the $160,000, in cash? [l1] Then investing shows the whole [l1b] $200,000 going out, [l2] and financing shows [l2b] $160,000 coming in. [l3] Cash falls by [l3b] $40,000 either way. [l4] It's the same shop, and the same amount of debt, but [l4b] a different statement. [stk] The second building is a warehouse, and its owner takes [ti4] Kodiak's stock for it. [k1] Debit [k1b] the building, [k2] and credit [k2b] common stock and additional paid-in capital, for $90,000. [k3] There's [k3b] no cash line in that entry, so there's no line on the statement. It goes in the disclosures, too.
+Then there are two buildings. First, Kodiak buys [ti1] a shop. [s1] Debit [s1b] the building for $200,000. [s2] It pays $40,000 [s2b] in cash, [s3] and signs [s3b] a mortgage note to the seller for the other $160,000. [split] So how much of that is investing? [ti2] Only the cash. [h1] [h1b] $40,000 went out. [h2] The [h2b] $160,000 never moved, so it stays off the statement, and it's disclosed. [h3] Later in the year, Kodiak pays $8,000 of the principal, and that's [h3b] financing. [lend] What if [ti3] a bank had lent Kodiak the $160,000, in cash? [l1] Then investing shows the whole [l1b] $200,000 going out, [l2] and financing shows [l2b] $160,000 coming in. [l3] Cash falls by [l3b] $40,000 either way. [l4] It's the same shop, and the same amount of debt, but [l4b] a different statement. [stk] The second building is a warehouse, and its owner takes [ti4] Kodiak's stock for it. [k1] Debit [k1b] the building for $90,000, [k2] and credit [k2b] common stock and additional paid-in capital. [k3] There's [k3b] no cash line in that entry, so there's no line on the statement. It goes in the disclosures, too.
 
 ## Four odd ones (odd)
 
@@ -282,7 +283,7 @@ text @v3 It feels like __@v3b=yellow an expense__
 text @v4 It is financing, __@v4b* on its own line__
 --- @chk
 strip done 4
-# A ski school that it partly owns __@ti4 pays $30,000__
+# It owns 30% of a ski school, which __@ti4 pays it $30,000__
 stack max=30000 The cumulative earnings approach
 - @z1 gray 20000 __@z1b $20,000__ ;; Out of earnings: operating
 - @z2 green 10000 __@z2b $10,000__ ;; Past them: investing
@@ -295,54 +296,62 @@ That leaves four odd ones. First, Kodiak bought $10,000 of shares. [ti1] What di
 
 ```screen
 strip 5
-# The whole year, __@ti1 in three sections__
-[left 52]
-statement Operating activities
-- Everyday business | $90,000
-- Interest and dividends received | 7,000
-- Interest paid | (12,000)
-- The lodge's note | 20,000
-- The factory's note | (15,000)
-- Shares for trading | (10,000)
-- From the ski school | 20,000
-- @u1 (total) __@u1b Net cash provided__ | $100,000
+# The whole year, __@ti1 starting with operating__
+[left 34]
+image sled-shop 1:1 w=420
 [right]
+statement Operating activities
+- @oa __@oa+0.3 Everyday business__ | $90,000
+- @ob __@ob+0.3 Interest and dividends received__ | 7,000
+- @oc __@oc+0.3 Interest paid__ | (12,000)
+- @od __@od+0.3 The lodge's note__ | 20,000
+- @oe __@oe+0.3 The factory's note__ | (15,000)
+- @of __@of+0.3 Shares for trading__ | (10,000)
+- @og __@og+0.3 From the ski school__ | 20,000
+- @u1 (total) Net cash provided | ((@u1b $100,000))
+--- @inv
+strip 5
+# Then __@ti6 investing and financing__
+[left 50]
 statement Investing activities
-- Repair shop's loan | ($30,000)
-- Snow groomer | (25,000)
-- Shop | (40,000)
-- From the ski school | 10,000
-- @u2 (total) __@u2b Net cash used__ | ($85,000)
+- @va __@va+0.3 Repair shop's loan__ | ($30,000)
+- @vb __@vb+0.3 Snow groomer__ | (25,000)
+- @vc __@vc+0.3 Shop__ | (40,000)
+- @vd __@vd+0.3 From the ski school__ | 10,000
+- @u2 (total) Net cash used | ((@u2b=black ($85,000)))
+[right]
+statement Financing activities
+- @wa __@wa+0.3 Bank loan__ | $60,000
+- @wb __@wb+0.3 Debt issue costs__ | (2,000)
+- @wc __@wc+0.3 Mortgage principal__ | (8,000)
+- @wd __@wd+0.3 Dividends paid__ | (10,000)
+- @u3 (total) Net cash provided | ((@u3b=black $40,000))
 --- @fin
 strip 5
-# Financing, and __@ti2 the check__
-[left 50]
-statement Financing activities
-- Bank loan | $60,000
-- Debt issue costs | (2,000)
-- Mortgage principal | (8,000)
-- Dividends paid | (10,000)
-- @u3 (total) __@u3b Net cash provided__ | $40,000
-[right]
-statement The year
-- @u4 Operating | $100,000
-- @u4 Investing | (85,000)
-- @u4 Financing | 40,000
-- @u5 (total) __@u5b Change in cash__ | $55,000
-- @u6 Cash, January 1 | 45,000
-- @u6 (double) __@u6b* Cash, December 31__ | $100,000
+# Together, they explain __@ti2 all of the change__
+bridge h=340 max=150000 $
+- @fa (start) January 1 | ((@fa+0.4=black 45000))
+- @fb Operating | ((@fb+0.4=black +100000))
+- @fc Investing | ((@fc+0.4=black -85000))
+- @fd Financing | ((@fd+0.4=black +40000))
+- @fe (total) December 31 | ((@fe+0.4 100000))
+text @u5 Change in cash: __@u5b* $55,000__
 --- @miss
 strip 5
 # In the wrong section, __@ti3 each one moves two totals__
-table tight In thousands of dollars | Operating | Investing | Financing
-- @i1 Interest paid | __@i1b +12__ | | -12
-- @i2 The lodge's note | __@i2b -20__ | +20 |
-- @i3 The factory's note | __@i3b +15__ | | -15
-- Shares for trading | +10 | -10 |
-- From the ski school, all of it | +10 | -10 |
-- Debt issue costs | -2 | | +2
-- @i4 The mortgage, as if it were cash | | __@i4b -160__ | +160
-- @i5 The stock, as if it were cash | | __@i5b -90__ | +90
+table The mistake | Operating | Investing | Financing
+- @i1 Interest paid, in financing | __@i1b +12,000__ | | -12,000
+- @i2 The lodge's note, in investing | __@i2b -20,000__ | +20,000 |
+- @i3 The factory's note, in financing | __@i3b +15,000__ | | -15,000
+--- @oth
+strip 5
+# So do __@ti7 the other five__
+table The mistake | Operating | Investing | Financing
+- @i6 Trading shares, in investing | __@i6b +10,000__ | -10,000 |
+- @i7 Whole ski school check, in operating | __@i7b +10,000__ | -10,000 |
+- @i8 Lawyers' fee, in operating | __@i8b -2,000__ | | +2,000
+- @i4 The mortgage, as if it were cash | | __@i4b -160,000__ | +160,000
+- @i5 The stock, as if it were cash | | __@i5b -90,000__ | +90,000
 --- @all
 strip done 5
 # All eight at once, and __@ti4=yellow the total still agrees__
@@ -358,12 +367,12 @@ strip off
 table CONX Corp., 2024 | As reported | Corrected
 - @x7 Operating activities | ((@x7b=black ($4.9 million))) | @x8 ((@x8b $1.0 million))
 - @x9 Investing activities | (55.1 million) | (61.0 million)
-text @x5 It had put interest received // in investing, as __@x6=yellow "sales of marketable securities"__
+text @x5 It had put interest received // in investing, as __@x6=yellow sales of marketable securities__
 text @x0 The 2024 statement __@x0b=line* "should no longer be relied upon"__
 small Estimates from CONX Corp.'s Form 8-K, November 13, 2026
 ```
 
-Now put [ti1] the whole year together. [u1] With the notes, the shares, and most of the ski school's check, operating [u1b] brought in $100,000. [u2] Investing [u2b] used $85,000, for the loan, the groomer, and the shop. [fin] [u3] Financing [u3b] brought in $40,000. [u4] Add the three, [u5] and [u5b] the change in cash is $55,000. [u6] That takes Kodiak to [u6b] $100,000, and [ti2] the statement checks. [miss] So what does [ti3] each mistake do? [i1] Put the interest in financing, and operating looks [i1b] $12,000 better. [i2] Put the lodge's note in investing, and operating looks [i2b] $20,000 worse. [i3] Put the factory's note in financing, and it's [i3b] $15,000 better. [i4] Show the mortgage as if it were cash, and investing is off by [i4b] $160,000. [i5] The warehouse adds [i5b] $90,000 more. [all] Now make all eight at once. [b1] Operating says [b1b] $125,000. [b2] Investing says [b2b] $335,000 went out, [b3] and financing says [b3b] $265,000 came in. [b4] And the change in cash? [b4b] $55,000. [ti4] The total still agrees. [b5] So it [b5b] can't tell you whether the sections are right. [conx] It happens to [ti5] real companies, too. [x5] In 2026, a small public company said that it had put interest it received in investing, [x6] as sales of securities. [x7] For 2024, it had reported that operations [x7b] used $4.9 million. [x8] Corrected, they brought in about [x8b] $1 million. [x9] The change in cash stayed the same. [x0] But the company said that its old statement [x0b] "should no longer be relied upon."
+Now put [ti1] the whole year together. [oa] Kodiak's everyday business brought in $90,000. [ob] Add $7,000 of interest and dividends received, [oc] and take off $12,000 of interest paid. [od] The lodge's note brought in $20,000, [oe] and the factory's note took $15,000. [of] The shares for trading took $10,000, [og] and $20,000 of the ski school's check belongs here. [u1] So operating brought in [u1b] $100,000. [inv] [ti6] Next, investing. [va] Kodiak lent the repair shop $30,000, [vb] paid $25,000 for the groomer [vc] and $40,000 for the shop, [vd] and got $10,000 back from the ski school. [u2] So investing used [u2b] $85,000. [wa] In financing, it borrowed $60,000. [wb] The lawyers took $2,000 of that, [wc] the mortgage $8,000, [wd] and dividends $10,000. [u3] So financing brought in [u3b] $40,000. [fin] [fa] Kodiak started with $45,000. [fb] Add $100,000, [fc] take away $85,000, [fd] add $40,000, [fe] and it ends with $100,000. [u5] That's [u5b] $55,000 more, so the statement explains [ti2] all of the change. [miss] So what does [ti3] each mistake do? [i1] Put the interest in financing, and operating looks [i1b] $12,000 better. [i2] Put the lodge's note in investing, and operating looks [i2b] $20,000 worse. [i3] Put the factory's note in financing, and it's [i3b] $15,000 better. [oth] [ti7] The other five do the same. [i6] With the shares in investing, operating looks [i6b] $10,000 better. [i7] With the whole ski school check in operating, it's [i7b] $10,000 better again. [i8] The lawyers' fee would make it [i8b] $2,000 worse. [i4] Show the mortgage as if it were cash, and investing is off by [i4b] $160,000. [i5] The warehouse adds [i5b] $90,000 more. [all] Now make all eight at once. [b1] Operating says [b1b] $125,000. [b2] Investing says [b2b] $335,000 went out, [b3] and financing says [b3b] $265,000 came in. [b4] And the change in cash? [b4b] $55,000. [ti4] The total still agrees. [b5] So it [b5b] can't tell you whether the sections are right. [conx] It happens to [ti5] real companies, too. [x5] In 2026, a small public company said that it had put interest it received in investing, [x6] as sales of marketable securities. [x7] For 2024, it had reported that operations [x7b] used $4.9 million. [x8] Corrected, they brought in about [x8b] $1 million. [x9] The change in cash stayed the same. [x0] But the company said that its old statement [x0b] "should no longer be relied upon."
 
 ## The whole thing on one screen (recap)
 
