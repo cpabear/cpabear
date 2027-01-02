@@ -81,7 +81,7 @@ Why would anybody want this? Take Polar, which [ti1] flies people in balloons. [
 cards h=215
 - @q1 ![factory] __@q1b The right kind__ // of corporation?
 - @q2 ![shareholders] __@q2b Every owner__ // allowed?
-- @q3 ![waiting-line] __@q3b 100 owners__ // or fewer?
+- @q3 ![waiting-line] __@q3b At most 100__ // shareholders?
 - @q4 ![shares] __@q4b One class__ // of stock?
 text @no One "no", and it __@no2=yellow stays a C corporation__
 --- @dom
@@ -89,9 +89,10 @@ text @no One "no", and it __@no2=yellow stays a C corporation__
 [left 38]
 image statehouse 1:1 w=460
 [right]
-big @oh Polar Inc. was __@oh2 formed in Ohio__
+big Domestic
 list plain
-- @dm Domestic: __@dm2* formed under federal // or state law__
+- @dm __@dm2* Formed under federal // or state law__
+- @oh Polar Inc. was __@oh2 formed in Ohio__
 --- @bad
 # And __@ti3 some kinds cannot elect__
 cards h=260
@@ -149,7 +150,7 @@ cards h=250
 - @t2 ![will] A trust that gets the stock // __@t2b under a will__ ;; __@t2c* The estate__, but only for 2 years
 --- @vs
 # Two trusts are __@ti2 made for S corporations__
-table | Qualified subchapter // S trust (QSST) | Electing small business // trust (ESBT)
+table | __@qs Qualified subchapter // S trust (QSST)__ | __@es Electing small business // trust (ESBT)__
 - @t3 Who counts | @t3 __@t3c* Its one // income beneficiary__ | @t4 __@t4c* Each person // it could pay now__
 - @v2 Its income | @v2 __@v2b All paid out__ | @v2c Can __@v2d stay in the trust__
 - @v3 Who elects | @v3 __@v3b The beneficiary__ | @v3c __@v3d The trustee__
@@ -161,7 +162,7 @@ cards h=250
 - @ira2 ![piggybank] An IRA ;; __@ira3=yellow* Generally cannot__ // own the stock
 ```
 
-What about a trust? Only a few kinds can own the stock, and for each one, the law says [ti1] who counts as the shareholder. [t1] In a grantor trust, such as [t1b] a revocable living trust, it's [t1c] the person who set it up. [t2] When a trust gets the stock [t2b] under a will, it's [t2c] the estate, but only for two years. [vs] Then there are two that [ti2] exist for S corporations. They're the {QSST|Q S S T} and the {ESBT|E S B T}. [t3] The first has just [t3c] one income beneficiary, a U.S. citizen or resident, and that's who counts. [t4] In the second, you count [t4c] each person that it could pay now. [v2] The first [v2b] pays out all of its income. [v2c] The second can [v2d] keep it. [v3] [v3b] The beneficiary elects for the first, [v3c] and [v3d] the trustee for the second. [v4] And [v4b] the beneficiary is taxed in the first, [v4c] while the second [v4d] pays the tax itself, at the highest rate for trusts. [ira] And there are [ti3] two special cases. [nr] Since 2018, the people that an ESBT could pay [nr2] can include a nonresident alien, who still can't own the stock directly. [ira2] And an IRA [ira3] generally can't own it, even if the person behind it could.
+What about a trust? Only a few kinds can own the stock, and for each one, the law says [ti1] who counts as the shareholder. [t1] In a grantor trust, such as [t1b] a revocable living trust, it's [t1c] the person who set it up. [t2] When a trust gets the stock [t2b] under a will, it's [t2c] the estate, but only for two years. [vs] Then there are two that [ti2] exist for S corporations. One is [qs] the qualified subchapter S trust, or {QSST|Q S S T}. The other is [es] the electing small business trust, or {ESBT|E S B T}. [t3] The first has just [t3c] one income beneficiary, a U.S. citizen or resident, and that's who counts. [t4] In the second, you count [t4c] each person that it could pay now. [v2] The first [v2b] pays out all of its income. [v2c] The second can [v2d] keep it. [v3] [v3b] The beneficiary elects for the first, [v3c] and [v3d] the trustee for the second. [v4] And [v4b] the beneficiary is taxed in the first, [v4c] while the second [v4d] pays the tax itself, at the highest rate for trusts. [ira] And there are [ti3] two special cases. [nr] Since 2018, the people that an ESBT could pay [nr2] can include a nonresident alien, who still can't own the stock directly. [ira2] And an IRA [ira3] generally can't own it, even if the person behind it could.
 
 ## How many shareholders? (many)
 
@@ -170,8 +171,9 @@ What about a trust? Only a few kinds can own the stock, and for each one, the la
 [left 38]
 image one-basket 1:1 w=500
 [right]
-big @anc Start with __@anc2* one ancestor__
+big @lm The limit is __@lm2* 100 shareholders__
 list plain
+- @anc Start with __@anc2* one ancestor__
 - @gen Go down as far as // __@gen2* six generations__
 - @spo And add __@spo2* the spouses__
 --- @cus
@@ -184,7 +186,7 @@ table The list of owners | Names | Count as
 - (total) @x5 Total, when __@lim=yellow* 100 is the limit__ | @x5b! ((@x5b+0.2=black 105)) | @x5c! ((@x5c+0.2 100))
 ```
 
-Third question: how many? The limit is 100, but [ti1] one family counts as one. So this basket holds three bears, and one shareholder. [anc] You start with [anc2] one ancestor, [gen] go down as far as [gen2] six generations, [spo] and add [spo2] the spouses. [cus] Say that Polar grows, and sells shares to [ti2] its customers. Does it still pass? [pause 1] [x1] There are [x1b] 95 owners who aren't related. [x2] Archie's family has eight names on the list, and counts as [x2b] one. [x3] The first trust has one income beneficiary, so [x3b] one. [x4] But this trust is one name on the list, and it could pay any of three unrelated people, so it counts as [x4b] three. [x5] That's [x5b] 105 names, and [x5c] exactly 100 shareholders. [lim] So Polar still passes, but one more would be too many.
+Third question: how many? [lm] The limit is [lm2] 100 shareholders, but [ti1] one family counts as one. So this basket holds three bears, and one shareholder. [anc] You start with [anc2] one ancestor, [gen] go down as far as [gen2] six generations, [spo] and add [spo2] the spouses. [cus] Say that Polar grows, and sells shares to [ti2] its customers. Does it still pass? [pause 1] [x1] There are [x1b] 95 owners who aren't related. [x2] Archie's family has eight names on the list, and counts as [x2b] one. [x3] The first trust has one income beneficiary, so [x3b] one. [x4] But this trust is one name on the list, and it could pay any of three unrelated people, so it counts as [x4b] three. [x5] That's [x5b] 105 names, and [x5c] exactly 100 shareholders. [lim] So Polar still passes, but one more would be too many.
 
 ## One class of stock (stock)
 

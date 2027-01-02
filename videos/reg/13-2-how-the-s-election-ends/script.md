@@ -47,14 +47,14 @@ logo dominos
 [left 38]
 image shares 1:1 w=460
 [right]
-big @quo "The Company __@q1=line reverted to "C" Corporation__ // status on December 21, 1998."
 list plain
 - @fi1 Partnerships and corporations // __@fi3=yellow cannot own the stock__
 - @fi2 And there can be __@fi4 only one class__ of it
+text @quo "The Company __@q1=line reverted to "C" Corporation__ // status on __@q2=line December 21, 1998.__"
 small The quotation: Domino's, Inc., Form 10-K for 1999
 ```
 
-An S election lets a corporation pass its income on to its owners. But it lasts only [ti1] until something ends it. [aft] After that, it's [aft2] a C corporation, [pay] and it pays [pay2] its own income tax. [que] So the exam wants to know [que2] when. [dom] Take Domino's, the pizza company. [el] It elected on [el2] December 30, 1996, [yes] and it was an S corporation for [ti2] almost two years. [en] Then, on [en2] December 21, 1998, that ended. What happened? [sale] That day, investors [ti3] bought most of the company. [s1] They paid [s1b] about $229 million for about 93% of its parent's common stock. [s2] And they got [s2b] about $101 million of preferred stock, too. [fit] As we read it, the new owners and the preferred stock [fit2] didn't fit the rules for an S corporation. [fi1] Partnerships and corporations [fi3] can't own the stock, [fi2] and there can be [fi4] only one class of it. [quo] And its annual report says, quote, "The Company [q1] reverted to 'C' Corporation status on December 21, 1998." That same day. [title] In this video, we'll go through [ways] the three ways that an election ends: [broke] the company breaks a rule, [vote] the owners decide to end it, [passive] or it has too much passive income. We'll find the date each time. Then we'll [split] cut a year in two, and see [wait] how long the company has to wait before it can elect again.
+An S election lets a corporation pass its income on to its owners. But it lasts only [ti1] until something ends it. [aft] After that, it's [aft2] a C corporation, [pay] and it pays [pay2] its own income tax. [que] So the exam wants to know [que2] when. [dom] Take Domino's, the pizza company. [el] It elected on [el2] December 30, 1996, [yes] and it was an S corporation for [ti2] almost two years. [en] Then, on [en2] December 21, 1998, that ended. What happened? [sale] That day, investors [ti3] bought most of the company. [s1] They paid [s1b] about $229 million for about 93% of its parent's common stock. [s2] And they got [s2b] about $101 million of preferred stock, too. [fit] As we read it, the new owners and the preferred stock [fit2] didn't fit the rules for an S corporation. [fi1] Partnerships and corporations [fi3] can't own the stock, [fi2] and there can be [fi4] only one class of it. [quo] And its annual report says, quote, "The Company [q1] reverted to 'C' Corporation status on [q2] December 21, 1998." That's the day of the deal. [title] In this video, we'll go through [ways] the three ways that an election ends: [broke] the company breaks a rule, [vote] the owners decide to end it, [passive] or it has too much passive income. We'll find the date each time. Then we'll [split] cut a year in two, and see [wait] how long the company has to wait before it can elect again.
 
 ## Three ways to end it (ways)
 
@@ -178,7 +178,7 @@ timeline pad=0 0..12
 - @j 6 w=300 __@j2* July 1__ ;; The date in it
 - @k1 span green 0..6 S corporation
 - @k2 span gray 6..12 C corporation
-text @fut It has to be __@fut2=yellow a date in the future__
+text @fut It cannot be __@fut2=yellow a date that has passed__
 --- @all
 # Three revocations, and __@ti3 three dates__
 table Kodiak Inc. files on | The date in it | The election ends
@@ -187,7 +187,7 @@ table Kodiak Inc. files on | The date in it | The election ends
 - @t3 April 9, 2027 | July 1, 2027 | @t3b! __@t3c* July 1, 2027__
 ```
 
-When does a revocation take effect? If it doesn't name a date, look for [ti1] [m] [m2] March 15. That's the 15th day of [m3] the third month. [e1] If it's filed [e1b] by then, it goes back to January 1, and Kodiak is a C corporation for all of 2027. [e2] If it's filed [e2b] any later, it starts with the next year, 2028. [nam] But the owners can also [ti2] name a date. [f] Say that they file it on April 9, [j] and it says [j2] July 1. [k1] Then Kodiak stays an S corporation through June, [k2] and it's a C corporation from July 1. [fut] Only [fut2] a date in the future works, so they can't pick one that has passed. [all] Let's put [ti3] all three together. [t1] Filed on February 26, with no date in it. [t1b] That's in time, so it ends on [t1c] January 1 of the same year. [t2] Filed on April 9, with no date. [t2b] Too late, so it's [t2c] January 1, 2028. [t3] And filed on April 9, with July 1 in it? [pause 1] [t3b] It ends on [t3c] July 1.
+When does a revocation take effect? If it doesn't name a date, look for [ti1] [m] [m2] March 15. That's the 15th day of [m3] the third month. [e1] If it's filed [e1b] by then, it goes back to January 1, and Kodiak is a C corporation for all of 2027. [e2] If it's filed [e2b] any later, it starts with the next year, 2028. [nam] But the owners can also [ti2] name a date. [f] Say that they file it on April 9, [j] and it says [j2] July 1. [k1] Then Kodiak stays an S corporation through June, [k2] and it's a C corporation from July 1. [fut] They just can't pick [fut2] a date that has already passed. [all] Let's put [ti3] all three together. [t1] Filed on February 26, with no date in it. [t1b] That's in time, so it ends on [t1c] January 1 of the same year. [t2] Filed on April 9, with no date. [t2b] Too late, so it's [t2c] January 1, 2028. [t3] And filed on April 9, with July 1 in it? [pause 1] [t3b] It ends on [t3c] July 1.
 
 ## Too much passive income (passive)
 

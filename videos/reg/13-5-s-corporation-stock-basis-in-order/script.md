@@ -122,7 +122,7 @@ list plain
 - @wh What is her __@wh2 basis__ // at the end of the year?
 --- @br
 # Now put them __@ti2* in order__
-bridge h=470 $
+bridge h=410 $
 - @a0 (start) Jan 1 | ((@a0b=black 40000))
 - @a1 1. Income | ((@a1b +30000))
 - @a2 1. Exempt interest | ((@a2b +2000))
@@ -130,6 +130,7 @@ bridge h=470 $
 - @a4 3. Fines | ((@a4b -2000))
 - @a5 4. Gifts | ((@a5b -5000))
 - @a6! (total) Dec 31 | ((@a6b 30000))
+text @a2c After step 1, she has __@a2d $72,000__, so the cash is all covered
 --- @sal
 # Her __@ti3=yellow salary__ is not in there
 [left 38]
@@ -141,7 +142,7 @@ list plain
 - @w3 Kodiak Corp. __@w3b already deducted it__, // before the $30,000 of income
 ```
 
-So let's try it. [ti1] 2026 is a good year for apples. [k1] Paula's K-1 shows [k1b] $30,000 of business income. [k2] Kodiak gave money to charity, [k3] and it earned some interest on a city's bonds, which is tax-exempt. [k4] It paid fines, for a truck that carried too much weight. [k5] And it paid Paula cash. [no] A K-1 [no2] doesn't put these in our order, so we have to. [wh] What's her [wh2] basis at the end? [br] Put them [ti2] in order. [a0] Start with [a0b] $40,000. [a1] Step one, add [a1b] $30,000 of income, [a2] and [a2b] $2,000 of interest. That's $72,000. [a3] Step two, take out [a3b] $35,000 of cash. It's all covered, so none of it is taxed. [a4] Step three, [a4b] $2,000 of fines. [a5] And step four, [a5b] $5,000 of gifts, because a gift is a deduction that passes through to her. [a6] So Paula ends the year with [a6b] $30,000. [sal] And here's a number that exam questions like to add: [ti3] her salary. [w1] Kodiak paid her $50,000 for running the orchard. [w2] But that's [w2b] pay for her work, and she gets a W-2 for it. [w3] Kodiak [w3b] already deducted it to get to the $30,000 of income, so leave it out of her basis.
+So let's try it. [ti1] 2026 is a good year for apples. [k1] Paula's K-1 shows [k1b] $30,000 of business income. [k2] Kodiak gave money to charity, [k3] and it earned some interest on a city's bonds, which is tax-exempt. [k4] It paid fines, for a truck that carried too much weight. [k5] And it paid Paula cash. [no] A K-1 [no2] doesn't put these in our order, so we have to. [wh] What's her [wh2] basis at the end? [br] Put them [ti2] in order. [a0] Start with [a0b] $40,000. [a1] Step one, add [a1b] $30,000 of income, [a2] and [a2b] $2,000 of interest. [a2c] That's [a2d] $72,000. [a3] Step two, take out [a3b] $35,000 of cash. It's all covered, so none of it is taxed. [a4] Step three, [a4b] $2,000 of fines. [a5] And step four, [a5b] $5,000 of gifts, because a gift is a deduction that passes through to her. [a6] So Paula ends the year with [a6b] $30,000. [sal] One number isn't on her K-1 at all: [ti3] her salary. [w1] Kodiak paid her $50,000 for running the orchard. [w2] But that's [w2b] pay for her work, and she gets a W-2 for it. [w3] Kodiak [w3b] already deducted it to get to the $30,000 of income, so leave it out of her basis.
 
 ## If she sold her stock that day (sell)
 
@@ -161,7 +162,7 @@ columns h=400 $ stacked
 - (legend) green Gain
 - @i1 Done right | 30000 | 15000
 - @i2 Without the interest | 28000 | ((@i3 17000))
-text @i4 She would pay tax on __@i4b=yellow* interest that is tax-exempt__
+text @i4 __@i4a $2,000 more__ gain: tax on __@i4b=yellow* interest that is tax-exempt__
 --- @fin
 # And why do __@ti3 the fines__ come out?
 columns h=400 $ stacked
@@ -169,10 +170,10 @@ columns h=400 $ stacked
 - (legend) green Gain
 - @f1 Done right | 30000 | 15000
 - @f2 Without the fines | 32000 | ((@f3 13000))
-text @f4 Her gain would be smaller, __@f4b=yellow* as if she had deducted them__
+text @f4 __@f4a $2,000 less__ gain, __@f4b=yellow* as if she had deducted them__
 ```
 
-Now look at where basis shows up next. Say that Paula sells her stock [ti1] on December 31, [p1] for [p1b] $45,000. [p2] Use her basis [p2c] after all of the year's changes, so that's [p2b] $30,000, [p3] and her gain is [p3b] $15,000. This also shows why the two strange steps are there. [int] Why does [ti2] tax-exempt interest go in, when nobody taxes it? [i1] Done right, the gain is $15,000. [i2] Leave it out, and her basis is only $28,000. [i3] So her gain is $17,000. That's $2,000 more, [i4] and she'd be paying tax on [i4b] interest that's supposed to be tax-exempt. [fin] And why do [ti3] the fines come out, when nobody can deduct them? [f1] Look at the same sale. [f2] Leave them out, and her basis is $32,000. [f3] Her gain is only $13,000. [f4] That's $2,000 less, [f4b] as if she'd deducted the fines after all.
+Now look at where basis shows up next. Say that Paula sells her stock [ti1] on December 31, [p1] for [p1b] $45,000. [p2] Use her basis [p2c] after all of the year's changes, so that's [p2b] $30,000, [p3] and her gain is [p3b] $15,000. This also shows why the two strange steps are there. [int] Why does [ti2] tax-exempt interest go in, when nobody taxes it? [i1] Done right, the gain is $15,000. [i2] Leave it out, and her basis is only $28,000. [i3] So her gain is $17,000. [i4] That's [i4a] $2,000 more, and she'd be paying tax on [i4b] interest that's supposed to be tax-exempt. [fin] And why do [ti3] the fines come out, when nobody can deduct them? [f1] Look at the same sale. [f2] Leave them out, and her basis is $32,000. [f3] Her gain is only $13,000. [f4] That's [f4a] $2,000 less, [f4b] as if she'd deducted the fines after all.
 
 ## The same bad year, in two orders (orders)
 
@@ -221,7 +222,7 @@ list plain
 - @v4 Three __@v4b more limits__ come after basis: // at-risk, passive activity, and // excess business loss
 ```
 
-But let's say that Paula keeps her stock. The next spring, a late [ti1] frost kills the blossoms, and there are hardly any apples. [o1] Paula starts 2027 with [o1b] $30,000 of basis. [o2] Her share of the loss is [o2b] $20,000. [o3] And during the year, she took out [o3b] $18,000 in cash. [o4] Together, that's [o4b] $8,000 more than her basis. So here's where the order matters. [law] By law, [ti2] the cash goes first. [l1] It uses [l1b] $18,000, and it's all tax free. [l2] That leaves $12,000 of basis, so she can deduct [l2b] $12,000 of the loss. [l3] The other [l3b] $8,000 of the loss waits. [l4] And she pays [l4b] no tax on the cash. [oth] Now do it in the wrong order, and let [ti3] the loss go first. [m1] It uses [m1b] $20,000. [m2] Only [m2b] $10,000 of the cash is covered, [m3] and the other [m3b] $8,000 is taxed. [m4] That's [m4b] a capital gain that she shouldn't have. On the exam, expect to see it among the choices. [ei] She's $8,000 short [tk] either way. [e5] In the law's order, that falls on [e5b] the loss, and a loss can wait. [e6] In the wrong order, it falls on [e6b] her cash, and that's taxed right away. [e7] So the law's order [e7b] protects her cash. [wait] So what happens to that $8,000 loss? [ti4] It waits. [v0] It's called a suspended loss. [v1] There's [v1b] no time limit. [v2] When she has [v2b] more basis, she can use it, [v3] as long as she still [v3b] owns the stock. [v4] And basis is only the first limit on a loss. Three [v4b] more limits come after it: at-risk, passive activity, and the excess business loss limit.
+But let's say that Paula keeps her stock. The next spring, a late [ti1] frost kills the blossoms, and there are hardly any apples. [o1] Paula starts 2027 with [o1b] $30,000 of basis. [o2] Her share of the loss is [o2b] $20,000. [o3] And during the year, she took out [o3b] $18,000 in cash. [o4] Together, that's [o4b] $8,000 more than her basis. So here's where the order matters. [law] By law, [ti2] the cash goes first. [l1] It uses [l1b] $18,000, and it's all tax free. [l2] That leaves $12,000 of basis, so she can deduct [l2b] $12,000 of the loss. [l3] The other [l3b] $8,000 of the loss waits. [l4] And she pays [l4b] no tax on the cash. [oth] Now do it in the wrong order, and let [ti3] the loss go first. [m1] It uses [m1b] $20,000. [m2] Only [m2b] $10,000 of the cash is covered, [m3] and the other [m3b] $8,000 is taxed. [m4] That's [m4b] a capital gain that she shouldn't have. It's the easiest mistake to make here. [ei] She's $8,000 short [tk] either way. [e5] In the law's order, that falls on [e5b] the loss, and a loss can wait. [e6] In the wrong order, it falls on [e6b] her cash, and that's taxed right away. [e7] So the law's order [e7b] protects her cash. [wait] So what happens to that $8,000 loss? [ti4] It waits. [v0] It's called a suspended loss. [v1] There's [v1b] no time limit. [v2] When she has [v2b] more basis, she can use it, [v3] as long as she still [v3b] owns the stock. [v4] And basis is only the first limit on a loss. Three [v4b] more limits come after it: at-risk, passive activity, and the excess business loss limit.
 
 ## When there isn't enough basis (short)
 
@@ -280,7 +281,7 @@ Let's stay in that bad year, and change one fact. Say that Kodiak also paid [tf]
 [left 38]
 image paula 1:1 w=500
 [right]
-table Paula's 2028 |
+table Paula's 2028, __@fr after the frost__ |
 - @in Basis on January 1 | ((@inb=black $0))
 - @in2 Her share of the income | ((@in3 10,000))
 - (total) @in4 Basis for the cash | ((@in5 $10,000))
@@ -308,7 +309,7 @@ list plain
 - @e3 It moves only with stock that goes to // __@e3b a husband or wife__, or to a former one // in __@e3c a divorce__
 ```
 
-So can cash from Kodiak ever be taxed? Yes. Go back to the frost, with no fine and no shares. Paula used up all of her basis, so [in] she starts 2028 [ti1] at [inb] zero. [in2] Her share of the income is [in3] $10,000. That goes in first, [in4] so she has [in5] $10,000 of basis for the cash. [cash] But then she takes out [tm] more than that: [c0] [c0b] $16,000. [c1] The first [c1b] $10,000 is tax free. [c2] The other [c2b] $6,000 is [c2c] a capital gain. [still] And her old $8,000 loss is [still2] still waiting, because the cash used up the new basis. [was] [wa1] All of this works because Kodiak was [wa2] always an S corporation. The cash is tax free, and then it's [wa3] a capital gain. [wb1] If it had [wb2] once been a C corporation, some of the cash could be [wb3] a dividend, too. There's a video on that. [gone] Now say that she gives up, and sells all of her stock. Then the [e0] waiting loss [ti2] is gone. [e1] [e1b] It doesn't go to the buyer, [e2] and it [e2b] doesn't make her gain any smaller. [e3] There's one exception. If the stock goes to [e3b] a husband or wife, or to a former one in [e3c] a divorce, the loss goes with it.
+So can cash from Kodiak ever be taxed? Yes. Go back to [fr] the frost, with no fine and no shares. Paula used up all of her basis, so [in] she starts 2028 [ti1] at [inb] zero. [in2] Her share of the income is [in3] $10,000. That goes in first, [in4] so she has [in5] $10,000 of basis for the cash. [cash] But then she takes out [tm] more than that: [c0] [c0b] $16,000. [c1] The first [c1b] $10,000 is tax free. [c2] The other [c2b] $6,000 is [c2c] a capital gain. [still] And her old $8,000 loss is [still2] still waiting, because the cash used up the new basis. [was] [wa1] All of this works because Kodiak was [wa2] always an S corporation. The cash is tax free, and then it's [wa3] a capital gain. [wb1] If it had [wb2] once been a C corporation, some of the cash could be [wb3] a dividend, too. There's a video on that. [gone] Now say that she gives up, and sells all of her stock. Then the [e0] waiting loss [ti2] is gone. [e1] [e1b] It doesn't go to the buyer, [e2] and it [e2b] doesn't make her gain any smaller. [e3] There's one exception. If the stock goes to [e3b] a husband or wife, or to a former one in [e3c] a divorce, the loss goes with it.
 
 ## The whole thing on one screen (recap)
 
@@ -327,4 +328,4 @@ Here's one year on one screen. [r1] First, add all of the income, [r1b] even tax
 
 ## Where to go next (outro)
 
-[links] So when a question gives you a list of numbers, don't start subtracting. Put them in order first: income, cash, fines, and losses. [next] In the next video, an owner has a loss that's bigger than his stock basis. We'll see how lending money to the corporation can help, and why signing for the bank's loan doesn't. [date] Bye for now.
+[links] So when you get a list of numbers like these, don't start subtracting. Put them in order first: income, cash, fines, and losses. [next] In the next video, an owner has a loss that's bigger than his stock basis. We'll see how lending money to the corporation can help, and why signing for the bank's loan doesn't. [date] Bye for now.

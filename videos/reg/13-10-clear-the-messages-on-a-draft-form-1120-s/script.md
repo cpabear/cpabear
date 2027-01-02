@@ -39,7 +39,7 @@ list plain
 small GAO, report on S corporations, December 2009
 ```
 
-Before a tax return goes out, software checks the draft, and it [ti1] sends you messages. [h1] A message tells you [h1b] where to look. [h2] It doesn't tell you [h2b] what to do. [h3] That's [h3b] the reviewer's job, and it matters. [gao] In 2009, the Government Accountability Office, or GAO, reported on S corporation returns for [g0] tax years 2003 and 2004. It found that most of them [ti2] had a mistake. [g1] [g1b] About 68% misreported at least one item. [g2] A small mistake [g2b] counts here, too, but that's still about two out of three. [q0] And what went wrong [ti3] most often? [q1] It said that the most frequent errors involved [q2] "deducting ineligible expenses". [q3] That's a deduction for something that [q3b] doesn't qualify. [q4] We'll find one of those, too. [title] In this video, we'll see [steps] how to work a message, and [draft] what's in the draft. Then we'll [move] move a gain and a gift, [dep] split the depreciation, and [pay] look for an owner's pay. We'll [mone] make two totals agree, [sched] balance the balance sheet, [after] and see what changes for the owners.
+Before an S corporation's tax return goes out, software checks the draft, and it [ti1] sends you messages. [h1] A message tells you [h1b] where to look. [h2] It doesn't tell you [h2b] what to do. [h3] That's [h3b] the reviewer's job, and it matters. [gao] In 2009, the Government Accountability Office, or GAO, reported on S corporation returns for [g0] tax years 2003 and 2004. It found that most of them [ti2] had a mistake. [g1] [g1b] About 68% misreported at least one item. [g2] A small mistake [g2b] counts here, too, but that's still about two out of three. [q0] And what went wrong [ti3] most often? [q1] It said that the most frequent errors involved [q2] "deducting ineligible expenses". [q3] That's a deduction for something that [q3b] doesn't qualify. [q4] We'll find one of those, too. [title] In this video, we'll see [steps] how to work a message, and [draft] what's in the draft. Then we'll [move] move a gain and a gift, [dep] split the depreciation, and [pay] look for an owner's pay. We'll [mone] make two totals agree, [sched] balance the balance sheet, [after] and see what changes for the owners.
 
 ## How to work a message (steps)
 
@@ -75,7 +75,7 @@ image violin-shop 4:3 w=620 | @si Silas | @we Wendy
 big @co An S corporation
 list plain
 - @si Silas runs it, // and __@si2 owns 60%__
-- @we Wendy is a CPA: // __@we2* she reviews the draft__
+- @we Wendy is a CPA: // __@we2* she reviews its 2026 draft__
 --- @p0
 # The draft says __@ti2 $200,000__
 doc Draft Form 1120-S for 2026 ;; Grizzly Inc., page 1
@@ -119,7 +119,7 @@ strip 1
 text @b4 The owners __@b4b* use their own rates__, and their own gains and losses
 table | Draft | Correct
 - @b1 Page 1, line 5: other income | $14,000 | ((@b1b=black 0))
-- @b2 Schedule K, line 8a: long-term gain | 0 | ((@b2b $14,000))
+- @b2 Schedule K, line 8a (and __@b2c Schedule D__) | 0 | ((@b2b $14,000))
 - (total) @b3 Ordinary business income | $200,000 | ((@b3b $186,000))
 strip done 1 @b3+1 -$14,000
 --- @c0
@@ -143,7 +143,7 @@ text @d4 The gain made page 1 __@d4b=yellow* too high__, and the gift made it __
 strip done 2 @d3+1 +$6,000
 ```
 
-Message 1 says that there's [ti1] a gain in other income. Wendy goes to the broker's statement. [a1] Grizzly sold some stock for $24,000, [a2] and it had cost $10,000. [a3] So that's the [a3b] $14,000. [a4] It held the stock for four years, as an investment, so it's [a4b] a long-term capital gain. [b0] And a capital gain belongs [ti2] on Schedule K, on a line of its own. [b4] Each owner may have [b4b] a different rate, and other gains and losses to put with it. [b1] So page 1 [b1b] loses the gain, [b2] and Schedule K [b2b] gets it. It goes on Schedule D, too. What else moves? [b3] Ordinary business income falls to [b3b] $186,000. [c0] Message 2 is [ti3] a gift. [c1] There's a receipt from a public school, for $6,000 to its music program. [c2] But an S corporation [c2b] never takes a charitable deduction. [c3] Its owners do, [c3b] and each of them has their own limits. [d0] So [d1] page 1 [d1b] loses the gift, [d2] and it goes on [d2b] line 12a of Schedule K. This time, page 1 [ti4] goes up, because it has one deduction less. [d3] It's [d3b] $192,000. [d4] So one mistake made the income [d4b] too high, and the other made it [d4c] too low.
+Message 1 says that there's [ti1] a gain in other income. Wendy goes to the broker's statement. [a1] Grizzly sold some stock for $24,000, [a2] and it had cost $10,000. [a3] So that's the [a3b] $14,000. [a4] It held the stock for four years, as an investment, so it's [a4b] a long-term capital gain. [b0] And a capital gain belongs [ti2] on Schedule K, on a line of its own. [b4] Each owner may have [b4b] a different rate, and other gains and losses to put with it. [b1] So page 1 [b1b] loses the gain, [b2] and Schedule K [b2b] gets it. It goes on [b2c] Schedule D, too. What else moves? [b3] Ordinary business income falls to [b3b] $186,000. [c0] Message 2 is [ti3] a gift. [c1] There's a receipt from a public school, for $6,000 to its music program. [c2] But an S corporation [c2b] never takes a charitable deduction. [c3] Its owners do, [c3b] and each of them has their own limits. [d0] So [d1] page 1 [d1b] loses the gift, [d2] and it goes on [d2b] line 12a of Schedule K. This time, page 1 [ti4] goes up, because it has one deduction less. [d3] It's [d3b] $192,000. [d4] So one mistake made the income [d4b] too high, and the other made it [d4c] too low.
 
 ## Two parts of the depreciation (dep)
 
@@ -245,7 +245,7 @@ strip 5
 doc Schedule M-1 ;; Grizzly Inc., 2026
 - @o1 Net income on the books | 230,000
 - (hl@o2b) @o2 Add: a fine that is never deductible | 3,000
-- @o3 Less: more depreciation for tax than on the books | (30,000)
+- (hl@o3b) @o3 Less: more depreciation for tax than on the books | (30,000)
 - (total) @o4 Line 8 | ((@o4b=black 203,000))
 --- @r0
 # So page 1 deducted __@ti3=yellow a fine__
@@ -292,7 +292,7 @@ svg h=360
 text @u5 Two totals can agree, and an amount can still be __@u5b=yellow* in the wrong place__
 ```
 
-In message 5, two totals [ti1] don't agree. [n1] Line 18 of Schedule K adds up the draft's income and deductions, [n1b] $200,000. [n2] Schedule M-1 has [n2b] $203,000. [n3] So look for [n3b] $3,000. Schedule M-1 [o0] [ti2] starts from the books. [o1] The books have $230,000 of net income. [o2] Then somebody added back [o2b] $3,000 for a fine. [o3] They took off $30,000, because depreciation is higher for tax, [o4] and that's [o4b] how they got to $203,000. So Schedule M-1 was right. [r0] And page 1 still deducted [ti3] the fine. [r1] A fine that you pay to a government is [r1b] never deductible. This is our ineligible expense. [r2] So it comes out of the deductions, [r3] and goes on Schedule K, [r3b] line 16c. It lowers each owner's stock basis. [r4] Page 1 goes up by $3,000, [r5] to [r5b] $225,000. [cc] Now she runs the check again. [cc1] Schedule K starts with [cc1b] $225,000. [cc2] Add the gain, [cc3] take off Section 179, [cc4] and take off the gift. [cc5] Line 18 is [cc5b] $203,000, and [ti6] the totals agree. [t0] There's a line on Schedule M-1 for other amounts. What if Wendy just typed [ti4] $3,000 there? [t1] The totals would agree. [t2] But the fine would [t2b] still be deducted, [t3] and the message that showed it [t3b] would be gone. [u0] Now, why did this check [ti5] miss the other three? [u1] They were in the wrong place, on [u1b] page 1, [u2] and we moved them to [u2b] Schedule K. [u3] But line 18 [u3b] counts both places, [u4] so its total didn't change. [u5] So two totals can agree, and an amount can still be [u5b] in the wrong place. That's why Wendy reads every line, too.
+In message 5, two totals [ti1] don't agree. [n1] Line 18 of Schedule K adds up the draft's income and deductions, [n1b] $200,000. [n2] Schedule M-1 has [n2b] $203,000. [n3] So look for [n3b] $3,000. Schedule M-1 [o0] [ti2] starts from the books. [o1] The books have $230,000 of net income. [o2] Then somebody added back [o2b] $3,000 for a fine. [o3] They took off [o3b] $30,000, because depreciation is higher for tax, [o4] and that's [o4b] how they got to $203,000. So Schedule M-1 was right. [r0] And page 1 still deducted [ti3] the fine. [r1] A fine that you pay to a government is [r1b] never deductible. This is our ineligible expense. [r2] So it comes out of the deductions, [r3] and goes on Schedule K, [r3b] line 16c. It lowers each owner's stock basis. [r4] Page 1 goes up by $3,000, [r5] to [r5b] $225,000. [cc] Now she runs the check again. [cc1] Schedule K starts with [cc1b] $225,000. [cc2] Add the gain, [cc3] take off Section 179, [cc4] and take off the gift. [cc5] Line 18 is [cc5b] $203,000, and [ti6] the totals agree. [t0] There's a line on Schedule M-1 for other amounts. What if Wendy just typed [ti4] $3,000 there? [t1] The totals would agree. [t2] But the fine would [t2b] still be deducted, [t3] and the message that showed it [t3b] would be gone. [u0] Now, why did this check [ti5] miss the other three? [u1] They were in the wrong place, on [u1b] page 1, [u2] and we moved them to [u2b] Schedule K. [u3] But line 18 [u3b] counts both places, [u4] so its total didn't change. [u5] So two totals can agree, and an amount can still be [u5b] in the wrong place. That's why Wendy reads every line, too.
 
 ## The balance sheet (sched)
 
@@ -368,4 +368,4 @@ Here's [ti1] what each message taught us. [ra] A capital gain goes on its own li
 
 ## Where to go next (outro)
 
-[links] So when the software sends you a message, don't ask how to make it go away. Ask what it found. [next] That's the last of our videos on S corporations. The next one is about organizations that usually don't pay income tax at all, and which gifts to them you can deduct.
+[links] So when the software sends you a message, don't ask how to make it go away. Ask what it found. [next] In the next video, we'll fill in another part of this same form. It's Schedule {M-2|M two}, and it shows how much of the profit the owners have already paid tax on, and can take out.

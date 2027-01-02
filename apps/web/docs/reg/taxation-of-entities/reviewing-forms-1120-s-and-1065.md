@@ -417,7 +417,7 @@ The items fall into four groups, and each has a reason:
 id: FIG-REG-00261
 # What waits for items 5 to 10 on the owner's return
 text: Three groups. Dividends and the long-term gain meet a rate of their own. The Section 179 deduction, the gift, and the bank interest each count toward a limit. The interest on a city's bonds is not taxed, but it still raises basis.
-slide: reg/13.4/own/2
+slide: reg/13.4/own/3
 buckets h=190
 - ![shares] __A rate__
   - Dividends
@@ -698,7 +698,20 @@ When a partner's interest changes during the year, a partnership closes its book
 
 <Picture name="jar-plain" />
 
-Schedule M-2 of Form 1120-S rolls forward the S corporation's **accumulated adjustments account (AAA)** and its other equity accounts. AAA starts the year at last year's ending balance. It increases by ordinary business income and separately stated income items, except tax-exempt income, which goes to the other adjustments account instead. It decreases by losses and deductions, including separately stated ones such as §179 expense and charitable contributions, and by nondeductible expenses other than those related to tax-exempt income. Distributions come last, and they can reduce AAA to zero but not below it. (In a year when losses and deductions exceed income, the distributions are taken into account before that net decrease.) A reviewer ties the schedule to Schedule K: the year's income and deductions should match, and the distributions should equal Schedule K, line 16d. The full rules, including why AAA matters for a corporation with earnings and profits from C corporation years, are in [S Corporation](./s-corporation.md#accumulated-adjustments-account-aaa).
+Schedule M-2 of Form 1120-S rolls forward the S corporation's **accumulated adjustments account (AAA)** and its other equity accounts. AAA starts the year at last year's ending balance. It increases by ordinary business income and separately stated income items, except tax-exempt income, which goes to the other adjustments account instead. It decreases by losses and deductions, including separately stated ones such as §179 expense and charitable contributions, and by nondeductible expenses other than those related to tax-exempt income. Distributions come last, and they can reduce AAA to zero but not below it. (In a year when losses and deductions exceed income, the distributions are taken into account before that net decrease.)
+
+The schedule has a column for each kind of profit, because the cash that comes out of each is taxed in its own way:
+
+| Column | What it holds | Cash from it |
+|---|---|---|
+| (a) Accumulated adjustments account | Income from S corporation years, which the shareholders have been taxed on | Tax free, up to stock basis |
+| (b) Undistributed taxable income previously taxed | Profit from S corporation years before 1983, so it is almost always empty | Generally tax free |
+| (c) Accumulated earnings and profits | Profit from C corporation years, which the shareholders have not been taxed on | A dividend |
+| (d) Other adjustments account | Mostly tax-exempt income, less the expenses related to it | Tax free, up to stock basis |
+
+Cash takes the columns in that order, from (a) to (d). In each column, lines 1 to 5 bring in the opening balance and the year's items, line 6 adds them up, line 7 takes off the distributions, and line 8 is the balance that opens the next year.
+
+A reviewer ties the schedule to the rest of the return. Line 2 or line 4 is the ordinary income or loss on page 1, line 22. The other income and deductions come from Schedule K. Distributions from every column but (c) should equal Schedule K, line 16d, and they are on the shareholders' Schedules K-1. A dividend from column (c) goes on Schedule K, line 17c, instead, and the shareholders get it on Form 1099-DIV. The full rules, including why AAA matters for a corporation with earnings and profits from C corporation years, are in [S Corporation](./s-corporation.md#accumulated-adjustments-account-aaa).
 
 <MultipleChoice id="MCQ-REG-00816">
 
@@ -786,6 +799,52 @@ small The other $10,000 of distributions reduces stock basis, not AAA.
 ```
 
 </MultipleChoice>
+
+#### A good year and a bad year on Schedule M-2 {/* #a-good-year-and-a-bad-year-on-schedule-m-2 */}
+
+<Picture name="boat" />
+
+Polar Marine Inc., which builds small boats, was once a C corporation and is now an S corporation. Claire owns all of its stock and has plenty of stock basis. In 2026, it has \$85,000 of ordinary business income, \$3,000 of interest, \$4,000 of tax-exempt interest, an \$18,000 Section 179 deduction, \$5,000 of charitable contributions, and a \$2,000 fine, and it pays Claire \$60,000.
+
+| Schedule M-2, 2026 | AAA | Accumulated E&P | Other adjustments |
+|---|---:|---:|---:|
+| 1. Balance, January 1 | \$36,000 | \$27,000 | \$2,000 |
+| 2. Ordinary income | 85,000 | | |
+| 3. Other additions | 3,000 | | 4,000 |
+| 5. Other reductions | (25,000) | | |
+| 6. Lines 1 to 5 together | 99,000 | 27,000 | 6,000 |
+| 7. Distributions | (60,000) | 0 | 0 |
+| 8. Balance, December 31 | \$39,000 | \$27,000 | \$6,000 |
+
+Line 5 is the deduction, the gifts, and the fine: \$18,000 + \$5,000 + \$2,000 = \$25,000. AAA covers the whole \$60,000, so none of it is a dividend.
+
+In 2027, the company has an ordinary loss of \$70,000 and \$4,000 of interest, and it pays Claire \$50,000. Before the cash, the year takes away more than it adds, and that changes the order:
+
+- **The net negative adjustment** is \$70,000 - \$4,000 = \$66,000. It waits until after the cash.
+- **The cash** takes AAA from \$39,000 to zero. The other \$11,000 comes from accumulated E&P, so it is a **dividend**, and E&P falls to \$16,000.
+- **The net loss** then takes AAA to **(\$66,000)**.
+
+On the form, the loss is above the distributions, so line 6 shows AAA of \$39,000 + \$4,000 - \$70,000 = (\$27,000), and line 7 still takes off \$39,000. That looks wrong, and it is right. The \$39,000 is on Schedule K, line 16d, and the \$11,000 on line 17c and Claire's Form 1099-DIV.
+
+Two mistakes in a draft are worth looking for here. Taking all \$50,000 out of AAA leaves it at (\$77,000) and misses the dividend. Taking the loss first leaves AAA at (\$27,000), with nothing to pay out, so the dividend comes to \$27,000, all of the E&P.
+
+A negative AAA also matters in the years after it. Say that the company earns \$50,000 in 2028. AAA is then still at (\$16,000), so if Claire takes out \$10,000 that year, all of it is a dividend. New profit has to fill the hole before any more cash can come out of AAA:
+
+```drawing
+id: FIG-REG-01419
+# The profit has to fill the hole first
+text: A running total of Polar Marine's AAA. It ends 2027 at negative $66,000. Income of $50,000 in 2028 and $30,000 in 2029 brings it to $14,000 at the end of 2029.
+slide: reg/13.11/later/2
+bridge h=380 $ min=-66000
+- (start) AAA at the // end of 2027 | -66000
+- Income // in 2028 | 50000
+- Income // in 2029 | 30000
+- (total) AAA at the // end of 2029 | 14000
+```
+
+An S corporation with no accumulated E&P does not need AAA to work out the tax on its distributions, since there is no dividend to find. The [instructions to the form](https://www.irs.gov/instructions/i1120s) still recommend that every S corporation keep the account, because it may matter after a merger with a company that has E&P.
+
+Owners look at a running total like this one when the S years are about to end. Before Duluth Holdings, which sells work clothes, sold stock to the public in November 2015, [it planned](https://www.sec.gov/Archives/edgar/data/1649744/000119312515371181/d70652ds1a.htm) one last distribution to its S corporation shareholders. It estimated the payment at \$51.1 million, "equal to 100% of our cumulative undistributed taxable income."
 
 ### Partners' capital accounts {/* #partners-capital-accounts */}
 

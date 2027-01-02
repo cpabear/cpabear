@@ -40,6 +40,14 @@ An S corporation may have voting and nonvoting common stock, because the economi
 
 :::
 
+Size is not on the list. What counts is who owns the company and how many of them there are, not how much it earns.
+
+<RealExample logos="wwe" title="A famous S corporation with one owner">
+
+The company behind the World Wrestling Federation, now WWE, was an S corporation from its fiscal year ended April 30, 1988, and it had a single stockholder. In [its annual report for 2000](https://www.sec.gov/Archives/edgar/data/1091907/000095013000004115/0000950130-00-004115-0001.txt), it says of those years that "we were taxed as a Subchapter S Corporation and we were not subject to federal taxes at the corporate level." It ended the election in October 1999, as it sold shares to the public. A company whose stock anyone can buy has no practical way to stay within 100 shareholders, all of them eligible.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00773">
 
 Bear Co. has been an S corporation since it was formed. It has 40 shareholders, all individuals who are U.S. citizens. Which of the following events would terminate its S election?
@@ -456,6 +464,10 @@ stack max=130000 The land, sold in 2028 for $130,000
 - green 30000 $30,000 ;; Gain since then: // no such tax
 ```
 
+Den Corp. pays the corporate rate of 21% on the \$40,000, or **\$8,400**, as long as its taxable income for 2028 is at least \$40,000. The shareholders are still taxed on the whole \$70,000 gain, but the \$8,400 passes through to them as a loss. Had Den Corp. waited until 2030, when its first five years as an S corporation are over, it would owe no built-in gains tax.
+
+The tax on excess net passive income uses the same 25% test that can [end the election](#3-excess-passive-investment-income-former-c-corporations-only), but it does not wait for a third year. In any year that an S corporation ends with C corporation E&P, and more than 25% of its gross receipts are passive investment income, it pays 21% of its excess net passive income: in short, the part of its net passive income that comes from being over the 25%.
+
 <MultipleChoice id="MCQ-REG-00782">
 
 Panda Industries, an S corporation, reports the following for the current year:
@@ -764,6 +776,14 @@ stack max=120000 The distribution: $120,000
 
 An S corporation with **no** accumulated E&P (one that has always been an S corporation, for example) skips the AAA layers: distributions are tax free up to stock basis, and any excess is capital gain.
 
+The end of the election does not close AAA at once. During the post-termination transition period, which usually lasts a year (see [Suspended losses after a sale or termination](#suspended-losses-after-a-sale-or-termination)), **cash** distributions still come out of AAA first, tax free up to stock basis. After that, a distribution is a dividend to the extent of the corporation's E&P, as with any other C corporation. So the owners of a company that is about to lose its S status often take out the profit that they have already paid tax on.
+
+<RealExample logos="skechers" title="Taking out the S years' profit before going public">
+
+Skechers, the shoe company, was an S corporation from May 1992 until just before it sold stock to the public in June 1999. In those years, its earnings were included in its stockholders' taxable income, whether or not the company paid them out. In 1999, it declared \$35.4 million of S corporation distributions, and \$21.0 million of that was paid from part of the proceeds of the stock sale, according to [its annual report for 1999](https://www.sec.gov/Archives/edgar/data/1065837/0000950148-00-000574.txt).
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00788">
 
 Polar Co. converted from a C corporation to an S corporation several years ago. On January 1, 2026, it has AAA of \$30,000 and accumulated E&P of \$25,000 from its C corporation years. For 2026 it reports \$50,000 of ordinary business income and \$6,000 of tax-exempt interest. On December 31, 2026, it distributes \$100,000 to its sole shareholder, Sarah, whose stock basis on January 1, 2026, was \$40,000. What amount of the distribution is dividend income to Sarah?
@@ -816,6 +836,8 @@ small The $5,000 capital loss finds no basis left, and waits.
 ## Shareholder basis {/* #shareholder-basis */}
 
 A shareholder's **stock basis** and **debt basis** decide whether distributions are taxable and how much loss the shareholder can deduct.
+
+Keeping track of them is the shareholder's job, not the corporation's, and it is easy to get wrong. In December 2009, the Government Accountability Office, which checks on federal agencies for Congress, [reported](https://www.gao.gov/products/gao-10-195) on tax years 2003 and 2004. Some shareholders had made mistakes in their basis when they took losses, and it was told that "calculating and tracking basis was one of the biggest challenges for shareholders."
 
 ### Stock basis ordering {/* #stock-basis-ordering */}
 
