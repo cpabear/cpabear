@@ -358,7 +358,7 @@ The seven tests are short, but each one depends on which hours and which years g
 - **A limited partner needs a better reason.** Suppose an owner works 300 hours and no one else works more. A sole proprietor or general partner materially participates under test 3. A limited partner does not, because tests 2, 3, 4, and 7 are closed to limited partners.
 - **The 10 years of test 5 move.** Only the 10 years just before the tax year count, so an owner who stops working does not pass forever. Years that passed only because of test 5 itself do not count toward the five.
 
-> **Example:** Sandy ran a hardware store full time through 2021, then stopped working there but kept it. Test 5 keeps the store nonpassive for two more of the years below, and then it stops.
+> **Example:** Sandy ran a hardware store full time through 2021, then stopped working there but kept it. Test 5 still keeps the store nonpassive in 2026 and 2027, but not in 2028.
 >
 > | Tax Year | Years Looked At | Years That Count | Result |
 > |---|---|---|---|
