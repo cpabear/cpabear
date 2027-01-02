@@ -298,7 +298,7 @@ If the parties to a like-kind exchange are **related** (under the §267(b) or §
 
 > **Example:** Blake exchanges investment land (basis \$100,000, FMV \$250,000) with his sister Harper for her rental building (FMV \$250,000). Fourteen months later, Harper sells the land for \$260,000. Because siblings are related and the sale came within 2 years, Blake must recognize his \$150,000 deferred gain in the year Harper sells.
 
-The [Related Party Transactions](/textbook/tcp/property-transactions/related-party-transactions) chapter explains who is related and how constructive ownership is counted.
+The [Related Party Transactions](/textbooks/tcp/property-transactions/related-party-transactions) chapter explains who is related and how constructive ownership is counted.
 
 <MultipleChoice id="MCQ-TCP-00642">
 

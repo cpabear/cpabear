@@ -46,7 +46,7 @@ const acquisitionDivestiture: TbsQuestion = {
   title: "Strategy: comparing an acquisition and a divestiture",
   blueprint: "I-B-5",
   skill: "Analysis",
-  reference: "/textbook/bar/business-analysis-prospective/economic-and-market-influences",
+  reference: "/textbooks/bar/business-analysis-prospective/economic-and-market-influences",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -223,7 +223,7 @@ const covenantFinancing: TbsQuestion = {
   title: "Capital structure: covenants and leverage under financing alternatives",
   blueprint: "I-B-2",
   skill: "Analysis",
-  reference: "/textbook/bar/business-analysis-prospective/capital-structure",
+  reference: "/textbooks/bar/business-analysis-prospective/capital-structure",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -408,7 +408,7 @@ const goodwillImpairment: TbsQuestion = {
   title: "Goodwill: disposal of part of a reporting unit and the annual impairment test",
   blueprint: "II-A",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets",
+  reference: "/textbooks/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -634,7 +634,7 @@ const internalSoftware: TbsQuestion = {
   title: "Internally developed software: internal-use and for-sale projects",
   blueprint: "II-B",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software",
+  reference: "/textbooks/bar/technical-accounting-assets-and-revenue/internally-developed-software",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -776,7 +776,7 @@ const revenueAnalytics: TbsQuestion = {
   title: "Revenue recognition: investigating transactions flagged by revenue analytics",
   blueprint: "II-C",
   skill: "Analysis",
-  reference: "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition",
+  reference: "/textbooks/bar/technical-accounting-assets-and-revenue/revenue-recognition",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -920,7 +920,7 @@ const stockOptions: TbsQuestion = {
   title: "Stock compensation: options with graded vesting, forfeitures and exercise",
   blueprint: "II-D",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation",
+  reference: "/textbooks/bar/technical-accounting-assets-and-revenue/stock-compensation",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1077,7 +1077,7 @@ const researchDevelopment: TbsQuestion = {
   title: "Research and development: identifying and measuring R&D expense",
   blueprint: "II-E",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs",
+  reference: "/textbooks/bar/technical-accounting-assets-and-revenue/research-and-development-costs",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1247,7 +1247,7 @@ const businessCombination: TbsQuestion = {
   title: "Business combinations: goodwill and a bargain purchase",
   blueprint: "II-F",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations",
+  reference: "/textbooks/bar/technical-accounting-combinations-and-reporting/business-combinations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1425,7 +1425,7 @@ const consolidation: TbsQuestion = {
   title: "Consolidated statements: intercompany eliminations and the noncontrolling interest",
   blueprint: "II-G",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements",
+  reference: "/textbooks/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1563,7 +1563,7 @@ const fairValueHedge: TbsQuestion = {
   title: "Derivatives: fair value hedge of a fixed-rate note receivable with an interest rate swap",
   blueprint: "II-H",
   skill: "Application",
-  reference: "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting",
+  reference: "/textbooks/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting",
   directions: SCROLL,
   exhibits: [
     exhibit(

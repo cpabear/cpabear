@@ -85,9 +85,11 @@ function summaryOf(markdown: string): string {
 
 /** What a simulation says, which decides whether its saved answers still fit it.
  *  Something a component draws in an explanation, such as a syntax breakdown,
- *  shows again what the words beside it say, so it does not count. */
-function wordsOf(task: TbsQuestion): string {
+ *  shows again what the words beside it say, so it does not count, and neither
+ *  does the address of the chapter that teaches it, which may move. */
+export function wordsOf(task: TbsQuestion): string {
   return JSON.stringify(task, function (this: { kind?: string }, key, value: unknown) {
+    if (key === "reference") return undefined;
     if (key !== "why" || !Array.isArray(value)) return value;
     const words = value.filter((block) => typeof block === "string");
     // A journal entry's explanation is a list, however long it is.

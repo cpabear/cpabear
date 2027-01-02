@@ -31,7 +31,7 @@ function ChapterRow({ title, href }: { title: string; href: string }): React.JSX
   );
 }
 
-export default function Textbook(): React.JSX.Element {
+export default function Textbooks(): React.JSX.Element {
   return (
     <SectionScreen
       kind="textbook"
@@ -39,7 +39,7 @@ export default function Textbook(): React.JSX.Element {
       action={<IconButton icon={Info} label="About CPA Bear" onPress={() => go("/about")} />}
       first={(section) => (
         <View style={{ marginTop: 10 }}>
-          <ChapterRow title={`About the ${section.id.toUpperCase()} section`} href={`/textbook/${section.id}`} />
+          <ChapterRow title={`About the ${section.id.toUpperCase()} section`} href={`/textbooks/${section.id}`} />
         </View>
       )}
       row={(chapter) => <ChapterRow key={chapter.uid} title={chapter.title} href={chapter.url} />}

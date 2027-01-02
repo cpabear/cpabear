@@ -106,7 +106,7 @@ export const simulations: TbsQuestion[] = [
     title: "SQL queries: results of SELECT, JOIN, WHERE and GROUP BY",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/textbook/isc/data-management/sql-queries",
+    reference: "/textbooks/isc/data-management/sql-queries",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -313,7 +313,7 @@ export const simulations: TbsQuestion[] = [
     title: "Relational database design: keys, relationships and normalization",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/textbook/isc/data-management/normalization-and-database-review",
+    reference: "/textbooks/isc/data-management/normalization-and-database-review",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -505,7 +505,7 @@ export const simulations: TbsQuestion[] = [
     title: "Data storage: warehouses, lakes, marts, schemas and the data life cycle",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/textbook/isc/data-management",
+    reference: "/textbooks/isc/data-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -679,7 +679,7 @@ export const simulations: TbsQuestion[] = [
     title: "Data integration: matching vendor payments from two systems",
     blueprint: "I-B",
     skill: "Analysis",
-    reference: "/textbook/isc/data-management",
+    reference: "/textbooks/isc/data-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -875,7 +875,7 @@ export const simulations: TbsQuestion[] = [
     title: "Business process model: control points and capacity in a returns process",
     blueprint: "I-B",
     skill: "Analysis",
-    reference: "/textbook/isc/data-management/business-process-models",
+    reference: "/textbooks/isc/data-management/business-process-models",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1036,7 +1036,7 @@ export const simulations: TbsQuestion[] = [
     title: "ETL process: validation and reconciliation controls in a load specification",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/textbook/isc/data-management",
+    reference: "/textbooks/isc/data-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1238,7 +1238,7 @@ export const simulations: TbsQuestion[] = [
     title: "SQL: choosing the query that answers each audit question",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/textbook/isc/data-management/sql-joins-and-query-review",
+    reference: "/textbooks/isc/data-management/sql-joins-and-query-review",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1407,7 +1407,7 @@ export const simulations: TbsQuestion[] = [
     title: "Data quality: completeness and accuracy exceptions in a payroll extract",
     blueprint: "I-B",
     skill: "Analysis",
-    reference: "/textbook/isc/data-management",
+    reference: "/textbooks/isc/data-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1570,7 +1570,7 @@ export const simulations: TbsQuestion[] = [
     title: "ERP modules and connected systems: EDI and blockchain interface controls",
     blueprint: "I-A-2",
     skill: "Application",
-    reference: "/textbook/isc/information-systems/enterprise-and-accounting-information-systems",
+    reference: "/textbooks/isc/information-systems/enterprise-and-accounting-information-systems",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1715,7 +1715,7 @@ export const simulations: TbsQuestion[] = [
     title: "Database controls: integrity constraints, access and backups",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/textbook/isc/data-management/relational-databases",
+    reference: "/textbooks/isc/data-management/relational-databases",
     directions: SCROLL,
     exhibits: [
       exhibit(

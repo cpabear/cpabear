@@ -143,7 +143,7 @@ export const simulations: TbsQuestion[] = [
     title: "Preparer due diligence: reviewing client files for the credits and head of household status",
     blueprint: "I-A-2",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -318,7 +318,7 @@ export const simulations: TbsQuestion[] = [
     title: "Sales of goods: risk of loss, warranties, rejection and cure, and damages",
     blueprint: "II-B-3",
     skill: "Application",
-    reference: "/textbook/reg/business-law/sales-article-of-the-ucc",
+    reference: "/textbooks/reg/business-law/sales-article-of-the-ucc",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -520,7 +520,7 @@ export const simulations: TbsQuestion[] = [
     title: "Bankruptcy: reviewing a letter to an individual debtor after a Chapter 7 discharge",
     blueprint: "II-D",
     skill: "Application",
-    reference: "/textbook/reg/business-law/debtor-creditor-relationships",
+    reference: "/textbooks/reg/business-law/debtor-creditor-relationships",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -747,7 +747,7 @@ export const simulations: TbsQuestion[] = [
     title: "Basis of securities: lots, splits, stock dividends, reinvestment, and returns of capital",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/reg/property-transactions/determination-of-basis",
+    reference: "/textbooks/reg/property-transactions/determination-of-basis",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -941,7 +941,7 @@ export const simulations: TbsQuestion[] = [
     title: "Fringe benefits: taxable amounts and Form W-2 wages for three hotel employees",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/gross-income",
+    reference: "/textbooks/reg/taxation-of-individuals/gross-income",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1111,7 +1111,7 @@ export const simulations: TbsQuestion[] = [
     title: "Retirement income: pension, annuity, IRA distributions, and taxable Social Security benefits",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/gross-income",
+    reference: "/textbooks/reg/taxation-of-individuals/gross-income",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1290,7 +1290,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reviewing a draft Form 1040 against source documents and the client's notes",
     blueprint: "IV-A",
     skill: "Analysis",
-    reference: "/textbook/reg/taxation-of-individuals/how-to-review-form-1040",
+    reference: "/textbooks/reg/taxation-of-individuals/how-to-review-form-1040",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1503,7 +1503,7 @@ export const simulations: TbsQuestion[] = [
     title: "Corporate tax liability: interest limit, credits, estimated payments, and balance due",
     blueprint: "V-B-1",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-entities/c-corporation",
+    reference: "/textbooks/reg/taxation-of-entities/c-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1705,7 +1705,7 @@ export const simulations: TbsQuestion[] = [
     title: "S corporation: benefits, pay, and distributions for owners who work in the business",
     blueprint: "V-C-2",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-entities/s-corporation",
+    reference: "/textbooks/reg/taxation-of-entities/s-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1910,7 +1910,7 @@ export const simulations: TbsQuestion[] = [
     title: "Limited partnership: basis, amount at risk, and deductible losses of three partners",
     blueprint: "V-D-2",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-entities/limited-partnership",
+    reference: "/textbooks/reg/taxation-of-entities/limited-partnership",
     directions: SCROLL,
     exhibits: [
       exhibit(

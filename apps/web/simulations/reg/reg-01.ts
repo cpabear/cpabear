@@ -92,7 +92,7 @@ export const simulations: TbsQuestion[] = [
     title: "Circular 230: duties and restrictions on practitioners",
     blueprint: "I-A-1",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -221,7 +221,7 @@ export const simulations: TbsQuestion[] = [
     title: "Tax return preparer penalties: amounts under §6694 and §6695",
     blueprint: "I-A-2",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -373,7 +373,7 @@ export const simulations: TbsQuestion[] = [
     title: "Taxpayer penalties: failure to file, failure to pay, and accuracy-related",
     blueprint: "I-C-3",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -492,7 +492,7 @@ export const simulations: TbsQuestion[] = [
     title: "Audits, appeals and the courts: a letter on a taxpayer's options",
     blueprint: "I-C-1",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -697,7 +697,7 @@ export const simulations: TbsQuestion[] = [
     title: "Return positions: substantial authority, reasonable basis and Form 8275 disclosure",
     blueprint: "I-C-2",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -862,7 +862,7 @@ export const simulations: TbsQuestion[] = [
     title: "Accountants' liability to clients and third parties",
     blueprint: "I-D-1",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -992,7 +992,7 @@ export const simulations: TbsQuestion[] = [
     title: "Privilege and confidentiality: requests for client information",
     blueprint: "I-D-2",
     skill: "Application",
-    reference: "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities",
+    reference: "/textbooks/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1204,7 +1204,7 @@ export const simulations: TbsQuestion[] = [
     title: "Basis of purchased, gifted, inherited, and converted property",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/reg/property-transactions/determination-of-basis",
+    reference: "/textbooks/reg/property-transactions/determination-of-basis",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1335,7 +1335,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reviewing a depreciation schedule: conventions, Section 179, and bonus depreciation",
     blueprint: "III-B",
     skill: "Analysis",
-    reference: "/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule",
+    reference: "/textbooks/reg/property-transactions/how-to-review-a-depreciation-schedule",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1478,7 +1478,7 @@ export const simulations: TbsQuestion[] = [
     title: "Organizational, start-up, and loan costs",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/reg/property-transactions/determination-of-basis",
+    reference: "/textbooks/reg/property-transactions/determination-of-basis",
     directions: SCROLL,
     exhibits: [
       exhibit(

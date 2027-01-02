@@ -290,7 +290,7 @@ A commission belongs to the sale, not to the beans. Suppose Kodiak sells them al
 
 In the first column, the loss is the commission and nothing else: the cost of selling. In the second, inventory was \$8,000 too low, so cost of goods sold is \$8,000 too low, and the year looks \$8,000 better than it was.
 
-If the beans were still unsold at year-end, the loss would not wait for the sale. Their net realizable value is \$310 - \$15 - \$8 = \$287 a sack, so under FIFO or average cost Kodiak would write them down by \$8,000 (see [Lower of Cost and Net Realizable Value](/textbook/far/assets/inventory#lower-of-cost-and-net-realizable-value)).
+If the beans were still unsold at year-end, the loss would not wait for the sale. Their net realizable value is \$310 - \$15 - \$8 = \$287 a sack, so under FIFO or average cost Kodiak would write them down by \$8,000 (see [Lower of Cost and Net Realizable Value](/textbooks/far/assets/inventory#lower-of-cost-and-net-realizable-value)).
 
 <MultipleChoice id="MCQ-FAR-01496">
 

@@ -186,7 +186,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reconciling a procure-to-pay process to its documentation: walkthrough differences and processing integrity controls",
     blueprint: "I-A-2",
     skill: "Analysis",
-    reference: "/textbook/isc/data-management/reconciling-and-improving-processes",
+    reference: "/textbooks/isc/data-management/reconciling-and-improving-processes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -372,7 +372,7 @@ export const simulations: TbsQuestion[] = [
     title: "Improving finance processes: selecting work for RPA, bot controls and outsourcing",
     blueprint: "I-A-2",
     skill: "Application",
-    reference: "/textbook/isc/data-management/reconciling-and-improving-processes",
+    reference: "/textbooks/isc/data-management/reconciling-and-improving-processes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -597,7 +597,7 @@ export const simulations: TbsQuestion[] = [
     title: "Backup schedules: restore chains, data loss and restore time against the RPO and RTO",
     blueprint: "I-A-3",
     skill: "Application",
-    reference: "/textbook/isc/information-systems/availability",
+    reference: "/textbooks/isc/information-systems/availability",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -764,7 +764,7 @@ export const simulations: TbsQuestion[] = [
     title: "Testing change control in a CI/CD pipeline: deployments, emergency changes and credit parameters",
     blueprint: "I-A-4",
     skill: "Application",
-    reference: "/textbook/isc/information-systems/change-management",
+    reference: "/textbooks/isc/information-systems/change-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -985,7 +985,7 @@ export const simulations: TbsQuestion[] = [
     title: "Threats from vendor, customer and partner connections and to on-premises and cloud assets",
     blueprint: "II-B-1",
     skill: "Application",
-    reference: "/textbook/isc/security/threats-and-attacks",
+    reference: "/textbooks/isc/security/threats-and-attacks",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1131,7 +1131,7 @@ export const simulations: TbsQuestion[] = [
     title: "Identity and access design: SSO, federation, phishing-resistant MFA, ABAC and privileged access",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/textbook/isc/security/mitigation",
+    reference: "/textbooks/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1283,7 +1283,7 @@ export const simulations: TbsQuestion[] = [
     title: "Controls to collect, process, store, transmit and delete personal data: reviewing a draft procedure",
     blueprint: "II-C",
     skill: "Application",
-    reference: "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy",
+    reference: "/textbooks/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1479,7 +1479,7 @@ export const simulations: TbsQuestion[] = [
     title: "SOC 2 security controls: evaluating access provisioning and removal test results",
     blueprint: "II-B-3",
     skill: "Analysis",
-    reference: "/textbook/isc/soc-engagements/evaluating-soc-2-controls",
+    reference: "/textbooks/isc/soc-engagements/evaluating-soc-2-controls",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1662,7 +1662,7 @@ export const simulations: TbsQuestion[] = [
     title: "SOC 2 system description: boundaries, subservice organizations, CSOCs and CUECs in a draft",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/the-system-description",
+    reference: "/textbooks/isc/soc-engagements/the-system-description",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1827,7 +1827,7 @@ export const simulations: TbsQuestion[] = [
     title: "SOC 1 Type 2 report: choosing and placing modifications to the service auditor's opinion",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/textbook/isc/soc-engagements/reporting-on-soc-engagements",
+    reference: "/textbooks/isc/soc-engagements/reporting-on-soc-engagements",
     directions: SCROLL,
     exhibits: [
       exhibit(

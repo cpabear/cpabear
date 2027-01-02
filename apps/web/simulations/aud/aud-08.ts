@@ -49,7 +49,7 @@ const codeOfConduct: TbsQuestion = {
   title: "AICPA Code beyond independence: fees, client records, conflicts and confidentiality",
   blueprint: "I-A-1",
   skill: "Application",
-  reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct",
+  reference: "/textbooks/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -276,7 +276,7 @@ const auditCommitteeLetter: TbsQuestion = {
   title: "Communicating with an issuer's audit committee: review of a draft letter",
   blueprint: "I-F-2",
   skill: "Application",
-  reference: "/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees",
+  reference: "/textbooks/aud/completing-the-audit-and-reporting/communications-with-audit-committees",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -503,7 +503,7 @@ const internalFactors: TbsQuestion = {
   title: "Understanding the entity: governance, incentives, strategy and the risks they raise",
   blueprint: "II-B-2",
   skill: "Application",
-  reference: "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment",
+  reference: "/textbooks/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -691,7 +691,7 @@ const managementOverride: TbsQuestion = {
   title: "Limits of internal control: management override, estimates in hindsight and the required response",
   blueprint: "II-C-5",
   skill: "Application",
-  reference: "/textbook/aud/internal-control/limitations-of-controls-and-management-override",
+  reference: "/textbooks/aud/internal-control/limitations-of-controls-and-management-override",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -888,7 +888,7 @@ const payrollWalkthrough: TbsQuestion = {
   title: "Payroll walkthrough: design and implementation of controls, and the risks left open",
   blueprint: "II-C-3",
   skill: "Evaluation",
-  reference: "/textbook/aud/internal-control/business-processes-and-walkthroughs",
+  reference: "/textbooks/aud/internal-control/business-processes-and-walkthroughs",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1057,7 +1057,7 @@ const revenueCutoff: TbsQuestion = {
   title: "Revenue cutoff and occurrence: year-end invoices, misstatements and proposed entries",
   blueprint: "III-D-1",
   skill: "Analysis",
-  reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue",
+  reference: "/textbooks/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1247,7 +1247,7 @@ const samplingPlan: TbsQuestion = {
   title: "Audit sampling concepts: review of a sampling plan, sample size and systematic selection",
   blueprint: "III-C",
   skill: "Application",
-  reference: "/textbook/aud/audit-sampling/audit-sampling-concepts",
+  reference: "/textbooks/aud/audit-sampling/audit-sampling-concepts",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1503,7 +1503,7 @@ const cashAudit: TbsQuestion = {
   title: "Auditing cash: bank reconciliation, cutoff bank statement and interbank transfers",
   blueprint: "III-D-1",
   skill: "Analysis",
-  reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments",
+  reference: "/textbooks/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1743,7 +1743,7 @@ const discoveredFacts: TbsQuestion = {
   title: "Subsequently discovered facts and omitted procedures: the auditor's response after the report date",
   blueprint: "III-H",
   skill: "Application",
-  reference: "/textbook/aud/completing-the-audit-and-reporting/subsequent-events",
+  reference: "/textbooks/aud/completing-the-audit-and-reporting/subsequent-events",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1922,7 +1922,7 @@ const internalControlReport: TbsQuestion = {
   title: "Report on internal control over financial reporting with a material weakness: review of a draft",
   blueprint: "IV-A",
   skill: "Application",
-  reference: "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control",
+  reference: "/textbooks/aud/completing-the-audit-and-reporting/reporting-on-internal-control",
   directions: SCROLL,
   exhibits: [
     exhibit(

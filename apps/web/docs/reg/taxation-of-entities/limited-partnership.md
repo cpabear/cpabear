@@ -357,7 +357,7 @@ stack max=5000 Floyd's share of the debt falls by $5,000
 
 Schedule K-1 (Form 1065) shows the partner what to look for. It lists the partner's share of nonrecourse, qualified nonrecourse, and recourse liabilities at the beginning and at the end of the year, and it reports a decrease among the distributions, as a deemed distribution of money. The partnership does not compute the gain. The partner does, after adding the year's income to basis, and reports it on Form 8949 and Schedule D.
 
-None of this carries over to an S corporation. A bank's loan to the corporation gives a shareholder no basis, and neither does guaranteeing it (see [Debt basis](/textbook/reg/taxation-of-entities/s-corporation#debt-basis)).
+None of this carries over to an S corporation. A bank's loan to the corporation gives a shareholder no basis, and neither does guaranteeing it (see [Debt basis](/textbooks/reg/taxation-of-entities/s-corporation#debt-basis)).
 
 <MultipleChoice id="MCQ-REG-01442">
 

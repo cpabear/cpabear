@@ -125,7 +125,7 @@ export const simulations: TbsQuestion[] = [
     title: "Bank reconciliation and adjusting entries",
     blueprint: "II-A",
     skill: "Analysis",
-    reference: "/textbook/far/assets/cash-and-receivables",
+    reference: "/textbooks/far/assets/cash-and-receivables",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -325,7 +325,7 @@ export const simulations: TbsQuestion[] = [
     title: "Allowance for credit losses: aging, write-offs and recoveries",
     blueprint: "II-B",
     skill: "Analysis",
-    reference: "/textbook/far/assets/cash-and-receivables",
+    reference: "/textbooks/far/assets/cash-and-receivables",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -480,7 +480,7 @@ export const simulations: TbsQuestion[] = [
     title: "Transfers of receivables: factoring, assignment and secured borrowing",
     blueprint: "II-B",
     skill: "Application",
-    reference: "/textbook/far/assets/cash-and-receivables",
+    reference: "/textbooks/far/assets/cash-and-receivables",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -661,7 +661,7 @@ export const simulations: TbsQuestion[] = [
     title: "Inventory cost flow: FIFO, average and LIFO, periodic and perpetual",
     blueprint: "II-C",
     skill: "Application",
-    reference: "/textbook/far/assets/inventory",
+    reference: "/textbooks/far/assets/inventory",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -769,7 +769,7 @@ export const simulations: TbsQuestion[] = [
     title: "Lower of cost and net realizable value, and lower of cost or market for LIFO",
     blueprint: "II-C",
     skill: "Application",
-    reference: "/textbook/far/assets/inventory",
+    reference: "/textbooks/far/assets/inventory",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -912,7 +912,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue: costs to obtain and fulfill a contract",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements",
+    reference: "/textbooks/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1113,7 +1113,7 @@ export const simulations: TbsQuestion[] = [
     title: "Property, plant and equipment: costs to capitalize and capitalized interest",
     blueprint: "II-D",
     skill: "Application",
-    reference: "/textbook/far/assets/property-plant-and-equipment",
+    reference: "/textbooks/far/assets/property-plant-and-equipment",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1283,7 +1283,7 @@ export const simulations: TbsQuestion[] = [
     title: "Depreciation schedule review: methods, partial years and a change in estimate",
     blueprint: "II-D",
     skill: "Analysis",
-    reference: "/textbook/far/assets/property-plant-and-equipment",
+    reference: "/textbooks/far/assets/property-plant-and-equipment",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1413,7 +1413,7 @@ export const simulations: TbsQuestion[] = [
     title: "Disposals, impairment of assets held and used, and assets held for sale",
     blueprint: "II-D",
     skill: "Application",
-    reference: "/textbook/far/assets/property-plant-and-equipment",
+    reference: "/textbooks/far/assets/property-plant-and-equipment",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1552,7 +1552,7 @@ export const simulations: TbsQuestion[] = [
     title: "Debt securities: trading, available-for-sale and held-to-maturity amounts in income and OCI",
     blueprint: "II-E-1",
     skill: "Application",
-    reference: "/textbook/far/assets/investments",
+    reference: "/textbooks/far/assets/investments",
     directions: SCROLL,
     exhibits: [
       exhibit(

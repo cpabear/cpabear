@@ -45,7 +45,7 @@ Setting expectations early matters. If a board member believes the auditor guara
 
 ### Planned Scope and Timing {/* #planned-scope-and-timing */}
 
-Early in the audit, the auditor communicates a general overview of the planned scope and timing (including significant risks, approach to internal control, materiality factors without specific amounts, and use of specialists or other auditors) while keeping specific procedures, such as surprise inventory count locations, unpredictable. For the full discussion of planning communications, presentation materials, and significant changes to the audit strategy, see [Planned Scope and Timing](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).
+Early in the audit, the auditor communicates a general overview of the planned scope and timing (including significant risks, approach to internal control, materiality factors without specific amounts, and use of specialists or other auditors) while keeping specific procedures, such as surprise inventory count locations, unpredictable. For the full discussion of planning communications, presentation materials, and significant changes to the audit strategy, see [Planned Scope and Timing](/textbooks/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).
 
 ### Significant Findings from the Audit {/* #significant-findings-from-the-audit */}
 

@@ -111,7 +111,7 @@ const config: Config = {
       "classic",
       {
         docs: {
-          routeBasePath: "textbook", // /textbook/far/..., under the page with the six books (src/pages/textbook.tsx)
+          routeBasePath: "textbooks", // /textbooks/far/..., under the page with the six books (src/pages/textbooks.tsx)
           sidebarPath: "./sidebars.ts",
           // Show the whole table of contents: every part stays open, and its
           // label is a heading rather than a toggle (styled in custom.css).
@@ -383,10 +383,10 @@ const config: Config = {
         // Each opens the page that leads to all six exam sections, and is
         // marked while the reader is anywhere in its part of the site.
         {
-          label: "Textbook",
-          to: "/textbook",
+          label: "Textbooks",
+          to: "/textbooks",
           position: "left",
-          activeBaseRegex: "^/textbook(/|$)",
+          activeBaseRegex: "^/textbooks(/|$)",
         },
         {
           label: "Practice",
@@ -449,7 +449,7 @@ const config: Config = {
         {
           title: "Study",
           items: [
-            { label: "Textbook", to: "/textbook" },
+            { label: "Textbooks", to: "/textbooks" },
             { label: "Practice", to: "/practice" },
             { label: "Flashcards", to: "/flashcards" },
             { label: "CPA Exam Blueprints 2027", to: "/blueprint/2027" },

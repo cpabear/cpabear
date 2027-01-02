@@ -35,7 +35,7 @@ export const flashcardsUrl = (
 ): string => studyUrl(writePicks(catalog.sections, uids), shuffle ? newSeed() : null);
 
 const SITES = /^https:\/\/(www\.)?cpabear\.com$/;
-export const TABS = ["/textbook", "/practice", "/flashcards"];
+export const TABS = ["/textbooks", "/practice", "/flashcards"];
 
 export type Place = { href: string; section?: Settings["section"] };
 

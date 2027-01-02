@@ -30,7 +30,7 @@ const equitySecurities: TbsQuestion = {
   title: "Equity securities: fair value through net income and the measurement alternative",
   blueprint: "II-E-1",
   skill: "Application",
-  reference: "/textbook/far/assets/investments",
+  reference: "/textbooks/far/assets/investments",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -197,7 +197,7 @@ const equityMethod: TbsQuestion = {
   title: "Equity method investment: correcting the investment schedule",
   blueprint: "II-E-3",
   skill: "Application",
-  reference: "/textbook/far/assets/investments",
+  reference: "/textbooks/far/assets/investments",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -336,7 +336,7 @@ const heldToMaturity: TbsQuestion = {
   title: "Held-to-maturity bonds: effective interest schedule and credit losses",
   blueprint: "II-E-2",
   skill: "Application",
-  reference: "/textbook/far/assets/investments",
+  reference: "/textbooks/far/assets/investments",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -465,7 +465,7 @@ const intangiblesMemo: TbsQuestion = {
   title: "Intangible assets: patents, purchased software and cloud computing implementation costs",
   blueprint: "II-F",
   skill: "Application",
-  reference: "/textbook/far/assets/intangible-assets",
+  reference: "/textbooks/far/assets/intangible-assets",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -703,7 +703,7 @@ const assetRetirement: TbsQuestion = {
   title: "Asset retirement obligation: initial measurement, accretion, revision and settlement",
   blueprint: "II-G",
   skill: "Application",
-  reference: "/textbook/far/liabilities/current-liabilities",
+  reference: "/textbooks/far/liabilities/current-liabilities",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -858,7 +858,7 @@ const accruedLiabilities: TbsQuestion = {
   title: "Accrued liabilities: wages, compensated absences, bonus, self-insurance and exit costs",
   blueprint: "II-G",
   skill: "Analysis",
-  reference: "/textbook/far/liabilities/current-liabilities",
+  reference: "/textbooks/far/liabilities/current-liabilities",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1010,7 +1010,7 @@ const bondsPayable: TbsQuestion = {
   title: "Bonds payable at a discount: effective interest amortization and carrying amount",
   blueprint: "II-H-1",
   skill: "Application",
-  reference: "/textbook/far/liabilities/long-term-liabilities-and-bonds",
+  reference: "/textbooks/far/liabilities/long-term-liabilities-and-bonds",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1152,7 +1152,7 @@ const debtChanges: TbsQuestion = {
   title: "Debt: extinguishment, modification against extinguishment, and troubled debt restructuring",
   blueprint: "II-H-1",
   skill: "Application",
-  reference: "/textbook/far/liabilities/long-term-liabilities-and-bonds",
+  reference: "/textbooks/far/liabilities/long-term-liabilities-and-bonds",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1324,7 +1324,7 @@ const covenantCompliance: TbsQuestion = {
   title: "Debt covenant compliance: ratios under the credit agreement's definitions",
   blueprint: "II-H-2",
   skill: "Application",
-  reference: "/textbook/far/liabilities/long-term-liabilities-and-bonds",
+  reference: "/textbooks/far/liabilities/long-term-liabilities-and-bonds",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1519,7 +1519,7 @@ const equityTransactions: TbsQuestion = {
   title: "Equity transactions: issuance, treasury stock, stock dividend and stock split",
   blueprint: "II-I",
   skill: "Application",
-  reference: "/textbook/far/equity/stockholders-equity",
+  reference: "/textbooks/far/equity/stockholders-equity",
   directions: SCROLL,
   exhibits: [
     exhibit(

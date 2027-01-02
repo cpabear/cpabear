@@ -101,7 +101,7 @@ export const simulations: TbsQuestion[] = [
     title: "Child tax credit, American opportunity credit and earned income credit",
     blueprint: "IV-F",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/tax-computation-and-credits",
+    reference: "/textbooks/reg/taxation-of-individuals/tax-computation-and-credits",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -289,7 +289,7 @@ export const simulations: TbsQuestion[] = [
     title: "Estimated tax: safe harbors and the underpayment penalty",
     blueprint: "IV-F",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/other-individual-taxes",
+    reference: "/textbooks/reg/taxation-of-individuals/other-individual-taxes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -451,7 +451,7 @@ export const simulations: TbsQuestion[] = [
     title: "Net investment income tax: net investment income, MAGI and the tax",
     blueprint: "IV-F",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/other-individual-taxes",
+    reference: "/textbooks/reg/taxation-of-individuals/other-individual-taxes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -585,7 +585,7 @@ export const simulations: TbsQuestion[] = [
     title: "Hobby activity and personal casualty gains and losses: reviewing a client memo",
     blueprint: "IV-D",
     skill: "Analysis",
-    reference: "/textbook/reg/taxation-of-individuals/loss-limitations",
+    reference: "/textbooks/reg/taxation-of-individuals/loss-limitations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -758,7 +758,7 @@ export const simulations: TbsQuestion[] = [
     title: "Income in the year of death, alimony and child support",
     blueprint: "IV-A",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-individuals/gross-income",
+    reference: "/textbooks/reg/taxation-of-individuals/gross-income",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -903,7 +903,7 @@ export const simulations: TbsQuestion[] = [
     title: "Sole proprietor: deductible expenses on Schedule C",
     blueprint: "IV-C",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-entities/sole-proprietorship",
+    reference: "/textbooks/reg/taxation-of-entities/sole-proprietorship",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1056,7 +1056,7 @@ export const simulations: TbsQuestion[] = [
     title: "Schedule M-1: reviewing a draft reconciliation of book and taxable income",
     blueprint: "V-A",
     skill: "Analysis",
-    reference: "/textbook/reg/taxation-of-entities/book-tax-differences",
+    reference: "/textbooks/reg/taxation-of-entities/book-tax-differences",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1236,7 +1236,7 @@ export const simulations: TbsQuestion[] = [
     title: "C corporation: charitable contribution limits and the dividends-received deduction",
     blueprint: "V-B-1",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-entities/c-corporation",
+    reference: "/textbooks/reg/taxation-of-entities/c-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1380,7 +1380,7 @@ export const simulations: TbsQuestion[] = [
     title: "C corporation distributions: current and accumulated E&P and the shareholders' tax treatment",
     blueprint: "V-B-1",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-entities/c-corporation",
+    reference: "/textbooks/reg/taxation-of-entities/c-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1565,7 +1565,7 @@ export const simulations: TbsQuestion[] = [
     title: "C corporation: NOL and capital loss carryovers",
     blueprint: "V-B-1",
     skill: "Application",
-    reference: "/textbook/reg/taxation-of-entities/c-corporation",
+    reference: "/textbooks/reg/taxation-of-entities/c-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
