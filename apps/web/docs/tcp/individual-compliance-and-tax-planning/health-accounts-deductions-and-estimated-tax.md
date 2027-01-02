@@ -255,7 +255,7 @@ These deductions are taken after AGI, so they reduce taxable income but not AGI.
 
 <Picture name="overtime" />
 
-For the tips, overtime, and senior deductions, the taxpayer's Social Security number must be on the return, and married taxpayers must file jointly. Tips and overtime remain subject to FICA; only income tax is affected. Recall the blueprint assumption as well: a question's reference to wages does not include tips or overtime unless it says so.
+For the tips, overtime, and senior deductions, the taxpayer's Social Security number must be on the return, and married taxpayers must file jointly. The car loan deduction has neither rule. Tips and overtime remain subject to FICA; only income tax is affected. Recall the blueprint assumption as well: a question's reference to wages does not include tips or overtime unless it says so.
 
 ```drawing
 id: FIG-TCP-00009
@@ -277,6 +277,17 @@ svg h=720 w=760
 <line x1="0" x2="760" y1="630" y2="630" stroke="var(--text)" stroke-width="3" /><line x1="170" x2="170" y1="618" y2="642" stroke="var(--text)" stroke-width="3" /><line x1="340" x2="340" y1="618" y2="642" stroke="var(--text)" stroke-width="3" /><text x="340" y="690" text-anchor="middle">$200,000</text><line x1="510" x2="510" y1="618" y2="642" stroke="var(--text)" stroke-width="3" /><line x1="680" x2="680" y1="618" y2="642" stroke="var(--text)" stroke-width="3" /><text x="680" y="690" text-anchor="middle">$400,000</text>
 small A single filer's modified AGI
 ```
+
+To compute any of the four, find the amount that qualifies, apply the cap, and only then apply the phase-out. The rounding is a common trap. Tips and overtime lose \$100 for each full \$1,000 over the threshold, so a part of \$1,000 costs nothing. Car loan interest loses \$200 for a part of \$1,000 too. The senior deduction has no steps: it loses 6% of whatever is over.
+
+> **Example:** These amounts are for 2026.
+>
+> - **What is a tip:** A diner adds an 18% service charge to the check of a large table, and a customer leaves another \$20. The service charge is part of the server's wages, because the customers could not refuse it. Only the \$20 is a tip.
+> - **Tax on tips:** A server in the 12% bracket deducts \$10,000 of tips. That saves 12% × \$10,000 = \$1,200 of income tax, but the server still pays 7.65% × \$10,000 = **\$765** of Social Security and Medicare tax on them.
+> - **Overtime:** Arlo, who is single with MAGI of \$170,000, earns \$50 an hour and works 400 overtime hours at time and a half, for \$30,000. Only the extra half qualifies: \$25 × 400 = \$10,000, a third of the overtime pay. Arlo is \$20,000 over the threshold and loses 20 × \$100 = \$2,000, so the deduction is **\$8,000**.
+> - **Double time:** If the employer paid \$100 an hour instead, the FLSA would still require only time and a half, so \$25 of each \$100, a fourth of the pay, would qualify.
+> - **Car loan:** Miles, who is single with MAGI of \$104,300, pays \$2,800 of qualifying interest. Being \$4,300 over costs four full steps and a fifth for the last \$300: 5 × \$200 = \$1,000. The deduction is **\$1,800**.
+> - **Seniors:** Spouses who are 75 and 70 file jointly with MAGI of \$170,000. Each one's \$6,000 falls by 6% × \$20,000 = \$1,200, so each deducts \$4,800, and together they deduct **\$9,600**.
 
 <MultipleChoice id="MCQ-TCP-00033">
 
@@ -409,6 +420,15 @@ Most taxpayers take the standard deduction, so the planning question is whether 
 > | **Two-year total** | **\$34,200** | **\$37,600** |
 >
 > Bunching adds \$3,400 of deductions over two years. A donor-advised fund lets Alex take the bunched deduction in Year 1 while the fund makes grants to charities over both years.
+>
+> Three years of gifts in one do better still. Alex deducts \$6,000 + (\$24,000 - \$500) = \$29,500 in Year 1 and \$16,100 in each of the next two years, for \$61,700, against 3 × \$17,100 = \$51,300. That is \$10,400 more, because only one year's gifts lose the floor.
+
+Bunching pays most for a client like Alex, who stops a little short of the standard deduction every year. It does little for the others:
+
+- **Far over the line.** A client with a large mortgage itemizes every year anyway, so each gift already counts, and bunching saves only one year's floor. With AGI of \$400,000 and gifts of \$10,000 a year, two separate years deduct \$20,000 - \$4,000 = \$16,000, and one bunched year deducts \$20,000 - \$2,000 = \$18,000.
+- **Far under the line.** If two years of gifts still leave itemized deductions below the standard deduction, bunching gains nothing, and it gives up the second year's \$1,000 (\$2,000 MFJ) deduction for cash gifts.
+
+When the two years have different tax rates, the bunched year should be the one with the higher rate.
 
 [Year-End Tax Planning](./year-end-tax-planning.md#deductions-itemize-or-take-the-standard-deduction) shows how to combine bunching with a donor-advised fund and gifts of appreciated stock, and [Year-End Planning for Investments and Retirement](./year-end-planning-for-investments-and-retirement.md#case-planning-for-the-bruins) puts them to work in a full planning case.
 
@@ -586,6 +606,8 @@ The blueprint asks you to pick the property that minimizes the current year's ta
 - **Give appreciated long-term property.** The donor deducts full FMV and never pays tax on the appreciation.
 - **Sell loss property, then give the cash.** A gift of property worth less than its basis is deductible only at FMV, and the built-in loss is lost forever. Selling first lets the donor deduct both the loss and the cash gift.
 
+With a longer list of property, ask three questions about each item. Is it worth more than its basis? If not, sell it. Has it been held more than one year? If not, the deduction is only the basis, so wait or give something else. If it is a thing, such as a violin or a painting, will the charity use it in its own work? If not, the deduction is again only the basis. Among the items that pass, give the one with the largest gain for its value first, since a gift of it avoids the most tax.
+
 > **Example:** Taylor, a Honey Entertainment director, wants to give \$50,000 to a public charity this year. Taylor is in the 35% bracket, pays 15% on long-term capital gains, and has AGI high enough that the percentage limits do not bind. Taylor owns two blocks of stock, each worth \$50,000:
 >
 > | Item | Stock A | Stock B |
@@ -597,6 +619,8 @@ The blueprint asks you to pick the property that minimizes the current year's ta
 > - **Give Stock A:** the \$50,000 deduction saves \$17,500 (35%), and Taylor avoids the \$6,000 of capital gains tax (15% × \$40,000) a sale would have cost.
 > - **Give Stock B:** the deduction is also \$50,000, but the \$10,000 loss disappears.
 > - **Sell Stock B and give the cash:** a \$50,000 deduction plus a \$10,000 capital loss Taylor can use against other gains.
+>
+> Suppose Taylor also needs \$50,000 of cash and has other long-term gains this year, so one block will be given and the other sold. Giving A and selling B cuts Taylor's tax by \$17,500 + 15% × \$10,000 = \$19,000. Giving B and selling A cuts it by only \$17,500 - \$6,000 = \$11,500.
 >
 > Taylor should give Stock A. If Taylor also wants out of Stock B, Taylor should sell it rather than donate it. The 0.5% floor reduces the deduction by the same amount under every option, so it does not change the choice.
 

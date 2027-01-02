@@ -150,6 +150,23 @@ stack max=4550 Tax on the $10,000 conversion: $4,550
 - green 1050 $1,050 ;; 35% of $3,000 // of lost SALT
 ```
 
+Long-term gains stack on top of ordinary income, so more ordinary income can also push a gain into a higher band. The client then pays twice on the same dollar: once on the income, and once on the gain that it moves.
+
+> **Example:** In 2026, Sidney, who is single, has taxable income of \$49,450: \$39,450 of ordinary income and a \$10,000 long-term gain. For a single filer, the 0% band ends at exactly \$49,450, so the whole gain is taxed at 0%. Then Sidney cashes a certificate of deposit that pays \$5,000 of interest. The interest is taxed at 12%, or \$600, and it moves \$5,000 of the gain into the 15% band, which adds \$750. The \$5,000 costs \$1,350, an effective rate of **27%** in the 12% bracket.
+
+```drawing
+id: FIG-TCP-01157
+# The interest pushes half of the gain out of the 0% band
+text: Sidney's taxable income before and after $5,000 of interest. Before, $39,450 of ordinary income and a $10,000 gain, all taxed at 0%. After, $44,450 of ordinary income, $5,000 of gain at 0%, and $5,000 of gain at 15%.
+stack max=54450 Before the interest: $49,450
+- gray 39450 $39,450 ;; Ordinary income
+- green 10000 $10,000 ;; Gain at 0%
+stack max=54450 After the interest: $54,450
+- gray 44450 $44,450 ;; Ordinary income
+- green 5000 $5,000 ;; At 0%
+- dark 5000 $5,000 ;; At 15%
+```
+
 <MultipleChoice id="MCQ-TCP-00057">
 
 Casey and Jo file jointly with 2026 MAGI of \$520,000, all from wages and pensions. They itemize, paying \$50,000 of state and local taxes and \$30,000 of mortgage interest, and owe no AMT. The 2026 SALT cap is \$40,400, reduced by 30% of MAGI above \$505,000, and the 32% bracket for joint filers runs from taxable income of \$403,550 to \$512,450. How much 2026 federal income tax would converting \$20,000 of a traditional IRA to a Roth IRA add?
@@ -262,6 +279,14 @@ small Provisional income, in thousands
 
 Tax-exempt interest counts in provisional income, so moving savings into municipal bonds does not take a retiree out of the zone. Income that provisional income leaves out does, such as withdrawals from a Roth IRA, and a Roth conversion made in the years before benefits begin avoids the extra layer altogether. Once 85% of the benefits is taxable, the layer disappears and the next dollar costs only the bracket rate.
 
+So the same \$1,000 has three prices for Jules, by where it comes from:
+
+| Source of \$1,000 | Added to Taxable Income | Tax at 12% |
+|---|---:|---:|
+| Traditional IRA | \$1,850 | \$222 |
+| Tax-exempt interest | \$850 | \$102 |
+| Roth IRA (qualified distribution) | \$0 | \$0 |
+
 <MultipleChoice id="MCQ-TCP-00059">
 
 In 2026, Terry, who is 63 and files as single, receives \$24,000 of Social Security benefits, \$28,000 of taxable pension income, and \$2,000 of interest on municipal bonds. Terry takes the standard deduction and is in the 12% bracket, which Terry would not leave. For a single filer, the base amounts for taxing benefits are \$25,000 and \$34,000. Terry is considering a \$5,000 traditional IRA distribution in December. How much federal income tax would the distribution add for 2026?
@@ -306,6 +331,10 @@ The basic principle is to recognize income in the year it will be taxed at the l
 <Picture name="promotion-next-year" />
 
 The reverse moves are right more often than people expect. A client who expects a **higher rate next year** (a promotion, a spouse returning to work, the end of start-up losses) should pull income into this year and push deductions into the next. So should a surviving spouse: the survivor files jointly for the year of death, then as single (or as a qualifying surviving spouse for two years only with a dependent child), with brackets about half as wide. A **phase-out** can point either way, and some benefits fall in steps: the car loan interest deduction falls by \$200 for each \$1,000 or part of \$1,000 of MAGI over the threshold, so the first dollar over a step costs the whole step.
+
+> **Example:** A couple files jointly, itemizes, and pays \$45,000 of state and local taxes a year. They expect MAGI of \$530,000 in 2026 and \$490,000 in 2027, and the 32% bracket in both years. They want to take \$10,000 from a traditional IRA. The brackets say that the year does not matter, but the phase-outs say that it does. In 2026, each dollar also takes away 30 cents of the SALT cap, so the rate is 32% × 1.3 = 41.6%, and the tax is \$4,160. In 2027, they are under the phase-down's threshold, and the tax is \$3,200. They should wait.
+
+Tax is not the only thing to weigh. A client who puts off a sale of stock for a lower rate also takes the risk that the price falls. With shares worth \$60,000 and a \$20,000 short-term gain, waiting for a 12% rate instead of 24% saves \$2,400, but a 10% drop in the price loses \$6,000. Look at the holding period too: once the shares have been held more than one year, the gain is long-term, and the rate falls again, to 0% or 15% for most clients.
 
 The **AMT** reverses the usual logic too. State and local taxes and the standard deduction are not deductible for AMT, so prepaying state taxes in an AMT year saves nothing, while income accelerated into an AMT year may be taxed at only 26% or 28%. Since OBBBA doubled the speed of the exemption phase-out starting in 2026, the usual trigger is a large incentive stock option exercise; see [Alternative Minimum Tax (AMT)](./individual-compliance-and-tax-planning.md#alternative-minimum-tax-amt).
 
@@ -384,7 +413,7 @@ small The deduction by MAGI in thousands
 The biggest recent change removed a deadline. Before OBBBA, the individual provisions of the Tax Cuts and Jobs Act (TCJA) were set to expire after 2025, and planners pulled income into 2025 to beat expected rate increases. OBBBA made the brackets, the larger standard deduction, and the larger AMT exemption permanent, so that cliff is gone. The scheduled changes still in the law are narrower:
 
 - **Temporary deductions.** The tips, overtime, car loan interest, and senior deductions apply for 2025 through 2028 only (see [Temporary Deductions for 2025-2028](./health-accounts-deductions-and-estimated-tax.md#temporary-deductions-for-2025-2028)). Income deferred past 2028 no longer costs part of one of them, but tips and overtime earned after 2028 are fully taxable.
-- **SALT cap.** The cap is \$40,000 for 2025 and \$40,400 for 2026 and rises 1% a year through 2029, as does the phase-down threshold (\$505,000 for 2026). For 2030 and later it falls back to \$10,000 with no phase-down, so a deductible tax payment is worth more before then.
+- **SALT cap.** The cap is \$40,000 for 2025 and \$40,400 for 2026 and rises 1% a year through 2029, as does the phase-down threshold (\$505,000 for 2026). For 2030 and later it falls back to \$10,000 with no phase-down, so a deductible tax payment is worth more before then. For example, a couple under the phase-down threshold that owes \$24,000 of state tax for 2029, and has no other state or local tax, can deduct all of it if they pay by December 31, 2029. If they pay in January 2030, they deduct \$10,000, and the other \$14,000 is lost.
 - **Charitable gifts starting in 2026.** Itemized gifts are deductible only above 0.5% of the contribution base (generally AGI), and non-itemizers can deduct up to \$1,000 (\$2,000 joint) of cash gifts to public charities, but not gifts to donor-advised funds. Many planners accelerated gifts into 2025 to beat the floor. Because the floor now applies in every itemizing year, bunching gifts into fewer years has become more attractive.
 - **The 2/37 limit starting in 2026.** In the 37% bracket, itemized deductions are reduced so that each dollar saves about 35 cents (see [Itemized Deductions](./health-accounts-deductions-and-estimated-tax.md#itemized-deductions)). The limit is permanent, so it mostly changes a deduction's value rather than its timing.
 - **Clean energy credits.** The §25C and §25D credits ended after 2025, and the clean vehicle credits ended for vehicles acquired after September 30, 2025 (see [Energy Credits That Have Ended](../../reg/taxation-of-individuals/tax-computation-and-credits.md#energy-credits-that-have-ended)).
