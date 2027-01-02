@@ -59,6 +59,22 @@ If none of the five is met, the lease is a **direct financing lease** if **both*
 
 The difference from Step 1 is the third-party guarantee. A residual value guarantee from an insurance company, for example, counts in the direct financing test but not in the sales-type test. So a lease that fails the 90% test in Step 1 can still be a direct financing lease when a third party guarantees the residual.
 
+For example, Kodiak Corp. leases a truck to Panda Industries for 5 of its 10 years of economic life. The truck's fair value is \$100,000, the rent is \$20,000 at the end of each year, and the rate implicit in the lease is 6%. Somebody guarantees that the truck will still be worth \$10,000 at the end, and collection is probable. No other criterion is met.
+
+| | At the end | Present value at 6% | Share of fair value |
+| --- | ---: | ---: | ---: |
+| Rent | \$20,000 a year | \$84,247 | 84% |
+| Guarantee | \$10,000 | 7,473 | 7% |
+| **Together** | | **\$91,720** | **92%** |
+
+The rent alone falls short of 90%, so everything depends on who guarantees the \$10,000:
+
+- **Panda, the lessee.** The guarantee counts in Step 1, which reaches 92%, so the lease is sales-type.
+- **An unrelated insurance company.** Step 1 stops at 84%, and Step 2 reaches 92%, so the lease is direct financing.
+- **Nobody.** Both steps stop at 84%, so the lease is operating.
+
+The reason is who carries the risk. When Panda pays nearly the whole value of the truck, it has in effect bought it. When an insurer covers the end, Panda has not bought the truck, but Kodiak still gets nearly all of its money back, as a lender would. And if collecting from Panda or the insurer were in real doubt, the second lease would be operating too, even at 92%.
+
 <MultipleChoice id="MCQ-BAR-00732">
 
 Grizzly Inc. leases equipment to Panda Industries. The lease meets none of the five sales-type criteria. Which of the following is required for Grizzly to classify the lease as a direct financing lease?
@@ -79,6 +95,8 @@ When none of the five sales-type criteria is met, the lessor classifies the leas
 ### Step 3: Otherwise, Operating {/* #step-3-otherwise-operating */}
 
 A lease that is neither sales-type nor direct financing is an **operating lease**. One more rule applies here: if a lease has variable payments that do not depend on an index or rate, and classifying it as sales-type or direct financing would produce a selling loss at commencement, the lessor classifies it as an operating lease.
+
+Suppose Grizzly Inc. leases a truck for 8 of its 10 years, a major part of its life, and most of the rent is a charge for each mile. The truck's carrying amount is \$100,000. The small fixed rent is worth \$60,000 today, and the truck should be worth \$15,000 in present value when it comes back. The charges per mile are not lease payments, so a sales-type lease would show \$60,000 + \$15,000 - \$100,000 = a \$25,000 loss on the first day of a lease that Grizzly expects to make money on. The lease is therefore operating: the truck stays on Grizzly's books, and the charges per mile are income as the miles are driven.
 
 ```mermaid
 %% FIG-BAR-00155
@@ -182,7 +200,7 @@ A lessee that leases the asset on to someone else becomes an **intermediate less
 
 The classification point is easy to miss. The intermediate lessor classifies the sublease by reference to the **underlying asset**, not to its right-of-use asset. The five criteria and the direct financing test compare the sublease with the asset's remaining economic life and fair value. Measured against the right-of-use asset, almost any sublease for the rest of the head lease would look like a sale of it.
 
-Suppose Bear Co. leases a warehouse with a 40-year economic life for 10 years and, at the start of Year 3, subleases it to Sloth Security for the remaining 8 years. The sublease covers all of Bear's remaining right of use, but only 8 / 38 = 21% of the warehouse's remaining economic life, and its payments are worth far less than the warehouse's fair value, so it is an operating lease for Bear. The classification decides what happens to Bear's balances from the head lease:
+Suppose Bear Co. leases a warehouse with a 40-year economic life for 10 years and, at the start of Year 3, subleases it to Panda Industries for the remaining 8 years. The sublease covers all of Bear's remaining right of use, but only 8 / 38 = 21% of the warehouse's remaining economic life, and its payments are worth far less than the warehouse's fair value, so it is an operating lease for Bear. The classification decides what happens to Bear's balances from the head lease:
 
 | Sublease classification | Right-of-use asset from the head lease | Lease liability from the head lease | Sublease |
 | --- | --- | --- | --- |
@@ -190,6 +208,31 @@ Suppose Bear Co. leases a warehouse with a 40-year economic life for 10 years an
 | Sales-type or direct financing | Derecognized | Kept | Net investment in the sublease recognized |
 
 Either way, the lease liability stays, because Bear still owes its landlord.
+
+```drawing
+id: FIG-BAR-01527
+# The same 8 years are a lot, or a little
+text: The sublease lasts 8 years. That is 100% of the 8 years left on Bear Co.'s own lease, but only 21% of the 38 years left in the warehouse, which is what the classification compares it with.
+slide: bar/11.11/middle/2
+stack max=8 Out of the 8 years left on Bear Co.'s lease
+- dark 8 8 years: 100%
+stack max=38 Out of the 38 years left in the warehouse
+- green 8 8 years: 21%
+- (hatch) 30
+```
+
+In an operating sublease, Bear reports the cost of the head lease and the income from the sublease separately. If its own lease costs \$90,000 a year and Panda pays \$95,000, Bear comes out \$5,000 ahead each year. If the best rent it can get is \$70,000, it falls \$20,000 behind, and a sublease that brings in less than the head lease costs is a sign that the right-of-use asset may be impaired, so Bear tests it.
+
+Now suppose Bear leases a truck with 6 years of economic life left for 5 years and at once subleases it to Panda Industries for the same 5 years. The sublease covers 5 / 6 = 83% of the truck's remaining life, a major part of it, so it is a sales-type lease. Bear's right-of-use asset is \$42,000, and the net investment in the sublease is \$46,000:
+
+```journal
+Commencement of the sublease
+Dr. Net Investment in Sublease[a] 46,000
+Cr. Right-of-Use Asset[a] 42,000
+Cr. Gain on Sublease[g] 4,000
+```
+
+The entry does not touch the lease liability. From then on, Bear earns interest on the net investment and keeps recognizing interest on what it owes its own lessor.
 
 <MultipleChoice id="MCQ-BAR-00735">
 
@@ -648,6 +691,46 @@ timeline 0..10
 
 </MultipleChoice>
 
+### Variation: A Profit to Defer {/* #variation-a-profit-to-defer */}
+
+<Picture name="servers" />
+
+Bear's truck cost what it was worth, so there was no profit to defer. When the asset is worth more than its carrying amount, the deferred profit makes the net investment smaller, and the lease earns a higher rate.
+
+Suppose Grizzly Inc. builds two identical server racks and leases one to Panda Industries and one to Koala Inc. on January 1, Year 1. Each rack cost \$87,500, has a fair value of \$100,000, and would last 4 years. Each lease runs for 2 years, with \$50,000 due at the end of each year, and each rack should be worth \$16,000 when it comes back. The rate implicit in both leases is 10%, and collection is probable. The two leases differ in one way: Panda guarantees the \$16,000 itself, and an unrelated insurance company guarantees it for Koala.
+
+The payments are worth \$50,000 × 1.735537 = \$86,777 today, 87% of fair value, and the guarantee is worth \$16,000 × 0.826446 = \$13,223, which brings the total to \$100,000. Panda's own guarantee counts in the sales-type test, so Panda's lease is sales-type, and Grizzly recognizes its \$12,500 profit on the first day. The insurer's guarantee counts only in the direct financing test, so Koala's lease is direct financing. Grizzly defers the \$12,500 by leaving it out of the net investment:
+
+```journal
+Jan 1, Year 1 (the lease with Koala)
+Dr. Net Investment in Lease[a] 87,500
+Cr. Inventory[a] 87,500
+```
+
+Grizzly expects the same cash from both customers, but it has only \$87,500 on its books for Koala's lease. So the rate on that lease is the one that makes the cash worth \$87,500, which is 20%: \$50,000 ÷ 1.20 = \$41,667 for Year 1, and \$66,000 (the payment and the \$16,000 rack) ÷ 1.44 = \$45,833 for Year 2. A problem normally gives you this rate.
+
+| Date or year | Panda: interest (10%) | Panda: net investment | Koala: interest (20%) | Koala: net investment |
+| --- | ---: | ---: | ---: | ---: |
+| January 1, Year 1 | | \$100,000 | | \$87,500 |
+| Year 1 | \$10,000 | \$60,000 | \$17,500 | \$55,000 |
+| Year 2 | \$6,000 | \$16,000 | \$11,000 | \$16,000 |
+
+Both balances end at the guaranteed \$16,000, and both leases earn \$28,500 in all. Of Koala's interest, \$10,000 and \$6,000 are what the lease would have earned at 10%, and the other \$7,500 and \$5,000 are the \$12,500 of deferred profit coming into income. All of it is reported as interest income.
+
+```drawing
+id: FIG-BAR-01528
+# The same $28,500, at different times
+text: What Grizzly earns on each lease. On Panda's sales-type lease, $12,500 of profit on the first day, then $10,000 of interest in Year 1 and $6,000 in Year 2. On Koala's direct financing lease, nothing on the first day, then $17,500 of interest in Year 1 and $11,000 in Year 2. Each adds up to $28,500.
+slide: bar/11.7/compare
+stack max=28500 Panda: sales-type
+- green 12500 $12,500 ;; Day one
+- gray 10000 $10,000 ;; Year 1
+- gray 6000 $6,000 ;; Year 2
+stack max=28500 Koala: direct financing
+- gray 17500 $17,500 ;; Year 1
+- gray 11000 $11,000 ;; Year 2
+```
+
 ---
 
 ## Operating Leases {/* #operating-leases */}
@@ -733,6 +816,61 @@ table | Amount
 ```
 
 </MultipleChoice>
+
+### Example: A Rent-Free Year {/* #example-a-rent-free-year */}
+
+Uneven rent is where the straight-line rule matters. On January 1, Year 1, Polar Inc. leases a warehouse to Bear Co. for 10 years. The warehouse cost \$1,200,000, also its fair value, and has 40 years of economic life left and no salvage value. To get Bear to sign, Polar gives it Year 1 free; Bear then pays \$100,000 at the end of each year from Year 2 to Year 10. Polar also pays an agent \$20,000 for finding the tenant. The term is 25% of the remaining life, the present value of the rent at 6% is \$641,669, or 53% of fair value, and no other criterion is met, so the lease is operating.
+
+The fixed rent is 9 × \$100,000 = \$900,000, so lease income is \$900,000 ÷ 10 = \$90,000 a year, the free year included:
+
+```journal
+Dec 31, Year 1
+Dr. Rent Receivable[a] 90,000
+Cr. Lease Income[r] 90,000
+```
+
+```journal
+Dec 31, Year 2
+Dr. Cash[a] 100,000
+Cr. Lease Income[r] 90,000
+Cr. Rent Receivable[a] 10,000
+```
+
+The receivable then falls by \$10,000 a year and reaches zero at the end of Year 10. The agent's fee is an initial direct cost, so Polar defers it and expenses \$2,000 a year. Its Year 1 result is \$90,000 of income less \$30,000 of depreciation and the \$2,000, or \$58,000, in a year when Bear paid nothing.
+
+```drawing
+id: FIG-BAR-01529
+# The free year is paid back a little at a time
+text: Polar Inc.'s rent receivable at the end of each year. It is $90,000 at the end of Year 1, the free year, and falls by $10,000 a year to zero at the end of Year 10.
+slide: bar/11.11/free/4
+columns h=420 $
+- Year 1 | 90000
+- 2 | 80000
+- 3 | 70000
+- 4 | 60000
+- 5 | 50000
+- 6 | 40000
+- 7 | 30000
+- 8 | 20000
+- 9 | 10000
+- 10 | 0
+[phone]
+table End of | Receivable
+- Year 1 | $90,000
+- Year 2 | $80,000
+- Year 5 | $50,000
+- Year 9 | $10,000
+- (total) Year 10 | $0
+```
+
+Suppose instead that collection was not probable from the start. Polar's lease income to date would then be limited to the cash it had received:
+
+| | Straight-line to date | Cash received to date | Lease income to date |
+| --- | ---: | ---: | ---: |
+| End of Year 1 | \$90,000 | \$0 | \$0 |
+| End of Year 2 | \$180,000 | \$100,000 | \$100,000 |
+
+If collection became probable at the end of Year 2, Polar would recognize the difference, \$180,000 - \$100,000 = \$80,000, as lease income at once. A refundable security deposit is a different matter: because Polar has to give it back, it is a liability for as long as Polar holds it, and never lease income.
 
 ### Variable Lease Payments for a Lessor {/* #variable-lease-payments-for-a-lessor */}
 
@@ -917,6 +1055,37 @@ If the sale price or the lease payments are not at market, the seller-lessee adj
 
 Always compare the sale price with fair value before computing the gain.
 
+Suppose Polar Inc. sells its headquarters to Kodiak Partners and leases it back for 5 years. The building's carrying amount is \$300,000, its fair value is \$500,000, and the market rent is \$40,000 a year, paid at year-end. At Polar's 6% incremental borrowing rate, the market rent is worth \$40,000 × 4.212364 = \$168,495. The leaseback is an operating lease, and the transfer is a sale. The gain is \$500,000 - \$300,000 = \$200,000 at any price, and the price and the rent move together:
+
+| | At fair value | Above it | Below it |
+| --- | ---: | ---: | ---: |
+| Sale price | \$500,000 | \$560,000 | \$470,000 |
+| Rent, a year | \$40,000 | \$54,244 | \$32,878 |
+| Gain on sale | \$200,000 | \$200,000 | \$200,000 |
+| Lease liability | \$168,495 | \$168,495 | \$138,495 |
+| Right-of-use asset | \$168,495 | \$168,495 | \$168,495 |
+| Financial liability | None | \$60,000 | None |
+
+- **Above fair value.** Kodiak pays \$60,000 too much and gets it back in rent that is above the market. Of each \$54,244 payment, \$40,000 is rent, and the other \$14,244 (\$60,000 ÷ 4.212364) repays the \$60,000 with interest.
+- **Below fair value.** Polar takes \$30,000 less today and pays rent that is below the market. The payments are worth \$32,878 × 4.212364 = \$138,495, which is the lease liability, and the \$30,000 that Polar has in effect already paid goes into the right-of-use asset with them.
+
+```drawing
+id: FIG-BAR-01530
+# The right to use the building costs the same at any price
+text: What Polar's payments for the building are worth today. At a price of $500,000, $168,495 for the lease. At $560,000, the same $168,495 and a $60,000 loan. At $470,000, $138,495 of rent still to pay and $30,000 of rent paid early, which is $168,495 again.
+slide: bar/11.8/low/3
+stack max=228495 Sold for $500,000
+- gray 168495 $168,495 ;; The lease
+stack max=228495 Sold for $560,000
+- gray 168495 $168,495 ;; The lease
+- dark 60000 $60,000 ;; A loan
+stack max=228495 Sold for $470,000
+- gray 138495 $138,495 ;; Rent still to pay
+- green 30000 $30,000 ;; Rent paid early
+```
+
+If the fair value of the asset is harder to determine than the market rent, compare the rent with the market instead: use whichever of the two comparisons is easier to support. And when the carrying amount is above fair value, the seller-lessee recognizes the whole loss at the sale, as it would a gain.
+
 <MultipleChoice id="MCQ-BAR-00750">
 
 On January 1, Year 1, Panda Industries sells a warehouse with a carrying amount of \$700,000 to Kodiak Partners for \$1,100,000 and leases it back for five years at \$70,000 a year. The warehouse's fair value is \$1,000,000, and its remaining useful life is 25 years. Kodiak obtains title, Panda has no option to repurchase the warehouse, and the leaseback is an operating lease. What amount of gain on the sale should Panda recognize in Year 1?
@@ -996,12 +1165,65 @@ Its "lease" payments are then split between interest expense and repayment of th
 id: FIG-BAR-00160
 # Bear sold nothing and took out a loan
 text: When the transfer is not a sale, three things follow for the seller-lessee. The building stays on its books, and it goes on depreciating it. The cash it received, $600,000, is a liability. Each rent payment is part interest and part repayment.
-slide: bar/11.12/test
+slide: bar/11.12/loan
 cards
 - ![shop-flats] The building ;; Stays on Bear's books // and is depreciated
 - ![borrow-from-own-company] The $600,000 ;; __A loan__, not // the price of a sale
 - ![january-payment] The rent ;; Part interest, // part repayment
 ```
+
+### Example: A Sale That Was a Loan {/* #example-a-sale-that-was-a-loan */}
+
+On January 1, Year 1, Grizzly Inc. sells a building with a carrying amount of \$700,000 and 20 years of remaining life to Kodiak Partners for \$1,000,000, its fair value, and leases it back for 5 years at \$80,000 a year, paid at year-end. Grizzly may buy the building back for \$887,258 at the end of Year 5. Its incremental borrowing rate is 6%.
+
+The leaseback alone would pass: the term is 25% of the remaining life, and the payments are worth \$336,989, or 34% of fair value. The repurchase option is the problem. Its price is fixed rather than the fair value on the exercise date, and no other building is substantially the same, so Kodiak cannot freely use or sell what it paid for. Control has not passed, and Grizzly records no gain:
+
+```journal
+Jan 1, Year 1
+Dr. Cash[a] 1,000,000
+Cr. Financial Liability[l] 1,000,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Interest Expense[x] 60,000
+Dr. Financial Liability[l] 20,000
+Cr. Cash[a] 80,000
+```
+
+| Year | Beginning liability | Interest (6%) | Payment | Ending liability |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | \$1,000,000 | \$60,000 | \$80,000 | \$980,000 |
+| 2 | \$980,000 | \$58,800 | \$80,000 | \$958,800 |
+| 3 | \$958,800 | \$57,528 | \$80,000 | \$936,328 |
+| 4 | \$936,328 | \$56,180 | \$80,000 | \$912,508 |
+| 5 | \$912,508 | \$54,750 | \$80,000 | \$887,258 |
+
+What is left after five payments is the repurchase price, which is what makes the deal a 6% loan in substance. Grizzly also keeps depreciating the building, \$700,000 ÷ 20 = \$35,000 a year, over the building's life rather than the lease term. Its Year 1 expense is \$60,000 + \$35,000 = \$95,000. Had the transfer been a sale, Grizzly would have reported a \$300,000 gain less \$80,000 of lease expense, or \$220,000 of profit, on the same cash flows.
+
+```drawing
+id: FIG-BAR-01531
+# Calling it a sale would add $315,000 to Year 1
+text: Grizzly Inc.'s Year 1 profit from the same cash flows. As a sale, it would be a $220,000 profit: a $300,000 gain less $80,000 of lease expense. As the loan it is, it is a $95,000 loss: $60,000 of interest and $35,000 of depreciation.
+slide: bar/11.12/profit
+table Year 1 | If it were a sale | What it is
+- Gain on the building | $300,000 | $0
+- Lease expense | (80,000) | 0
+- Interest | 0 | (60,000)
+- Depreciation | 0 | (35,000)
+- (total) Profit, or loss | $220,000 | ($95,000)
+```
+
+The deal can end in two ways. If Grizzly exercises the option, it pays \$887,258, which settles the liability, and keeps the building with no gain. If it lets the option lapse, nothing keeps Kodiak from control any longer, so the sale takes place on that day. Grizzly removes the building, now at \$700,000 - 5 × \$35,000 = \$525,000, and the liability, and recognizes the gain it could not record in Year 1:
+
+```journal
+Dec 31, Year 5
+Dr. Financial Liability[l] 887,258
+Cr. Building (Net)[a] 525,000
+Cr. Gain on Sale of Building[g] 362,258
+```
+
+A seller-lessee may have to adjust the interest rate on such a liability, for two reasons: so that interest does not outrun the payments and make the liability grow, and so that the asset's carrying amount does not end up above the liability when the lease ends or control passes, which would build in a loss. Neither happens here.
 
 <MultipleChoice id="MCQ-BAR-00752">
 
@@ -1082,6 +1304,25 @@ Cr. Cash[a] 600,000
 ```
 
 Its "lease" receipts are then split between interest income and collection of the receivable, like payments received on a loan.
+
+In Grizzly's example above, Kodiak holds the deed but records no building, no depreciation, and no rental income. Its first receipt mirrors Grizzly's first payment, and its receivable, \$980,000 after Year 1, always equals Grizzly's liability:
+
+```journal
+Dec 31, Year 1
+Dr. Cash[a] 80,000
+Cr. Interest Income[r] 60,000
+Cr. Receivable from Seller-Lessee[a] 20,000
+```
+
+When the sale is real but the price is not at fair value, the buyer-lessor still records the asset at fair value. Suppose Kodiak buys a store worth \$600,000 from Koala Inc., with an operating leaseback:
+
+| Kodiak pays | \$650,000 | \$560,000 |
+| --- | ---: | ---: |
+| Building | \$600,000 | \$600,000 |
+| Loan receivable from Koala | \$50,000 | |
+| Rent received in advance | | (\$40,000) |
+
+At \$650,000, part of each payment from Koala repays the \$50,000 loan with interest. At \$560,000, the \$40,000 is added to Kodiak's lease income over the lease term.
 
 <MultipleChoice id="MCQ-BAR-00754">
 
@@ -1423,6 +1664,44 @@ small Sloth counts only the $10,000 it expects to owe. Amounts are present value
 ```
 
 </MultipleChoice>
+
+### Example: Polar Inc. Reads a Freezer Lease {/* #example-polar-inc-reads-a-freezer-lease */}
+
+<Picture name="forklift" />
+
+Here is a whole agreement, sorted clause by clause. On January 1, Year 1, Polar Inc. leases a freezer with a serial number from Grizzly Inc. Nobody else uses it, Grizzly may not swap it, and Polar decides what goes into it, so the contract contains a lease. The freezer's fair value is \$300,000, its economic life is 7 years, and Polar's incremental borrowing rate is 6%, since it cannot readily determine the implicit rate.
+
+| Clause | Treatment |
+| --- | --- |
+| Rent of \$50,000 at the end of each year, which rises with the consumer price index | In the liability, at the index level at commencement |
+| Repairs by Grizzly, \$6,000 a year | A service: expensed as received, since Polar has not elected to combine components |
+| \$2 for each pallet stored | Depends on usage: expensed as incurred |
+| 4 years, with an option to renew for 2 more at the same rent | A 6-year term: the rent is far below the market, and Polar is building a cold room around the freezer |
+| Polar guarantees a value of \$20,000 at the end, and expects \$15,000 | \$5,000 in the liability, the amount it will probably owe |
+| Option to buy the freezer at its fair value at the end | Left out: with no bargain, Polar is not reasonably certain to exercise it |
+
+Two amounts are left to discount over 6 years at 6%:
+
+| | Amount | Factor | Present value |
+| --- | ---: | ---: | ---: |
+| Rent, at the end of each year | \$50,000 | 4.917324 | \$245,866 |
+| Expected payment under the guarantee | \$5,000 | 0.704961 | \$3,525 |
+| **Lease liability** | | | **\$249,391** |
+
+Six of the freezer's seven years is 86% of its economic life, so this is a finance lease. Over the first 4 years alone, it would be 57%, and the rent in the liability would be only \$173,255. In Year 1, Polar reports interest of \$249,391 × 6% = \$14,963 and amortization of \$249,391 ÷ 6 = \$41,565, over the lease term because the freezer goes back. If it stores 3,000 pallets, the repairs and the pallets add \$6,000 each, which brings the total cost of the freezer for Year 1 to \$68,528.
+
+```drawing
+id: FIG-BAR-01532
+# Two clauses never reach the lease liability
+text: What the freezer costs Polar Inc. in Year 1, $68,528 in all: $14,963 of interest and $41,565 of amortization, which come from the lease liability, and $12,000 for repairs and pallets, which are expensed as they occur.
+slide: bar/11.9/year1/3
+stack max=68528 The freezer costs $68,528 in Year 1
+- green 14963 $14,963 ;; Interest
+- green 41565 $41,565 ;; Amortization
+- gray 12000 $12,000 ;; Repairs and pallets
+```
+
+If a contract gives a single price for the asset and the service together, allocate it by standalone prices. Suppose Polar paid \$56,000 a year for both, and on their own the freezer would rent for \$60,000 and the repairs would cost \$15,000. The freezer is \$60,000 ÷ \$75,000 = 80% of the total, so \$44,800 is a lease payment and \$11,200 is for the repairs.
 
 ---
 

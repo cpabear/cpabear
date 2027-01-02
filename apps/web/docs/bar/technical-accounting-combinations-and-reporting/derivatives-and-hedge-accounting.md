@@ -980,15 +980,15 @@ columns h=400 $ stacked
 - December 31, // wheat at $6.10 | 4000 | 10000
 ```
 
-Now suppose that an option is a hedge. On October 1, Year 1, Bear Co. pays \$12,000 for an option to buy 100,000 pounds of coffee at \$3.00, the current price, any time in the next 6 months. It designates the option's intrinsic value as a cash flow hedge of a purchase it expects to make in March. At December 31, coffee sells for \$3.15, and the option is worth \$20,000: \$15,000 of intrinsic value and \$5,000 of time value.
+Now suppose that an option is a hedge. On October 1, Year 1, Bear Co. pays \$18,000 for an option to buy 150,000 pounds of coffee at \$3.00, the current price, any time in the next 6 months. It designates the option's intrinsic value as a cash flow hedge of a purchase it expects to make in March. At December 31, coffee sells for \$3.20, and the option is worth \$38,000: \$30,000 of intrinsic value and \$8,000 of time value.
 
 | Change since October 1 | Amount | Goes to |
 | --- | ---: | --- |
-| Increase in intrinsic value | \$15,000 | OCI, until the coffee affects earnings |
-| Three of six months of the initial time value | (6,000) | Earnings |
-| The rest of the fall in time value, \$7,000 - \$6,000 | (1,000) | OCI |
+| Increase in intrinsic value | \$30,000 | OCI, until the coffee affects earnings |
+| Three of six months of the initial time value | (9,000) | Earnings |
+| The rest of the fall in time value, \$10,000 - \$9,000 | (1,000) | OCI |
 
-The \$12,000 is the cost of being protected for 6 months, so spreading it charges earnings \$2,000 a month, however the market values the option along the way.
+The \$18,000 is the cost of being protected for 6 months, so spreading it charges earnings \$3,000 a month, however the market values the option along the way.
 
 <MultipleChoice id="MCQ-BAR-00720">
 
