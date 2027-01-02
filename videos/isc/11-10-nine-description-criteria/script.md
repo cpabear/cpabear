@@ -1,243 +1,298 @@
 ---
 number: 11.10
 title: The nine description criteria
-subtitle: DC1 through DC9, mapped across one system
+subtitle: DC1 to DC9, written out for one system
 bear: books
 voice: Reece
 spoken: shine
-strip: DC1-DC3 Scope | DC4 Incidents | DC5-DC7 Controls | DC8-DC9 Gaps & changes
 links: The System Description: the chapter, practice questions, and a simulation
 ---
 
-## Why the description has nine rules (hook)
+## Nine things a customer should be told (hook)
 
 ```screen
-# Every SOC 2 report stands on __@ti1 management's description__
+# A system description __@nl answers nine questions__
 [left 38]
-image report 1:1 w=460
+image typewriter 1:1 w=480
 [right]
-big AICPA Description Criteria (DC 200)
+text @cant A customer __@cant+0.5=line cannot walk in and look__
+text @ds So for __@ds+0.3 a SOC 2 report__, // __@mg=line management__ describes the system
+big @dc The list: // __@dc+0.3* the description criteria, DC1 to DC9__
+--- @hs
+# A buyer of a house __@same asks the same things__
+buckets h=210
+- @h1 ![realtor] What comes with it?
+  - @sm1 DC1, DC2, DC3
+- @h2 ![landlord-and-tenant-locks] Who looks after what?
+  - @sm2 DC5, DC6, DC7
+- @h3 ![roof-leak] What went wrong, or changed?
+  - @sm3 DC4, DC8, DC9
+```
+
+When a company does your payroll, [cant] you can't walk in and look around. So [ds] for a {SOC 2|sock two} report, [mg] its management describes the system in writing. And it can't just say whatever it likes. [nl] There are nine things that it has to cover. [dc] They're called the description criteria, {DC1|D C one} to {DC9|D C nine}. [hs] Think of somebody who's buying a house. They'd want to know three things. [h1] What comes with it? [h2] Who looks after what? [h3] And what's gone wrong, or changed? [same] The nine criteria ask [sm1] the same [sm2] three [sm3] things. [title] In this video, we'll start with a blank page, and write a description of Bear's payroll system, one criterion at a time.
+
+## The service, and its promises (svc)
+
+```screen
+# DC1: what is __@clr the service__?
+[left 38]
+image payroll-batch-oven 1:1 w=480
+[right]
+text What Bear Co. does for small businesses:
 list plain
-- @who __@who1* Management__ prepares it; // the __@who2 service auditor__ evaluates it
-- @why Sets scope for testing // and gets __@why2* its own opinion__
-- @wrd SOC 2 wording: __@wrd2=line in accordance__ // with the description criteria
-- @s1 Compare SOC 1: __@s1a "fairly presented"__
---- @disq
-# Three claims that __@ti2 fail DC 200__ on sight
+- @b1 __@b1+0.3=line Works out__ the pay
+- @b2 __@b2+0.3=line Sends__ the payments to the bank
+- @b3 __@b3+0.5=line Shows it all__ on a website
+text @rdr Now a reader knows __@rdr+0.5 what was examined__
+--- @pv
+# With privacy, DC1 asks __@who whose decision it is__
+cards h=250
+- @pr ![many-clients-one-provider] The clients decide ;; Bear Co. is __@pr2* a processor__
+- @co ![boss] Bear Co. decides ;; Bear Co. is __@co2=black a controller__
+text @use Who says __@use+0.3=line what the data is used for__?
+--- @d2
+# DC2: what does the company __@d2+1.5 promise__?
 [left 38]
-image audit 1:1 w=460
+image promise-to-customers 1:1 w=480
 [right]
-big Instant description misstatements
-list
-- (x@q1) @q1 __@q1a=yellow* Components that do not exist__ ;; Empty leased site in Denver is a plan
-- (x@q2) @q2 __@q2a=yellow* Controls nobody performs__ ;; Describe only what is implemented
-- (x@q3) @q3 __@q3a=yellow* Advertising claims__ ;; "Most secure" cannot be tested
+text The name on the exam:
+big @nm Principal service commitments // and __@nm2=line system requirements__
+text @mn Principal means __@mn+0.3 the main ones__, // for __@gen=line customers in general__
+--- @every
+# The promise itself __@its has to be on the page__
+table What Bear Co. promises | <In the description?
+- @every Every client: the website works ((@up=black 99.9%)) of the month | <__@in1 Yes__
+- @one One client: its reports on paper | <__@out1=black It can stay out__
+- @see "See your contract" | <__@see2=yellow Fails DC2__
 ```
 
-Every SOC 2 report includes a long narrative written by the service organization, not the auditor: the system description. [who] [ti1] [who1] Management prepares it as the responsible party, while [who2] the service auditor evaluates it, never drafts it, to protect independence. [why] The description informs readers, sets scope for control testing, and receives [why2] its own opinion. [wrd] Under the AICPA Description Criteria, DC 200, a SOC 2 opinion says whether the description is presented [wrd2] in accordance with the description criteria. [s1] Compare SOC 1, which says [s1a] fairly presented. [disq] Three errors [ti2] fail DC 200 on sight. [q1] Implying [q1a] IT components exist when they do not: an empty leased site in Denver is a plan, not a standby site. [q2] Listing [q2a] controls nobody performs. [q3] Or making [q3a] advertising claims nobody can objectively test, like "most secure in the industry." [title] In this video, we'll walk DC1 through DC9 on Bear Co.'s payroll system: [dc12] services and commitments, [dc3] five components and boundaries, [dc4] incidents, [dc56] controls and user controls, [dc7] vendors and cloud layers, [dc8] not-relevant traps, and [dc9] Type 2 changes.
+First, [clr] what's the service? That's {DC1|D C one}. [b1] Bear works out the pay for small businesses. [b2] It sends the payments to the bank. [b3] And it has a website, where they can see it all. [rdr] Now a reader knows which services were examined. [pv] If privacy is part of the examination, there's one more thing to say. [use] Who decides what the data is used for? [pr] If Bear's clients decide, [pr2] Bear is a processor. [co] If [who] Bear decides, [co2] it's a controller. [d2] Next, what does Bear promise? That's {DC2|D C two}. [nm] On the exam, the promises are called principal service commitments, and [nm2] what the system has to do to keep them is called system requirements. [mn] Principal just means the main ones, [gen] that customers in general rely on. [every] Every client is promised a website that works [up] 99.9 percent of each month, [in1] so that goes in. [one] One client is promised its reports on paper. That's a special deal, [out1] so it can stay out. [see] And what if the page only says, "See your contract"? [see2] That fails. [its] The promise has to be right there, where a reader can see it.
 
-## Services and principal commitments (dc12)
-
-```screen
-strip 1
-# __@ti1 DC1 and DC2__: services and commitments
-[left 38]
-image contract 1:1 w=460
-[right]
-big Bear Co.'s SOC 2 payroll
-list plain
-- @d1 __@d1a* DC1 Services__: payroll, // direct deposit, & portal
-- @pr Privacy: state __@pr2 processor // or controller__ role
-- @d2 __@d2a* DC2__: state __@d2b principal // promises__ right here
-- @ref Contract links __@ref2=yellow* fail DC2__
---- @prin
-# __@ti2 Principal promises__ vs. one-off deals
-buckets h=185
-- @b1 ![clear] __@b1a Required under DC2__
-  - __@b1b 99.9% monthly uptime__ // for all 640 clients
-  - __@b1c 72-hour breach notice__ // in every standard contract
-  - Legal retention requirements
-- @b2 ![vague] __@b2a Not required under DC2__
-  - One custom clause keeping // __@b2b=yellow one client's data in Canada__
-  - "See subscription agreement // __@b2c=yellow on request"__
-```
-
-Let's walk DC1 through DC9 on Bear Co., running payroll for 640 small businesses in a SOC 2 Type 2 examination covering security and availability. [ti1] [d1] [d1a] DC1 identifies the services in scope: payroll calculation, direct deposit files, and the client portal. [pr] When privacy is in scope, DC1 also states whether the entity acts as a [pr2] processor, controller, or both. [d2] [d2a] DC2 states the [d2b] principal service commitments and system requirements, including legal ones. [ref] Commitments must sit in the description itself: referring readers to customer agreements [ref2] fails DC2. [prin] What counts as [ti2] principal? [b1] [b1a] Promises helping a broad range of users understand the service. Bear's standard agreement promises [b1b] 99.9% monthly uptime and [b1c] 72-hour breach notice to all 640 clients, so both belong in DC2. [b2] [b2a] One negotiated clause keeping [b2b] one client's data in Canada is not principal, so DC2 does not require it. [b2c] And hiding standard promises behind a contract link fails.
-
-## Five components and system boundaries (dc3)
+## Five kinds of parts (parts)
 
 ```screen
-# __@ti1 DC3__: five components build the system
-table Component | What belongs here at Bear Co.
-- @c1 __@c1a Infrastructure__ | Servers, storage, networks, cloud hosts
-- @c2 __@c2a Software__ | Payroll app, operating systems, databases
-- @c3 __@c3a People__ | Developers, operators, security, support
-- @c4 __@c4a Procedures__ | Change management, access, incident response
-- @c5 __@c5a Data__ | Uploads, databases, and __@c5b* payroll register outputs__
---- @bnd
-# Drawing __@ti2 the boundary line__ at Bear Co.
-[left 38]
-image soc-trust-boundary 1:1 w=480
-[right]
-big Inside vs. outside the system
-list
-- (v@in1) @in1 __@in1a* Inside__: portal, app, DB, // __@in1b Kingfisher Industries' servers__
-- (v@in2) @in2 __@in2a* Inside__: SIEM, scanner, support inbox, // __@in2b HR exit notice__ to IT
-- (x@out1) @out1 __@out1a Outside (silent)__: time clocks, // bank's work, office cleaning
---- @trp
-# Two __@ti3 DC3 boundary traps__
-cards h=205
-- @t1 ![policy-office] __@t1a* Say when it is outside__ ;; Billing and separate // onboarding migration: __@t1b state clearly // they are out__
-- @t2 ![siem-log-radar] __@t2a* Whole data lifecycle__ ;; With confidentiality or privacy // in scope, __@t2b backups and deletion // scripts__ stay inside
-```
-
-[ti1] DC3 defines the system through five components and its boundaries. [c1] [c1a] Infrastructure covers physical and virtual resources. [c2] [c2a] Software covers the payroll app, operating systems, and databases. [c3] [c3a] People are governance, operations, security, and support staff. [c4] [c4a] Procedures are automated and manual steps. [c5] [c5a] Data covers inputs, databases, and [c5b] outputs like payroll registers. [bnd] Those five components draw [ti2] the boundary line. Ask one question: is it needed to provide the service or meet Bear's commitments? [in1] [in1a] Inside sit the portal, app, databases, and [in1b] Kingfisher Industries' servers, even when Kingfisher is carved out: carving out affects testing, not the system boundary. [in2] [in2a] Also inside are tools running controls like the SIEM and vulnerability scanner, the client support inbox, and [in2b] the HR exit notice to IT, even though the rest of HR sits outside. [out1] [out1a] Employers' time clocks, the bank's processing after delivery, and office cleaning sit outside, and office cleaning needs no mention. [trp] Watch two [ti3] DC3 traps. [t1] For nearby functions users might assume are covered, like billing or separate onboarding migration, [t1a] [t1b] state clearly they are outside. [t2] And when confidentiality or privacy is in scope, [t2a] boundaries cover the whole lifecycle, so [t2b] backups and deletion scripts stay inside.
-
-## System incidents under DC4 (dc4)
-
-```screen
-strip done 1 @ev1 Five components set
-strip 2
-# __@ti1 DC4__: routine event or reportable incident?
-fork
-- @ev1 Did the event need management action // to prevent or reduce disruption? | @ev1n No > __@ev1r Routine event__ ;; Blocked scan or phish: out
-- @ev2 Did it stem from a __@ev2a failed control__, // or a __@ev2b significant commitment failure__? | @ev2n No > __@ev2r Handled event__ ;; Planned maintenance: out
-- @inc (end) __@inc2* Disclose under DC4__ (__@outg2 outages & breaches__, not SOC 1)
---- @disc
-strip done 2 @nodis Four DC4 facts
-# What __@ti2 a DC4 disclosure__ puts in and leaves out
-[left 56]
-doc Bear Co. DC4 Disclosure
-- @f1 __@f1a Nature__ | Untested change downed portal
-- @f2 __@f2a Timing__ | Aug 14, 02:00-16:00 (14 hrs)
-- @f3 __@f3a Extent__ | Broke 99.9% uptime (45 min max)
-- @f4 __@f4a Disposition__ | Rolled back; gate fixed; credited
-[right]
-note @out No exploit maps ;; Omit __@out2=yellow* versions or flaws__
-note @nodis Never cures controls ;; __@nodis2=yellow* Modified opinion__ still possible
-```
-
-Next is [ti1] DC4, system incidents. [ev1] A blocked port scan or quarantined phishing email needs no intervention and breaks no promise: [ev1n] [ev1r] a routine event, not disclosed. [ev2] Announced maintenance excluded from the uptime promise stays out too. [ev2n] [ev2r] DC4 triggers when an incident either [ev2a] resulted from a control not suitably designed or operating effectively, or [ev2b] caused a significant failure to meet a commitment. [inc] [inc2] Disclose it under DC4, which covers [outg2] availability outages as well as breaches, unlike minimum SOC 1 criteria: a 14-hour outage after an untested change shatters 99.9% monthly uptime, which allows only about 45 minutes. [disc] Every [ti2] DC4 disclosure states four facts: [f1] [f1a] nature, [f2] [f2a] timing, [f3] [f3a] extent or effect, and [f4] [f4a] disposition. [out] Leave out technical roadmaps like [out2] software versions or the exact flaw exploited. [nodis] And remember the trap: disclosing an outage makes the description right under DC4, but never cures the broken control, so a [nodis2] modified opinion on controls can still follow.
-
-## Controls and user controls (dc56)
-
-```screen
-strip 3
-# __@ti1 DC5__: write controls an auditor can test
-[left 38]
-image checklist 1:1 w=460
-[right]
-big Implemented controls only
-list
-- (v@g1) @g1 __@g1a* Four specifics__: who, what, how, when
-- (v@g2) @g2 "Each quarter, the security manager // disables accounts not on HR's list"
-- (x@b1) @b1 "__@b1a=yellow* Periodically__ reviewed by // __@b1b=yellow appropriate personnel__"
-- (x@b2) @b2 "Committed to __@b2a=yellow industry best practices__"
---- @cuec
-# __@ti2 DC6__: controls Bear Co. assumes users run
-[left 38]
-image zero-trust-keycard 1:1 w=460
-[right]
-big Complementary User Entity Controls (CUECs)
-list plain
-- @u1 Must be __@u1a* complete, accurate, and relevant__ // to meet commitments together
-- @u2 Example: employers __@u2a disable logins__ // when their own payroll clerk leaves
-- @u3 Not CUECs: __@u3a=yellow* paying invoices on time__ // or controls at __@u3b=yellow a vendor (CSOCs)__
-```
-
-Now look at the controls. [ti1] DC5 maps applicable Trust Services Criteria to Bear Co.'s controls; when the description points to the controls table in Section {IV|four}, those controls are part of the description. [g1] List only implemented controls, stating [g1a] who performs it, what it applies to, how it works, and when. [g2] "Each quarter, the security manager disables accounts not on HR's staff list" is specific and testable. [b1] Vague lines like [b1a] periodically or [b1b] appropriate personnel, [b2] or statements of intent like [b2a] industry best practices, fail DC5. [cuec] Next is [ti2] DC6, complementary user entity controls, or {CUECs|C U E C's}: controls Bear's design assumes customers perform alongside Bear's controls. [u1] DC6 requires them to be [u1a] complete, accurate, and relevant. [u2] Bear cannot know when a client's clerk quits, so [u2a] employers disabling departed users' portal logins is a classic {CUEC|C U E C}. [u3] Exclude two non-{CUECs|C U E C's}: [u3a] paying invoices on time is a billing duty, not a control, and vendor controls belong in DC7 as [u3b] {CSOCs|C S O C's}.
-
-## Subservice organizations and the cloud (dc7)
-
-```screen
-# __@ti1 DC7__: carve-out vs. inclusive for vendors
-table Item | Carve-out | Inclusive
-- @m1 Services | Stated | Stated
-- @m2 Controls | __@m2a* CSOCs assumed__ (untested) | __@m2b Detailed controls__ (tested)
-- @m3 __@m3a* Monitoring__ | __@m3b Required__ (review SOC) | __@m3c Required__
-note @mon Monitoring checks __@mon2* deviations and CUECs__ ;; Filing unread or citing a contract clause is not monitoring
---- @cld
-strip done 3 @c2 Cloud line moves
-# On public cloud, __@ti2 shared responsibility__ splits DC5 and DC7
+# DC3: what is the system __@d3+1 made of__?
+table The five parts | <At Bear Co.
+- @i __@i+0.2=line Infrastructure__ | <__@i2=black Servers, and the network__
+- @s __@s+0.2=line Software__ | <__@s2=black The payroll program, and its database__
+- @p __@p+0.3=line People__ | <__@p2=black They build it, run it, answer the phone__
+- @pc __@pc+0.3=line Procedures__ | <__@pc2=black The steps that they follow__
+- @da __@da+0.5=line Data__ | <__@da2=black Hours, pay rates, payslips__
+--- @edge
+# DC3 also says __@edge+0.5 where the system stops__
 [left 40]
-image cloud-shared-layers 4:3 w=480
+image in-or-out-of-payroll 1:1 w=500
 [right]
-big @c2 IaaS vs. PaaS (carved-out)
-list plain
-- @ia __@ia1* IaaS__: data centers & hypervisors // are __@ia2 DC7 CSOCs__
-- @ia3 OS patching & firewalls // are __@ia4 Bear Co.'s DC5__
-- @pa __@pa1* PaaS__: OS & DB patching // shifts to __@pa2 DC7 CSOCs__
-- @stay Data access & keys __@stay2 stay DC5__
+text Inside: __@ins=line what the payroll needs__
+text @inv Outside: __@inv+0.5=line another program sends the invoices__
+text @ez A reader could __@ez+0.5=yellow easily get that wrong__
+big @sw So the description says: // __@sw+1 "This is not part of the system."__
 ```
 
-When a vendor's services and controls are necessary to meet Bear's commitments, [ti1] DC7 applies regardless of contract size: a $40,000 backup vendor counts while a $2 million ad agency does not. [m1] Both methods state Kingfisher Industries' services. [m2] Carve-out lists criteria intended to be met and [m2a] assumed {CSOCs|C S O C's}, untested. Inclusive separately identifies [m2b] Kingfisher's components and controls, and tests them. [m3] Crucially, Bear's [m3a] own monitoring is [m3b] [m3c] required under both methods. [mon] Filing a vendor's SOC 2 report unread or citing a contract clause is not monitoring: Bear must [mon2] evaluate deviations, follow up, and confirm Bear performs Kingfisher's {CUECs|C U E C's}, or run site visits when no SOC report exists. [cld] [c2] On public cloud, [ti2] shared responsibility sets DC5 versus DC7. [ia] Under [ia1] {IaaS|I A A S}, infrastructure as a service, the host's data centers and hypervisors are [ia2] DC7 {CSOCs|C S O C's}, [ia3] while Bear's operating system patching and virtual firewalls sit in [ia4] DC5. [pa] Shift to [pa1] {PaaS|P A A S}, platform as a service, and operating system and database patching cross over into [pa2] DC7 {CSOCs|C S O C's}, [stay] while data access and customer-managed keys [stay2] stay in DC5.
+[d3] {DC3|D C three} asks what the system is made of. There are five kinds of parts. [i] Infrastructure is [i2] the servers and the network. [s] Software is [s2] the payroll program and its database. [p] People are the ones [p2] who build it, run it, and answer the phone. [pc] Procedures are [pc2] the steps that they follow. [da] And data is [da2] the hours, the pay rates, and the payslips that come out. [edge] Then it says where the system stops. Whatever [ins] the payroll needs is inside. [inv] But Bear sends its clients their invoices from another program, and nobody examined that one. [ez] A reader could easily think that somebody did. [sw] So the description says it in so many words: this isn't part of the system.
 
-## Criteria not relevant vs. not met (dc8)
+## A control you can test (own)
 
 ```screen
-strip 4
-# __@ti1 DC8__: when a criterion truly does not apply
+# DC5: __@d5+1 the company's own controls__
 [left 38]
-image three-folders 1:1 w=460
+image access-list-review 1:1 w=480
 [right]
-big Identify it, and explain why
-list plain
-- @ok1 Valid test: __@ok1a* activity is not part // of the system__
-- @ok2 Example: employers obtain consent: // __@ok2a P2.1 not relevant__ to Bear Co.
-- @pof Unaddressed __@pof2 points of focus__ // never make a criterion irrelevant
---- @bad
-# Three __@ti2 invalid excuses__ under DC8
-table Tempting excuse in draft | Why DC8 rejects it
-- @x1 "A __@x1a carved-out vendor__ does it" | Relevant; met via __@x1b* DC7 CSOCs__
-- @x2 "Our __@x2a written policy forbids__ it" | Relevant; need __@x2b* controls__ to enforce it
-- @x3 "We __@x3a=yellow* have no control__ for it" (A1.3) | __@x3b=yellow* Not met__ (deficiency), not irrelevant
+text @oc One by one, __@oc+0.8=line for every criterion that applies__
+text @wk "Access is reviewed __@pd=yellow periodically__ // by __@ap=yellow the appropriate people__."
+big @nt What would you test? __@nt2=yellow Nothing__
+--- @good
+# This one says __@tst who, what, how, and when__
+text @good "__@wh=line Every three months,__ __@wo=line the security manager__ __@ho=line compares__ __@wt=line the list of logins__ // __@ho2=line with the list of staff__, and __@g2=line shuts off__ anybody who has left."
+table
+- @wo Who | <__@wo+0.5=black The security manager__
+- @wt What | <__@wt+0.5=black The list of logins__
+- @ho How | <__@ho+0.5=black Compares it with the list of staff__
+- @wh When | <__@wh+0.5=black Every three months__
+big @real Only controls that __@real+0.8 somebody really does__
 ```
 
-[ti1] DC8 identifies any applicable criterion not relevant to the system and states why. [ok1] One valid test decides it: [ok1a] the activity or risk simply is not part of the system. [ok2] If employers collect employee data and obtain consent before uploading, Bear can mark [ok2a] P2.1 not relevant with that reason. [pof] Remember [pof2] points of focus are guidance only, so skipping one never requires DC8. [bad] Guard against [ti2] three invalid DC8 excuses. [x1] Saying a [x1a] carved-out vendor performs it: outsourcing stays relevant through [x1b] DC7 {CSOCs|C S O C's}. [x2] Saying [x2a] written policy forbids it: Bear still needs [x2b] controls preventing or detecting the banned act. [x3] And claiming A1.3 on recovery testing is not relevant because [x3a] Bear never tests backups: if Bear holds backups, A1.3 is relevant and missing tests mean it is [x3b] not met, a design deficiency. Calling a missing control not relevant misstates the description, and refusing to include an applicable criterion leads to a disclaimer or withdrawal.
+Now, who looks after what? [d5] Start with Bear itself. {DC5|D C five} asks for its own controls, [oc] one by one, for every criterion that applies. Here's how not to write one. [wk] "Access is reviewed [pd] periodically, by [ap] the appropriate people." [nt] What would you test? [nt2] You can't test anything, because it doesn't say who, or when. [good] Now listen to this one. "Every three months, the security manager compares the list of logins with the list of staff, and [g2] shuts off anybody who's left." [wo] Who does it? The security manager. [wt] What do they look at? The list of logins. [ho] How? They compare it [ho2] with the list of staff. [wh] And when? Every three months. [tst] Now you can test it. [real] One more thing. Only write down a control that somebody really does.
 
-## Type 2 changes and auditor checks (dc9)
+## The customer's part (cust)
 
 ```screen
-# __@ti1 DC9__: Type 2 describes before and after
-timeline 0..12 pad=0
-- @yr year gray 0..12 Year 2
-- @t1 2.4 w=220 __@t1a Jan 1__ ;; Change board
-- @t2 7.2 w=280 __@t2a=yellow Aug 1__ ;; Pipeline launches
-- @t3 11.4 w=220 __@t3a Dec 31__ ;; Period ends
-- @s1 span gray 2.4..7.2 210 changes (old DC5)
-- @s2 span green 7.2..11.4 290 changes (new DC5)
-note @t1r Type 1 reports have __@t1r2=yellow* no DC9__ ;; Type 1 speaks as of one single date
---- @cor
-strip done 4 @chk Checked outside logs
-# How the auditor checks __@ti2 DC4, DC7, and DC9__
+# Bear Co. cannot know __@gone that the clerk has gone__
+[left 38]
+image left-but-still-has-keys 1:1 w=480
+[right]
+list plain
+- @q1 A client's clerk __@q1+1=line quits__
+- @q2 The login __@q2+0.3=yellow still works__
+- @q3 The client has to __@q3+0.5 take it away__
+--- @nm6
+# DC6: the controls that __@d6 customers have to do__
+text @nm6 The name: __@nm6+0.8* complementary user entity controls__ (CUECs)
+text @ue A user entity is __@ue+0.3=line a customer__
+table Is it a CUEC? |
+- @y1 The client takes away old logins | <__@y1+1 Yes:__ __@y2=line a promise depends on it__
+- @n1 The client sends in the right hours | <__@n2=black No:__ a duty, __@n3=line for the contract__
+```
+
+Some of the work isn't Bear's at all. [q1] Say that a clerk at one of its clients quits. [q2] The clerk's login still works, and shows what everybody earns. Bear can't know that [gone] the clerk has gone. So its own controls aren't enough. [q3] The client has to take that login away. [nm6] This is called a complementary user entity control, or {CUEC|C U E C}. [ue] A user entity is just a customer. And [d6] {DC6|D C six} asks Bear to list all of them. [y1] So taking away the login goes on the list, because [y2] Bear's promise of security depends on it. [n1] Sending in the right hours is the client's job, too. [n2] But that's a duty, and [n3] it goes in the contract or the manual. It isn't a control that Bear was counting on.
+
+## The vendor's part (vend)
+
+```screen
+# DC7: a vendor that __@cn the promises depend on__
+[left 38]
+image data-center 1:1 w=480
+[right]
+text @kf Kingfisher Industries // __@kf+0.5=line runs the building__ with the servers
+big @so It is a __@so+0.5* subservice organization__
+--- @two
+# There are __@two+0.5 two ways__ to show a vendor
+table The vendor's controls | <Carve-out method | <Inclusive method
+- @cv Are they in the description? | <__@cv2=black No__ | <__@iv2 Yes__
+- @wt7 Do you test them? | <__@cv3=black No__ | <__@iv3 Yes__
+text @csoc With a carve-out, say __@c1=line what it does__, __@c2=line which criteria__ it helps to meet, // and which __@c3=line kinds of controls__ are counted on
+--- @ei
+# Both ways, say how the company __@ei+1 checks on it__
 [left 38]
 image filing-cabinet 1:1 w=460
 [right]
-big @chk Records beyond management's logs
-list plain
-- @r1 __@r1a* Service credit schedule__: missed uptime (DC4)
-- @r2 __@r2a* Board and IT minutes__: vendors & shifts (DC7, DC9)
-- @r3 __@r3a* AP vendor file__: unlisted providers (DC7)
-- @r4 __@r4a* Rolled-forward draft__ from last year: // __@r4b=yellow high omission risk__
+text @dr A report __@dr+0.3=yellow in a drawer__ is not a check
+list ticks
+- @k1 Somebody __@k1+0.3 reads it__
+- @k2 The right __@k2+0.5 building and months__?
+- @k3 What __@k3+0.3 went wrong__?
+- @k4 Does it __@k4+0.3 matter here__?
 ```
 
-[ti1] DC9 applies only to Type 2 reports, which cover a full period. [yr] Suppose in Year 2, [t1] [t1a] Bear's change board approved 210 changes from January through July, [s1] [t2] then on [t2a] August 1 Bear switched to an automated pipeline for 290 changes [s2] [t3] through [t3a] December 31. Describing only the pipeline fails both DC5 and DC9: Bear must describe both controls under DC5, and under DC9 give the August 1 date plus how approval worked before and after. DC9 also covers major shifts in personnel, architecture, organization, or laws. [t1r] Type 1 speaks as of one date, so it has [t1r2] no DC9. [cor] Finally, how does the auditor corroborate [ti2] DC4, DC7, and DC9? Management's own logs can omit events, so [chk] inspect independent records. [r1] [r1a] Service credit schedules expose missed uptime for DC4. [r2] [r2a] Board and IT steering minutes reveal reorganizations and new platforms for DC7 and DC9. [r3] [r3a] Accounts payable vendor files catch unlisted subservice organizations for DC7. [r4] And a [r4a] rolled-forward draft from last year with new dates signals [r4b] high omission risk.
+And some of the work belongs to a vendor. [kf] Kingfisher runs the building where Bear keeps its servers. Bear can't [cn] keep its promises without Kingfisher's controls. [so] So Kingfisher is a subservice organization, and it comes under {DC7|D C seven}. [two] There are two ways to show it. [cv] In the carve-out method, Kingfisher's own controls [cv2] aren't in the description, [wt7] [cv3] and you don't test them. In the inclusive method, [iv2] they are in there, next to Bear's, [iv3] and you do test them. [csoc] With a carve-out, Bear still says [c1] what Kingfisher does, [c2] which criteria it helps to meet, [c3] and what kinds of controls Bear is counting on. [ei] And both ways, Bear has to say how it checks on Kingfisher. [dr] A report that sits in a drawer isn't a check. [k1] Somebody has to read it. [k2] Does it cover the right building, and the right months? [k3] What went wrong there? [k4] And does it matter to Bear?
 
-## DC1 through DC9 on one screen (recap)
+## Who updates the machines? (cloud)
 
 ```screen
-# The nine SOC 2 description criteria (DC 200)
-recap
-- @r1 :file-text: DC1 & DC2 | Name services; state __@z1* principal promises__
-- @r2 :layers: DC3 Boundaries | Five components; state __@z2* nearby exclusions__
-- @r3 :triangle-alert: DC4 Incidents | Four facts; disclosure __@z3* never cures__
-- @r4 :list-checks: DC5 & DC6 | Testable __@z4* controls__ & complete __@z5* CUECs__
-- @r5 :server: DC7 Vendors | Carve-out or inclusive; __@z6* monitor__ both
-- @r6 :history: DC8 & DC9 | Never hide __@z7* not met__; Type 2 __@z8 before & after__
+# In the cloud, __@wdw who does which job__?
+[left 38]
+image rented-kitchen 1:1 w=500
+[right]
+text @rc Bear Co. could __@rc+0.8=line rent its servers__
+text @pv7 The cloud provider is __@pv7+0.5 a vendor__, // so it comes under __@pv7+1.5=line DC7__
+--- @os
+# One job __@mv moves__, and two stay where they are
+table The job | <__@rm=black Rent the machines__ // (infrastructure // as a service) | <__@rp=black Rent a platform__ // (platform // as a service)
+- @os Update the operating system | <__@ia Bear Co.: DC5__ | <__@pa=black The provider: DC7__
+- @bl Guard the building | <__@bl+0.5=black The provider__ | <__@bl+0.8=black The provider__
+- @ac Decide who opens the data | <__@ac+0.5 Bear Co.__ | <__@ac+0.8 Bear Co.__
 ```
 
-Here are all nine criteria on one screen. [r1] DC1 names services, and DC2 states [z1] principal commitments directly in the description. [r2] DC3 maps five components and boundaries, stating [z2] nearby exclusions clearly and covering the whole lifecycle when confidentiality or privacy applies. [r3] DC4 reports incidents with nature, timing, extent, and disposition, minus exploit details, remembering disclosure [z3] never cures a failed control. [r4] DC5 writes testable [z4] implemented controls, and DC6 lists complete [z5] {CUECs|C U E C's}. [r5] DC7 presents vendors by carve-out or inclusive method, splits cloud layers accurately, and requires [z6] monitoring both ways. [r6] DC8 never disguises [z7] not met as not relevant, and DC9 gives Type 2 [z8] before-and-after changes checked against service credits, minutes, and vendor files.
+[rc] Now, say that Bear had no servers of its own, and rented them in the cloud. [pv7] The provider would be a vendor, just like Kingfisher. So you'd ask [wdw] who does which job. [os] Take one of them, keeping the operating system up to date. [rm] If Bear rents only the machines, that's called infrastructure as a service. [ia] Bear puts the operating system on them, so Bear updates it. It's Bear's own control, and it goes under {DC5|D C five}. [rp] If Bear rents a platform that's ready to use, that's platform as a service. [pa] Now the provider does the updates, so that job [mv] moves to {DC7|D C seven}. [bl] Two jobs never move. The building is always the provider's to guard. [ac] And it's always up to Bear who can open the data.
+
+## What went wrong (wrong)
+
+```screen
+# DC4: was it __@inc an incident__?
+fork
+- @blk Did management have to step in? | @blk2 No > __@blk2+0.3=black A normal day__
+- @stp Did __@cfa=line a control fail__, or __@cfp=line a main promise__? | @cf2 No > __@cf2+0.3=black Leave it out__
+- @din (end) __@din+0.5 Describe it__
+--- @jn
+# June: __@six far more time__ than the promise allows
+[left 72]
+stack max=360 What 99.9% of a ((@jn2=black 30-day)) month allows
+- @alw gray 43 ;; ((@alw+0.3 About 43 minutes))
+stack max=360 An update that __@upd=line nobody had tested__
+- @six green 360 ;; ((@six+0.5 6 hours))
+--- @wr
+# So the description __@fo says four things__
+doc System incidents ;; Bear Co.'s description
+- @w1 (hl@w1+0.4) What happened | An update took the site down
+- @w2 (hl@w2+0.4) When | On June 14, from noon
+- @w3 (hl@w3+0.4) How bad | Six hours, for every client
+- @w4 (hl@w4+0.4) What was done | Every update is tested first
+--- @tr
+# Telling the story __@nf=yellow does not fix the control__
+cards h=250
+- @tr ![newspaper] The description ;; Now it is __@rt right__
+- @ctl ![roof-leak] The control that failed ;; Its opinion __@bad=yellow can still be bad__
+```
+
+Now, what went wrong? That's [inc] {DC4|D C four}. [blk] Say that somebody tries to get in, and the firewall stops them. Nobody had to step in, [blk2] so that's a normal day. [stp] An incident is when management has to step in. And it goes in the description [cfa] if a control failed, or [cfp] if a main promise was badly broken. [cf2] If neither one happened, leave it out. [din] Otherwise, describe it. [jn] Here's Bear's. In a month of [jn2] 30 days, 99.9 percent [alw] leaves about 43 minutes. In June, [upd] an update that nobody had tested took the website down [six] for six hours. [wr] So Bear writes down [fo] four things. [w1] What happened: an update took the website down. [w2] When: on June 14, from noon. [w3] How bad it was: six hours, for every client. [w4] And what was done about it: now, every update is tested first. [tr] But here's a trap. All of that makes the description [rt] right. It [nf] doesn't fix [ctl] the control that failed. So your opinion on the controls [bad] can still be a bad one.
+
+## Not relevant, or not done? (rel)
+
+```screen
+# DC8: a criterion __@d8+1 that does not fit__
+[left 38]
+image not-relevant-or-not-done 1:1 w=500
+[right]
+text @np __@np+0.3=line No pool__? Then __@np2 no fence around it__
+text @cns Privacy has a criterion __@cns+1=line about consent__
+table Who asks people? |
+- @em The employers | <__@em+0.5=line They collect, and they ask__
+- @ne Bear Co. | <__@ne+0.3=line Never does__
+big @nr Not relevant, __@nr2* and say why__
+--- @nf8
+# A pool with no fence is __@nm8=yellow not met__
+[left 38]
+image hard-drive 1:1 w=460
+[right]
+list plain
+- @o1 Old computers __@o1+0.5=line are thrown out__
+- @o2 There are __@o2+0.5=yellow no steps for wiping them__
+text @o3 "Not relevant"? __@o3b=yellow No__
+big @o4 The system does it, // so the criterion __@o4+1 is relevant__
+```
+
+Next is [d8] {DC8|D C eight}. Some criteria don't fit the system at all. [np] A house with no pool [np2] doesn't need a fence around one. Here's one for Bear. [cns] When privacy is examined, one criterion is about asking people for their consent. [em] But it's the employers who collect the data, and who ask. [ne] Bear never does. [nr] So Bear can say that it isn't relevant, [nr2] and say why. [nf8] But what if there is a pool, and no fence? [o1] Bear throws out its old computers, [o2] and has no steps for wiping them first. [o3] Could it call that one "not relevant," too? [o3b] No. [o4] Bear does throw out computers, so the criterion is relevant. [nm8] It just isn't met, and that's a finding about the controls.
+
+## What changed (chg)
+
+```screen
+# DC9: __@c9 what changed__ during the year?
+timeline 0..12 pad=0
+- @yr 0 w=300 January 1
+- @apr 3 w=300 __@dt April 1__
+- @yr 12 w=300 December 31
+- @bf span gray 0..3 One signature
+- @af span green 3..12 Two signatures on every pay run
+text @td With only today's rule, a reader thinks // that it __@td2=yellow always took two__
+--- @ty
+# Only __@t2 a Type 2 report__ has DC9
+table The report | <What it covers | <DC9?
+- @ty Type 2 | <__@ty+0.5=black A period__ | <__@ty3 Yes: date, before, after__
+- @t1 Type 1 | <__@t1+0.5=black One day__ | <__@t1b=black No__
+```
+
+The last one is {DC9|D C nine}. [c9] What changed? [yr] Take Bear's year. [bf] Until the end of March, one manager signed off every pay run. [apr] Since April 1, [af] it takes two. So Bear gives [dt] the date, and says how it worked before, and how it works now. [td] If it only wrote about today, a reader would think that [td2] it always took two. [ty] This one is for a [t2] Type 2 report, because that covers a whole period, [ty3] so there's a before and an after. [t1] A Type 1 describes the system on one day, [t1b] so it has no {DC9|D C nine}.
+
+## Three things that spoil it (spoil)
+
+```screen
+# All nine are there, and it __@sp=yellow can still fail__
+buckets h=200
+- @x1 ![warehouse-going-up] It is not there
+  - @x1b A second data center // that is __@x1c=yellow only a plan__
+- @x2 ![dusty-files] Nobody does it
+  - @x2b A control that is // __@x2c=yellow only on paper__
+- @x3 ![sales-brochure-trimmed] Nobody can check it
+  - @x3b "The __@x3c=yellow safest payroll__ // in the country"
+```
+
+So the page has all nine. But [sp] it can still fail. [x1] It fails if it describes something that isn't there, [x1b] like a second data center [x1c] that's only a plan. [x2] It fails if it describes a control [x2b] that's only [x2c] on paper, and nobody does it. [x3] And it fails if it makes a claim that nobody can check, [x3b] like [x3c] "the safest payroll in the country." Take those out before management signs.
+
+## All nine on one page (recap)
+
+```screen
+# The nine criteria, __@al on one page__
+recap
+- @r1 :file-text: DC1, DC2 | @r1b The service, and __@r1b+1* its main promises__
+- @r2 :layers: DC3 | @r2b Five parts, and __@r2b+1* where it stops__
+- @r3 :users: DC5, DC6, DC7 | @r3b Controls: __@r3b* the company's, customers', vendors'__
+- @r4 :triangle-alert: DC4 | @r4b Incidents: __@r4b+0.3* what, when, how bad, what was done__
+- @r5 :circle-slash: DC8 | @r5b Not relevant is __@r5b+0.3* not the same as not met__
+- @r6 :calendar-days: DC9 | @r6b In a Type 2: __@r6b+0.3* the date, before, and after__
+```
+
+Here they are, [al] on one page. [r1] {DC1|D C one} and two are [r1b] the service, and its main promises. [r2] {DC3|D C three} is [r2b] the five parts, and where the system stops. [r3] Five, six, and seven are the controls: [r3b] the company's own, its customers', and its vendors'. [r4] {DC4|D C four} is the incidents. [r4b] What happened, when, how bad it was, and what was done. [r5] {DC8|D C eight} is for what doesn't fit, [r5b] and that isn't the same as not met. [r6] And {DC9|D C nine} is what changed. [r6b] Give the date, the before, and the after.
 
 ## Where to go next (outro)
 
-[links] Knowing DC1 through DC9 turns a vague draft into a testable boundary for the entire SOC 2 report. [next] In the next video, we cover everything required before fieldwork starts and before signing: preconditions, assertions, readiness assessments, materiality, and written representations. [date] Let's keep going.
+[links] So read a description as if you were buying the house, and ask what the seller would rather not say. [next] In the next video, we'll go back to the beginning, and see what has to be settled before the work on a {SOC|sock} report can start. [date] See you on the next page.

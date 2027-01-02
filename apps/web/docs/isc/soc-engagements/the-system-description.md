@@ -379,6 +379,8 @@ buckets h=190
   - DC9, changes (Type 2)
 ```
 
+The groups are easier to remember if you think of somebody who is buying a house and cannot walk through it. The buyer would ask what comes with the house and what the seller promises (DC1 to DC3), who looks after what (DC5 to DC7), and what has gone wrong, does not apply, or has changed (DC4, DC8, and DC9). A description answers the same questions for a customer who cannot walk through the service organization.
+
 <MultipleChoice id="MCQ-ISC-00671">
 
 Bear Co.'s draft SOC 2® description includes each of the following statements. Which statement, by its nature, would keep the description from being presented in accordance with the description criteria?
@@ -1005,6 +1007,8 @@ svg h=1036 w=760
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="mop-bucket" x="68" y="1028" width="96" height="96" /></g><text class="ax" x="136" y="992">Office cleaning</text>
 <text x="136" y="890" fill="var(--green-text)">Its notice of who left comes in</text>
 ```
+
+**Why the description names item 8:** A bakery signs up with Bear Co., and the conversion team loads the records of its 30 employees. By mistake, the team sends the file, bank accounts included, to a different bakery. Bear Co.'s SOC 2® report on security has an unmodified opinion, and nothing in it is wrong, because the conversion team's work was outside the boundaries and was never tested. One sentence in the description, such as "The system does not include the conversion of new clients' data," tells the bakery before it signs up that it has to ask Bear Co. about that step separately.
 
 <MultipleChoice id="MCQ-ISC-00691">
 

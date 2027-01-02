@@ -5,239 +5,303 @@ subtitle: Preconditions, readiness, materiality, and the final letter
 bear: coffee
 voice: Tegan
 spoken: shine
-strip: Preconditions | Assertion | Readiness | Materiality & reps
 links: Planning and Performing SOC Engagements: the chapter, practice questions, and a simulation
 ---
 
-## Before you test a single control (hook)
+## No report, no contract (hook)
 
 ```screen
-# A SOC engagement is won or lost __@ti1 before testing__
-[left 40]
-image handshake 4:3 w=480
-[right]
-big What wraps around SOC fieldwork
-list plain
-- @b1 Before fieldwork: __@b1a* preconditions__, // independence, and __@b1b written assertions__
-- @b2 Before a first exam: __@b2a* readiness assessments__ // without crossing the independence line
-- @b3 Planning & close: __@b3a* qualitative materiality__ // and __@b3b written representations__
---- @firm
-# Follow __@ti2 one CPA firm__ at Polar Inc.
+# Most of it is settled __@bf before the first test__
 [left 38]
-image audit 1:1 w=460
+image explains-books 1:1 w=500
 [right]
-big Polar Inc.'s cloud platform
-list plain
-- @c1 Cloud accounting for __@c1a 1,850 customers__
-- @c2 Security and confidentiality // for __@c2a SOC 2 Type 2__
-- @c3 Hosting at __@c3a Kingfisher Industries__ // (carved out)
-```
-
-In a SOC examination, testing controls sits in the middle. [ti1] [b1] Before fieldwork begins, the service auditor confirms [b1a] engagement preconditions, independence, and [b1b] management's written assertion. [b2] Before a first SOC 2 examination, a firm is often hired for a [b2a] readiness assessment that can break independence if handled poorly. [b3] Then [b3a] qualitative materiality guides planning, and [b3b] written representations must arrive before the partner signs. [firm] Follow [ti2] one CPA firm, Honeycomb and Hollow, working with Polar Inc. [c1] Polar runs a cloud accounting platform serving [c1a] 1,850 customers. [c2] Polar wants a [c2a] SOC 2 Type 2 report on security and confidentiality, [c3] hosted at carved-out [c3a] Kingfisher Industries. [title] In this video, we'll cover [precond] engagement preconditions, [indep] independence boundaries, [assert] written assertions across five SOC reports, [readiness] readiness assessments, [mat] qualitative materiality, and [reps] written representations.
-
-## Five preconditions before saying yes (precond)
-
-```screen
-strip 1
-# __@ti1 Five preconditions__ before accepting a SOC job
-[left 38]
-image checklist 1:1 w=460
-[right]
+text Before a CPA firm writes a SOC report:
 list numbers
-- @p1 __@p1a Competence__ ;; Including IT skills the system requires
-- @p2 __@p2a* Suitable, available criteria__ ;; Relevant, objective, measurable, complete
-- @p3 __@p3a Sufficient evidence__ ;; Expected access to records and staff
-- @p4 __@p4a* Useful scope__ ;; Not too narrow to help users
-- @p5 __@p5a Management responsibilities__ ;; Description, assertion, controls, access, reps
---- @refuse
-# Two requests that force you to __@ti2 decline__
-cards h=205
-- @r1 ![signing-no] __@r1a* Scope too narrow__ ;; SOC 1 covering only // __@r1b=yellow visitor sign-in__ ;; __@r1c Decline unless broadened__
-- @r2 ![zero-trust-keycard] __@r2a* No access to staff__ ;; "Inspect logs, __@r2b=yellow do not // question system admins__" ;; __@r2c Decline unless access granted__
+- @s1 Is the firm __@s1+0.3 still independent__?
+- @s2 What does management __@s2+0.5 put in writing__?
+- @s3 How bad is __@s3+0.3 bad enough to matter__?
+--- @nv
+# Polar Inc. needs __@nv2 its first SOC 2 report__
+cards h=260
+- @cus ![demanding-customer] Its biggest customer ;; "__@cus+0.8=yellow No report, no contract__"
+- @cal ![phonecall] Polar Inc. calls a CPA firm ;; __@hh Honeycomb & Hollow LLP__
 ```
 
-Before Honeycomb and Hollow signs an engagement letter, [ti1] five preconditions must hold for SOC 1 or SOC 2. [p1] First, [p1a] competence, including IT skills Polar's system needs. [p2] Second, [p2a] suitable and available criteria that are relevant, objective, measurable, and complete. [p3] Third, expected access to [p3a] sufficient appropriate evidence. [p4] Fourth, [p4a] scope wide enough that the report will actually be useful to readers. [p5] Fifth, management accepts [p5a] its responsibilities: preparing the description and written assertion, designing controls, granting unrestricted access to records and staff, and signing representations at the end. [refuse] If a condition fails, explain what is missing and [ti2] decline unless management fixes it. [r1] Suppose a provider asks for a SOC 1 report covering only [r1b] visitor sign-in or paper paychecks, omitting core processing. [r1a] Even though management selects SOC 1 objectives, a useless scope fails acceptance, so [r1c] decline unless broadened. [r2] Or Polar's CEO allows log inspection [r2b] but bars questioning system administrators. [r2a] Inquiry and observation are essential evidence, so [r2c] decline unless Polar grants access; never accept planning to qualify later.
+Before a CPA firm can write a {SOC|sock} report, a lot has to be settled, and most of it [bf] comes before anybody tests a single control. [s1] Is the firm still independent? [s2] What will management put in writing? [s3] And how bad is bad enough to matter? [nv] Polar's [nv2] never had a {SOC 2|sock two} report. [cus] Now its biggest customer says, "No report, no contract." [cal] So Polar calls a CPA firm, [hh] Honeycomb and Hollow. [title] In this video, we'll follow the two of them, from that phone call to the day that the report is signed.
 
-## Who you must be independent of (indep)
+## A practice run first (practice)
 
 ```screen
-# Independence follows __@ti1 who sits inside the report__
-svg h=490
-<text x="10" y="34" class="ax sm">AICPA Code of Professional Conduct (SOC 1 &amp; SOC 2)</text>
-<icon name="user-check" x="210" y="185" size="74" /><text x="210" y="308" text-anchor="middle" font-weight="500">CPA Firm</text><text x="210" y="348" class="ax sm" text-anchor="middle">Service auditor</text>
-<icon name="building-2" x="780" y="185" size="74" class="green" /><text x="780" y="308" text-anchor="middle" font-weight="500">Polar Inc.</text><text x="780" y="348" class="ax sm" text-anchor="middle">Service org</text>
-<icon name="server" x="1350" y="64" size="70" /><text x="1350" y="180" text-anchor="middle" font-weight="500">Kingfisher Industries</text><text x="1350" y="218" class="ax sm" text-anchor="middle">Subservice org</text>
-<icon name="users" x="1350" y="310" size="70" /><text x="1350" y="426" text-anchor="middle" font-weight="500">1,850 Customers</text><text x="1350" y="464" class="ax sm" text-anchor="middle">User entities</text>
-<path data-at="i1!" data-fx="draw" d="M295 222H695" pathLength="1000" stroke-dasharray="1000" stroke="var(--green)" stroke-width="6" /><g data-at="i1!"><text x="495" y="198" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Always required</text></g>
-<path data-at="i2!" data-fx="draw" d="M865 185L1265 104" pathLength="1000" stroke-dasharray="1000" fill="none" stroke="var(--green)" stroke-width="6" /><g data-at="i2!"><text x="1045" y="72" text-anchor="middle" font-weight="500">Inclusive ONLY</text><text x="1045" y="108" class="ax sm" text-anchor="middle">Not carve-out</text></g>
-<g data-at="i3!"><text x="1055" y="378" class="ax sm" text-anchor="middle">Not required</text></g>
---- @thr
-# __@ti2 Four threats__ to independence in SOC work
+# The plan: __@fi fix things first__, then get examined
+timeline 0..26 pad=0
+- @pl 0 w=300 Year 1
+- @yr2 12 w=300 Year 2
+- @sgn 24 w=420 Year 3 ;; The report is signed
+- @pr span gray 0..4 Practice run
+- @fi span gray 4..12 Fixing things
+- @yr2 span green 12..24 The examination covers this year
+--- @ra
+# The practice run is called __@rn* a readiness assessment__
 [left 38]
-image board 1:1 w=460
+image gym-training 1:1 w=480
 [right]
-list plain
-- @t1 __@t1a* Self-review__: testing controls // the firm designed or set up
-- @t2 __@t2a* Management participation__: operating // or monitoring Polar Inc.'s alerts
-- @t3 __@t3a* Advocacy__: joining Polar Inc.'s sales calls // to vouch for its platform
-- @t4 __@t4a* Familiarity__: long, close ties // with Polar Inc.'s management
+text The firm looks at the company's controls:
+list ticks
+- @m1 Holds them up __@m1+1=line against the criteria__
+- @m2 Points out __@m2+0.3 the gaps__
+- @m3 Suggests __@m3+0.3 fixes__
+--- @no
+# It is advice, and there is __@no+1 no opinion__
+table | <Readiness assessment | <SOC 2 examination
+- @wh What you get | <__@wh+0.5=black Findings__ | <__@wh3 An opinion__
+- @wf Who it is for | <__@wf+0.3=black Management__ | <__@wf3 Customers, too__
+- @nm The name on the exam | <__@nm+0.8=black A nonattest service__ | <__@nm3 An attest engagement__
 ```
 
-Independence under the AICPA Code [ti1] follows who sits inside the SOC report. [i1] Always independent of Polar Inc., the service organization. [i2] For Kingfisher Industries, the subservice organization, independence is required only under the inclusive method, where its controls are tested; carving Kingfisher out means independence from it is not required. [i3] Independence from Polar's 1,850 user entities is never required: auditing a customer or owning its shares does not impair independence for Polar's SOC report. [thr] Inside Polar Inc., watch for [ti2] four independence threats. [t1] [t1a] Self-review: testing controls the firm designed. [t2] [t2a] Management participation: operating or monitoring Polar's security alerts; assuming a management responsibility impairs independence regardless of safeguards. [t3] [t3a] Advocacy: joining sales calls to vouch for Polar's platform. [t4] And [t4a] familiarity from close, long ties with executives. Answering technical questions while Polar decides does not impair independence.
+[pl] Polar isn't sure that it would pass. So in Year 1, [pr] it asks for a practice run. Then [fi] it has time to fix things, before [yr2] the real examination, which covers all of Year 2. [sgn] And the report is signed early in Year 3. [ra] The practice run is called [rn] a readiness assessment. The firm takes the trust services criteria, [m1] and holds Polar's controls up against them. [m2] It points out the gaps, [m3] and it suggests fixes. [no] What it doesn't do is give an opinion. [wh] You get a list of findings, [wh3] not an opinion. [wf] And it's for Polar's management. [wf3] It isn't for customers, like the real report. [nm] So it's only advice. On the exam, that's called a nonattest service, [nm3] and the real one is an attest engagement.
 
-## Management's written assertion (assert)
-
-```screen
-strip done 1 @as1 Preconditions met
-strip 2
-# No __@ti1 written assertion__, no SOC examination
-[left 38]
-image signing 1:1 w=460
-[right]
-big @as1 A required precondition
-list plain
-- @a1 Management puts its claim // __@a1a* in writing__ about description & controls
-- @a2 Refusal to assert: __@a2a=yellow* withdraw__ // where law or regulation permits
-- @a3 Never __@a3a=yellow qualify instead__, write it // for Polar Inc., or take __@a3b=yellow oral assurances__
---- @five
-# How __@ti2 the wording changes__ across five SOC reports
-table Report type | Description claim | Controls claim
-- @w1 __@w1a SOC 1 Type 1__ | __@w1b* Fairly presents__ (as of date) | Suitably designed
-- @w2 __@w2a SOC 1 Type 2__ | Fairly presents (period) | Design + __@w2b* operating__
-- @w3 __@w3a SOC 2 Type 1__ | __@w3b* In accordance with DC 200__ (date) | Suitably designed
-- @w4 __@w4a SOC 2 Type 2__ | In accordance with DC 200 (period) | Design + __@w4b* operating__
-- @w5 __@w5a SOC 3__ | __@w5b=yellow None__ (no detailed description) | __@w5c* Effective__ over period
---- @clue
-strip done 2 @c3b Clues matched
-# Spot the report from __@ti3 two wording clues__
-[left 38]
-image exhibits 1:1 w=460
-[right]
-big Exam assertion test
-list plain
-- @c1a "As of June 30, __@c1b in accordance__ // with DC 200, suitably designed": // __@c1c* SOC 2 Type 1__
-- @c2a "Controls were __@c2b effective throughout__ // the period" (no description): // __@c2c* SOC 3__
-- @c3a Watch __@c3b* report type__ + __@c3c* date vs. period__
-```
-
-[as1] One precondition deserves special care: [ti1] management's written assertion. [a1] Polar's management must state [a1a] in writing that its description meets the criteria and its controls meet the objectives, because the auditor's opinion mirrors it. [a2] If Polar hands over a description yet refuses a written assertion, Honeycomb and Hollow must [a2a] withdraw where law or regulation permits. [a3] Never [a3a] qualify instead, never draft it for Polar, and never take [a3b] oral assurances. [five] Two clues separate [ti2] the wording across five SOC reports. [w1] [w1a] SOC 1 Type 1 asserts the description [w1b] fairly presents the system as of a date, with suitable design. [w2] [w2a] SOC 1 Type 2 covers a period and adds [w2b] operating effectiveness. [w3] [w3a] SOC 2 Type 1 asserts presentation [w3b] in accordance with DC 200 as of a date, with suitable design against the Trust Services Criteria. [w4] [w4a] SOC 2 Type 2 covers a period and adds [w4b] operating effectiveness. [w5] And [w5a] SOC 3 has [w5b] no detailed description, asserting only that controls were [w5c] effective throughout the period. [clue] On the exam, spot the report fast using [ti3] those two clues. [c1a] "As of June 30, [c1b] in accordance with DC 200, suitably designed" is [c1c] SOC 2 Type 1. [c2a] A single claim that controls were [c2b] effective throughout the period with no description is [c2c] SOC 3, meant for a public website. [c3a] Match [c3b] description wording plus [c3c] date versus period every time.
-
-## Readiness assessments and the bright line (readiness)
+## Who closes the gap? (gap)
 
 ```screen
-strip 3
-# __@ti1 A readiness assessment__ is advisory, not an audit
+# The firm finds __@ga=yellow a login that nobody approved__
 [left 38]
-image consultant 1:1 w=460
+image badge-at-every-door 1:1 w=480
 [right]
-big Before Polar Inc.'s first SOC 2 exam
 list plain
-- @rd1 Compares controls to the // __@rd1a Trust Services Criteria__
-- @rd2 Spots gaps and __@rd2a recommends fixes__ // for Polar Inc.'s management
-- @rd3 __@rd3a* Nonattest service__: findings for // management, __@rd3b=yellow* no opinion for users__
---- @rules
-# Can __@ti2 the same CPA firm__ run both SOC 2 jobs?
+- @g1 Somebody new __@g1+0.5=line starts at Polar Inc.__
+- @g2 They get a login __@g2+0.5=line on the first day__
+- @g3 __@g3+0.3=yellow Nobody has approved it__
+--- @sg
+# The firm suggests, and __@bld the company decides and builds__
+table The step | <Who may do it
+- @sg Suggest that a manager approves it | <__@sgy=black The firm__
+- @dc Decide how | <__@dc+0.3 Polar Inc.'s security director__
+- @bd Build it | <__@bd+0.5 Polar Inc.'s engineers__
+--- @had
+# Say that __@had+0.5=yellow the firm had built it__
 [left 38]
-image policy-office 1:1 w=460
+image builder 1:1 w=480
 [right]
-big AICPA nonattest rules: management must
-list numbers
-- @n1 __@n1a* Assume all management responsibilities__
-- @n2 Assign a __@n2a* qualified overseer__ // (skill, knowledge, or experience)
-- @n3 __@n3a Evaluate__ adequacy and results
-- @n4 __@n4a Accept responsibility__ for results
-text @doc Firm __@doc2 documents this understanding__ in writing
---- @line
-strip done 3 @bad2 Bright line set
-# Polar Inc.'s __@ti3 CC6.2 onboarding gap__: allowed vs. impaired
-buckets h=185
-- @ok ![plan] __@ok1* Allowed (stays independent)__
-  - Firm spots missing approval (CC6.2) // and __@ok2 recommends a fix__
-  - Polar Inc.'s security director // __@ok3 picks ticket approval__
-  - Polar Inc.'s engineers build it
-- @bad ![tilted-scale] __@bad1=yellow* Impaired (cannot examine)__
-  - Firm configures the workflow // or __@bad2=yellow writes the control__
-  - Even if __@bad3=yellow consulting staff__ build it
-  - Disclosing it __@bad4=yellow* never cures it__
-```
-
-Before a first SOC 2 examination, many companies hire a firm for [ti1] a readiness assessment. [rd1] Honeycomb and Hollow compares Polar's controls to the [rd1a] Trust Services Criteria, [rd2] flags gaps, and [rd2a] recommends fixes. [rd3] It is an advisory, [rd3a] nonattest service delivering findings to management, [rd3b] never an opinion for users. [rules] Can [ti2] the same CPA firm run both the readiness work and the SOC 2 examination? Yes, only if the readiness work meets AICPA nonattest rules. The firm never assumes a management responsibility, and Polar's management must: [n1] [n1a] assume all management responsibilities, [n2] assign a [n2a] qualified overseer, preferably in senior management, with suitable skill, knowledge, or experience, [n3] [n3a] evaluate adequacy and results, and [n4] [n4a] accept responsibility for them. [doc] And the firm [doc2] documents this understanding in writing. [line] See the bright line on [ti3] Polar's CC6.2 onboarding gap. [ok] Honeycomb and Hollow finds new hires get access without approval and [ok2] recommends an approval step; Polar's security director [ok3] picks ticket approval and Polar's engineers build it. [ok1] Independence holds. [bad] If the firm configures that workflow or [bad2] writes the control itself, [bad1] independence is impaired. That binds the whole firm, [bad3] even separate consulting staff, and [bad4] disclosing it never cures it.
-
-## Qualitative materiality in SOC work (mat)
-
-```screen
-strip 4
-# Materiality rests on __@ti1 the description and controls__
-[left 38]
-image soc-trust-boundary 1:1 w=460
-[right]
-big Never one client's financial statements
-list plain
-- @m1 Subject matter: __@m1a* description & controls__, // not a $90 million client's books
-- @m2 Quantitative: __@m2a tolerable deviation rates__ // (plus volume & dollars in __@m2b SOC 1__)
-- @m3 __@m3a* Qualitative weight__: criterion, data sensitivity, // user impact, __@m3b intent__, or misleading omission
---- @s1s2
-# __@ti2 SOC 1 vs. SOC 2__ materiality factors
-[left 38]
-image scale 1:1 w=460
-[right]
-big What drives the judgment
-list plain
-- @q1 __@q1a* SOC 1 quantitative__: tolerable rates // plus __@q1b transaction volume & dollars__
-- @q2 __@q2a* SOC 2 quantitative__: __@q2b tolerable // deviation rates__ only
-- @q3 __@q3a* Both qualitative__: intent, data // sensitivity, and __@q3b misleading omissions__
---- @dba
-# When __@ti3 one deviation out of 40__ is still material
-stack max=40 Terminations tested at Polar Inc.: 40
-- @s1 green 39 39 ;; Removed within 24 hours
-- @s2 (hatch) 1 __@s2a=yellow 1__ ;; __@s2b* Departed DBA__ active 5 weeks
-table Materiality check | Result
-- @t1 Quantitative count | 1 deviation (within __@t1a 2 tolerable__)
-- @t2 Qualitative nature | __@t2a=yellow* Full access__ to 1,850 clients' data
-- @t3 Reporting rule | __@t3a* Every deviation is reported__ in results
-```
-
-Next comes materiality. [ti1] [m1] In a SOC engagement, materiality relates strictly to the subject matter, [m1a] the system description and controls, never to any user entity's financial statements, even a payroll client paying $90 million in wages, and never to Polar's own books. [m2] Quantitatively, both SOC 1 and SOC 2 use [m2a] tolerable rates of deviation, while [m2b] SOC 1 also considers transaction volume and dollars. [m3] Because SOC controls rarely reduce to dollars, [m3a] qualitative factors carry huge weight: the criterion, data sensitivity, user impact, whether a deviation was [m3b] intentional, and whether an omission would mislead. [s1s2] Keep [ti2] SOC 1 and SOC 2 materiality straight on multiple-choice questions. [q1] [q1a] SOC 1 looks at tolerable rates plus [q1b] the volume and dollar value of financial transactions affected. [q2] [q2a] SOC 2 has no financial transactions in scope, so [q2b] tolerable deviation rates are its quantitative factor. [q3] [q3a] Both rely heavily on qualitative factors like intent, sensitive data, and [q3b] omitted system incidents. [dba] Look at [ti3] one classic trap at Polar Inc. [s1] Testing 40 terminations, 39 were cut within 24 hours [s2] and only [s2a] one deviated, [t1] inside the [t1a] two tolerable deviations. [s2b] Yet that one miss is a departed database administrator holding [t2] [t2a] full access to all 1,850 customers' confidential data for five weeks. Qualitative weight can make that single miss material even without proved misuse. [t3] And whatever the conclusion, [t3a] every deviation goes into the test results.
-
-## Written representations before signing (reps)
-
-```screen
-# __@ti1 Written representations__ close the examination
-[left 38]
-image signs-report 1:1 w=460
-[right]
-big Dated as of the report date
+text @nx Next year, the same firm __@nx+1=line has to test it__
+big @ow It would be __@ow+0.3=yellow checking its own work__
+text @mj It did __@mj+0.3=yellow management's job__
 list
-- (v@r1) @r1 Reaffirms __@r1a* assertion__ & full access
-- (v@r2) @r2 Disclosed deviations, fraud, // and __@r2a* SOC 2 incidents__
-- (v@r3) @r3 Inclusive: letter from __@r3a* both__ // Polar Inc. & subservice org
-- (x@r4) @r4 Never __@r4a=yellow Year 2__, __@r4b=yellow CUECs__, // or test sufficiency
---- @cut
-strip done 4 @end2 Ready to sign
-# What if Polar Inc. __@ti2 strikes a line__ from the letter?
-fork
-- @f1 Management strikes "all known fraud" // even when tests found no fraud | @f1n Oral? > __@f1r=yellow Never enough__ ;; Must be written
-- @f2 __@f2a* First step__: discuss & __@f2b reassess integrity__ // and reliability of other evidence | @f2n Fixed > __@end2 Sign report__
-- @f3 (end) __@f3a=yellow* Scope limitation__: qualified, disclaimer, or withdrawal
+- @o1 (x) "Another team built it" ;; The rule covers __@o1b=yellow the whole firm__
+- @o2 (x) "We told the readers" ;; It is __@o2b=yellow still not independent__
 ```
 
-Before signing, one last document must arrive: [ti1] management's written representations, required in every SOC 1 and SOC 2 examination and dated as of the report date. [r1] Polar confirms it [r1a] reaffirms its assertion, accepts responsibility, and gave full access to records and staff. [r2] It confirms disclosure of known deviations, deficiencies, fraud, noncompliance, subsequent events, and [r2a] SOC 2 system incidents. [r3] Under the inclusive method, obtain representations from [r3a] both Polar and the subservice organization, never from user entities. [r4] Management never represents [r4a] Year 2 controls, whether customers ran [r4b] {CUECs|C U E C's}, or whether the auditor's tests were sufficient. [cut] Now suppose Polar's management [ti2] strikes out "all known fraud," calling it confidential, even when testing found none. [f1] [f1n] [f1r] Oral promises never substitute, and clean tests never replace the letter. [f2] Your [f2a] first step is discussing the refusal and [f2b] reassessing management's integrity and all other evidence. [f2n] If Polar restores the line and trust holds, [end2] you can sign. [f3] If not, it is a [f3a] scope limitation that usually rules out an unmodified opinion, leading to a qualified opinion, disclaimer, or withdrawal.
+Here's one thing that the firm finds. [g1] When somebody new starts at Polar, [g2] they get a login on the first day, and [ga] [g3] nobody has approved it. [sg] So the firm says, "A manager should approve it first." [sgy] Can it say that? Yes, that's a suggestion. But deciding is management's job. [dc] So Polar's security director decides how it will work, with a request that a manager has to approve. [bd] And Polar's own engineers [bld] build it. [had] Now say that the firm had built it. [nx] Next year, the same firm would have to test it. [ow] It'd be checking its own work, and [mj] it'd have done management's job. So it wouldn't be independent any more, and it couldn't take the examination. [o1] It doesn't help if another team built it, because [o1b] the rule covers the whole firm. [o2] And it doesn't help to tell the readers. The firm [o2b] still isn't independent.
 
-## Before fieldwork and before sign-off (recap)
+## Four things to agree on (agree)
 
 ```screen
-# Six gates around every SOC examination
-recap
-- @r1 :clipboard-check: Preconditions | Competence, criteria, & __@z1* full access__
-- @r2 :scale: Independence | Service org always; vendor if __@z2* inclusive__
-- @r3 :pen-tool: Assertion | Written precondition; refusal: __@z3* withdraw__
-- @r4 :compass: Readiness | Advisory only; __@z4* client decides & builds__
-- @r5 :activity: Materiality | __@z5* Description & controls__; qualitative focus
-- @r6 :file-signature: Representations | Dated __@z6* report date__; refusal: __@z7 integrity review__
+# Before the practice run, management __@ag agrees to four things__
+buckets h=170
+- @f1 ![boss] Decide
+  - @f1b It makes // __@f1b+0.5=line the decisions__
+- @f2 ![in-charge] Oversee
+  - @f2b A person who // __@f2c=line knows enough__
+- @f3 ![magnifier] Evaluate
+  - @f3b Was the work // __@f3b+0.3=line good enough__?
+- @f4 ![stamp] Accept
+  - @f4b It answers // __@f4b+0.5=line for the result__
+text @wd The firm __@wd+0.3 puts it in writing__
+--- @pk
+# Who can __@pk+0.5 oversee the work__?
+table Somebody at Polar Inc. | <Is that enough?
+- @p1 The newest assistant | <__@p1b=yellow No: cannot tell good advice from bad__
+- @p2 The security director | <__@p2b Yes: can judge the work__
+text @p3 They __@p3+0.5=line do not have to do it__ themselves, // only __@p4 understand it__
 ```
 
-Here are all six gates on one screen. [r1] Confirm all five preconditions first, including useful scope and [z1] unrestricted access to records and staff. [r2] Stay independent of the service organization, never needed from user entities, and needed from a subservice organization only under the [z2] inclusive method. [r3] Require management's written assertion up front, noting SOC 1 fairly presents, SOC 2 follows DC 200, SOC 3 has no detailed description, and refusal means [z3] withdraw. [r4] Keep readiness assessments strictly advisory so [z4] management oversees, decides, and builds every fix. [r5] Apply materiality to the [z5] description and controls with heavy qualitative weight, reporting every deviation. [r6] And before signing, obtain written representations dated as of the [z6] report date; any refusal starts with discussion and an [z7] integrity review before choosing a modification, disclaimer, or withdrawal.
+So the firm may do the practice run, as long as Polar's management [ag] agrees to four things. [f1] It decides. [f1b] Whatever is management's decision stays management's. [f2] It oversees the work. [f2b] It picks somebody for that, best of all somebody senior, [f2c] who knows enough. [f3] It evaluates. [f3b] Was the work good enough? [f4] And it accepts [f4b] responsibility for the result. [wd] The firm puts all of that in writing. [pk] So who should oversee it at Polar? [p1] The newest assistant? [p1b] No, because they can't tell good advice from bad. [p2] The security director [p2b] can. [p3] They don't have to be able to do the firm's work. They only have to [p4] understand it well enough to judge it.
+
+## Can the firm say yes? (accept)
+
+```screen
+# The firm is independent of __@iw whoever is in the report__
+[left 38]
+image independence-fence 1:1 w=480
+[right]
+text @fst First: __@fst+0.5=line is the firm independent__?
+table Independent of ... |
+- @i1 Polar Inc.? | <__@i1b Always__
+- @i2 Its 1,850 customers? | <__@i2b=black No need__
+- @i3 Kingfisher Industries? | <__@i3b Only if it is in the report__
+--- @fv
+# Then __@fv+0.5 five things__ have to be true
+list numbers
+- @c1 The team __@c1+0.5=line knows enough__
+- @c2 The criteria are suitable, and __@c2b=line readers can get them__
+- @c3 The firm expects to __@c3+0.5=line get the evidence__
+- @c4 The report covers __@c4+0.5=line enough to be useful__
+- @c5 Management __@c5+0.3=line accepts its part__
+--- @ex
+# What if one of the five __@ex+0.5=yellow is not true__?
+[left 38]
+image covered-eyes 1:1 w=480
+[right]
+text @sl Polar Inc. wants to be judged // by __@sl+1=yellow a secret list of its own__
+big @cs If no reader can see it, // "passed" __@cs+1.5=yellow means nothing__
+text @tn Ask for the change, or __@tn+0.5 turn the job down__
+```
+
+By the end of Year 1, the gaps are closed, and Polar asks for the real thing. Does the firm say yes? [fst] First, it has to be independent. [i1] Of Polar, [i1b] always. [i2] Of Polar's 1,850 customers? [i2b] There's no need. [i3] And Kingfisher, which runs the data center? [i3b] [iw] Only if Kingfisher's controls are in the report. [fv] Then five things have to be true. [c1] The team knows enough about this kind of system. [c2] The criteria are suitable, and [c2b] the readers can get them. [c3] The firm expects to get the evidence that it needs. [c4] The report will cover enough to be useful. [c5] And management accepts its part. [ex] What if one of them isn't true? [sl] Say that Polar wants to be judged by a secret list of its own. [cs] If no reader can see that list, then "passed" doesn't mean anything. [tn] So the firm asks Polar to change it, and if Polar won't, it turns the job down.
+
+## What management puts in writing (assert)
+
+```screen
+# A __@wa* written assertion__ says what is true
+[left 38]
+image management-signs-assertion 1:1 w=480
+[right]
+text Management says, for all of Year 2:
+list ticks
+- @a1 The description __@a1+0.5=line follows the criteria__
+- @a2 The controls were __@a2+0.5=line well designed__
+- @a3 They __@a3+0.3=line worked__
+text @sm The opinion is about __@sm+0.5 the same three things__
+--- @ws
+# "It is all true, but __@ws+1=yellow we will not sign__"
+[left 38]
+image shrug 1:1 w=480
+[right]
+list
+- @r1 (x) Take their word __@r1+0.5=yellow for it__
+- @r2 (x) Go on, and __@r2+0.5=yellow qualify the opinion__
+- @r3 (v) __@r3+0.5 Withdraw__, if the law allows it
+```
+
+Part of that is a paper called [wa] the written assertion. In it, management says what's true. For Polar's report, it says three things. [a1] The description follows the description criteria. [a2] The controls were well designed. [a3] And they worked, for all of Year 2. [sm] The firm's opinion is about the same three things. [ws] Now, what if management says, "It's all true, but we won't sign that"? [r1] The firm can't just take their word for it. [r2] And it can't go on, and qualify its opinion. [r3] With no written assertion, there's no engagement. So the firm withdraws, if the law allows it.
+
+## Two clues in the wording (five)
+
+```screen
+# The first clue: what it says about __@k1+0.8 the description__
+table The assertion says | <The report
+- @w1 The description __@w1=line "fairly presents"__ the system | <__@w1b=black SOC 1__
+- @w2 It is __@w2+0.3=line "in accordance with"__ the criteria | <__@w2b=black SOC 2__
+- @w3 __@w3+0.5=line Nothing__ about a description | <__@w3b=black SOC 3__
+--- @k2
+# The second clue: __@k2+0.8 one day, or a period__?
+timeline 0..12 pad=0
+- @t1 2 w=440 __@t1+0.3 One day: Type 1__
+- @t2 span green 5..12 __@t2+0.3=line A period: Type 2__
+text @t1b Type 1: the controls were __@t1b+0.5=line well designed__
+text @t2b Type 2: they also __@t2b+0.5=line worked__
+text @t3 SOC 3: always __@t3+0.8=line a period__
+--- @tr
+# Put __@tr+0.8 the two clues__ together
+big "The description is // __@x1=line in accordance with the criteria__, // __@x2=line as of September 30__."
+table The clue | <What it tells you
+- @y1 __@y1=line "In accordance with"__ | <__@y1b SOC 2__
+- @y2 __@y2=line "As of September 30"__ | <__@y2b Type 1__
+```
+
+Every {SOC|sock} report has an assertion, but the words aren't the same. Two clues tell you which report it is. [k1] First, what does it say about the description? [w1] "Fairly presents" [w1b] means {SOC 1|sock one}. [w2] "In accordance with the description criteria" [w2b] means {SOC 2|sock two}. [w3] And if it says nothing about a description, [w3b] it's a {SOC 3|sock three}, because that report doesn't have a detailed one. [k2] Second, is it about one day, or a whole period? [t1] One day is a Type 1, [t1b] so it only says that the controls were well designed. [t2] A period is a Type 2, [t2b] so it also says that they worked. [t3] And a {SOC 3|sock three} always covers a period. [tr] Let's put the two together, and read one. [x1] "The description is in accordance with the criteria, [x2] as of September 30." The first clue is [y1] "in accordance with," so [y1b] it's a {SOC 2|sock two}. The second is [y2] "as of September 30." That's one day, [y2b] so it's a Type 1. It can't tell you that the controls worked all year.
+
+## How bad is bad enough? (mat)
+
+```screen
+# Material means it __@mt could change a reader's decision__
+[left 38]
+image tilted-scale 1:1 w=480
+[right]
+text Material to what?
+list
+- @n1 (v) The __@n1+0.3 description__, and the __@n1b controls__
+- @n2 (x) A customer's __@n2+0.5=yellow financial statements__
+--- @ct
+# Some of it __@ct+0.8 you can count__
+text @dv A deviation: a control __@dv+0.5=line slips once__
+table What you count | <SOC 1 | <SOC 2
+- @u1 __@u1=line The tolerable rate__ of deviation | <__@u1b Yes__ | <__@u1c Yes__
+- @u2 Transactions and dollars | <__@u2b Yes__ | <__@u2c=black None to count__
+--- @qs
+# And a lot of it __@qs+0.5=yellow you cannot__
+[left 38]
+image who-got-my-file 1:1 w=480
+[right]
+list numbers
+- @v1 How __@v1+0.3 secret__ is the data?
+- @v2 Who __@v2+0.3 gets hurt__?
+- @v3 Was it __@v3+0.3 on purpose__?
+- @v4 Left out, would it __@v4+0.8 mislead a reader__?
+```
+
+Now the firm can plan its tests. So how bad is bad enough? The word is material. It means that [mt] it could change what a reader decides. [n1] You're asking about Polar's description, [n1b] and its controls. [n2] You aren't asking about any customer's financial statements. [ct] Some of this, you can count. [dv] Each time that a control slips, that's a deviation. You decide how often you could live with that, and [u1] that's called the tolerable rate of deviation. [u1b] You use it in a {SOC 1|sock one}, [u1c] and in a {SOC 2|sock two}. [u2] In a {SOC 1|sock one}, you also look at [u2b] how many transactions it touched, and how many dollars. [u2c] A {SOC 2|sock two} isn't about those. [qs] And a lot of this, you can't count. [v1] How secret is the data? [v2] Who gets hurt? [v3] Did somebody do it on purpose? [v4] And if it were left out of the report, would that mislead a reader?
+
+## One miss can be enough (one)
+
+```screen
+# One miss in 50 is __@lk less than you allowed for__
+[left 38]
+image two-key-encryption 1:1 w=480
+[right]
+text @lv A file that leaves is encrypted: // no key, __@lv2=line nobody can read it__
+stack max=50 Files you test: ((@fty=black 50))
+- @ok green 49 ((@ok2 49)) ;; Encrypted
+- @ms gray 1 ((@ms2=black 1)) ;; Not encrypted
+text @two Missed: __@two+0.3=black 2%__. You could live with __@fiv+0.3=black 5%__.
+--- @wo
+# Then look at __@wo+0.5=yellow which file it was__
+[left 38]
+image weak-lock-or-left-open 1:1 w=500
+[right]
+list plain
+- @z1 It held a customer's __@z1+1=yellow payroll__
+- @z2 With __@z2+0.3=yellow everybody's bank account__
+- @z3 Somebody skipped the step __@z3+1=yellow on purpose__
+big @z4 One miss __@z4+0.5* can be material__, // __@z6=line even if nobody opened it__
+text @z5 In a Type 2, __@z5+1=line every deviation is listed__
+```
+
+Here's how the two go together. [lv] Before a file leaves Polar, it's supposed to be encrypted. Without the key, [lv2] nobody can read it. So the firm tests [fty] 50 of those files. [ok] [ok2] 49 were encrypted. [ms] [ms2] One wasn't. [two] That's 2 percent, [fiv] and the firm had said that it could live with 5. So by the count, [lk] it's fine. [wo] Then somebody looks at which file it was. [z1] It was the payroll of one of Polar's customers, [z2] with the bank account of everybody who works there. [z3] And it was no accident. Somebody was in a hurry, and skipped the step on purpose. A reader would want to know that. [z4] So one miss can be material, all by itself, [z6] even if nobody else ever opened that file. [z5] And it goes in the report either way. In a Type 2, every deviation that you find is listed with the test results.
+
+## One last letter (letter)
+
+```screen
+# On the last day, management __@ls signs a letter__
+[left 38]
+image letter-desk 1:1 w=480
+[right]
+text @sd The same date __@sd+0.5=line as the report__
+list ticks
+- @l1 The assertion __@l1+0.5=line still stands__
+- @l2 You __@l2+0.5=line got everything__ you asked for
+- @l3 You were told of every failure, // every incident, and __@l3b=line any fraud__
+--- @cr
+# What if somebody __@cr+0.5=yellow crosses out a line__?
+[left 38]
+image pen-change 1:1 w=480
+[right]
+text @yl "We told you what happened // __@yl+1=line since December 31__"
+text @yt "No. That is __@yt+0.5=yellow next year's business__"
+big @nr The letter goes up to __@nr+0.8 the report date__
+text @jn News in January __@jn+0.5=line can be about last year__
+list numbers
+- @e1 __@e1+0.5 Talk__ to management
+- @e2 Ask if you can __@e2+0.8 trust the rest__
+- @e3 Still missing? __@e3b=yellow No clean opinion__, usually
+```
+
+After the tests, there's one more paper. Before the firm signs, Polar's management [ls] signs a letter of its own. These are the written representations, [sd] and they have the same date as the report. [l1] The assertion still stands. [l2] The firm got everything that it asked for. [l3] And it was told about every failure, every incident, and [l3b] any fraud that management knows of. [cr] Now, say that somebody crosses out a line. [yl] It's the one that says, "We told you about anything important that's happened since December 31." [yt] "That's next year's business," they say. [nr] But it isn't. The letter goes right up to the date of the report, because [jn] something that comes out in January can change what you think about last year. [e1] So the firm talks to management, [e2] and asks itself if it can trust everything else that they said. [e3] If the line stays out, that's a limit on the scope, and [e3b] the firm usually can't give a clean opinion.
+
+## From the phone call to the signature (recap)
+
+```screen
+# What has to be settled, __@or in order__
+recap
+- @b1 :dumbbell: The practice run | @b1b The firm suggests, and __@b1b+1* the company builds__
+- @b2 :shield-check: Independence | @b2b Of __@b2b+0.3* whoever is in the report__
+- @b3 :clipboard-check: Five conditions | @b3b If one fails, __@b3b+0.5* turn the job down__
+- @b4 :pen-line: The assertion | @b4b Not signed? __@b4b+0.5* Withdraw__
+- @b5 :scale: Material | @b5b Count, then ask __@b5b+0.8* what it really was__
+- @b6 :mail: The letter | @b6b __@b6b+0.3* The same date__ as the report
+```
+
+So here it is, [or] in order. [b1] In the practice run, [b1b] the firm suggests, and the company decides and builds. [b2] The firm has to be independent [b2b] of whoever is in the report. [b3] Five conditions have to be true, [b3b] and if one fails, it turns the job down. [b4] Management signs an assertion, [b4b] or the firm withdraws. [b5] To see if something's material, [b5b] count it, and then ask what it really was. [b6] And at the end comes the letter, [b6b] with the same date as the report.
 
 ## Where to go next (outro)
 
-[links] Getting those six gates right protects both your independence and every user who relies on the report. [next] Next, we move into evaluating SOC 2 controls during fieldwork, starting with how to separate a design deficiency from an operating deviation.
+[links] So before a test begins, know who decides, who builds, and what has to be in writing. [next] In the next video, the testing has started, and four things have gone wrong at Polar. We'll work out which are bad design, and which are just a bad day. [date] Take care until then.
