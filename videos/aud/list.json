@@ -275,7 +275,7 @@
     "title": "Threats and safeguards",
     "folder": "2-10-threats-and-safeguards",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "What to do when no rule fits: name the threat, weigh it, and look for a safeguard",
     "chapter": "Code of Professional Conduct",
     "sources": [
@@ -288,7 +288,7 @@
     "title": "When a relative works for the client",
     "folder": "2-11-when-a-relative-works-for-the-client",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "Immediate family, close relatives, key positions, and a staff member who takes a job there",
     "chapter": "Code of Professional Conduct",
     "sources": [
@@ -301,7 +301,7 @@
     "title": "Your client or your boss is breaking the law",
     "folder": "2-12-your-client-or-your-boss-is-breaking-the-law",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 8,
     "visual": "The steps for a CPA in practice and one in business",
     "chapter": "Compliance with Laws and Regulations",
     "sources": [
@@ -314,8 +314,8 @@
     "title": "What the PCAOB adds",
     "folder": "2-13-what-the-pcaob-adds",
     "type": "worked problem",
-    "minutes": 11,
-    "visual": "Tax services, approval in advance, and integrity",
+    "minutes": 10,
+    "visual": "Tax services, approval in advance, and a boss who wants something left out",
     "chapter": "SEC, PCAOB, and Other Independence Rules",
     "sources": [
       "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services",
@@ -327,7 +327,7 @@
     "title": "Independence in government and benefit plan audits",
     "folder": "2-14-independence-in-government-and-benefit-plan-audits",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "The Yellow Book's threats, and the Labor Department's rules",
     "chapter": "SEC, PCAOB, and Other Independence Rules",
     "sources": [
@@ -481,7 +481,7 @@
     "title": "A client who wants less than an audit",
     "folder": "3-10-a-client-who-wants-less-than-an-audit",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "When a change is reasonable, what the report says, and when to send a new letter",
     "chapter": "Engagement Acceptance and Terms",
     "sources": [
@@ -494,7 +494,7 @@
     "title": "Which workpaper would pass?",
     "folder": "3-11-which-workpaper-would-pass",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 9,
     "visual": "Four workpapers, and what a reviewer sends back",
     "chapter": "Engagement Documentation",
     "sources": [
@@ -666,7 +666,7 @@
     "folder": "5-1-the-audit-risk-model",
     "type": "worked problem",
     "minutes": 10,
-    "visual": "Bridge that starts at inherent risk and steps down to audit risk, worked twice",
+    "visual": "Bars of 100 companies, and how many mistakes get past the controls and the auditor, then the numbers again when a control fails",
     "question": "MCQ-AUD-00239",
     "chapter": "Risk Assessment Procedures",
     "sources": [
@@ -853,7 +853,7 @@
     "title": "The five parts of COSO in one small company",
     "folder": "6-1-the-coso-framework",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "Cube turned into five floors of a building, each lit with one control from the same company",
     "question": "MCQ-AUD-00312",
     "simulation": "TBS-AUD-00008",

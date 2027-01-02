@@ -98,6 +98,8 @@ No list of rules can anticipate every situation. The Code therefore includes **c
 3. **Identifies and applies safeguards** to eliminate the threat or reduce it to an acceptable level. Safeguards can be created by the profession or by law, applied by the client, or applied by the firm (for example, an additional partner review).
 4. **Declines or ends the service** if no safeguard reduces the threat to an acceptable level. For an attest client, that means independence is impaired.
 
+When there is more than one threat, the member weighs them together as well as one by one, because several small threats can add up to a significant one.
+
 The order matters. If a specific rule or interpretation addresses the situation, the member follows it, and safeguards cannot rescue a relationship that a rule prohibits. The framework fills the gaps between the rules. Note also that **safeguards implemented by the client alone cannot eliminate or reduce a significant threat to an acceptable level**; client safeguards (such as governance oversight or internal controls) are effective only alongside safeguards created by the profession, law, or the firm, and they cannot on their own cure self-review or management-participation threats.
 
 ```drawing
@@ -115,6 +117,14 @@ fork
 <Picture name="lake-families" />
 
 **Example:** Bear Co. hires a new CFO, who turns out to be the brother of the engagement partner's spouse. A brother-in-law is neither immediate family nor a close relative as the Code defines those terms (both are explained below), so no specific rule addresses the relationship. The firm applies the framework. The relationship creates a familiarity threat, and because the two families are close and the CFO is responsible for the financial statements, the firm judges the threat significant. It applies a safeguard: a different partner takes over the engagement. With that safeguard, the threat is at an acceptable level and the firm can continue the audit.
+
+The firm also writes this down. When safeguards are applied to a significant threat to independence, the member documents the threat and the safeguards. Leaving out that documentation breaks a different rule from the one readers expect: if the member can show that the safeguards were applied and that they worked, independence is not impaired, but the member has violated the **Compliance With Standards Rule**.
+
+<RealExample logos="ey" title="Nights at each other's homes">
+
+No rule names friends, yet a friendship can cost a firm its independence. In 2016, the SEC said that an Ernst & Young partner and the chief financial officer of a public audit client had become such close friends that they "stayed overnight at each other's homes on multiple occasions." The firm agreed to pay [\$9.3 million](https://www.sec.gov/newsroom/press-releases/2016-187) to settle that case and another one about a close personal relationship, without admitting or denying the findings. The rules were the SEC's, which look at whether a reasonable investor would still see the auditor as objective. Under the AICPA Code, the same friendship would be a familiarity threat.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00007">
 
@@ -515,7 +525,7 @@ timeline -4..78 pad=0
 
 <Picture name="boss" />
 
-Independence is impaired if a covered member's **immediate family member** holds a **key position** at an attest client. A key position is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer.
+Independence is impaired if a covered member's **immediate family member** holds a **key position** at an attest client. A key position is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer. The job counts if it was held at any time during the engagement or during the period that the financial statements cover, so a spouse who leaves the CFO's chair in March of Year 2 still blocks an audit of Year 2. A family member's job outside a key position does not impair independence.
 
 For **close relatives**, the rule is narrower, and it depends on the covered member's role:
 
@@ -528,11 +538,15 @@ For example, suppose a partner in the lead partner's office does no work on the 
 
 Close relationships that the rule does not specifically address are evaluated under the conceptual framework.
 
-The Code also limits working for an attest client while working for the firm. Under a revised interpretation effective September 15, 2026, covered members may not be simultaneously employed by or associated with an attest client, and partners and professional employees of the firm generally may not hold a key position at one; the exceptions are narrow, such as certain independent contractor arrangements. A team member who is considering an offer of employment from an attest client must report it to the firm and step off the engagement until the offer is rejected or employment is no longer being sought.
+The Code also limits working for an attest client while working for the firm. Under a revised interpretation effective September 15, 2026, covered members may not be simultaneously employed by or associated with an attest client, and partners and professional employees of the firm generally may not hold a key position at one; the exceptions are narrow, such as certain independent contractor arrangements. A partner or professional employee who intends to accept any job at an attest client while staying with the firm reports the offer promptly, and the firm evaluates it under the conceptual framework.
+
+A team member who is considering leaving for a job at an attest client must report it to the firm and step off the engagement until the offer is rejected or employment is no longer being sought. So must anyone in a position to influence the engagement. The firm also considers whether to do more work on what that person has already done for the client, since a hopeful candidate may not have asked hard questions.
 
 <Picture name="former-partner" />
 
-When a **former partner or professional employee** joins an attest client in a key position or as a board member, the firm's independence is impaired unless the individual has truly separated from the firm. The amounts owed to the individual (capital balances and retirement benefits) must be immaterial to the firm, the formula used to calculate the payments must stay fixed during the payout period, and the individual may not participate, or appear to participate, in the firm's business or be in a position to influence it. The firm also considers whether the familiarity threat requires safeguards, such as changing the engagement team.
+When a **former partner or professional employee** joins an attest client in a key position or as a board member, the firm's independence is impaired unless the individual has truly separated from the firm. The amounts owed to the individual (capital balances and retirement benefits) must be immaterial to the firm, the formula used to calculate the payments must stay fixed during the payout period, and the individual may not participate, or appear to participate, in the firm's business or be in a position to influence it. The engagement team considers whether to change its procedures, because the individual knows the audit plan.
+
+Two more safeguards apply when the individual will deal with the engagement team often. Someone at the firm evaluates whether the team has enough experience and stature to stand up to a former colleague. And if the individual took the key position **within one year** of leaving, an experienced professional reviews the next engagement to see whether the team stayed skeptical of what the individual said and did. The AICPA's one year therefore calls for a review, while the SEC's one-year cooling-off period for certain jobs at issuers impairs independence.
 
 **Example:** A senior manager who worked on the Honey Entertainment audit leaves the firm to become Honey Entertainment's controller. If her retirement balance with the firm will vary with the firm's future profits, the amount is not fixed, and independence is impaired. If the balance is fixed, immaterial, and paid on a set schedule, and she has no further involvement with the firm, independence can be preserved, although the firm should consider modifying the audit plan because she knows the firm's approach.
 
@@ -1221,10 +1235,10 @@ fork
 The Integrity and Objectivity Rule also governs what a member does on discovering that a client may be breaking the law. Under the **noncompliance with laws and regulations (NOCLAR)** interpretations, which took effect June 30, 2023, a member in public practice who becomes aware of actual or suspected NOCLAR while providing professional services should:
 
 1. obtain an understanding of the matter;
-2. discuss it with the appropriate level of management and communicate it, as appropriate, to those charged with governance; and
+2. discuss it with the appropriate level of management, generally **at least one level above** the people involved, and communicate it, as appropriate, to those charged with governance; and
 3. decide whether further action is needed, such as disclosing the matter to an appropriate authority when law or regulation requires it, or withdrawing from the engagement.
 
-Clearly inconsequential matters are excluded. The interpretations do not override the Confidential Client Information Rule, so disclosure outside the client still requires a legal basis or the client's consent.
+Clearly inconsequential matters are excluded, and so is personal misconduct that has nothing to do with the client's business. The interpretations do not override the Confidential Client Information Rule, so disclosure outside the client still requires a legal basis or the client's consent.
 
 The same rule covers **conflicts of interest**, for example advising two clients on opposite sides of a transaction. The member identifies and evaluates the conflict, discloses it to the affected clients, and obtains their consent, even if the threat is at an acceptable level. If safeguards cannot reduce a threat to an acceptable level, the member declines or ends the service.
 
@@ -1269,11 +1283,15 @@ The Integrity and Objectivity Rule also binds members in business, such as a com
 1. Consider whether the supervisor's position is an acceptable alternative that does not materially misrepresent the facts. If it is, the threat is at an acceptable level, and nothing further is required.
 2. If the member concludes that the position would result in a material misrepresentation, discuss the concerns with the supervisor.
 3. If the difference is not resolved, take it to the appropriate higher levels in the organization, such as the supervisor's superior, senior management, or those charged with governance.
-4. If it is still not resolved, consider documenting the matter, whether to continue the relationship with the employer, whether there is any responsibility to communicate with third parties such as regulators or the external accountant, and whether to consult legal counsel.
+4. If it is still not resolved, consider documenting the matter, whether to continue the relationship with the employer, whether there is any responsibility to communicate with third parties such as regulators or the external accountant, whether the organization's own policies say how to report a difference of opinion, and whether to consult legal counsel. The Code lists these in no specific order.
+
+The same steps apply when the supervisor's position may break a law or regulation. A member may resign at any point, but resigning may not end the member's responsibilities, including any duty to tell a regulator or the external accountant.
 
 <Picture name="unsold-canoes" />
 
 **Example:** Bear Co.'s assistant controller believes that \$400,000 of obsolete inventory must be written down, and that leaving it on the books would materially misstate Bear's statements. She raises it with the controller, who refuses. She then takes it to the CFO and the audit committee. If they also refuse, she considers documenting the matter, whether to stay at Bear, and whether she has a duty to tell anyone outside the company.
+
+NOCLAR reaches members in business too. One who learns that the employer may be breaking the law uses the employer's own channels, such as an ethics hotline, and raises the matter with an immediate superior, or with the next level up if that superior seems to be involved. The Code expects more from **senior professional accountants**, meaning directors, officers, and senior employees with significant influence over the organization's resources. They see that those charged with governance are told, work to have the consequences fixed, and tell the external auditor what the auditor needs to know. As in public practice, a member may not take the matter outside without the employer's consent unless the confidentiality rules expressly permit it, as when a law requires the report.
 
 <MultipleChoice id="MCQ-AUD-00025">
 
