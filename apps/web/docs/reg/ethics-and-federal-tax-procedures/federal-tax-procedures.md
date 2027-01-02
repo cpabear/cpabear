@@ -493,6 +493,8 @@ Every uncertain position on a return sits on a ladder of confidence, climbing fr
 
 Substantial authority is an **objective** test. It asks whether the weight of the authorities supporting the position is substantial compared with the weight of those against it. Only certain sources count, as described under [authoritative hierarchy](#authoritative-hierarchy) below.
 
+A professional's opinion is not one of them, and the support has to be there when the return is filed. Long-Term Capital, a hedge fund firm with two winners of the Nobel Prize in economics among its founders, claimed a loss of \$106 million on its 1997 return, on stock that it had sold for about \$1 million. It said that it had relied on a tax opinion, but the written opinion was dated more than nine months after the return was due. In 2004, a federal court [threw out the loss and upheld a 40% penalty](https://static.case.law/f-supp-2d/330/html/0122-01.html) for a gross valuation misstatement. The firm, it wrote, "has not and cannot cite authority, much less substantial authority." An opinion can still matter in another way: relying in good faith on good advice, received in time, can be [reasonable cause](#reasonable-cause-and-good-faith).
+
 ### Disclosing a Position {/* #disclosing-a-position */}
 
 <Picture name="form" />
@@ -510,7 +512,19 @@ fork
 - (end) No need to disclose it
 ```
 
-Some disclosure is required whatever the position's strength. A taxpayer who participates in a **reportable transaction**, such as a listed transaction the IRS has identified as a tax avoidance scheme, must disclose it on **Form 8886**, and failing to do so draws a separate reportable-transaction penalty.
+Some disclosure is required whatever the position's strength. A taxpayer who participates in a **reportable transaction**, such as a listed transaction the IRS has identified as a tax avoidance scheme, must disclose it on **Form 8886**, and failing to do so draws a separate reportable-transaction penalty. Disclosure also sets the rate if the position fails. The penalty on an understatement from a listed transaction, or from another reportable transaction with a significant purpose of avoiding tax, is **20%** if the transaction was disclosed and **30%** if it was not.
+
+Say that Panda Industries is unsure about five items on its return, each large enough to make its understatement substantial. What it should do, and what it risks, depends on how strong each one is.
+
+| Item, and the Tax at Stake | What Panda Does | Penalty If the IRS Wins |
+|---|---|---|
+| A repair deducted in one year, about 45% likely to stand: \$21,000 | Claims it, with no disclosure, because it has substantial authority | None |
+| A credit that a Treasury regulation denies, about 25% likely: \$25,000 | Claims it and files Form 8275-R | None, but \$5,000 if it says nothing |
+| Travel with no records: \$10,500 | Leaves it out, because disclosure does not help | \$2,100 |
+| The owner's own boat trip, under 5% likely: \$8,400 | Leaves it out | \$1,680 |
+| A loss from a listed tax shelter, about 45% likely: \$25,200 | Needs a better than 50% chance, and reports it on Form 8886 in any case | \$5,040, or \$7,560 and a separate penalty if it does not report it |
+
+Now say that Panda's owner had the boat company write "office rent" on the bill. That is no longer a weak position. It is **fraud**, and the penalty on the \$8,400 becomes 75%, or \$6,300.
 
 <MultipleChoice id="MCQ-REG-00057">
 
@@ -543,7 +557,7 @@ table The position has | Not disclosed | Disclosed
 
 <Picture name="marta-trip" />
 
-The taxpayer bears the burden of proving the income, deductions, and credits on a return, so adequate records are essential. Under the ***Cohan* rule** (from *Cohan v. Commissioner*, 1930), when a taxpayer proves an ordinary business expense was incurred but lacks exact records, a court may allow a reasonable estimate, bearing heavily against the taxpayer. Congress overrode *Cohan* for high-abuse categories, however, barring estimates for **travel, business gifts, and listed property** (such as passenger automobiles). Some items carry specific record requirements:
+The taxpayer bears the burden of proving the income, deductions, and credits on a return, so adequate records are essential. Under the ***Cohan* rule** (from [*Cohan v. Commissioner*](https://static.case.law/f2d/39/html/0540-01.html), 1930), when a taxpayer proves an ordinary business expense was incurred but lacks exact records, a court may allow a reasonable estimate, bearing heavily against the taxpayer. George M. Cohan, a Broadway producer, had deducted about \$55,000 of travel and entertainment over some two and a half years, with no records at all, and the court said that zero was the wrong answer. Cohan's own expenses would fail today. Congress overrode *Cohan* for high-abuse categories, barring estimates for **travel, business gifts, and listed property** (such as passenger automobiles), and entertainment is now generally not deductible at all. Some items carry specific record requirements:
 
 | Item | What Is Required |
 |---|---|
@@ -622,7 +636,7 @@ A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause*
 
 <RealExample logos="exelon" title="$87 million in penalties despite tax opinions">
 
-Having a professional's written opinion does not guarantee a reasonable cause defense if relying on it was unreasonable. After selling a group of power plants in 1999 for \$4.8 billion, Exelon entered into complex sale-leaseback transactions designed to defer tax on the gain and obtained tax opinions supporting them. In *Exelon Corp. v. Commissioner* (2018), a federal appeals court upheld roughly \$87 million in accuracy-related penalties, concluding that Exelon "knew or should have known" the opinions were flawed, so relying on them did not establish reasonable cause and good faith.
+Having a professional's written opinion does not guarantee a reasonable cause defense if relying on it was unreasonable. After selling a group of power plants in 1999 for \$4.8 billion, Exelon entered into complex sale-leaseback transactions designed to defer tax on the gain and obtained tax opinions supporting them. In [*Exelon Corp. v. Commissioner*](https://static.case.law/f3d/906/html/0513-01.html) (2018), a federal appeals court upheld roughly \$87 million in accuracy-related penalties, concluding that Exelon "knew or should have known" the opinions were flawed, so relying on them did not establish reasonable cause and good faith.
 
 </RealExample>
 
@@ -655,7 +669,7 @@ A taxpayer avoids the accuracy-related penalty by showing reasonable cause for t
 | **Fraudulent failure to file** | **15% per month** or partial month of the unpaid tax, up to **75%** | Triples both the monthly rate and the maximum cap when the failure to file is fraudulent |
 | **Failure to pay** | **0.5% per month** or partial month of the unpaid tax, up to **25%** | Rises to 1% per month after the IRS issues a notice of intent to levy; drops to 0.25% for an individual paying under an installment agreement on a timely filed return |
 
-When both the regular failure-to-file and failure-to-pay penalties apply in the same month, the failure-to-file penalty is reduced by the failure-to-pay penalty, so the combined rate for that month is **5%** (4.5% failure to file plus 0.5% failure to pay), not 5.5%. Because the failure-to-file penalty accrues at 4.5% during those first 5 overlapping months (reaching 22.5% instead of 25%), while the failure-to-pay penalty continues at 0.5% per month for up to 50 months (25%), the **combined ceiling for both penalties is 47.5%** (22.5% + 25%), not 50%. Both penalties are computed on the **unpaid tax** remaining for each month, so making a **partial payment mid-period** reduces the unpaid tax base for all subsequent months' failure-to-pay penalty.
+When both the regular failure-to-file and failure-to-pay penalties apply in the same month, the failure-to-file penalty is reduced by the failure-to-pay penalty, so the combined rate for that month is **5%** (4.5% failure to file plus 0.5% failure to pay), not 5.5%. Because the failure-to-file penalty accrues at 4.5% during those first 5 overlapping months (reaching 22.5% instead of 25%), while the failure-to-pay penalty continues at 0.5% per month for up to 50 months (25%), the **combined ceiling for both penalties is 47.5%** (22.5% + 25%), not 50%. The two penalties do not look at the same amount. The failure-to-file penalty is a percentage of the tax that was **unpaid on the due date**, so a payment after that date does not lower it. The failure-to-pay penalty is a percentage of what is **still unpaid at the start of each month**, so a **partial payment** lowers it for the months that begin afterward.
 
 > **Example:** Bear Co. files its return 3 months late without paying the \$100,000 tax due. The failure-to-pay penalty is 0.5% × 3 × \$100,000 = \$1,500. The failure-to-file penalty is (5% - 0.5%) × 3 × \$100,000 = \$13,500. The total is **\$15,000**, not \$16,500.
 
@@ -676,9 +690,21 @@ stack max=5000 Each of the 3 months: $5,000
 - green 500 $500 ;; Paying late, 0.5%
 ```
 
+<Picture name="holt" />
+
+A payment after the due date saves surprisingly little while the return is still out. Say that Rosa's return shows \$45,000 of tax, and \$25,000 was withheld, so \$20,000 was unpaid on April 15. She did not ask for an extension. She pays \$8,000 on June 1, files on July 20, and pays the last \$12,000 on September 10.
+
+- **Paying late, 5 months:** April 15 to September 10 is 4 months and 26 days, and part of a month counts as a whole one. The \$8,000 came after the second month had started, so months 1 and 2 cost 0.5% × \$20,000 = \$100 each, and months 3 to 5 cost 0.5% × \$12,000 = \$60 each. That is **\$380**.
+- **Filing late, 4 months:** April 15 to July 20 is 3 months and 5 days, so 5% × 4 × \$20,000 = \$4,000. Take off the failure-to-pay penalty for the same 4 months, \$100 + \$100 + \$60 + \$60 = \$320, and **\$3,680** is left. Month 5 is not taken off, because by then her return was in.
+- **Both:** \$380 + \$3,680 = **\$4,060**.
+
+Without the \$8,000 payment, the two penalties would be \$500 + \$3,600 = \$4,100, so it saved Rosa only \$40 of penalties (and some interest). Filing on April 15 would have saved \$3,680, even if she had sent no money with the return.
+
+The IRS's own numbers show the same thing. In its fiscal year 2025, it [charged individuals, estates, and trusts](https://www.irs.gov/pub/irs-pdf/p55b.pdf) 24.3 million penalties for paying income tax late, about \$12.1 billion in all, and 4.0 million for filing late, about \$6.5 billion. That is an average of about \$500 for paying late and \$1,600 for filing late.
+
 <Picture name="missed-date" />
 
-Reasonable cause can excuse a late return, but leaving the job to somebody else does not count. The executor of an estate hired a lawyer to file the estate tax return, the lawyer's office left the due date off its calendar, and the return went in about three months late. In 1985, the Supreme Court [let the penalty stand](https://static.case.law/us/469/html/0241-01.html). The same penalty and the same defense apply to income tax returns. Relying on a professional's advice about what the law says is another matter, and can be reasonable cause.
+Reasonable cause can excuse a late return, such as a fire or a storm that destroyed the records, or a serious illness. Leaving the job to somebody else does not count. The executor of an estate hired a lawyer to file the estate tax return, the lawyer's office left the due date off its calendar, and the return went in about three months late. In 1985, the Supreme Court [let the penalty stand](https://static.case.law/us/469/html/0241-01.html). The same penalty and the same defense apply to income tax returns. Relying on a professional's advice about what the law says is another matter, and can be reasonable cause.
 
 <MultipleChoice id="MCQ-REG-00061">
 
@@ -766,6 +792,8 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 
 Once an understatement is substantial, the 20% penalty applies to the whole underpayment it causes, not just to the part above the threshold. Items that have substantial authority, or that were adequately disclosed and have a reasonable basis, are left out of the understatement first (never a tax shelter item).
 
+Negligence has no threshold, so a careless mistake can cost 20% even when the understatement is not substantial.
+
 Say that Hal, a house painter who does not claim the QBI deduction, owes \$80,000 of tax for the year and reports \$60,000. The threshold is \$8,000, 10% of the correct tax, and the understatement of \$20,000 is well over it. The penalty is 20% of the whole \$20,000, or \$4,000.
 
 ```drawing
@@ -779,6 +807,25 @@ stack max=20000 Wrong
 - (hatch) 8000 $8,000 ;; The threshold
 - gray 12000 $12,000 ;; 20% is $2,400
 ```
+
+<Picture name="canoe-machine" />
+
+A return can have both rates on it, but every dollar of the underpayment gets only one. Say that Kodiak Canoes Inc. filed and paid on time, and the IRS then raises its tax from \$164,000 to \$200,000, for three mistakes:
+
+- **A machine costs \$20,000 of tax.** The company paid \$50,000 for it, and the return used \$150,000, so the basis claimed is 300% of the right one.
+- **A new roof costs \$10,000.** It was deducted as a repair.
+- **The cost to end a lease costs \$6,000.** That item was disclosed on Form 8275 and had a reasonable basis.
+
+The lease comes out first, which leaves an understatement of \$30,000. The threshold is the lesser of \$20,000, which is 10% of the correct tax, or \$10,000,000, so the understatement is substantial.
+
+| Mistake | Tax | Rate | Penalty |
+|---|---:|---:|---:|
+| The machine, a gross valuation misstatement | \$20,000 | 40% | \$8,000 |
+| The roof, part of a substantial understatement | 10,000 | 20% | 2,000 |
+| The lease, disclosed | 6,000 | None | 0 |
+| **Total** | **\$36,000** | | **\$10,000** |
+
+The machine's \$20,000 is more than the \$10,000 that a valuation misstatement needs for most C corporations, and no 20% is added to its 40%. If a tax adviser who knew all the facts had told the company that the roof was a repair, the \$2,000 could go away for [reasonable cause](#reasonable-cause-and-good-faith). That would not help with the machine, whose price nobody checked.
 
 <MultipleChoice id="MCQ-REG-00063">
 
@@ -822,6 +869,10 @@ table QBI deduction? | Yes | No
 | **Criminal tax evasion** | A felony punishable by fines and up to **5 years** in prison | The government must prove guilt **beyond a reasonable doubt** |
 
 The civil fraud penalty and the accuracy-related penalty cannot apply to the same part of an underpayment. Once fraud is established for an amount, the 75% civil fraud penalty replaces the 20% accuracy-related penalty for that amount. If the IRS proves that any part of an underpayment is due to fraud, the **entire** underpayment is treated as due to fraud, except any part the taxpayer proves, by a preponderance of the evidence, is not. The accuracy-related penalty can still apply to that remaining part.
+
+What separates fraud from a careless mistake is the intent to evade tax, and false papers are strong evidence of it. In the 1980s, the owners of a group of New York hotels charged the costs of their own country house to their businesses. Four pieces of jade art that cost \$500,000 were billed as antique furniture, and part of the cost of a stereo system as a security system for an office building. One of the owners was convicted of tax evasion, and in 1991 a federal appeals court [affirmed the convictions](https://static.case.law/f2d/941/html/0071-01.html).
+
+Fraud penalties are rare. In its fiscal year 2025, the IRS [charged individuals, estates, and trusts](https://www.irs.gov/pub/irs-pdf/p55b.pdf) 440,718 accuracy penalties on their income tax, about \$1.5 billion in all, and 1,410 fraud penalties, about \$99 million. But they are large. A telecom entrepreneur pleaded guilty to tax evasion, and the IRS then asked for \$184 million of tax and \$138 million of fraud penalties, which is 75%. In 2012, a federal appeals court said that the guilty plea [settled the question of fraud](https://static.case.law/f3d/698/html/0160-01.html) for the two years that it covered.
 
 <Picture name="ticker" />
 
@@ -976,15 +1027,17 @@ buckets h=210
   - The Tax Court: __spread it out__
 ```
 
-How courts treat Treasury regulations changed in 2024. In ***Loper Bright Enterprises v. Raimondo***, the Supreme Court overruled the *Chevron* doctrine. Courts no longer defer to an agency's reasonable reading of an ambiguous statute; they decide for themselves what the statute means. Regulations remain highly persuasive, and courts still respect them where Congress expressly gave Treasury the authority to fill in details. But do not describe *Chevron* deference as current law.
+With rulings, what matters is who asked. Say that Sun Bear writes to the IRS before it files, and the IRS answers in a **private letter ruling** that it may deduct the kitchen in one year. Black Bear finds a copy, and its facts are the same. It cannot rely on the letter, which binds the IRS only for Sun Bear, but the letter still counts as authority when Black Bear weighs whether it has substantial authority. If the IRS had published the same answer as a **revenue ruling**, Black Bear could have relied on it. A revenue ruling gives way in turn to a final regulation that says otherwise, but not to a proposed one, which binds nobody.
+
+How courts treat Treasury regulations changed in 2024. In [***Loper Bright Enterprises v. Raimondo***](https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf), the Supreme Court overruled the *Chevron* doctrine. Courts no longer defer to an agency's reasonable reading of an ambiguous statute; they decide for themselves what the statute means. Regulations remain highly persuasive, and courts still respect them where Congress expressly gave Treasury the authority to fill in details. But do not describe *Chevron* deference as current law.
 
 <RealExample logos="fedex, 3m" title="Regulations struck down when the Code says otherwise">
 
 After *Loper Bright*, federal appeals courts have invalidated Treasury regulations that conflict with the Internal Revenue Code.
 
-In *3M Co. v. Commissioner* (2025), the Eighth Circuit rejected a regulation that let the IRS tax 3M on about \$23.7 million of royalties that Brazilian law barred its subsidiary from paying, opening its opinion with three words: "Statutes trump regulations."
+In [*3M Co. v. Commissioner*](https://ecf.ca8.uscourts.gov/opndir/25/10/233772P.pdf) (2025), the Eighth Circuit rejected a regulation that let the IRS tax 3M on about \$23.7 million of royalties that Brazilian law barred its subsidiary from paying, opening its opinion with three words: "Statutes trump regulations."
 
-In *FedEx Corp. v. United States* (December 2026), the Sixth Circuit invalidated a regulation denying FedEx a credit for certain foreign taxes, ordering a refund of more than \$84.5 million and emphasizing that "our job as judges is to apply the law, not make policy."
+In [*FedEx Corp. v. United States*](https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0317p-06.pdf) (December 2026), the Sixth Circuit invalidated a regulation denying FedEx a credit for certain foreign taxes, ordering a refund of more than \$84.5 million and emphasizing that "our job as judges is to apply the law, not make policy."
 
 </RealExample>
 
@@ -1063,7 +1116,7 @@ A U.S. person (a citizen, resident, or domestic entity) with a financial interes
 
 :::info[Real-world example: Bittner v. United States (2023)]
 
-Alexandru Bittner non-willfully filed five annual FBARs late covering 272 foreign bank accounts. The IRS treated each omitted account as a separate violation and assessed \$2.72 million in penalties. The Supreme Court disagreed, holding that a non-willful violation is the failure to file a timely, accurate annual report rather than each individual account, reducing Bittner's penalty to \$50,000 (\$10,000 per report).
+Alexandru Bittner non-willfully filed five annual FBARs late covering 272 foreign bank accounts. The IRS treated each omitted account as a separate violation and assessed \$2.72 million in penalties. The Supreme Court [disagreed](https://www.supremecourt.gov/opinions/22pdf/21-1195_h3ci.pdf), holding that a non-willful violation is the failure to file a timely, accurate annual report rather than each individual account, reducing Bittner's penalty to \$50,000 (\$10,000 per report).
 
 :::
 
@@ -1154,9 +1207,9 @@ A U.S. person counts every foreign financial account in which the person has a f
 | Trial courts | Tax Court (no prepayment, no jury; small tax cases up to \$50,000 are final and non-precedential); District Court (pay first, jury available); Court of Federal Claims (pay first, no jury, appeals to Federal Circuit) |
 | Statute of limitations | Assessment: 3 years (later of due date or filing), 6 years (more than 25% gross income omission), no limit (fraud or no return), or extended by Form 872; refunds: later of 3 years from filing (early returns count from due date) or 2 years from payment (non-filers limited to 2 years) |
 | Return positions | Undisclosed: substantial authority (~40%); disclosed on Form 8275: reasonable basis (~20%), not available for tax shelters; tax shelters require substantial authority plus reasonable belief of more likely than not (more than 50%) |
-| Substantiation | Taxpayers bear the burden of proof; *Cohan* estimation barred for travel, meals, and listed property; all cash charity gifts need bank/charity record, gifts of \$250 or more need contemporaneous written acknowledgment, noncash gifts over \$5,000 need qualified appraisal (publicly traded stock exempt) |
-| Late penalties | FTF: 5%/month (max 25%; fraudulent FTF 15%/month, max 75%; over-60-day minimum); FTP: 0.5%/month (max 25%; 0.25% installment plan, 1% after levy notice); FTF reduced to 4.5% when both run (combined ceiling 47.5%); extension extends filing, not payment |
-| Accuracy, fraud, and interest | Accuracy-related: 20% (40% gross valuation); civil fraud: 75% (clear and convincing evidence, no overlap on same dollars); erroneous refund claim: 20%; frivolous return: \$5,000; interest compounds daily from original due date (reasonable cause never excuses interest; IRS gets 45 days interest-free on refunds) |
+| Substantiation | Taxpayers bear the burden of proof; *Cohan* estimation barred for travel, business gifts, and listed property; all cash charity gifts need bank/charity record, gifts of \$250 or more need contemporaneous written acknowledgment, noncash gifts over \$5,000 need qualified appraisal (publicly traded stock exempt) |
+| Late penalties | FTF: 5%/month (max 25%; fraudulent FTF 15%/month, max 75%; over-60-day minimum); FTP: 0.5%/month (max 25%; 0.25% installment plan, 1% after levy notice); FTF on the tax unpaid at the due date, FTP on what is still unpaid each month; FTF reduced to 4.5% when both run (combined ceiling 47.5%); extension extends filing, not payment |
+| Accuracy, fraud, and interest | Accuracy-related: 20% (40% gross valuation; 30% for a listed or other tax-avoidance transaction that was not disclosed); civil fraud: 75% (clear and convincing evidence, no overlap on same dollars); erroneous refund claim: 20%; frivolous return: \$5,000; interest compounds daily from original due date (reasonable cause never excuses interest; IRS gets 45 days interest-free on refunds) |
 | Authoritative hierarchy | Code, Constitution, and treaties sit above final and temporary regulations (equal binding weight while temporary regs are in force, up to 3 years), then revenue rulings and procedures, then private letter rulings (bind IRS only for requester, count toward substantial authority); *Golsen* rule governs Tax Court circuit splits; *Loper Bright* (2024) overruled *Chevron* |
 | FBAR (FinCEN Form 114) | Aggregate foreign accounts over \$10,000 at any time during year; due April 15 (automatic extension to October 15) to FinCEN; financial interest (over 50% entity ownership) or signature authority; 5-year recordkeeping; non-willful penalty up to \$10,000 per report (*Bittner*), willful penalty greater of \$100,000 or 50% of balance |
 

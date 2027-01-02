@@ -120,10 +120,10 @@ small @c3 QBI: qualified business income
 table Company | Correct tax | 10% of it | The line
 - @d1 Grizzly Inc. | __@d1a $60,000__ | @d1 $6,000 | @d1c ((@d1b $10,000))
 - @d2 Panda Industries | __@d2a $300,000,000__ | @d2 $30,000,000 | @d2c ((@d2c+0.2 $10,000,000))
-text The 10% is never less than $10,000, // and the line is __@d2d* never over $10 million__
+text @d1e The 10% is never less than $10,000, // and the line is __@d2d* never over $10 million__
 ```
 
-So how far off is too far? For a person, it's [ti1] the greater of two numbers. [p1] One is [p1b] 10% of the correct tax. For Hal, that's $8,000. [p2] The other is [p2b] $5,000. [p3] So his line is at [p3b] $8,000. [p4] He's missing $20,000, so he's [p4b] far over it. [wh] And once he's over the line, the 20% is on [ti2] all of it. [q0] So it's 20% of [q1] [q1b] the whole $20,000, [q1c] or $4,000. [q2] A common wrong answer takes only [q2b] the $12,000 above the line, and gets $2,400. [ch] Now say that Hal was careful, and he's [ti3] only $7,000 short. [c1] His line is still [c1b] $8,000, [c2] so there's [c2b] no penalty. [c3] But what if he [c3b] claims the QBI deduction, for qualified business income? [c4] Then it's 5%, not 10%. That's $4,000, so he uses [c4b] $5,000. Now he's over the line, [c5] and 20% of $7,000 is [c5b] $1,400. [co] For most C corporations, it's [ti4] the lesser of two numbers: 10% of the tax, or $10 million. [d1] Say Grizzly's correct tax is [d1a] $60,000. 10% is only $6,000, but you use at least $10,000 there, [d1c] so that's [d1b] the line. [d2] For Panda, with [d2a] $300 million of tax, 10% is $30 million. [d2c] So its line is $10 million, [d2d] and it never goes higher.
+So how far off is too far? For a person, it's [ti1] the greater of two numbers. [p1] One is [p1b] 10% of the correct tax. For Hal, that's $8,000. [p2] The other is [p2b] $5,000. [p3] So his line is at [p3b] $8,000. [p4] He's missing $20,000, so he's [p4b] far over it. [wh] And once he's over the line, the 20% is on [ti2] all of it. [q0] So it's 20% of [q1] [q1b] the whole $20,000, [q1c] or $4,000. [q2] A common wrong answer takes only [q2b] the $12,000 above the line, and gets $2,400. [ch] Now say that Hal was careful, and he's [ti3] only $7,000 short. [c1] His line is still [c1b] $8,000, [c2] so there's [c2b] no penalty. [c3] But what if he [c3b] claims the QBI deduction, for qualified business income? [c4] Then it's 5%, not 10%. That's $4,000, so he uses [c4b] $5,000. Now he's over the line, [c5] and 20% of $7,000 is [c5b] $1,400. [co] For most C corporations, it's [ti4] the lesser of two numbers: 10% of the tax, or $10 million. [d1] Say Grizzly's correct tax is [d1a] $60,000. 10% is only $6,000, but [d1e] you use at least $10,000 there, [d1c] so that's [d1b] the line. [d2] For Panda, with [d2a] $300 million of tax, 10% is $30 million. [d2c] So its line is $10 million, [d2d] and it never goes higher.
 
 ## When the value is wrong (value)
 
@@ -141,17 +141,17 @@ eq @g3 $90,000 ÷ $40,000 | @g4 = ((@g5 225%))
 timeline 100..250 pad=70 h=420
 - @v1 100 100% ;; The right value
 - @v2 150 __@v2b* 150%__
-- @v3 200 __@v3b* 200%__
+- @v3 200 __@v3b* 200%__ ;; __@v3d Gross__
 - @v2+0.6 span gray 150..200 __@v2c 20%__
 - @v3+0.6 span green 200..250 __@v3c 40%__
 - @v4 225 ^ __@v4b 225%__ ;; Hal
 text @v5 150% is one and a half times the right value, __@v6=yellow not 150% too much__
 --- @m0
 # There is __@ti3 a minimum__, too
-table tight The missing tax, from the wrong value | Over $5,000? | Penalty
+table tight The missing tax, from the wrong value | Over $5,000? | The 40%
 - @m1 $15,000 | @m2 __@m2b Yes__ | @m3 ((@m3b $6,000))
 - @m4 $4,500 | @m5 __@m5b=yellow No__ | @m5 ((@m6=black $0))
-small @m0 $5,000 in a year for a person, and $10,000 for most C corporations
+small @m7 For most C corporations, // __@m7b it has to be over $10,000__
 --- @nw
 # __@ti4 A new one__: gifts of cash, without itemizing
 [left 38]
@@ -163,7 +163,7 @@ list plain
 - @s3 Claim too much, and the penalty is __@s3b* 50%__
 ```
 
-Now the third way. [ha] Hal gives [ti1] an old painting to a museum, and deducts it. [g1] He says that it's worth [g1b] $90,000. [g2] It's really worth [g2b] $40,000. [g3] Divide the two, [g4] and that's [g5] 225% of the right value. [v0] [ti2] The rate depends on that percentage. [v1] At 100%, you've got it right. [v2] From [v2b] 150%, there's the usual [v2c] 20% penalty. [v3] And from [v3b] 200%, it doubles to [v3c] 40%. [v4] That's where [v4b] Hal is. [v5] Watch the words here. 150% means one and a half times the right value. It [v6] doesn't mean 150% too much. [m0] There's also [ti3] a minimum. For a person, the wrong value has to be behind more than $5,000 of missing tax in the year. [m1] If it cost $15,000, [m2] that's [m2b] enough, [m3] and 40% of it is [m3b] $6,000. [m4] If it's only $4,500, [m5] that's [m5b] not enough, and [m6] this penalty is zero. [nw] And there's [ti4] a new one. [s2] [s2b] From 2026, [s1] you can take the standard deduction, and still deduct [s1b] some cash gifts to charity. [s3] If you claim too much there, the penalty is [s3b] 50%.
+Now the third way. [ha] Hal gives [ti1] an old painting to a museum, and deducts it. [g1] He says that it's worth [g1b] $90,000. [g2] It's really worth [g2b] $40,000. [g3] Divide the two, [g4] and that's [g5] 225% of the right value. [v0] [ti2] The rate depends on that percentage. [v1] At 100%, you've got it right. [v2] From [v2b] 150%, there's the usual [v2c] 20% penalty. [v3] And from [v3b] 200%, it doubles to [v3c] 40%. The exam calls that [v3d] a gross misstatement. [v4] That's where [v4b] Hal is. [v5] Watch the words here. 150% means one and a half times the right value. It [v6] doesn't mean 150% too much. [m0] There's also [ti3] a minimum. For a person, the wrong value has to be behind more than $5,000 of missing tax in the year. [m1] If it cost $15,000, [m2] that's [m2b] enough, [m3] and 40% of it is [m3b] $6,000. [m4] If it's only $4,500, [m5] that's [m5b] not enough, and [m6] this penalty is zero. [m7] For most C corporations, it has to be [m7b] more than $10,000. [nw] And there's [ti4] a new one. [s2] [s2b] From 2026, [s1] you can take the standard deduction, and still deduct [s1b] some cash gifts to charity. [s3] If you claim too much there, the penalty is [s3b] 50%.
 
 ## The way out of the 20% (out)
 
@@ -179,8 +179,8 @@ list plain
 --- @rc
 # For the rest, __@ti2* reasonable cause and good faith__
 cards h=230
-- @r1 ![checklist] __@r1b You tried__ ;; You worked to // get it right
-- @r2 ![vague] __@r2b It was hard__ ;; The question // was not simple
+- @r1 ![checklist] __@r1b You tried__ ;; To get it right
+- @r2 ![vague] __@r2b It was hard__ ;; To answer
 - @r3 ![client-visit] __@r3b* You had good advice__ ;; From an expert who // __@r3c knew all the facts__
 --- @x0
 # Exelon __@ti3 had advice__, and lost
@@ -200,7 +200,7 @@ cards h=280
 - @y2 ![ruth] Ruth ;; __@y2b=yellow* Never__, for fraud
 ```
 
-Can you get out of the 20%? First, some of the missing tax [ti1] may not count. [a1] When you work out how far off you were, you [a1b] leave out two things. [a2] One is a position with [a2b] substantial authority. [a3] The other is one with a reasonable basis, if [a3b] you told the IRS about it. [rc] And for the rest, there's [ti2] reasonable cause and good faith. The IRS looks at [r1] [r1b] how hard you tried, [r2] at [r2b] how hard the question was, [r3] and at whether you had [r3b] good advice, from an expert who [r3c] knew all the facts. [x0] Exelon [ti3] had advice. [x1] It relied on [x1b] tax opinions. [x2] But the courts said that it [x3] knew, or should have known, that they were [x4] flawed. [x5] So [x5b] relying on them was no defense. [y0] And [ti4] our two painters? [y1] Hal can't blame his CPA for a box of invoices that the CPA [y1b] never saw. [y2] And for Ruth, it [y2b] never works. You can't lie on purpose and in good faith.
+Can you get out of the 20%? First, some of the missing tax [ti1] may not count. [a1] When you work out how far off you were, you [a1b] leave out two things. [a2] One is a position with [a2b] substantial authority. [a3] The other is one with a reasonable basis, if [a3b] you told the IRS about it. [rc] And for the rest, there's [ti2] reasonable cause and good faith. The IRS looks at [r1] [r1b] how hard you tried to get it right, [r2] at [r2b] how hard the question was to answer, [r3] and at whether you had [r3b] good advice, from an expert who [r3c] knew all the facts. [x0] Exelon [ti3] had advice. [x1] It relied on [x1b] tax opinions. [x2] But the courts said that it [x3] knew, or should have known, that they were [x4] flawed. [x5] So [x5b] relying on them was no defense. [y0] And [ti4] our two painters? [y1] Hal can't blame his CPA for a box of invoices that the CPA [y1b] never saw. [y2] And for Ruth, it [y2b] never works. You can't lie on purpose and in good faith.
 
 ## What the IRS has to prove (proof)
 
@@ -324,4 +324,4 @@ Here's all of it. [r1] Start with [k1] the missing tax. [r2] If somebody was car
 
 ## Where to go next (outro)
 
-[links] So first, find the missing tax. Then ask why it's missing. [next] In the next video, we'll put these penalties and the late ones into one exam simulation, with three clients, and seven amounts to work out.
+[links] So first, find the missing tax. Then ask why it's missing. [next] In the next video, three clients come to one CPA with a letter from the IRS. We'll work out every penalty from these two lessons, one client at a time.

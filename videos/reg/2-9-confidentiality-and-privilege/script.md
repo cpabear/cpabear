@@ -101,7 +101,7 @@ buckets h=220
 small AICPA: American Institute of Certified Public Accountants
 ```
 
-An insurance agent [ti1] calls Basil. [i1] The agent wants [i1b] Polar's tax return, to set a price. [i2] And the client already [i2b] said yes on the phone. Can Basil send it? [i3] Not yet. For tax return information, the law wants that yes [i3b] in writing. [doc] So the client [ti4] signs a consent. [y1a] It says that Basil may send [y1c] last year's return [y2a] to [y2c] this insurance agent, [y3a] and [y3c] the owner signs it. [y4a] Now he can [y4c] send that return, [y5a] but [y5c] nothing else, and to nobody else. [fre] There are a few things that he can do [ti2] without asking. [f1] He can [f1b] file the return, because that's why he has it. [f2] He can [f2b] share it in his firm, with the people who work on it. [f3] And he can [f3b] obey a court order. [bad] What if he just tells somebody, [ti3] or uses it for himself? [g1] Under [g1b] the tax law, [g2] he pays [g2b] a penalty, [g3] and it can even be [g3b] a crime. [g4] CPAs also have [g4b] the AICPA Code of Professional Conduct. [g5] It wants the client's consent, too. [g6] But a CPA may answer [g6b] a valid summons, or show the files for [g6c] a review of his work, or an ethics investigation.
+An insurance agent [ti1] calls Basil. [i1] The agent wants [i1b] Polar's tax return, to set a price. [i2] And the client already [i2b] said yes on the phone. Can Basil send it? [i3] Not yet. For tax return information, the law wants that yes [i3b] in writing. [doc] So the client [ti4] signs a consent. It has to name what Basil may send, and who gets it. [y1a] This one says [y1c] last year's return, [y2a] to [y2c] the insurance agent, [y3a] and [y3c] the owner signs it. [y4a] Now he can [y4c] send that return, [y5a] but [y5c] nothing else, and to nobody else. [fre] There are a few things that he can do [ti2] without asking. [f1] He can [f1b] file the return, because that's why he has it. [f2] He can [f2b] share it in his firm, with the people who work on it. [f3] And he can [f3b] obey a court order, because the return is confidential, but not privileged. [bad] What if he just tells somebody, [ti3] or uses it for himself? [g1] Under [g1b] the tax law, [g2] he pays [g2b] a penalty, [g3] and it can even be [g3b] a crime. [g4] CPAs also have [g4b] the AICPA Code of Professional Conduct. [g5] It wants the client's consent, too. [g6] But a CPA may answer [g6b] a valid summons, or show the files for [g6c] a review of his work, or an ethics investigation.
 
 ## Keep it safe, too (safe)
 
@@ -219,7 +219,7 @@ text @j4 A CPA who obeys it __@j4b does not break the AICPA Code__
 image audit 1:1 w=480
 [right]
 list plain
-- @x0 The company was __@x0b in the oil business__
+- @x0 The 1970s: a company __@x0b in the oil business__
 - @x1 The papers showed // __@x1b which taxes it might still owe__
 - @x2 It told the auditor __@x2b=yellow to say no__
 small United States v. Arthur Young & Co., // U.S. Supreme Court, 1984
@@ -230,9 +230,18 @@ cards h=260
 - @x4 ![shareholders] Shareholders ;; They __@x4b* count on the audit__
 text @x5 So an auditor's papers have // __@x5b=yellow no privilege of their own__
 small United States v. Arthur Young & Co., U.S. Supreme Court, 1984
+--- @wp
+# Were the papers made __@ti4 for a lawsuit__?
+[left 38]
+image courthouse 1:1 w=480
+[right]
+big @wp1 That rule is called __@wp2* work product__
+list ticks
+- (v@wp3) @wp3 A report to help a lawyer // __@wp3b get ready for court__
+- (x@wp4) @wp4 An auditor's papers, // made __@wp4b=yellow for the audit__
 ```
 
-The IRS doesn't just ask nicely. It can send [ti1] a summons, and that's an order. [j1] It says, show us [j1b] the books, [j2] or [j2b] come and answer our questions. [j3] And it can go to [j3b] anybody: the client, its bank, or its CPA. [j4] When Basil obeys it, he [j4b] doesn't break the AICPA Code. [ay] In the 1970s, the IRS was checking a company, and it wanted [ti2] the auditor's papers. [x0] The company was [x0b] in the oil business. [x1] The papers showed [x1b] which taxes it might still owe, and how likely that was. So they were a map for the IRS. [x2] The company told the auditor [x2b] to say no. [pub] In 1984, the Supreme Court [ti3] said yes to the IRS. [x3] It said that an auditor has, quote, a [x3b] public responsibility. [x4] Shareholders [x4b] count on the audit, so the auditor doesn't work only for the client. [x5] And the auditor's papers have [x5b] no privilege of their own.
+The IRS doesn't just ask nicely. It can send [ti1] a summons, and that's an order. [j1] It can say, show us [j1b] the books, or any other papers about this tax. [j2] Or it can say, [j2b] come and answer our questions, under oath. [j3] And it can go to [j3b] anybody: the client, its bank, or its CPA. [j4] When Basil obeys it, he [j4b] doesn't break the AICPA Code. [ay] In the 1970s, the IRS was checking a company, and it wanted [ti2] the auditor's papers. [x0] That company was [x0b] in the oil business. [x1] The papers showed [x1b] which taxes it might still owe, and how likely that was. So they were a map for the IRS. [x2] The company told the auditor [x2b] to say no. [pub] In 1984, the Supreme Court [ti3] said yes to the IRS. [x3] It said that an auditor has, quote, a [x3b] public responsibility. [x4] Shareholders [x4b] count on the audit, so the auditor doesn't work only for the client. [x5] And the auditor's papers have [x5b] no privilege of their own. [wp] There's one more rule that people mix up with this. It protects papers made to [ti4] get ready for a lawsuit, [wp1] and it's called [wp2] work product. [wp3] Say that Polar is going to court, and a CPA writes a report to [wp3b] help its lawyer get ready. That can be protected. [wp4] An auditor's papers aren't. They were made [wp4b] for the audit.
 
 ## What a lawyer can change (kovel)
 
@@ -302,4 +311,4 @@ Here's the whole thing. [r21] Confidential means that you don't pass it on [u1] 
 
 ## Where to go next (outro)
 
-[links] So before you promise a client that something stays secret, ask who might want to see it. [next] In the next video, somebody signs a contract for a company, and nobody at the company said that they could. We'll see when the company has to pay anyway.
+[links] So before you promise a client that something stays secret, ask who might want to see it. [next] In the next video, a business owner wants five things on one tax return, and none of them is certain. We'll see which ones can stay, and who pays a penalty if they're wrong.

@@ -396,6 +396,27 @@ Dropped: Willie Nelson and Price Waterhouse. The sources disagree on the amount 
 
 No Section 7216 prosecution could be confirmed from a primary source.
 
+## 2.10 Five return positions
+
+### The country house on the hotels' books (no logo)
+- What happened: In the 1980s, the owners of a group of New York hotels were redoing their own country house, and charged much of the cost to their businesses. Four pieces of jade art were billed as antique furniture, and part of a stereo system as a security system for an office building. One of the owners was convicted of tax evasion, and a federal appeals court affirmed the convictions in 1991.
+- What it shows: what separates fraud from a weak position. A false paper is strong evidence of the intent to evade tax.
+- Figures: $500,000, the cost of the jade.
+- For the slide's source line: United States v. Helmsley, federal appeals court in New York, 1991
+- Careful: say "the owners of a group of New York hotels", and leave the name to the source line. Only one of the owners was tried and convicted.
+- Source: https://static.case.law/f2d/941/html/0071-01.html (opened, yes)
+
+## 2.11 What a CPA may tell, and to whom
+
+### The firm that warned its other clients (no logo)
+- What happened: In 1978, the accounting firm Alexander Grant learned that a client, an Ohio payroll company, was short of cash. Some of the payroll company's customers were the firm's clients too. The payroll company said no, but the firm called them anyway and advised them to send no more money. Ten days later, the payroll company closed. An Ohio appeals court held the firm liable to it in 1983.
+- What it shows: advice that rests on a client's secret gives the secret away, even when nobody says it out loud.
+- Figures: $150,000, how short of cash the client was; ten days.
+- Quote, exact: confidentiality "is not a mere ethical duty, it is a legal duty as well"
+- For the slide's source line: Wagenheim v. Alexander Grant & Co., Ohio appeals court, 1983
+- Careful: the court ordered a new trial on the amount, so give no figure for the damages.
+- Source: https://static.case.law/ohio-app-3d/19/html/0007-01.html (opened, yes)
+
 ## 3.1 Actual, apparent, and ratified authority
 ### Edison's company and the singer (no logo)
 - What happened: The Edison company put on recitals to sell its phonographs. A singer sang, and then a phonograph played her recording, so that the audience could compare. The company put an agent in charge of booking the singers. He hired a singer for a tour. The company later said that he had no power to do that: he could promise a singer only the recitals that record dealers would book and pay for. In 1917, a jury and two federal courts sided with the singer, and the company had to pay.
