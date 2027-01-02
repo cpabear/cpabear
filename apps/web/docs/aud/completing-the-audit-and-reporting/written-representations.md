@@ -80,7 +80,7 @@ table Kodiak asserts | What confirms it
 
 ## Who Provides the Representations {/* #who-provides-the-representations */}
 
-The auditor requests written representations from **members of management with appropriate responsibilities for the financial statements and knowledge of the matters concerned**, normally the **chief executive officer and chief financial officer** or people in equivalent roles. When appropriate, the auditor may also request representations from those charged with governance. The letter is addressed to the auditor. A representation letter comes from the entity's management; the separate letter from the entity's legal counsel about litigation is a different piece of evidence.
+The auditor requests written representations from **members of management with appropriate responsibilities for the financial statements and knowledge of the matters concerned**, normally the **chief executive officer and chief financial officer** or people in equivalent roles. When appropriate, the auditor may also request representations from those charged with governance. The letter is on the entity's letterhead and addressed to the auditor, even though the auditor usually drafts it, because the statements in it are management's. A representation letter comes from the entity's management; the separate letter from the entity's legal counsel about litigation is a different piece of evidence.
 
 ### Qualifying Language in the Letter {/* #qualifying-language-in-the-letter */}
 
@@ -325,7 +325,11 @@ timeline -45..80 pad=0
 - span green row=2 -45..65 A letter dated March 6
 ```
 
-The representations cover **all the financial statements and periods referred to in the auditor's report**. If the report covers two years, the letter covers both years, even if current management was not in place for the earlier one. When the auditor dual dates the report for a later event, the original letter still serves the first date, and the second date may need more. For an issuer, the auditor considers whether to obtain an additional representation about that event. For a nonissuer, the auditor requests representations as of the second date about whether any earlier representation has to change and whether any other event belongs in the statements.
+The representations cover **all the financial statements and periods referred to in the auditor's report**. If the report covers two years, the letter covers both years, even if current management was not in place for the earlier one. A CFO who joined during Year 2 cannot leave Year 1 out. Before signing, the CFO can read the files and ask the people who were there.
+
+The letter is part of the evidence for the opinion, so the auditor's report cannot carry an earlier date than the letter. If the auditor finishes work on March 8 but management does not agree to one of the lines until March 12, the letter and the report are both dated March 12, and the auditor extends the subsequent events procedures to that date.
+
+When the auditor dual dates the report for a later event, the original letter still serves the first date, and the second date may need more. For an issuer, the auditor considers whether to obtain an additional representation about that event. For a nonissuer, the auditor requests representations as of the second date about whether any earlier representation has to change and whether any other event belongs in the statements.
 
 <MultipleChoice id="MCQ-AUD-00855">
 
@@ -372,6 +376,23 @@ Bear Co. drafted its representation letter for the year ended December 31, Year 
 Under AICPA auditing standards (GAAS), the representation letter is dated as of the date of the auditor's report, here March 3, Year 2. That is the date through which the auditor performs subsequent events procedures, so management's representations, including the one that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed, need to run to the same date. The balance sheet date and the date of a draft are too early and leave a gap, and the issuance date is later than the period the auditor's report covers.
 
 </MultipleChoice>
+
+### Correcting a Draft Letter {/* #correcting-a-draft-letter */}
+
+Most mistakes in a representation letter show up in its wording, so it helps to read one line by line. Suppose that Kodiak Shoe Co., a nonissuer, is audited for Year 1 and Year 2, and that the auditor's report will be dated March 8, Year 3. A new member of the audit team drafts this letter:
+
+| The draft | What is wrong | The correction |
+|---|---|---|
+| On the audit firm's letterhead, addressed to the board | Management makes the statements, and makes them to the auditor | Kodiak's letterhead, addressed to the auditor |
+| Dated December 31, Year 2 | Says nothing about events after year-end | Dated March 8, Year 3, like the report |
+| "We are responsible for the Year 2 financial statements." | The report covers two years, and the line about internal control is missing | Both years, with the responsibility for internal control added |
+| "We have given you all material records." | Management would be deciding what the auditor sees | All relevant records and access, and a line that all transactions are recorded |
+| "We know of no material fraud involving management." | Fraud by management matters at any size | No fraud or suspected fraud involving management or employees with significant roles in internal control, and none by others that could have a material effect |
+| Signed by the controller alone | The controller is not responsible for the financial statements as a whole | Signed by the CEO and the CFO |
+
+<Picture name="loan" />
+
+The draft also leaves out the lines about allegations of fraud, noncompliance with laws, uncorrected misstatements, litigation, estimates, related parties, and subsequent events. And this audit needs a line that others may not. Kodiak classifies a \$2,000,000 loan as long-term because it intends to refinance it. The auditor asks for a representation about that intent, and also checks the evidence that Kodiak is able to refinance, since the letter does not replace that work.
 
 ---
 

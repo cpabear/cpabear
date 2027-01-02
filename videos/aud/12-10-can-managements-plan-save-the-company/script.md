@@ -1,356 +1,368 @@
 ---
 number: 12.10
 title: Can management's plan // save the company?
-subtitle: A loan, a sale, and a promise from the owner: probable or not
+subtitle: Loans, sales, cuts, and an owner's promise, put to two tests
 bear: hourglass
 voice: Gillian
 spoken: shine
-strip: The gap | Refinance & sell | Owner support | Notes & report
 links: Going Concern: the chapter, practice questions, and simulations
 ---
 
-## When trouble starts, plans decide the outcome (hook)
+## A plan to stay in business (hook)
 
 ```screen
-# Conditions raise doubt; __@ti1 management's plans__ test it
+# Can __@ti1 management's plan__ save the company?
 [left 38]
-image going-concern-lifeline 5:6 w=430
+image going-concern-lifeline 1:1 w=480
 [right]
-big Evaluating management's plans
+big @run It may __@run1=yellow run out of money__
 list plain
-- @cnd Losses and maturing loans raise // __@b1* substantial doubt__
-- @asc Under __@asc2* ASC 205-40__, plans must // pass __@b2* two probable tests__
-- @ev Auditors look for __@b3* hard commitments__, // not vague hopes
-small ASC 205-40 = Accounting Standards Codification Topic 205-40 (Going Concern)
---- @who
-# Meet __@ti2 Polar Transit Co.__
-[left 38]
-image delivery-truck 5:4 w=480
-[right]
-big Polar Transit Co.
-list plain
-- @biz Regional __@biz2 freight carrier__ // after two loss years
-- @non Private nonissuer under // __@gaas* AICPA GAAS__
-- @dt Year 2 audit, Dec 31 // Available: __@dt2 March 10, Year 3__
---- @five
-# Three lifelines on __@ti3 the audit table__
-cards h=190
-- @p1 ![bank] __@p1b* Refinancing__ ;; Signed bank deal // or just talks?
-- @p2 ![warehouse] __@p2b* Sale and cuts__ ;; Free to sell, // and realistic?
-- @p3 ![owner] __@p3b* Owner support__ ;; Signed letter // and liquid funds?
+- @pl Its managers __@pl1 have a plan__ to save it
+- @cn The auditor decides // __@cn1* whether that plan counts__
+--- @gc
+# When a company's future is __@gc0 in doubt__
+buckets h=210
+- @g1 ![opening] Going concern
+  - @g2 A company that can __@g2b* stay in // business__ and __@g2c pay its debts__
+- @s1 ![worried] Substantial doubt
+  - @s2 It __@s2b* probably can't pay__ // what it owes in the next year
+--- @wk
+# The plan __@wk0 decides what readers are told__
+buckets h=210
+- @w1 ![bridge] The plan is good enough
+  - @w2 The doubt is __@w2b* alleviated__: it's gone
+- @w3 ![closed-office] It isn't
+  - @w4 The doubt __@w4b=yellow stays__
+  - @w5 The notes say so, // and __@w5b the auditor's report__ does, too
+--- @six
+# Most plans are __@six1 one of these six__
+cards h=165
+- @k1 ![bank] __@k1b Borrow money__
+- @k2 ![loan] __@k2b Get easier terms__ // on an old loan
+- @k3 ![warehouse] __@k3b Sell something__
+- @k4 ![shares] __@k4b Sell shares__ // to investors
+- @k5 ![plan] __@k5b Spend less__
+- @k6 ![owner] __@k6b The owner pays__
 ```
 
-When losses mount and a loan comes due, warning signs alone do not write the report. [ti1] Management's plans decide whether substantial doubt stays or goes away. [cnd] Under [asc] [asc2] Accounting Standards Codification Topic 205-40, or ASC 205-40, conditions raise [b1] substantial doubt when it's probable a company cannot pay its debts as they come due. [ev] Plans alleviate that doubt only when they pass [b2] two probable tests backed by [b3] real commitments. [who] We'll test every kind of plan with [ti2] Polar Transit Co. [biz] It's a regional [biz2] freight carrier coming off two loss years. [non] As a private nonissuer, Bear and Partners audits it under [gaas] AICPA Generally Accepted Auditing Standards, or GAAS. [dt] Year-end is December 31, Year 2, and statements are available [dt2] March 10, Year 3. [five] Management offers [ti3] three lifelines: [p1] [p1b] bank refinancing, [p2] [p2b] selling a warehouse and cutting costs, [p3] and [p3b] an owner's support letter. [title] In this video, we'll [gap] size Polar Transit's 12-month cash gap, [twotests] map the two probable tests, [plans] evaluate refinancing and selling the warehouse, [moreplans] test stock offerings and spending cuts, [support] audit owner and parent support, and [report] trace the notes and audit report.
+Sometimes a company [run] may [run1] run out of money. [pl] Its managers [pl1] have a plan to save it. [ti1] Will that plan work? [cn] As the auditor, you decide [cn1] whether it counts. [gc] First, [gc0] two terms. [g1] A going concern is a company [g2] that can [g2b] stay in business [g2c] and pay its debts. [s1] And there's substantial doubt [s2] when the company [s2b] probably can't pay what it owes in the next year. [wk] Then its plan decides [wk0] what readers are told. [w1] If the plan is good enough, [w2] the doubt is [w2b] alleviated. That means it's gone. [w3] If it isn't, [w4] the doubt [w4b] stays. [w5] The notes say so, and [w5b] the auditor's report does, too. [six] Most plans are [six1] one of these six. [k1] The company can [k1b] borrow money, [k2] [k2b] get easier terms on an old loan, [k3] [k3b] sell something it owns, [k4] [k4b] sell shares, [k5] or [k5b] spend less. [k6] Or [k6b] the owner can pay. [title] In this video, we'll see [gap] how much money one company needs, and learn [tests] two tests for any plan. Then we'll test its plans: [loan] a loan, [sell] a sale, [raise] shares and cuts, and [owner whatif] the owner's promise. We'll finish with [forecast] the forecast, and [report] the report.
 
-## Measure the 12-month cash gap (gap)
+## How much money is missing? (gap)
 
 ```screen
-strip 1
-# Set the __@ti1 ASC 205-40 look-ahead window__
-timeline -1.5..15.5 pad=0
-- @y2 year gray -1.5..0 Year 2
-- @y3 year gray 0..12 Year 3
-- @y4 year gray 12..15.5 Year 4
-- @y2 0 w=240 Dec 31 ;; Balance sheet
-- @av 2.3 w=240 __@av2 March 10__ ;; Available
-- @enddt 14.3 w=250 __@enddt2 March 10__ ;; Year 4
-- @win span green 2.3..14.3 Polar Transit Co. (AICPA / GAAP): __@win2* one year from available date__
-- @iss span gray row=2 0..12 Issuer's auditor (__@pc PCAOB__): up to __@pc2 one year__ from balance sheet
-small PCAOB = Public Company Accounting Oversight Board
---- @ext
-# What if management __@ti4=yellow stops at December 31__?
+# Polar Transit Co. __@a0 is in trouble__
 [left 38]
-image telescope 1:1 w=440
+image delivery-truck 1:1 w=500
 [right]
-big Management's responsibility
-list
-- (v@ex1) @ex1 Request management to __@ex1b* extend // its evaluation__ to March 10, Year 4
-- (x@ex2) @ex2 Auditor does __@ex2b=yellow* not prepare__ it // for management
-- (x@ex3) @ex3 Refusal = __@ex3b=yellow* scope limitation__ // (qualified or disclaimer)
---- @cash
-# Without a plan, cash falls __@ti2=yellow $1,360,000 short__
-chart h=580 x=0..12 y=-1400000..800000:400000 $ xt="0 Mar 10, 4 Jul 10, 7 Oct 10, 12 Mar 10"
-- @z hline gray 0
-- @l1 line dark 0,600000 7,40000 dur=1.8
-- @l2 line dark 7,40000 7,-960000 dur=0.7
-- @l3 line dark 7,-960000 12,-1360000 dur=1.4
-- @beg (ring@beg2) dot dark 0,600000 at=0.8,700000 ;; $600,000 cash
-- @brn! note 3.6,440000 ;; Burns $80,000 a month
-- @m7! arrow 5.0,-320000 7,-460000 ;; $1,000,000 loan due Oct 10
-- @endc! (ring@endc2) dot dark 12,-1360000 at=9.3,-650000 ;; -$1,360,000 shortfall
---- @need
-# The cash bridge __@ti3 before any plan__
-bridge h=420 $
-- @b1 (start) Cash on // March 10 | 600000
-- @b2 12 months // cash burn | -960000
-- @b3 Term loan // due Oct 10 | -1000000
-- @b4 (total) Cash gap // to fill | ((@b4b -1360000))
-text @sd Probable Polar Transit Co. cannot pay: __@sd2* substantial doubt is raised__
+big @a1 It __@a1b moves freight__ by truck
+list plain
+- @a2 It has __@a2b lost money__ for two years
+- @a3 It is __@a3b* a private company__, // so we follow __@a3c the AICPA's standards__
+--- @lk
+# We look __@lk0 one year ahead__
+timeline -2..15.5 pad=0
+- @y2 year gray -2..0 Year 2
+- year gray 0..12 Year 3
+- year gray 12..15.5 Year 4
+- @y2 0 w=250 __@y2b December 31__
+- @av 2.3 w=260 __@av2 March 10__ ;; Statements ready
+- @en 14.3 w=230 __@en2 March 10__ ;; We stop here
+- @wn span green 2.3..14.3 We look at __@wn2* this whole year__
+--- @ch
+# Its cash __@ch0=yellow runs out__
+chart h=600 x=0..12 y=-1500000..900000:300000 $ xt="0 March 10, 6 September 10, 12 March 10"
+- hline gray 0
+- @l1 line dark 0,600000 6,150000 dur=3
+- @l2 line dark 6,150000 6,-850000 dur=0.8
+- @l3 line dark 6,-850000 12,-1300000 dur=2
+- @c1 (ring@c1b) dot dark 0,600000 at=0.5,690000 ;; $600,000
+- @l1! note 3.9,520000 ;; $75,000 less a month
+- @l2! arrow 7.3,-250000 6,-350000 ;; A loan of $1,000,000 // comes due
+- @l4! (ring@l4b) dot dark 12,-1300000 at=8.9,-1350000 ;; $1,300,000 short
+--- @dt
+# That is __@dt0 substantial doubt__
+[left 38]
+image trend 1:1 w=440
+[right]
+table From March to March | Amount
+- @d1 Cash today | __@d1b $600,000__
+- @d2 12 months at $75,000 | __@d2b (900,000)__
+- @d3 The loan | __@d3b (1,000,000)__
+- @d4 (total) __@d4b=arrow Missing__ | ((@d4c ($1,300,000)))
 ```
 
-Step one: size the cash gap. [ti1] Set the ASC 205-40 look-ahead window first. [y2] Year-end is December 31, Year 2. [y3] For a nonissuer under GAAP, [av] [av2] the one-year clock starts March 10, Year 3, when statements are available, [win] [win2] and runs to [y4] [enddt] [enddt2] March 10, Year 4. [iss] Under Public Company Accounting Oversight Board, or [pc] PCAOB, standards, an issuer's auditor looks no more than [pc2] one year from the balance sheet date. [ext] What if Polar Transit's management [ti4] stopped at December 31, Year 3? [ex1] We request management to [ex1b] extend its evaluation through March 10, Year 4. [ex2] We [ex2b] never prepare it for them, [ex3] and refusal creates a [ex3b] scope limitation: qualified or disclaimer. [cash] Now chart cash over those 12 months. [beg] On March 10, Polar Transit holds [beg2] $600,000. [z] [l1] Operations [brn] burn $80,000 a month, falling to $40,000 by month seven. [m7] On October 10, a $1,000,000 loan matures. [l2] Paying it drops cash to negative $960,000. [l3] Five more months end at [endc] [endc2] negative $1,360,000, [ti2] $1,360,000 short. [need] On one bridge [ti3] before any plan: [b1] $600,000 cash, [b2] minus $960,000 burn, [b3] minus $1,000,000 loan, [b4] leaves a [b4b] $1,360,000 gap. [sd] Without workable plans, [sd2] substantial doubt is raised.
+Our client, Polar Transit Co., [a0] is in trouble. [a1] It [a1b] moves freight by truck, [a2] and it has [a2b] lost money for two years. [a3] It's [a3b] a private company, so we follow [a3c] the AICPA's standards. [lk] We look [lk0] one year ahead. [y2] The audit is for the year that ended on [y2b] December 31. [av] The statements will be ready on [av2] March 10, [wn] and that's where our year starts. [en] It ends on [en2] March 10 of Year 4. [wn2] The plan has to work for this whole year. [ch] Now look at its cash. [c1] On March 10, it has [c1b] $600,000. [l1] It loses $75,000 a month. [l2] On September 10, it has to pay back a loan of $1,000,000, [ch0] and it doesn't have the money. [l3] After that, it keeps losing. [l4] By next March, it's [l4b] $1,300,000 short. [dt] Add it up. [d1] It starts with [d1b] $600,000. [d2] Twelve months at $75,000 take [d2b] $900,000. [d3] The loan takes [d3b] $1,000,000. [d4] So what's missing [d4b] is [d4c] $1,300,000. [dt0] That's substantial doubt, unless its plans can fill the gap.
 
-## The two probable tests (twotests)
+## Two tests for every plan (tests)
 
 ```screen
-# Every plan must pass __@ti1 two probable tests__
+# A plan has to pass __@t0 both tests__
 fork
-- @q1 Probable the plan will be __@q1b* implemented__? ;; Real commitments | @q1n No > __@q1nb=yellow* Does not count__
-- @q2 Probable it will __@q2b* mitigate__ the doubt? ;; Covers 12-month gap | @q2n No > __@q2nb=yellow* Doubt remains__
-- @allev (end) __@allev2* Substantial doubt is alleviated__
---- @five
-# Five common plans, and __@ti2 what auditors inspect__
-table tight Plan type | What the auditor checks
-- @t1 __@t1b Borrow or refinance__ | Signed commitment; conditions met?
-- @t2 __@t2b Restructure debt__ | Creditor agreed; terms achievable?
-- @t3 __@t3b Sell assets__ | Marketable, unrestricted, enough cash?
-- @t4 __@t4b Issue equity__ | Committed investors, or hypothetical?
-- @t5 __@t5b Cut spending__ | Realistic while staying open?
---- @ctl
-# Sincere belief is __@ti3=yellow not enough__ under ASC 205-40
+- @t1 Will it __@t1b* probably happen__? | @t1n No > It doesn't count
+- @t2 Will it __@t2b* probably be enough__, // and in time? | @t2n No > The doubt stays
+- @t3 (end) The doubt is __@t3b gone__
+--- @wh
+# Test 1: __@wh0 whose decision__ is it?
+buckets h=210
+- @h1 ![board] The company's own
+  - @h2 Its board __@h2b* has approved it__, before // the statements are issued
+- @h3 ![handshake] Somebody else's
+  - @h4 A bank, a buyer, or an investor // __@h4b* has signed__
+--- @be
+# Hoping for it __@be0=yellow is not enough__
 [left 38]
-image opening 4:5 w=420
+image phonecall 1:1 w=460
 [right]
-big Outside approvals fail "probable"
-list plain
-- @u1 Management may __@u1b genuinely believe__ // a deal will close
-- @u2 Key steps __@u2b=yellow* outside management's // control__ are not probable
-- @u3 Substantial doubt is __@u3b* not a prediction__ // of __@u3c bankruptcy__
+list
+- (x@b1) @b1 "The bank __@b1b=yellow likes us__"
+- (x@b2) @b2 "We're __@b2b=yellow looking for__ a buyer"
+- (v@b3) @b3 A name, an amount, a date, // and __@b3b* a signature__
+--- @eh
+# Test 2: does it __@eh0 fill the gap, in time__?
+timeline 0..15 pad=0
+- @e1 year gray 0..12 The year we look at
+- @e3 year gray 12..15 After it
+- @e2 6 w=300 September 10 ;; The loan is due
+- @e3 14 w=250 __@e3b=yellow May 10__ ;; The money comes
+text @e4 Money that comes __@e4b=yellow* after the year__ does not help
 ```
 
-Lock in the exact rule before testing each plan. [ti1] Plans alleviate substantial doubt only if they pass two probable tests. [q1] Test one: is it probable the plan will be effectively [q1b] implemented inside the look-ahead period? [q1n] Hopes or unfound buyers [q1nb] don't count. [q2] Test two: once implemented, is it probable the plan will [q2b] mitigate the conditions in time? [q2n] A real plan that leaves a shortfall means [q2nb] doubt remains. [allev] Passing both [allev2] alleviates substantial doubt. [five] Memorize these five plans and [ti2] what auditors inspect: [t1] [t1b] refinancing needs a signed commitment; [t2] [t2b] debt restructuring needs creditor consent; [t3] [t3b] asset sales must be marketable and unrestricted; [t4] [t4b] equity needs committed investors; [t5] and [t5b] cost cuts must let the business keep running. [ctl] Remember why ASC 205-40 is strict: [ti3] sincere belief is not enough. [u1] Management may [u1b] genuinely expect a deal to close, [u2] yet when approvals sit [u2b] outside management's control, the plan isn't probable. [u3] And substantial doubt is [u3b] not a prediction of [u3c] bankruptcy; it simply flags probable near-term liquidity trouble.
+Every plan has to pass [t0] two tests. [t1] The first one asks, will it [t1b] probably happen? [t1n] If not, it doesn't count at all. [t2] The second one asks, will it [t2b] probably be enough, and come in time? [t2n] If not, the doubt stays. [t3] Only when both answers are yes [t3b] is the doubt gone. [wh] For the first test, ask [wh0] whose decision it is. [h1] Some plans are the company's own, like spending less. [h2] Then its board, or its managers, [h2b] must have approved the plan before the statements are issued. [h3] Other plans need somebody else to say yes. [h4] Then you want to see that the bank, the buyer, or the investor [h4b] has signed. [be] Managers often believe in their plan. But hoping for it [be0] isn't enough. [b1] "The bank [b1b] likes us" is not evidence. [b2] Neither is "we're [b2b] looking for a buyer." [b3] You want a name, an amount, a date, and [b3b] a signature. [eh] The second test is about [eh0] the size of the gap, and the time. [e1] This is our year, from March to March. [e2] The loan is due in September. [e3] Say that somebody will buy some land, and pay in [e3b] May of Year 4. [e4] That money is real, but it comes [e4b] after the year, so it doesn't help.
 
-## Testing the loan and the warehouse (plans)
-
-```screen
-strip 2
-strip done 1 @p0 $1,360,000 gap to fill
-# Plan 1: __@ti1 refinance the $1,000,000 loan__
-buckets h=190
-- @a1 ![trend] Talk only ;; Fails Test 1
-  - @a1a "Bank is __@a1b=yellow reviewing__ our request"
-  - @a1c No signed deal: // __@a1d=yellow* does not count__
-- @a2 ![bank] Signed 4-year commitment ;; Passes Test 1
-  - @a2a Signed before March 10
-  - @a2b Conditions __@a2c already met__
-  - @a2d Removes __@a2e* $1,000,000 maturity__
---- @rest
-# Debt restructuring needs __@ti5 both agreement and feasibility__
-[left 38]
-image loan 1:1 w=440
-[right]
-big Checking modified loan terms
-list
-- (v@d1) @d1 Verify the creditor __@d1b* signed the // revised terms__ before issuance
-- (v@d2) @d2 Check Polar Transit Co. can meet // the __@d2b* new payments and covenants__
-- (x@d3) @d3 A restructuring the company will // immediately breach __@d3b=yellow fails Test 2__
---- @half
-# Refinancing passes Test 1, yet __@ti2=yellow fails Test 2 alone__
-stack max=1360000 Polar Transit Co. 12-month cash gap: $1,360,000
-- @h1 green 1000000 ((@h1b $1,000,000)) ;; Refinanced by signed bank deal
-- @h2 (hatch) 360000 ((@h2b=black $360,000)) ;; Still uncovered
-text @h3 One valid plan that is not enough still leaves __@h3b=yellow* substantial doubt__
---- @res
-# Plan 2A: warehouse is __@ti3=yellow pledged as collateral__
-[left 38]
-image warehouse 5:4 w=460
-[right]
-big Sell depot warehouse for $500,000
-list
-- (x@r1) @r1 Bank holds the depot as // __@r1b=yellow* loan collateral__
-- (x@r2) @r2 Loan agreement __@r2b=yellow* bars selling it__
-- (x@r3) @r3 Restriction fails Test 1: // __@r3b=yellow* does not count__
---- @nob
-# Plan 2B: __@ti4=yellow no buyer__ after ten months
-[left 38]
-image sale 1:1 w=450
-[right]
-big Even without a bank restriction
-list
-- (x@n1) @n1 Listed for 10 months with // __@n1b=yellow* zero offers__
-- (x@n2) @n2 No buyer under contract: // closing is __@n2b=yellow not probable__
-- (v@n3) @n3 Counts only if __@n3b* marketable, unrestricted__, // and probable in time
-```
-
-Step two: test the loan and warehouse. [p0] We face a $1,360,000 gap. [a1] Look at Plan 1: [ti1] refinancing the $1,000,000 loan. If management says [a1a] the bank is [a1b] "reviewing our request," [a1c] there's no commitment, so it [a1d] does not count. [a2] Now change that fact: [a2a] the bank signs a binding four-year refinancing commitment before March 10, [a2b] and Polar Transit [a2c] meets every condition. [a2d] That removes the [a2e] $1,000,000 October maturity. [rest] Same logic if management restructures debt instead of refinancing: [ti5] check both agreement and feasibility. [d1] Confirm the lender [d1b] signed the revised terms, [d2] and verify Polar Transit can meet the [d2b] new covenants and payments, [d3] because terms it will break next quarter [d3b] fail Test 2. [half] Watch the trap: does refinancing alone save Polar Transit? No! [h1] It removes [h1b] $1,000,000, [h2] leaving [h2b] $360,000 uncovered. [h3] Passing Test 1 while [ti2] failing Test 2 leaves [h3b] substantial doubt. [res] Management offers Plan 2: selling a depot warehouse for $500,000. First, check restrictions. [r1] The bank holds it as [r1b] collateral [r2] and [r2b] bars selling it. [r3] A [ti3] restricted asset fails Test 1 and [r3b] does not count. [nob] Even without a restriction, check the market: [n1] listed ten months with [n1b] zero offers. [n2] With [ti4] no buyer under contract, closing is [n2b] not probable. [n3] Asset sales count only if [n3b] marketable, unrestricted, and probable in time.
-
-## Testing stock sales and spending cuts (moreplans)
+## Plan 1: a new loan (loan)
 
 ```screen
-# Plan 3: __@ti1=yellow hypothetical stock__ fails Test 1
-[left 38]
-image plan 1:1 w=440
+# Plan 1: __@l0 a new bank loan__
+buckets h=210
+- @m1 ![bank] The bank is thinking
+  - @m2 "We're __@m2b=yellow looking at__ your request"
+  - @m3 __@m3b=yellow* It doesn't count__
+- @m4 ![signing] The bank has signed
+  - @m5 A new loan __@m5b for four years__
+  - @m6 __@m6b* It passes the first test__
+--- @cd
+# Now read __@cd0 the conditions__
+[left 54]
+doc The bank's commitment ;; Signed March 3, Year 3
+- @n1 Amount | __@n1b $1,000,000__
+- @n2 To be paid back | __@n2b March, Year 7__
+- @n3 Condition 1 | All trucks insured
+- @n4 (hl@n4b) Condition 2 | No other new loans
 [right]
-big Issue $600,000 of new common stock
 list
-- (x@e1) @e1 Management has __@e1b=yellow* not approached__ // any investors yet
-- (x@e2) @e2 Offering is still __@e2b=yellow* hypothetical__
-- (v@e3) @e3 Equity counts only with // __@e3b* identified, committed investors__
---- @cut
-# Plan 4: __@ti2 unrealistic vs. realistic__ cost cuts
-buckets h=185
-- @c1 ![delivery-truck] Cut $400,000 drivers ;; Fails
-  - @c1a Halts truck routes and maintenance
-  - @c1b Company __@c1c=yellow* cannot keep operating__
-- @c2 ![warehouse] Defer $120,000 upgrades ;; Counts
-  - @c2a Non-essential office work ($10k/mo)
-  - @c2b __@c2c* Realistic__; operations continue
---- @left
-# Verified deferral narrows the gap to __@ti3 $240,000__
-bridge h=410 $
-- @b1 (start) Gap after // refinancing | -360000
-- @b2 Verified office // deferral | +120000
-- @b3 (total) Final cash gap // to cover | ((@b3b -240000))
-text @b4 Monthly burn falls from $80,000 to __@b4b $70,000__, leaving __@b4c $240,000__ to fill
-```
-
-Next come stock sales and cost cuts. [ti1] Plan 3 is issuing $600,000 of new stock. [e1] Management hasn't [e1b] approached any investors yet. [e2] A [e2b] hypothetical offering fails Test 1; [e3] equity counts only with [e3b] identified, committed investors. [cut] Plan 4 compares [ti2] unrealistic versus realistic cost cuts. [c1] Slashing $400,000 by firing half the drivers and skipping truck repairs [c1a] shuts down routes, so Polar Transit [c1b] [c1c] cannot keep operating. That fails. [c2] Deferring $120,000 of non-essential office upgrades, [c2a] $10,000 a month approved by the board, is [c2b] [c2c] realistic while trucks keep rolling. [left] Update the bridge: [b1] negative $360,000 after refinancing, [b2] plus $120,000 verified deferral, [b3] leaves [ti3] [b3b] $240,000 to cover. [b4] Monthly burn drops to [b4b] $70,000, leaving [b4c] $240,000 for our last lifeline.
-
-## Support from an owner or parent (support)
-
-```screen
-strip 3
-strip done 2 @su0 Gap down to $240,000
-# Owner or parent support needs __@ti1 intent AND ability__
+- (v@n3b) @n3b The trucks __@n3c are insured__
+- (v@n5) @n5 It plans __@n5b no other loans__
+- (x@n6) @n6 If it broke one, // __@n6b=yellow the bank could say no__
+--- @on
+# One good plan __@on0=yellow may not be enough__
+stack max=1300000 The gap: $1,300,000
+- @p1 green 1000000 __@p1b $1,000,000__ ;; The new loan
+- @p2 (hatch) 300000 __@p2b=yellow $300,000__ ;; Still missing
+text @p3 It will probably happen, but it is __@p3b=yellow* not enough by itself__
+--- @rs
+# What if it __@rs0 changes the old loan__ instead?
 [left 38]
-image owner 4:5 w=410
+image review-talk 1:1 w=460
 [right]
-big __@su1 Two-part audit test__
+big @r1 This is called __@r1b* restructuring the debt__
 list numbers
-- @i1 __@i1b* Intent__ ;; Signed written support letter // (confirm directly)
-- @i2 __@i2b* Ability__ ;; Financial statements and // liquid assets
---- @relp
-# Related-party support __@ti6 IS allowed__, with proof
-[left 38]
-image signing 1:1 w=440
-[right]
-big Two exam traps on support letters
-list
-- (v@rp1) @rp1 Support from an owner or parent // __@rp1b* can alleviate doubt__
-- (x@rp2) @rp2 Management's rep letter // __@rp2b=yellow* cannot replace__ proof of ability
-- (v@rp3) @rp3 Always verify __@rp3b* liquid resources__ // and other claims on them
---- @good
-# Scenario A: owner's promise __@ti2 passes both tests__
-[left 56]
-doc Support file ;; Polar Transit Co.
-- @g1 Written letter | __@g1b $300,000__ cash by Sept 10
-- @g2 (hl@g2b) Personal assets | __@g2c $900,000__ securities, __@g2d* unpledged__
-- @g3 Cash gap | $240,000 needed vs. $300,000
-[right]
-eq @e1 -$240,000 | @e2 + $300,000 | @e3 = [g:__@e3b* +$60,000__]
-text @ok Intent and ability proven: // __@ok2* doubt is alleviated__
---- @path
-# Three valid plans keep cash __@ti3 above zero__
-chart h=530 x=0..12 y=-1400000..1000000:400000 $ xt="0 Mar 10, 4 Jul 10, 8 Nov 10, 12 Mar 10"
-- @z0 hline gray 0
-- @old line gray 0,600000 7,40000 7,-960000 12,-1360000 ;; Without plans
-- @new line green 0,600000 6,180000 6,480000 12,60000 dur=2.4
-- @in! arrow 8.4,780000 6.1,490000 ;; Owner pays $300,000
-- @fin! (ring@fin2) dot green 12,60000 at=9.6,340000 ;; +$60,000 left
-text @thin Thin cushion, yet the test is __@thin2* probable__, not comfortable
---- @bad
-# Scenario B: a __@ti4=yellow distressed parent__ fails ability
-[left 38]
-image failed-bank 1:1 w=440
-[right]
-big Northern Holdings Corp. (parent)
-list
-- (v@p1) @p1 __@p1b Intent__: signed board letter // for $300,000
-- (x@p2) @p2 __@p2b=yellow* Ability fails__: $100,000 cash, // negative working capital, default
-- (x@p3) @p3 Or assets are __@p3b=yellow* already pledged__ // for other debt
-text @p4 Support does __@p4b=yellow* not count__: doubt remains
---- @tree
-# Check __@ti5 both gates__ before counting support
-fork
-- @fk1 Does the supporter __@fk1b intend__ to pay? ;; Signed written support letter | @fk1n No > __@fk1nb=yellow Does not count__
-- @fk2 (no) Is the supporter __@fk2b able__ to pay? ;; Northern Holdings Corp. in default | @fk2n No > __@fk2nb=yellow* Does not count__
-- (end) Support counts toward alleviating doubt
+- @r2 Has the bank __@r2b agreed__ to the new terms?
+- @r3 Can the company // __@r3b keep to them__?
 ```
 
-Step three: owner or parent support. [su0] Polar Transit's owner offers $300,000 in cash. [su1] Run a two-part test checking both [ti1] intent and ability. [i1] Proof of [i1b] intent is a signed written support letter, confirmed directly with the supporter. [i2] Proof of [i2b] ability comes from financial statements and liquid assets. [relp] Watch two traps: [rp1] support from an owner or parent [ti6] is allowed and [rp1b] can alleviate doubt, [rp2] yet management's rep letter [rp2b] cannot replace proof of ability; [rp3] always check [rp3b] liquid resources and other demands on them. [good] In Scenario A, the owner [ti2] passes both tests: [g1] signed letter for [g1b] $300,000 by September 10; [g2] personal statement showing [g2b] [g2c] $900,000 of [g2d] unpledged marketable securities. [g3] [e1] Negative $240,000 [e2] plus $300,000 [e3] leaves [e3b] $60,000 positive cash, so [ok] [ok2] doubt is alleviated. [path] See all three valid plans lift cash [ti3] above zero: [z0] [old] gray without plans, [new] green with refinancing, deferred upgrades, [in] and the owner's $300,000 in September, [fin] finishing at [fin2] $60,000. [thin] Thin, yet [thin2] probable is the rule. [bad] Now flip one fact for Scenario B: [ti4] a distressed parent, Northern Holdings Corp. [p1] Its signed board letter proves [p1b] intent, [p2] yet $100,000 cash, negative working capital, and a credit default mean [p2b] ability fails. [p3] Same if an owner's assets are [p3b] already pledged. [p4] Support [p4b] does not count. [tree] Lock in [ti5] both gates: [fk1] [fk1b] intent fails with no signed letter [fk1n] [fk1nb]; [fk2] [fk2b] ability fails when the parent is in default [fk2n] [fk2nb], so substantial doubt stays.
+Polar's first plan is [l0] a new bank loan, to pay off the old one. [m1] Say that the bank is thinking about it. [m2] It writes, "We're [m2b] looking at your request." [m3] That's only a talk, so [m3b] it doesn't count. [m4] Now say that the bank has signed. [m5] It'll lend the money [m5b] for four years. [m6] That [m6b] passes the first test. [cd] But read the letter, because most banks set [cd0] conditions. [n1] This bank will lend [n1b] $1,000,000, [n2] due back in [n2b] March of Year 7. [n3] All of the trucks have to be insured, [n3b] [n3c] and they are. [n4] And the company [n4b] can't take any other new loans. [n5] [n5b] It isn't planning to. [n6] If it broke a condition, [n6b] the bank wouldn't have to pay. [on] So does this loan save the company? [p1] It fills [p1b] $1,000,000 of the gap. [p2] But [p2b] $300,000 is [on0] still missing. [p3] The loan will probably happen, and it's [p3b] not enough by itself. [rs] There's another way. You ask the bank to [rs0] change the old loan, with lower payments, or more time. [r1] That's called [r1b] restructuring the debt. [r2] Ask whether the bank has [r2b] agreed to the new terms, [r3] and whether the company [r3b] can keep to them. 
 
-## Wrap-up, notes, and the audit report (report)
+## Plan 2: sell a warehouse (sell)
 
 ```screen
-strip 4
-strip done 3 @w0 Scenario A vs. Scenario B
-# Three mandatory steps, __@ti1 either way__
-cards h=190
-- @m1 ![telescope] __@m1b* Forecast inputs__ ;; Test significant // assumptions
-- @m2 ![signing] __@m2b* Written reps__ ;; Plans and feasibility // in rep letter
-- @m3 ![board] __@m3b* Governance__ ;; Report findings // to the board
---- @nts
-# ASC 205-40 requires notes __@ti2 either way__
-table Polar Transit Co.'s note | Alleviated | Remains
-- @n1 Principal conditions raising doubt | Yes | Yes
-- @n2 Management's evaluation | Yes | Yes
-- @n3 Management's plans | Yes | Yes
-- @n4 Statement that __@n4b* substantial doubt exists__ | ((@n4a No)) | ((@n4c Yes))
---- @ntrap
-# Alleviating doubt __@ti6=yellow NEVER erases__ the note
+# Plan 2: __@s0 sell a warehouse__ for $400,000
 [left 38]
-image notes 1:1 w=440
+image warehouse 1:1 w=500
 [right]
-big Common exam trap under ASC 205-40
+big @s1 The bank __@s1b* holds it as security__
 list
-- (v@nt1) @nt1 Even when plans save the company, // __@nt1b* disclose conditions and plans__
-- (x@nt2) @nt2 Only omit the explicit statement that // __@nt2b substantial doubt exists__
-- (v@nt3) @nt3 Missing note = __@nt3b=yellow* GAAP departure__
---- @rep
-# Match the outcome to __@ti3 the audit report__
-table Conclusion | Audit report (adequate note)
-- @r1 __@r1b* Alleviated__ (Scenario A) | Unmodified; __@r1c* no going concern section__
-- @r2 __@r2b* Doubt remains__ (Scenario B) | Unmodified + __@r2c* Going Concern section__ (AICPA) // or explanatory paragraph (PCAOB)
-- @r3 __@r3b=yellow* Inadequate note__ | __@r3c=yellow* Qualified or adverse__ (GAAP departure)
---- @words
-# Required wording when __@ti4 doubt remains__
-buckets h=180
-- @k1 ![notes] Must include
-  - @k1a "__@k1b=line substantial doubt__"
-  - @k1c "__@k1d=line going concern__"
-- @k2 ![plan] Never use conditional words
-  - @k2a "__@k2b=yellow* may be__ unable to continue"
-  - @k2c "__@k2d=yellow* if financing__ is not obtained"
---- @comp
-# When __@ti5 last year's doubt__ is gone
-[left 38]
-image report 1:1 w=440
-[right]
-big Comparative Year 2 and Year 1 statements
-list
-- (v@o1) @o1 Year 1 had a going concern section; // doubt is __@o1b removed in Year 2__
-- (v@o2) @o2 __@o2b* Omit__ Year 1's section from // the comparative Year 2 report
-- (x@o3) @o3 Do __@o3b=yellow not repeat__ it and no // other-matter paragraph is needed
---- @liq
-# When __@ti7 liquidation__ is imminent
-[left 38]
-image sale 1:1 w=440
-[right]
-big Liquidation basis of accounting
-list plain
-- @lq1 Statements shift off the // going concern basis to __@lq1b* liquidation basis__
-- @lq2 Going concern section __@lq2b does not apply__
-- @lq3 Typically add an __@lq3b* emphasis-of-matter__ // paragraph describing the basis
+- (x@s2) @s2 If the loan isn't paid, // the bank can __@s2b take the warehouse__
+- (x@s3) @s3 So the company __@s3b=yellow can't sell it__ // unless the bank agrees
+- (x@s4) @s4 The bank has __@s4b=yellow not agreed__
+--- @qs
+# Ask __@qs0 three questions__ about any sale
+cards h=220
+- @q1 ![padlock] __@q1b Is it // free to sell?__
+- @q2 ![sale] __@q2b Will it sell // in time?__ ;; @q2c For enough money
+- @q3 ![three-trucks] __@q3b Can they work // without it?__ ;; @q3c They need some trucks
 ```
 
-Step four: wrap-up, notes, and the report. [w0] Take [ti1] three required steps whichever scenario happens: [m1] test significant [m1b] forecast assumptions, [m2] obtain [m2b] written representations on plans and feasibility, [m3] and tell [m3b] those charged with governance. [nts] Check the ASC 205-40 note, required [ti2] either way: [n1] principal conditions, [n2] management's evaluation, [n3] and management's plans. [n4] Only the statement that [n4b] substantial doubt exists differs: [n4a] Scenario A omits it; [n4c] Scenario B includes it. [ntrap] Remember: alleviating doubt [ti6] never erases the note. [nt1] Even when plans work, [nt1b] disclose conditions and plans, [nt2] omitting only the statement that [nt2b] substantial doubt exists; [nt3] skipping the note is a [nt3b] GAAP departure. [rep] Now match [ti3] the audit report: [r1] [r1b] alleviated gets unmodified with [r1c] no going concern section; [r2] [r2b] remaining doubt gets unmodified plus a separate [r2c] Going Concern section under AICPA standards, or an explanatory paragraph under PCAOB standards; [r3] an [r3b] inadequate note is [r3c] qualified or adverse. [words] When [ti4] doubt remains, [k1] include [k1a] [k1b] "substantial doubt" and [k1c] [k1d] "going concern," [k2] with zero conditional words like [k2a] [k2b] "may be" or [k2c] [k2d] "if financing." [comp] Two final endings: [ti5] if Year 1 doubt is [o1] [o1b] removed in Year 2, [o2] [o2b] omit Year 1's section in the comparative report [o3] and [o3b] don't repeat it. [liq] And when [ti7] liquidation is imminent and statements use the [lq1] [lq1b] liquidation basis, [lq2] going concern language [lq2b] doesn't apply; [lq3] add an [lq3b] emphasis-of-matter paragraph about that basis.
+The second plan is to [s0] sell a warehouse for $400,000. [s1] But the bank [s1b] holds this warehouse as security, or collateral, for a loan. [s2] If the loan isn't paid, the bank can [s2b] take the warehouse. [s3] So Polar [s3b] can't sell it unless the bank agrees, [s4] and the bank [s4b] hasn't. This plan fails the first test. [qs] For any sale, ask [qs0] three questions. [q1] First, [q1b] is it free to sell? That's where this warehouse failed. [q2] Second, [q2b] will it sell in time, [q2c] and for enough money? [q3] And third, [q3b] can the company still work without it? [q3c] If it sells half of its trucks, it gets some cash, but it can't move much freight.
+
+## Plans 3 and 4: shares and cuts (raise)
+
+```screen
+# Plan 3: __@e0 sell new shares__ for $500,000
+[left 38]
+image shareholders 1:1 w=500
+[right]
+big @e1 Who will __@e1b buy them__?
+list
+- (x@e2) @e2 The company __@e2b=yellow hasn't asked anybody__
+- (x@e3) @e3 So the sale is __@e3b=yellow* only an idea__
+- (v@e4) @e4 It counts when investors // __@e4b* have promised the money__
+--- @cu
+# Plan 4: __@cu0 spend less__
+buckets h=200
+- @c1 ![three-trucks] Let half of the drivers go
+  - @c2 Saves __@c2b $40,000__ a month
+  - @c3 But half of the trucks __@c3b=yellow stop__
+- @c4 ![office] Put off a new office
+  - @c5 Saves __@c5b $10,000__ a month
+  - @c6 The trucks __@c6b* keep running__
+  - @c7 The board has __@c7b* approved it__
+--- @lf
+# Now a smaller gap __@lf0 is left__
+eq @f1 $10,000 | @f1+0.5 × 12 months | @f2 = ((@f2+0.3 $120,000))
+stack max=300000 The gap after the new loan: $300,000
+- @f3 green 120000 __@f3b $120,000__ ;; No new office
+- @f4 (hatch) 180000 __@f4b=yellow $180,000__ ;; Still missing
+```
+
+Plan three is to [e0] sell new shares for $500,000. [e1] So who'll [e1b] buy them? [e2] Polar [e2b] hasn't asked anybody yet. [e3] That makes this sale [e3b] only an idea, and it doesn't count. [e4] It would count if investors [e4b] had already promised the money. [cu] Plan four is to [cu0] spend less. [c1] The company could let half of its drivers go. [c2] That saves [c2b] $40,000 a month. [c3] But then half of the trucks [c3b] stop, and so does the money that they bring in. That's not realistic. [c4] Or it could put off a new office. [c5] That saves only [c5b] $10,000 a month, [c6] but the trucks [c6b] keep running, [c7] and the board has [c7b] approved it. This one counts. [lf] [f1] $10,000 a month, for 12 months, [f2] is $120,000. [f3] After the loan, the gap was $300,000. This fills [f3b] $120,000 of it. [f4] [lf0] What's left is [f4b] $180,000.
+
+## Plan 5: the owner's promise (owner)
+
+```screen
+# Plan 5: __@o0 the owner pays__
+[left 38]
+image owner 1:1 w=500
+[right]
+big @o1 Nora, the owner, will put in __@o1b $250,000__
+list numbers
+- @o2 Does she __@o2b* mean it__? ;; @o2c Her __@o2d intent__
+- @o3 Does she __@o3b* have the money__? ;; @o3c Her __@o3d ability__
+--- @pa
+# Two papers __@pa0 answer the two questions__
+[left 48]
+doc Nora's letter ;; To Polar Transit Co.
+- @i1 She will pay | __@i1b $250,000__
+- @i2 Last day to pay | __@i2b November 10__
+- @i3 (hl@i3b) Signed | Yes
+[right]
+doc What Nora owns ;; March 1, Year 3
+- @i4 Shares she can sell | __@i4b $700,000__
+- @i5 (hl@i5b) Pledged to a bank | None
+--- @fu
+# The gap is __@fu0 filled__
+stack max=300000 The gap after the new loan: $300,000
+- green 120000 $120,000 ;; No new office
+- @u1 green 180000 __@u1b $180,000__ ;; From Nora
+eq @u2 $250,000 | @u2+0.5 - $180,000 | @u3 = ((@u3+0.3 $70,000)) left over
+--- @tw
+# The same year, __@tw0 with and without the plans__
+chart h=520 x=0..12 y=-1500000..900000:300000 $ xt="0 March 10, 8 November 10, 12 March 10"
+- hline gray 0
+- @v1 line gray 0,600000 6,150000 6,-850000 12,-1300000 at=8.2,-650000 ;; Without the plans
+- @v2 line green 0,600000 8,80000 8,330000 12,70000 dur=3
+- @v3! arrow 8.8,620000 8,345000 ;; Nora pays $250,000
+- @v4! (ring@v4b) dot green 12,70000 at=10.2,-180000 ;; $70,000 left
+text @v5 The plans will probably happen, and are probably enough: __@v5b* the doubt is alleviated__
+```
+
+The last plan is [o0] the owner. [o1] Nora owns Polar, and she promises to put in [o1b] $250,000. For a promise like this, you ask two things. [o2] Does she [o2b] mean it? [o2c] That's her [o2d] intent. [o3] And does she [o3b] have the money? [o3c] That's her [o3d] ability. [pa] So we ask for two papers, [pa0] one for each question. [i1] The first is a letter. It says that Nora will pay [i1b] $250,000, [i2] by [i2b] November 10, and it's [i3] [i3b] signed. That shows her intent, and we can ask her to confirm it. [i4] The second paper shows what she owns. She has [i4b] $700,000 of shares that she can sell, [i5] and [i5b] none of them are pledged for another loan. That shows her ability. [fu] So this promise counts. [u1] It fills the last [u1b] $180,000, [fu0] and the gap is gone. [u2] She's paying $250,000, [u3] so $70,000 is left over. [tw] Here's the year [tw0] both ways. [v1] Without the plans, the cash falls far below zero. [v2] With them, it falls more slowly, and there's no big drop in September. [v3] In November, just in time, Nora's money comes in. [v4] And next March, there's still [v4b] $70,000. [v5] The plans will probably happen, and they're probably enough. So [v5b] the doubt is alleviated.
+
+## Change one fact (whatif)
+
+```screen
+# What if __@x0 a parent company__ promises?
+[left 38]
+image company-behind-company 1:1 w=500
+[right]
+big @x1 Northern Holdings Corp. __@x1b signs a letter__
+list
+- (v@x2) @x2 Its board __@x2b means it__
+- (x@x3) @x3 It promised __@x3b=yellow the same money // to two other companies__
+- (x@x4) @x4 The letter proves intent, __@x4b=yellow* not ability__
+--- @ta
+# One "no" __@ta0=yellow is enough to fail__
+table What changes | Intent | Ability | Does it count?
+- @z1 Nora's shares __@z1b are pledged__ to a bank | Yes | @z1c __@z1c+0.2=yellow No__ | No
+- @z2 She __@z2b won't sign__ anything | @z2c __@z2c+0.2=yellow No__ | Yes | No
+- @z3 All she owns is __@z3b land__, hard to sell | Yes | @z3c __@z3c+0.2=yellow No__ | No
+text @z4 Management's word about her money __@z4b=yellow* can't replace__ the proof
+```
+
+Now change one fact. Say that Polar belongs to [x0] a parent company, and not to Nora. [x1] The parent, Northern Holdings Corp., [x1b] signs a letter. [x2] Its board really does [x2b] mean it. [x3] But this parent has promised [x3b] the same money to two other companies that it owns. [x4] So the letter proves intent, and [x4b] not ability, and the promise doesn't count. [ta] Here's the same test with Nora, and [ta0] one "no" is enough to fail it. [z1] If her shares [z1b] are already pledged to a bank, [z1c] she can't use them to pay. [z2] If she [z2b] won't sign anything, [z2c] we have no proof that she means it. [z3] And if all she owns is [z3b] land, [z3c] she may not be able to sell it by November. [z4] And if management tells us, in writing, that Nora has the money, that [z4b] can't replace the proof.
+
+## Test the forecast, too (forecast)
+
+```screen
+# The year ahead is __@f0 a forecast__
+[left 38]
+image one-slider-at-a-time 1:1 w=480
+[right]
+big @a1 It rests on __@a1b* assumptions__
+list plain
+- @a2 The price of __@a2b fuel__
+- @a3 The number of __@a3b deliveries__
+- @a4 The drivers' __@a4b pay__
+text @a5 Which one could __@a5b* change our answer__?
+--- @fu
+# What if fuel costs __@fu0=yellow $10,000 more a month__?
+table With all of the plans | Amount
+- @b1 Left over next March | __@b1b $70,000__
+- @b2 More for fuel, for 12 months | __@b2b (120,000)__
+- @b3 (total) __@b3b=arrow Missing again__ | ((@b3c ($50,000)))
+--- @ev
+# So we look for __@ev0 evidence about fuel__
+[left 38]
+image oil-pump 1:1 w=460
+[right]
+list ticks
+- @d1 Does the company have // __@d1b a contract at a fixed price__?
+- @d2 What do __@d2b others expect__ fuel to cost?
+- @d3 Was __@d3b last year's forecast__ close?
+```
+
+There's one more thing to test. All of this is [f0] a forecast of the next 12 months. [a1] And a forecast rests on [a1b] assumptions, which are management's best guesses. [a2] Here, they're the price of [a2b] fuel, [a3] the number of [a3b] deliveries, [a4] and the drivers' [a4b] pay. [a5] You look for the one that could [a5b] change your answer. [fu] Say that fuel costs [fu0] $10,000 more a month. [b1] We had [b1b] $70,000 left over. [b2] The fuel takes [b2b] $120,000. [b3] So the company is [b3b] short again, by [b3c] $50,000, and the doubt is back. [ev] That's why we want [ev0] good evidence about fuel. [d1] Does Polar have [d1b] a contract at a fixed price? [d2] What do [d2b] others expect fuel to cost? [d3] And was [d3b] last year's forecast close? If it was far too hopeful, this one may be, too.
+
+## What the auditor does next (report)
+
+```screen
+# Two things to do, __@g0 whatever you decide__
+buckets h=210
+- @g1 ![letter] Get it in writing
+  - @g2 Management describes its plans // in __@g2b* the representation letter__
+- @g3 ![board] Tell the board
+  - @g4 __@g4b* Those charged with governance__ // hear what we found
+--- @no
+# The note is needed __@no0* either way__
+table What the note says | The doubt is gone | The doubt stays
+- @n1 What __@n1b caused__ the doubt | Yes | Yes
+- @n2 How __@n2b serious__ management thinks it is | Yes | Yes
+- @n3 What the __@n3b plans__ are | Yes | Yes
+- @n4 "There is __@n4b* substantial doubt__" | @n4c __@n4c+0.2=yellow No__ | @n4d __@n4d+0.2 Yes__
+--- @re
+# And the report __@re0 follows the answer__
+fork
+- @r1 Is there still substantial doubt? | @r1n No > __@r1b No going concern section__
+- @r2 Does the note tell readers about it? | @r2n No > __@r2b=yellow Qualified or adverse__
+- @r3 (end) An unmodified opinion, plus // a __@r3b* going concern section__
+```
+
+Whatever you decide, there are [g0] two things to do. [g1] Get management's plans in writing. [g2] They go in [g2b] the representation letter, which management signs for us. [g3] And tell the board, [g4] or [g4b] those charged with governance, what you found. [no] Then read the note. Polar needs one [no0] either way. [n1] It says what [n1b] caused the doubt, [n2] how [n2b] serious management thinks it is, [n3] and what the [n3b] plans are. [n4] Only one line is different. If the plans work, the note [n4c] doesn't say that there's [n4b] substantial doubt. If they don't, [n4d] it does. [re] And our report [re0] follows the answer. [r1] Is there still substantial doubt? [r1n] For Polar, there isn't, so the report has [r1b] no going concern section. [r2] If the doubt stays, does the note tell readers about it? [r2n] If it doesn't, that breaks GAAP, and the opinion is [r2b] qualified or adverse. [r3] If it does, the opinion is still unmodified, which means clean. We just add [r3b] a separate section about the doubt.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-strip off
-# Testing whether management's plans save the company
+# Can management's plan save the company?
 recap
-- @r1 :check-check: Two tests | Probable to __@z1* implement__ AND __@z1b* mitigate__
-- @r2 :landmark: Commitments | Signed deals count; talks and __@z2* pledges__ fail
-- @r3 :scissors: Cost cuts | Must be __@z3* realistic__ while staying open
-- @r4 :shield-check: Owner support | Prove both __@z4* intent__ AND __@z4b* ability__
-- @r5 :notebook-text: Required notes | Disclose conditions and plans __@z5* either way__
-- @r6 :file-check: Audit report | Alleviated = __@z6* no section__; remains = __@z6b* section__
+- @r1 :check-check: Two tests | @r1b It will __@z1* probably happen, and be enough__
+- @r2 :landmark: A new loan | @r2b The bank __@z2* has signed__, and the conditions are met
+- @r3 :warehouse: A sale | @r3b __@z3* Free to sell__, with a buyer, in time
+- @r4 :scissors: Cuts | @r4b The board approved them, and __@z4* work goes on__
+- @r5 :hand-coins: The owner | @r5b __@z5* Intent and ability__, both with proof
+- @r6 :notebook-text: The note | @r6b Needed __@z6* even if the plan works__
 ```
 
-Here is the whole checklist on one screen. [r1] Management's plans count only if probable to [z1] implement and probable to [z1b] mitigate within the look-ahead period. [r2] Signed lender deals count; talks, [z2] pledged collateral, unsold assets with no buyer, and hypothetical stock fail. [r3] Spending cuts must be [z3] realistic while keeping operations open. [r4] Owner or parent support requires evidence of both [z4] written intent and [z4b] financial ability. [r5] Management must disclose conditions, evaluation, and plans [z5] either way, even when doubt is alleviated. [r6] And the report drops the [z6] going concern section when alleviated, or pairs an unmodified opinion with a separate [z6b] going concern section when doubt remains.
+Here's all of it on one screen. [r1] A plan passes [r1b] when it'll [z1] probably happen, and probably be enough. [r2] For a loan, [r2b] the bank [z2] has signed, and the company meets the conditions. [r3] For a sale, [r3b] the thing is [z3] free to sell, with a buyer, in time. [r4] For cuts, [r4b] the board has approved them, and [z4] the work goes on. [r5] For an owner or a parent, [r5b] you need proof of [z5] intent and ability. [r6] And the note [r6b] is needed [z6] even if the plan works.
 
 ## Where to go next (outro)
 
-[links] Good intentions never pay an October loan; only probable, backed-up plans alleviate substantial doubt. [next] In the next video, we sort audit findings into factual, judgmental, and projected misstatements, bring last year's errors onto the same schedule, and test classification traps. [date] Keep at it.
+[links] So when management says, "We have a plan," ask who has signed, and whether it's enough. [next] In the next video, we'll sort the errors that an audit finds into three kinds, and add them up on one schedule.

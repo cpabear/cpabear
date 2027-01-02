@@ -540,13 +540,20 @@ For **nonissuers**, AICPA auditing standards (GAAS) focus on **omitted procedure
 
 <Picture name="post-issuance-deficiency" />
 
-For **issuers**, **PCAOB AS 2901**, *Responding to Engagement Deficiencies After Issuance of the Auditor's Report* (effective December 15, 2026), replaces the narrower omitted-procedures model with a broader framework covering **engagement deficiencies** discovered after the audit report is issued. An engagement deficiency goes beyond a skipped procedure: it includes omitted procedures, insufficient appropriate audit evidence, or any other failure to comply with PCAOB standards on the engagement. When a firm identifies an engagement deficiency after issuing its report, it must take prompt remedial action to assess whether the auditor's opinion is still supported, perform additional audit procedures as needed to address the deficiency, and document both its evaluation and its remedial actions. If the opinion cannot be supported or the additional work reveals that the financial statements were materially misstated, the auditor follows the post-issuance fact-discovery steps: notifying management, the audit committee, and the SEC as appropriate, and taking action to prevent further reliance on the report.
+For **issuers**, **PCAOB AS 2901**, *Responding to Engagement Deficiencies After Issuance of the Auditor's Report* (effective December 15, 2026), replaces the narrower omitted-procedures model with a broader framework covering **engagement deficiencies** identified after the audit report is issued. An engagement deficiency goes beyond a skipped procedure: it includes omitted procedures, insufficient appropriate audit evidence, or any other failure to comply with PCAOB standards on the engagement. The standard applies unless it is **probable that the report is not being relied upon**, as when the company's securities no longer trade. A report in the company's latest SEC filing is generally being relied on.
+
+What the auditor does next depends on the kind of deficiency:
+
+- **Too little evidence to support the opinion.** The auditor performs additional procedures, as necessary, so that the opinion is supported. If it cannot obtain the evidence, it takes the same steps to prevent future reliance on the report as it would for a fact discovered after release: notifying management, the audit committee, and the SEC as appropriate.
+- **Any other engagement deficiency.** The auditor takes action to address it, taking into account its nature and how severe it is.
+
+Either way, the auditor documents its evaluation and what it did. If the additional work reveals that the financial statements were materially misstated, the auditor follows the steps for a fact discovered after release.
 
 | Feature | Nonissuers (AICPA auditing standards / GAAS) | Issuers (PCAOB AS 2901, effective Dec. 15, 2026) |
 |---|---|---|
 | **Scope** | Omitted procedures considered necessary at the time of the audit | Broader **engagement deficiencies**: omitted procedures, insufficient appropriate audit evidence, or failure to follow PCAOB standards |
-| **Initial response** | Assess whether other procedures compensate and whether the opinion is still supported | Take prompt remedial action to assess whether the opinion is still supported |
-| **Required follow-up** | If support is impaired and users are relying (or likely to rely) on the report, promptly perform the omitted or alternative procedures | Perform additional audit procedures as needed and document the evaluation and remediation |
+| **When nothing is needed** | Other procedures make up for the omission, or nobody is relying, or likely to rely, on the report | It is probable that the report is not being relied upon |
+| **Required follow-up** | If support is impaired and users are relying (or likely to rely) on the report, promptly perform the omitted or alternative procedures | If the evidence was insufficient, perform additional procedures until the opinion is supported; for another deficiency, act according to its nature and severity; document both |
 | **If the opinion is unsupported** | Follow post-issuance fact-discovery steps (or consult legal counsel if procedures cannot be performed) | Follow post-issuance fact-discovery steps: notify management, the audit committee, and the SEC as appropriate, and prevent further reliance |
 
 ```drawing
@@ -606,6 +613,27 @@ timeline 0..10 pad=60
 ```
 
 </MultipleChoice>
+
+### Performing an Omitted Test Months Later {/* #performing-an-omitted-test-months-later */}
+
+<Picture name="jam" />
+
+Most year-end balances can still be tested long after the year has ended, because the records are still there. What the auditor needs is evidence about the balance **as of the balance sheet date**, not about the balance today.
+
+**Example:** The report on Cub Jam Co. (a nonissuer) is dated March 5, Year 2, and its bank relies on it. In August, an inspection of the auditor's file finds two planned tests that nobody performed.
+
+- **Counting the jars on December 31.** The team did count 190,000 jars on January 10. It added the 30,000 jars sold since December 31 and subtracted the 20,000 made, which gives the 200,000 in the books. Other work covers the omission, so nothing more is needed.
+- **Testing what a jar costs.** No other work covered it, and the bank is relying on the report, so the auditor tests it now. It uses Year 1 supplier invoices for the fruit, sugar, and glass, Year 1 payroll records, and the prices that the jars sold for in January. It does not wait for the next audit.
+
+The cost test shows \$2.60 a jar, where the books say \$3.00. Inventory is overstated by 200,000 × \$0.40 = **\$80,000**, which is more than the \$50,000 materiality.
+
+| What the late test shows | What the auditor does |
+|---|---|
+| No material misstatement | Documents the work. The opinion is now supported |
+| A material misstatement, as here | Treats it as a fact that existed at the report date: discusses it with management and those charged with governance, asks for a revision, and, if they refuse, acts to prevent reliance on the report |
+| No test is possible, because the records are gone | Consults legal counsel about its responsibilities to the client, regulators, and the people relying on the report |
+
+If Cub were an issuer, the trigger would be wider. Suppose the team tested 10 sales when it needed 60. No procedure was skipped, but the evidence was too little to support the opinion, so it is an engagement deficiency, and the auditor has to test more sales.
 
 ---
 
@@ -915,6 +943,8 @@ Both PCAOB standards (for issuers) and AICPA auditing standards (for nonissuers 
 - reads the entire prospectus and other pertinent portions of the registration statement; and
 - inquires of, and obtains written representations from, officers and other executives responsible for financial and accounting matters about whether any events have occurred, other than those already reflected or disclosed in the registration statement, that have a material effect on the audited statements or should be disclosed.
 
+These steps are mostly reading and asking. The auditor does not audit the months after year-end, test the new period's transactions, or confirm last year's balances again. It is looking for events that the audited statements would have to reflect or disclose.
+
 A **predecessor auditor** whose report on earlier years appears in the filing has a narrower duty. It reads the pertinent portions of the prospectus and registration statement and obtains a representation letter from the successor auditor stating whether the successor's audit revealed anything that might materially affect the earlier statements.
 
 **Example:** Panda Industries' auditor dates its report on the December 31, Year 1, statements March 5, Year 2. Panda then files a registration statement for a stock offering, which becomes effective on May 20, Year 2. The auditor's subsequent events procedures now run to May 20: it reads the entire prospectus, reads the latest minutes and interim statements, and obtains written representations from Panda's CEO and CFO near the effective date. If these procedures reveal an event that requires adjustment or disclosure, the auditor responds as described earlier in this chapter.
@@ -930,6 +960,8 @@ timeline 0..160 pad=0 down=88
 - span green 0..64 The usual search
 - span gray 64..140 Added for the 1933 Act filing
 ```
+
+**If an event turns up:** On May 12, the auditor reads in Panda's minutes that a fire on May 2 destroyed a material part of its inventory. The fire did not exist at year-end, so no amount changes, but the statements in the filing need a note about it. If Panda adds the note, the auditor tests it and dates its report for that note, usually with a dual date. If Panda refuses, the auditor considers withholding its consent, as the next section explains.
 
 <MultipleChoice id="MCQ-AUD-00824">
 
@@ -1049,6 +1081,20 @@ fork
 
 </MultipleChoice>
 
+### Letters for Underwriters {/* #letters-for-underwriters */}
+
+<Picture name="banker" />
+
+An **underwriter**, the investment bank that sells the offering to investors, can be sued over a misleading registration statement too, and part of its defense is that it investigated. So it usually asks the company's auditor for a **comfort letter**. The Securities Act does not require one, and it is not filed with the SEC. Under [PCAOB AS 6101](https://pcaobus.org/oversight/standards/auditing-standards/details/AS6101), how much the letter can say depends on the work behind it:
+
+| Subject | What the auditor may say |
+|---|---|
+| Its own independence | A positive statement that it is independent under the act and the SEC's rules |
+| The audited statements | An opinion that their **form** complies, in all material respects, with the act's accounting requirements |
+| Unaudited interim information | **Negative assurance** (nothing came to its attention), and only if it has reviewed that information under the interim review standard |
+
+Without an interim review, the auditor can only list the procedures it performed and what it found. It should not comment on matters outside the company's financial reporting, such as square footage.
+
 ---
 
 ## Summary {/* #summary */}
@@ -1063,12 +1109,13 @@ fork
 | **After the report date** | No duty to search; respond to subsequently discovered facts that come to the auditor's attention |
 | **After release, management cooperates** | Audit the revision and issue a new report, with an emphasis-of-matter paragraph if the revision corrects a material misstatement |
 | **After release, management refuses** | Notify management and governance, then act to prevent reliance on the report |
-| **Omitted procedures / engagement deficiencies after release** | Nonissuers (GAAS): assess omitted procedures and perform them if support is impaired and users rely; issuers (PCAOB standards): address broader engagement deficiencies promptly, document remediation, and act if the opinion cannot be supported |
+| **Omitted procedures / engagement deficiencies after release** | Nonissuers (GAAS): assess omitted procedures and perform them if support is impaired and users rely; issuers (PCAOB standards): respond to any engagement deficiency, do more work until the opinion is supported, document it, and prevent reliance if the opinion cannot be supported |
 | **Dual dating** | Extends responsibility only for the specific matter |
 | **Single later date** | Extends responsibility for all matters through the later date |
 | **Reissued report, nothing changed** | Keeps its original date, with no new work |
 | **1933 Act registration statement** | Extend subsequent events procedures to the effective date; read the prospectus and obtain written representations from officers |
 | **Auditor's consent** | Written, and filed with the registration statement; the auditor considers withholding it if a needed adjustment or disclosure is refused |
+| **Comfort letter** | For the underwriter, not filed with the SEC; negative assurance on interim information only if the auditor has reviewed it |
 
 ---
 

@@ -1,360 +1,283 @@
 ---
 number: 12.13
 title: Fix a draft // representation letter
-subtitle: What is missing, who signs, what date, and what a refusal does
+subtitle: The date, the signers, the missing lines, and a refusal
 bear: hub
 voice: Reece
 spoken: shine
-strip: Date & signers | Core lines | Limits & list | Refusal
 links: Written Representations: the chapter, practice questions, and a simulation
 ---
 
-## Why every line in the letter matters (hook)
+## A letter that isn't ready (hook)
 
 ```screen
-# One letter, __@ti1 six mistakes__ to fix
+# Management __@ti1 signs a letter__ to us
 [left 38]
-image five-audit-letters 1:1 w=480
+image letter 1:1 w=480
 [right]
-big @rep __@rep2* Management representation letter__
+big The __@h1* representation letter__
 list plain
-- @c1 Confirms __@c1b management's responsibilities__ // for the financial statements
-- @c2 Supports other evidence, // especially __@c2b management's intent__
-- @c3 Required under both __@ai AICPA__ // and __@pc PCAOB__ standards
---- @nec
-# __@ti2 Necessary__, but never enough alone
+- @h2 It says __@h2b what management told us__
+- @h3 If it is wrong, __@h3b=yellow* our report waits__
+--- @nf
+# We need it, but __@nf0=yellow it is never enough__
+buckets h=230
+- @k1 ![letter-desk] The letter
+  - @k1+0.4 __@k1b "We have 500 boxes."__
+- @k2 ![watched-count] Our work
+  - @k3 We __@k3b* still count them__
+```
+
+Before we sign our report, management [ti1] signs a letter to us. It's called [h1] the representation letter. [h2] It puts in writing [h2b] what management told us during the audit. [h3] And if the letter is wrong, [h3b] our report has to wait. So let's fix one. [nf] But first, remember what it's for. We need it on every audit, and [nf0] it's never enough by itself. [k1] Say that it says, [k1b] "We have 500 boxes." [k2] That doesn't replace our work. [k3] We [k3b] still count them. [title] In this video, we'll read [draft] the whole draft, and go down it line by line. We'll fix [top] the top, then [who] the years and the signers. We'll check [four] the four lines about management's own job, [fraud] the lines about fraud, and [numbers] the ones about the numbers. And then, what if they [late] sign late, or [refuse] won't sign?
+
+## The draft (draft)
+
+```screen
+# Our client is __@a0 Kodiak Shoe Co.__
 [left 38]
-image letter-desk 1:1 w=460
+image sneakers 1:1 w=500
+[right]
+big @a1 It makes __@a1b sneakers__
+list plain
+- @a2 It is private, so we follow // __@a2b the AICPA's standards__
+- @a3 Our report covers __@a3b* Year 1 and Year 2__
+- @a4 It is dated __@a4b* March 8, Year 3__
+- @a5 Usually, __@a5b we write the letter__, // and management signs it
+--- @dr
+# Here is __@dr0 the draft__, and __@b6b=yellow every line has a mistake__
+doc On our letterhead ;; To the board of Kodiak Shoe Co.
+- @b1 __@b1b=line December 31, Year 2__
+- @b2 We are responsible for the __@b2b=line Year 2__ statements.
+- @b3 We gave you all __@b3b=line material__ records.
+- @b4 We know of no __@b4b=line material__ fraud by managers.
+- @b5 Signed: __@b5b=line the controller__
+
+```
+
+Our client is [a0] Kodiak Shoe Co. [a1] It makes [a1b] sneakers. [a2] It's a private company, so we follow [a2b] the AICPA's standards. [a3] Our report covers [a3b] two years, Year 1 and Year 2, [a4] and it's dated [a4b] March 8, Year 3. [a5] Usually, [a5b] we write the letter, and management signs it. A new person on our team wrote this one. [dr] So here's [dr0] the draft. It's on our letterhead, and it's written to Kodiak's board. [b1] The date is [b1b] December 31. [b2] It says that management is responsible for [b2b] the Year 2 statements. [b3] "We gave you all [b3b] material records." [b4] "We know of no [b4b] material fraud by managers." [b5] And it's signed by [b5b] the controller. It looks fine, doesn't it? But [b6b] every line has a mistake. So let's start at the top.
+
+## Fix the top (top)
+
+```screen
+# __@c0 Whose letter__ is it?
+buckets h=210
+- @c1 ![envelope] The draft
+  - @c2 On __@c2b=yellow our__ letterhead
+  - @c3 To __@c3b=yellow the board__
+- @c4 ![letter] Fixed
+  - @c5 On __@c5b* Kodiak Shoe Co.'s__ letterhead
+  - @c6 To __@c6b* us, the auditors__
+--- @dt
+# A letter from December __@dt0=yellow misses all of this__
+timeline 0..80 pad=8
+- @e1 0 w=300 __@e1b December 31__ ;; The draft's date
+- @e2 20 ^ w=300 __@e2b January 20__ ;; A customer fails
+- @e3 45 ^ w=300 __@e3b February 14__ ;; Somebody sues
+- @e4 67 w=300 __@e4b* March 8__ ;; Our report
+text @e5 The letter gets __@e5b* the same date as our report__
+```
+
+So [c0] whose letter is it? [c1] The draft is [c2] on [c2b] our letterhead, [c3] and it goes to [c3b] the board. But we only wrote the words. Management is the one who's saying them. [c4] So it goes [c5] on [c5b] Kodiak's letterhead, [c6] and it's written to [c6b] us. [dt] Next, the date. [e1] The draft says [e1b] December 31, because that's the end of the year. [e4] But we look for new events until [e4b] our report, on March 8. [e2] Say that [e2b] a customer fails in January. [e3] Or [e3b] somebody sues Kodiak in February. [dt0] A letter from December says nothing about either one. [e5] So it gets [e5b] the same date as our report. And that's the same at a public company.
+
+## Fix the years and the signers (who)
+
+```screen
+# The new finance chief __@f0 was not there__ in Year 1
+timeline 0..24 pad=0
+- @f1 year gray 0..12 Year 1
+- @f1 year gray 12..24 Year 2
+- @f2 15 w=380 __@f2b April, Year 2__ ;; The finance chief starts
+- @f3 span green 0..24 __@f3b* The letter covers both__
+text @f4 Today's managers answer for __@f4b* every year in our report__
+--- @sg
+# So __@sg0 who signs__?
+table Who | Do they sign? | Why
+- @g1 The controller, alone | @g1b __@g1c=yellow* No__ | @g1d Keeps the books, // but __@g1e isn't in charge__
+- @g2 The CEO and the CFO | @g2b __@g2c* Yes__ | @g2d They are __@g2e responsible__ // for the statements
+- @g3 The company's lawyer | @g3b __@g3c=yellow* No__ | @g3d Writes __@g3e a letter of their own__
+--- @bk
+# May they __@bk0 soften it__?
+[left 38]
+image letter-desk 1:1 w=480
 [right]
 list
-- (v@n1) @n1 Required on every audit // for a __@n1b clean opinion__
-- (x@n2) @n2 __@n2b=yellow* Never replaces__ audit procedures // like confirmations or counts
-- (v@n3) @n3 Contradicts other evidence? // __@n3b* Investigate first__, never trust the letter
---- @cli
-# Meet __@ti3 Grizzly Tech Corp.__
-[left 38]
-image office 1:1 w=460
-[right]
-big Grizzly Tech Corp.
-list plain
-- @g1 Private sensor maker audited by // __@g1b Bear Partners LLP__ (AICPA / GAAS)
-- @g2 Comparative statements: // __@g2b* Year 1 and Year 2__
-- @g3 A draft letter came back with // __@g3b=yellow six serious defects__
+- (v@i1) @i1 __@i1b* "To the best of our // knowledge and belief"__
+- (v@i2) @i2 After they __@i2b ask the people who know__
+- (x@i3) @i3 But they can't use those words // to __@i3b=yellow leave a line out__
 ```
 
-Near the end of an audit, management signs [rep] the [rep2] management representation letter. [c1] It puts [c1b] management's responsibilities in writing, [c2] and supports other evidence on matters like [c2b] intent, such as holding a bond to maturity. [c3] Both [ai] American Institute of Certified Public Accountants, or AICPA, rules and [pc] Public Company Accounting Oversight Board, or PCAOB, rules require it. Today we'll fix one draft with [ti1] six mistakes. [nec] First remember its role: [ti2] necessary, never sufficient. [n1] You can't issue a [n1b] clean opinion without it. [n2] Yet it [n2b] never replaces confirmations or inventory counts. [n3] If a line conflicts with our evidence, we [n3b] investigate first. [cli] Meet our client, [ti3] Grizzly Tech Corp. [g1] It's a private sensor maker audited by [g1b] Bear Partners LLP under AICPA Generally Accepted Auditing Standards, or GAAS. [g2] Our report covers [g2b] Year 1 and Year 2. [g3] A draft came back from management with [g3b] six serious defects. [title] Today we'll [draft] inspect the draft, fix [dates] the date, periods, and signers, add [core] the core lines, fix [limits] the materiality trap and error list, walk through [refuse] refusals, and check [issuer] issuer rules.
+Now, which years? [f1] The draft only says Year 2. But our report covers both, so the letter does, too. [f2] And here's a problem. Kodiak's finance chief only started in [f2b] April of Year 2, [f0] and wasn't there in Year 1. Can they leave it out? [f3] No, [f3b] the letter covers both. [f4] Today's managers answer for [f4b] every year in our report, so they read the old files, and ask the people who were there. [sg] And [sg0] who signs? [g1] The controller alone? [g1b] [g1c] No. [g1d] A controller keeps the books, [g1e] but isn't in charge. [g2] We normally want the chief executive, or CEO, and the chief financial officer, or CFO. [g2b] [g2c] Yes, [g2d] because they're [g2e] responsible for the statements, and they know what's in them. [g3] And the lawyer? [g3b] [g3c] No. [g3d] Lawyers write [g3e] a letter of their own. [bk] May they [bk0] soften it a little? [i1] They can write [i1b] "to the best of our knowledge and belief." [i2] That's fine, after they [i2b] ask the people who know. [i3] But they can't use those words to [i3b] leave a line out.
 
-## Inspect the flawed draft (draft)
+## Four lines about management's job (four)
 
 ```screen
-# First three defects: __@ti1 header, date, and scope__
-[left 58]
-doc Draft Letter (Top) ;; On Bear Partners LLP letterhead
-- @d1 To: __@d1b=line Board of Directors__
-- @d2 Date: __@d2b=line December 31, Year 2__
-- @d3 Scope: Financial statements for __@d3b=line Year 2 only__
+# Four lines are __@j0 in every letter__
+table The line | In the draft?
+- @j1 1. The statements are __@j1b our job__ | @j1c Yes
+- @j2 2. So is __@j2b internal control__ | @j2c __@j2d=yellow* Missing__
+- @j3 3. You got __@j3b all the records__, and could ask anybody | @j3c __@j3d=yellow* Only "material" records__
+- @j4 4. __@j4b Every transaction__ is recorded | @j4c __@j4d=yellow* Missing__
+--- @mr
+# Why not just the __@mr0=yellow material records__?
+[left 38]
+image filing-cabinet 1:1 w=480
+[right]
+list plain
+- @m1 Then __@m1b=yellow they decide__ what we see
+- @m2 A paper that looks small // could __@m2b lead to a big mistake__
+- @m3 So the line says __@m3b* all records__
+```
+
+Next, there are four lines [j0] in every letter. They're about management's own job. [j1] One, the statements are [j1b] our job. [j1c] The draft has that. [j2] Two, so is [j2b] internal control, which is how the company stops mistakes, or finds them. [j2c] [j2d] That's missing. [j3] Three, we gave you [j3b] all the records, and you could ask anybody you wanted. [j3c] The draft says [j3d] only the material ones. [j4] And four, [j4b] every transaction is recorded. [j4c] [j4d] That's missing, too. So two lines go in, and one gets fixed. [mr] But why not just [mr0] the material records? That means the ones that are big enough to matter. [m1] Well, then [m1b] they decide what we get to see. [m2] And a paper that looks small [m2b] could lead us to a big mistake. [m3] So cross the word out. It's [m3b] all records.
+
+## The lines about fraud (fraud)
+
+```screen
+# "No material fraud by managers" __@n0=yellow isn't enough__
+table Fraud by | What the letter has to say
+- @n1 __@n1b Managers__ | @n1c __@n1d* Any fraud at all__
+- @n2 People with __@n2b key roles in internal control__ | @n2c __@n2d* Any fraud at all__
+- @n3 __@n3b Anybody else__ | @n3c Fraud that __@n3d could be material__
+text @n4 A manager who took $800 __@n4b=yellow can also change the books__
+--- @al
+# And there was __@al0 a phone call__
+[left 38]
+image phonecall 1:1 w=460
+[right]
+big @o1 "Somebody in the warehouse // __@o1b=yellow is stealing shoes__."
+list plain
+- @o2 Nobody knows __@o2b if it is true__
+- @o3 The letter says that they __@o3b* told us anyway__
+--- @lw
+# The draft forgot __@lw0 three more lines__
+list numbers
+- @p1 Controls against fraud __@p1b* are management's job__
+- @p2 They told us __@p2b* how they see the risk__ of fraud
+- @p3 They told us about __@p3b* any law__ that the company // broke, or may have broken
+```
+
+Now the line about fraud. "We know of no material fraud by managers" [n0] isn't enough. Look at who it's about. [n1] If it's [n1b] managers, [n1c] it's [n1d] any fraud at all. [n2] It's the same for people with [n2b] key roles in internal control. [n2c] [n2d] [n3] For [n3b] anybody else, [n3c] it's fraud that [n3d] could be material. Why so strict? [n4] Say that a manager took $800. It's a small amount. But that manager [n4b] can also change the books. [al] And there was [al0] a phone call. In May, a former employee called Kodiak. [o1] "Somebody in the warehouse [o1b] is stealing shoes." [o2] Nobody knows [o2b] if it's true. [o3] But the letter says that management [o3b] told us about things like that, even when it's only a claim. [lw] The draft also forgot [lw0] three more lines. [p1] One, controls against fraud [p1b] are management's job. [p2] Two, they told us [p2b] how they see the risk of fraud. [p3] And three, they told us about [p3b] any law that the company broke, or may have broken, if it could change the statements.
+
+## The lines about the numbers (numbers)
+
+```screen
+# The letter needs __@q0 five lines about the numbers__
+table The line | What it says
+- @q1 __@q1b Errors that nobody fixed__ | @q1c They are immaterial, and __@q1d here is the list__
+- @q2 __@q2b Lawsuits and claims__ | @q2c We __@q2d told you about all of them__
+- @q3 __@q3b Estimates__ | @q3c Our methods and data __@q3d are right__
+- @q4 __@q4b Related parties__ | @q4c We told you __@q4d who they are__
+- @q5 __@q5b Events after year-end__ | @q5c They are __@q5d in the statements__
+--- @wd
+# Here, the word __@wd0* "material" is fine__
+[left 38]
+image scale 1:1 w=460
+[right]
+list plain
+- @r1 These lines are __@r1b about amounts__
+- @r2 We first __@r2b agree on // what "material" means__
+--- @pl
+# This audit needs __@pl0 one more line__
+[left 38]
+image loan 1:1 w=480
+[right]
+big @s1 Kodiak Shoe Co. will __@s1b replace // a $2,000,000 loan__ with a longer one
+list plain
+- @s2 A plan is __@s2b in somebody's head__
+- @s3 So we __@s3b* ask for a line about it__
+- @s4 And we check that __@s4b it really can__
+--- @lc
+# One lawsuit, __@lc0=yellow or two__?
+[left 48]
+doc Representation letter ;; Kodiak Shoe Co.
+- @t1 Lawsuits | __@t1b=line One__
+[right]
+doc The lawyer's letter ;; To the auditors
+- @t2 Lawsuits | __@t2b=line Two__
+--- @fw
+# So we __@fw0 find out why__
+[left 38]
+image magnifier 1:1 w=460
+[right]
+list plain
+- @u1 An honest mistake? // __@u1b* Fix the statements, and the letter__
+- @u2 Not honest? __@u2b=yellow What else is wrong__?
+```
+
+[q0] The numbers need five lines. The draft has none of them. [q1] First, [q1b] errors that nobody fixed. [q1c] Management says that they're immaterial, [q1d] and the list is attached. [q2] Next, [q2b] lawsuits and claims. [q2c] They [q2d] told us about all of them. [q3] [q3b] Estimates, like the cost of future returns. [q3c] Their methods and data [q3d] are right. [q4] [q4b] Related parties, like a company that the CEO's family owns. [q4c] They told us [q4d] who they are. [q5] And [q5b] events after year-end. [q5c] The ones that matter are [q5d] in the statements. [wd] And here, the word [wd0] "material" is fine, [r1] because these lines are [r1b] about amounts. [r2] First, though, we [r2b] agree with Kodiak on what it means. [pl] This audit needs [pl0] one more line. [s1] Kodiak says that it'll [s1b] replace a $2,000,000 loan with a longer one. [s2] But a plan is [s2b] in somebody's head. [s3] So we [s3b] ask for a line about it, [s4] and we check that [s4b] it really can. [lc] And what if a line is wrong? [t1] The letter says that there's [t1b] one lawsuit. [t2] Kodiak's lawyer says [t2b] two. [lc0] Which one is it? We don't just believe the letter, and we don't quit, either. [fw] We [fw0] find out why. [u1] If it's an honest mistake, they [u1b] fix the statements, if they have to, and the letter. [u2] If it isn't, we ask [u2b] what else they told us that's wrong.
+
+## What if they sign late? (late)
+
+```screen
+# The __@v0 fixed letter__ has __@v6b* all the missing lines__
+doc On Kodiak Shoe Co.'s letterhead ;; To the auditors
+- @v1 __@v1b=line March 8, Year 3__
+- @v2 The __@v2b=line Year 1 and Year 2__ statements are our job.
+- @v3 We gave you __@v3b=line all records__.
+- @v4 We told you about __@v4b=line any fraud__ by managers.
+- @v5 Signed: __@v5b=line the CEO and the CFO__
+
+--- @lt
+# They agree to it __@lt0=yellow four days late__
+timeline 59..80 pad=0
+- @w1 64 w=300 __@w1b March 8__ ;; Our work is done
+- @w2 74 w=340 __@w2b* March 12__ ;; The letter, and // now our report
+- @w3 span green 64..74 __@w3b Look for new events__
+text @w4 Our report __@w4b=yellow* can't be dated before the letter__, // because __@w5 the letter is evidence__
+```
+
+So here's [v0] the fixed letter. [v1] It's dated [v1b] March 8. [v2] It covers [v2b] both years. [v3] They gave us [v3b] all the records, and not only some. [v4] It's about [v4b] any fraud by managers. [v5] It's signed by [v5b] the CEO and the CFO. And it has [v6b] all the lines that were missing, from internal control to the loan. [lt] But what if it's [lt0] late? [w1] We finished our work on [w1b] March 8. But they argue about one line, and only sign on [w2] [w2b] March 12. [w4] Our report [w4b] can't have an earlier date than the letter, because [w5] the letter is part of our evidence. So the report moves to March 12, too. [w3] And for those four days, we [w3b] look for new events again.
+
+## What if they won't sign? (refuse)
+
+```screen
+# The CFO __@x0=yellow refuses one line__
+[left 38]
+image signing-no 1:1 w=480
 [right]
 list numbers
-- @d1 Wrong __@l1 letterhead__ and addressee
-- @d2 Wrong __@l2 date__
-- @d3 Missing __@l3 Year 1__
---- @d4
-# Last three defects: __@ti3 fraud, list, and signer__
-[left 58]
-doc Draft Letter (Bottom) ;; Management edits
-- @d4 No __@d4b=line material fraud__ involving management
-- @d5 Disputed warranty error __@d5b=line removed__
-- @d6 Signed: __@d6b=line Division Controller__
-[right]
-list plain
-- @d4 4. Bad __@l4 fraud qualifier__
-- @d5 5. Missing __@l5 error item__
-- @d6 6. Wrong __@l6 signer__
---- @top
-# Fix 1: __@ti2 whose letter__ is this?
-buckets h=180
-- @t1 ![letter] What the draft shows
-  - @t1 Bear Partners LLP letterhead
-  - @t1 Addressed to the __@t1b=yellow board__
-- @t2 ![signing] What GAAS requires
-  - @t2 __@t2b* Grizzly Tech Corp. letterhead__
-  - @t2 Addressed __@t2c* to the auditor__
-text @t3 The auditor drafts it, but __@t3b management owns it__
-```
-
-Inspect [ti1] the top of the draft first. [d1] It sits on Bear Partners letterhead addressed to the [d1b] board of directors: [l1] wrong letterhead and addressee. [d2] It's dated [d2b] December 31, Year 2: [l2] wrong date. [d3] It covers [d3b] Year 2 only: [l3] missing Year 1. [d4] Now look at the [ti3] bottom half. Management inserted [d4b] "material" before management fraud: [l4] bad qualifier. [d5] They [d5b] removed a disputed warranty error from the summary: [l5] missing item. [d6] And only the [d6b] division controller signed: [l6] wrong signer. [top] Start with Fix 1: [ti2] whose letter is this? [t1] The draft sits on our firm letterhead addressed to the [t1b] board. [t2] Even though the auditor writes the draft, the letter goes on [t2b] Grizzly Tech Corp. letterhead and is addressed [t2c] to the auditor, Bear Partners LLP. [t3] [t3b] Management owns this letter to us.
-
-## Fix the date, periods, and signers (dates)
-
-```screen
-# Fix 2: __@ti1 date it on the report date__
-strip 1
-timeline -30..85 pad=0
-- @yr year gray -30..0 Year 2
-- @yr year gray 0..85 Year 3
-- @b1 0 w=260 __@b1b Dec 31__ ;; Balance sheet
-- @b2 67 w=260 __@b2b* March 8__ ;; Report date
-- @b3 78 ^ w=260 __@b3b March 15__ ;; Release date
-- @s1 span gray -30..0 Draft stops here
-- @s2 span green row=2 -30..67 Required (AICPA & PCAOB): __@s2b* March 8__
-text @gap December 31 leaves __@gap2=yellow nine weeks__ of subsequent events uncovered
---- @late
-# What if management __@ti2 signs four days late__?
-timeline 60..84 pad=0
-- @lt1 67 w=260 March 8 ;; Fieldwork done
-- @lt2 78 w=260 __@lt2b* March 12__ ;; Letter signed
-- @lt3 span green 67..78 Extend search
-note @ltn The report __@ltn2=yellow* cannot be dated earlier__ than the letter ;; Report date moves to __@ltn3* March 12__
---- @dual
-# What if the report is __@ti6 dual-dated__?
-buckets h=180
-- @du1 ![letter] Nonissuer (AICPA / GAAS)
-  - @du1 Must request letter as of __@du1b* second date__
-  - @du1 Ask if earlier lines changed or // __@du1c other events__ occurred
-- @du2 ![pcaob-board] Issuer (PCAOB)
-  - @du2 Auditor __@du2b considers__ whether to // obtain an added representation
-  - @du2 Focuses on the __@du2c dual-dated event__
---- @per
-# Fix 3: __@ti3 every period__ in the report
+- @x1 __@x1b Ask why__
+- @x2 Can we still __@x2b trust them__, // and what they told us?
+- @x3 Decide __@x3b* what it does to our opinion__
+--- @op
+# It depends on __@op0 which line__ is missing
+table A private company refuses | Our opinion
+- @y1 One of the four lines __@y1b about its own job__ | @y1c __@y1d=yellow* Disclaim, or withdraw__
+- @y2 __@y2b Another line__, like the one about the loan | @y2c __@y2d Qualified__, or a __@y2e disclaimer__
+--- @nq
+# "We tested it all, __@nq0 and found nothing__"
 [left 38]
-image calendar 1:1 w=460
+image audit 1:1 w=460
 [right]
-big Comparative report: Year 1 and Year 2
-list plain
-- @p1 Grizzly Tech Corp.'s CFO joined // in __@p1b April of Year 2__
-- @p2 She says she cannot speak for Year 1
-- @p3 Rule: current management covers // __@p3b* all periods reported on__
---- @sig
-# Fix 6: __@ti4 who must sign__?
-[left 38]
-image signing 1:1 w=460
-[right]
+big @z1 The CFO won't say that // __@z1b every transaction is recorded__
 list
-- (v@sg1) @sg1 __@sg1b* CEO and CFO__ (or equivalents) // with responsibility and knowledge
-- (x@sg2) @sg2 Not a division controller // signing __@sg2b=yellow alone__
-- (x@sg3) @sg3 Not outside legal counsel // (that is a __@sg3b separate letter__)
---- @qual
-# May executives __@ti5 soften the opening__?
-[left 58]
-doc Acceptable Qualifier ;; Grizzly Tech Corp.
-- @q1 We confirm, __@q1b=line* to the best of our__
-- @q1 __@q1b=line* knowledge and belief__, having made
-- @q2 such __@q2b inquiries__ as we considered
-- @q2 necessary...
-[right]
-list plain
-- @q3 __@q3b* Acceptable__ if signers have // proper responsibility
-- @q4 Cannot use it to // __@q4b=yellow drop a required line__
+- (x@z2) @z2 __@z2b=yellow Clean__
+- (x@z3) @z3 __@z3b=yellow Qualified__: clean, except for one thing
+- (v@z4) @z4 __@z4b* Disclaim, or withdraw__
+--- @pc
+# And __@pc0 a public company__?
+table A public company refuses | Our opinion
+- @aa1 Any line __@aa1b about the statements__ | @aa1c __@aa1d=yellow* Never clean__. Usually, we disclaim or withdraw
+- @aa2 Any line __@aa2b about internal control__ | @aa2c __@aa2d=yellow* Disclaim, or withdraw__
 ```
 
-Now Fix 2: [ti1] the date. [yr] Moving from Year 2 to Year 3, [b1] [b1b] December 31 is the balance sheet date, [b2] [b2b] March 8 is our report date, [b3] and [b3b] March 15 is the release date. [s1] Our draft stops at year-end. [gap] That leaves [gap2] nine weeks uncovered. [s2] Under both AICPA and PCAOB rules, the letter matches the auditor's report date, [s2b] March 8. [late] Watch a favorite exam twist: what if management [ti2] signs four days late? [lt1] Say fieldwork finishes March 8, [lt2] but executives sign [lt2b] March 12. [ltn] Because the letter is required evidence, the report [ltn2] cannot be dated earlier than the letter. The report date moves to [ltn3] March 12, [lt3] and we extend subsequent events procedures to March 12. [dual] What if you instead [ti6] dual-date a report for a single later event? [du1] For a nonissuer under AICPA GAAS, you must request written representations as of the [du1b] second date confirming whether any earlier line must change and whether any [du1c] other event belongs in the statements. [du2] For an issuer under PCAOB rules, the auditor [du2b] considers obtaining an extra representation covering the [du2c] dual-dated event. [per] Next is Fix 3: [ti3] the periods covered. [p1] Grizzly's CFO joined in [p1b] April of Year 2 [p2] and claims she can't sign for Year 1. [p3] No exception: current management covers [p3b] all periods reported on, both Year 1 and Year 2. [sig] That pairs with Fix 6: [ti4] who must sign? [sg1] Normally the [sg1b] CEO and CFO. [sg2] A division controller signing [sg2b] alone won't do, [sg3] and the lawyer's inquiry reply is a [sg3b] separate letter. [qual] Can executives [ti5] soften the opening? [q1] Yes: [q1b] "to the best of our knowledge and belief," [q2] after making [q2b] inquiries of division controllers. [q3] That wording is [q3b] acceptable, [q4] as long as they sign themselves and [q4b] drop no required line.
-
-## Add the missing core lines (core)
-
-```screen
-# Four lines that __@ti1 hold up the audit__
-strip 2
-strip done 1 @cr0 March 8, Year 1-2, CEO + CFO
-cards h=175
-- @f1 ![notes] __@f1b* Fair // statements__ ;; Prepared under // U.S. GAAP
-- @f2 ![locked-files] __@f2b* Internal // control__ ;; Designed and // maintained
-- @f3 ![filing-cabinet] __@f3b* All records // and access__ ;; Given to the // auditor
-- @f4 ![ledger] __@f4b* Every // transaction__ ;; Recorded in // the books
---- @cdoc
-# Exact wording of __@ti5 the core duties__
-doc Management's Responsibilities ;; Grizzly Tech Corp.
-- @cd1 We have __@cd1b=line fulfilled our responsibilities__ for preparation // and fair presentation in accordance with U.S. GAAP.
-- @cd2 We have provided __@cd2b=line access to all information__ and // unrestricted access to persons within Grizzly Tech Corp.
-- @cd3 __@cd3b=line All transactions have been recorded__ and reflected.
---- @req1
-# Required lines: __@ti2 fraud and laws__
-[left 38]
-image gavel 1:1 w=460
-[right]
-list plain
-- @rq1 Controls to __@rq1b prevent and detect fraud__
-- @rq2 Results of management's // __@rq2b fraud risk assessment__
-- @rq3 Known or suspected fraud, // plus __@rq3b* allegations__ from anyone
-- @rq4 Known or suspected __@rq4b noncompliance__ // with laws affecting statements
---- @req2
-# Required lines: __@ti3 five account areas__
-cards h=165
-- @a1 ![checklist] __@a1b Uncorrected // errors__ ;; Summary // attached
-- @a2 ![lawyer] __@a2b Lawsuits // and claims__ ;; Accounted // and disclosed
-- @a3 ![scale] __@a3b Accounting // estimates__ ;; Reasonable // methods
-- @a4 ![related-party-hidden-string] __@a4b Related // parties__ ;; All identities // disclosed
-- @a5 ![calendar] __@a5b Subsequent // events__ ;; Adjusted or // disclosed
---- @opt
-# What is __@ti4 optional__ in the letter?
-[left 38]
-image notes-check 1:1 w=460
-[right]
-list
-- (v@op1) @op1 An agreed __@op1b* exception floor__ // (here $15,000) is optional
-- (x@op2) @op2 Never optional: core lines, // fraud, or __@op2b=yellow five account areas__
-- (v@op3) @op3 Add extra lines when needed, // like __@op3b going concern plans__
-```
-
-[cr0] Now check what the draft missed. Every audit requires four core responsibility lines that [ti1] hold up the audit. [f1] Preparing [f1b] fair statements under GAAP. [f2] Designing and maintaining [f2b] internal control. [f3] Giving [f3b] all records and unrestricted access. [f4] Recording [f4b] every transaction. [cdoc] Here is how [ti5] those core duties read. [cd1] Management confirms it [cd1b] fulfilled its responsibilities under GAAP, [cd2] provided [cd2b] access to all relevant information and staff, [cd3] and confirmed [cd3b] all transactions have been recorded. [req1] Next come required lines on [ti2] fraud and laws. [rq1] Controls to [rq1b] prevent and detect fraud, [rq2] management's [rq2b] fraud risk assessment, [rq3] known or suspected fraud plus [rq3b] allegations from employees, former staff, or regulators, [rq4] and known or suspected [rq4b] noncompliance with laws. [req2] Then come [ti3] five account areas. [a1] [a1b] Uncorrected misstatements are immaterial, with the summary attached. [a2] [a2b] Lawsuits and claims are disclosed. [a3] [a3b] Accounting estimates use appropriate methods. [a4] [a4b] Related parties are disclosed. [a5] [a5b] Subsequent events are adjusted or disclosed. [opt] What is [ti4] optional? [op1] A convenience [op1b] exception floor, like $15,000 here, can be dropped. [op2] Core lines, fraud, and the [op2b] five account areas cannot. [op3] Add extra lines when needed, such as [op3b] going concern plans.
-
-## Fix the materiality trap and error list (limits)
-
-```screen
-# Fix 4: where __@ti1 "material"__ is banned
-strip 3
-strip done 2 @lm0 Core + fraud + 5 areas in
-buckets h=180
-- @m1 ![scale] May limit to material
-  - @m1 __@m1b Lawsuits__ and claims
-  - @m1 __@m1c Estimates__ and subsequent events
-- @m2 ![boss] __@m2b=yellow* Never limit to material__
-  - @m2 Management's responsibilities
-  - @m2 Giving all records and access
-  - @m2 Fraud by __@m2c=yellow* management__ or key control staff
---- @frd
-# Why Grizzly Tech Corp.'s __@ti2 fraud line__ fails
-[left 58]
-doc Draft vs. Fixed ;; Fraud representation
-- @fr1 Draft: No __@fr1b=yellow material__ fraud by management
-- @fr2 Fixed: No knowledge of __@fr2b* any fraud__ by // management or key control staff
-- @fr3 Others: only if __@fr3b material effect__
-[right]
-note @frn Management fraud matters at __@frn2=yellow* any dollar size__ ;; It undermines integrity across the whole audit
---- @dis
-# Fix 5: the __@ti3 disputed $40,000__ stays on the list
-stack max=300 Uncorrected misstatements ($110,000 total)
-- @u1 gray 70 $70,000 ;; Two items accepted
-- @u2 green 40 __@u2b $40,000__ ;; __@u2c* Disputed warranty__
-stack max=300 Materiality ($300,000)
-- @u3 gray 300 __@u3b $300,000__ ;; Overall audit materiality
---- @u4
-# How to record __@ti5 management's disagreement__
-[left 58]
-doc Attached Summary Wording ;; Grizzly Tech Corp.
-- @w1 "__@w1b=line We do not agree__ that item 3
-- @w1 constitutes a misstatement because
-- @w2 our warranty estimate is reasonable."
-[right]
-list plain
-- @w3 Item __@w3b* stays on the summary__ // (all $110,000 evaluated)
-- @w4 __@w4b* The auditor decides__ // what is a misstatement
---- @inc
-# What if the letter __@ti4 contradicts__ our evidence?
-[left 38]
-image invoice 1:1 w=460
-[right]
-list numbers
-- @in1 Perform procedures to // __@in1b* resolve the conflict__ first
-- @in2 If unresolved, reevaluate // management's __@in2b integrity__
-- @in3 Reconsider all other // representations and __@in3b the opinion__
-```
-
-[lm0] Now Fix 4: where [ti1] "material" is allowed and where it's banned. [m1] Once both sides agree on materiality, dollar limits can cover [m1b] lawsuits, [m1c] estimates, and subsequent events. [m2] They [m2b] never apply to management's responsibilities, providing all records, or fraud by [m2c] management or key control staff. [frd] That's why Grizzly's [ti2] draft fraud line fails. [fr1] Management slipped [fr1b] "material" in front of management fraud. [fr2] We fix it: no knowledge of [fr2b] any fraud by management or key control staff. [fr3] Only fraud by other staff uses a [fr3b] material effect cutoff. [frn] Management fraud matters at [frn2] any dollar size. [dis] Next is Fix 5: the [ti3] disputed warranty error. [u1] Grizzly accepts $70,000 of errors, [u2] but crossed off our [u2b] $40,000 [u2c] warranty understatement. [u3] Put it back: we evaluate all $110,000 against [u3b] $300,000 materiality. [u4] Here is how to handle [ti5] management's disagreement. [w1] They can add, [w1b] "We do not agree that item 3 is a misstatement [w2] because our estimate is reasonable." [w3] Yet the item [w3b] stays on the summary, [w4] because [w4b] the auditor decides what is a misstatement. [inc] One related trap: what if a signed line [ti4] contradicts our evidence? [in1] Never trust the letter over evidence, and don't immediately disclaim: [in1b] investigate to resolve the conflict first. [in2] If unresolved, reevaluate [in2b] integrity, [in3] other representations, and [in3b] the opinion.
-
-## What a refusal does to the opinion (refuse)
-
-```screen
-# First three steps when management __@ti1 refuses__
-strip 4
-strip done 3 @rf0 Fraud + summary fixed
-[left 38]
-image signing-no 1:1 w=460
-[right]
-list numbers
-- @s1 __@s1b Discuss__ the refusal with management
-- @s2 Reevaluate management's __@s2b integrity__ // and reliability of all evidence
-- @s3 Determine the effect on // __@s3b the audit opinion__
---- @aic
-# Under AICPA (GAAS): __@ti2 which line__ is missing?
-stairs
-- @q1 Confirmed all four // __@q1b* core duties__? | @q1n No > __@q1x=yellow* Disclaim or withdraw__
-- @q2 Do we __@q2b trust__ // those core lines? | @q2n No > __@q2x=yellow* Disclaim or withdraw__
-- @q3 Provided the // __@q3b other lines__? | @q3n No > __@q3x* Qualify or disclaim__
-- @q4 (end) Complete // letter
-- @q5 (note) Qualified cannot fix // a core refusal
---- @cfo
-# Example: CEO signs, __@ti3=yellow CFO refuses__
-[left 38]
-image board 1:1 w=460
-[right]
-list plain
-- @cf1 CFO is responsible for // Grizzly Tech Corp.'s statements
-- @cf2 Refuses over __@cf2b personal legal fears__
-- @cf3 Core responsibility line is // __@cf3b=yellow missing__
-- @cf4 Bear Partners LLP tells board, then // __@cf4b=yellow* disclaims or withdraws__
---- @othr
-# Change one fact: refusal of __@ti4 another line__
-[left 38]
-image signpost 1:1 w=460
-[right]
-list plain
-- @ot1 All four core duties are // __@ot1b signed and reliable__
-- @ot2 Management refuses only one // specific line (e.g., __@ot2b an estimate__)
-- @ot3 Weigh significance: __@ot3b* qualified__ // __@ot3b* opinion or disclaimer__
-```
-
-[rf0] Now suppose management pushes back and [ti1] refuses part of the fixed letter. Follow three steps. [s1] [s1b] Discuss the refusal with management. [s2] Reevaluate [s2b] integrity and the reliability of all evidence. [s3] Decide the effect on [s3b] the opinion. [aic] Under AICPA GAAS, it depends on [ti2] which line is missing. [q1] Did management confirm all four [q1b] core duties? [q1n] No means [q1x] disclaim or withdraw. [q2] Do we [q2b] trust those lines? [q2n] If serious integrity doubts say no, [q2x] disclaim or withdraw. [q3] Did they provide the [q3b] other lines? [q3n] No means [q3x] qualify or disclaim. [q4] Three yeses give a complete letter. [q5] Remember: a qualified opinion can never fix a core refusal, even with zero errors found. [cfo] Picture it: the CEO signs, [ti3] the CFO refuses [cf2] citing [cf2b] legal fears. [cf1] Because the CFO is responsible for the statements, [cf3] a core line is [cf3b] missing. [cf4] Bear Partners LLP tells the board and [cf4b] disclaims or withdraws. [othr] Change one fact: what if they refuse [ti4] another line? [ot1] If all four core lines are [ot1b] signed and reliable, [ot2] and management refuses only one item like [ot2b] an estimate, [ot3] we weigh its importance for a [ot3b] qualified opinion or disclaimer.
-
-## Issuers and other engagements (issuer)
-
-```screen
-# Issuer financial statements __@ti1 under PCAOB__
-strip done 4 @is0 Refusal rules mapped
-[left 38]
-image pcaob-board 1:1 w=460
-[right]
-big Any refused representation
-list plain
-- @p1 Scope limitation: __@p1b=yellow* no clean opinion__
-- @p2 Ordinarily causes auditor to // __@p2b* disclaim or withdraw__
-- @p3 Sometimes __@p3b qualified__, depending // on the line and circumstances
---- @icr
-# Issuer integrated audit: __@ti4 stricter ICFR rule__
-buckets h=180
-- @ir1 ![signing-no] Refusing ICFR lines
-  - @ir1 __@ir1b=yellow* Withdraw or disclaim only__
-  - @ir1 Also reassess reliance on // financial statement letter
-- @ir2 ![torn-report] Not allowed on ICFR
-  - @ir2 __@ir2b=yellow* No qualified opinion__ // on internal control
---- @icf
-# Extra lines in an __@ti2 integrated ICFR audit__
-[left 38]
-image locked-files 1:1 w=460
-[right]
-list plain
-- @ic1 Evaluated ICFR against criteria // (like __@ic1b COSO__) with a conclusion
-- @ic2 Did __@ic2b=yellow* not base__ assessment // on the auditor's tests
-- @ic3 Disclosed __@ic3b all deficiencies__ // (marking significant ones and weaknesses)
-- @ic4 Reported prior fixes and // __@ic4b post-year-end changes__
---- @oth
-# Which __@ti3 other engagements__ need a letter?
-buckets h=180
-- @o1 ![letter] Representation letter required
-  - @o1 Audits and __@o1b* reviews__ of statements
-  - @o1 Attestation __@o1c* examinations and reviews__
-- @o2 ![mailbox] __@o2b=yellow* No letter required__
-  - @o2 Compilations (no assurance)
-  - @o2 Preparations (no assurance)
-```
-
-[is0] Flip one fact: suppose Grizzly Tech Corp. were an issuer [ti1] under PCAOB standards. [p1] On financial statements alone, refusing a line is a scope limitation allowing [p1b] no clean opinion. [p2] It ordinarily leads to a [p2b] disclaimer or withdrawal, [p3] though [p3b] qualified can fit depending on the circumstances. [icr] In an integrated audit of internal control over financial reporting, or ICFR, the rule is [ti4] even stricter. [ir1] Refusing ICFR representations leaves only [ir1b] withdrawal or a disclaimer, and forces you to recheck the financial-statement letter. [ir2] There is [ir2b] no qualified opinion on ICFR. [icf] An [ti2] integrated ICFR audit also adds four lines. [ic1] Management evaluated ICFR against criteria like [ic1b] COSO. [ic2] It did [ic2b] not base its assessment on our tests. [ic3] It disclosed [ic3b] all deficiencies, flagging significant ones and material weaknesses. [ic4] And it reported prior fixes and [ic4b] post-year-end changes. [oth] Finally, which [ti3] other engagements need a letter? [o1] Assurance engagements do: audits, financial [o1b] reviews, interim reviews, and attestation [o1c] examinations and reviews. [o2] No-assurance work needs [o2b] no letter: compilations and preparations.
+And what if [x0] the CFO refuses one line? [x1] First, we [x1b] ask why. [x2] Then we ask if we can still [x2b] trust them, and what they told us before. [x3] And then, we decide [x3b] what it does to our opinion. [op] That depends on [op0] which line is missing. [y1] If it's one of the four lines [y1b] about management's own job, [y1c] we [y1d] disclaim, which means that we give no opinion. Or we withdraw, and leave the audit. [y2] If it's [y2b] another line, like the one about the loan, we ask how important it is. [y2c] The opinion is [y2d] qualified, or it's [y2e] a disclaimer. [nq] Now a harder one. [z1] The CFO won't say that [z1b] every transaction is recorded. But we tested it all, [nq0] and found nothing wrong. [z2] Can it be [z2b] clean? No. [z3] Can it be [z3b] qualified? That means clean, except for one thing. But everything rests on this line, so that doesn't work, either. [z4] We [z4b] disclaim or withdraw. [pc] And [pc0] a public company? [aa1] If it refuses any line [aa1b] about the statements, [aa1c] the opinion is [aa1d] never clean. Usually, we disclaim or withdraw. Sometimes, it can be qualified. [aa2] And if we audit its internal control, and it refuses a line [aa2b] about that, [aa2c] we can only [aa2d] disclaim or withdraw.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Fixing a representation letter __@ti1 in six lines__
-strip off
+# How to fix a representation letter
 recap
-- @r1 :file-pen: Letterhead | Client letterhead, addressed __@z1* to the auditor__
-- @r2 :calendar-check: Date | __@z2* Auditor's report date__ (report waits if signed late)
-- @r3 :users: Signers and years | __@z3* CEO and CFO__, covering __@z3b* all periods reported on__
-- @r4 :shield-alert: No material limit | Core duties, access, and __@z4=yellow* management fraud__
-- @r5 :list-checks: Disputed error | __@z5* Stays on summary__; management may state reasons
-- @r6 :ban: Core refusal | AICPA: __@z6=yellow* disclaim or withdraw__ (never qualified)
+- @ab1 :mail: The top | @ab1b __@ab1c* Their__ letterhead, __@ab1d* to us__
+- @ab2 :calendar: The date | @ab2b __@ab2c* The same__ as our report
+- @ab3 :pen-line: The signers | @ab3b The CEO and the CFO, for __@ab3c* every year__
+- @ab4 :list-checks: The four lines | @ab4b __@ab4c=yellow* Refused?__ Disclaim, or withdraw
+- @ab5 :search: The word "material" | @ab5b Fine for amounts, __@ab5c=yellow* not for managers' fraud__
+- @ab6 :scale: Our evidence | @ab6b The letter __@ab6c* never replaces it__
 ```
 
-Here is how to fix any draft representation letter [ti1] in six lines. [r1] Put it on client letterhead, addressed [z1] to the auditor. [r2] Date it as of the [z2] auditor's report date; if management signs late, the report date moves too. [r3] Get signatures from the [z3] CEO and CFO covering [z3b] every period in the report. [r4] Never allow a materiality limit on core duties, access, or [z4] management fraud. [r5] Keep disputed misstatements [z5] on the attached summary, letting management add its reasons. [r6] And if management refuses a core responsibility line, [z6] disclaim an opinion or withdraw.
+So here's how to fix a letter. [ab1] At the top, [ab1b] it's on [ab1c] their letterhead, and it's written [ab1d] to us. [ab2] The date [ab2b] is [ab2c] the same as our report's. [ab3] The signers [ab3b] are the CEO and the CFO, and they cover [ab3c] every year in our report. [ab4] The four lines about management's job are always there, [ab4b] and at a private company, [ab4c] if one is refused, we disclaim or withdraw. [ab5] The word "material" [ab5b] is fine for amounts, [ab5c] but not for fraud by managers, or for the records. [ab6] And the letter [ab6b] supports our evidence, but it [ab6c] never replaces it.
 
 ## Where to go next (outro)
 
-[links] A clean representation letter puts management on record for every period and right up to the report date, without replacing a single test of your own. [next] In the next video, we step past the release date to handle a test nobody did and a report reused in a stock offering.
+[links] So read every line of the letter before you send it, and read it again when it comes back. [next] In the next video, our report is already out. Then we find a test that nobody did, and the company wants to use our report again, to sell stock.

@@ -45,7 +45,7 @@ text Cash falls by $70,000 a month. On November 15, a $400,000 loan comes due, a
 
 <Picture name="aud/12.3/coworking" />
 
-WeWork, which rents out shared offices, reached this point in 2023. Its [results for the second quarter](https://www.wework.com/ideas/newsroom-landing-page/wework-reports-second-quarter-2023-results) showed a loss of \$397 million and \$205 million of cash. Its Form 10-Q, filed on August 8, said that "substantial doubt exists about the Company's ability to continue as a going concern." Three months later, on November 6, it [filed for bankruptcy](https://www.pbs.org/newshour/nation/wework-files-for-bankruptcy-in-stunning-turn-for-company-once-valued-at-nearly-50-billion).
+WeWork, which rents out shared offices and was [valued at \$47 billion in 2019](https://www.nbcnews.com/business/business-news/wework-bankruptcy-chapter-11-rcna123943), reached this point in 2023. Its [results for the second quarter](https://www.wework.com/ideas/newsroom-landing-page/wework-reports-second-quarter-2023-results) showed a loss of \$397 million and \$205 million of cash. Its Form 10-Q, filed on August 8, said that "substantial doubt exists about the Company's ability to continue as a going concern." Three months later, on November 6, it [filed for bankruptcy](https://www.pbs.org/newshour/nation/wework-files-for-bankruptcy-in-stunning-turn-for-company-once-valued-at-nearly-50-billion).
 
 </RealExample>
 
@@ -332,7 +332,11 @@ When conditions raise substantial doubt, the auditor evaluates management's plan
 
 <Picture name="aud/12.3/plan" />
 
-When the plans depend on forecasts, the auditor evaluates the significant assumptions behind them. The auditor also obtains **written representations** from management about its plans and their feasibility, and communicates the going concern findings to those charged with governance.
+A plan is probable only when the people who have to decide on it have done so. When the decision is the entity's own, such as putting off a project, GAAP generally asks that management, or others with the authority, have approved the plan before the statements are issued (or available to be issued). When the decision belongs to somebody else, such as a lender, a buyer, or an investor, the auditor looks for that party's signed commitment, and for any conditions in it that the entity may not meet. An asset that is pledged as collateral is a common trap: the entity cannot sell it unless the lender agrees.
+
+A plan must also work in time. Money that arrives after the look-ahead period ends, or after the day when a loan has to be repaid, does not mitigate the conditions.
+
+When the plans depend on forecasts, the auditor evaluates the significant assumptions behind them, above all the ones that could change the conclusion, and compares last year's forecast with what happened. The auditor also obtains **written representations** from management about its plans and their feasibility, and communicates the going concern findings to those charged with governance.
 
 **Example.** Grizzly Industries faces negative cash flows and a line of credit that matures in four months. Management's plan is to "explore strategic alternatives." No buyer, lender, or investor has been identified and no agreements exist, so it is not probable that the plan will be effectively implemented. The plan does not alleviate substantial doubt.
 
@@ -385,7 +389,7 @@ timeline 0..64 pad=40
 
 <Picture name="aud/12.3/owner" />
 
-Many plans rest on a promise from someone else: a parent company that will cover a subsidiary's shortfalls, an owner-manager who will lend the business cash, or another party that will guarantee its debts. Such a promise mitigates the conditions only if the supporter both **intends** to provide the support and is **able** to provide it, so the auditor looks for evidence of each. Evidence of intent is usually a written commitment from the supporting party, such as a signed support letter, whose terms the auditor may confirm with the supporter directly. Evidence of ability comes from the supporter's own financial position: its financial statements, its cash and other liquid resources, and the other demands on them. A letter from a parent that is itself in financial difficulty shows intent but not ability. Management's written representations about the support add to this evidence but cannot replace it. The test is the same as for any other plan: it must be probable that the support will be provided and probable that it will mitigate the conditions within the look-ahead period.
+Many plans rest on a promise from someone else: a parent company that will cover a subsidiary's shortfalls, an owner-manager who will lend the business cash, or another party that will guarantee its debts. Such a promise mitigates the conditions only if the supporter both **intends** to provide the support and is **able** to provide it, so the auditor looks for evidence of each. Evidence of intent is usually a written commitment from the supporting party, such as a signed support letter, whose terms the auditor may confirm with the supporter directly. AICPA standards ask for this evidence in writing, so a promise that the supporter will not put on paper does not count. Evidence of ability comes from the supporter's own financial position: its financial statements, its cash and other liquid resources, and the other demands on them. A letter from a parent that is itself in financial difficulty shows intent but not ability. Management's written representations about the support add to this evidence but cannot replace it. The test is the same as for any other plan: it must be probable that the support will be provided and probable that it will mitigate the conditions within the look-ahead period.
 
 <Picture name="going-concern-lifeline" />
 
@@ -429,6 +433,47 @@ stack max=2000000 What Bear has
 ```
 
 </MultipleChoice>
+
+### Adding Up Several Plans {/* #adding-up-several-plans */}
+
+<Picture name="delivery-truck" />
+
+Management often has more than one plan, and no single plan may be enough. The auditor asks first which of the plans will probably be carried out, and then whether those plans together get the entity through the whole look-ahead period.
+
+**Example.** Polar Transit Co., a nonissuer, has \$600,000 of cash on March 10, Year 3, the day its statements are available to be issued. It loses \$75,000 a month, and a \$1,000,000 loan comes due on September 10. By March 10, Year 4, it would be \$600,000 - \$900,000 - \$1,000,000 = \$1,300,000 short, so there is substantial doubt before its plans. Management has five of them:
+
+| Plan | Evidence | Does it count? | Amount |
+|---|---|---|---:|
+| Replace the loan with a four-year loan | Signed by the bank, whose conditions are met | Yes | \$1,000,000 |
+| Sell a warehouse for \$400,000 | Pledged to the bank, which has not agreed to a sale | No | |
+| Issue shares for \$500,000 | No investor has been asked | No | |
+| Put off a new office, \$10,000 a month | Approved by the board, and the trucks keep running | Yes | \$120,000 |
+| Owner pays \$250,000 by November 10 | A signed letter, and \$700,000 of shares not pledged to anyone | Yes | \$250,000 |
+| **Total that counts** | | | **\$1,370,000** |
+
+The plans that count bring in \$1,370,000 against a gap of \$1,300,000, so \$70,000 is left at the end of the period, and cash never falls below zero on the way. The plans alleviate the doubt, although the new loan alone would not have: it passes the first test, and leaves the company \$300,000 short.
+
+```drawing
+id: FIG-AUD-01731
+# The plans carry Polar Transit Co. through the year
+text: A line chart of Polar Transit Co.'s cash from March 10, Year 3, to March 10, Year 4. Without the plans, cash falls from $600,000 to $150,000 on September 10, drops to $850,000 below zero when the loan is repaid, and ends $1,300,000 below zero. With the plans that count, it falls to $80,000 on November 10, rises to $330,000 when the owner pays $250,000, and ends at $70,000.
+slide: aud/12.10/owner/4
+chart h=560 x=0..12 y=-1500000..900000:300000 $ xt="0 March 10, 6 September 10, 12 March 10"
+- hline gray 0
+- line gray 0,600000 6,150000 6,-850000 12,-1300000 at=8.2,-650000 ;; Without the plans
+- line green 0,600000 8,80000 8,330000 12,70000
+- arrow 8.8,620000 8,345000 ;; The owner pays $250,000
+- dot green 12,70000 at=10.2,-180000 ;; $70,000 left
+[phone]
+chart h=520 x=0..12 y=-1500000..900000:600000 $ xt="0 March, 6 Sept., 12 March"
+- hline gray 0
+- line gray 0,600000 6,150000 6,-850000 12,-1300000
+- line green 0,600000 8,80000 8,330000 12,70000
+- dot green 12,70000 at=7.2,-350000 ;; $70,000 left
+text Green is the cash with the plans that count. Gray is without them: $1,300,000 short.
+```
+
+A conclusion with so little to spare depends on the forecast. If fuel cost \$10,000 a month more than management assumes, the plans would fall \$120,000 - \$70,000 = \$50,000 short, and the doubt would remain. So the auditor looks for evidence about the price of fuel, such as a contract at a fixed price, more closely than at an assumption that could not change the answer.
 
 ---
 
