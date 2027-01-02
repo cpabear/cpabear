@@ -1,351 +1,282 @@
 ---
 number: 11.13
 title: Read the lawyer's reply
-subtitle: Clear answers, careful phrases, and a lawyer who will not answer
+subtitle: Clear answers, careful ones, and a lawyer who won't say
 bear: crystal-ball
 voice: Reece
 spoken: shine
-strip: Clear replies | Careful words | Limits | Refusal
 links: Litigation, Claims, and Assessments: the chapter, practice questions, and simulations
 ---
 
-## Every word in a legal reply counts (hook)
+## Two sentences that sound alike (hook)
 
 ```screen
-# The lawyer answered, but __@ti1 what did they say__?
-[left 40]
+# What does the lawyer's letter __@h1 really say__?
+svg h=420
+<picture name="audit" x="180" y="330" width="310" height="310" /><text x="180" y="400" text-anchor="middle">The auditor</text>
+<picture name="lawyer" x="1330" y="330" width="310" height="310" /><text x="1330" y="400" text-anchor="middle">The lawyer</text>
+<arrow x="400" y="80" width="700" class="gray" data-at="l1" text="How is the lawsuit going?" size="38" />
+<arrow x="400" y="210" width="700" way="back" class="green" data-at="l2" text="A careful letter" size="38" />
+--- @who
+# They sound alike, and only one is __@b an answer__
+[left 50]
+text @s1 "The company will be able to // __@s1b defend this action successfully__."
+text @a1 It will win: __@a1b* usually no note__
+[right]
+text @s2 "The company will be able to // __@s2b=yellow assert meritorious defenses__ // to this action."
+text @a2 It has a real argument: // __@a2b=yellow* nobody says who wins__
+```
+
+When somebody sues a company, [l1] its auditor writes to the company's lawyer, [l2] and the lawyer writes back. Then the auditor has to work out [h1] what that letter really says. [who] Here are two sentences from letters like that. [s1] "The company will be able to [s1b] defend this action successfully." [s2] And, "The company will be able to [s2b] assert meritorious defenses to this action." An action is a lawsuit, and they sound alike. But only one of them is [b] an answer. [a1] The first one says that the company will win, so there's [a1b] usually no note. [a2] The second one only says that it has a real argument. It [a2b] doesn't say who wins. [title] In this video, we'll read one letter from start to finish. We'll check [first] the top of the page, read [clear] two clear answers, and find [tone] a sentence that isn't really the lawyer's. Then there's [early] one case that the lawyer can't judge, and one that they won't talk about. And we'll see what happens [update] when a letter gets old, and [big] when one case is huge.
+
+## Start at the top of the page (first)
+
+```screen
+# Five people want money from __@f1 Polar Water Parks Inc.__
+cards h=200
+- @p1 ![water-slide] A guest ;; Hurt on a slide
+- @p2 ![photo-camera] A photographer ;; Pictures on posters
+- @p3 ![builder] A builder ;; Extra work
+- @p4 ![farmer] A farmer ;; A flooded field
+- @p5 ![program-fees-swimming-pool] A ticket seller ;; A broken contract
+--- @d0
+# Read __@d0b the top__ before the cases
+[left 34]
+image letter 1:1 w=440
+[right]
+doc Summit Law LLP ;; Reply about Polar Water Parks Inc.
+- @d1 Sent to | __@d1b* Us, the auditors__
+- @d2 As of | __@d2b* February 12__, Year 2
+- @d3 Covers | Cases __@d5 we worked on__, // __@d3b above $30,000__
+text @d4 Limits like these __@d4b* are normal__
+--- @m0
+# Is every case __@m0b in the letter__?
+table On the client's list | In the letter?
+- @m1 Guest | Yes
+- @m2 Photographer | Yes
+- @m3 Builder | Yes
+- @m4 Farmer | Yes
+- @m5 Ticket seller | __@m5b=yellow* Nothing__
+text @m6 Silence __@m6b=yellow isn't good news__: ask
+```
+
+We're the auditors of [f1] Polar Water Parks, a private company. At the end of Year 1, five people want money from it. [p1] A guest got hurt on a slide. [p2] A photographer found their own pictures on the park's posters. [p3] A builder says that Polar owes more, for extra work. [p4] A farmer next door says that the park's water flooded a field. [p5] And a ticket seller says that Polar broke a contract. [d0] Here's the reply, from Summit Law. Before the cases, we read [d0b] the top. [d1] It came [d1b] straight to us, and not through Polar. Good. [d2] It's as of [d2b] February 12. Remember that date. [d3] And it only covers the cases that Summit Law worked on, above $30,000. Is that a problem? [d4] No, that's [d4b] normal. A lawyer can only speak for [d5] their own cases, and we'd agreed with Polar [d3b] on the $30,000. [m0] Then we go down Polar's list, and look for each one [m0b] in the letter. [m1] The guest, [m2] the photographer, [m3] the builder, [m4] and the farmer are all there. [m5] The ticket seller isn't. The letter [m5b] doesn't say a word about it. [m6] That doesn't mean that [m6b] all is well. It means that we have to ask, and we will.
+
+## Two clear answers (clear)
+
+```screen
+# The guest's case: __@c0 probable__
+[left 36]
+image water-slide 1:1 w=470
+[right]
+big What the lawyer wrote
+list plain
+- @c1 "An unfavorable outcome is __@c1b* probable__."
+- @c2 "We estimate the loss at // __@c2b $240,000 to $600,000__."
+- @c3 "Our best estimate is __@c3b* $380,000__."
+--- @n0
+# Which amount __@n0b gets recorded__?
+table Is one amount a better guess? | Record
+- @n1 No, they're all alike | @n1a __@n1b The low end__
+- @n2 Yes, there's a best estimate | @n2a __@n2b* The best estimate__
+--- @st0
+# The client recorded __@st0b=yellow the low end__
+stack max=600000
+- @st1 gray 240000 $240,000 ;; Recorded
+- @st2 green 140000 __@st2b* $140,000__ ;; Add
+- @st3 (hatch) 220000 $220,000 ;; Only in the note
+text @st4 The liability becomes __@st4b* $380,000__
+--- @j0
+# The entry that __@j0b fixes it__
+journal December 31, Year 1
+- @j1 Dr Loss on litigation | 140,000
+- @j2 Cr Litigation liability | 140,000
+text @j3 The guest wants $1,100,000: // __@j3b=yellow a claim, not an estimate__
+--- @ph0
+# The photographer's case: __@ph0b remote__
+[left 36]
+image photo-camera 1:1 w=470
+[right]
+big What the lawyer wrote
+text @ph1 "The company will be able to // __@ph1b* defend this action successfully__."
+text @ph3 The word remote isn't there, // and it __@ph3b doesn't have to be__
+text @ph2 Record nothing, and // __@ph2b* usually no note__
+```
+
+Let's read [c0] the guest's case. [c1] "An unfavorable outcome is [c1b] probable." So Polar will likely lose. [c2] "We estimate the loss at [c2b] $240,000 to $600,000, [c3] and our best estimate is [c3b] $380,000." [n0] So which amount does Polar [n0b] record? [n1] When no amount in a range is a better guess than the others, [n1a] it's [n1b] the low end. [n2] But when one amount is the best estimate, [n2a] it's [n2b] that one. [st0] And what did Polar do? [st1] It recorded $240,000, [st0b] the low end. [st2] So it has to add [st2b] $140,000, [st4] and the liability becomes [st4b] $380,000. [st3] The note says that it could still cost another $220,000. [j0] Here's the entry that [j0b] fixes it. [j1] Debit the loss, $140,000. [j2] And credit the liability, $140,000. [j3] The guest is asking for $1,100,000, by the way. That's what they want, and [j3b] not what anybody expects it to cost. [ph0] Now [ph0b] the photographer. [ph1] Here's the sentence that you know. "The company will be able to [ph1b] defend this action successfully." [ph3] The lawyer never writes the word remote, and [ph3b] doesn't have to. It's clear that the chance of losing is slight. [ph2] So Polar records nothing, and it [ph2b] usually needs no note.
+
+## Who is speaking? (tone)
+
+```screen
+# The client called the builder's case __@t0b=yellow remote__
+[left 34]
+image builder 1:1 w=460
+[right]
+big What the lawyer wrote
+list plain
+- @t1 "We are __@t1b unable to express an opinion__ // on this action at this time."
+- @t2 "The company believes there is // __@t2b absolutely no merit__ to it."
+--- @o0
+# But __@o0b who believes__ that it has no merit?
+svg h=400
+<picture name="boss" x="180" y="310" width="290" height="290" data-at="o1" /><text x="180" y="376" text-anchor="middle" data-at="o1">The company does</text>
+<picture name="lawyer" x="770" y="310" width="290" height="290" data-at="o2" /><text x="770" y="376" text-anchor="middle" data-at="o2">The lawyer repeats it</text>
+<picture name="audit" x="1350" y="310" width="290" height="290" data-at="o3" /><text x="1350" y="376" text-anchor="middle" data-at="o3">We read it</text>
+<arrow x="350" y="130" width="260" class="gray" data-at="o2" text="No merit" size="38" />
+<arrow x="940" y="130" width="250" class="gray" data-at="o3" text="No merit" size="38" />
+text @o4 The lawyer's own view: __@o4b=yellow* no opinion__, // so remote __@o5=yellow has no support__
+--- @q0
+# Ask __@q0b two questions__ about every sentence
+[left 36]
 image lawyer-reply-scales 4:3 w=500
 [right]
-big Reading the reply letter
-list plain
-- @prm Primary corroboration for // __@b1* litigation and claims__
-- @car Lawyers use __@b2* careful phrases__ // that sound better than they are
-- @dec Your reading decides __@b3* accrual, // disclosure, or the opinion__
---- @who
-# Meet __@ti2 Kodiak Pharma Corp.__
-[left 38]
-image five-audit-letters 4:3 w=480
-[right]
-big Kodiak Pharma Corp.
-list plain
-- @biz Makes __@biz2 specialty medicines__ // for regional hospitals
-- @non Private nonissuer under // __@gaas* AICPA GAAS__
-- @mat Year 2 audit, Dec 31 // Materiality: __@mat2* $400,000__
---- @five
-# Five open claims from __@ti3 Summit Law LLP__
-table tight Claim on Kodiak Pharma Corp.'s schedule | Claimed
-- @m1 1. Distributor contract lawsuit | $1,500,000
-- @m2 2. Packaging patent claim | $750,000
-- @m3 3. Former supplier dispute | $300,000
-- @m4 4. Employee overtime lawsuit | $900,000
-- @m5 5. Lab-safety suit and regulatory inquiry | $2,400,000
-```
-
-When outside counsel answers your audit inquiry letter, the real audit work begins. [ti1] What did the lawyer actually say? [prm] That reply is your primary corroboration for [b1] litigation, claims, and assessments. [car] Yet lawyers write defensively, using [b2] careful phrases that sound reassuring while committing to almost nothing. [dec] Reading each sentence accurately decides [b3] accrual, disclosure, or your audit opinion. [who] We'll read five replies for [ti2] Kodiak Pharma Corp. [biz] It makes [biz2] specialty medicines for hospitals. [non] As a private nonissuer, Bear and Partners audits Year 2 under [gaas] AICPA Generally Accepted Auditing Standards, or GAAS. [mat] Year-end is December 31, Year 2, with materiality of [mat2] $400,000. [five] Outside counsel, [ti3] Summit Law LLP, replied on five matters: [m1] a $1,500,000 distributor suit, [m2] a $750,000 patent claim, [m3] a $300,000 supplier dispute, [m4] a $900,000 overtime suit, [m5] and a lab-safety suit plus a $2,400,000 regulatory inquiry. [title] In this video, we'll [grid] check loss contingency benchmarks, [clear] evaluate three clear replies, [vague] decode four careful phrases that never prove remote, [limits] separate normal limits from uncertainty, [refusal] handle refusal or resignation, and [extra] review issuer and gain rules.
-
-## The ASC 450 benchmarks (grid)
-
-```screen
-# Every reply maps to __@ti1 ASC 450 contingencies__
-table Likelihood under ASC 450 | Estimable? | Accounting
-- @p1 __@p1b* Probable__ (likely) | Yes | __@p1c* Accrue__ and disclose
-- @p2 __@p2b* Probable__ (likely) | No | __@p2c* Disclose__ only
-- @p3 __@p3b* Reasonably possible__ | Either | __@p3c* Disclose__ nature and range
-- @p4 __@p4b* Remote__ (slight) | Either | __@p4c* Generally none__
-small ASC 450 = Accounting Standards Codification Topic 450 (Contingencies)
---- @best
-# Probable range: __@ti2 best estimate first__
-stack max=900000 Case 1: probable loss of $450,000 to $900,000
-- @lo green 450000 $450,000 ;; Minimum
-- @mid dark 150000 ((@midb $600,000)) ;; Best // estimate
-- @hi gray 300000 $300,000 ;; Extra possible // loss
-text @rule Accrue __@rule2* $600,000__ best estimate; disclose up to __@rule3 $300,000__ more
---- @min
-# What if __@ti3 no amount is better__?
-stack max=900000 Case 1: all amounts in $450,000 to $900,000 equally likely
-- @mn1 green 450000 ((@mn1b $450,000)) ;; Accrue the minimum
-- @mn2 (hatch) 450000 $450,000 ;; Disclose as possible additional loss
-text @mn3 Never accrue the __@mn3b=yellow $1,500,000 claimed__ or the midpoint
---- @cause
-# Watch __@ti4 when the cause arose__
-timeline 0..12 pad=0
-- @cy2 year gray 0..5.5 Year 2
-- @cy3 year gray 5.5..12 Year 3
-- @inj 2.2 w=240 __@inj2 Dec 12__ ;; Underlying event
-- @ye 5.5 w=230 Dec 31 ;; Year-end
-- @fil 8.4 w=260 __@fil2 Feb 10__ ;; Suit filed
-- @iss 11.1 w=220 Issued
-text @crule Cause arose in Year 2: __@crule2* accrue in Year 2__ even though filed in Year 3
-```
-
-First, anchor your yardstick under [ti1] Accounting Standards Codification Topic 450, or ASC 450. [p1] A [p1b] probable, estimable loss is [p1c] accrued and disclosed. [p2] A [p2b] probable loss you cannot estimate is [p2c] disclosed only. [p3] A [p3b] reasonably possible loss is [p3c] disclosed with its range, zero accrued. [p4] A [p4b] remote loss generally needs [p4c] no note. [best] On a probable range, check [ti2] best estimate first. [lo] Case 1 ranges from $450,000 to $900,000. [mid] Because Summit Law calls [midb] $600,000 the best estimate, [rule] Kodiak Pharma accrues [rule2] $600,000 [hi] and discloses up to [rule3] $300,000 more. [min] What if [ti3] no amount is better? [mn1] Accrue the minimum, [mn1b] $450,000, [mn2] and disclose up to $450,000 more. [mn3] Never accrue the [mn3b] $1,500,000 claimed or the midpoint. [cause] Also verify [ti4] when the underlying cause arose. [cy2] If an injury happened [inj] [inj2] December 12 of Year 2, [ye] before December 31, [cy3] and the suit is filed [fil] [fil2] February 10 before [iss] issuance, [crule] a probable estimable loss is [crule2] accrued in Year 2.
-
-## Reading clear replies (clear)
-
-```screen
-strip 1
-# Cases 1 and 2 give __@ti1 clear ASC 450 answers__
-[left 56]
-doc Summit Law LLP ;; Cases 1 and 2
-- @c1 Case 1 (Distributor) | __@c1b* Probable__; best estimate __@c1c $600,000__
-- @c2 Case 2 (Patent) | __@c2b* Reasonably possible__, // $300,000 to $750,000
-[right]
-list ticks
-- @a1 Case 1: __@a1b* accrue $600,000__ // + disclose $300,000 more
-- @a2 Case 2: __@a2b* disclose only__, // zero accrued
---- @set
-# If Case 1 __@ti4 settles before issuance__, adjust it
-timeline 0..12 pad=0
-- @sy2 year gray 0..5.2 Year 2
-- @sy3 year gray 5.2..12 Year 3
-- @s1 5.2 w=270 Dec 31 ;; Accrued __@s1b $600,000__
-- @s2 8.4 w=280 __@s2b Feb 18__ ;; Settles for __@s2c $720,000__
-- @s3 11.2 w=220 Issued
-text @s4 Recognized subsequent event: report __@s4b* $720,000__ at Dec 31, Year 2
---- @rem
-# Case 3 shows __@ti2 clear remote wording__
-[left 38]
-image clear 4:5 w=420
-[right]
-big Acceptable phrases for remote
-list plain
-- @q1 "The plaintiff's case against // Kodiak Pharma Corp. __@q1b=line is without merit.__"
-- @q2 "This action // __@q2b=line will not result in any liability.__"
-text @ok Both give __@ok2* clear evidence__ to omit Case 3
---- @chk
-# Why auditors test __@ti3 remote claims__ hard
-[left 38]
-image gavel 1:1 w=450
-[right]
-big Management loves the word remote
-list plain
-- @w1 Remote = __@w1b zero accrual__ // and __@w1c zero disclosure__
-- @w2 Counsel's exact words must // __@w2b* clearly state remote__
-- @w3 Never stretch polite wording into // __@w3b=yellow* a remote conclusion__
-```
-
-Step one: read the clear replies. [ti1] Cases 1 and 2 map directly to ASC 450. [c1] Case 1 is [c1b] probable with a [c1c] $600,000 best estimate, [a1] so Kodiak Pharma [a1b] accrues $600,000 and discloses up to $300,000 more. [c2] Case 2 is [c2b] reasonably possible from $300,000 to $750,000, [a2] so Kodiak Pharma [a2b] discloses it with zero accrued. [set] Watch what happens if Case 1 [ti4] settles before issuance: [sy2] [s1] at December 31 it accrued [s1b] $600,000, [sy3] then on [s2] [s2b] February 18 before [s3] statements issue, it settles for [s2c] $720,000. [s4] Because the suit existed at year-end, adjust the December 31 liability to [s4b] $720,000. [rem] On Case 3, management wants no note, so we need [ti2] clear remote wording. [q1] Summit Law writes the plaintiff's case [q1b] "is without merit," [q2] or "this action [q2b] will not result in any liability." [ok] Either gives [ok2] clear evidence to omit Case 3. [chk] We check [ti3] remote claims closely [w1] because remote means [w1b] zero accrual and [w1c] zero note. [w2] Only explicit words [w2b] support remote; [w3] never stretch polite phrases into [w3b] remote.
-
-## Careful phrases that never mean remote (vague)
-
-```screen
-strip 2
-strip done 1 @v0 3 clear replies checked
-# Case 4 sounds hopeful, yet __@ti1=yellow says very little__
-[left 56]
-doc Summit Law LLP ;; Case 4 ($900,000 overtime suit)
-- @d1 Management's view | Marked remote; omitted from notes
-- @d2 (hl@d2b) Counsel's reply | "Kodiak Pharma Corp. will be able to assert // __@d2c=line meritorious defenses__."
-[right]
-list
-- (v@m1) @m1 Defenses will not be // __@m1b dismissed at once__
-- (x@m2) @m2 Does __@m2b=yellow* not say__ the company will win
---- @four
-# Four exam phrases that __@ti2=yellow never prove remote__
-table tight Phrase in counsel's reply | What it leaves open
-- @f1 "__@f1b=line meritorious defenses__" | Real arguments, __@f1c=yellow* not a win__
-- @f2 "__@f2b=line substantial chance of prevailing__" | Still admits uncertainty
-- @f3 "__@f3b=line reasonable opportunity to succeed__" | Uncertain; __@f3c=yellow* not remote__
-- @f4 "__@f4b=line settled for less than claimed__" | Hints company __@f4c=yellow* may pay__
---- @pair
-# Compare __@ti3 clear vs. unclear__ phrases
-buckets h=180
-- @b1 ![clear] Supports remote
-  - @b1a "__@b1b=line without merit__"
-  - @b1c "__@b1d=line will not result in liability__"
-- @b2 ![vague] Does NOT support remote
-  - @b2a "__@b2b=yellow meritorious defenses__"
-  - @b2c "__@b2d=yellow substantial chance of prevailing__"
-  - @b2e "__@b2f=yellow settled for less__"
---- @clar
-# When wording is unclear, __@ti4 ask to clarify__
-[left 38]
-image appeals-table 1:1 w=450
-[right]
 list numbers
-- @s1 Do __@s1b=yellow* not accept remote__
-- @s2 Send a __@s2b* follow-up letter__ or meet // (with management present)
-- @s3 Document what counsel clarifies
-- @s4 Still unclear? __@s4b* Inherent uncertainty__, // not a scope limit
---- @unas
-# Why the reply does __@ti5 not list unasserted claims__
-[left 38]
-image locked-files 1:1 w=440
+- @q1 Who is __@q1b* speaking__?
+- @q2 Does it say __@q2b* who will win__?
+--- @w0
+# Is it __@w0b an answer__?
+table What the lawyer writes | An answer?
+- @w1 "The possible liability is // __@w1b nominal in amount__." | @w1c __@w1d* Yes: a tiny loss__
+- @w2 "We are defending the case // __@w2b=yellow vigorously__." | @w2c __@w2d=yellow No: who wins?__
+- @w3 "The builder will have serious problems, but // if it wins, the award __@w3b=yellow may be substantial__." | @w3c __@w3d=yellow No: both ways__
+--- @r0
+# When it isn't clear, __@r0b ask again__
+[left 36]
+image appeals-table 1:1 w=480
 [right]
-big Protecting attorney-client privilege
-list
-- (x@u1) @u1 We __@u1b=yellow never ask counsel__ to list // unasserted claims management omitted
-- (v@u2) @u2 Naming them could __@u2b invite a lawsuit__
-- (v@u3) @u3 Counsel confirms its duty to // __@u3b* advise Kodiak Pharma Corp.__ on disclosure
+list plain
+- @r1 Write again, or __@r1b* meet, with the client there__
+- @r2 New answer: __@r2b* reasonably possible__, // $160,000 to $450,000
+- @r3 Record nothing, and __@r3b* add a note__
 ```
 
-Step two: decode careful lawyer talk. [v0] Case 4 is the $900,000 overtime suit. [d1] Management called it remote and left it out. [d2] Summit Law writes [d2b] Kodiak Pharma can assert [d2c] "meritorious defenses." That sounds upbeat, yet [ti1] says very little. [m1] It only means defenses won't be [m1b] dismissed at once; [m2] it does [m2b] not say Kodiak Pharma will win. [four] Learn [ti2] four exam phrases that never prove remote: [f1] [f1b] "meritorious defenses" gives real arguments, [f1c] not a win; [f2] [f2b] "substantial chance of prevailing" admits real uncertainty; [f3] [f3b] "reasonable opportunity to succeed" is [f3c] not remote; [f4] and [f4b] "settled for less than claimed" hints the company [f4c] may pay something. [pair] Put [ti3] clear versus unclear side by side: [b1] [b1a] [b1b] "without merit" and [b1c] [b1d] "no liability" support remote; [b2] [b2a] [b2b] "meritorious defenses," [b2c] [b2d] "substantial chance," and [b2e] [b2f] "settled for less" never do. [clar] So what next? [ti4] Ask to clarify. [s1] Don't [s1b] accept remote. [s2] Send a [s2b] follow-up letter or meet with management present. [s3] Document the result. [s4] If still unclear, treat it as [s4b] inherent uncertainty, not a scope limit. [unas] Also know why the reply does [ti5] not list unlisted unasserted claims: [u1] we [u1b] never ask counsel to name them [u2] because disclosing them could breach privilege and [u2b] invite a claim. [u3] Counsel simply confirms its duty to [u3b] advise Kodiak Pharma whenever disclosure is required.
+The builder's case is harder. [t0b] Polar called it remote, and left it out of the notes. [t1] The lawyer writes, "We are [t1b] unable to express an opinion on this action at this time. [t2] The company believes there is [t2b] absolutely no merit to it." That sounds strong. [o0] But [o0b] who believes it? [o1] The company does. [o2] The lawyer is only repeating what Polar told them, [o3] and passing it on to us. [o4] Their own view is in the sentence before it: they [o4b] don't have one yet. And if Polar's own lawyer [o5] can't call the case remote, Polar probably can't, either. [q0] So ask [q0b] two questions about every sentence. [q1] Who's [q1b] speaking? [q2] And does it say [q2b] who will win? [w0] Let's try [w0b] three more. [w1] "The possible liability is [w1b] nominal in amount." Nominal means tiny, [w1c] so that's [w1d] an answer. [w2] "We are defending the case [w2b] vigorously." That's how they're fighting, [w2c] and [w2d] not how it will end. [w3] "The builder will have serious problems, but if it wins, the award [w3b] may be substantial." [w3c] That one [w3d] points both ways. [r0] When it isn't clear, we [r0b] ask again. [r1] We write a second letter, or we [r1b] meet, with Polar in the room, and we keep a record of it. [r2] This time, Summit Law says that a loss is [r2b] reasonably possible, from $160,000 to $450,000. [r3] So Polar still records nothing, but now it [r3b] adds a note.
 
-## Normal limits vs. inherent uncertainty (limits)
+## Can't say, or won't say (early)
 
 ```screen
-strip 3
-strip done 2 @l0 Clarified Case 4
-# Three reply limits that are __@ti1 completely normal__
-cards h=190
-- @k1 ![letter] __@k1b* Substantive // attention__ ;; Only matters // counsel handled
-- @k2 ![height-bar] __@k2b* Agreed // threshold__ ;; Skip claims // under $50,000
-- @k3 ![vague] __@k3b* Inherent // uncertainty__ ;; Too early to // predict outcome
-text @none None of these three is __@none2* a scope limitation__
---- @unc
-# Case 5A: __@ti2 too early to evaluate__
-doc Summit Law LLP ;; Case 5A (new lab-safety suit, filed in November)
-- @u1 Stage | Early discovery; key facts still unknown
-- @u2 (hl@u2b) Counsel's reply | "Outcome is __@u2c=line too uncertain to evaluate__."
---- @st0
-# Inherent uncertainty is __@st1b* not a scope limit__
-stairs
-- @st1 Did counsel // refuse to answer? | @st1n No > Not a scope limit
-- @st2 Does the note // __@st2b disclose it__? | @st2n No > __@st2c=yellow* GAAP departure__
-- @st3 (end) Unmodified opinion // (optional EOM)
---- @date
-# Watch the __@ti3 effective date__ of the reply
-timeline 0..12 pad=0
-- @y2 year gray 0..3 Year 2
-- @y3 year gray 3..12 Year 3
-- @y2 3 w=240 Dec 31 ;; Year-end
-- @ef 6 w=260 __@ef2=yellow Feb 2__ ;; Reply date
-- @rp 10.5 w=260 __@rp2 March 24__ ;; Report date
-- @gap span green 6..10.5 __@gap2* 7-week gap: obtain an update__
-text @upd Reply must sit __@upd2* close to the report date__
---- @gapwhy
-# Why management's letter __@ti4=yellow cannot fill the gap__
-[left 38]
-image signing 1:1 w=440
+# The farmer's case: __@e0 too early to tell__
+[left 36]
+image farmer 1:1 w=470
 [right]
-big Closing the Feb 2 to March 24 gap
+text @e1 "It is __@e1b too early to evaluate__ // the outcome."
 list
-- (x@g1) @g1 Do __@g1b=yellow not backdate__ the audit report // to February 2
-- (x@g2) @g2 Management's rep letter __@g2b=yellow cannot replace__ // counsel's update
-- (v@g3) @g3 Obtain a short __@g3b* updated letter__ // from Summit Law LLP near March 24
---- @tax
-# What if __@ti5 no lawyer was consulted__?
-[left 38]
-image courthouse 1:1 w=430
+- (v@e2) @e2 The lawyer __@e2b held nothing back__: // an __@e4* inherent uncertainty__
+- (v@e3) @e3 The note says what the case is about, // and that __@e3b* nobody can estimate it yet__
+--- @x0
+# The ticket seller's case: __@x0b=yellow no answer__
+[left 36]
+image phonecall 1:1 w=480
 [right]
-big A disputed $400,000 state tax notice
+text @x1 "We __@x1b=yellow don't discuss__ that case."
 list plain
-- @tx1 Management fights the notice alone: // __@tx1b no lawyer invoice__ exists
-- @tx2 Summit Law LLP's reply will // __@tx2b never mention it__
-- @tx3 Caught by reading __@tx3b* correspondence // with tax authorities__ and minutes
+- @x2 They know something, and // they __@x2b=yellow* won't tell us__
+- @x3 A __@x3b* scope limitation__, // __@x3c even on the phone__
+--- @y0
+# Two problems, and __@y0b two different opinions__
+table | Can't say | Won't say
+- @y1 What could be missing? | @y1a __@y1b* The note__ | @y1c __@y1d* Our evidence__
+- @y2 If it's material | @y2a Qualified | @y2c Qualified
+- @y3 If it's pervasive | @y3a __@y3b=yellow* Adverse__ | @y3c __@y3d=yellow* Disclaimer__
+--- @z0
+# Can something __@z0b take its place__?
+buckets h=190
+- @z1 ![signing] Letter from management
+  - @z1a Needed on every audit
+- @z2 ![law-books] Letter from the in-house lawyer
+  - @z2a Helpful
+text @z3 Neither one __@z3b=yellow* replaces__ the outside lawyer
 ```
 
-Step three: tell normal limits apart from real trouble. [l0] [ti1] Three reply limits are completely normal: [k1] limiting to matters given [k1b] substantive attention, [k2] using an [k2b] agreed threshold like $50,000, [k3] and stating an [k3b] inherent uncertainty. [none] None is [none2] a scope limitation. [unc] On Case 5A, the new lab-safety suit, [u1] discovery just started. [u2] Summit Law replies openly that the outcome is [u2b] [u2c] "too uncertain to evaluate," [ti2] too early to call. [st0] Walk the stairs: [st1] did counsel refuse? [st1n] No, so inherent uncertainty is [st1b] not a scope limit. [st2] Does the note [st2b] disclose it? [st2n] If not, that's a [st2c] GAAP departure. [st3] If disclosed, the opinion stays unmodified, with an optional emphasis-of-matter paragraph. [date] Next, check [ti3] the effective date. [y2] Year-end is December 31, Year 2. [y3] The reply is effective [ef] [ef2] February 2, [rp] while our report is dated [rp2] March 24. [gap] That [gap2] seven-week gap needs an update [upd] [upd2] close to the report date. [gapwhy] Never cut corners to [ti4] bridge that gap: [g1] [g1b] don't backdate the report to February 2, [g2] and management's letter [g2b] cannot replace counsel's update; [g3] get a short [g3b] updated reply near March 24. [tax] And remember: what if [ti5] no lawyer was consulted on a $400,000 state tax notice? [tx1] With [tx1b] no legal bill [tx2] and no outside lawyer, counsel's reply [tx2b] won't mention it; [tx3] catch it by reading [tx3b] tax correspondence and board minutes.
+Next, [e0] the farmer. The water came in November, and nobody has measured the damage yet. [e1] So the lawyer writes, "It is [e1b] too early to evaluate the outcome." [e2] Did they [e2b] hold anything back? No. Nobody knows yet. That's called an [e4] inherent uncertainty, and it isn't a limit on our audit. [e3] We check that the note says what the case is about, and that [e3b] nobody can estimate the loss yet. [x0] Then there's [x0b] the ticket seller, the one that wasn't in the letter. We call. And the lawyer says, [x1] "We [x1b] don't discuss that case." That's very different. [x2] They know something, and they [x2b] won't tell us. [x3] That's a [x3b] scope limitation: something that keeps us from the evidence. It counts [x3c] even if it's only said on the phone. [y0] So let's put [y0b] the two side by side. [y1] When a lawyer can't say, [y1a] what could be missing is [y1b] the note. [y2] If Polar leaves it out, and it's material, [y2a] our opinion is qualified. [y3] And if the problem is pervasive, which means that it reaches all through the statements, [y3a] it's [y3b] adverse. But when a lawyer won't say, [y1c] it's [y1d] our evidence that's missing. If we can't get it in another way, [y2c] the opinion is qualified, [y3c] or a [y3d] disclaimer, which means that we give no opinion. [z0] Can something else [z0b] take its place? Polar offers two letters. [z1] One is from its managers, [z1a] and we need that one on every audit. [z2] The other is from the lawyer who works at Polar. [z2a] That helps, too. [z3] But neither one [z3b] replaces the outside lawyer who's handling the case.
 
-## When someone refuses or resigns (refusal)
+## When the letter gets old (update)
 
 ```screen
-strip 4
-strip done 3 @rf0 Update requested
-# Case 5B: __@ti1=yellow refusal__ is a scope limitation
-[left 40]
-image scope-limitation-locked-door 4:3 w=480
+# The letter stops __@u0b eight weeks before our report__
+timeline 0..18 pad=0
+- year gray 0..3 Year 1
+- year gray 3..18 Year 2
+- @u1 7.5 w=300 February 12 ;; The letter
+- @u2 14.5 w=300 April 8 ;; Our report
+- @u3 span green 7.5..14.5 __@u3b* What happened here?__
+--- @g9
+# What __@g9b covers the gap__?
+[left 36]
+image calendar 1:1 w=460
 [right]
-big $2,400,000 regulatory inquiry
-list plain
-- @c1 Refusal cuts off our __@c1b* primary corroboration__
-- @c2 Other procedures cannot supply the evidence
-- @c3 Precludes an __@c3b=yellow* unmodified opinion__
---- @who
-# Who refused decides __@ti2 your options__
-table Who refused? | Opinion (no other evidence)
-- @r1 __@r1b* Outside lawyer__ // refuses to furnish info | @r1c __@r1d=yellow* Qualified__ (material) or // __@r1e=yellow* disclaimer__ (pervasive)
-- @r2 __@r2b* Management__ blocks // communicating with counsel | @r2c __@r2d=yellow* Qualified__, __@r2e=yellow* disclaimer__, // or __@r2f* withdraw__
---- @inh
-# In-house counsel __@ti5 helps, yet never replaces__
-[left 38]
-image law-books 5:4 w=450
-[right]
-big Internal legal department
 list
-- (v@h1) @h1 Send a similar inquiry letter when // __@h1b in-house handles matters__
-- (x@h2) @h2 __@h2b=yellow* Not independent__ of management
-- (x@h3) @h3 __@h3b=yellow* Never replaces__ direct replies // from outside counsel
---- @mgr
-# Management's letter __@ti3 supplements, never replaces__
-[left 38]
-image confirmation-refusal-stop 1:1 w=440
+- (x@u5) @u5 Dating our report __@u5b=yellow back to February__
+- (x@u6) @u6 __@u6b=yellow Management's word__ that nothing changed
+- (v@u4) @u4 __@u4b* An update__ from the lawyer
+--- @v0
+# The update __@v0b has news__
+[left 36]
+image handshake 4:3 w=500
 [right]
-big Representation letter on litigation
-list
-- (v@n1) @n1 Confirms all known actual or // possible claims are __@n1b disclosed__
-- (v@n2) @n2 __@n2b* Required in every audit__ // alongside counsel's reply
-- (x@n3) @n3 __@n3b=yellow* Cannot substitute__ if outside // counsel refuses to answer
---- @res
-# What if Kodiak Pharma Corp.'s lawyer __@ti4 resigns__?
-[left 38]
-image leaving 4:5 w=410
-[right]
-big Switching firms is a red flag
 list plain
-- @q1 __@q1b=yellow Not automatically__ a scope limitation
-- @q2 Consider __@q2b* inquiring why__ the firm quit
-- @q3 Counsel may quit if the client // __@q3b* ignored disclosure advice__
-- @q4 Do __@q4b=yellow not accept__ "routine switch" alone
+- @v1 March 20: the farmer settles for __@v1b* $95,000__
+- @v2 In February, it was __@v2b too early to tell__
+- @v3 The flood was in __@v3b* Year 1__, // so the number goes in Year 1
+--- @k0
+# Where all five __@k0b ended up__
+table Case | What to record | Note?
+- @k1 Guest | @k1a $380,000 | Yes
+- @k2 Photographer | @k2a Nothing | No
+- @k3 Builder | @k3a Nothing | __@k3b* Yes__
+- @k4 Farmer | @k4a __@k4b* $95,000__ | Yes
+- @k5 Ticket seller | @k5a __@k5b=yellow* We can't tell__ |
 ```
 
-Step four: refusal and resignation. [rf0] On Case 5B, the $2,400,000 regulatory inquiry, [ti1] refusal to answer is a scope limitation. [c1] It cuts off our [c1b] primary corroboration, [c2] and with no alternative evidence, [c3] an [c3b] unmodified opinion is precluded. [who] Notice how [ti2] who refused shapes your options. [r1] If [r1b] outside counsel refuses, in writing or orally, [r1c] issue a [r1d] qualified opinion if material or a [r1e] disclaimer if pervasive. [r2] If [r2b] management refuses to send the letter or bars contact, that's a management-imposed limit: [r2c] [r2d] qualified, [r2e] disclaimer, or [r2f] withdraw when practicable. [inh] Watch two substitutes the exam loves to dangle. First, [ti5] in-house legal counsel: [h1] we do write to in-house counsel when they [h1b] manage cases, [h2] yet they are [h2b] not independent of management [h3] and [h3b] never replace outside counsel. [mgr] Second, management's representation letter [ti3] supplements, never replaces: [n1] it confirms all known claims are [n1b] disclosed [n2] and is [n2b] required in every audit, [n3] yet it [n3b] cannot substitute if outside counsel refuses. [res] Finally, what if Kodiak Pharma's prior law firm [ti4] resigned in November? [q1] That is [q1b] not automatically a scope limit. [q2] It signals us to [q2b] inquire why the firm left, [q3] because counsel may have to quit when a client [q3b] disregards accounting or disclosure advice. [q4] So [q4b] never stop at management's word that the switch was routine.
+Now, the date. [u1] The letter is as of February 12, [u2] and our report will be dated April 8. [u0b] That's almost eight weeks. [u3] So what [u3b] happened in between? The letter can't tell us. [g9] So what [g9b] covers the gap? [u5] We can't date our report [u5b] back to February. [u6] And [u6b] Polar's word that nothing changed isn't enough. [u4] So we ask Summit Law for [u4b] an update, close to our report's date. [v0] And this one [v0b] has news. [v1] On March 20, the farmer agreed to take [v1b] $95,000, and the case is over. [v2] In February, it was [v2b] too early to tell, and now there's a number. [v3] The flood was [v3b] in Year 1, so the $95,000 goes in Year 1's statements. [k0] So here's where [k0b] all five ended up. [k1] For the guest, [k1a] Polar records $380,000, and it writes a note. [k2] For the photographer, [k2a] nothing. [k3] For the builder, [k3a] there's [k3b] only a note. [k4] For the farmer, [k4a] it's [k4b] $95,000, and a note. [k5] And for the ticket seller, [k5a] we [k5b] still can't tell, and that's what changes our opinion.
 
-## Public companies, gains, and going concern (extra)
+## When one case is huge (big)
 
 ```screen
-strip off
-# What changes for __@ti1 a public company__?
-table tight Topic | AICPA GAAS | PCAOB standards
-- @p1 Who sends? | __@p1b* Auditor__ sends it | __@p1c* Management__ sends it
-- @p2 Who receives? | Directly to auditor | Directly to auditor
-- @p3 Controls | Risk assessment | __@p3b* Test legal controls__
-- @p4 Report | Optional EOM | Common __@p4b* CAM__
-small PCAOB = Public Company Accounting Oversight Board; CAM = Critical Audit Matter
---- @gn
-# Flip the table: __@ti4 ASC 450 gain contingencies__
-buckets h=180
-- @gn1 ![gavel] Loss contingency
-  - @gn1a Accrue when __@gn1b* probable__ // and estimable
-- @gn2 ![lawyer-reply-scales] Gain contingency
-  - @gn2a Even if winning under appeal, // __@gn2b=yellow* never record__ before realized
-  - @gn2c Disclose carefully without // __@gn2d misleading optimism__
---- @gc
-# When a lawsuit __@ti2 threatens going concern__
-[left 38]
-image report 1:1 w=440
+# A big case, __@g0b shown right__
+[left 36]
+image gavel 1:1 w=460
 [right]
-big Keep the two questions separate
 list plain
-- @g1 Counsel answered, outcome uncertain: // __@g1b* not a scope limitation__
-- @g2 Suit exceeds assets, no lifeline: // __@g2b* substantial doubt remains__
-- @g3 Note is adequate: __@g3b* unmodified opinion__ // + separate __@g3c* going concern section__
---- @sum
-# Four reply outcomes __@ti3 at a glance__
-table Reply from counsel | Audit conclusion
-- @o1 Clear probable / reasonably possible / remote | Check __@o1b* ASC 450 accrual and note__
-- @o2 Careful phrase ("meritorious defenses") | __@o2b* Ask to clarify__; never accept remote
-- @o3 Too early to tell (inherent uncertainty) | Check __@o3b* disclosure__ (not scope limit)
-- @o4 Refusal by counsel or management | __@o4b=yellow* Scope limit__: qualified or disclaimer
+- @g1 Recorded right, with a clear note: // the opinion is __@g1b* unmodified__
+- @g2 We may point to the note: // an __@g2b* emphasis-of-matter paragraph__
+--- @h0
+# What if losing would __@h0b=yellow close the park__?
+[left 36]
+image rainy-park 1:1 w=480
+[right]
+list plain
+- @h1 A second question: __@h1b* going concern__
+- @h2 Substantial doubt, and the notes say so: // unmodified, with __@h2b* its own section__
+- @h3 The notes don't say so: // __@h3b=yellow* qualified or adverse__
+--- @i0
+# If the company __@i0b were public__
+buckets h=190
+- @i1 ![checklist] Test its controls
+  - @i1a How it __@i1b* finds and records__ its cases
+- @i2 ![board] Critical audit matter
+  - @i2a Told to the __@i2b audit committee__
+  - @i2c __@i2d Material__
+  - @i2e __@i2f* Especially hard to judge__
 ```
 
-Close with three quick exam connections. First, [ti1] what changes for an issuer under Public Company Accounting Oversight Board, or PCAOB, standards? [p1] Management always prepares the letter; under AICPA GAAS [p1b] the auditor sends it, while under PCAOB standards [p1c] management sends it at the auditor's request. [p2] Either way, counsel replies directly to the auditor. [p3] An issuer's integrated audit also [p3b] tests controls over legal matters, [p4] and a large judgmental reserve is often a [p4b] Critical Audit Matter, or CAM. [gn] Second, flip the table to [ti4] ASC 450 gain contingencies when Kodiak Pharma is suing. [gn1] A loss accrues once [gn1a] [gn1b] probable and estimable, [gn2] but a gain contingency [gn2a] is [gn2b] never recorded before realized, even after a favorable jury verdict under appeal; [gn2c] disclose it carefully without [gn2d] misleading optimism. [gc] Third, if a massive lawsuit [ti2] threatens going concern and counsel answered fully, [g1] uncertainty is [g1b] not a scope limit. [g2] When [g2b] substantial doubt remains [g3] with adequate notes, issue an [g3b] unmodified opinion plus a separate [g3c] going concern section. [sum] See [ti3] all four reply paths together: [o1] clear replies map to [o1b] ASC 450, [o2] careful words mean [o2b] clarify, [o3] early uncertainty checks [o3b] disclosure, [o4] and refusal is a [o4b] scope limitation.
+And what if one case is huge? [g0b] Size alone doesn't change our opinion. [g1] If it's recorded right, and the note is clear, the opinion is [g1b] unmodified, or clean. [g2] We may add a paragraph that points readers to the note. That's called an [g2b] emphasis-of-matter paragraph. [h0] But what if somebody sues for more than Polar owns, and losing would [h0b] close the park? [h1] Then there's a second question: can it stay in business for the next year? That's called [h1b] going concern. [h2] Say that there's still substantial doubt about it, and the notes say so. The opinion is unmodified, and the doubt gets [h2b] its own section in our report. [h3] If the notes don't say so, it's [h3b] qualified, or adverse. [i0] And if the company [i0b] were public, there'd be two more things. [i1] When we audit its controls, too, we test [i1a] how it [i1b] finds and records its legal cases. [i2] And a case can be a critical audit matter, which we have to explain in the report. That's something that [i2a] we told the [i2b] audit committee about, [i2c] that's [i2d] material, [i2e] and that was [i2f] especially hard to judge.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# Reading every line of the lawyer's reply
+# Read every line of __the lawyer's reply__
 recap
-- @r1 :scale: Clear ASC 450 | Probable accrues __@z1* best estimate__ (or minimum)
-- @r2 :check-circle: Clear remote | Need __@z2* "without merit"__ or __@z2b* "no liability"__
-- @r3 :message-circle-question-mark: Careful words | "Meritorious defenses" __@z3* never proves remote__
-- @r4 :sliders-horizontal: Normal limits | Substantive attention, threshold, __@z4* uncertainty__
-- @r5 :lock: Refusal | __@z5* Scope limitation__: qualified or disclaimer
-- @r6 :calendar-check: Follow-up | Update stale dates; __@z6* ask why a lawyer quit__
+- @r1 :calendar: Top of the page | __@rz1* The date, and every case__
+- @r2 :scale: A probable loss | __@rz2* The best estimate comes first__
+- @r3 :user-round: Each sentence | __@rz3* Who is speaking, and who wins?__
+- @r4 :hourglass: Can't say | __@rz4* Check the note__
+- @r5 :lock: Won't say | __@rz5* Qualified, or a disclaimer__
+- @r6 :refresh-cw: An old letter | __@rz6* Ask for an update__
 ```
 
-Here is the whole playbook on one screen. [r1] Map clear replies to ASC 450, accruing a probable [z1] best estimate or minimum. [r2] Accept remote only on clear wording like [z2] "without merit" or [z2b] "no liability." [r3] Careful phrases like "meritorious defenses" [z3] never prove remote, so ask again. [r4] Limits for substantive attention, an agreed threshold, or [z4] inherent uncertainty are normal. [r5] Refusal by counsel or management is a [z5] scope limitation causing a qualified opinion or disclaimer. [r6] And update stale replies, [z6] ask why a lawyer resigned, and never let management's letter replace outside counsel.
+So start at the top of the page, [r1] with [rz1] the date, and check that every case is there. [r2] For a probable loss, [rz2] the best estimate comes first. [r3] For each sentence, ask [rz3] who's speaking, and if it says who will win. [r4] When the lawyer can't say, [rz4] check the note. [r5] When the lawyer won't say, and nothing else tells us, [rz5] the opinion is qualified, or a disclaimer. [r6] And when the letter is old, [rz6] ask for an update.
 
 ## Where to go next (outro)
 
-[links] Read the lawyer's reply like an auditor, not an optimist: separate clear conclusions from polite hedges, and normal limits from real refusals. [next] In the next video, we move past December 31 to subsequent events and decide which developments adjust the numbers, which go only in the notes, and which stay out. [date] See you soon.
+[links] A careful sentence isn't always an answer, so read it twice. [next] In the next video, we stay in those weeks between the year-end and the report. Some of the news changes the numbers, some of it only goes in a note, and some of it stays out. [date] Grab a glass of water first.

@@ -327,6 +327,10 @@ tree
 
 ### Limits on the Lawyer's Response {/* #limits-on-the-lawyers-response */}
 
+<Picture name="missing-names-in-list" />
+
+Before reading what the lawyer says about each matter, the auditor reads the top of the reply and compares the reply with management's list. Did it come straight to the auditor? As of what date does it speak? Which matters does it cover? A matter on the list that the reply never mentions is not good news, only an open question. Another firm may be handling it, it may fall below an agreed amount, or the lawyer may not want to discuss it, and each of those answers leads somewhere else: to a letter to the other firm, to nothing more, or to a scope limitation.
+
 Lawyers may limit their responses for legitimate reasons, and not every limit is a problem. A lawyer may respond only about matters to which the lawyer has given substantive attention. The lawyer and auditor may agree on a materiality threshold, so that only matters above a stated amount are covered. A lawyer may also say that a matter's outcome is too uncertain to evaluate. That last case is an **inherent uncertainty**, not a limitation on the audit; the auditor evaluates whether the financial statements disclose it adequately.
 
 <Picture name="leaving" />
@@ -400,9 +404,11 @@ list
 
 <Picture name="tightrope" />
 
-Lawyers choose their words carefully, and not every comment in a response is an evaluation the auditor can use. To accept that a loss is **remote**, the auditor needs wording that says so clearly, for example: "We are of the opinion that this action will not result in any liability to the company," or "We believe that the plaintiff's case against the company is without merit."
+Lawyers choose their words carefully, and not every comment in a response is an evaluation the auditor can use. To accept that a loss is **remote**, the auditor needs wording that says so clearly, for example: "We are of the opinion that this action will not result in any liability to the company," or "We believe that the plaintiff's case against the company is without merit." The word "remote" does not have to appear. "We believe the company will be able to defend this action successfully" is clear too, and so is an opinion that the possible liability is "nominal in amount", which means too small to matter.
 
-Other common phrases sound reassuring but say much less. A statement that the company "will be able to assert meritorious defenses" means only that its defenses are substantial enough not to be dismissed out of hand, not that it will win. "A substantial chance of prevailing" or "a reasonable opportunity to succeed" admits more uncertainty than an opinion that the company will prevail. "The action can be settled for less than the damages claimed" says nothing about whether a loss is likely. None of these supports treating a matter as remote.
+Other common phrases sound reassuring but say much less. A statement that the company "will be able to assert meritorious defenses" means only that its defenses are substantial enough not to be dismissed out of hand, not that it will win. "A substantial chance of prevailing" or "a reasonable opportunity to succeed" admits more uncertainty than an opinion that the company will prevail. "The action can be settled for less than the damages claimed" says nothing about whether a loss is likely. Neither does a statement that the case "is being defended vigorously", which describes what the company is doing and not how the case will end. None of these supports treating a matter as remote.
+
+Two questions about each sentence sort most of them out: who is speaking, and does the sentence say who will win? The first question catches a common trap. A lawyer may write, "We are unable to express an opinion as to the merits of the litigation at this time. The company believes there is absolutely no merit to the litigation." The strong words are the company's own view, which the lawyer only repeats. The lawyer's view is that there is no opinion yet, and if the company's own lawyer cannot conclude that a loss is remote, it is unlikely that management can. The second question catches a sentence that points both ways: the plaintiff "will have serious problems" proving its case, but "if the plaintiff is successful, the award may be substantial."
 
 ```drawing
 id: FIG-AUD-00309
@@ -480,6 +486,19 @@ The management representation letter states that management has disclosed all kn
 | The lawyer **refuses to furnish** the requested information, in writing or orally | A scope limitation sufficient to preclude an unmodified opinion (when alternative procedures cannot provide the evidence): a **qualified opinion** (if material, not pervasive) or a **disclaimer of opinion** (if material and pervasive) |
 | The lawyer limits the response to an **agreed materiality threshold** | Not a scope limitation |
 | The lawyer **cannot evaluate** the outcome because of inherent uncertainty | Not a scope limitation; the auditor evaluates the disclosure |
+
+The last two rows are not always the end of the matter. When the lawyer cannot tell how a case will end and management leaves it out of the notes, the auditor has the evidence, and the statements are what is wrong. That is a departure from the framework, which leads to a qualified opinion, or to an **adverse** one if the effect is pervasive. When the lawyer will not say, it is the auditor's evidence that is missing, which leads to a qualified opinion or to a **disclaimer**.
+
+```drawing
+id: FIG-AUD-01737
+# A missing note is not the same as missing evidence
+text: A table with two columns. When the lawyer can't say how a case will end, the note could be missing: a qualified opinion if the effect is material, or an adverse opinion if it is pervasive. When the lawyer won't say, the evidence is missing: a qualified opinion if the possible effect is material, or a disclaimer if it is pervasive.
+slide: aud/11.13/early/3
+table The lawyer | Can't say | Won't say
+- What could be missing? | The note | The evidence
+- If it's material | Qualified | Qualified
+- If it's pervasive | __Adverse__ | __Disclaimer__
+```
 
 A significant lawsuit that is properly accounted for and disclosed does not change the opinion. If the auditor believes users should pay particular attention to it, the auditor may add an **emphasis-of-matter paragraph** (an emphasis paragraph for issuers) that points to the disclosure. When litigation is serious enough to threaten the entity's survival, the auditor also evaluates going concern.
 

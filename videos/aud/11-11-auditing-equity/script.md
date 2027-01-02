@@ -5,341 +5,262 @@ subtitle: Minutes, the transfer agent, treasury stock, and dividends
 bear: bicycle
 voice: Boyd
 spoken: shine
-strip: Authorize | Confirm | Treasury | Dividends
 links: Auditing Debt and Equity: the chapter, practice questions, and simulations
 ---
 
-## Few deals, big dollars (hook)
+## Few entries, and each one is big (hook)
 
 ```screen
-# Equity has __@ti1 few deals__ and __@ti2 big dollars__
-[left 38]
-image shareholders 1:1 w=480
+# Equity is what __@a0b* belongs to the owners__
+[left 42]
+image shareholders 1:1 w=520
 [right]
-big Stockholders' equity
 list plain
-- @few Far fewer entries than // sales or payables
-- @all Auditors usually test __@a1* 100% // of equity transactions__
-- @doc Every change leaves a // __@d1* formal legal record__
---- @risk
-# Three core __@ti3 equity audit risks__
-cards h=190
-- @r1 ![board] __@r1b* Authorization__ ;; Stock or buybacks // never approved
-- @r2 ![shares] __@r2b* Share counts__ ;; Overissuance or // missing treasury
-- @r3 ![loan] __@r3b* Restrictions__ ;; Dividend limits // hidden or broken
---- @meet
-# Meet __@ti4 Panda Holdings Corp.__
-[left 38]
-image office 1:1 w=460
-[right]
-big Panda Holdings Corp.
-list plain
-- @biz Mid-sized __@b1 equipment maker__ in Year 1
-- @agt Independent __@ag1* registrar and // transfer agent__
-- @beg Jan 1, Year 1: __@bg1 500,000 shares__ ($1 par)
-- @non Audited under __@g1* AICPA GAAS__
+- @a1 A company may __@a1b sell some shares__
+- @a2 It may __@a2b buy some back__
+- @a3 It may __@a3b pay a dividend__
+--- @b0
+# Few entries, so an auditor can __@b0b* test them all__
+cards h=210
+- @b1 ![board] Was it approved? ;; __@b1b* Authorization__
+- @b2 ![shares] How many shares // are there? ;; __@b2b* Existence__
+- @b3 ![ledger] Does something // belong elsewhere? ;; __@b3b* Classification__
 ```
 
-Stockholders' equity looks very different from sales or inventory. [few] A company has [ti1] few equity entries, [ti2] each for large dollars. [all] Because every entry is large, auditors usually test [a1] 100% of equity transactions instead of sampling. [doc] And every move leaves a [d1] formal legal record. [risk] Focus on [ti3] three core risks. [r1] [r1b] Authorization: stock issuances, buybacks, or dividends without board approval. [r2] [r2b] Share counts: exceeding authorized shares or miscounting treasury stock. [r3] And [r3b] restrictions: loan covenants capping dividends that management hid or violated. [meet] We will follow [ti4] Panda Holdings Corp., [biz] a Year 1 [b1] equipment maker [agt] using an independent [ag1] registrar and transfer agent. [beg] It starts Year 1 with [bg1] 500,000 shares of $1 par common stock issued and outstanding, [non] audited by Bear and Partners under American Institute of Certified Public Accountants Generally Accepted Auditing Standards, or [g1] AICPA GAAS. [title] In this video, we will [authorize] trace stock issuances to board minutes and the charter, [confirm] compare transfer agent confirmations with in-house stock books, [treasury] audit treasury stock under the cost method, [retained] test retained earnings and covenant limits, and [dividends] recalculate a year-end dividend across three key dates.
+Equity is the part of a company that [a0b] belongs to its owners. And in most years, not much happens to it. [a1] The company may [a1b] sell some shares, [a2] [a2b] buy some back, [a3] or [a3b] pay a dividend. There may be only five entries in a whole year, but each one is big. [b0] So auditors usually don't take a sample here. They [b0b] test them all. And they ask three things. [b1] Did somebody with the power to do it say yes? That's [b1b] authorization. [b2] How many shares are really out there? That's [b2b] existence. [b3] And is something sitting in equity that belongs somewhere else? That's [b3b] classification. [title] In this video, we'll follow [approve] one sale of shares back to the people who approved it, [count] and ask an outsider to count the shares. Then [buyback] the company buys some back, [earnings] its retained earnings don't add up, [dividend] and we'll see who gets a dividend, and when it becomes a debt.
 
-## Board minutes and the charter (authorize)
+## Did the board say yes? (approve)
 
 ```screen
-strip 1
-# __@ti1 Two legal papers__ come first
-buckets h=185
-- @bm ![board] __@bm1* Board minutes__
-  - @bm2 Primary proof of __@bm2b* authorization__
-  - @bm3 Approves issuances, buybacks, // splits, and dividends
-- @ar ![contract] __@ar1* Articles of incorporation__
-  - @ar2 Sets classes and __@ar2b* share cap__
-  - @ar3 Lists __@ar3b par value__ and rights
---- @char
-# Read __@ti5 the corporate charter__ first
-[left 58]
-doc Articles of incorporation ;; Panda Holdings Corp.
-- @ch1 Class | Common stock ($1 par)
-- @ch2 Authorized cap | __@ch2b* 1,000,000 shares__
-- @ch3 Issued Jan 1 | 500,000 shares
+# Panda Creamery Inc. __@c0 makes ice cream__
+[left 38]
+image ice-cream 1:1 w=480
 [right]
-image equal-shares 1:1 w=360
-text @ch4 Room left to issue: // __@ch4b 500,000 shares__
---- @iss
-# April 1: __@ti2 60,000 new shares__ issued
-[left 58]
-doc Stock issuance ;; April 1, Year 1
-- @i1 Minutes | __@i1b Approved March 22__
-- @i2 New shares | __@i2b 60,000 ($1 par)__
-- @i3 Issue price | $20 a share
-- (total) @i4 Cash proceeds | ((@i4b $1,200,000))
-[right]
-image shares 1:1 w=360
-text @i5 Vouch every issuance to // __@i5b* board approval__ and cash
---- @cap
-# Verify the issuance stays __@ti6 inside the cap__
-stack max=1000000 Authorized common stock: 1,000,000 shares
-- @cp1 green 560000 __@cp1b* 560,000__ ;; Total issued shares
-- @cp2 (hatch) 440000 __@cp2b 440,000__ ;; Still unissued
-eq @cp3 500,000 Jan 1 | @cp4 + 60,000 April 1 | @cp5 = [g:**560,000 issued**]
---- @ije
-# Trace cash and __@ti3 verify the entry__
+list plain
+- @c1 We are __@c1b its auditors__
+- @c2 In April, it __@c2b* sells 100,000 new shares__ // for $15 each
+--- @d0
+# Two papers say __@d0b if it was allowed to__
+buckets h=200
+- @d1 ![board] The board's minutes
+  - @d2 Notes of __@d2b* what the board decided__
+  - @d3 On March 22, it __@d3b approved the sale__
+- @e1 ![old-contract] The articles of incorporation
+  - @e2 The paper that __@e2b* created the company__
+  - @e3 It may issue __@e3b 500,000 shares__ at most
+--- @f0
+# It stayed __@f0b* under its limit__
+stack max=500000 The 500,000 shares that it may issue
+- @f1 gray 300000 300,000 ;; Issued before
+- @f2 green 100000 100,000 ;; __@f2b New in April__
+- @f3 (hatch) 100000 100,000 ;; __@f3b Not issued__
+text @f4 To go higher, __@f4b the shareholders have to vote__
+--- @g0
+# Then follow __@g0b the money__
+eq @g1 100,000 shares | @g2 × $15 | @g3 = ((@g3+0.3 $1,500,000))
 journal April 1, Year 1
-- @j1 Dr Cash | 1,200,000
-- @j2 Cr Common stock ($1 par) | 60,000
-- @j3 Cr Additional paid-in capital (APIC) | 1,140,000
-eq @e1 60,000 shares | @e2 × $20 | @e3 = [g:**$1,200,000**]
---- @trail
-# Four checks on __@ti4 every issuance__
-svg h=330
-<trail y="150" stops="s1 190, s2 590, s3 990, s4 1390" />
-<g data-at="s1"><icon name="gavel" x="190" y="62" size="50" /><text x="190" y="216" text-anchor="middle" hl="s1b*">Minutes</text><text x="190" y="264" text-anchor="middle" class="ax">Authorized?</text></g>
-<g data-at="s2"><icon name="scroll-text" x="590" y="62" size="50" /><text x="590" y="216" text-anchor="middle" hl="s2b">Articles</text><text x="590" y="264" text-anchor="middle" class="ax">Under cap?</text></g>
-<g data-at="s3"><icon name="landmark" x="990" y="62" size="50" /><text x="990" y="216" text-anchor="middle" hl="s3b">Bank statement</text><text x="990" y="264" text-anchor="middle" class="ax">$1,200,000 in?</text></g>
-<g data-at="s4"><icon name="mail" x="1390" y="62" size="50" /><text x="1390" y="216" text-anchor="middle" hl="s4b*">Transfer agent</text><text x="1390" y="264" text-anchor="middle" class="ax">Count matches?</text></g>
+- @g4 Dr __@g4b Cash__ | 1,500,000
+- @g5 Cr __@g5b Common stock__, $1 par | 100,000
+- @g6 Cr __@g6b Additional paid-in capital__ | 1,400,000
+text @g7 Is the $1,500,000 __@g7b* on the bank statement__?
 ```
 
-Step one: authorization. [ti1] Two legal records open every equity audit. [bm] [bm1] Board minutes are [bm2] primary proof of [bm2b] authorization, [bm3] approving stock issuances, repurchases, splits, and dividends. [ar] The [ar1] articles of incorporation state each stock class, [ar2] the [ar2b] authorized share cap, [ar3] and [ar3b] par value and shareholder rights. [char] Start with [ti5] Panda Holdings Corp.'s charter. [ch1] Common stock carries a $1 par value, [ch2] capped at [ch2b] 1,000,000 authorized shares. [ch3] With 500,000 already issued on January 1, [ch4] the company has room for [ch4b] 500,000 more. [iss] On April 1, Year 1, Panda issues [ti2] 60,000 new shares. [i1] We vouch approval to the [i1b] March 22 board minutes. [i2] [i2b] 60,000 shares [i3] at $20 each [i4] bring in [i4b] $1,200,000, [i5] tying every share to [i5b] board approval and cash. [cap] Check that the issuance stays [ti6] inside the authorized cap: [cp3] 500,000 beginning shares [cp4] plus 60,000 new shares [cp5] equals [cp1] [cp1b] 560,000 issued, [cp2] leaving [cp2b] 440,000 still unissued. [ije] Next, trace the deposit to the bank statement and [ti3] check the entry. [e1] 60,000 shares [e2] times $20 [e3] equals $1,200,000. [j1] Debit cash $1,200,000, [j2] credit common stock at $1 par for $60,000, [j3] and credit additional paid-in capital, or APIC, for $1,140,000. [trail] Keep [ti4] all four checks together: [s1] [s1b] board minutes for approval, [s2] [s2b] articles for the share cap, [s3] [s3b] bank statement for cash received, [s4] and the [s4b] transfer agent for updated counts.
+Panda Creamery [c0] makes ice cream, [c1] and we're [c1b] its auditors. [c2] On April 1, it [c2b] sells 100,000 new shares for $15 each. [d0] Was it [d0b] allowed to? Two papers can tell us. [d1] The first is the board's minutes. [d2] Those are the notes of [d2b] what the board of directors decided in a meeting. [d3] On March 22, it [d3b] approved this sale. The minutes are also where we look for buybacks, dividends, and stock splits. [e1] The second paper is the articles of incorporation. [e2] That's the one that [e2b] created the company, and it says how many shares the company may issue. [e3] Here, it's [e3b] 500,000. [f0] So did Panda stay [f0b] under that limit? [f1] It had issued 300,000 shares before, [f2] and [f2b] 100,000 more in April. [f3] So it could still issue [f3b] another 100,000. [f4] To go higher than that, [f4b] its shareholders would have to vote to change the articles. [g0] Now follow [g0b] the money. [g1] 100,000 shares, [g2] at $15, [g3] is $1,500,000. [g4] The entry debits [g4b] cash for all of it. [g5] It credits [g5b] common stock for the par value, a dollar a share, [g6] and [g6b] additional paid-in capital for the rest. [g7] And we look for the same $1,500,000 [g7b] on the bank statement.
 
-## The registrar and transfer agent (confirm)
+## How many shares are out there? (count)
 
 ```screen
-strip 2
-# Two outsiders who __@ti1 guard share records__
-cards h=195
-- @rg ![shield] __@rg1* Independent registrar__ ;; Prevents __@rg1b* overissuance__ // beyond the charter
-- @ta ![letter] __@ta1* Transfer agent__ ;; Tracks shareholders // and __@ta2 pays dividends__
---- @pers
-# Why agent confirmations are __@ti6 so persuasive__
+# Who keeps __@h0 the list of owners__?
 [left 38]
-image letter 1:1 w=440
+image clerk 1:1 w=460
 [right]
-big Direct external evidence
 list plain
-- @ex Knowledgeable __@ex1* independent party__ // outside the company
-- @ex2 Replies directly to // __@ex2b* the auditor__
-- @ex3 Replaces detailed testing of // __@ex3b internal stock records__
---- @conf
-# What the __@ti2 transfer agent confirms__
-[left 58]
-doc Direct confirmation ;; Independent transfer agent
-- @cf1 Authorized shares | 1,000,000
-- @cf2 Issued shares | __@cf2b 560,000__
-- @cf3 Treasury shares | __@cf3b 40,000__
-- @cf4 Dividends paid | __@cf4b* Confirmed directly__
+- @h1 Often __@h1b* a transfer agent__, // such as a bank
+- @h2 It writes down __@h2b who sells, and who buys__
+- @h3 A registrar checks that the company // doesn't __@h3b* issue too many shares__
+--- @i0
+# So we ask __@i0b* the agent, and not the company__
+[left 57]
+doc @i1 Confirmation ;; From the transfer agent of Panda Creamery Inc.
+- @i2 Shares it may issue | __@i2b 500,000__
+- @i3 Shares issued | __@i3b 400,000__
+- @i6 Held by Panda Creamery Inc. | __@i6b 20,000__
+- @i4 Dividends paid | __@i4b $228,000__
 [right]
-image shares 1:1 w=360
-text @cf5 Confirms ending counts // and __@cf5b* dividends paid__
---- @cmp
-# Transfer agent versus __@ti3 in-house stock book__
-buckets h=185
-- @ag ![letter] Uses transfer agent
-  - @ag1 Confirm shares __@ag1b* directly__
-  - @ag2 Strong __@ag2b* external evidence__
-- @in ![filing-cabinet] Keeps own stock book
-  - @in1 Inspect __@in1b* certificate book__ // and canceled stubs
-  - @in2 Internal record: __@in2b=yellow* weaker__ // than confirmation
---- @book
-# Inside a small client's __@ti5 stock certificate book__
+image mailbox 1:1 w=360
+text @i5 The answer comes __@i5b* straight to us__
+text @i7 That makes it __@i7b strong evidence__
+--- @j0
+# A small company may keep __@j0b its own records__
 [left 38]
-image filing-cabinet 1:1 w=450
+image filing-cabinet 1:1 w=440
 [right]
-big No independent transfer agent
-list numbers
-- @bk1 Account for __@bk1b* prenumbered // stock certificates__ in sequence
-- @bk2 Inspect __@bk2b* canceled certificates__ // attached to their stubs
-- @bk3 Reconcile open stubs to // __@bk3b* general ledger share counts__
---- @trap
-# Match __@ti4 each document__ to what it proves
-table tight Audit evidence | What it proves best
-- @t1 __@t1b* Transfer agent confirmation__ | Year-end share counts
-- @t2 __@t2b* Board minutes__ | Transaction was authorized
-- @t3 __@t3b* Bank statement or check__ | Cash received or paid
-- @t4 __@t4b* Management representation__ | Supports, never replaces minutes
+big @j1 The stock certificate book
+list plain
+- @j2 Is any __@j2b number missing__?
+- @j3 Are the old certificates // __@j3b marked as canceled__?
+- @j4 It is the company's own paper, // so it is __@j4b=yellow* weaker evidence__
+--- @k0
+# Each paper __@k0b answers one question__
+table The question | Where to look
+- @k1 Was it approved? | __@k1b* The board's minutes__
+- @k2 Is it under the limit? | __@k2b* The articles of incorporation__
+- @k3 Did the cash move? | __@k3b* The bank statement__
+- @k4 How many shares are there? | __@k4b* The transfer agent__
+text @k5 A good paper may __@k5b=yellow answer another question__
 ```
 
-Step two: confirmations. Larger corporations separate stock record keeping using [ti1] two independent outsiders. [rg] An [rg1] independent registrar countersigns stock certificates to prevent [rg1b] overissuance past the charter's authorized share cap. [ta] A [ta1] transfer agent maintains detailed shareholder records, processes share transfers, and [ta2] often distributes cash dividends. [pers] That structure makes agent confirmations [ti6] highly persuasive audit evidence: [ex] the agent is a knowledgeable [ex1] independent third party, [ex2] it replies straight to [ex2b] the auditor without passing through management, [ex3] and its reply largely replaces detailed testing of [ex3b] internal stock records. [conf] Look at [ti2] what the confirmation covers: [cf1] shares authorized, [cf2] [cf2b] shares issued, [cf3] [cf3b] treasury and outstanding counts, [cf4] plus [cf4b] dividends paid, [cf5] verifying year-end totals and [cf5b] cash payouts directly. [cmp] Contrast that with a closely held firm keeping an [ti3] in-house stock book. [ag] With an agent, [ag1] [ag1b] direct confirmation gives [ag2] [ag2b] strong external evidence. [in] Without an agent, [in1] we inspect the [in1b] certificate book, [in2] which is [in2b] weaker internal evidence. [book] Inside a closely held client's [ti5] stock certificate book, run three careful steps: [bk1] account for [bk1b] prenumbered certificates in sequence, [bk2] inspect [bk2b] canceled certificates stapled to their stubs, [bk3] and reconcile open stubs to the [bk3b] general ledger. [trap] Never confuse what [ti4] each paper proves. [t1] The [t1b] transfer agent confirms share counts, not approval. [t2] [t2b] Board minutes prove authorization. [t3] [t3b] Bank statements prove cash flow. [t4] And a [t4b] written representation only supports other proof; it never replaces board minutes.
+So how many shares are out there? Somebody has to keep [h0] the list of owners. [h1] In a larger company, that's often [h1b] a transfer agent, such as a bank. [h2] Whenever shares are sold, the agent writes down [h2b] who sold, and who bought. [h3] There's also a registrar, which makes sure that a company [h3b] doesn't issue more shares than it may. Often, one bank does both jobs. [i0] So we don't ask the company how many shares there are. We ask [i0b] the agent. [i1] And this is its answer. [i2] Panda may issue [i2b] 500,000 shares. [i3] It has issued [i3b] 400,000. [i6] Panda itself holds [i6b] 20,000 of those, [i4] and the agent paid out [i4b] $228,000 of dividends. We'll come back to both. [i5] This comes [i5b] straight to us, from somebody outside the company. [i7] So it's [i7b] strong evidence, and we don't have to test the company's own list in detail. [j0] But a small company may keep [j0b] its own records. [j1] Then we go through its stock certificate book. [j2] Each certificate has a number, so is [j2b] any number missing? [j3] And were the certificates that came back [j3b] marked as canceled? [j4] These are the company's own papers, though, so they're [j4b] weaker evidence. [k0] It helps to remember that each paper [k0b] answers one question. [k1] Was it approved? See [k1b] the minutes. [k2] Is it under the limit? See [k2b] the articles of incorporation. [k3] Did the cash move? See [k3b] the bank statement. [k4] And how many shares are there? Ask [k4b] the transfer agent. [k5] So when the exam asks for the best evidence, be careful. A paper can be a good one, and [k5b] answer another question.
 
-## Auditing treasury stock (treasury)
+## The company buys some back (buyback)
 
 ```screen
-strip 3
-# September 10: __@ti1 40,000 shares__ bought back
-[left 58]
-doc Share repurchase ;; September 10, Year 1
-- @ts1 Minutes | __@ts1b Approved August 28__
-- @ts2 Repurchased | __@ts2b 40,000 shares__
-- @ts3 Price paid | $22 a share
-- (total) @ts4 Cash outflow | ((@ts4b $880,000))
+# These are called __@l0* treasury stock__
+[left 38]
+image company-buys-its-shares 1:1 w=480
 [right]
-image money-back 1:1 w=360
-text @ts5 Vouch to __@ts5b* minutes__ and // trace __@ts5c* $880,000__ cash
---- @vch
-# Three proofs on __@ti5 a stock repurchase__
-svg h=300
-<trail y="135" stops="v1 240, v2 790, v3 1340" />
-<g data-at="v1"><icon name="gavel" x="240" y="50" size="50" /><text x="240" y="202" text-anchor="middle" hl="v1b*">Board minutes</text><text x="240" y="250" text-anchor="middle" class="ax">Best proof of approval</text></g>
-<g data-at="v2"><icon name="banknote" x="790" y="50" size="50" /><text x="790" y="202" text-anchor="middle" hl="v2b">Canceled check</text><text x="790" y="250" text-anchor="middle" class="ax">Proves $880,000 paid</text></g>
-<g data-at="v3"><icon name="mail" x="1340" y="50" size="50" /><text x="1340" y="202" text-anchor="middle" hl="v3b">Transfer agent</text><text x="1340" y="250" text-anchor="middle" class="ax">Proves shares held</text></g>
-text @v4 A canceled check alone __@v4b=yellow* never proves authorization__
---- @tje
-# Record treasury stock under __@ti2 the cost method__
+list plain
+- @l1 In September, it buys back __@l1b 20,000 shares__
+- @l2 It pays __@l2b $18 each__
+eq @l3 20,000 × $18 | @l4 = ((@l4+0.3 $360,000))
+--- @m0
+# A paid check doesn't show __@m0b=yellow that it was approved__
+table The question | The proof
+- @m1 Did the board say yes? | __@m1b* The minutes__
+- @m2 Was it paid? | __@m2b The bank statement__
+- @m3 Does it hold 20,000 shares? | __@m3b The transfer agent__
+--- @n0
+# Where does the __@n0b $360,000__ go?
 journal September 10, Year 1
-- @tj1 Dr Treasury stock (contra-equity) | 880,000
-- @tj2 Cr Cash | 880,000
+- @n1 Dr __@n1b Treasury stock__ | 360,000
+- @n2 Cr __@n2b Cash__ | 360,000
 list
-- (x@tj3) @tj3 __@tj3b=yellow* Not an asset__ on the balance sheet
-- (x@tj4) @tj4 __@tj4b=yellow* Not charged__ to retained earnings
---- @stk
-# Issued versus __@ti3 outstanding shares__
-stack max=560000 Panda Holdings Corp. shares after September 10
-- @sk1 green 520000 __@sk1b* 520,000__ ;; Outstanding shares
-- @sk2 (hatch) 40000 __@sk2b=yellow* 40,000__ ;; Treasury shares
-text @sk3 Confirm both counts with the __@sk3b* transfer agent__, // or inspect certificates if kept in-house
---- @imp
-# Why treasury stock hits __@ti4 two exam traps__
-buckets h=190
-- @im1 ![ledger] Retained earnings
-  - @im1a Cost method uses // __@im1b* contra-equity__
-  - @im1c Explains __@im1d=yellow* $0__ of // retained earnings change
-- @im2 ![shareholders] Cash dividends
-  - @im2a Issued, __@im2b=yellow* not outstanding__
-  - @im2c Treasury shares receive // __@im2d=yellow* $0__ in dividends
+- (v@n3) @n3 It __@n3b* makes equity smaller__
+- (x@n4) @n4 It is __@n4b=yellow* not an asset__
+- (x@n5) @n5 It does __@n5b=yellow* not touch retained earnings__
+--- @na
+# What if it __@na1 sells some of them again__?
+eq @nb 5,000 shares | @nc × ($25 - $18) | @nd = ((@nd+0.3 $35,000))
+list
+- (x@ne) @ne It is __@ne1=yellow* not a gain__, and not in net income
+- (v@nf) @nf It goes to __@nf1* additional paid-in capital__
+text @ng A company makes no profit __@ng1 from its own owners__
+--- @o0
+# Issued is one number, and __@o0b* outstanding__ is another
+stack max=400000 The 400,000 shares that it issued
+- @o1 green 380000 380,000 ;; Outstanding: // __@o1b* other people own them__
+- @o2 gray 20000 20,000 ;; In treasury
 ```
 
-Step three: treasury stock. On September 10, Year 1, Panda Holdings Corp. buys back [ti1] 40,000 of its own shares. [ts1] Vouch approval to the [ts1b] August 28 board minutes. [ts2] Verify [ts2b] 40,000 shares [ts3] at $22 each [ts4] totaling [ts4b] $880,000, [ts5] tracing both [ts5b] board approval and the [ts5c] $880,000 payment. [vch] Separate [ti5] what each proof shows on a buyback: [v1] [v1b] board minutes prove authorization, [v2] the [v2b] canceled check proves cash left, [v3] and the [v3b] transfer agent confirms resulting shares. [v4] A check alone [v4b] never proves authorization. [tje] Check the entry under [ti2] the cost method: [tj1] debit treasury stock $880,000, [tj2] credit cash $880,000. [tj3] Treasury stock is contra-equity, [tj3b] never an asset, [tj4] and [tj4b] never charged to retained earnings. [stk] Track [ti3] issued versus outstanding shares. Out of 560,000 issued shares, [sk1] [sk1b] 520,000 remain outstanding [sk2] and [sk2b] 40,000 sit in treasury. [sk3] Confirm both figures with the [sk3b] transfer agent, or inspect held certificates if kept in-house. [imp] Lock in [ti4] two classic treasury traps. [im1] On retained earnings: [im1a] under the cost method, treasury stock sits in [im1b] contra-equity, [im1c] explaining [im1d] zero dollars of retained earnings movement. [im2] On dividends: [im2a] treasury shares are issued but [im2b] not outstanding, [im2c] so they earn [im2d] zero dividends.
+In September, Panda [l1] buys back [l1b] 20,000 of its own shares, [l2] at [l2b] $18 each. [l0] Those are called treasury stock. [l3] 20,000, times $18, [l4] is $360,000. [m0] What do we need to see? [m1] The minutes, again, to show that [m1b] the board said yes. [m2] The bank statement, to show that [m2b] it was paid. [m3] And the agent's answer, to show that Panda [m3b] now holds those shares. Each one proves its own point. A check that was paid [m0b] doesn't prove that anybody approved it. [n0] So where does the [n0b] $360,000 go? [n1] Under the cost method, which most companies use, we debit [n1b] treasury stock, [n2] and credit [n2b] cash. [n3] Treasury stock [n3b] makes equity smaller. [n4] It's [n4b] not an asset, because a company can't own a part of itself. [n5] And it [n5b] doesn't touch retained earnings. Remember that one for the next step. [na] And what if Panda [na1] sells some of them again later? Say that it sells [nb] 5,000 of these shares for $25. [nc] That's $7 more than it paid for each, [nd] so $35,000 in all. [ne] It looks like a gain, but it [ne1] isn't one. [nf] It goes to [nf1] additional paid-in capital, [ng] because a company doesn't make a profit [ng1] from its own owners. So check that nobody put it in net income. [o0] Back to September. From now on, there are two counts. Panda has issued 400,000 shares. [o2] But 20,000 are in its own treasury. [o1] So only 380,000 are [o0b] outstanding, which means that [o1b] other people own them.
 
-## Retained earnings and restrictions (retained)
+## The total is $80,000 off (earnings)
 
 ```screen
-# Audit __@ti1 100% of retained earnings__
-bridge h=350 $
-- @re1 (start) Jan 1 balance | 3500000
-- @re2 Audited net income | +850000
-- @re3 Dividends declared | -260000
-- @re4 (total) green Expected Dec 31 | 4090000
-text @re5 Ledger shows __@re5b $4,210,000__: investigate __@re5c=yellow* $120,000__
---- @gap
-# Compare expected balance against __@ti6 the ledger__
-stack max=4210000 Retained earnings at December 31, Year 1
-- @gp1 gray 4090000 $4,090,000 ;; Expected balance
-- @gp2 green 120000 __@gp2b* $120,000__ ;; Direct credit // to investigate
-eq @gp3 $4,210,000 | @gp4 - $4,090,000 | @gp5 = [g:**$120,000 gap**]
---- @why
-# Why __@ti2 direct credits__ get extra scrutiny
+# What should __@p0b retained earnings__ be?
+bridge h=420 $
+- @p1 (start) January 1 | 2600000
+- @p2 Net income | +640000
+- @p3 Dividends | -228000
+- @p4 (total) green December 31 | ((@p4b 3012000))
+--- @q0
+# The books say __@q0b=yellow $80,000 more__
 [left 38]
-image ledger 1:1 w=450
+image magnifier 1:1 w=440
 [right]
-big Unexplained $120,000 credit
-list plain
-- @w1 Direct entries __@w1b=yellow* bypass // the income statement__
-- @w2 Vouch support for __@w2b* prior-period // adjustments__ or new standards
-- @w3 Treasury buyback at cost // explains __@w3b=yellow* $0__ of the gap
---- @cov
-# Check loan contracts for __@ti3 dividend restrictions__
+table |
+- @q1 The books say | $3,092,000
+- @q2 We expected | 3,012,000
+- (total) @q3 Not explained | ((@q3b $80,000))
+text @q4 The buyback explains __@q4b=yellow* none of it__
+--- @r0
+# Somebody __@r0b=yellow went around the income statement__
 [left 38]
-image loan 1:1 w=460
-[right]
-doc Bank loan covenant ;; Panda Holdings Corp.
-- @cv1 Floor | Retained earnings >= __@cv1b $3,800,000__
-- @cv2 Actual | __@cv2b* $4,090,000 (met)__
-- @cv3 Note | __@cv3b* Still disclose__ the limit
---- @brk
-# Change one fact: __@ti4=yellow dividend breaks the floor__
-columns h=370 $
-- @bk0 Covenant floor | 3,800,000
-- @bk1 green Retained earnings | 3,700,000
-text @bk2 Below the floor by __@bk2b=yellow* $100,000__: the bank can demand repayment
---- @resp
-# What the auditor does after __@ti5 a covenant breach__
-[left 38]
-image notes 1:1 w=440
+image ice-cream-machine 1:1 w=460
 [right]
 list
-- (x@rp1) @rp1 Do __@rp1b=yellow* not reverse__ a properly // declared and paid dividend
-- (v@rp2) @rp2 Evaluate __@rp2b* reclassifying debt // as current__ unless waived over 1 year
-- (v@rp3) @rp3 Verify disclosure and weigh // __@rp3b* going concern__
+- (x@r1) @r1 A gain of $80,000 went // __@r1b=yellow* straight into retained earnings__
+- (v@r2) @r2 It belongs __@r2b* in net income__
+text @r3 The total is right, and // __@r3b=yellow the income statement is wrong__
+--- @s0
+# What may go __@s0b straight into retained earnings__?
+list
+- (v@s1) @s1 __@s1b* A correction__ of an earlier year's mistake
+- (v@s2) @s2 __@s2b* A change in accounting__, // such as a new standard
+- (x@s3) @s3 __@s3b=yellow* This year's gains and losses__
+--- @t0
+# Does a loan __@t0b limit the dividends__?
+[left 38]
+image loan 1:1 w=440
+[right]
+list plain
+- @t1 Panda Creamery Inc. may not go below // __@t1b $2,500,000__ of retained earnings
+- @t2 It has __@t2b $3,092,000__, so it kept its promise
+- @t3 The notes still have to __@t3b* tell readers__
+- @t4 Below it, __@t4b=yellow the loan may become current__
 ```
 
-Next, audit [ti1] 100% of retained earnings. [re1] Panda Holdings Corp. opened Year 1 at $3,500,000. [re2] Add audited net income of $850,000 [re3] and subtract $260,000 of dividends declared, [re4] giving an expected ending balance of $4,090,000. [re5] Yet the ledger reports [re5b] $4,210,000, leaving [re5c] $120,000 unexplained. [gap] Compare our expectation directly against [ti6] the ledger: [gp3] $4,210,000 [gp4] minus [gp1] $4,090,000 [gp5] leaves a [gp2] [gp2b] $120,000 direct credit to investigate. [why] Why do [ti2] direct entries to retained earnings demand close inspection? [w1] Because they [w1b] bypass the income statement. [w2] We inspect support to see if the $120,000 is a legitimate [w2b] prior-period adjustment or new-standard transition. [w3] Remember: Panda's treasury buyback explains [w3b] zero dollars of that gap. [cov] Also read loan agreements for [ti3] dividend restrictions. [cv1] Panda's bank loan bars dividends if retained earnings fall below [cv1b] $3,800,000. [cv2] At [cv2b] $4,090,000, Panda complies, [cv3] yet the notes must [cv3b] still disclose that restriction. [brk] Now change one fact: suppose a bigger dividend leaves retained earnings at [bk1] $3,700,000, below the [bk0] $3,800,000 floor, [ti4] breaking the covenant [bk2] by [bk2b] $100,000. [resp] Watch how the auditor responds to [ti5] that breach. [rp1] Do [rp1b] not propose reversing a properly declared and paid dividend; the dividend accounting itself is right. [rp2] Instead, evaluate [rp2b] reclassifying the loan as current unless the lender waived its right for more than a year, [rp3] check disclosures, and weigh [rp3b] going concern.
+Next, retained earnings: the profit that a company has kept. What [p0b] should that be at year-end? [p1] Panda started the year with $2,600,000. [p2] Add net income of $640,000, [p3] and take off dividends of $228,000. [p4] So we expect [p4b] $3,012,000. [q0] [q1] But the books say $3,092,000. [q2] [q3] That's [q0b] [q3b] $80,000 that we can't explain. [q4] Could it be the buyback? No, that has an account of its own, so it explains [q4b] none of this. [r0] We look at the entries, and find that somebody [r0b] went around the income statement. [r1] Panda had sold an old machine at a gain of $80,000, and put it [r1b] straight into retained earnings. [r2] It belongs [r2b] in net income, where everybody can see it. [r3] In the end, the total comes out the same. But [r3b] the income statement is wrong, and that's what most people read. [s0] Only a few things may go [s0b] straight into retained earnings. [s1] One is [s1b] the correction of a mistake from an earlier year. [s2] Another is [s2b] a change in accounting, such as a new standard. [s3] But this year's [s3b] gains and losses may not. So look closely at every entry that isn't net income or a dividend. [t0] And one more thing. Does a loan [t0b] limit the dividends? [t1] Panda promised its bank to keep [t1b] at least $2,500,000 of retained earnings. [t2] With [t2b] $3,092,000, it kept that promise. [t3] But its notes [t3b] still have to tell readers about the limit. [t4] And if Panda had gone below it, the bank could ask for its money back, and [t4b] the loan might become a current liability.
 
-## Testing dividends and three key dates (dividends)
+## Who gets the dividend? (dividend)
 
 ```screen
-strip 4
-# Three dates in __@ti1 the board minutes__
-timeline 0..60 pad=0
-- @dt0 year gray 0..40 Year 1
-- @dt0 year gray 40..60 Year 2
-- @dt1 6 w=260 __@dt1b* Nov 25__ ;; Declared ($0.50)
-- @dt2 25 w=240 __@dt2b* Dec 15__ ;; Record date
-- @dt3 38 w=230 Dec 31 ;; Year-end
-- @dt4 52 w=240 __@dt4b Jan 12__ ;; Paid
-- @dt5 span green 6..52 __@dt5b* Legal liability at Dec 31__
---- @new
-# Watch the __@ti2=yellow December 20 share trap__
+# A dividend has __@u0* three dates__
+timeline 0..92 pad=0
+- @u1 year gray 0..60 Year 1
+- @u1 year gray 60..92 Year 2
+- @u2 17 w=330 __@u2b* November 18__ ;; Declared
+- @u3 39 w=330 __@u3b* December 10__ ;; Record date
+- @u4 80 w=330 __@u4b January 20__ ;; Paid
+- @u5 span green 17..80 __@u5b* A liability__
+text @u6 The board declares __@u6b $0.60 a share__
+--- @v0
+# The record date says __@v0b* who is on the list__
+table Panda Creamery Inc., on December 10 |
+- @v1 Shares issued | 400,000
+- @v2 In treasury: no dividend | __@v2b=yellow (20,000)__
+- @v3 Shares that get it | 380,000
+- (total) @v4 At $0.60 a share | ((@v4b $228,000))
+--- @w0
+# What if it sells __@w0b 10,000 more__ on December 18?
 [left 38]
-image calendar 1:1 w=450
+image calendar 1:1 w=440
 [right]
-big Record date sets who gets paid
 list plain
-- @nw1 Dec 15 record date: __@nw1b* 520,000 shares__
-- @nw2 Dec 20: issued __@nw2b=yellow 30,000 more shares__
-- @nw3 Dec 31 outstanding: 550,000 shares
-- @nw4 Those 30,000 shares earn __@nw4b=yellow* $0__
---- @calc
-# Recalculate __@ti3 dividends payable__ at Dec 31
-table Panda Holdings Corp. (Dec 15 record date) | Shares
-- @c1 Issued shares on Dec 15 | 560,000
-- @c2 Less: treasury shares | __@c2b=yellow (40,000)__
-- @c3 Outstanding on record date | __@c3b* 520,000__
-- (total) @c4 At $0.50 a share | ((@c4b $260,000))
---- @wrong
-# Three numbers candidates pick at __@ti5 year-end__
-table tight Calculation | Total | Right?
-- @wr1 520,000 record-date shares × $0.50 | $260,000 | @wr1b __@wr1c* Right__
-- @wr2 550,000 Dec 31 shares × $0.50 | 275,000 | @wr2b __@wr2c=yellow* Includes Dec 20 shares__
-- @wr3 560,000 issued shares × $0.50 | 280,000 | @wr3b __@wr3c=yellow* Pays treasury stock__
---- @pay
-# Trace the dividend __@ti6 past year-end__
-cards h=190
-- @py1 ![letter] __@py1b* Transfer agent report__ ;; Agree total $260,000 // dividends paid
-- @py2 ![banker] __@py2b* Bank statement__ ;; Trace January 12 // cash disbursement
---- @jan
-# Does a dividend belong on __@ti4 the Year 1 balance sheet__?
+- @w1 They come __@w1b after the record date__
+- @w2 So they get __@w2b=yellow* nothing this time__
+- @w3 The dividend is still __@w3b* $228,000__
+--- @x0
+# And if the board __@x0b says yes in January__?
 fork
-- @j1 Declared by __@j1b Dec 31, Year 1__? ;; Declared Nov 25 | @j1+0.5 No > __@j1c=yellow* $0 Year 1 liability__
-- @j2 Still unpaid at __@j2b Dec 31, Year 1__? ;; Paid Jan 12, Year 2 | @j2+0.5 No > Already paid
-- @j3 (end) __@j3b* $260,000 liability__ at Dec 31
---- @sub
-# What if the board declared on __@ti7 January 5, Year 2__?
-[left 38]
-image notes 1:1 w=450
-[right]
-big Declared after year-end
-list
-- (x@sb1) @sb1 __@sb1b=yellow* $0 liability__ at December 31, Year 1
-- (v@sb2) @sb2 Disclose as a __@sb2b* subsequent event__ // in the notes if material
-- (v@sb3) @sb3 Check new declaration against // __@sb3b* loan covenant limits__
+- @x1 Was it declared by December 31? | @x2 No > __@x2b=yellow* No liability__, maybe a note
+- @x3 Was it paid by December 31? | @x4 Yes > __@x4b Nothing left to owe__
+- @x5 (end) __@x5b* A liability__ at year-end
+--- @y0
+# How do we test it? __@y0b* Work it out__, and follow it
+cards h=210
+- @y1 ![board] The minutes ;; $0.60 a share, // and __@y1b the three dates__
+- @y2 ![clerk] The transfer agent ;; __@y2b 380,000 shares__, // and $228,000 paid
+- @y3 ![bank] The bank ;; $228,000 leaves // __@y3b on January 20__
 ```
 
-Step four: testing dividends. [dt0] Pull [ti1] three dates straight from the board minutes. [dt1] [dt1b] November 25, Year 1: the board declares $0.50 per share. [dt2] [dt2b] December 15 is the record date. [dt3] Year 1 closes December 31, [dt4] and cash leaves on [dt4b] January 12, Year 2. [dt5] Because a cash dividend becomes a [dt5b] legal liability upon declaration, Panda owes it at December 31. [new] Now watch [ti2] the December 20 share trap. [nw1] On the December 15 record date, [nw1b] 520,000 shares are outstanding. [nw2] On December 20, Panda issues [nw2b] 30,000 new shares, [nw3] bringing year-end shares to 550,000. [nw4] Because those 30,000 shares came after the record date, they earn [nw4b] zero dollars of this dividend. [calc] Let's [ti3] recalculate dividends payable. [c1] Start with 560,000 issued shares on December 15. [c2] Subtract [c2b] 40,000 treasury shares, [c3] leaving [c3b] 520,000 eligible shares. [c4] Multiply 520,000 by $0.50 for [c4b] $260,000. [wrong] Compare the [ti5] three exam choices. [wr1] 520,000 shares times $0.50 equals $260,000: [wr1b] [wr1c] right. [wr2] $275,000 [wr2b] [wr2c] wrongly includes the December 20 shares. [wr3] $280,000 [wr3b] [wr3c] wrongly pays treasury stock. [pay] Next, trace the payout [ti6] past year-end: [py1] agree the $260,000 total to the [py1b] transfer agent's dividend report, [py2] and trace the January 12 cash transfer to the [py2b] bank statement. [jan] Check [ti4] when a dividend lands on the Year 1 balance sheet: [j1] was it declared by [j1b] December 31, Year 1? If not, [j1c] zero Year 1 liability. [j2] Was it still unpaid at [j2b] December 31? Yes, so Panda reports the [j3] [j3b] $260,000 liability. [sub] Flip the date to [ti7] January 5, Year 2: [sb1] Panda records [sb1b] zero liability at year-end, [sb2] discloses the declaration as a [sb2b] subsequent event if material, [sb3] and verifies compliance with any [sb3b] loan dividend limits.
+Last, the dividend. It has [u0] three dates, and the minutes give us all of them. [u1] [u2] On [u2b] November 18, the board declares a dividend, [u6] and it's [u6b] 60 cents a share. [u3] [u3b] December 10 is the record date: whoever owns shares on that day gets paid. [u4] And the money goes out on [u4b] January 20. [u5] Panda has owed it since the day that the board declared it. So at year-end, it's [u5b] a liability. [v0] How much is it? The record date tells us [v0b] who's on the list. [v1] On December 10, 400,000 shares were issued. [v2] But [v2b] 20,000 were in treasury, and a company doesn't pay itself a dividend. [v3] So 380,000 shares get it. [v4] At 60 cents each, that's [v4b] $228,000. [w0] Now change one thing. Say that Panda sells [w0b] 10,000 more shares on December 18. [w1] Those come [w1b] after the record date, [w2] so they get [w2b] nothing this time. [w3] The dividend is [w3b] still $228,000. [x0] And what if the board [x0b] only says yes in January? [x1] Then it wasn't declared by December 31, [x2] and there's [x2b] no liability at year-end. If it's big, the notes should mention it. [x3] And if it was declared and paid before year-end, [x4] there's [x4b] nothing left to owe. [x5] Only a dividend that's declared and not paid is [x5b] a liability. [y0] So to test a dividend, [y0b] work it out yourself, and follow it. [y1] The minutes give the 60 cents, and [y1b] the dates. [y2] The agent gives [y2b] the number of shares, and what it paid out. [y3] And the bank statement shows the money leaving [y3b] on January 20.
 
-## Auditing equity on one screen (recap)
+## All of it on one screen (recap)
 
 ```screen
-strip off
-# Minutes, transfer agent, treasury stock, and dividends
+# How to audit equity
 recap
-- @r1 :gavel: Authorization | Vouch 100% to __@z1* board minutes__ and __@z2* articles__
-- @r2 :mail: Transfer agent | Confirm __@z3* shares and dividends__ directly
-- @r3 :file-stack: No agent | Inspect __@z4* certificate book__ and stubs
-- @r4 :wallet: Treasury stock | Cost method: __@z5* contra-equity__, no dividends
-- @r5 :book-open: Retained earnings | Scrutinize __@z6* direct entries__ and __@z7* loan limits__
-- @r6 :calendar-check: Dividends | __@z8* Declaration__ sets liability; __@z9* record__ sets shares
+- @r1 :gavel: Approval | The minutes, for __@rz1* every entry__
+- @r2 :scroll-text: The limit | The articles say __@rz2* how many shares__ it may issue
+- @r3 :mail: The count | Ask __@rz3* the transfer agent__
+- @r4 :undo-2: Treasury stock | Makes equity smaller, and __@rz4* gets no dividend__
+- @r5 :search: Retained earnings | Look at what __@rz5* isn't income or a dividend__
+- @r6 :calendar-check: Dividends | Owed once declared, __@rz6* on the record date's shares__
 ```
 
-Here is auditing equity on one screen. [r1] Vouch 100% of equity deals to [z1] board minutes for approval and [z2] articles of incorporation for share caps. [r2] Confirm [z3] authorized, issued, and outstanding shares plus dividends paid directly with an independent registrar and transfer agent. [r3] Without an agent, inspect the [z4] stock certificate book and canceled stubs. [r4] Record treasury stock at cost as [z5] contra-equity, never an asset, never reducing retained earnings, and earning no dividends. [r5] Audit all of retained earnings, investigating [z6] direct entries that bypass income and checking [z7] loan dividend limits. [r6] And for dividends, [z8] declaration date sets the year-end liability while [z9] record date sets eligible shares.
+Here's all of it on one screen. [r1] Look for the board's approval of [rz1] every entry. [r2] The articles say [rz2] how many shares the company may issue. [r3] To count them, ask [rz3] the transfer agent. [r4] Treasury stock makes equity smaller, and it [rz4] gets no dividend. [r5] In retained earnings, look at everything that [rz5] isn't net income or a dividend. [r6] And a dividend is owed from the day it's declared, [rz6] on the shares of the record date.
 
 ## Where to go next (outro)
 
-[links] Every dollar of equity traces back to a formal resolution, a charter, or an independent agent's record. [next] In the next video, we turn from the numbers on the statements to testing what the notes say, account by account. [date] Nice work getting through this one.
+[links] So behind every change in equity, look for the board's yes. [next] In the next video, we leave the numbers, and test the words around them: what the notes to the statements say, and what they leave out. [date] Nice work getting through this one.

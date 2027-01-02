@@ -5,357 +5,280 @@ subtitle: Presentation and disclosure, account by account
 bear: books
 voice: Wren
 spoken: shine
-strip: Assertions | Receivables | Inventory | Debt
 links: Auditing Receivables and Revenue: the chapter, practice questions, and simulations
 ---
 
-## Why the notes matter just as much (hook)
+## The same number, two stories (hook)
 
 ```screen
-# Right numbers can __@ti1=yellow still mislead__
+# The notes are __@a0 the pages after the statements__
 [left 38]
-image notes-check 1:1 w=480
+image notes 1:1 w=460
 [right]
-big Presentation and disclosure
 list plain
-- @bal The balance sheet shows __@b1* the totals__
-- @nts Notes explain __@b2* what lies behind them__
-- @mis A missing note can change // __@b3* the audit opinion__
---- @who
-# Meet __@ti2 Grizzly Gear Inc.__
-[left 38]
-image warehouse 5:4 w=480
-[right]
-big Grizzly Gear Inc.
-list plain
-- @biz Makes __@biz2 camping gear__ // for retail chains
-- @non Private nonissuer under // __@gaas* AICPA GAAS__
-- @mat Year 2 audit, Dec 31 // Materiality: __@mat2* $250,000__
---- @why
-# Test notes __@ti3 account by account__
-cards h=190
-- @c1 ![invoice] __@c1b* Receivables__ ;; Factored, pledged, // related parties
-- @c2 ![warehouse] __@c2b* Inventory__ ;; Method, categories, // pledged stock
-- @c3 ![loan] __@c3b* Debt__ ;; Maturities, covenants, // waivers
+- @a1 They say __@a1b* what is behind the numbers__
+- @a2 So we have to __@a2b* audit them, too__
+--- @b0
+# Two tent makers have __@b0b the same inventory__
+buckets h=210
+- @b1 ![tent-count] Company A: $3,000,000
+  - @b2 The tents are __@b2b* all its own__
+- @b3 ![pledged-inventory-crate] Company B: $3,000,000
+  - @b4 It promised __@b4b=yellow* half of them to its bank__
+text @b5 Only __@b5b a note__ can tell you that: // __@b6* presentation and disclosure__
 ```
 
-A balance sheet can get every dollar right, and the statements can [ti1] still mislead readers. [bal] The face shows [b1] the totals. [nts] The notes tell lenders [b2] what lies behind them: which assets secure loans, who owes the receivables, and when debt comes due. [mis] A material missing note is a GAAP departure that can change [b3] the audit opinion. [who] We'll audit [ti2] Grizzly Gear Inc. [biz] It makes [biz2] camping gear for retail chains. [non] As a private nonissuer, Bear and Partners audits it under [gaas] AICPA Generally Accepted Auditing Standards, or GAAS. [mat] Year-end is December 31, Year 2, with materiality of [mat2] $250,000. [why] We test disclosures [ti3] account by account: [c1] [c1b] receivables, [c2] [c2b] inventory, [c3] and [c3b] debt. [title] In this video, we'll [assertions] map the four disclosure assertions, [receivables] audit Grizzly's receivables notes, [credits] reclassify customer credit balances, [inventory] check inventory notes and pledges, [debt] test debt maturities and waivers, and [opinion] see how an omitted note changes the report.
+The notes are [a0] the pages that come after the financial statements. [a1] They tell you [a1b] what's behind the numbers, [a2] and auditors have to [a2b] test them, too. Why? [b0] Look at two companies that make tents. Both have [b0b] the same inventory: [b1] [b3] $3,000,000. [b2] The first one [b2b] owns its tents free and clear. [b4] The second one has promised [b4b] half of them to its bank, and if it doesn't pay back its loan, the bank can take them. The balance sheet doesn't say so. [b5] Only [b5b] a note can. So every number can be right, and people can still be misled. The exam calls this part [b6] presentation and disclosure. [title] In this video, we'll ask [questions] four questions about every note, [missing] and learn how to find a note that isn't there. Then we'll test the notes on [owed] receivables, [credits] on customers who paid too much, [stock] inventory, [loan] and debt. [refuse] Last, we'll see what happens when management won't add a note.
 
-## Four disclosure assertions (assertions)
+## Four questions for every note (questions)
 
 ```screen
-strip 1
-# __@ti1 Four assertions__ apply to every note
-tree
-- @top Every note
-  - @a1 __@a1b* Occurrence // and rights__ ;; Happened // and ours
-  - @a2 __@a2b* Completeness__ ;; Nothing // left out
-  - @a3 __@a3b* Accuracy // and valuation__ ;; Numbers // are right
-  - @a4 __@a4b* Classification // and clarity__ ;; Clear to // readers
---- @ex
-# How each assertion __@ti5 fails in practice__
-table Assertion | Example of a disclosure failure
-- @x1 Occurrence and rights | Disclosing a credit line that __@x1b already expired__
-- @x2 __@x2b* Completeness__ | Leaving a __@x2c pledged asset__ out of the notes
-- @x3 Accuracy and valuation | Five-year debt maturities __@x3b do not foot__
-- @x4 Classification and clarity | Covenant jargon __@x4b hides a breach__
---- @std
-# How __@ti2 AICPA and PCAOB__ group them
-table Focus | AICPA GAAS | PCAOB standards
-- @s1 Real and owned | Occurrence; rights | Existence or occurrence; // rights and obligations
-- @s2 Nothing omitted | __@s2b* Completeness__ | Completeness
-- @s3 Right amounts | Accuracy, valuation | Valuation or allocation
-- @s4 Clear grouping | Classification; // __@s4b* presentation__ | __@s4c* Presentation // and disclosure__
-small AICPA = American Institute of Certified Public Accountants; PCAOB = Public Company Accounting Oversight Board
---- @comp
-# Why __@ti3=yellow completeness__ is the hardest
+# Grizzly Gear Inc. __@c0 makes tents__
 [left 38]
-image magnifier 1:1 w=460
+image camp-gear 1:1 w=480
 [right]
-big An omitted note leaves nothing to vouch
 list plain
-- @vch Draft notes only show what // management __@vch2 chose to write__
-- @out To find omissions, start // __@out2* outside the draft notes__
-- @chk Read __@chk2* minutes, contracts, // confirmations, and legal replies__
---- @src
-# Three places __@ti4 hidden disclosures__ surface
-cards h=195
-- @m1 ![board] __@m1b* Board minutes__ ;; Guarantees, // commitments
-- @m2 ![contract] __@m2b* Loan contracts__ ;; Pledges, covenants, // factoring
-- @m3 ![bank] __@m3b* Confirmations__ ;; Collateral, // credit lines
+- @c1 It is a __@c1b private company__
+- @c2 We are __@c2b its auditors__
+- @c3 Every note __@c3b* claims something__, // and we test the claim
+--- @d0
+# Each question has __@d0b an assertion__
+table We ask | The assertion
+- @d1 Did it happen, and is it theirs? | __@d1b* Occurrence, rights and obligations__
+- @d2 Is anything missing? | __@d2b* Completeness__
+- @d3 Is it right? | __@d3b* Accuracy, valuation__
+- @d4 Can a reader follow it? | __@d4b* Presentation__
+--- @e0
+# How each one __@e0b=yellow goes wrong__
+list
+- (x@e1) @e1 A note on a credit line that __@e1b=yellow* ended in June__
+- (x@e2) @e2 A promise to pay somebody else's loan, // and __@e2b=yellow* no note about it__
+- (x@e3) @e3 A table that __@e3b=yellow* doesn't add up__
+- (x@e4) @e4 A note that __@e4b=yellow* nobody can understand__
+--- @f0
+# For public companies, __@f0b the names differ__
+table The problem | AICPA | PCAOB
+- @f1 A note is missing | __@f1b* Completeness__ | __@f1c=yellow* Presentation // and disclosure__
+- @f2 A note is unclear | __@f2b Presentation__ | __@f2c Presentation // and disclosure__
 ```
 
-Step one: know the assertions. [ti1] Four disclosure assertions apply to [top] every note. [a1] [a1b] Occurrence and rights: the disclosed event happened and belongs to the company. [a2] [a2b] Completeness: every required GAAP disclosure is included. [a3] [a3b] Accuracy and valuation: disclosed amounts and schedules are right. [a4] [a4b] Classification and clarity: items are grouped well and easy to read. [ex] Watch how each one [ti5] fails in practice: [x1] disclosing a credit line that [x1b] already expired fails occurrence; [x2] leaving a [x2c] pledged asset out fails [x2b] completeness; [x3] debt maturities that [x3b] don't foot fail accuracy; [x4] and legal jargon that [x4b] hides a breach fails clarity. [std] Look at how [ti2] the AICPA and PCAOB group them. [s1] Both test real events and ownership. [s2] Both test [s2b] completeness. [s3] Both test amounts. [s4] AICPA GAAS splits classification and [s4b] presentation, while PCAOB standards for issuers combine them into [s4c] presentation and disclosure. [comp] Of the four, [ti3] completeness is the hardest. [vch] Reading draft notes only tests what management [vch2] already wrote. [out] Catching omissions means starting [out2] outside the notes: [chk] read [chk2] board minutes, contracts, bank confirmations, and legal replies. [src] That's where [ti4] hidden disclosures appear: [m1] [m1b] minutes reveal guarantees, [m2] [m2b] contracts expose factoring and covenants, [m3] and [m3b] confirmations report collateral straight from the bank.
+Grizzly Gear [c0] makes tents. [c1] It's [c1b] a private company, [c2] and we're [c2b] its auditors. [c3] Every note in its statements [c3b] claims something. So we test the claim, with four questions. [d0] And each question goes with [d0b] an assertion, the exam's word for a claim like that. [d1] Did it happen, and is it theirs? That's [d1b] occurrence, or rights and obligations. [d2] Is anything missing? That's [d2b] completeness. [d3] Are the facts and figures right? That's [d3b] accuracy and valuation. [d4] And can a reader follow it? That's [d4b] presentation. [e0] Here's how each one [e0b] goes wrong. [e1] A note describes a credit line that [e1b] ended in June. [e2] The company promised to pay somebody else's loan, a guarantee, and there's [e2b] no note about it. [e3] A table in a note [e3b] doesn't add up. [e4] Or a note is so technical that [e4b] nobody can understand it. [f0] Those are the names in the AICPA's standards, for private companies. For public companies, the PCAOB [f0b] has its own list. [f1] So a missing note is a problem of [f1b] completeness for the AICPA, and of [f1c] presentation and disclosure for the PCAOB. [f2] And a note that isn't clear is [f2b] presentation for one, and [f2c] presentation and disclosure for the other.
 
-## Receivables: factored, pledged, and related (receivables)
+## How do you find a missing note? (missing)
 
 ```screen
-strip 2
-strip done 1 @r0 Four disclosure tests
-# Start with __@ti1 Grizzly Gear Inc.'s receivables__
+# Which way do you __@g0 go__?
+svg h=224
+<icon data-at="g1" name="book-open" x="170" y="46" size="72" /><text data-at="g1" x="170" y="156" text-anchor="middle" hl="g1b">The notes</text><text data-at="g1" x="170" y="206" text-anchor="middle" class="ax">What the company wrote</text>
+<arrow x="400" y="18" width="760" class="gray" data-at="g3" text="Is this right?" size="38" /><arrow x="400" y="124" width="760" way="back" class="green" data-at="g5" text="Is this in there?" size="38" />
+<icon data-at="g2" name="folder-open" x="1390" y="46" size="72" /><text data-at="g2" x="1390" y="156" text-anchor="middle" hl="g2b">Other papers</text><text data-at="g2" x="1390" y="206" text-anchor="middle" class="ax">What really happened</text>
+text @g4 From the notes, you __@g4b=yellow never see what is missing__
+text @g6 From the papers, you test __@g6b* completeness__
+--- @h0
+# Four places __@h0b to start from__
+cards h=210
+- @h1 ![board] Board minutes ;; __@h1b* Guarantees__
+- @h2 ![contract] Contracts ;; __@h2b* What was sold__ or promised
+- @h3 ![bank] The bank's reply ;; __@h3b* Loans__ and collateral
+- @h4 ![letter] The lawyer's reply ;; __@h4b* Lawsuits__
+--- @i0
+# A checklist shows __@i0b what to expect__
 [left 38]
-image ledger 4:3 w=480
+image checklist 1:1 w=440
 [right]
-big Gross receivables reported: $2,800,000
-list plain
-- @f1 __@f1b $400,000__ sold to a factor // __@f1c* without recourse__
-- @f2 __@f2b $1,800,000__ pledged as collateral // for a bank credit line
-- @f3 __@f3b $300,000__ owed by a store // owned by the CEO's sister
---- @fac
-# __@ti2 Factored vs. pledged__: two different rules
-buckets h=190
-- @b1 ![contract] Sold without recourse ;; $400,000
-  - @b1a Fails __@b1b* rights and obligations__
-  - @b1c __@b1d* Remove__ from balance sheet
-- @b2 ![bank] Pledged as collateral ;; $1,800,000
-  - @b2a Grizzly Gear Inc. __@b2b still owns them__
-  - @b2c __@b2d* Keep on balance sheet__, // and __@b2e* disclose the pledge__
---- @rel
-# Related parties __@ti3 cannot hide__ in trade accounts
+list
+- (v@i1) @i1 It lists __@i1b* the notes that GAAP asks for__
+- (x@i2) @i2 It can't say __@i2b=yellow* what happened in this company__
+```
+
+Completeness is the hard one. How do you find something that isn't there? It depends on which way you [g0] go. [g1] You have [g1b] the notes, [g2] and you have [g2b] all the other papers. [g3] If you start with a note, and look up what it says, you find out if it's right. [g4] But you'll [g4b] never see what's missing that way, because you only read what the company wrote. [g5] So go the other way. Start with what really happened, and ask if it's in the notes. [g6] That tests [g6b] completeness. [h0] And where do you [h0b] start? [h1] In the board's minutes, for [h1b] guarantees, and other big promises. [h2] In the contracts, for [h2b] what was sold, or promised to a bank. [h3] In the bank's reply, for [h3b] loans, and for collateral, which is what the bank can take if it isn't paid. [h4] And in the lawyer's reply, for [h4b] lawsuits. [i0] There's also a checklist, which shows you [i0b] what to expect. [i1] It lists [i1b] the notes that GAAP asks for. [i2] But it can't tell you [i2b] what happened in this company. For that, you need the papers.
+
+## Receivables: what is behind them? (owed)
+
+```screen
+# Who owns the __@i9 $1,500,000__ that customers owe?
 [left 38]
-image related-party-hidden-string 1:1 w=480
+image contract 1:1 w=440
 [right]
-big Pine Ridge Supply Co.
 list plain
-- @p1 Owes Grizzly Gear Inc. __@p1b $300,000__ // at December 31, Year 2
-- @p2 Owned by the CEO's sister: // __@p2b* a related party__
-- @p3 Must be __@p3b* disclosed separately__, // not buried in trade accounts
---- @con
-# One customer owes __@ti4 60% of receivables__
-stack max=2500000 __@k0 Grizzly Gear Inc. owned gross receivables__: $2,500,000
-- @k1 green 1500000 ((@k1b $1,500,000)) ;; Alpine Trail Corp. (60%)
-- @k2 gray 1000000 $1,000,000 ;; All other customers (40%)
-list plain
-- @k3 Confirmed and __@k3b paid in January, Year 3__
-- @k4 Still disclose __@k4b* concentration of credit risk__
---- @maj
-# Major customer is __@ti6=yellow NOT a related party__
-table | Pine Ridge Supply Co. | Alpine Trail Corp.
-- @j1 Relationship | Owned by CEO's sister | Unrelated retail chain
-- @j2 Size | $300,000 | $1,500,000 (60%)
-- @j3 Required note | __@j3b* Related-party__ // receivable | __@j3c* Concentration of // credit risk__
---- @rev
-# Check __@ti5 ASC 606 revenue disclosures__ too
+- @ia In December, it sold __@ia1 $250,000__ of them
+- @ib The buyer is called __@ib1* a factor__
+- @ic If a customer doesn't pay, // that is __@ic1* the factor's loss__
+--- @j0
+# Receivables can be __@j0b sold, or only promised__
+buckets h=200
+- @j1 ![contract] Sold: $250,000
+  - @j2 Now they belong to __@j2b* somebody else__
+  - @j3 __@j3b* Take them off__ the balance sheet
+- @j4 ![bank] Promised to a bank
+  - @j5 They still belong to __@j5b* Grizzly Gear Inc.__
+  - @j6 __@j6b* Keep them__, and say so in a note
+--- @k0
+# Two names __@k0b need a note__
+stack max=1250000 $1,250,000 left, by who owes it
+- @k1 green 500000 ((@k1b $500,000)) ;; Alpine Outfitters
+- @k2 dark 200000 ((@k2b=black $200,000)) ;; Pine Ridge // Camping
+- @k3 gray 550000 $550,000 ;; 90 other shops
+--- @l0
+# One is big, and one is __@l0b family__
+table | The reason | The note
+- @l1 Pine Ridge Camping | The CEO's sister __@l1b* owns it__ | __@l1c* A related party__
+- @l2 Alpine Outfitters | It owes __@l2b* over a third__ | __@l2c* A concentration // of credit risk__
+text @l3 A big customer is __@l3b=yellow not a related party__ because it is big
+--- @m0
+# Revenue has __@m0b notes of its own__
 [left 38]
-image notes 1:1 w=450
+image gear-shop 1:1 w=440
 [right]
-big ASC 606 revenue note checklist
 list ticks
-- @v1 __@v1b* Revenue policies__: when control transfers
-- @v2 __@v2b* Disaggregation__: retail vs. online sales
-- @v3 __@v3b* Contract balances__: receivables and // contract liabilities
-small ASC 606 = Accounting Standards Codification Topic 606 (Revenue)
+- @m1 __@m1b* When__ it counts as a sale
+- @m2 __@m2b* What kinds__ of sales there are, // such as shops and online
+- @m3 What customers __@m3b* paid ahead__
 ```
 
-Step two is receivables. [r0] We inspect the contracts behind [ti1] Grizzly's $2,800,000 receivables balance. [f1] A factoring contract shows [f1b] $400,000 sold [f1c] without recourse. [f2] The bank confirmation shows [f2b] $1,800,000 pledged as collateral. [f3] And customer files reveal [f3b] $300,000 owed by Pine Ridge Supply, owned by the CEO's sister. [fac] Compare [ti2] factored versus pledged receivables. [b1] Accounts sold without recourse belong to the factor. Keeping them fails [b1a] [b1b] rights and obligations, so [b1c] [b1d] remove $400,000. [b2] Pledged accounts are different: [b2a] Grizzly [b2b] still owns them, [b2c] so [b2d] keep them on the balance sheet and [b2e] disclose the pledge. [rel] Next, Pine Ridge Supply [p1] owes [p1b] $300,000. [p2] Because the CEO's sister owns it, it's [p2b] a related party. [p3] Related-party receivables [ti3] cannot hide inside trade accounts; disclose them [p3b] separately. [con] Now check [k0] owned gross receivables of $2,500,000: unrelated distributor Alpine Trail Corp. owes [k1] [k1b] $1,500,000, or [ti4] 60%, [k2] while all others owe $1,000,000. [k3] Alpine Trail confirmed and [k3b] paid in January, Year 3. Payment proves collectibility, yet [k4] Grizzly still must disclose the [k4b] concentration of credit risk. [maj] Watch the exam distinction: a [ti6] major customer is not a related party. [j1] Pine Ridge is owned by family; Alpine Trail is an unrelated chain. [j2] Size alone never makes a buyer related. [j3] Disclose Pine Ridge as a [j3b] related party and Alpine Trail as a [j3c] concentration of credit risk. [rev] Finally, check [ti5] Accounting Standards Codification Topic 606, or ASC 606, revenue notes: [v1] [v1b] revenue recognition policies, [v2] [v2b] disaggregation of revenue, [v3] and [v3b] contract balances.
+Let's test some. Grizzly says that customers owe it [i9] $1,500,000. But does it still own all of that? We read its contracts. [ia] In December, it sold [ia1] $250,000 of its receivables, for cash. [ib] The buyer is a finance company, called [ib1] a factor. [ic] And the sale is without recourse. That means that if a customer doesn't pay, it's [ic1] the factor's loss, and not Grizzly's. [j0] So were these [j0b] sold, or only promised? [j1] They were sold. [j2] They belong to [j2b] somebody else now, [j3] and we [j3b] take them off. [j4] What if Grizzly had only promised them to a bank, to secure a loan? That's called pledging. [j5] Then they'd still be [j5b] Grizzly's. [j6] They'd [j6b] stay, with a note. [k0] That leaves $1,250,000, and two of the names [k0b] need a note. [k1] Alpine Outfitters owes [k1b] $500,000, [k2] and Pine Ridge Camping owes [k2b] $200,000. [k3] The rest is spread over 90 other shops. [l0] Pine Ridge is small, but it's [l0b] family. [l1] The CEO's sister [l1b] owns it, so it's [l1c] a related party, and the notes have to say so. [l2] Alpine is different. It owes [l2b] more than a third of the total. If that one customer gets into trouble, so does Grizzly. That's [l2c] a concentration of credit risk, and it needs a note even if Alpine always pays on time. [l3] But being big doesn't make it [l3b] a related party. [m0] And revenue has [m0b] notes of its own. [m1] They say [m1b] when something counts as a sale, [m2] [m2b] what kinds of sales there are, [m3] and what customers [m3b] paid ahead.
 
-## Customer credit balances (credits)
+## When a customer paid too much (credits)
 
 ```screen
-# The trial balance agrees, yet __@ti1=yellow hides a liability__
+# The list agrees with the books. Is it __@n9 right__?
 [left 38]
-image invoice 4:3 w=480
+image invoice 1:1 w=440
 [right]
-big __@t0 Aged trial balance__ // (__@t0b after factoring removal__)
-table | Amount
-- @t1 Customer debit balances | ((@t1b $2,500,000))
-- @t2 Customer credit balances | ((@t2b=black -$100,000))
-- (total) @t3 Net total (agrees to ledger) | $2,400,000
---- @why
-# Why credit balances are __@ti2 real liabilities__
-cards h=190
-- @w1 ![bills] __@w1b Overpayments__ ;; Customer paid // twice by mistake
-- @w2 ![contract] __@w2b Prepayments__ ;; Paid ahead for // Year 3 gear
-- @w3 ![receipts] __@w3b Excess credits__ ;; Return memo // beat the invoice
-text @w4 Netting __@w4b=yellow* understates both assets and liabilities__
---- @je
-# Reclassify __@ti3 $100,000 to a liability__
-journal December 31, Year 2
-- @dr Dr Accounts Receivable | 100,000
-- @cr Cr Amounts Due to Customers | 100,000
-note @asc ASC 606 rule ;; Customer prepayments are __@asc2* contract liabilities__, // never added to the credit-loss allowance
---- @imp
-# How the entry fixes __@ti4 both balance sheet lines__
-table Grizzly Gear Inc. ($90,000 allowance) | Before | After
-- @im1 Gross accounts receivable | $2,400,000 | ((@im1b $2,500,000))
-- @im2 Net accounts receivable | $2,310,000 | ((@im2b $2,410,000))
-- @im3 Amounts due to customers (liability) | $0 | ((@im3b $100,000))
---- @post
-# One more clue from __@ti5 credit balances__
-[left 38]
-image audit 1:1 w=440
-[right]
-big Always ask why a credit arose
-list plain
-- @u1 Sort the trial balance with // __@u1b* data analytics__ to list all credits
-- @u2 An unexplained credit may mean a // __@u2b* misposted payment__ to the wrong customer
-- @u3 Reclassify material credits; // never leave them netted
+big @n0 The list of customers: $1,250,000
+table |
+- @n1 They owe Grizzly Gear Inc. | $1,330,000
+- @n2 Grizzly Gear Inc. owes them | __@n2b=yellow (80,000)__
+- (total) @n3 Together | $1,250,000
+--- @o0
+# Why would a company __@o0b owe its customer__?
+cards h=210
+- @o1 ![bills] __@o1b* It paid twice__ ;; The same bill
+- @o2 ![calendar] __@o2b* It paid ahead__ ;; For tents that come // in Year 2
+- @o3 ![packages] __@o3b* It sent tents back__ ;; After it had paid
+--- @p0
+# That is a debt, and __@p0b=yellow not a smaller receivable__
+journal December 31, Year 1
+- @p1 Dr __@p1b Accounts receivable__ | 80,000
+- @p2 Cr __@p2b Amounts due to customers__ | 80,000
+table | Before | After
+- @p3 Receivables | $1,250,000 | ((@p3b $1,330,000))
+- @p4 Owed to customers | $0 | ((@p4b $80,000))
 ```
 
-Now see how owned gross receivables reached $2,500,000. [t0b] After removing the $400,000 factored accounts, Grizzly's [t0] aged trial balance totals $2,400,000 and agrees with the ledger, yet [ti1] hides a liability. [t1] Sorting it reveals [t1b] $2,500,000 of debit balances [t2] minus [t2b] $100,000 of customer credit balances. [t3] Agreeing the net $2,400,000 to the ledger never flags them. [why] Credit balances are [ti2] real liabilities from [w1] [w1b] overpayments, [w2] [w2b] advance prepayments, [w3] or [w3b] excess credit memos. [w4] Netting them [w4b] understates both receivables and liabilities. [je] Because $100,000 is material, we [ti3] reclassify it: [dr] debit Accounts Receivable $100,000, [cr] credit Amounts Due to Customers $100,000. [asc] Under ASC 606, prepayments are [asc2] contract liabilities, never additions to the credit-loss allowance. [imp] That fixes [ti4] both lines: [im1] gross receivables rise to [im1b] $2,500,000, [im2] net receivables after the $90,000 allowance rise from $2,310,000 to [im2b] $2,410,000, [im3] and liabilities show [im3b] $100,000. [post] Watch [ti5] one more clue: [u1] sort customer accounts with [u1b] data analytics [u2] because an unexplained credit balance can also reveal a [u2b] payment posted to the wrong customer, [u3] before reclassifying material credits.
+Here's something that hides inside the receivables. [n0] The list of customers adds up to $1,250,000, and that agrees with the books. So is it [n9] right? Sort the list, and look again. [n1] Some customers owe Grizzly $1,330,000. [n2] But for others, the balance is below zero. Grizzly owes them [n2b] $80,000. [n3] Put together, that's $1,250,000, so the total hides it. [o0] Why would a company [o0b] owe money to its customer? [o1] Maybe the customer [o1b] paid the same bill twice. [o2] Maybe it [o2b] paid ahead, for tents that come next year. [o3] Or it [o3b] sent some tents back after it had paid. [p0] Either way, it's a debt, and [p0b] not a smaller receivable. So if it's material, we move it. [p1] Debit [p1b] accounts receivable, [p2] and credit [p2b] a liability, for $80,000. [p3] Now receivables are [p3b] $1,330,000, [p4] and the balance sheet shows [p4b] $80,000 owed to customers. Income doesn't change. But now, readers can see both.
 
-## Inventory notes and pledges (inventory)
+## Inventory: who has a claim on it? (stock)
 
 ```screen
-strip 3
-strip done 2 @i0 $400k out, $100k reclassed
-# Four things __@ti1 the inventory note__ must cover
+# The inventory note has __@q0 four parts__
 [left 38]
-image notes 1:1 w=440
+image sleeping-bags 1:1 w=440
 [right]
 list numbers
-- @n1 __@n1b* Costing method__ ;; FIFO (first-in, first-out)
-- @n2 __@n2b* Major categories__ ;; Agreed to final listing
-- @n3 __@n3b* Significant write-downs__ ;; $180,000 on old tents
-- @n4 __@n4b* Pledged collateral__ ;; $1,200,000 finished goods
---- @cat
-# Agree categories __@ti2 to the final listing__
-stack max=4200000 Grizzly Gear Inc. Year 2 inventory: $4,200,000 (FIFO)
-- @c1 gray 1200000 $1,200,000 ;; Raw materials
-- @c2 gray 900000 $900,000 ;; Work in // process
-- @c3 green 2100000 ((@c3b $2,100,000)) ;; Finished goods // ($1,200,000 pledged)
-text @c4 Also disclose the __@c4b $180,000 write-down__ on discontinued tents
---- @bc
-# What the __@ti3 bank confirmation__ revealed
-[left 58]
-doc Bank confirmation ;; First Bear Bank, Dec 31, Year 2
-- @b1 Revolving credit line | $2,000,000 limit
-- @b2 (hl@b2b) Collateral | $1,200,000 finished goods
-- @b3 (hl@b3b) Pledged receipts | $500,000 in public warehouse
+- @q1 __@q1b* The cost method__, such as FIFO
+- @q2 __@q2b* The kinds of inventory__
+- @q3 __@q3b* Any big write-down__
+- @q4 __@q4b* What is pledged__ to a lender
+--- @r0
+# Do the kinds __@r0b add up__?
+stack max=3000000 Inventory of $3,000,000, in the note
+- @r1 gray 600000 $600,000 ;; Raw // materials
+- @r2 gray 500000 $500,000 ;; Work in // process
+- @r3 green 1900000 $1,900,000 ;; Finished goods
+text @r4 We compare each one with __@r4b* the final inventory list__
+--- @s0
+# The loan agreement __@s0b says something else__
+[left 57]
+doc @s1 Loan agreement ;; Three Rivers Bank and Grizzly Gear Inc.
+- @s2 Loan | __@s2b $2,000,000__
+- @s3 Collateral | __@s3b* Tents that cost $1,500,000__
 [right]
-note @b4 Extra step ;; Confirm pledged __@b4b* warehouse receipts__ // directly with the bank
---- @plg
-# Pledged inventory stays __@ti4 current and on the books__
-[left 38]
-image warehouse 5:4 w=460
-[right]
-big How to treat $1,200,000 pledged stock
+image blank-box-on-form 1:1 w=340
+text @s4 The note __@s4b=yellow* doesn't mention it__
+--- @t0
+# Pledged __@t0b=yellow is not sold__
 list
-- (x@x1) @x1 __@x1b=yellow Do not remove__ from inventory
-- (x@x2) @x2 __@x2b=yellow Do not move__ to noncurrent
-- (v@v1) @v1 __@v1b* Keep in current inventory__
-- (v@v2) @v2 __@v2b* Disclose the pledge__ in the notes
---- @con2
-# Ownership vs. pledge: __@ti6 three inventory traps__
-table Inventory situation | On balance sheet? | Disclose pledge?
-- @q1 Held on consignment for a supplier | __@q1b=yellow* Exclude__ | No
-- @q2 Shipped out on consignment | __@q2b* Include__ | No
-- @q3 Pledged to a bank as collateral | __@q3b* Include (current)__ | __@q3c* Yes__
---- @ev
-# A bank confirmation is __@ti5=yellow not a disclosure__
-[left 38]
-image bank 1:1 w=460
-[right]
-big Readers never see our audit file
-list plain
-- @e1 Bank confirmation = __@e1b* audit evidence__ // for our workpapers
-- @e2 Financial statement users // __@e2b* never see__ the confirmation
-- @e3 Pledge __@e3b* must be in the notes__ // for completeness
+- (x@t1) @t1 Don't __@t1b=yellow take the tents off__ the balance sheet
+- (x@t2) @t2 Don't __@t2b=yellow move them to noncurrent__
+- (v@t3) @t3 __@t3b* Leave them__ in inventory
+- (v@t4) @t4 __@t4b* Add the $1,500,000__ to the note
+text @t5 We know about it, and __@t5b=yellow the readers don't__
 ```
 
-Step three is inventory. [i0] We check [ti1] four required items in Grizzly's inventory note. [n1] First, the [n1b] costing method: FIFO, or first-in, first-out. [n2] Second, [n2b] major categories. [n3] Third, [n3b] significant write-downs. [n4] Fourth, [n4b] pledged collateral. [cat] We test accuracy by agreeing each category [ti2] to the final count listing: [c1] $1,200,000 raw materials, [c2] $900,000 work in process, [c3] and [c3b] $2,100,000 finished goods, totaling $4,200,000. [c4] The note also discloses the [c4b] $180,000 write-down on discontinued tents. [bc] Now look at what [ti3] the bank confirmation uncovered. [b1] Grizzly holds a $2,000,000 credit line. [b2] The bank confirms [b2b] $1,200,000 of finished goods pledged as collateral, [b3] plus [b3b] pledged warehouse receipts for $500,000 in a public warehouse, [b4] which we confirm directly with [b4b] the lender. [plg] Grizzly's draft note omitted the pledge. What do we propose? [x1] [x1b] Never remove pledged goods. [x2] [x2b] Never move them to noncurrent. [v1] [v1b] Keep them [ti4] current on the books, [v2] and [v2b] disclose the pledge. [con2] Keep [ti6] three inventory ownership rules straight: [q1] goods held on consignment for a supplier are [q1b] excluded; [q2] goods shipped out on consignment stay [q2b] included; [q3] and pledged goods stay [q3b] included as current with a [q3c] pledge note. [ev] Remember: a confirmation is [e1] [e1b] audit evidence, [ti5] not a disclosure. [e2] Users [e2b] never see our file, [e3] so the pledge [e3b] must appear in the notes.
+Next, inventory. Its note has [q0] four parts. [q1] [q1b] The cost method, such as FIFO. [q2] [q2b] The kinds of inventory. [q3] [q3b] Any big write-down. [q4] And [q4b] anything that's pledged to a lender. [r0] Take the kinds first. Do they [r0b] add up? [r1] Raw materials are $600,000, [r2] work in process is $500,000, [r3] and finished goods are $1,900,000. That's $3,000,000. [r4] And each one has to agree with [r4b] the final inventory list, after the count. So far, so good. [s0] But then we read [s0b] the loan agreement. [s1] Three Rivers Bank [s2] lent Grizzly [s2b] $2,000,000. [s3] And if Grizzly doesn't pay, the bank can take [s3b] tents that cost $1,500,000. [s4] Grizzly's note [s4b] doesn't say a word about it. So what has to change? [t0] Pledged [t0b] isn't sold. Those tents are still Grizzly's, and it can still sell them this year. [t1] So we don't [t1b] take them off, [t2] and we don't [t2b] move them to noncurrent. [t3] They [t3b] stay where they are. [t4] We ask Grizzly to [t4b] add the $1,500,000 to its note. [t5] It doesn't help that we know about it. [t5b] The readers never see our files.
 
-## Debt maturities and waivers (debt)
+## Debt: when does it come due? (loan)
 
 ```screen
-strip 4
-strip done 3 @d0 $1.2M pledge added
-# Recompute the __@ti1 five-year maturity schedule__
-columns h=370 $
-- @y3 green Year 3 | ((@y3b 500000))
-- @y4 Year 4 | 600000
-- @y5 Year 5 | 600000
-- @y6 Year 6 | 800000
-- @y7 Year 7 | 1000000
-text @tot Total principal: __@tot2 $3,500,000__, testing __@acc* accuracy__
-small Green = current portion (Year 3); gray = noncurrent maturities (Years 4 to 7)
---- @cov
-# After a covenant breach, __@ti2 the waiver date__ rules
-timeline -2..15.5 pad=0
-- @t1 year gray -2..0 Year 2
-- @t1 year gray 0..12 Year 3
-- @t2 year gray 12..15.5 Year 4
-- @t1 0 w=270 __@br Dec 31, Year 2__ ;; Balance sheet
-- @t2 12 w=270 Dec 31, Year 3 ;; One year later
-- @s1 span gray 0..9 Waiver to Sept 30, Year 3: __@s1b=yellow* Current__
-- @s2 span green row=2 0..15 Waiver to March 31, Year 4: __@s2b* Noncurrent__
---- @refi
-# Short-term debt __@ti5 expected to be refinanced__
-stack max=1000000 __@rf0 $1,000,000 note__ due March 1, Year 3 (noncancelable $800,000 5-year bank deal)
-- @rf1 green 800000 ((@rf1b $800,000)) ;; Noncurrent (backed by agreement)
-- @rf2 gray 200000 ((@rf2b=black $200,000)) ;; Current (cash needed)
-text @rf3 Agreement must be signed __@rf3b* before statements are issued__ and cover > 1 year
---- @und
-# Correct numbers can still fail __@ti3 understandability__
-[left 38]
-image loan 1:1 w=450
-[right]
-list plain
-- @u1 __@u1b* Covenant language__ ;; Clear enough to see // whether Grizzly Gear Inc. complies
-- @u2 __@u2b* Dividend limits__ ;; Disclose any loan clause // restricting retained earnings
-- @u3 __@u3b* Rates and pledges__ ;; Trace every term straight // to signed loan contracts
---- @ch
-# Check __@ti4 every note__ as an outsider would
-[left 38]
-image clear 4:5 w=410
-[right]
-big Three final presentation checks
-list numbers
-- @k1 Agree note amounts to __@k1b* audited schedules__
-- @k2 Compare against a __@k2b* GAAP checklist__
-- @k3 Read as an outsider for __@k3b* plain clarity__
+# Put the note __@u0 next to the contract__
+table The debt note says | The agreement says
+- @u1 It owes $2,000,000, at 6% | __@u1b Yes__
+- @u2 Nothing about collateral | __@u2b=yellow* The tents__
+- @u3 Nothing about dividends | __@u3b=yellow* No dividends without // the bank's approval__
+--- @v0
+# What has to be paid __@v0b in the next five years__?
+columns h=330 $
+- @v1 Year 2 | 300000
+- @v2 Year 3 | 300000
+- @v3 Year 4 | 300000
+- @v4 Year 5 | 300000
+- @v5 Year 6 | 300000
+text @v6 That is $1,500,000, and it __@v6b=yellow owes $2,000,000__
+--- @w0
+# The last payment is __@w0b much bigger__
+columns h=330 $
+- @w1 gray Year 2 | 300000
+- @w1 gray Year 3 | 300000
+- @w1 gray Year 4 | 300000
+- @w1 gray Year 5 | 300000
+- @w2 green Year 6 | ((@w2b 800000))
+text @w3 Now it adds up to __@w3b* $2,000,000__, and the reader sees // __@w4 when it needs a lot of cash__
 ```
 
-Step four is debt. [d0] We trace Grizzly's debt note directly to the loan contracts. [y3] First, recompute [ti1] the five-year maturity schedule: [y3b] $500,000 due in Year 3 is current, [y4] then $600,000 in Year 4, [y5] $600,000 in Year 5, [y6] $800,000 in Year 6, [y7] and $1,000,000 in Year 7. [tot] Total principal is [tot2] $3,500,000, testing [acc] accuracy. [cov] Next, suppose Grizzly breached a covenant at [t1] [br] December 31, Year 2, with no grace period. Disclosing the breach never keeps it long-term; [ti2] the waiver date rules. [s1] A waiver to September 30, Year 3 ends inside a year, so it's [s1b] current. [s2] Only a waiver past [t2] December 31, Year 3, like March 31, Year 4, keeps it [s2b] noncurrent. [refi] Check [ti5] short-term debt expected to be refinanced too. On a [rf0] $1,000,000 note due in March, a noncancelable five-year $800,000 bank deal [rf1] makes [rf1b] $800,000 noncurrent [rf2] while [rf2b] $200,000 stays current. [rf3] Verify the agreement was signed [rf3b] before statements are issued and disclose the terms. [und] Now read for [ti3] understandability: [u1] [u1b] covenant terms must clearly show compliance, [u2] disclose [u2b] dividend limits on retained earnings, [u3] and trace [u3b] rates and pledges to contracts. [ch] Close with three [ti4] final checks: [k1] agree amounts to [k1b] audited schedules, [k2] run a [k2b] GAAP checklist, [k3] and read as an outsider for [k3b] plain clarity.
+Now the debt. Put Grizzly's note [u0] next to the contract, and compare them line by line. [u1] The note says that it owes $2,000,000, at 6%. [u1b] That's right. [u2] It leaves out the collateral, [u2b] the tents. [u3] And it leaves out a promise: Grizzly can't [u3b] pay dividends unless the bank agrees. Shareholders want to know that. [v0] Then there's a table of what has to be paid [v0b] in each of the next five years. [v1] Grizzly's table says $300,000 in Year 2, [v2] and again in Year 3, [v3] Year 4, [v4] Year 5, [v5] and Year 6. [v6] So we add it up. Five times $300,000 is $1,500,000. But Grizzly [v6b] owes $2,000,000. What happened to the rest? [w0] We go back to the agreement. The last payment is [w0b] much bigger. [w1] It's $300,000 a year for four years, [w2] and then [w2b] $800,000 in Year 6. [w3] Now it adds up to [w3b] $2,000,000. And it matters, because now a reader can see [w4] when Grizzly needs a lot of cash.
 
-## When management refuses to add a note (opinion)
+## What if management says no? (refuse)
 
 ```screen
-strip off
-# An omitted material note is __@ti1=yellow a GAAP departure__
+# A missing note can change __@x0 our opinion__
 fork
-- @q1 Is the omitted note material? ;; __@m12 $1,200,000 pledge__ vs. __@m25 $250,000 materiality__ | @q1n No > __@q1nb Unmodified__
-- @q2 (no) Is the omission __@per* pervasive__? ;; One note or across the statements? | @q2n No > __@q2nb* Qualified__
-- (end) Adverse
---- @act
-# What the auditor puts in __@ti2 the qualified report__
+- @x1 Is the missing note material? | @x2 No > __@x2b Unmodified__, a clean opinion
+- @x3 (no) Is it pervasive? | @x4 No > __@x4b* Qualified__: fine, except for this
+- @x5 (end) __@x5b=yellow Adverse__: the statements are not fair
+--- @y0
+# Our report __@y0b says what is missing__
 [left 38]
-image report 1:1 w=450
+image report 1:1 w=440
 [right]
-big Basis for Qualified Opinion
+big @y1 Basis for Qualified Opinion
 list plain
-- @a1 State the __@a1b* nature__ of the omitted note
-- @a2 Include the __@a2b* omitted information__ // when practicable
-- @a3 Modify the opinion when management // __@a3b refuses to add it__
---- @eom
-# Why __@ti3=yellow emphasis-of-matter__ never fixes it
-[left 38]
-image vague 4:5 w=410
-[right]
-big Common exam trap
+- @y2 __@y2b* Which note__ is missing
+- @y3 __@y3b* The missing facts__, if we can give them
+--- @z0
+# Can we __@z0b write it ourselves__, and leave it at that?
 list
-- (x@e1) @e1 __@e1b=yellow* Emphasis-of-matter__ cannot // replace a missing disclosure
-- (v@e2) @e2 Only highlights a matter already // __@e2b* properly disclosed__ in the notes
-- (v@e3) @e3 Missing material note = // __@e3b* qualified or adverse opinion__
+- (x@z1) @z1 An emphasis-of-matter paragraph // can't __@z1b=yellow* replace a missing note__
+- (v@z2) @z2 It only points to something // that is __@z2b* already in the notes__
 ```
 
-What if Grizzly refuses to add the pledged inventory note? [ti1] Leaving out a material required disclosure is a GAAP departure. [q1] First, test materiality: a [m12] $1,200,000 pledge easily tops [m25] $250,000 materiality, while an immaterial omission stays [q1n] [q1nb] unmodified. [q2] Next, ask if it's [per] pervasive. Confined to one note, [q2n] it's [q2nb] qualified; across the statements, it's adverse. [act] Know what goes in [ti2] the qualified report: [a1] state the [a1b] nature of the omission in Basis for Qualified Opinion, [a2] include the [a2b] omitted information when practicable, [a3] and modify the opinion whenever management [a3b] refuses to add it. [eom] And dodge the favorite exam trap: [ti3] emphasis-of-matter never fixes a missing note. [e1] [e1b] Emphasis-of-matter cannot replace omitted disclosures; [e2] it only highlights a matter already [e2b] properly disclosed. [e3] A missing material note demands a [e3b] qualified or adverse opinion.
+What if Grizzly says no, and won't add the note about the tents? Then GAAP wasn't followed, and that can change [x0] our opinion. [x1] First, is the missing note material? [x2] If it isn't, our opinion is [x2b] unmodified, a clean one. But this is half of the inventory, so it's material. [x3] Then, is it pervasive? That means that it affects the statements as a whole. [x4] This one doesn't, so our opinion is [x4b] qualified: the statements are fine, except for this. [x5] It would be [x5b] adverse if so much was missing that readers couldn't rely on the statements at all. [y0] And our report [y0b] says what's wrong. [y1] Under Basis for Qualified Opinion, [y2] we describe [y2b] the note that's missing. [y3] And we give [y3b] the missing facts ourselves, if that's practicable. [z0] So could we just [z0b] write about the tents in our report, and still give a clean opinion? No. [z1] An emphasis-of-matter paragraph [z1b] can't replace a missing note. [z2] It only points readers to something that's [z2b] already in the notes.
 
-## The whole thing on one screen (recap)
+## All of it on one screen (recap)
 
 ```screen
-# Testing disclosures, account by account
+# How to test the notes
 recap
-- @r1 :search: Completeness | Start outside notes: __@z1* minutes, contracts, banks__
-- @r2 :arrow-left-right: Receivables | Remove __@z2* factored__; disclose __@z2b* pledged and related__
-- @r3 :users: Credit balances | Reclassify as __@z3* liabilities__, never net
-- @r4 :package: Inventory | Disclose method, categories, and __@z4* pledges__
-- @r5 :calendar-clock: Debt | Recompute __@z5* maturities__; waiver tops __@z5b* one year__
-- @r6 :file-warning: Omitted note | __@z6* Qualified or adverse__, never emphasis-of-matter
+- @r1 :circle-help: Four questions | Real, complete, right, and __@rz1* clear__?
+- @r2 :search: A missing note | Start from __@rz2* the other papers__
+- @r3 :receipt-text: Receivables | Sold comes off, and __@rz3* pledged stays, with a note__
+- @r4 :undo-2: Customers who overpaid | Show __@rz4* a liability__
+- @r5 :package: Inventory | Method, kinds, write-downs, __@rz5* and what is pledged__
+- @r6 :calendar: Debt | Add up __@rz6* the next five years__
 ```
 
-Put disclosure testing on one screen. [r1] Test completeness outside the draft notes in [z1] minutes, contracts, and bank confirmations. [r2] For receivables, remove accounts [z2] factored without recourse, keep and disclose [z2b] pledged, related-party, and concentrated balances. [r3] Reclassify material customer credit balances as [z3] liabilities instead of netting them. [r4] For inventory, agree method, categories, and write-downs, and disclose [z4] pledges while keeping them current. [r5] For debt, recompute [z5] five-year maturities and require covenant waivers past [z5b] one year. [r6] And treat any omitted material note as a GAAP departure needing a [z6] qualified or adverse opinion, never emphasis-of-matter.
+Here's all of it on one screen. [r1] For every note, ask if it's real, complete, and right, and if [rz1] a reader can follow it. [r2] To find a missing one, start from [rz2] the other papers, and not from the notes. [r3] Receivables that were sold come off, and [rz3] pledged ones stay, with a note. [r4] Customers who paid too much are [rz4] a liability. [r5] The inventory note gives the method, the kinds, the write-downs, [rz5] and what's pledged. [r6] And for debt, add up [rz6] the payments of the next five years.
 
 ## Where to go next (outro)
 
-[links] Getting the balance sheet totals right is only half the audit; making sure the notes tell the full story is the other half. [next] In the next video, we open a lawyer's reply letter sentence by sentence, separate clear answers from careful phrases, and see what happens when counsel refuses to answer.
+[links] So don't only ask if a note is right. Ask what should be there, and isn't. [next] In the next video, we write to a client's lawyer, and the answer comes back. Some of it is clear, and some of it only sounds that way.

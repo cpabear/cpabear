@@ -184,6 +184,33 @@ stack max=2000000 The $2,000,000 note, by what repaid it
 
 </MultipleChoice>
 
+### The Debt Note {/* #the-debt-note */}
+
+<Picture name="contract" />
+
+The note on debt tells a reader what the balance sheet cannot: what the debt costs, what secures it, what the borrower promised, and when it has to be paid back. The auditor puts the draft note beside each loan agreement and the lender's reply and compares them line by line: the amount, the interest rate, the due dates, the collateral, and any covenant that limits dividends or other borrowing. Reading from the agreement to the note, rather than only from the note to the agreement, shows what the note leaves out.
+
+GAAP also calls for the amounts of long-term debt that mature in each of the five years after the balance sheet date. The auditor works the table out again from the agreements and agrees its total to the debt on the balance sheet.
+
+**Example.** Kodiak Corp. owes \$1,200,000 at December 31, Year 1. Its draft note shows payments of \$150,000 in each of the next five years, a total of \$750,000, and says nothing of the other \$450,000. The loan agreement asks for \$150,000 a year for four years and then \$600,000 in Year 6. The corrected table adds up to \$1,200,000, and it shows a reader the one year in which Kodiak will need a large amount of cash. The \$150,000 due in Year 2 is the current portion.
+
+```drawing
+id: FIG-AUD-01733
+# The draft left out $450,000 of the last payment
+text: The payments in the loan agreement: $150,000 in each of Years 2 to 5, and $600,000 in Year 6, which add up to the $1,200,000 that Kodiak owes. The draft note showed $150,000 in Year 6.
+columns h=360 $
+- gray Year 2 | 150000
+- gray Year 3 | 150000
+- gray Year 4 | 150000
+- gray Year 5 | 150000
+- green Year 6 | ((600000))
+[phone]
+table | Draft | Agreement
+- Years 2 to 5, each | $150,000 | $150,000
+- Year 6 | 150,000 | __600,000__
+- (total) Total | $750,000 | $1,200,000
+```
+
 ### Analytical Procedures on Interest Expense {/* #analytical-procedures-on-interest-expense */}
 
 <Picture name="loan" />
@@ -241,9 +268,22 @@ small Expected: $440,000. Recorded: $470,000.
 
 <Picture name="board" />
 
-Equity transactions require approval by the board or the shareholders, so **board minutes** are a primary source of evidence. They should show the authorization of stock issuances and repurchases, the declaration of dividends, and stock splits. The **articles of incorporation** show the classes of stock, the number of shares authorized, par or stated value, and the rights of each class.
+Equity changes only a few times in most years, but each change is large, so auditors usually test every entry rather than a sample. They ask whether each one was approved, how many shares are really out there, and whether something sits in equity that belongs somewhere else.
 
-The auditor vouches stock issuances and treasury stock purchases to the board authorization and the cash receipt or payment. If the company uses an independent **transfer agent and registrar**, the auditor confirms the shares authorized, issued, and outstanding (and dividends paid) directly with the agent. That confirmation is strong evidence from an independent party, and it largely replaces detailed testing of the company's own stock records.
+Equity transactions require approval by the board or the shareholders, so **board minutes** are a primary source of evidence. They should show the authorization of stock issuances and repurchases, the declaration of dividends, and stock splits. The **articles of incorporation** show the classes of stock, the number of shares authorized, par or stated value, and the rights of each class. A company cannot issue more shares than the articles allow until its shareholders vote to change them, so the auditor compares the shares issued with that limit.
+
+The auditor vouches stock issuances and treasury stock purchases to the board authorization and the cash receipt or payment. If the company uses an independent **transfer agent and registrar**, the auditor confirms the shares authorized, issued, and outstanding (and dividends paid) directly with the agent. That confirmation is strong evidence from an independent party, and it largely replaces detailed testing of the company's own stock records. The two roles differ: the transfer agent keeps the list of shareholders and records each transfer, while the registrar checks that the company does not issue more shares than it may. One bank often does both.
+
+A smaller company may keep its own records in a **stock certificate book**. Then the auditor inspects the book: every prenumbered certificate should be accounted for, the stubs should agree with the list of shareholders, and the certificates that came back should be marked as canceled, so that nobody can use them again. These are the company's own records, so they are weaker evidence than an agent's reply.
+
+Each of these papers answers one question, and a good paper does not answer another one's:
+
+| Question | Where to look |
+|---|---|
+| Was it approved? | Board minutes |
+| Is it within the number of shares authorized? | Articles of incorporation |
+| Did the cash come in or go out? | Bank statement |
+| How many shares are issued and outstanding? | The transfer agent's confirmation, or the stock certificate book |
 
 <MultipleChoice id="MCQ-AUD-00749">
 
@@ -262,9 +302,38 @@ When a company uses an independent registrar and transfer agent, the auditor con
 
 </MultipleChoice>
 
+### Treasury Stock {/* #treasury-stock */}
+
+<Picture name="company-buys-its-shares" />
+
+When a company buys back its own shares, a paid check shows that cash left, but not that anybody was allowed to spend it. The auditor reads the board minutes for the approval, the number of shares, and the price, agrees the payment to the bank statement, and confirms the shares held in treasury with the transfer agent. If the company holds the certificates itself, the auditor inspects them.
+
+Then comes the accounting. Under the cost method, which most companies use, the whole cost goes to treasury stock, a contra-equity account. It is not an asset, since a company cannot own a part of itself, and buying the shares does not touch retained earnings.
+
+**Example.** Bear Co. has issued 250,000 shares. In June it buys back 10,000 of them at \$30 each, and in October it sells 4,000 of those again at \$36. The purchase is a debit of \$300,000 to treasury stock. The sale brings in 4,000 × \$36 = \$144,000 for shares that cost 4,000 × \$30 = \$120,000, and the other \$24,000 is a credit to additional paid-in capital:
+
+```journal
+Dr. Cash[a] 144,000
+Cr. Treasury Stock[ce] 120,000
+Cr. Additional Paid-in Capital[e] 24,000
+```
+
+A client that records the \$24,000 as a gain overstates net income, because a company does not earn a profit by dealing with its own owners. Had Bear sold the shares for less than they cost, the difference would have reduced additional paid-in capital from earlier sales of treasury stock, and retained earnings only after that.
+
+```drawing
+id: FIG-AUD-01734
+# Issued is one number, and outstanding is another
+text: Bear Co. has issued 250,000 shares. At year-end, 244,000 are outstanding, which means that other people own them, and 6,000 are in treasury.
+stack max=250000 The 250,000 shares that Bear Co. issued
+- green 244000 244,000 ;; Outstanding: other people own them
+- gray 6000 6,000 ;; In treasury
+```
+
 ### Retained Earnings and Restrictions {/* #retained-earnings-and-restrictions */}
 
-The auditor analyzes the change in retained earnings: net income or loss, dividends declared, prior period adjustments, and any other direct entries (such as the cumulative effect of adopting a new accounting standard). Any entry other than net income and dividends deserves a close look, because it bypasses the income statement. The auditor also looks for restrictions on retained earnings, such as a loan covenant that limits dividends, and makes sure they are disclosed.
+The auditor analyzes the change in retained earnings: net income or loss, dividends declared, prior period adjustments, and any other direct entries (such as the cumulative effect of adopting a new accounting standard). Any entry other than net income and dividends deserves a close look, because it bypasses the income statement. A correction of an error in an earlier year's statements, or a change in accounting principle applied to earlier years, may go straight into retained earnings, and the auditor examines its support. A gain or a loss of the current year may not. If a client credits the gain on a sold machine directly to retained earnings, its ending balance comes out right, but net income is understated, and the auditor proposes an entry that moves the gain to the income statement.
+
+The auditor also looks for restrictions on retained earnings, such as a loan covenant that limits dividends, and makes sure they are disclosed.
 
 **Example.** Cub Entertainment issued 50,000 shares of \$1 par common stock at \$25 per share. The auditor vouches the issuance to the board resolution, traces the \$1,250,000 to the bank statement, confirms the new shares outstanding with the transfer agent, and checks the articles of incorporation to confirm that enough authorized shares were available. The entry agrees:
 
@@ -274,7 +343,7 @@ Cr. Common Stock[e] 50,000
 Cr. Additional Paid-in Capital[e] 1,200,000
 ```
 
-The auditor also reads Cub's loan agreement, which prohibits dividends if retained earnings fall below \$2,000,000, and confirms that the restriction is disclosed.
+The auditor also reads Cub's loan agreement, which prohibits dividends if retained earnings fall below \$2,000,000, and confirms that the restriction is disclosed. If a dividend had taken retained earnings below that amount, the lender might be able to demand its money, and the loan might have to be classified as current (see [Covenants and Classification](#covenants-and-classification)).
 
 <MultipleChoice id="MCQ-AUD-00750">
 
@@ -323,6 +392,16 @@ small Treasury stock has an account of its own.
 Dividends are tested by tracing and recalculation. For each declaration, the auditor reads the board minutes for the rate per share, the record date, and the payment date, and recalculates the total as the rate times the shares outstanding on the record date. Treasury shares are issued but not outstanding, so they receive no dividends, and shares issued after the record date do not share in that dividend. Where a transfer agent pays the dividends, the auditor agrees the total to the agent's report of dividends paid and traces the payment to the bank statement.
 
 Timing matters for the liability. A cash dividend becomes a legal obligation when the board declares it, so a dividend declared before year-end and paid after it is a liability at year-end. A dividend declared after year-end is not, though it may need to be disclosed as a subsequent event. The auditor also checks each declaration against any restriction on dividends, such as the loan covenant in Cub Entertainment's example above.
+
+```drawing
+id: FIG-AUD-01735
+# Is the dividend a liability at year-end?
+text: Two questions in order. If the dividend was not declared by year-end, it is not a liability, though the notes may have to mention it. If it was declared and also paid by year-end, nothing is left to owe. A dividend declared by year-end and not yet paid is a liability.
+fork
+- Was it declared by year-end? | No > No liability, but maybe a note
+- Was it paid by year-end? | Yes > Nothing left to owe
+- (end) __A liability__ at year-end
+```
 
 **Example.** On December 10, Polar Inc.'s board declared a cash dividend of \$0.40 per share, payable January 15 to shareholders of record on December 31. On the record date Polar had 600,000 shares issued, of which 50,000 were held in treasury. The auditor expects dividends payable of 550,000 × \$0.40 = \$220,000 at December 31 and agrees the shares outstanding to the transfer agent's records.
 
@@ -389,13 +468,29 @@ The classic payroll fraud is the **ghost employee**: a fictitious name (or a for
 
 The auditor's procedures follow from that risk:
 
-- **Trace employees on the payroll register to HR files** (hire authorization, approved pay rate) and HR records to the register, to confirm that everyone paid is a real, authorized employee.
-- **Recalculate gross pay, withholdings, and net pay** for a sample of employees, and test that payroll taxes were withheld and remitted on time.
+- **Trace employees on the payroll register to HR files** (hire authorization, approved pay rate), to confirm that everyone who was paid is a real, authorized employee. The direction matters. Going from HR records to the register tests completeness, that every employee was paid, and it never finds a ghost, because a ghost has no HR record to start from.
+- **Recalculate gross pay, withholdings, and net pay** for a sample of employees, and test that payroll taxes were withheld and remitted on time. This tests accuracy alone: a ghost's pay can be computed correctly too.
 - **Use data analytics** over the whole payroll file to find employees who share a bank account or address, employees with no tax withholdings, and payments to people after their termination dates.
-- **Apply analytical procedures**, comparing payroll by department and month to headcount, prior periods, and budgets.
+- **Apply analytical procedures**, comparing payroll by department and month to headcount, prior periods, and budgets. If everyone had a 3% raise and no department grew, a department whose payroll rose 30% needs an explanation that the auditor can check, such as overtime on approved time records. A comparison of totals finds large differences, not one ghost in a large payroll.
 - **Observe a payroll distribution** on a surprise basis where employees are still paid by check, requiring each to show identification. With direct deposit now the norm, the data analytics above do much of this work.
 
-**Example.** The auditor of Polar Inc. selects 25 employees from the December payroll register, traces each to an HR hire authorization and approved pay rate, and recalculates gross pay, withholdings, and net pay. A data analytic run over the full year's payroll file finds two employees paid into the same bank account; one turns out to be a former employee whose termination was never processed. The auditor communicates the matter to an appropriate level of management and evaluates its implications as possible fraud.
+```drawing
+id: FIG-AUD-01736
+# To find a ghost, start from the payroll
+text: Two directions between the payroll register and the HR files. Going from the register to HR asks if each person who was paid was hired, which tests occurrence and finds a ghost employee. Going from HR to the register asks if every employee was paid, which tests completeness and never finds a ghost.
+svg h=390
+<arrow x="330" y="40" width="1020" class="green" text="Was everybody on it hired? ;; Occurrence: finds a ghost" />
+<picture name="pay-stubs" x="140" y="262" width="260" height="260" /><text x="140" y="324" text-anchor="middle" font-weight="500">Payroll register</text><text x="140" y="374" text-anchor="middle" class="ax">Who was paid</text>
+<picture name="filing-cabinet" x="1540" y="262" width="260" height="260" /><text x="1540" y="324" text-anchor="middle" font-weight="500">HR files</text><text x="1540" y="374" text-anchor="middle" class="ax">Who was hired</text>
+<arrow x="330" y="160" width="1020" way="back" class="gray" text="Was every employee paid? ;; Completeness: never finds one" />
+[phone]
+table | Start from the payroll | Start from HR
+- It asks | Was this person hired? | Was this person paid?
+- It tests | Occurrence | Completeness
+- Finds a ghost? | [g:Yes] | No
+```
+
+**Example.** The auditor of Polar Inc. selects 25 employees from the December payroll register, traces each to an HR hire authorization and approved pay rate, and recalculates gross pay, withholdings, and net pay. A data analytic run over the full year's payroll file finds two employees paid into the same bank account; one turns out to be a former employee whose termination was never processed. The auditor communicates the matter to an appropriate level of management, at least one level above the people who seem to be involved, and evaluates its implications as possible fraud for the rest of the audit. If the weak control that allowed it is a significant deficiency or a material weakness, the auditor also reports it in writing to management and those charged with governance.
 
 <MultipleChoice id="MCQ-AUD-00752">
 
@@ -421,6 +516,18 @@ A ghost employee appears on the payroll register but not in the human resources 
 Pay periods rarely end on the balance sheet date, so most entities owe wages at year-end for days their employees have worked but have not yet been paid for. Because the liability is easy to overlook and recurs every year, the auditor recalculates it from the first payroll after year-end: the gross pay for that pay period, times the fraction of the period's working days that fell on or before the balance sheet date. The auditor agrees the gross pay to the payroll register, checks the working days against the calendar, and compares the accrual with the prior year's. The related payroll taxes, and any amounts withheld from employees but not yet remitted, are liabilities too, and the auditor tests them the same way.
 
 **Example.** Bear Co. pays its employees every two weeks, on the Friday that ends each pay period. The first payroll of Year 2 covers 10 working days, 6 of which fell in Year 1, and totals \$200,000 of gross pay. The accrued wages at December 31, Year 1, are \$200,000 × 6/10 = \$120,000. If Bear had recorded no accrual, wages expense and accrued liabilities would both be understated by \$120,000.
+
+Bear also owes its own share of payroll taxes on those wages, because the work that they are for was done in Year 1. At 8%, that is \$120,000 × 8% = \$9,600, and the whole adjustment is \$129,600:
+
+```journal
+Dec 31, Year 1
+Dr. Wages Expense[x] 120,000
+Dr. Payroll Tax Expense[x] 9,600
+Cr. Accrued Wages Payable[l] 120,000
+Cr. Accrued Payroll Taxes Payable[l] 9,600
+```
+
+Two mistakes are common in a client's computation. One is to accrue the whole first payroll, \$200,000, although part of it pays for work in Year 2. The other is to accrue the days after year-end, \$200,000 × 4/10 = \$80,000, rather than the days before it.
 
 ```drawing
 id: FIG-AUD-00296

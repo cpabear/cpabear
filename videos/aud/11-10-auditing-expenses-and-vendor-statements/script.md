@@ -5,325 +5,295 @@ subtitle: Reconcile what vendors say, and test what was charged to expense
 bear: trophy
 voice: Gillian
 spoken: shine
-strip: Statements | Reconcile | Expenses | Analytics
 links: Auditing Payables and Expenses: the chapter, practice questions, and simulations
 ---
 
-## Outside bills and inside expenses (hook)
+## Every bill touches two places (hook)
 
 ```screen
-# Check __@ti1 what vendors say__ and what hit expense
+# A bill is __@a0 a cost, and a debt__
 [left 38]
-image bills 1:1 w=480
+image bills 1:1 w=460
 [right]
-big Payables and expenses
 list plain
-- @co Payables center on __@c1* completeness__: // did the client leave bills out?
-- @vs __@v1* Vendor statements__ bring outside // evidence to compare with the books
-- @ex Expenses mix __@e1* analytics, // recalculation, and vouching__
---- @meet
-# Meet __@ti2 Polar Supply Inc.__
-[left 38]
-image hardware-shop 1:1 w=460
-[right]
-big Polar Supply Inc.
-list plain
-- @biz Wholesale __@b1 hardware distributor__ // in Year 1
-- @sup Buys regularly from __@s1 40 suppliers__
-- @non Audited under __@g1* AICPA GAAS__
---- @tie
-# Why payables and expenses __@ti3 move together__
-buckets h=190
-- @un ![bills] Left-out bill
-  - @un1 Understates __@un1b* payables__ // and __@un1c* expenses__
-  - @un2 Makes profit look // __@un2b=yellow too high__
-- @cl ![new-roof] Wrong account
-  - @cl1 Charging a new roof // to __@cl1b* repairs expense__
-  - @cl2 Tests __@cl2b* classification__
+- @a1 __@a1b* Expense__: what the company // used up this year
+- @a2 __@a2b* Account payable__: what it // hasn't paid for yet
+--- @b0
+# An auditor worries about __@b0b two things__
+cards h=250
+- @b1 ![mailbox] Is a bill missing? ;; It owes more // __@b1b=yellow* than its books say__
+- @b2 ![forklift] Is a cost in the wrong place? ;; One account is // __@b2b=yellow* too high__
 ```
 
-Auditing payables and expenses checks two sides at once: [ti1] what outside vendors say the client owes, and what management charged to expense. [co] For accounts payable, understatement is the main worry, so our focus is [c1] completeness. [vs] [v1] Monthly vendor statements bring outside evidence to compare against the client's subledger. [ex] For expenses, we combine [e1] analytics, recalculation, and targeted vouching instead of sampling every minor bill. [meet] We will follow [ti2] Polar Supply Inc., [biz] a wholesale [b1] hardware distributor in Year 1. [sup] It buys regularly from [s1] 40 suppliers, [non] audited by Bear and Partners under American Institute of Certified Public Accountants Generally Accepted Auditing Standards, or [g1] AICPA GAAS. [tie] Both sides [ti3] move together. [un] Leaving out a vendor bill understates [un1] [un1b] payables and [un1c] expenses, making profit look [un2] [un2b] too high. [cl] Charging a long-lived asset to [cl1] [cl1b] repairs breaks [cl2] [cl2b] classification. [title] In this video, we will [statements] weigh vendor statements against direct confirmations, [reconcile] reconcile a four-item vendor statement gap, [debit] handle debit balances in accounts payable, [expenses] test expenses through analytics, recalculation, and vouching, and [analytics] scan 100% of disbursements for duplicates and fake vendors.
+Every bill that a company gets is [a0] a cost, and, until it's paid, a debt. [a1] The cost is an [a1b] expense: something that the company used up this year. [a2] The debt is an [a2b] account payable: something that it hasn't paid for yet. So auditors test the two together, and they worry about [b0] [b0b] two things. [b1] Is a bill missing? Then the company owes more [b1b] than its books say. [b2] And is a cost in the wrong place, like a new forklift that somebody called a repair? Then one account is [b2b] too high, and another is too low. [title] In this video, we'll first [statements] ask a supplier what it thinks the company owes, [reconcile] and find out which side is right. Then we'll test the expenses. We'll [predict] work some of them out ourselves, [spike] look at a month that stands out, [bills] and read a few bills that say more than their amount. Then [scan] a computer looks for bills that were paid twice, or paid to nobody. And at the end, we'll match [map] each test with its worry.
 
-## Vendor statements versus confirmations (statements)
+## What does the supplier say? (statements)
 
 ```screen
-strip 1
-# What __@ti1 a vendor statement__ shows
-[left 57]
-doc December 31 statement ;; Summit Steel Co.
-- @st1 Beginning balance | $110,000
-- @st2 December invoices | 98,000
-- @st3 Payments and credits | (62,000)
-- (total) @st4 Ending balance | ((@st4b $146,000))
+# Polar Supply Inc. __@c0 sells hardware__
+[left 38]
+image hardware-shop 1:1 w=480
 [right]
-image letter 1:1 w=360
-text @st5 Reconciling to the subledger // tests __@st5b* completeness__
---- @route
-# Statement versus __@ti2 direct confirmation__
-svg h=350
-<text x="0" y="76" font-weight="500">Statement</text>
-<text x="0" y="290" font-weight="500">Confirmation</text>
-<g data-at="r1"><rect x="300" y="8" width="280" height="114" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" /><text x="440" y="78" text-anchor="middle">Vendor</text></g>
-<g data-at="r2"><rect x="820" y="8" width="280" height="114" rx="8" fill="var(--track)" stroke="var(--text)" stroke-width="4" /><text x="960" y="78" text-anchor="middle">Client</text></g>
-<g data-at="r2"><rect x="1300" y="8" width="260" height="114" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" /><text x="1430" y="78" text-anchor="middle">Auditor</text></g>
-<path data-at="r1" d="M584 65H812M798 56L812 65L798 74" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path data-at="r2" d="M1104 65H1292M1278 56L1292 65L1278 74" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text data-at="r2" x="960" y="164" text-anchor="middle" class="ax" hl="r2b=yellow*">Client could alter or withhold it</text>
-<g data-at="r3"><rect x="300" y="222" width="280" height="114" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="4" /><text x="440" y="292" text-anchor="middle">Vendor</text></g>
-<g data-at="r3"><rect x="1300" y="222" width="260" height="114" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="4" /><text x="1430" y="292" text-anchor="middle">Auditor</text></g>
-<path data-at="r3" d="M584 279H1292M1278 270L1292 279L1278 288M598 288L584 279L598 270" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text data-at="r3" x="940" y="256" text-anchor="middle" class="ax" hl="r3b*">Direct external reply: stronger evidence</text>
---- @when
-# When statements work, and __@ti3 when to confirm__
-buckets h=185
-- @ws ![bills] Vendor statements suffice
-  - @ws1 Purchasing controls are __@ws1b strong__
-  - @ws2 Monthly statements are __@ws2b available__
-- @wc ![letter] Send blank confirmations
-  - @wc1 Controls are __@wc1b=yellow* weak__ or // statements are missing
-  - @wc2 Suspected __@wc2b=yellow held-back bills__
---- @flip
-# Payables confirmations __@ti5 flip the rules__
-table tight Feature | Receivables | Payables
-- @fl1 Main risk | Overstatement | __@fl1b* Understatement__
-- @fl2 Who to pick | Big balances | __@fl2b* Small or zero balances__ too
-- @fl3 Form sent | States balance | __@fl3b* Blank form__
---- @gap
-# Summit Steel Co. says __@ti4 $52,000 more__
-stack max=146000 December 31, Year 1 balances for Summit Steel Co.
-- @g1 gray 94000 $94,000 ;; Polar Supply Inc.'s subledger
-- @g2 green 52000 __@g2b $52,000__ ;; Difference to reconcile
-text @g3 Never assume either side is right: // trace __@g3b* every reconciling item__
+list plain
+- @c1 It buys from __@c1b 40 suppliers__
+- @c2 The exam calls them __@c2b* vendors__
+- @c3 We are __@c3b its auditors__
+--- @d0
+# A list won't show __@d0b=yellow what it left out__
+[left 38]
+image missing-invoice 1:1 w=480
+[right]
+list plain
+- @d1 Every bill on the list may be __@d1b real__
+- @d2 One that isn't there is __@d2b=yellow* still missing__
+- @d3 So start __@d3b* outside the company__
+--- @e0
+# Summit Steel Co. says __@e0b $54,000 more__
+[left 50]
+doc @e1 Vendor statement ;; Summit Steel Co., year-end
+- @e2 Bills not paid yet | __@e2b $152,000__
+- @e3 Goods sent back | __@e3b (4,000)__
+- (total) @e4 Polar Supply Inc. owes | __@e4b $148,000__
+[right]
+table |
+- @e5 Summit Steel Co. says | $148,000
+- @e6 Polar Supply Inc. says | __@e6b 94,000__
+- (total) @e7 The difference | ((@e7b $54,000))
+--- @f0
+# It is good evidence, with __@f0b=yellow one weak spot__
+svg h=300
+<picture name="warehouse" x="170" y="220" width="220" height="220" data-at="f1" /><text data-at="f1" x="170" y="276" text-anchor="middle">Summit Steel Co.</text>
+<arrow x="320" y="100" width="330" class="gray" data-at="f1+0.3" />
+<picture name="hardware-shop" x="800" y="220" width="220" height="220" data-at="f2" /><text data-at="f2" x="800" y="276" text-anchor="middle" hl="f3=yellow">Polar Supply Inc.</text>
+<arrow x="950" y="100" width="330" class="gray" data-at="f2+0.3" />
+<picture name="audit" x="1430" y="220" width="220" height="220" data-at="f2+0.6" /><text data-at="f2+0.6" x="1430" y="276" text-anchor="middle">Us</text>
+text @f4 A confirmation comes __@f4b* straight to us__, so it is stronger
 ```
 
-Step one: vendor statements. When we do not confirm accounts payable, [ti1] a vendor's monthly statement is our standard outside evidence. [st1] Summit Steel Co.'s statement lists its opening balance, [st2] December invoices, [st3] payments and credit memos, [st4] and an ending balance of [st4b] $146,000. [st5] Reconciling it to Polar Supply Inc.'s books tests [st5b] completeness. [route] Still, a statement is weaker than a [ti2] direct confirmation. [r1] The vendor mails its statement to the client, [r2] and the client passes it to us, so the [r2b] client could alter or hold back a page. [r3] A confirmation travels directly between auditor and vendor, giving [r3b] stronger external evidence. [when] Know [ti3] when each fits. [ws] With [ws1] [ws1b] strong controls and [ws2] [ws2b] available statements, statements usually work. [wc] When controls are [wc1] [wc1b] weak, statements are missing, or you suspect [wc2] [wc2b] held-back bills, confirm payables directly. [flip] Remember confirmations [ti5] flip the receivables rules: [fl1] the risk is [fl1b] understatement, [fl2] pick regular vendors including [fl2b] small or zero balances from the master file, [fl3] and send a [fl3b] blank form so the supplier fills in what is owed. [gap] Back at Polar Supply Inc., [g1] the subledger shows $94,000 owed to Summit Steel Co., [g2] [ti4] [g2b] $52,000 below Summit's statement. [g3] Never accept either figure until you trace [g3b] every reconciling item.
+Polar Supply [c0] sells hardware to builders. [c1] It buys from [c1b] 40 suppliers. [c2] The exam calls them [c2b] vendors, so that's what we'll say, too. [c3] We're [c3b] Polar's auditors. [d0] Polar gives us a list of what it owes. [d1] Now, we could check every bill on that list, and find that all of them are [d1b] real. [d2] But if a bill was left out, [d2b] it's still missing. [d0b] A list can't show you what isn't on it. [d3] So we start [d3b] outside the company. [e0] Many vendors send [e1] a statement every month. Here's the one from Summit Steel. [e2] It has [e2b] $152,000 of bills that aren't paid yet, [e3] less [e3b] $4,000 for goods that Polar sent back. [e4] So it says that Polar owes [e4b] $148,000. [e5] [e6] Polar's own books say [e6b] $94,000. [e7] That's a difference of [e0b] [e7b] $54,000. [f0] This is good evidence, because it comes from somebody else. But it has [f0b] one weak spot. [f1] Summit sends the statement to Polar, [f2] and Polar gives it to us. [f3] So Polar could change it, or not show it to us at all. [f4] If that worries us, we write to the vendor ourselves. That's a confirmation, and the answer comes [f4b] straight to us.
 
-## Tracing every reconciling item (reconcile)
+## Which side is right? (reconcile)
 
 ```screen
-strip 2
-# Two items are __@ti1 vendor timing differences__
-table tight Timing item (Summit Steel Co.) | Amount | Client entry?
-- @i1 Check mailed Dec 30, posted Jan 3 | $24,000 | @i1b __@i1c No__
-- @i3 Fasteners shipped Dec 30, FOB destination | __@i3a 14,000__ | @i3b __@i3c No__
-text @tm Polar Supply Inc.'s books are __@tm2 already right__ on both items
---- @errs
-# Two items are __@ti7 Polar Supply Inc.'s errors__
-table tight Omitted on Polar Supply Inc.'s books | Amount | Client entry?
-- @i2 Brackets shipped Dec 29, FOB shipping point | $18,000 | @i2b __@i2c* Add $18,000__
-- @i4 Dec 28 credit memo for damaged return | 4,000 | @i4b __@i4c* Less $4,000__
-text @er Both belong in __@er2* Year 1__ on December 31
---- @fob
-# Shipping terms decide __@ti2 who owned it Dec 31__
+# For each line, ask __@g0* who was right on December 31__
 [left 38]
-image delivery-truck 1:1 w=470
+image mailbox 1:1 w=440
 [right]
-big Free on board (FOB) terms
-table Goods on the truck Dec 31 | Who owns them?
-- @fb1 __@fb1b* FOB shipping point__ | Buyer owns it // __@fb1c* Record $18,000__
-- @fb2 __@fb2b* FOB destination__ | Seller owns it // __@fb2c=yellow* Owe $0 Dec 31__
---- @cli
-# Adjust __@ti3 Polar Supply Inc.'s books__
-bridge h=390 $
-- @br1 (start) Subledger | 94000
-- @br2 FOB shipping point | +18000
-- @br3 Return credit memo | -4000
-- @br4 (total) green Audited balance | 108000
-text @br5 Only __@br5b* Polar Supply Inc.'s two omissions__ need a journal entry
---- @ven
-# Adjust __@ti6 Summit Steel Co.'s statement__
-bridge h=390 $
-- @vn1 (start) Statement | 146000
-- @vn2 Payment in transit | -24000
-- @vn3 FOB destination | -14000
-- @vn4 (total) green Audited balance | 108000
-text @vn5 Both sides reconcile to __@vn5b* $108,000__: timing items need __@vn5c=yellow* no entry__
---- @je
-# The net adjusting entry on __@ti5 December 31, Year 1__
+big @g1 A check for $24,000
+list plain
+- @g2 December 30: Polar Supply Inc. __@g2b mails it__
+- @g3 January 3: Summit Steel Co. __@g3b gets it__
+- @g4 The debt was paid, // so the books are __@g4b* right__
+--- @h0
+# Two deliveries were __@h0b on the road__
+buckets h=200
+- @h1 ![truck] $18,000 of steel brackets
+  - @h2 Left on December 29
+  - @h3 __@h3b* FOB shipping point__: the buyer // owns them when they leave
+  - @h4 Polar Supply Inc. __@h4b=yellow should have // recorded them__
+- @i1 ![delivery-truck] $16,000 of bolts
+  - @i2 Came on January 4
+  - @i3 __@i3b* FOB destination__: the buyer // owns them when they come
+  - @i4 The books are __@i4b right__
+--- @j0
+# And some goods __@j0b went back__
+[left 38]
+image packages 1:1 w=440
+[right]
+big @j1 Damaged goods for $4,000
+list plain
+- @j2 Summit Steel Co. sent __@j2b* a credit memo__: // "you owe us less"
+- @j3 Polar Supply Inc. __@j3b=yellow never recorded it__
+--- @k0
+# Two lines are only timing, and __@k0b=yellow two are mistakes__
+table The line | Amount | The books were
+- @k1 The check in the mail | $24,000 | __@k1b Right__
+- @k2 The bolts | 16,000 | __@k2b Right__
+- @k3 The brackets | 18,000 | __@k3b=yellow* Wrong__
+- @k4 The goods sent back | (4,000) | __@k4b=yellow* Wrong__
+- (total) @k5 The difference | __@k5b $54,000__ |
+--- @l0
+# Fix __@l0b the company's books__
+bridge h=420 $
+- @l1 (start) Its books | 94000
+- @l2 The brackets | +18000
+- @l3 Goods sent back | -4000
+- @l4 (total) green What it owes | ((@l4b 108000))
+--- @m0
+# Now fix __@m0b the vendor's side__
+bridge h=420 $
+- @m1 (start) The statement | 148000
+- @m2 The check | -24000
+- @m3 The bolts | -16000
+- @m4 (total) green What it owes | ((@m4b 108000))
+--- @n0
+# Only the mistakes __@n0b need an entry__
 journal December 31, Year 1
-- @j1 Dr Inventory | 14,000
-- @j2 Cr Accounts payable | 14,000
-note @j3 Check the math ;; $18,000 unrecorded purchase minus // $4,000 unrecorded return = __@j3b* $14,000 net__
+- @n1 Dr __@n1b Inventory__ | 14,000
+- @n2 Cr __@n2b Accounts payable__ | 14,000
+text @n3 The brackets, $18,000, // less the goods sent back, $4,000
 ```
 
-Step two: trace every reconciling item and ask which side was right on December 31. First, spot [ti1] two timing differences on Summit Steel Co.'s side. [i1] Polar mailed and booked a $24,000 check on December 30, which Summit posted January 3: [i1b] [i1c] no client entry. [i3] Summit shipped $14,000 of fasteners December 30, [i3a] free on board, or FOB, destination, arriving January 4: [i3b] [i3c] no client entry either. [tm] Polar's books are [tm2] already right on both. [errs] Next, spot [ti7] two errors on Polar Supply Inc.'s books. [i2] Summit shipped $18,000 of brackets December 29, FOB shipping point, unrecorded by Polar: [i2b] [i2c] add $18,000. [i4] And Polar returned $4,000 of damaged goods; Summit issued a December 28 credit memo Polar missed: [i4b] [i4c] subtract $4,000. [er] Both belong in [er2] Year 1. [fob] Remember why [ti2] shipping terms split those two deliveries. [fb1] Under [fb1b] FOB shipping point, Polar owned the brackets on December 29, so Polar must [fb1c] record $18,000. [fb2] Under [fb2b] FOB destination, Summit owned the fasteners until January, so Polar [fb2c] owes zero at year-end. [cli] Adjust [ti3] Polar Supply Inc.'s books: [br1] $94,000 [br2] plus $18,000 [br3] minus $4,000 [br4] equals $108,000. [br5] Only [br5b] those two client omissions need an entry. [ven] Check [ti6] Summit's statement: [vn1] $146,000 [vn2] minus the $24,000 check in transit [vn3] minus the $14,000 FOB destination goods [vn4] equals $108,000 too. [vn5] Both sides land on [vn5b] $108,000, and timing items need [vn5c] no entry. [je] Book [ti5] one net entry: [j1] debit inventory $14,000, [j2] credit accounts payable $14,000, [j3] which is $18,000 minus $4,000, or [j3b] $14,000 net.
+When two sides don't agree, either one can be wrong. So take the difference apart, and for each line, ask [g0] who was right on December 31. [g1] First, a check for $24,000. [g2] Polar [g2b] mailed it on December 30, and took it off its books. [g3] Summit [g3b] got it on January 3. [g4] Polar had paid, so its books are [g4b] right. [h0] Next, two deliveries that were [h0b] on the road at year-end. [h1] [h2] $18,000 of steel brackets left Summit on December 29. [h3] The terms were [h3b] FOB shipping point, so Polar owned them as soon as they left. [h4] Polar [h4b] should have recorded them, and didn't. [i1] And $16,000 of bolts [i2] came on January 4. [i3] Those were [i3b] FOB destination, so they weren't Polar's until they came. [i4] Here, the books are [i4b] right. [j0] Last, some goods [j0b] went back. [j1] In December, Polar returned $4,000 of damaged goods. [j2] Summit sent [j2b] a credit memo, which is a note that says: you owe us less. [j3] But Polar [j3b] never recorded it. [k0] So here's the whole difference, in four lines. [k1] The check [k1b] is only timing. Polar had it right. [k2] So are [k2b] the bolts. [k3] But the brackets [k3b] are [k0b] a mistake, [k4] and so are [k4b] the goods that went back. Those, Polar has to fix. [k5] Together, the four lines explain all of [k5b] the $54,000. [l0] Now [l0b] fix Polar's books. [l1] Start with $94,000, [l2] add the brackets, [l3] and take off the goods sent back. [l4] Polar owes [l4b] $108,000. [m0] Then fix [m0b] the vendor's side, to check. [m1] Start with $148,000, [m2] take off the check, [m3] and the bolts. [m4] That's [m4b] $108,000, too, so nothing else is hiding. [n0] And only the mistakes [n0b] need an entry. [n3] It's $18,000, less $4,000. [n1] Debit [n1b] inventory for $14,000, [n2] and credit [n2b] accounts payable.
 
-## Debit balances in accounts payable (debit)
-
-```screen
-# When a vendor owes __@ti1 Polar Supply Inc.__
-[left 38]
-image check 1:1 w=450
-[right]
-big Two debit balances on the listing
-list plain
-- @d1 Credit balances owed: __@d1b $510,000__
-- @d2 Duplicate payment refund: __@d2b* ($20,000)__
-- @d3 Advance on Year 2 goods: __@d3b* ($10,000)__
-- @d4 General ledger nets to: __@d4b=yellow $480,000__
---- @net
-# Netting understates __@ti2=yellow both assets and liabilities__
-table tight Balance sheet line | Netted | Reclassified
-- @n1 Accounts payable | $480,000 | @n1b __@n1c* $510,000__
-- @n2 Other receivables (refund) | 0 | @n2b __@n2c* 20,000__
-- @n3 Prepaid expenses (advance) | 0 | @n3b __@n3c* 10,000__
-text @n4 A claim on one vendor __@n4b=yellow* cannot offset__ debt to others
---- @rje2
-# Reclassify debit balances to __@ti4 current assets__
-journal December 31, Year 1
-- @rj4 Dr Other receivables | 20,000
-- @rj5 Dr Prepaid expenses | 10,000
-- @rj6 Cr Accounts payable | 30,000
-text @rj7 Accounts payable rises from $480,000 to __@rj7b* $510,000__
---- @ctrl
-# A duplicate payment signals __@ti3 a control failure__
-[left 38]
-image audit 1:1 w=450
-[right]
-list
-- (v@c1) @c1 Inspect payments and // __@c1b vendor correspondence__
-- (v@c2) @c2 Reclassify material debits // to __@c2b* current assets__
-- (!@c3) @c3 Check why vouchers were // __@c3b=yellow* not canceled "paid"__
-```
-
-Next, scan the accounts payable listing for debit balances, where [ti1] a vendor owes Polar Supply Inc. [d1] Credit balances owed to suppliers total [d1b] $510,000. [d2] One vendor shows a [d2b] $20,000 debit from a duplicate payment awaiting refund, [d3] and another shows a [d3b] $10,000 debit from an advance on Year 2 inventory. [d4] The ledger nets them to [d4b] $480,000. [net] Under GAAP, [ti2] netting understates both assets and liabilities. [n1] Report accounts payable at [n1b] [n1c] $510,000, [n2] the duplicate refund at [n2b] [n2c] $20,000 in other receivables, [n3] and the advance at [n3b] [n3c] $10,000 in prepaid expenses. [n4] A claim against one supplier [n4b] cannot offset what you owe others. [rje2] Propose the reclassification to [ti4] current assets: [rj4] debit other receivables $20,000, [rj5] debit prepaid expenses $10,000, [rj6] credit accounts payable $30,000, [rj7] restoring payables to [rj7b] $510,000. [ctrl] Remember a duplicate payment is also [ti3] a control red flag: [c1] inspect payment records and [c1b] vendor letters, [c2] reclassify material debits to [c2b] current assets, [c3] and ask why supporting vouchers were [c3b] not stamped paid when the first check went out.
-
-## Testing what was charged to expense (expenses)
+## Expenses you can work out yourself (predict)
 
 ```screen
-strip 3
-# __@ti1 Three tools__ for auditing expenses
-cards h=190
-- @e1 ![audit] __@e1b* Analytics__ ;; Compare by month, // prior year, budget
-- @e2 ![calendar] __@e2b* Recalculation__ ;; Predictable costs: // rent, insurance
-- @e3 ![receipts] __@e3b* Vouching__ ;; Large, unusual, or // capital-risk items
---- @pred
-# Recalculate __@ti8 predictable expenses__
-cards h=190
-- @pd1 ![office] __@pd1b* Lease rent__ ;; Monthly lease rate // times 12 months
-- @pd2 ![calendar] __@pd2b* Insurance__ ;; Policy cost split // across coverage months
-- @pd3 ![new-roof] __@pd3b* Depreciation__ ;; Asset cost over // useful life
---- @prep
-# Audit __@ti2 prepaids and expenses__ together
+# How do you test an expense? __@o0 It depends__
+buckets h=200
+- @o1 ![calendar] You can __@o1b* work it out__
+  - @o2 Rent, insurance, depreciation
+- @p1 ![magnifier] You can only __@p1b* compare it__
+  - @p2 With other months, last year, // and the budget
+--- @q0
+# Rent takes __@q0b one line__
+[left 38]
+image office 1:1 w=460
+[right]
+eq @q1 $20,000 a month | @q2 × 12 | @q3 = ((@q3+0.3 $240,000))
+text @q4 The books say $240,000, // so __@q4b* there is little left to test__
+--- @r0
+# Insurance for a year, __@r0b paid on October 1__
 timeline 0..12 pad=0
-- @pr0 year gray 0..3 Year 1
-- @pr0 year gray 3..12 Year 2
-- @pr1 0 w=280 __@pr1b Oct 1__ ;; Paid $36,000
-- @pr2 3 w=240 __@pr2b Dec 31__ ;; Year-end
-- @pr3 span green 0..3 __@pr3b* $9,000__
-- @pr4 span gray 3..12 __@pr4b $27,000 prepaid__
---- @peq
-# One calculation proves __@ti7 both accounts__
-stack max=36000 12-month insurance policy: $36,000
-- @pq1 green 9000 __@pq1b* $9,000__ ;; Year 1 expense // (3 months)
-- @pq2 gray 27000 __@pq2b $27,000__ ;; Prepaid asset // (9 months)
-eq @pq3 $36,000 | @pq4 × 3/12 | @pq5 = [g:**$9,000**]
---- @spike
-# Scan __@ti3 repairs expense__ for a spike
-columns h=390 $
-- @sp1 Aug | 11,000
-- @sp2 Sep | 12,000
-- @sp3 Oct | 11,000
-- @sp4 green Nov | 102,000
-- @sp5 Dec | 12,000
-text @sp6 November jumped by __@sp6b $90,000__: pull the invoices
---- @roof
-# Vouching November catches __@ti4 a new roof__
+- @r1 0 w=280 October 1 ;; Pays $36,000
+- @r2 year gray 0..3 Year 1
+- @r2 year gray 3..12 Year 2
+- @r3 span green 0..3 __@r3b 3 months__
+- @r4 span gray 3..12 __@r4b 9 months__
+eq @r5 $36,000 | @r6 × 3/12 | @r7 = ((@r7+0.3 $9,000)) expense
+--- @s0
+# One computation tests __@s0b two accounts__
+stack max=36000 The $36,000 of insurance
+- @s1 green 9000 $9,000 ;; __@s1b* Expense__
+- @s2 gray 27000 $27,000 ;; An asset: __@s2b* prepaid insurance__
+text @s3 The books had all $36,000 in expense, // so it was __@s3b=yellow* $27,000 too high__
+--- @sa
+# It works for __@sa1 what isn't billed yet__, too
 [left 38]
-image new-roof 1:1 w=450
+image power-plant 1:1 w=460
 [right]
-doc Repairs expense ;; November, Year 1
-- @rf1 Routine painting | $12,000
-- @rf2 (hl@rf2b) New roof (+10 yrs life) | __@rf2c* $90,000__
-text @rf3 Primarily tests __@rf3b* classification__, // not occurrence or accuracy
---- @rje
-# Capitalize the roof to __@ti5 PP&E__
+big Electricity for December
+list plain
+- @sb It was __@sb1b used in December__
+- @sc The bill comes __@sc1 in January__
+- @sd So accrue it: __@sd1* an expense, // and a liability__
+text @se Test __@se1* both at once__
+```
+
+That's the debt. Now for the expenses. How do you test one? [o0] It depends. [o1] Some you can [o1b] work out yourself, [o2] like rent, insurance, and depreciation. [p1] Others you can only [p1b] compare, [p2] with other months, with last year, or with the budget. [q0] Rent takes [q0b] one line. [q1] The lease says $20,000 a month, [q2] times 12 months, [q3] is $240,000. [q4] Polar's books say the same, so [q4b] there's little left to test. [r0] Insurance is a bit harder. [r1] On [r0b] October 1, Polar paid $36,000 for a whole year. [r2] How much of that is an expense of Year 1? [r3] Only [r3b] three months were used up. [r4] The other [r4b] nine belong to Year 2. [r5] So take $36,000, [r6] times three twelfths, [r7] and the expense is $9,000. [s0] And see what you get for free. [s1] You've tested [s1b] the expense, [s2] and with the same computation [s0b] an asset, the $27,000 of [s2b] prepaid insurance. [s3] Polar had put all $36,000 in expense. So its expense was [s3b] $27,000 too high. [sa] The same idea works for [sa1] what hasn't been billed yet. Take December's electricity. [sb] Polar used it [sb1b] in December, [sc] but the bill only comes [sc1] in January. [sd] So at year-end, Polar should accrue it, which means that it records [sd1] the expense, and a liability for the bill that's coming. [se] And again, we test [se1] both at once.
+
+## One month stands out (spike)
+
+```screen
+# Put repairs expense __@t0 month by month__
+columns h=430 $
+- @t1 Jul | 5,000
+- @t2 Aug | 6,000
+- @t4 green Sep | 51,000
+- @t3 Oct | 6,000
+- @t5 Nov | 5,000
+text @t6 September is __@t6b=yellow* almost ten times as high__
+--- @u0
+# Read __@u0b September's bills__
+[left 38]
+image forklift 1:1 w=480
+[right]
+doc @u1 Repairs expense ;; Polar Supply Inc., September
+- @u2 Fixing the loading door | $5,000
+- @u3 __@u3b=yellow* A new forklift__ | ((@u3c $46,000))
+text @u4 It will last __@u4b eight years__, // so it is __@u5* an asset__
+--- @v0
+# The forklift is real. __@v0b=yellow The account is wrong.__
 journal December 31, Year 1
-- @rj1 Dr Property, plant, and equipment (PP&E) | 90,000
-- @rj2 Cr Repairs and maintenance expense | 90,000
-note @rj3 Why classification? ;; Work is real and matches invoice: // the error is __@rj3b* which account__
---- @leg
-# Why auditors vouch __@ti6 legal expense__
-[left 38]
-image lawyer 1:1 w=450
-[right]
-big Legal bills do double duty
-list
-- (v@lg1) @lg1 Verify legal fee amounts // and __@lg1b proper period__
-- (v@lg2) @lg2 Uncover __@lg2b* lawsuits, claims, // and outside attorneys__ to confirm
---- @misc
-# Check __@ti9 consulting, travel, and accruals__
-[left 38]
-image receipts 1:1 w=450
-[right]
-list
-- (v@mc1) @mc1 Vouch large or unusual entries // to __@mc1b* invoices and approvals__
-- (v@mc2) @mc2 Test __@mc2b* accrued liabilities__ // alongside the expenses they drive
+- @v1 Dr __@v1b Equipment__ | 46,000
+- @v2 Cr __@v2b Repairs expense__ | 46,000
+text @v3 The exam calls this __@v3b* classification__: // is it in the right account?
+--- @w0
+# The mistake can go __@w0b either way__
+table Looking for | Where you look
+- @w1 An asset that was called an expense | __@w1b* Repairs expense__
+- @w2 An expense that was called an asset | __@w2b* New property and equipment__
 ```
 
-Step three: testing expenses with [ti1] three complementary tools. [e1] [e1b] Analytical procedures compare each expense by month against prior years and budgets, flagging unusual swings for follow-up. [e2] [e2b] Recalculation tests predictable costs. [e3] And [e3b] vouching inspects invoices and approvals for large, unusual, or capital-risk charges. [pred] Start with [ti8] predictable expenses tested by recalculation: [pd1] [pd1b] lease rent straight from lease agreements, [pd2] [pd2b] insurance split across policy months, [pd3] and [pd3b] depreciation over useful lives. [prep] Whenever an expense ties to a prepaid asset, [ti2] audit them together. [pr0] Polar Supply Inc. [pr1] paid $36,000 on [pr1b] October 1 for a 12-month policy. [pr2] By [pr2b] December 31, [pr3] [pr3b] three months expired, [pr4] leaving [pr4b] nine months prepaid. [peq] [ti7] One calculation proves both accounts: [pq3] $36,000 [pq4] times three twelfths [pq5] equals [pq1] [pq1b] $9,000 of Year 1 expense, [pq2] and [pq2b] $27,000 of prepaid insurance. [spike] Next, run monthly analytics on [ti3] repairs expense. [sp1] August was $11,000, [sp2] September $12,000, [sp3] October $11,000, [sp4] then November surged to $102,000 [sp5] before returning to $12,000 in December. [sp6] That [sp6b] $90,000 spike demands vouching. [roof] Pulling invoices reveals [ti4] a new roof. [rf1] Routine painting was $12,000, proper repairs expense. [rf2] The other [rf2b] [rf2c] $90,000 bought a new warehouse roof extending useful life by ten years. [rf3] Reviewing repairs for capital items primarily tests [rf3b] classification. [rje] Capitalize it to [ti5] property, plant, and equipment, or PP&E: [rj1] debit PP&E $90,000, [rj2] credit repairs expense $90,000. [rj3] Because the roof is real and agrees with the invoice, the mistake is purely [rj3b] which account it landed in. [leg] Next, vouch [ti6] legal expense invoices: [lg1] you verify amounts and [lg1b] proper period cutoff, [lg2] and uncover [lg2b] lawsuits, claims, and outside attorneys who must receive a lawyer's inquiry letter. [misc] Finally, check [ti9] consulting, travel, and miscellaneous accounts: [mc1] vouch large or unusual charges to [mc1b] invoices and approvals, [mc2] and test [mc2b] accrued liabilities together with the expenses they drive.
+Repairs are different. Nobody can tell you in advance what will break. So we put the expense [t0] month by month. [t1] July is $5,000, [t2] and August is $6,000. [t4] Then comes September, with $51,000. [t3] [t5] And after that, it's back to normal. [t6] So September is [t6b] almost ten times as high as the others. Why? [u0] We read [u0b] September's bills. [u1] There are two. [u2] One is for fixing the door where the trucks load, $5,000. That's a repair. [u3] The other is for [u3b] a new forklift, [u3c] $46,000. [u4] That forklift will last [u4b] eight years. So it isn't an expense of one year. It's [u5] an asset, and it's depreciated over the years that it lasts. [v0] So what was wrong here? The forklift is real, and the amount is right. [v0b] The account is wrong. [v3] The exam calls that [v3b] classification. [v1] The entry debits [v1b] equipment for $46,000, [v2] and credits [v2b] repairs expense. [w0] And this mistake can go [w0b] either way, so know where to look. [w1] For an asset that somebody called an expense, look in [w1b] repairs expense, as we did. [w2] For an expense that somebody called an asset, which makes profit look better, look at [w2b] the new property and equipment.
 
-## Full-file disbursement analytics (analytics)
+## Bills worth reading anyway (bills)
 
 ```screen
-strip 4
-# Scan __@ti1 100% of disbursements__, not a sample
-buckets h=185
-- @du ![ai-schedule-magnifier] Duplicate payment scan
-  - @du1 Same __@du1b* vendor, amount, // and invoice number__
-  - @du2 Flags double payments // like the __@du2b $20,000__ error
-- @fv ![sql-table-join] Fictitious vendor match
-  - @fv1 Join __@fv1b* vendor master file__ // to __@fv1c* employee master file__
-  - @fv2 Flags shared __@fv2b* addresses // or bank accounts__
---- @hit
-# Look what __@ti5 the master-file join__ catches
-[left 59]
-doc Analytic match ;; Polar Supply Inc.
-- @ht1 Vendor | Pine Ridge Consulting
-- @ht2 Bills | $3,500 monthly, new invoices
-- @ht3 (hl@ht3b) Bank | __@ht3c=yellow* Matches AP clerk's account__
-[right]
-image sql-table-join 1:1 w=350
-text @ht4 Steady bills hid in budget, // but __@ht4b* master-file join caught it__
---- @match
-# Match the __@ti2 right test__ to the risk
-table tight Suspected risk | Best test
-- @mt1 Paying one invoice twice | Match __@mt1b* vendor, amount, invoice__
-- @mt2 Employee fake vendor | Match __@mt2b* vendor to employee__ file
-- @mt3 Predictable lease rent | __@mt3b* Recalculate__ from lease
---- @miss
-# Why the wrong scan __@ti3=yellow misses a fake vendor__
-fork
-- @ms1 Do fake bills reuse old invoice numbers? ;; Each fake bill is new | @ms1+0.5 No > __@ms1b=yellow* Duplicate scan misses it__
-- @ms2 Does the vendor share an employee bank? ;; Master-file join | @ms2+0.5 No > Keep digging
-- @ms3 (end) __@ms3b* Fictitious vendor exposed__
---- @map
-# Assertion map for __@ti4 payables and expenses__
-table tight Audit procedure | Primary assertion
-- @mp1 Reconcile vendor statements | __@mp1b* Completeness__
-- @mp2 Vouch recorded payables to invoices | __@mp2b* Existence__
-- @mp3 Review repairs for capital items | __@mp3b* Classification__
-- @mp4 Recalculate accruals and prepaids | __@mp4b* Accuracy and valuation__
+# Some bills tell you more than __@x0 their amount__
+cards h=250
+- @x1 ![lawyer] The lawyer ;; __@x1b* A lawsuit__ that // nobody mentioned?
+- @x2 ![consultant] The consultant ;; A contract? // And __@x2b* any work__?
+- @x3 ![plane] An officer's trip ;; Who __@x3b* approved it__? // Was it for work?
 ```
 
-Step four: full-file analytics. Electronic records let us scan [ti1] 100% of disbursements and vendors instead of testing a tiny sample. [du] First, a duplicate payment scan searches for matching [du1] [du1b] vendor, amount, and invoice number, [du2] catching double payments like our [du2b] $20,000 check. [fv] Second, a fictitious vendor match [fv1] joins the [fv1b] vendor master file to the [fv1c] employee master file [fv2] to flag shared [fv2b] addresses or bank accounts. [hit] See what [ti5] that master-file join catches at Polar Supply Inc.: [ht1] Pine Ridge Consulting [ht2] billed $3,500 every month on brand-new invoice numbers, [ht3] yet its [ht3b] bank account [ht3c] matched an accounts payable clerk's payroll account. [ht4] Steady bills blended right into normal budget spending, yet the [ht4b] master-file join exposed the shell vendor right away. [match] On the exam, [ti2] match each test straight to the risk. [mt1] Duplicate payment risk? Match [mt1b] vendor, amount, and invoice number. [mt2] Shell vendor risk? Match [mt2b] vendor records to employee records. [mt3] Fixed lease rent? [mt3b] Recalculate straight from the lease. [miss] Follow why the wrong scan [ti3] misses a fake vendor: [ms1] each fake bill carries a fresh invoice number, so a [ms1b] duplicate scan misses it. [ms2] Checking for a shared employee bank account [ms3] [ms3b] exposes the shell vendor. [map] Lock in this [ti4] assertion map: [mp1] vendor statements test [mp1b] completeness, [mp2] vouching recorded payables to invoices tests [mp2b] existence, [mp3] checking repairs for capital items tests [mp3b] classification, [mp4] and recalculating accruals and prepaids tests [mp4b] accuracy and valuation.
+Some bills are worth reading even when they're small, because they tell you more than [x0] their amount. [x1] Take the lawyers' bills. They may show [x1b] a lawsuit that nobody mentioned, and then we write to that lawyer. [x2] Take a consultant whose bill just says "services". Is there a contract, and [x2b] did anybody do any work? [x3] And take the trips of the company's officers. Who [x3b] approved them, and were they for work?
 
-## Payables and expenses on one screen (recap)
+## Paid twice, or paid to nobody (scan)
 
 ```screen
-strip off
-# Reconcile statements, reclassify debits, and test expenses
+# A computer can read __@y0* every payment__ of the year
+buckets h=200
+- @y1 ![two-books] Was a bill paid twice?
+  - @y2 Look for the same vendor, amount, // and __@y2b* invoice number__
+- @y3 ![same-buyer-two-names] Is a vendor made up?
+  - @y4 Compare __@y4b* the vendors__ // with __@y4c* the employees__
+--- @z0
+# A bill for $20,000 was __@z0b=yellow paid twice__
+[left 38]
+image check 1:1 w=440
+[right]
+list plain
+- @z1 The vendor now __@z1b owes it back__
+- @z2 That is __@z2b* an asset__, // and not less debt to the others
+- @z3 Why wasn't the bill __@z3b=yellow* marked as paid__?
+--- @ab
+# Pine Ridge Consulting __@ab1=yellow has a clerk's bank account__
+[left 57]
+doc @ac Vendor file ;; Polar Supply Inc.
+- @ad Pine Ridge Consulting | $3,500 a month
+- @ae Its bank account | __@ae1=yellow* A clerk's__
+[right]
+eq @af $3,500 | @ag × 12 | @ah = ((@ah+0.3 $42,000))
+text @ai The clerk __@ai1 pays the bills__
+text @aq Tell management __@aq1* above that clerk__
+--- @aj
+# The first search would __@aj1=yellow never find it__
+table | Paid twice? | Made-up vendor?
+- @ak Pine Ridge Consulting | @ak1 __@ak2=yellow Finds nothing__ | @al __@al1* Finds it__
+- @am Why? | @am1 Every bill has // __@am2 a new number__ | @an One bank account, // __@an1 two names__
+```
+
+Last, we let a computer read [y0] every payment of the year. It looks for two things. [y1] Was a bill paid twice? [y2] For that, look for the same vendor, the same amount, and the same [y2b] invoice number. [y3] And is there a vendor that somebody made up? [y4] For that, compare [y4b] the vendors with [y4c] the employees, and look for the same address, or the same bank account. [z0] At Polar, the first search finds a bill for $20,000 that was [z0b] paid twice. [z1] So that vendor [z1b] owes the money back. [z2] That's [z2b] an asset. Don't just take it off what Polar owes to other vendors. [z3] And ask why the bill wasn't [z3b] marked as paid the first time. [ab] The second search finds [ac] [ad] Pine Ridge Consulting, which sends a bill for $3,500 every month. [ae] Its bank account [ab1] belongs to [ae1] a clerk, [ai] and that clerk [ai1] pays Polar's bills. [af] $3,500, [ag] times 12, [ah] is $42,000 in a year. [aq] This looks like fraud, so we tell management, [aq1] above that clerk. [aj] Why do we need both searches? [ak] Because the first one would [aj1] never find Pine Ridge. [ak1] [ak2] [am] [am1] Each of its bills has [am2] a new number, so nothing was paid twice. [al] It takes [al1] the second one, [an] which finds one bank account [an1] with two names.
+
+## Which test for which worry? (map)
+
+```screen
+# Pick the test __@ba0 that fits the worry__
+table The worry | The test | The exam's word
+- @ba Is a bill missing? | __@ba1 Ask the vendor__ | __@ba2* Completeness__
+- @bb Is this expense real? | __@bb1 Read its bill__ | __@bb2* Occurrence__
+- @bc Is the amount right? | __@bc1 Work it out__ | __@bc2* Accuracy__
+- @bd Is it in the right account? | __@bd1 Look at repairs__ | __@bd2* Classification__
+```
+
+Before we finish, put the tests in order, because the exam likes to ask which one [ba0] fits the worry. [ba] Is a bill missing? [ba1] Ask the vendor. That's [ba2] completeness. [bb] Is this expense real? [bb1] Read its bill, and see that somebody approved it. That's [bb2] occurrence. [bc] Is the amount right? [bc1] Work it out again. That's [bc2] accuracy. [bd] And is it in the right account? [bd1] Look at repairs, and read the big ones. That's [bd2] classification.
+
+## All of it on one screen (recap)
+
+```screen
+# How to audit payables and expenses
 recap
-- @r1 :file-spreadsheet: Vendor statements | Test __@z1* completeness__; weaker than __@z2* confirms__
-- @r2 :truck: Reconciling | Book __@z3* FOB shipping point__ and returns
-- @r3 :scale: Debit balances | Move to __@z4* current assets__, never net
-- @r4 :wrench: Repairs expense | Capital items test __@z5* classification__
-- @r5 :gavel: Legal & prepaids | Legal bills reveal __@z6* lawsuits__; pair prepaids
-- @r6 :scan-search: Analytics | Duplicates: __@z7* invoice__; fakes: __@z8* staff file__
+- @r1 :file-text: Vendor statements | They show __@rz1* what the books left out__
+- @r2 :scale: The difference | Who was right __@rz2* on December 31__?
+- @r3 :calculator: Steady costs | __@rz3* Work them out__, with the prepaid
+- @r4 :chart-column: A month that stands out | Read __@rz4* the bills behind it__
+- @r5 :gavel: Lawyers' bills | They may show __@rz5* a lawsuit__
+- @r6 :scan-search: Every payment | Same invoice twice, __@rz6* or a clerk's bank account__
 ```
 
-Here is the whole lesson on one screen. [r1] Vendor statements test [z1] completeness, though weaker than [z2] direct confirmations because they pass through the client. [r2] Adjust the client's books for [z3] FOB shipping point purchases and unrecorded returns, while leaving timing items alone. [r3] Reclassify material vendor debit balances to [z4] current assets instead of netting them. [r4] Review repairs expense spikes for capital assets, a test of [z5] classification. [r5] Vouch legal bills to find [z6] lawsuits and outside attorneys, and recalculate prepaids with expenses. [r6] And use 100% analytics: match [z7] invoice details for duplicates, and join vendor records to the [z8] employee master file for fictitious vendors.
+Here's all of it on one screen. [r1] A vendor's statement can show [rz1] what the books left out. [r2] Take the difference line by line, and ask who was right [rz2] on December 31. [r3] Costs that are always the same, [rz3] work them out yourself, together with the prepaid asset. [r4] When one month stands out, read [rz4] the bills behind it. [r5] Lawyers' bills may show [rz5] a lawsuit. [r6] And let a computer look for the same invoice twice, or [rz6] a vendor with a clerk's bank account.
 
 ## Where to go next (outro)
 
-[links] Reconcile what suppliers claim, and look closely at where big charges landed on the income statement. [next] In the next video, we audit stockholders' equity, from board minutes and the transfer agent to treasury stock and dividends.
+[links] So whenever you see a bill, ask two things: is it here, and is it in the right place? [next] In the next video, we'll audit equity: who may issue shares, who counts them, and who gets a dividend.
