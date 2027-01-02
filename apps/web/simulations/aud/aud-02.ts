@@ -1479,7 +1479,7 @@ export const simulations: TbsQuestion[] = [
               "Not appropriate, because of the threats to her objectivity in receivables work",
             ],
             "Not appropriate, because of the threats to her objectivity in receivables work",
-            "She supervised receivables until June, Year 2, so the year-end balances and credit memos include her own work, and she led the credit memo review internal audit reported to the audit committee. AU-C 610 bars direct assistance from an internal auditor facing significant threats to objectivity and on work the internal auditor was involved in that internal audit has reported. Supervision cannot cure that.",
+            "She supervised receivables until June, Year 2, so the year-end balances and credit memos include her own work, and she led the credit memo review internal audit reported to the audit committee. An auditor does not use an internal auditor who lacks the objectivity that the work needs, and here she would be checking her own. Supervision cannot cure that.",
           ),
         ],
         [
@@ -1491,7 +1491,7 @@ export const simulations: TbsQuestion[] = [
               "Not appropriate, because the work requires significant judgments about a significant risk",
             ],
             "Not appropriate, because the work requires significant judgments about a significant risk",
-            "Evaluating significant assumptions in an impairment analysis assessed as a significant risk calls for significant judgments, which the external auditor must make itself. Internal auditors may not provide direct assistance with procedures that involve significant judgments or higher assessed risks needing more than limited judgment, however good their reporting line.",
+            "Evaluating significant assumptions in an impairment analysis assessed as a significant risk calls for significant judgments, which the external auditor must make itself. As the risk and the judgment go up, the auditor does more of the work itself, however good the internal auditors' reporting line.",
           ),
         ],
         [

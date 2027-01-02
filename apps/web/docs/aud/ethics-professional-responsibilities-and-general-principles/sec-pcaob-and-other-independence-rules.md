@@ -1205,7 +1205,7 @@ table | Audit of Panda | Audit of the plan
 
 <Picture name="board" />
 
-The DOL's prohibitions reach the accountant, the firm, any **member of the firm**, and their **immediate family members** (spouses, spousal equivalents, and dependents). The DOL defines **member of the firm** broadly to include:
+The DOL's prohibitions reach the accountant, the firm, any **member of the firm**, and their **immediate family members** (spouses, spousal equivalents, and dependents). The rule itself names only the first three, but the department [says that it counts](https://www.govinfo.gov/content/pkg/FR-2022-09-06/html/2022-18898.htm) what spouses and dependents own and do as well. The DOL defines **member of the firm** broadly to include:
 
 - **all partners and shareholder employees** of the firm, wherever they work and whether or not they have anything to do with the plan;
 - **professional employees** who participate in the audit, or who work in an office of the firm that participates in a significant portion of the audit;

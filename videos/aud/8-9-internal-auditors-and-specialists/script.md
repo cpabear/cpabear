@@ -159,18 +159,18 @@ list plain
 - @rev We __@rev+0.3 review__ what they did
 text @both The AICPA and the PCAOB __@both+0.8 both allow it__
 --- @let
-# Only the AICPA wants __@ti2 two written acknowledgments__
+# The AICPA wants __@ti2 a written acknowledgment__ first
 buckets h=210
-- @who ![desk] __@w4* From the company__ ;; Management, or the audit committee
+- @who ![desk] __@w4* The company signs__ ;; Management, or the audit committee
   - @l1 Internal auditors may __@l1b follow our instructions__
   - @l2 The company will __@l2b not intervene__
-- @ia ![quinn] __@ia2* From the internal auditors__ ;; The people doing the work
-  - @l3 They keep matters __@l3b confidential__
-  - @l4 They report __@l4b any threat to objectivity__
+- @ia ![quinn] __@ia2* We tell Quinn's people__ ;; In writing too, if we think it's needed
+  - @l3 Keep what we say __@l3b confidential__
+  - @l4 Report __@l4b any threat to objectivity__
 text @each We check each person, too: objective, and __@e2 skilled enough__
 --- @nof
-# Four jobs that we __@ti3=yellow can't give them__
-table Under the AICPA's rules | At Sun Bear Hotels
+# Four jobs that we __@ti3=yellow keep for ourselves__
+table The more risk and judgment, the more we do | At Sun Bear Hotels
 - @x1 A __@y1* significant judgment__ | Are __@z1 the bad debts__ enough?
 - @x2 A high risk, unless it takes // only __@y2* limited judgment__ | A __@z2 one-of-a-kind contract__ // for a big event
 --- @x3
@@ -180,7 +180,7 @@ cards h=290
 - @x4 ![signpost] __@y4* Our decisions about them__ ;; We decide __@z4 how much // to rely on__ Quinn's team
 ```
 
-There's another way to use internal auditors. Instead of the work that they've already done, we borrow [ti1] the people. [da] That's called direct assistance. They do some of our audit work. [dir] We direct them, [sup] we supervise them, [rev] and we review what they did, like anybody else on our team. [both] The AICPA and the PCAOB both allow it. [let] But only the AICPA requires [ti2] two written acknowledgments before they start. [who] First, [w4] from management or the audit committee: [l1] the internal auditors can [l1b] follow our instructions, [l2] and the company [l2b] won't intervene in their work. [ia] Second, [ia2] from the internal auditors themselves: [l3] they'll keep specific matters [l3b] confidential as we instruct, [l4] and they'll tell us about [l4b] any threat to their objectivity. [each] We also check that each person is objective, and [e2] skilled enough for the job. [nof] And then there are four jobs that [ti3] we can't give them. [x1] One is anything that takes [y1] a significant judgment, like [z1] whether the bad debts are high enough. [x2] Two, anything where the risk is high, and it takes more than [y2] limited judgment, like [z2] a one-of-a-kind contract for a big event. [x3] Three, nobody [ti4] checks their own work, so it can't be [y3] anything that internal audit reports on. They tested [z3] those 500 invoices, so they can't test them again for us. [x4] And four, [y4] our decisions about them, like [z4] how much to rely on Quinn's team.
+There's another way to use internal auditors. Instead of the work that they've already done, we borrow [ti1] the people. [da] That's called direct assistance. They do some of our audit work. [dir] We direct them, [sup] we supervise them, [rev] and we review what they did, like anybody else on our team. [both] The AICPA and the PCAOB both allow it. [let] But only the AICPA requires [ti2] a written acknowledgment before they start. [who] It's signed by [w4] management or the audit committee, and it says two things: [l1] the internal auditors can [l1b] follow our instructions, [l2] and the company [l2b] won't intervene in their work. [ia] We may also [ia2] give Quinn's people some instructions of our own: [l3] keep what we tell you [l3b] confidential, [l4] and let us know about [l4b] any threat to your objectivity. If we think we need it, we ask for that in writing, too, but it isn't required. [each] We also check that each person is objective, and [e2] skilled enough for the job. [nof] So what do we give them? The AICPA has no list. We weigh the risk and the judgment, and four jobs [ti3] stay with us. [x1] One is anything that takes [y1] a significant judgment, like [z1] whether the bad debts are high enough. [x2] Two, anything where the risk is high, and it takes more than [y2] limited judgment, like [z2] a one-of-a-kind contract for a big event. [x3] Three, nobody [ti4] checks their own work, so it can't be [y3] anything that internal audit reports on. They tested [z3] those 500 invoices, so they can't test them again for us. [x4] And four, [y4] our decisions about them, like [z4] how much to rely on Quinn's team.
 
 ## Whose expert is it? (whose)
 
@@ -305,13 +305,13 @@ Our appraiser was a big help, so do we say that [ti1] in our report? [c1] Say th
 recap
 - @r1 :user-check: Internal auditors | __@z1* Objective, competent, and disciplined__
 - @r2 :scale: How much | More judgment or risk: __@z2* we do more__
-- @r3 :users: Direct assistance | __@z3* Two acknowledgments first__, and four jobs are off limits
+- @r3 :users: Direct assistance | __@z3* A written acknowledgment first__, and we keep four jobs
 - @r4 :hard-hat: Whose specialist | __@z4* Management's__, or __@z4b* ours__
 - @r5 :search: Their work | Check the methods, assumptions, and __@z5* data__
 - @r6 :file-check: Clean report | AICPA: __@z6* generally, no specialist__
 ```
 
-So, how much can you lean on other people? [r1] Internal auditors have to be [z1] objective, competent, and disciplined, or you can't use their work. [r2] When there's more judgment, or more risk, [z2] you do more of it yourself. [r3] If you borrow the people, get [z3] both written acknowledgments first, and remember the four jobs that you can't give them. [r4] With a specialist, ask whose it is, [z4] management's or [z4b] yours. [r5] Either way, check the methods, the assumptions, and [z5] the data. [r6] And in a clean report under the AICPA's rules, [z6] you generally don't mention your specialist.
+So, how much can you lean on other people? [r1] Internal auditors have to be [z1] objective, competent, and disciplined, or you can't use their work. [r2] When there's more judgment, or more risk, [z2] you do more of it yourself. [r3] If you borrow the people, get [z3] the company's written acknowledgment first, and remember the four jobs that you keep. [r4] With a specialist, ask whose it is, [z4] management's or [z4b] yours. [r5] Either way, check the methods, the assumptions, and [z5] the data. [r6] And in a clean report under the AICPA's rules, [z6] you generally don't mention your specialist.
 
 ## Where to go next (outro)
 

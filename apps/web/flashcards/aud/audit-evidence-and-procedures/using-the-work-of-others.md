@@ -55,18 +55,16 @@ Perform procedures on it, **including reperforming some of it**, to confirm that
 Evaluating the function's objectivity and competence is not enough by itself.
 
 ## direct-assistance-prohibited-work
-title: Work barred from direct assistance
+title: Work kept out of direct assistance
 section: direct-assistance
 
-Nonissuer direct assistance: four kinds of barred work
+Direct assistance: four kinds of work the external auditor keeps
 
 ???
 
-Those that involve or relate to:
-
 1. **Significant judgments**
 2. **Higher assessed risks** that need more than limited judgment
-3. **Work they were involved in** that internal audit reports to management or governance
+3. **Work the internal auditors were involved in** and that internal audit reports on
 4. **Decisions about using** internal audit
 
 ## specialist-definition
