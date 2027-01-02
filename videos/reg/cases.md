@@ -1023,6 +1023,16 @@ Arthur Andersen LLP: dropped. The Supreme Court's 2005 opinion is about shredded
 - Careful: Call him "the owner". He is a private person. In 1991 the same court sent the case back, because an unpaid bill alone isn't enough: there also has to be some fraud or injustice. That was proved at trial. It is Illinois law. The meetings: "none" is true of all his companies but one.
 - Source: https://static.case.law/f2d/941/cases/0519-01.json (opened, yes) and https://static.case.law/f2d/993/cases/1309-01.json (opened, yes)
 
+## 5.7 Payroll deposits and the penalty that lands on a person
+
+### The treasurer who was told not to pay (no logo)
+- What happened: Eden Marketing, a small company that sold skin care products, owed payroll taxes. In May 1978 its treasurer had $8,000 of them paid. The chief executive ordered him not to pay the IRS any more, and over that summer the treasurer signed at least 36 checks to other creditors. When the company had no assets left, the IRS assessed the treasurer for the withheld taxes of two quarters. He lost in a federal appeals court.
+- What it shows: The trust fund recovery penalty. He could sign checks and he knew about the taxes, so he was responsible and willful. An order from the boss, and the risk of being fired, are no defense.
+- Figures: $8,000 (paid in May 1978); at least 36 checks; $22,671.76 (the assessment).
+- For the slide's source line: Howard v. United States, federal appeals court, 1983
+- Careful: He is a private person, so call him "the treasurer".
+- Source: https://static.case.law/f2d/711/html/0729-01.html (opened, yes)
+
 ## 6.1 Cost basis and adjusted basis
 
 ### NVIDIA's 10-for-1 split (logo: nvidia)

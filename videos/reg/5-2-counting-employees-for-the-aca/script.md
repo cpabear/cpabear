@@ -19,12 +19,6 @@ list plain
 - @rsk Or __@rs2 risk a payment__ to the IRS
 - @fty Large means __@ft2* 50 full-time employees__, // with __@ptm part-timers__ added in
 small Affordable Care Act
---- @tre
-# Most employers __@n96 never get there__
-stack max=100 Employers in the United States
-- @n96+0.4 gray 96 __@n96+0.8* About 96%__ ;; Fewer than 50 employees
-- @n4 green 4 The rest ;; 50 or more
-small U.S. Treasury, __@tre+0.4 February 2014__
 --- @dar
 # In 2012, a restaurant company __@tst ran a test__
 logo olive-garden
@@ -49,7 +43,7 @@ list plain
 small Nation's Restaurant News, December 2012
 ```
 
-Under the Affordable Care Act, [ti1] a large employer has to [off] [of2] offer health coverage to its full-time employees, [rsk] or [rs2] risk a payment to the IRS. [fty] And large means [ft2] 50 full-time employees, with [ptm] the part-timers added in. [tre] When the rule was about to start, in 2014, the Treasury said that about [n96] 96% of employers had fewer than 50, so it didn't reach them. [n4] For the rest, hours started to matter. [dar] Darden Restaurants owns Olive Garden, and in 2012 it [tst] ran a test. [own] The rule hadn't taken effect yet. [mkt] In [mk2] four markets, it put more of its workers on [pt] part-time schedules, [und] which means [un2] less than 30 hours a week. [mor] But its own surveys found that this hurt [mr2] morale, [cus] and [cu2] customer satisfaction, too. In December, it [drp] dropped the idea. [say] Its full-time employees [sy2] would stay full-time. [title] In this video, we'll see [full pool fifty] how to count to 50, [traps months] and what people get wrong. Then [none costly] what a large employer can owe, and [ptc small] the two tax credits in the same law.
+Under the Affordable Care Act, [ti1] a large employer has to [off] [of2] offer health coverage to its full-time employees, [rsk] or [rs2] risk a payment to the IRS. [fty] And large means [ft2] 50 full-time employees, with [ptm] the part-timers added in. So hours matter, and companies know it. [dar] Darden Restaurants owns Olive Garden, and in 2012, it [tst] ran a test. [own] The rule hadn't taken effect yet. [mkt] In [mk2] four markets, it put more of its workers on [pt] part-time schedules, [und] which means [un2] less than 30 hours a week. [mor] But its own surveys found that this hurt [mr2] morale, [cus] and [cu2] customer satisfaction, too. In December, it [drp] dropped the idea. [say] Its full-time employees [sy2] would stay full-time. [title] In this video, we'll see [full pool fifty] how to count to 50, [traps months] and what people get wrong. Then [none costly] what a large employer can owe, and [ptc small] the two tax credits in the same law.
 
 ## Who is full-time? (full)
 
@@ -192,8 +186,8 @@ columns h=290 bare max=52 lines=1
 - @m3 green Oct | 52
 - @m3+0.1 green Nov | 52
 - @m3+0.2 green Dec | 52
-eq @s1 9 × 42 + 3 × 52 = ((@s1x=black 534))
-eq @s2 534 ÷ 12 = ((@s2x 44.5))
+eq @m9 9 × 42 = 378, | @m3+0.3 and 3 × 52 = 156
+eq @s1 378 + 156 = ((@s1x=black 534)) | @s2 and 534 ÷ 12 = ((@s2x 44.5))
 --- @not
 # 44.5 is under 50, so it is __@ti3 not large__
 [left 38]
@@ -203,10 +197,27 @@ list ticks
 - (v@av3) __@av4* The average__ of the year
 - (x@mis) The __@ms2=yellow busiest month__
 - (x@dcm) The __@dc2=yellow last month__
-text @sea __@se2* Seasonal exception__: over 50 for __@se3 120 days or fewer__ // only from seasonal workers? __@se4 Not an ALE__.
+--- @sea
+# An exception for __@se1 seasonal workers__
+[left 38]
+image harvest 1:1 w=450
+[right]
+table Panda Farms Inc. | People at work
+- @f1 Nine months | ((@f1b=black 45))
+- @f2 September to November | ((@f2b=black 125))
+- (total) @f3 The average | ((@f3b 65))
+--- @exs
+# 65 is over 50, but it is __@se4 not an ALE__
+[left 38]
+image harvest 1:1 w=450
+[right]
+big @ex1 It passed 50 for only three months
+list ticks
+- (v@ex2) For __@ex2b* 120 days or fewer__
+- (v@ex3) Because of __@ex3b* seasonal workers__
 ```
 
-Now change one fact. Say the part-timers come in only [ti1] for the holidays, [oct] from October to December. [oth] For the other nine months, Polar has just [ot2] its 42 full-time people. [bsy] For those three, the count is [bs2] 52, and that's over the line. So is it large? [avg] The law takes [ti2] the average of all twelve months. [m9] Nine months at 42, [m3] and three at 52. [s1] They add up to [s1x] 534, [s2] and over twelve months, that's [s2x] 44 and a half. [not] So this time, Polar is [ti3] not a large employer. [av3] What counts is [av4] the average. [mis] The mistake is to use [ms2] the busiest month, [dcm] or [dc2] the last one. [sea] There's also a [se2] seasonal worker exception: if a company exceeds 50 for [se3] 120 days or fewer solely because of seasonal workers, it's [se4] not an {ALE|A L E}.
+Now change one fact. Say the part-timers come in only [ti1] for the holidays, [oct] from October to December. [oth] For the other nine months, Polar has just [ot2] its 42 full-time people. [bsy] For those three, the count is [bs2] 52, and that's over the line. So is it large? [avg] The law takes [ti2] the average of all twelve months. [m9] Nine months at 42 is 378. [m3] Three months at 52 is 156. [s1] Together, that's [s1x] 534. [s2] Divide it by twelve months, and the average is [s2x] 44.5. [not] So this time, Polar is [ti3] not a large employer. [av3] What counts is [av4] the average. [mis] The mistake is to use [ms2] the busiest month, [dcm] or [dc2] the last one. [sea] There's also an exception for [se1] seasonal workers. Panda Farms grows apples. [f1] It has [f1b] 45 people for most of the year. [f2] In the fall, it hires 80 more to pick the apples, so for three months, it has [f2b] 125. [f3] The average for the year is [f3b] 65, and that's over 50. [exs] But Panda Farms is [se4] not a large employer. [ex1] Look at why it passed 50. [ex2] It was for [ex2b] 120 days or less, [ex3] and the extra people were all [ex3b] seasonal workers.
 
 ## What if it offers nothing? (none)
 
@@ -233,7 +244,7 @@ table Polar Inc. offers nothing | Employees
 - @p2 The __@p2x first 30__ are free | (30)
 - (total) @p3 It pays for | ((@p12 12))
 eq @p4 12 × ((@p4x=black $3,340)) | @p5 = ((@p5x $40,080))
-text @nof The 10 FTEs are __@no2=yellow* not in this count__. // For 2027, the rate rises to __@r27 $3,780__.
+text @nof The 10 FTEs are __@no2=yellow* not in this count__
 --- @n95
 # How many have to __@ti3 get an offer__?
 stack max=100 Full-time employees
@@ -242,20 +253,40 @@ stack max=100 Full-time employees
 text @els With fewer, it counts as __@el2=yellow* no offer__
 ```
 
-Back to the Polar that counted 52. It's 2026, and Polar [ti1] offers no coverage at all. Does it owe something? Ask three questions. [s1] Is it [s1x] an {ALE|A L E}? Yes. [s2] Did it leave out [s2x] its full-time employees? Yes. [s3] And did at least one of them [s3x] get a tax credit for buying coverage somewhere else? Only then [s4] does it owe a payment. [exc] So it all starts with [ti2] one person. [mar] An exchange is [ma2] a marketplace for health insurance. [buy] One [bu2] full-time employee buys coverage there, [get] and gets the [ge2] premium tax credit. [pay] Then Polar pays for nearly everyone. [p1] It has [p42] 42 full-time employees. [p2] [p2x] The first 30 are free, [p3] and that leaves [p12] 12. [p4] The amount for 2026 is [p4x] $3,340 each, [p5] so it owes [p5x] $40,080 for the year. [nof] Notice that the ten equivalents [no2] aren't in there. For 2027, that rate rises to [r27] $3,780. [n95] And what if Polar covers some people, but not all? [ti3] The offer has to reach [n95x] at least 95% of them, and [dep] their dependents. [els] Below that, it's treated as [el2] no offer.
+Back to the Polar that counted 52. It's 2026, and Polar [ti1] offers no coverage at all. Does it owe something? Ask three questions. [s1] Is it [s1x] an {ALE|A L E}? Yes. [s2] Did it leave out [s2x] its full-time employees? Yes. [s3] And did at least one of them [s3x] get a tax credit for buying coverage somewhere else? Only then [s4] does it owe a payment. [exc] So it all starts with [ti2] one person. [mar] An exchange is [ma2] a marketplace for health insurance. [buy] One [bu2] full-time employee buys coverage there, [get] and gets the [ge2] premium tax credit. [pay] Then Polar pays for nearly everyone. [p1] It has [p42] 42 full-time employees. [p2] [p2x] The first 30 are free, [p3] and that leaves [p12] 12. [p4] The amount goes up every year, and for 2026, it's [p4x] $3,340 each. [p5] So Polar owes [p5x] $40,080 for the year. [nof] Notice that the ten equivalents [no2] aren't in there. They only helped to decide that Polar is large. [n95] And what if Polar covers some people, but not all? [ti3] The offer has to reach [n95x] at least 95% of them, and [dep] their dependents. [els] Below that, it's treated as [el2] no offer.
 
 ## What if the offer costs too much? (costly)
 
 ```screen
 # There is __@ti1 a second payment__
-[left 38]
-image bills 1:1 w=470
+buckets h=210
+- @una ![bills] It costs too much
+  - @un2 The offer is __@un4* not affordable__
+- @min ![medicine] It pays too little
+  - @mv5 Less than __@mv6 60%__ // of expected costs
+  - @mi1 Below __@mi2* minimum value__
+--- @aff
+# How much is __@ta1 too much__?
+[left 36]
+image cook 1:1 w=450 | @ben Ben
 [right]
-big @mad Polar Inc. made an offer, but
-list plain
-- @una __@un4* Not affordable__: self-only cost over // __@af6 9.96%__ (2026) or __@af7 10.22%__ (2027)
-- @min Below __@mi2* minimum value__: plan pays // under __@mv6* 60%__ of expected costs
-text @who Then it pays only for the people // who __@wh2* got the tax credit__
+text @a1 For 2026, the limit is ((@a1b 9.96%)) // of __@a1c household income__
+text @a2 For the cheapest plan that covers // __@a2b* only the employee__
+eq @b1 $40,000 × 9.96% | @b2 = ((@b2b=black $3,984)) a year
+eq @b3 $3,984 ÷ 12 | @b4 = ((@b4b $332)) a month
+text @b5 More than that is __@b5b=yellow* not affordable__
+--- @har
+# Polar Inc. can use __@th1 what it knows__
+cards h=210
+- @h1 ![w2] __@h1+0.3 Form W-2__ ;; What it paid Ben // that year
+- @h2 ![overtime] __@h2+0.3 Rate of pay__ ;; What Ben earns // an hour or a month
+- @h3 ![government] __@h3+0.3 Poverty line__ ;; The federal figure // for one person
+text @h4 Each one is __@h4b* a safe harbor__. Pass one, and // the offer __@h5 counts as affordable__.
+--- @who
+# This time, __@tw1 fewer people count__
+table The offer | Who it pays for
+- @w1 __@w1b No offer__ | @w1c Everyone full-time, minus 30
+- @w2 __@w2b An offer that fails__ | @w2c Only those who __@wh2* got the tax credit__
 --- @cha
 # Each one costs __@ti2 $5,010__, up to a limit
 chart h=520 x=0..12 y=0..60000:20000 $ xt="0 0, 3 3 people, 8 8 people"
@@ -268,7 +299,7 @@ chart h=520 x=0..12 y=0..60000:20000 $ xt="0 0, 3 3 people, 8 8 people"
 table Got the tax credit | At $5,010 each (2026) | Polar Inc. pays
 - @c1 3 people | $15,030 | ((@c1x $15,030))
 - @c2 10 people | ((@c2x=black $50,100)) | @c3 ((@c3x $40,080))
-text @nst An employer __@ns2=yellow* never owes both__. // For 2027, this rate rises to __@b27 $5,670__.
+text @nst An employer __@ns2=yellow* never owes both__
 --- @how
 # How does the IRS know? __@ti4 Two forms__
 [left 38]
@@ -281,7 +312,7 @@ list plain
 - @ans Polar Inc. gets __@an2* at least 90 days__ // to answer it
 ```
 
-Now say Polar does make an offer. There's [ti1] a second payment, [mad] for an offer that [una] [un4] isn't affordable, meaning self-only coverage costs more than [af6] 9.96% of household income for 2026, or [af7] 10.22% for 2027, [min] or that falls below [mi2] minimum value, where the plan covers less than [mv6] 60% of expected medical costs. [who] This one counts only the people who [wh2] got the tax credit. [cha] The amount per person is higher, [ti2] $5,010 for 2026. [t3] If three people get the credit, that's $15,030. [lim] At eight people, it reaches $40,080, and there it stops, [t10] even if more people get the credit. [cap] That's because a company that made an offer never pays more than [ti3] it would for no offer at all. [c1] So for three people, Polar pays [c1x] the full amount. [c2] For ten, it would be [c2x] $50,100, [c3] but the limit comes in, and it pays [c3x] $40,080. [nst] And it [ns2] never owes both payments. For 2027, that per-person rate rises to [b27] $5,670. [how] How would the IRS know? Every large employer files [ti4] two forms, [fms] [fm2] {1094-C|ten ninety-four C} and {1095-C|ten ninety-five C}, that [fm3] say who got an offer. [six] From then on, the IRS has [sx2] six years to ask for a payment. [ltr] The first letter only [lt2] proposes one, [ans] and Polar gets [an2] at least 90 days to answer.
+Now say Polar does make an offer. There's [ti1] a second payment, for an offer that isn't good enough. That can happen in two ways. [una] The employee has to pay too much for it. [un2] Then it's [un4] not affordable. [min] Or the plan pays too little. [mv5] It has to pay at least [mv6] 60% of what medical care is expected to cost. [mi1] The law calls that [mi2] minimum value. [aff] So how much is [ta1] too much? [a1] For 2026, the limit is [a1b] 9.96% of [a1c] household income. [a2] And you look at the cheapest plan that covers [a2b] only the employee, without the family. [ben] Take Ben, a full-time cook. His household earns $40,000. [b1] 9.96% of that [b2] is [b2b] $3,984 a year, [b3] [b4] or [b4b] $332 a month. [b5] If Ben has to pay more than that, the offer [b5b] isn't affordable. [har] But how would Polar know what Ben's household earns? It doesn't have to. It can use [th1] something that it knows. [h1] It can take the wages on Ben's W-2. [h2] It can take his rate of pay. [h3] Or it can take the federal poverty line for one person. [h4] Each of these is called [h4b] a safe harbor. If Ben's share is low enough under any one of them, the offer [h5] counts as affordable. [who] So who does Polar pay for? [w1] With [w1b] no offer, [w1c] it paid for everyone full-time, minus 30. [w2] With [w2b] an offer that fails, [w2c] it pays only for the people who [wh2] got the tax credit. That's [tw1] fewer people. [cha] But the amount per person is higher, [ti2] $5,010 for 2026. [t3] If three people get the credit, that's $15,030. [lim] At eight people, it reaches $40,080, and there it stops, [t10] even if more people get the credit. [cap] That's because a company that made an offer never pays more than [ti3] it would for no offer at all. [c1] So for three people, Polar pays [c1x] the full amount. [c2] For ten, it would be [c2x] $50,100, [c3] but the limit comes in, and it pays [c3x] $40,080. [nst] And it [ns2] never owes both payments. [how] How would the IRS know? Every large employer files [ti4] two forms, [fms] [fm2] {1094-C|ten ninety-four C} and {1095-C|ten ninety-five C}, that [fm3] say who got an offer. [six] From then on, the IRS has [sx2] six years to ask for a payment. [ltr] The first letter only [lt2] proposes one, [ans] and Polar gets [an2] at least 90 days to answer.
 
 ## The credit that starts it (ptc)
 
@@ -361,10 +392,10 @@ recap
 - @r3 :users: And the part-timers? | Their hours, __@z3* divided by 120__
 - @r4 :building-2: What makes an ALE? | __@z4* 50 or more__, on average
 - @r5 :circle-slash: No offer | Everyone full-time, __@z5* minus 30__
-- @r6 :badge-dollar-sign: Not affordable | Only those __@z6* with the credit__
+- @r6 :badge-dollar-sign: An offer that fails | Only those __@z6* with the credit__
 ```
 
-Here's the whole thing. [r1] You count [z1] the year before. [r2] Full-time means 30 hours a week, [z2] or 130 a month. [r3] For the part-timers, add up their hours, at most 120 each, and [z3] divide by 120. [r4] If the twelve months average [z4] 50 or more, it's a large employer. [r5] With no offer, it pays for everyone full-time, [z5] minus 30. [r6] With an offer that isn't affordable, it pays only for the people [z6] with the credit, and never more than for no offer.
+Here's the whole thing. [r1] You count [z1] the year before. [r2] Full-time means 30 hours a week, [z2] or 130 a month. [r3] For the part-timers, add up their hours, at most 120 each, and [z3] divide by 120. [r4] If the twelve months average [z4] 50 or more, it's a large employer. [r5] With no offer, it pays for everyone full-time, [z5] minus 30. [r6] With an offer that costs too much or pays too little, it pays only for the people [z6] with the credit, and never more than for no offer.
 
 ## Where to go next (outro)
 

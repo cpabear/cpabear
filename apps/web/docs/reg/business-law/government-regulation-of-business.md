@@ -29,6 +29,14 @@ The **Federal Insurance Contributions Act (FICA)** funds Social Security and Med
 
 The employer **withholds** the employee's share, along with federal income tax, and pays its own matching share. It deposits these taxes electronically on a monthly or semiweekly schedule, depending on how much it owed during a prior lookback period; a liability of \$100,000 or more on any day must be deposited the next business day. It reports them quarterly on **Form 941** and gives each employee a **Form W-2** by January 31. The employer's share is a deductible business expense; the employee's share is not deductible by the employee. An employee who works for two employers can have too much Social Security tax withheld in total, because each employer withholds on its own wages up to the wage base. The employee claims the excess as a credit on his or her income tax return. Each employer still owes its full matching share and cannot recover any of it.
 
+> **Example:** In 2026, Marcus earns \$150,000 at Kodiak Corp. and \$70,000 at Polar Inc.
+>
+> - **Withheld by the two employers:** 6.2% × \$150,000 = \$9,300, and 6.2% × \$70,000 = \$4,340, or \$13,640 in all
+> - **The most he can owe:** 6.2% × \$184,500 = \$11,439
+> - **His credit:** \$13,640 - \$11,439 = **\$2,201**, claimed on his own income tax return
+>
+> The additional Medicare tax works the other way. Neither job pays more than \$200,000, so nobody withholds it. If Marcus is single, his wages of \$220,000 are \$20,000 over the threshold, and he owes 0.9% × \$20,000 = \$180 with his return.
+
 > **Example:** Bear Co. pays an employee a \$100,000 salary in 2026. Bear Co. withholds \$6,200 of Social Security tax (6.2%) and \$1,450 of Medicare tax (1.45%) from her pay, and pays a matching \$7,650 of its own. No additional Medicare tax applies because her wages do not exceed \$200,000.
 
 <Picture name="waiter" />
@@ -127,6 +135,14 @@ svg h=830
 <g><text x="0" y="708" font-weight="500">FUTA</text><text class="ax" x="820" y="708" text-anchor="end">Usually 0.6%, employer only</text></g>
 <g><bar x="0" y="730" width="24" height="52" class="green" /></g><g><text x="0" y="826">The first $7,000</text></g>
 ```
+
+> **Example:** Grizzly Inc. pays its chief executive \$220,000 in 2026. Its own payroll tax on that salary has three parts:
+>
+> - **Social Security:** 6.2% × \$184,500, where the tax stops = \$11,439
+> - **Medicare:** 1.45% × \$220,000, with no stop = \$3,190
+> - **FUTA:** 0.6% × \$7,000 = \$42
+>
+> Grizzly's total is **\$14,671**. The additional Medicare tax of 0.9% × \$20,000 = \$180 is not in it, because Grizzly withholds that from the executive's own pay and matches none of it.
 
 <MultipleChoice id="MCQ-REG-00173">
 
@@ -254,6 +270,22 @@ stack max=77200 Unpaid payroll taxes: $77,200
 - gray 17200 $17,200 ;; Corporate debt only
 ```
 
+Two tests decide who can owe it, and the same person must meet both. A **responsible person** has real authority over which bills the business pays, whatever his or her title is. The failure is **willful** if that person knew that the withheld taxes were unpaid, or recklessly ignored the risk, and paid someone else instead. An intent to cheat the government is not required.
+
+> **Example:** For six months, while Kodiak Corp. runs out of money, Grant, its chief financial officer, pays the suppliers and sends nothing to the IRS. Who can owe the \$60,000?
+>
+> | Person | Responsible? | Willful? | Penalty |
+> |---|---|---|---:|
+> | **Grant**, who decides which bills are paid | Yes | Yes, he knew and paid the suppliers | \$60,000 |
+> | **Nadia**, a bookkeeper who prints only the checks that Grant approves | No | Does not matter | \$0 |
+> | **Owen**, who owns 40% of the shares but signs and decides nothing | No | Does not matter | \$0 |
+>
+> If Nadia could choose the bills and sign the checks, she could be liable too. That Grant wanted to save the company does not help him.
+
+More than one person can meet both tests. The IRS may assess the full amount against each of them, but it collects the tax only once, and a person who pays more than his or her share can seek **contribution** from the others.
+
+An order from the boss is no defense. In [*Howard v. United States*](https://static.case.law/f2d/711/html/0729-01.html) (1983), the treasurer of Eden Marketing, a small company that sold skin care products, had \$8,000 of back payroll taxes paid in May 1978. The chief executive ordered him not to pay the IRS any more, and over that summer he signed at least 36 checks to other creditors. When the company had no assets left, the IRS assessed him \$22,671.76, all of the withheld tax that was unpaid for two quarters. A federal appeals court agreed: he could sign checks and knew about the taxes, so he was responsible and willful, even though he might have been fired for paying them.
+
 <MultipleChoice id="MCQ-REG-00175">
 
 Kodiak Corp. stopped paying over its payroll taxes and later went out of business. The unpaid amounts for its last two quarters are:
@@ -318,7 +350,21 @@ timeline 0..36 pad=0
 | \$50,000 or less | **Monthly** | By the 15th day of the following month |
 | More than \$50,000 | **Semiweekly** | For wages paid Wednesday, Thursday, or Friday, by the following Wednesday; for wages paid Saturday through Tuesday, by the following Friday |
 
-A new employer has no taxes in its lookback period, so it starts as a monthly depositor. Two rules can change the deadline. An employer that accumulates **\$100,000 or more** of taxes on any day must deposit them by the **next business day**, and a monthly depositor that does so becomes a **semiweekly depositor** for the rest of that year and all of the next. At the other end, an employer whose taxes for the current quarter total less than **\$2,500** may pay them with its Form 941 instead of depositing them. FUTA tax follows its own rule: the employer deposits it by the end of the month after a quarter once the undeposited amount exceeds \$500.
+A new employer has no taxes in its lookback period, so it starts as a monthly depositor.
+
+> **Example:** Kodiak Corp. reported \$64,000 of these taxes from July 1, 2024, through June 30, 2025, but only \$42,000 for calendar year 2025.
+>
+> - **Which schedule?** The lookback period decides, and \$64,000 is more than \$50,000, so Kodiak is a **semiweekly** depositor for all of 2026. The lower total for 2025 does not matter.
+> - **Payday on Friday, March 13, 2026:** the deposit is due the following Wednesday, March 18.
+> - **Payday on Monday, March 16, 2026:** the deposit is due the following Friday, March 20.
+>
+> The date on which wages are paid sets the deadline, not the last day of the pay period.
+
+Two rules can change the deadline. An employer that accumulates **\$100,000 or more** of taxes on any day must deposit them by the **next business day**, and a monthly depositor that does so becomes a **semiweekly depositor** for the rest of that year and all of the next. At the other end, an employer whose taxes for the current quarter total less than **\$2,500** may pay them with its Form 941 instead of depositing them. FUTA tax follows its own rule: the employer deposits it by the end of the month after a quarter once the undeposited amount exceeds \$500.
+
+> **Example:** Bear Co. is a monthly depositor. On Tuesday, May 12, 2026, it pays bonuses and accumulates \$115,000 of withheld income tax and FICA. The deposit is due the next business day, Wednesday, May 13, and Bear is a semiweekly depositor for the rest of 2026 and all of 2027.
+
+> **Example:** By March 31, each of Polar Inc.'s 15 employees has earned more than \$7,000, so Polar owes 15 × \$42 = \$630 of FUTA tax. That is more than \$500, so it must deposit it by April 30. A shop with 10 such employees owes \$420. It carries the \$420 forward until its total passes \$500, or pays it with Form 940 after the end of the year.
 
 <MultipleChoice id="MCQ-REG-00176">
 
@@ -387,6 +433,8 @@ timeline 0..24 pad=0
 <Picture name="reg/5.1/team" />
 
 For an **employee**, the business must withhold income tax and FICA, pay the employer's share of FICA and FUTA, and issue a Form W-2. For an **independent contractor**, it does none of these. It simply reports the payments on **Form 1099-NEC** once they reach the reporting threshold, which rose from \$600 to **\$2,000** for payments made after 2025 (and is indexed after 2026, to \$2,100 for payments made in 2027). The contractor pays self-employment tax. Misclassifying an employee as a contractor can leave the business owing the employment taxes it should have withheld and paid, plus penalties and interest.
+
+> **Example:** Grizzly Inc. pays Mia \$60,000 a year to photograph its tents. If she is an employee, Grizzly also pays 7.65% × \$60,000 = \$4,590 of FICA and \$42 of FUTA, so she costs it **\$4,632** more than her salary. If she is a contractor, Grizzly pays her \$60,000 and no payroll tax at all.
 
 <RealExample logos="uber" title="Why classification matters in Uber's annual report">
 
@@ -563,6 +611,12 @@ The two penalties do not stack: an ALE that offers coverage to at least 95% of i
 | **2026** | \$3,340 per full-time employee (after first 30) | \$5,010 per full-time employee receiving a credit | 9.96% |
 | **2027** | \$3,780 per full-time employee (after first 30) | \$5,670 per full-time employee receiving a credit | 10.22% |
 
+> **Example:** Polar Inc. is an ALE for 2026 with 42 full-time employees.
+>
+> - **No offer of coverage:** at least one full-time employee gets a premium tax credit, so Polar owes Penalty A for everyone but the first 30: 12 × \$3,340 = **\$40,080** for the year. Its part-time employees are not in this count.
+> - **An offer that is not affordable, and 3 full-time employees get the credit:** Penalty B is 3 × \$5,010 = **\$15,030**.
+> - **The same offer, and 10 full-time employees get the credit:** 10 × \$5,010 = \$50,100, but Penalty B cannot exceed what Polar would owe for no offer, so it pays **\$40,080**.
+
 Two standards decide whether an employer's offer avoids Penalty B:
 
 - **Minimum value:** a plan provides minimum value if it is designed to pay at least **60%** of the total expected medical costs for a standard population and includes substantial coverage of inpatient hospital and physician services.
@@ -570,6 +624,8 @@ Two standards decide whether an employer's offer avoids Penalty B:
   1. **Form W-2 wages safe harbor:** testing the employee's required self-only premium against Box 1 wages on Form W-2.
   2. **Rate-of-pay safe harbor:** testing the monthly self-only premium against the employee's monthly salary (or hourly rate multiplied by 130 hours for hourly workers).
   3. **Federal Poverty Line (FPL) safe harbor:** testing the monthly self-only premium against the federal poverty line for a single individual divided by 12.
+
+> **Example:** Ben works full-time for Polar Inc., and his household income for 2026 is \$40,000. Coverage is affordable for him if his share of the cheapest self-only plan is no more than 9.96% × \$40,000 = \$3,984 a year, or **\$332 a month**. Polar doesn't have to ask what his household earns. If Ben's share passes one of the three safe harbors, such as 9.96% of the wages on his Form W-2, the offer counts as affordable for the employer payment.
 
 ALEs report their offers of coverage to the IRS and employees on **Forms 1094-C and 1095-C**. The IRS has **6 years** after the due date of those forms (or the date they were filed, if later) to assess an employer shared responsibility payment, and an employer has at least **90 days** to respond to the IRS's first letter proposing one.
 
@@ -612,6 +668,13 @@ Whether an employer is an ALE for a year depends on its workforce in the **prior
 
 > **Example:** In every month of 2025, Grizzly Inc. had 40 full-time employees and 30 part-time employees who each worked 80 hours. The part-time hours total 2,400 a month, or 20 full-time equivalents, so Grizzly averaged 60 and is an ALE for 2026. It risks an employer shared responsibility payment if it does not offer coverage to its full-time employees, but it need not offer coverage to the part-time ones.
 
+The test is the average of the year, not the busiest month or the last one:
+
+> **Example:** Two employers count their months of 2025.
+>
+> - **Polar Inc.** has 42 full-time employees all year. From October to December, part-timers add 10 full-time equivalents, for a count of 52. The average is (9 × 42 + 3 × 52) ÷ 12 = 534 ÷ 12 = **44.5**, so Polar is not an ALE for 2026, even though its last three months were over 50.
+> - **Panda Farms Inc.** has 45 employees for nine months, and from September to November it hires 80 seasonal workers to pick its apples, for a count of 125. The average is (9 × 45 + 3 × 125) ÷ 12 = 780 ÷ 12 = **65**. That is over 50, but Panda Farms passed 50 for 120 days or fewer, and only because of seasonal workers, so it is not an ALE either.
+
 ```drawing
 id: FIG-REG-00079
 # Part-time hours take Grizzly over the line
@@ -627,6 +690,20 @@ stack max=60 Each month of 2025: 60 in all
 - green 20 20 equivalents ;; 2,400 hours ÷ 120
 - (mark) 50 ALE: 50
 ```
+
+<RealExample logos="olive-garden" title="A test of schedules under 30 hours">
+
+The line at 30 hours matters to a company that employs many part-timers. In 2012, before the employer rule took effect, Darden Restaurants, which owns Olive Garden, [ran a test in four markets](https://www.mprnews.org/story/2012/10/10/health-changes-spur-test-of-more-part-time-workers) with more workers on part-time schedules, under 30 hours a week. In December of that year, it [said that its full-time employees would stay full-time](https://nrn.com/restaurant-labor/darden-confirms-full-time-employee-hours-will-not-be-cut), after its own surveys found that the test had hurt morale and customer satisfaction. Shorter hours would not have taken a company that size out of the rule, since part-time hours count toward the 50. They change only who has to be offered coverage.
+
+</RealExample>
+
+<RealExample logos="starbucks" title="Benefits that start at 20 hours">
+
+The 30 hours are what the law uses, and an employer may be more generous. In its [annual report for fiscal 2026](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm), Starbucks says that it offers health benefits to employees who work an average of 20 hours or more a week. For the count to 50 and the offer that an ALE must make, full-time still means 30.
+
+</RealExample>
+
+Most employers never reach the line. When the rule was about to start, in February 2014, the [Treasury said](https://home.treasury.gov/news/press-releases/jl2290) that about 96% of employers had fewer than 50 employees, so it did not apply to them.
 
 <MultipleChoice id="MCQ-REG-00183">
 
@@ -768,13 +845,27 @@ The **Foreign Corrupt Practices Act of 1977 (FCPA)** has two parts.
 
 <Picture name="offer" />
 
-U.S. companies, their officers, employees, and agents, and anyone acting in the United States may not **corruptly** pay, offer, or promise **anything of value** to a **foreign official**, a foreign political party, or a candidate for foreign office to obtain or keep business or to win **preferential treatment** from a foreign government. The prohibition covers cash, gifts, travel, and entertainment, and it reaches payments made through intermediaries when the payer knows some of the money will be passed on as a bribe.
+U.S. companies, companies listed in the United States, the officers, employees, and agents of both, and anyone acting in the United States may not **corruptly** pay, offer, or promise **anything of value** to a **foreign official**, a foreign political party, or a candidate for foreign office to obtain or keep business or to win **preferential treatment** from a foreign government. The prohibition covers cash, gifts, travel, and entertainment, and it reaches payments made through intermediaries when the payer knows some of the money will be passed on as a bribe.
 
 There is one narrow exception and two defenses:
 
 - **Facilitating payments** (sometimes called grease payments) to speed up **routine governmental actions**, such as processing a visa or connecting utilities, are not bribes. A payment to win a contract or a favorable decision never qualifies.
 - It is a defense that the payment was **lawful under the written laws** of the foreign country.
 - It is a defense that the payment was a **reasonable and bona fide expenditure**, such as travel and lodging, directly related to promoting products or performing a contract.
+
+**Corruptly** means with the intent to sway an official's decision. An offer or a promise made with that intent is enough. If Kodiak Corp. promises a minister \$150,000 in March for a bus contract, and another company wins the contract in June, Kodiak has still broken the law, although it never paid anything and never got the business.
+
+To tell a facilitating payment from a bribe, ask whether the official could have said no:
+
+| What the Payment Buys | Could the Official Say No? | Result |
+|---|---|---|
+| \$40 to get a permit that is due, sooner | No, the clerk has to issue it | Allowed |
+| \$300 to get a permit that the official may refuse | Yes | A bribe |
+| \$5,000 to get a lower import duty | Yes | A bribe |
+
+The amount does not decide it. What the payment was for does.
+
+> **Example:** Kodiak Corp. invites two foreign officials to see its buses. It pays \$2,800 for their flights and \$1,200 for three nights in a hotel near the factory, and then \$6,000 for a week at a beach resort. The first **\$4,000** is a reasonable cost of showing the product, so Kodiak has a defense for it. The **\$6,000** has nothing to do with the buses, so it does not.
 
 <MultipleChoice id="MCQ-REG-00187">
 
@@ -868,9 +959,24 @@ Siemens, a German company, was an issuer because its shares were listed in New Y
 
 </RealExample>
 
+<RealExample logos="walmart" title="Every permit in nine days">
+
+Internal controls should also catch a payment that looks strange. In Brazil, a Walmart store was held up because it had no permits. A go-between got all of them in nine days, and people at the company called her the "sorceress". In [June 2019](https://www.sec.gov/news/press-release/2019-102), Walmart agreed to pay more than \$282 million to settle with the SEC and the Justice Department. The SEC charged it with violating the books and records and the internal controls provisions, not with bribery, and said that the company had "repeatedly failed to take red flags seriously".
+
+</RealExample>
+
 Violations can bring criminal fines, civil penalties, and imprisonment for individuals. The statute has not changed recently, although the Justice Department narrowed its enforcement priorities in 2025. That shift affects which cases are brought, not what the law prohibits.
 
 > **Example:** Honey Security, a publicly traded U.S. company, pays \$100,000 to a foreign defense official to win a government contract and records the payment as a "consulting fee." The payment violates the anti-bribery provisions, and mislabeling it violates the books and records provisions. A \$50 payment to a clerk to process a routine customs form on time would likely be a permitted facilitating payment.
+
+Judge each part by itself, because a payment can break one and not the other:
+
+| What the Company Pays | Anti-Bribery | Accounting |
+|---|---|---|
+| An issuer pays an official to win a contract and books it as a consulting fee | Broken | Broken |
+| A privately held U.S. company makes the same payment | Broken | Not covered |
+| An issuer pays a private company's buyer and books it as marketing | Not covered | Broken |
+| An issuer pays a clerk \$40 for a routine permit and books it as office supplies | Allowed | Broken |
 
 :::tip[Exam Tip]
 
