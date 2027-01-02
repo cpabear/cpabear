@@ -151,7 +151,7 @@ table Three assets | On the books | Loss
 - @c4 (total) Total | $1,800,000 | $540,000
 ```
 
-Step two: how big is the loss? [l1] The books say $2.1 million. [l2] The whole plant's fair value is $1,560,000. [l3] The difference is the loss: [ti1] [l4] $540,000. [wh] Now, which assets [ti2] take a share of it? [w0] [w1] Not the receivables, [w2] and not the inventory. They're already at the right amounts. [w3] Only the long-lived assets share it: [w4] the building, [w5] the machines, [w6] and the trucks. [by] And they share it [ti3] by carrying amount. Together, the three are $1.8 million. [c1] The building is half of that, so it takes half of the loss, [c1b] $270,000. [c2] The machines are a third, [c2b] so $180,000. [c3] And the trucks are a sixth, [c3b] $90,000. [c4]
+Step two: how big is the loss? [l1] The books say $2.1 million. [l2] The whole plant's fair value is $1,560,000. [l3] The difference is the loss: [ti1] [l4] $540,000. [wh] Now, which assets [ti2] take a share of it? [w0] [w1] Not the receivables, [w2] and not the inventory. They're already at the right amounts. [w3] Only the long-lived assets share it: [w4] the building, [w5] the machines, [w6] and the trucks. [by] And they share it [ti3] by carrying amount. Together, the three are $1.8 million. [c1] The building is half of that, so it takes half of the loss, [c1b] $270,000. [c2] The machines are a third, [c2b] so $180,000. [c3] And the trucks are a sixth, [c3b] $90,000. [c4] Together, that's the whole $540,000.
 
 ## The floor (floor)
 
@@ -254,7 +254,7 @@ statement Polar Co.'s balance sheet ;; December 31, Year 2 | Before | After
 text @q6 __@q7=yellow* No depreciation__, even while the plant still runs
 ```
 
-A year later, Polar decides [ti1] to sell the building, the machines, and the trucks. [v1] That's a disposal group: [v2] assets that are [v2b] sold together. [v3] Once the group is held for sale, you measure it [v3b] as one unit, at the lower of its carrying amount and its fair value, less the costs to sell it. [lo] So start with the sale. [u1] The fair value is $1.1 million. [u2] Selling it would cost $75,000. [u3] So a sale would leave [ti2] $1,025,000. [u4] After a year of depreciation, the books say $1,125,000. [u5] So there's one more loss, [u6] $100,000, for the whole group. [bl] On the balance sheet, [q1] the building, [q2] the machines, [q3] and the trucks [q4] become [ti3] one line. [q5] [q6] And from here on, there's [q7] no depreciation, even while the plant still makes ice cream.
+A year later, Polar decides [ti1] to sell the building, the machines, and the trucks. [v1] That's a disposal group: [v2] assets that are [v2b] sold together. [v3] Once the group is held for sale, you measure it [v3b] as one unit, at the lower of its carrying amount and its fair value, less the costs to sell it. [lo] So start with the sale. [u1] The fair value is $1.1 million. [u2] Selling it would cost $75,000. [u3] So a sale would leave [ti2] $1,025,000. [u4] After a year of depreciation, the books say $1,125,000. [u5] So there's one more loss, [u6] $100,000, for the whole group. [bl] Now the balance sheet. It used to show [q1] the building at $570,000, [q2] the machines at $360,000, [q3] and the trucks at $195,000. [q4] All three become [ti3] one line, the plant held for sale, [q5] at $1,025,000. [q6] And from here on, there's [q7] no depreciation, even while the plant still makes ice cream.
 
 ## The plan changes back (back)
 
@@ -295,7 +295,7 @@ journal December 31, Year 3
 text @k6 Discontinued operation? Its results __@k7* move back__, too
 ```
 
-Another year goes by. Nobody bought the plant, so Polar [ti1] keeps it. At what amount? [m1] While it was for sale, you measured it [m1b] as one unit. [m2] Now, you go [m2b] one asset at a time. [tw] And for each asset, there are [ti5] two numbers. [n5] One is what it would be [n5b] if you had never stopped its depreciation. [n6] The other is [n6b] its fair value on the day that the plan changed. [lw] Take [ti2] the lower one. [n1] The building is $540,000 or $560,000, so [n1b] $540,000. [n2] The machines are $320,000 or $290,000, so [n2b] $290,000. [n3] And the trucks are [n3b] $130,000. [n4] That's [n4b] $960,000 in all. [tr] But don't compare [ti3] only the totals. You'd get $990,000, [r1] with the machines at $320,000, [r2] and they're worth $290,000. [r3] So they'd be [r4] $30,000 too high. [bk] The entry puts the assets back. [k1] Debit the building, [k2] the machines, [k3] and the trucks. [k5] Credit the one line, $1,025,000. [k4] And the difference is [ti4] a $65,000 loss, in continuing operations. [k6] If the plant was reported as a discontinued operation, its results [k7] move back, too, for every year on the page.
+Another year goes by. Nobody bought the plant, so Polar [ti1] keeps it. At what amount? [m1] While it was for sale, you measured it [m1b] as one unit. [m2] Now, you go [m2b] one asset at a time. [tw] And for each asset, there are [ti5] two numbers. [n5] One is what it would be [n5b] if you had never stopped its depreciation. [n6] The other is [n6b] its fair value on the day that the plan changed. [lw] Take [ti2] the lower one. [n1] The building is $540,000 or $560,000, so [n1b] $540,000. [n2] The machines are $320,000 or $290,000, so [n2b] $290,000. [n3] And the trucks are [n3b] $130,000. [n4] That's [n4b] $960,000 in all. [tr] But don't compare [ti3] only the totals. You'd pick the first column, [r1] with the machines at $320,000, [r2] and they're worth only $290,000. [r3] So they'd be [r4] $30,000 too high. [bk] The entry puts the assets back. [k1] Debit the building, [k2] the machines, [k3] and the trucks. [k5] Credit the one line, $1,025,000. [k4] And the difference is [ti4] a $65,000 loss, in continuing operations. [k6] If the plant was reported as a discontinued operation, its results [k7] move back, too, for every year on the page.
 
 ## An airplane maker that kept its business (real)
 
@@ -339,4 +339,4 @@ Here's the whole thing. [i1] The group is [i1b] the smallest set with [w1] large
 
 ## Where to go next (outro)
 
-[links] So before you ask what an asset is worth, ask what it works with. [next] In the next video, we'll do a simulation where the list of fixed assets doesn't match the ledger. [date] Talk to you soon.
+[links] So before you ask what an asset is worth, ask what it works with. [next] In the next video, a company's list of its fixed assets doesn't match its ledger, and we'll find out why. [date] Talk to you soon.

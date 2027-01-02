@@ -189,14 +189,14 @@ buckets h=230
 # On the balance sheet, __@ti4 each has its own line__
 statement Polar Co. ;; Property, plant, and equipment, at cost |
 - @l1 __@l1+0.3* Land__ | $340,000
-- @l2 Land improvements | 60,000
-- @l2+0.3 Building | 700,000
-- @l2+0.6 Equipment | 108,000
-- @l2+0.9 (total) Total | $1,208,000
-note @ask A question may put all of these costs __@ask1 in one list__ ;; Check __@ask2* which account__ it asks for.
+- @l2 __@l2+0.2 Land improvements__ | 60,000
+- @l3 __@l3+0.2 Building__ | 700,000
+- @l4 __@l4+0.2 Equipment__ | 108,000
+- @l5 (total) Total | $1,208,000
+text @ask One long list of costs? Check __@ask2* which account__ you need
 ```
 
-Land takes the same test. [p] Polar pays [p1] $300,000 for a site. [legal] [lg1] The title search and the legal fees are part of buying it. [tax] The seller still owed [tx1] $8,000 of property taxes, and Polar agreed to pay them. Those [tax2] back taxes go in, too. [raze] An old building costs [rz1] $20,000 to tear down. [salv] Polar [sv1] sells the scrap for $3,000, so take that off. [grade] And [gr1] grading and draining [ti1] get the land ready. [tot] So the land costs [tot2] $340,000. [why2] But why does tearing down a building [ti2] go to the land? [rd] Because it gets [rd2] the land ready. [rd3] So it goes to the land, [rd4] less what the scrap brings in. [new] The common mistake is to add it to [new2] the new building. [three] Now Polar builds, and one site turns into [ti3] three accounts. [a1] The land is [a1b] [a1c] never depreciated, because it doesn't wear out. [a2] A parking lot does. [a2b] So do [a2d] fences and lights. They go in an account called [a2c] land improvements, and they are depreciated. [a3] The building is the third. [a3b] It includes [a3c] the architect's fee. [bs] On the balance sheet, [ti4] each one gets its own line. [l1] The land stays at its cost. [l2] The rest are depreciated, over different lives. [ask] A question may put all of these costs [ask1] in one list, and then ask for one account. So check [ask2] which one before you add anything up.
+Land takes the same test. [p] Polar pays [p1] $300,000 for a site. [legal] [lg1] The title search and the legal fees are part of buying it. [tax] The seller still owed [tx1] $8,000 of property taxes, and Polar agreed to pay them. Those [tax2] back taxes go in, too. [raze] An old building costs [rz1] $20,000 to tear down. [salv] Polar [sv1] sells the scrap for $3,000, so take that off. [grade] And [gr1] grading and draining [ti1] get the land ready. [tot] So the land costs [tot2] $340,000. [why2] But why does tearing down a building [ti2] go to the land? [rd] Because it gets [rd2] the land ready. [rd3] So it goes to the land, [rd4] less what the scrap brings in. [new] The common mistake is to add it to [new2] the new building. [three] Now Polar builds, and one site turns into [ti3] three accounts. [a1] The land is [a1b] [a1c] never depreciated, because it doesn't wear out. [a2] A parking lot does. [a2b] So do [a2d] fences and lights. They go in an account called [a2c] land improvements, and they are depreciated. [a3] The building is the third. [a3b] It includes [a3c] the architect's fee. [bs] On the balance sheet, [ti4] each one gets its own line. [l1] The land stays at its cost. [l2] The land improvements, [l3] the building, [l4] and the equipment are depreciated, and each has its own life. [l5] That's why it matters which account a cost goes into. [ask] On the exam, all of these costs may come in one long list. So check [ask2] which account you need before you add anything up.
 
 ## Several assets for one price (basket)
 
@@ -217,7 +217,7 @@ columns h=400 max=560 $
 - @appr+0.4 Equipment | 100 | @e ((@c1 90))
 small @appr In thousands of dollars
 --- @cc
-# Add the closing costs __@ti3 before you split__
+# Add __@k30 $30,000 of closing costs__ __@ti3 before you split__
 table | Share | Of the price | With closing costs
 - @s1 Land | 40% | $360,000 | @d1 __@d1+0.2 $372,000__
 - @s1 Building | 50% | 450,000 | @d1+0.5 465,000
@@ -226,7 +226,7 @@ table | Share | Of the price | With closing costs
 text @bv What the assets were on __@bv2=yellow* the seller's books__ does not matter
 ```
 
-Next, Polar buys a whole factory that's already running, for [k900] $900,000. That's one price for [k3] three things. An appraiser says that [l0] the land is worth [a4] $400,000, [b0] the building [a5] $500,000, [e0] and the equipment [a1] $100,000. [mil] That's [mil2] a million dollars, and Polar paid less, so don't record those amounts. [appr] Use them to [ti2] split the price. [l] The land is 40% of the value, so it gets 40% of the price, or [c4] $360,000. [b] The building gets half, [c5] $450,000. [e] And the equipment gets [c1] $90,000. [cc] Now change one fact. Polar also pays $30,000 of closing costs on the whole deal. [s1] The shares [s100] stay the same, but [ti3] add the closing costs first, [cc2] and split [cc3] $930,000. [d1] The land's 40% is now $372,000. [bv] And if a question tells you what these assets were on [bv2] the seller's books, ignore it.
+Next, Polar buys a whole factory that's already running, for [k900] $900,000. That's one price for [k3] three things. An appraiser says that [l0] the land is worth [a4] $400,000, [b0] the building [a5] $500,000, [e0] and the equipment [a1] $100,000. [mil] That's [mil2] a million dollars, and Polar paid less, so don't record those amounts. [appr] Use them to [ti2] split the price. [l] The land is 40% of the value, so it gets 40% of the price, or [c4] $360,000. [b] The building gets half, [c5] $450,000. [e] And the equipment gets [c1] $90,000. [cc] Now change one fact. Polar also pays [k30] $30,000 of closing costs on the whole deal. [s1] The shares [s100] stay the same, but [ti3] add the closing costs first, [cc2] and split [cc3] $930,000. [d1] The land's 40% is now $372,000. [bv] And it doesn't matter what these assets were on [bv2] the seller's books.
 
 ## When there is no simple price (noprice)
 
@@ -317,7 +317,7 @@ list plain
 small Union Pacific's Form 10-K for 2025
 ```
 
-Once an asset is in use, there's [ti1] a new question. [keep] Does this cost just [keep2] keep the asset working? [keep3] Then it's an expense. [bet] Or does it [bet2] make it better? That means [lng] a longer life, [cap] more capacity, [eff] or more efficiency, and any one of them is enough. [ast] Then it's an asset. [sort] Try four of them. Asset, or [ti2] expense? [c1] Oil and routine service for the machine. [a1] An expense. [c2] An overhaul that gives it [c2b] three more years. [a2] An asset. [c3] Fixing a loading dock that a truck [c3b] ran into. [a3] An expense, because it only puts back what was there. [c4] And a new wing [c4b] on the factory. [a4] An asset. [ovh] An overhaul like that has [ti3] two entries that work. Say it costs $15,000, [bf] and the machine's book value is [bf2] $48,000. [w1] You can add the $15,000 to the cost of the machine. [w2] Or you can take it off accumulated depreciation, as many textbooks do. [bv] Either way, book value goes [bv1] up by $15,000, [bv2] to $63,000. [up] Union Pacific [ti4] draws this line on its railroad. [up1] Normal repairs are [up2] an expense, about [up3] $2.3 billion in 2025. [up4] But when the work [up5] makes an asset last longer, or makes the railroad [up6] safer or more efficient, the cost goes into the asset.
+Once an asset is in use, there's [ti1] a new question. [keep] Does this cost just [keep2] keep the asset working? [keep3] Then it's an expense. [bet] Or does it [bet2] make it better? That means [lng] a longer life, [cap] more capacity, [eff] or more efficiency, and any one of them is enough. [ast] Then it's an asset. [sort] Take four costs. Asset, or [ti2] expense? [c1] Oil and routine service for the machine. [a1] An expense. [c2] An overhaul that gives it [c2b] three more years. [a2] An asset. [c3] Fixing a loading dock that a truck [c3b] ran into. [a3] An expense, because it only puts back what was there. [c4] And a new wing [c4b] on the factory. [a4] An asset. [ovh] An overhaul like that has [ti3] two entries that work. Say it costs $15,000, [bf] and the machine's book value is [bf2] $48,000. [w1] You can add the $15,000 to the cost of the machine. [w2] Or you can take it off accumulated depreciation, as many textbooks do. [bv] Either way, book value goes [bv1] up by $15,000, [bv2] to $63,000. [up] Union Pacific [ti4] draws this line on its railroad. [up1] Normal repairs are [up2] an expense, about [up3] $2.3 billion in 2025. [up4] But when the work [up5] makes an asset last longer, or makes the railroad [up6] safer or more efficient, the cost goes into the asset.
 
 ## The whole thing on one screen (recap)
 

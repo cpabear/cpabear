@@ -93,7 +93,7 @@ timeline pad=0 0..15
 text @ex A few delays that the company __@ex2* cannot control__ do not count against it
 ```
 
-The second test is [ti1] easy to miss, so look at two sellers. [wk] The first needs a few weeks to move out after the sale. [wk1] Any buyer [wk2] would expect that, [wk3] so the building can [wk4] still be held for sale. [nb] The second won't leave until its new building is finished. [nb1] That delay is [nb2] the seller's own choice. A buyer can't have the building now, [nb3] so it's [nb4] held for use. [yr] The fourth test has a limit, too. [y1] Count from the day that the building is held for sale. [y2] The sale should be done [ti2] within [y3] one year. [ex] There are a few exceptions, for delays that the company [ex2] can't control.
+The second test is [ti1] easy to miss, so look at two sellers. [wk] The first needs a few weeks to move out after the sale. [wk1] Any buyer [wk2] would expect that, [wk3] so the building can [wk4] still be held for sale. [nb] The second won't leave until its new building is finished. [nb1] That delay is [nb2] the seller's own choice. A buyer can't have the building now, [nb3] so it's [nb4] held for use. [yr] The fourth test has a limit, too. [y1] Count from the day that the building is held for sale. For Sloth, that's June 30 of Year 2. [y2] The sale should be done [ti2] within [y3] one year, so by June 30 of Year 3. [ex] There are a few exceptions, for delays that the company [ex2] can't control.
 
 ## The loss on the first day (measure)
 
@@ -160,9 +160,9 @@ text @nod And for six months, __@nod2=yellow* no depreciation__
 # But the gain has __@ti2=yellow a limit__
 chart h=480 x=0..1.6 y=360..440:20 $ xt="0 June 30, 1 December 31"
 - @up line dark 0,375 1,420
-- @u4 (hl@u4+0.4) dot dark 1,420 at=1.06,430 ;; It will bring in $420
-- @lim (hl@lim2) hline 410 ;; The limit, $410
-- @cap (hl@cap+0.3) dot green 1,410 at=1.06,392 ;; On the books at $410
+- @u4 (hl@u4+0.4) dot dark 1,420 at=1.06,430 ;; It will bring in $420,000
+- @lim (hl@lim2) hline 410 ;; The limit, $410,000
+- @cap (hl@cap+0.3) dot green 1,410 at=1.06,392 ;; On the books at $410,000
 small @up In thousands
 --- @tb
 # The gain stops at __@ti3 the old loss__
@@ -179,7 +179,7 @@ buckets h=190
   - @v2b Written back up, __@v2c* as far as the loss__
 ```
 
-Sloth hasn't found a buyer by December 31. But prices have gone up, and [ti1] the building is worth more. [b1] Now it'll bring in [b39] $395,000, after the costs to sell. [b2] It's on the books at [b37] $375,000. [gn] So Sloth records a gain of [g20] $20,000. [nod] And for those six months, there's [nod2] no depreciation at all. [up] Now say that prices went up even more, [u4] and it'll bring in $420,000. Does the whole increase count? [lim] No. There's [lim2] a limit: $410,000, the amount on the day that it was held for sale. [cap] The building can come back to that, and no higher, so the gain has [ti2] a limit, too. [tb] It stops at [ti3] the old loss. [t1] At $395,000, the gain is $20,000, and all of it counts. [t2] At $420,000, the gain is [t35] $35,000, [t4] and the building is at [t41] $410,000. [sum] The increase was $45,000, but the loss was [sum2] only $35,000. [vs] It's easy to mix up [ti4] two rules here. [v1] For an asset that you keep, [v1b] you [v1c] never write it back up. [v2] For an asset held for sale, you do, [v2b] but only [v2c] as far as the loss.
+Sloth hasn't found a buyer by December 31. But prices have gone up, and [ti1] the building is worth more. [b1] Now it'll bring in [b39] $395,000, after the costs to sell. [b2] It's on the books at [b37] $375,000. [gn] So Sloth records a gain of [g20] $20,000. [nod] And for those six months, there's [nod2] no depreciation at all. [up] Now say that prices went up even more, [u4] and it'll bring in $420,000. Does the whole increase count? [lim] No. There's [lim2] a limit: $410,000, the amount on the day that it was held for sale. [cap] The building can come back to that, and no higher, so the gain has [ti2] a limit, too. [tb] It stops at [ti3] the old loss. [t1] At $395,000, the gain is $20,000, and all of it counts. [t2] At $420,000, the gain is [t35] $35,000, [t4] and the building is at [t41] $410,000. [sum] The increase was $45,000, but the loss was [sum2] only $35,000. [vs] It's easy to mix up [ti4] two rules here. [v1] For an asset that you keep, [v1b] you [v1c] never write it back up. [v2] For an asset held for sale, you do, because it's about to turn into cash. [v2b] But you stop at [v2c] the amount of the loss.
 
 ## What if the plan changes? (mind)
 
@@ -200,6 +200,7 @@ small Newell Brands' Form 10-K for 2019
 [left 38]
 image office 1:1 w=480
 [right]
+text @dc It decides on __@dc2* December 31__
 table As if it was never for sale |
 - @s1 Before it was for sale | __@s14 $410,000__
 - @s2 Depreciation skipped | __@s2b (20,000)__
@@ -223,7 +224,7 @@ table Sloth Security's building |
 text @g4 Then __@g4b* depreciation starts again__
 ```
 
-What if the company [ti1] changes its mind? Newell Brands [nw] owns Rubbermaid and Sharpie. [n18] In 2018, it put its commercial business up for sale, the part that makes things like cleaning carts, and [n18b] depreciation stopped. [n19] In 2019, it [n19b] decided to keep it. [n49] So it recorded [n49b] $49.2 million, for the depreciation that it had skipped. [slo] Now say that Sloth [ti2] keeps its building, too. It decides on December 31, before it records any gain. You need two numbers. For the first, [s1] go back to [s14] $410,000, the amount before it was held for sale. [s2] Take off [s2b] $20,000, for the six months of depreciation that Sloth skipped. [s3] That's [s39] $390,000, just as if the building had never been for sale. [s4] The second number is its fair value that day, [s43] $430,000. [s5] Use [ti4] the lower one, [s5b] $390,000. [s6] If the building were worth less than that, you'd use [s6b] its fair value. [go] [g1] It's on the books at [g37] $375,000, [g3] and it has to be at [g39] $390,000. [g2] So it goes [ti3] up by [g15] $15,000, and that's in income from continuing operations. [g4] From there, [g4b] depreciation starts again.
+What if the company [ti1] changes its mind? Newell Brands [nw] owns Rubbermaid and Sharpie. [n18] In 2018, it put its commercial business up for sale, the part that makes things like cleaning carts, and [n18b] depreciation stopped. [n19] In 2019, it [n19b] decided to keep it. [n49] So it recorded [n49b] $49.2 million, for the depreciation that it had skipped. [slo] Now say that Sloth [ti2] keeps its building, too. [dc] It decides on [dc2] December 31, before it records any gain. You need two numbers. For the first, [s1] go back to [s14] $410,000, the amount before it was held for sale. [s2] Take off [s2b] $20,000, for the six months of depreciation that Sloth skipped. [s3] That's [s39] $390,000, just as if the building had never been for sale. [s4] The second number is its fair value that day, [s43] $430,000. [s5] Use [ti4] the lower one, [s5b] $390,000. [s6] If the building were worth less than that, you'd use [s6b] its fair value. [go] [g1] It's on the books at [g37] $375,000, [g3] and it has to be at [g39] $390,000. [g2] So it goes [ti3] up by [g15] $15,000, and that's in income from continuing operations. [g4] From there, [g4b] depreciation starts again.
 
 ## The day it goes (gone)
 
@@ -236,6 +237,15 @@ list numbers
 - @o1 Record depreciation __@o1b* up to that day__
 - @o2 Take out __@o2b both accounts__
 - @o3 What is left is __@o3b a gain or a loss__
+--- @upd
+# First, bring the depreciation __@ti4 up to date__
+timeline pad=0 0..12
+- @upd year 0..6 January to June
+- @upd year 6..12 July to December
+- @a1 0 January 1 ;; $32,500 so far
+- @a2 6 __@a2b June 30__ ;; The day of the sale
+- @a3 span green 0..6 __@a3b $2,500 more__
+eq @a4 $32,500 + $2,500 = __@a4b* $35,000__ of accumulated depreciation
 --- @gb
 # Compare the price with __@ti2 the book value__
 stack @pr max=50 What it cost: __@pr2 $50,000__
@@ -255,7 +265,7 @@ journal
 text @opi The gain is part of __@opi2 operating income__
 ```
 
-Now an asset goes. Say that Sloth sells [ti1] a machine that makes locks. There are three steps. [o1] First, record depreciation [o1b] up to that day. [o2] Next, take [o2b] both accounts off the books: the cost, and the accumulated depreciation. [o3] Then what's left is [o3b] a gain or a loss. [gb] [pr] The machine cost [pr2] $50,000, [ad] and $35,000 of that has been depreciated. [bv] So its [ti2] [bvb] book value is $15,000. [sp] The buyer pays [sp2] $20,000, [gg] and the gain is [g5] $5,000. [lo] If the buyer paid only $12,000, it would be [lo2] a loss of $3,000. [je2] In the entry, [e1] debit [e1b] cash for what came in. [e2] Debit [e2b] accumulated depreciation for $35,000, [ti3] to take it out. [e3] Credit [e3b] equipment for the full cost, $50,000. [e4] And credit [e4b] the gain, to balance. [opi] That gain is part of [opi2] operating income, even though selling machines isn't Sloth's business.
+Now an asset goes. Say that Sloth sells [ti1] a machine that makes locks. There are three steps. [o1] First, record depreciation [o1b] up to that day. [o2] Next, take [o2b] both accounts off the books: the cost, and the accumulated depreciation. [o3] Then what's left is [o3b] a gain or a loss. [upd] So start by bringing the depreciation [ti4] up to date. [a1] On January 1, the machine had $32,500 of it. [a2] Sloth sells it on [a2b] June 30, [a3] and half a year of depreciation is another [a3b] $2,500. [a4] That makes [a4b] $35,000. People forget this step, and then the gain comes out wrong. [gb] [pr] The machine cost [pr2] $50,000, [ad] and $35,000 of that has been depreciated. [bv] So its [ti2] [bvb] book value is $15,000. [sp] The buyer pays [sp2] $20,000, [gg] and the gain is [g5] $5,000. [lo] If the buyer paid only $12,000, it would be [lo2] a loss of $3,000. [je2] In the entry, [e1] debit [e1b] cash for what came in. [e2] Debit [e2b] accumulated depreciation for $35,000, [ti3] to take it out. [e3] Credit [e3b] equipment for the full cost, $50,000. [e4] And credit [e4b] the gain, to balance. [opi] That gain is part of [opi2] operating income, even though selling machines isn't Sloth's business.
 
 ## No buyer at all (other)
 
@@ -301,9 +311,9 @@ list plain
 --- @ch
 # So __@ti2 the last two years__ take all of it
 chart h=440 x=0..5 y=0..100:20 $ xt="0 Now, 1 1 year, 2 2 years, 3 3 years, 4 4 years, 5 5 years"
-- @c5 (hl@c18) line gray 0,90 5,0 at=2.75,52 ;; Before: $18 a year
-- @c2 (hl@c45) line dark 0,90 2,0 at=0.12,15 ;; Now: $45 a year
-small @ch In thousands
+- @c5 (hl@c18) line gray 0,90 5,0 at=2.75,52 ;; Before: $18,000 a year
+- @c2 (hl@c45) line dark 0,90 2,0 at=0.12,15 ;; Now: $45,000 a year
+small @ch On the books, in thousands
 text @est A change in estimate: __@est2* the earlier years stay__
 --- @id
 # And a machine that is __@ti3 idle for now__?
@@ -335,4 +345,4 @@ Here it is on one screen, [ti1] step by step. [p1] An asset is held for sale whe
 
 ## Where to go next (outro)
 
-[links] So when an asset is on its way out, ask what it'll bring in. [next] In the next video, a whole plant is impaired, not just one machine, and we'll share the loss over its long-lived assets. [date] Grab a pencil.
+[links] So when an asset is on its way out, ask what it'll bring in. [next] In the next video, a whole plant is impaired, not just one machine, and we'll share the loss over its long-lived assets. [date] Bye for now.
