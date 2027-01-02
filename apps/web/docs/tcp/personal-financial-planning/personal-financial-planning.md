@@ -70,6 +70,13 @@ stack max=40000 Withdrawn and taxed: $40,000
 
 A nonqualified withdrawal is taxed under those ordering rules, not pro rata. Until the owner has withdrawn every dollar of contributions and conversions, nothing is included in income; after that, earnings are ordinary income and, before 59½ and without an exception, also bear the 10% additional tax.
 
+> **Example:** Taylor, age 50, has a Roth IRA worth \$27,000, of which \$20,000 is contributions and \$7,000 is earnings. Taylor withdraws \$22,000 to repair a roof.
+>
+> - **From the Roth IRA:** the first \$20,000 is Taylor's own contributions, so it is free of tax. The last \$2,000 is earnings: **\$2,000** of ordinary income and \$200 of additional tax.
+> - **The same \$22,000 from a traditional IRA with no basis:** all **\$22,000** is ordinary income, and the additional tax is \$2,200.
+
+This access to contributions is one reason a client who may need the money early leans toward a Roth IRA.
+
 <MultipleChoice id="MCQ-TCP-00176">
 
 Kim, age 45, opened her first Roth IRA in 2018 and has contributed \$30,000 to it in all, with no conversions or rollovers. In 2026, when the account is worth \$40,000, Kim withdraws \$36,000 to buy a car. What amount of the withdrawal is included in Kim's gross income, and what amount of 10% additional tax is due, respectively?
@@ -457,6 +464,8 @@ The blueprint asks you to prepare a schedule that helps a client choose among pl
 >
 > The traditional 401(k) wins because Drew deducts at 32% and pays tax at 22%. If Drew's rate in retirement were also 32%, both columns would end at \$13,600.
 
+The tie at equal rates surprises many clients, who expect the Roth's tax-free growth to win. But both accounts give up the same percentage of the same money, one after the growth and one before it, and the order does not change the product: \$10,000 × 2 × (1 - 0.32) = \$10,000 × (1 - 0.32) × 2 = \$13,600. So neither the growth rate nor the number of years decides the choice. Only the two tax rates do. The clearest case for a Roth is a student or part-time worker whose standard deduction covers all of his or her pay: a deduction now would save \$0 of tax, while the Roth's withdrawals will come out tax-free later.
+
 A complete schedule adds the other rows a client cares about: each plan's contribution limit, the employer match and vesting schedule, RMD rules, access to money before retirement (loans and early withdrawal exceptions), and investment choices and fees. Non-tax factors often tip the decision. A Roth account has no lifetime RMDs, gives tax diversification when future rates are uncertain, and shelters more money when the client already contributes the maximum, because the limit applies to after-tax dollars.
 
 ```drawing
@@ -522,6 +531,10 @@ The blueprint asks you to understand the risks of common investments and to comp
 | **Inflation (purchasing power) risk** | Returns do not keep pace with inflation |
 | **Liquidity risk** | The investment cannot be sold quickly at a fair price |
 | **Reinvestment risk** | Cash flows must be reinvested at lower rates |
+
+Interest rate risk grows with the time left until a bond matures, because its owner is stuck with the old rate for longer. Interest rate risk and reinvestment risk also pull in opposite directions: rising rates hurt the value of a bond that the client may have to sell, and falling rates hurt a client whose bond matures and has to be replaced.
+
+> **Example:** A \$100,000 bond pays 5.5% a year. Market rates for similar bonds rise to 6.5%, so a buyer will pay less than face value for the old bond's smaller interest payments. With 10 years left, the bond is worth about **\$92,800**. With only 2 years left, it is worth about **\$98,200**. Either way, an owner who holds it to maturity still collects the full \$100,000.
 
 <MultipleChoice id="MCQ-TCP-00188">
 
@@ -622,6 +635,30 @@ columns h=440 stacked lines=2
 - Municipal bond // yields 3.5% | 3.5%
 ```
 
+The answer belongs to the investor, not to the bonds, so start with the investor's tax rate and check whether the 3.8% tax applies.
+
+> **Example:** Alex is in the 24% bracket, does not owe the net investment income tax, and looks at the same two bonds.
+>
+> - Corporate bond after-tax return: 5% × (1 - 0.24) = **3.80%**
+> - Municipal bond after-tax return: **3.50%**
+> - Tax-equivalent yield of the municipal bond: 3.5% ÷ (1 - 0.24) = **4.61%**, less than the 5% that the corporate bond pays
+>
+> Alex should buy the corporate bond. The two bonds break even at a tax rate of 1 - (3.5% ÷ 5%) = 30%.
+
+State tax works the same way. If Jordan's state taxes interest at 5% and exempts only its own cities' bonds, a municipal bond from another state yielding 3.5% leaves 3.5% × (1 - 0.05) = 3.33%, while an in-state bond with the same yield leaves all 3.5%.
+
+For stock, add up the after-tax amounts of the dividends and the gain, each at its own rate, and divide by the cost. How long the stock was held decides the rate on the gain.
+
+> **Example:** Jordan, who owes the 3.8% tax and pays 20% on qualified dividends and long-term gains, buys stock for \$50,000, receives \$1,000 of qualified dividends, and sells the stock for \$54,000.
+>
+> | After-tax amount | Held more than a year | Held a year or less |
+> |---|---:|---:|
+> | Dividends: \$1,000 × (1 - 0.238) | \$762 | \$762 |
+> | Gain: \$4,000 × (1 - 0.238) | 3,048 | |
+> | Gain: \$4,000 × (1 - 0.408) | | 2,368 |
+> | **Total** | **\$3,810** | **\$3,130** |
+> | **After-tax return** (total ÷ \$50,000) | **7.62%** | **6.26%** |
+
 <MultipleChoice id="MCQ-TCP-00190">
 
 Morgan, the CFO of Kodiak Corp., is in the 35% bracket and owes the 3.8% net investment income tax on investment income. Morgan is comparing a municipal bond yielding 4% with a corporate bond yielding 6%. Ignore state income taxes. What is the municipal bond's tax-equivalent yield for Morgan?
@@ -659,6 +696,13 @@ The blueprint covers four ways to pay for postsecondary education: qualified tui
 <Picture name="student" />
 
 Every distribution is part contributions and part earnings, in the same proportion as the whole account. If an account worth \$30,000 holds \$10,000 of earnings, one-third of any distribution is earnings. When a distribution is not used for qualified expenses, only that earnings portion is taxable, and only it can bear the 10% additional tax; the contributions come back tax-free because they were made with after-tax dollars.
+
+> **Example:** Casey's 529 plan is worth \$40,000, of which \$16,000 (40%) is earnings. In a year when the plan could pay \$15,000 of Casey's costs tax-free, it distributes \$20,000. Casey also has an \$8,000 tax-free scholarship.
+>
+> - **Excess distribution:** \$20,000 - \$15,000 = \$5,000
+> - **Part that is a return of contributions:** 60% × \$5,000 = \$3,000, which is not taxed
+> - **Part that is earnings:** 40% × \$5,000 = **\$2,000** of ordinary income
+> - **Additional tax:** **\$0**, because the \$5,000 excess is no more than the scholarship. Without the scholarship, it would be 10% × \$2,000 = \$200.
 
 <MultipleChoice id="MCQ-TCP-00191">
 
@@ -776,6 +820,19 @@ cards h=230
 - ![apartments] Room and board ;; From the 529 plan, // never for the credit
 ```
 
+> **Example:** Sam, a full-time student at Koala College, has a 2027 bill of \$27,000: \$15,000 for tuition, fees, and books, and \$12,000 for room and board. Sam has an \$8,000 tax-free scholarship, and Sam's parent, whose income is below the phase-out range, owns a 529 plan for Sam. Match each source to the costs that it may pay, and use no cost twice:
+>
+> | Who pays | Tuition, fees, and books | Room and board |
+> |---|---:|---:|
+> | Scholarship | \$8,000 | \$0 |
+> | The parent's savings, for the credit | 4,000 | 0 |
+> | 529 plan, tax-free | 3,000 | 12,000 |
+> | **Total** | **\$15,000** | **\$12,000** |
+>
+> The 529 plan can pay \$15,000 tax-free, and the \$4,000 from savings earns the \$2,500 credit. Had the plan paid that \$4,000 as well, the withdrawal would still be tax-free, but there would be no credit at all.
+
+Check the parent's income first. In a year when it is over the phase-out range, there is no credit to protect, and the 529 plan can pay that \$4,000 too.
+
 <MultipleChoice id="MCQ-TCP-00194">
 
 In 2026, Morgan's son is a full-time, first-year student at Polar University. His tuition and required fees are \$12,000, his room and board, within the cost-of-attendance allowance, is \$6,000, and he receives a \$5,000 tax-free scholarship that must be used for tuition. Morgan will claim the full \$2,500 American opportunity tax credit (AOTC) and pay the rest of the costs from his 529 plan. What is the largest 529 distribution for 2026 that can be entirely tax-free?
@@ -831,6 +888,10 @@ An employer's educational assistance program can pay up to \$5,250 a year of an 
 ### Grants and Scholarships {/* #grants-and-scholarships */}
 
 A **qualified scholarship** or grant is tax-free to a degree candidate to the extent it pays tuition, required fees, books, supplies, and equipment. Amounts for room, board, and travel are taxable, and so are payments for teaching or research services the student must perform. A tax-free scholarship also reduces the expenses that count toward the education credits and tax-free 529 distributions.
+
+What the college calls the money does not decide its treatment. For each line of an award letter, ask two questions: what does the money pay for, and does the student have to work for it?
+
+> **Example:** Robin's award letter lists an \$8,000 tuition grant, a \$2,000 "meal scholarship", and a \$1,500 "lab fellowship" that pays for the lab work every student in the program must do. The tuition grant is tax-free. The meals are not a qualified expense, and the fellowship is pay for services, so **\$3,500** is income.
 
 :::tip[Planning Strategy]
 
