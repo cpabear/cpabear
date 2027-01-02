@@ -663,7 +663,11 @@ $$\text{Value of a control} = \text{ALE before} - \text{ALE after} - \text{Annua
 
 **Example:** **Bear Co.** values its customer database at \$4,000,000 and estimates that a breach would cost 50% of that value, so the SLE is \$2,000,000. It expects a breach once every 10 years, an ARO of 0.1, so the ALE is \$200,000. Encrypting the database and adding endpoint DLP would cost \$50,000 a year and cut the expected rate to once every 25 years (an ARO of 0.04), for an ALE of \$80,000. The controls are worth \$200,000 - \$80,000 - \$50,000 = \$70,000 a year, so Bear should adopt them.
 
-The inputs are estimates, often rough ones, and a control can lower the SLE as well as the ARO, as encryption does when it removes notification costs. The method's value is that it states the cost of a control and the risk it removes in the same units.
+The control that removes the most risk is not always the one worth the most. Suppose a stronger package would cut breaches to once every 50 years (an ARO of 0.02) but cost \$150,000 a year. Its ALE is only \$40,000, and yet it is worth just \$200,000 - \$40,000 - \$150,000 = \$10,000 a year, against \$70,000 for the cheaper controls.
+
+A control can also lower the SLE rather than the ARO, as encryption does when it makes the stolen records unreadable and removes the notification costs. If encryption alone left Bear with breaches as often as before, but cut the loss from each one from 50% of the database's value to 10%, the SLE would fall to \$400,000 and the ALE to \$400,000 × 0.1 = \$40,000.
+
+The inputs are estimates, often rough ones. The method's value is that it states the cost of a control and the risk it removes in the same units.
 
 ```drawing
 id: FIG-ISC-00116
@@ -938,6 +942,41 @@ The privacy criteria follow personal information through its life. P1 deals with
 
 </MultipleChoice>
 
+#### One Member From P1 to P8 {/* #one-member-from-p1-to-p8 */}
+
+The eight groups come in the order in which a company meets a person's details, so the easiest way to learn them, and to test them, is to follow one person.
+
+**Example:** Nora joins **Polar Fitness**, a gym, in February. An auditor follows her details through it:
+
+- **Notice (P1).** The sign-up form says what the gym collects and why, before she hands anything over.
+- **Choice and consent (P2).** The box for offers starts empty, and she leaves it empty. The gym's record shows her "no," with the date and the time.
+- **Collection (P3).** The form asks for her employer, and nobody knows why. The gym should not collect it: a finding.
+- **Use, retention, and disposal (P4).** In March she gets a text about a sale. Every night the gym copies its member list to the company that sends its texts, and the copy leaves out the column with the members' choices: a finding, and it affects every member who said no. A former member's record, past the gym's limit of 12 months, is gone from the member list, but a trainer still has the name and phone number in a folder of exercise plans: a second finding. Another former member is suing the gym, and the lawyers have told it in writing to keep everything. That **legal hold** overrides the 12 months, so keeping that record is not a finding.
+- **Access (P5).** In April she asks what the gym holds about her and corrects her phone number. The gym confirms that it is her, searches every system, and answers in 19 days.
+- **Disclosure and notification (P6).** The gym pays six companies that receive members' details, and five have signed a contract that protects them. The auditor starts from the payments, because the folder of contracts cannot show the one that is missing.
+- **Quality (P7).** Her new number is right on the member list, in billing, and at the texting company.
+- **Monitoring and enforcement (P8).** She had complained about the text in March. The gym apologized and took her off the list by hand, but nobody asked how it had happened, so the others who said no would get the next one: a finding.
+
+```drawing
+id: FIG-ISC-00811
+# Nora's "no" never reached the company that texts
+text: The path of a choice at Polar Fitness. The member list says no to offers. The copy made every night has names and phone numbers, and no column for the choice. So the texting company sends offers to everybody.
+slide: isc/10.10/text
+svg h=436
+<picture name="customer-cards" x="220" y="200" width="200" height="200" /><picture name="broken-bridge" x="840" y="200" width="200" height="200" /><picture name="phone-return" x="1460" y="200" width="200" height="200" />
+<trail y="268" stops="220, 840, 1460" />
+<text x="220" y="358" text-anchor="middle" font-weight="500">The member list</text><text x="220" y="410" text-anchor="middle">Offers: no</text>
+<text x="840" y="358" text-anchor="middle" font-weight="500">The nightly copy</text><text x="840" y="410" text-anchor="middle" hl="now=yellow">No column for "no"</text>
+<text x="1460" y="358" text-anchor="middle" font-weight="500">The texting company</text><text x="1460" y="410" text-anchor="middle">Sends to everybody</text>
+[phone]
+timeline 0..2
+- 0 The member list ;; Offers: no
+- 1 The nightly copy ;; __=yellow No column for "no"__
+- 2 The texting company ;; Sends to everybody
+```
+
+Nora's details were locked away the whole time, and no one broke in. The gym used them in a way that she had refused, which is why strong security does not by itself protect privacy. And the first screen looked fine: the choice was lost two systems later, so follow a choice to the last system that uses it.
+
 ---
 
 ## Walkthroughs of Confidentiality and Privacy Procedures {/* #walkthroughs-of-confidentiality-and-privacy-procedures */}
@@ -955,6 +994,10 @@ The blueprint asks you to walk through an organization's procedures relevant to 
 | **Vendor management** | Contracts with confidentiality and data protection terms for vendors that handle the data |
 
 **Example:** **Illini Entertainment**'s policy requires access to customer personal data to be removed within 24 hours of an employee's termination. In a walkthrough, the auditor finds that two terminated employees kept access for 15 days. The policy is suitably designed but was not followed, so this is an **operating deviation**.
+
+Two questions sort a finding. If everybody follows the procedure, does it keep the promise that the policy makes? If not, the finding is a design deficiency. If so, did they follow it? If not, it is an operating deviation. A nightly job that leaves customers' marketing choices out of the list it sends to a vendor runs exactly as built, every night, and still breaks the promise, so it is a matter of design. One vendor without the contract that the policy requires of every vendor is a matter of operation.
+
+A walkthrough has a limit, too. Following one case shows that a procedure exists and makes sense. It does not show that the procedure worked all year, which takes a test of many cases from across the period.
 
 <MultipleChoice id="MCQ-ISC-00560">
 

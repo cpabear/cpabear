@@ -1124,7 +1124,7 @@ One vendor carries three labels, each with its own required contract. An exam qu
 
 **The breach.** On Monday, March 1, 2027, at 10:00 a.m., Grizzly Health confirms that an attacker could read the unencrypted portal records of 2,600 patients (2,100 Illinois residents, 380 Indiana residents, and 120 telehealth patients in Ireland) and had planted a script on the payment page that copied card numbers as patients typed them. Each source starts its own clock.
 
-**HIPAA.** This is a breach of unsecured PHI. Grizzly Health must notify each affected patient without unreasonable delay and no later than 60 days after discovery, which is Friday, April 30, 2027. Because 500 or more individuals are affected, it notifies HHS at the same time. More than 500 Illinois residents are affected, so it also notifies prominent media outlets in Illinois; the 380 Indiana residents fall below that threshold.
+**HIPAA.** This is a breach of unsecured PHI. Grizzly Health must notify each affected patient without unreasonable delay and no later than 60 days after discovery, which is Friday, April 30, 2027. Because 500 or more individuals are affected, it notifies HHS at the same time. More than 500 Illinois residents are affected, so it also notifies prominent media outlets in Illinois; the 380 Indiana residents fall below that threshold. The two thresholds are not quite the same: a breach of exactly 500 patients, all in one state, would go to HHS at once but not to the media, which takes more than 500.
 
 **GDPR.** For the 120 patients in Ireland, Grizzly Health is the controller. It must notify the supervisory authority, Ireland's Data Protection Commission, within 72 hours of becoming aware of the breach: by 10:00 a.m. on Thursday, March 4, 2027. Because exposed health records put the patients at high risk, it must also tell them without undue delay.
 
@@ -1167,6 +1167,10 @@ svg h=520 w=760
 <circle cx="13" cy="446" r="13" fill="var(--text)" />
 <text class="ax" x="0" y="502">No deadline for telling cardholders</text>
 ```
+
+**If someone knew sooner.** Suppose that on February 22, a billing clerk at Grizzly Health had noticed a stranger opening patients' records and told a manager, who was on vacation. HIPAA treats a covered entity as knowing what any of its workforce knows, other than the person who committed the breach, so the breach was discovered on February 22, and the last day to notify the patients would be April 23, a week earlier than the privacy office thinks. An auditor therefore asks who saw the problem first, not when the report reached the privacy office.
+
+**If Ursa Cloud saw it first.** The vendor does not write to the patients. It tells Grizzly Health, which gives the notices. As a processor under the GDPR, Ursa must do so without undue delay, and as a business associate under HIPAA, without unreasonable delay and within 60 days of discovery.
 
 <MultipleChoice id="MCQ-ISC-00369">
 
