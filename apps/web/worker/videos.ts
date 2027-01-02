@@ -259,6 +259,14 @@ async function play(request: Request, bucket: R2Bucket, pathname: string): Promi
     "content-type": file.type,
     "x-content-type-options": "nosniff",
   });
+  if (
+    new URL(request.url).searchParams.get("download") === "1" &&
+    (file.key.endsWith(".mp4") || file.key.endsWith(".vtt"))
+  ) {
+    const [section, folder] = file.key.split("/");
+    const ext = file.key.endsWith(".vtt") ? "vtt" : "mp4";
+    headers.set("content-disposition", `attachment; filename="${section}-${folder}.${ext}"`);
+  }
   const range = request.headers.get("range");
   // A player that starts at the beginning, as most do, needs one read of the
   // bucket. For any other part, the size has to be known first.
