@@ -272,6 +272,42 @@ stack max=560000 Where the free cash flow goes
 
 </MultipleChoice>
 
+#### From Adjusted EBITDA Down to Free Cash Flow {/* #from-adjusted-ebitda-down-to-free-cash-flow */}
+
+The same year can show a large EBITDA and very little cash. Sun Bear Co. rents bikes to other companies. Its net income was \$100,000, after \$40,000 of interest, \$30,000 of income tax, and \$230,000 of depreciation and amortization, so its EBITDA was \$400,000. (Operating income of \$170,000 plus depreciation and amortization gets there in one step, as long as net income holds nothing else below operating income.) Sun Bear also adds back \$50,000 that it spent to close a shop and \$50,000 of stock-based compensation, which makes its adjusted EBITDA **\$500,000**. To find the cash, take out every item that used cash and was left out of the measure:
+
+- **Closing the shop** was paid in cash: -\$50,000. The stock-based compensation was not, so it stays.
+- **Interest and taxes** were paid in cash: -\$70,000.
+- **Accounts receivable** grew by \$80,000. That revenue is in EBITDA, but customers have not paid it yet: -\$80,000.
+- **Cash flow from operations** is therefore **\$300,000**. Starting from net income gives the same amount: \$100,000 + \$230,000 + \$50,000 - \$80,000.
+- **Capital expenditures** on new bikes were \$270,000. They are in neither EBITDA nor cash flow from operations, and subtracting them leaves **free cash flow of \$30,000**.
+
+```drawing
+id: FIG-BAR-01494
+# Half a million of adjusted EBITDA, and $30,000 to spend
+text: Sun Bear Co. goes from adjusted EBITDA of $500,000 down to free cash flow. Closing a shop took $50,000, interest and taxes $70,000, and $80,000 was not collected, which leaves cash from operations of $300,000. New bikes took $270,000, which leaves $30,000.
+slide: bar/1.6/down/6
+bridge h=440 $
+- (start) Adjusted // EBITDA | 500000
+- Closing // the shop | -50000
+- Interest // and taxes | -70000
+- Not collected | -80000
+- (total) Cash from // operations | 300000
+- New bikes | -270000
+- (total) green Free // cash flow | 30000
+[phone]
+table Sun Bear Co. | Amount
+- Adjusted EBITDA | $500,000
+- Closing the shop | (50,000)
+- Interest and taxes | (70,000)
+- Not collected | (80,000)
+- (total) Cash from operations | 300,000
+- New bikes | (270,000)
+- (total) Free cash flow | $30,000
+```
+
+Sun Bear's owners want a \$100,000 dividend. EBITDA makes it look easy, and free cash flow shows that \$70,000 would have to come from cash on hand or from a new loan. Dividends and loan repayments are paid **out of** free cash flow, so do not subtract them to find it. The more equipment a business needs, the less its EBITDA says about its cash, because EBITDA leaves out both the depreciation and the cost of replacing what wears out.
+
 ### Core Earnings and Adjusted Net Income {/* #core-earnings-and-adjusted-net-income */}
 
 <Picture name="one-off-storm" />
@@ -391,6 +427,8 @@ The SEC does not prohibit non-GAAP measures. It requires transparency, so that i
 | **Per-share amounts and EBITDA** | A liquidity measure, such as free cash flow, may not be presented per share. A measure called EBIT or EBITDA must be calculated exactly as the acronym says, starting from net income; any other adjustment needs a different title, such as "Adjusted EBITDA." |
 
 Earnings releases furnished to the SEC on Form 8-K (Item 2.02) are not filed, but they must still meet the reconciliation, prominence, and purpose requirements. The staff positions in the last two rows come from the SEC staff's Compliance and Disclosure Interpretations (C&DIs) on non-GAAP measures, last revised in December 2022. For the exam, Item 10(e) of Regulation S-K is the rule to know, because Regulation S-K is one of the SEC references listed in the BAR blueprint.
+
+An accurate number can still break the prominence rule. In an [order from December 2018](https://www.sec.gov/files/litigation/admin/2018/34-84956.pdf), the SEC found that two of ADT Inc.'s earnings releases from that year failed to give GAAP measures equal or greater prominence. The headline of the release for the first quarter said that adjusted EBITDA was up 7%, and the highlights at the top did not mention the net loss. That came in the body of the release: the loss had grown from \$141 million to \$157 million. ADT agreed to pay a \$100,000 penalty, without admitting or denying the SEC's findings.
 
 <MultipleChoice id="MCQ-BAR-00035">
 
@@ -515,7 +553,7 @@ Same-store sales, subscriber counts, and customer retention rates are not non-GA
 
 The guidance also covers changes. When a company changes how it calculates or presents a metric, it should consider disclosing, to the extent material, how the new method differs from the old, why it changed, and the effect of the change on the amounts reported now and in prior periods. If the change is significant, the company may need to recast the prior periods' figures so that the periods compare on the same basis. And because a metric in MD&A is part of the filing, the company's disclosure controls and procedures should cover how it is gathered and calculated.
 
-For example, if Polar Inc. starts counting a store in same-store sales after 12 months of operation, instead of once it has been open for all of both years compared, it should disclose the new definition, the reason for it, and its effect on reported growth, and consider recasting the prior year's figure on the new basis.
+For example, if Polar Inc. starts counting a store in same-store sales after 12 months of operation, instead of once it has been open for all of both years compared, it should disclose the new definition, the reason for it, and its effect on reported growth, and consider recasting the prior year's figure on the new basis. Suppose that growth would be 5% under the old definition and 8% under the new one. Polar's stores have sold exactly the same amount either way. An investor who sees only the 8%, beside last year's figure on the old definition, would take a change in the counting for a better year.
 
 <MultipleChoice id="MCQ-BAR-00039">
 
@@ -662,6 +700,38 @@ The employee turnover rate is separations ÷ average headcount. Average headcoun
 
 </MultipleChoice>
 
+### Averages, Partial Years, and Survey Scores {/* #averages-partial-years-and-survey-scores */}
+
+Three of these measures are easy to get wrong, because the arithmetic looks simpler than it is.
+
+**Weight an average by what it counts.** Sloth Security measures how long customers wait for an answer, and its regions are not the same size:
+
+| Region | Requests | Average hours | Total hours |
+|---|---:|---:|---:|
+| East | 3,000 | 2.0 | 6,000 |
+| Central | 1,500 | 4.0 | 6,000 |
+| West | 500 | 9.0 | 4,500 |
+| **Total** | **5,000** | **3.3** | **16,500** |
+
+The company's average is 16,500 hours ÷ 5,000 requests = **3.3 hours**. Averaging the three regional averages gives 5.0 hours, because it lets the West's 500 requests count as much as the East's 3,000. The measure is hours per request, so each region's weight is its number of requests. An average can also hide a problem: 3.3 hours looks acceptable, while customers in the West wait 9.
+
+<Picture name="leaving" />
+
+**Compare a year with a year.** In the first quarter, 16 employees left Cub Entertainment while its headcount grew from 190 to 210. Average headcount is 200, so turnover is 16 ÷ 200 = 8%. Cub's limit is 16% a year, and 8% looks like half of it. But 8% is for one quarter. Four quarters like it would be 8% × 4 = **32%**, twice the limit.
+
+```drawing
+id: FIG-BAR-01495
+# One quarter looks fine until it becomes a year
+text: Cub Entertainment's employee turnover. One quarter is 8%, the limit for a year is 16%, and four quarters like this one would be 32%.
+slide: bar/1.10/pace/2
+columns h=430 %
+- gray One quarter | 8%
+- gray The limit // for a year | 16%
+- green Four quarters // like this one | 32%
+```
+
+**Leave the middle out of the subtraction, but not out of the total.** A net promoter score comes from one survey question: from 0 to 10, how likely are you to recommend us? Customers who answer 9 or 10 are **promoters**, those who answer 0 to 6 are **detractors**, and those who answer 7 or 8 are **passives**, who count only in the total. Suppose that 200 of Sloth Security's customers answer: 110 are promoters, 50 are passives, and 40 are detractors. Promoters are 110 ÷ 200 = 55% and detractors are 40 ÷ 200 = 20%, so the score is 55 - 20 = **35**. Dividing by the 150 promoters and detractors alone would overstate both percentages.
+
 ### Partial and Total Factor Productivity {/* #partial-and-total-factor-productivity */}
 
 <Picture name="worker-and-machine" />
@@ -675,6 +745,8 @@ $$
 $$
 
 Grizzly Industries made 50,000 units in Q1 with 25,000 labor hours and 100,000 pounds of material. In Q2 a new cutting machine let it make another 50,000 units with only 20,000 hours, but the machine wastes more material, so it used 110,000 pounds. At Q2 prices of \$20 an hour and \$4 a pound, Q1's inputs cost \$500,000 + \$400,000 = \$900,000 and Q2's cost \$400,000 + \$440,000 = \$840,000. Labor productivity rose 25%, from 2.0 to 2.5 units per hour, but TFP rose only about 7%, from 55.6 to 59.5 units per \$1,000 of input. For simplicity, the example counts only labor and material; a full measure would also count the cost of the machine itself.
+
+Using each quarter's own prices would give the wrong answer. Suppose that labor cost \$18 an hour and material \$3.50 a pound in Q1. At those prices, Q1's inputs cost only \$450,000 + \$350,000 = \$800,000, or 62.5 units per \$1,000, and the plant would seem to have become about 5% **less** productive by Q2, when it made 59.5. All that changed the result was higher prices, which say nothing about how well the plant uses its labor and material.
 
 ```drawing
 id: FIG-BAR-00011
@@ -863,6 +935,40 @@ The four perspectives form a chain. Training (learning and growth) should shorte
 
 </MultipleChoice>
 
+#### Worked Example: Sloth Security Cuts Its Training {/* #worked-example-sloth-security-cuts-its-training */}
+
+<Picture name="empty-chairs" />
+
+Sloth Security watches the alarms in 10,000 homes. In December, it cuts its technicians' training in half, which saves \$200,000. Operating income rises by the whole \$200,000 at once, and no customer complains. By June, technicians who do not know the system are making more mistakes. In September, when customers renew their contracts, more of them leave, and only in the next year are the sales gone.
+
+```drawing
+id: FIG-BAR-01496
+# Profit is the last to know
+text: Sloth Security cuts its training in December. In June there are more mistakes, and in September customers leave. Sales are down only in the next year. The measures that moved between June and September are leading measures.
+slide: bar/1.8/late/3
+timeline 0..13 pad=160 w=330
+- 0 December ;; Training is cut
+- 6 June ;; More mistakes
+- 9 September ;; Customers leave
+- 13 Next year ;; Sales are down
+- span green 5..10 Leading measures move here
+```
+
+Profit here is a **lagging** measure: it reports what has already happened, when it is late to fix it. Mistakes and lost customers are **leading** measures, which move while management can still do something. The scorecard for the year of the cut shows both kinds:
+
+| Perspective | Measure | Target | Actual |
+|---|---|---:|---:|
+| Financial | Operating income | \$1,000,000 | \$1,200,000 |
+| Customer | Customer retention rate | 90% | 85% |
+| Internal Process | Alarms handled wrong | 1% | 3% |
+| Learning and Growth | Training hours per technician | 40 | 20 |
+
+- **Retention.** Sloth started the year with 10,000 customers and ended it with 9,300, of whom 800 were new. So (9,300 - 800) ÷ 10,000 = **85%** of them stayed. Dividing 9,300 by 10,000 gives 93%, which counts customers who were not there to keep.
+- **The cost.** In earlier years, 92% stayed. Seven points of 10,000 customers is 700 more who left, and at \$500 a year each, that is **\$350,000** of sales a year, against a saving of \$200,000.
+- **What to fix first.** Read the card from the bottom up. Customers leave because of the mistakes, and the mistakes come from too little training, so training comes first. The other two are unlikely to improve until it does.
+
+The chain is management's expectation, not a fact, so test it every year. If training goes up and the mistakes do not go down, something in the chain is wrong, and the company is spending money on the wrong thing.
+
 ---
 
 ## Benchmarking {/* #benchmarking */}
@@ -886,7 +992,7 @@ A competitor analysis follows a simple sequence:
 5. Develop action plans.
 6. Monitor progress.
 
-The normalizing step deserves care. Before comparing, make sure **accounting policies**, **business models**, and **geographic mix** are similar enough. A different depreciation method or revenue recognition pattern can make a profitable company look weaker than its peers, or the reverse.
+The normalizing step deserves care. Before comparing, make sure **accounting policies**, **business models**, and **geographic mix** are similar enough. A different depreciation method or revenue recognition pattern can make a profitable company look weaker than its peers, or the reverse. Even the same method can do it. Suppose two companies each buy the same \$50,000 truck and use straight-line depreciation with no salvage value. The one that expects to use it for 5 years reports \$10,000 of expense a year, and the one that expects 10 years reports \$5,000, so the second looks more profitable in each of the first five years.
 
 **Example: Bear Co. vs. Industry**
 

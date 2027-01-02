@@ -102,7 +102,7 @@
     "title": "From net income to EBITDA to free cash flow",
     "folder": "1-6-ebitda-and-free-cash-flow",
     "type": "worked problem",
-    "minutes": 9,
+    "minutes": 11,
     "visual": "Bridge from net income up to EBITDA and adjusted EBITDA, then a second one down to free cash flow",
     "question": "MCQ-BAR-00029",
     "simulation": "TBS-BAR-00009",
@@ -111,7 +111,8 @@
       "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda",
       "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjusted-ebitda",
       "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf",
-      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#net-debt-and-net-leverage"
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#net-debt-and-net-leverage",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#core-earnings-and-adjusted-net-income"
     ]
   },
   {
@@ -119,7 +120,7 @@
     "title": "What the SEC will not let a company say",
     "folder": "1-7-sec-rules-on-non-gaap-measures",
     "type": "lesson",
-    "minutes": 9,
+    "minutes": 10,
     "visual": "An earnings release marked up like an editor's draft, one rule for each mark",
     "question": "MCQ-BAR-00035",
     "simulation": "TBS-BAR-00062",
@@ -151,8 +152,8 @@
     "title": "Read a dashboard without being fooled",
     "folder": "1-9-reading-a-dashboard-without-being-fooled",
     "type": "lesson",
-    "minutes": 10,
-    "visual": "A monthly sales trend and scatter plot beside a billing extract reconciled to the general ledger",
+    "minutes": 9,
+    "visual": "The same three numbers on two scales, a monthly sales trend, a scatter plot, and a billing extract compared with the general ledger",
     "chapter": "Financial Statement Analysis",
     "sources": [
       "/textbook/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs",
@@ -170,7 +171,9 @@
     "sources": [
       "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity",
       "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking",
-      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting"
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#key-performance-indicators-in-mda",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#same-store-sales-comparable-store-sales"
     ]
   },
   {
