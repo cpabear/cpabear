@@ -7,27 +7,13 @@
   top: calc(var(--ifm-navbar-height) + 1.25rem);
 }
 
-/* "or" between the two ways, on a line that fades out to both sides. */
-.or {
-  display: flex;
-  gap: 0.75rem;
-  align-items: center;
-  margin: 1.5rem 0;
-  color: var(--pick-quiet);
-  font-size: 0.875rem;
-  line-height: 1;
-}
-
-.or::before,
-.or::after {
-  flex: 1;
-  height: 1px;
-  background: linear-gradient(to right, transparent, var(--pick-line-strong));
-  content: "";
-}
-
-.or::after {
-  transform: scaleX(-1);
+/* The short wave between the two ways, in the middle of the panel. */
+.wave {
+  width: var(--cpab-wave-width);
+  height: 0.5rem;
+  margin: 2.5rem auto;
+  background: var(--cpab-wave-color);
+  mask: var(--cpab-wave) center / contain no-repeat;
 }
 
 .head {
@@ -225,7 +211,7 @@
     padding: 0.75rem 1.25rem 0.75rem 0;
   }
 
-  .or ~ .way {
+  .wave ~ .way {
     padding: 0.75rem 0 0.75rem 1.25rem;
     border-left: 1px solid var(--pick-line);
   }
@@ -237,7 +223,7 @@
   }
 
   /* Clear is its x alone. */
-  .or,
+  .wave,
   .clear span,
   .list,
   .inPanel,
@@ -278,12 +264,12 @@
   }
 
   .way,
-  .or ~ .way {
+  .wave ~ .way {
     flex: none;
     padding: 0.6rem 0;
   }
 
-  .or ~ .way {
+  .wave ~ .way {
     border-top: 1px solid var(--pick-line);
     border-left: 0;
   }
@@ -296,11 +282,11 @@
     gap: 0.5rem;
   }
 
-  .or ~ .way a.button {
+  .wave ~ .way a.button {
     padding: 0 0.95rem;
   }
 
-  .or ~ .way a.button svg {
+  .wave ~ .way a.button svg {
     display: none;
   }
 }
