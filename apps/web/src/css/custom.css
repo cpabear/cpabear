@@ -109,7 +109,7 @@
   --cpab-font-body: "Source Serif 4", Georgia, Cambria, "Times New Roman",
     Times, serif;
   /* Monospace text across the textbook, flashcards, Ask AI, drawings, and
-     practice. The exam view's classic text keeps Courier New on purpose. */
+     practice. The exam view's questions keep Courier New on purpose. */
   --ifm-font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular,
     Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --ifm-letter-spacing-base: -0.01em; /* for body text: slightly tight, less than headings */

@@ -9,7 +9,6 @@ import {
   useState,
 } from "react";
 
-import { useExamText } from "@site/src/components/Practice/settings";
 import { noteAnswer, noteSimulation } from "@site/src/components/SiteData/collect";
 import { CalculatorWindow } from "./components/Calculator";
 import { FloatingWindow } from "./components/FloatingWindow";
@@ -34,7 +33,6 @@ import { attachmentOf, useAskAi, useKeptTest } from "./useAskAi";
 import "./fonts.css";
 import "./reset.css";
 import "./exam.css";
-import "./modern.css";
 
 /** Loaded on first use: most questions are answered without it. */
 const SpreadsheetWindow = lazy(() => import("./spreadsheet/ui/SpreadsheetWindow"));
@@ -95,13 +93,11 @@ const nothing = (): void => {};
  *
  * It is laid out like the exam's own screen, with its ribbon, its toolbar, and
  * its clock (exam.css), and came from the test bank
- * (github.com/cpabear/testbank, app/exam). Its text has two styles, which the
- * reader picks in the settings: modern, the default (modern.css), or classic.
+ * (github.com/cpabear/testbank, app/exam).
  */
 export default function ExamShell(props: ExamShellProps) {
   const { exam, visible, questionOf, onResult, preview } = props;
   const { onQuestionChange = nothing, onSwitchView = nothing, onClose = nothing } = props;
-  const text = useExamText();
   const reducer = useMemo(() => sessionReducer(exam), [exam]);
   // Back from signing in to Ask AI, the test goes on where the reader left it.
   const kept = useKeptTest(exam);
@@ -301,10 +297,7 @@ export default function ExamShell(props: ExamShellProps) {
   return (
     <div className={`exam-screen${preview ? " exam-screen--preview" : ""}`} hidden={!visible}>
       <div ref={examFrame} className="exam-frame">
-        <div
-          ref={shell}
-          className={`exam${text === "modern" ? " exam--modern" : ""}${calculatorOpen ? " exam--calculator" : ""}`}
-        >
+        <div ref={shell} className={`exam${calculatorOpen ? " exam--calculator" : ""}`}>
           <HeaderRibbon
             title={exam.title}
             // As in the exam, Close leaves at once, without asking.

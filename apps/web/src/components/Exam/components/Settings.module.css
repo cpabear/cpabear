@@ -1,5 +1,5 @@
 /* The exam view's settings, over the whole window. The page behind is dimmed
-   only a little, so that a new text style shows as it is picked. */
+   only a little, so that a new text size or timer shows as it is picked. */
 .backdrop {
   position: fixed;
   inset: 0;

@@ -1,10 +1,8 @@
 import { type RefObject, useId } from "react";
 import { Dialog } from "@base-ui/react/dialog";
-import { Type, X } from "lucide-react";
+import { X } from "lucide-react";
 
 import PictureChoice from "@site/src/components/Practice/PictureChoice";
-import { type Option, Segments } from "@site/src/components/Practice/Segments";
-import { type ExamText, setExamText, useExamText } from "@site/src/components/Practice/settings";
 import { TimerKind, TimerPace } from "@site/src/components/Practice/TimerOptions";
 import { VIEWS } from "@site/src/components/Practice/views";
 import {
@@ -49,35 +47,12 @@ function TimerSetting() {
   );
 }
 
-const TEXT_STYLES: Option<ExamText>[] = [
-  { value: "modern", label: "Modern" },
-  { value: "classic", label: "Classic" },
-];
-
-function TextStyleSetting() {
-  return (
-    <section className={styles.setting} aria-label="Text style">
-      <Segments
-        icon={Type}
-        label="Text style"
-        options={TEXT_STYLES}
-        value={useExamText()}
-        onChange={setExamText}
-      />
-      <p className={styles.hint}>
-        Classic is plainer and tighter, with buttons in capitals, for practice closer to exam day.
-      </p>
-    </section>
-  );
-}
-
 /** Text size and Ask AI are the reader settings' own, and the same choice in both places. */
 function SettingsList({ onSwitchView }: { onSwitchView: () => void }) {
   return (
     <div className={styles.list}>
       <LayoutSetting onSwitchView={onSwitchView} />
       <TimerSetting />
-      <TextStyleSetting />
       <TextSizeSetting />
       <SwitchSetting
         flag={ASK_AI_FLAG}

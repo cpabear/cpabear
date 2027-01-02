@@ -15,8 +15,6 @@ import {
 // - the view: the exam view, a full screen that shows one question at a time
 //   (src/components/Exam), which is the default, or the study view, a page in
 //   the book's own design;
-// - the exam view's text style: modern, which is the default, in the site's
-//   typeface with open spacing, or classic, plain and tight;
 // - the exam view's timer: one for each question, one for the whole test, or
 //   none, whether it shows the time spent or the time left, and how long to
 //   allow for a question of each kind;
@@ -38,7 +36,6 @@ import {
 // keeps its view (examScreen.ts).
 
 export type PracticeView = "exam" | "book";
-export type ExamText = "modern" | "classic";
 export type ExamTimer = "question" | "test" | "off";
 export type TimerCounts = "spent" | "left";
 
@@ -54,7 +51,6 @@ export type Pace = Record<keyof typeof PACES, number>;
 const VIEW_ATTRIBUTE = "data-practice-view";
 
 const view = createChoice<PracticeView>("cpabear-practice-view", ["exam", "book"]);
-const text = createChoice<ExamText>("cpabear-exam-text", ["modern", "classic"]);
 const timer = createChoice<ExamTimer>("cpabear-exam-timer", ["question", "test", "off"]);
 const timerCounts = createChoice<TimerCounts>("cpabear-exam-timer-counts", ["spent", "left"]);
 const pace = {
@@ -73,10 +69,6 @@ const typed = createSetting<string>("cpabear-practice-count", "", (saved) =>
 export const getPracticeView = view.get;
 export const usePracticeView = view.use;
 export const setPracticeView = view.set;
-
-/** How the text of the exam view is set. */
-export const useExamText = text.use;
-export const setExamText = text.set;
 
 /** What the exam view's timer times. */
 export const useExamTimer = timer.use;

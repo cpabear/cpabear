@@ -192,7 +192,7 @@ In dark mode a lemon that dark turns olive, so `meadow` uses a green leaning to 
 
 #### Exam view
 
-The exam view of a practice set or session (`src/components/Exam`) is light in both color modes. It copies the CPA exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`, the same in its modern and its classic text style, but for the number of an answered question, which the modern style sets in `#566972`. The spreadsheet's other colors are written out in `spreadsheet/ui/spreadsheet.css`.
+The exam view of a practice set or session (`src/components/Exam`) is light in both color modes. It copies the CPA exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`, and the spreadsheet's other colors are written out in `spreadsheet/ui/spreadsheet.css`.
 
 | Color | Value | Used for |
 |---|---|---|
@@ -337,6 +337,6 @@ The full-color bears are generated images: on the home page, the hero's two rows
 | [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs and search excerpts |
 | [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | Monospace text (inline code, SQL queries, logs, and code blocks) in chapters, flashcards, Ask AI, drawings, and practice |
 | [Archivo](https://fonts.google.com/specimen/Archivo) | The wordmark, at the normal width, and in Archivo Expanded, the six exam sections' codes (FAR, AUD, REG, BAR, ISC, and TCP), wherever they stand on their own. Nothing else |
-| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: the toolbar, the windows of the calculator and the spreadsheet, and the other controls in the classic text style (which keeps Courier New for code). Spreadsheet formulas are in Consolas |
+| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: its controls and its questions in Roboto, and the spreadsheet's cells in Carlito. Code in a question is in Courier New, and spreadsheet formulas are in Consolas. Its explanations and Ask AI are in Inter |
 
-Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view's classic text style follows the CPA exam's screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.
+Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view follows the CPA exam's screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.

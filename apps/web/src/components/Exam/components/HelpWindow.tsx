@@ -501,21 +501,12 @@ const TOPICS: Topic[] = [
       <>
         <p>
           The gear at the top right opens the settings. They have the layout, which is this screen
-          or the study view, the timer, and the text:
+          or the study view, the timer, the size of the text in questions and exhibits, and a switch
+          that hides Ask AI.
         </p>
-        <ul>
-          <li>
-            <b>Modern</b> text is the style of the rest of CPA Bear, with more room between lines.
-          </li>
-          <li>
-            <b>Classic</b> text is plainer and tighter, with buttons in capitals, for practice
-            closer to exam day.
-          </li>
-        </ul>
         <p>
-          The settings also change the size of the text in questions and exhibits, and hide or show
-          Ask AI. Both of these carry over to the rest of the site. Your answers stay as they are,
-          whatever you change.
+          The text size and the switch carry over to the rest of the site. Your answers stay as they
+          are, whatever you change.
         </p>
       </>
     ),
