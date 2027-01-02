@@ -1067,6 +1067,37 @@ The **source** of income decides which country has the first claim to tax it. A 
 
 One exception applies only to the foreign tax credit limitation. For tax years beginning after 2025, a U.S. company that sells goods it produces in the United States through an **office in another country** may treat the income that belongs to that office as foreign-source, up to **50%** of the income from those sales. The goods must be sold for use outside the United States. Without a foreign office, all of the income stays U.S.-source.
 
+For each kind of income, only the one fact beside it in the table matters. Everything else in the story, such as where the customer is or where the money is deposited, does not count.
+
+> **Example:** Panda Industries, a foreign corporation that makes bike parts, receives four payments from U.S. companies.
+>
+> - **\$50,000 for testing bike frames** in its laboratory at home. The work is done abroad, so the income is foreign-source, and the United States cannot tax it.
+> - **\$50,000 for the use of a gear it patented**, on bikes built in Texas. The patent is used here, so the royalty is U.S.-source.
+> - **\$20,000 of interest** on a U.S. corporation's bonds. The payer resides here, so the interest is U.S.-source.
+> - **\$30,000 of dividends** from a U.S. corporation. The payer was incorporated here, so the dividends are U.S.-source.
+>
+> The first two payments are the same amount from the same customer, and only one of them can be taxed here.
+
+```drawing
+id: FIG-TCP-01167
+# One fact puts each payment on its side of the border
+text: Testing, $50,000, is foreign-source because the work is done abroad. The royalty, $50,000, the interest, $20,000, and the dividends, $30,000, are U.S.-source, so $100,000 can be taxed in the United States.
+svg h=390
+<g><picture name="bike-design" x="220" y="230" width="230" height="210" /><text x="220" y="300" text-anchor="middle" font-weight="500">Testing</text><text class="ax" x="220" y="350" text-anchor="middle">$50,000, foreign</text></g>
+<path d="M470 10V370" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 12" />
+<g><picture name="patent-seal-vault" x="730" y="230" width="230" height="210" /><text x="730" y="300" text-anchor="middle" font-weight="500">Royalty</text><text class="ax" x="730" y="350" text-anchor="middle">$50,000, U.S.</text></g>
+<g><picture name="bond" x="1090" y="230" width="220" height="200" /><text x="1090" y="300" text-anchor="middle" font-weight="500">Interest</text><text class="ax" x="1090" y="350" text-anchor="middle">$20,000, U.S.</text></g>
+<g><picture name="shares" x="1450" y="230" width="220" height="200" /><text x="1450" y="300" text-anchor="middle" font-weight="500">Dividends</text><text class="ax" x="1450" y="350" text-anchor="middle">$30,000, U.S.</text></g>
+[phone]
+table Payment | Amount | Source
+- Testing | $50,000 | Foreign
+- Royalty | 50,000 | __U.S.__
+- Interest | 20,000 | __U.S.__
+- Dividends | 30,000 | __U.S.__
+```
+
+The same facts decide for a U.S. corporation. If Koala Inc. sends an employee to Japan to train a customer, the fee is from Japan, because the work is done there. If it rents a warehouse in Peru to a U.S. tenant, the rent is from Peru. But if a customer in Ohio pays Koala interest on an overdue bill, the interest is from the United States, even if it goes into a bank account in Peru.
+
 <MultipleChoice id="MCQ-TCP-00239">
 
 Bear Co., a U.S. corporation, earns the following items during the year. Which of them is foreign-source income?
@@ -1141,6 +1172,25 @@ A foreign corporation pays U.S. tax on two kinds of U.S. income, and in differen
 <Picture name="passport" />
 
 The branch profits tax approximates the dividend withholding tax a U.S. subsidiary's foreign parent would pay. Its base is the branch's **dividend equivalent amount**: its effectively connected earnings and profits for the year, after U.S. income tax, reduced by any increase in its **U.S. net equity** (earnings reinvested in U.S. branch assets) or increased by any decrease.
+
+> **Example:** In 2027, Panda Industries, whose country has no tax treaty with the United States, opens a repair shop in Ohio. The shop has \$900,000 of sales and \$500,000 of costs, and Panda puts \$116,000 of its earnings into new tools for the shop.
+>
+> - **Regular tax:** 21% × (\$900,000 - \$500,000) = \$84,000
+> - **Earnings after tax:** \$400,000 - \$84,000 = \$316,000
+> - **Dividend equivalent amount:** \$316,000 - \$116,000 = \$200,000
+> - **Branch profits tax:** 30% × \$200,000 = \$60,000
+> - **Total U.S. tax:** \$84,000 + \$60,000 = **\$144,000**
+
+```drawing
+id: FIG-TCP-01168
+# The second tax falls only on what leaves the shop
+text: The shop has $316,000 of earnings after the regular tax. The $116,000 put into new tools is not taxed again. The other $200,000 bears the 30% branch profits tax, which is $60,000.
+stack max=316000 The shop's earnings after the 21% tax: $316,000
+- gray 116000 $116,000 ;; New tools // for the shop
+- green 200000 __$200,000__ ;; Taxed again at 30%: $60,000
+```
+
+FDAP income works the other way. No costs come off, and the foreign corporation usually files no return for it: the payer withholds the 30% and sends it to the IRS, and a payer that fails to withhold is liable for the tax itself.
 
 Under most treaties, a foreign corporation's business profits are taxable in the United States only if they are attributable to a **permanent establishment (PE)**. A PE is a fixed place of business through which the enterprise carries on business, such as an office, branch, factory, or workshop. A construction site that lasts longer than a period set by the treaty, or a dependent agent who habitually concludes contracts in the corporation's name, also creates one. Activities that are only preparatory or auxiliary, such as storing goods, displaying them, or purchasing, generally do not.
 
@@ -1279,6 +1329,21 @@ A U.S. corporation can operate abroad through a **branch** (an unincorporated of
 
 The §245A deduction has conditions. The recipient must be a domestic C corporation that owns at least 10% of the foreign corporation's vote or value, whether or not the foreign corporation is a CFC, and it must hold the stock for **more than 365 days** during the 731-day period that begins 365 days before the ex-dividend date. The deduction covers only the foreign-source portion of the dividend. A foreign-source dividend from a foreign corporation that fails these tests gets no DRD at all: the 50% and 65% DRDs apply to dividends from domestic corporations, not to a foreign corporation's foreign earnings.
 
+**Which one costs less?** A branch is usually better while the new operation loses money, since its losses reduce U.S. tax at once. A subsidiary is usually better once it earns steady profits, since a C corporation deducts 40% of the subsidiary's tested income (see [Controlled Foreign Corporations](#controlled-foreign-corporations)).
+
+> **Example:** Koala Inc., a U.S. corporation with plenty of other income, opens shops in Japan. They lose \$300,000 in 2027 and make \$500,000 in 2028: \$100,000 of interest, which is Subpart F income, and \$400,000 from the shops, which is tested income. In 2029, they only send cash home. Foreign taxes are ignored.
+>
+> | U.S. tax on the shops | Branch | Subsidiary |
+> |---|---:|---:|
+> | 2027: the loss | (\$63,000) | \$0 |
+> | 2028: 21% of \$500,000, or of \$340,000 | 105,000 | 71,400 |
+> | 2029: the cash | 0 | 0 |
+> | **Three years** | **\$42,000** | **\$71,400** |
+>
+> The subsidiary's \$340,000 is the \$100,000 of Subpart F income plus \$400,000 less the 40% deduction of \$160,000. After three years the branch is ahead, but only because of its loss. One more year like 2028 makes the totals \$147,000 and \$142,800, and the subsidiary is ahead from then on.
+
+Starting with a branch and moving it into a subsidiary once it makes money does not get the best of both. When a U.S. corporation transfers substantially all of a foreign branch's assets to a foreign corporation in which it owns at least 10%, the losses it deducted for the branch, less any income the branch has earned since, are generally added back to its income (§91).
+
 <MultipleChoice id="MCQ-TCP-00244">
 
 In 2026, Bear Co., a domestic C corporation, receives three dividends paid entirely out of foreign corporations' earnings outside the United States: \$300,000 from Polar SA (not a CFC), 40% owned for six years; \$50,000 from Grizzly AG, 30% owned from two months before the dividend until one month after it; and \$20,000 from Panda Ltd., 5% owned for many years. What is Bear Co.'s dividends-received deduction for these dividends?
@@ -1332,10 +1397,25 @@ A foreign branch is an unincorporated office of Bear Co., so its income and loss
 
 <Picture name="globe" />
 
-A **controlled foreign corporation (CFC)** is a foreign corporation in which **U.S. shareholders** together own more than **50%** of the vote or value. A U.S. shareholder is a U.S. person owning at least **10%** of the vote or value. Two regimes make a U.S. shareholder include a CFC's income currently, whether or not the CFC pays a dividend:
+A **controlled foreign corporation (CFC)** is a foreign corporation in which **U.S. shareholders** together own more than **50%** of the vote or value. A U.S. shareholder is a U.S. person owning at least **10%** of the vote or value. The order of the two steps matters: first keep only the U.S. owners with at least 10%, then ask whether those owners together have more than half.
 
-- **Subpart F income** is mainly passive and easily moved income, such as dividends, interest, rents, and royalties, plus certain sales and services income from related-party deals.
-- **Net CFC tested income (NCTI)** picks up most of the CFC's remaining income. OBBBA renamed this inclusion (formerly global intangible low-taxed income, or GILTI) for tax years beginning after December 31, 2025, and repealed the old exclusion for a deemed 10% return on the CFC's tangible assets. A domestic C corporation deducts **40%** of its NCTI inclusion under §250, and it may credit **90%** of the foreign taxes tied to the inclusion.
+> **Example:** A company in Peru is owned 28% by Grizzly Inc., a U.S. corporation, 24% by Kenji and 8% by Ana, who are U.S. citizens not related to anyone else here, and 40% by people in Peru. Ana has less than 10%, so she is not a U.S. shareholder. Grizzly and Kenji together have 28% + 24% = **52%**, so the company is a CFC.
+
+```drawing
+id: FIG-TCP-01169
+# Only the two green owners count
+text: Grizzly Inc. owns 28% and Kenji owns 24%, which is 52% together, more than half. Ana's 8% is left out, and people in Peru own the other 40%.
+stack max=100 Who owns the company in Peru
+- green 28 28% ;; Grizzly Inc.
+- green 24 24% ;; Kenji
+- (hatch) 8 8% ;; Ana
+- gray 40 40% ;; People in Peru
+```
+
+Two regimes make a U.S. shareholder include a CFC's income currently, whether or not the CFC pays a dividend:
+
+- **Subpart F income** is mainly passive and easily moved income, such as dividends, interest, rents, and royalties, plus certain sales and services income from related-party deals. If Grizzly Inc. makes canoes in the United States and sells them to its CFC, which only resells them in other countries, the CFC's profit on them is usually Subpart F income. It is taxed in full, with no special deduction.
+- **Net CFC tested income (NCTI)** picks up most of the CFC's remaining income. OBBBA renamed this inclusion (formerly global intangible low-taxed income, or GILTI) for tax years beginning after December 31, 2025, and repealed the old exclusion for a deemed 10% return on the CFC's tangible assets. A domestic C corporation deducts **40%** of its NCTI inclusion under §250, and it may credit **90%** of the foreign taxes tied to the inclusion. An individual shareholder includes the same kinds of income but generally does not get the 40% deduction.
 
 > **Example:** Bear Co. owns 100% of Bear GmbH, a CFC that earns \$1,000,000 of tested income and, to keep things simple, pays no foreign tax. Bear Co. includes \$1,000,000 of NCTI, deducts 40% (\$400,000), and pays 21% × \$600,000 = **\$126,000**, an effective rate of 12.6%. When Bear GmbH later distributes those earnings, they are previously taxed and are not taxed again. If Bear GmbH had paid foreign tax, Bear Co. would also include the tax as a §78 gross-up and claim a credit for 90% of it.
 
@@ -1348,9 +1428,43 @@ stack max=1000000
 - (hatch) 400000 $400,000 ;; Deducted
 ```
 
+Older study materials describe the rules for tax years that began before 2026:
+
+| | Before 2026 (GILTI) | 2026 and later (NCTI) |
+|---|---|---|
+| **Deduction for a C corporation** | 50% | 40% |
+| **Share of the foreign tax that can be credited** | 80% | 90% |
+| **10% return on tangible assets** | Left out | Included |
+
+**With foreign tax.** The gross-up and the credit work in two steps: add the foreign tax back to income, and then credit 90% of it.
+
+> **Example:** Grizzly Inc., a domestic C corporation, owns 80% of Grizzly Europe Corp., a CFC. Its share of the CFC's tested income is \$540,000 after \$60,000 of foreign income tax.
+>
+> - **Inclusion with the gross-up:** \$540,000 + \$60,000 = \$600,000
+> - **After the 40% deduction:** \$600,000 - \$240,000 = \$360,000
+> - **U.S. tax before the credit:** 21% × \$360,000 = \$75,600
+> - **Credit:** 90% × \$60,000 = \$54,000
+> - **U.S. tax:** \$75,600 - \$54,000 = **\$21,600**
+>
+> The other \$6,000 of foreign tax is lost, because a credit for NCTI cannot be carried to another year.
+
+```drawing
+id: FIG-TCP-01170
+# The credit takes off 90% of the foreign tax
+text: A running total. U.S. tax before the credit, $75,600; the credit for 90% of the $60,000 of foreign tax, minus $54,000; U.S. tax left, $21,600.
+bridge h=360 $
+- (start) Tax before // the credit | 75600
+- 90% of // $60,000 | -54000
+- (total) U.S. tax | 21600
+```
+
+At a foreign rate of 14% or more, the credit usually takes the U.S. tax on NCTI down to zero, because 90% of 14% is 12.6%, the same as the U.S. rate after the 40% deduction.
+
+**Can Congress tax a shareholder on money the corporation kept?** The Supreme Court allowed it in 2024, for a one-time tax that Congress placed in 2017 on the past profits of American-controlled foreign corporations. Charles and Kathleen Moore had invested \$40,000 in KisanKraft, a company in India, for 13% of its stock. It earned a great deal and distributed nothing to them, and their share of its profits came to about \$508,000 by the end of 2017. They paid \$14,729 of tax on it and sued for a refund. The Court held that Congress could attribute the corporation's income to its American shareholders and tax them on it ([*Moore v. United States*](https://www.supremecourt.gov/opinions/23pdf/22-800_jg6o.pdf)). Subpart F and the tax on tested income work the same way every year.
+
 <Picture name="ship" />
 
-OBBBA also renamed the related deduction for export income. A domestic C corporation that sells property or services to foreign customers deducts 33.34% of its **foreign-derived deduction eligible income (FDDEI)**, formerly called foreign-derived intangible income (FDII), for an effective rate of about 14%.
+OBBBA also renamed the related deduction for export income. A domestic C corporation that sells property or services to foreign customers deducts 33.34% of its **foreign-derived deduction eligible income (FDDEI)**, formerly called foreign-derived intangible income (FDII), for an effective rate of about 14%. On \$1,000,000 of such income, the deduction is \$333,400, and the tax is 21% × \$666,600 = \$139,986. So a C corporation's income from abroad can bear three rates: 21% on Subpart F income, about 14% on export income, and 12.6% on tested income before any credit.
 
 <MultipleChoice id="MCQ-TCP-00246">
 
@@ -1403,7 +1517,7 @@ A U.S. corporation can credit foreign income taxes against its U.S. tax, but onl
 
 $$\text{FTC limitation} = \text{U.S. tax before credit} \times \frac{\text{Foreign-source taxable income}}{\text{Worldwide taxable income}}$$
 
-The limitation is computed separately for each category (basket) of income, such as passive income, general income, and NCTI. Excess credits carry back 1 year and forward 10 years, except that NCTI-basket credits cannot be carried at all. To find foreign-source taxable income, subtract from foreign-source gross income the expenses directly related to it plus a share of the expenses that relate to all income.
+The limitation is computed separately for each category (basket) of income, such as passive income, foreign branch income, general income, and NCTI. Excess credits carry back 1 year and forward 10 years, except that NCTI-basket credits cannot be carried at all. To find foreign-source taxable income, subtract from foreign-source gross income the expenses directly related to it plus a share of the expenses that relate to all income.
 
 > **Example:** Bear Co. has \$3,000,000 of U.S.-source gross income and \$1,000,000 of foreign-source gross income. Expenses directly related to each are \$2,000,000 and \$400,000. Shared overhead of \$600,000 is apportioned by gross income: 25%, or \$150,000, to foreign sources.
 >
@@ -1414,6 +1528,8 @@ The limitation is computed separately for each category (basket) of income, such
 >
 > Bear Co. paid \$120,000 of foreign tax, so it credits \$94,500 and carries the other \$25,500 back 1 year or forward 10. Its net U.S. tax of \$115,500 equals 21% of its U.S.-source income, which is the limitation working as intended.
 
+For a C corporation whose rate is 21%, the limitation for each category is simply 21% of the foreign-source taxable income in it.
+
 ```drawing
 id: FIG-TCP-00051
 # The credit stops at the U.S. tax on foreign income
@@ -1422,6 +1538,18 @@ stack max=120000 Foreign tax paid: $120,000
 - green 94500 $94,500 ;; Credited this year
 - (hatch) 25500 $25,500 ;; Carried back // or forward
 ```
+
+<Picture name="height-bar" />
+
+**Two categories.** Spare room under one category's limitation cannot be used for the tax of another. Otherwise a corporation could buy bonds in a country with low taxes just to make room for the high taxes of a country where it does business.
+
+> **Example:** Koala Inc. has \$1,000,000 of worldwide taxable income, so its U.S. tax before credits is \$210,000. Of that income, \$300,000 is general category income from a job in Japan, which took \$90,000 of tax, and \$90,000 is passive interest from Peru, which withheld \$15,000.
+>
+> - **General:** the limitation is \$210,000 × \$300,000 / \$1,000,000 = \$63,000, so Koala credits \$63,000 of the \$90,000.
+> - **Passive:** the limitation is \$210,000 × \$90,000 / \$1,000,000 = \$18,900, so Koala credits all \$15,000.
+> - **Credit for the year:** \$63,000 + \$15,000 = **\$78,000**. With one limitation for both, it would have been 21% × \$390,000 = \$81,900.
+>
+> The \$27,000 of tax from Japan that did not fit stays in the general category. Suppose the year before had no room, and next year Koala has \$200,000 of general category income from Canada, which takes \$30,000 of tax. The limitation is \$42,000, so there is room for \$12,000 of the old tax, and the other \$15,000 carries forward.
 
 <MultipleChoice id="MCQ-TCP-00248">
 
@@ -1514,7 +1642,7 @@ One more rule ties back to §245A. No credit and no deduction is allowed for for
 
 <MultipleChoice id="MCQ-TCP-00250">
 
-Grizzly Inc., a U.S. corporation, operates a branch in Country Y. Before any deduction for foreign taxes, its 2026 worldwide taxable income is \$1,030,000, including \$330,000 of foreign-source general category income from the branch. The branch paid Country Y \$60,000 of income tax and \$30,000 of value-added tax that it could not recover. Grizzly chooses to credit foreign income taxes and has no foreign tax credit carryovers. What is Grizzly's 2026 U.S. income tax after the foreign tax credit?
+Grizzly Inc., a U.S. corporation, operates a branch in Country Y. Before any deduction for foreign taxes, its 2026 worldwide taxable income is \$1,030,000, including \$330,000 of foreign-source income from the branch. The branch paid Country Y \$60,000 of income tax and \$30,000 of value-added tax that it could not recover. Grizzly chooses to credit foreign income taxes and has no foreign tax credit carryovers. What is Grizzly's 2026 U.S. income tax after the foreign tax credit?
 
 - \$147,000
   > This treats the VAT as a creditable income tax and credits \$69,300, the limitation on \$330,000 of foreign-source income. A VAT is not an income tax, so it is deducted, not credited.

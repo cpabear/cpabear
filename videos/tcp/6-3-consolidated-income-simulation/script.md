@@ -1,254 +1,296 @@
 ---
 number: 6.3
-title: Simulation: // consolidated taxable income
-subtitle: Three incomes, seven notes, and one number at the end
+title: Consolidated taxable income, // step by step
+subtitle: Three companies, and one tax of $177,030
 bear: laptop
 voice: Tegan
-strip: Who is in | Inside the group | Group totals | The answer
-links: This simulation, more like it, and the chapter
+spoken: shine
+links: Intercompany Transactions in Consolidated Returns: the chapter, its practice questions, and a simulation
 ---
 
-## Three incomes (hook)
+## One number for three companies (hook)
 
 ```screen
-# Add them up, and you get the wrong answer
-[left 54]
-doc Separate taxable income ;; Bramblewood group, 2026
-- @m1 Bramblewood Holdings | $902,000
-- @m2 Bramblewood Foods | 420,000
-- @m3 Riverbend Logistics | 160,000
-- (total) @m4 Total | $1,482,000
+# Three companies pay tax on __@a0* one number__
+[left 38]
+image one-return-many-companies 1:1 w=480
 [right]
-note @w1 Foods paid Holdings $150,000 ;; It never left the group
-note @w2 A fourth company is missing ;; Holdings owns 70% of it
-image bakery 1:1 w=280
+big @a1 They file __@a1b one tax return__
+list plain
+- @a2 So they need one income, // for __@a2b the whole group__
+- @a3 It is __@a3b* consolidated taxable income__
+--- @how
+# We'll get there in __@h0 three steps__
+list numbers
+- @h1 __@h1b* Add__ up what each company earned
+- @h2 __@h2b* Fix__ the sales between them
+- @h3 __@h3b* Finish__ with what the group figures once
 ```
 
-Here's a group that files one return. [m1] The parent made $902,000. [m2] Its food company made $420,000, [m3] and its logistics company made $160,000. [m4] Add them up, and you get $1,482,000. So is that the group's taxable income? It can't be. [w1] Foods paid Holdings a dividend of $150,000, and it's in Holdings' income. But for the group, that money just moved from one pocket to another. [w2] And there's a fourth company that isn't on the list at all. [title] In this simulation, you'll decide who belongs, take out what happened inside the group, and get down to one number.
+Say that three companies file one tax return. [a1] They don't each work out a tax. [a1b] There's one return, [a0] so they need one number to pay tax on. [a2] It's the income of [a2b] the whole group, [a3] and it's called [a3b] consolidated taxable income. It's a long calculation, but none of the steps is hard. [how] There are [h0] three of them. [h1] You [h1b] add up what each company earned. [h2] You [h2b] fix the sales between them. [h3] And then you [h3b] finish with a few things that the group only figures once. [title] In this video, we'll do a whole year, one step at a time. [who] We'll see who's on the return, and [add] add up their income. Then there's [canoes] a shipment of canoes, [truck] an old truck, and [pay] some interest and a dividend. After that, [land] we'll sell a lot, [gifts] take the gifts to charity, and [total] work out the tax. And we'll check [waits] what's still waiting for another year.
 
-## What is on the screen (view)
+## Who is on the return (who)
 
 ```screen
-# Three exhibits, and two parts
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1
-- @open (until@p1) box 2010,230,936,1400 ;; 1
-- @p1 (until@p2) box 1032,910,802,136 ;; 2
-- @p2 box 1312,1478,522,220 ;; 3
+# Grizzly Inc. owns __@b0 part of three companies__
+cards h=210
+- @b1 ![canoe-machine] Grizzly Inc. ;; Makes canoes. // The parent
+- @b2 ![canoe-shop] Cub Shops Inc. ;; Sells canoes
+- @b3 ![delivery-truck] Den Delivery Inc. ;; Moves canoes
+- @b4 ![kayak-shop] Salmon Paddles Inc. ;; Makes paddles
+--- @cut
+# A member has to be __@c0* at least 80%__ owned
+table What Grizzly Inc. owns | Share | On the return?
+- @c1 Cub Shops Inc. | @c1a 90% | @c1b __@c1b+0.2* Yes__
+- @c2 Den Delivery Inc. | @c2a 100% | @c2b __@c2b+0.2* Yes__
+- @c3 Salmon Paddles Inc. | @c3a 60% | @c3b __@c3b+0.2=yellow* No__
+text @c4 A member brings __@c4b all of its income__, not just 90% of it
+```
+
+[b1] Grizzly Inc. makes canoes, and it's the parent. It has [b0] shares in three other companies. [b2] Cub Shops sells the canoes. [b3] Den Delivery moves them around. [b4] And Salmon Paddles makes the paddles. Who's on the return? [cut] [c0] A member has to be at least 80% owned. [c1] [c1a] Grizzly owns 90% of the shops, [c1b] so they're in. [c2] [c2a] It owns all of the delivery company, [c2b] so that's in, too. [c3] [c3a] But it only owns 60% of the paddle company. That's enough to control it, [c3b] but it isn't enough for the return. So the paddle company is an outsider. [c4] And remember that a member brings [c4b] all of its income. The shops don't bring 90% of it. They bring everything.
+
+## Add up what they earned (add)
+
+```screen
+# Start with each company's __@d0 own income__
+table 2026 | Ordinary income
+- @d1 Grizzly Inc. | @d1b $720,000
+- @d2 Cub Shops Inc. | @d2b 260,000
+- @d3 Den Delivery Inc. | @d3b __@d3b+0.2=yellow (110,000)__
+- (total) @d4 Together | ((@d4+0.3 $870,000))
+--- @help
+# One company's loss __@e0* helps right away__
+[left 38]
+image loss-helps-profit 1:1 w=460
+[right]
+big @e1 Den Delivery Inc. lost $110,000
+list plain
+- @e2 By itself, it would have to // __@e2b save that loss for later__
+- @e3 In the group, it comes off // __@e3b* the others' income now__
+--- @set
+# Three things are __@f0* set aside for now__
+[left 38]
+image sorting 1:1 w=440
 [right]
 list numbers
-- @exh Exhibits ;; The long one is the memo
-- @p1 Part 1 ;; Pick from a list
-- @p2 Part 2 ;; Enter eight amounts
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+- @f1 Capital gains and losses
+- @f2 Gifts to charity
+- @f3 Dividends
+text @f4 The group figures each of them __@f4b* once, together__
 ```
 
-This is the simulation, in our practice exam view. The link is below the video. [exh] There are three exhibits: who owns what, each member's separate income, and a memo. [open] The memo is the long one. It has seven notes, and you have to scroll to see them all. [p1] Part 1 asks how to treat two of the companies. [p2] Part 2 asks for eight amounts. An adjustment that lowers income gets a minus sign, but the two deductions don't.
+Step one. [d0] Write down what each company earned by itself. [d1] [d1b] Grizzly made $720,000. [d2] [d2b] The shops made $260,000. [d3] The delivery company had a bad year, [d3b] and it lost $110,000. [d4] Add them up, and you get $870,000. [help] Look at what just happened to that loss. [e1] If the delivery company filed by itself, [e2] it'd have to [e2b] save the loss for a better year. [e3] Here, it comes off [e3b] the others' income now. [e0] That's the biggest reason to file together. [set] There are three things that we didn't count yet. [f1] One is capital gains and losses. [f2] Another is gifts to charity. [f3] And the last is dividends. [f0] You set them aside, [f4] because the group figures each of them [f4b] once, for everybody together.
 
-## Sort the memo first (plan)
+## The canoes (canoes)
 
 ```screen
-# Seven notes, but only two kinds of work
-[left 68]
-table Notes in the memo | What to do
-- @n1 1. Inventory and 2. Equipment | Take out what's still inside
-- @n3 3. Interest and 4. Dividends | See if both sides are there
-- @n5 5. Land and 6. Stock sale | Net them for the whole group
-- @n7 7. Contributions | One floor, and one cap
-text @lab Separate income already ==@lab+2 leaves out notes 5, 6, and 7==
+# Grizzly Inc. sells canoes __@g0 to the shops__
+[left 38]
+image canoe-rack 1:1 w=460
 [right]
-image oven 1:1 w=360
+table Sales to Cub Shops Inc. | Amount
+- @g1 What the shops paid | $250,000
+- @g2 What the canoes cost | (175,000)
+- (total) @g3 Grizzly Inc.'s profit | ((@g3+0.3=black $75,000))
+text @g4 It counts when __@g4b* a customer buys__ the canoe
+--- @sold
+# The shops still have __@i0=yellow* one in five__
+stack max=75 Grizzly Inc.'s $75,000 profit
+- @i1 green 60 __@i3b $60,000__ ;; 80%: sold to customers, // so it counts this year
+- @i2 (hatch) 15 __@i4b* $15,000__ ;; 20%: still on the rack, // so it waits
+eq @i3 $75,000 × 80% | @i3c = $60,000
+eq @i4 $75,000 × 20% | @i4c = $15,000
+--- @run1
+# So __@j0 take out the part__ that waits
+table Step two: the sales between members | Amount
+- @j1 What they earned | $870,000
+- @j2 Profit on the canoes that are left | __@j2b* (15,000)__
+- (total) @j3 So far | ((@j3+0.3 $855,000))
 ```
 
-Before you enter anything, sort the memo. The notes come in two kinds. [n1] The first four are mostly about what the members did with each other. For inventory and equipment, you take out the profit that hasn't left the group. [n3] For interest and dividends, you check that both sides are in there. [n5] The last three are totals for the whole group. Gains and losses get netted together, [n7] and the gifts to charity have one floor and one cap. [lab] There's a line under the income exhibit that's easy to miss. It says that separate taxable income leaves out capital gains and losses, contributions, and the dividends-received deduction. So you'll add those in yourself.
+Step two is the sales between members. During the year, Grizzly sold canoes [g0] to the shops. [g1] The shops paid $250,000, [g2] and the canoes had cost $175,000, [g3] so Grizzly made $75,000. But the shops are in the same group. [g4] So a sale to them only counts [g4b] when the canoe goes to a customer. [sold] On the last day of the year, [i1] the shops had sold 80% of them, [i2] [i0] and 20% were still on the rack. [i3] So 80% of the profit counts, [i3c] [i3b] and that's $60,000. [i4] The other 20% [i4c] [i4b] is $15,000, and it has to wait. [run1] Now be careful. The whole profit is already inside Grizzly's income. [j1] So you start with the $870,000, [j0] and you take out [j2] [j2b] the $15,000 that waits. [j3] That leaves $855,000.
 
-## Your turn first (try)
+## The old truck (truck)
 
 ```screen
-# Try it before we work it
-[left 58]
-list numbers
-- @go Open the simulation linked below the video
-- @time Give yourself about 18 minutes
-- @no Fill in every cell before you open **Show Correct Answer**
+# Grizzly Inc. also sold them __@k0 a truck__
+[left 38]
+image truck-key 1:1 w=460
 [right]
-countdown Come back when you're done
-image foreign-tax-baskets 1:1 w=280
+table Sold to Den Delivery Inc. // on January 1 | Amount
+- @k1 Price | $86,000
+- @k2 Grizzly Inc.'s basis | (36,000)
+- (total) @k3 Gain | ((@k3+0.3=black $50,000))
+text @k4 The truck will be __@k4b* used up__, // and never resold
+--- @dep
+# The gain follows __@l0* the extra depreciation__
+table What Den Delivery Inc. depreciates | Years | Each year
+- @l1 The old basis: $36,000 | @l1b 4 | @l1c $9,000
+- @l2 The extra that it paid: $50,000 | @l2b 5 | @l2c ((@l2c+0.2* $10,000))
+stack @l3! max=50 Grizzly Inc.'s $50,000 gain
+- @l3 green 10 __@l3b $10,000__ ;; Counts now
+- @l4 (hatch) 40 __@l4b* $40,000__ ;; Waits
+--- @run2
+# __@m0 The same fix__ as the canoes
+table Step two: the sales between members | Amount
+- @m1 After the canoes | $855,000
+- @m2 Gain on the truck that waits | __@m2b* (40,000)__
+- (total) @m3 So far | ((@m3+0.3 $815,000))
 ```
 
-Now try it yourself. [go] Open it from the link below, [time] and give yourself about 18 minutes. [no] Fill in every cell before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
+On January 1, Grizzly also sold [k0] a used truck to the delivery company. [k1] The price was $86,000. [k2] Grizzly's basis was $36,000, [k3] so it had a $50,000 gain, and that's inside its income, too. [k4] Nobody is going to resell this truck. The delivery company will just [k4b] use it up. So how does the gain come in? [dep] It comes in [l0] as fast as the extra depreciation. [l1] Part of the cost is Grizzly's old basis, and it had 4 years left. [l1b] [l1c] That's $9,000 a year. [l2] The rest is the extra that the delivery company paid. [l2b] It's treated as a new truck, over 5 years, [l2c] so that's $10,000 a year. [l3] So Grizzly counts [l3b] $10,000 of its gain this year, [l4] and the other [l4b] $40,000 waits. [run2] [m0] The fix is the same as before. The whole gain is already in there, [m1] so you start with the $855,000, [m2] [m2b] take out $40,000, [m3] and you're at $815,000.
 
-## Part 1: who is in (members)
-
-```screen
-strip 1
-# 80% is the line, and there's no in-between
-svg h=450
-<path d="M840 90V140M300 200V140H1380V200M840 140V200" fill="none" stroke="var(--quiet)" stroke-width="3" />
-<g><icon name="building-2" x="840" y="0" size="76" /><text x="916" y="50" font-weight="500">Holdings</text></g>
-<g data-at="f1"><icon name="shopping-basket" x="300" y="222" size="76" class="green" /><text x="300" y="350" text-anchor="middle" font-weight="500">Foods, 100%</text></g>
-<g data-at="r1"><icon name="truck" x="840" y="222" size="76" class="green" /><text x="840" y="350" text-anchor="middle" font-weight="500">Riverbend, 85%</text></g>
-<g data-at="t1"><icon name="package" x="1380" y="222" size="76" class="gray" /><text x="1380" y="350" text-anchor="middle" font-weight="500">Tidewater, 70%</text></g>
-<text data-at="f1" class="ax" x="300" y="398" text-anchor="middle">Member</text>
-<text data-at="r3!" class="ax" x="840" y="398" text-anchor="middle">Member: all of its income</text>
-<text data-at="t3!" class="ax" x="1380" y="398" text-anchor="middle">Not a member: its dividends</text>
-strip done 1 @t3+1 Tidewater is out
-```
-
-Welcome back. Part 1 is ownership, and you need 80% of the votes and the value. [f1] Foods is easy, at 100%. [r1] Holdings has 85% of Riverbend, so it's a member. How much of its income goes on the return? One of the choices says 85% of it. [r3] But a member's income goes in whole, even though somebody else owns the other 15%. [t1] Tidewater is only at 70%, so it's out, and it files its own return. [t3] That makes its dividend an ordinary dividend, from a company outside the group. It goes in income, and it gets a dividends-received deduction. Hold on to that one.
-
-## Goods on the shelf (inventory)
+## The interest and the dividend (pay)
 
 ```screen
-strip 2
-# Take out the profit on what's still inside
-[left 68]
-stack max=100 Foods' profit on its sales to Holdings: $100,000
-- @a gray 70 $70,000 ;; Holdings sold these outside
-- @b green 30 $30,000 ;; Still on the shelf
-table Part 2 | Enter
-- @c Foods' inventory sales | @d! -30,000
+# The interest __@n0* needs no fix__
+table A loan to Cub Shops Inc. | Amount
+- @n1 Grizzly Inc. counts interest income | $15,000
+- @n2 Cub Shops Inc. deducts it | (15,000)
+- (total) @n3 What it does to the total | ((@n3+0.3 $0))
+--- @div
+# The dividend __@o0* is left out__
+[left 38]
+image pocket-to-pocket 1:1 w=460
 [right]
-image globe 1:1 w=360
+big @o1 Cub Shops Inc. paid Grizzly Inc. // __@o1b=black a $45,000 dividend__
+list plain
+- @o2 The money stayed // __@o2b inside the group__
+- @o3 So it __@o3b* never goes back in__
 ```
 
-Now part 2, and the matching rule. Foods sold goods to Holdings for $400,000, and they cost $300,000. So there's $100,000 of profit, and all of it is in Foods' separate income. [a] Holdings sold 70% of the goods to real customers, so that much of the profit counts. [b] The other 30% is still on the shelf. [c] So you take out $30,000, [d] with a minus sign. If you took out the whole $100,000, you forgot about the goods that were sold.
+Two more payments went on inside the group. The shops borrowed some money from Grizzly. [n1] They paid $15,000 of interest, and Grizzly counted it as income. [n2] The shops deducted the same $15,000. [n3] So both sides are already in the total, and they cancel. [n0] You don't need to fix anything. [div] The shops also paid Grizzly [o1] [o1b] a $45,000 dividend. Remember that we set dividends aside. [o2] This one came from a member, and the money stayed [o2b] inside the group. [o0] [o3] So you leave it out, and it [o3b] never goes back in. The total doesn't change.
 
-## The equipment (equipment)
+## The lot, and some stock (land)
 
 ```screen
-strip 2
-# One year of five has gone by
-[left 68]
-blocks 5 ;; 2026 | 2030
-- @y green 1
-table tight Holdings' gain on the equipment | Amount
-- @g1 In its separate income | $40,000
-- @g2 Riverbend's extra depreciation for 2026 | (8,000)
-- (total) @g3 Still waiting, so enter it as a minus | ==@g4 $32,000==
+# A gain from 2024 is __@p0 still waiting__
+timeline 0..12 pad=150
+- @p1 1.5 w=440 2024 ;; Den Delivery Inc. sells // a lot to Grizzly Inc.
+- @p2 span gray 1.5..10.5 A $40,000 gain waits
+- @p3 10.5 w=440 2026 ;; Grizzly Inc. sells it // to an outsider
+text @p4 Now it's __@p4b* outside the group__, so both gains count
+--- @two
+# Now the lot has __@q0* two gains__
+[left 24]
+image empty-lot 1:1 w=330
 [right]
-image passport 1:1 w=360
+table The lot | Sold for | Paid | Gain
+- @q1 Den Delivery Inc. | $120,000 | $80,000 | @q1b __@q1b+0.2=black $40,000__
+- @q2 Grizzly Inc. | 150,000 | 120,000 | @q2b __@q2b+0.2=black 30,000__
+- (total) @q3 Together | | | ((@q3+0.3 $70,000))
+--- @cap
+# The shops' loss __@r0* comes off those gains__
+table Step three: capital gains | Amount
+- @r1 The lot | $70,000
+- @r2 Stock that Cub Shops Inc. sold | @r2b (25,000)
+- (total) @r3 Net capital gain | ((@r3+0.2=black $45,000))
+- @r4 After the sales between members | 815,000
+- (total) @r5 So far | ((@r5+0.3 $860,000))
 ```
 
-Next, Holdings sold a machine to Riverbend, and it had a gain of $40,000. [g1] That's all in Holdings' income, too. Riverbend isn't going to resell the machine, it's going to use it. So the gain comes in as Riverbend takes the extra depreciation. [y] The memo gives it to you: five years, at $8,000 a year. [g2] So $8,000 of the gain counts in 2026, [g3] and the other $32,000 has to wait. [g4] That's what you take out. If you entered 40,000, you left out the first year.
+Now step three, and the things that we set aside. Start with capital gains. Something is [p0] still waiting from an older return. [p1] In 2024, the delivery company sold an empty lot to Grizzly. [p2] It had a $40,000 gain, and that gain has been waiting ever since. [p3] This year, Grizzly finally sells the lot to an outsider. [p4] So it's gone [p4b] outside the group. [two] And now [q0] there are two gains. [q1] The delivery company paid $80,000 for the lot, and sold it for $120,000. [q1b] That's the $40,000, and it counts now. [q2] Grizzly sold it for $150,000, [q2b] so it has $30,000 of its own. [q3] Together, that's $70,000. [cap] [r1] They held the lot as an investment, so that's $70,000 of capital gain. [r2] The shops sold some stock this year, too, [r2b] and they lost $25,000 on it. By themselves, they'd have no gain to use that loss against. [r0] In a group, it comes off the gain on the lot. [r3] That leaves $45,000. [r4] Add it to the $815,000, [r5] and you're at $860,000.
 
-## Interest and a dividend (sides)
-
-```screen
-strip 2
-# Look for the other side
-table Paid to Holdings | Holdings has | The payer has | Enter
-- @i Interest, from Riverbend | $20,000 | @i2 ($20,000) | @i3! 0
-- @v Dividend, from Foods | 150,000 | @v2 0 | @v3! -150,000
-strip done 2 @sum $212,000 comes out
-```
-
-Two more payments went on inside the group. [i] Riverbend paid Holdings $20,000 of interest. That's income for Holdings, [i2] and it's a deduction for Riverbend. Both sides are already in there, so they cancel. [i3] Enter zero. If you take out just the income, you've counted Riverbend's deduction for nothing. [v] The dividend looks the same, but it isn't. Holdings has $150,000 of income, [v2] and Foods has no deduction, because nobody deducts a dividend. There's nothing to cancel it. [v3] So it all comes out. And don't take a dividends-received deduction on it, too. It's already gone. [sum] All together, $212,000 comes out.
-
-## The land comes back (land)
+## The gifts (gifts)
 
 ```screen
-strip 3
-# This is the year that the land leaves
-timeline 0..10 pad=190
-- @l1 0 2015 ;; Riverbend buys it for $160,000
-- @s1 span green 0..6.25 Riverbend's $50,000
-- @l2 6.25 2025 ;; Holdings pays $210,000
-- @s2 span gray 6.25..10 Holdings' $30,000
-- @l3 10 October 2026 ;; A stranger pays $240,000
-table tight Net capital gain | Amount
-- @k1 The land: both gains | $80,000
-- @k2 Foods' stock loss | (20,000)
-- (total) @k3 Enter | @k3b! $60,000
-```
-
-Now the group totals, and the land first. [l1] Riverbend bought it in 2015 for $160,000. [l2] In 2025, it sold the land to Holdings for $210,000, and that $50,000 gain waited. [l3] Then in October of 2026, Holdings sold it to a stranger for $240,000. It's outside. So what counts this year? [s1] The $50,000 that was waiting, [s2] and Holdings' own $30,000. [k1] That's $80,000. And the check is quick. One company would've paid $160,000 and sold for $240,000. [k2] Foods also has a $20,000 capital loss on some stock. On its own, it couldn't use that loss this year, because it has no gains. But here, you net everybody together. [k3] [k3b] So it's $60,000. If you only counted Holdings' part, you'd have $10,000.
-
-## One floor for everybody (charity)
-
-```screen
-strip 3
-# First, the income that the 1% is based on
-table tight Before charity and the DRD | Amount
-- @b1 The three members | $1,482,000
-- @b2 Inside the group | (212,000)
-- @b3 Net capital gain | 60,000
-- (total) @b4 Adjusted income | $1,330,000
---- @gift
-strip 3
-# The first $13,300 of gifts doesn't count
-stack max=55 Gifts from Holdings and Foods: $55,000
-- @c1 gray 13.3 $13,300 ;; Below the 1% floor
-- @c2 green 41.7 $41,700 ;; Deducted
-table Part 2 | Based on $1,330,000 | Enter
-- @cap The 10% cap | $133,000, so there's room |
-- @c1 The 1% floor | $13,300 | 
-- @c3 Charitable deduction | $55,000 - $13,300 | @c3! 41,700
-```
-
-The gifts to charity depend on the group's income, so work that out first. [b1] Start with the three members, [b2] take out the $212,000, [b3] and add the capital gain. [b4] That's $1,330,000. The regulations call it adjusted consolidated taxable income, and it's before the charitable deduction and the dividends-received deduction. [gift] Holdings gave $30,000, and Foods gave $25,000. So that's $55,000 for the group. [cap] The cap is 10% of income, and they're nowhere near it. [c1] But starting in 2026, a corporation's gifts only count above a floor of 1%. Here, that's $13,300. [c2] So the deduction is $41,700. [c3] The floor applies once, to the group, and not to each member.
-
-## Tidewater's dividend (drd)
-
-```screen
-strip 3
-# Tidewater's dividend is still in there
-[left 70]
-eq $80,000 | @d1 × 65% | @d2! **= $52,000**
-table Holdings owns | Its dividend | The deduction
-- @t1 70% of Tidewater | Stays in income | 65%
-- @t2 100% of Foods | Already taken out | None
-strip done 3 @d2+2 Three totals
+# First, one __@s0 dividend from outside__
+table Step three: income from outside | Amount
+- @s1 So far | $860,000
+- @s2 Dividend from Salmon Paddles Inc. | __@s2b* 40,000__
+- (total) @s3 Income before the gifts | ((@s3+0.3 $900,000))
+--- @give
+# The three of them gave __@t0 $40,000__
+[left 38]
+image charity-soup-table 1:1 w=450
 [right]
-image milk-dividend 1:1 w=340
+table Gifts to charity | Amount
+- @t1 Grizzly Inc. | $20,000
+- @t2 Cub Shops Inc. | 15,000
+- @t3 Den Delivery Inc. | 5,000
+- (total) @t4 Together | $40,000
+--- @floor
+# The gifts have __@u0* a floor and a cap__
+table Measured on $900,000, in 2026 | Limit
+- @u1 The floor: the first 1% | @u1b $9,000
+- @u2 The cap: 10% | @u2b $90,000
+stack @u3! max=40 The group's gifts: $40,000
+- @u3 (hatch) 9 __@u3b=yellow* $9,000__ ;; Lost
+- @u4 green 31 __@u4b* $31,000__ ;; Deducted
 ```
 
-Now go back to Tidewater. It paid Holdings $80,000, and that's in Holdings' income. [t1] Holdings owns 70% of it. REG taught that when you own at least 20%, but less than 80%, the deduction is 65%. [d1] [d2] So that's $52,000. [t2] Foods' dividend gets nothing here, because you already took it out. There's also a limit, based on taxable income, but this group makes far too much for that to matter.
+Before the gifts, there's one more piece of income. [s0] The paddle company paid Grizzly a dividend, too. It's an outsider, so this one counts. [s1] You had $860,000. [s2] [s2b] Add the $40,000 dividend, [s3] and the group has $900,000 of income before its gifts. [give] Now the gifts. [t1] Grizzly gave $20,000 to a soup kitchen. [t2] The shops gave $15,000, [t3] and the delivery company gave $5,000. [t4] [t0] That's $40,000. [floor] How much of it can they deduct? [u0] There are two limits, and both are measured on the group's $900,000. [u1] Starting in 2026, the first 1% doesn't count. [u1b] That's $9,000. [u2] And the most that a group can deduct is 10%, [u2b] or $90,000. They're nowhere near that. [u3] So [u3b] $9,000 is lost, [u4] and they deduct [u4b] $31,000. It's one floor for the whole group, not one for each company.
 
-## One number (total)
+## The last deduction, and the tax (total)
 
 ```screen
-strip 4
-# Now bring it down to one number
-[left 68]
-table Consolidated taxable income | Amount
-- @z1 Adjusted income | $1,330,000
-- @z2 Charitable deduction | (41,700)
-- @z3 Dividends-received deduction | (52,000)
-- (total) @z4 Enter | @z4b! ==@z4b+0.6 $1,236,300==
-strip done 4 @z4b $1,236,300
+# Part of that dividend __@v0* comes back off__
+big @vz Salmon Paddles Inc. __@vz1=black already paid tax__ on that money
+text @va So Grizzly Inc. gets __@vb* the dividends received deduction__
+table Salmon Paddles Inc.'s dividend: $40,000 | Deduct | Amount
+- @v1 If you own less than 20% | @v1b 50% |
+- @v2 If you own 20% or more: 60% here | @v2b __@v2b+0.2* 65%__ | @v2c ((@v2c+0.2* $26,000))
+--- @all
+# The whole group, in __@w0* one number__
+table Grizzly Inc. and its two members, 2026 | Amount
+- @w1 Income before the gifts | $900,000
+- @w2 Gifts to charity | (31,000)
+- @w3 Dividends received deduction | (26,000)
+- (total) @w4 Consolidated taxable income | ((@w4+0.3* $843,000))
+--- @tax
+# One number, and __@x0 one tax__
+[left 38]
+image calculator-tape 1:1 w=430
 [right]
-image donation-jar 1:1 w=360
---- @later
-strip 4
-# $62,000 of gain is only waiting
-table Still inside at the end of 2026 | Amount | When it counts
-- @q1 Goods on Holdings' shelf | $30,000 | When they're sold
-- @q2 The equipment | 32,000 | $8,000 a year, through 2030
-- (total) @q3 Total | $62,000 |
+eq @x1 $843,000 × 21% | @x2 = ((@x2+0.3* $177,030))
+text @x3 The flat rate for __@x3b every corporation__
+--- @nol
+# An old loss would __@aa0* come off last__
+[left 38]
+image waiting-suitcase 1:1 w=440
+[right]
+big @aa1 This group doesn't have one
+list plain
+- @aa2 It could take off // __@aa2b=yellow* up to 80%__ of the income
+- @aa3 $843,000 × 80% = __@aa3b* $674,400__
 ```
 
-And now the last line. [z1] Start with $1,330,000. [z2] Take off the charitable deduction, [z3] and the dividends-received deduction. [z4] [z4b] It's $1,236,300. At 21%, the tax is $259,623. [later] Before you move on, ask yourself what's still waiting. [q1] There's $30,000 on the shelf, [q2] and $32,000 in the equipment. [q3] So $62,000 of gain isn't on this return, and it'll be on a later one. Nothing was forgiven. In real life, somebody has to keep a list, or next year's return will be wrong.
+There's one deduction left, and it's on the paddle company's dividend. [vz] The paddle company [vz1] already paid tax on that money, [v0] so part of the dividend comes back off. [va] It's called [vb] the dividends received deduction. [v1] If you own less than 20%, [v1b] you deduct half. [v2] Grizzly owns 60%, and that's in the next group, [v2b] so it's 65%. [v2c] 65% of $40,000 is $26,000. [all] Now put it all on one page. [w1] You had $900,000 before the gifts. [w2] Take off $31,000 for the gifts, [w3] and $26,000 for the dividend. [w4] And there it is, $843,000. [w0] That's the group's consolidated taxable income. [tax] The corporate rate is [x3] [x3b] 21% for everybody, [x1] so you multiply, [x2] [x0] and the tax is $177,030. [nol] What if the group had an old loss, from a year that it filed together? [aa1] This group doesn't have one. [aa0] But if it did, the loss would come off last. [aa2] And it could only take off [aa2b] up to 80% of the income. [aa3] Here, [aa3b] that's $674,400. So they'd still pay some tax.
 
-## Five habits (recap)
+## What is still waiting (waits)
 
 ```screen
-# For any consolidated income problem
-[left 66]
+# __@y0* $55,000__ is for a later year
+table Gains that the group hasn't counted | Amount
+- @y1 The canoes on the rack | @y1b $15,000
+- @y2 The truck | @y2b 40,000
+- @y3 The lot | @y3b 0
+- (total) @y4 Still waiting | ((@y4+0.3 $55,000))
+--- @slip
+# Three places where __@z0=yellow people slip__
+table If you | You're off by
+- @z1 Put Cub Shops Inc.'s dividend back in | @z1b __@z1b+0.2=yellow $45,000__
+- @z2 Bring in only 90% of Cub Shops Inc.'s income | @z2b __@z2b+0.2=yellow $26,000__
+- @z3 Forget the canoes that are left | @z3b __@z3b+0.2=yellow $15,000__
+```
+
+Before you put the pencil down, make a note for next year. [y0] Some gains are still waiting. [y1] [y1b] There's $15,000 on the canoes, and it comes in when the shops sell them. [y2] [y2b] There's $40,000 on the truck, and it comes in over the next 4 years. [y3] [y3b] The lot is finished. [y4] So $55,000 is for later. [slip] And here's [z0] where people slip. [z1] They put the shops' dividend back in, [z1b] and they're off by $45,000. [z2] They only bring in 90% of the shops' income, because Grizzly owns 90% of the shops. [z2b] That's off by $26,000. [z3] Or they forget that some canoes never left the group, [z3b] and that's $15,000.
+
+## The order, one more time (recap)
+
+```screen
+# The same order works __@rq for any group__
 recap
-- @r1 Decide who is in | @r1b 80%, and then all of the income
-- @r2 Take out what's still inside | @r2b Only the part that hasn't left
-- @r3 Look for the other side | @r3b Interest cancels, dividends don't
-- @r4 Look back a year | @r4b An old gain may count now
-- @r5 Do the limits last | @r5b Once, on group totals
-[right]
-image ship 1:1 w=360
+- @r1 :users: Who is in | @r1b __@r1c* 80% or more__, with all of their income
+- @r2 :plus: Add | @r2b Everybody's __@r2c* ordinary income__, losses too
+- @r3 :repeat: Fix | @r3b Take out __@r3c* gains that wait__
+- @r4 :wallet: Leave out | @r4b __@r4c* Dividends__ between members
+- @r5 :layers: Once for the group | @r5b Capital gains, then __@r5c* gifts__
+- @r6 :percent: Last | @r6b The __@r6c* dividends received__ deduction, then 21%
 ```
 
-So here's what to take to the next one. [r1] Decide who's in, [r1b] and then bring in all of their income. [r2] Take out the profit that's still inside, [r2b] and only that part. [r3] For a payment, look for the other side. [r3b] Interest cancels, and a dividend doesn't. [r4] Look back a year, [r4b] because an old gain may finally count. [r5] And do the limits last, [r5b] once, for the whole group.
+[rq] The same order works for any group. [r1] See who's in, [r1b] [r1c] at 80% or more, and bring all of their income. [r2] Add up [r2b] everybody's [r2c] ordinary income, and the losses, too. [r3] Fix the sales between them, [r3b] by taking out [r3c] the gains that have to wait. [r4] Leave out [r4b] [r4c] dividends between members. [r5] Then, once for the whole group, [r5b] figure the capital gains, and [r5c] the gifts. [r6] And last, [r6b] take [r6c] the dividends received deduction, and multiply by 21%.
 
 ## Where to go next (outro)
 
-[links] That's a whole consolidated return, from three incomes down to one. [next] In the next video, we leave the country. We'll meet a foreign company with work to do here, and find out which of its income the U.S. can tax.
+[links] So when a problem gives you a page full of companies, don't start with the tax. Start with who's in. [next] In the next video, we'll leave the group behind, and look at a company that does business across a border. We'll see which country its income comes from. [date] That was a long one, so take a rest first.

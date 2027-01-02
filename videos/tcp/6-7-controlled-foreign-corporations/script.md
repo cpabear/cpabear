@@ -1,293 +1,281 @@
 ---
 number: 6.7
 title: Controlled foreign // corporations
-subtitle: Taxed before repatriation, and foreign firms inside the U.S.
+subtitle: Taxed here on profits that stayed overseas
 bear: biplane
 voice: Wren
 spoken: shine
-strip: CFC test | Subpart F & NCTI | ECI & branch tax | FDAP & gaps
-links: C Corporations: the chapter, practice questions, and a simulation
+links: C Corporations: the chapter, its practice questions, and a simulation
 ---
 
-## Two directions across the border (hook)
+## Taxed with no cash (hook)
 
 ```screen
-# Cross-border corporate tax runs __@ti1 both ways__
-buckets h=210
-- @out ![foreign-tax-baskets] __@out2* Outbound__: U.S. owners abroad
-  - @o1 Controlled foreign // corporation (__@o1b* CFC__)
-  - @o2 Taxed __@o2b before cash comes home__
-- @in ![pl86272-border] __@in2* Inbound__: foreign firm in U.S.
-  - @i1 Business (__@i1b* ECI__): 21% + 30% branch tax
-  - @i2 Passive (__@i2b* FDAP__): 30% gross withholding
---- @nums
-# Both directions trigger __@ti2 real tax bills__ now
+# A company overseas can be __@a0* controlled from here__
 [left 38]
-image globe 1:1 w=460
+image parent-abroad 1:1 w=460
 [right]
-big @ex Two 2026 corporate examples
+big @a1 It's called // __@a1b* a controlled foreign corporation__
 list plain
-- @n1 Grizzly Inc. owns 80% of a CFC // ($0 dividends): __@c117 $117,600__ __@n1b U.S. tax__
-- @n2 Nordic Bear Corp. has a U.S. branch // and U.S. dividends: __@c246 $246,000__ __@n2b U.S. tax__
---- @goal
-# Four rules map __@ti3 what the IRS reaches__
+- @a2 Or a CFC, for short
+- @a3 Its U.S. owners pay tax // __@a3b=yellow before any cash comes home__
+--- @case
+# Grizzly Inc. got no cash, and __@b0=yellow owes $117,600__
 [left 38]
-image ship 1:1 w=460
+image cash-chest 1:1 w=450
+[right]
+list plain
+- @b1 It owns __@b1b 80%__ of Grizzly Europe Corp.
+- @b2 Grizzly Europe Corp. // __@b2b made money in 2026__
+- @b3 It __@b3b=yellow kept all of it__
+```
+
+Some foreign companies [a0] are controlled from the U.S. [a1] The tax law calls one of those [a1b] a controlled foreign corporation, [a2] or a {CFC|C F C}. [a3] And its U.S. owners pay tax on its profits [a3b] before any cash comes home. [case] Take Grizzly, a U.S. company. [b1] It owns [b1b] 80% of a company in Europe. [b2] That company [b2b] made money in 2026, [b3] and it [b3b] kept all of it. Grizzly didn't get a dollar. [b0] But it still owes the IRS $117,600. Why? [title] In this video, we'll find out. We'll see [test] who counts as an owner, [traps] and where people go wrong with that. Then we'll look at [subf] the income that's taxed in full, and [tested] the income that's taxed at a lower rate. We'll work out [bill] Grizzly's bill, take off [credit] the foreign tax, and [home] send the cash home. We'll finish with [export] sales to customers overseas.
+
+## Who counts as an owner (test)
+
+```screen
+# There are __@c0 two steps__, and the order matters
+[left 38]
+image shareholders 1:1 w=450
 [right]
 list numbers
-- @g1 Is the foreign firm a __@g1b* CFC__?
-- @g2 How do __@g2b Subpart F__ and __@g2c NCTI__ (OBBBA) apply?
-- @g3 Is inbound income __@g3b ECI__ or __@g3c FDAP__?
-- @g4 Do __@g4b treaties__, exemptions, or __@g4c FIRPTA__ change it?
+- @c1 Keep each U.S. owner // with __@c1b* at least 10%__
+- @c2 Do the ones you kept have // __@c2b* more than 50%__ together?
+text @c3 By votes, or by value
+--- @who
+# A U.S. owner can be __@d0 a person or a company__
+list ticks
+- (v@d1) A U.S. citizen, or someone who lives here
+- (v@d2) A company, a partnership, or a trust formed here
+- (x@d3) A company formed in another country
+--- @try
+# Try it on __@e0 a company in Norway__
+stack max=100 Who owns it
+- @e1 green 35 35% ;; Polar Inc., // a U.S. company
+- @e2 green 20 20% ;; Maya, // a U.S. citizen
+- @e3 gray 45 45% ;; People in Norway
+list numbers
+- @e4 At least 10%, and in the U.S.: __@e4b Polar Inc. and Maya__
+- @e5 35% + 20% = __@e5b* 55%__, so it's a CFC
 ```
 
-Cross-border corporate tax runs [ti1] both ways, and the CPA exam tests both sides of the border. [out] Going [out2] outbound, when U.S. owners control a foreign company, [o1] it is a [o1b] CFC, [o2] and the IRS taxes its profits [o2b] before any dividend comes home. [in] Going [in2] inbound, a foreign corporation's U.S. business income, [i1] [i1b] {ECI|E C I}, pays 21% net plus a 30% branch profits tax, [i2] while passive [i2b] {FDAP|eff-dap} pays 30% gross withholding. [nums] Both directions create [ti2] immediate tax bills. [ex] In 2026, [n1] Grizzly Inc. owns 80% of a foreign subsidiary paying zero dividends, yet owes [c117] $117,600 in [n1b] U.S. tax. [n2] Inbound, Nordic Bear Corp. runs a U.S. branch and collects U.S. dividends, owing [c246] $246,000 in [n2b] U.S. tax. [goal] Four rules map [ti3] everything the IRS reaches: [g1] [g1b] CFC status, [g2] [g2b] Subpart F and [g2c] {NCTI|N C T I} under {OBBBA|O B B B A}, [g3] inbound [g3b] {ECI|E C I} versus [g3c] {FDAP|eff-dap}, [g4] and [g4b] treaties, exemptions, and [g4c] FIRPTA. [title] In this video, we'll run [cfctest] the CFC test, unpack [current] Subpart F and {NCTI|N C T I}, and [calc] compute Grizzly's bill. Then we'll cross over to [eci] {ECI|E C I} and branch tax, [treaty] permanent establishments, [fdap] 30% {FDAP|eff-dap}, and [gaps] exemptions and FIRPTA.
+So how do you know if it's a {CFC|C F C}? [c0] There are two steps, and the order matters. [c1] First, go through the owners, and keep each U.S. owner [c1b] who has at least 10%. The law calls them U.S. shareholders. [c2] Then add up the ones you kept, and see if they have [c2b] more than 50% together. [c3] You can use the votes, or the value of the stock. [who] [d0] And a U.S. owner can be a person or a company. [d1] It can be a U.S. citizen, or somebody who lives here. [d2] It can also be a company, a partnership, or a trust that was formed here. [d3] But it can't be a company formed in another country. [try] [e0] Let's try it on a company in Norway. [e1] Polar, a U.S. company, has 35%. [e2] Maya, a U.S. citizen, has 20%. [e3] And people in Norway have the rest. [e4] [e4b] Polar and Maya both have at least 10%, so we keep them both. [e5] Add them up, [e5b] and it's 55%. So it's a {CFC|C F C}.
 
-## The two-step CFC ownership test (cfctest)
+## Three easy mistakes (traps)
 
 ```screen
-strip 1
-# __@ti1 Two steps__ decide if a foreign firm is a CFC
-stairs
-- @q1 Does each counted U.S. owner // hold __@q1b* 10% or more__? | @q1+1.2 No > Drop
-- @q2 Do counted U.S. owners hold // __@q2b* more than 50%__? | @q2+1.2 No > Not a CFC
-- @fn (end) __@fn2* Controlled foreign // corporation (CFC)__
-- @vv (note) Vote or value
---- @ex55
-# Count the __@ti2 10% owners__, then check __@ti3 over 50%__
-[left 40]
-image shareholders 4:3 w=500
+# __@f0=yellow Exactly half__ isn't enough
+stack max=100 Polar Inc. and one owner in Norway
+- @f1 green 50 50% ;; Polar Inc.
+- @f2 gray 50 50% ;; The owner in Norway
+text @f3 It has to be __@f3b* more than 50%__, so this is __@f3c=yellow not a CFC__
+--- @small
+# Small owners __@g0=yellow don't count__
+stack max=100 Polar Inc., and two U.S. citizens who aren't related
+- @g1 green 45 45% ;; Polar Inc.
+- @g2 (hatch) 8 8%
+- @g2+0.2 (hatch) 8 8%
+- @g3 gray 39 39% ;; People in Norway
+text @g4 Together it looks like __@g4b=yellow 61%__
+text @g5 Keep only the 10% owners: __@g5b* 45%__, so this is __@g5c=yellow not a CFC__
+--- @nine
+# Six owners, and __@h0=yellow nobody counts__
+stack max=100 Six U.S. citizens who aren't related, with 9% each
+- @h1 (hatch) 54 54% ;; The six of them
+- @h2 gray 46 46% ;; People in Norway
+text @h3 None of them has 10%, so it's __@h3b* 0%__, and __@h3c=yellow not a CFC__
+```
+
+There are three easy mistakes here. Here's the first. [f1] Say that Polar has 50%, [f2] and somebody in Norway has the other 50%. [f0] Exactly half isn't enough. [f3] It has to be [f3b] more than 50%, [f3c] so this isn't a {CFC|C F C}. [small] The second mistake is to add up everybody. [g1] Here, Polar has 45%. [g2] Two U.S. citizens, who aren't related, have 8% each, [g3] and people in Norway have the rest. [g4] It looks like [g4b] 61% is owned here. [g0] But small owners don't count. Nobody with 8% gets past step one. [g5] So you only keep Polar, at [g5b] 45%, [g5c] and it isn't a {CFC|C F C}. [nine] The third one is the strangest. [h1] Six U.S. citizens have 9% each, so they own 54%. [h2] That's more than half. [h3] But none of them has 10%, [h0] so nobody counts. [h3b] You're at zero, [h3c] and it isn't a {CFC|C F C}.
+
+## Income that's taxed in full (subf)
+
+```screen
+# The first kind is __@i0* Subpart F income__
+[left 38]
+image suitcase 1:1 w=440
 [right]
-big @ex One foreign corporation, three owners
+big @i1 It's easy to move // to a country with low taxes
 list plain
-- @p35 Polar Inc. (U.S. corp): __@s35 35%__ (counts)
-- @m20 Maya (U.S. citizen): __@s20 20%__ (counts)
-- @f45 Foreign investors: 45%
-- @sum Qualifying U.S. total: __@s55 55%__ = __@is* CFC__
+- @i2 __@i2b Interest, dividends__, // __@i2c rent, and royalties__
+- @i3 Some sales and services // __@i3b for a related company__
+--- @rel
+# Here's a sale __@j0 for a related company__
+svg h=400
+<g data-at="j1"><picture name="canoe-shop" x="230" y="270" width="250" height="240" /><text x="230" y="340" text-anchor="middle" font-weight="500">Grizzly Inc.</text><text class="ax" x="230" y="392" text-anchor="middle">Makes canoes here</text></g>
+<road y="170" from="400" to="650" data-at="j2" />
+<g data-at="j2"><picture name="office" x="820" y="270" width="210" height="240" /><text x="820" y="340" text-anchor="middle" font-weight="500">Grizzly Europe Corp.</text><text class="ax" x="820" y="392" text-anchor="middle">Only resells these</text></g>
+<road y="170" from="990" to="1240" data-at="j3" />
+<g data-at="j3"><picture name="ship" x="1400" y="270" width="240" height="220" /><text x="1400" y="340" text-anchor="middle" font-weight="500">Other countries</text></g>
+<text data-at="j4" x="1115" y="120" text-anchor="middle" hl="j4+0.3*">Subpart F</text>
+--- @fullr
+# Subpart F income is __@k0* taxed in full__
+[left 38]
+image tax-return 1:1 w=430
+[right]
+list plain
+- @k1 U.S. shareholders report // __@k1b their share, every year__
+- @k2 __@k2b=yellow No special deduction__
+- @k3 For a C corporation, // it's taxed at __@k3b* 21%__
+```
+
+Once it's a {CFC|C F C}, two kinds of income are taxed here every year. [i0] The first is called Subpart F income, after a part of the tax law. [i1] It's mostly income that's easy to move to a country with low taxes. [i2] Think of [i2b] interest and dividends, [i2c] or rent and royalties. [i3] It also covers some sales and services [i3b] for a related company. [rel] [j0] Here's one of those. [j1] Grizzly makes canoes in the U.S. [j2] It sells them to its company in Europe. That company didn't make those canoes. [j3] It just sells them again, in other countries. [j4] That profit could've been Grizzly's, so it's usually Subpart F income. [fullr] So what happens to it? [k1] The U.S. shareholders report [k1b] their share, every year. [k0] And it's taxed in full. [k2] [k2b] There's no special deduction. [k3] So for a C corporation, [k3b] that's 21%.
+
+## Income at a lower rate (tested)
+
+```screen
+# The second kind is __@l0* net CFC tested income__
+[left 38]
+image canoe-machine 1:1 w=450
+[right]
+big @l1 Most of // __@l1b the rest of the profit__
+list plain
+- @l2 Like canoes that it // __@l2b makes and sells in Europe__
+- @l3 A C corporation // __@l3b* deducts 40% of it__
+--- @rate
+# The 40% deduction __@m0* lowers the rate__
+stack max=100 $100 of tested income
+- @m1 (hatch) 40 $40 ;; Deducted
+- @m2 green 60 $60 ;; Taxed at 21%
+text @m3 21% of $60 is $12.60, so the rate is __@m3b* 12.6%__
+--- @indiv
+# A person usually __@n0=yellow doesn't get the 40%__
+table Tested income of $100,000 | Polar Inc. | Maya
+- @n1 Deducted | $40,000 | @n2 __@n2+0.2=yellow $0__
+- (total) @n3 Taxed | $60,000 | @n3b $100,000
+--- @oldnew
+# __@o0 The rules changed__ for years after 2025
+table Tested income | Before | Now
+- @o1 Its name | @o1b GILTI | @o1c __@o1c+0.2* NCTI__
+- @o2 The deduction | @o2b 50% | @o2c __@o2c+0.2* 40%__
+- @o3 Foreign tax that counts | @o3b 80% | @o3c __@o3c+0.2* 90%__
+- @o4 10% return on equipment left out | @o4b Yes | @o4c __@o4c+0.2* No__
+```
+
+[l0] The second kind is net {CFC|C F C} tested income. [l1] That's most of [l1b] the rest of the profit, [l2] like the profit on canoes that the company [l2b] makes and sells in Europe itself. It's taxed every year, too. [l3] But a C corporation [l3b] gets to deduct 40% of it. [rate] So say that there's $100. [m1] Grizzly deducts $40, [m2] and pays 21% on the other $60. [m3] That's $12.60. [m0] So the deduction lowers the rate [m3b] to 12.6%. [indiv] But that's only for a C corporation. [n1] On $100,000, Polar deducts $40,000. [n0] Maya is a person, so she usually doesn't get the 40%. [n2] She deducts nothing, [n3] and while Polar is taxed on $60,000, [n3b] she's taxed on the whole $100,000. [oldnew] [o0] And be careful with older books, because the rules changed for years after 2025. [o1] This used to be called [o1b] {GILTI|guilty}. [o1c] Now it's {NCTI|N C T I}. [o2] The deduction was [o2b] 50%, [o2c] and now it's 40%. [o3] The part of the foreign tax that counts was [o3b] 80%, [o3c] and now it's 90%. [o4] And a company used to leave out a 10% return [o4b] on its buildings and equipment. [o4c] It can't do that anymore.
+
+## Working out the bill (bill)
+
+```screen
+# What did __@p0 Grizzly Europe Corp.__ make?
+cards h=250
+- @p1 ![bond] Interest ;; $250,000 // __@p1b Subpart F income__
+- @p2 ![canoe-rack] Canoes it made and sold ;; $750,000 // __@p2b Tested income__
+text @p3 No foreign tax for now, and __@p3b=yellow no dividend__
+--- @share
+# Grizzly Inc. reports __@q0* its 80% share__
+table What Grizzly Inc. reports | Subpart F | Tested income
+- @q1 80% share | @q1b $200,000 | @q1c $600,000
+- @q2 The 40% deduction | @q2b 0 | @q2c __@q2c+0.2* (240,000)__
+- (total) @q3 Taxed | @q3b $200,000 | @q3c $360,000
+--- @tax
+# So that's __@r0 the $117,600__
+table Grizzly Inc.'s U.S. tax | Amount
+- @r1 Subpart F income | $200,000
+- @r2 Tested income, after 40% off | 360,000
+- (total) @r3 Taxable income | $560,000
+- @r4 Tax at 21% | ((@r4+0.3 $117,600))
+text @r5 On profits that __@r5b=yellow stayed in Europe__
+```
+
+Now we can work out Grizzly's bill. [p0] In 2026, its company in Europe made $1 million. [p1] $250,000 of that was interest, [p1b] so it's Subpart F income. [p2] The other $750,000 came from canoes that it made and sold there, [p2b] so it's tested income. [p3] Say that there's no foreign tax for now. [p3b] And remember, there was no dividend. [share] Grizzly owns 80%, [q0] so it only reports 80%. [q1] [q1b] That's $200,000 of Subpart F income, [q1c] and $600,000 of tested income. [q2] [q2b] There's no deduction on the first one. [q2c] On the second, Grizzly deducts 40%, and that's $240,000. [q3] [q3b] So it's taxed on all of the first one, [q3c] and on $360,000 of the second. [tax] Now put them together. [r1] It's taxed on $200,000, [r2] and on $360,000, [r3] so that's $560,000. [r4] At 21%, [r0] the tax is $117,600. [r5] And it's all on profits [r5b] that stayed in Europe.
+
+## Take off the foreign tax (credit)
+
+```screen
+# What if Europe __@s0=yellow taxed it, too__?
+[left 38]
+image twice-sliced-pie 1:1 w=430
+[right]
+big @s1 Say Grizzly Inc.'s share // of that tax is __@s1b $60,000__
+list plain
+- @s2 It's all on tested income
+- @s3 Grizzly Inc. gets credit for __@s3b* 90%__
+--- @gross
+# First, __@t0 add the tax back__
+table Tested income, Grizzly Inc.'s share | Amount
+- @t1 After the foreign tax | $540,000
+- @t2 Add back the foreign tax | 60,000
+- (total) @t3 What Grizzly Inc. reports | $600,000
+- @t4 The 40% deduction | (240,000)
+- (total) @t5 Taxed | $360,000
+--- @net
+# Then take off __@u0* 90% of it__
+bridge h=400 $
+- (start) @u1 21% of // $360,000 | 75600
+- @u2 90% of // $60,000 | -54000
+- (total) @u3 U.S. tax | 21600
+text @u4 The other __@u4b=yellow $6,000 is lost__
 --- @four
-strip done 1 @t1 55%, CFC
-# Watch the __@ti4 classic ownership traps__
-table Foreign corporation (unrelated owners) | Counted | CFC?
-- @t1 Polar Inc. 35%, Maya 20%, foreign 45% | ((@v55 55%)) | __@y1* Yes__
-- @t2 Polar Inc. 50%, foreign 50% | ((@v50=black 50%)) | __@n1=yellow* No__ (not >50%)
-- @t3 Polar Inc. 45%, two U.S. at 8% each | ((@v45=black 45%)) | __@n2=yellow* No__ (drop 8%)
-- @t4 Six U.S. citizens at 9% each | ((@v0=black 0%)) | __@n3=yellow* No__ (none 10%+)
+# At __@v0* 14% or more__, the U.S. tax is gone
+table Foreign tax on $600,000 | Amount
+- @v1 At a 14% rate | $84,000
+- @v2 90% of it is a credit | $75,600
+- @v3 U.S. tax before the credit | $75,600
+- (total) @v4 U.S. tax left | ((@v4+0.3 $0))
 ```
 
-Start outbound. A foreign corporation is a CFC only after clearing [ti1] two ownership steps in strict order. [q1] First, identify every U.S. shareholder: a U.S. person, individual or corporation, owning [q1b] at least 10% of the stock. Drop any U.S. owner below 10% before adding anything up. [q2] Second, test whether those counted U.S. shareholders together own [q2b] more than 50%. [fn] Two yeses make it a [fn2] controlled foreign corporation, or CFC, [vv] tested by either voting power or stock value. [ex55] [ex] Test one example. [p35] Polar Inc. owns [s35] 35%, [m20] U.S. citizen Maya owns [s20] 20%, [f45] and foreign investors own 45%. Both Polar and Maya clear [ti2] the 10% line, [sum] totaling [s55] 55%, [ti3] over 50%, [is] so it is a CFC. [four] Now check [ti4] three classic exam traps. [t1] 35% plus 20% equals [v55] 55%, so [y1] yes. [t2] Polar at [v50] 50% is [n1] no, because exactly half is not more than 50%. [t3] Polar at 45% plus two unrelated 8% U.S. owners totals 61% overall, yet the 8% owners drop out, leaving [v45] 45%, so [n2] no. [t4] Six U.S. citizens at 9% each hold 54%, yet nobody hits 10%, leaving [v0] 0%, so [n3] no.
+That was with no foreign tax. [s0] But what if Europe taxed it, too? [s1] Say that Grizzly's share of that tax [s1b] is $60,000, [s2] and it's all on the tested income. [s3] Then Grizzly gets credit for [s3b] 90% of it. [gross] You do that in two steps. [t0] First, you add the tax back. [t1] After the foreign tax, Grizzly's share of the tested income is only $540,000. [t2] Add back the $60,000, [t3] and it reports $600,000, just like before. That's called the gross-up. [t4] It deducts 40% of that, [t5] so it's taxed on $360,000. [net] Then you take off the credit. [u1] The U.S. tax on that is $75,600. [u2] [u0] 90% of the foreign tax is $54,000. [u3] So on its tested income, Grizzly owes $21,600. [u4] What about the other $6,000? [u4b] That's lost. There's no carryover for tested income. [four] So how high does the foreign rate have to be, before there's no U.S. tax left? [v1] Try 14%. On $600,000, that's $84,000. [v2] 90% of that is $75,600. [v3] And that's exactly the U.S. tax. [v4] So there's nothing left to pay. [v0] At 14% or more, the credit usually covers all of it.
 
-## Subpart F income and NCTI under OBBBA (current)
+## The cash comes home (home)
 
 ```screen
-strip 2
-# Two regimes tax CFC profits __@ti1 before repatriation__
-buckets h=200
-- @sf ![safe] __@sf2* Subpart F income__
-  - @s1 Passive, mobile: dividends, // __@s1b interest, rents, royalties__
-  - @s2 Certain __@s2b related-party__ deals
-  - @s3 Taxed __@s3b=yellow* in full__ (no 40% off)
-- @nc ![factory] __@nc2* Net CFC tested income (NCTI)__
-  - @n1 Most __@n1b remaining active income__
-  - @n2 Domestic C corp: __@n2b* 40% deduction__
-  - @n3 Effective rate: __@r12* 12.6%__ before credits
---- @obbba
-# __@ti2 OBBBA__ replaced GILTI with __@ti3 NCTI__
+# In 2027, it pays __@w0 a dividend__
 [left 38]
-image foreign-tax-baskets 1:1 w=460
+image new-chest 1:1 w=430
 [right]
-big @ch Tax years after __@yr 2025__
+big @w1 Grizzly Inc. gets $400,000
 list plain
-- @o1 Renamed __@o1b GILTI__ to __@o1c* NCTI__
-- @o2 __@o2b=yellow* Repealed__ the 10% tangible-asset exclusion
-- @o3 C corp deducts __@o3b* 40%__ and credits // __@o3c* 90%__ of tied foreign taxes
-- @o4 NCTI credits: __@o4b=yellow* no carryovers__
+- @w2 Those profits were __@w2b taxed in 2026__
+- @w3 So now the U.S. tax is __@w3b* $0__
+- @w4 They're called // __@w4b* previously taxed earnings__
+```
+
+In 2027, the cash finally comes home. [w0] Grizzly Europe pays a dividend, [w1] and Grizzly gets $400,000 of it. Does it pay tax again? [w2] No, because those profits were already [w2b] taxed in 2026. [w3] So this time, [w3b] the U.S. tax is zero. [w4] The exam calls them [w4b] previously taxed earnings. The point is that the tax comes once. It just comes early.
+
+## Sales to customers overseas (export)
+
+```screen
+# What if Grizzly Inc. __@x0 sells from here__?
+svg h=400
+<g data-at="x1"><picture name="canoe-shop" x="300" y="270" width="260" height="250" /><text x="300" y="340" text-anchor="middle" font-weight="500">Grizzly Inc.</text><text class="ax" x="300" y="392" text-anchor="middle">Makes canoes here</text></g>
+<road y="170" from="500" to="1130" around="820" class="green" data-at="x2" />
+<g data-at="x2"><picture name="ship" x="820" y="270" width="250" height="220" /></g>
+<g data-at="x3"><picture name="polar-portrait" x="1330" y="270" width="230" height="240" /><text x="1330" y="340" text-anchor="middle" font-weight="500">Foreign customers</text><text class="ax" x="1330" y="392" text-anchor="middle">Use them overseas</text></g>
+--- @fd
+# That profit gets __@y0* a deduction, too__
+table Profit on sales to foreign customers | Amount
+- @y1 Profit | $1,000,000
+- @y2 Deduct 33.34% | (333,400)
+- (total) @y3 Taxed | $666,600
+- @y4 Tax at 21% | ((@y4+0.3 $139,986))
+text @y5 It's called __@y5b* FDDEI__. Older books say FDII
 --- @rates
-# Compare __@ti4 three effective U.S. rates__ (OBBBA)
-columns h=330 bare lines=2 max=25
-- @c1 gray Subpart F // 21% | 21
-- @c2 gray FDDEI exports // 14% | 14
-- @c3 green NCTI // 12.6% | 12.6
-text @fd __@fd2* FDDEI__ (formerly FDII): domestic C corp deducts __@d33* 33.34%__ on foreign sales
+# So the same $100 can have __@z0 three rates__
+columns h=360 max=25
+- @z1 Subpart F // income | 21%
+- @z2 Sales to foreign // customers | 14%
+- @z3 Tested // income | 12.6%
 ```
 
-Once a firm is a CFC, its U.S. shareholders cannot defer tax until a dividend arrives. Two regimes tax profits [ti1] currently, before repatriation. [sf] First is [sf2] Subpart F income: [s1] passive, mobile income that is easy to shift to low-tax countries, like [s1b] interest, dividends, rents, and royalties, [s2] plus certain [s2b] related-party sales and services. [s3] It is taxed [s3b] in full with no special deduction. [nc] Second is [nc2] net CFC tested income, or {NCTI|N C T I}, which picks up [n1] most [n1b] remaining active operating profits. [n2] A domestic C corporation deducts [n2b] 40%, [n3] producing a [r12] 12.6% effective rate before credits. [obbba] Know the [ti2] {OBBBA|O B B B A} terminology [ch] for tax years beginning after [yr] 2025. [o1] Congress renamed [o1b] {GILTI|guilty} to [ti3] [o1c] {NCTI|N C T I}, [o2] and [o2b] repealed the old 10% deemed return exclusion for tangible assets, pulling more operating income into the base. [o3] A domestic C corporation takes the [o3b] 40% deduction and credits [o3c] 90% of tied foreign taxes, [o4] with [o4b] no carryback or carryforward for excess {NCTI|N C T I} credits. [rates] Compare [ti4] three rates side by side. [c1] Subpart F pays 21%. [c3] {NCTI|N C T I} pays 12.6%. [c2] And {OBBBA|O B B B A}'s sibling export rule, [fd] [fd2] {FDDEI|F D D E I}, formerly {FDII|F D I I}, lets U.S. exporters deduct [d33] 33.34%, near 14%.
+There's one more rule that goes with this. [x0] What if Grizzly skips the company in Europe, and sells from here? [x1] It makes the canoes in the U.S., [x2] and ships them [x3] to customers in other countries. Congress wants companies to do that, [fd] so [y0] a C corporation gets a deduction on that profit, too. [y1] Say that it's $1 million. [y2] Grizzly deducts 33.34%, [y3] so it's taxed on $666,600. [y4] The tax is $139,986, and that's about 14%. [y5] The long name is foreign-derived deduction eligible income, [y5b] or {FDDEI|F D D E I}. Older books call it {FDII|F D I I}. [rates] So now you have three rates, side by side. [z0] [z1] Subpart F income is taxed at 21%. [z2] Sales from here to foreign customers come out at about 14%. [z3] And tested income is at 12.6%, before any credit.
 
-## Computing Grizzly's CFC tax (calc)
-
-```screen
-# Grizzly Inc. owns __@ti1 80%__ of a CFC
-[left 38]
-image office 1:1 w=460
-[right]
-big @gr Grizzly Europe Corp., 2026
-list plain
-- @a1 Subpart F interest: __@s250 $250,000__
-- @a2 Active tested income: __@t750 $750,000__
-- @a3 Foreign tax: $0; dividends: __@d0 $0__
-- @a4 Grizzly Inc. takes its __@p80* 80% share__
---- @math
-# Subpart F taxed __@ti2 in full__; NCTI gets __@ti3 40% off__
-table Grizzly Inc.'s 80% share | Inclusion | 40% ded. | Taxable
-- @r1 Subpart F (80% × $250k) | $200,000 | __@r1d=yellow $0__ | ((@r200=black $200,000))
-- @r2 NCTI (80% × $750k) | 600,000 | __@r2d* (240,000)__ | ((@r360 $360,000))
-- (total) @r3 __@r3a=arrow Added income__ | $800,000 | ($240,000) | ((@r560 $560,000))
-eq @tax 21% × $560,000 | @tax2 = ((@t117 **$117,600**)) U.S. tax
---- @ftc
-# With __@ti4 $60,000__ of foreign tax on NCTI
-bridge h=340 $
-- @f1 (start) U.S. tax on $360k net NCTI | ((@u75=black 75,600))
-- @f2 Less 90% foreign tax credit | ((@c54 -54,000))
-- @f3 (total) Net U.S. tax on NCTI | ((@n21 21,600))
-text @gr2 Foreign tax is added back as a __@gr2b* gross-up__ in the $600,000 NCTI base
---- @ptep
-strip done 2 @none $0 tax later
-# Later cash dividends are __@ti5 not taxed again__
-[left 38]
-image cash 1:1 w=460
-[right]
-big @none Previously taxed earnings
-list plain
-- @p1 Grizzly Inc. paid tax // when the CFC __@p1b earned the profit__
-- @p2 Later cash dividend from // Grizzly Europe Corp.: __@p0* $0__ __@p2b extra tax__
-```
-
-Work the numbers. [gr] Grizzly Inc., a domestic C corporation, owns [ti1] 80% of Grizzly Europe Corp., a CFC. [a1] In 2026, Grizzly Europe earns [s250] $250,000 of Subpart F interest [a2] and [t750] $750,000 of active tested income, [a3] paying zero foreign tax and [d0] zero dividends. [a4] Grizzly includes only its [p80] 80% pro rata share. [math] [r1] Subpart F is $200,000 with [r1d] zero deduction, so all [r200] $200,000 is taxed [ti2] in full. [r2] {NCTI|N C T I} is $600,000 minus the [ti3] [r2d] 40% deduction of $240,000, leaving [r360] $360,000. [r3] [r3a] Taxable income rises by [r560] $560,000. [tax] At 21%, [tax2] Grizzly owes [t117] $117,600 without receiving a dollar in cash. [ftc] Now suppose Grizzly Europe paid [ti4] $60,000 of foreign tax tied to that {NCTI|N C T I} share. [gr2] After adding back the foreign tax [gr2b] gross-up to reach $600,000 and taking 40% off, [f1] U.S. tax before credit is [u75] $75,600. [f2] Grizzly credits 90% of the $60,000 foreign tax, [c54] $54,000, [f3] cutting net U.S. tax to [n21] $21,600. [ptep] When the cash finally comes home later, [none] those are previously taxed earnings: [p1] taxed when [p1b] earned, [p2] so the cash dividend owes [p0] zero [ti5] [p2b] extra tax.
-
-## Foreign firms in the U.S.: ECI and branch tax (eci)
+## The whole thing (recap)
 
 ```screen
-strip 3
-# Inbound business income is taxed as __@ti1 ECI__
-[left 40]
-image pl86272-border 4:3 w=500
-[right]
-big @def __@def2* Effectively connected income__ (ECI)
-list plain
-- @e1 From a __@e1b U.S. trade or business__
-- @e2 Taxed __@e2b* net of expenses__ at __@r21 21%__
-- @e3 Plus __@e3b=yellow* 30% branch profits tax__ // on uninvested U.S. branch earnings
---- @bpt
-# How the __@ti2 30% branch profits tax__ works
-stack max=474000 Nordic Bear Corp.'s branch E&P after 21% tax: $474,000
-- @re gray 174000 __@r174 $174,000__ ;; Reinvested (U.S. net equity)
-- @de green 300000 __@d300* $300,000__ ;; __@dea* Dividend equivalent amount__
-table Nordic Bear Corp.'s U.S. branch (no treaty) | Amount
-- @t1 ECI taxable income | $600,000
-- @t2 Regular U.S. tax at 21% | ((@x126=black $126,000))
-- @t3 Branch profits tax: 30% × $300,000 | ((@x90 $90,000))
---- @why
-strip done 3 @eq Mirrors a subsidiary
-# Why does the __@ti3 branch profits tax__ exist?
-[left 38]
-image scale 1:1 w=460
-[right]
-big @eq Keeps branches and // U.S. subsidiaries __@eq2* level__
-list plain
-- @w1 U.S. subsidiary: 21% tax, // then __@w1b 30% dividend withholding__
-- @w2 U.S. branch: 21% tax, // then __@w2b 30% branch profits tax__
-- @w3 Pulling assets out of U.S. // __@w3b=yellow* raises__ the tax base
-```
-
-Now flip inbound: a foreign corporation operating inside the United States. [def] Income from a U.S. trade or business is [def2] effectively connected income, or [ti1] {ECI|E C I}. [e1] Whenever a foreign corporation runs [e1b] a U.S. business, [e2] its {ECI|E C I} is taxed [e2b] net of business deductions at [r21] 21%, [e3] plus a [e3b] 30% branch profits tax on earnings not reinvested here, unless a treaty lowers it. [bpt] Watch [ti2] the math on Nordic Bear Corp., from a non-treaty country. [t1] Its U.S. branch earns $600,000 of {ECI|E C I}, [t2] owing [x126] $126,000 at 21%, leaving $474,000 of after-tax E&P. [re] Nordic Bear reinvests [r174] $174,000 into U.S. branch assets, raising U.S. net equity. [de] The remaining [d300] $300,000 is the [dea] dividend equivalent amount, [t3] adding [x90] $90,000 at 30%. [why] Why impose [ti3] a branch profits tax? [eq] To keep branches and subsidiaries [eq2] tax-neutral. [w1] A U.S. subsidiary pays 21% plus [w1b] 30% withholding on dividends sent abroad; [w2] a branch pays 21% plus [w2b] 30% on uninvested earnings. [w3] Pulling branch assets out of the U.S. later lowers U.S. net equity and [w3b] increases that tax base.
-
-## Treaties and permanent establishments (treaty)
-
-```screen
-# Treaties require a __@ti1 permanent establishment__
-buckets h=200
-- @yes ![factory] __@y1* Creates a PE__ (U.S. taxes ECI)
-  - @a1 An __@a1b office__, branch, or factory
-  - @a2 A long __@a2b construction site__
-  - @a3 A __@a3b dependent agent__ signing contracts
-- @no ![warehouse] __@n1* No PE__ (preparatory or auxiliary)
-  - @b1 Merely __@b1b storing or displaying__ goods
-  - @b2 Holding stock for __@b2b delivery__
-  - @b3 __@b3b Purchasing__ goods to send home
---- @tr
-# Treaties can cut __@ti2 both 30% taxes__
-[left 38]
-image contract 1:1 w=460
-[right]
-big @cut Two things an income tax treaty does
-list plain
-- @c1 Protects business profits without // a __@c1b* permanent establishment (PE)__
-- @c2 Often cuts __@c2b 30% withholding__ // and branch profits rates
-```
-
-When an income tax treaty applies, two key rules step in. First, the U.S. taxes a foreign firm's business profits only if attributable to a [ti1] permanent establishment, or {PE|P E}. [yes] [y1] A {PE|P E} is a fixed place of business: [a1] an [a1b] office, branch, factory, or workshop, [a2] a [a2b] construction site lasting past the treaty period, [a3] or a [a3b] dependent agent who habitually concludes contracts for the company. [no] Preparatory or auxiliary activities create [n1] no {PE|P E}: [b1] merely [b1b] storing or displaying goods, [b2] holding inventory for [b2b] delivery, [b3] or [b3b] purchasing goods to ship home. [tr] Second, [cut] treaties commonly reduce [ti2] both 30% rates. [c1] Always check the question for a treaty: it sets the [c1b] {PE|P E} threshold [c2] and can cut [c2b] the 30% rate.
-
-## Passive U.S. income: 30% FDAP withholding (fdap)
-
-```screen
-strip 4
-# Passive U.S. income faces __@ti1 30% withholding__
-[left 38]
-image bank 1:1 w=460
-[right]
-big @def __@def2* Fixed, determinable, annual, // or periodic__ (FDAP) income
-list plain
-- @f1 U.S. __@f1b dividends, interest, rents, // and royalties__ (not ECI)
-- @f2 Taxed at __@r30 30%__ __@f2b=yellow* gross__, // with __@f2c=yellow* zero deductions__
-- @f3 Collected via __@f3b* payer withholding__
---- @tot
-# Nordic Bear Corp.'s __@ti2 three U.S. taxes__
-table Nordic Bear Corp., 2026 (no treaty) | Base | Rate | U.S. tax
-- @r1 Branch ECI (net) | $600,000 | 21% | ((@x126=black $126,000))
-- @r2 Branch profits tax (unreinvested) | 300,000 | 30% | ((@x90=black 90,000))
-- @r3 U.S. dividends (FDAP, gross) | 100,000 | 30% | ((@x30 30,000))
-- (total) @r4 __@r4a=arrow Total U.S. tax__ | | | ((@x246 $246,000))
-```
-
-Passive U.S.-source investment income not connected with a U.S. business is [def] [def2] {FDAP|eff-dap}: fixed, determinable, annual, or periodic income. [f1] Think of U.S. [f1b] dividends, interest, rents, and royalties. [f2] Without a treaty, it pays [ti1] [r30] 30% [f2b] of the gross payment with [f2c] zero expenses deducted, [f3] collected via [f3b] withholding by the U.S. payer before any money leaves the country. [tot] Put Nordic Bear Corp.'s [ti2] three taxes together for 2026: [r1] [x126] $126,000 on $600,000 net {ECI|E C I}, [r2] [x90] $90,000 branch profits tax on $300,000, [r3] and [x30] $30,000 withheld on $100,000 of unconnected U.S. dividends. [r4] [r4a] Total U.S. tax for the year is [x246] $246,000.
-
-## What the 30% tax skips, and FIRPTA (gaps)
-
-```screen
-# Three big items escape the __@ti1 30% FDAP tax__
-cards h=200
-- @g1 ![safe] __@g1b* Portfolio interest__ ;; Registered bonds // and Treasuries
-- @g2 ![bank] __@g2b* U.S. bank deposits__ ;; Exempt when // not ECI
-- @g3 ![shares] __@g3b* Stock capital gains__ ;; Not FDAP, $0 // unless ECI
-text @ex Portfolio interest is __@ex2=yellow* NOT exempt__ for a __@ex3 10%+ voting owner__, a bank, or a related CFC
---- @firpta
-# U.S. real estate is different: __@ti2 FIRPTA__
-[left 38]
-image farmland 1:1 w=460
-[right]
-big @fi Foreign Investment in Real // Property Tax Act (__@fi2* FIRPTA__)
-list plain
-- @p1 Covers U.S. land, buildings, and // __@p1b* 50%+ real-property U.S. stock__
-- @p2 Gain is taxed as __@p2b* ECI at 21%__, // even with __@p2c=yellow no U.S. business__
-- @p3 Buyer withholds __@p3b=yellow* 15% of gross price__, // not 15% of gain
---- @land
-strip done 4 @ref $87,000 refund
-# FIRPTA withholding uses the __@ti3 gross sale price__
-stack max=1000000 Nordic Bear Corp. sells U.S. land for $1,000,000 (basis $700,000)
-- @s1 gray 850000 $850,000 ;; Paid to seller
-- @s2 green 150000 __@w150* $150,000__ ;; 15% to IRS
-table On Nordic Bear Corp.'s U.S. return | Amount
-- @l1 Actual tax: 21% × $300,000 gain | ((@t63=black $63,000))
-- @l2 Less FIRPTA withholding credit | (150,000)
-- (total) @l3 __@l3a=arrow Tax refund__ | ((@ref $87,000))
-```
-
-Watch [ti1] three big gaps the 30% {FDAP|eff-dap} tax does not reach. [g1] First, [g1b] portfolio interest on registered corporate bonds and U.S. Treasuries is exempt, [ex] though [ex2] not if the foreign recipient is a [ex3] 10% or larger voting owner, a lending bank, or a related CFC. [g2] Second, interest on [g2b] U.S. bank deposits is exempt. [g3] Third, [g3b] capital gains on stock or bonds are not {FDAP|eff-dap}, paying zero unless connected with a U.S. business. Dividends never get an exemption. [firpta] One asset breaks the capital gains rule: U.S. real estate under [ti2] [fi] [fi2] FIRPTA. [p1] It reaches U.S. land, buildings, and stock of a U.S. company holding [p1b] at least 50% U.S. real property. [p2] Gain is taxed as [p2b] {ECI|E C I} at 21% even with [p2c] no U.S. business, [p3] and because the buyer does not know the seller's basis, the buyer withholds [p3b] 15% of the gross amount realized. [land] Sell U.S. land for [ti3] $1,000,000 with a $700,000 basis: [s1] the seller receives $850,000 [s2] and the buyer remits [w150] $150,000 to the IRS. [l1] On its U.S. return, actual tax is 21% of the $300,000 gain, [t63] $63,000. [l2] Crediting the $150,000 withheld [l3] [l3a] produces an [ref] $87,000 refund.
-
-## The whole thing on one screen (recap)
-
-```screen
-# CFCs and inbound foreign corporations
+# __@rq Is it a CFC__, and what's taxed?
 recap
-- @r1 :users: CFC test | @r1b Count __@z1* 10%+ U.S. owners__, then __@z1b* over 50%__
-- @r2 :globe: Subpart F vs. NCTI | @r2b Subpart F __@z2=yellow* in full__; NCTI __@z2b* 40% off__ (12.6%)
-- @r3 :landmark: OBBBA updates | @r3b Renamed GILTI; __@z3* 90% credit__, no carryovers
-- @r4 :factory: Inbound ECI | @r4b __@z4* 21% net__ + __@z4b* 30% branch tax__ (treaty PE)
-- @r5 :percent: Inbound FDAP | @r5b __@z5=yellow* 30% gross withholding__, zero deductions
-- @r6 :map-pin: Gaps & FIRPTA | @r6b Portfolio interest and stock gains $0; __@z6* FIRPTA__ 15% of price
+- @r1 :users: Step one | @r1b Keep U.S. owners with __@r1c* at least 10%__
+- @r2 :pie-chart: Step two | @r2b Do they have __@r2c* more than 50%__?
+- @r3 :percent: Subpart F income | @r3b __@r3c* Taxed in full__
+- @r4 :factory: Tested income | @r4b A C corporation __@r4c* deducts 40%__
+- @r5 :receipt: Foreign tax on it | @r5b Add it back, then __@r5c* credit 90%__
+- @r6 :hand-coins: A later dividend | @r6b __@r6c* Not taxed again__
 ```
 
-Here is the border map on one screen. [r1] For a CFC, [r1b] count [z1] {10%+|ten percent or more} U.S. owners and check [z1b] over 50% vote or value. [r2] Subpart F is taxed [r2b] [z2] in full, while {NCTI|N C T I} gives a domestic C corporation [z2b] 40% off for a 12.6% rate, and later cash dividends are not taxed again. [r3] Under {OBBBA|O B B B A}, {NCTI|N C T I} replaced {GILTI|guilty}, [r3b] dropped the 10% asset exclusion, and gives a [z3] 90% credit with no carryovers. [r4] Inbound {ECI|E C I} pays [r4b] [z4] 21% net plus [z4b] 30% branch profits tax, with treaties looking for a permanent establishment. [r5] Passive {FDAP|eff-dap} bears [r5b] [z5] 30% gross withholding. [r6] Portfolio interest, bank deposits, and stock gains escape 30%, [r6b] while [z6] FIRPTA taxes U.S. real estate at 21% with 15% withheld on gross price.
+So let's put it together. [rq] Is it a {CFC|C F C}? [r1] First, [r1b] keep the U.S. owners [r1c] with at least 10%. [r2] Then ask if they have [r2b] [r2c] more than 50% together. If they do, two kinds of income are taxed every year. [r3] Subpart F income [r3b] [r3c] is taxed in full. [r4] On tested income, [r4b] a C corporation [r4c] deducts 40%. [r5] If there's foreign tax on that, [r5b] add it back, [r5c] and then credit 90% of it. [r6] And when the cash comes home later, [r6b] [r6c] it isn't taxed again.
 
 ## Where to go next (outro)
 
-[links] Check which way the income crosses the border first: outbound control taxes profits early, while inbound rules split business from passive withholding. [next] Next, we turn to S corporations, starting with how stock basis moves when property enters and leaves the company.
+[links] So don't look for a dividend. Look at who owns the company, and what kind of income it has. [next] In the next video, we'll come back home, and start on S corporations. An owner puts some property into the company, and later takes some out, and only one of those trips is taxed. [date] Bring a pencil for that one.
