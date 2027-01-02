@@ -81,7 +81,7 @@ buckets h=200
 - @w1 ![consultant] If the CFO hired the auditor
   - @w2 The auditor would be checking // __@w2b=yellow* the person who hired them__
 - @w3 ![board] When the committee does it
-  - @w4 The auditor __@w4b* answers to the committee__, // and not to management
+  - @w4 The auditor __@w4b* answers to the committee__
 --- @box
 # Employees can __@ti3 tell the committee__, too
 [left 38]
@@ -95,9 +95,18 @@ list plain
 logo costco
 text @cq "...the __@cq1=line confidential and anonymous submission__ // __@cq2=line by employees of concerns__ // regarding __@cq3=line questionable accounting__..."
 small Costco Wholesale, proxy statement, 2026
+--- @ret
+# Section 806: __@ti5 no punishment__ for telling
+[left 38]
+image shield 1:1 w=440
+[right]
+list plain
+- @ret1 It protects __@ret1b* whistleblowers__
+- @ret2 The company cannot __@ret2b=yellow fire or demote__ them // for reporting what looks like fraud
+- @ret3 If it does: __@ret3b* the job back, and the lost pay__
 ```
 
-Start with the people who watch. Section 301 is about [ti1] the audit committee. Every member has to be [ind] independent. [hr] And the committee is in charge of the outside auditor: [h1] it [h1b] hires the auditor, [h2] [h2b] sets the pay, [h3] and [h3b] oversees the work. [why] Why not let [ti2] the CFO choose? [w1] If the CFO did, [w2] the auditor would be checking [w2b] the person who hired them. [w3] So the committee does it, [w4] and the auditor [w4b] answers to the committee. [box] Section 301 does [ti3] one more thing. [b1] The committee needs a way to take [b1b] accounting complaints, [b2] and employees can send one [b2b] without giving a name. [cost] At a real company, [ti4] Costco says its audit committee handles, quote, [cq] [cq1] "the confidential and anonymous submission [cq2] by employees of concerns [cq3] regarding questionable accounting."
+Start with the people who watch. Section 301 is about [ti1] the audit committee. Every member has to be [ind] independent. [hr] And the committee is in charge of the outside auditor: [h1] it [h1b] hires the auditor, [h2] [h2b] sets the pay, [h3] and [h3b] oversees the work. [why] Why not let [ti2] the CFO choose? [w1] Well, the CFO runs the accounting. [w2] So the auditor would be checking [w2b] the person who hired them, and who could fire them. [w3] When the committee does it, [w4] the auditor [w4b] answers to people who don't keep the books. [box] Section 301 does [ti3] one more thing. [b1] The committee needs a way to take [b1b] complaints about the accounting, [b2] and an employee can send one [b2b] without giving a name. [cost] Here's how [ti4] Costco puts it. Its audit committee looks after, quote, [cq] [cq1] "the confidential and anonymous submission [cq2] by employees of concerns [cq3] regarding questionable accounting." [ret] And what if the company finds out who wrote? [ret1] Then Section 806 protects [ret1b] the whistleblower: [ti5] no punishment for telling. [ret2] The company can't [ret2b] fire or demote somebody for reporting what looks like fraud. [ret3] If it does, that person can get [ret3b] the job back, and the lost pay.
 
 ## 302: two people sign (sign)
 
@@ -122,7 +131,7 @@ doc Certification ;; Polar Inc., annual report
 - @c3 ...the financial statements...
 - @c3 __@c3b=line fairly present in all material respects__...
 [right]
-note @cn Not a promise // that it's perfect ;; Only what they know, // and what is __@cnb material__
+note @cn Not a promise // that it's perfect ;; Only __@cna what they know__, // and what is __@cnb* material__
 --- @more
 # They answer for __@d0 two kinds of controls__
 buckets h=220
@@ -141,18 +150,19 @@ list
 - @d4 __@d4b Significant deficiencies__ and // __@d4c material weaknesses__ in the controls
 - @d5 Any fraud, __@d5b even a small one__, // by __@d5c* management__, or by anyone with // a significant role in the controls
 --- @crim
-# Section 906: __@ti4=yellow criminal__, plus 806
-[left 38]
-image sox-civil-criminal 1:1 w=500
+# Section 906 makes a lie __@ti4=yellow a crime__
+[left 36]
+image sox-civil-criminal 1:1 w=460
 [right]
 list plain
-- @s906 __@s906b* Section 906__: criminal certification // (302 is civil)
-- @kn Knowing: up to __@knb=yellow $1 million // or 10 years__ in prison
-- @wl Willful: up to __@wlb=yellow* $5 million // or 20 years__ in prison
-- @s806 __@s806b* Section 806__: no retaliation // against __@wb* whistleblowers__
+- @s906 Section 302 is civil
+- @s906b __@s906b* Section 906__ is criminal
+table @kn A false signature | Fine, up to | Prison, up to
+- @kn Knowing | __@kn1 $1 million__ | __@kn2 10 years__
+- @wl Willful | __@wl1=yellow* $5 million__ | __@wl2=yellow* 20 years__
 ```
 
-Next, the people who sign. Section 302 needs [ti1] two signatures, from the CEO and CFO, not only once a year. Polar files [s1] [s1b] after the first quarter, [s2] [s2b] the second, [s3] [s3b] the third, [s4] and for [s4b] the full year, and they sign each time. [same] The SEC gives the wording, so it's [sameb] the same at every company. [doc] Here's [ti2] what each signs: [c1] "[c1b] Based on my knowledge, this report [c2] [c2b] does not contain any untrue statement [c2c] of a material fact," [om] [omb] and doesn't leave one out. [c3] The statements [c3b] "fairly present in all material respects" how the company is doing. [cn] Not a promise that it's perfect, just what they know and what's [cnb] material. [more] They also answer for [d0] two kinds of controls: [d1] [d1b] internal control, keeping [d1c] the numbers right, and [d2] [d2b] disclosure controls, getting [d2c] everything that belongs into the report, [law] like a lawsuit. [told] And they say they've [ti3] told [d3] the auditor and audit committee about [d4] [d4b] significant deficiencies and [d4c] material weaknesses, plus [d5] any fraud, [d5b] even a small one, by [d5c] management or anyone with a significant role in those controls. [crim] Section 302 is civil. [s906] [s906b] Section 906 adds a [ti4] criminal certification. [kn] A knowing false certification brings up to [knb] $1 million or 10 years in prison. [wl] A willful one brings up to [wlb] $5 million or 20 years. [s806] And [s806b] Section 806 protects [wb] whistleblowers at public companies and their contractors from retaliation, with reinstatement, back pay, and special damages.
+Next, the people who sign. Section 302 needs [ti1] two signatures, from the CEO and CFO, not only once a year. Polar files [s1] [s1b] after the first quarter, [s2] [s2b] the second, [s3] [s3b] the third, [s4] and for [s4b] the full year, and they sign each time. [same] The SEC gives the wording, so it's [sameb] the same at every company. [doc] Here's [ti2] what each of them signs. [c1] "[c1b] Based on my knowledge, this report [c2] [c2b] does not contain any untrue statement [c2c] of a material fact." [om] [omb] And it doesn't leave one out. [c3] Then, that the statements [c3b] "fairly present in all material respects" how the company is doing. [cn] So it isn't a promise that the report is perfect. It covers [cna] what they know, and what's [cnb] material. [more] They also answer for [d0] two kinds of controls. [d1] [d1b] Internal control keeps [d1c] the numbers right. [d2] [d2b] Disclosure controls make sure that [d2c] everything that belongs in the report gets there. [law] If somebody sues Polar, the CFO has to hear about it in time. [told] And they sign that they've [ti3] told [d3] the auditor and the audit committee two things. [d4] One is every [d4b] significant deficiency and [d4c] material weakness in the controls. [d5] The other is any fraud, [d5b] even a small one, by [d5c] management, or by anyone with a significant role in those controls. [crim] What if the signature is a lie? [s906] Section 302 is civil, and the SEC enforces it. [s906b] Section 906 adds a second certification, [ti4] and that one is criminal. [kn] An officer who knows that the report is wrong faces a fine of up to [kn1] $1 million, [kn2] up to 10 years in prison, or both. [wl] And if it's willful, it's up to [wl1] $5 million, [wl2] and up to 20 years.
 
 ## 404: a report on the controls (ctl)
 
@@ -190,7 +200,7 @@ table | Quarter 1 | Quarter 2 | Quarter 3 | Full year
 - @y2 404: the controls | | | | @y3 ((@y3b Yes))
 ```
 
-Section 404 is about controls, and it has [ti1] two parts. [a1] In part (a), [a1b] management says whether its own controls [a2] are effective. [b1] In part (b), [b1b] the auditor gives its own opinion [b2] on them. [icfr] Which controls? [icfrb] Internal control over financial reporting, the ones that keep [icfrc] the numbers right. [size] Part (b) is only for [ti2] larger companies. [z1] A small public company, a non-accelerated filer, does [z1b] part (a) only. [z3] So does a newly public [z3b] emerging growth company. [z2] An accelerated or large accelerated filer like Polar needs [z2b] both. [pap] Here are Polar's papers. [m1] Management says it's [m1b] responsible for the controls, [m2] measured them against [m2b] COSO, [m3] and at year-end, [m3b] they were effective. [m4] The auditor tests the controls itself and says Polar [m4b] maintained effective control. [yr] Watch a mix-up the exam likes: [y1] 302 certifications come [y1b] with every report, [y2] but [ti3] 404 comes once a year, [y3] [y3b] with the annual report.
+Section 404 is about controls, and it has [ti1] two parts. [a1] In part (a), [a1b] management says whether its own controls [a2] are effective. [b1] In part (b), [b1b] the auditor gives its own opinion [b2] on them. [icfr] Which controls? [icfrb] Internal control over financial reporting, the ones that keep [icfrc] the numbers right. [size] Part (b) is only for [ti2] larger companies. The SEC sorts them, mostly by how much of their stock the public owns. [z1] A small one, called a non-accelerated filer, does [z1b] part (a) only. [z3] So does a newly public [z3b] emerging growth company. [z2] An accelerated or large accelerated filer like Polar needs [z2b] both. [pap] Here are Polar's two papers. In the first, management says three things. [m1] It's [m1b] responsible for the controls. [m2] It measured them against a framework, [m2b] the one from COSO. [m3] And at year-end, [m3b] they were effective. [m4] The auditor doesn't just read that and agree. It tests the controls itself, and then it says that Polar [m4b] maintained, in all material respects, effective internal control. [yr] Now watch a mix-up that the exam likes. [y1] The 302 certifications come [y1b] with every report, quarter after quarter. [y2] But [ti3] 404 comes only once a year, [y3] [y3b] with the annual report.
 
 ## 404: say it, and then fix it (fix)
 
@@ -221,7 +231,7 @@ list plain
 - @rm "Remediation" means __@rmb* fixing it__
 ```
 
-Say Polar's auditor finds [ti1] a material weakness. It's like a hole in a roof: a material mistake could get through. [v1] One is enough, so management's report says [v1b] not effective. [v2] And the auditor's opinion on controls is [v2b] adverse. [v3] The opinion on the statements can [v3b] still be unqualified if the numbers turned out right. [ty] So is admitting it every year enough? [g1] Grupo Simec reported material weaknesses [g1b] 10 years in a row. [g2] Lifeway Foods did it for [g2b] nine. [g3] In 2019, the SEC charged those two, and two more, because [ti4] the weaknesses were still there. [fx] An SEC official put it like this: [fq] [fq1] "Disclosure of material weaknesses [fq2] is not enough without meaningful remediation." [pd] All four [pdb] paid. [rm] Say it's broken, [ti5] and then [rmb] fix it.
+Say Polar's auditor finds [ti1] a material weakness. It's like a hole in a roof: a material mistake could get through. [v1] One is enough, so management's report says [v1b] not effective. [v2] And the auditor's opinion on controls is [v2b] adverse. [v3] The opinion on the statements can [v3b] still be unqualified if the numbers turned out right. [ty] So is admitting it every year enough? [g1] Grupo Simec reported material weaknesses [g1b] 10 years in a row. [g2] Lifeway Foods did it for [g2b] nine. [g3] In 2019, the SEC charged those two, and two more, because [ti4] the weaknesses were still there. [fx] An SEC official put it like this: [fq] [fq1] "Disclosure of material weaknesses [fq2] is not enough without meaningful remediation." [pd] All four [pdb] paid penalties, without admitting or denying it. [rm] And remediation just means [rmb] fixing it. So say that it's broken, [ti5] and then fix it.
 
 ## 402: no loans to the boss (loan)
 
@@ -259,7 +269,7 @@ flow
 - @k4 (end) The loan is prohibited
 ```
 
-Now for the money. Polar's CFO [ti1] wants a loan [l0] from the company for [l0b] a house. [l1] They'd pay [l1b] a fair interest rate, [l2] and the board [l2b] says yes. What's the problem? [no] Section 402 [l3] says no. [l4] A public company generally can't make personal loans to [l4b] its directors or executive officers. [l5] A fair rate [l5b] doesn't change that, [l6] and neither [l6b] does the board. [ex] Exceptions exist, but [ti3] they're narrow. [x1] [x2] A bank can give its CEO [x2b] a credit card, on the same terms [x2c] as everybody else. [x3] Polar makes skis, so it [x3b] isn't a lender. [fk] Ask [ti2] three questions. [k1] Is it a public company? Polar is. [k2] Is it for a director or executive officer? A CFO is one; a ski factory mechanic isn't. [k3] Any exception? Not here, so [k4] the loan is prohibited.
+Now for the money. Polar's CFO [ti1] wants a loan [l0] from the company for [l0b] a house. [l1] They'd pay [l1b] a fair interest rate, [l2] and the board [l2b] says yes. What's the problem? [no] Section 402 [l3] says no. [l4] A public company generally can't make personal loans to [l4b] its directors or executive officers. [l5] A fair rate [l5b] doesn't change that, [l6] and neither [l6b] does the board. [ex] There are exceptions, but [ti3] they're narrow. [x1] Lending is what a bank does all day. [x2] So it can give its own CEO [x2b] a credit card, on the same terms [x2c] as everybody else's. [x3] But Polar makes skis. It [x3b] isn't a lender, so no exception fits. [fk] Ask [ti2] three questions. [k1] Is it a public company? Polar is. [k2] Is it for a director or executive officer? A CFO is one; a ski factory mechanic isn't. [k3] Any exception? Not here, so [k4] the loan is prohibited.
 
 ## 406 and 407: explain it (tell)
 
@@ -268,6 +278,8 @@ Now for the money. Polar's CFO [ti1] wants a loan [l0] from the company for [l0b
 table Section | What it asks | If not
 - @t1 406 | A __@t1b code of ethics__ for the CFO // and other senior financial officers? | @t2 __@t2b* Say why not__
 - @t3 407 | A __@t3b financial expert__ // on the audit committee? | @t4 __@t4b* Say why not__
+text @cst Costco Wholesale says that __@cstb* every member__ is one
+small @cst Proxy statement, 2026
 --- @em
 # Polar Inc. has __@ti2 no financial expert__
 [left 38]
@@ -279,7 +291,7 @@ list
 - (!) @e3 It did __@e3b=yellow* not break Section 407__
 ```
 
-The next two are softer. They don't make a company do anything; they [ti1] make it tell. [t1] Section 406 asks if you have [t1b] a code of ethics for your CFO and senior financial officers. [t2] If you don't, [t2b] say why not. [t3] Section 407 asks if there's [t3b] at least one financial expert on the audit committee. [t4] If there isn't, [t4b] say why not. [em] Suppose Polar has [ti2] no expert. [e1] It [e1b] says so in its annual report [e2] and explains [e2b] why. Has it broken Section 407? [e3] [e3b] No. It would break it by keeping quiet.
+The next two are softer. They don't make a company do anything; they [ti1] make it tell. [t1] Section 406 asks if you have [t1b] a code of ethics for your CFO and senior financial officers. [t2] If you don't, [t2b] say why not. [t3] Section 407 asks if there's [t3b] at least one financial expert on the audit committee. [t4] If there isn't, [t4b] say why not. [cst] Costco says that on its committee, [cstb] every member is one. [em] Suppose Polar has [ti2] no expert. [e1] It [e1b] says so in its annual report [e2] and explains [e2b] why. Has it broken Section 407? [e3] [e3b] No. It would break it by keeping quiet.
 
 ## What it means for the auditor (aud)
 
@@ -294,9 +306,9 @@ cards h=220
 # If the top is weak, __@ti2=yellow everything under it is__
 tree
 - @x0 A weak tone at the top
-  - @x1 __@x1b Sales__: can we trust the approvals?
-  - @x2 __@x2b Payroll__: can we trust the reviews?
-  - @x3 __@x3b Inventory__: can we trust the counts?
+  - @x1 __@x1b* Sales__: did anybody // approve them?
+  - @x2 __@x2b* Payroll__: did anybody // review it?
+  - @x3 __@x3b* Inventory__: did anybody // count it?
 --- @ut
 # Do we have to __@ti3 test the controls__?
 table | Understand them | Test them
@@ -305,7 +317,7 @@ table | Understand them | Test them
 text @mat With 404(b), we use __@matb* the same materiality__ for both opinions
 ```
 
-Why does an auditor care about all this? Because much of it is about [entb] entity-level controls at the top of a company. [e1] There's [e1b] the tone at the top: what does the CEO allow? [e2] There's [e2b] an audit committee that asks questions, [e3] [e3b] a code of conduct, [e4] and [e4b] internal audit. [weak] If they're weak, [ti2] the problem doesn't stay in one place. [x0] If the boss tells people to skip steps, [x1] you worry about [x1b] sales, [x2] [x2b] payroll, [x3] and [x3b] inventory all at once. [ut] Do we have to [ti3] test controls? [u1] In every audit, public or private, we must [u1b] understand them. [u2] We test them [u2b] only if we plan to rely on them, or if other tests can't give us enough. [u3] When 404(b) applies, [u4] we [u4b] test them for our opinion, [mat] using [matb] the same materiality for both opinions.
+Why does an auditor care about all this? Because much of it is about [entb] entity-level controls at the top of a company. [e1] There's [e1b] the tone at the top: what does the CEO allow? [e2] There's [e2b] an audit committee that asks questions, [e3] [e3b] a code of conduct, [e4] and [e4b] internal audit. [weak] When these are weak, [ti2] the problem doesn't stay in one place. [x0] Say that the CEO tells people to skip steps when it's busy. [x1] Then you wonder about [x1b] sales: did anybody really approve them? [x2] You wonder about [x2b] payroll: did anybody review it? [x3] And about [x3b] inventory: did anybody count it? [ut] So do we have to [ti3] test the controls? [u1] In every audit, public or private, we have to [u1b] understand them. [u2] We test them [u2b] only if we plan to rely on them, or if other tests can't give us enough evidence. [u3] But when 404(b) applies, [u4] [u4b] we always test them, because we're giving an opinion on them. [mat] It's one audit with two opinions, so we use [matb] the same materiality for both.
 
 ## Four things at Polar Inc. (four)
 
@@ -343,15 +355,15 @@ Let's use it. [ti1] Four things happen at Polar this year. [q1] The CFO has a fa
 ```screen
 # Who does what under Sarbanes-Oxley
 recap
-- @o1 :binoculars: 301, 806 | The audit committee __@z1* hires the auditor__; // 806 protects __@z1b* whistleblowers__
-- @o2 :signature: 302, 906 | CEO and CFO sign __@z2* every report__ // (302 civil, __@z2b* 906 criminal__)
-- @o3 :hand-coins: 402 | __@z3* No personal loans__ to directors or executive officers
-- @o4 :clipboard-check: 404(a) | Management reports on the controls __@z4* once a year__
-- @o4b :search-check: 404(b) | __@z5* The auditor does, too__, at larger companies
-- @o5 :message-square-text: 406, 407 | A code of ethics, a financial expert, // or __@z6* a reason why not__
+- @o1 :binoculars: 301 | The audit committee __@z1* hires the auditor__
+- @o2 :signature: 302, 906 | The CEO and the CFO __@z2* sign every report__
+- @o3 :hand-coins: 402 | __@z3* No personal loans__ to the people at the top
+- @o4 :clipboard-check: 404 | Management reports __@z4* once a year__, and at // larger companies, __@z5* the auditor does, too__
+- @o5 :message-square-text: 406, 407 | Ethics, and an expert, or __@z6* a reason why not__
+- @o6 :shield-check: 806 | Nobody may __@z7* punish a whistleblower__
 ```
 
-Here's the whole thing. [o1] 301 and 806: the audit committee [z1] hires the auditor and takes complaints, while 806 protects [z1b] whistleblowers. [o2] 302 and 906: the CEO and CFO sign [z2] every report, with [z2b] 906 adding criminal penalties. [o3] 402: [z3] no personal loans to directors or executive officers. [o4] 404(a): management reports on controls [z4] once a year, and [o4b] under 404(b), [z5] the auditor does too at accelerated and large accelerated filers. [o5] And 406 and 407: a code of ethics, a financial expert, [z6] or a reason why not.
+Here's the whole law. [o1] 301: the audit committee [z1] hires the auditor. [o2] 302 and 906: the CEO and the CFO [z2] sign every report, and a lie is a crime. [o3] 402: [z3] no personal loans to directors or executive officers. [o4] 404: management reports on the controls [z4] once a year, and at larger companies, [z5] the auditor does, too. [o5] 406 and 407: a code of ethics and a financial expert, or [z6] a reason why not. [o6] And 806: [z7] nobody gets punished for speaking up.
 
 ## Where to go next (outro)
 

@@ -126,7 +126,7 @@ eq @g4 $200,000 × 70% | @g5 = ((@g5b $140,000))
 small @g6 The percentage is __@g6b* a judgment__. The standards do not give one.
 ```
 
-Where did $140,000 come from? Often, it's between [ti1] 50 and 75% of materiality. [s1] At 75%, we'd test with [s1b] $150,000, [s1c] and the cushion is small. [s2] At 50%, we'd test with [s2b] $100,000, [s2c] and it's a big one. [fac] The more mistakes you [ti2] expect, the bigger the cushion. [f1] Go lower if last year's audit [f1b] found a lot of them, [f2] if you expect [f2b] more this year, [f3] or if you don't know the company [f3b] well yet, as in a first-year audit. [gr] Now for Grizzly. [g1] Last year's audit [g1b] did find [g1c] a lot of mistakes. [g2] We don't expect any more than that [g2b] this year, [g3] and it isn't [g3b] our first time there. So we won't use the full 75, [ti3] and we don't need 50. [g4] We take 70%, [g5] and that's [g5b] $140,000. [g6] It's [g6b] a judgment. The standards don't give a percentage.
+Where does the second number come from? Often, it's between [ti1] 50 and 75% of materiality. [s1] At 75%, we'd test with [s1b] $150,000, [s1c] and the cushion is small. [s2] At 50%, we'd test with [s2b] $100,000, [s2c] and it's a big one. [fac] The more mistakes you [ti2] expect, the bigger the cushion. [f1] Go lower if last year's audit [f1b] found a lot of them, [f2] if you expect [f2b] more this year, [f3] or if you don't know the company [f3b] well yet, as in a first-year audit. [gr] Now for Grizzly. [g1] Last year's audit [g1b] did find [g1c] a lot of mistakes. [g2] We don't expect any more than that [g2b] this year, [g3] and it isn't [g3b] our first time there. So we won't use the full 75, [ti3] and we don't need 50. [g4] We take 70%, [g5] and that's [g5b] $140,000. [g6] It's [g6b] a judgment. The standards don't give a percentage.
 
 ## Two numbers, two jobs (two)
 
@@ -141,7 +141,7 @@ buckets h=200
   - @j4 __@j4b At the end__: do the mistakes // that are left matter?
 --- @rp
 # An item with its own number __@ti2 gets a cushion, too__
-table Grizzly Inc. | Materiality | We test with
+table Grizzly Inc. | Materiality | We test with 70%
 - The statements as a whole | $200,000 | $140,000
 - @rp1 __@rp1b Related party transactions__ | ((@rp2=black $20,000)) | @rp3 ((@rp3b $14,000))
 --- @who
@@ -209,16 +209,16 @@ text @thr $30,000 is immaterial by itself, and __@thr2* still on the list__
 --- @imm
 # Trivial is __@ti2 not the same as immaterial__
 logo tesco
-columns h=380 lines=2
+columns h=320 lines=2
 - (legend) green Millions of pounds, for the year ended February 2026
 - @v1 gray Materiality | ((@v1b=black 125))
 - @v2 gray Performance materiality, // about | ((@v2b=black 81))
 - @v3 green __@v3c Reported__ to the audit // committee, if over | ((@v3b 6.25))
-
+text @pl Plenty of mistakes are immaterial, and __@pl2* still get reported__
 small Tesco PLC, annual report 2026, auditor's report. The £81 million is our arithmetic.
 ```
 
-As we work, we keep a list of the mistakes. But some of them are [ti1] too small to write down. [ct] The word for those is [ct2] clearly trivial. [ct5] They're so small that [ctb] even all together, nobody would care. [ct3] For Grizzly, we said [ct4] under $10,000. [tbl] So what goes on [tbl2] the list? [c1] We find a mistake of $4,000. [c1b] Leave it out. [c3] $30,000 goes on, all of it, not only the part over ten. [c4] And so does $45,000. [c5] So the list says [c5b] $75,000. [thr] That $30,000 is immaterial by itself, and it's [thr2] still on the list. [imm] So trivial is [ti2] not the same as immaterial. Look at Tesco again. [v1] Materiality is [v1b] 125 million pounds, [v2] and performance materiality is [v2b] about 81. [v3] But the auditor [v3c] tells the audit committee about every difference over [v3b] 6.25 million.
+As we work, we keep a list of the mistakes. But some of them are [ti1] too small to write down. [ct] The word for those is [ct2] clearly trivial. [ct5] They're so small that [ctb] even all together, nobody would care. [ct3] For Grizzly, we said [ct4] under $10,000. [tbl] So what goes on [tbl2] the list? [c1] We find a mistake of $4,000. [c1b] Leave it out. [c3] $30,000 goes on, all of it, not only the part over $10,000. [c4] And so does $45,000. [c5] So the list says [c5b] $75,000. [thr] That $30,000 is immaterial by itself, and it's [thr2] still on the list. [imm] So trivial is [ti2] not the same as immaterial. Look at Tesco again. [v1] Materiality is [v1b] 125 million pounds, [v2] and performance materiality is [v2b] about 81. [v3] But the auditor [v3c] tells the audit committee about every difference over [v3b] 6.25 million. That's only a twentieth of materiality. [pl] So plenty of mistakes are immaterial, [pl2] and still get reported.
 
 ## A customer leaves (rev)
 
@@ -283,7 +283,7 @@ cards h=250
 - @x3 ![receipts] __@x3b* Extent__ ;; Test more items
 ```
 
-A lower number means [ti1] more testing. But some of our work is already done, so what happens to it? We keep it, and we ask if it's still enough. [k1] We tested what customers owe with [k1b] $140,000. [k2] Now it's $105,000. [k3] So that test [k3b] isn't enough anymore, and we add to it. [k4] We tested inventory more closely, with [k4b] $90,000. [k5] That's under $105,000, so it's [k5b] still enough. [bk] [bk2] Don't get this backwards on the exam. [bk3] When materiality goes [bk3b] down, [bk4] the work [bk4b] goes up. [fix] There are [ti2] three things that you can change. [x1] [x1b] The nature: use a stronger kind of test, like checking that the customers really paid. [x2] [x2b] The timing: test closer to the end of the year. [x3] And [x3b] the extent: test more items.
+A lower number means [ti1] more testing. But some of our work is already done, so what happens to it? We keep it, and we ask if it's still enough. [k1] We tested what customers owe with [k1b] $140,000. [k2] Now it's $105,000. [k3] So that test [k3b] isn't enough anymore, and we add to it. [k4] We tested inventory more closely, with [k4b] $90,000. [k5] That's under $105,000, so it's [k5b] still enough. [bk] [bk2] Don't get this backwards on the exam. [bk3] When materiality goes [bk3b] down, the holes in the net get smaller. So there's more to look at, [bk4] and the work [bk4b] goes up. [fix] There are [ti2] three things that you can change. [x1] [x1b] The nature: use a stronger kind of test, like checking that the customers really paid. [x2] [x2b] The timing: test closer to the end of the year. [x3] And [x3b] the extent: test more items.
 
 ## M&S: both numbers moved (mns)
 
@@ -357,4 +357,4 @@ So here's the pair. [r1] You test with a smaller number, because [z1] small mist
 
 ## Where to go next (outro)
 
-[links] Grizzly's $200,000 lasted until February, and that's normal. [next] In the next video, we'll look at the risk that we sign the wrong opinion, and we'll put numbers on that, too.
+[links] Grizzly's $200,000 lasted until February, and that's normal. [next] In the next video, we'll take one account at one client, and write its audit plan, line by line.

@@ -74,6 +74,17 @@ One penny a share can be enough. The [SEC found](https://www.sec.gov/litigation/
 
 </RealExample>
 
+Size is the first question to ask about a misstatement, not the last. Suppose that Grizzly Hospitality Inc., which runs 14 hotels, has overall materiality of \$240,000, and the auditor finds four misstatements:
+
+| Misstatement | Amount | What It Does | Material? |
+|---|---:|---|---|
+| Repairs recorded as cleaning expense | \$180,000 | Moves a cost from one expense line to another; net income does not change | Probably not |
+| A power bill left out | \$15,000 | Overstates income a little, and nothing turns on it | Probably not |
+| Cash received in January, recorded in December | \$30,000 | The loan requires \$2,000,000 of cash at year-end. The books show \$2,010,000, and the correct amount is \$1,980,000 | Yes, because it hides a broken covenant |
+| A sale that never happened | \$35,000 | A manager made it up to earn a bonus | Likely, because a manager committed fraud |
+
+The largest of the four matters least. The fraud also matters beyond its amount, because the auditor has to reconsider how far to trust what that manager said elsewhere in the audit. The auditor then looks at the misstatements together, and asks management to correct all of them, whether or not each one is material.
+
 <MultipleChoice id="MCQ-AUD-00220">
 
 Cub Entertainment's loan agreement requires it to maintain a current ratio of at least 1.50. Its draft balance sheet reports current assets of \$3,000,000 and current liabilities of \$2,000,000. The auditor set overall materiality at \$120,000 and has found four uncorrected misstatements, which it evaluates one at a time. Which of the following misstatements is most likely material?
@@ -203,6 +214,16 @@ svg h=380
 <text x="750" y="38" text-anchor="end" font-weight="500">$500,000</text><text class="ax" x="750" y="84" text-anchor="end">For the statements</text>
 ```
 
+Only what users care about justifies a lower level. Three other facts sound like reasons and are not:
+
+| The Fact | What It Calls For |
+|---|---|
+| The account is small | Nothing extra; a small balance is less likely to hold a material misstatement |
+| The account had misstatements last year | Lower **performance materiality**, which means more testing |
+| The account is tested with a sample | **Tolerable misstatement** for that sample |
+
+Each lower level gets a cushion of its own. If Grizzly's performance materiality is 70% of materiality, the auditor works with \$350,000 for the statements as a whole and with \$28,000 (\$40,000 × 70%) for related party transactions.
+
 <MultipleChoice id="MCQ-AUD-00222">
 
 The auditor of Panda Industries, a nonissuer, has set overall materiality at \$600,000. In which of the following situations should the auditor also set a lower materiality level for a particular account or disclosure?
@@ -288,6 +309,55 @@ Honeycomb & Hollow LLP is planning four audits. For which of the following clien
 Materiality is based on relevant financial data, adjusted for significant changes in circumstances. When an exceptional event makes the current year's earnings unusually high or low, the auditor may conclude that a normalized figure better reflects what users focus on, such as pretax income excluding the one-time item or an average of recent years. Steady earnings need no adjustment, a not-for-profit calls for a different benchmark, and expected misstatements affect performance materiality instead.
 
 </MultipleChoice>
+
+#### When an Unusual Item Falls in a Partial Year {/* #when-an-unusual-item-falls-in-a-partial-year */}
+
+When nine months of results include an unusual item, the auditor makes both adjustments, and the order matters: take the item out first, and then annualize.
+
+**Example:** Grizzly Hospitality Inc.'s guests travel for business all year, so its months are much alike. Its pretax income for the nine months to September 30 is \$4,500,000, which includes a \$900,000 gain on the sale of a hotel.
+
+- **Normalize:** \$4,500,000 - \$900,000 = \$3,600,000
+- **Annualize:** \$3,600,000 ÷ 9 × 12 = \$4,800,000
+- **Apply 5%:** \$4,800,000 × 5% = **\$240,000**
+
+Each shortcut gives a different and worse answer:
+
+| Shortcut | Income Used | Materiality |
+|---|---:|---:|
+| Leave the gain in | \$6,000,000 | \$300,000 |
+| Annualize first, and then take out the gain | \$5,100,000 | \$255,000 |
+| Take out the gain, and forget to annualize | \$3,600,000 | \$180,000 |
+
+The second shortcut fails because annualizing stretches the gain too, from \$900,000 to \$1,200,000, so taking out \$900,000 leaves \$300,000 of it behind. A materiality level that is too high leads to too little testing, which is the more dangerous mistake. One that is too low costs hours without adding useful evidence.
+
+#### When Annualizing or One Year's Profit Will Not Do {/* #when-annualizing-or-one-years-profit-will-not-do */}
+
+**A seasonal business.** Annualizing assumes that the months to come will look like the months so far. A toy store that earns \$200,000 in each of the first three quarters and \$1,400,000 in the fourth has pretax income of \$2,000,000 for the year. In October, annualizing its first \$600,000 gives only \$800,000:
+
+```drawing
+id: FIG-AUD-01715
+# Nine months say little about a toy store's year
+text: Four columns of a toy store's pretax income. It earns $200,000 in each of the first three quarters and $1,400,000 in the fourth. Nine months annualized would be $800,000, but the year brings in $2,000,000.
+columns h=340 max=1400000 $
+- gray First // quarter | 200000
+- gray Second // quarter | 200000
+- gray Third // quarter | 200000
+- green Fourth // quarter | 1400000
+```
+
+Materiality would come out at \$40,000 instead of \$100,000. The auditor starts from a whole year instead: last year's results, or this year's budget if the company's budgets have proved reliable. Either way, the auditor compares the figure with the actual results once they are in.
+
+**A profit that jumps every year.** A farm that earns \$1,000,000, \$5,000,000, and \$3,000,000 in three years has no unusual item to take out. Its profit follows the weather. If the auditor used one year at a time, materiality at 5% would swing from \$50,000 to \$250,000, though the farm had not changed. An average of the three years, \$3,000,000, gives a steadier \$150,000.
+
+**No profit to count on.** When profit is near zero, or cannot be estimated, the auditor moves to another benchmark, such as revenue, with a percentage that suits it. Irish Continental Group, which runs Irish Ferries, is an example from Europe, where auditors' reports on listed companies explain materiality. [For 2019](https://icg.ie/annual-reports/2019/financial-statements/independent-auditors-report.html), its auditor set materiality at €2.8 million, about 6% of profit before tax and unusual items. [For 2020](https://icg.ie/annual-reports/2020/financial-statements/independent-auditors-report.html), when the pandemic kept travelers at home, the auditor wrote that profit "could not be reliably estimated", and it used about 0.8% of revenue instead, or €2.1 million. Those audits followed Ireland's version of the international standards, but an auditor in the United States would reason the same way.
+
+| The Problem | What the Auditor Does |
+|---|---|
+| One unusual event | Takes it out |
+| Part of a year, and the months are alike | Annualizes |
+| One big season | Uses a full year: last year's results or a reliable budget |
+| Profit that jumps every year | Averages a few years |
+| Little or no profit, or none that can be estimated | Changes the benchmark, often to revenue |
 
 ---
 
@@ -390,6 +460,12 @@ In a **group audit** covering multiple subsidiaries, divisions, or other compone
 | **Tolerable misstatement** | A sample or an account (PCAOB) | Maximum acceptable misstatement in that population or account |
 
 At the other end of the scale, the auditor also sets an amount below which misstatements are **clearly trivial** (often called the **posting threshold**). Clearly trivial is not another way of saying immaterial: it is a much smaller amount, commonly set in practice at **3% to 5% of overall materiality** as a rule of thumb, for misstatements that would be inconsequential even added together. Misstatements above that amount are accumulated and evaluated with the others found during the audit.
+
+<RealExample logos="tesco" title="Three amounts, one under the other">
+
+Tesco's auditor reports all three. Below its materiality of £125 million for the year ended February 28, 2026, it set performance materiality at 65%, or about £81 million. It explained why it did not go higher: weaknesses in the company's IT systems were still there for part of the year. And it agreed to report to the audit committee every difference above £6.25 million, which is 5% of materiality ([annual report for 2026](https://reports.ticker.app/2138002P5RNKC5W2JZ46/2026-05-14/2138002P5RNKC5W2JZ46-2026-02-28-T01_html.md)). So a misstatement of £20 million would be far below materiality, and the audit committee would still hear about it.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00226">
 
@@ -573,6 +649,7 @@ Because materiality is a matter of judgment, AICPA auditing standards require th
 |---|---|
 | **Materiality** | Substantial likelihood that a misstatement would influence the judgment of a reasonable user; quantitative and qualitative; inversely related to audit risk and required audit evidence |
 | **Overall materiality** | Set in planning as a percentage of a benchmark chosen with the primary users in mind |
+| **Benchmark adjustments** | Take out unusual items first, then annualize; use a full year for a seasonal business, an average for volatile profit, or another benchmark when profit is not usable |
 | **Particular items** | Lower materiality for items users care about at smaller amounts |
 | **Performance materiality** | Below overall materiality; leaves a cushion for undetected misstatements |
 | **Component performance materiality** | In group audits, set lower than group performance materiality to address aggregation risk across components |

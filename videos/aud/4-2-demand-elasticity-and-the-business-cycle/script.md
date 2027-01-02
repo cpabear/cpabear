@@ -160,14 +160,15 @@ table The price goes up 10% | Tents | Repair kits
 text @k4 Elastic: a higher price means __@k4b lower sales__. // Inelastic: it means __@k4c higher sales__.
 --- @mr
 # Where is __@ti5 profit the greatest__?
-chart h=560 x=0..14 y=0..300:100 $ xt="5 5 thousand, 10 10 thousand tents"
+chart h=480 x=0..14 y=0..300:100 $ xt="5 5 thousand, 10 10 thousand tents"
 - @m1 (hl@m1b) line dark 0,300 14,20 dur=1.8 at=3.4,275 ;; Marginal revenue: what one more tent brings in
 - @m2 (hl@m2b) line gray 0,100 14,100 dur=1.2 at=0.4,45 ;; Marginal cost: what one more tent costs
 - @m3! ring 10,100
 - @m4! arrow 11.2,190 10,100 over=1 ;; The best number to make
+text @m5 Past 10,000 tents, each one __@m5b=yellow* loses money__
 ```
 
-Does a higher price always cut sales? No. Bear also sells repair kits, and they're [ti4] inelastic. [k1] Their elasticity is [k1b] 0.5. [k2] Raise the price by 10%, and Bear sells only [k2b] 5% fewer. [k3] So tent sales [k3a] fall, and kit sales [k3b] go up by 4.5%. [k4] When demand is elastic, a higher price means [k4b] lower sales. When it's inelastic, it means [k4c] higher sales. [mr] The exam can also ask where [ti5] profit is the greatest. [m1] [m1b] Marginal revenue is what one more tent brings in. [m2] [m2b] Marginal cost is what it costs to make. [m3] Profit is greatest [m4] where the two are equal. After that, each tent costs more than it brings in.
+Does a higher price always cut sales? No. Bear also sells repair kits, and they're [ti4] inelastic. [k1] Their elasticity is [k1b] 0.5. [k2] Raise the price by 10%, and Bear sells only [k2b] 5% fewer. [k3] So tent sales [k3a] fall, and kit sales [k3b] go up by 4.5%. [k4] When demand is elastic, a higher price means [k4b] lower sales. When it's inelastic, it means [k4c] higher sales. [mr] The exam can also ask where [ti5] profit is the greatest. [m1] [m1b] Marginal revenue is what one more tent brings in. [m2] [m2b] Marginal cost is what it costs to make. [m3] Profit is greatest [m4] where the two are equal, and here, that's 10,000 tents. [m5] After that, each tent costs more than it brings in, so Bear [m5b] loses money on it.
 
 ## When demand falls (shift)
 
@@ -255,13 +256,13 @@ buckets h=210
 --- @cash
 # And if __@ti3 cash gets short__
 buckets h=230
-- @z4 ![loan] __@z4b It breaks a loan's rule__
+- @z4 ![loan] It breaks a loan's rule: // __@z4b a covenant__
   - @z4a The bank may ask for // __@z4c* its money now__
 - @z5 ![hourglass] __@z5b It cannot pay its bills__
   - @z5a Is it still // __@z5c* a going concern__?
 ```
 
-All of this comes together in [ti1] the business cycle. [y1] The economy grows, in [y1b] an expansion. [y2] It reaches [y2b] a peak. [y3] Then it shrinks, and that's [y3b] a recession. [y4] At [y4b] the trough, it stops falling, [y5] and [y5b] an expansion starts again. [risk] So what can a recession do [ti2] at Bear? [z1] The stores that buy its tents [z1b] pay late, or not at all, [z1a] so [z1c] the allowance for credit losses may be too low. [z2] Tents [z2b] don't sell, [z2a] so [z2c] inventory may be worth less than it cost. [z3] Machines [z3b] stand still, [z3a] so the factory may be [z3c] impaired. [cash] And what if [ti3] cash gets short? [z4] Bear may [z4b] break a rule in its loan, [z4a] and then the bank may ask for [z4c] its money now. [z5] And if Bear [z5b] can't pay its bills, [z5a] we ask if it's still [z5c] a going concern.
+All of this comes together in [ti1] the business cycle. [y1] The economy grows, in [y1b] an expansion. [y2] It reaches [y2b] a peak. [y3] Then it shrinks, and that's [y3b] a recession. [y4] At [y4b] the trough, it stops falling, [y5] and [y5b] an expansion starts again. [risk] So what can a recession do [ti2] at Bear? [z1] The stores that buy its tents [z1b] pay late, or not at all, [z1a] so [z1c] the allowance for credit losses may be too low. [z2] Tents [z2b] don't sell, [z2a] so [z2c] inventory may be worth less than it cost. [z3] Machines [z3b] stand still, [z3a] so the factory may be [z3c] impaired. [cash] And what if [ti3] cash gets short? [z4] Bear may break a rule in its loan, called [z4b] a covenant, [z4a] and then the bank may ask for [z4c] its money now. [z5] And if Bear [z5b] can't pay its bills, [z5a] we ask if it's still [z5c] a going concern.
 
 ## Which numbers move first (signs)
 
@@ -312,7 +313,7 @@ list
 - (v@w4) @w4 __@w4b* New orders__ from stores: // they come __@w4c* before the sales__
 ```
 
-How do you know where the economy is? You look at indicators, and [ti1] they don't all turn at the same time. [v0] [v4] Say that the black line is [v0b] the economy. [v1] [v1b] Leading indicators turn before it. [v2] [v2b] Coincident ones turn with it. [v3] And [v3b] lagging ones turn after it. [ex] The exam wants you to know [ti2] a few of each. [h1] [h1b] Leading: [h2] [h2b] stock prices, [h3] [h3b] building permits, [h4] [h4b] new orders, [h5] and the gap between long-term and [h5b] short-term interest rates. [h6] [h6b] Coincident: [h7] [h7b] {GDP|G D P}, [h8] [h8b] industrial production, [h9] and [h9b] jobs. [u1] [u1b] Lagging: [u2] the [u2b] unemployment rate, [u3] [u3b] consumer prices, [u4] and [u4b] the prime rate. [trap] Unemployment is [ti4] the one that people get wrong. [tr1] Business has to [tr1b] get better first. [tr2] Only then do companies tend to [tr2b] hire again. [tr3] So the unemployment rate [tr3b] turns late. [use] Now, [ti3] use it. [w1] Bear's management says that [w1b] sales will recover next year. What do we check? [w2] Not unemployment, because it [w2b] turns too late. [w3] Not {GDP|G D P}, which shows [w3b] only today. [w4] We look at [w4b] new orders from stores, because they come [w4c] before the sales.
+How do you know where the economy is? You look at indicators, and [ti1] they don't all turn at the same time. [v0] [v4] Say that the black line is [v0b] the economy. [v1] [v1b] Leading indicators turn before it. [v2] [v2b] Coincident ones turn with it. [v3] And [v3b] lagging ones turn after it. [ex] The exam wants you to know [ti2] a few of each. [h1] [h1b] Leading ones look ahead: [h2] [h2b] stock prices, [h3] [h3b] building permits, [h4] [h4b] new orders, [h5] and the gap between long-term and [h5b] short-term interest rates. [h6] [h6b] Coincident ones show today: [h7] [h7b] {GDP|G D P}, [h8] [h8b] industrial production, [h9] and [h9b] the number of jobs. [u1] And [u1b] lagging ones look back: [u2] the [u2b] unemployment rate, [u3] [u3b] consumer prices, [u4] and [u4b] the prime rate, which banks charge their best customers. [trap] Unemployment is [ti4] the one that people get wrong. [tr1] Business has to [tr1b] get better first. [tr2] Only then do companies tend to [tr2b] hire again. [tr3] So the unemployment rate [tr3b] turns late. [use] Now, [ti3] use it. [w1] Bear's management says that [w1b] sales will recover next year. What do we check? [w2] Not unemployment, because it [w2b] turns too late. [w3] Not {GDP|G D P}, which shows [w3b] only today. [w4] We look at [w4b] new orders from stores, because they come [w4c] before the sales.
 
 ## Inflation and interest rates (rates)
 
@@ -325,12 +326,12 @@ text @q3 Often __@q3b* the PPI moves first__: the cloth costs more, // and Bear 
 --- @int
 # When __@ti2 interest rates__ go up
 table If it goes up | At Bear Co.
-- @d1 __@d1b* Federal funds rate__ ;; For loans between banks, overnight | A new loan // __@d1c costs more__
+- @d1 __@d1b* Federal funds rate__ ;; @d1d Between banks, __@d1e overnight__ | @d1c0 A new loan // __@d1c costs more__
 - @d2 __@d2b* Bond yields__ ;; What investors earn on bonds | The bonds it owns are // __@d2c worth less__
 - @d3 __@d3a Discount rates__ ;; They follow bond yields | Its factory's fair value // __@d3b falls__
 ```
 
-Last, inflation and interest rates. [q1] The [q1b] consumer price index, or {CPI|C P I}, is [ti1] [q1c] what shoppers pay. [q2] The [q2b] producer price index, or {PPI|P P I}, is [q2c] what producers are paid for what they make. [q3] It's often [q3b] the first to move. If the cloth for tents costs more, Bear earns [q3c] less on each tent, until it can raise its own prices. [int] Then there are [ti2] interest rates. [d1] The [d1b] federal funds rate is what banks charge each other for a loan overnight, and other rates follow it. When it goes up, a new loan [d1c] costs Bear more. [d2] When [d2b] bond yields go up, the bonds that Bear already owns are [d2c] worth less. [d3] And [d3a] discount rates go up with them. So the fair value of its factory [d3b] falls, and that brings us back to impairment.
+Last, inflation and interest rates. [q1] The [q1b] consumer price index, or {CPI|C P I}, is [ti1] [q1c] what shoppers pay. [q2] The [q2b] producer price index, or {PPI|P P I}, is [q2c] what producers are paid for what they make. [q3] It's often [q3b] the first to move. If the cloth for tents costs more, Bear earns [q3c] less on each tent, until it can raise its own prices. [int] Then there are [ti2] interest rates. [d1] The [d1b] federal funds rate is [d1d] what banks charge each other for a loan [d1e] overnight. The Federal Reserve sets a target for it, and other rates follow. [d1c0] So when it goes up, a new loan [d1c] costs Bear more. [d2] When [d2b] bond yields go up, the bonds that Bear already owns are [d2c] worth less. [d3] And [d3a] discount rates go up with them. So the fair value of its factory [d3b] falls, and that brings us back to impairment.
 
 ## From the news to the numbers (recap)
 

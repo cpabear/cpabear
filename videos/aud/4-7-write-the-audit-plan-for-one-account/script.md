@@ -8,332 +8,346 @@ spoken: shine
 links: Planning the Audit: the chapter, practice questions, and a simulation
 ---
 
-## From strategy to one account (hook)
+## One line that says nothing (hook)
 
 ```screen
-# The strategy sets direction; __@ti1 the plan lists steps__
+# An audit plan is __@pl a list of steps__
 [left 38]
-image budget-blueprint-desk 1:1 w=480
+image checklist 1:1 w=480
 [right]
-big The audit plan
+big Each step says
 list plain
-- @st Turns strategy into __@stb* specific procedures__
-- @nt Sets __@ntb* nature, timing, and extent__
-- @it Updated whenever __@itb new facts arrive__
---- @why
-# Zoom in on __@ti2 one account__
-cards h=220
-- @c1 ![checklist] __@c1b* Assertion steps__ ;; What we test and when
-- @c2 ![client-visit] __@c2b* Client requests__ ;; Schedules to prepare
-- @c3 ![workpaper-review-notes] __@c3b* Hours and oversight__ ;; Who tests and reviews
---- @roll
-# Rolling last year forward __@ti3=yellow misses new risk__
-buckets h=200
-- @r1 ![two-auditors-two-years] Last year's file
-  - @r1b A useful __@r1c* starting point__
-  - @r1d Built for __@r1e last year's facts__
-- @r2 ![old-computer] This year's reality
-  - @r2b New systems and __@r2c new terms__
-  - @r2d Past errors and __@r2e new staff__
+- @s1 __@s1+0.2 What__ to do
+- @s2 __@s2+0.2 When__ to do it
+- @s3 __@s3+0.2 How much__ of it to do
+--- @bad
+# Here is __@bd=yellow a bad step__
+[left 38]
+image no-review 1:1 w=480
+[right]
+big @b1 "Check receivables."
+list plain
+- @b2 Check them __@b2b=yellow for what__?
+- @b3 __@b3b=yellow How many__ of them?
+- @b4 And __@b4b=yellow when__?
+--- @good
+# Here is __@gd a better one__
+big @g0 "On December 31, write to 35 customers, // and ask what they owe."
+table The exam's word | What it means | In this step
+- @g1 __@g1+0.2 Nature__ | What kind of test | Write to customers
+- @g2 __@g2+0.2 Timing__ | When | December 31
+- @g3 __@g3+0.2 Extent__ | How much | 35 customers
+- @g4 __@g4b* Assertion__ | @g4 Why we do it | @g5 __@g5b To see if the debts are real__
 ```
 
-An audit strategy sets the big picture: scope, timing, and direction. [st] The audit plan turns that strategy into [ti1] [stb] specific procedures. [nt] For every account, it sets the [ntb] nature, timing, and extent of each step, [it] and updates whenever [itb] new facts arrive. [why] Let's build the plan for [ti2] one account from start to finish: [c1] [c1b] the procedures by assertion, [c2] [c2b] what the client prepares, [c3] and [c3b] hours, staffing, and review. [roll] On a recurring audit, copying last year's file [ti3] misses new risk. [r1] Last year's file is [r1b] [r1c] a starting point, [r1d] built for [r1e] last year's facts. [r2] This year brings [r2b] new systems, [r2c] new credit terms, [r2d] past errors, and [r2e] new staff. [title] In this video, we'll open [panda] last year's receivables plan, [changes] spot four Year 2 changes, and [write] write the new plan by assertion. Then we'll build [pbc] the client request list and [budget] the time budget, set [super] supervision and partner duties, and [overrun] revise the plan when hours jump 40% over budget.
+Before auditors test an account, they write an audit plan. It's [pl] a list of steps. Each step says [s1] what to do, [s2] when to do it, [s3] and how much of it to do. [bad] Say that [bd] one step says, [b1] "Check receivables." Could you do that? [b2] Check them [b2b] for what? [b3] [b3b] How many of them? [b4] And [b4b] when? [good] Here's [gd] a better one. [g0] "On December 31, write to 35 customers, and ask what they owe." Now you know [g1] the nature of the test, which means what kind it is. You know [g2] the timing, [g3] and the extent, which means how much. [g4] And a good step says one more thing. [g4b] The assertion is the reason for the test. [g5] Here, we want to see if [g5b] the debts are real. [title] In this video, we'll plan [panda] one account. We'll look at [changed] what's new this year, and ask four questions: [real] are the debts real, [pay] will they be paid, [when] are they in the right year, and are they free to use? Then we'll [gap] look for holes, and plan [hours] the hours and the people. And at the end, two things go wrong: [ask] a question that nobody can answer, [over] and 40 hours too many.
 
-## Last year's receivables plan (panda)
+## One account at one company (panda)
 
 ```screen
-# Our account: __@ti1 accounts receivable__
+# Panda Apparel Inc. __@a1 makes winter coats__
 [left 38]
-image warehouse 1:1 w=480
+image sale-coat 1:1 w=480
 [right]
-big Panda Apparel Inc.
 list plain
-- @mk Makes outdoor coats and gear
-- @pr Private company: __@prb* AICPA standards__
-- @bp Audited by __@bpb Bear Partners LLP__
---- @pre
-# Even in Year 2, __@ti2 three checks__ come first
-cards h=220
-- @k1 ![handshake] __@k1b* Continuance__ ;; Keep the client?
-- @k2 ![scale] __@k2b* Independence__ ;; Still ethical?
-- @k3 ![contract] __@k3b* Terms__ ;; Signed letter?
-small Preliminary engagement activities: required before planning every year
---- @y1
-# Last year's plan fit __@ti3 Year 1__
-doc Year 1 plan: accounts receivable ;; Bear Partners LLP
-- @d1 Confirmations | __@d1b 15 customers__, October 31
-- @d2 Cutoff | __@d2b 10 shipments__ near December 31
-- @d3 Allowance | Review aging and __@d3b past write-offs__
-- @d4 Controls | Relied on __@d4b credit approvals__
-- @d5 Actual time | ((@d5b=black 60 hours))
+- @a2 Shops get the coats now, and __@a2b pay later__
+- @a3 What they owe is its __@a3b* accounts receivable__
+- @a4 At year-end, that is about __@a4b $6 million__
+- @a5 It is not a public company: __@a5b AICPA standards__
+--- @old
+# Last year's plan is __@o0 in the file__
+doc Audit plan: accounts receivable ;; Panda Apparel Inc., Year 1
+- @o1 Write to customers | __@o1b 15__, about October 31
+- @o2 Check shipments near year-end | __@o2b 10__
+- @o3 Will they pay? | Look at __@o3b who did not pay in the past__
+- @o4 Rely on one control | __@o4b A clerk matches each bill // to a shipping paper__
+- @o5 Time that it took | ((@o5b=black 60 hours))
 ```
 
-Meet Panda Apparel Inc. [mk] It makes outdoor coats and gear. [pr] It's private, so [prb] AICPA standards apply, [bp] and [bpb] Bear Partners LLP is starting its third annual audit. We're writing the Year 2 plan for [ti1] accounts receivable. [pre] Before opening last year's file, [ti2] three preliminary checks come first, even for a recurring client. [k1] [k1b] Continuance: do we still want this client? [k2] [k2b] Independence: do we still meet ethical rules? [k3] And [k3b] terms: do we have a clear engagement letter? [y1] Now we open last year's plan, which fit [ti3] Year 1. [d1] The team confirmed [d1b] 15 customers at October 31. [d2] It checked [d2b] 10 late-December shipments for cutoff, [d3] tested the allowance using [d3b] past write-offs, [d4] and relied on [d4b] credit approvals. [d5] The whole area took [d5b] 60 actual hours.
+Our client, Panda Apparel Inc., [a1] makes winter coats, and sells them to shops. [a2] The shops get the coats now, and [a2b] pay later. [a3] So they owe Panda money, and that's its [a3b] accounts receivable. [a4] At the end of this year, Year 2, it's [a4b] about $6 million. [a5] Panda isn't a public company, so we follow [a5b] the AICPA's standards. [old] We were its auditors last year, too, so [o0] there's already a plan in the file. [o1] We wrote to [o1b] 15 customers about what they owed on October 31. [o2] We checked [o2b] 10 shipments near year-end. [o3] To see if the shops would pay, we looked at [o3b] who hadn't paid in the past. [o4] And we relied on one control. Before a bill goes out, [o4b] a clerk matches it to a shipping paper, to see that the coats really left. [o5] All of that took [o5b] 60 hours.
 
-## Four changes in Year 2 (changes)
+## What has changed since then (changed)
 
 ```screen
-# Four changes reshaped __@ti1 receivables risk__
+# A lot has happened __@t0 since that plan__
 timeline -0.4..12.4 pad=0
 - year gray 0..12 Year 2
-- @t1 1.4 w=290 __@t1b February__ ;; Year 1 audit found // __@t1c=yellow 4 cutoff errors__
-- @t2 4.3 w=290 __@t2b April__ ;; __@t2c 90-day credit__ for // 120 new shops
-- @t3 7.3 w=290 __@t3b July 1__ ;; __@t3c New ERP__ // billing system
-- @t4 10.2 w=290 __@t4b October__ ;; __@t4c New senior__ on // receivables
-small ERP: enterprise resource planning
---- @cred
-# Easier credit raises __@ti2 valuation risk__
+- @t1 1.4 w=290 __@t1+0.2 February__ ;; Some bills were // __@t1b=yellow never matched__
+- @t2 4.3 w=290 __@t2+0.2 April__ ;; 120 new shops, // with __@t2b 90 days to pay__
+- @t3 7.3 w=320 July ;; A bank loan, __@t3b backed // by the receivables__
+- @t4 10.2 w=290 __@t4+0.2 September__ ;; __@t4b A bonus__ on sales // by December 31
+--- @wor
+# Turn each change into __@w0 a question__
+table What changed | What we ask | The assertion
+- @w1 Bills were not matched | @w1b Is every debt real? | @w1c __@w1c+0.2* Existence__
+- @w2 New shops | @w2b Will they pay? | @w2c __@w2c+0.2* Valuation__
+- @w3 A bonus on sales | @w3b Was it sold this year? | @w3c __@w3c+0.2* Cutoff__
+- @w4 A bank loan | @w4b Are the debts free and clear? | @w4c __@w4c+0.2* Rights__
+--- @rsk
+# The first steps __@r0 look for the risks__
 [left 38]
-image shipping-log 1:1 w=480
+image explains-books 1:1 w=480
 [right]
+big @r1 Risk assessment procedures
 list plain
-- @cr1 __@cr1b 120 new retail chains__ on 90-day terms
-- @cr2 Many have __@cr2b thin credit histories__
-- @cr3 Risk: allowance for credit losses // is __@cr3b=yellow* too low__
---- @erp
-# A mid-year ERP switch __@ti3 splits the year__
-[left 38]
-image old-computer 1:1 w=480
-[right]
-list plain
-- @ep1 January to June: __@ep1b old billing system__
-- @ep2 July to December: __@ep2b new ERP__
-- @ep3 July 1 cutover: balances could // __@ep3b=yellow* drop or double__
---- @hist
-# Past findings and __@ti4 a new senior__
-buckets h=200
-- @h1 ![marked-return] Year 1 findings
-  - @h1b __@h1c=yellow 4 cutoff errors__ in December
-  - @h1d Credit approvals __@h1e=yellow failed__
-- @h2 ![tutoring] Year 2 staffing
-  - @h2b Senior is __@h2c* new to this client__
-  - @h2d Needs __@h2e* closer supervision__
+- @r2 Ask the credit manager __@r2b who is late__
+- @r3 Follow __@r3b one sale__, from order to payment
+- @r4 Compare how old the debts are // __@r4b with last year__
+text @r5 The steps after these __@r5b* test the number__
 ```
 
-Four facts changed [ti1] receivables risk in Year 2. [t1] In [t1b] February, Year 1 wrap-up turned up [t1c] four December cutoff errors and weak credit approvals. [t2] In [t2b] April, Panda Apparel gave [t2c] 90-day credit to 120 new retail chains. [t3] On [t3b] July 1, it switched to a [t3c] new ERP billing system, meaning enterprise resource planning. [t4] And in [t4b] October, [t4c] a new senior joined receivables. [cred] Look at each risk. [cr1] Extending [cr1b] 90-day terms to 120 new chains [cr2] with [cr2b] thin credit histories [cr3] raises [ti2] valuation risk: the allowance may be [cr3b] too low. [erp] Next, the ERP switch [ti3] splits the year. [ep1] Six months ran on the [ep1b] old system, [ep2] six on the [ep2b] new ERP, [ep3] and open balances at cutover could [ep3b] drop or double. [hist] Add past findings and [ti4] a new senior. [h1] [h1b] [h1c] Four cutoff errors and [h1d] [h1e] failed credit approvals mean we stop relying on controls. [h2] And a senior [h2b] [h2c] new to this client [h2d] needs [h2e] closer supervision.
+So what's [t0] different in Year 2? [t1] In February, near the end of last year's audit, we found bills that the clerk had [t1b] never matched. [t2] In April, Panda started to sell to 120 new shops, and gave them [t2b] 90 days to pay. [t3] In July, it got a bank loan. If Panda can't pay it back, [t3b] the bank can take the receivables. [t4] And in September, the sales team was promised [t4b] a bonus on everything sold by December 31. [wor] Each of those gives us [w0] a question. [w1] If bills weren't matched, [w1b] is every debt real? [w1c] That's existence. [w2] The new shops. [w2b] Will they pay? [w2c] That's valuation. [w3] The bonus. [w3b] Was each coat really sold this year? [w3c] That's cutoff. [w4] And the loan. [w4b] Does Panda own the debts, free and clear? [w4c] That's rights. [rsk] So the plan starts with steps that [r0] look for the risks. [r1] They're called risk assessment procedures. [r2] We ask the credit manager [r2b] who's late. [r3] We follow [r3b] one sale through the system, from the order to the payment. [r4] And we compare how old the debts are [r4b] with last year. [r5] Those tell us where to look. The steps after them [r5b] test the number itself.
 
-## Write the Year 2 plan (write)
+## Are the debts real? (real)
 
 ```screen
-# An audit plan holds __@ti1 three kinds of steps__
-cards h=210
-- @k1 ![search] __@k1b* Risk assessment__ ;; Where errors hide
-- @k2 ![checklist] __@k2b* Further procedures__ ;; Control and substantive tests
-- @k3 ![law-books] __@k3b* Other steps__ ;; Required by standards
---- @rap
-# Step one: __@ti2 risk assessment procedures__
-doc Risk assessment: receivables ;; Panda Apparel Inc., Year 2
-- @ra1 Inquiry | Ask credit manager about __@ra1b overdue chains__
-- @ra2 Walkthrough | Follow one sale through __@ra2b the new ERP__
-- @ra3 Analytics | Compare __@ra3b aging buckets__ to Year 1
-- @ra4 Output | Higher risk on __@ra4b* valuation and cutoff__
---- @fap
-# Step two: __@ti3 further procedures__ by assertion
-table tight Year 2 procedure | Assertion | Change from Year 1
-- @f1 Confirm 35 balances // on December 31 | __@f1b* Existence__ | Up from 15 // at October 31
-- @f2 Test aging and cash // paid after year-end | __@f2b* Valuation__ | Deeper check of // 90-day chains
-- @f3 Trace 30 shipments // around December 31 | __@f3b* Cutoff__ | Up from // 10 shipments
-- @f4 Read loan agreement // in permanent file | __@f4b* Rights__ | Check for // pledged accounts
---- @nte
-# Nature, timing, and extent __@ti4 all shifted__
-[left 48]
-columns h=420 lines=1
-- (legend) gray Year 1
-- (legend) green Year 2
-- @n1 Confirmations | ((@n1a=black 15)) | ((@n1b 35))
-- @n2 Cutoff shipments | ((@n2a=black 10)) | ((@n2b 30))
+# Last year, we wrote to customers __@e0 early__
+[left 38]
+image postbox 1:1 w=480
 [right]
 list plain
-- @n3 __@n3b* Nature__: add ERP tie-out // and post-year cash checks
-- @n4 __@n4b* Timing__: move confirms to // __@n4c* December 31__
-- @n5 __@n5b* Extent__: larger samples // as risk climbed
---- @gap
-# Writing the assertion __@ti5 exposes blind spots__
-buckets h=200
-- @g1 ![sample-selection-jar] Without an assertion map
-  - @g1b Four existence tests
-  - @g1c __@g1d=yellow Zero tests__ on valuation // or pledged accounts
-- @g2 ![audit] With an assertion map
-  - @g2b Every risky claim has // __@g2c* a matching test__
-  - @g2d Gaps show up __@g2e before fieldwork__
+- @e1 We asked about October 31, __@e1b two months early__
+- @e2 Why was that all right?
+- @e3 We __@e3b trusted the clerk__ for November and December
+- @e4 This year, __@e4b=yellow we can't__
+--- @chg
+# So two things change, and __@c0 one stays__
+table Writing to customers | Year 1 | Year 2
+- @c1 Timing | @c1 October 31 | @c1b ((@c1b+0.3 December 31))
+- @c2 Extent | @c2 15 customers | @c2b ((@c2b+0.3 35 customers))
+- @c3 Nature | @c3 A letter | @c3b A letter
+text @c4 An answer __@c4b* from outside the company__ is already strong evidence
+--- @drop
+# And one step __@d0=yellow comes out__
+[left 38]
+image invoice-keying-clerk 1:1 w=460
+[right]
+big Do we test the clerk's work?
+list plain
+- @d1 We test a control __@d1b* if we plan to rely on it__
+- @d2 This year, we don't
+- @d3 So the work goes into __@d3b testing the balance__
 ```
 
-Now we write the Year 2 plan. Every plan holds [ti1] three kinds of steps: [k1] [k1b] risk assessment procedures, [k2] [k2b] further procedures, meaning tests of controls and substantive tests, [k3] and [k3b] other steps required by standards. [rap] Start with [ti2] risk assessment. [ra1] Ask the credit manager about [ra1b] overdue chains. [ra2] Walk one sale through [ra2b] the new ERP. [ra3] Compare [ra3b] aging buckets to Year 1. [ra4] Together, those flag [ra4b] valuation and cutoff. [fap] Next, write [ti3] further procedures beside each assertion. [f1] Confirm 35 balances at December 31 for [f1b] existence. [f2] Test aging and post-year cash for [f2b] valuation. [f3] Trace 30 shipments near year-end for [f3b] cutoff. [f4] Read the loan pact in the permanent file for [f4b] rights, checking for pledged receivables. [nte] Nature, timing, and extent [ti4] all shifted. [n1] Confirmations jump from [n1a] 15 to [n1b] 35. [n2] Cutoff triples from [n2a] 10 to [n2b] 30. [n3] [n3b] Nature adds the ERP tie-out and post-year cash checks. [n4] [n4b] Timing moves to [n4c] December 31, because without control reliance, October leaves two risky months uncovered. [n5] And [n5b] extent expands. [gap] Listing the assertion [ti5] exposes blind spots. [g1] [g1b] Four existence tests with [g1c] [g1d] zero valuation or rights tests leave the biggest risks open. [g2] An assertion map puts [g2b] [g2c] a test beside every claim, [g2d] catching gaps [g2e] before fieldwork.
+First, are the debts real? Last year, we wrote to customers [e0] early. [e1] We asked what they owed on October 31, [e1b] two months before year-end. [e2] Why was that all right? [e3] Because we [e3b] trusted the clerk. If every bill is matched, November and December are probably fine, too. [e4] This year, [e4b] we can't count on that. [chg] So two things change, and [c0] one stays the same. [c1] The timing was October 31, [c1b] and now it's December 31, so that no months are left out. [c2] The extent was 15 customers, [c2b] and now it's 35. [c3] But the nature, a letter, [c3b] stays. [c4] An answer [c4b] from outside the company is already strong evidence. [drop] And one of last year's steps [d0] comes out. Do we still test what the clerk does? [d1] You test a control [d1b] when you plan to rely on it. [d2] This year, we don't. [d3] So that time goes into [d3b] the balance itself.
 
-## The client request list (pbc)
+## Will the new shops pay? (pay)
 
 ```screen
-# Tell the client __@ti1 what to get ready__
+# The new shops __@p0=yellow have no past__
 [left 38]
-image client-visit 1:1 w=480
+image too-new-for-history 1:1 w=440
 [right]
-big Client assistance request list
+text Last year, we asked __@p1 who had not paid before__. // The 120 new shops have __@p2=yellow never had to__.
+stack max=6000000 h=90 What the shops owe: $6,000,000
+- @p3 green 1500000 __@p3b $1,500,000__ ;; New shops
+- @p4 gray 4500000 $4,500,000 ;; Old ones
+--- @aft
+# So look at __@f0 what happens next__
+[left 38]
+image january-payment 1:1 w=480
+[right]
+big @f1 Cash that comes in after year-end
 list plain
-- @pb1 Called a __@pb1b* PBC list__: prepared by client
-- @pb2 Names every __@pb2b schedule and tie-out__
-- @pb3 Gives each item __@pb3b* an owner and due date__
---- @list
-# Panda Apparel Inc.'s __@ti2 receivables list__
-doc Prepared by client (PBC) list ;; Accounts receivable, Year 2
-- @l1 Aged trial balance tied to GL | Controller, January 8
-- @l2 July 1 ERP conversion tie-out | IT manager, November 10
-- @l3 Post-year cash receipts log | AR supervisor, February 16
-- @l4 Bad-debt write-off approvals | Controller, January 12
-small GL: general ledger. AR: accounts receivable.
---- @not
-# What __@ti3=yellow stays off__ the client's list
-table Item | On PBC list? | Why
-- @x1 Year-end aging schedule | __@x1b* Yes__ | Client prepares it
-- @x2 Time budget in hours | __@x2b=yellow No__ | Auditor's own tool
-- @x3 Overall materiality | __@x3b=yellow No__ | Audit strategy judgment
-- @x4 Specific 35 customers | __@x4b=yellow No__ | Keep testing unpredictable
+- @f2 A shop that pays in January // __@f2b* was able to pay__
+- @f3 That's a better test than a guess // __@f3b from the past__
+--- @nd
+# But some of it __@n0=yellow comes too late__
+timeline -24..100 pad=0
+- year gray -24..12 Year 2
+- year green 12..100 Year 3
+- @n1 1 w=300 __@n1+0.2 December 20__ ;; A bill, due in 90 days
+- @n2 71 w=300 __@n2+0.2 February 28__ ;; Our report is due
+- @n3 91 w=300 __@n3+0.2=yellow March 20__ ;; The bill is due
+text @n4 A bill that is not due yet __@n4b=yellow tells us nothing__
+text @n5 So read __@n5b* the credit files__: what did Panda Apparel Inc. know // before it said yes to this shop?
 ```
 
-Two practical tools support the plan. First, tell the client [ti1] what to get ready. [pb1] That's the client assistance request list, or [pb1b] {PBC|P B C} list, meaning prepared by client. [pb2] It names every [pb2b] schedule and reconciliation needed, [pb3] with [pb3b] an owner and due date for each. [list] Here is [ti2] Panda Apparel's list. [l1] The controller delivers the aged trial balance tied to the general ledger by January 8. [l2] The IT manager sends the July 1 ERP conversion tie-out by November 10. [l3] The accounts receivable supervisor provides cash receipts through February 15 on February 16. [l4] And the controller pulls write-off approvals by January 12. [not] Know what [ti3] stays off a {PBC|P B C} list. [x1] Year-end aging schedules? [x1b] Yes, the client prepares them. [x2] Our time budget? [x2b] No, that's our tool. [x3] Overall materiality? [x3b] No, that's an audit strategy judgment. [x4] And the 35 customers we chose to confirm? [x4b] No, naming them early ruins unpredictability.
+Second, will they pay? [p0] Here, last year's step doesn't work. It asked [p1] who hadn't paid before. But our 120 new shops have [p2] never had to pay Panda before. [p3] And they owe [p3b] $1,500,000. [p4] That's a quarter of the whole account. [aft] So we change the nature of the test. We look at [f0] what happens next. [f1] How much cash comes in after year-end? [f2] If a shop pays in January, then [f2b] it was able to pay. [f3] And that's much better than a guess [f3b] from the past. [nd] But there's [n0] a catch. [n1] Say that a shop gets its bill on December 20, with 90 days to pay. [n2] Our report is due on February 28. [n3] But the bill isn't due until March 20. [n4] So if that shop hasn't paid when we finish, it [n4b] tells us nothing. [n5] For bills like that, we read [n5b] the credit files. What did Panda know about this shop, before it said yes?
 
-## Build the time budget (budget)
+## Right year, and free to use? (when)
 
 ```screen
-# Start from __@ti1 last year's actual hours__
-bridge h=440
-- @b1 (start) Year 1 // actual | ((@b1b=black 60))
-- @b2 Year-end // confirms | +15
-- @b3 ERP // cutover | +12
-- @b4 Allowance // valuation | +8
-- @b5 Cutoff // tests | +5
-- @b6 (total) Year 2 // budget | ((@b6b 100))
---- @staff
-# Spread the 100 hours __@ti2 across staff levels__
-columns h=420 lines=1
-- (legend) gray Year 1 actual: 60 hours
-- (legend) green Year 2 budget: 100 hours
-- @s1 Staff | 32 | ((@s1b 48))
-- @s2 Senior | 18 | ((@s2b 30))
-- @s3 Manager | 8 | ((@s3b 16))
-- @s4 Partner | 2 | ((@s4b 6))
---- @track
-# Track actual hours __@ti3 as work runs__
+# A bonus makes people __@q0=yellow hurry__
+timeline 25.4..37.4 pad=0
+- year gray 25.4..32 Year 2
+- year green 32..37.4 Year 3
+- @q1 28 w=300 __@q1+0.2 December 28__ ;; A shop orders coats
+- @q2 31 w=300 __@q2+0.2=yellow December 31__ ;; The sale is recorded
+- @q3 35.5 w=300 __@q3+0.2 January 4__ ;; The coats leave
+text @q4 The bonus is for Year 2, but __@q4b* the sale belongs to Year 3__
+--- @sh
+# The step: compare __@h0 two dates__
+[left 50]
+columns h=360 lines=1
+- @h1 gray Year 1 | ((@h1b=black 10))
+- @h2 green Year 2 | ((@h2b 30))
+[right]
+big Shipments that we check
+list plain
+- @h3 __@h3b When__ did the coats leave?
+- @h4 __@h4b When__ was the sale recorded?
+- @h5 From __@h5b* both sides__ of December 31
+--- @ln
+# The bank has __@l0 a claim on the receivables__
 [left 38]
-image budget-blueprint-desk 1:1 w=480
+image loan 1:1 w=460
 [right]
 list plain
-- @tr1 Compare __@tr1b* actual to budget__ every week
-- @tr2 Rising hours signal __@tr2b* real audit problems__
-- @tr3 Never a ceiling that __@tr3b=yellow cuts off testing__
+- @l1 The step: __@l1b* read the loan agreement__
+- @l2 Panda Apparel Inc. __@l2b still owns__ the debts
+- @l3 But they are __@l3b promised to the bank__
+- @l4 So the notes have to __@l4b* tell the reader__
 ```
 
-Second comes the time budget. Start from [ti1] last year's actual hours. [b1] Receivables took [b1b] 60 hours in Year 1. [b2] Add 15 hours for 35 year-end confirmations. [b3] Add 12 hours for the ERP cutover. [b4] Add 8 hours for allowance valuation, [b5] and 5 hours for cutoff. [b6] That sets our Year 2 budget at [b6b] 100 hours. [staff] Spread those 100 hours [ti2] across staff levels. [s1] Staff rise to [s1b] 48 hours for vouching and confirmations. [s2] The senior gets [s2b] 30 hours for the system walkthrough and allowance tests. [s3] Manager hours double to [s3b] 16, [s4] and partner hours triple to [s4b] 6 for closer review. [track] During fieldwork, [ti3] track actual hours weekly. [tr1] Comparing [tr1b] actual time to budget isn't just about billing. [tr2] Rising hours flag [tr2b] real audit problems early, [tr3] and a budget never [tr3b] cuts off testing.
+Third, is each sale in the right year? Remember the bonus. It makes people [q0] hurry. [q1] Say that on December 28, a shop orders some coats. [q2] The sale is recorded on December 31, just in time for the bonus. [q3] But the coats leave on January 4. [q4] So [q4b] that sale belongs to Year 3. [sh] To catch that, we compare [h0] two dates. [h1] Last year, we did it for [h1b] 10 shipments. [h2] This year, it's [h2b] 30. [h3] [h3b] When did the coats leave? [h4] And [h4b] when was the sale recorded? [h5] We take them from [h5b] both sides of December 31, because a sale can be too early, or too late. [ln] And fourth, are the debts free and clear? The bank has [l0] a claim on them now. [l1] So there's a new step. We [l1b] read the loan agreement. [l2] Panda [l2b] still owns the debts. [l3] But it has [l3b] promised them to the bank. [l4] So the notes to the statements have to [l4b] tell the reader.
 
-## Supervision and partner duties (super)
+## Every step gets its assertion (gap)
 
 ```screen
-# Plan direction, supervision, and __@ti1 review__
-cards h=200
-- @d1 ![teacher] __@d1b* Direction__ ;; Tasks and risks to watch
-- @d2 ![tutoring] __@d2b* Supervision__ ;; Follow work and fix issues
-- @d3 ![workpaper-review-notes] __@d3b* Review__ ;; Evidence backs conclusions
---- @fac
-# Four factors set __@ti2 the level of oversight__
-table Factor | Lighter oversight | Closer oversight
-- @fa1 Entity size | Simple operations | Complex systems
-- @fa2 Audit area | Routine cash | __@fa2b* Estimate-heavy account__
-- @fa3 Assessed risk | Low risk | __@fa3b* Significant risk__
-- @fa4 Staff skill | Veteran on client | __@fa4b* New to client__
-small @fas Both __@fasb AICPA__ (nonissuers) and __@fasc PCAOB__ (issuers) tie oversight to risk and skill
---- @pair
-# Compare cash with __@ti3 accounts receivable__
-buckets h=200
-- @p1 ![bank] Cash: low risk
-  - @p1b Senior with __@p1c 4 years__ on client
-  - @p1d __@p1e* Routine manager review__ // at completion
-- @p2 ![workpaper-review-notes] Receivables: high risk
-  - @p2b Senior is __@p2c new to client__
-  - @p2d __@p2e* Partner briefing__, weekly check-ins, and detailed review
---- @part
-# The partner __@ti4 keeps overall responsibility__
-table Team member | Role on receivables | Holds final responsibility?
-- @pt1 Senior | Performs confirmations // and cutoff tests | @pt1b No
-- @pt2 Manager | Reviews senior's work | @pt2b No
-- @pt3 Quality reviewer | Evaluates key judgments | @pt3b No
-- @pt4 __@pt4b* Engagement partner__ | Assigns and oversees work | __@pt4c* Yes, always__
---- @cons
-# Hard questions call for __@ti5 consultation__
+# Here is __@k0 the new plan__
+doc Audit plan: accounts receivable ;; Panda Apparel Inc., Year 2
+- @k1 Write to 35 customers, December 31 | __@k1b* Existence__
+- @k2 Cash after year-end, and credit files | __@k2b* Valuation__
+- @k3 Dates of 30 shipments | __@k3b* Cutoff__
+- @k4 Read the loan agreement | __@k4b* Rights__
+--- @hol
+# The right-hand side __@v0 shows the holes__
+table Assertion | Last year's plan | This year's plan
+- @v1 Existence | @v1 Yes | @v1 Yes
+- @v2 Valuation | @v2 Yes | @v2 Yes
+- @v3 Cutoff | @v3 Yes | @v3 Yes
+- @v4 Rights | @v4b __@v4b+0.2=yellow Nothing__ | @v4c __@v4c+0.2* Yes__
+text @v5 If we had copied the old plan, __@v5b=yellow nobody would have read the loan__
+--- @com
+# And is anything __@m0 missing__?
 [left 38]
-image second-partner-review 1:1 w=480
+image missing-names-in-list 1:1 w=480
 [right]
-big Tough question on receivables
+big @m1 That's __@m1b* completeness__
 list plain
-- @cn1 Panda Apparel Inc. factored invoices: // __@cn1b sale or secured loan__?
-- @cn2 Partner consults __@cn2b* national accounting office__
-- @cn3 Agree on scope and conclusion, // __@cn3b* document__, and __@cn3c* carry it out__
---- @diff
-# Resolve every __@ti6=yellow difference of opinion__
-[left 38]
-image audit 1:1 w=480
-[right]
-big Quality reviewer disagrees on the allowance
-list plain
-- @df1 Follow the __@df1b* firm's policies__ to resolve it
-- @df2 Document and __@df2b implement__ the conclusion
-- @df3 Never __@df3b=yellow* date the report__ while unresolved
-- @df4 Never __@df4b=yellow* release the report__ until review ends
+- @m2 With receivables, we worry more // that the number is __@m2b too high__
+- @m3 But check: start with __@m3b the shipping paper__, // and look for __@m3c the bill__
+- @m4 The same 30 shipments __@m4b can do it__
 ```
 
-Staffing also requires planning [ti1] direction, supervision, and review. [d1] [d1b] Direction tells people what to do and which risks to watch. [d2] [d2b] Supervision tracks progress and handles problems. [d3] [d3b] Review confirms the evidence supports the conclusions. [fac] Four factors set [ti2] oversight depth: [fa1] entity size and complexity, [fa2] [fa2b] the audit area, [fa3] assessed risk, especially [fa3b] significant risk, [fa4] and staff skill, like someone [fa4b] new to the client. [fas] Both [fasb] AICPA and [fasc] PCAOB standards tie oversight directly to risk and staff capability. [pair] Compare cash with [ti3] accounts receivable. [p1] Cash is low risk with a senior of [p1b] [p1c] four years on the client, so [p1d] [p1e] a routine manager review fits. [p2] Receivables are high risk with a senior [p2b] [p2c] new to the client, calling for [p2d] [p2e] a partner briefing, weekly check-ins, and detailed partner review. [part] Remember who owns quality. [pt1] The senior tests, [pt1b] not final responsibility. [pt2] The manager reviews, [pt2b] still no. [pt3] Even a quality reviewer stays outside the team, [pt3b] so no. [pt4] The [pt4b] engagement partner [ti4] [pt4c] always holds overall responsibility for quality and sufficient appropriate evidence. [cons] Two partner duties handle tough spots. First, [ti5] consultation. [cn1] Suppose Panda Apparel factored receivables: [cn1b] sale or secured loan? [cn2] The partner consults the [cn2b] national accounting office, [cn3] agrees on scope and conclusion, [cn3b] documents it, and [cn3c] carries it out. [diff] Second, [ti6] differences of opinion. If the quality reviewer disagrees on the allowance, [df1] follow [df1b] firm policy to resolve it, [df2] document and [df2b] implement the result, [df3] never [df3b] date the report while unresolved, [df4] and never [df4b] release it before the review ends.
+Here's [k0] the new plan. Beside each step, we write its assertion. [k1] The letters are for [k1b] existence. [k2] The cash after year-end, and the credit files, are for [k2b] valuation. [k3] The 30 shipments are for [k3b] cutoff. [k4] And the loan agreement is for [k4b] rights. [hol] Why write that down? Because it [v0] shows you the holes. Try it on last year's plan. [v1] It tested existence, [v2] valuation, [v3] and cutoff. [v4] But what about rights? [v4b] There was nothing, because there was no loan. [v4c] This year, we need it. [v5] If we'd just copied the old plan, [v5b] nobody would have read that loan agreement. [com] And is anything [m0] missing? [m1] That's [m1b] completeness. [m2] With receivables, the bigger worry is usually that the number is [m2b] too high. [m3] But we can still check. Start with [m3b] a shipping paper, and look for [m3c] the bill. [m4] So the same 30 shipments [m4b] can do that, too.
 
-## When hours blow past budget (overrun)
+## How many hours, and whose? (hours)
 
 ```screen
-# Mid-fieldwork: __@ti1=yellow 40% over budget__
-stack max=140 Accounts receivable hours, mid-February
-- @ov1 gray 100 100 hours ;; Planned budget
-- @ov2 green 40 +40 hours ;; __@ov2b=yellow Over budget: 140 actual__
-text @ov3 __@ov3b=yellow 11 of 35__ customer confirmation replies // disagree with Panda Apparel Inc.'s records
---- @act
-# What should Bear Partners LLP __@ti2 do next__?
+# Start from the hours __@x0 it really took__
+bridge h=430
+- @x1 (start) Last // year | ((@x1b=black 60))
+- @x2 Letters | +15
+- @x3 New // shops | +12
+- @x4 Shipments | +8
+- @x5 Loan | +5
+- @x6 (total) This year's // budget | ((@x6b 100))
+--- @who
+# Then share them out __@y0 by level__
+columns h=400 lines=1
+- @y1 gray Staff | ((@y1b=black 50))
+- @y2 gray Senior | ((@y2b=black 30))
+- @y3 gray Manager | ((@y3b=black 14))
+- @y4 green Partner | ((@y4b 6))
+text @y5 A budget is a plan, __@y5b=yellow not a limit__. Every test still gets finished.
+--- @sen
+# The senior __@z0 is new to this client__
+[left 38]
+image newcomer-midyear 1:1 w=500
+[right]
+big So the partner plans to
+list ticks
+- @z1 __@z1b* Direction__: go over the risks first
+- @z2 __@z2b* Supervision__: meet every week
+- @z3 __@z3b* Review__: read the work in detail
+--- @cmp
+# More risk, __@j0 closer supervision__
+table | Cash | Receivables
+- @j1 Risk | @j1 Low | @j1b __@j1b+0.2 High__
+- @j2 The senior | @j2 4 years on this client | @j2b __@j2b+0.2 New__
+- @j3 Supervision and review | @j3 The manager reviews it // at the end | @j3b __@j3b+0.2* The partner, every week__
+text @j4 Either way, __@j4b* the engagement partner__ is responsible for the whole audit
+```
+
+Next is the time budget. You start from the hours that last year's work [x0] really took. [x1] That's [x1b] 60. [x2] More letters, all at year-end, add 15. [x3] The new shops add 12. [x4] The extra shipments add 8. [x5] And the loan adds 5. [x6] So this year's budget is [x6b] 100 hours. [who] Then you share them out [y0] by level. [y1] The staff get [y1b] 50 hours, [y2] the senior gets [y2b] 30, [y3] the manager [y3b] 14, [y4] and the partner [y4b] 6. [y5] And a budget is [y5b] not a limit. If a test takes longer, we still finish it. [sen] Our senior on receivables is good, but [z0] new to this client. So the partner plans three things. [z1] The first is [z1b] direction. They go over the risks together, before any test starts. [z2] Then [z2b] supervision. They meet every week. [z3] And [z3b] review. The partner reads the work in detail. [cmp] With cash, it's different, because [j0] the risk is different. [j1] Cash is a low risk, [j1b] and receivables are a high one. [j2] The senior on cash has been here for 4 years, [j2b] and ours is new. [j3] So for cash, the manager reviews the work at the end. [j3b] For receivables, it's the partner, every week. [j4] But either way, [j4b] the engagement partner is responsible for the whole audit.
+
+## When nobody is sure (ask)
+
+```screen
+# In January, we find __@u0=yellow a surprise__
+[left 38]
+image banker 1:1 w=460
+[right]
+big Panda Apparel Inc. sold $500,000 // of its receivables
+list plain
+- @u1 A finance company __@u1b paid cash__ for them
+- @u2 But if the shops don't pay, // Panda Apparel Inc. __@u2b=yellow has to give it back__
+- @u3 So is that __@u3b a sale, or a loan__?
+--- @con
+# The partner asks for __@i0 a consultation__
+[left 38]
+image phonecall 1:1 w=480
+[right]
+list numbers
+- @i1 Ask __@i1b the right people__ ;; @i1c Such as the firm's national office
+- @i2 Agree on __@i2b the question and the answer__
+- @i3 __@i3b Write both down__
+- @i4 __@i4b* Do what was decided__
+--- @dis
+# What if two people __@aa0=yellow still disagree__?
 fork
-- @a1 Did the overrun come from // __@a1b possible misstatements__? ;; 11 confirmation replies disagree | @a1c No > Review staff speed
-- @a2 Should the team __@a2b investigate__ // before changing anything? ;; Cutting tests hides fraud | @a3 No > __@a3b=yellow* Never cut tests for budget__
-- @a4 (end) Revise __@a4b* both plan and budget__, and document why
---- @iter
-# Planning is __@ti3 iterative__, never frozen
-[left 38]
-image overtime 1:1 w=480
-[right]
-list
-- (x@it1) @it1 Cut remaining tests to __@it1b=yellow save hours__
-- (v@it2) @it2 __@it2b* Investigate__ all 11 confirmation disputes
-- (v@it3) @it3 Revise both __@it3b* the plan and the budget__
-- (v@it4) @it4 Document __@it4b* the changes and why__
---- @gov
-# Tell the board the outline, __@ti4=yellow not the sample__
-[left 38]
-image board 1:1 w=480
-[right]
-list
-- (v@gv1) @gv1 Share planned __@gv1b* scope and timing__
-- (v@gv2) @gv2 Share __@gv2b* significant risks__ identified
-- (x@gv3) @gv3 Never reveal __@gv3b=yellow* which 35 customers__ // or exact cutoff dates
-text @gv4 Predictable procedures are __@gv4b=yellow less effective__
+- @aa1 Is it settled, by the firm's own policy? | @aa2 No > __@aa2b=yellow* The report can't be dated__
+- @aa3 (end) Write down the answer, and follow it
+small @aa4 It could be two people on the team, or __@aa4b the engagement quality reviewer__
 ```
 
-Jump to mid-February. Receivables hit 140 hours, [ti1] 40% over budget. [ov1] We planned 100 hours, [ov2] [ov2b] and we're 40 hours past it, [ov3] because [ov3b] 11 of 35 confirmations disagree with Panda Apparel's books. [act] What should Bear Partners [ti2] do next? [a1] First, did the overrun come from [a1b] possible misstatements? Yes, 11 disputes are a red flag. [a1c] Only without errors do you check staff speed. [a2] Second, [a2b] investigate before changing anything. [a3] [a3b] Never cut tests just to meet a budget. [a4] Then revise [a4b] both plan and budget, and document why. [iter] Planning is [ti3] iterative, never frozen. [it1] Don't cut tests to [it1b] save hours. [it2] [it2b] Investigate all 11 disputes, [it3] update [it3b] both plan and budget, [it4] and document [it4b] the changes and why. [gov] One last rule: tell Panda Apparel's board the outline, [ti4] never the sample. [gv1] Share planned [gv1b] scope and timing [gv2] and [gv2b] significant risks. [gv3] Never reveal [gv3b] which 35 customers get confirmed or exact cutoff dates. [gv4] Predictable tests become [gv4b] less effective.
+Now, the first thing that goes wrong. In January, we find [u0] a surprise. Panda sold $500,000 of its receivables. [u1] A finance company [u1b] paid cash for them. [u2] But if the shops don't pay, Panda [u2b] has to give that money back. [u3] So is that [u3b] a sale, or is it really a loan? Nobody on our team is sure. [con] When a question is that hard, the partner makes sure that we ask for help, with [i0] a consultation. [i1] You ask [i1b] the right people, [i1c] such as the experts at your firm's national office. [i2] You agree on [i2b] the question, and the answer. [i3] You [i3b] write them both down. [i4] And then you [i4b] do what was decided. [dis] But what if two people [aa0] still disagree? [aa4] They could both be on the team, or one could be [aa4b] the engagement quality reviewer, who isn't. [aa1] Then the firm's own policy says how to settle it. [aa2] And until it's settled, [aa2b] the report can't be dated. [aa3] Once it is, write down the answer, and follow it.
 
-## One account plan on one screen (recap)
+## Forty hours too many (over)
 
 ```screen
-# Writing the audit plan for one account
-recap
-- @r1 :folder-open: Prior-year file | A start: update for __@z1* every change__
-- @r2 :list-checks: Audit plan | Set __@z2* nature, timing, and extent__ by assertion
-- @r3 :clipboard-list: PBC list | Client schedules with __@z3* an owner and due date__
-- @r4 :clock: Time budget | Built from __@z4* actual hours__, never a cap on testing
-- @r5 :users: Oversight | Deeper review for __@z5* higher risk and newer staff__
-- @r6 :shield-check: Partner duty | Keeps __@z6* overall quality__ and resolves disputes
+# By the middle of February, we are __@bb0=yellow over budget__
+stack max=140 Hours spent on receivables: 140
+- @bb1 gray 100 100 ;; The budget
+- @bb2 green 40 __@bb2b=yellow 40__ ;; 40% over
+text @bb3 6 of the 35 customers say: __@bb3b=yellow "We don't owe that."__
+text @bb4 All 6 got coats in January that were __@bb4b=yellow billed in December__
+--- @tmp
+# Do we __@cc0=yellow cut a test__ to save time?
+[left 38]
+image hourjar 1:1 w=460
+[right]
+big @cc1 No. The extra hours __@cc1b* tell us something__
+list plain
+- @cc2 Cutoff is __@cc2b=yellow worse than we thought__
+- @cc3 So first, find out __@cc3b why those 6 disagree__
+--- @fix
+# Then change __@dd0 the plan, and the budget__
+table | In October | In February
+- @dd1 Shipments that we check | @dd1 30 | @dd1b ((@dd1b+0.3 60))
+- @dd2 Hours | @dd2 100 | @dd2b ((@dd2b+0.3 165))
+text @dd3 Write down __@dd3b* what changed, and why__
 ```
 
-Here is the whole roadmap for one account. [r1] Open last year's file as a start, then update for [z1] every change. [r2] Set [z2] nature, timing, and extent beside each assertion. [r3] Send a {PBC|P B C} list with [z3] an owner and due date on every schedule. [r4] Build the time budget from [z4] actual hours, never as a cap on testing. [r5] Match supervision and review to [z5] higher risk and newer staff. [r6] And the engagement partner always keeps [z6] overall quality, oversees consultations, and resolves every dispute before dating the report.
+And the second thing. By the middle of February, we're [bb0] over budget. [bb1] We planned 100 hours, [bb2] and we've spent [bb2b] 40 more. Why? [bb3] We wrote to 35 customers, and 6 of them answered, [bb3b] "We don't owe that." [bb4] All 6 got coats in January that Panda had [bb4b] billed in December. [tmp] So do we [cc0] skip a few shipments, and save some time? [cc1] That's backward. Those extra hours [cc1b] are telling us something. [cc2] Cutoff is [cc2b] worse than we thought. [cc3] So first, we find out [cc3b] why those 6 customers disagree. [fix] Then we change [dd0] the plan, and the budget. [dd1] We planned to check 30 shipments. [dd1b] Now it's 60. [dd2] The budget was 100 hours, [dd2b] and now it's 165. [dd3] And we write down [dd3b] what changed, and why. You keep planning until the audit is done.
+
+## One account, one plan (recap)
+
+```screen
+# The plan for one account
+recap
+- @z11 :folder-open: Last year's plan | Ask __@re1* what has changed__
+- @z12 :circle-help: Each change | Turn it into a question, and __@re2* an assertion__
+- @z13 :list-checks: Each step | Give its __@re3* nature, timing, and extent__
+- @z14 :search: Look for holes | Does every assertion __@re4* have a step__?
+- @z15 :clock: Hours and people | More time and review __@re5* where the risk is__
+- @z16 :refresh-cw: A surprise | Change the plan, and __@re6* write down why__
+```
+
+So, to plan one account, [z11] take last year's plan, and ask [re1] what has changed. [z12] Turn each change into a question, and [re2] an assertion. [z13] For each step, write down [re3] the nature, the timing, and the extent. [z14] Then look for holes. Does every assertion [re4] have a step? [z15] Put more hours, and more review, [re5] where the risk is. [z16] And when something surprises you, change the plan, and [re6] write down why.
 
 ## Where to go next (outro)
 
-[links] A sharp audit plan is never copied from last year and never locked once fieldwork starts. [next] In the next video, we'll see why what a company watches tells you what it might fake, from covenants and bonuses to accounting choices.
+[links] Somebody else should be able to pick up your plan, and know exactly what to do, and why. [next] In the next video, we'll look at the numbers that a company watches, because those are the ones that it might fake. [date] Bring a warm coat.

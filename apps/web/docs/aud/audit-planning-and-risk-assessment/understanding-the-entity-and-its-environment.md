@@ -373,6 +373,12 @@ For issuers, part of the understanding is the entity's responsibilities under th
 
 An honest report on weak controls is not enough: the company has to fix them. In January 2019, the SEC [charged four companies](https://www.sec.gov/news/press-release/2019-6) for reporting material weaknesses in their internal control year after year without fixing them. Grupo Simec had done so for 10 years in a row, and Lifeway Foods for 9. An SEC official said, "Disclosure of material weaknesses is not enough without meaningful remediation." All four settled without admitting or denying the SEC's findings.
 
+<RealExample logos="costco" title="Every member is a financial expert">
+
+A company's proxy statement is where shareholders can check Sections 301 and 407 for themselves. In its [proxy statement of December 2026](https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000176/cost-20261209.htm), Costco says that every member of its audit committee is independent and is an "audit committee financial expert", though Section 407 asks only whether at least one is. The committee also keeps a channel for "the confidential and anonymous submission by employees of concerns regarding questionable accounting", which Section 301 requires.
+
+</RealExample>
+
 Two exam distinctions around Sections 302 and 404 come up regularly. First, **timing**: **SOX Section 302** CEO and CFO certifications accompany **every quarterly (Form 10-Q) and annual (Form 10-K) report**, whereas **SOX Section 404** internal control reporting is required **annually** with Form 10-K. Second, **who needs an auditor attestation**: every issuer must include management's annual ICFR assessment under Section 404(a), but the independent auditor's ICFR attestation under **Section 404(b)** is required only for **accelerated filers and large accelerated filers**. **Non-accelerated filers** and **emerging growth companies (EGCs)** are exempt from Section 404(b), though they still file management's Section 404(a) report.
 
 #### Criminal Certifications (Section 906) and Whistleblower Protection (Section 806) {/* #sox-criminal-certifications-and-whistleblower-protection */}
@@ -547,6 +553,53 @@ Performance measures, whether internal targets or external ones such as debt cov
 
 </MultipleChoice>
 
+#### Which Way the Pressure Pushes {/* #which-way-the-pressure-pushes */}
+
+Pressure has a direction, and the direction tells the auditor which assertion is at risk and where a test should start:
+
+| Who Is Under Pressure | Wants Profit to Be | The Auditor Watches For | Where the Test Starts |
+|---|---|---|---|
+| Managers just short of a bonus, or a company close to a covenant limit | Higher | Sales that did not happen; expenses left out or capitalized | The recorded sale, back to proof of delivery (occurrence) |
+| An owner who pays tax on the profit | Lower | Sales left out; expenses that are not real | The delivery record, forward to the recorded sale (completeness) |
+| Managers who have already earned the whole bonus | Later | Sales held back for next year | Deliveries just before year-end, and when they were recorded (cutoff) |
+
+A company that only just meets a target deserves a harder look, because one entry may be all that got it there.
+
+<Picture name="truck-repair" />
+
+**Example:** Kodiak Freight Corp., a trucking company, has to keep its operating profit at 3 times its interest or more. It reports operating profit of \$3,100,000 and interest of \$1,000,000, which is 3.10 times. The auditor opens the repair invoices for December and finds that \$250,000 of routine repairs were recorded as equipment. They only keep the trucks running, so they are an expense of the year. Corrected, operating profit is \$2,850,000, or 2.85 times the interest, and the covenant is broken. The effects go further than the repairs: if the bank may now demand repayment and has not waived that right, the whole loan may have to be reported as a current liability. The managers' bonus, which required operating profit of \$3,000,000, was not earned either.
+
+<RealExample logos="under-armour" title="Six quarters of orders shipped early">
+
+Investors' expectations are a measure too. The [SEC found](https://www.sec.gov/newsroom/press-releases/2021-78) in 2021 that Under Armour, whose own forecasts were coming in below what analysts expected, had moved up \$408 million of orders that customers had asked to receive in later quarters. It did so in six quarters in a row, starting with the third quarter of 2015. The SEC did not say that those sales were fake. Its point was that the company had not told investors what was behind its growth, or that future quarters were now less certain. Under Armour paid \$9 million to settle, without admitting or denying the findings. An auditor who knows which number a company is watching knows where to look at the end of each quarter.
+
+</RealExample>
+
+#### When a Measure Shows Something Odd {/* #when-a-measure-shows-something-odd */}
+
+A company's own measures can also point to a misstatement. The auditor compares the measure with what the business should have produced, asks about the difference, and then tests the answer.
+
+**Example:** Kodiak Freight Corp. watches its revenue per mile:
+
+| | Year 1 | Year 2 |
+|---|---:|---:|
+| Revenue | \$30,000,000 | \$33,000,000 |
+| Miles driven | 12,000,000 | 12,000,000 |
+| **Revenue per mile** | **\$2.50** | **\$2.75** |
+
+Revenue grew 10%, and the trucks drove no farther. Management says that prices went up, but the contracts show an increase of 2%. At \$2.50 × 1.02 = \$2.55 a mile, 12,000,000 miles should have brought in \$30,600,000, so \$2,400,000 of the recorded revenue has no explanation:
+
+```drawing
+id: FIG-AUD-01714
+# The miles explain all but $2,400,000 of the revenue
+text: A bar of Kodiak Freight's recorded revenue of $33,000,000. The miles driven, at the contract prices, explain $30,600,000 of it. Nothing explains the other $2,400,000.
+stack max=33000000 Revenue in the books: $33,000,000
+- gray 30600000 $30,600,000 ;; 12,000,000 miles at $2.55
+- green 2400000 __=yellow $2,400,000__ ;; No explanation
+```
+
+Management's explanation is not evidence by itself. The auditor reads the contracts and vouches the added sales to delivery records. And because the miles come from the company's own system, the auditor tests that they are accurate and complete before relying on them.
+
 ---
 
 ## Accounting Policies and the Financial Reporting Framework {/* #accounting-policies-and-the-financial-reporting-framework */}
@@ -559,6 +612,8 @@ The auditor understands the **applicable financial reporting framework** (U.S. G
 | **Consistency** | Have they been applied consistently from period to period? |
 | **Disclosure** | Are they adequately disclosed? |
 | **Estimates** | Are significant estimates based on supportable assumptions? |
+
+The four questions are separate, and a good answer to one does not make up for a bad answer to another. Suppose that Kodiak Freight Corp. records the whole price of a trip as revenue when the truck leaves. It has done so for five years, and its notes say so clearly. The policy is consistent and disclosed, and it is still not appropriate, because under U.S. GAAP a carrier earns its revenue over time, as it moves the goods. For a truck that leaves on December 30 and arrives on January 3, part of the revenue belongs to the next year.
 
 <MultipleChoice id="MCQ-AUD-00208">
 
@@ -576,6 +631,24 @@ For the past five years, Bear Co. has capitalized all routine maintenance on its
 The auditor considers whether the entity's accounting policies are appropriate for its transactions and consistent with the applicable financial reporting framework, whether they are applied consistently from period to period, whether they are adequately disclosed, and whether significant estimates rest on supportable assumptions. Under U.S. GAAP, routine maintenance is expensed as incurred; capitalizing it overstates the carrying amount of the trucks. A policy that is clearly disclosed and applied the same way every year is still inappropriate if the framework does not permit it.
 
 </MultipleChoice>
+
+### Estimates That Lean One Way {/* #estimates-that-lean-one-way */}
+
+Estimates are where a company has the most room to choose, so the auditor asks what supports each assumption, and which way it moves the result.
+
+**A useful life.** Kodiak Freight Corp. bought trucks for \$12,000,000 at the start of Year 1 and depreciated them over 5 years, with no salvage value, so Year 1's depreciation was \$2,400,000. In Year 2, management raises the life to 9 years. A change in estimate is accounted for going forward: Year 1 stays as it was, and what is left is spread over what is left of the new life, \$9,600,000 ÷ 8 = \$1,200,000. Depreciation falls by half, and profit rises by \$1,200,000, without one more delivery. The arithmetic is right. The question for the auditor is whether 9 years can be supported when Kodiak Freight usually sells its trucks after about 6.
+
+<RealExample logos="wm" title="Garbage trucks that lasted longer on paper">
+
+<Picture name="garbage-truck" />
+
+In 2002, the SEC [charged](https://www.sec.gov/litigation/litreleases/lr-17435) the founder of Waste Management and five other former top officers with fraud. Among other things, it said that from 1992 to 1997 they had put off depreciation on the company's garbage trucks by giving them longer useful lives and higher salvage values that had no support. When new management reviewed the accounts, the company restated its results in February 1998 and said that it had misstated its earnings before taxes by about \$1.7 billion, for that and for other reasons.
+
+</RealExample>
+
+**A discount rate.** Kodiak Freight also owns a small trucking company that it bought years ago, a reporting unit carried at \$6,500,000, goodwill included. It should bring in \$1,000,000 a year for 10 years. At the 7% rate that Kodiak Freight has used for three years, those cash flows are worth about \$7,024,000 (\$1,000,000 × 7.023582), so no impairment appears. At 10%, which is what buyers now require, they are worth about \$6,145,000 (\$1,000,000 × 6.144567), and there is a loss of about \$355,000 to record. A discount rate that is too low makes the value too high.
+
+Put the findings side by side. Revenue that the miles do not explain, repairs recorded as equipment, a longer life for the trucks, and an old discount rate all raise profit, at a company with a bonus and a covenant that depend on profit. Any one of them may be an honest mistake. Together they may indicate **management bias**, which is not proof of fraud, but it does raise the assessed risk. The auditor responds with more testing of revenue and repairs, a valuation specialist for the discount rate, and more experienced staff on those accounts. See [Auditing Accounting Estimates](../auditing-specific-accounts-and-transactions/auditing-accounting-estimates.md) for how each estimate is tested.
 
 ---
 
@@ -753,6 +826,8 @@ On a recurring audit, the auditor may use information from previous audits and i
 | **External factors** | Industry, regulation, economy, technology, supply chain, environment |
 | **Economic concepts** | Supply and demand, elasticity, marginal revenue equals marginal cost, business cycle phases, leading, coincident, and lagging indicators |
 | **Internal factors** | Operations, ownership and governance, investments and financing, accounting policies, strategies, technology and AI |
+| **Performance measures** | Show where the pressure is, and which way it pushes; an odd result is a question to ask and then to test |
+| **Accounting policies and estimates** | Appropriate, consistent, disclosed, and supported; choices that all lean one way may indicate management bias |
 | **SOX governance** | Audit committee (301), civil certifications (302), executive loans (402), internal control reporting (404), code of ethics (406), financial expert (407), whistleblower protection (806), criminal certifications (906) |
 | **Internal control** | Understand all components, including entity-level controls; evaluate design and implementation of identified controls and the related ITGCs |
 | **Business processes and walkthroughs** | Follow one transaction from initiation to reporting to confirm the understanding and evaluate the controls; see [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) |
