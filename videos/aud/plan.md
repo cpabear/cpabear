@@ -80,7 +80,7 @@ Question and simulation IDs are from the book. 10 of the 91 questions come from 
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 0.1 | How the AUD exam works and how to use this series | Lesson | 6 | Bar in four parts, one for each content area, over a strip of the five testlets |  |  | [Auditing and Attestation](https://cpabear.com/textbook/aud#the-exam-at-a-glance) |
+| 0.1 | How the AUD exam works and how to use this series | Lesson | 10 | Bar in four parts, one for each content area, over a strip of the five testlets |  |  | [Auditing and Attestation](https://cpabear.com/textbook/aud#the-exam-at-a-glance) |
 
 ### 1. Foundations
 

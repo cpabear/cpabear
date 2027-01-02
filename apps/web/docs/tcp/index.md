@@ -12,15 +12,32 @@ description: "Study for the TCP CPA exam: a free textbook on every topic of the 
 
 Tax Compliance and Planning (TCP) is the Discipline section for candidates who want to go deeper into federal tax. REG teaches the core rules. TCP asks you to use them the way a tax adviser does: preparing and reviewing returns that contain nonroutine transactions, working out the tax effect of a deal before the client signs, and spotting personal financial planning opportunities while you review an individual's return. This page explains what the blueprint tests, which version of the tax law applies, and how the chapters are organized.
 
-TCP is one of three Discipline sections, along with BAR (Business Analysis and Reporting) and ISC (Information Systems and Controls). Every candidate passes the three Core sections (AUD, FAR, and REG) plus one Discipline section of their choice.
+TCP is one of three Discipline sections, along with BAR (Business Analysis and Reporting) and ISC (Information Systems and Controls). Every candidate passes the three Core sections (AUD, FAR, and REG) plus one Discipline section of their choice. In 2025, about 78% of the TCP exams taken were passed, compared with 42% for BAR and 68% for ISC ([AICPA pass rates](https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates)). Those exams came before the 2027 blueprints, and different candidates choose each Discipline, so choose the one that fits your work rather than the one with the highest rate.
 
 :::info[Exam Structure]
 
 The TCP exam is **4 hours** long and contains **68 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 34 MCQs each, then three of simulations (2, 3, and 2 TBSs).
 
+You work through the testlets in order. Once you submit one, you cannot go back to it, so check your answers before you move on. After the third testlet, you can take a 15-minute break that stops the clock. Any other break between testlets comes out of your four hours ([AICPA exam FAQ](https://www.aicpa-cima.com/resources/article/find-answers-to-frequently-asked-questions-about-cpa-exam)). The passing score is 75 on a scale that runs from 0 to 99, which is not the same as answering 75% of the questions correctly.
+
 Discipline sections can be taken only during testing windows, normally the first month of each calendar quarter. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes on the new platform July 12, 2027, so the third-quarter window runs July 12 to August 12, 2027. The switch changes the interface, not what is tested. Discipline scores are released once after each window. The AICPA's target release dates for 2027 are March 16 (January window), June 9 (April window), September 28 (July 12 to August 12 window), and December 17 (October window). Check the AICPA's score release page before you schedule, because these dates can change.
 
 :::
+
+```drawing
+id: FIG-TCP-01154
+# After each window, scores come out on one day
+text: TCP's four testing windows in 2027, and the target date for the scores of each. The January window's scores come out on March 16, the April window's on June 9, the July 12 to August 12 window's on September 28, and the October window's on December 17.
+timeline 0..12 pad=60
+- span green 0..1 Jan
+- span green 3..4 Apr
+- span green 6.37..7.37 Jul
+- span green 9..10 Oct
+- 2.5 w=300 March 16 ;; January scores
+- 5.3 w=300 June 9 ;; April scores
+- 8.93 w=300 September 28 ;; July scores
+- 11.55 w=300 December 17 ;; October scores
+```
 
 ---
 
@@ -36,6 +53,20 @@ The TCP material in this book follows the **2027 CPA Exam Blueprints**, which ta
 | **II. Entity Tax Compliance** | Nonroutine compliance for C corporations, S corporations, partnerships, trusts, and tax-exempt organizations | 30-40% |
 | **III. Entity Tax Planning** | Formation and liquidation of entities, and planning for C corporations, S corporations, and partnerships | 10-20% |
 | **IV. Property Transactions (disposition of assets)** | Nontaxable dispositions, the amount and character of gains and losses, and related party transactions | 10-20% |
+
+Areas I and II carry the same weight, and at the middle of their ranges they are about 70% of the exam together.
+
+```drawing
+id: FIG-TCP-01155
+# Two areas are about 70% of the exam
+text: The middle of each area's weight range. Individuals are 35%, entity compliance is 35%, entity planning is 15%, and property transactions are 15%.
+slide: tcp/0.1/areas/3
+stack max=100 The middle of each range
+- green 35 35% ;; Individuals
+- green 35 35% ;; Entities
+- gray 15 15% ;; Planning
+- gray 15 15% ;; Property
+```
 
 The blueprint also weights questions by skill level. TCP tests the first three levels and not the highest, Evaluation:
 
@@ -74,11 +105,37 @@ The blueprint adds three assumptions that shape how questions are written:
 
 ---
 
+## From REG to TCP: One Sale, Two Dates {/* #from-reg-to-tcp-one-sale-two-dates */}
+
+REG and TCP often start from the same rule. What changes is the question. Say that your client Robin calls because she is about to sell some stock. She paid \$10,000 for it 11 months ago, and it is worth \$30,000 today. Her ordinary income is taxed at 32%, and her long-term gains would be taxed at 15%. (She would owe the 3.8% net investment income tax either way, so the example leaves it out.)
+
+REG asks for the tax. Robin has held the stock for a year or less, so her \$20,000 gain is short-term, and the tax is \$20,000 × 32% = **\$6,400**. TCP asks what she should do, so you work out the other choice, and what could go wrong with it:
+
+- **Sell today.** She keeps \$30,000 - \$6,400 = **\$23,600**.
+- **Wait five weeks, and sell at the same price.** She has now held the stock for more than a year, so the gain is long-term. The tax is \$20,000 × 15% = \$3,000, and she keeps **\$27,000**, which is \$3,400 more.
+- **Wait, and the price falls to \$26,000.** The gain is \$16,000, the tax is \$16,000 × 15% = \$2,400, and she keeps **\$23,600**, the same as if she had sold today.
+
+```drawing
+id: FIG-TCP-01156
+# The price can fall $4,000 before waiting costs her
+text: What Robin keeps after tax. If she sells today at $30,000, she keeps $23,600. If she waits and sells at $30,000, she keeps $27,000. If she waits and the price falls to $26,000, she keeps $23,600 again.
+slide: tcp/0.1/risk/3
+columns h=250 $
+- (legend) gray What she keeps
+- Sell today // at $30,000 | 23,600
+- Wait, sell // at $30,000 | 27,000
+- Wait, sell // at $26,000 | 23,600
+```
+
+You cannot tell Robin what the price will do. You can tell her what waiting saves (\$3,400) and how far the price can fall before she would have been better off selling today (\$4,000). Many TCP answers have that shape: the tax, the other choice, and the risk.
+
+---
+
 ## What This Section Covers {/* #what-this-section-covers */}
 
 ### Area I: Individuals and Personal Financial Planning (30-40%) {/* #area-i-individuals-and-personal-financial-planning-30-40 */}
 
-This is the largest area. It covers nonroutine individual compliance and the planning advice a CPA gives while reviewing a return.
+Areas I and II are the two largest. Area I covers nonroutine individual compliance and the planning advice a CPA gives while reviewing a return.
 
 - **[Equity Compensation, AMT, and Special Income Rules](/textbook/tcp/individual-compliance-and-tax-planning)**: equity compensation, the alternative minimum tax (AMT), the kiddie tax, imputed interest, and income earned abroad.
 - **[Health Accounts, Deductions, and Estimated Tax](/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax)**: FSAs and HSAs, itemizing versus the standard deduction, the temporary deductions for tips, overtime, car loan interest, and seniors, estimated taxes, and charitable gifts of noncash property.
@@ -133,11 +190,12 @@ The blueprint lists the sources that questions are drawn from:
 
 TCP blends compliance mechanics with planning judgment, and roughly 90% of the exam is at the Application and Analysis levels. A sensible order:
 
-1. **Start with Area I.** It carries the most weight and builds on the individual rules you know from REG. Work through individual compliance first, then the loss limitations, gift tax, and personal financial planning.
+1. **Start with Area I.** It carries as much weight as Area II and builds on the individual rules you know from REG. Work through individual compliance first, then the loss limitations, gift tax, and personal financial planning.
 2. **Move to Area II.** Master basis for each entity type. S corporation shareholders get basis only for loans they make directly, while partners include their share of partnership liabilities. Then work through contributions and distributions entity by entity.
 3. **Add Area III.** Practice building schedules that compare the same transaction under C corporation, S corporation, and partnership rules.
 4. **Finish with Area IV.** Learn the order of operations for recapture and Section 1231 netting, and the related party rules that cut across all of it.
 5. **Practice multistep problems.** A single simulation may ask you to compute basis, determine gain, assign character, and then recommend an alternative. Candidates who treat TCP as "more REG" and skip the planning practice tend to struggle with the simulations.
+6. **Practice with a clock.** At 90 seconds a question and 18 minutes a simulation, the pace of this site's practice clock, the 68 questions take 102 minutes and the 7 simulations take 126. That leaves only 12 of your 240 minutes.
 
 ---
 

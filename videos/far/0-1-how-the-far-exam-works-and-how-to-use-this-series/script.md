@@ -33,7 +33,7 @@ text @old These are all from __@old2 before the 2027 exam__
 small AICPA, CPA Exam pass rates, 2025
 ```
 
-FAR is [ti1] the financial statements part of the CPA exam. [nam] The name is short for Financial Accounting [naw] and Reporting. [evr] [evw] Everybody who wants a CPA license has to pass it. [job] It asks if you can [j1] prepare a company's statements, [chk] [j2] check them, [fix] and [j3] fix them when they're wrong. [rat] That's hard for a lot of people. In 2025, [ti2] 42% of FAR exams were passed. [aud] AUD, on auditing, was at [aud2] 48%, [reg] and REG, on tax and law, was at [reg2] 63%. [far] So of the three sections that everybody takes, FAR had [far2] the lowest rate. [fal] More than half of the exams [fal2] were failed. [old] And these are all from [old2] before the 2027 exam. But what FAR tests hasn't changed much. [title] In this video, we'll see [areas] what's on FAR, [names] and some companies you'll meet. Then [rules] we'll see who makes the rules, [hours sims] and what the test looks like. After that, you'll see [think] how FAR thinks. And at the end, [order use] we'll make a plan.
+FAR is [ti1] the financial statements part of the CPA exam. [nam] The name is short for Financial Accounting [naw] and Reporting. [evr] [evw] Everybody who wants a CPA license has to pass it. [job] It asks if you can [j1] prepare a company's statements, [chk] [j2] check them, [fix] and [j3] fix them when they're wrong. [rat] That's hard for a lot of people. In 2025, [ti2] 42% of FAR exams were passed. [aud] AUD, on auditing, was at [aud2] 48%, [reg] and REG, on tax and law, was at [reg2] 63%. [far] So of the three sections that everybody takes, FAR had [far2] the lowest rate. [fal] More than half of the exams [fal2] were failed. [old] And these are all from [old2] before the 2027 exam. But what FAR tests hasn't changed much. [title] In this video, we'll see [areas] what's on FAR, [names] and some companies you'll meet. Then [rules] we'll see who makes the rules, [hours sims score] and what the test looks like. After that, you'll see [think] how FAR thinks. And at the end, [order use] we'll make a plan.
 
 ## What is on FAR (areas)
 
@@ -49,6 +49,7 @@ buckets h=190
 - @tra ![contract] __@tra2 Transactions__
   - @traw ((@traw2 25-35%))
   - @tra3 Revenue, leases, // and __@tra4 taxes__
+small AICPA, CPA Exam Blueprints, 2027
 --- @all
 # They are __@ti2 nearly the same size__
 stack max=100 The middle of each range
@@ -56,7 +57,6 @@ stack max=100 The middle of each range
 - @s2 green 35 35% ;; The balance sheet
 - @s3 gray 30 30% ;; Transactions
 text @skp There is __@skp2* no area you can skip__
-small AICPA, CPA Exam Blueprints, 2027
 --- @who
 # It has __@ti3 three kinds of organizations__
 cards h=230
@@ -81,13 +81,13 @@ The people who write the exam split FAR into [ti1] three areas. [rep] The first 
 ```screen
 # You will meet __@ti1 companies you know__
 cards h=280
-- @pb ![lottery-balls] {powerball} ;; __@pb1 $1.8 billion__, over 29 years: // __@pb2 what is it worth today__?
-- @bh ![share-drop] {berkshire-hathaway} ;; A loss of __@bh1 about $23 billion__: // does it __@bh2 have to sell__ first?
+- @pb ![lottery-balls] {powerball} ;; 2025: __@pb1 $1.8 billion__, over 29 years. // __@pb2 What is it worth today__?
+- @bh ![share-drop] {berkshire-hathaway} ;; 2022: a loss of __@bh1 about $23 billion__. // Does it __@bh2 have to sell__ first?
 --- @two
 # By the end, you can __@ti2* answer all four__
 cards h=280
 - @sb ![gift-card] {starbucks} ;; Money on a card // that __@sb2 never gets spent__
-- @wg ![drugstore] {walgreens} ;; __@wg2 $24 billion__ on the balance sheet, // __@wg3 in one day__
+- @wg ![drugstore] {walgreens} ;; 2019: __@wg2 $24 billion__ on the balance sheet, // __@wg3 in one day__
 ```
 
 The rules are easier to remember with [ti1] companies you know. [pb] In 2025, a Powerball ticket won [pb1] $1.8 billion, but that's the total over 29 years. So [pb2] what's it worth today? [bh] In 2022, Berkshire Hathaway lost [bh1] about $23 billion, because its investments went down. Does a company [bh2] have to sell a stock to have a loss on it? [two] [sb] People put money on Starbucks cards, and some of it [sb2] never gets spent. When does Starbucks get to count it as revenue? [wg] And in 2019, Walgreens put [wg2] $24 billion that it owed on its balance sheet, [wg3] in one day. Where was it the day before? By the end of the series, you'll be able to [ti2] answer all four.
@@ -189,31 +189,46 @@ list plain
 - @y1 You get __@y1b some papers__
 - @y2 You get __@y2b a job__ to do with them
 - @y3 In FAR, one can be // __@y3b* somebody else's draft__
---- @shot
-# This one is __@ti3 a draft statement__ to correct
-[left 68]
-shot exam-view.png
-- @ex (until@doc) box 38,400,1912,208 ;; 1
-- @doc (until@do) box 2010,230,936,1400 ;; 2
-- @do box 134,1230,1702,468 ;; 3
-[right]
-list numbers
-- @ex Exhibits ;; __@ex2 Balance sheets__, // and some notes
-- @doc The draft ;; It opens at the side
-- @do The job ;; Fill in // __@do2 the right amount__
-[full]
-small CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+--- @pic
+# Say that it is __@ti3 a statement of cash flows__
+cards h=230
+- @ex ![three-folders] The papers ;; __@ex2 Two balance sheets__, // an income statement, // and notes
+- @doc ![marked-return] The draft ;; It has __@doc2=yellow some mistakes__ in it
+- @do ![receipts] The job ;; Check each line, // and fill in // __@do2* the right amount__
 --- @scr
-# Is this __@ti4+0.4 the exam's own screen__?
+# You can __@ti4 practice__ on cpabear.com
 [left 38]
 image test-center 1:1 w=480
 [right]
 list plain
-- @lik No, it is ours, laid out like // __@lik2 the exam's screen today__
-- @set You can choose this look // __@set2 in the settings__
+- @lik Our practice screen is // laid out like __@lik2 the exam's today__
 - @cnn We have __@cnn2=yellow no connection__ // to the people who make the exam
+- @smp They have sample tests, // so __@smp2* try one before your exam__
+```
+
+The questions push you [ti1] in three ways. Say that a company buys a delivery truck. [k1] Some questions ask if you [k1b] know the rule. [k1p] That's 5 to 15% of FAR. [k1x] They could ask if the truck is [k1y] an asset or an expense. [k2] About half of them ask you to [k2b] use it. [k2p] That's 45 to 55%. [k2x] How much is [k2y] the depreciation this year? [k3] And the rest ask you to [k3b] find what's wrong. [k3p] That's 35 to 45%. [k3x] Here's what the books say. Is it [k3y] right? [sim] A simulation is good at that last one. It's [ti2] a small job. [y1] You get [y1b] some papers, [y2] and [y2b] something to do with them. [y3] And one of the papers can be [y3b] somebody else's draft. [pic] Say that it's [ti3] a statement of cash flows. [ex] You'd get [ex2] two balance sheets, an income statement, and some notes. [doc] You'd get the draft, too, with [doc2] some mistakes in it. [do] And the job is to check each line, and fill in [do2] the right amount. [scr] You can [ti4] practice on some like that at cpabear.com. [lik] The screen there is laid out like [lik2] the exam's today, [cnn] but we have [cnn2] no connection to the people who make the exam. [smp] They have free sample tests, so [smp2] try one before your exam.
+
+## Breaks, scores, and dates (score)
+
+```screen
+# Hand in a testlet, and __@ti1=yellow you cannot go back__
+[left 38]
+image locked-files 1:1 w=460
+[right]
+list plain
+- @b1 So __@b1b* check your work__ before you hand it in
+- @b2 After the third one, you can take // __@b2b a 15-minute break__, with the clock stopped
+- @b3 Any other break // __@b3b=yellow comes out of your four hours__
+--- @pas
+# You pass __@ti2* at 75__
+[left 38]
+image graduate 1:1 w=460
+[right]
+list plain
+- @z1 Scores run from __@z1b 0 to 99__, // on a scale of their own
+- @z2 So a 75 is __@z2b=yellow not 75% right__
 --- @jul
-# The exam __@ti5 gets a new screen__ in 2027
+# The exam __@ti3 gets a new screen__ in 2027
 [left 38]
 image calendar 1:1 w=440
 [right]
@@ -222,7 +237,7 @@ list plain
 - @u2 New screen from __@u2b July 12__
 - @sam It tests __@sam2* the same things__
 --- @u3
-# After that, scores __@ti6 come later__
+# After that, scores __@ti4 come later__
 timeline 0..5
 - @u3 span green 0.4..3 You take FAR in this window
 - @u3 0.4 w=330 July 12, 2027 ;; The window opens
@@ -231,7 +246,7 @@ timeline 0..5
 text @dat These dates __@dat2 can move__, so check them before you book
 ```
 
-The questions push you [ti1] in three ways. Say that a company buys a delivery truck. [k1] Some questions ask if you [k1b] know the rule. [k1p] That's 5 to 15% of FAR. [k1x] They could ask if the truck is [k1y] an asset or an expense. [k2] About half of them ask you to [k2b] use it. [k2p] That's 45 to 55%. [k2x] How much is [k2y] the depreciation this year? [k3] And the rest ask you to [k3b] find what's wrong. [k3p] That's 35 to 45%. [k3x] Here's what the books say. Is it [k3y] right? [sim] A simulation is good at that last one. It's [ti2] a small job. [y1] You get [y1b] some papers, [y2] and [y2b] something to do with them. [y3] And one of the papers can be [y3b] somebody else's draft. [shot] Here's one from the practice pages on cpabear.com. It's [ti3] a draft statement of cash flows to correct. [ex] Up here are the exhibits: [ex2] the balance sheets, the income statement and some notes, [doc] and the draft. When you click one, it opens at the side. [do] And here's the job. The table shows the draft's amount for each line, and you fill in [do2] the right one. We'll do this one together, later on. [scr] Is that [ti4] the exam's own screen? [lik] No, it's ours. But it's laid out like [lik2] the exam's screen today, [set] and you can choose this look [set2] in the settings. [cnn] We have [cnn2] no connection to the people who make the exam. [jul] And the real exam [ti5] gets a new screen in 2027. [u1] There are [u1b] no exams from July 1 to 11. [u2] They start again on [u2b] July 12. [sam] The screen will be new, but it'll test [sam2] the same things. [u3] For about a year after that, scores [ti6] come later. Everybody in the same testing window gets them at the same time. [u4] Say that you take FAR between July 12 and [u4b] September 30. [u5] The target date for your score is [u5b] October 19. [dat] Those dates [dat2] can move, so check them before you book.
+You hand in one testlet at a time, and after that, [ti1] you can't go back to it. [b1] So [b1b] check your work first. [b2] After the third testlet, you can take [b2b] a 15-minute break, and the clock stops. [b3] Any other break [b3b] comes out of your four hours. [pas] To pass, you need [ti2] a 75. [z1] Scores run from [z1b] zero to 99, on a scale of their own, [z2] so a 75 is [z2b] not 75% right. [jul] In 2027, the exam [ti3] gets a new screen. [u1] There are [u1b] no exams from July 1 to 11. [u2] They start again on [u2b] July 12. [sam] The screen will be new, but it'll test [sam2] the same things. [u3] For about a year after that, scores [ti4] come later. Everybody in the same testing window gets them at the same time. [u4] Say that you take FAR between July 12 and [u4b] September 30. [u5] The target date for your score is [u5b] October 19. [dat] Those dates [dat2] can move, so check them before you book.
 
 ## How FAR thinks (think)
 

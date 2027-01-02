@@ -31,6 +31,8 @@ columns h=240
 
 The FAR exam is **4 hours** long and contains **50 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 25 MCQs each, then three of simulations (2, 3, and 2 TBSs).
 
+You work through the testlets in order. Once you submit one, you cannot go back to it, so check your answers before you move on. After the third testlet, you can take a 15-minute break that stops the clock. Any other break between testlets comes out of your four hours ([AICPA exam FAQ](https://www.aicpa-cima.com/resources/article/find-answers-to-frequently-asked-questions-about-cpa-exam)). The passing score is 75 on a scale that runs from 0 to 99, which is not the same as answering 75% of the questions correctly.
+
 Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes on the new platform July 12, 2027. The switch changes the interface, not what is tested. For about 12 months after it, while the AICPA recalibrates questions, Core scores are released once after each testing window instead of on a rolling basis. For example, a FAR exam taken July 12 to September 30, 2027, has a target score release date of October 19, 2027. Check the AICPA's score release page before you schedule, because these target dates can change.
 
 :::

@@ -94,7 +94,7 @@ Question and simulation IDs are from the book. Each source link opens the first 
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 0.1 | How the TCP exam works and how to use this series | Lesson | 6 | One bar in four parts, one for each area and its weight |  |  | [Tax Compliance and Planning](https://cpabear.com/textbook/tcp#what-the-2027-blueprint-covers) |
+| 0.1 | How the TCP exam works and how to use this series | Lesson | 10 | One bar in four parts, one for each area, and one client who sells now or waits five weeks |  |  | [Tax Compliance and Planning](https://cpabear.com/textbook/tcp#what-the-2027-blueprint-covers) |
 
 ### 1. Pay in stock, children, and work abroad
 

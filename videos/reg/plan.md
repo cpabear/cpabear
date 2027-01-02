@@ -77,7 +77,7 @@ Question and simulation IDs are from the book. Each source link opens the first 
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 0.1 | How the REG exam works and how to use this series | Lesson | 6 | One bar in five parts, one for each area and its weight |  |  | [Regulation](https://cpabear.com/textbook/reg#what-the-2027-blueprint-covers) |
+| 0.1 | How the REG exam works and how to use this series | Lesson | 11 | One bar in five parts, one for each area and its weight |  |  | [Regulation](https://cpabear.com/textbook/reg#what-the-2027-blueprint-covers) |
 
 ### 1. Tax practice and the audit
 

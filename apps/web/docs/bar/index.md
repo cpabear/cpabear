@@ -12,15 +12,34 @@ description: "Study for the BAR CPA exam: a free textbook on every topic of the 
 
 **Business Analysis and Reporting** is one of the three Discipline sections of the CPA exam, alongside Information Systems and Controls (ISC) and Tax Compliance and Planning (TCP). Every candidate takes the three Core sections (AUD, FAR, and REG) and chooses one Discipline. BAR is the natural choice if your career runs toward financial reporting, financial analysis, or technical accounting, because it goes past FAR in two directions: it asks you to **analyze** results rather than just record them, and it covers advanced topics such as business combinations, derivatives, and governmental reporting in more depth.
 
+In 2025, about 42% of the BAR exams taken were passed, compared with 68% for ISC and 78% for TCP ([AICPA pass rates](https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates)). Those exams came before the 2027 blueprints, and different candidates choose each Discipline, so choose the one that fits your work rather than the one with the highest rate.
+
 This section of the CPA Bear Book follows the 2027 BAR blueprint. Whether you are computing the net present value of a capital project for **Panda Industries**, judging when **Cub Entertainment** should recognize revenue on a multi-element contract, or reconciling a city's fund statements to its government-wide statements, the chapters ahead walk you through the ideas, the rules, and worked examples.
 
 :::info[Exam Structure]
 
 The BAR exam is **4 hours** long, with **50 multiple-choice questions** and **7 task-based simulations**. The two parts are weighted equally (50% each). The questions come in five testlets: two of 25 multiple-choice questions each, then three of simulations (2, 3, and 2).
 
+You work through the testlets in order. Once you submit one, you cannot go back to it, so check your answers before you move on. After the third testlet, you can take a 15-minute break that stops the clock. Any other break between testlets comes out of your four hours ([AICPA exam FAQ](https://www.aicpa-cima.com/resources/article/find-answers-to-frequently-asked-questions-about-cpa-exam)). The passing score is 75 on a scale that runs from 0 to 99, which is not the same as answering 75% of the questions correctly.
+
 Unlike the Core sections, which can be taken year-round, BAR and the other Discipline sections are offered only in the first month of each calendar quarter, and scores for each testing window are released together on one target date. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and the third-quarter Discipline window runs July 12 to August 12, 2027. The switch changes the interface, not what is tested. The target score release dates for 2027 are March 16 (January window), June 9 (April window), September 28 (July 12 to August 12 window), and December 17 (October window). Check the AICPA's score release page before you schedule, because these target dates can change.
 
 :::
+
+```drawing
+id: FIG-BAR-01485
+# After each window, scores come out on one day
+text: BAR's four testing windows in 2027, and the target date for the scores of each. The January window's scores come out on March 16, the April window's on June 9, the July 12 to August 12 window's on September 28, and the October window's on December 17.
+timeline 0..12 pad=60
+- span green 0..1 Jan
+- span green 3..4 Apr
+- span green 6.37..7.37 Jul
+- span green 9..10 Oct
+- 2.5 w=300 March 16 ;; January scores
+- 5.3 w=300 June 9 ;; April scores
+- 8.93 w=300 September 28 ;; July scores
+- 11.55 w=300 December 17 ;; October scores
+```
 
 ---
 
@@ -99,6 +118,30 @@ Several recent GASB statements are now tested, most notably **GASB 103** (financ
 
 ---
 
+## From the Number to the Reason {/* #from-the-number-to-the-reason */}
+
+BAR often starts with a number that you could compute in FAR, and then asks what it says about the business. Take the current ratio, which divides current assets by current liabilities. **Bear Co.**'s sales are growing, but the ratio is falling. In Year 1, Bear had \$500,000 of current assets and \$200,000 of current liabilities. In Year 2, each of them grew by \$200,000. A full answer has three parts:
+
+- **The number.** \$500,000 ÷ \$200,000 = 2.5 in Year 1, and \$700,000 ÷ \$400,000 = **1.75** in Year 2.
+- **The cause.** Bear bought more inventory and sold more on credit, and it paid for both with a \$200,000 loan due within a year. What it added has a ratio of 1 (\$200,000 ÷ \$200,000), and mixing a 1 with a 2.5 brings the answer down.
+- **What it means.** Bear can still cover what it owes within a year, but its growth runs on short-term borrowing. It has to sell the inventory and collect from its customers before the loan is due.
+
+```drawing
+id: FIG-BAR-01486
+# Both rose by $200,000, and the ratio fell
+text: Bear Co.'s current assets went from $500,000 in Year 1 to $700,000 in Year 2, and its current liabilities from $200,000 to $400,000. Both rose by $200,000, and the current ratio fell from 2.5 to 1.75.
+slide: bar/0.1/why/2
+columns h=250 $
+- (legend) gray Year 1
+- (legend) green Year 2
+- Current assets | 500,000 | 700,000
+- Current liabilities | 200,000 | 400,000
+```
+
+If the ratio had started below 1, the same loan would have raised it. That is why the reason matters as much as the formula. [Financial Statement Analysis](/textbook/bar/business-analysis-historical/financial-statement-analysis) works through more ratios this way.
+
+---
+
 ## Key Frameworks and References {/* #key-frameworks-and-references */}
 
 | Source | What it is |
@@ -121,8 +164,9 @@ The exam tests how these standards work rather than obscure paragraph citations,
 2. **Layer in Area II.** If you passed FAR recently, use that base, but focus on the parts that need judgment: revenue contracts, consolidation, and hedges.
 3. **Finish with Area III.** Governmental accounting is self-contained. Learn the fund structure and measurement focuses first (FAR's [governmental accounting](../far/specialized-reporting/governmental-accounting.md) chapter covers them), then the transactions and reconciliations.
 4. **Practice scenarios, not just formulas.** Analysis and application together make up most of the exam. Work problems where, for example, **Sloth Security** must decide whether to lease or buy equipment, or **Panda Industries** must decide whether an acquisition's goodwill is impaired.
-5. **Build a formula sheet.** Ratios, WACC, NPV, and the variance formulas come up constantly in Area I.
-6. **Connect the areas.** One simulation might ask you to record **Bear Co.**'s acquisition of a subsidiary (Area II), test the goodwill for impairment (Area II), and analyze the effect on its ratios (Area I).
+5. **Practice with a clock.** At 90 seconds a question and 18 minutes a simulation, the pace of this site's practice clock, the 50 questions take 75 minutes and the 7 simulations take 126. That leaves 39 of your 240 minutes, which are best spent on the simulations, since they have the most to read.
+6. **Build a formula sheet.** Ratios, WACC, NPV, and the variance formulas come up constantly in Area I.
+7. **Connect the areas.** One simulation might ask you to record **Bear Co.**'s acquisition of a subsidiary (Area II), test the goodwill for impairment (Area II), and analyze the effect on its ratios (Area I).
 
 :::tip[Common Pitfall]
 

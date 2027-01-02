@@ -18,6 +18,8 @@ Whether a publicly traded company like **Grizzly Industries** files its statemen
 
 The AUD exam is **4 hours** long and contains **78 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 39 MCQs each, then three of simulations (2, 3, and 2 TBSs).
 
+You work through the testlets in order. Once you submit one, you cannot go back to it, so check your answers before you move on. After the third testlet, you can take a 15-minute break that stops the clock. Any other break between testlets comes out of your four hours ([AICPA exam FAQ](https://www.aicpa-cima.com/resources/article/find-answers-to-frequently-asked-questions-about-cpa-exam)).
+
 Core sections can be scheduled year-round, apart from the July 2027 pause described below.
 
 :::
@@ -76,7 +78,7 @@ Unamended QC 1000 is eligible for testing starting January 1, 2027. The Septembe
 
 <Picture name="test-center" />
 
-Exam delivery is also changing in 2027. No appointments are available from July 1 to July 11, 2027, and testing resumes on July 12, 2027 on a new delivery platform. For about a year after the launch, scores are released on an adjusted, roughly quarterly schedule, so plan your credit window with that in mind and check your board of accountancy's rules.
+Exam delivery is also changing in 2027. No appointments are available from July 1 to July 11, 2027, and testing resumes on July 12, 2027 on a new delivery platform. For about a year after the launch, scores are released on an adjusted, roughly quarterly schedule: an AUD exam taken July 12 to September 30, 2027, for example, has a target score release date of October 19, 2027. The AICPA can move these dates, so check its score release page before you schedule. Plan your credit window with that in mind, and check your board of accountancy's rules.
 
 For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027).
 
@@ -147,5 +149,7 @@ The single most useful habit on AUD is to ask which entity type the question des
 Start with ethics. Independence and the threats-and-safeguards approach show up in planning, evidence, and reporting questions, so the rest of the section makes more sense once they are familiar. Then work through the pages in order, because each stage of the audit builds on the one before it.
 
 As you read, focus on the reason behind each requirement. AUD questions often present several plausible procedures and ask for the *best* one or the one to perform *next*. Candidates who know why a procedure exists (what risk it addresses and what evidence it produces) can reason their way to the answer even when the scenario is unfamiliar. Work through the examples with companies like **Polar Inc.**, **Kodiak Partners**, and **Bear Co.** actively, and use the journal entry blocks on the account pages to connect what the auditor tests to what you learned in FAR.
+
+Practice with a clock. At 90 seconds a question and 18 minutes a simulation, the pace of this site's practice clock, the 78 questions take 117 minutes and the 7 simulations take 126. That is 243 minutes, and you have 240. At 80 seconds a question, the questions take 104 minutes, which leaves you 10 to spare.
 
 Ready to begin? Start with the **[Code of Professional Conduct](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct)**, or jump to any topic in the sidebar.

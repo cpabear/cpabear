@@ -32,7 +32,7 @@ text @old These are all from __@old2 before the 2027 exam__
 small AICPA, CPA Exam pass rates, 2025
 ```
 
-REG is [ti1] the tax and business law part of the CPA exam. [nam] The name is short for Taxation [naw] and Regulation. [evr] [evw] Everybody who wants a CPA license has to pass it. [law] Some of it is law: [law2] who owes what, when somebody breaks a promise? [tax] But most of it is tax. [tax2] What goes on the return, and what's wrong with one that somebody else prepared? [rat] So how do people do on it? In 2025, [ti2] 63% of REG exams were passed. Two other sections are for everybody, too. [far] FAR was at [far2] 42%, [aud] and AUD was at [aud2] 48%. [reg] So REG had [reg2] the highest rate of those three. [fal] But even there, more than [fal2] one in three failed. [old] And these are all from [old2] before the 2027 exam, so don't count on that number. [title] In this video, we'll see [areas names] what's on REG, [hours sims] what the test looks like, [asks] and how its questions work. Then we'll see [numbers] which numbers you have to know. And at the end, [order use] we'll make a plan.
+REG is [ti1] the tax and business law part of the CPA exam. [nam] The name is short for Taxation [naw] and Regulation. [evr] [evw] Everybody who wants a CPA license has to pass it. [law] Some of it is law: [law2] who owes what, when somebody breaks a promise? [tax] But most of it is tax. [tax2] What goes on the return, and what's wrong with one that somebody else prepared? [rat] So how do people do on it? In 2025, [ti2] 63% of REG exams were passed. Two other sections are for everybody, too. [far] FAR was at [far2] 42%, [aud] and AUD was at [aud2] 48%. [reg] So REG had [reg2] the highest rate of those three. [fal] But even there, more than [fal2] one in three failed. [old] And these are all from [old2] before the 2027 exam, so don't count on that number. [title] In this video, we'll see [areas names] what's on REG, [hours sims score] what the test looks like, [asks] and how its questions work. Then we'll see [numbers] which numbers you have to know. And at the end, [order use] we'll make a plan.
 
 ## What is on REG (areas)
 
@@ -40,51 +40,52 @@ REG is [ti1] the tax and business law part of the CPA exam. [nam] The name is sh
 # The first two areas are __@ti1 ethics and law__
 buckets h=200
 - @eth ![preparer] __@eth2 Ethics and tax procedures__
-  - @ethw ((@ethw2 10-20%))
+  - @eth2 ((@ethw2 10-20%))
   - @eth3 The rules for you, the preparer
 - @bus ![contract] __@bus2 Business law__
-  - @busw ((@busw2 15-25%))
+  - @bus2 ((@busw2 15-25%))
   - @bus3 Contracts, debts, // and kinds of businesses
+small AICPA, CPA Exam Blueprints, 2027
 --- @txa
 # The other three are __@ti2 tax__
 buckets h=200
 - @prp ![house] __@prp2 Property__
-  - @prw ((@prw2 5-15%))
+  - @prp2 ((@prw2 5-15%))
   - @prp3 Basis // and depreciation
 - @ind ![w2] __@ind2 Individuals__
-  - @inw ((@inw2 22-32%))
+  - @ind2 ((@inw2 22-32%))
   - @ind3 One person's // Form 1040, // with capital gains
 - @ent ![factory] __@ent2 Entities__
-  - @enw ((@enw2 23-33%))
+  - @ent2 ((@enw2 23-33%))
   - @ent3 Corporations, // partnerships, // and S corporations
 --- @all
-# The three tax areas are __@ti3* about two thirds__
+# Ethics and law are __@lw2 a third__, and tax is __@ti3* two thirds__
 stack max=100 The middle of each range
 - @s1 gray 15 15% ;; Ethics
 - @s2 gray 20 20% ;; Business law
 - @s3 green 10 10% ;; Property
 - @s4 green 27 27% ;; Individuals
 - @s5 green 28 28% ;; Entities
-text @lw Ethics and law are __@lw2 about a third__
 text @tx Do not spend __@tx2=yellow a month on contracts__
-small AICPA, CPA Exam Blueprints, 2027
 ```
 
-The people who write the exam split REG into five areas. The first two are [ti1] ethics and law. [eth] One is [eth2] ethics and tax procedures, [ethw] and that's [ethw2] 10 to 20% of the exam. [eth3] Those are the rules for you, the preparer. [bus] The other is [bus2] business law. [busw] That's [busw2] 15 to 25%. [bus3] It has contracts, debts, and the kinds of businesses. [txa] The other three areas are [ti2] tax. [prp] First, there's [prp2] property, [prw] at [prw2] 5 to 15%. [prp3] That's basis, which often starts with what you paid, and depreciation, which is what you deduct for it each year. [ind] Next is [ind2] individuals, [inw] at [inw2] 22 to 32%. [ind3] It's one person's Form 1040, from the first paycheck to the last credit. Capital gains are in here, too. [ent] And last are [ent2] entities, [enw] at [enw2] 23 to 33%. [ent3] Those are corporations, partnerships, and S corporations. [all] Now put them side by side: [s1] ethics, [s2] business law, [s3] property, [s4] individuals, [s5] and entities. [lw] Ethics and law are [lw2] about a third, and the three tax areas are [ti3] about two thirds. [tx] So don't spend [tx2] a month on contracts.
+The people who write the exam split REG into five areas. The first two are [ti1] ethics and law. [eth] One is [eth2] ethics and tax procedures, and that's [ethw2] 10 to 20% of the exam. [eth3] Those are the rules for you, the preparer. [bus] The other is [bus2] business law. That's [busw2] 15 to 25%. [bus3] It has contracts, debts, and the kinds of businesses. [txa] The other three areas are [ti2] tax. [prp] First, there's [prp2] property, at [prw2] 5 to 15%. [prp3] That's basis, which often starts with what you paid, and depreciation, which is what you deduct for it each year. [ind] Next is [ind2] individuals, at [inw2] 22 to 32%. [ind3] It's one person's Form 1040, from the first paycheck to the last credit. Capital gains are in here, too. [ent] And last are [ent2] entities, at [enw2] 23 to 33%. [ent3] Those are corporations, partnerships, and S corporations. [all] Now put them side by side: [s1] ethics, [s2] business law, [s3] property, [s4] individuals, [s5] and entities. Ethics and law are [lw2] about a third, and the three tax areas are [ti3] about two thirds. [tx] So don't spend [tx2] a month on contracts.
 
 ## The companies you will meet (names)
 
 ```screen
 # You will meet __@ti1 companies you know__
-cards h=230
+cards h=280
 - @fx ![delivery-truck] {fedex} ;; Its drivers: contractors, // __@fx2 or employees__?
 - @pp ![schoolyard] {pepsi} ;; A jet in an ad: // is that __@pp2 an offer__?
-- @ko ![envelope] {coca-cola} ;; A tax notice for // __@ko2 $3.3 billion__
-- @ap ![will] {apple} ;; Old stock that // __@ap2 you inherit__
-text @all By the end, you can __@all2* answer all four__
+--- @two
+# By the end, you can __@all2* answer all four__
+cards h=280
+- @ko ![envelope] {coca-cola} ;; A tax notice // for __@ko2 $3.3 billion__
+- @ap ![will] {apple} ;; Stock from 1980 // that __@ap2 you inherit__
 ```
 
-A lot of these rules come up at [ti1] companies you know. [fx] FedEx Ground called its drivers in California contractors. Were they really [fx2] employees? A court had to say. [pp] Pepsi's ad showed a fighter jet, for points. Did it [pp2] have to sell somebody one? [ko] The IRS told Coca-Cola that it owed about [ko2] $3.3 billion more. What can a taxpayer do about that? [ap] What if your grandmother bought Apple stock in 1980, [ap2] and left it to you? How much is your gain when you sell it? [all] By the end of the series, you'll be able to [all2] answer all four.
+A lot of these rules come up at [ti1] companies you know. [fx] FedEx Ground called its drivers in California contractors. Were they really [fx2] employees? A court had to say. [pp] Pepsi's ad showed a fighter jet, for points. Did it [pp2] have to sell somebody one? [two] [ko] The IRS told Coca-Cola that it owed about [ko2] $3.3 billion more. What can a taxpayer do about that? [ap] What if your grandmother bought Apple stock in 1980, [ap2] and left it to you? How much is your gain when you sell it? By the end of the series, you'll be able to [all2] answer all four.
 
 ## Four hours, in five parts (hours)
 
@@ -99,10 +100,11 @@ svg h=360
 text @haf Each kind is __@haf2* half of your score__
 --- @cmp
 # REG has __@ti2+0.4 one more simulation__ than FAR or AUD
-table | Multiple choice | Simulations
-- @cf FAR | 50 | 7
-- @ca AUD | 78 | 7
-- @cr REG | 72 | ((@cr2 8))
+columns h=300
+- (legend) gray Simulations
+- @cf FAR | 7
+- @ca AUD | 7
+- @cr REG | ((@cr2 8))
 --- @pac
 # Is four hours __@ti3 enough__?
 stack max=266 At our practice pace
@@ -113,10 +115,10 @@ text @slo It all takes __@slo2=yellow 252 minutes__, and you have 240
 --- @fas
 # At __@ti4 75 seconds a question__, it fits
 stack max=266 At a faster pace
-- @q1 gray 90 __@q1w 90 minutes__ ;; 72 questions, at 75 seconds
-- @q2 green 144 144 minutes ;; 8 simulations, at 18 minutes
+- @q1 gray 90 __@q1w 90 minutes__ ;; Questions
+- @q2 green 144 144 minutes ;; Simulations
 - (mark) @q3 240 Four hours
-text @q3 That is 234 minutes, so you have __@q4 six minutes left__
+text @q3 234 minutes, with __@q4 six minutes left__
 text @clk Practice __@clk2* with the clock on__
 ```
 
@@ -145,33 +147,64 @@ list plain
 - @j1 You get __@j1b some papers__
 - @j2 You get __@j2b a job__ to do with them
 - @j3 In REG, one can be // __@j3b* somebody else's draft__
---- @shot
-# This one is __@ti3 a draft return__ to check
-[left 68]
-shot exam-view.png
-- @ex (until@doc) box 38,400,1912,208 ;; 1
-- @doc (until@job) box 2010,230,936,1400 ;; 2
-- @job box 134,1028,1702,564 ;; 3
-[right]
-list numbers
-- @ex Exhibits ;; Forms and __@ex2 the client's notes__
-- @doc The draft ;; It opens at the side
-- @job The job ;; __@job2 The right amount__, // and __@job3 what is wrong__
-[full]
-small CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+--- @pic
+# Say that it is __@ti3 a client's tax return__
+cards h=230
+- @ex ![three-folders] The papers ;; Tax forms, // and __@ex2 some notes__
+- @doc ![marked-return] The draft ;; With __@doc2=yellow some mistakes__ in it
+- @do ![receipts] The job ;; On each line, // __@do2* the right amount__
 --- @scr
-# Is this __@ti4+0.4 the exam's own screen__?
+# You can __@ti4 practice__ on cpabear.com
 [left 38]
 image test-center 1:1 w=480
 [right]
 list plain
-- @lik No, it is ours, laid out like // __@lik2 the exam's screen today__
-- @set You can choose this look // __@set2 in the settings__
-- @jul The exam gets a new one // __@jul2 in July 2027__
+- @lik Our practice screen is // laid out like __@lik2 the exam's today__
 - @cnn We have __@cnn2=yellow no connection__ // to the people who make the exam
+- @smp They have sample tests, // so __@smp2* try one before your exam__
 ```
 
-The questions push you [ti1] in three ways. Say that a client sold some stock. [k1] Some questions ask if you [k1b] know the rule. [k1p] That's 25 to 35% of REG. [k1x] They could ask, what's [k1y] basis? [k2] More of them ask you to [k2b] use it, [k2p] and that's 35 to 45%. [k2x] How much is [k2y] the gain? [k3] And the rest ask you to [k3b] find what's wrong. [k3p] That's 25 to 35% again. [k3x] Here's a finished return. Is the gain on it [k3y] right? [sim] That last one is what a simulation is good at. It's [ti2] a small job. [j1] You get [j1b] some papers, [j2] and [j2b] something to do with them. [j3] And in REG, one of them can be [j3b] somebody else's draft. [shot] Here's one from the practice pages on cpabear.com. It's [ti3] a draft tax return to check. [ex] Up here are the exhibits. They're the client's tax forms, [ex2] some notes, [doc] and the draft. When you click one, it opens at the side. [job] And here's the job. For each line, [job2] what's the right amount, and [job3] what did the preparer get wrong? We'll do this one together, later on. [scr] Is that [ti4] the exam's own screen? [lik] No, it's ours. But it's laid out like [lik2] the exam's screen today, [set] and you can choose this look [set2] in the settings. [jul] The exam moves to a new screen [jul2] in July 2027. [cnn] And we have [cnn2] no connection to the people who make the exam.
+The questions push you [ti1] in three ways. Say that a client sold some stock. [k1] Some questions ask if you [k1b] know the rule. [k1p] That's 25 to 35% of REG. [k1x] They could ask, what's [k1y] basis? [k2] More of them ask you to [k2b] use it, [k2p] and that's 35 to 45%. [k2x] How much is [k2y] the gain? [k3] And the rest ask you to [k3b] find what's wrong. [k3p] That's 25 to 35% again. [k3x] Here's a finished return. Is the gain on it [k3y] right? [sim] That last one is what a simulation is good at. It's [ti2] a small job. [j1] You get [j1b] some papers, [j2] and [j2b] something to do with them. [j3] And in REG, one of them can be [j3b] somebody else's draft. [pic] Say that it's [ti3] a client's tax return. [ex] You'd get the client's tax forms, and [ex2] some notes. [doc] You'd get the draft, too, with [doc2] some mistakes in it. [do] And the job is to check each line, and fill in [do2] the right amount. [scr] You can [ti4] practice on some like that at cpabear.com. [lik] The screen there is laid out like [lik2] the exam's today, [cnn] but we have [cnn2] no connection to the people who make the exam. [smp] They have free sample tests, so [smp2] try one before your exam.
+
+## Breaks, scores, and dates (score)
+
+```screen
+# Hand in a testlet, and __@ti1=yellow you cannot go back__
+[left 38]
+image locked-files 1:1 w=460
+[right]
+list plain
+- @b1 So __@b1b* check your work__ before you hand it in
+- @b2 After the third one, you can take // __@b2b a 15-minute break__, with the clock stopped
+- @b3 Any other break // __@b3b=yellow comes out of your four hours__
+--- @pas
+# You pass __@ti2* at 75__
+[left 38]
+image graduate 1:1 w=460
+[right]
+list plain
+- @z1 Scores run from __@z1b 0 to 99__, // on a scale of their own
+- @z2 So a 75 is __@z2b=yellow not 75% right__
+--- @jul
+# The exam __@ti3 gets a new screen__ in 2027
+[left 38]
+image calendar 1:1 w=440
+[right]
+list plain
+- @u1 __@u1b=yellow No exams__ from July 1 to 11
+- @u2 New screen from __@u2b July 12__
+- @sam It tests __@sam2* the same things__
+--- @u3
+# After that, scores __@ti4 come later__
+timeline 0..5
+- @u3 span green 0.4..3 You take REG in this window
+- @u3 0.4 w=330 July 12, 2027 ;; The window opens
+- @u4 3 w=330 __@u4b September 30__ ;; It closes
+- @u5 4 w=360 __@u5b* October 19__ ;; Target date for // everybody's scores
+text @dat These dates __@dat2 can move__, so check them before you book
+```
+
+You hand in one testlet at a time, and after that, [ti1] you can't go back to it. [b1] So [b1b] check your work first. [b2] After the third testlet, you can take [b2b] a 15-minute break, and the clock stops. [b3] Any other break [b3b] comes out of your four hours. [pas] To pass, you need [ti2] a 75. [z1] Scores run from [z1b] zero to 99, on a scale of their own, [z2] so a 75 is [z2b] not 75% right. [jul] In 2027, the exam [ti3] gets a new screen. [u1] There are [u1b] no exams from July 1 to 11. [u2] They start again on [u2b] July 12. [sam] The screen will be new, but it'll test [sam2] the same things. [u3] For about a year after that, scores [ti4] come later. Everybody in the same testing window gets them at the same time. [u4] Say that you take REG between July 12 and [u4b] September 30. [u5] The target date for your score is [u5b] October 19. [dat] Those dates [dat2] can move, so check them before you book.
 
 ## How the questions work (asks)
 
@@ -215,9 +248,15 @@ Law and tax ask in different ways. A law question is [ti1] a short story. [rh] H
 ## Which numbers do you have to know? (numbers)
 
 ```screen
-# You have to know __@ti1 two of these__
+# Is REG __@mm1 a memory test__?
 [left 38]
 image sticky-notes 1:1 w=480
+[right]
+big @mm2 No, it is __@mm2=yellow not__
+--- @fou
+# You have to know __@ti1 two of these__
+[left 38]
+image tax-return 1:1 w=450
 [right]
 list plain
 - @n1 The __@n1b standard deduction__
@@ -238,10 +277,10 @@ buckets
 --- @mor
 # Start with __@ti3 these numbers__
 table Number | What it is
-- @k1 ((@k1b 3 years)) | The IRS usually has this long to add tax
-- @k2 ((@k2b 6 years)) | If more than 25% of gross income was left out
-- @k3 ((@k3b 20%)) and ((@k3c 75%)) | Accuracy and fraud penalties, on the tax underpaid
-- @k4 ((@k4b $500 or more)) | A sale of goods needs something in writing
+- @k1 ((@k1b 3 years)) | For the IRS to add tax
+- @k2 ((@k2b 6 years)) | If __@k2c over 25%__ of gross income was left out
+- @k3 ((@k3b 20%)), ((@k3c 75%)) | Penalty for accuracy, and for fraud
+- @k4 ((@k4b $500 or more)) | A sale of goods, in writing
 --- @new
 # What if __@ti4+0.4 the law changes__?
 [left 38]
@@ -252,7 +291,7 @@ text @wai The exam waits __@wai2* at least six months__ // after the later of en
 text @old Until then, __@old2 learn the old rule__
 ```
 
-People think that REG is a test of how many numbers you can hold in your head. It isn't. Look at these four. [n1] There's the [n1b] standard deduction, [n2] and the most you can put [n2b] in an IRA. [n3] There's how much [n3b] capital loss you can deduct, [n4] and how long [n4b] the IRS has to add more tax. You only have to know [ti1] two of them. [srt] Ask if the number [ti2] changes every year. [mv] Some numbers [mv2] move with inflation. [mv3] If you need one of those, [mv4] it's in the question. [m1] That's the standard deduction, [m2] and the IRA limit. [fx] Others are [fx2] fixed in the law, [fx3] and you [fx4] have to learn those. [f1] If your capital losses are more than your gains, you can usually deduct up to [f1b] $3,000 of the difference each year. [f2] And the IRS usually has [f2b] three years to add tax. [mor] So start with [ti3] these numbers. [k1] You've seen the [k1b] three years. [k2] That becomes [k2b] six, if the return left out more than 25% of its gross income. [k3] The accuracy penalty is [k3b] 20% of the tax underpaid, and for fraud, it's [k3c] 75%. [k4] And there's the [k4b] $500 from the desk. [new] What if [ti4] the law changes? [cng] When Congress passes a new tax law, [wai] the exam waits [wai2] at least six months after the later of enactment or effective date. [old] Until then, [old2] the old rule is the right answer.
+People think that REG is a test of how many numbers [mm1] you can hold in your head. [mm2] It isn't. [fou] Look at these four. [n1] There's the [n1b] standard deduction, [n2] and the most you can put [n2b] in an IRA. [n3] There's how much [n3b] capital loss you can deduct, [n4] and how long [n4b] the IRS has to add more tax. You only have to know [ti1] two of them. [srt] Ask if the number [ti2] changes every year. [mv] Some numbers [mv2] move with inflation. [mv3] If you need one of those, [mv4] it's in the question. [m1] That's the standard deduction, [m2] and the IRA limit. [fx] Others are [fx2] fixed in the law, [fx3] and you [fx4] have to learn those. [f1] If your capital losses are more than your gains, you can usually deduct up to [f1b] $3,000 of the difference each year. [f2] And the IRS usually has [f2b] three years to add tax. [mor] So start with [ti3] these numbers. [k1] You've seen the [k1b] three years. [k2] That becomes [k2b] six, if the return left out [k2c] more than 25% of its gross income. [k3] The accuracy penalty is [k3b] 20% of the tax underpaid, and for fraud, it's [k3c] 75%. [k4] And there's the [k4b] $500 from the desk. [new] What if [ti4] the law changes? [cng] When Congress passes a new tax law, [wai] the exam waits [wai2] at least six months after the later of enactment or effective date. [old] Until then, [old2] the old rule is the right answer.
 
 ## The order of the lessons (order)
 

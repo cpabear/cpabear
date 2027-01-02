@@ -4,8 +4,8 @@
     "title": "How the ISC exam works and how to use this series",
     "folder": "0-1-how-the-isc-exam-works-and-how-to-use-this-series",
     "type": "lesson",
-    "minutes": 6,
-    "visual": "Bar in three parts, one for each content area, over a strip of the five testlets",
+    "minutes": 10,
+    "visual": "One break-in and a 54-hour wait, carried through the three areas, with a strip of the five testlets",
     "chapter": "Information Systems and Controls (ISC)",
     "sources": [
       "/textbook/isc#the-2027-isc-blueprint",
@@ -199,11 +199,11 @@
   },
   {
     "number": "2.5",
-    "title": "Simulation: three backup schedules against the RPO and RTO",
+    "title": "One flooded server room, worked from start to finish",
     "folder": "2-5-simulation-backup-schedules",
-    "type": "simulation",
-    "minutes": 12,
-    "visual": "The exam view, exhibits first",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Line of one Thursday's backups with the lost ones gone gray, then the hours of the recovery laid end to end against the RTO",
     "simulation": "TBS-ISC-00063",
     "chapter": "Availability",
     "sources": [

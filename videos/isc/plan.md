@@ -95,7 +95,7 @@ Question and simulation IDs are from the book. 10 of the 72 questions come from 
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 0.1 | How the ISC exam works and how to use this series | Lesson | 6 | Bar in three parts, one for each content area, over a strip of the five testlets |  |  | [Information Systems and Controls](https://cpabear.com/textbook/isc#the-2027-isc-blueprint) |
+| 0.1 | How the ISC exam works and how to use this series | Lesson | 10 | One break-in and a 54-hour wait, carried through the three areas, with a strip of the five testlets |  |  | [Information Systems and Controls](https://cpabear.com/textbook/isc#the-2027-isc-blueprint) |
 
 ### 1. Infrastructure, the cloud, and ERP systems
 
@@ -125,7 +125,7 @@ Real case for 2.3: GitLab, 2017: an engineer deleted about 300 GB from the live 
 | 2.2 | Full, incremental, or differential: restore Thursday morning | Worked problem | 10 | Week of backups as bars on a timeline, each as long as what it copies, with the copies that one restore needs ringed for each plan | [ISC-00071](https://cpabear.com/ref/MCQ-ISC-00071) | TBS-ISC-00005 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#data-backup-types) |
 | 2.3 | A mirror is not a backup | Lesson | 9 | Two disks side by side as a deletion crosses from one to the other, then a third copy, somewhere else, that still has the file | [ISC-00850](https://cpabear.com/ref/MCQ-ISC-00850) |  | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#mirroring-and-replication) |
 | 2.4 | What 99.9 percent allows | Worked problem | 8 | Bar of a 720-hour month with the allowed downtime cut from its end, then a line of running and repair time that gives MTBF and MTTR | [ISC-00070](https://cpabear.com/ref/MCQ-ISC-00070) | TBS-ISC-00053 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#measures-of-system-availability) |
-| 2.5 | Simulation: three backup schedules against the RPO and RTO | Simulation | 12 | The exam view, exhibits first |  | TBS-ISC-00063 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#business-impact-analysis-bia) |
+| 2.5 | One flooded server room, worked from start to finish | Worked problem | 9 | Line of one Thursday's backups with the lost ones gone gray, then the hours of the recovery laid end to end against the RTO |  | TBS-ISC-00063 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#business-impact-analysis-bia) |
 | 2.6 | Test the availability controls | Worked problem | 10 | Capacity headroom bar for Panda Industries under A1.1, five-step BIA trail and broken-row table, alternate-site comparison, four-level recovery testing trail, and quarterly restore test evidence doc |  |  | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement) |
 
 ### 3. Change management
