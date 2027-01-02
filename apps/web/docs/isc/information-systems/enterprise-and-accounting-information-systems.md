@@ -85,6 +85,28 @@ Integration is the strength of an ERP system: one entry updates every module it 
 
 </MultipleChoice>
 
+#### Following One Wrong Price {/* #following-one-wrong-price */}
+
+<Picture name="tent-count" />
+
+Because the modules share their records, they agree with one another even when they are wrong.
+
+**Example:** Grizzly Inc. sells a tent for \$250 that costs it \$150. Polar Inc. orders 40, and a clerk types a price of \$205.
+
+| Module | What It Shows | What It Should Show |
+|---|---:|---:|
+| Sales | 40 at \$205 | 40 at \$250 |
+| Inventory | 40 tents, cost of \$6,000 | 40 tents, cost of \$6,000 |
+| Receivables | \$8,200 | \$10,000 |
+| General ledger, sales | \$8,200 | \$10,000 |
+| Management accounting, margin | \$2,200 | \$4,000 |
+
+Inventory is right, because it counts tents and does not use the selling price. The other four are wrong, and nothing looks strange: the order, the invoice, and the ledger all say \$8,200, and the debits equal the credits. Comparing one module with another would not find the error, since each is a copy of the same mistake. Only something outside the order, such as the approved price list, would.
+
+That is why the control belongs at the front, before the order is saved. The system looks up the price, so the clerk never types it, and a different price needs a manager's approval first.
+
+Once the sale is posted, Grizzly does not type over it. It reverses the \$8,200 entry and records a new one for \$10,000, so the [audit trail](#the-audit-trail) shows the mistake, the correction, and who made each.
+
 ### Master Data Controls {/* #master-data-controls */}
 
 <Picture name="address-card-master" />

@@ -320,6 +320,30 @@ svg h=514 w=760
 
 </MultipleChoice>
 
+#### Administrators and Their Logs {/* #administrators-and-their-logs */}
+
+<Picture name="magnifier" />
+
+An administrator of one layer can change data without the layers above taking any part. When a database administrator changes a row directly, the application's edit checks and approval limits never run, and the application's log stays empty, because nobody used the application. If the change is recorded anywhere, it is in the DBMS's own log. Each log sees only its own layer, so an auditor who reads the application's log alone has not ruled out a change to the ledger.
+
+A log catches such a change only when three things are true, and the auditor looks for evidence of each one:
+
+| The Log Must Be | Evidence to Look For |
+|---|---|
+| **Turned on** | The log settings of the DBMS or the operating system |
+| **Out of the administrator's reach** | Where the log is kept, such as on a separate server that the administrator cannot sign in to |
+| **Read by somebody else** | Reviews with a date and the name of a person who is not the administrator |
+
+**Example:** On Friday, Polar Inc.'s controller approves a journal entry for a \$40,000 sale. On Monday, the same entry says \$90,000, and its debits still equal its credits.
+
+- **The application's log** is empty for the weekend.
+- **The operating system's log** shows only a planned restart.
+- **The DBMS's log** shows that an account named dbadmin2 changed two rows of the entry on Saturday night.
+
+The application's controls did not break: the change went in underneath them. Asked how many people can change the ledger, the controller says two, the application's administrators. The DBMS has two administrators as well, and so does the operating system, and one person is on both of those lists. So the answer is **five people**, not two.
+
+Somebody has to administer every layer, so the rights cannot simply be taken away. Four controls limit them instead: only the few people whose jobs need the rights have them, each person uses an account of their own (the name dbadmin2 does not say who was at the keyboard), the administrators cannot change the log, and somebody independent reviews it. They belong on every layer, since a strict application protects little when the database under it is open. Controls like these are **IT general controls**, which the controls inside every application depend on.
+
 ---
 
 ## Cloud Computing {/* #cloud-computing */}
@@ -333,6 +357,8 @@ svg h=514 w=760
 | **Resource pooling** | The provider serves many customers from a shared pool of resources, assigning and reassigning them as demand changes |
 | **Rapid elasticity** | Capacity scales out and back in quickly, often automatically, to match demand |
 | **Measured service** | Use is metered, so it can be monitored, controlled, reported, and billed |
+
+**Example:** Polar Inc.'s accounting system needs 4 servers on most days and 10 during the three days when Polar closes its books each month. In the cloud, Polar rents the other 6 for those three days and then gives them back. If it owned all 10, 6 of them would sit idle for the rest of the month.
 
 For a CPA, the key consequence is that some controls move from the organization to the provider. Which controls move depends on the service model the organization buys.
 
@@ -683,6 +709,20 @@ buckets
 
 </MultipleChoice>
 
+#### Deciding Whose Problem It Was {/* #deciding-whose-problem-it-was */}
+
+<Picture name="your-half-of-the-lock" />
+
+When something goes wrong, "it was in the cloud" does not say who was responsible. Two questions do: which service model did the customer buy, and which layer was the problem on?
+
+**Example:** Intruders get into a server that Polar Inc. uses, through a weakness in the operating system. A patch had been available for two months, and nobody had installed it. Polar says that the server is in the cloud, so the patch was the provider's job. The provider says that it only rents out servers. Who is right depends on the facts:
+
+- **Polar rented the server under IaaS.** The operating system is on Polar's side of the line, so the patch was **Polar's** job.
+- **The system ran on a PaaS platform.** The operating system is on the provider's side, so the patch was the **provider's** job.
+- **The weakness was in code that Polar wrote.** The application is Polar's under both models, so fixing it was **Polar's** job.
+
+Some problems stay with the customer whatever it bought. Suppose an employee leaves in May, and in August the account can still read the company's email, a SaaS product. The provider has no way to know that somebody left. Closing accounts like that one is the customer's job. It is a typical **complementary user entity control (CUEC)**, a control that the provider's SOC report assumes its customers perform.
+
 #### Reading a Provider's SOC Report {/* #reading-a-providers-soc-report */}
 
 <Picture name="report-gap-months" />
@@ -886,6 +926,34 @@ Bear Co.'s order system uses its cloud provider's proprietary database and messa
 Cloud governance asks whether the organization can live with its dependence on a provider: what happens if the provider has an outage, raises prices, or fails, and how hard it would be to move elsewhere. Building on proprietary services makes leaving slow and costly, so Bear has little choice but to accept the price increase. Under COSO's guidance, the board and management should weigh that lock-in when they set the cloud strategy and respond to it with exit plans and contract terms, rather than discover it at renewal.
 
 </MultipleChoice>
+
+### The Board's Questions, Before the Move {/* #the-boards-questions-before-the-move */}
+
+<Picture name="watching-the-provider" />
+
+Governance questions do the most good before anything moves. Asked afterward, they come too late to change the contract or the design.
+
+In August 2020, the Office of the Comptroller of the Currency (OCC), which regulates national banks, [assessed an \$80 million civil money penalty against Capital One](https://www.occ.gov/news-issuances/news-releases/2020/nr-occ-2020-101.html). It based the penalty on the bank's failure to establish effective risk assessment processes before it moved significant technology operations to the public cloud, and on its failure to correct the deficiencies in a timely manner. The same announcement says that the OCC encourages responsible innovation in the banks it supervises. The lesson is about the order of the steps: assess the risks first, and then move.
+
+**Example:** Bear Co.'s finance team wants to move the core financial reporting database from a private cloud to the public cloud provider that already runs its CRM system, because the public cloud costs less. The board asks five questions:
+
+| Question | What the Team Reports | Settled? |
+|---|---|---|
+| Strategy and risk appetite | The move fits the plan and the risks that the board will accept | Yes |
+| Provider and concentration risk | Bear would depend on one provider for two systems, and has a plan for an outage or a price increase | Yes |
+| Data location and compliance | The data stays in the same country, as the law allows | Yes |
+| Contract terms | The contract promises SOC reports and prompt notice of incidents, but does not say how Bear gets its data back | **No** |
+| Ongoing monitoring | One person is named to review the reports and the service levels | Yes |
+
+Four good answers do not make up for one bad one. The database stays where it is until the contract has an exit plan.
+
+#### Finding Shadow IT {/* #finding-shadow-it */}
+
+<Picture name="receipts" />
+
+Some moves to the cloud never reach the board. Suppose a sales manager's expense report includes \$15 a month for a file-sharing app, which the manager signed up for to send files to customers. Nobody read the contract or looked at who runs the service, and the company's customer list is now stored in it. The amount is too small for most approval limits to catch.
+
+A company can look for shadow IT in three ways. It can read expense reports and card statements for software that nobody requested. It can monitor its network to see which cloud services employees really use. And it can make asking easy, because people go around an approval that takes months.
 
 ---
 
