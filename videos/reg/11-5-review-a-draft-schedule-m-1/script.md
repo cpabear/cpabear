@@ -1,337 +1,313 @@
 ---
 number: 11.5
-title: Simulation: // review a draft Schedule M-1
-subtitle: Tamsin Ridge Manufacturing, one line at a time
+title: Review a draft Schedule M-1
+subtitle: Three questions for every line of it
 bear: laptop
 voice: Boyd
 spoken: shine
-links: This simulation, more like it, and the chapter
+links: Book-Tax Differences: the chapter, its practice questions, and a simulation
 ---
 
-## Test the answer before the lines (hook)
+## Three questions for every line (hook)
 
 ```screen
 # How do you __@ti1 review a Schedule M-1__?
 [left 38]
-image magnifier 1:1 w=480
+image marked-return 1:1 w=480
 [right]
-big @re Somebody else took net income // to __@re2 taxable income__
-list plain
-- @k1 Is the item on __@k1+0.5* the right side__?
-- @k2 Is __@k2+0.3* the amount__ right?
-- @k3 Is anything __@k3+0.3* missing__?
---- @ro
-# First, __@ti2 a rough test__
-[left 38]
-image report 1:1 w=480
-[right]
-big @r1 The income statement has // __@r1b $140,805 of current tax__
-eq @r1c $140,805 ÷ 21% = ((@r2 $670,500))
-text @r2+0.8 About how much __@r2b income was taxed__
-small @chk Our own quick check: // the simulation does not ask for it
---- @r3
-# The draft __@ti3=yellow is too far away__
-columns h=350 $ max=783035
-- (legend) gray Income for 2026
-- @r3 What the tax suggests | ((@r3=black 670500))
-- @r3b The end of the draft | ((@r3c=black 783035))
-text @sp A special deduction or a tax credit can come __@sp2 between the two__
-text @r5 Over __@r4b $112,000 apart__, so expect the right answer to be __@r5b* lower__
-```
-
-Reviewing a Schedule M-1 means that [re] somebody else has already taken a company from its net income to [re2] its taxable income, and [ti1] you have to say if they got it right. For every line, you ask three things. [k1] Is this item on the right side? [k2] Is the amount right? [k3] And is anything missing? [ro] But before you check the lines, do [ti2] a rough test. [chk] The simulation doesn't ask for it. It's only a quick check. [r1] This company's income statement has [r1b] $140,805 of current federal tax. [r1c] Divide that by the 21% rate, and you get [r2] $670,500. So that's about how much [r2b] income was taxed. [r3] Compare that with the draft. [r3b] It ends with [r3c] $783,035. The two don't have to match, [sp] because a special deduction or a tax credit can come [sp2] between them. [r5] But they're more than [r4b] $112,000 apart, and that's [ti3] a long way. So something is probably wrong, and the right answer is probably [r5b] lower. [title] In this video, we'll work the whole simulation. We'll see [view] what's on the screen, and then go down the form: [tax] the tax and the stock loss, [rent] the rent, [dep] the depreciation, [meals other] and the expenses. We'll look at [seven] a dividend, and put it all together [total] on the last line.
-
-## What is on the screen (view)
-
-```screen
-# A draft for __@ti1 Tamsin Ridge Manufacturing__
-[left 38]
-image factory 1:1 w=500
-[right]
-big @co Your firm prepares its tax return
-list plain
-- @stf A staff accountant drafted // its __@stf2 2026 Schedule M-1__
-- @you __@you+0.2* You review it__
-- @as Total assets are $7,800,000, // so it is __@as2 Schedule M-1, not M-3__
---- @shot
-# __@ti2 Three exhibits__, and a column to fill in
-[left 68]
-shot exam-view.png
-- @exh (until@open) box 38,400,1912,208 ;; 1
-- @open (until@colb) box 2008,228,940,1404 ;; 1
-- @colb (until@colc) box 1074,1090,280,586 ;; 2
-- @colc box 1354,1090,360,586 ;; 3
-[right]
+big @h1 It goes from __@h1b* the books // to taxable income__
 list numbers
-- @exh Exhibits ;; Each opens beside the task
-- @colb Column B ;; What the draft says
-- @colc Column C ;; Yours, and __@zero 0__ is an answer
-[full]
-small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
---- @ex
-# What is __@ti3 in the exhibits__?
-cards h=270
-- @e1 ![report] Income statement ;; __@e1+0.4 What the books say__
-- @e2 ![notes] Controller's notes ;; __@e2+0.4* What the return__ // sees differently
-- @e3 ![marked-return] The draft ;; __@e3b What may be wrong__
---- @wk
-# Take the same __@ti4 four steps__ on every line
-list numbers
-- @wk1 __@wk1+0.3 The clue__ ;; In the income statement, or the notes
-- @wk2 __@wk2+0.3 The rule__ ;; Which side counted it?
-- @wk3 __@wk3+0.3* The amount__ ;; And then compare it with the draft
-- @wk4 __@wk4+0.3 The effect__ ;; Does line 10 go up or down?
+- @h2 Is it __@h2b on the right line__?
+- @h3 Is it __@h3b the right amount__?
+- @h4 Is __@h4b* anything missing__?
+--- @fm
+# What does __@ti2 each part__ of it do?
+table Schedule M-1 | What it does
+- @f1 Line 1 | Net income on the books
+- @f2 Lines 2 to 5 | __@f2b Add__ to it
+- @f3 Lines 7 and 8 | __@f3b=yellow Take away__ from it
+- (total) @f4 Line 10 | __@f4b* Income on line 28__ of Form 1120
+text @f5 Two deductions come after line 28: __@f5b for dividends__, // and __@f5c for old losses__
 ```
 
-The company is [ti1] Tamsin Ridge Manufacturing. [co] Your firm prepares its tax return. [stf] A staff accountant has drafted its [stf2] 2026 Schedule M-1, [you] and you have to review it. [as] Its total assets are $7,800,000, which is under $10 million, so [as2] Schedule M-1 is the right form. [shot] This is the simulation, in our practice exam view. It's linked below the video. [ti2] [exh] There are three exhibits along the top, [open] and each one opens beside the task. [colb] Column B is what the draft says. [colc] Column C is for your answers, [zero] and if nothing belongs on a line, you enter a zero. [ex] So what's in [ti3] the exhibits? [e1] The income statement is what the books say. [e2] The controller's notes tell you what the tax return sees differently. [e3] And the draft is [e3b] what may be wrong. [wk] We'll take [ti4] four steps on every line. [wk1] Find the clue in the first two exhibits. [wk2] Remember the rule. [wk3] Work out the amount, and only then look at the draft. [wk4] And see what your answer does to line ten.
+Somebody hands you a finished Schedule M-1. How do you [ti1] review it? [h1] This is the form that takes a corporation from net income [h1b] on the books to taxable income. So go one line at a time, and ask three questions. [h2] Is it [h2b] on the right line? [h3] Is it [h3b] the right amount? [h4] And is [h4b] anything missing? [fm] First, here's what [ti2] each part of the form does. [f1] Line 1 is net income on the books. [f2] Lines 2 through 5 [f2b] add to it. [f3] Lines 7 and 8 [f3b] take away from it. [f4] And line 10 is where you come out. It has to match [f4b] line 28 of the tax return, Form 1120. [f5] Two deductions come only after that line: [f5b] one for dividends, [f5c] and one for old losses. [title] In this video, we'll meet [draft] a company and its draft, and give the answer [test] a quick test. Then we'll fix the lines: [tax] the income tax, [stock] a loss on stock, [rent] rent that came early, [side] depreciation, [five] and some other costs. We'll look for [miss] what isn't there at all, [seven] and check the line for dividends. And at the end, [right] we'll fill in the form again, and prove that it's right.
 
-## The tax, and a loss on stock (tax)
+## A draft that adds up (draft)
 
 ```screen
-# Line 2: there are __@ti1 two kinds of tax__
-doc Income statement ;; Tamsin Ridge Manufacturing, Inc., 2026
-- @in Income before federal income tax | $694,800
-- @cu Federal income tax: current | __@cuf (140,805)__
-- @de Federal income tax: deferred | __@def* (3,465)__
-- (total) @in Net income | $550,530
-text @bo Net income is after __@bob both of them__
---- @a1
-# Line 2: add __@ti2 both parts__ back
-table Line 2 | Draft | Correct | Line 10 moves
-- @a1 Federal income tax | ((@a1b=black $140,805)) | __@a1c* $144,270__ | __@a1e +$3,465__
-text @a1d The draft __@a1d+0.2=yellow missed the deferred tax__
---- @st
-# Line 3: one stock __@ti3 lost money__
+# Cub Kayaks Inc. __@ti1 makes kayaks__
 [left 38]
-image share-drop 1:1 w=480
+image kayak-shop 1:1 w=500
 [right]
-table Stock sold in 2026 | Amount
-- @st1 Arlo Corp., loss | __@st1b -$18,000__
-- @st2 Benning Corp., gain | __@st2b 7,000__
-- (total) @st3 Left over | ((@st3b -$11,000))
---- @cl
-# The loss is on the books, __@ti4=yellow but not on the return__
-text @cl1 Capital losses are used only against __@cl1b* capital gains__
-table Line 3 | Draft | Correct | Line 10 moves
-- @a2 Capital losses over capital gains | 0 | __@a2b* $11,000__ | __@a2e +$11,000__
+big @c1 It has __@c1b $6 million__ of total assets
+list plain
+- @c2 With __@c2b=yellow $10 million__ or more, // it would file Schedule M-3
+- @c3 For 2026, somebody else // __@c3b* has filled in a draft__
+--- @d0
+# This is __@ti2 the draft__
+doc Schedule M-1, draft ;; Cub Kayaks Inc., 2026
+- (hl@d1) @d0 1. Net income on the books | $431,600
+- (hl@d2) @d0 2. Federal income tax | 105,000
+- (hl@d3) @d0 3. Capital loss | 25,000
+- (hl@d4) @d0 4. Taxed, but not on the books | 0
+- (hl@d5) @d0 5. On the books, but not deducted | 127,500
+- (hl@d7) @d0 7. On the books, but not taxed | (24,000)
+- (hl@d8) @d0 8. Deducted, but not on the books | 0
+- (total) @d0 10. Income on line 28 | ((@d10b=black $665,100))
 ```
 
-Start with line two, the federal income tax. [in] The income statement takes away [ti1] two kinds. [cu] There's the current tax, [cuf] $140,805. [de] And there's a deferred tax of [def] $3,465. [bo] Net income is what's left after [bob] both of them, and a corporation can't deduct either one on its return. [a1] So you add [ti2] both back. [a1b] The draft has only the current tax. [a1d] It missed the deferred part. The answer is [a1c] $144,270, and line ten goes up by [a1e] $3,465. [st] Line three is about stock. The company sold two, and [ti3] one lost money. [st1] The notes say that it lost [st1b] $18,000 on its shares in Arlo, [st2] and made [st2b] $7,000 on its shares in Benning. [st3] Put them together, and [st3b] $11,000 of loss is left over. [cl] The books have already taken that loss. [cl1] But on the return, a corporation can use a capital loss only against [cl1b] capital gains, so [ti4] this year, it can't take the rest. [a2] The draft says zero. The right answer is [a2b] $11,000, and line ten goes up [a2e] by the same amount.
+Our company is Cub Kayaks, and it [ti1] makes kayaks. [c1] It has [c1b] $6 million of total assets, so it files Schedule M-1. [c2] With [c2b] $10 million or more, it would file Schedule M-3, which is longer. [c3] For 2026, somebody in the office [c3b] has filled in a draft, and now it's on your desk. [d0] Here's [ti2] the draft. [d1] It starts with net income, $431,600. [d2] It adds the federal income tax, [d3] and a capital loss. [d4] There's nothing on line 4. [d5] On line 5, there are $127,500 of expenses. [d7] Line 7 takes away $24,000, [d8] and line 8 is empty. And it comes out at [d10b] $665,100. The adding is right. But that doesn't mean that the lines are.
 
-## Rent that came early (rent)
+## Test the answer first (test)
 
 ```screen
-# Line 4: the tenant __@ti1 paid for next year__
+# The books already __@ti1 give you a clue__
+[left 38]
+image calculator-tape 1:1 w=480
+[right]
+big @t1 The tax on this year's return: __@t1b $105,000__
+list plain
+- @t2 It is called the __@t2b current tax__
+- @t3 The rate is __@t3b 21%__, // and Cub Kayaks Inc. has no credits
+- @t4 So __@t4b* divide the tax by 21%__
+--- @u0
+# The draft is __@ti2=yellow far too high__
+table What should line 10 be? | Amount
+- @u1 Taxable income: $105,000 ÷ 21% | ((@u1b=black $500,000))
+- @u2 The deduction for dividends, put back | 16,000
+- (total) @u3 Line 10 | ((@u3b $516,000))
+- @u4 Line 10 on the draft | $665,100
+text @u5 It is __@u5b=yellow* $149,100 too high__, and the mistakes // have to __@u5c* add up to that__
+```
+
+Before you open a single line, test the answer. The books [ti1] give you a clue. [t1] They show the tax that Cub owes on this year's return, [t1b] $105,000. [t2] That's called the [t2b] current tax. [t3] A corporation pays [t3b] 21% of its taxable income, and Cub has no credits. [t4] So go backward, and [t4b] divide the tax by 21%. [u0] [u1] That's [u1b] $500,000 of taxable income. [u2] But the deduction for dividends comes after line 10, and Cub's is $16,000, so put that back. [u3] Line 10 should be about [u3b] $516,000. [u4] The draft has $665,100. [u5] So it's [ti2] too high, by [u5b] $149,100. Now we know that there are mistakes, and [u5c] we know what they have to add up to.
+
+## Line 2: the income tax (tax)
+
+```screen
+# Line 2 adds back __@l0 the federal income tax__
+[left 38]
+image government 1:1 w=460
+[right]
+list plain
+- @la The books took it off __@la2 as an expense__
+- @lb The return __@lb2=yellow cannot deduct it__
+- @lc The draft added __@lc2* $105,000__
+--- @ld
+# The tax on the books __@ti1 has two parts__
+stack max=113400 Federal income tax expense: __@l3 $113,400__
+- @l1 gray 105000 __@l1b=black $105,000__ ;; Current: on this year's return
+- @l2 green 8400 __@l2b $8,400__ ;; Deferred
+text @l4 The return __@l4b=yellow cannot deduct either part__, so line 2 adds both
+eq @l5 $105,000 | @l6 + ((@l6b $8,400)) | @l7 **= $113,400**
+```
+
+Start with line 2, [l0] the federal income tax. [la] The books took it off [la2] as an expense. [lb] But the return [lb2] can't deduct it, so you add it back. [lc] The draft added [lc2] $105,000. Is that all of it? [ld] No. The tax on the books [ti1] has two parts. [l1] [l1b] $105,000 is only the current tax. [l2] The other one is the deferred tax, [l2b] $8,400. That's tax that the books expect on a later return. [l3] Together, they're $113,400. [l4] And the return [l4b] can't deduct either one. [l5] So take the $105,000 on the draft, [l6] and add [l6b] $8,400. [l7] Line 2 should say $113,400.
+
+## Line 3: a loss on stock (stock)
+
+```screen
+# The gain __@ti1 uses up part of the loss__
+stack max=25000 The loss on one stock: __@s1 $25,000__
+- @s2 gray 10000 __@s2b=black $10,000__ ;; Used against the gain // on another stock
+- @s3 green 15000 __@s3b $15,000__ ;; Left over: // no deduction this year
+text @s4 Line 3 is only for the loss __@s4b* that is more than the gains__
+eq @s5 $25,000 | @s6 - ((@s6b $10,000)) | @s7 **= $15,000**
+```
+
+Line 3 is for capital losses. Cub sold two stocks that it owned. [s1] On one of them, it lost $25,000. On the other, it gained $10,000. [s2] A corporation can use a capital loss against a capital gain, so that gain [ti1] uses up [s2b] $10,000 of the loss. [s3] The other [s3b] $15,000 can't be deducted this year. [s4] And line 3 is only for that, the part [s4b] that's more than the gains. [s5] The draft added the whole $25,000, [s6] so take off [s6b] $10,000. [s7] Line 3 should say $15,000.
+
+## Line 4: rent that came early (rent)
+
+```screen
+# A tenant __@ti1 paid in December__
 [left 38]
 image sublease 1:1 w=500
 [right]
-big @sub Part of the plant is rented out, // for __@sub2 $4,000 a month__
-list plain
-- @pd On December 20, 2026, // the tenant paid __@pd2* $24,000__
-- @pd3 For __@pd3+0.2 January to June__ of 2027
-- @un The books call it __@unb unearned rent__
---- @wh
-# When is __@ti2 the $24,000__ income?
-table | 2026 | 2027
-- @w1 On the books | 0 | __@w1+0.4 $24,000__
-- @w2 On the return | ((@w2b $24,000)) | 0
-text @w3 Rent is taxed __@w3+0.4* when it is received__
-text @w4 Some advance payments can wait a year. __@w4b=yellow Rent cannot.__
---- @a3
-# Line 4 is __@ti3 not zero__
-[left 38]
-image calendar 1:1 w=460
-[right]
-table Line 4, income not on the books yet | Amount
-- @a3 The draft | 0
-- @a3b Correct | ((@a3c $24,000))
-- @a3e Line 10 moves | __@a3e+0.4 +$24,000__
+big @r0 Line 4: __@r0b taxed now__, // but not on the books yet
+text @r1 The rent is for __@r1b January to March__
+table Three months at $7,000 | $21,000
+- @r3 Income on the books | @r3b In 2027
+- @r4 Income on the return | @r4b __@r4c* In 2026__
+--- @w0
+# Rent __@ti2=yellow cannot wait__
+buckets h=200
+- @w1 ![warranty-fix] Paid early for a service
+  - @w2 The part for next year // __@w2b can usually wait a year__
+- @w3 ![warehouse] Paid early for rent
+  - @w4 All of it is taxed // __@w4b=yellow when it comes in__
+text @w5 Line 4 was empty, and it should say __@w5b* $21,000__
 ```
 
-Line four is income that's taxed now, but isn't on the books yet. The draft says zero, so look for money that came in early. [sub] The notes say that Tamsin Ridge rents out part of its plant, for [sub2] $4,000 a month. [pd] And on December 20, the tenant paid [pd2] $24,000, [pd3] for January to June of [ti1] next year. [un] The company recorded that as [unb] unearned rent, which is correct on the books. [wh] But when is [ti2] it taxed? [w1] The books will count it in 2027. [w2] The return counts it [w2b] in 2026, because [w3] rent is taxed when it's received. [w4] Some advance payments can wait a year, but [w4b] rent can't. [a3] So line four [ti3] isn't zero. [a3b] It's [a3c] $24,000, and line ten goes up [a3e] by $24,000, too.
+[r0] Line 4 is for income that's [r0b] taxed this year, and isn't on the books yet. The draft has nothing there. But Cub rents out part of its warehouse, and [ti1] in December 2026, the tenant paid for [r1] the next three months, [r1b] January to March. That's $21,000. [r3] The books will count it as income [r3b] in 2027, month by month. [r4] The return counts it [r4b] [r4c] in 2026, because that's when the money came in. [w0] It's easy to mix this up with something else. [w1] When a customer pays early for a service, such as a repair plan, [w2] the part for next year [w2b] can usually wait a year on the return, too. [w3] But rent [ti2] can't. [w4] All of it is taxed [w4b] when it comes in. [w5] So line 4 was empty, and it should say [w5b] $21,000.
 
-## The wrong side counts twice (dep)
+## Depreciation on the wrong side (side)
 
 ```screen
-# Which side has __@ti1 more depreciation__?
+# The return takes __@ti1 more depreciation__
 [left 38]
-image factory-machine 1:1 w=480
+image kayak-mold 1:1 w=480
 [right]
 table Depreciation for 2026 | Amount
-- @d1 On the return | __@d1b $210,000__
-- @d2 On the books | 142,000
-- (total) @d3 Extra, on the return | ((@d3b $68,000))
---- @si
-# The amount is right, __@ti2=yellow and the line is wrong__
+- @x2 On the return | ((@x2b=black $150,000))
+- @x1 On the books | ((@x1b=black (60,000)))
+- (total) @x3 More on the return | ((@x3b $90,000))
+--- @y0
+# Line 5, or __@ti2 line 8__?
+table Which expense is bigger? | Line | What you do
+- @y1 The one on the books | @y1b 5 | @y1c Add the difference
+- @y2 The one on the return | @y2b __@y2d 8__ | @y2c __@y2e* Take it away__
+text @y3 The draft added the $90,000 __@y3b=yellow on line 5__
+--- @v0
+# A number on the wrong side __@ti3=yellow counts twice__
+svg h=370
+<path d="M760 20 V220" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" fill="none" />
+<g data-at="v1" data-fx="sweep"><bar x="778" y="90" width="600" class="gray" /></g><g data-at="v1"><text x="778" y="62">The draft added $90,000</text></g>
+<g data-at="v2" data-fx="sweep"><bar x="142" y="90" width="600" class="green" /></g><g data-at="v2"><text x="742" y="62" text-anchor="end">It should take away $90,000</text></g>
+<g data-at="v3"><path d="M142 226 V256 H1378 V226" stroke="var(--text)" stroke-width="4" fill="none" /><text x="760" y="330" text-anchor="middle" hl="v3b">$180,000 apart</text></g>
+text @v4 Far off? Look for __@v4b* something on the wrong side__ first
+```
+
+Now the big one. Cub bought a new molding machine this year. [x2] The return took [ti1] [x2b] $150,000 of depreciation, [x1] and the books took [x1b] $60,000. [x3] So the return has [x3b] $90,000 more. [y0] Which line does that go on? [y1] If the expense on the books is bigger, [y1b] it's line 5, [y1c] and you add the difference. [y2] If the one on the return is bigger, [y2b] it's [ti2] [y2d] line 8, [y2c] and you [y2e] take it away. [y3] The draft put it [y3b] on line 5. [v0] And a number on the wrong side [ti3] counts twice. [v1] The draft added $90,000. [v2] It should've taken away $90,000. [v3] So the two answers are [v3b] $180,000 apart. That's the biggest mistake in this draft. [v4] When a schedule is far off, look for something [v4b] on the wrong side first.
+
+## The other costs on line 5 (five)
+
+```screen
+# Four more costs are __@ti1 on line 5__
+table On the draft's line 5 | Added | Is that right?
+- @a1 Meals and game tickets | $9,500 | @a1b! __@a1c=yellow Not the amount__
+- @a2 A fine for a heavy truck | 2,000 | @a2b! __@a2c Yes__
+- @a3 Life insurance on its president | 4,000 | @a3b! __@a3c Yes__
+- @a4 State income tax | 22,000 | @a4b! __@a4c=yellow* No__
+--- @b0
+# Take __@ti2 meals and tickets__ apart
 buckets h=200
-- @s5 ![ledger] __@s5+0.2 Line 5a__ adds
-  - @s5b When __@s5b+0.2 the books__ took more
-  - @s5c __@s5c+0.3=yellow* The draft put it here__
-- @s8 ![tax-return] __@s8+0.2 Line 8__ takes away
-  - @s8b When __@s8b+0.2 the return__ took more
-  - @s8c __@s8c+0.3* It belongs here__
---- @tw
-# It moves line 10 __@ti3 by twice as much__
-stack max=136000 Too much income in the draft: __@tw3 $136,000__
-- @tw1 gray 68000 $68,000 ;; __@tw1+0.6 Added__ by mistake
-- @tw2 green 68000 $68,000 ;; __@tw2+0.6 Never taken away__
-table Two lines to fix | Draft | Correct | Line 10 moves
-- @a4 Line 5a, depreciation | $68,000 | __@a4b* 0__ | -$68,000
-- @a5 Line 8, deductions not on the books | 0 | __@a5b* $68,000__ | -$68,000
-```
-
-Now the biggest mistake in the draft. [d1] The notes say that the return deducts [d1b] $210,000 of depreciation, [d2] and the income statement has $142,000. So [ti1] the return has [d3] [d3b] $68,000 more. [si] The draft has exactly that number, $68,000, but it's [ti2] on the wrong line. [s5] Line 5a adds an amount back, [s5b] and that's for when the books took more than the return. [s5c] That's where the draft put it. [s8] Line eight takes an amount away, [s8b] and that's for when the return took more, as it did here. [s8c] So it belongs on line eight. [tw] And this is worse than leaving it out. [tw1] The draft added $68,000 that it shouldn't have, [tw2] and it never took away the $68,000 that it should have. So the draft's income is [tw3] $136,000 too high. That's [ti3] twice the amount. [a4] On line 5a, the answer is [a4b] zero, [a5] and on line eight, it's [a5b] $68,000.
-
-## Lunch and golf (meals)
-
-```screen
-# Line 5c: __@ti1 half of the meals__
-stack max=18000 Meals with customers: __@me1 $18,000__
-- @me2 gray 9000 $9,000 ;; The return __@me2+0.6 deducts this half__
-- @me3 green 9000 $9,000 ;; __@me3+0.4* Added back__, and the draft has it
---- @go
-# The draft __@ti2=yellow forgot the golf__
+- @b1 ![customer-lunch] $12,000 of meals
+  - @b2 Half is deductible
+  - @b3 Add back __@b3b $6,000__
+- @b4 ![stadium-seats] $7,000 of game tickets
+  - @b5 __@b5b=yellow Nothing__ is deductible
+  - @b6 Add back __@b6b $7,000__
+text @b7 Together, $13,000. The draft had $9,500, so __@b7b* add $3,500__
+--- @e0
+# State income tax __@ti3 is deductible__
 [left 38]
-image golf-outing 1:1 w=500
+image statehouse 1:1 w=480
 [right]
-table Line 5c | Amount
-- @go+0.4 Half of the meals | $9,000
-- @go1 A golf outing, all of it | __@go2* 6,500__
-- (total) @bo Correct | ((@bo2 $15,500))
-text @a6 Line 10 goes up __@a6e by $6,500__
-```
-
-Line 5c is for travel and entertainment. The company spent [me1] $18,000 on meals with customers. [me2] The return deducts half, so you add back [ti1] the other half, [me3] $9,000. The draft has that part, and nothing else. [go] But the income statement has one more line. [go1] It's $6,500 for a golf outing with customers. That's entertainment, and the return deducts none of it. [ti2] The draft forgot it, so [go2] add back the whole amount. [bo] Line 5c is [bo2] $15,500, [a6] and that moves line ten up [a6e] by $6,500.
-
-## One to take out, two to put in (other)
-
-```screen
-# Line 5, other: __@ti1 what the draft has__
-cards h=250
-- @o1 ![letter] Fine to the state ;; $7,500. __@o1b It stays__
-- @o2 ![insurance] Life insurance ;; $4,800. __@o2b It stays__
-- @o3 ![statehouse] State income tax ;; __@o3c Both deduct it__, // so __@o3b=yellow* take it out__
---- @es
-# Bad debts are __@ti2 an estimate__ on the books
-[left 32]
-image bills 1:1 w=420
-[right]
-stack max=31000 Expense on the books: __@b2 $31,000__
-- @b3 gray 19000 __@b3+0.6 $19,000__ ;; Written off: deducted
-- @b4 green 12000 __@b4b* $12,000__ ;; Not yet
---- @v1
-# Warranties are an estimate, __@ti4 too__
-[left 32]
-image warranty-fix 1:1 w=420
-[right]
-stack max=26000 Expense on the books: __@v2 $26,000__
-- @v3 gray 21500 __@v3b $21,500__ ;; Claims paid: deducted
-- @v4 green 4500 __@v4b* $4,500__ ;; Not yet
---- @ln
-# Build the line __@ti3 again__
-table Line 5, other | Draft | Correct
-- @ln+0.4 Fine | $7,500 | $7,500
-- @ln+0.6 Officers' life insurance | 4,800 | 4,800
-- @l1 State income tax | 38,000 | __@l1b=yellow 0__
-- @l2 Bad debts | 0 | __@l2+0.3 12,000__
-- @l3 Warranties | 0 | __@l3+0.3 4,500__
-- (total) @l4 Line 5, other | $50,300 | ((@l4b $28,800))
-text @a7 Line 10 goes down __@a7e by $21,500__
-```
-
-The rest of line five has [ti1] three things in the draft. [o1] A fine that the company paid to the state. The return can't deduct it, so [o1b] it stays. [o2] Premiums on life insurance for its officers. The notes say that the company is the one who collects, so [o2b] those stay, too. [o3] And $38,000 of state income tax. That's an expense on the books, but [o3c] the return deducts it as well, so there's no difference. [o3b] Take it out. [es] Now, what's missing? Look for estimates. [ti2] The books estimate bad debts, and took [b2] $31,000 of expense. But the return waits until a debt is really written off, and the notes say that [b3] only $19,000 was. [b4] So add back the other [b4b] $12,000. [v1] Warranties are [ti4] an estimate, too. The books expensed [v2] $26,000, [v3] and the company paid [v3b] $21,500 of claims. [v4] That leaves [v4b] $4,500 to add back. [ln] Let's build the line [ti3] again. [l1] The state tax [l1b] goes, [l2] the bad debts come in, [l3] and so do the warranties. [l4] That's [l4b] $28,800, not $50,300. [a7] So this time, line ten goes down, [a7e] by $21,500.
-
-## A dividend that waits (seven)
-
-```screen
-# Line 7: __@ti1 one of these__ does not belong
-doc Draft line 7 ;; Income on the books, not on the return
-- @i1 Tax-exempt interest | __@i1b $9,600__
-- @i2 Dividends-received deduction | __@i2b=yellow $26,000__
-- (total) @i3 Line 7 in the draft | $35,600
-text @i4 A deduction is not __@i4b=yellow income that is left out__
---- @dv
-# The deduction is real, but __@ti2 it comes later__
-[left 36]
-image shares 1:1 w=450
-[right]
-big @dv0 The company owns // __@dv0b 25% of the payer__
-eq @dv1 65% × $40,000 = ((@dv2 $26,000))
 list plain
-- @dv3 Schedule M-1 ends __@dv3b at line 28__ // of Form 1120
-- @dv4 Special deductions come __@dv4b* after that__
-- @dv5 What is left is used __@dv5b to figure the tax__
---- @an
-# Take __@ti3 the $26,000 off__ line 7
-table Line 7 | Draft | Correct | Line 10 moves
-- @a8 Income on the books only | $35,600 | __@a8b* $9,600__ | __@a8e +$26,000__
-text @q The last question asks __@q+0.5 where the $26,000 goes__
-text @q2! After line 28 of Form 1120, __@q2b* as a special deduction__
+- @e1 The books took off $22,000
+- @e2 The return __@e2b takes it off, too__
+- @e3 So there is __@e3b no difference__
+- @e4 Take the __@e4b* $22,000 off line 5__
 ```
 
-Line seven is income that's on the books, but not on the return. [i1] The draft has the tax-exempt interest, [i1b] $9,600, and that's right. [i2] Then it has [i2b] $26,000 for a dividends-received deduction. [ti1] That one doesn't belong. [i4] The $40,000 of dividends is income on the return, too. [i4b] Nothing was left out. [i3] So the line shouldn't be $35,600. [dv] The deduction itself is fine. [dv0] Tamsin Ridge owns [dv0b] 25% of the company that paid the dividend, [dv1] so it can deduct 65% of it, and that's [dv2] $26,000. But [ti2] it comes later. [dv3] Schedule M-1 ends [dv3b] at line 28 of Form 1120. [dv4] The special deductions come [dv4b] after that, [dv5] and what's left is the income that you use [dv5b] to figure the tax. We'll need that number at the end. [an] So take [ti3] the $26,000 off line seven. [a8] That leaves [a8b] $9,600, and line ten goes up by [a8e] $26,000. [q] The last question in the simulation asks where this deduction goes. [q2] The answer is after line 28, [q2b] as a special deduction.
+[ti1] Four more costs are on line 5. [a1] One is for meals and tickets to games. It belongs there, [a1b] but [a1c] the amount is wrong. [a2] One is a fine, because a truck was too heavy. [a2b] [a2c] That's right. Nobody can deduct a fine to the government for breaking the law. [a3] One is life insurance on Cub's president, [a3b] [a3c] and that's right, too, because Cub would get the money. [a4] And one is state income tax. [a4b] [a4c] That doesn't belong. [b0] So first, take [ti2] meals and tickets apart. [b1] Cub paid $12,000 for meals with customers. [b2] Half of that is deductible, [b3] so add back [b3b] $6,000. [b4] And it paid $7,000 for tickets. [b5] That's entertainment, and [b5b] nothing is deductible, [b6] so add back [b6b] all $7,000. [b7] Together, that's $13,000. The draft took half of everything, $9,500, so [b7b] add $3,500. [e0] Now the state income tax. [e1] The books took off $22,000, [e2] and the return [e2b] takes it off, too, because a corporation [ti3] can deduct it. [e3] So there's [e3b] no difference, [e4] and the [e4b] $22,000 comes off line 5. Only the federal tax is added back.
 
-## The last line, and a check (total)
+## What is not there at all (miss)
 
 ```screen
-# What the draft __@ti4 left out__
-table Amounts to add | Line | Line 10 moves
-- @g1 Deferred tax | 2 | +$3,465
-- @g2 Stock loss | 3 | +11,000
-- @g3 Rent | 4 | +24,000
-- @g4 Golf outing | 5c | +6,500
-- @g5 Bad debts and warranties | 5 | +16,500
-- (total) @g6 Together | | ((@g6b +$61,465))
---- @br
-# From the draft __@ti1 to the right answer__
-bridge h=440 $ max=880000
-- @t1 (start) The draft's line 10 | ((@t1b=black 783035))
-- @t2 Amounts // left out | +61465
-- @t3 Dividend // deduction | +26000
-- @t4 State // income tax | -38000
-- @t5 Depreciation, // twice | ((@t5b -136000))
-- @t6! (total) The correct // line 10 | ((@t6b 696500))
---- @sh
-# Line 10, __@ti2 the way the form does it__
-table Schedule M-1 | Draft | Correct
-- @h1 Line 6: everything added | $818,635 | $774,100
-- @h2 Line 9: everything taken away | 35,600 | 77,600
-- (total) @h3 Line 10: line 6 less line 9 | $783,035 | ((@h3b $696,500))
---- @pf
-# Does it __@ti3 pass the test__ now?
-table The rough test, again | Amount
-- @p1 Line 10 | $696,500
-- @p2 Dividends-received deduction | -26,000
-- (total) @p3 Income to be taxed | __@p3b $670,500__
-eq @p4 $670,500 × 21% = ((@p5 $140,805))
---- @p6
-# The two agree, but it is __@ti5=yellow only a check__
+# How do you find __@ti1 what is missing__?
 [left 38]
-image magnifier 1:1 w=480
+image bills 1:1 w=460
 [right]
-table Federal income tax for 2026 | Amount
-- @p6 21% of $670,500 | $140,805
-- @p6+0.8 Current tax on the books | ((@p7 $140,805))
-text @p8 It is __@p8+0.2* a very good sign__
+big @k1 Read __@k1b* the balance sheet__
+list plain
+- @k2 An __@k2b allowance__ for customers // who might not pay
+- @k3 A __@k3b liability__ for kayaks // that might need a repair
+- @k4 Both are __@k4b estimates__, and both went up
+--- @g0
+# Two estimates are __@ti2=yellow not on the draft__
+table Cub Kayaks Inc., 2026 | Bad debts | Warranties
+- @g1 Expense on the books | $29,000 | @g3 $17,000
+- @g2 What really happened | (20,000) | @g4 (12,000)
+- (total) @g5 Add on line 5 | ((@g5b $9,000)) | ((@g5c $5,000))
+text @g6 The return __@g6b* waits until it really happens__
 ```
 
-Now let's see what all of that did. First, there's [ti4] what the draft left out: [g1] the deferred tax, [g2] the stock loss, [g3] the rent, [g4] the golf, [g5] and the bad debts and warranties. [g6] That's [g6b] $61,465 to add. [br] [t1] So start where the draft ended, at [t1b] $783,035, [t2] and add that. [t3] The dividend deduction adds $26,000, because it came off too early. [t4] The state tax takes away $38,000. [t5] And the depreciation takes away [t5b] $136,000, because it was on the wrong side. [t6] That brings us to [t6b] $696,500, [ti1] the right answer. [sh] Check it [ti2] the way the form does it. [h1] Line six adds up to $774,100. [h2] Line nine is $77,600, the interest and the depreciation. [h3] Take one from the other, and [h3b] it's the same number. [pf] And does it [ti3] pass our rough test? [p1] Start with $696,500, [p2] take off the $26,000, [p3] and you get [p3b] $670,500. [p4] At 21%, that's [p5] $140,805. [p6] And that's exactly [p7] the current tax on the income statement. It's [ti5] only a check. But when the two agree, it's [p8] a very good sign.
+Two of our questions are about what's on the form. The third one is harder: [ti1] what's missing? [k1] To find that, read [k1b] the balance sheet. [k2] Cub has [k2b] an allowance for customers who might not pay. [k3] And it has [k3b] a liability for kayaks that might need a repair under warranty. [k4] Both of those are [k4b] estimates, and both went up this year. [g0] The books take the expense when they make the estimate. [g6] The return [g6b] waits until it really happens. [g1] For bad debts, the books had $29,000 of expense, [g2] but customers really failed to pay $20,000. [g3] For warranties, the books had $17,000, [g4] but the repairs really cost $12,000. [g5] So line 5 should add [g5b] $9,000, [g5c] and $5,000. And [ti2] neither one is on the draft.
 
-## Your next review (recap)
+## Line 7, and the deduction for dividends (seven)
 
 ```screen
-# __@ti1 A checklist__ for the next draft
-recap
-- @r1 :calculator: Before you start | __@r1b* Current tax ÷ 21%__
-- @r2 :landmark: Federal income tax | __@r2b* Current and deferred__
-- @r3 :arrow-left-right: The wrong side | __@r3b=yellow* Counts twice__
-- @r4 :hourglass: Money or losses at the wrong time | __@r4b* Rent, and stock losses__
-- @r5 :scan-search: Estimates on the books | __@r5b* What really happened__?
-- @r6 :flag: Dividends-received deduction | __@r6b* After line 28__
+# The draft has __@ti1 two things on line 7__
+buckets h=200
+- @i1 ![new-bridge] Interest on city bonds
+  - @i2 $8,000 on the books
+  - @i3 Not taxed, so __@i3b it belongs__
+- @i4 ![shares] The deduction for dividends
+  - @i4b A 10% stake paid $32,000
+  - @i5 Half is deductible: __@i5b $16,000__
+  - @i6 __@i6b=yellow It does not belong__
+--- @o0
+# The deduction for dividends __@ti2 comes later__
+table On Form 1120 | Amount
+- @o1 Line 28, with all $32,000 of dividends | ((@o1b=black $516,000))
+- @o2 Line 29, the deduction for dividends | (16,000)
+- (total) @o3 Line 30, taxable income | ((@o3b $500,000))
+text @o4 Schedule M-1 __@o4b* stops at line 28__
+eq @o5 Line 7: $24,000 | @o5+0.5 - $16,000 | @o6 **= $8,000**
 ```
 
-Here's [ti1] a checklist for the next draft. [r1] Before you start, [r1b] divide the current tax by 21%, and see if the draft is close. [r2] Add back federal income tax, [r2b] both current and deferred. [r3] Check the side of every item, because the wrong side [r3b] counts twice. [r4] Look for things that the return counts at another time, [r4b] like rent that was paid early, and a stock loss that has to wait. [r5] For every estimate, [r5b] ask what really happened: what was written off, and what was paid. [r6] And the dividends-received deduction comes [r6b] after line 28.
+Line 7 is for income that's on the books, and isn't taxed. The draft has [ti1] two things there. [i1] One is interest on city bonds, [i2] $8,000. [i3] It isn't taxed, so [i3b] it belongs. [i4] The other is the dividends-received deduction. [i4b] Cub got $32,000 of dividends from a company that it owns 10% of, [i5] and it can deduct half of them, [i5b] $16,000. [i6] But that [i6b] doesn't belong here. [o0] Why not? [o1] Because line 28 still has all $32,000 of the dividends in it, just like the books. So up to [o1b] there, nothing is different. [o2] The deduction [ti2] comes after that, on line 29, [o3] and that's how you get down to taxable income, [o3b] $500,000. [o4] Schedule M-1 [o4b] stops at line 28. [o5] So the $16,000 comes off line 7, [o6] and that leaves $8,000.
+
+## Fill it in again (right)
+
+```screen
+# Line 5 is __@ti1 a different list__ now
+table Line 5: on the books, but not deducted | Amount
+- @j1 Meals and game tickets | $13,000
+- @j2 The fine, and the life insurance | 6,000
+- @j3 Bad debts that have not happened | 9,000
+- @j4 Repairs that have not happened | 5,000
+- (total) @j5 Line 5 | ((@j5b $33,000))
+--- @q0
+# This is the schedule, __@ti2 put right__
+doc Schedule M-1 ;; Cub Kayaks Inc., 2026
+- @q1 1. Net income on the books | $431,600
+- (hl@q2) @q2 2. Federal income tax | 113,400
+- (hl@q3) @q3 3. Capital loss | 15,000
+- (hl@q4) @q4 4. Taxed, but not on the books | 21,000
+- (hl@q5) @q5 5. On the books, but not deducted | 33,000
+- (hl@q7) @q7 7. On the books, but not taxed | (8,000)
+- (hl@q8) @q8 8. Deducted, but not on the books | (90,000)
+- (total) @q9 10. Income on line 28 | ((@q9b $516,000))
+--- @m0
+# Do the changes add up __@ti4 to $149,100__?
+table What changed on the draft | Amount
+- @m1 The deferred tax, on line 2 | $8,400
+- @m2 The gain on stock, on line 3 | (10,000)
+- @m3 The rent, on line 4 | 21,000
+- @m4 Depreciation, from line 5 to line 8 | __@m4b=yellow* (180,000)__
+- @m5 Line 5: $3,500 + $14,000 - $22,000 | (4,500)
+- @m6 The deduction for dividends, off line 7 | 16,000
+- (total) @m7 All of them together | ((@m7b $(149,100)))
+--- @p0
+# Does it pass __@ti3 the test__?
+table Cub Kayaks Inc., 2026 | Amount
+- @p1 Line 10 | $516,000
+- @p2 The deduction for dividends | (16,000)
+- @p3 Taxable income | ((@p3b=black $500,000))
+- (total) @p4 Tax, at 21% | ((@p4b $105,000))
+text @p5 The same as __@p5b* the current tax on the books__
+```
+
+Now put it back together. Line 5 is [ti1] a different list now. [j1] It has $13,000 for meals and tickets, [j2] and $6,000 for the fine and the life insurance. [j3] It has $9,000 for bad debts, [j4] and $5,000 for warranties. [j5] That's [j5b] $33,000. [q0] And here's the whole schedule, [ti2] put right. [q1] Net income hasn't changed. [q2] Line 2 has both parts of the tax. [q3] Line 3 has only the loss that's left over. [q4] The rent is on line 4, [q5] and the new total is on line 5. [q7] Line 7 has the interest from the city, and nothing else. [q8] And the $90,000 of depreciation is on line 8. [q9] That comes to [q9b] $516,000. [m0] Do the changes add up? We needed [ti4] $149,100. [m1] The deferred tax added $8,400. [m2] The gain on stock took off $10,000, [m3] and the rent added $21,000. [m4] Moving the depreciation took off [m4b] $180,000. [m5] On line 5, we added $3,500 and $14,000, and we took off $22,000, so that's $4,500 less. [m6] And taking the deduction for dividends off line 7 added $16,000. [m7] Together, they bring the draft down by [m7b] $149,100, so we found everything. [p0] And does it pass [ti3] the test? [p1] Take line 10, [p2] and take off the $16,000 for dividends. [p3] That's [p3b] $500,000 of taxable income. [p4] At 21%, the tax is [p4b] $105,000, [p5] and that's [p5b] the current tax on the books.
+
+## The review on one screen (recap)
+
+```screen
+# Ask __@ti1 the same questions__ every time
+recap
+- @z1 :calculator: Before you start | Divide the current tax __@z1b* by 21%__
+- @z2 :landmark: The federal tax | Add __@z2b* both parts__
+- @z3 :trending-down: A capital loss | Add only what is __@z3b* more than the gains__
+- @z4 :key-round: Rent paid early | Taxed __@z4b* when it comes in__
+- @z5 :arrow-left-right: Line 5 or line 8 | Which expense __@z5b=yellow* is bigger__?
+- @z6 :search: What is missing | Look for __@z6b* estimates__ on the balance sheet
+```
+
+So [ti1] ask the same questions every time. [z1] Before you start, divide the current tax [z1b] by 21%, and see how far off you are. [z2] On line 2, add [z2b] both parts of the federal tax. [z3] On line 3, add only the capital loss that's [z3b] more than the gains. [z4] Rent that's paid early is taxed [z4b] when it comes in. [z5] For line 5 or line 8, ask which expense [z5b] is bigger, the one on the books or the one on the return. [z6] And for what's missing, look for [z6b] estimates on the balance sheet.
 
 ## Where to go next (outro)
 
-[links] That's a whole review, from the first test to the last line. Try this one yourself, now that you know what to look for. [next] In the next video, we'll look at what happens when a corporation gives money away. There's a limit at the top, and now there's one at the bottom, too. [date] Ready when you are.
+[links] When an answer is far off, test the total, and then walk the lines. It works on your own schedules, too. [next] In the next video, a corporation gives money away, and the tax law draws one line under its gifts and another one over them. [date] Ready when you are.

@@ -24,6 +24,8 @@ A corporation with both total receipts and total assets under \$250,000 does not
 
 The test uses total assets on the **last day** of the tax year, as shown on Schedule L. A corporation below the threshold may file Schedule M-3 voluntarily, but filing it one year does not require it the next.
 
+There is a shorter way for corporations in the middle. With total assets of at least \$10 million but less than \$50 million, a corporation may complete Schedule M-3 only through Part I, which settles its net income per books, and then file Schedule M-1 in place of Parts II and III. With \$50 million or more, it must complete all of Schedule M-3.
+
 <MultipleChoice id="MCQ-REG-00649">
 
 Kodiak Inc., a calendar-year C corporation, had total assets of \$10.6 million on January 1, 2026, and \$9.4 million on December 31, 2026. Its total receipts for 2026 were \$14 million, and it filed Schedule M-3 with its 2025 return. Which of the following reconciliations must Kodiak file with its 2026 Form 1120, and why?
@@ -885,6 +887,52 @@ table | Amount
 
 </MultipleChoice>
 
+### Reviewing a Draft Schedule M-1 {/* #reviewing-a-draft-schedule-m-1 */}
+
+<Picture name="kayak-shop" />
+
+Sometimes the schedule is already filled in, and the job is to find out what is wrong with it. Ask three questions of every line: is the item on the right line, is it the right amount, and is anything missing?
+
+**Test the answer first.** Divide the current federal income tax on the books by 21%, and add back any dividends-received deduction and NOL deduction, because Schedule M-1 stops before both. (If the corporation has tax credits, add them to the tax before you divide.) Cub Kayaks Inc. has \$105,000 of current tax for 2026, no credits, and a \$16,000 deduction for dividends, so line 10 should be about \$105,000 ÷ 21% + \$16,000 = **\$516,000**. Its draft says \$665,100.
+
+Then take the lines one at a time. Net income per books, \$431,600, is right:
+
+| Line | Draft | Corrected | What was wrong |
+|---|---:|---:|---|
+| 2. Federal income tax | \$105,000 | \$113,400 | The \$8,400 of deferred tax was left out |
+| 3. Capital loss | 25,000 | 15,000 | A \$10,000 capital gain was not netted against the loss |
+| 4. Taxed, not on the books | 0 | 21,000 | Rent received in December for next year is taxed now |
+| 5. On the books, not deducted | 127,500 | 33,000 | See the list below |
+| 7. On the books, not taxed | (24,000) | (8,000) | The \$16,000 deduction for dividends comes after line 28 of Form 1120 |
+| 8. Deducted, not on the books | 0 | (90,000) | Tax depreciation above book depreciation was added on line 5 |
+| **10. Income on line 28** | **\$665,100** | **\$516,000** | |
+
+Line 5 had most of the trouble:
+
+- **Out:** the \$90,000 of depreciation, which belongs on line 8, and \$22,000 of state income tax, which the books and the return both deduct.
+- **Changed:** the draft added back half of meals and game tickets together, \$9,500. Half of the \$12,000 of meals is not deductible, and neither is any of the \$7,000 of tickets, so the add-back is \$13,000.
+- **Kept:** a \$2,000 government fine and \$4,000 of premiums on life insurance that pays Cub.
+- **In:** \$9,000 of bad debt expense and \$5,000 of warranty expense that are still only estimates. The balance sheet shows them, as an allowance and a liability that grew.
+
+An amount on the wrong side counts **twice**. The draft added \$90,000 that it should have subtracted, so that one mistake moved the answer by \$180,000, more than the whole \$149,100 that the draft was off by. When a schedule is far from the test, look for that first.
+
+```drawing
+id: FIG-REG-01411
+# One amount on the wrong side moved it the most
+text: From the draft to the corrected Schedule M-1. Draft, $665,100; depreciation, minus $180,000, which is $90,000 counted twice; all the other changes, plus $30,900; corrected, $516,000.
+bridge h=400 $
+- (start) The draft | 665100
+- Depreciation | -180000
+- All the rest | +30900
+- (total) Corrected | 516000
+[phone]
+table | Amount
+- The draft | $665,100
+- Depreciation | (180,000)
+- All the rest | 30,900
+- (total) Corrected | $516,000
+```
+
 ---
 
 ## Schedule M-3 Format {/* #schedule-m-3-format */}
@@ -899,6 +947,12 @@ Schedule M-3 reconciles each line item using four columns:
 | **(d)** | Income (loss) per the tax return |
 
 Column (a) + Column (b) + Column (c) = Column (d).
+
+The schedule has three parts:
+
+- **Part I** starts from the net income on the financial statements and takes out any company that is in the statements but not on this return, such as a foreign subsidiary. What is left is the net income per books of the corporations on the return.
+- **Part II** lists the items of income, and it ends with the total of the whole schedule.
+- **Part III** lists the expenses. Its totals go back to Part II.
 
 > **Example:** Kodiak Inc. records \$60,000 of depreciation expense on its income statement, and its tax depreciation is \$85,000. On the depreciation line of Schedule M-3, it reports \$60,000 in column (a), \$25,000 in column (b) as a temporary difference, \$0 in column (c), and \$85,000 in column (d).
 
@@ -949,6 +1003,32 @@ Grizzly Inc. files Schedule M-3 with its 2026 Form 1120. Its income statement re
 Column (a) holds the \$48,000 of book expense. The tax deduction for business meals is limited to 50%, so column (d) is \$24,000. The \$24,000 that is never deductible is a permanent difference, entered in column (c) as a negative amount because it makes the tax deduction smaller than the book expense: \$48,000 + \$0 - \$24,000 = \$24,000. Column (b) is \$0, because nothing reverses.
 
 </MultipleChoice>
+
+### From Part III to Taxable Income {/* #from-part-iii-to-taxable-income */}
+
+One year of a whole company shows how the parts fit together. Kodiak Inc. builds wind turbines. It has \$14 million of total assets on December 31, 2026, and net income per books of \$671,000. These are all of its expenses that have a difference, as they stand in Part III:
+
+| Part III | (a) Books | (b) Temporary | (c) Permanent | (d) Return |
+|---|---:|---:|---:|---:|
+| Government fine | \$20,000 | \$0 | (\$20,000) | \$0 |
+| Depreciation | 60,000 | 25,000 | 0 | 85,000 |
+| Bad debts | 55,000 | (15,000) | 0 | 40,000 |
+| Meals with customers | 40,000 | 0 | (20,000) | 20,000 |
+| Stock options | 90,000 | (50,000) | (40,000) | 0 |
+| Federal income tax | 189,000 | 0 | (189,000) | 0 |
+| **Total** | **\$454,000** | **(\$40,000)** | **(\$269,000)** | **\$145,000** |
+
+Expenses are positive in Part III, but Part II is about income, and an expense makes income smaller. So **every sign flips** on the way to Part II:
+
+| Part II | (a) Books | (b) Temporary | (c) Permanent | (d) Return |
+|---|---:|---:|---:|---:|
+| City bond interest | \$40,000 | \$0 | (\$40,000) | \$0 |
+| Rent received in December for next year | 0 | 60,000 | 0 | 60,000 |
+| The expenses, from Part III | (454,000) | 40,000 | 269,000 | (145,000) |
+| Everything with no difference | 1,085,000 | 0 | 0 | 1,085,000 |
+| **Total** | **\$671,000** | **\$100,000** | **\$229,000** | **\$1,000,000** |
+
+Check both ends. The total of column (a) has to match the net income in Part I, and the total of column (d) has to match line 28 of Form 1120, which is taxable income before the NOL deduction and the dividends-received deduction. Columns (b) and (c) check the tax as well. The current tax is \$1,000,000 × 21% = \$210,000. The net temporary difference of \$100,000 is income that the return counts first, so it gives a deferred tax benefit of \$21,000. Together they are the \$189,000 of federal income tax on Kodiak's books.
 
 ### Schedule M-2: Reconciling Retained Earnings {/* #schedule-m-2 */}
 

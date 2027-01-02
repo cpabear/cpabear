@@ -85,7 +85,7 @@ buckets h=200
 --- @ch
 # By 2030, __@ti2* the gap is closed__
 chart h=560 x=0..5 y=0..150000:50000 $ xt="0 Start, 1 2026, 2 2027, 3 2028, 4 2029, 5 2030" right=60
-- @lr line dark 0,0 1,100000 5,100000 at=1.6,133000 to=2.6 ;; Deducted on the return so far
+- @lr (hl@lr2) line dark 0,0 1,100000 5,100000 at=1.6,133000 to=2.6 ;; Deducted on the return so far
 - @lb line green 0,0 5,100000 at=2.75,26000 to=2.2 ;; Deducted on the books so far
 - @g1! span 1,24000 1,96000 dx=0 anchor=start ;; $80,000
 - @mt! ring 5,100000
@@ -98,7 +98,7 @@ table Depreciation | 2026 | 2027 | 2028 | 2029 | 2030
 text @sm Both sides deduct __@sm2* the same $100,000__, in different years
 ```
 
-Start with the washer. Both sides deduct it, but [ti1] at different speeds. [re] The tax return uses [re1] 100% bonus depreciation, so it deducts the whole [re2] $100,000 in 2026. [bo] The books spread it over five years, [bo2] $20,000 a year. [ch] Let's add up what each side has deducted so far. [lr] The return jumps to $100,000 in the first year. Then it stays there, because it has nothing left to deduct. [lb] The books climb a little every year. [g1] At the end of 2026, the gap is $80,000. But the books keep going, and [mt] in 2030, the lines meet. [ti2] The gap is closed. [yr] What does that do to taxable income? [y1] In 2026, it's [y1b] $80,000 lower than the books. [y2] After that, only the books have a deduction, so it's [y2b] $20,000 higher, four years in a row. [ti3] It all comes back. [sm] And that's what makes it temporary. Both sides deduct [sm2] the same $100,000, only in different years.
+Start with the washer. Both sides deduct it, but [ti1] at different speeds. [re] The tax return uses [re1] 100% bonus depreciation, so it deducts the whole [re2] $100,000 in 2026. [bo] The books spread it over five years, [bo2] $20,000 a year. [ch] Let's add up what each side has deducted so far. [lr] The return jumps to $100,000 in the first year. Then it stays there, because it has [lr2] nothing left to deduct. [lb] The books climb a little every year. [g1] At the end of 2026, the gap is $80,000. But the books keep going, and [mt] in 2030, the lines meet. [ti2] The gap is closed. [yr] What does that do to taxable income? [y1] In 2026, it's [y1b] $80,000 lower than the books. [y2] After that, only the books have a deduction, so it's [y2b] $20,000 higher, four years in a row. [ti3] It all comes back. [sm] And that's what makes it temporary. Both sides deduct [sm2] the same $100,000, only in different years.
 
 ## The gap that never closes (stays)
 
@@ -140,7 +140,7 @@ buckets h=200
 - @sit ![statehouse] __@sit+0.3 State income tax__
   - @sit2 An expense on the books, // and __@sit3* a deduction on the return__
 - @res ![lab] __@res+0.3 Research in the United States__
-  - @res2 For most corporations, the return // __@res3* deducts it right away__
+  - @res2 Since 2025, most corporations // __@res3* deduct it right away__
 --- @frg
 # Research in __@ti3 another country__ is different
 blocks 15 ;; First year | Year 15
@@ -149,7 +149,7 @@ text @frb On the return, foreign research is spread over __@frb2* 15 years__
 text @frc The books expense it at once, so the difference is __@frc2 temporary__
 ```
 
-So when you meet a new one, ask [ti1] two questions. [q1] First, will both sides count it, [q1a] sooner or later? [q1n] If one side never will, it's permanent, and you're done. [q2] If both will, is it [q2a] in different years? [q3] Then it's temporary. [q2n] And if they count it in the same year, there's no difference at all. [nod] The exam likes to offer you items that look like differences, and [ti2] are not. [sit] State income tax is the one to know. [sit2] It's an expense on the books, and [sit3] the return deducts it, too. [res] Research in the United States is another. [res2] For tax years that begin after 2024, most corporations can [res3] deduct it right away, as their books do. [frg] Research in [ti3] another country is different. [frb] The return has to spread it over [frb2] 15 years. [frc] That's a long time, but it's still [frc2] temporary.
+So when you meet a new one, ask [ti1] two questions. [q1] First, will both sides count it, [q1a] sooner or later? [q1n] If one side never will, it's permanent, and you're done. [q2] If both will, is it [q2a] in different years? [q3] Then it's temporary. [q2n] And if they count it in the same year, there's no difference at all. [nod] The exam likes to offer you items that look like differences, and [ti2] are not. [sit] State income tax is the one to know. [sit2] It's an expense on the books, and [sit3] the return deducts it, too. [res] Research in the United States is another. [res2] Since 2025, most corporations can [res3] deduct it right away on the return, as their books do. [frg] Research in [ti3] another country is different. [frb] The return has to spread it over [frb2] 15 years. [frc] That's a long time, but it's still [frc2] temporary.
 
 ## What each one does to the tax (tax)
 
@@ -188,7 +188,7 @@ table Polar Inc. | Amount
 # Facebook's rate went up, __@ti5 but not only for this__
 logo facebook
 table Tax rate for 2019 | Points
-- @fbr+0.4 The federal rate | 21.0%
+- @fr The federal rate | __@fr2 21.0%__
 - @fb The settlement | ((@fbf +4.5))
 - @fc Paying people in shares | __@fcf +4.5__
 - @fd Everything else, by our subtraction | __@fdf -4.5__
@@ -196,7 +196,7 @@ table Tax rate for 2019 | Points
 small Facebook's Form 10-K for 2019. The -4.5 is not in it: we worked it out.
 ```
 
-Here's why the two kinds matter. [n1] Polar's books say [n1b] $300,000. [n2] The fine isn't deductible, so add back [n2b] $30,000. [n3] The washer's extra deduction is on the return, so take off [n3b] $80,000. [n4] That's $250,000 of taxable income, [ti1] which is what the return says. [exp] Now the tax, at 21%. It comes in two parts, [ti2] now and later. [x1] This year's return has [x1b] $52,500. [x2] But the washer's $80,000 is going to be taxed [x2l] later, and that's another [x2b] $16,800. [x3] So the books show [x3b] $69,300 of tax expense. [x4] The part that comes later is [x4b] a deferred tax liability. [fall] At the end of 2026, it's [f1] $16,800. [f2] It gets smaller every year, [ti3] as the gap closes, [f5] and by the end of 2030, it's zero. [nof] The fine never gets a deferred tax, because nothing comes later. [rate] So what does [ti4] the fine do? [ra] At 21%, you'd expect $63,000 of tax. [rb] The fine adds [rbf] $6,300, [rc] and that's how you get to $69,300. [rd] As a share of book income, it's [re1] 23.1%, not 21%. That's [eff] the effective tax rate, and a permanent difference moves it. [fbr] Facebook's rate moved, too. [fb] The settlement added [fbf] 4.5 points. [ti5] But it wasn't the only thing. [fc] Paying people in shares [fcf] added as much, [fd] and all the other items, together, [fdf] took some away. [fe] It ended at [fef] 25.5%.
+Here's why the two kinds matter. [n1] Polar's books say [n1b] $300,000. [n2] The fine isn't deductible, so add back [n2b] $30,000. [n3] The washer's extra deduction is on the return, so take off [n3b] $80,000. [n4] That's $250,000 of taxable income, [ti1] which is what the return says. [exp] Now the tax, at 21%. It comes in two parts, [ti2] now and later. [x1] This year's return has [x1b] $52,500. [x2] But the washer's $80,000 is going to be taxed [x2l] later, and that's another [x2b] $16,800. [x3] So the books show [x3b] $69,300 of tax expense. [x4] The part that comes later is [x4b] a deferred tax liability. [fall] At the end of 2026, it's [f1] $16,800. [f2] It gets smaller every year, [ti3] as the gap closes, [f5] and by the end of 2030, it's zero. [nof] The fine never gets a deferred tax, because nothing comes later. [rate] So what does [ti4] the fine do? [ra] At 21%, you'd expect $63,000 of tax. [rb] The fine adds [rbf] $6,300, [rc] and that's how you get to $69,300. [rd] As a share of book income, it's [re1] 23.1%, not 21%. That's [eff] the effective tax rate, and a permanent difference moves it. [fbr] Facebook's rate moved, too. [fr] It starts from the same [fr2] 21%. [fb] The settlement added [fbf] 4.5 points, [ti5] but it wasn't the only thing. [fc] Paying people in shares [fcf] added as much, [fd] and all the other items, together, [fdf] took some away. [fe] It ended at [fef] 25.5%.
 
 ## When the tax comes first (early)
 
@@ -250,12 +250,21 @@ cards h=270
 - @e2 ![statehouse] __@e2+0.1 Lobbying__ ;; And political contributions
 - @e3 ![dolphin-show] __@e3+0.2 Entertainment__ ;; Taking customers to a show
 --- @ex2
-# Three more that are __@ti4 easy to miss__
-cards h=250
-- @e4 ![customer-lunch] Business meals ;; __@e4+0.3* Usually half__ of the cost
-- @e5 ![insurance] __@e5+0.2 Insurance premiums__ ;; When the company collects
-- @e6 ![government] __@e6b* Federal income tax__ ;; The tax itself
-text @em Employer-provided convenience meals: __@em2=yellow* 0% deductible from 2026__
+# Two more that are __@ti4 easy to miss__
+buckets h=240
+- @e5 ![insurance] __@e5+0.2 Life insurance premiums__
+  - @e5b When __@e5c* the company collects__
+- @e6 ![government] __@e6b* Federal income tax__
+  - @e6c The books count it as an expense
+--- @me
+# Meals: __@ti6 half, or nothing__
+buckets h=240
+- @e4 ![lunch-half] __@e4+0.2 A business meal__
+  - @e4b Lunch with a customer, say
+  - @e4c __@e4c+0.1* Half__ is deducted
+- @em ![cook] __@em+0.2 The company's own cafeteria__
+  - @em1 Until 2025, half
+  - @em2 From 2026, __@em2+0.5=yellow* nothing__
 --- @ln
 # One pair to __@ti3 remember together__
 buckets h=230
@@ -265,7 +274,7 @@ buckets h=230
   - @p2b The interest it pays // is __@p2c=yellow* never deducted__
 ```
 
-The list of permanent ones is short, and these are the main ones. First, [ti1] income. [mu] Interest on city bonds is income on the books, and the return doesn't tax it. That's how a town gets a cheaper loan for [mu3] its water tower. [lf] Life insurance that a company collects [lf2] when an officer dies [lf3] is normally tax-free, too. [ex] Then there are [ti2] the expenses that the return won't deduct. [e1] Fines paid to a government. [e2] Lobbying, and political contributions. [e3] And entertainment, like taking customers to a show. [ex2] Three more are [ti4] easy to miss. [e4] Business meals usually lose half of their deduction. [e5] Premiums on an officer's life insurance aren't deductible, when the company is the one who collects. [e6] And neither is [e6b] the federal income tax itself. [em] And starting in 2026, employer-provided meals for the employer's convenience dropped from 50% to [em2] 0% deductible. [ln] One pair [ti3] goes together. [p1] Say that Polar buys city bonds, [p2] and borrows the money to do it. [p1b] The interest that it earns is [p1c] never taxed. [p2b] So the interest that it pays on that loan is [p2c] never deducted.
+The list of permanent ones is short, and these are the main ones. First, [ti1] income. [mu] Interest on city bonds is income on the books, and the return doesn't tax it. That's how a town gets a cheaper loan for [mu3] its water tower. [lf] Life insurance that a company collects [lf2] when an officer dies [lf3] is normally tax-free, too. [ex] Then there are [ti2] the expenses that the return won't deduct. [e1] Fines paid to a government. [e2] Lobbying, and political contributions. [e3] And entertainment, like taking customers to a show. [ex2] Two more are [ti4] easy to miss. [e5] The premiums on an officer's life insurance aren't deductible, [e5b] when [e5c] the company is the one that collects. [e6] And neither is [e6b] the federal income tax itself, [e6c] though the books count it as an expense. [me] Meals lose [ti6] half of their deduction, or all of it. [e4] When you have a business meal, [e4b] such as lunch with a customer, [e4c] half of it is deducted, and the other half never is. [em] But say that a company feeds its own employees in its cafeteria. [em1] That used to be half, too. [em2] From 2026 on, it's nothing. [ln] One pair [ti3] goes together. [p1] Say that Polar buys city bonds, [p2] and borrows the money to do it. [p1b] The interest that it earns is [p1c] never taxed. [p2b] So the interest that it pays on that loan is [p2c] never deducted.
 
 ## One account, both kinds (both)
 

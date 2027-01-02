@@ -130,7 +130,7 @@ table $75,000 of foreign tax | Takes off
 text @i3 A corporation can choose, and the credit __@i3b* usually wins__
 ```
 
-[f1] Some of those robots work [ti1] on strawberry farms in another country, and they earn [f1b] $300,000 of the million. [f2] Moon Bear paid income tax there, too, [f2b] $75,000. [tw] But now look at that $300,000. [f4] The other country [f4b] taxes it, [f3] and so does the United States, at [f3b] 21%. So the same income is [ti5] taxed twice. [f5] The [f5b] foreign tax credit is there to stop that. [g0] But it has a limit. It can't be more than [ti2] the U.S. tax on that foreign income. [g1] Moon Bear's U.S. tax is $210,000. [g4] Multiply it by the foreign part, $300,000 over a million. [g2] [g5] That's [g2b] $63,000. [g3] The rest of the tax is on its income from the U.S. [h0] [h1] So Moon Bear paid $75,000 abroad, [h2] and it gets a credit of [h2b] $63,000. [h3] The other [h3b] $12,000 [ti3] doesn't fit. [h4] But that isn't lost. It can go [h4b] back one year, to 2025, and then [h4c] forward, for up to 10 years. [h6] It's used in a year that has [h6b] room for it. [h5] And there's a limit for each [h5b] kind of income: [h7] passive income, such as interest, [h8] and business income, like Moon Bear's. [h9] So extra tax on one kind [h9b] can't use the other's limit. [i0] Could Moon Bear just [ti4] deduct the foreign tax instead? It could. [i1] But a deduction would save only [i1b] $15,750, [i2] and the credit saves [i2b] $63,000. [i3] So the credit [i3b] usually wins.
+[f1] Some of those robots work [ti1] on strawberry farms in another country, and they earn [f1b] $300,000 of the million. [f2] Moon Bear paid income tax there, too, [f2b] $75,000. [tw] But now look at that $300,000. [f4] The other country [f4b] taxes it, [f3] and so does the United States, at [f3b] 21%. So the same income is [ti5] taxed twice. [f5] The [f5b] foreign tax credit is there to stop that. [g0] But it has a limit. It can't be more than [ti2] the U.S. tax on that foreign income. [g1] Moon Bear's U.S. tax is $210,000. [g4] Multiply it by the foreign part, $300,000 over a million. [g2] [g5] That's [g2b] $63,000. [g3] The rest of the tax is on its income from the U.S. [h0] [h1] So Moon Bear paid $75,000 abroad, [h2] and it gets a credit of [h2b] $63,000. [h3] The other [h3b] $12,000 [ti3] doesn't fit. [h4] But that isn't lost. It can go [h4b] back one year, to 2025, and then [h4c] forward, for up to 10 years. [h6] It's used in a year that has [h6b] room for it. [h5] And there's a limit for each [h5b] kind of income: [h7] passive income, such as interest, [h8] and business income, like what Moon Bear's robots earn. [h9] So if it paid too much tax on one kind, that extra [h9b] can't use the other's limit. [i0] Could Moon Bear just [ti4] deduct the foreign tax instead? It could. [i1] But a deduction would save only [i1b] $15,750, [i2] and the credit saves [i2b] $63,000. [i3] So the credit [i3b] usually wins.
 
 ## A credit for research (research)
 
@@ -189,7 +189,7 @@ strip 3
 # Five credits, and more, __@ti1 share one limit__
 cards h=165
 - @k1 ![lab] Research
-- @k2 ![contract] Work opportunity ;; For some new hires
+- @k2 ![safe] Retirement plan ;; A small company's first one
 - @k3 ![apartments] Low-income housing
 - @k4 ![childcare] Child care ;; For its employees
 - @k5 ![family] Paid family leave
@@ -223,7 +223,7 @@ table What does not fit | Back | Forward
 - @m5 Foreign tax credit | @m5 1 year | @m5b __@m5b+0.2 10 years__
 ```
 
-[k1] Research is one of many credits for a business. [k2] There's one for some new hires, [k3] one for low-income housing, [k4] one for child care, [k5] and one for paid family leave. Together, they're the general business credit, and they [ti1] share one limit. [l0] So how much business credit [ti2] fits this year? [l1] Start with the tax after the foreign credit, [l1b] $147,000. [l2] The part above $25,000 is $122,000. [l3] Take 25% [l3b] of that part, not of the whole tax. That's $30,500. [l4] Subtract it, and that leaves $116,500. [kp] [l6] So business credits can take off up to [l6b] $116,500 of the tax, [l7] and [ti4] $30,500 has to stay. [l5] Moon Bear has only [l5b] $42,000, so all of it fits. [m0] But what if its business credits [ti3] were $130,000? [m2] It could use [m2b] $116,500, [m3] and [m3b] $13,500 would be extra. [m4] That goes back one year, and then forward [m4b] up to 20. [m5] The foreign credit goes back one year, too, but forward only [m5b] 10. [m6] So don't mix up the two.
+[k1] Research is one of many credits for a business. [k2] There's one for a small company that starts a retirement plan, [k3] one for low-income housing, [k4] one for child care, [k5] and one for paid family leave. Together, they're the general business credit, and they [ti1] share one limit. [l0] So how much business credit [ti2] fits this year? [l1] Start with the tax after the foreign credit, [l1b] $147,000. [l2] The part above $25,000 is $122,000. [l3] Take 25% [l3b] of that part, not of the whole tax. That's $30,500. [l4] Subtract it, and that leaves $116,500. [kp] [l6] So business credits can take off up to [l6b] $116,500 of the tax, [l7] and [ti4] $30,500 has to stay. [l5] Moon Bear has only [l5b] $42,000, so all of it fits. [m0] But what if its business credits [ti3] were $130,000? [m2] It could use [m2b] $116,500, [m3] and [m3b] $13,500 would be extra. [m4] That goes back one year, and then forward [m4b] for up to 20. [m5] The foreign credit that we saw earlier goes back one year, too, but it goes forward for only [m5b] 10. [m6] So don't mix up the two.
 
 ## Four payments during the year (pay)
 
@@ -403,4 +403,4 @@ So here's [ti1] the whole way. [k1] Take taxable income [k1b] times 21%. [k2] Ta
 
 ## Where to go next (outro)
 
-[links] And whatever is left goes in with the return, or comes back. [next] In the next video, we'll leave corporations for partnerships, and see what happens when a partner puts in property. [date] See you in the next one.
+[links] And whatever is left goes in with the return, or comes back. [next] In the next video, we'll open Schedule M-3, where a bigger corporation has to explain every gap between its books and its return. [date] See you in the next one.

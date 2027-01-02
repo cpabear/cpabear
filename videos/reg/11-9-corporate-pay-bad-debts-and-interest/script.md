@@ -183,7 +183,7 @@ buckets h=220
   - @h2 It owed __@h2b $40,000__
   - @h3 All of it is gone: __@h3b* deduct it all__
 - @h4 ![phonecall] A hotel can pay only part
-  - @h5 It owes __@h5b $25,000__
+  - @h5 It owes __@h5b $25,000__, // and can pay __@h5c $15,000__
   - @h6 Charge off $10,000: __@h6b* deduct that part__
 --- @s0
 # So the return takes __@ti3 $50,000, not $90,000__
@@ -194,7 +194,7 @@ stack max=90000 Bad debt expense on the books: __@s0+0.6 $90,000__
 text @s3 It is deducted __@s3b* when a customer really does not pay__
 ```
 
-[k0] Next, bad debts. [a0] On its books, Grizzly keeps an allowance. [a2] That's a guess about which customers [a2b] won't pay. [a1] This year, it added $90,000 to [ti1] that guess, and that's the expense on the books. [a3] It also wrote off $50,000. [w0] The return doesn't take a guess. [w1] It looks at this one line, what [w0b] really went bad this year. [h0] So who really didn't pay? [ti2] Two customers. [h1] After a winter with no snow, a ski hill went bankrupt. [h2] It owed Grizzly [h2b] $40,000. [h3] That's worthless, so Grizzly [h3b] deducts all of it. [h4] And a hotel says that it can't pay everything. [h5] It owes [h5b] $25,000, and Grizzly still expects to collect $15,000. [h6] It charges off the other $10,000, and it can [h6b] deduct that part. [s0] So the books have $90,000, [s1] and the return takes [ti3] $50,000. [s2] The other $40,000 waits, [s3] and Grizzly deducts it [s3b] when somebody really doesn't pay.
+[k0] Next, bad debts. [a0] On its books, Grizzly keeps an allowance. [a2] That's a guess about which customers [a2b] won't pay. [a1] This year, it added $90,000 to [ti1] that guess, and that's the expense on the books. [a3] It also wrote off $50,000. [w0] The return doesn't take a guess. [w1] It looks at this one line, what [w0b] really went bad this year. [h0] So who really didn't pay? [ti2] Two customers. [h1] After a winter with no snow, a ski hill went bankrupt. [h2] It owed Grizzly [h2b] $40,000. [h3] That's worthless, so Grizzly [h3b] deducts all of it. [h4] And a hotel says that it can't pay everything. [h5] It owes [h5b] $25,000, and Grizzly still expects to collect [h5c] $15,000. [h6] It charges off the other $10,000, and it can [h6b] deduct that part. [s0] So the books have $90,000, [s1] and the return takes [ti3] $50,000. [s2] The other $40,000 waits, [s3] and Grizzly deducts it [s3b] when somebody really doesn't pay.
 
 ## When it is stock that went bad (stock)
 

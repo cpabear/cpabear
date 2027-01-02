@@ -24,7 +24,7 @@ text @h4 Also called __@h4b* the DRD__
 # Without it, one profit is taxed __@ti2 again and again__
 columns h=350 $
 - @c1 gray A dairy earns | ((@c1b=black 100))
-- @c2 green After its tax | ((@c2b 79))
+- @c2 green After its 21% tax | ((@c2b 79))
 - @c3 green After its owner's tax | ((@c3b 62))
 - @c4 green After one more tax | ((@c4b 49))
 --- @c5
@@ -46,7 +46,7 @@ text @b3 They are __@b3b on different sides of a line__
 small Berkshire Hathaway, 2025 shareholder letter: shares owned at the end of 2025
 ```
 
-When a corporation gets a dividend from another corporation, it can usually deduct part of it. That's called [ti1] the dividends-received deduction. [h1] So one corporation [h1b] owns stock in another. [h2] It gets [h2b] a dividend. [h3] And on its tax return, it [h3b] deducts part of it, or even all of it. [h4] It's also called [h4b] the DRD. [ch] Why does it exist? Because without it, one profit is taxed [ti2] again and again. [c1] Say that a dairy earns [c1b] $100. It pays 21% in tax, [c2] which leaves [c2b] $79. That goes to its owner, another corporation. After 21% again, [c3] there's [c3b] about $62. [c4] And if a third corporation owns that one, [c4b] about $49 is left. [c5] And [ti4] no person has any of it yet. In the end, a dividend goes [c5a] to people, [c5b] and [c5c] they pay tax on it, too. [c6] So the deduction cuts [c6b] the tax in between. [bk] How much can you deduct? It depends on how much of the company you own. Take Berkshire Hathaway, and two of the companies that [ti3] it owns part of. At the end of 2025, [ko] it owned [kob] 9.3% of Coca-Cola, [ax] and [axb] 22.1% of American Express. [b3] And those two are [b3b] on different sides of a line. [title] In this video, we'll go through [rows] the three percentages, and see [saves] what one of them saves. Then we'll meet [limit] a limit, and [order] the income that it uses. We'll run [years] three different years, and see [picture] the strange thing that happens in between. After that come [hold] the days that you have to own the stock, and [other] dividends that don't count.
+[h1] Say that one corporation [h1b] owns stock in another, [h2] and it gets [h2b] a dividend. [h3] On its tax return, it can usually [h3b] deduct part of that dividend, or even all of it. This is [ti1] the dividends-received deduction, [h4] or [h4b] the DRD, for short. [ch] Why does it exist? Because without it, one profit is taxed [ti2] again and again. [c1] Say that a dairy earns [c1b] $100. It pays 21% in tax, [c2] which leaves [c2b] $79. That goes to its owner, another corporation. After 21% again, [c3] there's [c3b] about $62. [c4] And if a third corporation owns that one, [c4b] about $49 is left. [c5] And [ti4] no person has any of it yet. In the end, a dividend goes [c5a] to people, [c5b] and [c5c] they pay tax on it, too. [c6] So the deduction cuts [c6b] the tax in between. [bk] How much can you deduct? It depends on how much of the company you own. Take Berkshire Hathaway, and two of the companies that [ti3] it owns part of. At the end of 2025, [ko] it owned [kob] 9.3% of Coca-Cola, [ax] and [axb] 22.1% of American Express. [b3] And those two are [b3b] on different sides of a line. [title] In this video, we'll go through [rows] the three percentages, and see [saves] what one of them saves. Then we'll meet [limit] a limit, and [order] the income that it uses. We'll run [years] three different years, and see [picture] the strange thing that happens in between. After that come [hold] the days that you have to own the stock, and [other] dividends that don't count.
 
 ## How much do you own? (rows)
 
@@ -60,9 +60,9 @@ text @r4 The dividend has to come from __@r4b* a domestic corporation__
 --- @ed
 # Look closely at __@ti4 the two edges__
 stack max=100
-- @d1 gray 20 50% ;; Less than 20%
-- @d2 green 60 __@d2b 65%__ ;; From exactly 20%
-- @d4 green 20 __@d4b 100%__ ;; In one group
+- @d1 gray 20 __@d1b 50%__ ;; At 19%
+- @d2 green 60 __@d2b 65%__ ;; At 20%, and at 79%
+- @d4 green 20 __@d4b 100%__ ;; At 80%, in one group
 - (mark) @d2 20 20%
 - (mark) @d4 80 80%
 text @d5 At the edge, you are __@d5b* in the higher row__
@@ -100,7 +100,7 @@ list plain
 - @p4 Panda Industries deducts __@p2c* all $10,000__
 ```
 
-There are [ti1] three rows. [r1] If you own less than 20% of the corporation, you deduct [r1b] 50% of the dividend. [r2] From 20% up to less than 80%, it's [r2b] 65%. [r3] And at 80% or more, when the two are in one affiliated group, it's [r3b] 100%. So the dividend isn't taxed at all. [r4] In each row, the dividend has to come from [r4b] a domestic corporation. [ed] The exam likes [ti4] the two edges. [d1] At 19%, you deduct half. [d2] At exactly 20%, it's [d2b] 65%. 79% is still in that row, [d4] and at exactly 80%, inside one group, it's [d4b] all of it. [d5] So at the edge, you're [d5b] in the higher row. [bt] Now look at [ti2] what the table gives for Berkshire's dividends in 2025. [k1] Coca-Cola paid it $816 million. 9.3% is in the [k2] 50% row, so that's [k3] $408 million. [a1] American Express paid it $479 million. 22.1% is in the [a2] 65% row, and that's [a3] about $311 million. [bn] What it really deducted [ti5] can differ. Berkshire holds these shares through other companies, many of them insurers, [bnb] and insurers have [bnc] extra rules. [pd] Now for our own example. This is Panda Industries, and [ti3] it makes chocolate. [p1] It owns [p1b] 30% of Kodiak, the dairy that sells it milk. So that's [p1c] 65%. [p2] It also owns [p2b] 90% of Cub. [p3] Cub prints its boxes, and pays it a dividend of [p3b] $10,000. They're in one group, [p4] so Panda deducts [p2c] all of it, and [ti6] there's no tax on it at all.
+There are [ti1] three rows. [r1] If you own less than 20% of the corporation, you deduct [r1b] 50% of the dividend. [r2] From 20% up to less than 80%, it's [r2b] 65%. [r3] And at 80% or more, when the two are in one affiliated group, it's [r3b] 100%. So the dividend isn't taxed at all. [r4] In each row, the dividend has to come from [r4b] a domestic corporation. [ed] The exam likes [ti4] the two edges. [d1] At 19%, you deduct [d1b] half. [d2] At exactly 20%, it's [d2b] 65%. 79% is still in that row, [d4] and at exactly 80%, inside one group, it's [d4b] all of it. [d5] So at the edge, you're [d5b] in the higher row. [bt] Now look at [ti2] what the table gives for Berkshire's dividends in 2025. [k1] Coca-Cola paid it $816 million. 9.3% is in the [k2] 50% row, so that's [k3] $408 million. [a1] American Express paid it $479 million. 22.1% is in the [a2] 65% row, and that's [a3] about $311 million. [bn] What it really deducted [ti5] can differ. Berkshire holds these shares through other companies, many of them insurers, [bnb] and insurers have [bnc] extra rules. [pd] Now for our own example. This is Panda Industries, and [ti3] it makes chocolate. [p1] It owns [p1b] 30% of Kodiak, the dairy that sells it milk. So that's [p1c] 65%. [p2] It also owns [p2b] 90% of Cub. [p3] Cub prints its boxes, and pays it a dividend of [p3b] $10,000. They're in one group, [p4] so Panda deducts [p2c] all of it, and [ti6] there's no tax on it at all.
 
 ## What does 65% save? (saves)
 
@@ -235,7 +235,7 @@ columns h=340 max=60000 $
 text @d4 The dividend is the same __@d4b all three times__
 --- @gp
 # The deduction __@ti2=yellow drops__ at $52,000 of income
-chart h=540 x=0..130000 y=0..60000:20000 $ xt="0 0, 52000 $52K, 80000 $80K, 120000 $120K"
+chart h=540 x=0..130000 y=0..60000:20000 $ xt="0 $0, 52000 $52,000, 80000 $80,000, 120000 $120,000"
 - @g1 line green 0,52000 52000,52000
 - @g2 line green 52000,33800 80000,52000 130000,52000
 - @g3 (hl@g3b) dot dark 50000,52000 at=30000,41000 ;; Bad year

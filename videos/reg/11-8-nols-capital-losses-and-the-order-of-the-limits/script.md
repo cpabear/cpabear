@@ -165,7 +165,8 @@ Now let's work through Bear's year, and [ti1] there's a lot in it. [f1] It recei
 ```screen
 strip 2
 # The gift is limited by __@ti1 a smaller income__
-bridge h=360 $
+text @g0 A floor of __@g0b 1%__, and a cap of __@g0c 10%__. Of which income?
+bridge h=300 $
 - @g1 (start) Income | ((@g1b=black 340000))
 - @g2 Old loss | ((@g2b=black -140000))
 - @g3 (total) For the gift | ((@g3b 200000))
@@ -187,7 +188,7 @@ eq @l1 $340,000 - $18,000 | @l2 = ((@l2b $322,000))
 text @l3 The old loss is __@l3b not off yet__
 ```
 
-Step two is the gift. It has a floor of 1%, and a cap of 10%. But 1% and 10% of which income? [ti1] A smaller one. [g1] Take the [g1b] $340,000, [g2] and take out the old loss, [g2b] $140,000. [g3] That leaves [g3b] $200,000 for the gift. [g4] We're not deducting the old loss yet. It comes out [g4b] only to measure the gift. [h0] [h1] So the cap is [h1b] $20,000, [h2] and the floor is [h2b] $2,000. [h4] Bear gave more than the cap, so it deducts [ti2] everything between them, and that's [h4b] $18,000. [h5] The other [h5b] $12,000 carries forward. [lg] Now go back to [ti3] the whole income. [l1] $340,000, less $18,000, [l2] is [l2b] $322,000. [l3] The old loss [l3b] isn't off yet.
+Step two is the gift. [g0] It has a floor of [g0b] 1%, and a cap of [g0c] 10%. But of which income? [ti1] A smaller one. [g1] Take the [g1b] $340,000, [g2] and take out the old loss, [g2b] $140,000. [g3] That leaves [g3b] $200,000 for the gift. [g4] We're not deducting the old loss yet. It comes out [g4b] only to measure the gift. [h0] [h1] So the cap is [h1b] $20,000, [h2] and the floor is [h2b] $2,000. [h4] Bear gave more than the cap, so it deducts [ti2] everything between them, and that's [h4b] $18,000. [h5] The other [h5b] $12,000 carries forward. [lg] Now go back to [ti3] the whole income. [l1] $340,000, less $18,000, [l2] is [l2b] $322,000. [l3] The old loss [l3b] isn't off yet.
 
 ## Step three: the dividends (drd)
 
@@ -272,6 +273,7 @@ text @o1 Now make __@o1b=yellow three mistakes__, one at a time
 # One: the gift is measured on __@ti2=yellow too much__
 table Bear Co. | Right | Wrong
 - @r1 Income for the gift | $200,000 | ((@r1a=black $340,000))
+- @r1h The floor, 1% of that | 2,000 | ((@r1i=black 3,400))
 - @r1c The gift that it deducts | 18,000 | ((@r1d=black 26,600))
 - (total) @r1e Taxable income | $162,000 | ((@r1b $153,400))
 text @r1f That is __@r1g=yellow $8,600 too low__
@@ -294,7 +296,7 @@ text @r3e Taxable income is $190,000, which is __@r3f=yellow $28,000 too high__
 text @r4 The 80% is a share of __@r4b* the income__, not of the loss
 ```
 
-So what does [ti1] the wrong order do? Your socks go on before your shoes, and here the order matters, too. [o0] The right answer was [o0b] $162,000. [o1] Now let's make [o1b] three mistakes, one at a time. [ms] First, measure the gift on [r1] [r1a] the whole $340,000. That's [ti2] too much income, [r1c] so the gift comes out at [r1d] $26,600. [r1e] Then taxable income is [r1b] $153,400, [r1f] and that's [r1g] $8,600 too low. [r2] Second, take the DRD off [ti3] too early. [r2a] Now the gift is measured on only [r2b] $180,000, [r2c] so it's [r2d] $16,200. [r2e] And taxable income is [r2f] $163,800, [r2g] which is [r2h] $1,800 too high. [r3] And third, take [ti4] 80% of the wrong thing. [r3a] 80% of the old loss is [r3b] $112,000. [r3c] [r3e] That leaves out $28,000, so taxable income is [r3f] $28,000 too high. [r4] The 80% is a share of [r4b] the income, not of the loss. On the exam, any of those could be a wrong choice.
+So what does [ti1] the wrong order do? Your socks go on before your shoes, and here the order matters, too. [o0] The right answer was [o0b] $162,000. [o1] Now let's make [o1b] three mistakes, one at a time. [ms] First, measure the gift on [r1] [r1a] the whole $340,000. That's [ti2] too much income, and now all $30,000 is under the cap. [r1h] Only the floor comes off, [r1i] $3,400, [r1c] so the gift comes out at [r1d] $26,600. [r1e] Then taxable income is [r1b] $153,400, [r1f] and that's [r1g] $8,600 too low. [r2] Second, take the DRD off [ti3] too early. [r2a] Now the gift is measured on only [r2b] $180,000, [r2c] so it's [r2d] $16,200. [r2e] And taxable income is [r2f] $163,800, [r2g] which is [r2h] $1,800 too high. [r3] And third, take [ti4] 80% of the wrong thing. [r3a] 80% of the old loss is [r3b] $112,000. [r3c] That leaves out $28,000. [r3e] So taxable income is $190,000, and that's [r3f] $28,000 too high. [r4] The 80% is a share of [r4b] the income, not of the loss. On the exam, watch for all three.
 
 ## A year that ends in a new loss (lossyear)
 

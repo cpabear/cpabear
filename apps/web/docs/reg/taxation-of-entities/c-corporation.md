@@ -803,6 +803,56 @@ table | Amount
 
 </MultipleChoice>
 
+#### A whole return, from sales to the last payment {/* #a-whole-return-from-sales-to-the-last-payment */}
+
+<Picture name="sewing-tent" />
+
+Polar Inc. makes tents. It is a calendar-year C corporation that uses the accrual method, and it has \$200,000 left of an NOL from 2024. This is its Form 1120 for 2026, from top to bottom:
+
+| Step | Amount |
+|------|-------:|
+| Sales of \$3,200,000, less cost of goods sold of \$1,520,000 | \$1,680,000 |
+| Dividends from a domestic corporation in which it owns 10% | 120,000 |
+| **Total income** | **\$1,800,000** |
+| Ordinary deductions | (900,000) |
+| Income before the gift, the DRD, and the NOL | \$900,000 |
+| Charitable deduction: a \$47,000 gift, less the floor of 1% × (\$900,000 - \$200,000) | (40,000) |
+| **Line 28** | **\$860,000** |
+| DRD: 50% × \$120,000 (the limit, 50% × \$860,000, does not bind) | (60,000) |
+| NOL deduction (the limit, 80% × \$800,000 = \$640,000, does not bind) | (200,000) |
+| **Line 30: taxable income** | **\$600,000** |
+| Tax at 21% | \$126,000 |
+| Research credit (under its limit of \$100,750) | (26,000) |
+| **Total tax** | **\$100,000** |
+| Four estimated payments of \$8,400 | (33,600) |
+| **Balance due April 15, 2027** | **\$66,400** |
+
+```drawing
+id: FIG-REG-01412
+# Three deductions, each measured on what is left
+text: Polar Inc.'s 2026 return as a running total. Income so far, $900,000; the gift, minus $40,000; dividends, minus $60,000; the old loss, minus $200,000; taxable income, $600,000.
+slide: reg/11.12/tax
+bridge h=380 $
+- (start) Income // so far | 900000
+- The gift | -40000
+- Dividends | -60000
+- The old loss | -200000
+- (total) Taxable // income | 600000
+[phone]
+table | Amount
+- Income so far | $900,000
+- The gift | (40,000)
+- Dividends | (60,000)
+- The old loss | (200,000)
+- (total) Taxable income | $600,000
+```
+
+A few lines need care:
+
+- **The form's order is not the order of the work.** Line 29a holds the NOL deduction and line 29b the DRD, but the DRD is computed first.
+- **What stays off.** The ordinary deductions leave out \$30,000 of bonus that Polar owes at year end to its 60% owner, who uses the cash method, until it is paid in 2027. The \$40,000 of dividends that Polar paid and its own federal income tax are never deducted. A \$12,000 net capital loss goes to other years.
+- **The payments.** Each one is a quarter of the prior year's tax, \$33,600, because that is less than the current year's \$100,000, and Polar has not had \$1 million of taxable income in any of the three years before.
+
 ### Book-to-tax differences {/* #book-to-tax-differences */}
 
 Because GAAP and the tax law differ, a corporation reconciles book income to taxable income on Schedule M-1 (total assets under \$10 million) or Schedule M-3 (\$10 million or more). Common permanent differences include tax-exempt interest, federal income tax expense, government fines, entertainment (0% deductible), business meals (50% deductible), and **employer-provided meals** at an on-site eating facility or for the employer's convenience, which dropped from 50% to **0% deductible starting in 2026** following the TCJA sunset and OBBBA (with narrow exceptions). Permanent and temporary differences, the M-1 and M-3 formats, and trial balance review are covered in [Book-Tax Differences](./book-tax-differences.md#permanent-differences).
@@ -839,7 +889,7 @@ Credits reduce the tax dollar for dollar:
 
 | Credit | Description |
 |--------|-------------|
-| **General business credit** | An umbrella for many business credits, such as the research credit, the work opportunity credit, the low-income housing credit, and the employer credits for child care and paid family leave. Limited each year based on tax liability; unused credits carry back 1 year and forward 20 |
+| **General business credit** | An umbrella for many business credits, such as the research credit, the work opportunity credit (only for employees who began work by the end of 2025, unless Congress renews it), the low-income housing credit, the credit for a small employer's new retirement plan, and the employer credits for child care and paid family leave. Limited each year based on tax liability; unused credits carry back 1 year and forward 20 |
 | **Research credit** | 20% of qualified research expenses above a base amount, or 14% under the alternative simplified method |
 | **Foreign tax credit** | Credit for foreign income taxes, limited to the U.S. tax on foreign-source income; excess credits carry back 1 year and forward 10 |
 

@@ -85,8 +85,8 @@ text @nd The tax return __@nd+0.4=yellow does not deduct__ federal income tax, s
 --- @cu
 # Line 2 takes __@ti2 both parts__ of the tax
 table Federal income tax on the books | 2026
-- @cu1 Current, for __@cu1+0.4 this year's return__ | $73,500
-- @cu2 Deferred, to be __@cu2b paid later__ | 10,500
+- @cu1 Current, for this year's return | __@cu1b $73,500__
+- @cu2 Deferred, to be paid later | __@cu2b 10,500__
 - (total) @cu3 Line 2, added back | ((@cu3b $84,000))
 --- @tr
 # Read __@ti3=yellow where the question starts__
@@ -99,7 +99,7 @@ buckets h=200
   - @t6 __@t6+0.3=yellow* Nothing to add__
 ```
 
-Line two is the company's own federal income tax. [bt] Before that tax, Panda made [bt2] $390,000. [ta] The tax on its books was [taf] $84,000. So [ti1] after the tax, [ni] its net income was [nif] $306,000. [nd] But a corporation can't deduct its federal income tax on its tax return. Only the books took it, so [nd2] add it back. [cu] And add back [ti2] both parts. [cu1] The current part, for this year's return, [cu2] and the deferred part, which is [cu2b] paid later. [cu3] Together, that's [cu3b] $84,000. [tr] This is also where the exam likes to set a trap, so read [ti3] where the question starts. [t1] If it gives you net income, [t2] the tax has already been taken off, [t3] so you add it back. [t4] If it gives you income before tax, [t5] the tax was never taken off, [t6] so there's nothing to add.
+Line two is the company's own federal income tax. [bt] Before that tax, Panda made [bt2] $390,000. [ta] The tax on its books was [taf] $84,000. So [ti1] after the tax, [ni] its net income was [nif] $306,000. [nd] But a corporation can't deduct its federal income tax on its tax return. Only the books took it, so [nd2] add it back. [cu] And add back [ti2] both parts. [cu1] The current part is for this year's return, and it's [cu1b] $73,500. [cu2] The deferred part is the tax that will be paid later, and it's [cu2b] $10,500. [cu3] Together, that's [cu3b] $84,000. [tr] This is also where the exam likes to set a trap, so read [ti3] where the question starts. [t1] If it gives you net income, [t2] the tax has already been taken off, [t3] so you add it back. [t4] If it gives you income before tax, [t5] the tax was never taken off, [t6] so there's nothing to add.
 
 ## A loss, and an early payment (gaps)
 
@@ -133,13 +133,13 @@ table The band's money | 2026 | 2027
 --- @fo
 # The form __@ti3 so far__
 doc Schedule M-1 ;; Panda Industries, 2026
-- 1. Net income on the books | $306,000
-- 2. Federal income tax | 84,000
-- @fo3 3. __@fo3+0.3 Capital losses over capital gains__ | 10,000
-- @fo4 4. __@fo4+0.3 Income not on the books yet__ | 15,000
+- 1. Net income on the books | __@fo1 $306,000__
+- 2. Federal income tax | __@fo2 84,000__
+- @fo3 3. Capital losses over capital gains | __@fo3+0.5 10,000__
+- @fo4 4. Income not on the books yet | __@fo4+0.5 15,000__
 ```
 
-Line three is for capital losses. [lo] Panda sold some shares that it owned in a guitar maker, and lost [lo2] $10,000. [lo3] The books take the loss now. [lo4] But on its return, a corporation can use a capital loss only against [lo4b] a capital gain, and this year, it has none. So the loss [ti1] has to wait. [lo5] It can go back three years, and then forward [lo6] five. For now, add it back. [ba] Line four is income that the return counts first. [ba1] In December, a school band paid Panda [ba2] $15,000 for drums. That's [ti2] early, because [ba3] they'll be delivered [ba3b] in March, [ba4] and the books wait until then. [ba5] The return counts the money [ba5b] when it's paid. [ba6] Panda could have chosen to wait until next year, but [ba6b] it didn't. So add it. [nx] Next year, this one [ti4] goes the other way. [nx1] The drums are delivered, so the books have $15,000 of income, [nx2] but the return already counted it. [nx3] So this year, [nx3b] you add it on line four, [nx4] and next year, you [nx4b] take it away on line seven. [fo] Here's the form [ti3] so far, with [fo3] the loss on line three, and [fo4] the band's money on line four.
+Line three is for capital losses. [lo] Panda sold some shares that it owned in a guitar maker, and lost [lo2] $10,000. [lo3] The books take the loss now. [lo4] But on its return, a corporation can use a capital loss only against [lo4b] a capital gain, and this year, it has none. So the loss [ti1] has to wait. [lo5] It can go back three years, and then forward [lo6] five. For now, add it back. [ba] Line four is income that the return counts first. [ba1] In December, a school band paid Panda [ba2] $15,000 for drums. That's [ti2] early, because [ba3] they'll be delivered [ba3b] in March, [ba4] and the books wait until then. [ba5] The return counts the money [ba5b] when it's paid. [ba6] Panda could have chosen to wait until next year, but [ba6b] it didn't. So add it. [nx] Next year, this one [ti4] goes the other way. [nx1] The drums are delivered, so the books have $15,000 of income, [nx2] but the return already counted it. [nx3] So this year, [nx3b] you add it on line four, [nx4] and next year, you [nx4b] take it away on line seven. [fo] Here's the form [ti3] so far. Line one is [fo1] the net income, and line two is [fo2] the tax. Then there's [fo3] the $10,000 loss on line three, and [fo4] the band's $15,000 on line four.
 
 ## Expenses that only the books took (five)
 
@@ -161,7 +161,7 @@ doc Schedule M-1 ;; Panda Industries, 2026
 - 2. Federal income tax | 84,000
 - 3. Capital losses over capital gains | 10,000
 - 4. Income not on the books yet | 15,000
-- @sx5 5. __@sx5+0.3 Expenses not deducted on the return__ | 22,000
+- @sx5 5. Expenses not deducted on the return | __@sx5b 22,000__
 - (total) @sx6 6. Lines 1 to 5, added up | __@sx6b $437,000__
 --- @ns
 # There is __@ti4=yellow no line for state income tax__
@@ -174,7 +174,7 @@ buckets h=200
   - @s5 On the return: __@s5+0.3=yellow* never deducted__
 ```
 
-Line five is for expenses that the books took, and the return won't. [ti1] Panda has three. [me] Business meals, [me2] $10,000. [li] Life insurance on its officers, [li2] $8,000. If one of them dies, the company collects, so it can't deduct the premiums. [lb] And lobbying, [lb2] $4,000, for more music in schools. [hf] Look again at the meals. Panda spent [hf1] $20,000 on lunches with music store owners. The books took all of it. [hf2] The return deducts half, [hf3] so [ti2] only the other half goes [hf3b] on line five. [sx] Now put them on the form. [sx5] Line five is $22,000. [sx6] And line six adds up [ti3] everything so far: [sx6b] $437,000. [ns] Did you notice what isn't here? [ti4] There's no line for [s1] state income tax. [s2] It's an expense on the books, [s3] and the return deducts it, too. The two sides agree, so leave it alone. [s4] Federal income tax is different. The return [s5] never deducts it, so that one gets added back.
+Line five is for expenses that the books took, and the return won't. [ti1] Panda has three. [me] Business meals, [me2] $10,000. [li] Life insurance on its officers, [li2] $8,000. If one of them dies, the company collects, so it can't deduct the premiums. [lb] And lobbying, [lb2] $4,000, for more music in schools. [hf] Look again at the meals. Panda spent [hf1] $20,000 on lunches with music store owners. The books took all of it. [hf2] The return deducts half, [hf3] so [ti2] only the other half goes [hf3b] on line five. [sx] Now put them on the form. [sx5] The meals, the insurance, and the lobbying add up to [sx5b] $22,000, on line five. [sx6] And line six adds up [ti3] everything so far, the net income included. That's [sx6b] $437,000. [ns] Did you notice what isn't here? [ti4] There's no line for [s1] state income tax. [s2] It's an expense on the books, [s3] and the return deducts it, too. The two sides agree, so leave it alone. [s4] Federal income tax is different. The return [s5] never deducts it, so that one gets added back.
 
 ## What comes off (less)
 
@@ -208,13 +208,13 @@ text @ny5 Look at which side is bigger __@ny5b this year__, not at the name of t
 --- @nn
 # Lines 7 and 8 __@ti3 come off together__
 doc Schedule M-1 ;; Panda Industries, 2026
-- 6. Lines 1 to 5, added up | $437,000
-- @nn7 7. __@nn7+0.2 Income not on the return__ | 12,000
-- @nn8 8. __@nn8+0.2 Deductions not on the books__ | 75,000
+- 6. Lines 1 to 5, added up | __@nn6 $437,000__
+- @nn7 7. Income not on the return | __@nn7+0.6 12,000__
+- @nn8 8. Deductions not on the books | __@nn8+0.6 75,000__
 - (total) @nn9 9. Lines 7 and 8, added up | __@nn9b $87,000__
 ```
 
-Now the second half, which comes off. [bo] Line seven is interest from city bonds, [bo2] $12,000. [bo3] The town used that money to build [bo3b] a bandstand. [bo4] The books have the interest as income, but it's [ti1] never taxed. [bo5] The return leaves it out, so [bo5b] take it away. [mc] Line eight is depreciation. [mc1] In 2026, Panda bought a machine that cuts drum shells, for [mc2] $90,000. [mc3] The return deducts all of it this year, [mc4] and the books take $15,000. That much is already in our number. So line eight gets [ti2] only the extra, [mc5] and that's [mc6] $75,000. [ny] In 2027, the machine moves. [ny1] The return has nothing left to deduct, [ny2] but the books still take $15,000. [ny3] Now it's an expense that only the books have, so it's [ti4] on line five, and [ny3b] you add back [ny4] $15,000. [ny5] So don't learn that depreciation always comes off. Look at which side is bigger [ny5b] this year. [nn] On the form, [nn7] there's the interest, [nn8] and there's the depreciation. [ti3] [nn9] Together, they take away [nn9b] $87,000.
+Now the second half, which comes off. [bo] Line seven is interest from city bonds, [bo2] $12,000. [bo3] The town used that money to build [bo3b] a bandstand. [bo4] The books have the interest as income, but it's [ti1] never taxed. [bo5] The return leaves it out, so [bo5b] take it away. [mc] Line eight is depreciation. [mc1] In 2026, Panda bought a machine that cuts drum shells, for [mc2] $90,000. [mc3] The return deducts all of it this year, [mc4] and the books take $15,000. That much is already in our number. So line eight gets [ti2] only the extra, [mc5] and that's [mc6] $75,000. [ny] In 2027, the machine moves. [ny1] The return has nothing left to deduct, [ny2] but the books still take $15,000. [ny3] Now it's an expense that only the books have, so it's [ti4] on line five, and [ny3b] you add back [ny4] $15,000. [ny5] So don't learn that depreciation always comes off. Look at which side is bigger [ny5b] this year. [nn] Back to the form. Line six left us at [nn6] $437,000. [nn7] Line seven is the $12,000 of interest, [nn8] and line eight is the $75,000 of depreciation. [ti3] [nn9] Together, on line nine, they take away [nn9b] $87,000.
 
 ## The last line (last)
 
@@ -258,7 +258,7 @@ image cymbals 1:1 w=480
 big @cy In January 2027, Panda Industries // buys a small cymbal maker's assets
 list plain
 - @cy2 It pays for __@cy2+0.5 $300,000 of goodwill__
-- @cy3 The return deducts it __@cy3b* over 15 years__
+- @cy3 The return deducts it __@cy3b* over 15 years__, // or $20,000 a year
 - @cy4 The books __@cy4b wait for a loss in value__
 --- @tw
 # In 2029, goodwill is on __@ti2* two lines__
@@ -276,7 +276,7 @@ Some items need two lines, and [ti1] goodwill is the one to know. [cy] In Januar
 ```screen
 # __@ti1 The size of the company__ picks the form
 fork
-- @f1 Does it have $250,000 or more // in __@f1b receipts or assets__? | @f1n No > It can skip both
+- @f1 Does it have $250,000 or more // in __@f1b receipts or assets__? | @f1n No > It can skip Schedule M-1
 - @f2 Does it have $10 million or more // in __@f2b* total assets__? | @f2n No > Schedule M-1
 - @f3 (end) Schedule M-3
 text @f4 Count total assets on __@f4b* the last day of the year__
