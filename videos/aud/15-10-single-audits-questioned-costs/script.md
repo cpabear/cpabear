@@ -64,12 +64,12 @@ buckets h=190
 - @o1 ![handshake] It pays other groups
   - @o1b Does it check on them?
 - @o2 ![coins] It adds its own money
-  - @o2b Did it put in its match?
+  - @o2b Did it put in its __@o2c match__?
 - @o3 ![cash] It gets cash early
   - @o3b Does it spend it soon?
 ```
 
-Remember Bruin Community Foundation? We picked its [ti1] after-school program, [as1] which spent [as1b] $600,000 of federal money. So which rules do we test? [sup] Every year, the government puts out a book for auditors, the Compliance Supplement, and it sorts the rules into [sup2] 12 types. [dm] We only test the ones that could have [dm2] a direct and material effect on this program. [rl] For after school, [ti2] that's four of them. [r1] Can the grant [r1b] pay for it? [r2] Do these children [r2b] qualify? [r3] Was the money spent [r3b] while the grant was running? [r4] And were the reports [r4b] right, and on time? [oth] Other programs need [ti3] other rules. [o1] If a program pays other groups to do the work, [o1b] does it check on them? [o2] If it has to add money of its own, [o2b] did it? [o3] And if it gets its cash early, [o3b] does it spend it soon?
+Remember Bruin Community Foundation? We picked its [ti1] after-school program, [as1] which spent [as1b] $600,000 of federal money. So which rules do we test? [sup] Every year, the government puts out a book for auditors, the Compliance Supplement, and it sorts the rules into [sup2] 12 types. [dm] We only test the ones that could have [dm2] a direct and material effect on this program. [rl] For after school, [ti2] that's four of them. [r1] Can the grant [r1b] pay for it? Crayons, yes. A vacation, no. [r2] Do these children [r2b] qualify? Maybe a family's income has to be under a limit. [r3] Was the money spent [r3b] while the grant was running, and not before it or after it? [r4] And the reports that Bruin sent to the government, were they [r4b] right, and on time? [oth] Other programs need [ti3] other rules. [o1] If a program pays other groups to do the work, [o1b] does it check on them? [o2] If it has to add money of its own, [o2b] did it? That's called [o2c] a match. [o3] And if it gets its cash early, [o3b] does it spend it soon, so that the government's money doesn't just sit in its bank account?
 
 ## This time, we test the controls (controls)
 
@@ -186,12 +186,13 @@ image graduate 1:1 w=460
 big Stanford's auditor picked __@st1 25 students__
 list plain
 - @st2 For __@st2b 4 of them__, a code was missing // in the school's report to the government
+- @st2c It says if somebody // __@st2c+0.5 checked the application__
 - @st3 "Questioned Costs: __@st3b=line None noted.__"
 - @st4 And the opinion was __@st4b* still clean__
 small @st1 Stanford University, Uniform Guidance report, // fiscal year 2024, finding 2024-001
 ```
 
-So what has to go in the report? [ti1] It isn't only about the money. [m1] Weak controls over a major program, if it's a significant deficiency, or a material weakness. [m2] Broken rules, when it's material. [m3] Questioned costs over that line. [m4] And fraud, known or likely. [st] That means that a finding can have [ti2] no amount at all. At Stanford, in 2024, the auditor picked [st1] 25 students who got federal aid. [st2] For [st2b] 4 of them, the school's report to the government was missing a code. It says if somebody checked the student's application. [st3] And the finding says, "Questioned costs: [st3b] none noted." [st4] The opinion was [st4b] still clean.
+So what has to go in the report? [ti1] It isn't only about the money. [m1] Weak controls over a major program, if it's a significant deficiency, or a material weakness. [m2] Broken rules, when it's material. [m3] Questioned costs over that line. [m4] And fraud, known or likely. [st] That means that a finding can have [ti2] no amount at all. At Stanford, in 2024, the auditor picked [st1] 25 students who got federal aid. [st2] For [st2b] 4 of them, the school's report to the government was missing a code. [st2c] The code says if somebody checked the student's application. [st3] And the finding says, "Questioned costs: [st3b] none noted." [st4] The opinion was [st4b] still clean.
 
 ## Write it down (schedule)
 
@@ -263,7 +264,7 @@ table The report | An opinion?
 text @tip In a single audit, a report on controls gives __@tip2 no opinion__
 ```
 
-So what does Bruin get from us? Four reports, and the exam likes to ask which ones [ti1] give an opinion. [o1] The financial statements, with the SEFA, [o1b] yes. [o2] The Yellow Book report, [o2b] no. [o3] Compliance for each major program, [o3b] yes. [o4] And internal control over that compliance, [o4b] no. That one's usually combined with the third. [tip] So in a single audit, a report on controls gives [tip2] no opinion.
+So what does Bruin get from us? Four reports, and you need to know which ones [ti1] give an opinion. [o1] The financial statements, with the SEFA, [o1b] yes. [o2] The Yellow Book report, [o2b] no. [o3] Compliance for each major program, [o3b] yes. [o4] And internal control over that compliance, [o4b] no. That one's usually combined with the third. [tip] So in a single audit, a report on controls gives [tip2] no opinion.
 
 ## Send it in, on time (filing)
 
@@ -284,7 +285,7 @@ timeline 0..10 pad=60
 - @t2 3.2 w=260 March 31 ;; It gets our reports
 - @t3 4.2 ^ w=300 __@t3b* April 30__ ;; 30 days later
 - @t4 9.2 w=320 September 30 ;; Nine months after year-end
-note @t5 What if it gets our reports on September 15? ;; 30 days later is October 15, so it is due on __@t6* September 30__
+note @t5 What if it gets our reports on September 15? ;; 30 days later is __@t5b October 15__, so it is due on __@t6* September 30__
 --- @lt
 # Late? __@ti3=yellow It costs something__
 [left 38]
@@ -296,7 +297,7 @@ list plain
 note @kp And our own papers? ;; We keep them for __@kp2* three years__ or more
 ```
 
-Last, Bruin [ti1] writes something, too. [q1] It needs [q1b] a corrective action plan, to fix each finding. [q2] And it needs [q2b] a summary schedule of prior audit findings, which says what happened to the old ones. We check that. [q3] Then everything goes to [q3b] the Federal Audit Clearinghouse. [dl] When is it due? There are two dates. [t1] Bruin's year ends on December 31. [t2] It gets our reports on March 31, [t3] and 30 days later is [t3b] April 30. [t4] Nine months after the end of the year is September 30. [ti2] The first one counts, so it's April 30. [t5] But if our reports came on September 15, the 30 days would run to October 15. Then the nine months come first, [t6] and it's due on September 30. [lt] What if it's late? [ti3] It costs something. [lt1] Bruin [lt1b] can't be a low-risk auditee, so we'd cover 40 percent again. [lt2] And agencies can [lt2b] hold back payments. [kp] As for our own papers, we keep them for [kp2] at least three years.
+Last, Bruin [ti1] writes something, too. [q1] It needs [q1b] a corrective action plan, to fix each finding. [q2] And it needs [q2b] a summary schedule of prior audit findings, which says what happened to the old ones. We check that. [q3] Then everything goes to [q3b] the Federal Audit Clearinghouse. [dl] When is it due? There are two dates. [t1] Bruin's year ends on December 31. [t2] It gets our reports on March 31, [t3] and 30 days later is [t3b] April 30. [t4] Nine months after the end of the year is September 30. [ti2] The first one counts, so it's April 30. [t5] But if our reports came on September 15, the 30 days would run to [t5b] October 15. Then the nine months come first, [t6] and it's due on September 30. [lt] What if it's late? [ti3] It costs something. [lt1] Bruin [lt1b] can't be a low-risk auditee, so we'd cover 40 percent again. [lt2] And agencies can [lt2b] hold back payments. [kp] As for our own papers, we keep them for [kp2] at least three years.
 
 ## The whole thing on one screen (recap)
 
@@ -313,6 +314,6 @@ recap
 
 So here's the way from one payment to an opinion. [z1] Test the rules that matter, [z1b] and the controls. [z2] Question a cost that breaks a rule, has no support, or is [z2b] not reasonable. [z3] If the known or the likely amount is [z3b] over $25,000, report it. [z4] It goes in part three of [z4b] the schedule. [z5] Judge [z5b] each major program by itself. [z6] And send it all in by [z6b] the first of the two dates.
 
-## The end of the series (outro)
+## Where to go next (outro)
 
-[links] And that's the last video in the AUD series. We started with one audit, from start to finish, and we've ended with one that follows public money. If there's a topic that you're still not sure about, go back to its video in the list, and then do the questions and simulations for its chapter. When you're ready for your next section, it has its own videos, too. [date] Thank you for studying with us, and good luck on the exam.
+[links] So a question about one laptop can end up in an opinion on a whole program. [next] In the next video, we'll go back to where a single audit starts, the schedule of federal awards, and work out whose spending goes on it. [date] Thank you for studying with us.

@@ -96,14 +96,14 @@ First, why "single"? This is Bruin Community Foundation. It has [ag8b] [ag8] eig
 # Eight programs, on __@ti1 one list__
 cards h=170
 - @pg ![childcare] Early childhood
-- @pg+0.5 ![hospital] Health centers
-- @pg+1 ![soup-pot] Meals
-- @pg+1.5 ![house] Housing
+- @pg2 ![hospital] Health centers
+- @pg3 ![soup-pot] Meals
+- @pg4 ![house] Housing
 cards h=170
-- @pg+2 ![workshop] Job training
-- @pg+2.5 ![warm-house] Energy bills
-- @pg+3 ![after-school] After school
-- @pg+3.5 ![new-library] Library
+- @pg5 ![workshop] Job training
+- @pg6 ![warm-house] Energy bills
+- @pg7 ![after-school] After school
+- @pg8 ![new-library] Library
 --- @doc
 # It spent __@ti2 $20 million__
 [left 58]
@@ -130,7 +130,7 @@ text @rel Is it right, __@rel2* "in relation to"__ // its financial statements a
 text @opn That is __@opn2 one more opinion__ in our report
 ```
 
-Back to Bruin. [pg] It has programs for young children, health centers, meals, housing, job training, energy bills, an after-school club, and a library. They all go on [ti1] one list. [doc] It adds up to [ti2] $20 million, so Bruin needs a single audit. [sef] The list is called the schedule of expenditures of federal awards, or [sef2] SEFA. [alg] Each program has its [alg2] Assistance Listing number, which is its number on the government's own list, [thr] and if the money came through a state, it says who [thr2] passed it on. [fd] It isn't only cash, either. If the government gave Bruin food for its meals, that counts at [fd2] fair value. [idc] And the notes say whether Bruin elected the [idc2] 15 percent de minimis indirect cost rate. [who] Remember that [ti3] Bruin makes this list, and we audit it. [rel] We say if it's right [rel2] in relation to the financial statements as a whole, [opn] and that's [opn2] one more opinion in our report. Now, let's start picking.
+Back to Bruin. [pg] It has programs for young children, [pg2] health centers, [pg3] meals, [pg4] housing, [pg5] job training, [pg6] energy bills, [pg7] an after-school club, and [pg8] a library. They all go on [ti1] one list. [doc] It adds up to [ti2] $20 million, so Bruin needs a single audit. [sef] The list is called the schedule of expenditures of federal awards, or [sef2] SEFA. [alg] Each program has its [alg2] Assistance Listing number, which is its number on the government's own list, [thr] and if the money came through a state, it says who [thr2] passed it on. [fd] It isn't only cash, either. If the government gave Bruin food for its meals, that counts at [fd2] fair value. [idc] And the notes say whether Bruin elected the [idc2] 15 percent de minimis indirect cost rate. [who] Remember that [ti3] Bruin makes this list, and we audit it. [rel] We say if it's right [rel2] in relation to the financial statements as a whole, [opn] and that's [opn2] one more opinion in our report. Now, let's start picking.
 
 ## Step 1: which programs are big? (line)
 
@@ -138,14 +138,14 @@ Back to Bruin. [pg] It has programs for young children, health centers, meals, h
 strip 1
 # Everything over __@ti1 the line__ is Type A
 svg h=550
-<g data-at="one+0.00"><text x="0" y="86">Early childhood</text><text x="1260" y="86" text-anchor="end">$6,000,000</text></g><g data-at="one+0.00" data-fx="sweep"><bar x="340" y="54" width="700" height="40" class="gray" /></g>
+<g data-at="one+0.00"><text x="0" y="86">Early childhood</text><text x="1260" y="86" text-anchor="end" hl="lrg">$6,000,000</text></g><g data-at="one+0.00" data-fx="sweep"><bar x="340" y="54" width="700" height="40" class="gray" /></g>
 <g data-at="one+0.12"><text x="0" y="148">Health centers</text><text x="1260" y="148" text-anchor="end">$4,000,000</text></g><g data-at="one+0.12" data-fx="sweep"><bar x="340" y="116" width="467" height="40" class="gray" /></g>
 <g data-at="one+0.24"><text x="0" y="210">Meals</text><text x="1260" y="210" text-anchor="end">$3,500,000</text></g><g data-at="one+0.24" data-fx="sweep"><bar x="340" y="178" width="408" height="40" class="gray" /></g>
 <g data-at="one+0.36"><text x="0" y="272">Housing</text><text x="1260" y="272" text-anchor="end">$2,800,000</text></g><g data-at="one+0.36" data-fx="sweep"><bar x="340" y="240" width="327" height="40" class="gray" /></g>
 <g data-at="one+0.48"><text x="0" y="334">Job training</text><text x="1260" y="334" text-anchor="end">$2,000,000</text></g><g data-at="one+0.48" data-fx="sweep"><bar x="340" y="302" width="233" height="40" class="gray" /></g>
 <g data-at="one+0.60"><text x="0" y="396">Energy bills</text><text x="1260" y="396" text-anchor="end">$900,000</text></g><g data-at="one+0.60" data-fx="sweep"><bar x="340" y="364" width="105" height="40" class="gray" /></g>
 <g data-at="one+0.72"><text x="0" y="458">After school</text><text x="1260" y="458" text-anchor="end">$600,000</text></g><g data-at="one+0.72" data-fx="sweep"><bar x="340" y="426" width="70" height="40" class="gray" /></g>
-<g data-at="one+0.84"><text x="0" y="520">Library</text><text x="1260" y="520" text-anchor="end">$200,000</text></g><g data-at="one+0.84" data-fx="sweep"><bar x="340" y="488" width="23" height="40" class="gray" /></g>
+<g data-at="one+0.84"><text x="0" y="520">Library</text><text x="1260" y="520" text-anchor="end" hl="sml">$200,000</text></g><g data-at="one+0.84" data-fx="sweep"><bar x="340" y="488" width="23" height="40" class="gray" /></g>
 <g data-at="ta"><text x="1320" y="86">Type A</text><text x="1320" y="148">Type A</text><text x="1320" y="210">Type A</text><text x="1320" y="272">Type A</text><text x="1320" y="334">Type A</text></g>
 <g data-at="tb"><text x="1320" y="396">Type B</text><text x="1320" y="458">Type B</text><text x="1320" y="520">Type B</text></g>
 <path data-at="ln" data-fx="sweep" d="M457 46V550" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" /><g data-at="ln"><text x="457" y="30" text-anchor="middle" hl="ln+0.5">Type A threshold: $1,000,000</text></g>
@@ -163,10 +163,10 @@ table All of the federal money spent | Type A threshold
 - @b10 Over $1 billion, to $10 billion | __@bil2* 0.3% of the total__
 - @b20 Over $10 billion, to $20 billion | $30 million
 - @b30 Over $20 billion | 0.15% of the total
-note @trp Use the total for __@trp2* all of the programs__ ;; Never __@trp3=yellow the biggest program__
+note @trp Use the total for __@trp2* all of the programs:__ __@trp4* $20 million__ ;; Never __@trp3=yellow the biggest program:__ __@trp5=yellow $6 million__
 ```
 
-Step one is [one] the size. We draw a line, called [ln] the Type A threshold, and for Bruin, it's at $1 million. [ta] Five programs are over [ti1] the line, so they're Type A. [tb] The other three are Type B. That's all that the letters mean. [mov] But [ti2] the line moves with the total. [f1] Up to $34 million, it stays at $1 million. [f2] From there to $100 million, it's 3 percent of the total. [f4] So a county that spends $50 million has its line at [f5] $1.5 million. [f3] After that, it's flat again, at $3 million, all the way to a billion. [bil] Past a billion, [ti3] it climbs again, [b10] at [bil2] 0.3 percent. Keep that one in mind, for {MIT|M I T}. [b20] Past 10 billion, it's flat at $30 million, [b30] and the very biggest use 0.15 percent. And here's the trap. [trp] You use the total for [trp2] all of the programs, never [trp3] the biggest one.
+Step one is [one] the size. Early childhood spends the most, [lrg] $6 million, and the library spends the least, [sml] $200,000. We draw a line, called [ln] the Type A threshold, and for Bruin, it's at $1 million. [ta] Five programs are over [ti1] the line, so they're Type A. [tb] The other three are Type B. That's all that the letters mean. [mov] But [ti2] the line moves with the total. [f1] Up to $34 million, it stays at $1 million. [f2] From there to $100 million, it's 3 percent of the total. [f4] So take a county that spends $50 million. 3 percent of that is [f5] $1.5 million, and that's its line. [f3] After that, it's flat again, at $3 million, all the way to a billion. [bil] Past a billion, [ti3] it climbs again, [b10] at [bil2] 0.3 percent. Keep that one in mind, for {MIT|M I T}. [b20] Past 10 billion, it's flat at $30 million, [b30] and the very biggest use 0.15 percent. And here's the trap. [trp] You use the total for [trp2] all of the programs, never [trp3] the biggest one. Bruin's line comes from [trp4] its $20 million, and not from [trp5] the $6 million for early childhood.
 
 ## Step 2: which big ones can wait? (big)
 
@@ -191,7 +191,7 @@ table Type A program | Tested lately? | Clean last year? | Low risk?
 - @q5+0.6 Job training | @q5+0.6 Yes | @q5+0.6 Yes | @q5+0.6 Yes
 ```
 
-[go2] So there are five big ones. Do we test them all, every year? No. In step two, a big program can wait if it's [ti1] low risk, and that takes two things. [r1] We tested it as a major program [r1b] in at least one of the last two years. [r2] And last year, it was [r2b] clean. [r3] That means no material weakness, [r4] no modified opinion, [r5] and no questioned costs over 5 percent of what it spent. Even then, we use our judgment. [tst] [q1] Early childhood passes. [q2] The health centers were tested, but last year, [q3] they had [q3b] a qualified opinion. [q4] So they're [ti2] [q4b] not low risk, and we have to test them. [q5] The other three pass. Hold on to that count: four big programs with low risk.
+[go2] So there are five big ones. Do we test them all, every year? No. In step two, a big program can wait if it's [ti1] low risk, and that takes two things. [r1] We tested it as a major program [r1b] in at least one of the last two years. [r2] And last year, it was [r2b] clean. [r3] That means no material weakness, [r4] no modified opinion, [r5] and no questioned costs over 5 percent of what it spent. Even then, we use our judgment. [tst] [q1] Early childhood passes. [q2] The health centers were tested, but last year, [q3] they had [q3b] a qualified opinion, and it isn't enough to be tested if the test went badly. [q4] So they're [ti2] [q4b] not low risk, and we have to test them. [q5] Meals, housing, and job training all pass. Hold on to that count: four big programs with low risk.
 
 ## Step 3: trouble in a small one (little)
 
@@ -264,9 +264,10 @@ svg h=516
 <g data-at="w3"><text x="1320" y="176" hl="w3+0.3">For coverage</text></g>
 <g data-at="w2"><text x="1320" y="424" hl="w2+0.3">High risk</text></g>
 <g data-at="w4"><text class="ax" x="1320" y="52">Not tested</text><text class="ax" x="1320" y="238">Not tested</text><text class="ax" x="1320" y="300">Not tested</text><text class="ax" x="1320" y="362">Not tested</text><text class="ax" x="1320" y="486">Not tested</text></g>
+text @w5 Two years without a test? Then it is __@w6=yellow not low risk anymore__
 ```
 
-[m0] So we have two programs to test. [m1] The health centers and after school come to [m1b] $4.6 million, or 23 percent of Bruin's money. Step four asks if that's enough. [m2] The major programs have to cover at least 40 percent of all of the federal money, and here, that's $8 million. [m3] So two programs are [ti1] not enough. [m3b] We're [m3c] $3.4 million short. [add] We add another program, even one with low risk, that [ti2] gets us there. [a1] Job training gets us to 33 percent. [a2] Housing gets us to 37. [a3] Meals gets us to [a3b] 40.5, and it's the smallest one that does. [low3] Meals was low risk, and [low4] that doesn't matter now, because we need the coverage. [fin] So Bruin has [ti3] three major programs. [w1] The health centers, because they weren't low risk. [w2] After school, because it was high risk. [w3] And meals, for coverage. [w4] We don't test the other five this year.
+[m0] So we have two programs to test. [m1] The health centers and after school come to [m1b] $4.6 million, or 23 percent of Bruin's money. Step four asks if that's enough. [m2] The major programs have to cover at least 40 percent of all of the federal money, and here, that's $8 million. [m3] So two programs are [ti1] not enough. [m3b] We're [m3c] $3.4 million short. [add] We add another program, even one with low risk, that [ti2] gets us there. [a1] Job training gets us to 33 percent. [a2] Housing gets us to 37. [a3] Meals gets us to [a3b] 40.5, and it's the smallest one that does. [low3] Meals was low risk, and [low4] that doesn't matter now, because we need the coverage. [fin] So out of eight, Bruin has [ti3] three major programs, and each is there for its own reason. [w1] The health centers, because they weren't low risk. [w2] After school, because it was high risk. [w3] And meals, for coverage. [w4] We don't test the other five this year. But a big one can't wait forever. [w5] After two years without a test, it [w6] isn't low risk anymore.
 
 ## When 20 percent is enough (half)
 

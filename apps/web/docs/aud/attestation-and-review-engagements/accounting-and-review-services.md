@@ -89,7 +89,7 @@ buckets h=190
   - A review
 - ![warehouse] Over $20 million
   - An audit
-small Gross annual receipts. Small Business Administration rule effective December 17, 2024
+small Gross annual receipts. Small Business Administration rule published December 17, 2024
 ```
 
 <MultipleChoice id="MCQ-AUD-01152">
@@ -1318,6 +1318,14 @@ Sometimes the accountant learns, after the report date, of facts that existed at
 2. Determine whether the financial statements need **revision**
 3. If they do, consider whether management is taking **appropriate action** to inform users who are likely to rely on the statements
 4. If management does not act, notify management and those charged with governance that the accountant will seek to prevent further use of the report, and consider whether to obtain legal advice
+
+**Example:** A CPA compiled the Year 1 statements of Moon Bear Candles, and the report went out in March, Year 2. In June, the CPA learns that the company's most expensive machine had cracked in October, Year 1, so it was already worth almost nothing when the report was issued. The crack is a fact that existed at the report date, so the CPA does not let it go.
+
+- **Management comes first.** The CPA asks the owner about the machine, and they agree that the statements need to be revised.
+- **Then the users.** The owner should tell the bank, which relied on the statements, and send it the revised ones.
+- **If the owner refuses,** the CPA tells the owner and those charged with governance that the CPA will try to keep anyone from relying on the report, and may want to talk to a lawyer first.
+
+Had the machine cracked in April, after the report date, the CPA would have nothing to do: the report was right when it was issued.
 
 <MultipleChoice id="MCQ-AUD-01166">
 

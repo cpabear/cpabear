@@ -42,7 +42,7 @@ svg h=604
 <text x="520" y="588" text-anchor="middle" data-at="aup" hl="aup+0.5*">procedures</text>
 <text x="960" y="534" text-anchor="middle" data-at="scl+0.2">Review</text>
 <text x="1400" y="534" text-anchor="middle" data-at="scl+0.4">Examination</text>
-small @aup The AICPA allows no review of forecasts, internal control, or compliance
+small @nrv The AICPA allows no review of forecasts, internal control, or compliance
 --- @lsu
 # LSU's football team __@ti3 is a big business__
 [left 38]
@@ -71,7 +71,7 @@ list plain
 small Louisiana Legislative Auditor, LSU Athletics Department, issued February 12, 2025
 ```
 
-Sometimes you don't want a CPA's opinion. You want a CPA to do [ti1] exactly what you ask. That's called agreed-upon procedures. [cli] You and [cpa] the CPA [ste] agree on [st2] a list of steps. [dow] The CPA does them, and tells you [do2] what they found. [scl] On our scale, it goes [ti2] all the way to the left, [non] with no assurance at all. A compilation gives none either, but that's for financial statements. [aup] Agreed-upon procedures work for almost anything, and you get facts, and nothing else. [lsu] Here's one about college sports. At {LSU|L S U}, football is [ti3] a big business. [f1] In one year, it brought in $108 million, [f2] and it cost about $55 million. [tic] [nca] The {NCAA|N C double A} [nc2] makes the rules for college sports. And because of those rules, every year, the state's auditor [ti4] goes through a list of steps that {LSU|L S U} agreed to. [k1] It compares the tickets that were sold, given away, and left over [k1a] with the ticket revenue. [k3] It checks the aid for [k3a] 60 student athletes. [say] And in the report, the same words come back [ti5] again and again: [q1] "We found no exceptions." [q2] There's no [q2a] opinion on any of the numbers. [q3] There's only [q3a] what they did, and what they found. [title] In this video, a bank asks us for a job like that. We'll see [who] who's who, [steps] what makes a good step, and [found] what we find. Then we'll [draft] cross out three sentences that aren't allowed, and look at [limit] small differences, at [change] a late change, and at [rest] the rest of the report.
+Sometimes you don't want a CPA's opinion. You want a CPA to do [ti1] exactly what you ask. That's called agreed-upon procedures. [cli] You and [cpa] the CPA [ste] agree on [st2] a list of steps. [dow] The CPA does them, and tells you [do2] what they found. [scl] On our scale, it goes [ti2] all the way to the left, [non] with no assurance at all. A compilation gives none either, but that's for financial statements. [aup] Agreed-upon procedures work for almost anything, [nrv] even where a review isn't allowed, and you get facts, and nothing else. [lsu] Here's one about college sports. At {LSU|L S U}, football is [ti3] a big business. [f1] In one year, it brought in $108 million, [f2] and it cost about $55 million. [tic] [nca] The {NCAA|N C double A} [nc2] makes the rules for college sports. And because of those rules, every year, the state's auditor [ti4] goes through a list of steps that {LSU|L S U} agreed to. [k1] It compares the tickets that were sold, given away, and left over [k1a] with the ticket revenue. [k3] It checks the aid for [k3a] 60 student athletes. [say] And in the report, the same words come back [ti5] again and again: [q1] "We found no exceptions as a result of these procedures." [q2] There's no [q2a] opinion on any of {LSU|L S U}'s numbers. [q3] There's only [q3a] what they did, and what they found. [title] In this video, a bank asks us for a job like that. We'll see [who] who's who, [steps] what makes a good step, and [found] what we find. Then we'll [draft] cross out three sentences that aren't allowed, and look at [limit] small differences, at [change] a late change, and at [rest] the rest of the report.
 
 ## Who asks, and who answers (who)
 
@@ -124,7 +124,7 @@ Panda Industries wants a loan from Kodiak Bank. [sum] Panda has a list that says
 [left 38]
 image two-answers 1:1 w=500
 [right]
-big "Review the receivables // for reasonableness"
+big @qv "Review the receivables // for reasonableness"
 list plain
 - @va1 I might say __@va1a yes__
 - @va2 You might say __@va2a no__
@@ -141,16 +141,16 @@ list
 - (x@b1) @b1 __@b1+0.2=yellow Review, evaluate, understand__
 - (v@b2) @b2 __@b2+0.2 Compare, add up, count, trace__
 --- @srt
-# On the exam, you will see __@ti4 both kinds__
+# Two more steps, and __@ti4 only one works__
 [left 38]
-image exam-desk 1:1 w=460
+image aging-piles 1:1 w=480
 [right]
 list
 - (x@c1) @c1 "Evaluate whether the // allowance is __@c2=yellow adequate"__
 - (v@c3) @c3 "Trace 25 invoice dates to // __@c4* their age groups"__
 ```
 
-First, we have to agree on the steps. The bank sends us a list, and it's [ti1] too vague. It says, "Review the receivables for reasonableness." What would you do with that? You and I could both do our best. [va1] I might come back and say [va1a] yes, [va2] and you might look at the same list, and say [va2a] no. [va3] A step like that [va3a] doesn't work. [fix] We're allowed to help the bank, so we [ti2] rewrite it together. [v1] [w1] Cross that out. [n1] Instead, [n1a] compare 30 customer balances with their invoices. [v2] Next, "make sure that the list is right." Right how? [w2] Cross that out, too. [n2] [n2a] Add it up, and compare the total [n2b] with the ledger. [tst] And there's one question that [ti3] tests every step. Would another CPA [te1] get the same answer? [b1] Words like "review," "evaluate," and "understand" usually fail. [b2] Words like "compare," "add up," and "count" usually pass. [srt] On the exam, you'll see [ti4] both kinds. [c1] Is the allowance for bad debts [c2] adequate? That's a conclusion, so we can't agree to it. [c3] But we can take the dates on 25 invoices, and trace them to [c4] the age groups on the list. Each one matches, or it doesn't.
+First, we have to agree on the steps. The bank sends us a list, and it's [ti1] too vague. It says, [qv] "Review the receivables for reasonableness." What would you do with that? You and I could both do our best. [va1] I might come back and say [va1a] yes, [va2] and you might look at the same list, and say [va2a] no. [va3] A step like that [va3a] doesn't work. [fix] We're allowed to help the bank, so we [ti2] rewrite it together. [v1] [w1] Cross that out. [n1] Instead, [n1a] compare 30 customer balances with their invoices. [v2] Next, "make sure that the list is right." Right how? [w2] Cross that out, too. [n2] [n2a] Add it up, and compare the total [n2b] with the ledger. [tst] And there's one question that [ti3] tests every step. Would another CPA [te1] get the same answer? [b1] Words like "review," "evaluate," and "understand" usually fail. [b2] Words like "compare," "add up," and "count" usually pass. [srt] Here are two more steps, and [ti4] only one of them works. Some of Panda's bills are old, so will they ever be paid? [c1] Is the allowance for bad debts [c2] adequate? That's a conclusion, so we can't agree to it. [c3] But we can take the dates on 25 invoices, and trace them to [c4] the age groups on the list. Each one matches, or it doesn't.
 
 ## What we find (found)
 
@@ -208,7 +208,7 @@ text "...reported __@t1 $298,954__ as direct // overhead and administrative // e
 small Louisiana Legislative Auditor, // Louisiana Tech University Athletics Department, // issued February 11, 2026
 ```
 
-Now, somebody at our firm [ti1] writes a draft of the report. We go through it, and ask one thing about each sentence. Is it a fact, or is it [fa1] what we think? [fa2] We keep [fa3] the facts, [fa4] and cross out [fa5] the rest. [cro] [p1] For the first step, the draft says that nothing came to our attention. [k1] That's how a review talks, and it sounds like assurance. [s1] So [ti2] just write the fact: [s1a] we found no exceptions. [p2] For the second step, it says that the balances appeared reasonable, except for small differences. [k2] "Reasonable" is an opinion, and so is "small." [s2] We list [s2a] all five differences, to the dollar. [p3] And at the bottom, it says that in our opinion, the receivables are fairly stated. [k3] That's what an auditor says, and we only looked at 30 balances. [s3] We cross it out, and put [s3a] nothing in its place. [tec] So what does a good finding look like? Here's a real one, from the same state auditor, about Louisiana Tech. [t1] It reported about $299,000 as an expense, when it [t2] should have been capitalized. The university fixed it. So a finding has [ti3] a number, and it says what was wrong. Anybody can check it.
+Now, somebody at our firm [ti1] writes a draft of the report. We go through it, and ask one thing about each sentence. Is it a fact, or is it [fa1] what we think? [fa2] We keep [fa3] the facts, [fa4] and cross out [fa5] the rest. [cro] [p1] For the first step, the draft says that nothing came to our attention. [k1] That's how a review talks, and it sounds like assurance. [s1] So [ti2] just write the fact: [s1a] we found no exceptions. [p2] For the second step, it says that the balances appeared reasonable, except for small differences. [k2] "Reasonable" is an opinion, and so is "small." [s2] We list [s2a] all five differences, to the dollar. [p3] And at the bottom, it says that in our opinion, the receivables are fairly stated. [k3] That's what an auditor says, and we only did two steps. [s3] We cross it out, and put [s3a] nothing in its place. [tec] So what does a good finding look like? Here's a real one, from the same state auditor, about Louisiana Tech. [t1] It reported $298,954 as an expense, when it [t2] should have been capitalized. The university fixed it. So a finding has [ti3] a number, and it says what was wrong. Anybody can check it.
 
 ## Forty dollars (limit)
 
@@ -256,10 +256,10 @@ Do we really have to tell a bank about [ti1] $40? [all] Yes. [au1] In an audit, 
 ```screen
 # In April, the bank __@ti1 wants one more step__
 timeline -0.4..3.2 pad=0
-- @t1 0 w=260 __@t1a April 3__ ;; We agree // on two steps
-- @t2 1 w=260 __@t2a April 11__ ;; The bank // adds a third
-- @t3 2 w=260 __@t3a* April 20__ ;; It acknowledges // all three
-- @t4 3 w=260 __@t4a April 24__ ;; Our report
+- @t1 0 w=260 __@t1+0.5 April 3__ ;; We agree // on two steps
+- @t2 1 w=260 __@t2+0.5 April 11__ ;; The bank adds // 25 invoice dates
+- @t3 2 w=260 __@t3+0.5* April 20__ ;; It acknowledges // all three
+- @t4 3 w=260 __@t4+0.5 April 24__ ;; Our report
 note @bef What is the deadline? ;; The bank has to say that the steps are right for it __@be2* before we issue the report__
 --- @ass
 # Does Panda Industries have to __@ti2 sign a claim__?
@@ -268,7 +268,7 @@ table A written assertion | Do we need it?
 - @x2 __@x2a Agreed-upon procedures__ | __@x2b=yellow* No__
 ```
 
-Can the steps change once we've started? They can. [t1] On [t1a] April 3, we agree on two steps. [t2] On [t2a] April 11, the bank [ti1] wants a third one: those 25 invoice dates. That's fine. [t3] On [t3a] April 20, it acknowledges that all three are right for what it needs. [t4] And on [t4a] April 24, we issue our report. [bef] That's the deadline. The bank has to acknowledge the steps [be2] before the report goes out. [ass] And what about Panda? Does it have to [ti2] sign a claim that its list is right? [x1] In an examination, when [x1a] the company did the measuring, [x1b] we ask for a written assertion. [x2] For [x2a] agreed-upon procedures, we [x2b] don't need one.
+Can the steps change once we've started? They can. [t1] On April 3, we agree on two steps. [t2] On April 11, the bank [ti1] wants a third one: those 25 invoice dates. That's fine. [t3] On April 20, it acknowledges that all three are right for what it needs. [t4] And on April 24, we issue our report. [bef] That's the deadline. The bank has to acknowledge the steps [be2] before the report goes out. [ass] And what about Panda? Does it have to [ti2] sign a claim that its list is right? [x1] In an examination, when [x1a] the company did the measuring, [x1b] we ask for a written assertion. [x2] For [x2a] agreed-upon procedures, we [x2b] don't need one.
 
 ## What else the report says (rest)
 
@@ -303,7 +303,7 @@ fork
 - @o4 (end) __@o5 Only the readers that we name__
 ```
 
-The rest of the report is there so nobody gets the wrong idea. [y1] It says that the bank [y1a] "has agreed to and [y1b] acknowledged" the procedures, so the reader knows [ti1] whose steps these are. [y2] And it says that the report "may not be suitable for [y3] any other purpose." [y4] So if another bank gets a copy, it has to decide if [y5] these steps are right for it. [isn] Then it says [ti2] what it isn't. [j1] We were [j1a] not engaged to do [j2] an examination or a review, so there's no opinion, and no conclusion. [j3] And if we'd done more, we [j3b] might have found more. [j4] In plain words, we didn't look [j5] anywhere else. [rdr] So who can [ti3] read this report? You might think that it's only for the bank. [o1] But it's only restricted if we decide that it needs to be. [o2] If we don't, [o3] anybody can use it. [o4] If we do, we add an alert, and it's for [o5] the readers that we name.
+The rest of the report is there so nobody gets the wrong idea. [y1] It says that the bank [y1a] "has agreed to and [y1b] acknowledged" the procedures, so the reader knows [ti1] whose steps these are. [y2] And it says that the report "may not be suitable for [y3] any other purpose." [y4] So if another bank gets a copy, it has to decide if [y5] these steps are right for it. [isn] Then it says [ti2] what it isn't. [j1] We were [j1a] not engaged to do [j2] an examination or a review, and we didn't do one. So there's no opinion, and no conclusion. [j3] And if we'd done more steps, other things [j3b] might have come up, and we'd have reported those, too. [j4] In plain words, we didn't look [j5] anywhere else. [rdr] So who can [ti3] read this report? You might think that it's only for the bank. [o1] But it's only restricted if we decide that it needs to be. [o2] If we don't, [o3] anybody can use it. [o4] If we do, we add an alert, and it's for [o5] the readers that we name.
 
 ## Who does what (recap)
 

@@ -256,6 +256,8 @@ The report:
 
 Two points are tested often. First, the report is issued **even when nothing is found**; the auditor simply states that no material weaknesses or reportable noncompliance were identified. Second, it gives **no opinion** on internal control or on compliance. Noncompliance and fraud that are less than material but still warrant the attention of those charged with governance are communicated in writing to officials of the audited entity.
 
+MIT's audit shows both points. The university spends about \$2 billion of federal money a year, so next to the opinion on its statements for the year ended June 30, 2025, its auditor, PwC, signed a [second report](https://vpf.mit.edu/sites/default/files/downloads/AuditReport/2025_mit_uniform_guidance_report.pdf). It found no material weakness, and "no instances of noncompliance or other matters that are required to be reported under *Government Auditing Standards*." The report was issued all the same. On internal control, it says, "Accordingly, we do not express an opinion on the effectiveness of the Institute's internal control."
+
 <Picture name="one-signature" />
 
 Each finding is developed using the **elements of a finding**: the **criteria** (what should be), the **condition** (what is), the **cause** (why it happened), and the **effect or potential effect** (the consequence of the gap between condition and criteria), usually followed by a recommendation.
@@ -332,7 +334,7 @@ GAGAS findings are developed using four elements. The criteria are what should b
 
 Ordinarily, an auditor's duty of confidentiality keeps findings within the client. Because public money is at stake, GAGAS adds two situations in which the auditor must report identified or suspected **fraud or noncompliance** directly to parties **outside** the audited entity:
 
-1. Management fails to meet a **legal or regulatory requirement** to report the matter to specified external parties. The auditor first tells **those charged with governance** about the failure. If the entity still does not report as soon as practicable, the auditor reports the information directly to the parties the law or regulation specifies.
+1. Management fails to meet a **legal or regulatory requirement** to report the matter to specified external parties. The auditor first tells **those charged with governance** about the failure. If the entity still does not report as soon as practicable, the auditor reports the information directly to the parties the law or regulation specifies. For example, if a state law makes every city report thefts to the state, and a city will not do it even after the auditor has told its council, the auditor tells the state.
 2. Management fails to take **timely and appropriate steps** to respond to fraud or noncompliance that is likely to have a material effect and involves **funding received directly or indirectly from a government agency**. The auditor first reports management's failure to those charged with governance. If the entity still does not act as soon as practicable, the auditor reports the failure directly to the **funding agency**.
 
 These duties outlast the engagement: they apply even if the auditor resigns or is dismissed before the audit is complete. And when management says it has already reported a matter, the auditor obtains evidence, such as a confirmation from the outside party, to corroborate the claim; if it cannot, the auditor reports directly.
