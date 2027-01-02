@@ -60,7 +60,7 @@ They cover both formats, three of the four content areas, and five kinds of pict
 
 | Video | Why |
 |---|---|
-| 13.1 Build the auditor's report, one paragraph at a time | A document that fills in as you talk, which is the picture that much of AUD depends on |
+| 13.1 Build the auditor's report | A document that fills in as you talk, which is the picture that much of AUD depends on |
 | 7.2 Vouching and tracing: which way are you going? | A short lesson on a pair of terms that candidates mix up, settled by which way one line is drawn |
 | 9.4 Monetary unit sampling: every dollar gets a number | A sampling plan worked with numbers from start to finish, on one long bar |
 | 6.7 Walk one sale through the system | A case told through one order's documents, with a gap in a control's design waiting in one of them |
@@ -325,7 +325,7 @@ Real case for 13.2: Not a scandal, but the real report to mark up: the auditor's
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 13.1 | Build the auditor's report, one paragraph at a time | Worked problem | 10 | Blank letterhead that fills in section by section, with the reason for each | [AUD-00925](https://cpabear.com/ref/MCQ-AUD-00925) |  | [Audit Reports: Unmodified and Modified Opinions](https://cpabear.com/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-unmodified-opinion), [Sample Audit Reports](https://cpabear.com/textbook/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion) |
+| 13.1 | Build the auditor's report | Worked problem | 10 | Blank letterhead that fills in section by section, with the reason for each | [AUD-00925](https://cpabear.com/ref/MCQ-AUD-00925) |  | [Audit Reports: Unmodified and Modified Opinions](https://cpabear.com/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-unmodified-opinion), [Sample Audit Reports](https://cpabear.com/textbook/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion) |
 | 13.2 | The public company report and its critical audit matters | Worked problem | 9 | A real public report marked up, then two filters that decide what becomes a critical audit matter | [AUD-00889](https://cpabear.com/ref/MCQ-AUD-00889) | TBS-AUD-00042 | [Audit Reports: Unmodified and Modified Opinions](https://cpabear.com/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report) |
 | 13.3 | Which opinion? Material, pervasive, or neither | Worked problem | 9 | Two by two grid of cause and reach, with four cases placed in it | [AUD-00896](https://cpabear.com/ref/MCQ-AUD-00896) | TBS-AUD-00039 | [Audit Reports: Unmodified and Modified Opinions](https://cpabear.com/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions) |
 | 13.4 | Write a qualified report: the numbers, then the words | Worked problem | 10 | Cabins with no depreciation, from the first number to the finished report |  | TBS-AUD-00043 | [Audit Reports: Unmodified and Modified Opinions](https://cpabear.com/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#describing-the-matter-in-the-basis-section) |

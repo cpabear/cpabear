@@ -1,6 +1,6 @@
 # The TCP series
 
-A series of 99 videos for the TCP section (79 original videos plus 20 expansion lessons in the modern Rob format), about 16.2 hours in total. The average is 9.8 minutes, and the longest is 13. The order follows the book, with four small moves explained under Units.
+A series of 99 videos for the TCP section (79 original videos plus 20 expansion lessons in the modern Rob format), about 16 hours in total. The average is 9.7 minutes, and the longest is 12. The order follows the book, with four small moves explained under Units.
 
 - **Worked problem** (91): a short rule, then one problem solved line by line. TCP is mostly computation, so most of the series is this. A planning video sets two or three choices side by side, with the tax on each.
 - **Lesson** (8 videos): one idea, and a diagram that builds as you talk.
@@ -16,20 +16,20 @@ The questions in the Question column have short stems: a median of 53 words and 
 
 | Unit | Videos | Minutes |
 |---|---:|---:|
-| 0. Start here | 1 | 6 |
-| 1. Pay in stock, children, and work abroad | 6 | 53 |
-| 2. Year-end planning for individuals | 10 | 96 |
-| 3. Loss limits | 6 | 59 |
-| 4. Gifts and family finances | 11 | 109 |
-| 5. C corporations and their shareholders | 8 | 74 |
-| 6. Groups and borders | 7 | 69 |
-| 7. Owners of S corporations and partnerships | 13 | 137 |
-| 8. Trusts and exempt organizations | 6 | 58 |
+| 0. Start here | 1 | 10 |
+| 1. Pay in stock, children, and work abroad | 6 | 61 |
+| 2. Year-end planning for individuals | 10 | 99 |
+| 3. Loss limits | 6 | 55 |
+| 4. Gifts and family finances | 11 | 110 |
+| 5. C corporations and their shareholders | 8 | 73 |
+| 6. Groups and borders | 7 | 68 |
+| 7. Owners of S corporations and partnerships | 13 | 122 |
+| 8. Trusts and exempt organizations | 6 | 56 |
 | 9. Choosing, forming, and closing an entity | 5 | 51 |
-| 10. Planning for companies and their owners | 11 | 110 |
-| 11. Exchanges and conversions | 4 | 36 |
-| 12. Character of gain, and related parties | 11 | 116 |
-| **Total** | **99** | **974** |
+| 10. Planning for companies and their owners | 11 | 109 |
+| 11. Exchanges and conversions | 4 | 39 |
+| 12. Character of gain, and related parties | 11 | 109 |
+| **Total** | **99** | **962** |
 
 Four topics leave the book's order, each so that a viewer meets the idea it rests on first:
 
@@ -120,11 +120,11 @@ Question and simulation IDs are from the book. Each source link opens the first 
 | 2.3 | This year or next: timing, and a change in the law | Worked problem | 9 | A line at New Year's Day, with each item of income and each deduction moved to one side of it | [TCP-00060](https://cpabear.com/ref/MCQ-TCP-00060) | TBS-TCP-00001 | [Year-End Tax Planning](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions) |
 | 2.4 | Bunching: two years of deductions in one | Worked problem | 9 | Two years as columns beside a standard deduction line, then the same gifts stacked into one year | [TCP-00068](https://cpabear.com/ref/MCQ-TCP-00068) | TBS-TCP-00062 | [Health Accounts, Deductions, and Estimated Tax](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#itemized-deductions), [Year-End Tax Planning](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction) |
 | 2.5 | Which asset to give to charity | Worked problem | 9 | Two blocks of stock side by side, each with its value, its basis, and the tax that giving it saves | [TCP-00054](https://cpabear.com/ref/MCQ-TCP-00054) |  | [Health Accounts, Deductions, and Estimated Tax](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property) |
-| 2.6 | Which losing positions to sell | Worked problem | 11 | A December timeline with a date for each of three stocks, and a schedule of the tax that each sale saves |  | TBS-TCP-00071 | [Year-End Planning for Investments and Retirement](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit) |
+| 2.6 | Which losing positions to sell | Worked problem | 12 | A December timeline with a date for each of three stocks, and a schedule of the tax that each sale saves |  | TBS-TCP-00071 | [Year-End Planning for Investments and Retirement](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit) |
 | 2.7 | IRA money in December: required withdrawals, gifts, and conversions | Worked problem | 9 | A December calendar with three moves on one IRA, numbered in the order they must happen | [TCP-00869](https://cpabear.com/ref/MCQ-TCP-00869) | TBS-TCP-00036 | [Year-End Planning for Investments and Retirement](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions), [Year-End Tax Planning](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions) |
 | 2.8 | Short on estimated tax in December | Worked problem | 9 | Four payment dates on a timeline, with the shortfall shaded and December withholding spread back over all four | [TCP-00094](https://cpabear.com/ref/MCQ-TCP-00094) | TBS-TCP-00005 | [Health Accounts, Deductions, and Estimated Tax](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments), [Year-End Planning for Investments and Retirement](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year) |
 | 2.9 | A year-end plan for one couple: three options compared | Worked problem | 11 | A projection worksheet filled in for this year and next, then refilled under each option | [TCP-00847](https://cpabear.com/ref/MCQ-TCP-00847) |  | [Year-End Planning for Investments and Retirement](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts), [Year-End Tax Planning](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection) |
-| 2.10 | Gifts to charity: limits, foundations, and bargain sales | Worked problem | 11 | A four-bar AGI ceiling chart, a 2/37 cap bridge, and paired sale-and-gift bars splitting basis in a bargain sale |  |  | [Health Accounts, Deductions, and Estimated Tax](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property) |
+| 2.10 | Gifts to charity: limits, foundations, and bargain sales | Worked problem | 10 | A four-bar AGI ceiling chart, a 2/37 cap bridge, and paired sale-and-gift bars splitting basis in a bargain sale |  |  | [Health Accounts, Deductions, and Estimated Tax](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property) |
 
 ### 3. Loss limits
 

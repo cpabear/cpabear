@@ -191,7 +191,7 @@
     "title": "Which losing positions to sell",
     "folder": "2-6-losing-positions-simulation",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 12,
     "visual": "A December timeline with a date for each of three stocks, and a schedule of the tax that each sale saves",
     "simulation": "TBS-TCP-00071",
     "chapter": "Year-End Planning for Investments and Retirement",
@@ -257,7 +257,7 @@
     "title": "Gifts to charity: limits, foundations, and bargain sales",
     "folder": "2-10-gifts-to-charity-limits",
     "type": "worked problem",
-    "minutes": 11,
+    "minutes": 10,
     "visual": "A four-bar AGI ceiling chart, a 2/37 cap bridge, and paired sale-and-gift bars splitting basis in a bargain sale",
     "chapter": "Health Accounts, Deductions, and Estimated Tax",
     "sources": [
