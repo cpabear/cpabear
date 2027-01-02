@@ -570,6 +570,19 @@ Additions are \$1,200,000 + \$2,000,000 + \$2,500,000 = \$5,700,000, and deducti
 
 **Accumulated plan benefits** are the future benefits attributable to employees' service to date, measured at their actuarial present value using assumptions about discount rates, mortality, retirement ages, and turnover. They are reported in three categories: vested benefits of participants currently receiving payments, other vested benefits, and nonvested benefits.
 
+### The Plan's Number and the Employer's {/* #the-plans-number-and-the-employers */}
+
+The plan and its sponsor both measure the same pensions, and they get different answers. Accumulated plan benefits rest on employees' pay and service **to date**, so they leave out future raises. The **projected benefit obligation (PBO)**, which the employer uses in its own statements, includes the raises that employees are expected to get before they retire, when the pension formula depends on them. The PBO is therefore usually the larger number, and it never appears on the plan's statements as the plan's obligation.
+
+For example, a pension pays 2% of final pay for each year of service. An employee has worked 10 years, earns \$60,000 now, and is expected to earn \$90,000 at retirement. The pension that each set of books measures, before discounting, is:
+
+| Books | Pay used | Yearly pension earned so far |
+| --- | --- | ---: |
+| The plan's (accumulated plan benefits) | \$60,000, today's pay | 2% × 10 × \$60,000 = \$12,000 |
+| The employer's (PBO) | \$90,000, expected final pay | 2% × 10 × \$90,000 = \$18,000 |
+
+So to find a plan's funded status from its own statements, compare its net assets with accumulated plan benefits, not with the PBO.
+
 ### Example: Statement of Accumulated Plan Benefits {/* #example-statement-of-accumulated-plan-benefits */}
 
 ```statement
@@ -645,7 +658,7 @@ stack max=26000000 In Panda's own statements, with future raises
 
 <Picture name="hourglass" />
 
-This statement reconciles the obligation from the beginning of the year to the end. At a minimum, the effects of plan amendments, changes in the nature of the plan (such as a merger), and changes in actuarial assumptions must be shown when significant. The benefits paid here are the same \$2,850,000 shown as a deduction from net assets.
+This statement reconciles the obligation from the beginning of the year to the end. At a minimum, the effects of plan amendments, changes in the nature of the plan (such as a merger), and changes in actuarial assumptions must be shown when significant. The benefits paid here are the same \$2,850,000 shown as a deduction from net assets. Contributions and investment gains or losses are not here, because they change what the plan has and not what it has promised. A higher discount rate lowers the obligation, since a smaller amount set aside today would grow to pay the same benefits.
 
 ```statement
 Bear Co. Pension Plan

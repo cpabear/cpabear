@@ -96,6 +96,7 @@ Each statement covers its own set of periods:
 | Balance sheet | The end of the most recent fiscal quarter and the end of the preceding fiscal year |
 | Income statement (and comprehensive income) | The most recent quarter and the year to date, each with the same period of the preceding year |
 | Statement of cash flows | The year to date, with the same period of the preceding year |
+| Changes in stockholders' equity (a statement or a note) | The year to date, with the same period of the preceding year, and a subtotal for each quarter |
 
 Two details trip people up. The comparative balance sheet is the last annual one, not the one at the same quarter-end a year earlier; a company adds that one only when it is needed to understand seasonal swings in its financial condition. And the statement of cash flows has no quarter-only column.
 
@@ -221,7 +222,7 @@ timeline 0..10
 
 **MD&A** is management's explanation of the financial statements, written so that investors can see the company "through the eyes of management." Its objective is to give the information needed to understand the company's financial condition, changes in it, and results of operations, with emphasis on known trends, events, and uncertainties that are reasonably likely to affect the future. MD&A covers:
 
-- **Liquidity and capital resources**, including material cash requirements from known contractual and other obligations. Off-balance-sheet arrangements no longer get a separate section: an instruction to Item 303 calls for material ones to be discussed in the broader context of MD&A, wherever they affect the company. Most such arrangements bear on cash needs and funding, so they are usually discussed here, and the capital resources discussion must consider any off-balance-sheet financing arrangements.
+- **Liquidity and capital resources**, including material cash requirements from known contractual and other obligations. Management looks at the next 12 months and, separately, at the time after that, and says how the company expects to get the cash it will need. The table of contractual obligations that older filings show is no longer required, but the obligations still have to be discussed. Off-balance-sheet arrangements no longer get a separate section: an instruction to Item 303 calls for material ones to be discussed in the broader context of MD&A, wherever they affect the company. Most such arrangements bear on cash needs and funding, so they are usually discussed here, and the capital resources discussion must consider any off-balance-sheet financing arrangements.
 - **Results of operations**, including significant components of revenue and expense, unusual events, and the reasons for material changes.
 - **Critical accounting estimates**: estimates that involve a significant level of uncertainty and have had or are reasonably likely to have a material effect, with why they are uncertain and how sensitive they are.
 
@@ -260,6 +261,28 @@ Grizzly Inc., an SEC registrant, has material off-balance-sheet arrangements: gu
 MD&A covers liquidity and capital resources, results of operations, and critical accounting estimates. Under the current Item 303, off-balance-sheet arrangements do not get a section of their own: material ones are discussed in the broader context of MD&A, wherever they affect the company. Guarantees that could require material cash payments affect Grizzly's liquidity, so they are discussed within liquidity and capital resources, where the company explains its material cash requirements and the commitments that could affect its liquidity. Older materials that show a separate off-balance-sheet section or a contractual obligations table are out of date.
 
 </MultipleChoice>
+
+### Price, Volume, and What Management Already Knows {/* #price-volume-and-what-management-already-knows */}
+
+"Revenue grew by 33%" says what happened, not why. When revenue changes materially, MD&A describes how much of the change came from **prices**, how much from the **volume** of goods or services sold, and how much from **new products**. Investors need the split because a price increase is hard to repeat every year, while more customers may keep coming.
+
+For example, the Cloud segment of Panda Industries had 15,000 customers in Year 1, who paid \$1,000 each. In Year 2, it had 16,000 customers, who paid \$1,250 each, so its revenue grew from \$15,000,000 to \$20,000,000:
+
+- **Volume:** 1,000 more customers × \$1,000, the old price = \$1,000,000
+- **Price:** 16,000 customers × \$250 more = \$4,000,000
+
+```drawing
+id: FIG-BAR-01535
+# Most of the growth is a higher price
+text: Cloud's revenue grew by $5,000,000. Of that, $1,000,000 came from 1,000 more customers, and $4,000,000 came from charging each of 16,000 customers $250 more.
+stack max=5000000 Growth in Cloud's revenue: $5,000,000
+- gray 1000000 $1,000,000 ;; Volume
+- green 4000000 $4,000,000 ;; Price
+```
+
+MD&A also looks ahead. Suppose that in December, a rival starts to sell the same service for \$900. Cloud has lost no sales yet, but management knows about the rival, and lower revenue is reasonably likely, so the company discusses it in this year's MD&A rather than waiting for sales to fall.
+
+For a critical accounting estimate, the sensitivity is a computation too. Panda Industries sold \$25,000,000 of laptops and expects warranty repairs to cost 2% of sales, or \$500,000. At 4%, the cost would be \$1,000,000, and income before taxes would be \$500,000 lower. If that is material, MD&A gives the effect along with the reason that the estimate is uncertain.
 
 ---
 
