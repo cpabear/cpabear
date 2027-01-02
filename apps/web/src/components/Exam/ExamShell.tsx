@@ -92,8 +92,7 @@ const nothing = (): void => {};
  * submit.
  *
  * It is laid out like the exam's own screen, with its ribbon, its toolbar, and
- * its clock (exam.css), and came from the test bank
- * (github.com/cpabear/testbank, app/exam).
+ * its clock (exam.css).
  */
 export default function ExamShell(props: ExamShellProps) {
   const { exam, visible, questionOf, onResult, preview } = props;

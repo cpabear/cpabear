@@ -9,8 +9,7 @@
  * an answer, which the exam does not have and which looks as it does in the
  * book. What a question says is easier to read than on the exam, in Roboto with
  * its own letter spacing and more room between lines. The class names are
- * global, not a CSS module's, so that the file stays close to the test bank's
- * (github.com/cpabear/testbank).
+ * global rather than a CSS module's, shared across the exam view stylesheets.
  */
 
 /* The window, in place of the site. */
