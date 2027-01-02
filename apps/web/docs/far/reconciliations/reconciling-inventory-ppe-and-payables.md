@@ -582,7 +582,6 @@ Never force one record to the other's total. Reconcile cost and accumulated depr
 id: FIG-FAR-00192
 # A net $8,000 hides two large differences
 text: Two bars. The ledger's cost is $65,000 higher than the register's, $25,000 for the forklift and $40,000 for the warehouse addition. Its accumulated depreciation is $57,000 higher, $25,000 for the forklift, $30,000 for the impairment, and $2,000 for the mixer. The ledger is wrong about the forklift and the mixer, and the register about the other two.
-slide: far/5.7/explain
 stack max=65000 Cost: the ledger is $65,000 higher
 - green 25000 $25,000 ;; Forklift
 - gray 40000 $40,000 ;; Warehouse addition
@@ -798,7 +797,7 @@ The additions line is where capitalization errors collect, so reviewers test it 
 id: FIG-FAR-00193
 # Test additions from both sides
 text: Two directions. Going from the additions to their invoices finds repairs recorded as assets. Going through repairs expense finds an asset's costs recorded as repairs.
-slide: far/5.7/adds
+slide: far/5.7/service/4
 buckets h=210
 - ![magnifier] From additions to invoices
   - Finds repairs // recorded as assets
@@ -890,7 +889,7 @@ If Bear pays the project's last invoice on December 15, the answer is the same, 
 id: FIG-FAR-00194
 # Depreciation starts when the line is in use
 text: A timeline from October to December. Bear Co.'s packing line is in use from October 1, so it has three months of depreciation, $2,250. The last invoice, paid on December 15, does not matter.
-slide: far/5.7/adds/4
+slide: far/5.7/floor/3
 timeline pad=0 8..12.6
 - 9 October 1 ;; The line is in use
 - 11.5 ^ December 15 ;; The last invoice is paid

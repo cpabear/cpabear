@@ -240,7 +240,7 @@ A prior period adjustment skips this year's income statement altogether. Suppose
 id: FIG-FAR-01678
 # Each item keeps its own tax
 text: Four items and the tax that goes with each. Continuing operations carry income tax expense of $168,000. The discontinued operations' loss is shown after the $21,000 of tax that it saves. The unrealized gain in OCI is shown after its $8,400 of deferred tax. The correction of last year's repairs reaches retained earnings after the $4,200 of tax that it saves.
-slide: far/12.9/fork
+slide: far/12.9/hook/2
 cards h=230
 - ![shop] Continuing operations ;; Tax expense: // $168,000
 - ![closed-store] Discontinued operations ;; Tax saved: // $21,000

@@ -812,7 +812,7 @@ small $858,000 over 27.5 years is $31,200 a year, and 7.5 months are $19,500.
 
 #### Section 179 Property Must Be Purchased {/* #section-179-property-must-be-purchased */}
 
-<Picture name="reg/7.6/pickup" />
+<Picture name="work-pickup" />
 
 The table's last column says which classes qualify for Section 179, but how an asset was acquired matters too. Section 179 covers only property acquired by **purchase**, and the Code defines purchase narrowly. Property does not qualify if it was acquired:
 

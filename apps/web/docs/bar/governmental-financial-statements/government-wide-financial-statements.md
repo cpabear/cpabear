@@ -866,7 +866,7 @@ The \$8,000,000 of capital outlay and the \$2,000,000 of principal are gone enti
 id: FIG-BAR-00177
 # Capital outlay and principal are not expenses
 text: A running total from Bear County's fund expenditures to its expenses. Expenditures are $19,400,000. Taking out $8,000,000 of capital outlay and $2,000,000 of bond principal, then adding $3,200,000 of depreciation and $150,000 of accrued interest, gives expenses of $12,750,000.
-slide: bar/13.10/five/2
+slide: bar/13.10/cost
 bridge h=420 lines=2 $
 - (start) Fund // expenditures | 19400000
 - Capital // outlay | -8000000
