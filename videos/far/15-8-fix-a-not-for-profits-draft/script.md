@@ -19,13 +19,14 @@ list plain
 - @h1 Giving Children Hope reported // __@h1b over $34.9 million__ of donated medicine
 - @h2 The givers were // two of __@h2b* its own affiliates__
 - @h3 They had bought it // from a wholesaler __@h3b in the Netherlands__
-small California Attorney General, press release, January 29, 2019
+small California Attorney General, January 29, 2019
 --- @pd
 # They had paid __@ti2=yellow less than $225,000__
 columns h=400 $
 - @p1 gray What Giving Children Hope // reported, over | ((@p1b=black 34900000))
 - @p2 green What its affiliates // paid, less than | ((@p2b 225000))
-small California Attorney General, press release, January 29, 2019
+text @p5 That is __@p5b=yellow more than 150 times__ as much
+small California Attorney General, January 29, 2019
 --- @st
 # A number is only as good as __@ti3 its papers__
 [left 38]
@@ -34,10 +35,10 @@ image magnifier 1:1 w=460
 list plain
 - @p4 The attorney general said that it // __@p4b* should not have reported that__
 - @p3 It agreed to pay __@p3b $400,000__, // and to end the program
-small California Attorney General, press release, January 29, 2019
+small California Attorney General, January 29, 2019
 ```
 
-[h1] A California charity called Giving Children Hope reported that it was given [h1b] over $34.9 million of medicine. [ti1] That's a very large gift. [h2] It came from two of [h2b] its own affiliates, [h3] and they had bought it from a wholesaler [h3b] in the Netherlands. [pd] What had they paid? [p2] [ti2] Less than [p2b] $225,000. [p1] That's next to [p1b] $34.9 million. [st] [p4] California's attorney general said that the charity [p4b] should not have reported that number. [p3] In a settlement in 2019, it agreed to pay [p3b] $400,000, and to end the program. So a number is only as good as [ti3] the papers behind it. [title] In this video, [draft] a food bank gives us its draft, and a folder of six papers. We'll check [grant] a grant letter, [class] a pledge and a vote of the board, [food] a delivery, [spent] some receipts, [bank] and a letter from the bank. Then we'll [proof] prove that the answer is right.
+A not-for-profit's numbers can add up, and still be wrong. Take this charity in California, [h1] called Giving Children Hope. It reported that it was given [h1b] over $34.9 million of medicine. [ti1] That's a very large gift. [h2] It came from two of [h2b] its own affiliates, [h3] and they had bought it from a wholesaler [h3b] in the Netherlands. [pd] What had they paid? [p2] [ti2] Less than [p2b] $225,000. [p1] Put that next to [p1b] $34.9 million. [p5] The number that the charity reported is [p5b] more than 150 times as much. [st] [p4] California's attorney general said that the charity [p4b] should not have reported that number. [p3] In a settlement in 2019, it agreed to pay [p3b] $400,000, and to end the program. So a number is only as good as [ti3] the papers behind it. [title] In this video, [draft] a food bank gives us its draft, and a folder of six papers. We'll check [grant] a grant letter, [class] a pledge and a vote of the board, [food] a delivery, [spent] some receipts, [bank] and a letter from the bank. Then we'll [proof] prove that the answer is right.
 
 ## The draft, and a folder (draft)
 
@@ -55,7 +56,7 @@ list plain
 table tight Honey Valley Food Bank, December 31, Year 1 | The draft
 - @b1 Cash | $500,000
 - @b2 Pledge receivable | 30,000
-- @b2 Food inventory | 130,000
+- @b2c Food inventory | 130,000
 - @b3 Building and trucks, net | 540,000
 - (total) @b4 Total assets | ((@b4b=black $1,200,000))
 - @b5 Accounts payable | $80,000
@@ -75,20 +76,20 @@ cards h=165
 # Go from __@ti4 the paper to the draft__
 list numbers
 - @d1 Read the paper ;; What does it __@d1b really say__?
-- @d2 Find its line in the draft ;; Is it __@d2b there at all__?
+- @d2 Find its line ;; Is it __@d2b there at all__?
 - @d3 Compare the two ;; The amount, the line, and __@d3b* the class__
 ```
 
-Honey Valley Food Bank [ti1] gives food to families. [a1] It's [a1b] a not-for-profit, [a2] so it has [a2b] net assets, not equity. [a3] And those come in two classes: [a3b] without donor restrictions, and with them. [dr] Here's its draft for Year 1. [b1] There's cash, [b2] a pledge, some food, [b3] and a building with some trucks. [b4] That's [b4b] $1,200,000 of assets. [b5] It owes $80,000. [b6] It has $700,000 without donor restrictions, [b7] and $420,000 with them. [b8] So [ti2] the two sides [b8b] agree. [fo] But that doesn't make it right. In the folder, there's [c1] a grant letter, [c2] a pledge card, [c3] the minutes of a board meeting, [c4] a receiving report, [c5] some receipts, [c6] and a letter from the bank. [ti3] And each one shows a mistake. [how] Always go from [ti4] the paper to the draft. [d1] Read what it [d1b] really says. [d2] Find its line, and see whether it's [d2b] there at all. [d3] Then compare the amount, the line, and [d3b] the class.
+Honey Valley Food Bank [ti1] gives food to families. [a1] It's [a1b] a not-for-profit, [a2] so it has [a2b] net assets, not equity. [a3] And those come in two classes: [a3b] without donor restrictions, and with them. [dr] Here's its draft for Year 1. [b1] There's cash, [b2] a pledge, [b2c] some food, [b3] and a building with some trucks. [b4] That's [b4b] $1,200,000 of assets. [b5] It owes $80,000. [b6] It has $700,000 without donor restrictions, [b7] and $420,000 with them. [b8] So [ti2] the two sides [b8b] agree. [fo] But that doesn't make it right. In the folder, there's [c1] a grant letter, [c2] a pledge card, [c3] the minutes of a board meeting, [c4] a receiving report, [c5] some receipts, [c6] and a letter from the bank. [ti3] And each one shows a mistake. [how] Always go from [ti4] the paper to the draft. [d1] Read what it [d1b] really says. [d2] Find its line, and see whether it's [d2b] there at all. [d3] Then compare the amount, the line, and [d3b] the class. We'll take those three steps six times.
 
 ## A grant that is not earned yet (grant)
 
 ```screen
 # 1. The county paid __@ti1 before the work__
-doc Grant letter ;; From the county, to Honey Valley Food Bank
+doc Grant letter ;; From the county
 - @e1 (hl@e1b) Paid in December, Year 1 | $90,000
-- @e2 (hl@e2b) To give out in Year 2 | 6,000 boxes of food
-- @e3 (hl@e3b) Money for boxes that are not given out | Must be returned
+- @e2 (hl@e2b) For Year 2 | 6,000 boxes of food
+- @e3 (hl@e3b) For boxes not given out | Money goes back
 text @e4 In the draft: __@e4b=yellow a contribution, with donor restrictions__
 --- @co
 # Two things make it __@ti2 conditional__
@@ -115,7 +116,7 @@ list plain
 small The Art Institute of Chicago, audited financial statements, June 30, 2026
 ```
 
-[e1] First, the grant letter. In December, the county paid [ti1] [e1b] $90,000. [e2] It's for [e2b] 6,000 boxes of food, to be given out next year. [e3] And if some of them aren't given out, that money [e3b] has to go back. [e4] The draft calls it [e4b] a contribution. [co] But look at the letter. [f1] There's a barrier, which is [f1b] 6,000 boxes. [f2] And there's a right of return, because the county [f2b] can get its money back. [ti2] Together, those make a gift conditional. [f3] By year-end, no boxes [f3b] had gone out. They probably will, but that doesn't matter. [li] Until they do, the money is [ti3] a liability. [g1] Debit [g1b] contributions, to take the revenue out. [g2] Credit [g2b] a refundable advance. [g3] That brings total net assets down by [g3b] $90,000. [ar] Big organizations [ti4] wait, too. [i1] The Art Institute of Chicago was promised [i1b] $75 million for construction. [i2] It comes only if the museum meets [i2b] certain targets. [i3] Until it does, there's [i3b] no revenue. [i4] It [i4b] tells its readers in a note, and that's the right way to do it.
+[e1] First, the grant letter. In December, the county paid [ti1] [e1b] $90,000. [e2] It's for [e2b] 6,000 boxes of food, to be given out next year. [e3] And if some of them aren't given out, that money [e3b] has to go back. [e4] The draft calls it [e4b] a contribution, with donor restrictions. [co] But look at the letter. [f1] There's a barrier, which is [f1b] 6,000 boxes. [f2] And there's a right of return, because the county [f2b] can get its money back. [ti2] Together, those make a gift conditional. [f3] By year-end, no boxes [f3b] had gone out. They probably will, but that doesn't matter. [li] Until they do, the money is [ti3] a liability. [g1] Debit [g1b] contributions, to take the revenue out. [g2] Credit [g2b] a refundable advance. [g3] That brings total net assets down by [g3b] $90,000. [ar] Big organizations [ti4] wait, too. [i1] The Art Institute of Chicago was promised [i1b] $75 million for construction. [i2] It comes only if the museum meets [i2b] certain targets. [i3] Until it does, there's [i3b] no revenue. [i4] It [i4b] tells its readers in a note, and that's the right way to do it.
 
 ## Two amounts in the wrong class (class)
 
@@ -164,7 +165,7 @@ journal The reserve
 - @n4 Cr __@n4b Net assets without donor restrictions__ | 100,000
 ```
 
-Next, the pledge card. [j1] A donor promises $30,000, [j2] and will pay it [j2b] [ti1] on June 30, next year. [j3] It can be used for anything. [j4] So the bookkeeper put it [j4b] without donor restrictions. [wt] But look at [ti2] the date. [k1] It's revenue now, because the promise has no conditions. [k2] But the year ends, [k3] and the money comes in June. So unless the donor said otherwise, we take it that the gift is meant for Year 2. [k4] Until then, it's [k4b] with donor restrictions. [k5] After that, it's without them. [mi] The board minutes are the other way around. [l1] The board [ti3] sets aside $100,000, [l2] [l2b] for emergencies. [l4] And the draft shows that [l4b] with donor restrictions. [wo] So for each one, ask [ti4] who set the limit. [m1] For the pledge, it was [m1b] a donor. For the reserve, it was [m2b] the board. [m3] And the board can [m3b] undo its own limit with another vote, but not the donor's. [m4] So the pledge goes [m4b] with donor restrictions, and the reserve goes [m5b] without them. [tw] Neither entry [ti5] touches an asset or a liability. [n1] Take the pledge out of one class, [n2] and put it in [n2b] the other. [n3] Then take the reserve out of the restricted class, [n4] and put it back [n4b] with the rest.
+Next, the pledge card. [j1] A donor promises $30,000, [j2] and will pay it [j2b] [ti1] on June 30, next year. [j3] It can be used for anything. [j4] So the bookkeeper put it [j4b] without donor restrictions. [wt] But look at [ti2] the date. [k1] It's revenue now, because the promise has no conditions. [k2] But the year ends, [k3] and the money comes in June. So unless the donor said otherwise, we take it that the gift is meant for Year 2. [k4] Until then, it's [k4b] with donor restrictions. [k5] After that, it's without them. [mi] The board minutes are the other way around. [l1] The board [ti3] sets aside $100,000, [l2] [l2b] for emergencies. [l4] And the draft shows that [l4b] with donor restrictions. [wo] So for each one, ask [ti4] who set the limit. [m1] For the pledge, it was [m1b] a donor. For the reserve, it was [m2b] the board. [m3] And the board can [m3b] undo its own limit with another vote, but not the donor's. [m4] So the pledge goes [m4b] with donor restrictions, and the reserve goes [m5b] without them. [tw] Neither entry [ti5] touches an asset or a liability. [n1] Take the $30,000 pledge out of the class without donor restrictions, [n2] and put it in [n2b] the class with them. [n3] The $100,000 reserve goes the other way: out of the class with donor restrictions, [n4] and back into [n4b] the class without them.
 
 ## Food that nobody wrote down (food)
 
@@ -233,7 +234,7 @@ buckets h=200
   - @v6 So it waits __@v6b* until Year 2__
 ```
 
-The fifth paper is a pile of receipts. [s1] In Year 1, a donor gave $50,000 [ti1] for school lunches. [s2] The receipts show $40,000 of lunches, [s3] so [s3b] $10,000 is left to spend. [s4] But in the draft, [s4b] all $50,000 is still restricted. [wy] Why did the bookkeeper [ti2] miss it? [t1] The food bank paid for the lunches [t1b] from its general account. [t2] The gift is in an account of its own, and nobody [t2b] touched it. [t3] But the donor's limit is about lunches, not about bank accounts. When the lunches are paid for, it's met, [t3b] from either account. [re] So [ti3] [u1] release $40,000, [u2] and keep $10,000. [u3] Debit [u3b] the class with donor restrictions, [u4] and credit [u4b] the one without them. [ex] There are two times when that [ti4] has to wait. [v1] One is when somebody else pays. [v2] If a state grant paid for those same lunches, [v3] then the gift is [v3b] still there. [v4] The other is a gift for later. [v5] If the donor said Year 2, [v6] then lunches in Year 1 don't count, and it waits [v6b] until Year 2.
+The fifth paper is a pile of receipts. [s1] In Year 1, a donor gave $50,000 [ti1] for school lunches. [s2] The receipts show $40,000 of lunches, [s3] so [s3b] $10,000 is left to spend. [s4] But in the draft, [s4b] all $50,000 is still restricted. [wy] Why did the bookkeeper [ti2] miss it? [t1] The food bank paid for the lunches [t1b] from its general account. [t2] The gift is in an account of its own, and nobody [t2b] touched it. [t3] But the donor's limit is about lunches, not about bank accounts. When the lunches are paid for, it's met, [t3b] from either account. [re] So [ti3] [u1] release the $40,000 that was spent, [u2] and keep the other $10,000 where it is. [u3] Debit net assets [u3b] with donor restrictions, [u4] and credit net assets [u4b] without them. That moves the money across, and the total stays the same. [ex] There are two times when that [ti4] has to wait. [v1] One is when somebody else pays. [v2] If a state grant paid for those same lunches, [v3] then the gift is [v3b] still there. [v4] The other is a gift for later. [v5] If the donor said Year 2, [v6] then lunches in Year 1 don't count, and it waits [v6b] until Year 2.
 
 ## Cash in the wrong place (bank)
 
@@ -290,30 +291,30 @@ text @gr They change what the food bank __@grb* has, or owes__
 --- @ti
 # Every restricted dollar __@ti2 has a paper__
 cards h=240
-- @bb1 ![freezer-warehouse] $180,000 ;; The warehouse: // __@bb1b the donor's letter__
+- @bb1 ![freezer-warehouse] $180,000 ;; The warehouse: // __@bb1b the bank letter__
 - @bb2 ![envelope] $30,000 ;; Due in June: // __@bb2b a pledge card__
 - @bb3 ![receipts] $10,000 ;; School lunches: // __@bb3b receipts__
-big @bb4 ((@bb4b $220,000)) with donor restrictions
+big @bb4 With donor restrictions: ((@bb4b $220,000))
 --- @fs
 # The assets, __@ti3 before and after__
-table Honey Valley Food Bank, December 31, Year 1 | The draft | Corrected
+table Assets, December 31, Year 1 | The draft | Corrected
 - @cc1 Cash | $500,000 | __@cc1b $320,000__
-- @cc1 Pledge receivable | 30,000 | 30,000
+- @cc2 Pledge receivable | 30,000 | __@cc2b 30,000__
 - @cc3 Food inventory | 130,000 | __@cc3b 190,000__
 - @cc5 Cash for a freezer warehouse | - | __@cc5b 180,000__
-- @cc5 Building and trucks, net | 540,000 | 540,000
+- @cc4 Building and trucks, net | 540,000 | __@cc4b 540,000__
 - (total) @cc6 Total assets | $1,200,000 | ((@cc6b $1,260,000))
 --- @oth
 # And the other side __@ti4 agrees again__
-table Honey Valley Food Bank, December 31, Year 1 | The draft | Corrected
+table December 31, Year 1 | The draft | Corrected
 - @cc7 Accounts payable | $80,000 | $80,000
 - @cc8 Refundable advance | - | __@cc8b 90,000__
 - @cc9 Net assets without donor restrictions | 700,000 | __@cc9b 870,000__
 - @cc10 Net assets with donor restrictions | 420,000 | __@cc10b 220,000__
-- (total) @cc11 Total liabilities and net assets | $1,200,000 | ((@cc11b $1,260,000))
+- (total) @cc11 Total | $1,200,000 | ((@cc11b $1,260,000))
 ```
 
-Now add up the changes. [aa1] The draft had $1,120,000 of net assets. [aa2] The grant letter [ti0] takes out [aa2b] $90,000. [aa3] The pledge card and [aa4] the board minutes only move money from one class to the other. [ab1] So that's [ab1b] $1,030,000 so far. [se] Then come the other three. [aa5] The food adds [aa5b] $60,000. [aa6] The receipts move $40,000, [aa7] and the bank letter changes nothing here. [aa8] So the total is now [aa8b] $1,090,000. [ti1] Only two papers changed it, the grant and the food. [gr] That's because only those two change [grb] what the food bank has, or what it owes. [ti] Then prove the restricted part. [ti2] Every dollar of it should have a paper. [bb1] There's $180,000 for the warehouse: the bank letter confirms the cash balance, and [bb1b] the donor's letter proves the restriction. [bb2] There's $30,000 that comes in June, [bb2b] on the pledge card. [bb3] And there's $10,000 for lunches, [bb3b] which the receipts left over. [bb4] That's [bb4b] $220,000, so nothing is missing. [fs] And here's the corrected statement. Look at the assets, [ti3] before and after. [cc1] Cash is [cc1b] lower, [cc3] and there's [cc3b] more food. [cc5] The cash for the warehouse [cc5b] is on its own. [cc6] That's [cc6b] $1,260,000. [oth] On the other side, [cc7] what it owes its suppliers is the same, [cc8] and there's [cc8b] a new liability, for the grant. [cc9] There's [cc9b] more without donor restrictions, [cc10] and [cc10b] a lot less with them. [cc11] The total is [cc11b] $1,260,000 too, so [ti4] the two sides agree again.
+Now add up the changes. [aa1] The draft had $1,120,000 of net assets. [aa2] The grant letter [ti0] takes out [aa2b] $90,000. [aa3] The pledge card and [aa4] the board minutes only move money from one class to the other. [ab1] So that's [ab1b] $1,030,000 so far. [se] Then come the other three. [aa5] The food adds [aa5b] $60,000. [aa6] The receipts move $40,000, [aa7] and the bank letter changes nothing here. [aa8] So the total is now [aa8b] $1,090,000. [ti1] Only two papers changed it, the grant and the food. [gr] That's because only those two change [grb] what the food bank has, or what it owes. [ti] Then prove the restricted part. [ti2] Every dollar of it should have a paper. [bb1] There's $180,000 for the warehouse, in an account with the gift's name on it, and that's [bb1b] in the bank letter. [bb2] There's $30,000 that comes in June, [bb2b] on the pledge card. [bb3] And there's $10,000 for lunches, [bb3b] which the receipts left over. [bb4] That's [bb4b] $220,000, so nothing is missing. [fs] And here's the corrected statement. Look at the assets, [ti3] before and after. [cc1] Cash is [cc1b] lower. [cc2] The pledge [cc2b] hasn't changed, [cc3] and there's [cc3b] more food. [cc5] The cash for the warehouse [cc5b] is on its own. [cc4] The building and the trucks [cc4b] are the same as before. [cc6] That's [cc6b] $1,260,000. [oth] On the other side, [cc7] what it owes its suppliers is the same, [cc8] and there's [cc8b] a new liability, for the grant. [cc9] There's [cc9b] more without donor restrictions, [cc10] and [cc10b] a lot less with them. [cc11] The total is [cc11b] $1,260,000 too, so [ti4] the two sides agree again.
 
 ## The whole thing on one screen (recap)
 
@@ -332,4 +333,4 @@ Here it is on one screen. [r1] In a grant letter, look for a barrier and a right
 
 ## Where to go next (outro)
 
-[links] When a simulation gives you a draft that adds up, don't trust it yet. Take one paper at a time, and find its line. [next] In the next video, a college gets two checks for the same library, and they go in different parts of the statement of cash flows.
+[links] When somebody gives you a draft that adds up, don't trust it yet. Take one paper at a time, and find its line. [next] In the next video, a college gets two checks for the same library, and they go in different parts of the statement of cash flows.

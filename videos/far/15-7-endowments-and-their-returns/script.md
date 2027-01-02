@@ -116,11 +116,12 @@ text @ra4 The rest stays, so that the fund __@ra4b* keeps up with prices__
 small From their audited financial statements, June 30, 2026
 --- @ye
 # In Year 1, __@ti3 both steps are done__
-svg h=490
+svg h=460
 <g data-at="y1"><picture name="jar-tagged" x="230" y="330" width="320" height="320" /><text x="230" y="400" text-anchor="middle" hl="y1b">With donor restrictions</text><text class="ax" x="230" y="450" text-anchor="middle">Debit $40,000</text></g>
 <road y="190" from="420" to="1160" around="790" data-at="y3" class="green" />
 <g data-at="y2"><picture name="tutoring" x="790" y="330" width="320" height="320" /><text x="790" y="400" text-anchor="middle" hl="y2b">$40,000 of tutoring</text><text class="ax" x="790" y="450" text-anchor="middle">Paid for in Year 1</text></g>
 <g data-at="y3"><picture name="jar-plain" x="1350" y="330" width="320" height="320" /><text x="1350" y="400" text-anchor="middle" hl="y3b">Without donor restrictions</text><text class="ax" x="1350" y="450" text-anchor="middle">Credit $40,000</text></g>
+text @y4 What is left in the teacher's fund: __@y4b* $1,040,000__
 --- @wh
 # What if it spent __@ti4 only $25,000__?
 stack max=40000 The board approved __@w1 $40,000__
@@ -129,14 +130,14 @@ stack max=40000 The board approved __@w1 $40,000__
 text @w4 With no purpose in the letter, // __@w4b* the approval alone__ would release all of it
 ```
 
-The return has [ti1] two steps to go. [q1] First, the board has to [q1b] appropriate it. [q2] Second, if the donor named a purpose, the money has to meet [q2b] that purpose. [q3] After both, it's released. [ap] Appropriate is a word to know for the exam. It means [ti2] to approve an amount for spending. [a1] At the library, the board approves [a1b] $40,000. [a2] A board can do that in a budget, or [a2b] during the year. [a3] And if it approves money for next year, that counts [a3b] when next year begins. [ra] So how much should a board [ti5] take? Not everything that the fund earns. [ra2] Yale sets a target spending rate of [ra2b] 5.25%, [ra3] and the Museum of Modern Art limits its draw to [ra3b] at most 5.75% of market value. [ra4] Prices go up, so some of the return has to stay, or the fund will buy [ra4b] less and less. [ye] In Year 1, [ti3] both steps are done, because the library also spent $40,000 on tutoring. [y1] So debit net assets [y1b] with donor restrictions. [y2] The purpose, [y2b] tutoring, has been met. [y3] And credit net assets [y3b] without donor restrictions. The fund goes down to $1,040,000. [wh] What if the board approved [w1] $40,000, but the library spent [ti4] only $25,000? [w2] Then only [w2b] $25,000 is released. [w3] The other $15,000 is [w3b] still with donor restrictions, until it pays for tutoring too. [w4] And if the teacher hadn't named a purpose, [w4b] the approval alone would release it.
+The return has [ti1] two steps to go. [q1] First, the board has to [q1b] appropriate it. [q2] Second, if the donor named a purpose, the money has to meet [q2b] that purpose. [q3] After both, it's released. [ap] Appropriate is a word to know for the exam. It means [ti2] to approve an amount for spending. [a1] At the library, the board approves [a1b] $40,000. [a2] A board can do that in a budget, or [a2b] during the year. [a3] And if it approves money for next year, that counts [a3b] when next year begins. [ra] So how much should a board [ti5] take? Not everything that the fund earns. [ra2] Yale sets a target spending rate of [ra2b] 5.25%, [ra3] and the Museum of Modern Art limits its draw to [ra3b] at most 5.75% of market value. [ra4] Prices go up, so some of the return has to stay, or the fund will buy [ra4b] less and less. [ye] In Year 1, [ti3] both steps are done, because the library also spent $40,000 on tutoring. [y1] So debit net assets [y1b] with donor restrictions. [y2] The purpose, [y2b] tutoring, has been met. [y3] And credit net assets [y3b] without donor restrictions. [y4] That leaves [y4b] $1,040,000 in the teacher's fund. [wh] What if the board approved [w1] $40,000, but the library spent [ti4] only $25,000? [w2] Then only [w2b] $25,000 is released. [w3] The other $15,000 is [w3b] still with donor restrictions, until it pays for tutoring too. [w4] And if the teacher hadn't named a purpose, [w4b] the approval alone would release it.
 
 ## The board has a fund too (board)
 
 ```screen
 # The same shelf, and __@ti1 two different funds__
-[left 34]
-image two-shelves 1:1 w=440
+[left 27]
+image two-shelves 1:1 w=400
 [right]
 table | The teacher's // $1,000,000 | The board's // __@b1b $200,000__
 - @b2 Who says to keep it? | __@b2b The donor__ | __@b2c The board__
@@ -151,12 +152,12 @@ journal December 31, Year 1
 text @i4 Both funds earn __@i4b* the same 8%__
 --- @st
 # Where Year 1 __@ti2 lands__
-statement Bear Valley Library ;; Endowments and tutoring, Year 1 | Without donor // restrictions | With donor // restrictions | Total
-- @s1 __@s1+0.3 Contributions__ | - | $1,000,000 | $1,000,000
-- @s2 __@s2+0.3 Investment return, net__ | $16,000 | 80,000 | 96,000
-- @s3 __@s3+0.3 Released__ | 40,000 | (40,000) | -
-- @s4 __@s4+0.3 Tutoring expense__ | (40,000) | - | (40,000)
-- (double) @s5 Change in net assets | __@s5b $16,000__ | __@s5c $1,040,000__ | $1,056,000
+statement Bear Valley Library ;; Endowments and tutoring, Year 1 | Without donor // restrictions | With donor // restrictions
+- @s1 __@s1+0.3 Contributions__ | - | $1,000,000
+- @s2 __@s2+0.3 Investment return, net__ | $16,000 | 80,000
+- @s3 __@s3+0.3 Released__ | 40,000 | (40,000)
+- @s4 __@s4+0.3 Tutoring expense__ | (40,000) | -
+- (double) @s5 Change in net assets | __@s5b $16,000__ | __@s5c $1,040,000__
 --- @fp
 # On the balance sheet, __@ti7 three pieces__
 [left 34]
@@ -183,11 +184,11 @@ table The teacher's fund |
 - @u3 Approved, and spent on tutoring | __@u3b (26,000)__
 - (total) @u4 December 31, Year 2 | ((@u4b $910,000))
 --- @ch
-# The fund is __@ti2 below the gift__
+# The fund is __@ti2 $90,000 below the gift__
 chart h=560 x=0..37 y=900000..1100000:50000 $ xt="6 Year 1, 18 Year 2, 30 Year 3" right=120
 - @c1 line gray 0,1000000 36,1000000 at=31,1050000 to=28 ;; The gift
 - @c2 line green 0,1000000 12,1080000 12,1040000 24,936000 24,910000 at=17,1080000 to=14 ;; The fund
-- @c4! span 24,1000000 24,910000 dx=70 anchor=start ;; $90,000 short
+- @c4! span 24,1000000 24,910000 dx=70 anchor=start ;; Underwater
 --- @un
 # That is called __@ti3* underwater__
 [left 38]
@@ -202,9 +203,9 @@ buckets h=250
 - @d5 ![jar-tagged] With donor restrictions
   - @d5 __@d2b* All of it stays here__
 - @d3 ![jar-plain] Without donor restrictions
-  - @d3 __@d3b=yellow* Nothing comes out__ to fill the gap
+  - @d3 __@d3b=yellow* Nothing comes out__ to fill // the $90,000 gap
 --- @y3
-# In Year 3, it __@ti4 comes back up__
+# In Year 3, it __@f0 earns 10%__, and __@ti4 comes back up__
 chart h=470 x=0..37 y=900000..1100000:50000 $ xt="6 Year 1, 18 Year 2, 30 Year 3" right=120
 - line gray 0,1000000 36,1000000
 - note 4,975000 ;; The gift
@@ -214,7 +215,7 @@ chart h=470 x=0..37 y=900000..1100000:50000 $ xt="6 Year 1, 18 Year 2, 30 Year 3
 text @f4 The $91,000 is __@f4b* with donor restrictions__ too
 ```
 
-In Year 2, the investments [ti1] lose 10%. [u1] The teacher's fund began the year at $1,040,000, [u2] so it loses [u2b] $104,000. [u3] The board approves only [u3b] $26,000 this time, and it's spent on tutoring. [u4] That leaves [u4b] $910,000. [ch] [c1] Remember what the gift was. $1,000,000. [c2] The fund went up in Year 1, and now it's [ti2] below that line, [c4] by $90,000. [un] A fund like that is called [ti3] underwater. [d1] Its value is [d1b] less than the original gift, [d4] or less than what [d4b] the donor or the law says to keep. [d2] So where does [ti8] the loss go? [d5] All of it [d2b] stays with donor restrictions, because that's where the fund is. [d3] An old rule took the $90,000 out of the other class. Today, [d3b] nothing comes out of it. But it's an easy wrong answer to pick on the exam. [y3] In Year 3, the investments [ti4] come back. [f1] They earn 10%, [f3] and that's $91,000 for the teacher's fund. If the board takes nothing, it ends the year [f2] at [f2b] $1,001,000, just over the gift. It isn't underwater now. [f4] And that return goes in the same class as before, [f4b] with donor restrictions.
+In Year 2, the investments [ti1] lose 10%. [u1] The teacher's fund began the year at $1,040,000, [u2] so it loses [u2b] $104,000. [u3] The board approves only [u3b] $26,000 this time, and it's spent on tutoring. [u4] That leaves [u4b] $910,000. [ch] [c1] The gray line is the gift, $1,000,000. [c2] The green line is what the fund is worth. It went up in Year 1. Then the market fell, and now it's [c4] below the gray line, [ti2] by $90,000. [un] A fund like that is called [ti3] underwater. [d1] Its value is [d1b] less than the original gift, [d4] or less than what [d4b] the donor or the law says to keep. [d2] So where does [ti8] the loss go? [d5] All of it [d2b] stays with donor restrictions, because that's where the fund is. [d3] An old rule took the $90,000 out of the other class. Today, [d3b] nothing comes out of it. But it's an easy wrong answer to pick on the exam. [y3] In Year 3, the investments [ti4] come back. [f1] They earn [f0] 10%, [f3] and that's $91,000 for the teacher's fund. If the board takes nothing, it ends the year [f2] at [f2b] $1,001,000, just over the gift. It isn't underwater now. [f4] And that return goes in the same class as before, [f4b] with donor restrictions.
 
 ## May the library still spend? (policy)
 
@@ -232,9 +233,9 @@ list plain
 # Two policies, and __@ti2 two answers__
 buckets h=230
 - @t1 ![university] {yale}
-  - @t1b It __@t1c* would go on spending__, while the fund // is worth more than __@t1d 70% of the gifts__
+  - @t1b Would __@t1c* go on spending__ // above __@t1d 70% of the gifts__
 - @t2 ![doctor] {american-heart-association}
-  - @t2b It __@t2c* would stop__, unless the donor // or the law __@t2d requires it__
+  - @t2b Would __@t2c* stop__, unless the donor // or the law __@t2d requires it__
 small Their audited financial statements, June 30, 2026
 --- @ow
 # The library spends less, and __@ti3 uses its own fund__
@@ -251,11 +252,11 @@ Look at that $26,000 again. [ti1] The fund was underwater, and the board still a
 ```screen
 strip 4
 # The note follows __@ti1 both funds__ through the year
-statement Bear Valley Library ;; Endowment net assets, Year 2 | Without donor // restrictions | With donor // restrictions | Total
-- @j1 __@j1+0.3 Beginning of the year__ | $216,000 | $1,040,000 | $1,256,000
-- @j2 __@j2+0.3 Investment return, net__ | (21,600) | (104,000) | (125,600)
-- @j3 __@j3+0.3 Appropriated for spending__ | (14,000) | (26,000) | (40,000)
-- (double) @j4 End of the year | __@j4b $180,400__ | __@j4c $910,000__ | $1,090,400
+statement Bear Valley Library ;; Endowment net assets, Year 2 | Without donor // restrictions | With donor // restrictions
+- @j1 __@j1+0.3 Beginning of the year__ | $216,000 | $1,040,000
+- @j2 __@j2+0.3 Investment return, net__ | (21,600) | (104,000)
+- @j3 __@j3+0.3 Appropriated for spending__ | (14,000) | (26,000)
+- (double) @j4 End of the year | __@j4b $180,400__ | __@j4c $910,000__
 --- @jx
 # For underwater funds, __@ti2 three amounts__
 [left 38]

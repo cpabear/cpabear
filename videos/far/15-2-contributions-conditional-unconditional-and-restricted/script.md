@@ -24,12 +24,13 @@ big @kn0 In 2013, __@kn0 Phil and Penny Knight__ // promise __@kn1b $500 million
 list plain
 - @kn2 A cancer institute first has to raise // __@kn2b another $500 million__
 - @kn3 It has __@kn3b two years__
+small News release of Oregon Health & Science University, June 25, 2015
 --- @qu
 # What if it raises __@ti3=yellow $499 million__?
 text @qu "If the campaign raises $499 million, // __@qu2=line we are relieved of our pledge__."
 list plain
 - @qu3 So on the day of the promise, // what does the institute __@qu3b have__?
-small Phil Knight, as reported by OPB, October 11, 2017; news release of Oregon Health & Science University (OHSU), June 25, 2015
+small Phil Knight, as reported by OPB, October 11, 2017
 ```
 
 This video is about contributions, [ti1] the gifts that a not-for-profit gets. There are two questions about every one of them. [a2] Is it revenue [a2b] yet? [a3] And which jar does it [a3b] go in, the one with the donor's tag, or the one without? [kn] The first question can be worth a lot of money. In 2013, [kn0] Phil Knight, a co-founder of Nike, and Penny Knight promised [kn1b] $500 million to a cancer institute in Oregon. [ti2] But there was a catch. [kn2] First, it had to raise [kn2b] another $500 million, [kn3] and it had [kn3b] two years to do it. [qu] As Phil Knight put it, "If the campaign raises [ti3] $499 million, [qu2] we are relieved of our pledge." [qu3] So on the day of the promise, what does the institute [qu3b] have? [title] In this video, we'll see [gift] what counts as a gift, [condition] and which gifts have to wait. We'll sort [letters] three letters that promise $100,000 each, and record them: [pledge longer] a promise to pay later, [release] a gift that's for something, [advance] and one that comes with an "if". Then, [wills] what about a will?
@@ -105,13 +106,21 @@ list plain
 --- @so
 # Which one __@ti2 has to wait__?
 table December, Year 1 | Is there an "if"? | Revenue now?
-- @s1 Panda Industries, on March 1 | No, it is __@s1b only late__ | @s1c! __@s1c+0.2 Yes__
-- @s2 The Ursa family, for school visits | No, that is __@s2b a "for"__ | @s2c! __@s2c+0.2 Yes__
-- @s3 Kodiak Corp., if $100,000 is raised | __@s3b=yellow Yes__, and a way out | @s3c! __@s3c+0.2=yellow* Not yet__
-text @s4 With no "if", a gift is __@s4b* unconditional__. // With an "if" and a way out, it is __@s4c conditional__.
+- @s1 Panda Industries | No, it is __@s1b only late__ | @s1c! __@s1c+0.2 Yes__
+- @s2 The Ursa family | No, that is __@s2b a "for"__ | @s2c! __@s2c+0.2 Yes__
+- @s3 Kodiak Corp. | __@s3b=yellow Yes__, and a way out | @s3c! __@s3c+0.2=yellow* Not yet__
+--- @nm
+# Each kind __@ti3 has a name__
+buckets h=210
+- @s4 ![open-door] __@s4b* Unconditional__
+  - @s4d Nothing has to __@s4e happen first__
+  - @s4f Revenue __@s4g now__
+- @s5 ![hurdles] __@s5b* Conditional__
+  - @s5d A barrier, __@s5e and a way out__
+  - @s5f Revenue __@s5g=yellow later__
 ```
 
-Try it. It's December of Year 1, and the museum gets three letters, with [ti1] $100,000 in each. [l1] Panda Industries [l1b] will pay on March 1. [l2] The Ursa family sends a check, [l2b] for free school visits. [l3] And Kodiak Corp. will pay [l3b] if the museum raises $100,000 from others first. If it doesn't, Kodiak [l3c] owes nothing. [so] So which one [ti2] has to wait? [s1] Panda's letter has no "if". The money is [s1b] only late, and that's not a condition. [s1c] So it's revenue now, before any cash comes in. [s2] The Ursas' letter has [s2b] a "for", [s2c] so that's revenue now, too. [s3] Kodiak's has [s3b] an "if", and a way out. [s3c] That one waits. [s4] So the first two are [s4b] unconditional, and the last is [s4c] conditional.
+Try it. It's December of Year 1, and the museum gets three letters, with [ti1] $100,000 in each. [l1] Panda Industries [l1b] will pay on March 1. [l2] The Ursa family sends a check, [l2b] for free school visits. [l3] And Kodiak Corp. will pay [l3b] if the museum raises $100,000 from others first. If it doesn't, Kodiak [l3c] owes nothing. [so] So which one [ti2] has to wait? [s1] Panda's letter has no "if". The money is [s1b] only late, and that's not a condition. [s1c] So it's revenue now, before any cash comes in. [s2] The Ursas' letter has [s2b] a "for", [s2c] so that's revenue now, too. [s3] Kodiak's has [s3b] an "if", and a way out. [s3c] That one waits. [nm] Each kind [ti3] has a name. [s4] The first two gifts are [s4b] unconditional. [s4d] Nothing has to [s4e] happen first, [s4f] so they're revenue [s4g] now. [s5] Kodiak's is [s5b] conditional. [s5d] It has a barrier, [s5e] and a way out, [s5f] so the revenue [s5g] comes later, or never.
 
 ## A promise to pay in March (pledge)
 
@@ -188,8 +197,8 @@ table School visits, Year 2 | Without donor // restrictions | With donor // rest
 text @r6 $30,000 is __@r6b still in the jar with the tag__
 --- @sy
 # What if it is spent __@ti4 in the same year__?
-table tight A $50,000 gift, all spent | Without donor // restrictions | With donor // restrictions
-- @sy1 The long way: contributions | | $50,000
+table tight A __@sy0 $50,000__ gift, all spent | Without donor // restrictions | With donor // restrictions
+- @sy1 The long way: contributions | | ((@sy1b $50,000))
 - @sy2 Then released | $50,000 | (50,000)
 - @sy3 (total) __@sy3c* The shortcut__: contributions | ((@sy3b $50,000)) | $0
 text @sy4 Allowed if the museum __@sy4b always does it__, and __@sy4c says so__ in its notes
@@ -204,15 +213,17 @@ list plain
 - @b3 Unless the donor says __@b3b how long__ // it has to be used
 ```
 
-The Ursa family's check [u1] is already in the bank, with a tag on it: [u2] for school visits. In Year 1, [u2b] all $100,000 is revenue, with donor restrictions. [u3] In Year 2, the museum spends [u3b] $70,000 on school visits, [ti1] and that's what the donor asked for. [u4] So [u4b] $70,000 moves to the other jar. [re] On the statement for Year 2, [r1] that's [r1b] plus $70,000 in one column, [r2] [r2b] and minus $70,000 in the other. [r3] The total is [r3b] zero, because a release [ti2] isn't new revenue. That was counted in Year 1. [r4] The expense goes [r4b] in the first column. [r5] So the drop is in the second one, [r6] and $30,000 [r6b] still has its tag. [sy] What if a gift comes in with a tag, and it's all spent [ti4] in the same year? [sy1] You could put it in the second column, [sy2] and then move it over. [sy3] Or you can take [sy3c] a shortcut, and put it [sy3b] right in the first. [sy4] That's allowed, as long as the museum [sy4b] does it every time, and [sy4c] says so in its notes. [bl] Buildings surprise people. Say that a donor gives cash [ti3] to build a dinosaur hall. [b1] You don't release it a little each year, [b1b] as the hall wears out. [b2] You release all of it on [b2b] the day the hall opens, [b3] unless the donor says [b3b] how long it has to be used.
+The Ursa family's check [u1] is already in the bank, with a tag on it: [u2] for school visits. In Year 1, [u2b] all $100,000 is revenue, with donor restrictions. [u3] In Year 2, the museum spends [u3b] $70,000 on school visits, [ti1] and that's what the donor asked for. [u4] So [u4b] $70,000 moves to the other jar. [re] On the statement for Year 2, [r1] that's [r1b] plus $70,000 in one column, [r2] [r2b] and minus $70,000 in the other. [r3] The total is [r3b] zero, because a release [ti2] isn't new revenue. That was counted in Year 1. [r4] The expense goes [r4b] in the first column. [r5] So the drop is in the second one, [r6] and $30,000 [r6b] still has its tag. [sy] What if a gift comes in with a tag, and it's all spent [ti4] in the same year? Say that it's [sy0] $50,000, for a new exhibit. [sy1] You could put it in the second column, [sy1b] as usual, [sy2] and then move it over, in the same statement. [sy3] Or you can take [sy3c] a shortcut, and put it [sy3b] right in the first. [sy4] That's allowed, as long as the museum [sy4b] does it every time, and [sy4c] says so in its notes. [bl] Buildings surprise people. Say that a donor gives cash [ti3] to build a dinosaur hall. [b1] You don't release it a little each year, [b1b] as the hall wears out. [b2] You release all of it on [b2b] the day the hall opens, [b3] unless the donor says [b3b] how long it has to be used.
 
 ## Cash that you might give back (advance)
 
 ```screen
 # Kodiak Corp. sends __@ti1 $40,000 early__
-timeline 0..12 pad=0
-- year gray 0..12 Year 2
-- @k2 1 w=300 February 1 ;; __@k2b $40,000__ arrives
+timeline -3..9 pad=0
+- year gray -3..0 Year 1
+- year gray 0..9 Year 2
+- @k1 -1.5 w=300 December ;; __@k1b No entry__
+- @k2 1 w=280 February 1 ;; __@k2b $40,000__ arrives
 - @k4 span gray 1..4.3 Might have to __@k4b=yellow go back__
 - @k5 4.3 w=520 May 10 ;; The museum has raised __@k5b* its $100,000__
 text @k6 If it never does, it __@k6b=yellow pays the $40,000 back__, and none of it was revenue
@@ -237,7 +248,7 @@ table | When is it revenue? | Donor restrictions?
 text @tw4 A condition decides __@tw4b* when__. A restriction decides __@tw4c* which jar__.
 ```
 
-And Kodiak's letter? In December, the museum records nothing. [k2] Then, on February 1, Kodiak sends [ti1] [k2b] $40,000 early. Is that revenue? No. [k5] The museum will reach [k5b] its $100,000 in May, but nobody knows that yet. [k4] So the money [k4b] might have to go back. [k6] If the museum falls short, it [k6b] pays Kodiak back, and none of it was ever revenue. [ka] [ka1] The museum has the cash, [ka2] and it owes [ti2] [ka2b] a refundable advance, which is a liability. [ka3] The other $60,000 is [ka3b] only in the notes. [km] In May, the museum gets there. [km1] The liability [km1b] goes away. [km2] The rest of the promise becomes [km2b] a receivable, [km3] and [ti3] all $100,000 is [km3b] revenue, in Year 2. [tw] So look at [ti4] the two questions again. [tw1] Panda's gift was revenue [tw1b] in December, but with [tw1c] a tag, because it's paid later. [tw2] The Ursas' was, [tw2b] too, and it's [tw2c] tagged for school visits. [tw3] Kodiak's "if" made the museum wait [tw3b] until May. But there's no "for" in the letter, and the rest of the cash comes in that same year, so there's [tw3c] no tag. [tw4] A condition decides [tw4b] when. A restriction decides [tw4c] which jar.
+And Kodiak's letter? [k1] In December, the museum records [k1b] nothing. [k2] Then, on February 1, Kodiak sends [ti1] [k2b] $40,000 early. Is that revenue? No. [k5] The museum will have raised [k5b] its $100,000 in May, but nobody knows that yet. [k4] So the money [k4b] might have to go back. [k6] If the museum falls short, it [k6b] pays Kodiak back, and none of it was ever revenue. [ka] So how do you record the $40,000? [ka1] Debit cash, because the museum has it. [ka2] And credit [ka2b] a refundable advance, which is [ti2] a liability. [ka3] The other $60,000 isn't in the accounts at all. It's [ka3b] only in the notes. [km] In May, the museum gets there. [km1] The liability [km1b] goes away. [km2] The rest of the promise becomes [km2b] a receivable, [km3] and [ti3] all $100,000 is [km3b] revenue, in Year 2. [tw] So look at [ti4] the two questions again. [tw1] Panda's gift was revenue [tw1b] in December, but with [tw1c] a tag, because it's paid later. [tw2] The Ursas' was, [tw2b] too, and it's [tw2c] tagged for school visits. [tw3] Kodiak's "if" made the museum wait [tw3b] until May. But there's no "for" in the letter, and the rest of the cash comes in that same year, so there's [tw3c] no tag. [tw4] A condition decides [tw4b] when. A restriction decides [tw4c] which jar.
 
 ## Wills, phone calls, and grants (wills)
 

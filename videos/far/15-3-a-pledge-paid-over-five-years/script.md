@@ -42,9 +42,10 @@ A pledge is [ti1] a promise to give. [h1] Some of them are paid [h1b] over sever
 [left 40]
 image three-signers 1:1 w=520
 [right]
-table The letter of December 31, Year 1 |
+table The letter, December 31, Year 1 |
 - @l1 Workers at Polar Inc. who sign | ((@l1b=black 100))
 - @l2 Each will give, every December 31 | ((@l2b=black $1,000))
+- @l2c All together, each year | __@l2d $100,000__
 - @l3 For the next | __@l3b five years__
 - (total) @l4 Promised in all | ((@l4b $500,000))
 --- @sh
@@ -68,7 +69,7 @@ table Each year |
 - (total) @a3 Expected | ((@a3b $90,000))
 ```
 
-On December 31, Year 1, [l1] the [l1b] 100 workers at Polar Inc. sign [ti1] one letter. [l2] Each of them will give [l2b] $1,000 every December 31, [l3] for the next [l3b] five years. That's $100,000 a year, [l4] and [l4b] $500,000 in all. [sh] [s0] The letter goes to Bear Haven, a not-for-profit that looks after animals. It has [ti2] no conditions to meet, [s1] so this is [s1b] all revenue in Year 1. [s2] But most donors who pay later mean the money for later. So it goes in the class [s2b] with donor restrictions. [s3] The workers didn't name a purpose, so the only restriction is [s3b] time. [mv] Now, the shelter has had letters like this one before. [a1] Some workers will move away, or lose their jobs, so it knows that [ti3] part of the money won't come. [a2] It expects to miss [a2b] 10% of every payment. [a3] That leaves [a3b] $90,000 a year.
+On December 31, Year 1, [l1] the [l1b] 100 workers at Polar Inc. sign [ti1] one letter. [l2] Each of them will give [l2b] $1,000 every December 31. [l2c] That's [l2d] $100,000 a year, [l3] for the next [l3b] five years, [l4] so it's [l4b] $500,000 in all. [sh] [s0] The letter goes to Bear Haven, a not-for-profit that looks after animals. It has [ti2] no conditions to meet, [s1] so this is [s1b] all revenue in Year 1. [s2] But most donors who pay later mean the money for later. So it goes in the class [s2b] with donor restrictions. [s3] The workers didn't name a purpose, so the only restriction is [s3b] time. [mv] Now, the shelter has had letters like this one before. [a1] Some workers will move away, or lose their jobs, so it knows that [ti3] part of the money won't come. [a2] It expects to miss [a2b] 10% of every payment. [a3] That leaves [a3b] $90,000 a year.
 
 ## What five payments are worth (worth)
 
@@ -123,7 +124,7 @@ table What will not come |
 text @w7 So don't take off __@w7b=yellow* all $50,000__
 ```
 
-You can invest the money that you have today. [ti1] So money that comes later is worth less now. [w1] Say that you put [w1b] $85,714 in the bank today, at 5%. [w2] A year later, with [w2b] the interest, you have $90,000. [w3] So $90,000 in a year is worth [w3b] $85,714 today. [fv] Now do that for each payment. [p1] The first is worth [p1b] $85,714. [p2] The second is a year further away, so it's worth [ti2] less, [p2b] $81,633. [p3] It goes on like that, [p5] and the last one is worth only [p5b] $70,517. [fac] On the exam, you usually get [ti3] one factor for all of them. [f1] Take the $90,000 a year [f2] and multiply it by [f2b] 4.329477. [f3] That's [f3b] $389,653. [f4] So the shelter expects [f4b] $450,000 in cash, [f5] and [f5b] $389,653 of it is revenue in Year 1. [f6] The other [f6b] $60,347 is called [ti5] the discount. [f7] It isn't lost. It comes in [f7b] over the next five years. [tr] Watch [ti4] the order here. [r1] [r1b] We took off the 10% first, [r2] and then found [r2b] today's value. The [x0] wrong way is [x1] to value the full payments first, [x2] at [x2b] $432,948, [x3] and then take off all [x3b] $50,000 that won't come. [x4] That gives [x4b] $382,948, which is too low. [wy] Why? [w5] Because that $50,000 would have come over five years. Part of it is [ti6] years away too, [w6] so today it's worth only [w6b] $43,295. [w7] Don't take off [w7b] all of it.
+You can invest the money that you have today. [ti1] So money that comes later is worth less now. [w1] Say that you put [w1b] $85,714 in the bank today, at 5%. [w2] A year later, with [w2b] the interest, you have $90,000. [w3] So $90,000 in a year is worth [w3b] $85,714 today. [fv] Now do that for each payment. [p1] The first is worth [p1b] $85,714. [p2] The second is a year further away, so it's worth [ti2] less, [p2b] $81,633. [p3] It goes on like that, [p5] and the last one is worth only [p5b] $70,517. [fac] On the exam, you usually get [ti3] one factor for all of them. [f1] Take the $90,000 a year [f2] and multiply it by [f2b] 4.329477. [f3] That's [f3b] $389,653. [f4] So the shelter expects [f4b] $450,000 in cash, [f5] and [f5b] $389,653 of it is revenue in Year 1. [f6] The other [f6b] $60,347 is called [ti5] the discount. [f7] It isn't lost. It comes in [f7b] over the next five years. [tr] Watch [ti4] the order here. [r1] [r1b] First, we took off the money that won't come, [r2] and then we found [r2b] today's value. The [x0] wrong way is [x1] to value the full payments first, [x2] at [x2b] $432,948, [x3] and then take off all [x3b] $50,000 that won't come. [x4] That gives [x4b] $382,948, which is too low. [wy] Why? [w5] Because that $50,000 would have come over five years. Part of it is [ti6] years away too, [w6] so today it's worth only [w6b] $43,295. [w7] Don't take off [w7b] all of it.
 
 ## The day of the promise (first)
 
@@ -217,7 +218,7 @@ small Year 6 takes up $1 of rounding
 columns h=430 $ stacked
 - (legend) green Pledges receivable, net
 - (legend) gray Discount and allowance
-- @o1 Year 1 | ((@o1b 389653)) | 110347
+- @o1 Year 1 | ((@o1b 389653)) | ((@o1c=black 110347))
 - @o2 Year 2 | 319136 | 80864
 - @o2+0.5 Year 3 | 245093 | 54907
 - @o2+1 Year 4 | 167348 | 32652
@@ -236,7 +237,7 @@ stack max=450000 Cash
 text @n4 Both add up to __@n4b* $450,000__
 ```
 
-The other years work the same way: [ti1] add 5%, and take off the cash. [t2] So Year 2 ends at [t2b] $319,136. [t3] Year 3 ends at [t3b] $245,093. [t4] Then comes [t4b] $167,348, [t5] and [t5b] $85,715. [t6] In Year 6, the last payment brings it to [t6b] zero. [dw] Here's what the workers still owe at the end of each year. [o1] The balance sheet shows [ti2] the green part, [o1b] $389,653 at first. The gray part is the discount and the allowance. [o2] Every December, both of them get smaller, [o5] until [o5b] one payment is left. [al] And if you add up all six years? [n1] Revenue was [n1b] $389,653 in Year 1, [n2] and [n2b] $60,347 after that, as the discount came in. [n3] The cash was five payments of $90,000. [n4] Both are [n4b] $450,000. [ti3] So the revenue equals the cash, and only the timing is different.
+The other years work the same way: [ti1] add 5%, and take off the cash. [t2] So Year 2 ends at [t2b] $319,136. [t3] Year 3 ends at [t3b] $245,093. [t4] Then comes [t4b] $167,348, [t5] and [t5b] $85,715. [t6] In Year 6, the last payment brings it to [t6b] zero. [dw] Here's what the workers still owe at the end of each year. [o1] The balance sheet shows [ti2] the green part, [o1b] $389,653 at first. The gray part, [o1c] on top, is the discount and the allowance. [o2] Every December, both of them get smaller, [o5] until [o5b] one payment is left. [al] And if you add up all six years? [n1] Revenue was [n1b] $389,653 in Year 1, [n2] and [n2b] $60,347 after that, as the discount came in. [n3] The cash was five payments of $90,000. [n4] Both are [n4b] $450,000. [ti3] So the revenue equals the cash, and only the timing is different.
 
 ## Change one fact (change)
 
@@ -292,7 +293,7 @@ buckets h=250
   - @xa __@xab* Expenses only go here__
 ```
 
-Now change one fact at a time. What if [ti1] interest rates go up next year? [i1] The shelter chose 5% on [i1b] the day of the promise, [i2] and a new rate [i2b] doesn't change that. [dq] The museum from the beginning [ti8] does the same. [dq1] It sets the rate in [dq1b] the year of the gift, and its rates are "not [dq2] subsequently adjusted." [pu] What if a gift [ti2] has a purpose too? [u1] On December 31, Year 1, a donor promises $60,000 for vaccinations, [u2] due on [u2b] December 31, Year 2. [u3] During Year 2, the shelter spends [u3b] $80,000 of its own cash on vaccinations. Does that release the gift? [wt] [z1] No. [z2] That money was spent before the pledge was due, so there's [z2b] no release. [z3] On December 31, Year 2, [z3b] the time is met. [z4] And when the shelter spends $60,000 on vaccinations in Year 3, [z4b] the gift is released. [ti3] So wait for the last restriction to end. [z5] And a purpose is only met with money that's [z5b] there to spend. [cl] Last one. Right after the Year 3 payment, Polar Inc. [ti4] closes, and now only half of the money will come. [x5] The pledge was worth $245,093. [x6] Half of that is $122,547, [x7] so the shelter has lost [x7b] $122,546. [x8] It's a loss, and [x8c] not an expense. [x9] The pledge is still in the column with donor restrictions, so [x9b] the loss goes there too. [xa] And expenses only go in [xab] the other column.
+Now change one fact at a time. What if [ti1] interest rates go up next year? [i1] The shelter chose 5% on [i1b] the day of the promise, [i2] and a new rate [i2b] doesn't change that. [dq] The museum from the beginning [ti8] does the same. [dq1] It sets the rate in [dq1b] the year of the gift, and its rates are "not [dq2] subsequently adjusted." So they don't change later. [pu] What if a gift [ti2] has a purpose too? [u1] On December 31, Year 1, a donor promises $60,000 for vaccinations, [u2] due on [u2b] December 31, Year 2. [u3] During Year 2, the shelter spends [u3b] $80,000 of its own cash on vaccinations. Does that release the gift? [wt] [z1] No. [z2] That money was spent before the pledge was due, so there's [z2b] no release. [z3] On December 31, Year 2, [z3b] the time is met. [z4] And when the shelter spends $60,000 on vaccinations in Year 3, [z4b] the gift is released. [ti3] So wait for the last restriction to end. [z5] And a purpose is only met with money that's [z5b] there to spend. [cl] Last one. Right after the Year 3 payment, Polar Inc. [ti4] closes, and now only half of the money will come. [x5] The pledge was worth $245,093. [x6] Half of that is $122,547, [x7] so the shelter has lost [x7b] $122,546. [x8] It's a loss, and [x8c] not an expense. [x9] The pledge is still in the column with donor restrictions, so [x9b] the loss goes there too. [xa] And expenses only go in [xab] the other column.
 
 ## The note, by due date (note)
 
@@ -308,12 +309,12 @@ statement Bear Haven ;; Pledges receivable, December 31, Year 1 | Amount
 - (double) @j6 Pledges receivable, net | ((@j6b $389,653))
 --- @am
 # The museum's donors have __@ti2 a long time to pay__
-stack max=41.6 Promised to the American Museum of Natural History, by when it is due
+stack max=41.6 American Museum of Natural History: __@k4b $41.6 million__ promised
 - @k5 green 11.3 __@k5b $11.3 million__ ;; Within one year
 - @k6 gray 18.9 __@k6b $18.9 million__ ;; In one to five years
 - @k7 dark 11.4 __@k7b $11.4 million__ ;; After that
 text @k8 More than __@k8b* a quarter__ of it is over five years away
-small Rounded, from Note 3 of the museum's audited financial statements, June 30, 2026
+small Rounded, from Note 3 of its audited financial statements, June 30, 2026
 --- @br
 # So this is __@ti3 where $7.1 million went__
 bridge h=390 $
@@ -324,7 +325,7 @@ bridge h=390 $
 small In millions, rounded, from the American Museum of Natural History's audited financial statements, June 30, 2026, Note 3
 ```
 
-A reader of the statements sees one net amount. So [ti1] the note says when the money is due. [j1] Within one year, $100,000. [j2] In one to five years, $400,000. [j3] And in more than five years, nothing. [j4] Then take off the allowance [j5] and the discount, [j6] and you're back at [j6b] $389,653. [am] Now you can read the museum's note. [k5] [k5b] $11.3 million is due within a year, [k6] [k6b] $18.9 million in one to five years, [k7] and [k7b] $11.4 million after that. [k8] So more than [k8b] a quarter of it is [ti2] over five years away. [br] That's why the discount is so big. [q5] Of [q5b] $41.6 million, [q6] the discount takes off [q6b] $6.5 million, [q7] and the allowance only [q7b] $0.6 million. [q8] That leaves [q8b] $34.5 million, and now you know [ti3] where the rest went.
+A reader of the statements sees one net amount. So [ti1] the note says when the money is due. [j1] Within one year, $100,000. [j2] In one to five years, $400,000. [j3] And in more than five years, nothing. [j4] Then take off the allowance [j5] and the discount, [j6] and you're back at [j6b] $389,653. [am] Now you can read the museum's note, for the [k4b] $41.6 million that its donors promised. [k5] [k5b] $11.3 million is due within a year, [k6] [k6b] $18.9 million in one to five years, [k7] and [k7b] $11.4 million after that. [k8] So more than [k8b] a quarter of it is [ti2] over five years away. [br] That's why the discount is so big. [q5] Of [q5b] $41.6 million, [q6] the discount takes off [q6b] $6.5 million, [q7] and the allowance only [q7b] $0.6 million. [q8] That leaves [q8b] $34.5 million, and now you know [ti3] where the rest went.
 
 ## Six things to remember (recap)
 
