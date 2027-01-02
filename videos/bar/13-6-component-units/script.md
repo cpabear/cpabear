@@ -4,191 +4,330 @@ title: Who belongs // in the city's report?
 subtitle: Drawn in, set beside, or left out
 bear: flag
 voice: Wren
+spoken: shine
+links: Financial Reporting Entity: the chapter and its practice questions
 ---
 
 ## Three boards, and one of them is out (hook)
 
 ```screen
-# Which of the five go in the report?
-[left 50]
-image government 1:1 w=440
+# One report covers __@ti1* the financial reporting entity__
+cards join=+|= h=250
+- @e1 ![government] __@e1b Primary government__ ;; The city itself
+- @e2 ![city-and-annex] __@e2b* Component units__ ;; The city answers // for them
+- @e3 ![city-tells-its-story] One annual report
+--- @cl
+# Cub Lake works with __@ti2 five organizations__
+[left 40]
+image whole-city-model 1:1 w=500
 [right]
-table Cub Lake | Boards
-- @a City picks the members | 3
-- @b City picks nobody | 2
-note @c! One of the three stays out ;; @d! One of the two goes in
+table Who picks the board? | Organizations
+- @a The city picks most of it | __@a1 3__
+- @b The city picks nobody | __@b1 2__
+text @th In the report: three? Out: two?
+text @c One of the three __@c1=yellow stays out__
+text @d One of the two __@d1 goes in__
 ```
 
-Cub Lake is a small city, with five outside boards that work with it. [a] The city picks most of the members on three of them. [b] It has no say over who sits on the other two. So the three go in the city's annual report, and the two stay out. Right? [c] It turns out that one of the three doesn't belong there. [d] And one of the two does. [title] In this video, we'll find out why, and we'll do it with three questions that work for any board.
+A city's yearly report covers more than the city. It covers [ti1] the financial reporting entity. [e1] That's the city itself, called [e1b] the primary government, [e2] plus the organizations that it answers for, called [e2b] component units. [e3] They all go in one report. [cl] Cub Lake is a small city that works with [ti2] five outside organizations. [a] The city picks most of the board at [a1] three of them. [b] At [b1] the other two, it picks nobody. [th] So the three go in the report, and the two stay out. Right? [c] It turns out that one of the three [c1] stays out. [d] And one of the two [d1] goes in. [title] In this video, we'll [map] meet the five, and sort them with three questions. [separate] Is it separate? [answers] Does the city answer for it? [blend] And is it really the city? Then we'll see [place] where each one goes, [money] what happens when money moves, and [arena] where a new sports arena belongs.
 
-## Five boards around one city (map)
+## Five organizations around one city (map)
 
 ```screen
-# Cub Lake has five boards around it
-svg h=630
-<building x="590" y="0" width="500" height="230" />
-<icon name="landmark" x="840" y="112" size="96" />
-<text x="840" y="288" text-anchor="middle" font-weight="500">Cub Lake</text>
-<icon name="droplets" x="250" y="14" size="88" data-at="w" />
-<text x="250" y="158" text-anchor="middle" font-weight="500" data-at="w" data-fx="fade">Water authority</text>
-<text class="ax" x="250" y="206" text-anchor="middle" data-at="w" data-fx="fade">Mayor picks 5 of 7</text>
-<icon name="hospital" x="250" y="394" size="88" data-at="h" />
-<text x="250" y="538" text-anchor="middle" font-weight="500" data-at="h" data-fx="fade">Hospital</text>
-<text class="ax" x="250" y="586" text-anchor="middle" data-at="h" data-fx="fade">Mayor picks 4 of 7</text>
-<icon name="construction" x="840" y="394" size="88" data-at="b" />
-<text x="840" y="538" text-anchor="middle" font-weight="500" data-at="b" data-fx="fade">Building authority</text>
-<text class="ax" x="840" y="586" text-anchor="middle" data-at="b" data-fx="fade">The council is the board</text>
-<icon name="trees" x="1430" y="14" size="88" data-at="p" />
-<text x="1430" y="158" text-anchor="middle" font-weight="500" data-at="p" data-fx="fade">Parks foundation</text>
-<text class="ax" x="1430" y="206" text-anchor="middle" data-at="p" data-fx="fade">Picks its own board</text>
-<icon name="school" x="1430" y="394" size="88" data-at="s" />
-<text x="1430" y="538" text-anchor="middle" font-weight="500" data-at="s" data-fx="fade">School district</text>
-<text class="ax" x="1430" y="586" text-anchor="middle" data-at="s" data-fx="fade">Voters pick its board</text>
+# Here are __@ti1 the five__, and who picks each board
+svg h=640
+<g data-at="w"><picture name="water-company" x="240" y="206" width="250" height="206" /><text x="240" y="256" text-anchor="middle" font-weight="500">Water authority</text></g>
+<text data-at="w1" x="240" y="302" text-anchor="middle" class="ax" hl="w2">The mayor picks 5 of 7</text>
+<g data-at="h"><picture name="hospital" x="780" y="206" width="250" height="206" /><text x="780" y="256" text-anchor="middle" font-weight="500">Hospital</text></g>
+<text data-at="h1" x="780" y="302" text-anchor="middle" class="ax" hl="h2">The mayor picks 4 of 7</text>
+<g data-at="b"><picture name="city-crane-project" x="1330" y="206" width="250" height="206" /><text x="1330" y="256" text-anchor="middle" font-weight="500">Building authority</text></g>
+<text data-at="b1" x="1330" y="302" text-anchor="middle" class="ax" hl="b2">The city council is its board</text>
+<g data-at="p"><picture name="bandstand" x="510" y="540" width="250" height="196" /><text x="510" y="590" text-anchor="middle" font-weight="500">Parks foundation</text></g>
+<text data-at="p1" x="510" y="636" text-anchor="middle" class="ax" hl="p2">It picks its own board</text>
+<g data-at="s"><picture name="public-school" x="1050" y="540" width="270" height="196" /><text x="1050" y="590" text-anchor="middle" font-weight="500">School district</text></g>
+<text data-at="s1" x="1050" y="636" text-anchor="middle" class="ax" hl="s2">The voters pick its board</text>
+--- @why
+# Both mistakes __@ti2=yellow mislead the reader__
+buckets h=240
+- @x1 ![city-bond] Leave out one that belongs
+  - @x2 Its __@x3=yellow debts stay hidden__
+- @y1 ![city-net-worth] Put in one that doesn't
+  - @y2 The city __@y3=yellow looks richer__ than it is
 ```
 
-Here they are. [w] The water authority sells water to homes and shops, and the mayor picks 5 of its 7 board members. [h] The hospital treats anyone, and the mayor picks 4 of its 7. [b] The building authority puts up city buildings, and the city council itself is its board. [p] The parks foundation raises money for the city's parks, and it picks its own board. [s] And the school district's board is elected by the voters. In FAR, you looked at the city's own statements. In BAR, you also decide who gets in them. If the city leaves out a board that it answers for, it could hide its debts there. If it puts in one that it doesn't, it looks richer than it is.
+Here are [ti1] the five. [w] The water authority sells water to homes and shops. [w1] The mayor picks [w2] 5 of its 7 board members. [h] The hospital treats anyone who comes in. [h1] There, the mayor picks [h2] 4 of 7. [b] The building authority puts up buildings for the city, [b1] and [b2] the city council itself is its board. [p] The parks foundation is a charity for the city's parks. [p1] It [p2] picks its own board. [s] And the school district runs the schools. [s1] [s2] The voters pick its board. [why] It matters who goes in, because both mistakes [ti2] mislead the people who read the report. [x1] Say the city leaves out one that it answers for. [x2] Then that organization's [x3] debts stay hidden. [y1] Or it puts in one that it doesn't answer for. [y2] Then the city [y3] looks richer than it is.
 
-## Is it separate? (separate)
+## First: is it separate? (separate)
 
 ```screen
-# First, is it a separate body at all?
-[left 70]
-table | Recreation commission | Water authority
-- @r1 Has a board | Yes | Yes
-- @r2 Owns property | No | Yes
-- @r3 Can sue, and be sued | No | Yes
-- (total) @r4 So it is | Part of the city | Separate
-note @s1 The school district ;; Elected board, and its own budget, taxes, and debt, so ==@s2 its own report==
+# First, is it __@ti1* legally separate__?
+buckets h=240
+- @o1 ![water-company] Water authority
+  - @o2 It sells __@o2b water__
+- @o3 ![program-fees-swimming-pool] Recreation commission
+  - @o4 It runs __@o4b the city's pools__
+--- @cmp
+# Would the law treat it __@ti4 as a body of its own__?
+table | Water authority | Recreation commission
+- @r1 Has a name and a board | @r1a Yes | @r1b Yes
+- @r2 Can own property | @r2a Yes | __@r2b=yellow No__
+- @r3 Can sue, and be sued | @r3a Yes | __@r3b=yellow No__
+text @r4 It needs __@r5 all of them__ to be separate
+--- @rec
+# The commission is __@ti2* part of the city__
+[left 42]
+image government 1:1 w=500
 [right]
-image city-bond 1:1 w=360
+big @c0 A city office // with a name of its own
+list plain
+- @c1 Its money goes in __@c2 the city's own funds__
+- @c3 It doesn't matter __@c4 who picks its board__
+--- @sch
+# The school district is __@ti3* a primary government__, too
+cards h=230
+- @s1 ![board] Voters __@s1b elect its board__
+- @s2 ![contract] It is __@s2b legally separate__
+- @s3 ![wallet] It asks __@s3b nobody's approval__ ;; For its budget, taxes, // or debt
+text @s4 It has __@s5 a report of its own__, so it is __@s6 out of the city's__
 ```
 
-So here's the first question. Is it legally separate? Cub Lake also has a recreation commission. [r1] It has a board and a name, so it looks like the others. [r2] But it can't own a pool. [r3] It can't sue anyone, either. [r4] So it isn't separate. It's just part of the city, and its money goes in the city's own funds. No more questions needed. The five on our map are all separate. [s1] And the school district goes one step further. Voters elect its board, and it sets its own budget, taxes, and debt, without asking the city. That makes it a primary government, just like the city. [s2] It puts out its own report, so it's out of this one.
+The first question is, is it [ti1] legally separate? Let's compare two. [o1] The water authority [o2] sells [o2b] water. [o3] The city also has a recreation commission, [o4] which runs [o4b] the city's pools. [cmp] Does the law treat each one [ti4] as a body of its own? [r1] [r1a] The authority has a name and a board, [r1b] and so does the commission. [r2] [r2a] The authority can own property. [r2b] The commission can't. [r3] [r3a] The authority can go to court in its own name. [r3b] The commission can't. [r4] A separate organization needs [r5] all of these. [rec] So the commission is just [ti2] part of the city. [c0] It's a city office with a name of its own. [c1] Its money goes in [c2] the city's own funds, [c3] and it doesn't matter [c4] who picks its board. [sch] The five on our map are all separate. But the school district is [ti3] a primary government, just like the city. [s1] Voters [s1b] elect its board. [s2] It's [s2b] legally separate. [s3] And it needs [s3b] nobody's approval for its budget, its taxes, or its debt. [s4] So it puts out [s5] a report of its own, and it's [s6] out of this one.
 
-## Does the city answer for it? (answers)
+## Second: does the city answer for it? (answers)
 
 ```screen
-# Picking the board is only half of it
-[left 70]
-table | Water authority | Hospital
-- @a1 City picks most of the board | 5 of 7 | 4 of 7
-- @a2 City has control | Approves the rates | No
-- @a3 City shares the money or the debt | No | No
-- (total) @a4 Component unit | Yes | @a5 No, only a note
+# Second, does the city __@ti1* answer for it__?
+cards join=and|or h=230
+- @m1 ![board-chairs-appointed] The city picks // __@m1b most of the board__
+- @m2 ![control-panel] It has __@m2b* control__
+- @m3 ![two-wallets] They have __@m3b* a tie of money__
+text @m4 Together: __@m5* a component unit__. The board alone: __@m6=yellow not enough__
+--- @ctl
+# __@ti2* Control__: any one of these
+[left 36]
+image control-panel 1:1 w=440
 [right]
-image bond 1:1 w=360
---- @more
-# There are two other ways in
-stack w=1500
-- @m1 green 38 The city's parks ;; $3.8 million
-- @m2 gray 2 Its own costs ;; $0.2 million
-[left 50]
-note @dep It needs the city's approval ;; For its budget, taxes, or debt, plus a tie of money
+list plain
+- @k1 __@k1b Remove board members__ whenever it likes
+- @k2 __@k2b Approve the budget__
+- @k3 __@k3b Approve the prices__
+- @k4 __@k4b Overrule the board__
+- @k5 __@k5b Choose the managers__
+--- @tie
+# __@ti3* A tie of money__: any one of these
+[left 36]
+image two-wallets 1:1 w=440
 [right]
-note @mis Leaving it out would mislead ;; The parks foundation
-image loan 1:1 w=310
+list plain
+- @t1 The city can __@t1b get at its money__
+- @t2 The city must __@t2b cover its losses__, // or support it
+- @t3 The city __@t3b stands behind its debt__
+--- @cmp
+# Two of the three __@ti4 pass the test__
+table | Water authority | Hospital | Building authority
+- @g1 City picks most of it | @w1 Yes, __@w1b 5 of 7__ | @h1 Yes, __@h1b 4 of 7__ | @b1 Yes, __@b1b all of it__
+- @g2 City has control | @w2 Yes, __@w2b its prices__ | @h2 __@h2b=yellow No__ | @b2 Yes, __@b2b the council runs it__
+- @g3 Tie of money | @w3 No | @h3 No | @b3 Yes, __@b3b the city's rent__
+- (total) @g4 Component unit? | @w4 __@w4b* Yes__ | @h4 __@h4b=yellow No__ | @b4 __@b4b* Yes__
+--- @rel
+# The hospital is only __@ti5* a related organization__
+[left 42]
+image hospital 1:1 w=480
+[right]
+list plain
+- @n1 The mayor picks __@n1b most of its board__
+- @n2 But the mayor can remove one // __@n2b=yellow only for misconduct__
+- @n3 So the city has __@n3b no control__
+- @n4 The report gives it __@n4b* only a note__
 ```
 
-The second question is the big one. Does the city answer for it? If it does, it's called a component unit. [a1] It starts with who picks most of the board, but that's only half. The city also needs control, or a tie of money. [a2] Control means that it can fire the members whenever it likes, approve the budget or the rates, overrule the board, or choose the managers. The city approves what the water authority charges, so there's control. With the hospital, the city can fire a member only for misconduct, and that isn't control. [a3] A tie of money means that the city can get what the board earns, or has to cover its losses or its debt. Neither one has a tie like that. [a4] But one of the two is enough, so the water authority is in. [a5] The hospital isn't. It's called a related organization, and it only gets a note. That's the one of our three that stays out. [more] There are two other ways in, even if the city picks nobody. [dep] One is a board that needs the city's approval for its budget, taxes, or debt, and also has a tie of money. [mis] The other is one that you can't leave out without misleading people. That's the parks foundation. [m1] Almost everything it raises is for the city's parks, the city can get at most of it, and it's a lot of money for the city. [m2] So it's in.
+The second question is the big one. Does the city [ti1] answer for it? [m1] It starts with who picks [m1b] most of the board. [m2] But the city also needs [m2b] control, [m3] or [m3b] a tie of money. [m4] With both halves, it's [m5] a component unit. The board alone is [m6] not enough. [ctl] [ti2] Control means any one of these. [k1] The city can [k1b] remove board members whenever it likes. [k2] It can [k2b] approve the budget. [k3] It can [k3b] approve the prices. [k4] It can [k4b] overrule the board. [k5] Or it can [k5b] choose the managers. [tie] [ti3] A tie of money is also any one of these. [t1] The city can [t1b] get at the organization's money. [t2] The city has to [t2b] cover its losses, or support it. [t3] Or the city [t3b] stands behind its debt. [cmp] So let's go through our three. [g1] [w1] At the water authority, the mayor picks [w1b] 5 of 7. [g2] [w2] And the city approves [w2b] its prices, so that's control. [g3] [w3] There's no tie of money, [g4] [w4] but one of the two is enough, so [w4b] yes. [h1] At the hospital, the mayor picks [h1b] 4 of 7. [h2] But the city has [h2b] no control, [h3] and no tie of money. [h4] So [h4b] no. [b1] And at the building authority, the council is [b1b] the whole board. [b2] So [b2b] the council runs it, [b3] and the city pays it [b3b] rent. [b4] [b4b] Yes again, so [ti4] two of the three pass. [rel] Look at the hospital once more. [n1] The mayor does pick [n1b] most of its board. [n2] But the mayor can remove a member [n2b] only for misconduct, [n3] and that [n3b] isn't control. So it's called [ti5] a related organization, [n4] and the report gives it [n4b] only a note. That's the one of the three that stays out.
 
-## Is it really the city? (blend)
+## Two other ways in (ways)
 
 ```screen
-# Is it the city, under another name?
-svg h=190
-<icon name="landmark" x="110" y="6" size="96" data-at="c1" />
-<text x="110" y="166" text-anchor="middle" font-weight="500" data-at="c1" data-fx="fade">Cub Lake</text>
-<arrow x="260" y="20" width="470" class="green" data-at="c2" text="Rent" />
-<icon name="construction" x="880" y="6" size="96" data-at="c1" />
-<text x="880" y="166" text-anchor="middle" font-weight="500" data-at="c1" data-fx="fade">Building authority</text>
-<arrow x="1030" y="20" width="400" class="green" data-at="c3" text="Bond payments" />
-<icon name="users" x="1570" y="6" size="96" data-at="c1" />
-<text x="1570" y="166" text-anchor="middle" font-weight="500" data-at="c1" data-fx="fade">Lenders</text>
-note @c4 In effect ;; The lenders are lending to the city
---- @ways
-# Any one of these four blends it
-[left 64]
+# Two ways in __@ti1 when the city picks nobody__
+buckets h=230
+- @a1 ![stamp] __@a1b It needs the city's approval__
+  - @a2 For its __@a2b budget, taxes, or debt__
+  - @a3 __@a3b=yellow And__ there is a tie of money
+- @b1 ![donation-jar] __@b1b Leaving it out would mislead__
+  - @b2 Mostly for __@b2b charities__ // that help the city
+--- @par
+# The parks foundation passes __@ti2 all three tests__
+[left 46]
+stack max=4 w=560 $4.0 million spent
+- @m1 green 3.8 ((@m1b $3.8 million)) ;; On the city's parks
+- @m2 gray 0.2 $0.2 million ;; On its office
+[right]
 list numbers
-- @b1 Same board as the city ;; And a tie of money, or city staff run it
-- @b2 It serves only the city
-- @b3 The city's money repays its debt
-- @b4 A nonprofit whose only member is the city
-note @none The water authority ;; None of the four, so it is set beside the city
-[right]
-image banker 1:1 w=400
+- @p1 Nearly all of it is __@p1b for the city__
+- @p2 The city __@p2b can get at most of it__
+- @p3 It is __@p3b a large amount__ for the city
+text @p4 So it is __@p5* a component unit__
 ```
 
-So three are in: water, parks, and the building authority. The third question is how to show each one. Most of them are set beside the city. But some are really the city, under another name, and those are blended right in. [c1] Look at the building authority. It borrowed to build a library, [c2] the city pays rent for it, [c3] and the rent pays back the bonds. [c4] So the lenders are really lending to the city. [ways] Any one of four things will do it. [b1] It has the same board as the city, and there's a tie of money, or the city's own staff run it. [b2] It works only for the city, or almost only. [b3] The city's money will pay back almost all its debt. [b4] Or it's a nonprofit corporation, and the city is its only member. The building authority has the first three. [none] The water authority has its own board, serves the public, and pays its own debt. So it has none.
+What about the two where the city picks nobody? There are [ti1] two other ways in. [a1] One is for an organization that [a1b] needs the city's approval [a2] for its [a2b] budget, its taxes, or its debt. [a3] [a3b] And it needs a tie of money as well. [b1] The other is for one that you [b1b] can't leave out without misleading people. [b2] That's mostly for [b2b] charities that help the city. [par] Our parks foundation is one of those, and it has to pass [ti2] three tests. [p1] First, nearly all of its money is [p1b] for the city. [m1] [m1b] $3.8 million [m2] of the $4.0 million that it spent went to the city's parks. [p2] Second, the city has a right to [p2b] most of it. [p3] And third, it's [p3b] a large amount for this city. [p4] So it's [p5] a component unit. That's the one of the two that goes in.
+
+## Third: is it really the city? (blend)
+
+```screen
+# Three are in. __@ti1 How do we show each one__?
+buckets h=230
+- @v1 ![city-and-annex] __@v1b* Set beside the city__
+  - @v2 The place for __@v2b most of them__
+- @v3 ![whole-city-model] __@v3b* Blended into the city__
+  - @v4 When it is __@v4b really the city__, // under another name
+--- @flow
+# The building authority __@ti2 borrows for the city__
+svg h=430
+<g data-at="c1"><picture name="government" x="160" y="290" width="300" height="270" /><text x="160" y="346" text-anchor="middle" font-weight="500">Cub Lake</text></g>
+<arrow x="350" y="130" width="230" class="green" data-at="c3" text="Rent" />
+<g data-at="c2"><picture name="new-library" x="780" y="290" width="300" height="270" /><text x="780" y="346" text-anchor="middle" font-weight="500">Building authority</text><text x="780" y="396" text-anchor="middle" class="ax">It borrowed for a library</text></g>
+<arrow x="970" y="130" width="240" class="green" data-at="c4" text="Payments" />
+<g data-at="c2b"><picture name="banker" x="1400" y="290" width="290" height="270" /><text x="1400" y="346" text-anchor="middle" font-weight="500">Lenders</text></g>
+text @c5 In effect, they are lending __@c6 to the city__
+--- @four
+# Blend it if it meets __@ti3 any one of four__
+list numbers
+- @f1 __@f1b The same board__ as the city ;; Plus a tie of money, or city managers who run it
+- @f2 It works __@f2b only for the city__, or almost only
+- @f3 __@f3b City money__ will repay almost all its debt
+- @f4 A nonprofit company whose __@f4b only member__ is the city
+--- @chk
+# The building authority __@ti4 meets three__
+table | Building authority | Water authority
+- @s1 Same board, plus a tie | __@s1b Yes__ | @o1 No
+- @s2 Works only for the city | __@s2b Yes__ | @o2 No, for __@o2b the public__
+- @s3 City money repays its debt | __@s3b Yes__ | @o3 No, __@o3b its customers do__
+- (total) @s4 So it is | __@s4b* Blended__ | @o4 __@o4b* Set beside__
+```
+
+So three are in: water, parks, and the building authority. The third question is [ti1] how to show each one. [v1] [v2] [v2b] Most component units are [v1b] set beside the city. [v3] But some are [v3b] blended into it. [v4] That's for one that is [v4b] really the city, under another name. [flow] Look at how the building authority [ti2] works. [c1] The city wanted a library. [c2] The authority built one, [c2b] with money from lenders. [c3] The city pays rent for it, [c4] and the rent pays back the loans. [c5] So in effect, those lenders are lending [c6] to the city. [four] There are [ti3] four signs of that, and any one is enough. [f1] It has [f1b] the same board as the city, plus a tie of money, or city managers who run it. [f2] It works [f2b] only for the city, or almost only. [f3] [f3b] City money will repay almost all of its debt. [f4] Or it's a nonprofit company, and the city is its [f4b] only member. [chk] The building authority [ti4] meets three. [s1] The council is its board, and there's the rent, [s1b] so yes. [s2] It builds only for the city, [s2b] yes. [s3] And the rent repays its debt, [s3b] yes. [s4] So it's [s4b] blended. [o1] The water authority has a board of its own. [o2] It serves [o2b] the public. [o3] And [o3b] its customers repay its debt. [o4] So it's [o4b] set beside.
 
 ## Where each one shows up (place)
 
 ```screen
-# In, beside, or out
-svg h=500
-<building x="0" y="0" width="640" height="290" green="in" />
-<icon name="landmark" x="190" y="180" size="96" />
-<icon name="construction" x="450" y="180" size="96" data-at="in" />
-<icon name="droplets" x="830" y="180" size="96" data-at="side" />
-<icon name="trees" x="1050" y="180" size="96" data-at="side" />
-<icon name="hospital" x="1350" y="180" size="96" class="gray" />
-<icon name="school" x="1570" y="180" size="96" class="gray" />
-<text x="0" y="368" font-weight="500" data-at="in" data-fx="fade">Blended</text>
-<text class="ax" x="0" y="418" data-at="in" data-fx="fade">In the city's own funds,</text>
-<text class="ax" x="0" y="464" data-at="in" data-fx="fade">and government-wide</text>
-<text x="770" y="368" font-weight="500" data-at="side" data-fx="fade">Set beside</text>
-<text class="ax" x="770" y="418" data-at="side" data-fx="fade">Government-wide only,</text>
-<text class="ax" x="770" y="464" data-at="side" data-fx="fade">in columns of their own</text>
-<text x="1290" y="368" font-weight="500" data-at="out" data-fx="fade">Out</text>
-<text class="ax" x="1290" y="418" data-at="out" data-fx="fade">A note for the hospital,</text>
-<text class="ax" x="1290" y="464" data-at="out" data-fx="fade">nothing for the schools</text>
---- @pay
-# The same $1 million, seen two ways
-[left 68]
-table Cub Lake pays $1 million to | It is
-- @y1 The building authority | Money moved inside the city
-- @y2 The water authority | An expense, as if to an outsider
+# __@ti1 In, beside, or out__
+svg h=560
+<rect data-at="in" data-fx="fade" x="0" y="0" width="560" height="330" fill="var(--track)" />
+<picture name="government" x="150" y="300" width="250" height="240" />
+<g data-at="in"><picture name="new-library" x="410" y="300" width="240" height="230" /></g>
+<g data-at="side"><picture name="water-company" x="750" y="300" width="210" height="230" /></g>
+<g data-at="side2"><picture name="bandstand" x="960" y="300" width="210" height="210" /></g>
+<g data-at="out"><g style="filter:grayscale(1) opacity(0.5)"><picture name="hospital" x="1250" y="300" width="190" height="190" /><picture name="public-school" x="1470" y="300" width="210" height="190" /></g></g>
+<text data-at="in1" x="0" y="404" font-weight="500" hl="in1+0.3*">Blended</text><text data-at="in2" x="0" y="456" class="ax">In the fund statements,</text><text data-at="in2" x="0" y="502" class="ax" hl="in3">and government-wide</text>
+<text data-at="side3" x="640" y="404" font-weight="500" hl="side3+0.3*">Discretely presented</text><text data-at="side4" x="640" y="456" class="ax" hl="side5">Government-wide only</text>
+<text data-at="out1" x="1160" y="404" font-weight="500">Left out</text><text data-at="out2" x="1160" y="456" class="ax" hl="out2+0.6">Hospital: a note</text><text data-at="out3" x="1160" y="502" class="ax" hl="out3+0.8">Schools: nothing</text>
+--- @gen
+# The city still has __@ti2 one general fund__
+cards join== h=240
+- @g1 ![ledger] The authority's // __@g1b general fund__
+- @g2 ![new-library] In the city's report, // __@g2b* a special revenue fund__
+--- @sta
+# Each one gets __@ti3 its own column__
+svg h=440
+<rect x="0" y="0" width="370" height="300" fill="var(--track)" /><rect x="380" y="0" width="370" height="300" fill="var(--track)" />
+<rect data-at="z1" data-fx="fade" x="820" y="0" width="370" height="300" fill="var(--tint)" /><rect data-at="z2" data-fx="fade" x="1200" y="0" width="370" height="300" fill="var(--tint)" />
+<picture name="firehouse" x="185" y="206" width="250" height="176" /><picture name="parking-lot" x="565" y="206" width="230" height="176" />
+<g data-at="z1"><picture name="water-company" x="1005" y="206" width="190" height="184" /><text x="1005" y="266" text-anchor="middle" font-weight="500">Water authority</text></g>
+<g data-at="z2"><picture name="bandstand" x="1385" y="206" width="200" height="176" /><text x="1385" y="266" text-anchor="middle" font-weight="500">Parks foundation</text></g>
+<text x="185" y="266" text-anchor="middle">Governmental</text><text x="565" y="266" text-anchor="middle">Business-type</text>
+<text data-at="z0" x="375" y="366" text-anchor="middle" hl="z0+0.3">The city's own activities</text>
+<text data-at="z3" x="1195" y="366" text-anchor="middle" hl="z4">To the right of the city's total</text>
+--- @maj
+# What if there are __@ti4 a lot of them__?
+list plain
+- @j1 __@j1b Major__ units ;; A column each, if the page is still easy to read
+- @j2 If it isn't ;; __@j2b Combining statements__, after the fund statements
+- @j3 The __@j3b smaller ones__ ;; One column for all of them
+- @j4 In the notes only? ;; __@j4b=yellow No longer allowed__, since GASB 103
+--- @nyc
+# New York City sets __@ti5 these beside it__
+cards h=250
+- @y1 ![hospital] Its public // __@y1b hospitals__
+- @y2 ![apartments] Its public // __@y2b housing__
+- @y3 ![water-company] Its __@y3b water // and sewer system__
+small New York City, financial statements, June 30, 2025
+--- @fid
+# A pension plan goes __@ti6 somewhere else__
+[left 40]
+image pension-nest-egg 1:1 w=500
 [right]
-image working-capital-pipes 1:1 w=380
+big @f1 Its money belongs to // __@f1b the workers__, not the city
+list plain
+- @f2 Only in the __@f2b* fiduciary fund statements__
+- @f3 __@f3b=yellow Never__ government-wide
 ```
 
-Now we can draw it. [in] The building authority goes inside. Its funds become the city's funds, so it's in both sets of statements. The city still has just one general fund. If the authority has one, it becomes a special revenue fund. [side] The water authority and the parks foundation go beside the city. That's called discretely presented. A foundation like this one goes there, even if helping the city is all it does. These two are only in the government-wide statements, to the right of the city's total, and each major one gets its own column. [out] And the last two are out, except for the note. [pay] It changes how you see money that moves between them, too. Say the city pays out $1 million. [y1] If it goes to the building authority, it just moved inside the city. [y2] If it goes to the water authority, it's an expense in the government-wide statements, as if the city had paid a stranger.
+Now we can put each one [ti1] in its place. [in] The building authority goes inside. [in1] It's blended. [in2] Its funds become the city's funds, so it's in the fund statements [in3] and the government-wide ones. [side] The water authority goes beside the city, [side2] and so does the parks foundation. A charity that passes those three tests always goes there. [side3] This is called discretely presented. Discrete just means separate. [side4] These units are in the [side5] government-wide statements only. [out] The last two are out. [out1] [out2] The hospital gets a note, [out3] and the school district gets nothing at all. [gen] One small rule goes with blending. The city has only [ti2] one general fund. [g1] So if the building authority has [g1b] one of its own, [g2] it turns into [g2b] a special revenue fund in the city's report. [sta] This is how the page looks. [z0] The city's own activities come first. [z1] Then the water authority gets [ti3] a column, [z2] and the parks foundation gets one. [z3] They stand [z4] to the right of the city's total, so nobody mixes them up. [maj] What if there are [ti4] a lot of them? [j1] Each [j1b] major one gets a column, as long as the page is easy to read. [j2] If it isn't, the city adds [j2b] combining statements, which show them one by one. [j3] The [j3b] smaller ones share a single column. [j4] And showing a major one in the notes only is [j4b] no longer allowed, since GASB 103. [nyc] New York City, for one, sets [ti5] these beside it: [y1] its public [y1b] hospitals, [y2] its public [y2b] housing, [y3] and its [y3b] water and sewer system. [fid] There's one more kind. A city's pension plan can be a separate organization, too. [f1] But its money belongs to [f1b] the workers. [f2] So it goes [ti6] only in [f2b] the fiduciary fund statements, which are for money held for other people. [f3] It's [f3b] never in the government-wide ones.
 
-## Your turn (try)
+## When money moves between them (money)
 
 ```screen
-# Where does the arena go?
-[left 62]
-list
-- Can own property, and can sue
-- The mayor picks 4 of 7 members
-- The council approves its budget
-- It sells tickets, and pays its own debt
+# The same $1 million, __@ti1 seen two ways__
+svg h=450
+<picture name="government" x="200" y="330" width="320" height="290" /><text x="200" y="396" text-anchor="middle" font-weight="500">Cub Lake</text>
+<g data-at="a1"><picture name="new-library" x="800" y="160" width="200" height="160" /></g><arrow x="400" y="70" width="270" class="green" data-at="a1" text="$1 million" />
+<g data-at="a2"><text x="940" y="76" font-weight="500">Building authority</text><text x="940" y="128" hl="a3">Moved inside the city</text></g>
+<g data-at="b1"><picture name="water-company" x="800" y="400" width="200" height="190" /></g><arrow x="400" y="290" width="270" class="green" data-at="b1" text="$1 million" />
+<g data-at="b2"><text x="940" y="296" font-weight="500">Water authority</text><text x="940" y="348" hl="b3">An expense, like any payment outside</text></g>
+--- @loan
+# A loan is __@ti2=yellow not an expense__
+[left 38]
+image note-for-cash 1:1 w=460
 [right]
-countdown
-image bank 1:1 w=290
---- @done
-# The arena goes beside the city
-flow
-- @q1 Is it separate? | @n1 No > Part of the city
-- @q2 Does the city answer for it? | @n2 No > Out, or a note
-- @q3 Is it really the city? | @n3 Yes > Blended
-- (end) @f Set beside
+big @l0 Say the city lends the water // authority __@l0b $500,000__
+list plain
+- @l1 The city has __@l1b a receivable__
+- @l2 The authority has __@l2b a payable__
+- @l3 They stay on the page, // __@l3b on lines of their own__
 ```
 
-Your turn. Cub Lake has a sports arena, with a board of its own. The facts are on the screen. Ask the three questions, and say where it goes. [stop] Stop the video here, and work it out. [pause 8] [done] [q1] Is it separate? [n1] If it weren't, we'd stop there. But it can own property, and it can sue, so keep going. [q2] Does the city answer for it? The mayor picks most of the board, and the council approves the budget, so there's control. [n2] So it isn't out. It's a component unit. [q3] Is it really the city? [n3] If it were, we'd blend it. But it serves the public and pays its own debt, so no. [f] It goes beside the city, in the government-wide statements only.
+The place you choose also changes how you see money that moves. Say the city pays out $1 million. [a1] If it goes to the building authority, [a2] which is blended, the money just [a3] moved inside the city. [b1] If it goes to the water authority, [b2] which is set beside, it's [b3] an expense for the city, and revenue for the authority. So it's [ti1] the same $1 million, seen two ways. [loan] What if it's a loan? [l0] Say the city lends the water authority [l0b] $500,000. [ti2] That isn't an expense, because the money is coming back. [l1] The city has [l1b] a receivable, [l2] and the authority has [l2b] a payable. [l3] And nobody cancels them out. They stay on the page, [l3b] on lines of their own.
+
+## Where does the arena go? (arena)
+
+```screen
+# Cub Lake opens __@ti1 a sports arena__
+[left 38]
+image stadium-seats 1:1 w=460
+[right]
+list plain
+- @a1 It can __@a1b own property__, and sue
+- @a2 The mayor picks __@a2b 4 of its 7__ board members
+- @a3 The council __@a3b approves its budget__
+- @a4 It sells tickets, and __@a4b pays its own debt__
+--- @ask
+# Three questions, __@ti2 in order__
+fork branch=900
+- @q1 Is it __@y1 legally separate__? | @n1 No > Part of the city
+- @q2 Does the city __@y2 answer for it__? | @n2 No > Out, or only a note
+- @q3 Is it __@y3 really the city__? | @n3 Yes > Blended into it | No
+- (end) @f __@f1* Set beside the city__
+--- @if
+# Change one fact, and __@ti3 the answer changes__
+table If | Then it is
+- @i1 It __@i1b can't own property or sue__ | @i2 __@i2b Part of the city__
+- @i3 The city has __@i3b no control, and no tie of money__ | @i4 __@i4b Only a note__
+- @i5 __@i5b City taxes repay__ nearly all its debt | @i6 __@i6b Blended__
+```
+
+Let's use all three questions on something new. The city opens [ti1] a sports arena, with its own board. [a1] It can [a1b] own property, and it can sue. [a2] The mayor picks [a2b] 4 of its 7 board members. [a3] The council [a3b] approves its budget. [a4] And it sells tickets, and [a4b] pays its own debt. [ask] So take the questions [ti2] in order. [q1] Is it legally separate? [n1] If not, it'd be part of the city. [y1] But it can own property and sue, so yes. [q2] Does the city answer for it? [n2] If not, it'd be out, or only a note. [y2] But the mayor picks most of the board, and the council approves the budget, so yes. [q3] Is it really the city? [n3] If it were, we'd blend it. [y3] But it serves the public, and pays its own debt, so no. [f] The arena goes [f1] beside the city. [if] The exam likes to [ti3] change one fact. [i1] Say it [i1b] can't own property or sue. [i2] Then it's [i2b] part of the city. [i3] Say there's [i3b] no control, and no tie of money. [i4] Then it gets [i4b] only a note. [i5] Or say that [i5b] city taxes will repay nearly all of its debt. [i6] Then we'd [i6b] blend it.
 
 ## Three questions to keep (recap)
 
 ```screen
-# Three questions, in order
+# Three questions, __@ti1 in order__
 recap
-- @k1 Is it legally separate? | @k1b If not, it is part of the city
-- @k2 Does the city answer for it? | @k2b Its board, plus control or money
-- @k3 Would leaving it out mislead? | @k3b Then it is in
-- @k4 Is it really the city? | @k4b Blended, or else set beside
+- @r1 :scale: Legally separate? | @r1b If not, it is __@r1c* part of the city__
+- @r2 :users: Does the city answer for it? | @r2b Most of the board, __@r2c* plus control or money__
+- @r3 :heart-handshake: Would leaving it out mislead? | @r3b Then __@r3c* it is in__
+- @r4 :landmark: Is it really the city? | @r4b If so, __@r4c* blend it__, in both sets
+- @r5 :columns-2: If not | @r5b __@r5c* Set it beside__, government-wide only
 ```
 
-So take them in order. [k1] Is it legally separate? [k1b] If it isn't, it's part of the city, and you're done. [k2] Does the city answer for it? [k2b] Look for most of the board, plus control or money. [k3] And if not, would leaving it out mislead people? [k3b] If it would, it's in. [k4] Then ask if it's really the city, under another name. [k4b] If it is, blend it. If it isn't, set it beside.
+So remember the questions [ti1] in order. [r1] Is it legally separate? [r1b] If it isn't, it's [r1c] part of the city. [r2] Does the city answer for it? [r2b] Look for most of the board, [r2c] plus control or a tie of money. [r3] If not, would leaving it out mislead people? [r3b] Then [r3c] it's in. [r4] And is it really the city, under another name? [r4b] If it is, [r4c] blend it, in both sets of statements. [r5] If it isn't, [r5b] [r5c] set it beside the city, government-wide only.
 
 ## Next (outro)
 

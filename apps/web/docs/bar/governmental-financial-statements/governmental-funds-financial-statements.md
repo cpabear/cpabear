@@ -1490,6 +1490,23 @@ Total liabilities, deferred inflows, and fund balance | $4,210,000
 
 The check: \$610,000 + \$180,000 + \$3,420,000 = \$4,210,000, and the \$3,420,000 fund balance matches the ending balance on the operating statement. Because inventories are not in spendable form, \$60,000 of fund balance is classified as nonspendable, and the rest of the general fund's balance is unassigned.
 
+Two items that often come with a fund's trial balance work differently from a company's books:
+
+- **Open purchase orders.** An encumbrance is a commitment to buy, not a purchase. Until the goods arrive, there is no expenditure and no liability, so an open order never reduces total fund balance. It can change only how part of fund balance is classified: when the money for the order is not already restricted, committed, or assigned, it is reported as committed or assigned (see [Encumbrances](../governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md#encumbrances)).
+- **Sales of equipment.** The fund never carried the equipment as an asset, so there is no book value to compare with the price, and no gain or loss. The whole amount received is an other financing source.
+
+For example, Grizzly County's road fund, a special revenue fund, collects fuel taxes that the law allows to be spent only on roads. During the year it also sold an old truck for \$50,000 and ordered \$120,000 of asphalt that had not arrived by year-end:
+
+| Road fund | Amount |
+|---|---:|
+| Fund balance, beginning | \$400,000 |
+| Fuel tax revenue | 2,000,000 |
+| Expenditures for road repairs | (1,800,000) |
+| Other financing source: sale of the truck | 50,000 |
+| **Fund balance, ending** | **\$650,000** |
+
+The \$120,000 order is not in the computation. Because the law limits the money to roads, all \$650,000 is restricted, and the open order does not change that.
+
 <MultipleChoice id="MCQ-BAR-00879">
 
 Grizzly County's road fund, a special revenue fund, reports the following balances before closing for the year ended September 30, Year 2:
