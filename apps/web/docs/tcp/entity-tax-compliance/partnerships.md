@@ -96,6 +96,16 @@ Contributing mortgaged property has two effects at once. The partner is relieved
 
 The other partners' bases move too. The contributed debt is now a partnership liability, and each other partner's share of it increases that partner's outside basis as if the partner had contributed that much cash.
 
+> **Example:** Claire and Devon form a general partnership. Claire contributes a warehouse (FMV \$300,000, adjusted basis \$140,000, subject to a \$100,000 recourse mortgage) for a 40% interest, and Devon contributes \$300,000 of cash for 60%. They share the risk of loss the same way.
+>
+> - **Claire's outside basis:** \$140,000 - \$100,000 + \$40,000 = **\$80,000**
+> - **Devon's outside basis:** \$300,000 + \$60,000 = **\$360,000**
+> - **The partnership's inside basis:** \$140,000 + \$300,000 = **\$440,000**
+>
+> The two outside bases add up to the inside basis, as they do when a partnership is formed and no partner has a gain, so the sum is a quick check. The warehouse's \$160,000 of built-in gain stays inside the partnership, and it is allocated to Claire when the partnership sells the warehouse.
+
+Net relief is compared with the basis of everything the partner contributes, so a partner who would have a gain can avoid it by contributing some cash along with the property. Had Claire's basis in the warehouse been \$40,000, her \$60,000 of net relief would have produced a \$20,000 gain, and \$20,000 of cash from her would have removed it, if her share of the mortgage stayed the same. A corporation is less forgiving. A shareholder gets no share of the corporation's debts, so the whole \$100,000 mortgage would count against her \$40,000 of basis, for a \$60,000 gain (see [Formation and Liquidation](../entity-tax-planning/formation-and-liquidation.md)).
+
 <MultipleChoice id="MCQ-TCP-00356">
 
 Alex and Blake form Kodiak Partners as equal partners. Alex contributes land with an adjusted basis of \$50,000 and an FMV of \$250,000, subject to a \$150,000 recourse mortgage that the partnership assumes. Blake contributes \$100,000 of cash. Alex and Blake bear the economic risk of loss on the mortgage equally. What gain does Alex recognize, and what is Blake's outside basis, respectively?
@@ -197,6 +207,10 @@ cards h=220
 - ![own-money-on-the-table] Sarah's own loan ;; __All $40,000__ // to Sarah
 ```
 
+The amount at risk can be smaller than the increase in basis. Sarah's \$100,000 share of the mortgage counts for both only if the mortgage is qualified nonrecourse financing: money borrowed from a bank or another regular lender, or from a government, to hold real property that secures the loan. If Grizzly also bought equipment and owed the seller \$30,000 on a nonrecourse note, Sarah's half would add \$15,000 to her outside basis and nothing to her amount at risk.
+
+Interest that Grizzly pays on Sarah's loan is interest income to her, as it would be for any other lender.
+
 <MultipleChoice id="MCQ-TCP-00358">
 
 Grizzly Partners LP, in which Sarah is a limited partner with a 40% share of profits and losses, takes on a \$100,000 recourse bank loan, for which Jamie, the general partner, alone bears the economic risk of loss; a \$50,000 nonrecourse note to the seller of equipment; and a \$200,000 nonrecourse bank mortgage on its office building, which is qualified nonrecourse financing. By what amounts do these liabilities increase Sarah's outside basis and her amount at risk, respectively?
@@ -262,7 +276,7 @@ Most elections that affect a partnership's income are made by the **partnership*
 
 ### Tax Year {/* #tax-year */}
 
-A partnership cannot simply pick its tax year. It must use the first of these that applies:
+A partnership cannot simply pick its tax year. Partners report their shares of its income, and their guaranteed payments, in their own tax year in which the partnership's year ends. With a January 31 year, a partnership of calendar-year individuals would put off the tax on 11 months of every year's income, because February through December of 2026 would be part of the year that ends in 2027. To limit that deferral, the partnership must use the first of these that applies:
 
 | Order | Required year |
 |---|---|
@@ -270,7 +284,7 @@ A partnership cannot simply pick its tax year. It must use the first of these th
 | 2 | **Principal partners'** year: the tax year of all partners owning 5% or more |
 | 3 | **Least aggregate deferral**: the year that produces the least total deferral of income to the partners |
 
-A partnership can use a different year only if it shows a business purpose (such as a natural business year, where at least 25% of gross receipts fall in the last 2 months) or makes a **§444 election**. A §444 election allows a year with no more than 3 months of deferral, and the partnership must make a required payment that roughly offsets the deferral benefit.
+A partnership can use a different year only if it shows a business purpose (such as a natural business year, where at least 25% of gross receipts fall in the last 2 months, in each of the last three 12-month periods) or makes a **§444 election**. A §444 election allows a year with no more than 3 months of deferral, and the partnership must make a required payment that roughly offsets the deferral benefit. The 3 months count back from the required year, so a partnership whose required year ends on September 30 could elect a year that ends on June 30, July 31, or August 31.
 
 ```drawing
 id: FIG-TCP-00072
@@ -280,6 +294,30 @@ stairs
 - Do owners of more // than 50% share a tax year? | Yes > Use that year
 - Do all partners with 5% // or more share a tax year? | Yes > Use that year
 - (end) Use the year with // the least deferral
+```
+
+For the third test, try the year-end of each partner. Count the months **forward** from the year-end being tested to each partner's own year-end, multiply them by the partner's share of profits, and add up the results. The year with the lowest total wins.
+
+> **Example:** Grizzly Inc. (40%, September 30 year-end), Cub Inc. (20%, March 31), and 40 individuals with 1% each (December 31) are the partners in Bear Partners. No year has more than 50%, and the two principal partners use different years, so neither of the first two tests gives an answer.
+>
+> | Year-end tested | Grizzly Inc., 40% | Cub Inc., 20% | Individuals, 40% | Total |
+> |---|---:|---:|---:|---:|
+> | September 30 | 0 months: 0.0 | 6 months: 1.2 | 3 months: 1.2 | **2.4** |
+> | December 31 | 9 months: 3.6 | 3 months: 0.6 | 0 months: 0.0 | **4.2** |
+> | March 31 | 6 months: 2.4 | 0 months: 0.0 | 9 months: 3.6 | **6.0** |
+>
+> Bear Partners must use a year that ends on **September 30**.
+
+```drawing
+id: FIG-TCP-01176
+# A September 30 year makes the partners wait least
+text: The total deferral of each year that Bear Partners tests, in months times profit shares: 2.4 for a year that ends on September 30, 4.2 for December 31, and 6.0 for March 31. The lowest, September 30, is the required year.
+slide: tcp/7.13/lea/5
+columns h=380 max=7
+- green September 30 | 2.4
+- gray December 31 | 4.2
+- gray March 31 | 6.0
+small Months of deferral times each partner's share
 ```
 
 <MultipleChoice id="MCQ-TCP-00360">
@@ -329,7 +367,7 @@ When a partnership interest changes hands, the buyer's outside basis reflects th
 | **Transfer of an interest** by sale, exchange, or death | **§743(b)** | Inside basis is adjusted **for the transferee partner only** |
 | **Distribution of property** | **§734(b)** | Inside basis of the partnership's **remaining** property is adjusted |
 
-Once made, the election applies to all later transfers and distributions until the IRS consents to revoke it. Even without an election, the adjustment is **mandatory** when the partnership has a **substantial built-in loss** at the time of a transfer or a **substantial basis reduction** on a distribution. The §743(b) calculation appears under Ownership Changes below.
+The partnership makes the election, not the buyer, with its own timely filed return for the year of the transfer or distribution. Once made, the election applies to all later transfers and distributions until the IRS consents to revoke it. Even without an election, the adjustment is **mandatory** when the partnership has a **substantial built-in loss** at the time of a transfer or a **substantial basis reduction** on a distribution. The §743(b) calculation appears under Ownership Changes below.
 
 <Picture name="sunken-building" />
 
@@ -452,7 +490,26 @@ A partner who works for the partnership can be paid in two ways, and the differe
 
 Because the partnership deducts a guaranteed payment, the partners' distributive shares are figured after it, and the payment can turn a profit into a loss that every partner shares. Suppose Dana is a 30% partner, her guaranteed payment is \$80,000, and Kodiak earns \$60,000 before deducting it. Kodiak has a \$20,000 ordinary loss, of which Dana's share is \$6,000, so her net ordinary income from Kodiak is \$80,000 - \$6,000 = **\$74,000**. The other partners deduct the remaining \$14,000 of the loss.
 
-A partner can also be paid for services with the partnership interest itself. A **capital interest** (a share of existing partnership capital) received for services is ordinary income to the partner equal to its FMV. A **profits interest** (a share only of future profits and appreciation) is generally not taxed when it is received. [Formation and Liquidation](../entity-tax-planning/formation-and-liquidation.md) compares this with equity for services in a corporation.
+A partner can also be paid for services with the partnership interest itself. Services are not property, so §721 does not apply. What the partner would receive if the partnership sold everything at FMV and liquidated on that day tells the two kinds of interest apart. A **capital interest** (a share of existing partnership capital) received for services is ordinary income to the partner equal to its FMV, and the same amount is the partner's starting outside basis. The partnership deducts that amount, or capitalizes it if the services produced a long-lived asset. A **profits interest** (a share only of future profits and appreciation) is generally not taxed when it is received.
+
+> **Example:** Polar Partners owns a lodge worth \$600,000 and owes nothing. Maya, an architect, receives a 25% interest in its capital and profits for designing new rooms, and Leo receives a 25% interest in its future profits and appreciation for managing it.
+>
+> - **Maya:** a sale of the lodge today would bring her 25% × \$600,000 = \$150,000, so she has **\$150,000** of ordinary income and an outside basis of \$150,000. Polar adds the \$150,000 to the cost of the rooms.
+> - **Leo:** a sale today would bring him nothing, so he generally has **no income**, and his outside basis is \$0. If the lodge is later sold for \$800,000, his 25% share of the \$200,000 of new value, \$50,000, is taxed to him then.
+
+```drawing
+id: FIG-TCP-01177
+# Maya has a share of the lodge today, and Leo does not
+text: Two bars. If the lodge is sold today for its $600,000 value, Maya's 25% capital interest brings her $150,000, and Leo's profits interest brings him nothing. Of a later price of $800,000, only the $200,000 of new value counts for Leo, and his 25% of it is $50,000.
+stack max=800000 Sold today: $600,000
+- green 150000 $150,000 ;; Maya's 25%
+- gray 450000 $450,000 ;; The other partners
+stack max=800000 Sold later: $800,000
+- gray 600000 $600,000 ;; There before Leo came
+- green 200000 $200,000 ;; New value: __25% is Leo's__
+```
+
+If a partner could still lose a capital interest, such as by leaving within three years, the income waits until the interest vests and is measured by its value on that day, unless the partner makes a §83(b) election within 30 days to be taxed on receipt. The IRS's promise not to tax a profits interest on receipt has three exceptions: an interest in a substantially certain and predictable stream of income, such as rent under a long lease to a safe tenant; an interest that the partner sells within two years; and a limited partnership interest in a publicly traded partnership. [Formation and Liquidation](../entity-tax-planning/formation-and-liquidation.md) compares this with equity for services in a corporation.
 
 **Disguised payments.** If a partner performs services or transfers property and receives a related allocation and distribution that is really a payment for them, §707(a)(2) recharacterizes the arrangement as a payment to a nonpartner. For services performed and property transferred after July 4, 2025, OBBBA made this rule apply "except as provided by the Secretary", so it no longer waits on regulations. Disguised sales of property are covered under Distributions below.
 
@@ -601,6 +658,12 @@ stack max=50000 Grizzly's basis in the equipment: $40,000
 - (hatch) 10000 $10,000 ;; Lost
 ```
 
+A larger outside basis would not have given Sarah more. If hers had been \$75,000, the cash would have left \$55,000, the equipment would have taken Grizzly's \$40,000 basis, and the other \$15,000 would have stayed in her interest.
+
+Many partners take cash out every month. Draws against a partner's share of the year's income are tested on the **last day of the partnership's year**, after that year's income has gone into outside basis.
+
+> **Example:** Blake starts 2026 with an outside basis of \$12,000 in Kodiak Partners, draws \$5,000 a month against his share of its income, and has a \$70,000 share of that income for the year. By the end of March he has drawn \$15,000, more than the basis he started with, but he has no gain. At the end of the year his basis is \$12,000 + \$70,000 = \$82,000, and the \$60,000 of draws brings it down to **\$22,000**.
+
 <MultipleChoice id="MCQ-TCP-00368">
 
 Sarah's outside basis in Grizzly Partners LP is \$40,000. In a nonliquidating distribution, Grizzly distributes \$25,000 of cash and land (inside basis \$30,000, FMV \$50,000) to her. On the same day, it pays off a \$50,000 nonrecourse bank loan, which reduces Sarah's share of its liabilities by \$20,000. Grizzly has no income or loss for the year. What gain does Sarah recognize, and what is her basis in the land, respectively?
@@ -724,6 +787,12 @@ stack max=100000 He receives cash and inventory
 - (hatch) 30000 $30,000 ;; __Capital loss__
 ```
 
+One item of any other property is enough to take away the loss. If Alex had received a used desk worth \$300 along with the cash and the inventory, the last \$30,000 of his basis would have gone to the desk. He would have had no loss until he sold it.
+
+A partner who leaves is also relieved of a share of the partnership's debts, and that relief counts as cash.
+
+> **Example:** Dana's outside basis in Kodiak Partners is \$65,000, which includes her \$20,000 share of its bank loan. Kodiak pays her \$54,000 of cash for her whole interest and keeps the loan. She is treated as receiving \$54,000 + \$20,000 = \$74,000 of cash, so she has a **\$9,000** gain.
+
 <MultipleChoice id="MCQ-TCP-00371">
 
 Alex's outside basis in Grizzly Partners LP is \$90,000, and Grizzly has no liabilities. In complete liquidation of Alex's interest, Grizzly distributes to him \$20,000 of cash, inventory (Grizzly's basis \$30,000, FMV \$32,000), and land held for investment (Grizzly's basis \$25,000, FMV \$50,000). What is Alex's basis in the land?
@@ -801,6 +870,19 @@ When a partner receives several properties other than cash, unrealized receivabl
 A decrease can happen in either kind of distribution, whenever the outside basis left after cash and inventory is too small. An increase happens only in a liquidating distribution, where the partner's whole basis must be used.
 
 > **Example:** In liquidation of his interest, Alex receives two parcels of land: Parcel A (Kodiak's basis \$50,000, FMV \$40,000) and Parcel B (basis \$40,000, FMV \$70,000). His outside basis is \$70,000, \$20,000 less than Kodiak's \$90,000 total. The first \$10,000 of the decrease goes to Parcel A, the only parcel with unrealized depreciation, bringing it to \$40,000. The other \$10,000 is split by the reduced bases, \$40,000 each, so each parcel ends at **\$35,000**.
+
+An increase works the other way, and its second step goes by value instead of basis.
+
+> **Example:** In liquidation of her interest, Dana receives Parcel C (Kodiak's basis \$10,000, FMV \$25,000) and Parcel D (basis \$30,000, FMV \$25,000). Her outside basis is \$70,000, \$30,000 more than Kodiak's \$40,000 total.
+>
+> | Step | Parcel C | Parcel D |
+> |---|---:|---:|
+> | Kodiak's basis | \$10,000 | \$30,000 |
+> | First: unrealized appreciation | 15,000 | 0 |
+> | Then: the other \$15,000, by FMV | 7,500 | 7,500 |
+> | **Dana's basis** | **\$32,500** | **\$37,500** |
+>
+> Both parcels end above their value. Her \$20,000 loss is not gone, but she has it only when she sells them.
 
 <MultipleChoice id="MCQ-TCP-00373">
 
@@ -886,7 +968,21 @@ small The land's $35,000 gain is long-term capital gain.
 
 ### Disguised Sales (§707(a)(2)(B)) {/* #disguised-sales-707a2b */}
 
-A partner might try to sell property to the partnership tax-free by "contributing" it and then taking cash out. If a contribution and a related distribution occur within **2 years**, they are **presumed** to be a sale unless the facts clearly show otherwise; after 2 years, the presumption reverses. A worked example is in [Tax Planning for Partnerships](../entity-tax-planning/tax-planning-for-partnerships.md).
+A partner might try to sell property to the partnership tax-free by "contributing" it and then taking cash out. If a contribution and a related distribution occur within **2 years**, they are **presumed** to be a sale unless the facts clearly show otherwise; after 2 years, the presumption reverses. Inside 2 years, a partner can point to facts such as a payout of normal operating profits that every partner received. After 2 years, the IRS can point to papers that promised the cash from the start.
+
+When the cash is less than the property's value, only part of the property is sold. That part is the cash divided by the FMV, and the partner's basis is split the same way. The rest is a contribution under §721.
+
+> **Example:** Owen transfers land (FMV \$400,000, adjusted basis \$160,000) to Polar Partners on March 1, 2026, and receives \$100,000 of cash on May 1, 2027, 14 months later. The cash paid for 25% of the land.
+>
+> | | Sold (25%) | Contributed (75%) |
+> |---|---:|---:|
+> | Value | \$100,000 | \$300,000 |
+> | Basis | (\$40,000) | \$120,000 |
+> | **Gain recognized** | **\$60,000** | **\$0** |
+>
+> Owen's outside basis is the \$120,000 from the contributed part, and Polar's basis in the land is its \$100,000 cost plus the \$120,000 carryover, or \$220,000. Had the same cash come after 30 months, with nothing to show that it was arranged in advance, it would have been an ordinary distribution: no gain, and an outside basis of \$160,000 - \$100,000 = \$60,000.
+
+[Tax Planning for Partnerships](../entity-tax-planning/tax-planning-for-partnerships.md#disguised-sales-707a2b) has another example and the signs of a disguised sale.
 
 <MultipleChoice id="MCQ-TCP-00376">
 
@@ -1064,6 +1160,18 @@ With a §754 election in effect (or when the adjustment is mandatory), the buyer
 >
 > Pat pays Sam \$90,000 (25% × \$360,000). Sam's outside basis is \$70,000, so Sam has \$20,000 of gain: **\$5,000 ordinary** under §751 (his share of the inventory gain) and **\$15,000 capital**. Kodiak has a §754 election, so Pat's §743(b) adjustment is \$90,000 - \$70,000 (25% of inside basis) = **\$20,000**, allocated \$5,000 to the inventory and \$15,000 to the land. When Kodiak later sells the inventory for \$100,000, Pat's \$5,000 share of the gain is offset by the \$5,000 adjustment, so Pat is not taxed on appreciation he paid for. A negative adjustment works the same way in reverse.
 
+The other partners get nothing from Pat's adjustment. They are still taxed on their 75% of the gain when Kodiak sells the inventory or the land. An adjustment to depreciable property gives the buyer extra depreciation instead of waiting for a sale.
+
+Without the election, Pat would be taxed on his \$5,000 share of the inventory gain. That income would raise his outside basis by \$5,000, so he would have \$5,000 less gain, or more loss, when he sold his interest. He would get the amount back, but perhaps many years later, and usually as capital gain or loss rather than ordinary income.
+
+An heir gets the same kind of adjustment, because an inherited interest takes a basis equal to its FMV at the date of death, plus the heir's share of liabilities.
+
+> **Example:** Taylor inherits a 30% interest in Grizzly Partners LP, which has no liabilities and owns only land with a basis of \$200,000 and an FMV of \$500,000. Taylor's outside basis is \$150,000, and 30% of Grizzly's inside basis is \$60,000. With a §754 election, Taylor's adjustment is **\$90,000**. If Grizzly then sells the land for \$500,000, Taylor's \$90,000 share of the gain is offset in full.
+
+The adjustment goes down when the property has lost value.
+
+> **Example:** Jamie pays \$80,000 for a 20% interest in Polar Partners, which has no liabilities and owns land with a basis of \$700,000 and an FMV of \$400,000. Jamie's share of the inside basis is \$140,000, so the adjustment is **-\$60,000**. It applies even if Polar has never made a §754 election, because Polar's built-in loss of \$300,000 is more than \$250,000. Without it, Jamie could deduct a loss that happened before the purchase.
+
 ```drawing
 id: FIG-TCP-00076
 # The election raises Pat's share to the price he paid
@@ -1127,6 +1235,18 @@ A sale of an interest closes the partnership's year only for the partner whose w
 The partnership itself terminates only when **no part of its business continues** to be carried on by any of its partners in a partnership (§708(b)(1)). That happens when it winds up its business, or when a single owner is left, because one person cannot be a partnership. Before 2018, a sale of 50% or more of the interests within 12 months also caused a "technical termination," which closed the year and restarted elections and depreciation. The Tax Cuts and Jobs Act repealed that rule for partnership tax years beginning after 2017, so a partnership that changes hands keeps its tax year, its §754 and other elections, and its depreciation schedules.
 
 > **Example:** On May 1, 2026, Sam and Dana sell their 30% and 40% interests in Kodiak Partners to Pat. Kodiak's year closes for Sam and Dana on that date, and their shares of income through then increase their outside bases before their gains are figured. Kodiak itself continues: its calendar year, its elections, and its depreciation go on unchanged, and Pat holds a 70% interest. If Pat later bought out every other partner, Kodiak would terminate, because only one owner would remain.
+
+The share that changes hands matters only if one owner is left. Suppose that a single buyer acquires interests in one day:
+
+| | Buys 60% | Buys 100% |
+|---|---|---|
+| The partnership | Continues | Terminates |
+| Its tax year | Runs on | Ends that day |
+| Its elections | Stay in effect, a §754 election included | End |
+| Its depreciation | Runs on | Starts over for the buyer, on what the buyer paid |
+| The sellers | Sold partnership interests | Sold partnership interests |
+
+In the second case, the two sides see different deals. The sellers are still taxed as partners who sold their interests, hot assets included, while the buyer is treated as buying the partnership's assets, with a cost basis and a new holding period.
 
 <MultipleChoice id="MCQ-TCP-00381">
 

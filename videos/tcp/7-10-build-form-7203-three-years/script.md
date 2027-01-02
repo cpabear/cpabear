@@ -1,328 +1,280 @@
 ---
 number: 7.10
 title: Build Form 7203 // over three years
-subtitle: Stock basis, debt basis, and what happens when the loan comes back
+subtitle: One bad year, one good year, and a loan paid back
 bear: calculator
 voice: Gillian
 spoken: shine
-strip: Year 1: losses | Year 2: restore | Year 3: repay | Who files
-links: S Corporations: the chapter, practice questions, and a simulation
+links: S Corporations: the chapter, its practice questions, and a simulation
 ---
 
-## Three parts of Form 7203 (hook)
+## Three years of basis (hook)
 
 ```screen
-# Form 7203 tracks __@ti1 two basis accounts__
+# Form 7203 __@ti1 keeps track of basis__
 [left 38]
-image tax-return 1:1 w=460
+image tax-return 1:1 w=440
 [right]
-big @f0 Form 7203 belongs to // __@f0b* the shareholder__
+big @a0 The owner fills it in, __@a0b not the company__
 list plain
-- @f1 Part I: __@f1b stock basis__
-- @f2 Part II: __@f2b debt basis__, one column per loan
-- @f3 Part III: __@f3b loss limits__ and carryforwards
---- @setup
-# Start with __@ti2 $60,000 of total basis__
-cards h=240
-- @st1 ![shares] __@st1b Stock basis__ ;; __@st1c $20,000__ in Grizzly Inc.
-- @st2 ![loan] __@st2b Direct written note__ ;; __@st2c $40,000__ lent by Tessa
-text @reg Building on __@reg2 REG__, we track __@reg3 Form 7203__ across three years.
---- @arc
-# Three consecutive years, __@ti3 three surprises__
-cards h=215
-- @a1 ![scorp-basis-waterfall] __@a1b 2026: Big losses__ ;; Both accounts // hit zero
-- @a2 ![basis-two-way-tanks] __@a2b 2027: Rebound__ ;; Debt refills // before stock
-- @a3 ![scale] __@a3b 2028: Repayment__ ;; Getting paid back // triggers tax
+- @a1 How much of a loss can she __@a1b* deduct__?
+- @a2 How much cash can she take out __@a2b* tax-free__?
+--- @te
+# Tessa owns __@te1 all of Grizzly Inc.__
+[left 38]
+image full-lot 1:1 w=490
+[right]
+big @b0 It runs __@b0b a drive-in movie theater__
+list plain
+- @b1 2026: it __@b1b loses money__
+- @b2 2027: it __@b2b makes money__
+- @b3 2028: it __@b3b pays back half of her loan__
 ```
 
-Form 1120-S and Schedule K-1 report an S corporation's items, [f0] yet neither one tracks your basis. That job belongs to [f0b] the shareholder on Form 7203, which tracks [ti1] two basis accounts across three parts. [f1] {Part I|Part one} tracks [f1b] stock basis. [f2] {Part II|Part two} tracks [f2b] debt basis, one column per shareholder loan. [f3] And {Part III|Part three} splits [f3b] your losses between allowed and suspended amounts. [setup] [reg] Building on [reg2] REG, we will build [reg3] Form 7203 across three consecutive years, starting with [ti2] $60,000 of basis for Tessa, sole owner of Grizzly Inc. [st1] She begins 2026 with [st1c] $20,000 of [st1b] stock basis, [st2] plus a [st2c] $40,000 [st2b] direct written note from the company. [arc] Watch [ti3] three surprises unfold. [a1] In [a1b] 2026, big losses drain both accounts to zero. [a2] In [a2b] 2027, profits refill debt basis first, before stock basis moves. [a3] In [a3b] 2028, repaying half her loan triggers tax on her own principal. [title] In this video, we will lock in [order] stock basis order, [debt] separate direct loans from guarantees, build Form 7203 through [year1] 2026, [year2] 2027, and [repay] 2028, compare [note] a written note with an open account, and check [attach] who must attach the form.
+The owner of an S corporation can deduct its losses, but only up to her basis. [ti1] And basis changes every year, so somebody has to keep track of it. [a0] That's [a0b] the owner's job, not the company's, and she does it on Form 7203. [a1] It tells her how much of a loss she can [a1b] deduct, [a2] and how much cash she can take out [a2b] tax-free. [te] Tessa owns [te1] all of Grizzly Inc., [b0] which runs [b0b] a drive-in movie theater. We'll follow her for three years. [b1] In 2026, it rains all summer, and the company [b1b] loses money. [b2] In 2027, it [b2b] makes money again. [b3] And in 2028, it [b3b] pays back half of a loan that she made to it, and that payment has a surprise in it. [title] In this video, we'll [two] start with her two kinds of basis. We'll work through [bad] the bad year, and [split] split the loss that she can't use. Then comes [good] the good year, and [back] the loan. At the end, we'll see [paper] why the paper matters, and [when] when she has to send in the form.
 
-## The strict ordering rules (order)
+## Two kinds of basis (two)
 
 ```screen
-strip 1
-# Stock basis moves __@ti1* in strict order__
-[left 40]
-image scorp-basis-waterfall 1:1 w=480
-[right]
-list numbers
-- @o1 Contributions and __@o1b all income__ ;; Increases first
-- @o2 __@o2b* Nondividend distributions__ ;; Tax-free up to stock basis
-- @o3 __@o3b Nondeductible expenses__ ;; Penalties and disallowed meals
-- @o4 __@o4b* Losses and deductions__ ;; Last, never below zero
---- @why
-# Why __@ti2 distributions come before losses__
-stack max=34000 The law's order: cash first
-- @w1 gray 10000 $10,000 ;; __@w1b Cash, tax-free__
-- @w2 dark 4000 $4,000 ;; Fines
-- @w3 green 10000 __@w3b $10,000__ ;; Left for losses
-- (mark) @w0 24000 Stock basis
-stack max=34000 The wrong order: losses first
-- @w4 gray 24000 $24,000 ;; Losses take all stock basis
-- @w5 (hatch) 10000 __@w5b=yellow* $10,000 gain__ ;; Cash taxed
-- (mark) @w4 24000 Stock basis
---- @trap
-# Debt basis __@ti3=yellow* never shields cash__
+# Tessa has __@st1 two kinds of basis__
+buckets h=230
+- @c1 ![shares] __@c1b* Stock basis__
+  - @c2 What she put into her stock
+  - @c3 On January 1, 2026: __@c3b $20,000__
+- @d1 ![friend-loan] __@d1b* Debt basis__
+  - @d2 What she lent to the company herself
+  - @d3 On January 1, 2026: __@d3b $40,000__
+--- @gu
+# The bank's loan __@gu1=yellow* gives her no basis__
 [left 38]
-image cash 1:1 w=460
+image signature-is-not-a-loan 1:1 w=440
 [right]
-big @t1 What if Grizzly Inc. distributed // __@t1b $30,000__ instead?
+big @e0 Grizzly Inc. owes the bank $50,000
 list plain
-- @t2 Stock basis before cash: __@t2b $24,000__
-- @t3 Excess over stock basis: __@t3b=yellow* $6,000 capital gain__
-- @t4 Her $40,000 note __@t4b=yellow cannot absorb distributions__
+- @e1 Tessa only __@e1b guaranteed it__
+- @e2 She has paid __@e2b=yellow $0__, // so her debt basis from it is __@e2c=yellow $0__
+- @e3 If she has to pay the bank, // she gets basis __@e3b for what she pays__
+--- @pa
+# The form has __@pa1 three parts__
+table Form 7203 | What it tracks
+- @p1 Part I | __@p1b Her stock basis__
+- @p2 Part II | __@p2b Her debt basis__, one loan at a time
+- @p3 Part III | __@p3b The losses__: used now, or waiting
 ```
 
-Stock basis can never go below zero, so {Part I|Part one} runs [ti1] in strict order. [o1] Step one adds contributions and [o1b] all income: ordinary income, separately stated gains, and tax-exempt interest. [o2] Step two subtracts [o2b] nondividend distributions; Grizzly has always been an S corporation, so it has no old C corporation earnings. [o3] Step three subtracts [o3b] nondeductible expenses, like penalties or the disallowed half of meals. [o4] Step four subtracts [o4b] losses and deductions last. [why] See why [ti2] distributions come before losses. [w0] After income, Tessa has $24,000 of stock basis. [w1] Taking her $10,000 cash distribution first makes it [w1b] tax-free. [w2] Next, $4,000 of nondeductible expenses come off, [w3] leaving [w3b] $10,000 for losses. [w4] Put losses first by mistake, and they eat all $24,000, [w5] turning her $10,000 distribution into [w5b] a capital gain. [trap] Watch one cash trap: [ti3] debt basis never shields cash. [t1] If Grizzly distributed [t1b] $30,000 [t2] against only [t2b] $24,000 of stock basis, [t3] Tessa would recognize [t3b] a $6,000 capital gain, [t4] even with a $40,000 note in {Part II|Part two}. [t4b] Distributions reduce stock basis only.
+Tessa has [st1] two kinds of basis. [c1] One is [c1b] stock basis. [c2] That's what she put into her stock, and it starts 2026 at [c3] [c3b] $20,000. [d1] The other is [d1b] debt basis. [d2] She lent the company $40,000 of her own money, and there's a written note for it. So she has [d3] [d3b] $40,000 of debt basis. [gu] What about the bank? [e0] Grizzly also owes a bank $50,000, [e1] and Tessa [e1b] guaranteed that loan. But that's only a promise. [e2] She has paid nothing so far, [e2b] and that [gu1] gives her [e2c] no basis. [e3] If she ever has to pay the bank, she gets basis then, [e3b] for what she pays. [pa] So now look at the form. It has [pa1] three parts. [p1] Part one is [p1b] her stock basis. [p2] Part two is [p2b] her debt basis, one loan at a time. [p3] And part three is [p3b] the losses: how much she uses now, and how much has to wait.
 
-## Direct loans versus bank guarantees (debt)
+## 2026: the bad year (bad)
 
 ```screen
-# Only a __@ti1* direct loan__ creates debt basis
-svg h=430
-<g data-at="d1"><picture name="bank" x="150" y="210" width="210" height="190" /><text x="150" y="262" text-anchor="middle" font-weight="500">Bank</text></g>
-<g data-at="d1"><picture name="office" x="790" y="210" width="210" height="190" /><text x="790" y="262" text-anchor="middle" font-weight="500">Grizzly Inc.</text></g>
-<g data-at="d3"><picture name="loan" x="1430" y="210" width="210" height="190" /><text x="1430" y="262" text-anchor="middle" font-weight="500">Tessa's note</text></g>
-<road y="120" from="275" to="665" data-at="d2" />
-<g data-at="d2+0.3"><text class="ax" x="470" y="92" text-anchor="middle">$50,000 guaranteed loan</text></g>
-<g data-at="d2b"><text x="470" y="346" text-anchor="middle" hl="d2c=yellow*">$0 debt basis</text></g>
-<road y="120" from="1305" to="915" data-at="d4" class="green" />
-<g data-at="d4+0.3"><text class="ax" x="1110" y="92" text-anchor="middle">$40,000 direct loan</text></g>
-<g data-at="d4b"><text x="1110" y="346" text-anchor="middle" font-weight="500" hl="d4c*">$40,000 debt basis</text></g>
---- @pay
-# Two ways Tessa actually gets __@ti2 debt basis__
-buckets h=200
-- @p1 ![loan] Direct shareholder debt
-  - @p1a Grizzly Inc. owes __@p1b* Tessa personally__
-  - @p1c Includes a __@p1d back-to-back loan__ // she borrows and re-lends
-- @p2 ![keys] Paying on a guarantee
-  - @p2a Signing alone adds __@p2b=yellow nothing__
-  - @p2c Basis arises only __@p2d* when she pays the bank__
---- @ready
-# Tessa's starting __@ti3 Form 7203__
+# It rains all summer, and Grizzly Inc. __@ra1 loses money__
 [left 38]
-image ledger 1:1 w=450
+image rainy-lot 1:1 w=460
 [right]
-table January 1, 2026 | Basis
-- @r1 Part I: Stock basis | ((@r1b $20,000))
-- @r2 Part II: Written note | ((@r2b 40,000))
-- @r3 Guaranteed bank loan | __@r3b=yellow $0__
-- (total) @r4 Total loss basis | ((@r4b $60,000))
+table What is on her 2026 K-1 | Amount
+- @f1 Tax-exempt interest | $4,000
+- @f2 Cash to Tessa | $12,000
+- @f3 A fine from the city | $2,000
+- @f4 Losses | ((@f4b=black $75,000))
+--- @on
+# Part I: __@on1* the losses go last__
+table Stock basis, 2026 | Amount
+- @g0 January 1 | $20,000
+- @g1 1. Add __@g1a income__, even if it isn't taxed | 4,000
+- @g2 2. Take out __@g2a distributions__ | (12,000)
+- @g3 3. Take out __@g3a expenses nobody can deduct__ | (2,000)
+- (total) @g4 Left for the losses | ((@g4b $10,000))
+- @g5 4. Take out __@g5a losses__ | __@g5b (10,000)__
+--- @ca
+# Her note __@ca1=yellow doesn't help with cash__
+stack max=30000 What if she had taken out __@ca2 $30,000__?
+- @ca3 gray 24000 __@ca3b $24,000__ ;; Her stock basis, // with the interest
+- @ca4 green 6000 __@ca4b* $6,000__ ;; Taxed as a gain
+text @ca5 Debt basis is only __@ca5b* for losses__
+--- @tw
+# Part II: the rest __@tw1 goes to her note__
+stack max=75000 The losses: __@h0 $75,000__
+- @h1 gray 10000 __@h1b $10,000__ ;; Stock basis
+- @h2 green 40000 __@h2b $40,000__ ;; Debt basis
+- @h3 (hatch) 25000 __@h3b=yellow* $25,000__ ;; Has to wait
+--- @ow
+# Her basis is gone, __@ow1* but the loan isn't__
+buckets h=230
+- @h4 ![coin-jar] Her debt basis
+  - @h4a Now __@h4b=yellow $0__
+- @h5 ![friend-loan] What Grizzly Inc. owes her
+  - @h5a Still __@h5b $40,000__
+text @h6 Keep that in mind __@h6b for 2028__
 ```
 
-Now test {Part II|Part two}, where exams love planting a guaranteed bank loan. [d1] Grizzly borrows [d2] $50,000 from a bank, and Tessa signs a personal guarantee. [d2b] That adds [d2c] zero debt basis. Unlike a partnership, corporate debt never gives an S shareholder basis. [d3] Only [ti1] a direct shareholder loan counts. [d4] Tessa lent Grizzly $40,000 directly on a signed promissory note, [d4b] creating [d4c] $40,000 of debt basis. [pay] Ask one question for [ti2] any loan: who does Grizzly owe? [p1] If Grizzly owes [p1a] [p1b] Tessa personally, it counts, [p1c] including [p1d] a back-to-back loan where she borrows from a bank and lends the cash to Grizzly herself. [p2] On a guarantee, [p2a] signing adds [p2b] nothing; [p2c] basis appears only [p2d] when and to the extent she actually pays the bank. [ready] So on January 1, 2026, Tessa's [ti3] Form 7203 starts with [r1] [r1b] $20,000 of stock basis, [r2] [r2b] $40,000 on her note, [r3] [r3b] zero for the guarantee, [r4] and [r4b] $60,000 of total basis for losses.
+Here's 2026. [ra1] It rains all summer, and almost nobody comes. [f1] Her K-1 shows $4,000 of tax-exempt interest. [f2] She took out $12,000 in cash. [f3] The city fined the company $2,000, [f4] and there are losses of [f4b] $75,000. Now build part one, [on] and [on1] keep the losses for last. [g0] She starts with $20,000. [g1] First, add [g1a] the income, even the interest that isn't taxed. [g2] Second, take out [g2a] the distributions. That's her $12,000 in cash, and there's enough basis, so it's tax-free. [g3] Third, take out [g3a] the expenses that nobody can deduct, like the fine. [g4] That leaves [g4b] $10,000. [g5] And only now, [g5a] the losses. They use up [g5b] all of it. [ca] One warning about that cash. What if she'd taken out [ca2] $30,000? [ca3] Her stock basis, with the interest, covers [ca3b] $24,000. [ca4] The other [ca4b] $6,000 is taxed as a gain. Her note has $40,000 of basis, but [ca1] it doesn't help. [ca5] Debt basis is only [ca5b] for losses. [tw] Now back to what really happened. The losses are [h0] $75,000, [h1] and her stock covered [h1b] $10,000. [tw1] So go to part two. [h2] Her note covers the next [h2b] $40,000. [h3] And the last [h3b] $25,000 has to wait. [ow] So on December 31, she has no stock basis, [h4] and [h4a] her debt basis is [h4b] zero, too. [h5] But [h5a] the company still owes her [h5b] the whole $40,000. [ow1] The loan didn't get smaller. Only her basis in it did. [h6] Keep that in mind [h6b] for 2028.
 
-## Year 1: losses wipe both to zero (year1)
+## Which loss has to wait? (split)
 
 ```screen
-# 2026 Part I: __@ti1 stock basis hits zero__
-table tight Form 7203, Part I (2026) | Amount
-- @y1 Beginning stock basis | $20,000
-- @y2 Plus: __@y2b tax-exempt interest__ | 4,000
-- @y3 Less: cash distribution | ((@y3b (10,000)))
-- @y4 Less: __@y4b nondeductible expenses__ | (4,000)
-- @y5 Less: losses absorbed by stock | ((@y5b (10,000)))
-- (total) @y6 Ending stock basis | ((@y6b=black $0))
---- @p2
-strip done 1 @p2done $0 / $0
-# 2026 Part II: __@ti2 losses empty the note__
-bridge h=410 min=0 $
-- @b1 (start) Debt basis, Jan 1 | ((@b1b=black 40000))
-- @b2 Remaining losses absorbed | ((@b2b -40000))
-- @b3 (total) Debt basis, Dec 31 | ((@p2done=black 0))
-text @still Grizzly Inc. __@stillb* still owes Tessa $40,000__ on the note
---- @p3
-# 2026 Part III: __@ti3* pro rata__ loss split
-table Form 7203, Part III (2026) | Total | __@p3r Allowed (2/3)__ | Suspended
-- @l1 Ordinary business loss | $60,000 | ((@l1b $40,000)) | __@l1c $20,000__
-- @l2 Long-term capital loss | 15,000 | ((@l2b 10,000)) | __@l2c 5,000__
-- (total) @l3 Total losses | $75,000 | ((@l3b $50,000)) | ((@l3c=black $25,000))
---- @hurd
-# Form 7203 clears only __@ti4 Hurdle 1__
-[left 40]
-image loss-four-hurdles 1:1 w=480
+# She can't choose. __@sp1* Each loss gets the same part__
+text @i0 Her basis covers __@i0b $50,000 of $75,000__, which is __@i0c* two-thirds__
+stack max=60000 Ordinary loss: $60,000
+- @i2 green 40000 __@i2b $40,000__ ;; Used now
+- @i3 (hatch) 20000 __@i3b $20,000__ ;; Has to wait
+stack max=60000 Long-term capital loss: $15,000
+- @i4 green 10000 __@i4b $10,000__ ;; Used now
+- @i5 (hatch) 5000 __@i5b $5,000__ ;; Has to wait
+--- @wa
+# The $25,000 __@wa1 waits for Tessa__
+[left 38]
+image wait-for-next-year 1:1 w=440
 [right]
-list numbers
-- @h1 __@h1b* Basis limit__ (Form 7203)
-- @h2 __@h2b At-risk__ limit
-- @h3 __@h3b Passive activity__ limit
-- @h4 __@h4b Excess business loss__ limit
-text @susp Suspended losses carry forward __@suspb indefinitely__, // but __@suspc=yellow* vanish if she sells all stock__
+list
+- @j1 It waits __@j1b as long as it has to__
+- @j2 If she sells all of her stock, // __@j2b=yellow* the buyer doesn't get it__
+- @j3 The other $50,000 still has to pass // __@j3b the at-risk and passive rules__
 ```
 
-Run 2026 line by line. Grizzly reports $4,000 of tax-exempt interest, a $10,000 cash distribution, $4,000 of nondeductible expenses, a $60,000 ordinary loss, and a $15,000 long-term capital loss. [y1] {Part I|Part one} starts at $20,000. [y2] Add [y2b] $4,000 of tax-exempt interest, lifting basis to $24,000. [y3] Subtract the [y3b] $10,000 cash distribution tax-free, leaving $14,000. [y4] Subtract [y4b] $4,000 of nondeductible expenses, leaving $10,000 for losses. [y5] The $75,000 of losses absorb [y5b] all $10,000, [y6] so [ti1] stock basis ends at [y6b] zero. [p2] The leftover $65,000 of losses hit {Part II|Part two}. [b1] Her note starts at [b1b] $40,000. [b2] Losses use [b2b] all $40,000, [b3] dropping ending debt basis to [p2done] zero. [ti2] Both accounts are empty, [still] yet Grizzly [stillb] still owes Tessa $40,000. [p3] Next, {Part III|Part three} allocates $50,000 of basis across $75,000 of losses, [p3r] two-thirds of each item [ti3] pro rata. [l1] Ordinary loss: [l1b] $40,000 allowed, [l1c] $20,000 suspended. [l2] Capital loss: [l2b] $10,000 allowed, [l2c] $5,000 suspended. [l3] Total: [l3b] $50,000 allowed and [l3c] $25,000 suspended. [hurd] Form 7203 clears only [ti4] Hurdle 1. [h1] After [h1b] basis, losses still face [h2] [h2b] at-risk, [h3] [h3b] passive activity, [h4] and [h4b] excess business loss limits. [susp] Suspended losses carry forward [suspb] indefinitely with their character intact, [suspc] unless Tessa sells all her stock to an outsider, which erases them.
+There are two kinds of loss on that K-1. [i0] Her basis covers [i0b] $50,000 of the $75,000, and that's [i0c] two-thirds. So which loss does she get to use? [sp1] She can't choose. Each one gets the same part. [i2] For the ordinary loss, two-thirds is [i2b] $40,000, [i3] and [i3b] $20,000 has to wait. [i4] For the capital loss, it's [i4b] $10,000 now, [i5] and [i5b] $5,000 later. That's part three of the form. [wa] So what happens to the $25,000 that's left? [wa1] It waits for Tessa. [j1] And it waits [j1b] as long as it has to, until she has basis again. [j2] But it belongs to her. If she sells all of her stock, [j2b] the buyer doesn't get it. [j3] And the $50,000 that got through isn't done yet. It still has to pass [j3b] the at-risk rules and the passive loss rules, which come after basis.
 
-## Year 2: debt basis refills first (year2)
+## 2027: the good year (good)
 
 ```screen
-strip 2
-# 2027 rebounds: __@ti1* debt refills first__
-[left 40]
-image basis-two-way-tanks 1:1 w=480
-[right]
-big @u0 Going down versus going back up
-list plain
-- @u1 Losses drain __@u1b stock first__, then debt
-- @u2 A net increase refills __@u2b* debt basis first__
-- @u3 Stock basis grows only __@u3b after debt hits face__
---- @net2
-# First, compute the 2027 __@ti2* net increase__
-bridge h=410 min=0 $
-- @n1 (start) Ordinary income | ((@n1b 65000))
-- @n2 Cash distribution | ((@n2b=black -10000))
-- @n3 __@n3c Carried-in 2026 losses__ | ((@n3b=black -25000))
-- @n4 (total) Net increase | ((@n4b 30000))
-text @trap2 Carried-forward losses __@trap2b=yellow* reduce the net increase__
---- @split2
-strip done 2 @y2done Debt $30k
-# 2027 Form 7203: __@ti3 debt gets all $30,000__
-table Form 7203 (2027) | Part I: Stock | Part II: Debt
-- @s1 Beginning basis | $0 | $0
-- @s2 Income ($65,000 split) | __@s2a $35,000__ | ((@s2b $30,000))
-- @s3 Less: cash distribution | (10,000) |
-- @s4 Less: 2026 losses freed | __@s4a (25,000)__ |
-- (total) @s5 Ending basis | ((@s5a=black $0)) | ((@y2done $30,000))
---- @over2
-# What if Grizzly Inc. earned __@ti4 $80,000__?
+# In 2027, __@gs the sun is back__
 [left 38]
-image keys 1:1 w=450
+image full-lot 1:1 w=490
 [right]
-eq @e1 $80,000 - $35,000 | @e2 = __@e2b* $45,000__
+big @ga Grizzly Inc. earns __@gab $65,000__
+text @gb Her basis __@gbb goes up again__
+text @gc Will it be her stock, __@gcb or the loan__?
+--- @fi
+# Which basis __@go1 fills up first__?
+[left 38]
+image refill-the-first-bucket 1:1 w=450
+[right]
 list plain
-- @ov1 Debt basis restores up to its __@ov1b* $40,000 cap__
-- @ov2 Leftover __@ov2b $5,000__ spills into stock basis
-- @ov3 Debt basis can __@ov3b=yellow never exceed loan face__
+- @k1 The loss used up __@k1b her stock first__, // and then the loan
+- @k2 The way back goes __@k2b the other way__
+- @k3 __@k3b* The loan fills up first__, // and then her stock
+--- @ne
+# How much goes __@ne1 back into the loan__?
+table Grizzly Inc., 2027 | Amount
+- @l1 Ordinary income | $65,000
+- @l2 Cash to Tessa | (10,000)
+- @l3 The losses that waited, __@l3c used now__ | __@l3b=yellow (25,000)__
+- (total) @l4 __@l4a* The net increase__ | ((@l4b $30,000))
+text @l5 So her debt basis goes from $0 to __@l5b $30,000__
+--- @re
+# The rest of the income __@re1 goes to her stock__
+bridge h=380 $
+- @m0 (start) January 1 | 0
+- @m1 The other income | ((@m1b=black +35000))
+- @m2 Cash | ((@m2b=black -10000))
+- @m3 The old losses | ((@m3b=black -25000))
+- @m4 (total) December 31 | ((@m4b=black 0))
+text @m5 The cash is tax-free, and she deducts __@m5b* all $25,000__
+--- @wi
+# What if it had earned __@wi1 $80,000__?
+stack max=45000 The net increase: __@n0 $45,000__
+- @n1 green 40000 __@n1b $40,000__ ;; Into the loan, // until it is full
+- @n2 gray 5000 __@n2b $5,000__ ;; Into her stock
 ```
 
-In 2027, Grizzly earns $65,000 of ordinary income and distributes $10,000 cash. [u0] Watch the two tanks. [u1] Losses drained [u1b] stock first, then debt. [u2] Coming back up, a net increase refills [ti1] [u2b] debt basis first, [u3] and stock grows only [u3b] after the note reaches its $40,000 face. [net2] Compute [ti2] the net increase: income minus all decreases. [n1] Start with [n1b] $65,000 of income. [n2] Subtract the [n2b] $10,000 distribution. [n3] Subtract [n3c] [n3b] $25,000 of carried-in 2026 losses, treated as 2027 losses. [trap2] Skipping carryforwards [trap2b] overstates restoration. [n4] The net increase is [n4b] $30,000. [split2] Now fill both columns. [s1] Both begin at zero. [s2] The [s2b] $30,000 net increase restores {Part II|Part two} debt basis, [ti3] while the other [s2a] $35,000 of income enters {Part I|Part one}. [s3] The $10,000 distribution comes out tax-free, [s4] and the remaining $25,000 frees [s4a] all $25,000 of carried-in losses. [s5] Stock ends at [s5a] zero; debt ends at [y2done] $30,000, or 75% of the note. [over2] What if Grizzly earned [ti4] $80,000? [e1] Minus $35,000 [e2] gives a [e2b] $45,000 net increase. [ov1] Debt caps at [ov1b] $40,000, [ov2] and [ov2b] $5,000 spills into stock basis. [ov3] Debt basis [ov3b] never exceeds loan face.
+In 2027, [gs] the sun is back, [ga] and Grizzly earns [gab] $65,000. [gb] So her basis [gbb] goes up again. [gc] But where does it go first, to her stock [gcb] or to the loan? [fi] Think about [go1] how it ran out. [k1] The loss used up [k1b] her stock first, and then the loan. [k2] The way back goes [k2b] the other way around. [k3] [k3b] The loan fills up first, and then her stock. [ne] How much goes [ne1] back into the loan? [l1] Start with the income, $65,000. [l2] Take off the $10,000 of cash that she took out. [l3] And take off [l3b] the $25,000 of losses that waited, because [l3c] they count as this year's losses now. [l4] What's left is called [l4a] the net increase, and it's [l4b] $30,000. [l5] So her debt basis goes from zero to [l5b] $30,000. [re] That used $30,000 of the income. The other $35,000 [re1] goes to her stock. [m0] It started the year at zero. [m1] Add [m1b] the $35,000. [m2] Take out [m2b] the $10,000 of cash. [m3] And take out [m3b] the old losses, $25,000. [m4] That's [m4b] zero again. [m5] But the cash was tax-free, and she finally got to deduct [m5b] all of that $25,000. [wi] And what if it had been [wi1] an even better year, with $80,000 of income? [n0] Then the net increase is $45,000. [n1] The loan takes [n1b] $40,000, and then it's full, because that's what she lent. [n2] The last [n2b] $5,000 goes to her stock.
 
-## Year 3: partial loan repayment gain (repay)
+## 2028: the loan comes back (back)
 
 ```screen
-strip 3
-# 2028: Grizzly Inc. repays __@ti1 half the note__
+# Grizzly Inc. pays back __@ba1 half of the loan__
 [left 38]
-image scale 1:1 w=460
+image shareholder-term-loan 1:1 w=450
 [right]
-big @r0 Start of 2028: $30,000 basis on // a $40,000 note
-list plain
-- @r1 2028 operations: __@r1b break-even__ ($0 income)
-- @r2 Principal repaid: __@r2b $20,000__
-- @r3 Trap: you __@r3b=yellow* cannot take basis first__
---- @bar3
-strip done 3 @y3done $5k gain
-# Each dollar repaid is __@ti2 75% basis, 25% gain__
-stack max=40000 Tessa's note before repayment: $40,000
-- @k1 gray 30000 __@k1b $30,000__ ;; Debt basis (75%)
-- @k2 (hatch) 10000 __@k2b $10,000__ ;; Reduced by losses (25%)
-stack max=40000 Partial repayment: $20,000
-- @k3 gray 15000 __@k3b $15,000__ ;; Tax-free recovery (75%)
-- @k4 green 5000 __@y3done* $5,000__ ;; Recognized gain (25%)
-text @rem Remaining note: $20,000 face, __@remb $15,000 debt basis__ (still 75%)
---- @time3
-# What if Grizzly Inc. earned __@ti3 $6,000__ in 2028?
-[left 38]
-image calendar 1:1 w=460
-[right]
-big @m1 Year's net increase restores debt // __@m1b* immediately before__ repayment
-list plain
-- @m2 Even if repaid in __@m2b March__ and earned later
-- @m3 Debt basis rises: $30,000 to __@m3b $36,000__ (90%)
-- @m4 Gain on $20,000 drops from $5,000 // to __@m4b* $2,000__
---- @three
-# Tessa's __@ti4 Form 7203__ across three years
-columns h=370 $
-- (legend) gray Stock basis
-- (legend) green Debt basis
-- @c1 Jan 1, 2026 | 20000 | 40000
-- @c2 End 2026 | ((@c2b=black 0)) | ((@c2c=black 0))
-- @c3 End 2027 | 0 | ((@c3b 30000))
-- @c4 End 2028 | 0 | ((@c4b 15000))
+table Tessa's loan, 2028 | Amount
+- @o1 Grizzly Inc. owes her | $40,000
+- @o2 Her basis in the loan | __@o2b=yellow $30,000__
+- @o3 It pays her | $20,000
+text @o4 Is that all tax-free? __@o4b=yellow* No.__
+--- @qu
+# __@qu1* A quarter__ of every dollar is gain
+stack max=40000 The whole loan: $40,000
+- @q1 gray 30000 $30,000 ;; Her basis: __@q1b three-quarters__
+- @q2 green 10000 $10,000 ;; No basis: __@q2b a quarter__
+stack max=40000 What she gets: $20,000
+- @q3 gray 15000 __@q3b $15,000__ ;; Tax-free
+- @q4 green 5000 __@q4b $5,000__ ;; Gain
+text @q5 She is still owed $20,000, and her basis in that is __@q5b $15,000__
+--- @ea
+# If it earns money that year, __@ea1 the loan fills up first__
+table Income in 2028 | Her basis before the payment | Gain on $20,000
+- @s1 $0 | __@s1a $30,000__ | __@s1b=yellow $5,000__
+- @s2 $6,000 | __@s2a $36,000__, which is 90% | __@s2b $2,000__
+- @s3 $10,000 | __@s3a $40,000__, all of it | __@s3b* $0__
+text @s4 This works __@s4b even if the payment came first__, // so it can pay to __@s4c* wait for a good year__
+--- @yr
+# Tessa's form, __@yr1 year by year__
+table At the end of | Stock basis | Debt basis | Losses that wait
+- @x0 2025 | $20,000 | $40,000 | $0
+- @x1 2026 | $0 | $0 | __@x1b=yellow $25,000__
+- @x2 2027 | $0 | __@x2b* $30,000__ | $0
+- @x3 2028 | $0 | __@x3b* $15,000__ | $0
 ```
 
-In 2028, [r0] Tessa starts with zero stock basis and $30,000 of basis on her $40,000 note. [r1] Grizzly [r1b] breaks even with no distributions [r2] and repays [ti1] [r2b] $20,000 of principal. [r3] Even though $20,000 is below her $30,000 basis, [r3b] you cannot recover basis first. [bar3] Each dollar repaid splits proportionately. [k1] Her [k1b] $30,000 basis is 75% of $40,000; [k2] the [k2b] $10,000 reduction is 25%. [k3] So [ti2] 75% of the $20,000 repayment, [k3b] $15,000, is tax-free basis recovery. [k4] The other 25%, [y3done] $5,000, is taxable gain. [rem] On the $20,000 still owed, [remb] $15,000 of basis remains, still 75%. [time3] Now suppose Grizzly earned [ti3] $6,000 in 2028 with no distributions. [m1] That net increase restores debt basis [m1b] immediately before repayment, [m2] even if Grizzly paid in [m2b] March and earned profit in December. [m3] Debt basis climbs to [m3b] $36,000, or 90% of the note, [m4] cutting gain on the $20,000 repayment to 10%, just [m4b] $2,000. [three] Look at [ti4] all three years together. [c1] Start at $20,000 stock and $40,000 debt. [c2] 2026 takes both to [c2b] zero and [c2c] zero. [c3] 2027 restores debt first to [c3b] $30,000. [c4] And the 2028 repayment leaves [c4b] $15,000 on the remaining balance.
+Now it's 2028, and [ba1] here's the surprise. Grizzly breaks even this year, and it pays back half of Tessa's loan. [o1] The company owes her $40,000, [o2] but her basis in the loan is only [o2b] $30,000, because part of it never came back. [o3] She gets $20,000. That's less than her basis, so you might think that it's all tax-free. [o4] [o4b] It isn't. [qu] Look at the whole loan. [q1] [q1b] Three-quarters of it has basis, [q2] and [q2b] a quarter doesn't. [qu1] So a quarter of every dollar that she gets is gain. [q3] Out of the $20,000, [q3b] $15,000 is tax-free, [q4] and [q4b] $5,000 is taxed. [q5] The company still owes her $20,000, and her basis in that is [q5b] $15,000. [ea] Can she avoid that gain? It depends on the year. [s1] With no income, her basis [s1a] stays at $30,000, and the gain is [s1b] $5,000. But if the company earns money in 2028, [ea1] that income fills up the loan first. [s2] With $6,000, her basis goes up to [s2a] $36,000. That's 90% of the loan, so only 10% of the payment is gain, [s2b] $2,000. [s3] With $10,000, the loan is [s3a] full again, and there's [s3b] no gain at all. [s4] And that works [s4b] even if the company paid her in March, and earned the money in July. So it can pay to [s4c] wait for a good year. [yr] Here's her form, [yr1] year by year. [x0] She came in with $20,000 and $40,000. [x1] The bad year took both of them to zero, and left [x1b] $25,000 of losses. [x2] The good year used those losses, and put [x2b] $30,000 back into the loan. [x3] And after the payment, [x3b] $15,000 is left.
 
-## Written note versus open account (note)
+## Why the paper matters (paper)
 
 ```screen
-# The paperwork decides __@ti1* what kind of gain__
-buckets h=210
-- @n1 ![contract] Formal written note
-  - @n1a Each repayment __@n1b counts on its own__
-  - @n1c Gain is __@n1d* capital gain__
-- @n2 ![ledger] Open-account advance
-  - @n2a No note, just a book entry
-  - @n2b Gain is __@n2c=yellow* ordinary income__
---- @cap25
-# The __@ti2 $25,000 limit__ on open accounts
-[left 38]
-image bills 1:1 w=450
-[right]
-big @q1 Advances and repayments __@q1b net at year-end__ // up to $25,000
-list plain
-- @q2 Year-end balance $25,000 or less: // treated as __@q2b one combined debt__
-- @q3 Over $25,000 at year-end: // __@q3b=yellow* netting stops__ next year
-- @q4 Even above $25,000, the gain stays // __@q4b=yellow ordinary income__
---- @whyopen
-# Same $5,000 gain, __@ti3 two different rates__
-table On Tessa's $20,000 repayment | Written note | Open account
-- @cmp1 Tax-free recovery (75%) | $15,000 | $15,000
-- @cmp2 Gain recognized (25%) | $5,000 | $5,000
-- @cmp3 Character | __@cmp3a* Capital gain__ | __@cmp3b=yellow* Ordinary income__
+# The paper decides __@pp1 what kind of gain__ it is
+buckets h=230
+- @t1 ![contract] __@t1b A written note__
+  - @t2 Her $5,000 is __@t2b* capital gain__
+- @u1 ![coins] __@u1b An open account__
+  - @u2 Small loans, with no note
+  - @u3 The gain is __@u3b=yellow* ordinary income__
+--- @sm
+# Small loans __@sm1 can count as one__
+timeline 0..12 pad=60
+- @w0 span gray 0..12 The open account
+- @w1 4.5 ^ $3,000 ;; May
+- @w2 7.5 ^ $5,000 ;; August
+- @w3 12 ^ __@w3b $8,000__ ;; December 31
+text @u4 They count as one loan, while the total on December 31 // is __@u4b* $25,000 or less__
 ```
 
-Tessa's 2028 gain is $5,000, and the paperwork decides [ti1] what kind of gain it is. [n1] Because she lent under a formal written note, [n1a] each repayment [n1b] stands alone, [n1c] and the $5,000 is [n1d] capital gain. [n2] With [n2a] no written instrument, an open-account advance is not a sale or exchange, [n2b] so the $5,000 is [n2c] ordinary income. [cap25] Open-account debt also has a [ti2] $25,000 year-end limit. [q1] While the shareholder's total open-account balance at year-end stays [q2] $25,000 or less, advances and repayments [q1b] net together at year-end as [q2b] one combined debt. [q3] Exceed $25,000 at year-end, and starting next year [q3b] netting stops so each repayment counts by itself, [q4] yet the gain stays [q4b] ordinary income. [whyopen] Compare both columns: [cmp1] $15,000 recovery and [cmp2] $5,000 gain either way, [cmp3] yet only a written note earns [ti3] [cmp3a] capital gain rates instead of [cmp3b] ordinary rates.
+What kind of gain is that $5,000? [pp1] It depends on the paper. [t1] Tessa has [t1b] a written note, [t2] so her gain is [t2b] a capital gain. [u1] But many owners just put in money when it's needed, and never write anything down. That's called [u1b] an open account: [u2] small loans, with no note. [u3] When the company pays one back, and basis is missing, the gain is [u3b] ordinary income, which can be taxed at a higher rate. [sm] There's one more rule for [sm1] those small loans. [w0] [w1] Say that she puts in $3,000 in May, [w2] and another $5,000 in August. [w3] On December 31, that's [w3b] $8,000. [u4] The law counts all of it as one loan, as long as the total on that day is [u4b] $25,000 or less. But writing a note costs her nothing.
 
-## Who must attach Form 7203 (attach)
+## When does she send in the form? (when)
 
 ```screen
-strip 4
-# Four triggers require __@ti1 Form 7203__
+# She attaches Form 7203 __@wn1 for any of four reasons__
+table Her reason | 2026 | 2027 | 2028
+- @v1 She __@v1b deducts a loss__ from the company | @v1c Yes | @v1d Yes |
+- @v2 She __@v2b takes out cash__ that is not a dividend | @v2c Yes | @v2d Yes |
+- @v3 She __@v3b sells stock__ | | |
+- @v4 She __@v4b is paid back__ on a loan | | | @v4c Yes
+--- @qy
+# In a quiet year, __@qy1* she still keeps track__
 [left 38]
-image marked-return 1:1 w=460
+image old-folder 1:1 w=450
 [right]
-list numbers
-- @f1 Claims a __@f1b* loss deduction__ ;; Current or carried forward
-- @f2 Receives a __@f2b* nondividend distribution__
-- @f3 __@f3b* Disposes__ of any stock ;; Gain or loss
-- @f4 Receives a __@f4b* loan repayment__
---- @which
-strip done 4 @attdone 4 triggers
-# Tessa attaches Form 7203 in __@ti2 all three years__
-table Trigger on Tessa's return | 2026 | 2027 | 2028
-- @w1 Loss claimed | __@w1a Yes__ | __@w1b Yes (carryover)__ | No
-- @w2 Nondividend distribution | __@w2a Yes__ | __@w2b Yes__ | No
-- @w3 Loan repayment | No | No | __@w3c Yes__
-- (total) @w4 Attach Form 7203? | __@w4a Yes__ | __@w4b Yes__ | __@attdone* Yes__
---- @quiet
-# Quiet years still need __@ti3 tracking__
-[left 38]
-image checklist 1:1 w=460
-[right]
-big @qt1 No trigger? __@qt1b No form attached__
 list plain
-- @qt2 Income only, or __@qt2b a bank guarantee__, // does not trigger filing
-- @qt3 Still update basis __@qt3b* every single year__
-- @qt4 Every future Form 7203 starts from // __@qt4b last year's ending balance__
+- @y1 She doesn't __@y1b have to send it in__
+- @y2 But next year's form __@y2b starts where this one ends__
 ```
 
-When must Tessa attach [ti1] Form 7203 to her return? Four triggers require it. [f1] Claiming [f1b] a loss deduction, current or carried forward. [f2] Receiving [f2b] a nondividend distribution. [f3] [f3b] Disposing of any stock, gain or loss. [f4] Or receiving [f4b] a loan repayment. [which] Check Tessa across [ti2] all three years. [w1] In 2026 she claims a loss [w1a] and [w2] takes a distribution [w2a], so [w4] [w4a] she attaches it. In 2027 she deducts [w1b] carried-forward losses and takes [w2b] cash, so [w4b] she files again. In 2028 [w3] [w3c] the loan repayment triggers filing [attdone] a third time. [quiet] In a quiet year with only income or [qt2] [qt2b] a bank guarantee, [qt1] [qt1b] no Form 7203 is attached. [qt3] Still [ti3] [qt3b] update your basis every year, [qt4] because the next form begins from [qt4b] last year's ending balance.
+When does Tessa have to send in this form? [wn1] There are four reasons, and one is enough. [v1] She [v1b] deducts a loss from the company, and a loss that waited counts, too. So that's [v1c] 2026, [v1d] and 2027. [v2] She [v2b] takes out cash, and it isn't a dividend. That's [v2c] [v2d] the same two years. [v3] She [v3b] sells stock, even at no gain. She didn't. [v4] Or she [v4b] is paid back on a loan, and that's [v4c] 2028. So she attaches it every year. [qy] What about a quiet year, with some income and nothing else? [y1] Then she doesn't [y1b] have to send it in. [qy1] But she still keeps track, [y2] because next year's form [y2b] starts where this one ends.
 
-## The whole thing on one screen (recap)
+## The whole thing (recap)
 
 ```screen
-# Form 7203 over three years, in order
+# Tessa's three years
 recap
-- @r1 :layers: Stock basis order | @r1b __@z1* Income__, distributions, nondeductible, losses
-- @r2 :landmark: Debt basis | @r2b __@z2* Direct loans__ or actual guarantee payments only
-- @r3 :percent: Excess losses | @r3b Allowed __@z3* pro rata__; rest carries forward
-- @r4 :arrow-up-down: Restoration | @r4b Net increase refills __@z4* debt basis first__
-- @r5 :scale: Loan repayment | @r5b __@z5* Written note__ is capital; open account is ordinary
-- @r6 :file-check: When to attach | @r6b Loss, distribution, stock sale, or __@z6 loan repayment__
+- @r1 :cloud-rain: 2026, the loss | @r1b It uses __@z1* stock first, then the loan__
+- @r2 :divide: What is left over | @r2b Each loss waits __@z2* in the same part__
+- @r3 :sun: 2027, the income | @r3b __@z3* The loan fills up first__
+- @r4 :banknote: 2028, the payment | @r4b Missing basis __@z4* makes part of it a gain__
+- @r5 :file-pen-line: The paper | @r5b With a note, __@z5* a capital gain__
+- @r6 :landmark: A guarantee | @r6b No basis, __@z6* until she pays__
 ```
 
-Here it is on one screen. [r1] Adjust stock basis in order: [r1b] [z1] income, distributions, nondeductible items, then losses. [r2] Build debt basis only from [r2b] [z2] direct loans or actual guarantee payments. [r3] Prorate excess losses [r3b] [z3] across every loss item and carry the rest forward. [r4] A later net increase refills [r4b] [z4] debt basis first. [r5] Repaying a reduced-basis loan triggers proportionate gain: capital on [r5b] [z5] a note, ordinary on open account. [r6] And attach Form 7203 for a loss, distribution, stock sale, or [r6b] [z6] loan repayment.
+Here are her three years. [r1] In the bad year, the loss [r1b] used up [z1] her stock first, and then the loan. [r2] There wasn't enough basis, so each loss [r2b] had to wait [z2] in the same part. [r3] In the good year, [r3b] [z3] the loan filled up first. [r4] When the loan was paid back, [r4b] the missing basis [z4] made part of it a gain. [r5] Because she had a note, [r5b] it was [z5] a capital gain. [r6] And the bank loan that she guaranteed [r6b] gave her nothing, [z6] until she pays on it.
 
 ## Where to go next (outro)
 
-[links] That is Form 7203 across three years. [next] In the next video, we turn to partnerships and see how contributing property and debt sets both inside and outside basis. [date] Hope to see you there.
+[links] So if you lend money to your own company, write a note, and check your basis before it pays you back. [next] In the next video, we'll go back to partnerships, where a bank loan does count. Somebody puts in a warehouse that still has a mortgage on it. [date] Hope to see you there.

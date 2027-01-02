@@ -1,300 +1,280 @@
 ---
 number: 7.9
 title: Property out of // an S corporation
-subtitle: Deemed sales, basis ordering, and when a loss counts
+subtitle: A sale that never happened, and a loss that can disappear
 bear: calculator
 voice: Brendon
 spoken: shine
-strip: Appreciated | Depreciated | Liquidation | Liabilities
-links: S Corporations: the chapter, practice questions, and a simulation
+links: S Corporations: the chapter, its practice questions, and a simulation
 ---
 
-## One way in, another way out (hook)
+## A sale without a buyer (hook)
 
 ```screen
-# Property leaving an S corp follows __@ti1 two rules__
-buckets h=210
-- @non ![handover] __@non2* Nonliquidating__ distribution
-  - @n1 Appreciated: __@n1b* gain recognized__
-  - @n2 Depreciated: __@n2b=yellow* loss disallowed__
-- @liq ![closed-office] __@liq2* Complete liquidation__
-  - @l1 Appreciated: __@l1b* gain recognized__
-  - @l2 Depreciated: __@l2b* loss allowed__ (with limits)
---- @water
-# Basis moves in __@ti2 strict order__
+# For tax, property that goes to the owner __@ti1 is sold__
 [left 38]
-image scorp-basis-waterfall 1:1 w=460
+image sawmill 1:1 w=480
 [right]
-big @ord Gain raises stock basis // __@ord2* before__ the distribution lowers it
+big @a0 Kodiak Corp. runs __@a0b a sawmill__
 list plain
-- @w1 Deemed sale gain passes through // on __@w1b Schedule K-1__ first
-- @w2 Stock basis drops by // __@w2b* fair market value__
-- @w3 Shareholder takes property // at __@w3b* fair market value__
---- @diff
-# Going out is the opposite of __@ti3 going in__
-[left 38]
-image keys 1:1 w=460
-[right]
-list plain
-- @d1 Putting property in (Section 351): // __@d1b carryover basis__, usually no gain
-- @d2 Taking property out of an S corp: // __@d2b* deemed sale__ and __@d2c* fresh basis__
+- @a1 Tessa owns __@a1b all of it__
+- @a2 It has been an S corporation // __@a2b since its first day__
+- @a3 She wants to own // some of its land __@a3b herself__
+--- @tw
+# The land can reach her __@tw1 in two ways__
+buckets h=230
+- @b1 ![land-leaves-the-fence] __@b1b The company keeps going__
+  - @b2 This is __@b2b* a distribution__
+- @c1 ![closed-office] __@c1b The company closes__
+  - @c2 This is __@c2b* a complete liquidation__
+text @d1 The big difference between them is __@d1b* what happens to a loss__
 ```
 
-Putting noncash property into an S corporation is usually tax-free under Section 351. Taking property out works under [ti1] two very different rules, because the law treats the S corporation as if it sold the asset at fair market value. [non] In a [non2] nonliquidating distribution, [n1] appreciated property triggers corporate [n1b] gain, [n2] while depreciated property gets [n2b] no loss. [liq] In a [liq2] complete liquidation, [l1] [l1b] gain [l2] and generally [l2b] loss are both recognized. [water] Across every distribution, [ti2] strict basis ordering keeps an S corporation at a single level of tax, unlike a C corporation. [ord] Corporate gain increases stock basis [ord2] before the distribution reduces it. [w1] First, the deemed-sale gain passes through on [w1b] Schedule K-1. [w2] Next, the payout reduces stock basis by [w2b] fair market value. [w3] And the shareholder takes a fresh [w3b] fair market value basis in the property received. [diff] Keep [ti3] the contrast sharp: [d1] contributions use [d1b] carryover basis, [d2] while distributions trigger a [d2b] deemed sale and give the owner a [d2c] fresh basis. [title] In this video, we'll trace [apprec] appreciated property, [char] Section 1245 character, and [deprec] the vanishing loss on depreciated assets. Then we'll work through [liqgain] liquidating gains, [liqloss] liquidating losses and 5-year guardrails, [debt] mortgages in a liquidation, and [compare] S corporations versus partnerships.
+When an S corporation gives property to its owner, the tax law acts as if the company [ti1] sold it. Nobody paid a cent, and there can still be tax. [a0] Take Kodiak Corp., which runs [a0b] a sawmill. [a1] Tessa owns [a1b] all of it, [a2] and it's been an S corporation [a2b] since its first day. [a3] Now she'd like to own some of its land [a3b] herself. [tw] The land can reach her [tw1] in two ways. [b1] In the first one, [b1b] the company keeps going, and just hands her the land. [b2] That's [b2b] a distribution. [c1] In the second one, [c1b] the company closes, and everything that it owns goes to her. [c2] That's [c2b] a complete liquidation. The rules are almost the same. [d1] The big difference is [d1b] what happens to a loss. [title] In this video, Tessa will [gain] take some land while the company keeps going, and [loss] we'll see what happens if it has lost value. Then we'll [close] close the company, [mix] see why the kind of gain matters, [count] and use a loss. And we'll [mort] add a mortgage, and [part] see how a partnership is different.
 
-## Appreciated property: the deemed sale (apprec)
+## The company keeps going (gain)
 
 ```screen
-strip 1
-# Kodiak Corp. distributes __@ti1 appreciated land__
+# The land has __@g1 a gain inside it__
 [left 38]
-image farmland 1:1 w=460
+image land-with-old-price 1:1 w=460
 [right]
-big @ex Tessa owns 100% of Kodiak Corp.
-list plain
-- @a1 Always an S corp (__@a1b no old C-corp E&P__)
-- @a2 Starting stock basis: __@b50 $50,000__
-- @a3 Land value __@v90 $90,000__, basis __@c40 $40,000__
-- @a4 Deemed gain: __@g50* $50,000__ long-term capital gain
---- @bridge
-# The gain raises basis __@ti2 before__ the land lowers it
-bridge h=360 $
-- @p0 (start) Starting stock basis | 50000
-- @p1 Step 1: K-1 gain passes through | ((@p1v +50,000))
-- @p2 Step 2: Land distributed at value | ((@p2v=black -90,000))
-- @p3 (total) Ending stock basis | ((@p3v 10,000))
-text @lb Tessa's basis in the land: __@lb90* $90,000__ (fair market value)
---- @trap
-# Never skip __@ti3=yellow Step 1__ on the exam
-[left 38]
-image scorp-basis-waterfall 1:1 w=460
-[right]
-table Tessa's stock basis | Right | Wrong
-- @t1 Start | $50,000 | $50,000
-- @t2 K-1 gain | __@t2r* +50,000__ | __@t2w=yellow Skipped__
-- @t3 Land at value | (90,000) | (90,000)
-- (total) @t4 Ending basis | ((@t4r $10,000)) | ((@t4w=black $0))
-text @err Skipping Step 1 invents a __@err40=yellow* $40,000 fake gain__
+stack max=90000 What the land is worth: __@v0 $90,000__
+- @v1 gray 40000 __@v1b $40,000__ ;; Kodiak Corp.'s basis
+- @v2 green 50000 __@v2b* $50,000__ ;; Gain
+text @v3 Kodiak Corp. reports it, __@v3b as if it sold the land__
+text @v4 The gain passes through to __@v4b* Tessa__
+--- @or
+# The gain goes in __@or1* before the land comes out__
+bridge h=400 $
+- @p0 (start) Her stock basis | 50000
+- @p1 The gain | ((@p1b=black +50000))
+- @p2 The land's value | ((@p2b=black -90000))
+- @p3 (total) What is left | ((@p3b 10000))
+text @p4 With the land first, __@p4b=yellow $40,000 of it doesn't fit__
+--- @ow
+# She is taxed __@ow1* once__
+buckets h=220
+- @w1 ![tax-return] Her income
+  - @w2 __@w2b $50,000__ of gain, this year
+- @w3 ![forest-lot] Her basis in the land
+  - @w4 __@w4b $90,000__, what it is worth today
+text @w5 If she sells it for $90,000, there is __@w5b no more gain__
+--- @ki
+# What kind of gain? __@ki1 Look at the property__
+buckets h=220
+- @l1 ![farmland] Land, held for years
+  - @l2 __@l2b* Long-term capital gain__
+- @m1 ![factory-machine] A machine
+  - @m2 Its basis fell because of __@m2b depreciation__
+  - @m3 __@m3b* Ordinary income__, up to // the depreciation deducted
 ```
 
-Start with an ongoing distribution of [ti1] appreciated land. [ex] Tessa owns all of Kodiak Corp., [a1] an S corporation from day one, so it has [a1b] no accumulated E&P from C corporation years. [a2] Her starting stock basis is [b50] $50,000. [a3] Kodiak distributes investment land worth [v90] $90,000 with an adjusted basis of [c40] $40,000. [a4] Kodiak recognizes a deemed-sale gain of [g50] $50,000, which passes through on K-1 as long-term capital gain. [bridge] Watch [ti2] the basis order. [p0] Start at $50,000. [p1] Step one adds the [p1v] $50,000 K-1 gain first, lifting stock basis to $100,000. [p2] Step two subtracts the land's [p2v] $90,000 fair market value, [p3] leaving [p3v] $10,000 of stock basis and zero extra distribution gain. [lb] Because Tessa just paid tax on the $50,000 appreciation, her fresh basis in the land is [lb90] $90,000. [trap] Never [ti3] skip Step one. [t1] [t2] Leave out [t2w] the gain [t3] before subtracting $90,000, [t4] and you hit [t4w] zero [err] and invent a [err40] fake $40,000 capital gain on top of the K-1 gain. Putting [t2r] the gain in first keeps Tessa at [t4r] $10,000 and one layer of tax.
+Start with the company that keeps going. [v0] The land is worth $90,000. [v1] Kodiak bought it years ago, and its basis is [v1b] $40,000. [v2] So there's [g1] a gain of [v2b] $50,000 inside it. [v3] When the land goes to Tessa, Kodiak has to report that gain, [v3b] as if it had sold the land to a stranger. [v4] But an S corporation usually pays no tax itself, so the gain passes through to [v4b] Tessa, on her K-1. [or] Now her stock basis, and here, the order matters. [p0] She starts with $50,000. [p1] First, [p1b] the gain goes in, and that makes $100,000. [p2] Then the land comes out, at its value, [p2b] $90,000. [p3] And [p3b] $10,000 is left. What if you take the land out first? [p4] Then [p4b] $40,000 of it doesn't fit, and you'd tax her on a second gain that isn't real. [or1] So the gain always goes in first. [ow] Done right, she's taxed [ow1] once. [w1] She has [w2] [w2b] $50,000 of gain this year. [w3] And her basis in the land is [w4] [w4b] $90,000, what it's worth today. [w5] So if she sells it tomorrow for $90,000, there's [w5b] no more gain. [ki] What kind of gain is it? [ki1] Look at the property. [l1] Land that Kodiak held for years as an investment gives her [l2] [l2b] a long-term capital gain. [m1] But say that it was a machine, [m2] and its basis was low because of [m2b] depreciation. [m3] Then the gain is [m3b] ordinary income, up to the depreciation that was deducted.
 
-## Character flows through: Section 1245 (char)
+## Land that has lost value (loss)
 
 ```screen
-strip done 1 @ord Ordinary recapture
-# The __@ti1 asset's character__ passes through
+# A new highway made this land __@lo1=yellow worth less__
 [left 38]
-image depreciation-recapture-bars 1:1 w=460
+image highway-through-the-lot 1:1 w=470
 [right]
-big @sw Swap land for __@sw2 depreciated equipment__
-list plain
-- @e1 Cost $100,000; depreciation taken $60,000
-- @e2 Basis __@ab40 $40,000__, value __@fv90 $90,000__
-- @e3 Gain: __@g50 $50,000__ __@ord=yellow* Section 1245 ordinary__
-- @e4 Stock basis still ends at __@sb10 $10,000__
---- @two
-# Same numbers, __@ti2 two different tax rates__
-buckets h=200
-- @la ![farmland] Investment land (held > 1 year)
-  - @l1 $50,000 passes through as // __@l1b* long-term capital gain__
-  - @l2 Land basis: $90,000
-- @eq ![factory-machine] Depreciated equipment
-  - @q1 $50,000 passes through as // __@q1b=yellow* ordinary income__ (Section 1245)
-  - @q2 Equipment basis: $90,000
+stack max=60000 Kodiak Corp.'s basis: __@s0 $60,000__
+- @s1 gray 35000 __@s1b $35,000__ ;; What it is worth
+- @s2 (hatch) 25000 __@s2b $25,000__ ;; The loss
+text @s3 If Tessa takes it, __@s3b=yellow* nobody deducts the loss__
+text @s4 Her basis in the land is __@s4b only $35,000__
+--- @se
+# So __@se1* sell it first__, and give her the cash
+table Tessa starts with $80,000 | She takes the land | It is sold first
+- @r1 Loss on her K-1 | __@r1a=yellow $0__ | __@r1b ($25,000)__
+- @r2 What comes out to her | (35,000) | (35,000)
+- (total) @r3 Her stock basis | ((@r3a=black $45,000)) | ((@r3b=black $20,000))
+- @r4 The $25,000 loss | __@r4a=yellow* Gone for good__ | __@r4b* She can use it__
+text @r5 The buyer can't be __@r5b=yellow Tessa, or her close family__
 ```
 
-Now change one fact. [sw] Swap the land for a [sw2] depreciated factory machine with identical dollar numbers. [e1] Kodiak bought the machine for $100,000 and deducted $60,000 of depreciation, [e2] leaving a [ab40] $40,000 basis and [fv90] $90,000 value. [e3] Kodiak still recognizes [g50] $50,000 of deemed-sale gain, [e4] and Tessa's stock basis still ends at [sb10] $10,000. What changes is [ti1] character: because depreciation drove basis down, all $50,000 is [ord] Section 1245 ordinary recapture on Tessa's K-1. [two] Compare [ti2] the two outcomes. [la] Investment land held over a year gives [l1] [l1b] long-term capital gain [l2] and a $90,000 basis. [eq] Depreciated equipment gives [q1] [q1b] ordinary income [q2] and the same $90,000 basis.
+Now take another piece of land. [lo1] A highway was built through it, so it's worth less than before. [s0] Kodiak's basis is $60,000, [s1] and it's worth [s1b] $35,000. [s2] So there's a loss of [s2b] $25,000. Does the company get to deduct it? Not if it keeps going. A gain counts, and a loss doesn't. [s3] So if Tessa takes the land, [s3b] nobody ever deducts that $25,000. [s4] And her basis in the land is [s4b] only $35,000, what it's worth. [se] So what should they do? [se1] Sell it first, to somebody else. Say that her stock basis is $80,000. [r1] If she takes the land, the loss on her K-1 is [r1a] zero. If Kodiak sells it, it's [r1b] $25,000. [r2] Either way, $35,000 comes out to her, in land or in cash. [r3] She ends with a basis of [r3a] $45,000, or [r3b] $20,000. That looks worse, [r4] but on the left, the loss is [r4a] gone for good, and on the right, [r4b] she can use it. [r5] Just don't sell it [r5b] to Tessa, or to her close family. A loss on that sale wouldn't count, either.
 
-## Depreciated property: the vanishing loss (deprec)
+## The company closes (close)
 
 ```screen
-strip 2
-# On depreciated property, the loss is __@ti1=yellow disallowed__
+# When Kodiak Corp. closes, __@q1 two things happen__
 [left 38]
-image warehouse 1:1 w=460
+image closed-office 1:1 w=470
 [right]
-big @ex Kodiak Corp. distributes a __@ex2 loss parcel__
-list plain
-- @d1 Starting stock basis: __@sb80 $80,000__
-- @d2 Land basis __@ab60 $60,000__; value __@fv35 $35,000__
-- @d3 Decline of $25,000: recognized loss __@l0 $0__
-- @d4 Stock basis drops by value to __@sb45* $45,000__
---- @fix
-# Distribute the land, or __@ti2 sell it first__?
-stack max=60000 Kodiak Corp.'s $60,000 basis in the land
-- @s1 gray 35000 __@s35 $35,000__ ;; Fair market value (Tessa's new basis)
-- @s2 (hatch) 25000 __@s25=yellow* $25,000__ ;; Vanished loss if distributed directly
-table Compare the two choices | Distribute land | Sell, give cash
-- @r1 Loss passed through | __@r1a=yellow* $0__ | ((@r1b ($25,000)))
-- @r2 Ending stock basis (from $80k) | $45,000 | ((@r2b=black $20,000))
-- @r3 Tax benefit of $25,000 loss | __@r3a=yellow* Gone forever__ | __@r3b* Deductible__
---- @plan
-strip done 2 @sell Sell first
-# Always __@ti3 sell depreciated property__ first
+list numbers
+- @q2 The company __@q2b* sells everything__, as far as the tax law goes
+- @q3 Tessa __@q3b* sells her stock__, for whatever she receives
+text @q4 The first one __@q4b changes her basis__ for the second
+--- @ev
+# First, the company __@ev1 sells everything__
+table What goes to Tessa | Basis | Value
+- @e1 Cash | $20,000 | $20,000
+- @e2 Land | 140,000 | 240,000
+- (total) @e3 All of it | $160,000 | ((@e3b=black $260,000))
+- @e4 The land's gain | | ((@e4b $100,000))
+--- @st
+# Second, Tessa __@st1 sells her stock__
+bridge h=400 $
+- @f1 (start) Her basis | 180000
+- @f2 The gain | ((@f2b=black +100000))
+- @f3 (total) Basis now | ((@f3b=black 280000))
+- @f4 (start) She receives | ((@f4b=black 260000))
+text @f5 She receives less than her basis, // so she has a __@f5b* $20,000 capital loss__
+--- @on
+# Did the gain __@on1 get taxed twice__?
 [left 38]
-image sale 1:1 w=460
+image scale 1:1 w=440
 [right]
-big @sell Do not distribute a loser // out of an ongoing S corp
-list plain
-- @p1 Distribute it: basis drops to value, // so __@p1b=yellow* the loss vanishes__
-- @p2 Sell to an unrelated buyer: // __@p2b* loss passes through on K-1__
+text @h0 The two sales together:
+eq @h1 $100,000 | @h2 - $20,000 | @h3 = ((@h3b $80,000))
+text @h4 What she really made:
+eq @h5 $260,000 | @h6 - $180,000 | @h7 = ((@h7b $80,000))
+text @h8 So it is __@h8b* taxed once__
 ```
 
-What if an ongoing S corporation distributes property that lost value? [ex] Tessa's stock basis is [d1] [sb80] $80,000, and Kodiak distributes a [ex2] separate land parcel [d2] with a [ab60] $60,000 basis now worth only [fv35] $35,000. [d3] A nonliquidating corporate distribution [ti1] disallows losses completely, so Kodiak recognizes [l0] zero loss and nothing passes through on K-1. [d4] Stock basis still drops by fair market value to [sb45] $45,000, and Tessa's basis in the land resets to $35,000. [fix] Look at the cost compared to [ti2] selling it first. [s1] Distributing resets land basis to [s35] $35,000, [s2] so the [s25] $25,000 built-in loss disappears permanently. [r1] Distribute directly, and loss is [r1a] zero; sell to an unrelated buyer for $35,000 cash, and the [r1b] $25,000 loss passes through. [r2] After the loss and cash payout, stock basis ends at [r2b] $20,000. [r3] Distribute directly, and the deduction is [r3a] gone forever; sell first, and it is [r3b] deductible. [plan] The rule is clear: [sell] [ti3] sell depreciated property to an unrelated buyer and distribute the cash, because selling to Tessa herself would trigger related-party loss disallowance. [p1] Handing out the asset [p1b] destroys the loss, [p2] while an outside sale [p2b] preserves the K-1 deduction.
+Now let's close the company. [q1] Two things happen, one right after the other. [q2] First, as far as the tax law goes, the company [q2b] sells everything that it owns. [q3] Then Tessa [q3b] sells her stock back, for whatever she receives. [q4] And the first sale [q4b] changes her basis for the second. [ev] So take [ev1] the first sale. [e1] She gets $20,000 in cash, [e2] and land that's worth $240,000. [e3] That's [e3b] $260,000. [e4] The land's basis is $140,000, so the gain is [e4b] $100,000, and it goes on her K-1. [st] Now [st1] the second sale. [f1] Before all this, her stock basis was $180,000. [f2] [f2b] The gain goes in first, [f3] so now it's [f3b] $280,000. [f4] And for that stock, she receives [f4b] $260,000. [f5] So she has [f5b] a capital loss of $20,000. [on] A gain, and then a loss? That looks strange, so check it. [h0] Put the two sales together. [h1] $100,000 of gain, [h2] less a $20,000 loss, [h3] is [h3b] $80,000. [h4] Now look at what she really made. [h5] She received $260,000, [h6] for stock that had a basis of $180,000. [h7] That's [h7b] $80,000, too. [on1] So nothing was taxed twice. [h8] In an S corporation, it's [h8b] taxed once.
 
-## Complete liquidation: appreciated assets (liqgain)
+## When the gain and the loss don't mix (mix)
 
 ```screen
-strip 3
-# In a complete liquidation, __@ti1 two events__ fire
-[left 38]
-image closed-office 1:1 w=460
-[right]
-big @ex Kodiak Corp. liquidates completely
-list plain
-- @a1 Tessa's stock basis before: __@b180 $180,000__
-- @a2 Distributes __@c20 $20,000 cash__ + land // worth __@f240 $240,000__ (basis __@ab140 $140,000__)
-- @a3 Step 1: deemed sale __@s1b raises stock basis__
-- @a4 Step 2: Tessa __@s2b* sells her stock__
---- @work
-# Step 1: corporate deemed sale __@ti2 raises stock basis__
-bridge h=380 $
-- @b0 (start) Original stock basis | 180000
-- @b1 Step 1: Deemed land gain | ((@b1v +100,000))
-- @b2 (total) Adjusted stock basis | ((@b2v 280,000))
-text @k1 Kodiak Corp.'s $100,000 gain passes through on __@k1b* Schedule K-1__ first
---- @stock
-# Step 2: Tessa surrenders stock for __@ti3 cash and land__
-table Step 2: Tessa's stock calculation | Amount
-- @s1 Cash received | $20,000
-- @s2 Land received, at fair market value | 240,000
-- (total) @s3 Total amount realized | $260,000
-- @s4 Less adjusted stock basis | (280,000)
-- (total) @s5 __@s5a=arrow Capital loss on stock__ | ((@l20 ($20,000)))
---- @proof
-# One level of tax, __@ti4 not two__
-[left 38]
-image scale 1:1 w=460
-[right]
-table tight Tessa's combined net income | Amount
-- @p1 Pass-through gain (K-1) | $100,000
-- @p2 Capital loss on stock | (20,000)
-- (total) @p3 Net taxable gain | ((@n80 $80,000))
-text @chk $260k received - $180k basis = __@c80* $80,000__
-text @lb Land basis: __@lb240* $240,000__ (fair value)
+# What if the gain came __@mi1=yellow from a machine__?
+buckets h=230
+- @i1 ![factory-machine] The company's sale
+  - @i2 $100,000 of __@i2b=yellow* ordinary income__
+- @i3 ![shares] Her stock
+  - @i4 $20,000 of __@i4b=yellow* capital loss__
+text @i5 A capital loss can lower other income // by only __@i5b* $3,000 a year__
+--- @mt
+# The same company, and __@mt1 more tax this year__
+table Tessa, with no other capital gains | Gain on land | On a machine
+- @j1 On her K-1 | $100,000 | $100,000
+- @j2 Loss she can use | (20,000) | __@j2b=yellow (3,000)__
+- (total) @j3 Taxed this year | ((@j3a=black $80,000)) | ((@j3b $97,000))
+text @j4 The other __@j4b $17,000 of the loss__ waits for later years
 ```
 
-Now close the company down. [ex] In a complete liquidation, [ti1] two tax events fire back to back. [a1] Tessa's stock basis is [b180] $180,000, [a2] and Kodiak distributes [c20] $20,000 cash plus land worth [f240] $240,000 with a [ab140] $140,000 basis. [a3] Step one: the corporate deemed sale passes through and [s1b] raises stock basis first. [a4] Step two: Tessa treats the payout as payment for [s2b] selling her stock. [work] Run Step one: [b0] start at $180,000. [b1] Kodiak's deemed sale creates a [b1v] $100,000 gain, [k1] passing through on [k1b] Schedule K-1 [b2] and [ti2] raising Tessa's stock basis to [b2v] $280,000. [stock] Run Step two for [ti3] her stock. [s1] She receives $20,000 cash [s2] and $240,000 of land, [s3] $260,000 realized. [s4] Subtract her $280,000 adjusted basis, [s5] [s5a] giving a [l20] $20,000 capital loss on her stock. [proof] That proves [ti4] one level of tax, not two: [p1] $100,000 K-1 gain [p2] minus $20,000 stock loss [p3] nets to [n80] $80,000, [chk] matching $260,000 received minus her $180,000 original basis [c80] to the dollar. [lb] And her land basis is [lb240] $240,000.
+That worked because both numbers were capital. But [mi1] what if the gain had come from a machine? [i1] Then the $100,000 on her K-1 is [i2] [i2b] ordinary income, because of the depreciation. [i3] Her stock is still a capital asset, so the $20,000 is still [i4] [i4b] a capital loss. [i5] And in one year, a capital loss can lower other income by only [i5b] $3,000. [mt] Put the two side by side. [j1] The K-1 says $100,000 both times. [j2] With land, she uses the whole $20,000 loss. With a machine, and no other capital gains, she uses [j2b] $3,000. [j3] So she's taxed on [j3a] $80,000, or on [j3b] $97,000. [mt1] It's the same company, and the same money. [j4] The other [j4b] $17,000 of the loss waits for later years.
 
-## Liquidation losses and 5-year guardrails (liqloss)
+## This time, a loss counts (count)
 
 ```screen
-# In a liquidation, __@ti1 depreciated property__ produces a loss
+# Remember __@rm1 the highway land__?
+buckets h=230
+- @rk ![highway-through-the-lot] The company keeps going
+  - @rk1 The $25,000 loss is __@rk2=yellow* gone__
+- @rc ![closed-office] The company closes
+  - @rc1 The $25,000 loss __@rc2* counts__
+--- @lc
+# The loss __@co1* goes into her basis first__
+table Kodiak Corp. closes, with the highway land | Amount
+- @n1 Tessa's stock basis | $90,000
+- @n2 The land's loss | ((@n2b=black (25,000)))
+- (total) @n3 Her basis now | $65,000
+- @n4 Cash of $45,000, and land worth $35,000 | __@n4b $80,000__
+- (total) @n5 Capital gain on her stock | ((@n5b $15,000))
+--- @ck
+# Check it: __@ck1* she lost $10,000__
 [left 38]
-image deed 1:1 w=460
+image magnifier 1:1 w=440
 [right]
-big @ex Kodiak Corp. liquidates with a __@ex2 loss parcel__
+text @n6 The two sales together:
+eq @n7 $25,000 | @n7+0.6 - $15,000 | @n8 = ((@n8b $10,000))
+text @n9 What she really lost:
+eq @na $90,000 | @nb - $80,000 | @nc = ((@ncb $10,000))
+--- @li
+# But there is __@li1=yellow a limit for big owners__
+[left 38]
+image tools-into-the-company 1:1 w=450
+[right]
+big @o1 Does the owner who gets it // have __@o1b more than half__ of the stock?
+list
+- @o2 It isn't __@o2a pro rata__, a fair share // for every owner: __@o2b=yellow* no loss__
+- @o3 An owner put it in, tax-free, during // the last __@o3b five years__: __@o3c=yellow* no loss__
+text @o4 So nobody can __@o4b add a loss at the end__
+--- @bi
+# Was it __@bi1 a C corporation before__?
+[left 38]
+image hourglass 1:1 w=440
+[right]
+big @t1 The __@t1b* built-in gains tax__
 list plain
-- @a1 Tessa's starting stock basis: __@b90 $90,000__
-- @a2 Distributes __@c45 $45,000 cash__ + land worth // __@f35 $35,000__ (basis __@ab60 $60,000__, bought 6 years ago)
-- @a3 Complete liquidation: the __@l25 $25,000__ // loss __@alw* IS recognized__
---- @calc
-# The loss lowers basis __@ti2 before__ the stock calculation
-table Tessa's liquidation with depreciated land | Amount
-- @r1 Original stock basis | $90,000
-- @r2 Step 1: K-1 loss passes through | ((@r25=black (25,000)))
-- (total) @r3 Adjusted stock basis | $65,000
-- @r4 Step 2: Value received ($45k + $35k) | $80,000
-- (total) @r5 __@r5a=arrow Capital gain on stock__ | ((@g15 $15,000))
-text @net Net: -$25,000 + $15,000 = __@n10* -$10,000__ ($80k - $90k); land basis __@lb35 $35,000__
---- @guard
-strip done 3 @lim Watch two 5-year rules
-# Two __@ti3 5-year guardrails__ can change the result
-buckets h=190
-- @s50 ![section-351-control] __@lim* Loss limits (>50% owner)__
-  - @l1 No loss if payout is // __@l1b=yellow* not pro rata__
-  - @l2 No loss if contributed under // __@l2b=yellow* Section 351 within 5 years__
-- @big ![hourglass] __@big2* Built-in gains tax__
-  - @b1 Converted from a C corp // within the __@b1b=yellow* last 5 years__?
-  - @b2 Entity-level __@b2b 21% tax__ hits // built-in C-corp gain
+- @t2 It became an S corporation // __@t2b in the last five years__
+- @t3 The gain __@t3b was already there__ // when it changed
+- @t4 Then __@t4b=yellow the company itself__ pays 21% on it
 ```
 
-Now look at [ti1] depreciated property in a complete liquidation. [ex] Kodiak Corp. liquidates with [ex2] that loss parcel: [a2] [c45] $45,000 cash plus land worth [f35] $35,000 bought six years ago for [ab60] $60,000, [a1] while Tessa's stock basis is [b90] $90,000. [a3] In a complete liquidation, Kodiak [alw] does recognize the [l25] $25,000 loss. [calc] Again, [ti2] basis adjusts first. [r1] Start at $90,000. [r2] Step one passes through the [r25] $25,000 K-1 loss, [r3] dropping stock basis to $65,000. [r4] Step two gives Tessa $80,000 for stock with a $65,000 basis, [r5] [r5a] creating a [g15] $15,000 capital gain. [net] Net result: minus $25,000 plus $15,000 equals [n10] a $10,000 net loss, matching $80,000 minus $90,000, with a [lb35] $35,000 land basis. [guard] Check [ti3] two five-year guardrails first. [s50] [lim] Anti-stuffing rules block liquidation losses on property distributed to a more-than-50% owner if [l1] it is [l1b] not pro rata, [l2] or came in via [l2b] Section 351 within five years. [big] And if the S corporation [b1] converted from C status within [b1b] five years, [big2] the built-in gains tax [b2] can trigger a [b2b] 21% entity-level tax.
+Here's the big difference. Remember [rm1] the highway land? [rk] While the company keeps going, [rk1] its $25,000 loss is [rk2] gone. [rc] But when the company closes, [rc1] the loss [rc2] counts. [lc] And again, it [co1] goes into her basis first. [n1] Say that Tessa's stock basis is $90,000. [n2] The loss passes through to her, [n2b] $25,000, [n3] and that leaves $65,000. [n4] She gets $45,000 in cash, and the land, which is worth $35,000. That's [n4b] $80,000, [n5] so she has a gain on her stock, [n5b] $15,000. [ck] Now check it. [n6] Put the two sales together. [n7] A $25,000 loss, less a $15,000 gain, [n8] is [n8b] $10,000. [n9] And what did she really lose? [na] Her stock had a basis of $90,000, [nb] and she got $80,000 for it. [nc] So [ck1] she lost [ncb] $10,000, and the law counts exactly that. [li] But there's [li1] a limit. [o1] It's for property that goes to an owner who has [o1b] more than half of the stock, like Tessa. [o2] If the property isn't handed out [o2a] pro rata, which means a fair share for every owner, [o2b] the loss doesn't count. [o3] And if an owner put it in, tax-free, during [o3b] the last five years, [o3c] it doesn't count, either. [o4] So nobody can [o4b] add a loss just before the company closes. [bi] There's one more thing to ask. [bi1] Was this company a C corporation before? Kodiak never was. [t1] But if it was, watch for [t1b] the built-in gains tax. [t2] It applies if the company changed [t2b] in the last five years, [t3] to a gain that [t3b] was already there on the day it changed. [t4] And [t4b] the company itself pays it, at 21%.
 
-## Mortgages and liabilities in a liquidation (debt)
+## A building with a mortgage (mort)
 
 ```screen
-strip 4
-# A mortgage enters __@ti1 both sides__ of a liquidation
+# Tessa gets a building __@mo1 and its mortgage__
 [left 38]
-image bank 1:1 w=460
+image mortgage-comes-along 1:1 w=460
 [right]
-big @ex Kodiak Corp. distributes a __@ex2 mortgaged building__
-list plain
-- @m1 Starting stock basis: __@b150 $150,000__
-- @m2 Building worth __@f400 $400,000__ (basis __@ab220 $220,000__) // subject to __@d120 $120,000 mortgage__
-- @m3 Plus __@c20 $20,000 cash__
---- @calc
-# Subtract debt from __@ti2 amount realized__
-table Liquidation with $120,000 mortgage | Amount
-- @r1 Step 1: Deemed gain ($400k - $220k) | ((@g180 +$180,000))
-- @r2 Adjusted stock basis ($150k + $180k) | $330,000
-- @r3 Step 2: Amount realized ($400k + $20k - $120k) | ((@ar300=black $300,000))
-- (total) @r4 __@r4a=arrow Capital loss on stock__ | ((@l30 ($30,000)))
-text @pb Building basis stays __@pb400* full $400,000__ fair market value
---- @under
-strip done 4 @uw Mortgage floor applies
-# What if debt __@ti3=yellow exceeds fair market value__?
-[left 38]
-image contract 1:1 w=460
-[right]
-big @uw Deemed sale price is the // __@uw2* greater__ of value or debt
-list plain
-- @u1 Building worth $100,000, basis $90,000, // nonrecourse mortgage __@u120 $120,000__
-- @u2 Treated as sold for __@s120 $120,000__, not $100,000
-- @u3 Corporate gain: $120,000 - $90,000 // = __@g30* $30,000__
+table Kodiak Corp.'s building | Amount
+- @x1 Value | $400,000
+- @x2 Basis | 220,000
+- (total) @x3 Gain on her K-1 | ((@x3b=black $180,000))
+- @x4 Mortgage | __@x4b=yellow $120,000__
+--- @wh
+# The mortgage __@wh1* lowers what she receives__
+text @y0 She receives the building and $20,000, less the mortgage:
+eq @y1 $400,000 | @y2 + $20,000 | @y3 - $120,000 | @y4 = ((@y4b $300,000))
+text @y5 Her stock basis, with the gain:
+eq @y6 $150,000 | @y7 + $180,000 | @y8 = ((@y8b=black $330,000))
+text @y9 So she has a __@y9b* $30,000 capital loss__
+text @y10 Her basis in the building is __@y10b* all $400,000__
+--- @ov
+# What if it owes __@ov1=yellow more than it's worth__?
+columns h=300 max=140000 $
+- @z1 gray Value | 100000
+- @z2 green Mortgage | 120000
+- @z3 gray Basis | 90000
+text @zs It counts as sold __@zsb* for the mortgage__
+eq @z4 $120,000 | @z5 - $90,000 | @z6 = ((@z6b $30,000)) of gain
 ```
 
-Mortgaged property enters [ti1] both sides of a liquidation. [ex] Kodiak Corp. liquidates with [m2] a [ex2] building worth [f400] $400,000 and basis [ab220] $220,000, subject to a [d120] $120,000 mortgage, [m3] plus [c20] $20,000 cash. [m1] Tessa's stock basis is [b150] $150,000. [calc] [r1] Step one: value beats debt, so Kodiak recognizes [g180] $180,000 gain, [r2] raising stock basis to $330,000. [r3] Step two: subtract the $120,000 mortgage from her [ti2] amount realized: $400,000 plus $20,000 minus $120,000 equals [ar300] $300,000. [r4] [r4a] That leaves a [l30] $30,000 capital loss on her stock. Notice her net gain is $180,000 minus $30,000, or $150,000, matching $300,000 of net value minus her $150,000 original stock basis. [pb] Yet her building basis stays [pb400] full $400,000 fair market value, because she will pay that debt. [under] What if debt [ti3] exceeds fair market value? [uw] The deemed sale price is [uw2] never less than the liability. [u1] On a building worth $100,000 with a $90,000 basis and a [u120] $120,000 nonrecourse mortgage, [u2] Kodiak treats the price as [s120] $120,000, [u3] creating a [g30] $30,000 gain.
+Now say that Kodiak owns a building, too, [mo1] and the building has a mortgage. [x1] It's worth $400,000, [x2] and its basis is $220,000. [x3] So when the company closes, [x3b] $180,000 of gain goes on Tessa's K-1. The mortgage doesn't change that. [x4] But she has to pay [x4b] the $120,000 mortgage from now on. [wh] So it [wh1] lowers what she receives. [y0] [y1] She gets the $400,000 building, [y2] plus $20,000 in cash, [y3] less the $120,000 mortgage. [y4] That's [y4b] $300,000. [y5] [y6] Her stock basis was $150,000, [y7] and the gain adds $180,000. [y8] So it's [y8b] $330,000. [y9] She has [y9b] a $30,000 capital loss. [y10] And her basis in the building is [y10b] the full $400,000, because she's the one who'll pay off the mortgage. [ov] Here's the last twist. What if a building owes [ov1] more than it's worth? [z1] This one's worth $100,000, [z2] but its mortgage is $120,000. [zs] Then the law acts as if it sold [zsb] for the mortgage, not for the value. [z3] Its basis is $90,000. [z4] So take $120,000, [z5] less $90,000, [z6] and the gain is [z6b] $30,000.
 
-## S corporation versus partnership (compare)
+## A partnership would wait (part)
 
 ```screen
-# Keep __@ti1 S corporations__ and __@ti2 partnerships__ apart
-table Property out to owner | S corp ongoing | S corp liq. | Partnership
-- @c1 Appreciated: gain? | __@c1a* Yes__ | __@c1b* Yes__ | __@c1c=yellow No__
-- @c2 Depreciated: loss? | __@c2a=yellow* No__ | __@c2b* Yes__ (limits) | __@c2c=yellow No__
-- @c3 Owner's asset basis | __@c3a* Value__ | __@c3b* Value__ | Carryover / sub.
-- @c4 Stock/outside basis | Drops by value | Ends at $0 | Inside basis
---- @warn
-# The __@ti3 #1 trap__ on entity property questions
-[left 40]
-image handover 4:3 w=500
-[right]
-big @tr Check the __@tr2* entity type__ first
-list plain
-- @w1 Partnership: generally no gain or loss, // and __@w1b carryover basis__ on current payouts
-- @w2 S corporation: __@w2b* corporate deemed-sale // rules__ govern every property exit
+# Which kind of company __@pk1 gives up the property__?
+buckets h=230
+- @k1 ![sawmill] An S corporation
+  - @k2 For tax, it __@k2b* sells the property__
+- @k3 ![partners-share-the-load] A partnership
+  - @k4 It __@k4b* just hands it over__
+text @k0 Both pass their income through to the owners
+--- @pt
+# A partnership __@pa1* usually waits__
+table Property goes to an owner | S corporation | Partnership
+- @u1 It has gained value | __@u1a Taxed now__ | __@u1b* The gain waits__
+- @u2 It has lost value | __@u2a=yellow Lost, unless it closes__ | __@u2b* The loss waits__
+- @u3 The owner's basis in it | __@u3a Its value__ | __@u3b The partnership's basis__
+text @u4 So ask first: __@u4b* which kind of company is it__?
 ```
 
-Candidates constantly mix up [ti1] S corporations and [ti2] partnerships because both pass through income. [c1] On appreciated property, ongoing and liquidating S corporations recognize [c1a] [c1b] gain, while partnerships generally recognize [c1c] no gain. [c2] On depreciated property, ongoing S corporations recognize [c2a] no loss, liquidating S corporations generally recognize [c2b] loss, and partnerships recognize [c2c] no loss. [c3] S corporation shareholders always take [c3a] [c3b] fair market value basis in distributed property, [c4] and ongoing distributions lower stock basis by fair market value, never inside basis. [warn] Make this [ti3] your first habit on every exam question: [tr] verify the [tr2] entity type before touching the numbers. [w1] Partnerships follow [w1b] carryover and substituted basis rules, [w2] while S corporations follow [w2b] corporate deemed-sale rules whenever property leaves the company.
+It's easy to mix up an S corporation and a partnership, [k0] because both pass their income through to the owners. But look at what happens when [pk1] property goes out. [k1] [k2] For tax, an S corporation [k2b] sells it. [k3] [k4] A partnership [k4b] just hands it over. [pt] So the tax in a partnership [pa1] usually waits. [u1] If the property has gained value, an S corporation's owner is [u1a] taxed now. In a partnership, [u1b] the gain waits until somebody sells it. [u2] If it has lost value, an S corporation's loss [u2a] is gone, unless the company closes. In a partnership, [u2b] the loss waits, too. [u3] And that's because of the basis. From an S corporation, it's [u3a] the property's value. From a partnership, it's usually [u3b] the basis that the partnership had. [u4] So before you work out anything, ask [u4b] which kind of company it is.
 
-## The whole thing on one screen (recap)
+## The whole thing (recap)
 
 ```screen
 # Property out of an S corporation
 recap
-- @r1 :trending-up: Appreciated, ongoing | @r1b Deemed gain __@z1* raises basis BEFORE__ payout
-- @r2 :tag: Character | @r2b Land = capital; equipment = __@z2=yellow* Section 1245__
-- @r3 :trending-down: Depreciated, ongoing | @r3b __@z3=yellow* Loss disallowed__; sell to outsider first
-- @r4 :door-open: Complete liquidation | @r4b __@z4* Gain and loss recognized__; stock sold
-- @r5 :shield-alert: 5-year guardrails | @r5b __@z5=yellow* >50% owner__ loss limits; __@z5b* built-in gains__
-- @r6 :landmark: Mortgages & basis | @r6b Debt cuts realized; property = __@z6* full value__
+- @r1 :trending-up: It gained value | @r1b __@z1* Taxed as if it was sold__
+- @r2 :list-ordered: Stock basis | @r2b Gain in first, __@z2* then the value out__
+- @r3 :trending-down: It lost value | @r3b No loss, so __@z3* sell it first__
+- @r4 :door-closed: The company closes | @r4b __@z4* Two sales__: everything, then the stock
+- @r5 :check: A loss when it closes | @r5b It counts, __@z5* with limits__
+- @r6 :landmark: A mortgage | @r6b Lowers __@z6* what she receives__
 ```
 
-Here it is on one screen. [r1] Ongoing appreciated property triggers deemed gain that [r1b] [z1] raises stock basis before the fair market value payout lowers it. [r2] Character follows the asset: [r2b] capital gain on land, [z2] Section 1245 ordinary recapture on depreciated equipment. [r3] Ongoing depreciated property [r3b] [z3] disallows the loss forever, so sell it to an outside buyer first. [r4] In a complete liquidation, [r4b] [z4] both gain and loss adjust stock basis first, then the shareholder treats the stock as sold. [r5] Watch [r5b] [z5] the 50% anti-stuffing loss limits and the five-year [z5b] built-in gains tax. [r6] And in a mortgaged liquidation, debt reduces amount realized and floors deemed sale price, [r6b] while received property always takes [z6] full fair market value basis.
+Here's the whole thing. [r1] When property that has gained value goes to the owner, [r1b] it's [z1] taxed as if it was sold. [r2] In her stock basis, [r2b] the gain goes in first, [z2] and then the property comes out at its value. [r3] When property has lost value, and the company keeps going, [r3b] nobody gets the loss. So [z3] sell it first. [r4] When the company closes, [r4b] there are [z4] two sales: everything that it owns, and then the stock. [r5] That's when a loss [r5b] counts, [z5] with limits for big owners. [r6] And a mortgage [r6b] lowers [z6] what she receives, but not her basis in the building.
 
 ## Where to go next (outro)
 
-[links] Whenever property leaves an S corporation, run the deemed sale first, adjust stock basis next, and give the owner a fresh fair market value basis. [next] Next, we move to trusts and tax-exempt organizations, starting with who is who in a trust and who pays the tax on its income.
+[links] So before an owner takes something home from an S corporation, find out what it's worth, and what its basis is. [next] In the next video, Tessa has a different problem. Another company of hers loses money, and we'll follow her basis through three years.
