@@ -215,6 +215,8 @@ svg h=640 w=760
 | **Rootkit** | Hides deep in the operating system to give the attacker persistent, hidden access | Installed after an initial compromise |
 | **Keylogger** | Records keystrokes to capture passwords and card numbers | Through a Trojan or physical access |
 
+One program can be two of these at once. WannaCry, in May 2017, was a worm that carried ransomware: it copied itself from computer to computer, and it encrypted the files on each one and demanded payment. The [federal government's alert](https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware) counted more than 150 countries. In England, the [National Audit Office](https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/) found that it disrupted at least 81 of the 236 trusts that run the public hospitals, and that at least 6,912 appointments were canceled. Microsoft had released the patch on March 14, two months before the attack, and every organization in the health service that was infected had Windows computers that were unpatched or too old to be supported. So the first evidence to ask for about a worm is not a list of scans but a list of computers that are missing a patch.
+
 <MultipleChoice id="MCQ-ISC-00432">
 
 Over two hours one night, malware spreads from one of Polar Inc.'s file servers to 140 others. No employee opened an attachment, clicked a link, or installed a program; the malware copied itself from server to server by exploiting an unpatched flaw in a file-sharing service. Which type of malware is this?
@@ -328,6 +330,8 @@ Fileless malware runs in memory and uses tools already on the system, such as Po
 | **Deepfake impersonation** | AI-generated audio or video of a trusted person, such as the CFO, used to approve a payment or reset a password | Phone or video call |
 
 Social engineering is one of the most common ways attackers get in, and technical controls cannot fully stop it because it targets people. **Security awareness training**, together with procedures such as calling a vendor back at a known number before changing its bank details, is the key control.
+
+The engineering firm Arup shows why the procedure matters more than a sharp eye. In January 2024, it told the Hong Kong police about a fraud: an employee had joined a video call on which the chief financial officer and the other people were all made by AI, and had then sent about \$25 million to five bank accounts ([CFO Dive](https://www.cfodive.com/news/scammers-siphon-25m-engineering-firm-arup-deepfake-cfo/716501/)). A call to a number already on file does not depend on anyone noticing that the faces are false.
 
 ```drawing
 id: FIG-ISC-00095
@@ -453,6 +457,10 @@ timeline 0..3
 ### Web Application and Mobile Device Attacks {/* #web-application-and-mobile-device-attacks */}
 
 **Web application attacks** exploit weaknesses in web-based software. The main examples, SQL injection and cross-site scripting, are techniques covered in the next section. Two others are **cross-site request forgery**, which tricks a logged-in user's browser into performing an action the user did not intend, and **session hijacking**, which steals or predicts a session token to impersonate a logged-in user.
+
+Both of these abuse the **session token**, which works like a visitor's badge. After a user signs in, the site gives the browser a token, and the browser shows it with every request so that the user does not have to type the password again. In session hijacking, the attacker gets a copy of the badge and shows it to the site. The attacker never needs the password. In cross-site request forgery, nobody takes the badge. The user is signed in to a shop and opens another page, and that page makes the user's own browser send the shop a request, such as a change of delivery address. The browser shows the badge as usual, so the shop obeys.
+
+The controls differ. Against session hijacking, encrypt the whole visit, not only the sign-in page, so that the token cannot be read on the way, and have sessions expire soon. Against cross-site request forgery, put a one-time code in every form. The attacker's page does not have the code, so its request fails. For important changes, the site can also ask the user to sign in again.
 
 **Mobile device attacks** include malicious apps (often from unofficial app stores), interception of traffic on unsecured Wi-Fi, SMS-based attacks such as smishing, and **SIM swapping**, in which an attacker persuades a mobile carrier to move the victim's phone number to a new SIM card and then receives the victim's text-message login codes. Mobile risks are covered more fully below.
 
@@ -581,6 +589,8 @@ The blueprint lists specific **techniques** used to carry out cyber-attacks:
 | **Return-oriented programming** | Chains together short pieces of code already in memory ("gadgets") to perform malicious actions without injecting new code | Gets around defenses that block injected code |
 
 **Example:** An attacker finds that **Polar Inc.**'s customer portal does not validate input. Typing `' OR 1=1 --` into the username field changes the login query so that it is always true, and the attacker is logged in without a password. That is **SQL injection**.
+
+It is not a small-company problem. In February 2018, two people were sentenced in a case about attacks on 16 companies, among them 7-Eleven, JetBlue, and the payment processor Heartland. The attackers first got in, in most cases, with SQL injection, then placed malware that copied card numbers, and the losses came to more than \$300 million ([Secret Service](https://secretservice.gov/press/releases/2018/02/sentencing-largest-data-breach-prosecuted-united-states)).
 
 Buffer overflows, SQL injection, and cross-site scripting all exploit software that trusts its input. **Input validation** and secure coding practices (such as parameterized database queries) prevent them. Other techniques need different defenses: timestamps and one-time tokens defeat replay attacks, and careful design of check-then-act logic prevents race conditions.
 
@@ -716,7 +726,20 @@ A serious cyber-attack is not a single event. It unfolds in stages, and each sta
 
 You may also see the **Lockheed Martin Cyber Kill Chain**, an older model that describes the same progression in seven steps: reconnaissance, weaponization (building the malicious payload), delivery (sending it, for example by email), exploitation (the payload runs), installation (malware is installed to persist), **command and control** (the compromised system contacts the attacker for instructions), and actions on objectives (stealing, changing, or destroying data).
 
+One word means two things in the two lists. In the Kill Chain, **exploitation** is the moment when the malware runs. In the blueprint's stages, **network exploitation** is the attacker moving through the network and taking the data, which the Kill Chain calls actions on objectives.
+
 Both models carry the same lesson: the earlier in the chain the defender detects and breaks the attack, the less damage it does. Reconnaissance is hard to detect, but an alert at the gaining-access or privilege-escalation stage can stop an attacker before any data leaves the building.
+
+Each stage has controls that can end the attack there:
+
+| Stage | What can end it |
+|---|---|
+| **Reconnaissance** | Publish less about suppliers, systems, and employees |
+| **Gaining access** | Multi-factor authentication, for vendors too |
+| **Escalation of privileges** | Change or remove default accounts; least privilege |
+| **Maintaining access** | Firewall rules that keep internal servers from connecting to any outside address; reviews of new accounts |
+| **Network exploitation** | Network segmentation, and a named person who answers every alert |
+| **Covering tracks** | Logs sent at once to a server that other people run |
 
 ```drawing
 id: FIG-ISC-00097
@@ -743,6 +766,14 @@ timeline 0..6
 - 4 Network exploitation ;; The data leaves
 - 5 Covering tracks
 ```
+
+<RealExample logos="target" title="The alarms were right, and no one answered">
+
+Target's breach in 2013 exposed about 40 million card accounts, and the names, addresses, and phone numbers of up to 70 million customers. In March 2014, the [staff of a Senate committee](https://www.commerce.senate.gov/services/files/24d3c229-4f2f-405d-b8db-a3a67f183883) used news stories and the work of security experts to ask at which step Target could have stopped it. The attackers may have found Target's suppliers with a simple internet search. They reportedly got in with a sign-in stolen from a heating and cooling contractor, which Target used for billing, and Target rarely asked such contractors for a second factor. They may then have used a default account that came with a piece of software, and they appear to have moved from that outer part of the network to the systems that held card data, which suggests that Target had not isolated its most sensitive systems.
+
+The security software worked. Its alerts on November 30 and December 2 were reported to have gone unanswered, and the card numbers began to leave on December 2. Target told Congress that it learned of the breach only when the Justice Department contacted it on December 12. In September 2013, about two months before the attack, Target had been certified as meeting the card industry's security standard (PCI DSS). A certificate and an alarm are not the same as a person who has to answer the alarm, so an auditor asks for last month's alerts, picks a few, and finds out who looked at each one, when, and what they did.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-ISC-00445">
 
@@ -862,6 +893,9 @@ Cloud computing brings risks that are absent or smaller on premises:
 | **Account hijacking** | Stolen cloud administrator credentials can give an attacker control of the whole environment |
 | **Provider insiders** | The provider's own staff may have access to customer data |
 | **Data location** | Data stored in another country may be subject to different laws |
+| **Shadow IT** | A department signs up for a cloud service without telling IT, so no one secures or monitors it |
+
+The controls follow from who can do something about each risk. Before a move, the company writes down who does each job, backups included. It monitors its own settings continuously rather than once a year, asks for a second factor from every cloud administrator, and has every program that uses an API prove who it is. It cannot inspect the walls between the provider's customers, so it reads the provider's SOC 2 report. Encrypting the data, with keys that the company keeps, limits what the provider's staff can see, and the contract says where the data may be stored. [Finding Shadow IT](/textbook/isc/information-systems/it-infrastructure#finding-shadow-it) covers the last one.
 
 **Example:** **Illini Security** moves an application to the public cloud and leaves the storage bucket holding customer records readable by anyone on the internet. That is a **misconfiguration**, and it is the customer's responsibility under the shared responsibility model, not the provider's.
 
@@ -898,7 +932,7 @@ The **Internet of Things (IoT)** is the network of physical devices, such as sen
 
 <Picture name="army-of-cameras" />
 
-The 2016 Mirai botnet showed the danger: it took over large numbers of cameras and routers that still used default passwords and used them to launch some of the largest DDoS attacks seen up to that time.
+The 2016 Mirai botnet showed the danger: it took over large numbers of cameras and routers that still used default passwords and used them to launch some of the largest DDoS attacks seen up to that time. It needed only a list of 62 common default usernames and passwords to do it ([CISA](https://www.cisa.gov/news-events/alerts/2016/10/14/heightened-ddos-threat-posed-mirai-and-other-botnets)).
 
 Because many IoT devices cannot protect themselves, the main controls sit around them: change default credentials before a device goes into service, apply firmware updates when they exist, and put the devices on their own network segment, allowed to reach only the systems they need.
 
@@ -952,6 +986,8 @@ Mobile devices carry corporate data outside the organization's physical perimete
 | **Data leakage** | Corporate data drifts into personal cloud storage, messaging apps, or screenshots |
 
 **Example:** A **Kingfisher Industries** employee reads company email on a personal phone over a coffee shop's public Wi-Fi without using a VPN. An attacker on the same network intercepts the traffic and captures the employee's email password: a **man-in-the-middle attack** made possible by unsecured Wi-Fi on an unmanaged device.
+
+The main control is **mobile device management (MDM)**. Before a phone may hold company email, it is enrolled, and the company can then require a passcode, encryption, and updates, and turn away a jailbroken phone. On a personal phone, MDM keeps work apps and files in a space of their own (**containerization**), so that when the phone is lost or its owner leaves, the company can erase the work and leave the personal photos alone. That is a **selective wipe**.
 
 <MultipleChoice id="MCQ-ISC-00450">
 
@@ -1023,6 +1059,8 @@ table | Polar's network | The evil twin
 
 Each STRIDE category is the opposite of a security property, which makes the categories easier to tell apart. **Spoofing** (pretending to be another user or system) defeats authentication. **Tampering** (changing data or code without authorization) defeats integrity. **Repudiation** (denying an action when the system cannot prove otherwise) defeats non-repudiation, which audit logs tied to authenticated users and digital signatures provide. **Information disclosure** defeats confidentiality, **denial of service** defeats availability, and **elevation of privilege** (gaining rights that were never granted) defeats authorization.
 
+**Example:** **Kingfisher Industries** wants an app for shops to order its ice cream, and asks the four questions before anyone builds it. What are we working on? An app that holds orders and the shops' bank details. What can go wrong? Someone could try stolen passwords (spoofing), change an order on its way (tampering), read the bank details (information disclosure), or get in through the vendor that processes the payments. What are we going to do about it? Require a second factor at sign-in, encrypt the data, and let the vendor's connection reach the payments and nothing else. Did we do a good enough job? Kingfisher tests the app, and asks all four again when it adds a feature or a vendor. An attack tree for the same app would put "get the shops' bank details" at the root, with branches such as stealing a password, going through the vendor, and bribing an employee.
+
 The **threat landscape** is the full set of threats facing an organization at a given time. It depends on the organization's industry, its locations and the laws that apply there, its technology and attack surface, its public profile, and current events and attack trends. Because the landscape keeps changing, organizations should reassess it regularly so their controls keep up.
 
 Artificial intelligence is the clearest recent change. Attackers use generative AI to write fluent, personalized phishing messages at scale, to clone voices and fake video for business email compromise and vishing, and to speed up reconnaissance and malware development. Organizations that adopt AI tools also add new targets, such as **prompt injection** (hiding instructions in the input an AI tool reads, so that it leaks data or takes an action it should not) and **data poisoning** (corrupting the data a model learns from). The defenses are mostly the familiar ones, applied with less trust in what looks authentic.
@@ -1083,6 +1121,8 @@ At the Application level, the blueprint asks you to determine the specific threa
 <Picture name="side-door-supplier" />
 
 **Example:** **Illini Entertainment** connects its ticketing system to a third-party payment processor through an API. If the processor is compromised, attackers could use that trusted connection to reach Illini Entertainment's customer database. The response is a vendor risk assessment of the processor and segmentation that limits what the API connection can reach.
+
+SolarWinds is the best-known attack on the software supply chain. Its software watches over other companies' networks. Attackers got into SolarWinds first and, in early 2020, hid a program inside one of its updates, so the update reached customers from the right company and with a valid digital signature ([CISA](https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a)). By the company's estimate, nearly 18,000 customers received it, and the attackers then went after a smaller group, federal agencies among them, until the intrusion was found late that year ([Government Accountability Office](https://www.gao.gov/blog/solarwinds-cyberattack-demands-significant-federal-and-private-sector-response-infographic)). The U.S. government attributes the attack to Russia's foreign intelligence service, which makes it an external, nation-state threat, and its patience is typical of an advanced persistent threat. A customer could not have seen the hidden program by checking the signature. What it could do is limit what the vendor's software was allowed to reach.
 
 **On-premises and cloud assets.** Each type of asset has characteristic threats:
 
