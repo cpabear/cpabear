@@ -1017,6 +1017,33 @@ small The change raises the price from $3,000,000 to $3,900,000.
 
 </MultipleChoice>
 
+#### Example: Grizzly Inc. Adds a Cold Room {/* #example-grizzly-inc-adds-a-cold-room */}
+
+<Picture name="ice-cream" />
+
+In Year 1, Grizzly Inc. starts to build an ice cream factory for a customer, at a fixed price of \$500,000 and an expected cost of \$400,000. The factory is one performance obligation, satisfied over time, and Grizzly measures its progress by cost. By the end of Year 1, it has spent \$200,000, so it has recognized 50% of the price, or \$250,000.
+
+Early in Year 2, the customer adds a cold room, which raises the price to \$660,000 and the expected cost to \$500,000. The cold room is part of the same building, so the work that is left is not distinct from the work already done, and the change belongs to the existing contract. On that day, before any more work is done, Grizzly measures its progress again:
+
+| | Before the change | After the change |
+| --- | --: | --: |
+| Price | \$500,000 | \$660,000 |
+| Expected total cost | \$400,000 | \$500,000 |
+| Cost to date | \$200,000 | \$200,000 |
+| Progress | 50% | 40% |
+| **Revenue to date** | **\$250,000** | **\$264,000** |
+
+- **Catch-up:** \$264,000 - \$250,000 = **\$14,000**, recognized on the date of the change.
+- **Year 2 in all:** by December 31, Year 2, cost to date is \$350,000, or 70% of the job. Revenue to date is 70% × \$660,000 = \$462,000, so Year 2 revenue is \$462,000 - \$250,000 = **\$212,000**, which includes the catch-up.
+
+```journal
+Date of the change
+Dr. Contract Asset[a] 14,000
+Cr. Construction Revenue[r] 14,000
+```
+
+The same work is now a smaller part of a bigger job, yet revenue to date rises, because the price grew by 32% and the expected cost by only 25%. If the cost had grown faster than the price, the catch-up would have reduced revenue. Either way, Grizzly does not go back and change Year 1.
+
 ### Licenses of Intellectual Property {/* #licenses-of-intellectual-property */}
 
 <Picture name="projector" />
@@ -1639,6 +1666,66 @@ Cr. Contract Liability[l] 104,000
 ```
 
 The bill adds no revenue. Revenue came from the work, and the bill only changes what Polar owes.
+
+### Example: Machines, Software, and a Name in One Contract {/* #example-machines-software-and-a-name-in-one-contract */}
+
+<Picture name="ice-cream-machine" />
+
+Bear Co. makes ice cream, and Panda Industries wants to open shops that sell it. On January 1, Year 1, they sign one contract at \$216,000 plus 5% of the shops' sales. Panda gets 60 ice cream machines, delivered during Year 1, a four-year license to the software that runs the shops, and the right to put the Bear Co. name on them for four years. Panda could use each of the three without the others, so there are three performance obligations.
+
+The standalone selling prices add up to \$240,000, so Panda pays 90% of them, and every promise takes its share of the 10% discount. The royalty stays out of that computation. It relates to the name alone, and Bear charges any other shop \$80,000 plus the same 5% for the name.
+
+| Promise | SSP | Allocated price | When it is earned |
+| --- | --: | --: | --- |
+| 60 machines | \$120,000 | \$108,000 | \$1,800 as each one is delivered |
+| Software license (functional IP) | \$40,000 | \$36,000 | At once, when Panda can first use it |
+| The name (symbolic IP) | \$80,000 | \$72,000 | \$18,000 a year for four years |
+| **Total** | **\$240,000** | **\$216,000** | |
+
+Panda can use the software on January 1, so Bear recognizes its \$36,000 that day, even though the license lasts four years. Under the contract, though, Panda owes nothing for the software until 30 machines have arrived. Bear's right to the money depends on its own next delivery, and not only on time, so it is a contract asset rather than a receivable:
+
+```journal
+Jan 1, Year 1
+Dr. Contract Asset[a] 36,000
+Cr. License Revenue[r] 36,000
+```
+
+On March 31, Bear delivers the first 30 machines, and Panda now owes for them and for the software. The contract asset becomes a receivable, and the machines are 30 × \$1,800 = \$54,000 of revenue:
+
+```journal
+Mar 31, Year 1
+Dr. Accounts Receivable[a] 90,000
+Cr. Contract Asset[a] 36,000
+Cr. Sales Revenue[r] 54,000
+```
+
+By December 31, all 60 machines have been delivered, and the shops have sold \$300,000 of ice cream. Year 1 revenue is:
+
+- **Machines:** 60 × \$1,800 = \$108,000
+- **Software:** \$36,000
+- **The name:** \$72,000 / 4 = \$18,000
+- **Royalty:** \$300,000 × 5% = \$15,000
+- **Total:** **\$177,000**
+
+Each later year gets \$18,000 for the name and 5% of that year's sales, recorded as the sales happen.
+
+```drawing
+id: FIG-BAR-01512
+# Three-quarters of the price is earned in Year 1
+text: The $216,000 that Bear Co. earns on its contract with Panda Industries, by year and without the royalty. Year 1 has $108,000 for the machines, $36,000 for the software, and $18,000 for the name, or $162,000. Years 2, 3, and 4 have $18,000 each, for the name.
+columns h=360 $
+- Year 1: machines, // software, and name | 162000
+- green Year 2: // name | 18000
+- green Year 3: // name | 18000
+- green Year 4: // name | 18000
+[phone]
+columns h=340 $
+- Year 1 | 162000
+- green Year 2 | 18000
+- green Year 3 | 18000
+- green Year 4 | 18000
+small After Year 1, only the name is left
+```
 
 ---
 
