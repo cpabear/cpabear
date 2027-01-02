@@ -108,7 +108,7 @@ image courthouse 1:1 w=460
 [right]
 big @in That he could be // __@inw an innocent spouse__
 list plain
-- @qu "the marriage was __@quw=line clearly over__"
+- @qu 1992: "the marriage was __@quw=line clearly over__"
 - @hr The court ordered __@hrw a hearing__ // on whether it had hurt him
 ```
 
@@ -150,9 +150,9 @@ timeline 0..180 pad=4
 - @a3 span gray 120..180 Not allowed
 --- @ta
 # So which fees __@ti5 can she charge__?
-table The fee, for Grizzly Inc.'s original return | Allowed?
+table The fee for Grizzly Inc. | Allowed?
 - @p1 20% of the refund | __@p1w=yellow* No__
-- @p2 $5,000, paid back if the IRS says no | __@p2w=yellow* No__
+- @p2 $5,000, with a money-back promise | __@p2w=yellow* No__
 - @p3 25% of the tax saved in an audit | __@p3w* Yes__
 - @p4 $5,000, whatever happens | __@p4w* Yes__
 --- @ai
@@ -165,7 +165,7 @@ list plain
 - @i2 The __@i2w* AICPA's code__ still bans // the fee for those, too
 ```
 
-On Tuesday, Tessa has to decide what she can [ti1] charge Grizzly for its tax return. [o1] It thinks it'll get [o1w] $30,000 back, [o2] and it offers her a share. [o3] So $30,000, [o4] times 20%, [o5] is [o5w] $6,000. [o6] That's [o6w] a contingent fee, because it depends on the result, and for preparing a return, it's banned. [mb] What if she makes it a flat fee, with [ti2] a money-back promise? [m1] She charges [m1w] $5,000, [m2] and [m2w] pays it back if the IRS turns down a deduction. [m3] That's banned as well, because it still [m3w] depends on the result. [ex] There are [ti3] three exceptions. [x1] One is [x1w] an IRS audit of the original return. [x2] Another is a claim that's only about [x2w] interest or penalties. [x3] And the last is [x3w] a case in court. [am] And if Grizzly files an amended return during the audit, you [ti4] count 120 days. [a1] The IRS's notice arrives on [a1w] May 3, [a2] so the last day is [a2w] August 31. [a3] If it files in [a3w] October, that's too late for a contingent fee. [ta] So which of these [ti5] can she charge? [p1] A share of the refund, [p1w] no. [p2] The money-back promise, [p2w] no. [p3] A share of what she saves in an audit, [p3w] yes. [p4] And a flat $5,000, [p4w] yes. [ai] One more thing. A CPA has [ti6] a second rule book. [i1] In 2014, a court [i1w] limited the IRS's ban, for refund claims made before any audit. [i2] But the [i2w] AICPA's code still bans those fees, so it changes little for a CPA.
+On Tuesday, Tessa has to decide what she can [ti1] charge Grizzly for its tax return. [o1] It thinks it'll get [o1w] $30,000 back, [o2] and it offers her a share. [o3] So $30,000, [o4] times 20%, [o5] is [o5w] $6,000. [o6] That's [o6w] a contingent fee, because it depends on the result, and for preparing a return, it's banned. [mb] What if she makes it a flat fee, with [ti2] a money-back promise? [m1] She charges [m1w] $5,000, [m2] and [m2w] pays it back if the IRS turns down a deduction. [m3] That's banned as well, because it still [m3w] depends on the result. [ex] There are [ti3] three exceptions. [x1] One is [x1w] an IRS audit of the original return. [x2] Another is a claim that's only about [x2w] interest or penalties. [x3] And the last is [x3w] a case in court. [am] And if Grizzly files an amended return during the audit, you [ti4] count 120 days. [a1] The IRS's notice arrives on [a1w] May 3, [a2] so the last day is [a2w] August 31. [a3] If it files in [a3w] October, that's too late for a contingent fee. [ta] So which of these [ti5] can she charge? [p1] A share of the refund, [p1w] no. [p2] $5,000 with a money-back promise, [p2w] also no. [p3] A share of what she saves in an audit, [p3w] yes. [p4] And a flat $5,000, [p4w] yes. [ai] One more thing. A CPA has [ti6] a second rule book. [i1] In 2014, a court [i1w] limited the IRS's ban, for refund claims made before any audit. [i2] But the [i2w] AICPA's code still bans those fees, so it changes little for a CPA.
 
 ## When the fee is too high (much)
 
@@ -185,9 +185,10 @@ list plain
 - @pa The client had paid // __@paw only part of it__
 - @nf The returns were __@nfw never filed__
 - @en It was enough to __@enw* charge it__
+- @db One reason for a disbarment in 2018, // __@dbw upheld in 2019__
 ```
 
-Any fee can also be [ti1] too much. [re] A practitioner prepared two amended returns for one client, and together they claimed [rew] $171,707. [fe] The fee was [few] $161,500. [pc] That's [pcw] 94% of the money. [un] A judge called it [ti2] unconscionable, which means far beyond what's fair. [pa] The client had paid [paw] only part of it, [nf] and the returns were [nfw] never filed. [en] That didn't matter. It was enough to [enw] charge it, and it was one of the reasons for a disbarment in 2018, upheld on appeal in 2019.
+Any fee can also be [ti1] too much. [re] A practitioner prepared two amended returns for one client, and together they claimed [rew] $171,707. [fe] The fee was [few] $161,500. [pc] That's [pcw] 94% of the money. [un] A judge called it [ti2] unconscionable, which means far beyond what's fair. [pa] The client had paid [paw] only part of it, [nf] and the returns were [nfw] never filed. [en] That didn't matter. It was enough to [enw] charge it, and it was [db] one of the reasons for a disbarment in 2018, [dbw] upheld on appeal in 2019.
 
 ## Who gets the papers? (box)
 
@@ -250,20 +251,20 @@ list plain
 # What is wrong with __@ti2 her first draft__?
 [left 60]
 doc A letter to Bear Co. ;; Draft
-- @l1 (hl@l1w) We relied on the appraisal // that you sent us.
-- @l2 (hl@l2w) We assumed that the city // will allow houses there.
-- @l3 (hl@l3w) The IRS rarely audits // a gift like this one.
+- @l1 (hl@l1w) We relied on the appraisal.
+- @l2 (hl@l2w) We assumed that the city // will allow houses.
+- @l3 (hl@l3w) The IRS rarely audits // a gift like this.
 [right]
 cap What Tessa has to do
 list plain
-- @l1x __@l1y Ask why__ it is worth // five times the price
-- @l2x __@l2y Try to find out__ // what the city says
-- @l3x Leave it out: // it __@l3y=yellow* never counts__
+- @l1x __@l1y Ask why__ it is worth so much
+- @l2x __@l2y Try to find out__
+- @l3x This __@l3y=yellow* never counts__
 --- @rl
 # Whose word __@ti3 can she take__?
 cards h=230
-- @r1 ![client-visit] __@r1w The client's__ ;; If nothing // looks wrong
-- @r2 ![self-appraisal] __@r2w An appraiser's__ ;; If nothing // looks wrong
+- @r1 ![client-visit] __@r1w The client's__
+- @r2 ![self-appraisal] __@r2w An appraiser's__
 - @r3 ![consultant] __@r3w Another adviser's__ ;; If qualified, and with // no conflict of interest
 text @kn Not if she __@kn1=yellow* knows, or should know__, that it is wrong
 --- @em

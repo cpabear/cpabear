@@ -488,6 +488,14 @@ Several bodies can sanction a CPA for the same misconduct, but each controls onl
 | **PCAOB** | Firms registered to audit public companies | Auditing standards for public company audits, inspections, sanctions |
 | **IRS Office of Professional Responsibility** | Anyone who practices before the IRS | Circular 230 sanctions, from censure to disbarment |
 
+So one act can be punished more than once, and one punishment often leads to the next. Discipline by the IRS is a ground for the state board to act, and a suspended or revoked license is, in turn, a reason for the IRS to end a CPA's practice before it. Only a **federal court** can go further: it can forbid someone to prepare returns at all, which takes no license, or send them to prison (see [Injunctions and Criminal Prosecution](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#injunctions-and-criminal-prosecution)).
+
+<RealExample logos="kpmg" title="First the SEC, then California's board">
+
+In June 2019, KPMG paid a \$50 million penalty to the SEC, because its people had changed past audit work after they got stolen information about coming inspections, and had cheated on training exams ([SEC press release](https://www.sec.gov/newsroom/press-releases/2019-95)). That did not settle the matter with the states that license the firm. In November 2020, the California Board of Accountancy [disciplined KPMG](https://www.dca.ca.gov/cba/outreach/2020/11022020_nr.pdf) because the SEC had. The firm paid a penalty of \$1.3 million, and a 30-day suspension of its license was put on hold during three years of probation.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00041">
 
 Priya is a CPA licensed in State A who is not a member of the AICPA. She represents clients before the IRS, and during a client's examination she knowingly gave a revenue agent false information. Which of the following correctly pairs a regulator with a sanction it may impose on Priya for this conduct?

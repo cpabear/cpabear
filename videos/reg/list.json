@@ -51,7 +51,7 @@
     "title": "Conflicts, fees, records, and written advice",
     "folder": "1-3-conflicts-fees-records-and-written-advice",
     "type": "worked problem",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "One week in a tax office, with a letter, a fee, a box of records, and a memo to judge",
     "question": "MCQ-REG-01378",
     "chapter": "Ethics and Responsibilities in Tax Practice",
@@ -114,7 +114,7 @@
     "title": "From audit to court",
     "folder": "1-7-irs-audit-to-tax-court",
     "type": "lesson",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Hand-drawn road from the first letter to the courts, forking at pay first or petition",
     "question": "MCQ-REG-00051",
     "simulation": "TBS-REG-00004",
@@ -145,9 +145,9 @@
     "title": "Who can punish a CPA, and how",
     "folder": "1-9-who-can-punish-a-cpa-and-how",
     "type": "lesson",
-    "minutes": 10,
+    "minutes": 9,
     "visual": "Four regulators around one bad return",
-    "chapter": "State Boards of Accountancy and Licensing",
+    "chapter": "Ethics and Responsibilities in Tax Practice",
     "sources": [
       "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#sanctions",
       "/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators"
@@ -171,7 +171,7 @@
     "title": "Which court, and whose decision counts",
     "folder": "1-11-which-court-and-whose-decision-counts",
     "type": "lesson",
-    "minutes": 10,
+    "minutes": 8,
     "visual": "Three trial courts, appeals circuits, and binding precedent",
     "chapter": "Federal Tax Procedures",
     "sources": [

@@ -82,7 +82,9 @@ The IRS conducts three types of audits. A correspondence audit is handled entire
 
 <Picture name="notice-countdown-clocks" />
 
-Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. The Code lists which errors count, and leaving off a correct identification number that a credit requires, such as a child's on a child tax credit claim or a student's on an education credit claim, has long been one. OBBBA added a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, and it carried the rule over to the Social Security numbers it now requires for the child tax credit (the taxpayer's own as well as the child's, from 2025) and the education credits (from 2026). A 2025 federal law also requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
+Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. The Code lists which errors count, and leaving off a correct identification number that a credit requires, such as a child's on a child tax credit claim or a student's on an education credit claim, has long been one. OBBBA added a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, and it carried the rule over to the Social Security numbers it now requires for the child tax credit (the taxpayer's own as well as the child's, from 2025) and the education credits (from 2026).
+
+The 60 days matter. A taxpayer who lets them pass owes the tax, and since no notice of deficiency comes, there is no case to bring in the Tax Court. What is left is to pay and then claim a refund. Yet in 2021, the IRS left the deadline out of about 6.5 million math error notices, according to the [National Taxpayer Advocate](https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2022/01/ARC21_PurpleBook_03_ImproveAssmtCollect_11.pdf). A 2025 federal law now requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
 
 <MultipleChoice id="MCQ-REG-00049">
 
@@ -141,6 +143,23 @@ The **30-day letter** tells the taxpayer about the proposed changes and the righ
 
 An **Appeals conference** is an informal meeting with an Appeals Officer. The Independent Office of Appeals is separate from the examination function and may settle a case based on the **hazards of litigation**, meaning its estimate of how likely the IRS is to win in court.
 
+Here is how both choices work out for Sam, a bicycle designer. On June 1, 2027, he gets a 30-day letter, in which an agent proposes \$24,000 of additional tax.
+
+- **He goes to Appeals.** The Appeals Officer thinks that the IRS would win in court about half the time, so the two sides might settle for \$12,000. The agent, who has to apply the rule as the IRS reads it, could not offer that.
+- **He agrees instead.** Sam files Form 870 on June 15, so the IRS has until July 15 to send the bill. It makes the bill on August 22, and no interest runs from July 15 to August 22. If the bill had come by July 15, there would be no break in the interest.
+
+```drawing
+id: FIG-REG-01396
+# The bill came late, so interest stopped
+text: Sam files Form 870 on June 15. The IRS has 30 days to make its bill, until July 15, and makes it on August 22. No interest runs from July 15 to August 22.
+slide: reg/1.10/agree/3
+timeline 0..80 pad=70
+- 0 w=300 June 15 ;; Sam files // Form 870
+- 30 w=300 July 15 ;; The 30 days // are over
+- 68 w=300 August 22 ;; The bill // is made
+- span green 30..68 __No interest__
+```
+
 The **90-day letter**, or **statutory notice of deficiency**, is legally required before the IRS can assess additional income tax. The taxpayer has **90 days** (150 days if the notice is addressed to a taxpayer outside the United States) to file a petition with the U.S. Tax Court. If no petition is filed, the deficiency is assessed and the IRS may begin collection. The IRS cannot extend this period. A taxpayer who lets it pass can still litigate, but generally only by paying the tax and suing for a refund in a district court or the Court of Federal Claims. (The federal courts of appeals are split on whether the Tax Court may ever excuse a late petition for reasons of fairness, so treat the deadline as firm.)
 
 <MultipleChoice id="MCQ-REG-00050">
@@ -189,11 +208,19 @@ A taxpayer who takes an income tax dispute to court stands at a three-way fork. 
 | **U.S. District Court** | **Yes** (pay, then sue for a refund) | **Yes**, the only forum with a jury | General jurisdiction; follows the law of its circuit |
 | **U.S. Court of Federal Claims** | **Yes** (pay, then sue for a refund) | **No** | Sits in Washington, D.C.; appeals go to the Federal Circuit |
 
+Not having to pay first decides the matter for most people. In fiscal year 2024, 97% of all federal tax cases were in the Tax Court, and in about 9 of every 10 cases brought there, the taxpayers represented themselves, according to the [National Taxpayer Advocate](https://taxpayeradvocate.irs.gov/wp-content/uploads/2024/12/ARC24_MostLitigatedIssues.pdf).
+
 <Picture name="too-late" />
 
 A refund suit has deadlines of its own. The taxpayer first files a claim for refund with the IRS, and may sue once the IRS denies the claim or **6 months** pass without a decision. The suit must be filed within **2 years** after the IRS mails its notice denying the claim.
 
-For disputes of **\$50,000 or less** for a year, the taxpayer may elect the Tax Court's **small tax case** procedure. It is informal, but its decisions cannot be appealed.
+Say that Grizzly Inc. pays a disputed \$80,000 because it wants a jury.
+
+- **The claim:** Grizzly files its claim for refund on February 1, 2027. It cannot skip this step and go straight to court.
+- **If the IRS never answers:** Grizzly can sue once six months have passed, after August 1, 2027.
+- **If the IRS says no:** the IRS mails its denial on May 10, 2027. Grizzly does not have to wait any longer, and the last day to sue is **May 10, 2029**.
+
+For disputes of **\$50,000 or less** for a year, the taxpayer may elect the Tax Court's **small tax case** procedure. It is informal, but neither the taxpayer nor the IRS can appeal the decision.
 
 :::tip[Exam Tip]
 
@@ -863,7 +890,7 @@ Interest is not a penalty. It compensates the government for money it was owed a
 
 **Overpayments.** The IRS generally pays interest on a refund, but not if it issues the refund within **45 days** after the later of the return's due date (determined without extensions) or the date the return was filed. A return that claims a refund after the due date therefore earns no interest if the IRS pays within 45 days after the return is filed.
 
-> **Example:** Polar Co. files its calendar-year 2026 return on March 1, 2027, claiming a \$12,000 refund of overpaid estimated tax. The 45 days run from April 15, 2027, the later of the due date and the filing date, so a refund issued by May 30, 2027, carries no interest.
+> **Example:** Polar Co. files its calendar-year 2026 return on March 1, 2027, claiming a \$12,000 refund of overpaid estimated tax. The 45 days run from April 15, 2027, the later of the due date and the filing date, so a refund issued by May 30, 2027, carries no interest. If the refund comes later than that, the free days are gone: interest runs from April 15, 2027, when the tax was overpaid, and not from May 30.
 
 <RealExample logos="coca-cola" title="Tax Court first, then $6 billion to stop interest">
 
@@ -932,6 +959,8 @@ Not every source of tax law carries the same weight. **Primary authority** comes
 <Picture name="kitchen-move" />
 
 The last row matters most when two courts of appeals disagree. Here is a made-up example, rulings and all. Two hotel companies, Sun Bear Inc. in Miami and Black Bear Inc. in Denver, each move a kitchen. The court of appeals for Miami has ruled that a company can deduct such a cost in one year, and the one for Denver that it has to be spread over many years. Under the *Golsen* rule, from a [1970 Tax Court case](https://static.case.law/tc/54/html/0742-01.html), the Tax Court gives each hotel the answer of its own circuit, so it decides the same question in two ways.
+
+The rule takes its name from Jack Golsen, who deducted \$12,441 of interest for 1962 on loans against a life insurance plan. Two courts of appeals had already ruled on such plans. The Fifth Circuit had allowed the deduction, and the Tenth Circuit had not. Golsen's appeal would go to the Tenth Circuit, so the Tax Court said that it had to follow that court, and he lost.
 
 ```drawing
 id: FIG-REG-00025

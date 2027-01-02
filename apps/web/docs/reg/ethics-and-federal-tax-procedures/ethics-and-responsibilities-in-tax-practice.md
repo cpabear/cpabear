@@ -727,6 +727,24 @@ The IRS **Office of Professional Responsibility (OPR)** enforces Circular 230. F
 
 Circular 230 gives examples of **disreputable conduct**, including a conviction for a federal tax crime or a crime involving dishonesty, giving false or misleading information to the IRS, misappropriating money a client gave the practitioner to pay its taxes, willfully failing to file one's own return, being suspended or disbarred as a CPA or attorney, and giving a false opinion knowingly, recklessly, or through gross incompetence.
 
+These sanctions come on top of the Code's [penalty on preparers](#willful-or-reckless-conduct-6694b), not in place of it. Say that Nora, a CPA at Polar Partners, makes up deductions on Grizzly Inc.'s return for a fee of \$12,000, and then gives the IRS a written opinion that she knows is false.
+
+- **The Code's penalty:** the greater of \$5,000 or 75% of the fee, which is **\$9,000**. It goes by the fee, whatever tax the made-up deductions saved.
+- **OPR's monetary penalty:** up to what was earned from the conduct, which is **\$12,000**. OPR can charge it to Nora, to Polar Partners, or to both.
+- **Together:** as much as **\$21,000** on a \$12,000 fee, and OPR can disbar Nora as well.
+
+```drawing
+id: FIG-REG-01395
+# The two penalties add up
+text: On a fee of $12,000, the Code's penalty is $9,000, and OPR's monetary penalty can be up to $12,000, so the two can come to $21,000.
+slide: reg/1.9/opr/2
+stack max=21000 On a fee of $12,000: up to $21,000
+- gray 9000 $9,000 ;; The Code
+- green 12000 $12,000 ;; __OPR, at most__
+```
+
+If the fee had been \$4,000, 75% of it would be only \$3,000, so the \$5,000 minimum would apply, and OPR's limit would be \$4,000.
+
 <MultipleChoice id="MCQ-REG-00011">
 
 Sarah, a CPA, earned \$30,000 of fees from engagements in which she knowingly gave clients false written opinions on tax shelter positions. After notice and a hearing, the IRS Office of Professional Responsibility finds that her conduct was disreputable and decides to impose a monetary penalty on her under Circular 230. What is the maximum monetary penalty OPR may impose on Sarah?

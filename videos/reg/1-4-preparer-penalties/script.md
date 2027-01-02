@@ -36,7 +36,7 @@ list plain
 small United States v. Kapp, federal appeals court in California, 2009
 ```
 
-When a tax return's wrong, it can cost [ti1] two people. [cl] The client owes the tax, and interest. [pr] And the person who prepared it can owe [pr2] a penalty of their own. The exam wants you to work out how much. Here's how bad it can get. [ml] A CPA prepared returns for people [sh] who [sh2] worked on ships, and deducted [ti2] their meals. [sh3] But the meals were free, because the employers [sh4] provided them. [qt] The CPA even wrote, in a trade magazine, that claiming them, quote, [qt2] "is considered double dipping." That means getting the same thing twice. [ct] [c1] In 2000, the Tax Court [c1w] said no to two of the clients. The CPA stopped for a while, and then [ti3] claimed the meals again. [c2] In 2009, an appeals court upheld an order that [c2w] barred the CPA from ever preparing a return with that deduction. [c3] And the CPA had to [c3w] tell the clients that the advice was wrong. [title] In this video, we'll see [wrong] when there's a penalty, [half made flat] and how to work it out from the fee. Then come [steps checks season] the smaller penalties, [others] the ones that aren't only for preparers, [stop] and what a court can do.
+When a tax return's wrong, it can cost [ti1] two people. [cl] The client owes the tax, and interest. [pr] And the person who prepared it can owe [pr2] a penalty of their own. The exam wants you to work out how much. Here's how bad it can get. [ml] A CPA prepared returns for people [sh] who [sh2] worked on ships, and deducted [ti2] their meals. [sh3] But the meals were free, because the employers [sh4] provided them. [qt] The CPA even wrote, in a trade magazine, that claiming them, quote, [qt2] "is considered double dipping." That means getting the same thing twice. [ct] [c1] In 2000, the Tax Court [c1w] said no to two of the clients. The CPA stopped for a while, and then [ti3] claimed the meals again. [c2] In 2009, an appeals court upheld an order that [c2w] barred the CPA from ever preparing a return with that deduction. [c3] And the CPA had to [c3w] tell the clients that the advice was wrong. [title] In this video, we'll see [wrong] when there's a penalty, [half made flat] and how to work it out from the fee. Then come [steps checks season] the smaller penalties, [others] the ones that aren't only for preparers, [barred] and what a court can do.
 
 ## Being wrong isn't enough (wrong)
 
@@ -280,7 +280,7 @@ list plain
 
 Two more penalties go further. The first one isn't only for preparers. [h1] Say that a clerk writes [h1w] a false invoice, [h5] and [h6] knows that it'll be used to cut Polar's tax. Anybody can owe a penalty for [ti1] knowingly helping like that. [pr] [h2] It's [h2w] $1,000 if it's about a person's tax. [h3] But Polar's [ti3] a corporation, so it's [h3w] $10,000. [h4] And it's only charged [h4w] once for the same taxpayer and the same year. [dc] The second is for a preparer who [ti2] passes on what a client told her. Say that Wanda tells a mortgage broker what the farmer earns, [c2] and she doesn't have [c2w] the farmer's written consent. [c1] That's [c1w] $250 each time, up to $10,000 a year. [c3] And if she does it knowingly, or recklessly, it's also [c3w] a crime, [c4] with up to [c4w] a year in prison.
 
-## When money isn't enough (stop)
+## When money isn't enough (barred)
 
 ```screen
 # Instant Tax Service __@ti1 trained people to cheat__
