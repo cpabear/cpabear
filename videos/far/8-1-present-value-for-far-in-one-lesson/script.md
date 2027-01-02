@@ -99,9 +99,9 @@ svg h=620
 --- @less
 # The same payment is __@less2* worth less, the later it comes__
 columns h=400 $
-- @less Paid in Year 1 | 90909
+- @less Paid in Year 1 | ((@lx1 90909))
 - @less+0.5 Paid in Year 2 | 82645
-- @less+1 Paid in Year 3 | 75131
+- @less+1 Paid in Year 3 | ((@lx3=black 75131))
 small @less What each $100,000 is worth today
 --- @sum
 # The cash offer is __@win2 worth a little more__
@@ -112,16 +112,16 @@ stack max=300000 The first offer
 - @cmp green 250000 __@cmp2 $250,000__ ;; All of it today
 ```
 
-Now do the same for [ti1] all three payments. [y1] The first is one year away, so divide by 1.10 [y1b] once. [n1] $90,909. [y2] The second is two years away. Divide [y2b] twice, and it's worth [n2] $82,645. [y3] And the third, [y3b] three times. [n3] $75,131. [less] Look at them side by side. Each payment is the same $100,000, but it's [less2] worth less, the later it comes. [sum] Add them up, and the second offer is worth [sum2] $248,685 today. [cmp] The first offer was [cmp2] $250,000. So the cash is [win2] worth a little more. The second offer only looked bigger, because its total had [big2] $51,315 of interest in it.
+Now do the same for [ti1] all three payments. [y1] The first is one year away, so divide by 1.10 [y1b] once. [n1] $90,909. [y2] The second is two years away. Divide [y2b] twice, and it's worth [n2] $82,645. [y3] And the third, [y3b] three times. [n3] $75,131. [less] Look at them side by side. Each payment is the same $100,000. But today, the first is worth [lx1] about $91,000, and the last is worth only [lx3] about $75,000. A payment is [less2] worth less, the later it comes. [sum] Add them up, and the second offer is worth [sum2] $248,685 today. [cmp] The first offer was [cmp2] $250,000. So the cash is [win2] worth a little more. The second offer only looked bigger, because its total had [big2] $51,315 of interest in it.
 
 ## The shortcut for equal payments (short)
 
 ```screen
 # The exam __@ti1 gives you the factors__
-table Paid in | __@fb Present value of $1__, at 10% | $100,000 is worth
-- @f1 Year 1 | ((@g1 0.909091)) | @f1 $90,909
-- @f2 Year 2 | ((@g2 0.826446)) | @f2 $82,645
-- @f3 Year 3 | ((@g3 0.751315)) | @f3 $75,131
+table Paid in | __@fb Present value of $1__, at 10% | __@mx $100,000__ is worth
+- @f1 Year 1 | ((@g1 0.909091)) | @mx+0.6 $90,909
+- @f2 Year 2 | ((@g2 0.826446)) | @mx+1 $82,645
+- @f3 Year 3 | ((@g3 0.751315)) | @mx+1.4 $75,131
 --- @ann
 # Equal payments, equally spaced: __@ann2* an annuity__
 [left 40]
@@ -147,16 +147,16 @@ text @pn No plain annuity factor // __@pn2=yellow* fits this one__
 small Powerball's news release, December 25, 2025
 ```
 
-You won't do all that dividing on the exam, because it [ti1] gives you the factors. Each one is [fb] the present value of $1. [f1] For one year at 10%, it's [g1] about 0.91. [f2] For two years, it's [g2] about 0.83, [f3] and for three, [g3] about 0.75. Multiply each one by the payment. [ann] But these payments are equal, and they're equally spaced. That makes them [ann2] an annuity, and there's a shortcut. [add] Add up the three factors, [add2] and you get the annuity factor, about 2.49. [mul] Multiply it by one payment, [mul3] and there's the $248,685 again. [trap] Be careful here. It's [one1] one payment. [t1] If you use [t1b] the whole $300,000, [t1c] your answer is three times too big, [t2] because [t2b] the factor already has all three payments [t2c] in it. [pb] And check that the payments are [pb2] really equal. The Powerball jackpot is, quote, [pq] "one immediate payment [pq2] followed by 29 annual payments [pq3] that increase by 5-percent each year." [pn] So a plain annuity factor [pn2] doesn't fit it.
+You won't do all that dividing on the exam, because it [ti1] gives you the factors. Each one is [fb] the present value of $1. [f1] For one year at 10%, it's [g1] about 0.91. [f2] For two years, it's [g2] about 0.83, [f3] and for three, [g3] about 0.75. Then multiply each one by [mx] the $100,000 payment, and you get the same three answers. [ann] But these payments are equal, and they're equally spaced. That makes them [ann2] an annuity, and there's a shortcut. [add] Add up the three factors, [add2] and you get the annuity factor, about 2.49. [mul] Multiply it by one payment, [mul3] and there's the $248,685 again. [trap] Be careful here. It's [one1] one payment. [t1] If you use [t1b] the whole $300,000, [t1c] your answer is three times too big, [t2] because [t2b] the factor already has all three payments [t2c] in it. [pb] And check that the payments are [pb2] really equal. The Powerball jackpot is, quote, [pq] "one immediate payment [pq2] followed by 29 annual payments [pq3] that increase by 5-percent each year." [pn] So a plain annuity factor [pn2] doesn't fit it.
 
 ## What that number means (proof)
 
 ```screen
-# $248,685 is __@ti1 enough to make all three payments__
+# At 10%, $248,685 is __@ti1 enough for all three payments__
 chart h=560 x=0..3 y=0..300000:100000 $ xt="0 Today, 1 Year 1, 2 Year 2, 3 Year 3" right=190
 - @put (ring@put2) dot dark 0,248685 at=0.03,206000 ;; $248,685
 - @a1 line dark 0,248685 1,273554 dur=1.6
-- @a1! note 0.12,290000 ;; Earns 10%
+- @a1! note 0.12,290000 ;; Earns $24,869
 - @b1 line green 1,273554 1,173554 dur=0.8
 - @b1! arrow 1.32,262000 1.02,235000 ;; $100,000 out
 - @l1 (hl@l1) dot dark 1,173554 at=0.72,140000 ;; $173,554
@@ -193,13 +193,14 @@ list plain
 # What does it __@owe2 owe on day one__?
 stack max=300000 Everything that Kodiak Corp. promised to pay
 - @yes green 248685 __@yes2* $248,685__ ;; Note payable
-- @rest gray 51315 __@rest2 $51,315__ ;; Interest for later years
+- @rest gray 51315 __@rest2 $51,315__ ;; __@rest3 Interest for later years__
 text @no Not __@no2=yellow the whole $300,000__
 --- @j0
 # The liability starts __@ti3* at present value__
 journal Kodiak Corp. borrows from the bank
 - @j1 Dr __@j1+0.3 Cash__ | 248,685
 - @j2 Cr __@j2+0.3 Notes payable__ | 248,685
+text @j3 The $51,315 of interest __@j4=yellow is not in this entry__
 --- @ie
 # The rest is __@ti4 interest expense__, year by year
 columns h=400 $
@@ -209,7 +210,7 @@ columns h=400 $
 text @why2 Each year: 10% of __@why3* what it still owes__
 ```
 
-Now turn it around, and let Kodiak [ti1] borrow. [cab] It needs new cabins, [bo] so it borrows [bo2] $248,685 from a bank at 10%. [prom] It promises to pay [prom2] $100,000 at the end of each year, for three years. [owe] So what does it [owe2] owe on the first day? [no] Not [no2] $300,000. [yes] It owes [yes2] $248,685. [rest] The other [rest2] $51,315 is interest for years that haven't happened yet. [j0] So in the entry, [j1] debit cash for what came in, [j2] and credit notes payable [ti3] for its present value. [ie] The rest becomes [ti4] interest expense, year by year. [e1] $24,869 in Year 1, [e2] $17,355 in Year 2, [e3] and $9,091 in Year 3. [why2] It goes down because it's 10% of [why3] what Kodiak still owes, and Kodiak owes less each year.
+Now turn it around, and let Kodiak [ti1] borrow. [cab] It needs new cabins, [bo] so it borrows [bo2] $248,685 from a bank at 10%. [prom] It promises to pay [prom2] $100,000 at the end of each year, for three years. [owe] So what does it [owe2] owe on the first day? [no] Not [no2] $300,000. [yes] It owes [yes2] $248,685. [rest] The other [rest2] $51,315 is [rest3] interest for years that haven't happened yet. [j0] So here's the entry on the day it borrows. [j1] Debit cash for the $248,685 that came in, [j2] and credit notes payable for the same amount. The liability starts [ti3] at present value. [j3] The $51,315 of interest [j4] isn't in this entry at all. [ie] The rest becomes [ti4] interest expense, year by year. [e1] $24,869 in Year 1, [e2] $17,355 in Year 2, [e3] and $9,091 in Year 3. [why2] It goes down because it's 10% of [why3] what Kodiak still owes, and Kodiak owes less each year.
 
 ## When does the first payment come? (due)
 
@@ -239,6 +240,7 @@ timeline @tl2 0..3 pad=140 w=240
 table Three payments of $100,000 | Factor at 10% | Worth today
 - @f1 __@f1+0.3 Ordinary annuity__ | 2.486852 | ((@f1c=black $248,685))
 - @f2 __@f2+0.3 Annuity due__ | @f2b 2.735537 | @f2b ((@v2 $273,554))
+- @csh The first offer, in cash | | ((@csh+0.3=black $250,000))
 text @mult No factor for an annuity due? __@mult2 2.486852 × 1.10__
 --- @rule
 # First, find __@rule2* the date of the first payment__
@@ -250,7 +252,7 @@ list plain
 - @bond __@bond+0.2 Bond interest__: // __@bond2 at the end__
 ```
 
-Back to the forest. The second buyer [cl] calls, and [ti1] changes one thing. [now] The first $100,000 will come [now2] today, and the others a year apart. [sm] It's still [sm2] three payments of $100,000. Does it matter? [tl1] The offer that you worked out paid at the end of each year. That's [ord2] an ordinary annuity. [tl2] The new one pays [du2] at the start of each year. That's [du3] an annuity due. Every payment comes a year sooner. [cmp] So it's worth more. [f1] The ordinary annuity was worth [f1c] $248,685. [f2] For the annuity due, [f2b] the factor is about 2.74, and the offer is worth [v2] $273,554. That [win] beats $250,000. [mult] If you're given only the ordinary factor, [mult2] multiply it by 1.10, for the extra year. [rule] So before you pick a factor, find [rule2] the date of the first payment. [rent] Rent is often due [rent2] at the start. [bond] Interest on a bond is paid [bond2] at the end of each period.
+Back to the forest. The second buyer [cl] calls, and [ti1] changes one thing. [now] The first $100,000 will come [now2] today, and the others a year apart. [sm] It's still [sm2] three payments of $100,000. Does it matter? [tl1] The offer that you worked out paid at the end of each year. That's [ord2] an ordinary annuity. [tl2] The new one pays [du2] at the start of each year: the first payment today, and the last one in two years. That's [du3] an annuity due. Every payment comes a year sooner. [cmp] So it's worth more. [f1] The ordinary annuity was worth [f1c] $248,685. [f2] For the annuity due, [f2b] the factor is about 2.74, and the offer is worth [v2] $273,554. Now it's [win] worth more than the first offer, [csh] the $250,000 in cash. [mult] If you're given only the ordinary factor, [mult2] multiply it by 1.10, for the extra year. [rule] So before you pick a factor, find [rule2] the date of the first payment. [rent] Rent is often due [rent2] at the start. [bond] Interest on a bond is paid [bond2] at the end of each period.
 
 ## A longer wait, or a higher rate (wait)
 
@@ -305,7 +307,7 @@ buckets h=200
 text @when Use the market rate on __@when2 the day the debt is issued__
 --- @ex
 # A $100,000 note for three years, at __@ex8 a stated 8%__
-table If the market rate is | $100,000 at the end | $8,000 a year | Worth today
+table If the market rate is | __@exf $100,000__ at the end | __@exi $8,000__ a year | Worth today
 - @m8 __@m8+0.2 8%__ | $79,383 | $20,617 | ((@m8b $100,000))
 - @m10 __@m10+0.2 10%__ | $75,131 | $19,895 | ((@m10b $95,026))
 - @m6 __@m6+0.2 6%__ | $83,962 | $21,384 | ((@m6b $105,346))
@@ -317,7 +319,7 @@ table 8% a year, for five years | The rate | Periods
 - @s2 Paid __@s2+0.2 twice a year__ | ((@s4 4%)) | ((@s10 10))
 ```
 
-A loan or a bond can have two rates, and [ti1] only one of them discounts the payments. [st] The stated rate is [st2] written on the debt, [st3] and it tells you [st3b] how big the interest payments are. [mk] The market rate is [mk2] what lenders want for [mk2b] the same risk. [mk3] That's the one that [mk3b] discounts them. [when] For debt, use the market rate on [when2] the day it's issued. [ex] Here's a $100,000 note for three years that pays [ex8] 8%. [m8] If the market rate is 8%, too, the note is worth [m8b] exactly its $100,000. [m10] If lenders want 10%, it's worth less, [m10b] $95,026. [m6] And at 6%, it's worth more, [m6b] $105,346. [rem] The note pays the same in all three. [rem2] Only its value today is different. [semi] One more thing. The rate has to match [semi2] the payments. [s1] Take 8% for five years. [s2] If interest is paid twice a year, use [s4] 4%, for [s10] ten periods.
+A loan or a bond can have two rates, and [ti1] only one of them discounts the payments. [st] The stated rate is [st2] written on the debt, [st3] and it tells you [st3b] how big the interest payments are. [mk] The market rate is [mk2] what lenders want for [mk2b] the same risk. [mk3] That's the one that [mk3b] discounts them. [when] For debt, use the market rate on [when2] the day it's issued. [ex] Here's a note for three years that pays [ex8] 8%. So it pays [exi] $8,000 of interest each year, and [exf] $100,000 at the end. You discount both of those at the market rate, and add them. [m8] If the market rate is 8%, too, the note is worth [m8b] exactly its $100,000. [m10] If lenders want 10%, it's worth less, [m10b] $95,026. [m6] And at 6%, it's worth more, [m6b] $105,346. [rem] The note pays the same in all three. [rem2] Only its value today is different. [semi] One more thing. The rate has to match [semi2] the payments. [s1] Take 8% for five years. If interest is paid once a year, use 8%, for five periods. [s2] If interest is paid twice a year, use [s4] 4%, for [s10] ten periods.
 
 ## Where you will use it in FAR (where)
 
@@ -326,7 +328,8 @@ A loan or a bond can have two rates, and [ti1] only one of them discounts the pa
 buckets h=200
 - @one ![cash] One amount
   - @w1 A note with __@w1+0.4 no interest__
-  - @w2 The cost to __@w2+0.4 retire or dismantle an asset__ // at the end of its life
+  - @w2 __@w2+0.4 An asset retirement obligation__
+  - @w2b Taking an asset down __@w2c years from now__
 - @eq ![four-envelopes] Equal payments
   - @w3 __@w3+0.2 A car loan__
   - @w4 __@w4+0.2 Rent__ on a lease
@@ -341,7 +344,7 @@ list plain
 - @ad Value each part, // and __@ad2* add them__
 ```
 
-You'll use this again and again, and it always comes down to [ti1] one amount, [ti2] equal payments, or both. [one] [w1] A note that pays no interest is one amount, at the end. [w2] So is an asset retirement obligation, like the cost to retire or dismantle an asset at the end of its life, years from now. [eq] [w3] A car loan is equal payments. [w4] So is the rent on a lease, as long as it doesn't change. [w5] And a bond is [w5b] both. [fa] The face value is one amount, at the end, [cp] and the interest is an annuity. [ad] Find the present value of each part, and [ad2] add them.
+You'll use this again and again, and it always comes down to [ti1] one amount, [ti2] equal payments, or both. [one] [w1] A note that pays no interest is one amount, at the end. [w2] So is an asset retirement obligation. [w2b] That's the cost of taking an asset down at the end of its life, such as an oil platform, [w2c] many years from now. [eq] [w3] A car loan is equal payments. [w4] So is the rent on a lease, as long as it doesn't change. [w5] And a bond is [w5b] both. [fa] The face value is one amount, at the end, [cp] and the interest is an annuity. [ad] Find the present value of each part, and [ad2] add them.
 
 ## The whole thing on one screen (recap)
 

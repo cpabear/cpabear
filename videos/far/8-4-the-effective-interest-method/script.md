@@ -84,7 +84,8 @@ image interest-waits 1:1 w=500
 list plain
 - @w1 Interest for six months: __@w1n $23,070__
 - @w2 Paid now: __@w2n $20,000__
-- @w3 Paid later, // as part of the $500,000: __@w3n $3,070__
+- @w3 Paid later: __@w3n $3,070__
+text @w4 It got __@w4b $461,391__, // and pays back __@w4c* $500,000__
 --- @mis
 # Two wrong answers that __@ti4=yellow look right__
 table What went wrong | Interest expense
@@ -93,7 +94,7 @@ table What went wrong | Interest expense
 - @r3 (total) 5% of what it owed __@r3f at the start__ | $23,070
 ```
 
-Let's take the first six months, [ti1] in four steps. Interest is paid twice a year, [half] so use half of each rate. [a1] Step one is the expense. [a1h] $461,391, times 5%, is [a1n] $23,070. [a2] Step two is the cash. [a2h] $500,000, times 4%, is [a2n] $20,000. [a3] Step three is [a3h] the difference, [a3n] $3,070. That much of the discount is now amortized. [a4] Step four adds it to the carrying value, [a4h] and that makes [a4n] $464,461. [br] Why does the debt go up? Think of it as any other loan. [b1] Grizzly owes $461,391. [b2] The interest adds [b2n] $23,070. [b3] Then Grizzly pays [b3n] $20,000, which isn't enough to cover the interest. [ti2] So the part that it didn't pay is added to the debt, [b4] and now it owes [b4n] $464,461. [wt] In other words, part of the interest [ti3] waits. [w1] Out of [w1n] $23,070, [w2] Grizzly pays [w2n] $20,000 now. [w3] The other [w3n] $3,070 is paid at the end, as part of the $500,000. [mis] Two mistakes give answers that [ti4] look right. [r1] If you take 5% of [r1f] the face value, you get [r1n] $25,000. But Grizzly didn't borrow that much. [r2] And if you take 5% of what it owes [r2f] after the payment, you get [r2n] $23,223. That's the expense for the next six months. [r3] So use what Grizzly owed [r3f] at the start.
+Let's take the first six months, [ti1] in four steps. Interest is paid twice a year, [half] so use half of each rate. [a1] Step one is the expense. [a1h] $461,391, times 5%, is [a1n] $23,070. [a2] Step two is the cash. [a2h] $500,000, times 4%, is [a2n] $20,000. [a3] Step three is [a3h] the difference, [a3n] $3,070. That much of the discount is now amortized. [a4] Step four adds it to the carrying value, [a4h] and that makes [a4n] $464,461. [br] Why does the debt go up? Think of it as any other loan. [b1] Grizzly owes $461,391. [b2] The interest adds [b2n] $23,070. [b3] Then Grizzly pays [b3n] $20,000, which isn't enough to cover the interest. [ti2] So the part that it didn't pay is added to the debt, [b4] and now it owes [b4n] $464,461. [wt] In other words, part of the interest [ti3] waits. [w1] Out of [w1n] $23,070, [w2] Grizzly pays [w2n] $20,000 now. [w3] The other [w3n] $3,070 is paid later. [w4] Remember, Grizzly got only [w4b] $461,391, but it pays back [w4c] $500,000. [mis] Two mistakes give answers that [ti4] look right. [r1] If you take 5% of [r1f] the face value, you get [r1n] $25,000. But Grizzly didn't borrow that much. [r2] And if you take 5% of what it owes [r2f] after the payment, you get [r2n] $23,223. That's the expense for the next six months. [r3] So use what Grizzly owed [r3f] at the start.
 
 ## The entry for six months (entry)
 
@@ -208,12 +209,17 @@ journal June 30, Year 1
 - @e1 Dr __@e1+0.3 Interest expense__ | 16,280
 - @e2 Dr __@e2+0.3* Premium on bonds payable__ | 3,720
 - @e3 Cr __@e3+0.3 Cash__ | 20,000
+text @e4 The premium is a credit, so __@e5* a debit makes it smaller__
 --- @ch
 # Either way, __@ti3* the amortization gets bigger__
 chart h=560 x=1..10 y=14..26:2 $ xt="1 Period 1, 10 Period 10" right=190
-- @cl line gray 1,20 10,20 at=2.6,21.1 ;; Cash paid
+- @cl line gray 1,20 10,20 at=2.6,21.1 ;; Cash paid, $20,000
 - @dl line green 1,23.07 2,23.22 3,23.38 4,23.55 5,23.73 6,23.92 7,24.11 8,24.32 9,24.54 10,24.76 at=5.5,25.3 ;; Expense, with a discount
 - @pl line dark 1,16.28 2,16.17 3,16.05 4,15.94 5,15.81 6,15.69 7,15.56 8,15.42 9,15.29 10,15.15 at=5.5,17.5 ;; Expense, with a premium
+- @sp line green 10,20 10,24.76
+- @sp line dark 10,15.15 10,20
+- @sp note 8.6,22.2 ;; Amortized
+- @sp note 8.6,18.9 ;; Amortized
 small @ch Interest expense and cash for each period, in thousands of dollars
 --- @cmp
 # The amount amortized __@ti4 goes up both ways__
@@ -224,7 +230,7 @@ table As time goes by | Discount | Premium
 - @g4 __@g4+0.2 Amount amortized__ | __@g4d Goes up__ | @g4p __@g4q* Goes up__
 ```
 
-Now turn it around. Say that [ti0] the market rate is 6%. [q1] The same bonds sell for [q1n] $542,651, [q2] and that's a premium of [q2n] $42,651. [q3] Half of 6% is [q3n] 3%. [tb] The four steps don't change. [a1] The expense is 3% of what Grizzly owes, [a1n] $16,280. [a2] The cash is still [a2n] $20,000. So this time, the expense is [ti1] less than the cash. [a3] The difference, [a3n] $3,720, is premium that's amortized. [a4] Subtract it, and the carrying value [a4n] goes down to $538,931. [j0] In the entry, [e1] debit interest expense, [e2] and [ti2] debit the premium, [e3] and credit cash. [ch] Here are all ten periods. [cl] The cash is a flat line, at $20,000. [dl] With a discount, the expense starts above it, and goes up. [pl] With a premium, it starts below, and goes down. The space between each line and the cash is the amount amortized, and [ti3] it gets bigger either way. [cmp] So as time goes by, [g1] the carrying value goes up with a discount, [g1p] and down with a premium. [g2] Interest expense [g2p] does the same. [g3] The cash [g3p] stays the same. [g4] But the amount amortized [g4d] goes up for a discount, [g4p] and it [g4q] goes up for a premium, too. [ti4] That's the one people miss.
+Now turn it around. Say that [ti0] the market rate is 6%. [q1] The same bonds sell for [q1n] $542,651, [q2] and that's a premium of [q2n] $42,651. [q3] Half of 6% is [q3n] 3%. [tb] The four steps don't change. [a1] The expense is 3% of what Grizzly owes, [a1n] $16,280. [a2] The cash is still [a2n] $20,000. So this time, the expense is [ti1] less than the cash. [a3] The difference, [a3n] $3,720, is premium that's amortized. [a4] Subtract it, and the carrying value [a4n] goes down to $538,931. [j0] In the entry, [e1] debit interest expense for $16,280. [e2] Then [ti2] debit the premium for $3,720, [e3] and credit cash for $20,000. [e4] The premium has a credit balance, so [e5] a debit makes it smaller. [ch] Here are all ten periods. [cl] The cash is a flat line, at $20,000. [dl] With a discount, the expense starts above it, and goes up. [pl] With a premium, it starts below, and goes down. [sp] The space between each line and the cash is the amount amortized. And look: [ti3] it gets bigger either way. [cmp] So as time goes by, [g1] the carrying value goes up with a discount, [g1p] and down with a premium. [g2] Interest expense [g2p] does the same. [g3] The cash [g3p] stays the same. [g4] But the amount amortized [g4d] goes up for a discount, [g4p] and it [g4q] goes up for a premium, too. [ti4] That's the one people miss.
 
 ## What about straight-line? (straight)
 
@@ -288,6 +294,13 @@ journal April 1, Year 2
 - @f2 Dr __@f2+0.3 Interest payable__ | 10,000
 - @f3 Cr __@f3+0.3 Discount on bonds payable__ | 1,535
 - @f4 Cr __@f4+0.3 Cash__ | 20,000
+--- @y2
+# Year 2's expense comes from __@ti5* three lines__
+table Interest expense in Year 2 | How | Amount
+- @u1 __@u1+0.2 January to March__ | $23,070 ÷ 2 | ((@u1n $11,535))
+- @u2 __@u2+0.2 April to September__ | All of period 2 | ((@u2n $23,223))
+- @u3 __@u3+0.2 October to December__ | $23,384 ÷ 2 | ((@u3n $11,692))
+- @u4 (double) __@u4+0.2 Year 2__ | | ((@u4n $46,450))
 --- @fg
 # What if Grizzly Inc. __@ti4=yellow forgets the entry__?
 [left 38]
@@ -299,7 +312,7 @@ list plain
 - @k3 Liabilities: __@k3b $11,535 too low__
 ```
 
-One more thing. Payments don't always line up with the end of the year. [o1] Say that Grizzly sold the same bonds [ti1] on October 1. [o2] On December 31, [o2b] the year ends, [o3] but the first payment isn't [o3b] until April 1. [thr] So three of the six months [thr2] belong to Year 1. [hf] That's half of the period, so take [hf2] half of everything. [h1] Half of the expense is [h1n] $11,535. [h2] Half of the coupon is [h2n] $10,000. [h3] And half of the amortization is [h3n] $1,535. [j1] So on December 31, [e1] debit interest expense. [e2] Credit interest payable for the part that will be paid in April, [e3] and credit the discount for the rest. Year 1 needs [ti2] both parts. [j2] On April 1, [f1] record [ti3] the other three months of expense. [f2] Take off the interest payable, [f3] and amortize the other half. [f4] And credit cash for the full $20,000. [fg] What if Grizzly [ti4] forgets the entry in December? [k1] Its expense is [k1b] too low, by $11,535. [k2] So income before taxes is [k2b] too high, [k3] and liabilities are [k3b] too low, by the same amount.
+One more thing. Payments don't always line up with the end of the year. [o1] Say that Grizzly sold the same bonds [ti1] on October 1. [o2] On December 31, [o2b] the year ends, [o3] but the first payment isn't [o3b] until April 1. [thr] So three of the six months [thr2] belong to Year 1. [hf] That's half of the period, so take [hf2] half of everything. [h1] Half of the expense is [h1n] $11,535. [h2] Half of the coupon is [h2n] $10,000. [h3] And half of the amortization is [h3n] $1,535. [j1] So on December 31, [e1] debit interest expense. [e2] Credit interest payable for the part that will be paid in April, [e3] and credit the discount for the rest. Year 1 needs [ti2] both parts. [j2] On April 1, [f1] record [ti3] the other three months of expense. [f2] Take off the interest payable, [f3] and amortize the other half. [f4] And credit cash for the full $20,000. [y2] So what's the expense for all of Year 2? It comes from [ti5] three lines of the schedule. [u1] January to March is the other half of period one, [u1n] $11,535. [u2] The next six months are all of period two, [u2n] $23,223. [u3] And the last three months are half of period three. Half of $23,384 is [u3n] $11,692. [u4] Add them up, and you get [u4n] $46,450. [fg] What if Grizzly [ti4] forgets the entry in December? [k1] Its expense is [k1b] too low, by $11,535. [k2] So income before taxes is [k2b] too high, [k3] and liabilities are [k3b] too low, by the same amount.
 
 ## The whole thing on one screen (recap)
 
